@@ -1,0 +1,229 @@
+{
+  "source_commit": "28275885be0ee9c9b31a9465182e364352014fd8",
+  "identity_sha256": "6ca645fdaeadbb8447b20f1bc0a88f3f8a2d5f374092ac7545b823bec4528978",
+  "independent_cases": [
+    {
+      "case": "positive unique explicit quoted credit",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "one changed title token",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "normalized punctuation/case remains existing title identity",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "work year 2024",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "work year 2026",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "work year 2023",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "work year 2027",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "work year None",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "work year not-a-year",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "missing source year retains existing wildcard",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "optional DOI exact normalized",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "provided DOI conflicts",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "provided DOI absent in work",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "no DOI source retains title-only identity contract",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "credit not literally in quote",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "two bare initials",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "no explicit credit field",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "unreviewed source",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "review has no date",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "citation hash malformed",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "held PI cannot become scoped candidate",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "two different compatible people",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "only role annotation conflict collapses without mutation",
+      "result": "PASS",
+      "candidate_positions": [
+        0
+      ]
+    },
+    {
+      "case": "duplicate rows without provider ID remain ambiguous",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same full name different IDs ambiguous",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same provider differing attribution raw_author_nameNa Li",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same provider differing attribution raw_affiliation_strings['Another University']",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same provider differing attribution institutions[]",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same provider differing attribution author{'id': 'https://openalex.org/A1', 'display_name': 'Na Li'}",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "same provider differing attribution author{'id': 'https://openalex.org/A1', 'display_name': 'Ning Li', 'orcid': '0000-0000-0000-0000'}",
+      "result": "PASS",
+      "candidate_positions": []
+    },
+    {
+      "case": "blocked provider remains blocked",
+      "result": "PASS",
+      "positive_hits": [],
+      "global_anchors": []
+    },
+    {
+      "case": "identity hold remains blocked in hits",
+      "result": "PASS",
+      "positive_hits": [],
+      "global_anchors": []
+    },
+    {
+      "case": "blocked coauthor cluster remains blocked",
+      "result": "PASS",
+      "positive_hits": [],
+      "global_anchors": []
+    },
+    {
+      "case": "dataset remains filtered before ingress",
+      "result": "PASS",
+      "positive_hits": [],
+      "global_anchors": []
+    },
+    {
+      "case": "exact reviewed work hold remains active",
+      "result": "PASS",
+      "positive_hits": [],
+      "global_anchors": []
+    },
+    {
+      "case": "two accepted scoped works do not anchor a third under same provider ID",
+      "result": "PASS",
+      "positive_hits": [
+        [
+          "https://openalex.org/W999999991",
+          "Ning Li"
+        ],
+        [
+          "https://openalex.org/W999999992",
+          "Ning Li"
+        ]
+      ],
+      "global_anchors": []
+    }
+  ],
+  "passed": 36,
+  "existing_year_contract": "Exact normalized title; source/work year absent wildcard, otherwise difference<=1. Same unchanged _authorship_identity contract. Optional DOI, if supplied, must normalize equal.",
+  "existing_identity_wrapper_and_predicate_AST_unchanged": true,
+  "malformed_quote_probe": {
+    "existing_per_work_evidence_accepts_list_quote": true,
+    "new_index_behavior": "accepted",
+    "scope": "Separate malformed-source robustness observation, not an observed canonical source or a false-positive admission."
+  },
+  "synthetic_fixtures_only": true,
+  "scientific_core_or_canonical_edits": false
+}

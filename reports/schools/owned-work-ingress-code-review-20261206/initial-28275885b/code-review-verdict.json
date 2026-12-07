@@ -1,0 +1,73 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "reviewed_at_utc": "2026-12-07T00:12:43.407859+00:00",
+  "source_commit": "28275885be0ee9c9b31a9465182e364352014fd8",
+  "identity_sha256": "6ca645fdaeadbb8447b20f1bc0a88f3f8a2d5f374092ac7545b823bec4528978",
+  "verdict": "PASS_VALID_REVIEWED_SOURCE_CONTRACT_WITH_NONBLOCKING_SCHEMA_OBSERVATION",
+  "blocking_findings": [],
+  "nonblocking_findings": [
+    {
+      "severity": "P3_NONBLOCKING_SOURCE_SCHEMA_ROBUSTNESS",
+      "location": "tools/pihier/identity.py:695",
+      "title": "The index trusts the existing permissive quote type contract",
+      "reproduction": "A reviewed synthetic citation with quote=[\"Li N\", TITLE] passes existing stage_gate.per_work_evidence; toks stringifies the list, so the explicit Li N credit enters the new index. This is not a string-only quote check.",
+      "observed_result": {
+        "existing_per_work_evidence_accepts_list_quote": true,
+        "new_index_behavior": "accepted",
+        "scope": "Separate malformed-source robustness observation, not an observed canonical source or a false-positive admission."
+      },
+      "current_source_impact": "No explicit-credit non-string quote found in structural inventory of7478 current citation rows across376 reviewed PI entries. No observed canonical admission failure.",
+      "recommendation": "Optional hardening: require a string citation quote before token containment, or strengthen the shared source schema consistently. Do not reinterpret malformed data as a namesake/source absence judgment."
+    }
+  ],
+  "contract_findings": [
+    "Existing stage_gate.per_work_evidence must accept the per-PI owned_per_work_only review and the individual credited source row, including review identity/date and URL/SHA-shaped citation/evidence. The implementation trusts reviewed stored source facts; it does not fetch or rehash primary bodies at runtime.",
+    "Only explicit credited_name/credited_name_as_listed string fields with a surname/full-name token sequence literally present in the citation token stream enter the index. Two bare initials are rejected. No Latin alias, provider ID or review is invented or added to PI/global indexes.",
+    "Lookup uses exact normalized work title. Existing own-list year policy is preserved: missing source/work year is unknown/wildcard; otherwise absolute year difference<=1. Optional source DOI, when supplied/truthy, must normalize equal to work DOI. No stricter exact-year or edition-equivalence claim is certified.",
+    "All compatible credited positions are considered together for each PI; multiple conflicting author identities remain ambiguous. Duplicate rows collapse only under the same nonempty provider ID and identical complete authorship object except author_position/is_corresponding. All names, author metadata, ORCIDs, affiliations and other attribution facts remain in the equality key. Selected object is the first original row, with no metadata rewrite or role inference.",
+    "Existing reviewed identity holds, blocked provider IDs, blocked coauthor clusters, reviewed paper holds/rejections, middle-name conflicts and identity predicates remain active. Dataset/genre filtering precedes scoped ingress; normal school/appointment/date/paper predicates remain downstream and their module is unchanged.",
+    "Per-work-only reviews continue to prevent provider-ID anchoring. Two exact owned hits under one provider ID did not recover a third unreviewed-title work; names/IDs/objects remained unchanged in every adversarial case."
+  ],
+  "validation": {
+    "focused_test_command": "/n/fs/resemble/homogenizing-science/env/atlas/bin/python -m pytest -q tests/test_owned_per_work_ingress.py",
+    "focused_tests_passed": 39,
+    "related_test_command": "/n/fs/resemble/homogenizing-science/env/atlas/bin/python -m pytest -q tests/test_author_id_name_conflicts.py tests/test_reviewed_identity_holds.py tests/test_identity_rule.py",
+    "related_test_modules_status": "PASS; existing datetime.utcnow deprecation warnings only",
+    "independent_adversarial_passed": 36,
+    "adversarial_results_sha256": "22b8b8addd2a115bc98df2303c66c7964f9d23ae9c21d731b965021397658a2b",
+    "actual_frozen_probe_byte_exact": true,
+    "actual_probe_sha256": "8c0aa0d34b6c03998550f59909b67d4e010bfc2b324378bae28beb5464885c20",
+    "all_other_identity_functions_AST_exact": true,
+    "ordinary_paper_module_blob_unchanged": true,
+    "changed_existing_functions": [
+      "anchors",
+      "hits"
+    ],
+    "added_functions": [
+      "owned_work_byline_candidates",
+      "owned_work_credit_index"
+    ]
+  },
+  "actual_source_result": {
+    "Li_Ning": "Only Ning Li selected; approved period supports2025 work.",
+    "Guo_Weizhong": "Only Weizhong Guo selected; supported2017 interval; equivalent repeated provider rows collapse without role certification.",
+    "Ren_Mingjun": "No compatible literal credited-name selection for either exact source work;2017/2018 remain outside approved2019 professor start.",
+    "primary_ownership_facts_re_reviewed": false,
+    "scientific_source_scope_changed": false
+  },
+  "documentation_qualification": "README282 says exact title/year. Root explicitly confirmed intended existing ±1/unknown-year identity contract and will correct wording; no scientific predicate tightening/widening is requested.",
+  "source_and_actual_probe_verification_sha256": "7e03f3a1900710a23e9efb17fb5f86d22a9aaa78ce317e7b1bd6c41c037c309b",
+  "source_structural_quote_inventory": {
+    "reviewed_PI_entries": 376,
+    "citation_rows": 7478,
+    "explicit_credit_nonstring_quote_rows": []
+  },
+  "reviewer_core_scientific_or_canonical_edits": false,
+  "full_native_school_gate_or_canonical_delivery_approved": false,
+  "landing_or_runtime_parity_approval": false,
+  "limitations": [
+    "Finite code review on immutable28275885b,39 focused tests, related existing identity modules,36 independent synthetic challenges and frozen actual candidate/period probe. No full SJTU native replay or school-gate completion is claimed.",
+    "Source-owned evidence remains an upstream human-review contract. This reviewer did not re-author/re-approve primary ownership, alter appointment intervals or certify exact publication editions from title identity.",
+    "Code landing/runtime parity remains root’s separate controlled step after UCSD canonical delivery and required integration checks; this report does not authorize promotion."
+  ]
+}
