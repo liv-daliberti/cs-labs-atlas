@@ -1,0 +1,57 @@
+{
+  "reviewer": "codex-ucsd-review-20261206",
+  "worker": "codex-stage5-20261206",
+  "reviewed_at": "2026-12-07T03:04:27.207264+00:00",
+  "person": "马宇飞",
+  "packet_sha256": "6847da20cf8323052ac038d463ae1c2129cd2703b1fe61c1cfcd5f7a243a9c04",
+  "verdict": "PASS_FACULTY_ONLY_PERIOD_WITH_EXPLICIT_CAREER_CONTINUITY_INTERPRETATION",
+  "approved_scope": {
+    "facultyStart": "2020",
+    "facultyEnd": null,
+    "datePrecision": "year",
+    "ongoingAsOf": "2026",
+    "asofPrecision": "year",
+    "rank_scope": "School faculty only; no continuous AssistantProfessor rank",
+    "labStart": null,
+    "labEnd": null
+  },
+  "source": {
+    "url": "http://scholar.pku.edu.cn/yufei.ma/biography",
+    "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku-yufei-nextbatch-1207/940e81c810e01bde53a4dd8918cd3b75ed149dd0ba6f1aeb6ec9a2c0885c2aa1.raw",
+    "sha256": "940e81c810e01bde53a4dd8918cd3b75ed149dd0ba6f1aeb6ec9a2c0885c2aa1",
+    "capture_provenance": {
+      "database": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku-yufei-nextbatch-1207/captures.sqlite",
+      "table": "live",
+      "exact_url_primary_key": "http://scholar.pku.edu.cn/yufei.ma/biography",
+      "fetched_at": "2026-12-06T19:15:02",
+      "status": 200,
+      "fresh_decompressed_sha_verified": true,
+      "exported_original_bytes_exact": true
+    }
+  },
+  "literal_start_quote": "In 2020, he joined the Institute for Artificial Intelligence, and the School of Integrated Circuits at Peking University, Beijing, China, as an Assistant Professor.",
+  "literal_current_role_context": "Yufei Ma / 马宇飞 Tenured Associate Professor Institute for Artificial Intelligence School of Integrated Circuits Peking University",
+  "preceding_chronology": "From 2018 to 2019, he was with FABU America Inc., Tempe, AZ, U.S.A, where he worked on high performance ASIC chip for ADAS/AD Applications. From 2019 to 2020, he was with Nanjing University, Nanjing, China, as a Research Associate Professor.",
+  "reason": "The owned complete career account explicitly ends NanjingResearchAssociateProfessor service at2020 and explicitly says he joined PKU IAI/IntegratedCircuits as AssistantProfessor in2020. The same original captured page currently identifies this same bilingual named/account-bound person as TenuredAssociateProfessor in the same PKU units. I interpret the explicit joining event plus the present named faculty header and complete intervening career account as ongoing school-faculty service from2020 through the2026capture confirmation. This is an expressly identified reviewer continuity interpretation across faculty ranks, rather than a literal source quotation of an open interval. There is no intervening departure or other institution appointment in the complete account. The positive joining/current-role statements supply the basis; absence of a departure alone would not.",
+  "capture_verification": {
+    "url": "http://scholar.pku.edu.cn/yufei.ma/biography",
+    "artifact": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku-yufei-nextbatch-1207/940e81c810e01bde53a4dd8918cd3b75ed149dd0ba6f1aeb6ec9a2c0885c2aa1.raw",
+    "sha256": "940e81c810e01bde53a4dd8918cd3b75ed149dd0ba6f1aeb6ec9a2c0885c2aa1",
+    "database": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/pku-yufei-nextbatch-1207/captures.sqlite",
+    "table": "live",
+    "fetched_at": "2026-12-06T19:15:02",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "fresh_decompressed_hash_verified": true,
+    "original_export_byte_equal": true
+  },
+  "source_context_sha256": "6a66d6f5d56af2b27c3fbc197f3479479a5518f86a1bb7a0d30b6230446e5989",
+  "rule_context": "R-PAP-01 faculty appointment; R-PAP-28 open reviewed period ends at its asof confirmation. Proposed year-precision start still needs ordinary boundary/affiliation checks for2020works.",
+  "qualification": [
+    "The source says joined in2020, not an exact month/day and not literal Present. ongoingAsOf2026 is the capture-confirmed current faculty context, not a quoted appointment endpoint or a promise of future employment.",
+    "Current TenuredAssociateProfessor header proves current faculty category and defeats treating2020-start as a continuous AssistantProfessor rank. No promotion date or rank span is assigned.",
+    "No role before2020 is converted to PKUfaculty:2018-19FABU and2019-20Nanjing remain distinct; no student/postdoc/research role or lab membership dates inferred.",
+    "Prior owned-title review did not approve this period; this is a separate fresh original/capture and complete career/current-role judgment.",
+    "No global32/333-2/secondary ID, source workyear/DOI/edition change, native yield or gate approval, or frozen18/currentnative mutation."
+  ]
+}
