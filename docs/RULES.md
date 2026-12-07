@@ -606,6 +606,7 @@ The builder holds a researched advisee row with no year in the window (`research
 3. `coauthored_lab_papers`: the years of the lab papers of 2016-2026 written with that professor, as in R-STU-22 step 4.
 4. Otherwise the row stays undated and out of the build. David Fleet's Brubaker, Norouzi and Sigal also stay out: their shared papers are later collaborations.
 Result: 248 rows dated (45 stated, 117 current, 86 by papers), 104 out. This decision is for Toronto; other schools keep their rules.
+Two reviewed corrections that had set empty years (`student-corrections.json`: Tamara Bahr, Chenxi Liu) take the years of the shared lab papers too (`review_2026_12_07`).
 
 ### R-STU-15 (2026-11-03, owner) — surname-only advisers
 A student list that names the adviser by surname only ('PhD Research Advisor: Brei, Luntz', ME graduate list) resolves each surname against the
