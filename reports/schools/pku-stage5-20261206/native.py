@@ -108,21 +108,54 @@ unreviewed_new_anchors = [a for a in comparison['pi_anchors']['added'] if a not 
 # additions to that list. Keep full before/after records for transparent review.
 calendar_receipt = Path(os.environ['CS_ATLAS_TOOLS']).parent / 'reports' / 'schools' / 'pku-stage5-20261206' / 'eighteen-calendar-independent-source-review.json'
 approved = {c['person']: c for c in json.loads(calendar_receipt.read_text())['cases']} if calendar_receipt.exists() else {}
+# Pin the sole separately reviewed faculty interval; this permits no other period
+# change, inferred rank span, or replacement of any admitted atomic period fact.
+source = Path(os.environ['CS_ATLAS_TOOLS']).parent
+application_path = source / 'reports/schools/pku-stage5-20261206/bounded-nextbatch-source-application.json'
+application = read(application_path)
+period_review_meta = application['approved_period_review']
+assert period_review_meta['sha256'] == '036369c381ff07d38fd2b13f74ff7d1a8a9df609fa223347d39e1fd30ba38ffb'
+period_receipt_path = source / period_review_meta['receipt']
+assert hashlib.sha256(period_receipt_path.read_bytes()).hexdigest() == period_review_meta['sha256']
+period_review = read(period_receipt_path)
+assert period_review['reviewer'] == period_review_meta['reviewer'] != period_review['worker']
+assert period_review['verdict'] == period_review_meta['verdict']
+assert period_review['person'] == '马宇飞'
+assert period_review['approved_scope'] == dict(facultyStart='2020', facultyEnd=None, datePrecision='year',
+    ongoingAsOf='2026', asofPrecision='year', rank_scope='School faculty only; no continuous AssistantProfessor rank',
+    labStart=None, labEnd=None)
+period_sources = read(O.out_part(OVERLAY, KEY, 'reviewed', layout=O.layout_of()) / 'faculty-periods.json')
+period_additions = application['approved_new_periods']
+assert len(period_additions) == 1 and period_additions[0]['pi'] == '马宇飞'
+addition = period_additions[0]
+assert addition['source_row'] in period_sources
+assert addition['source_row']['independent_review_receipt_sha256'] == period_review_meta['sha256']
+assert addition['native_projection'] == dict(id=addition['source_row']['id'], start='2020', end=None, asof='2026',
+                                           evidence=addition['source_row']['evidence'])
+assert addition['source_row']['evidence'][0]['quote'] == period_review['literal_start_quote']
+assert all(e['sha256'] == period_review['source']['sha256'] for e in addition['source_row']['evidence'])
+assert hashlib.sha256(Path(period_review['source']['artifact']).read_bytes()).hexdigest() == period_review['source']['sha256']
+allowed_period_facts = {encoded(dict(pi=addition['pi'], period=addition['native_projection']))}
+assert set(comparison['pi_period_facts']['added']) == allowed_period_facts, 'Unexpected faculty-period additions or missing approved period'
 calendar_updates = []
+period_updates = []
 old_pis = {r['pi']: r for r in read(ROOT / 'admitted' / 'pis.json')}
 new_pis = {r['pi']: r for r in read(O.out_part(OVERLAY, KEY, 'derived', layout=O.layout_of()) / 'pis.json')}
 for name, old in old_pis.items():
     new = new_pis[name]
-    if old.get('listings') == new.get('listings') and old.get('periods') == new.get('periods') and old.get('listingsAfterMove') == new.get('listingsAfterMove'):
-        continue
-    assert name in approved and not old.get('listings') and not old.get('periods'), ('Unapproved calendar metadata change', name)
-    assert not new.get('periods') and old.get('listingsAfterMove') == new.get('listingsAfterMove'), name
-    assert all(s['year'] == 2026 and s['sha256'] == approved[name]['original']['sha256']
-               and s['quote'] == approved[name]['literal_named_rank_and_unit_quote'] for s in new['listings']), name
-    calendar_updates.append(dict(person=name, before_listings=old.get('listings'), after_listings=new.get('listings'),
-                                 before_periods=old.get('periods'), after_periods=new.get('periods'),
-                                 independent_review=str(calendar_receipt)))
-assert not comparison['pi_period_facts']['added'], 'No period extension was authorized'
+    if old.get('listings') != new.get('listings') or old.get('listingsAfterMove') != new.get('listingsAfterMove'):
+        assert name in approved and not old.get('listings'), ('Unapproved listing metadata change', name)
+        assert old.get('listingsAfterMove') == new.get('listingsAfterMove'), name
+        assert all(s['year'] == 2026 and s['sha256'] == approved[name]['original']['sha256']
+                   and s['quote'] == approved[name]['literal_named_rank_and_unit_quote'] for s in new['listings']), name
+        calendar_updates.append(dict(person=name, before_listings=old.get('listings'), after_listings=new.get('listings'),
+                                     independent_review=str(calendar_receipt)))
+    if old.get('periods') != new.get('periods'):
+        assert name == addition['pi'] and not old.get('periods'), ('Unapproved period metadata change', name)
+        assert new.get('periods') == [addition['native_projection']], name
+        period_updates.append(dict(person=name, before_periods=old.get('periods'), after_periods=new.get('periods'),
+                                   independent_review=str(period_receipt_path), receipt_sha256=period_review_meta['sha256']))
+assert len(period_updates) == 1
 after = state()
 changed = [p for p in before if before[p] != after[p]]
 private_changed = [p for p, s in private_before.items() if C.fingerprint(p, s['content']) != s['fingerprint']]
@@ -130,6 +163,7 @@ receipt = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], c
                changed_canonical_inputs=changed, preservation=comparison,
                all_private_native_inputs_unchanged=not private_changed, changed_private_native_inputs=private_changed,
                approved_calendar_metadata_updates=calendar_updates,
+               approved_faculty_period_updates=period_updates,
                all_admitted_facts_preserved=not any(v['missing'] for v in comparison.values()),
                new_anchor_authorization=dict(unreviewed=unreviewed_new_anchors,
                                              authorized={a: authorized_new_anchors[a] for a in comparison['pi_anchors']['added'] if a in authorized_new_anchors}),
