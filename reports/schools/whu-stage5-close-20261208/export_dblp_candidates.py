@@ -55,7 +55,7 @@ for typ, key, body in records():
                                 record_key=key, record_sha256=sha, source_file=str(dest), dump=P.DBLP_DUMP_FILE)
     elif typ not in ('www', 'data'):
         authors = [(text(a), (ORC.search(attr) or [None, None])[1]) for attr, a in AUTH.findall(body)]
-        hits = {fold(a) for a, _ in authors if fold(a) in wanted}
+        hits = {a for a, _ in authors if fold(a) in wanted}
         if hits:
             title, year = TITLE.search(body), YEAR.search(body)
             rec = dict(key=key, type=typ, title=text(title.group(1)) if title else '', year=int(year.group(1)) if year else None,
@@ -66,7 +66,7 @@ for typ, key, body in records():
     if count % 1000000 == 0:
         print('DBLP_RECORDS', count, 'persons', len(persons), 'matched author forms', len(publications), flush=True)
 for person in persons.values():
-    person['pubs'] = list({r['key']: r for n in person['names'] for r in publications.get(fold(n), [])}.values())
+    person['pubs'] = list({r['key']: r for n in person['names'] for r in publications.get(n, [])}.values())
 summary = {}
 for name, variants in queries.items():
     candidates = {pid: p for pid, p in persons.items() if any(fold(n) in variants for n in p['names'])}
