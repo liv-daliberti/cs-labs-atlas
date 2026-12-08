@@ -11,6 +11,7 @@ import atlas_paths as P
 import lab_paper_copies as C
 import overlay_root as O
 import schema_check
+from pihier import papers
 
 B = P.SCRATCH / 'ntu-target40-20261208'
 SITE = P.ROOT / 'site-worktrees/site-top45-20261207/.sites-checkout'
@@ -83,6 +84,22 @@ for rel, expected in PACKETS.items():
         carry.append(dict(pi=case['pi'], work=work, row=row,
                           review=dict(path=str(B / rel), sha256=expected), source='reviewed_canonical_carryover'))
 assert len(carry) == 45 and len(holds) == 1 and holds[0]['pi'] == 'DING Jiatao'
+jordan_delta = B / 'review-a-target40/jordan-source-pointer-delta.json'
+assert sha(jordan_delta) == '677367712298b2b8425fb135a2cc928a8b016e897c9aa98f9fdab3fca4d72db1'
+delta = read(jordan_delta)
+assert sha(delta['source_original']['path']) == delta['approved_listing']['sha256']
+entry = next(s for s in carry if s['pi'] == delta['pi'])
+assert entry['work'] == delta['work_id']
+replacement = delta['approved_public_witness_row']
+assert entry['row']['appointment'] == delta['old_appointment']
+assert {k: v for k, v in replacement.items() if k != 'appointment'} == {k: v for k, v in entry['row'].items() if k != 'appointment'}
+# The unchanged normal rows_from_hits rule matches a listing to same_year(date).
+# Only the faculty citation changes; no date, identity, rank or interval changes.
+assert papers.same_year(replacement['date']) == delta['approved_listing']['year'] == 2026
+assert replacement['appointment'] == dict(listing=delta['approved_listing'])
+entry.update(row=replacement, supplemental_listing=delta['approved_listing'],
+             source_pointer_delta=dict(path=str(jordan_delta), sha256=sha(jordan_delta),
+                                       unchanged_native_original_row=entry['row'], normal_same_year_check=True))
 native_dir = B / 'native-five'
 receipt = read(native_dir / 'output-receipt.json')
 assert receipt['canonical_unchanged'] and not receipt['changed_inputs']
@@ -133,7 +150,9 @@ def project(old, chosen, *, label, remove=frozenset()):
         name, row = entry['pi'], entry['row']
         pi = by_name[name]
         assert not pi['counts']['labPapers'], name
-        source_pi = native_pis[name] if entry['source'] == 'fresh_normal_native_build' else current_pis[name]
+        source_pi = copy.deepcopy(native_pis[name] if entry['source'] == 'fresh_normal_native_build' else current_pis[name])
+        if entry.get('supplemental_listing'):
+            source_pi['listings'].insert(0, entry['supplemental_listing'])
         for field in ['notOpenAlex', 'mixedOpenAlex', 'blockedClusters']:
             assert pi.get(field, []) == source_pi.get(field, []), (name, field)
         appointment = row['appointment']
@@ -176,7 +195,7 @@ def project(old, chosen, *, label, remove=frozenset()):
     report['pisWithoutPapers'] = sorted(p for p in by_name if not counts[p])
     report['builtAt'] = dt.datetime.now(dt.timezone.utc).isoformat()
     for evidence in [B / 'materialization-five.json', material_review,
-                     native_dir / 'input-seal.json', native_dir / 'output-receipt.json'] + [B / rel for rel in PACKETS]:
+                     native_dir / 'input-seal.json', native_dir / 'output-receipt.json', jordan_delta] + [B / rel for rel in PACKETS]:
         report['provenance']['inputs'][str(evidence)] = dict(sha256=sha(evidence), bytes=evidence.stat().st_size,
                                                            modified=report['builtAt'])
     for name, value in [('pis.json', pis), ('students.json', old['students.json']),
@@ -227,10 +246,13 @@ summary = dict(status='bounded_projection_validated_not_yet_installed_or_publish
                public=public_proof, selected_labs=50, carryover_witnesses=45, new_native_witnesses=5,
                six_corrections_owner_approval='D-0128 / NTU-SIX-CORRECTIONS-1208', native=receipt,
                source_reviews={str(B / k): v for k, v in PACKETS.items()}, held=[dict(pi=h['pi'], reason=h.get('reason')) for h in holds],
+               public_only_faculty_source_pointer_delta=dict(path=str(jordan_delta), sha256=sha(jordan_delta),
+                                                              original_canonical_row_preserved=True, same_year_eligibility_unchanged=True),
                scope='Only fifty selected public witnesses, five selected canonical additions and six approved public relationship corrections. Other research rows and all student rows preserved. No full-school certification; broad native output is not promoted wholesale.')
 save(B / 'integration-validation.json', summary)
 save(R / 'integration-validation.json', summary)
-save(R / 'final-selection.json', [dict(pi=s['pi'], work=s['work'], source=s['source'], review=s['review'], row=s['row']) for s in selection])
+save(R / 'final-selection.json', [dict(pi=s['pi'], work=s['work'], source=s['source'], review=s['review'], row=s['row'],
+                                      **({'source_pointer_delta': s['source_pointer_delta']} if s.get('source_pointer_delta') else {})) for s in selection])
 save(R / 'six-corrected-relationships.json', removed)
 save(R / 'source-review-pins.json', summary['source_reviews'])
 print(json.dumps(dict(canonical_empty=39, public_empty=40, recovered=50, corrections=6, schemas_passed=12)), flush=True)
