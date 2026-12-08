@@ -13,6 +13,46 @@ def aff(school):
     return re.compile(h.AFF[school], re.I)
 
 
+def test_complete_named_affiliation_footnote_after_long_body():
+    page = ('A Research Paper Ada Lovelace, Alan Turing Abstract Results. ' + 'Research text. ' * 250 +
+            'Ada Lovelace is with the Department of Computing, Shanghai JiaoTong University, China. '
+            'Alan Turing is with the Department of Computing, University of Vienna, Austria.')
+    how, quotes = F.tie(page, [('ada', 'lovelace')], aff('sjtu'))
+    assert how == 'footnote'
+    assert quotes == ['Ada Lovelace is with the Department of Computing, Shanghai JiaoTong University']
+    assert F.tie(page, [('alan', 'turing')], aff('sjtu')) == (None, [])
+    assert F.tie(page, [('a', 'lovelace')], aff('sjtu')) == (None, [])
+    assert F.tie(page.replace('Ada Lovelace,', 'Addie Lovelace,'), [('ada', 'lovelace')], aff('sjtu')) == (None, [])
+
+
+@pytest.mark.parametrize('statement', [
+    'Ada Lovelace is with the Department at University of Vienna. Alan Turing is with Shanghai Jiao Tong University.',
+    'Ada Lovelace was with the Department of Computing, Shanghai Jiao Tong University.',
+    'Ada Lovelace is with the Department formerly at Shanghai Jiao Tong University.',
+    'Ada Lovelace is with the Department of Computing. Shanghai Jiao Tong University funded this work.',
+])
+def test_named_footnote_cannot_borrow_past_or_other_author_affiliation(statement):
+    page = 'Title Ada Lovelace Alan Turing Abstract ' + 'Research. ' * 300 + statement
+    assert F.tie(page, [('ada', 'lovelace')], aff('sjtu')) == (None, [])
+
+
+def test_literal_chinese_indexed_header_requires_exact_name_and_own_marker():
+    page = ('DOI: 10. 11834/jig.250625 三维视觉研究 元辉1，徐异凌5，刘祺6 '
+            '1. 山东大学 5. 上海交通大学信息与电子工程学院，上海；6. 青岛大学 摘 要：研究。')
+    assert F.tie(page, [('xu', 'yiling')], aff('sjtu')) == (None, [])
+    how, quotes = F.tie(page, [('xu', 'yiling')], aff('sjtu'), literal_names=['徐异凌'])
+    assert how == 'marker' and quotes == ['徐异凌5', '5. 上海交通大学信息与电子工程学院，上海；']
+    assert tie_for_pi(dict(how=how, quotes=quotes), ['徐异凌', 'Xu Yiling'])
+    for literal in ['徐一凌', '刘祺', 'Yiling Xu', 'Xu Yiling']:
+        assert F.tie(page, [], aff('sjtu'), literal_names=[literal]) == (None, [])
+    for modified in [page.replace('摘 要：', ''),
+                     page.replace('徐异凌5', '徐异凌6'),
+                     page.replace('徐异凌5', '徐异凌5,9'),
+                     page.replace('5. 上海', '5. 其他大学 5. 上海'),
+                     page.replace('元辉1，徐异凌5，刘祺6', '元辉1，刘祺6') + ' 徐异凌5']:
+        assert F.tie(modified, [], aff('sjtu'), literal_names=['徐异凌']) == (None, [])
+
+
 def test_numbered_company_author_cannot_borrow_a_coauthor_school_email():
     page = ('Recommendation Paper Jiacheng Li1, Julian McAuley2 '
             'j9li@eng.ucsd.edu, jumcaule@amazon.com '

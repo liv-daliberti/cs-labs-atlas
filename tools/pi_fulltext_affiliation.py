@@ -140,22 +140,91 @@ def loose(word):
     return r"['\-]?".join(re.escape(c) for c in word)
 
 
-def tie(flat, names, aff):
+def tie(flat, names, aff, *, literal_names=()):
     """(how, quotes) when page 1 ties the school to the PI, else (None, []). The author block is the text before 'Abstract'; when the
     block names no school, the text after 'Abstract' is read too (2026-11-12: arXiv layouts that put the affiliations after the word:
     'Samyukta Yagati UC Berkeley ... Abstract Raluca Ada Popa UC Berkeley'), and so are footnotes at the foot of page 1: a numbered
     unit footnote ('1 Machine Learning Department, Carnegie Mellon University') and a collective one ('All authors are with the
     Department of ..., University of California, Berkeley'; 'The authors are associated with the ... Department, Stanford
-    University'). The PI's own name must still stand in the author block, and the affiliation must name the school."""
+    University'). A named footnote needs the complete byline name and an explicit
+    'is with' statement. Optional literal_names are opaque Chinese source names;
+    they require their own numbered institution in the pre-abstract header.
+    The PI's own name must still stand in the author block, and the affiliation must name the school."""
     flat = re.sub(r'[⁰¹²³⁴⁵⁶⁷⁸⁹]', lambda m: unicodedata.normalize('NFKC', m.group(0)), flat)
     flat = fold(norm_quotes(flat))
+    literal = _literal_indexed_tie(flat, literal_names, aff)
+    if literal[0] is not None:
+        return literal
     ab = re.search(r'\babstract\b', flat[:6000], re.I)
     head = flat[:ab.start()] if ab else flat[:2500]
     names = [(norm_quotes(f), norm_quotes(l)) for f, l in names]
     r = _tie_in(head, flat, head, names, aff, True)
     if r[0] is None and ab:
         r = _tie_in(flat[:ab.end() + 2500], flat, head, names, aff, False)
+    if r[0] is None:
+        r = _named_affiliation_footnote(flat, head, names, aff)
     return r
+
+
+def _literal_indexed_tie(flat, names, aff):
+    """Opaque Chinese bylines and their own numbered institution; no romanization.
+
+    Callers must supply the actual source-bound literal names separately from
+    Latin name pairs. Only the author header before the abstract is considered.
+    A marker must have exactly one declared affiliation, including every marker
+    printed on that author. No nearby-school or single-institution fallback.
+    """
+    boundary = re.search(r'\babstract\b|摘\s*要\s*[:：]', flat, re.I)
+    if not boundary:
+        return None, []
+    head = flat[:boundary.start()]
+    labels = list(re.finditer(r'(?<![0-9])([1-9][0-9]?)\s*[.．]\s*(?=[A-Za-z\u3400-\u9fff])', head))
+    if not labels:
+        return None, []
+    groups = {}
+    for i, label in enumerate(labels):
+        end = labels[i + 1].start() if i + 1 < len(labels) else len(head)
+        groups.setdefault(label[1], []).append(head[label.start():end].strip())
+    byline = head[:labels[0].start()]
+    for name in names:
+        if not isinstance(name, str) or not re.fullmatch(r'[\u3400-\u9fff]{2,6}', name):
+            continue
+        pattern = (r'(?<![\u3400-\u9fff])' + re.escape(name) +
+                   r'\s*([1-9][0-9]?(?:\s*[,，]\s*[1-9][0-9]?)*)(?![0-9])')
+        for match in re.finditer(pattern, byline):
+            markers = re.split(r'\s*[,，]\s*', match[1])
+            if len(set(markers)) != len(markers) or any(len(groups.get(m, [])) != 1 for m in markers):
+                continue
+            for marker in markers:
+                quote = groups[marker][0]
+                if len(quote) <= 500 and aff.search(quote):
+                    return 'marker', [match[0], quote]
+    return None, []
+
+
+def _named_affiliation_footnote(flat, head, names, aff):
+    """A full byline name repeated in an explicit page-one 'is with' statement.
+
+    IEEE-style named affiliation footnotes can follow a long abstract and body.
+    They need no superscript. Require the same complete name in the author
+    header and statement, a unit at the statement's start, and the school as
+    its first institution. Initials, biographical past roles and a coauthor's
+    following sentence cannot supply a tie.
+    """
+    for first, last in names:
+        if len(first) < 2 or len(last) < 2:
+            continue
+        person = r'(?<![A-Za-z])' + loose(first) + r'\s+' + loose(last) + r'(?![A-Za-z])'
+        if not re.search(person, head, re.I):
+            continue
+        for match in re.finditer(person + r'\s+is\s+(?:also\s+)?with\s+', flat[len(head):], re.I):
+            tail = flat[len(head) + match.end():len(head) + match.end() + 300]
+            school = aff.search(tail)
+            if (school and FOOTNOTE_UNIT.match(re.sub(r'^(?i:the)\s+', '', tail))
+                    and not re.search(r'[.;:]\s|\b(?:University|College|formerly|previously|until|before|intern|visiting)\b',
+                                      tail[:school.start()], re.I)):
+                return 'footnote', [flat[len(head) + match.start():len(head) + match.end() + school.end()]]
+    return None, []
 
 
 def _tie_in(block, flat, head, names, aff, allow_single):
