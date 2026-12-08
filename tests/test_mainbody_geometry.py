@@ -127,3 +127,10 @@ def test_window_normalization_before_pooling_is_not_normalization_after_pooling(
     raw_direction=pooled['mean']/np.linalg.norm(pooled['mean'])
     unit_window_direction=pooled['unit_mean']/np.linalg.norm(pooled['unit_mean'])
     assert not np.allclose(raw_direction,unit_window_direction)
+
+
+def test_unheaded_bibliography_needs_sequential_dated_author_entries():
+    body='Research prose with an isolated citation [1]. '*80
+    refs='\n'+''.join(f'[{i}] A. Author, Scientific work, Journal (2020).\n' for i in range(1,6))
+    assert M.numbered_bibliography_start(body+refs)==len(body)+1
+    assert M.numbered_bibliography_start(body+'\n[1] We discuss one result in detail.') is None

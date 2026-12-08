@@ -138,6 +138,26 @@ def abstract_end_offset(layout, abstract):
     return low
 
 
+def numbered_bibliography_start(layout):
+    """Find an unheaded bibliography from sequential, dated citation entries.
+
+    A lone [1] in scientific prose is not enough. Require entries 1-4 in order,
+    multiple publication years, and author-like text following the first label.
+    """
+    labels=list(re.finditer(r'(?m)^[ \t]*\[(\d{1,3})\][ \t]*',layout))
+    for at,match in enumerate(labels):
+        if match.group(1)!='1' or match.start()<1500:continue
+        run=labels[at:at+4]
+        if [m.group(1) for m in run]!=['1','2','3','4']:continue
+        if run[-1].start()-match.start()>12000:continue
+        first=layout[match.end():match.end()+180]
+        author=bool(re.match(r'(?:[A-Z]\.\s*)+[A-ZÀ-Ý]|[A-ZÀ-Ý][A-Za-zÀ-ÿ\-\x27]+(?:\s+[A-Z]\.?)?[, ]',first))
+        segment=layout[match.end():min(len(layout),run[-1].end()+900)]
+        if author and len(re.findall(r'\b(?:19|20)\d\d\b',segment))>=4:
+            return match.start()
+    return None
+
+
 def windows(token_ids, size=WINDOW_TOKENS):
     return [token_ids[i:i+size] for i in range(0, len(token_ids), size)]
 
