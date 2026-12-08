@@ -1,5 +1,18 @@
 # Nanjing and Waterloo full bibliography recovery
 
+## Final recovery checkpoint, December 8
+
+All bounded collection stages have finished. Final native trials have **6,769 lab–paper links at Nanjing** (5,396 unique papers; 123/344 provisional lab records with papers) and **9,511 at Waterloo** (8,636 unique papers; 289/305 labs with papers). The later author, publication-page and exact-DBLP recovery added 339 and 525 links respectively beyond the source checkpoints below. Both schemas have zero violations across six available native files. Every original link was checked again: 1,108/1,110 retained at Nanjing and 296/300 at Waterloo, with the same six documented exclusions and zero unexplained losses.
+
+These are provisional bibliography inventories. Nanjing retains 4,464 unmatched DBLP candidates (309 with supported appointment years); Waterloo retains 5,772 (1,096 with supported appointment years). Candidate counts include papers that may fail school affiliation, type or version rules. Independent identity review and canonical promotion remain open; no lab is certified complete. Raw/native frames are frozen at `scratch/nju-waterloo-papers-20261208/final-frames/`. The chronological earlier checkpoints below are retained for provenance.
+
+| Final receipts | Nanjing | Waterloo |
+|---|---|---|
+| Per-lab inventory | [CSV](nju-final-labs.csv) | [CSV](uwaterloo-final-labs.csv) |
+| Summary and hashes | [JSON](nju-final-summary.json) | [JSON](uwaterloo-final-summary.json) |
+| Original-paper conservation | [JSON](nju-final-conservation.json) | [JSON](uwaterloo-final-conservation.json) |
+| Schema validation | [JSON](nju-final-validation.json) | [JSON](uwaterloo-final-validation.json) |
+
 The target is as much of each admitted lab's 2016–2026 bibliography as the sources support. Giving a lab one paper does not establish publication completeness. Publication metadata recovery and acquisition of PDF copies are separate measurements.
 
 
@@ -70,3 +83,7 @@ Native-only restart `32782236` completed successfully. The measured trial contai
 The comparison identifies 653 unmatched DBLP publication records with a supported appointment year and 4,157 with an unresolved/outside appointment year. These are research candidates, not automatically missing Nanjing papers. Two hundred twelve provisional lab records still need an author identity; unresolved English/Chinese co-reference remains part of that research queue.
 
 [Per-lab CSV](nju-trial-labs.csv) · [summary and source hashes](nju-trial-summary.json) · [original-paper conservation](nju-trial-conservation.json) · [schema validation](nju-trial-validation.json). The complete measured frame is retained in the private run's `identity-trial/` directory. The subsequent author-snapshot extension is running; its limited author-index coverage is recorded rather than treated as a complete search. Publication-page and exact missing-paper recovery follow it automatically. Accepted output still requires source review and the independent audit; no school or lab is declared bibliography-complete.
+
+## Owner-authorized dev checkpoint
+
+The owner explicitly requested pushing this recovery checkpoint to `dev` on December 8, 2026. The [own-decision packet](own-decisions/MANIFEST.json) retains this worker's automatic proposals, source-backed amendments, conservative deferrals and exact same-name source alignment. These files are review inputs and do not approve the identities. Other workers' uncommitted source files are not included. Raw bibliography extractions, native packages and capture databases remain in their routed on-disk locations under the existing data policy. Canonical promotion and research-release certification remain separate from this dev checkpoint.

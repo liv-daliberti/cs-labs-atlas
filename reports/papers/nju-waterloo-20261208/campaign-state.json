@@ -1,37 +1,43 @@
 {
-  "observed_at": "2026-12-08T17:04:46.448603+00:00",
+  "observed_at": "2026-12-08T17:48:58.899590+00:00",
   "scope": "Full2016-2026lab bibliographies; private provisional inventories, not formal research release.",
   "schools": {
     "nju": {
       "before_links": 1110,
-      "trial_links": 6430,
-      "unique_papers": 5163,
-      "labs_with_papers": 120,
+      "trial_links": 6769,
+      "unique_papers": 5396,
+      "labs_with_papers": 123,
       "provisional_lab_records": 344,
       "schema_violations": 0,
-      "unexplained_original_link_losses": 0
+      "unexplained_original_link_losses": 0,
+      "known_gap_records": 4464
     },
     "uwaterloo": {
       "before_links": 300,
-      "trial_links": 8986,
-      "unique_papers": 8158,
+      "trial_links": 9511,
+      "unique_papers": 8636,
       "labs_with_papers": 289,
       "lab_records": 305,
       "schema_violations": 0,
-      "unexplained_original_link_losses": 0
+      "unexplained_original_link_losses": 0,
+      "known_gap_records": 5772
     }
   },
   "run_directory": "/n/fs/resemble/homogenizing-science/scratch/nju-waterloo-papers-20261208",
   "pipeline_map": "/n/fs/resemble/homogenizing-science/scratch/nju-waterloo-papers-20261208/PIPELINE.json",
-  "active_extension_job": "32781369",
-  "queued_publication_pages": "32781376[0-1]",
-  "queued_exact_dblp_recovery": "32781440[0-1]",
-  "queued_final_trials": "32781556",
   "not_complete": [
     "primary-source identity research",
     "appointment gaps",
     "all bibliographies reconciled",
     "independent identity audit",
     "canonical promotion"
+  ],
+  "completed_followup_jobs": [
+    "32781369",
+    "32781376_0",
+    "32781376_1",
+    "32781440_0",
+    "32781440_1",
+    "32781556"
   ]
 }

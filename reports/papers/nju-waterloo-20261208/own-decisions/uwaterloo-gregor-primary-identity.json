@@ -1,0 +1,38 @@
+{
+  "before": {
+    "pid": null,
+    "basis": "none",
+    "candidates": 6,
+    "why": "name only: https://dblp.org/pid/48/7473 carries the name but no school affiliation or homepage and 0 records with the school's decided PIs",
+    "candidate_pids": [
+      "https://dblp.org/pid/151/2435",
+      "https://dblp.org/pid/165/3645",
+      "https://dblp.org/pid/85/5823",
+      "https://dblp.org/pid/48/7473",
+      "https://dblp.org/pid/76/6114",
+      "https://dblp.org/pid/61/2480"
+    ],
+    "candidates_max_window": 8,
+    "held_name_only": "https://dblp.org/pid/48/7473",
+    "rule": "unique_exact_name"
+  },
+  "after": {
+    "pid": "https://dblp.org/pid/48/7473",
+    "basis": "homepage_link",
+    "confidence": "medium",
+    "url": "https://dblp.org/pid/48/7473",
+    "quote": "https://dblp.org/pid/48/7473.html",
+    "sha256": "06007fc851becc4a00a5b74bd1ed7f05f53790bf811ab6a40e96fdec9bea2ca4",
+    "homepage": "https://uwaterloo.ca/computer-science/about/people/gkrichards",
+    "orcid": [],
+    "names": [
+      "Gregor Richards"
+    ],
+    "candidates": 1,
+    "n_window": 8,
+    "why": "The named official Cheriton profile explicitly links this exact DBLP PID; captured original rehashed and literal href checked."
+  },
+  "primary_link_text": "Gregor Richards on DBPL",
+  "source_sha256_verified": true,
+  "target": "/n/fs/resemble/homogenizing-science/scratch/nju-waterloo-papers-20261208/private-uwaterloo/school-data/uwaterloo/derived/dblp-ids.json"
+}
