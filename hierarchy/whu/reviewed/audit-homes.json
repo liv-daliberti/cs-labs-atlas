@@ -2,13 +2,12 @@
  "school": "whu",
  "cls": "homes",
  "stage": "3",
- "drawn_at": "2026-12-02T08:22:17Z",
- "seed": "whu-homes-s3-r2-20261202",
+ "drawn_at": "2026-12-08T17:00:28Z",
+ "seed": "6689b1d3e041",
  "n": 50,
- "worker": "claude-s3-whu-1201",
+ "worker": "codex-stage5-20261208",
  "population": {
   "艾浩军": "705b3d458ac2943b",
-  "安扬": "7d8d0168969abc15",
   "蔡波": "705b3d458ac2943b",
   "蔡朝晖": "5ebb2a7e695831c2",
   "蔡贤涛": "5ebb2a7e695831c2",
@@ -244,509 +243,1009 @@
  },
  "sample": [
   "Jianting Ning",
-  "Liang Hong",
-  "Lican Kang",
-  "何发智",
-  "何德彪",
-  "何扬帆",
+  "Shanshan Feng 0001",
+  "Zengmao Wang",
   "何政",
-  "何水兵",
-  "傅建明",
-  "刘丹丹",
+  "余发江",
+  "关焕梅",
+  "刘峰",
+  "刘梦赤",
+  "刘金硕",
+  "叶茫",
+  "吴小莹",
+  "吴志健",
+  "周国富",
   "唐存琛",
-  "孙世磊",
-  "安扬",
+  "唐明",
+  "喻丹丹",
+  "夏启明",
+  "崔竞松",
   "应时",
+  "张乐飞",
   "张健",
-  "张锡宁",
-  "彭敏",
-  "彭煜玮",
-  "彭蓉",
-  "徐佑军",
-  "徐宝文",
-  "曾平",
-  "李宗鹏",
-  "李旭晖",
+  "彭智勇",
+  "文卫东",
+  "曾承",
+  "朱福喜",
+  "李俊娥",
+  "李春葆",
+  "李晖",
   "李晨亮",
-  "李晶",
-  "李石君",
-  "李飞",
-  "杜博",
-  "杭小庆",
-  "梁意文",
-  "梁超",
-  "汪同庆",
-  "王峰",
-  "王翀",
-  "章登义",
-  "肖忠付",
-  "胡文斌",
-  "艾浩军",
-  "荆晓远",
-  "蒋晶珏",
-  "蔡恒进",
-  "蔡朝晖",
-  "薛超英",
-  "许永超",
-  "赵波",
+  "杜卓敏",
+  "杜瑞颖",
+  "杨玉红",
+  "杨运伟",
+  "林馥",
+  "武小平",
+  "汪鼎文",
+  "牛晓光",
+  "王健",
+  "王鹃",
+  "田纲",
+  "罗飞",
+  "胡启平",
+  "董性平",
+  "赵小刚",
   "金芝",
-  "陈军",
-  "陈旭",
-  "高辉"
+  "钱铁云",
+  "陈晶",
+  "陈金富",
+  "韩波",
+  "马于涛"
  ],
- "sample_hash": "edc6c549248ec9fa",
- "reviewer": "whu-homes-reviewer-s3r2-1201",
+ "sample_hash": "69e31b162323b87f",
+ "reviewer": "codex-whu-homes-review-1208",
  "verdicts": [
   {
    "name": "Jianting Ning",
    "verdict": "pass",
-   "evidence": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list : live fetch matched stored sha; page: \"宁建廷，男，武汉大学国家网络安全学院教授/博导\" (Cyber Science and Engineering)",
+   "evidence": {
+    "url": "http://jszy.whu.edu.cn/ningjianting/zh_cn/index/1603854/list",
+    "sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
+    "subject_quote": "宁建廷",
+    "home_quote": "School/Department: 国家网络安全学院",
+    "source_title": "Wuhan University Ning Jianting--Home--首页",
+    "content_encoding": "identity",
+    "decoded_sha256": "ea1dc475eb2a465febe0611ffb746e12ea69120a9f1af2c8e39aa3fa561a1aab",
+    "judgment": "The named institutional faculty profile explicitly states this academic school. The profile names and biography refer to the sampled faculty subject; no new bibliographic alias or appointment interval is inferred."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "Liang Hong",
+   "name": "Shanshan Feng 0001",
    "verdict": "pass",
-   "evidence": "http://jszy.whu.edu.cn/hongliang/en/index/262757/list : live fetch matched stored sha; page: \"School/Department: School of Artificial Intelligence ... Professor\"",
+   "evidence": {
+    "url": "http://jszy.whu.edu.cn/fengshanshan12/zh_cn",
+    "sha256": "1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+    "subject_quote": "冯山山",
+    "home_quote": "冯山山 ，武汉大学计算机学院教授，博士生导师",
+    "source_title": "武汉大学 冯山山--中文主页--首页",
+    "content_encoding": "identity",
+    "decoded_sha256": "1465e152e56cf3ca143985ff97b635a2d0795d637df489bda06389e5300b98e6",
+    "judgment": "The named institutional faculty profile explicitly states this academic school. The profile names and biography refer to the sampled faculty subject; no new bibliographic alias or appointment interval is inferred."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "Lican Kang",
+   "name": "Zengmao Wang",
    "verdict": "pass",
-   "evidence": "http://jszy.whu.edu.cn/kanglican/en : live fetch matched stored sha; page: \"School/Department: 武汉数学与智能研究院 ... Professional Title: Professor\"",
+   "evidence": {
+    "url": "http://jszy.whu.edu.cn/wangzengmao/en",
+    "sha256": "1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b",
+    "subject_quote": "Wang Zengmao",
+    "home_quote": "School/Department: 计算机学院",
+    "source_title": "Wuhan University Wang Zengmao--Home--Home",
+    "content_encoding": "identity",
+    "decoded_sha256": "1ad65e82596f5e0041421267e7c69a45a902ec8b1d2321e81275ba835af3322b",
+    "judgment": "The named institutional faculty profile explicitly states this academic school. The profile names and biography refer to the sampled faculty subject; no new bibliographic alias or appointment interval is inferred."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "何发智",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"何发智 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "何德彪",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"何德彪\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster; note: 2024-25 cse.whu.edu.cn (Cyber school) rosters also list this person, but that does not contradict the dated 2018/CS-roster window",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "何扬帆",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"何扬帆 女 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "何政",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"何政 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "何政 男 副教授",
+    "home_quote": "何政 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "何水兵",
+   "name": "余发江",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"何水兵\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "余发江",
+    "home_quote": "余发江",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "傅建明",
+   "name": "关焕梅",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"傅建明 教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster; note: 2024-25 cse.whu.edu.cn (Cyber school) rosters also list this person, but that does not contradict the dated 2018/CS-roster window",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "关焕梅 女 副教授",
+    "home_quote": "关焕梅 女 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "刘丹丹",
+   "name": "刘峰",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"刘丹丹 女 副教授\" confirmed in stored capture efc59c5b94 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "刘峰 男 教授",
+    "home_quote": "刘峰 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "刘梦赤",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20200411125306id_/http://cs.whu.edu.cn:80/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88",
+    "sha256": "4cf253027e2c3f3bee165d35e96992727b60c29ccd3f721b9b1855e7bc934d23",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/4cf253027e2c3f3bee165d35e96992727b60c29ccd3f721b9b1855e7bc934d23",
+    "subject_quote": "刘梦赤 男 教授",
+    "home_quote": "刘梦赤 男 教授",
+    "source_title": "教师名录 - 武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "4cf253027e2c3f3bee165d35e96992727b60c29ccd3f721b9b1855e7bc934d23",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "刘金硕",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "刘金硕 副教授",
+    "home_quote": "刘金硕 副教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "叶茫",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "叶茫 男 教授",
+    "home_quote": "叶茫 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "吴小莹",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "吴小莹 女 副教授",
+    "home_quote": "吴小莹 女 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "吴志健",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "吴志健 男 教授",
+    "home_quote": "吴志健 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "周国富",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "周国富 男 副教授",
+    "home_quote": "周国富 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "唐存琛",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm : quote \"唐存琛 男 教授\" confirmed in stored capture 58ddf37b86 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "subject_quote": "唐存琛 男 教授",
+    "home_quote": "唐存琛 男 教授",
+    "source_title": "武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "孙世磊",
+   "name": "唐明",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200411125306id_/http://cs.whu.edu.cn:80/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88 : quote \"孙世磊 男 教授\" confirmed in stored capture 4cf253027e as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "唐明 教授",
+    "home_quote": "唐明 教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "安扬",
+   "name": "喻丹丹",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm : quote \"安扬 女 副教授 (硕导)\" confirmed in stored capture 58ddf37b86 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "喻丹丹 女 副教授",
+    "home_quote": "喻丹丹 女 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "夏启明",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+    "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "subject_quote": "夏启明 男 副教授",
+    "home_quote": "夏启明 男 副教授",
+    "source_title": "教师名录 - 武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "崔竞松",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "崔竞松 副教授",
+    "home_quote": "崔竞松 副教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "应时",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"应时 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "应时 男 教授",
+    "home_quote": "应时 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "张乐飞",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "张乐飞 男 教授",
+    "home_quote": "张乐飞 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "张健",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"张健 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "张健 男 教授",
+    "home_quote": "张健 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "张锡宁",
+   "name": "彭智勇",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"张锡宁 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "彭智勇 男 教授",
+    "home_quote": "彭智勇 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "彭敏",
+   "name": "文卫东",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"彭敏 女 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "文卫东 男 教授",
+    "home_quote": "文卫东 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "彭煜玮",
+   "name": "曾承",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"彭煜玮 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "曾承 男 副教授",
+    "home_quote": "曾承 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "彭蓉",
+   "name": "朱福喜",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"彭蓉 女 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "朱福喜 教授",
+    "home_quote": "朱福喜 教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "徐佑军",
+   "name": "李俊娥",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"徐佑军 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "李俊娥 教授",
+    "home_quote": "李俊娥 教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "徐宝文",
+   "name": "李春葆",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"徐宝文 教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a",
+    "subject_quote": "李春葆 男 教授",
+    "home_quote": "李春葆 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "曾平",
+   "name": "李晖",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"曾平 女 副教授\" confirmed in stored capture 6d1832c1e0 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "李晖 男 副教授",
+    "home_quote": "李晖 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "李宗鹏",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm : quote \"李宗鹏 男 教授\" confirmed in stored capture 58ddf37b86 as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "李旭晖",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"李旭晖 副教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "李晨亮",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"李晨亮 副教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "李晨亮 副教授",
+    "home_quote": "李晨亮 副教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "李晶",
+   "name": "杜卓敏",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"李晶 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "杜卓敏 女 副教授",
+    "home_quote": "杜卓敏 女 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "李石君",
+   "name": "杜瑞颖",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"李石君 男 教授\" confirmed in stored capture 6d1832c1e0 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "杜瑞颖 教授",
+    "home_quote": "杜瑞颖 教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "李飞",
+   "name": "杨玉红",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"李飞 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "杨玉红 女 副教授",
+    "home_quote": "杨玉红 女 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "杜博",
+   "name": "杨运伟",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"杜博 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+    "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "subject_quote": "杨运伟 男 副教授",
+    "home_quote": "杨运伟 男 副教授",
+    "source_title": "教师名录 - 武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval. The older 2020 roster is the evidence being judged; a later role label does not contradict the school home evidenced here."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "杭小庆",
+   "name": "林馥",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"杭小庆 男 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "林馥 男 副教授",
+    "home_quote": "林馥 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "梁意文",
+   "name": "武小平",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm : quote \"梁意文 男 教授 (博导)\" confirmed in stored capture 58ddf37b86 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "武小平 男 副教授",
+    "home_quote": "武小平 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "梁超",
+   "name": "汪鼎文",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"梁超 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "汪鼎文 男 教授",
+    "home_quote": "汪鼎文 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "汪同庆",
+   "name": "牛晓光",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"汪同庆 副教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "牛晓光 男 教授",
+    "home_quote": "牛晓光 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "王峰",
+   "name": "王健",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"王峰 女 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "王健 男 副教授",
+    "home_quote": "王健 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "王翀",
+   "name": "王鹃",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"王翀 女 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "王鹃 副教授",
+    "home_quote": "王鹃 副教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "章登义",
+   "name": "田纲",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"章登义 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "田纲 男 副教授",
+    "home_quote": "田纲 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "肖忠付",
+   "name": "罗飞",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"肖忠付 男 副教授\" confirmed in stored capture 6d1832c1e0 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "罗飞 男 副教授",
+    "home_quote": "罗飞 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "胡文斌",
+   "name": "胡启平",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"胡文斌 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+    "subject_quote": "胡启平 男 教授",
+    "home_quote": "胡启平 男 教授",
+    "source_title": "武汉大学计算机学院",
+    "content_encoding": "gzip",
+    "decoded_sha256": "7b384c7b20cf2de553910ba99ff83c4add5661bd55f001fe8ed36ee4181a8380",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval. The retained HTTP response body is gzip encoded; its original compressed SHA-256 was checked before decompression, and the decoded named faculty row was read."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "艾浩军",
+   "name": "董性平",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"艾浩军 副教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "董性平 男 教授",
+    "home_quote": "董性平 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "荆晓远",
+   "name": "赵小刚",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200411125306id_/http://cs.whu.edu.cn:80/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88 : quote \"荆晓远 男 教授\" confirmed in stored capture 4cf253027e as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "赵小刚 男 副教授",
+    "home_quote": "赵小刚 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "蒋晶珏",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"蒋晶珏 女 副教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "蔡恒进",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"蔡恒进 男 教授\" confirmed in stored capture 6d1832c1e0 as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "蔡朝晖",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"蔡朝晖 女 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "薛超英",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm : quote \"薛超英 男 教授\" confirmed in stored capture 58ddf37b86 as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "许永超",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"许永超 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
-  },
-  {
-   "name": "赵波",
-   "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"赵波 教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster; note: 2024-25 cse.whu.edu.cn (Cyber school) rosters also list this person, but that does not contradict the dated 2018/CS-roster window",
-   "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
    "name": "金芝",
    "verdict": "pass",
-   "evidence": "http://jszy.whu.edu.cn/jinzhi/zh_cn : live fetch matched stored sha; page: \"所在单位： 计算机学院 办公地点： 计算机学院大楼A501\"",
+   "evidence": {
+    "url": "http://jszy.whu.edu.cn/jinzhi/zh_cn",
+    "sha256": "530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/whu50-1121/source-bytes/530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+    "subject_quote": "金芝",
+    "home_quote": "所在单位： 计算机学院",
+    "source_title": "武汉大学 金芝--中文主页--首页",
+    "content_encoding": "identity",
+    "decoded_sha256": "530c2d2bf9d142f448ccf5142313b60c4a560a3fdde632fdf94aaf19a9b3dd5f",
+    "judgment": "The named institutional faculty profile explicitly states this academic school. The profile names and biography refer to the sampled faculty subject; no new bibliographic alias or appointment interval is inferred."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "陈军",
+   "name": "钱铁云",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20200411125306id_/http://cs.whu.edu.cn:80/teacher.aspx?showtype=jobtitle&typename=%E6%95%99%E6%8E%88 : quote \"陈军 男 教授\" confirmed in stored capture 4cf253027e as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "钱铁云 女 教授",
+    "home_quote": "钱铁云 女 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "陈旭",
+   "name": "陈晶",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm : quote \"陈旭 男 教授\" confirmed in stored capture b00b5b679f as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36",
+    "sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "subject_quote": "陈晶 教授",
+    "home_quote": "陈晶 教授",
+    "source_title": "教师名录_武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "72bbc352f8953fa569f9c99a7e7094b51acb6452bfd9039d0382967e3ec349f7",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   },
   {
-   "name": "高辉",
+   "name": "陈金富",
    "verdict": "pass",
-   "evidence": "https://web.archive.org/web/20180413145348id_/http://cs.whu.edu.cn:80/plus/list.php?tid=36 : quote \"高辉 副教授\" confirmed in stored capture 72bbc352f8 as a faculty entry on the School of Computer Science roster",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "陈金富 男 副教授",
+    "home_quote": "陈金富 男 副教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
    "fixed": false,
-   "reviewed_by": "whu-homes-reviewer-s3r2-1201",
-   "seed": "whu-homes-s3-r2-20261202",
-   "sample_hash": "edc6c549248ec9fa"
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "韩波",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20250916095321id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "subject_quote": "韩波 男 教授",
+    "home_quote": "韩波 男 教授",
+    "source_title": "专任教师-武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "b00b5b679f6a571c167f67466cbe48a351374a36de298e1ef07ddd9d1b835dba",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
+  },
+  {
+   "name": "马于涛",
+   "verdict": "pass",
+   "evidence": {
+    "url": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm",
+    "sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "source_file": "/n/fs/resemble/homogenizing-science/scratch/pku5-ts75-whu140-1120/source-bytes/58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "subject_quote": "马于涛 男 副教授 (博导,硕导)",
+    "home_quote": "马于涛 男 副教授 (博导,硕导)",
+    "source_title": "武汉大学计算机学院",
+    "content_encoding": "identity",
+    "decoded_sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+    "judgment": "The original official School of Computer Science faculty roster contains this exact named professor/associate-professor entry under the school heading. This supports the recorded school home for the captured observation; it does not assert present-day employment or infer a new appointment interval."
+   },
+   "fixed": false,
+   "reviewed_by": "codex-whu-homes-review-1208",
+   "seed": "6689b1d3e041",
+   "sample_hash": "69e31b162323b87f"
   }
  ],
- "reviewed_at": "2026-12-02T09:14:49Z"
+ "reviewed_at": "2026-12-08T17:40:30Z"
 }
