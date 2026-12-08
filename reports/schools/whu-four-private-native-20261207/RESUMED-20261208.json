@@ -1,0 +1,38 @@
+{
+  "resumed_at_utc": "2026-12-08T16:45:32.814278+00:00",
+  "requested_scope": "Start one additional original40 school toward all gates0–5",
+  "selected_school": "whu",
+  "selection": "NTU has closest recorded gate count but is actively owned; WHU has fewest stage5 findings among unclaimed original40 schools.",
+  "baseline": {
+    "stage5_gate": "fail",
+    "findings": 69,
+    "missing_anchor": 37,
+    "zero_yield": 31,
+    "source_audit": 1,
+    "distinct_people": 41
+  },
+  "audit": {
+    "cases": 4,
+    "pass_count": 4,
+    "fail_count": 0,
+    "receipt": "reports/schools/whu-four-review-20261208/independent-review.json",
+    "commit": "29ca9569c"
+  },
+  "native": {
+    "job": 32782229,
+    "source_commit": "29ca9569ce13bf683906273d31039d26b3df3cbd",
+    "output": "/n/fs/resemble/homogenizing-science/scratch/stage5-whu-native-20261207/four-reviewed-resume-20261208",
+    "status": "RUNNING at last Slurm check; final receipt pending",
+    "preservation": "All current admitted PI/name/role/calendar/anchor/student/paper/edition/link facts checked after native; canonical writes disabled"
+  },
+  "first_submission": {
+    "job": 32782223,
+    "status": "Exited before build: default main snapshot lacked branch report driver; corrected using --from-worktree"
+  },
+  "next_steps": [
+    "Inspect native gates and all positive-fact preservation results.",
+    "Resolve remaining identity anchors and zero-yield cases from individually owned sources.",
+    "Complete source-class review, rerun gates0–5, then integrate verified result."
+  ],
+  "school_complete": false
+}
