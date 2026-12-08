@@ -220,9 +220,12 @@ def _named_affiliation_footnote(flat, head, names, aff):
         for match in re.finditer(person + r'\s+is\s+(?:also\s+)?with\s+', flat[len(head):], re.I):
             tail = flat[len(head) + match.end():len(head) + match.end() + 300]
             school = aff.search(tail)
+            prefix = tail[:school.start()] if school else ''
+            unit_prefix = re.sub(r'^(?i:the\s+)?(?i:Department|Dept\.?|School)\s+(?i:of\s+)?', '', prefix)
             if (school and FOOTNOTE_UNIT.match(re.sub(r'^(?i:the)\s+', '', tail))
-                    and not re.search(r'[.;:]\s|\b(?:University|College|formerly|previously|until|before|intern|visiting)\b',
-                                      tail[:school.start()], re.I)):
+                    and not INSTITUTION.search(unit_prefix)
+                    and not re.search(r'[.;:]\s|@|https?://|\b(?:formerly|previously|until|before|intern|visiting|'
+                                      r'supported|funded|collaborat\w*|cooperat\w*|partnership|sponsor\w*)\b', prefix, re.I)):
                 return 'footnote', [flat[len(head) + match.start():len(head) + match.end() + school.end()]]
     return None, []
 

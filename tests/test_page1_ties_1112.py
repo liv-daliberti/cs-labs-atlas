@@ -30,6 +30,10 @@ def test_complete_named_affiliation_footnote_after_long_body():
     'Ada Lovelace was with the Department of Computing, Shanghai Jiao Tong University.',
     'Ada Lovelace is with the Department formerly at Shanghai Jiao Tong University.',
     'Ada Lovelace is with the Department of Computing. Shanghai Jiao Tong University funded this work.',
+    'Ada Lovelace is with the Department of Computing, Massachusetts Institute of Technology, in collaboration with Shanghai Jiao Tong University.',
+    'Ada Lovelace is with the Department of Computing, ETH Zurich, supported by Shanghai Jiao Tong University.',
+    'Ada Lovelace is with the Department of Computing, CNRS, in cooperation with Shanghai Jiao Tong University.',
+    'Ada Lovelace is with the Department of Computing, email ada@sjtu.edu.cn.',
 ])
 def test_named_footnote_cannot_borrow_past_or_other_author_affiliation(statement):
     page = 'Title Ada Lovelace Alan Turing Abstract ' + 'Research. ' * 300 + statement
