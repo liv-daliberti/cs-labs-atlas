@@ -99,13 +99,22 @@ def promote(candidate, supplemental, apply):
     if apply:
         frozen = read(output / 'plan.json')
         assert rows == frozen['rows'] and checks == frozen['checks'], 'Frozen delivery plan changed.'
-        # Validate every row before the first canonical write.
+        # Registered logical names can alias one physical output (report.md and
+        # census-report.md). Validate their equivalence before writing each path once.
+        unique = {}
         for row in rows:
+            prior = unique.get(row['destination'])
+            if prior is not None:
+                assert all(row[k] == prior[k] for k in ('source', 'before', 'after')), ('Conflicting output aliases', row)
+            else:
+                unique[row['destination']] = row
+        # Validate every row before the first canonical write.
+        for row in unique.values():
             assert C.fingerprint(row['source']) == row['after']
             assert C.fingerprint(row['destination']) == row['before']
             assert not (output / 'before' / row['name']).exists()
             assert not Path(row['destination']).with_name(Path(row['destination']).name + '.whu-stage5-delivery-1208').exists()
-        for row in rows:
+        for row in unique.values():
             src, dst = Path(row['source']), Path(row['destination'])
             backup = output / 'before' / row['name']
             backup.parent.mkdir(parents=True, exist_ok=True)
