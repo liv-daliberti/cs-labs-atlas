@@ -74,3 +74,15 @@ def test_score_and_embedding_prose_use_same_eligible_passages():
 
 def test_invalid_window_weights_fail():
     with pytest.raises(ValueError):M.pool([[1.,2.]],[0])
+
+
+def test_repository_title_cover_does_not_verify_a_different_attached_article():
+    title='A Study of Reliable Learning Algorithms'
+    raw=title+'\nIMPORTANT NOTE\nCitation for published version\fDifferent Research Article\nAbstract\nOther work.'
+    assert M.article_scope(raw,title)[1]['status']=='repository_cover_without_matching_article'
+
+
+def test_monograph_without_article_abstract_is_held_separately():
+    title='The Principles of Computing and Learning'
+    raw='\f'.join([title+'\nISBN 123456']+['Textbook prose']*80)
+    assert not M.article_scope(raw,title)[1]['admitted']

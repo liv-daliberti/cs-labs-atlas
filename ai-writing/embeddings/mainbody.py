@@ -53,7 +53,8 @@ def article_scope(raw, title, doi=''):
     book = bool(re.search(r'\bISBN\b', head, re.I) and
                 (re.search(r'(?im)^\s*(?:Editors?|Contents|Table of Contents)\s*$', head)
                  or (re.search(r'Lecture Notes in Computer Science', head, re.I)
-                     and re.search(r'Proceedings|\(Eds\.\)', head, re.I))))
+                     and re.search(r'Proceedings|\(Eds\.\)', head, re.I))
+                 or (len(pages) > 60 and not re.search(r'(?im)^\s*abstract\b', head))))
     if book and len(pages) > 30:
         starts = []
         for i, page in enumerate(pages):
@@ -79,6 +80,12 @@ def article_scope(raw, title, doi=''):
         return '\f'.join(pages[start:end]), dict(status='article_chapter_recovered', admitted=True,
             source_pages=len(pages), first_pdf_page=start+1, last_pdf_page=end,
             chapter_doi=doi, identity='chapter_title_abstract_doi_and_next_chapter')
+    if pages and re.search(r'Citation for published version|IMPORTANT NOTE|Document Version|Link to publication in', pages[0], re.I):
+        article_identity = any(
+            (len(fingerprint) >= 20 and fingerprint[:80] in normal(page[:4000]))
+            or (doi and doi in page[:8000].lower()) for page in pages[1:4])
+        if not article_identity:
+            return '', dict(status='repository_cover_without_matching_article', admitted=False, pages=len(pages))
     return raw, dict(status='article_screen_passed', admitted=True, pages=len(pages),
                      identity='title_in_first_two_pages' if identity else 'doi_in_first_two_pages')
 
