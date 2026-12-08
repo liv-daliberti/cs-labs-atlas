@@ -52,6 +52,9 @@ def test_literal_chinese_indexed_header_requires_exact_name_and_own_marker():
     for modified in [page.replace('摘 要：', ''),
                      page.replace('徐异凌5', '徐异凌6'),
                      page.replace('徐异凌5', '徐异凌5,9'),
+                     page.replace('徐异凌5', '徐异凌5–9'),
+                     page.replace('徐异凌5', '徐异凌5-9'),
+                     page.replace('徐异凌5', '徐异凌5a'),
                      page.replace('5. 上海', '5. 其他大学 5. 上海'),
                      page.replace('元辉1，徐异凌5，刘祺6', '元辉1，刘祺6') + ' 徐异凌5']:
         assert F.tie(modified, [], aff('sjtu'), literal_names=['徐异凌']) == (None, [])

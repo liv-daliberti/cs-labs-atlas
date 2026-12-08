@@ -190,7 +190,7 @@ def _literal_indexed_tie(flat, names, aff):
         if not isinstance(name, str) or not re.fullmatch(r'[\u3400-\u9fff]{2,6}', name):
             continue
         pattern = (r'(?<![\u3400-\u9fff])' + re.escape(name) +
-                   r'\s*([1-9][0-9]?(?:\s*[,，]\s*[1-9][0-9]?)*)(?![0-9])')
+                   r'\s*([1-9][0-9]?(?:\s*[,，]\s*[1-9][0-9]?)*)(?!\s*[0-9A-Za-z\-–—/])')
         for match in re.finditer(pattern, byline):
             markers = re.split(r'\s*[,，]\s*', match[1])
             if len(set(markers)) != len(markers) or any(len(groups.get(m, [])) != 1 for m in markers):
