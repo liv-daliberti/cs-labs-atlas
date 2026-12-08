@@ -214,7 +214,7 @@ def _named_affiliation_footnote(flat, head, names, aff):
     for first, last in names:
         if len(first) < 2 or len(last) < 2:
             continue
-        person = r'(?<![A-Za-z])' + loose(first) + r'\s+' + loose(last) + r'(?![A-Za-z])'
+        person = r"(?<![A-Za-z'\-])" + loose(first) + r'\s+' + loose(last) + r"(?![A-Za-z'\-])"
         if not re.search(person, head, re.I):
             continue
         for match in re.finditer(person + r'\s+is\s+(?:also\s+)?with\s+', flat[len(head):], re.I):

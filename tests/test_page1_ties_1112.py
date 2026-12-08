@@ -25,6 +25,13 @@ def test_complete_named_affiliation_footnote_after_long_body():
     assert F.tie(page.replace('Ada Lovelace,', 'Addie Lovelace,'), [('ada', 'lovelace')], aff('sjtu')) == (None, [])
 
 
+@pytest.mark.parametrize('printed', ['Ada Lovelace-Smith', 'Mary-Ada Lovelace', 'Ada Lovelace’Smith'])
+def test_named_footnote_requires_complete_compound_byline_name(printed):
+    page = ('Title ' + printed + ', Alan Turing Abstract ' + 'Research. ' * 300 +
+            'Ada Lovelace is with the Department of Computing, Shanghai Jiao Tong University.')
+    assert F.tie(page, [('ada', 'lovelace')], aff('sjtu')) == (None, [])
+
+
 @pytest.mark.parametrize('statement', [
     'Ada Lovelace is with the Department at University of Vienna. Alan Turing is with Shanghai Jiao Tong University.',
     'Ada Lovelace was with the Department of Computing, Shanghai Jiao Tong University.',
