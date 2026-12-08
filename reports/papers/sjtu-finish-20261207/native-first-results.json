@@ -1,0 +1,47 @@
+{
+ "status": "first_native_completed_promotion_stopped",
+ "at_utc": "2026-12-08T04:17:06.872502+00:00",
+ "native_job": 32774574,
+ "native_state": "COMPLETED0:0",
+ "promotion_job": 32774615,
+ "promotion_state": "FAILED1:0_expectation_guard",
+ "positive_labs": 15,
+ "case_counts": {
+  "白 石": 0,
+  "陈 博": 0,
+  "李承璋": 0,
+  "任庆生": 0,
+  "吴奇": 1,
+  "肖帅": 0,
+  "黄秋": 0,
+  "韩晓东": 1,
+  "卢俊国": 1,
+  "吴晓燕": 2,
+  "柳宁": 1,
+  "徐异凌": 1,
+  "段苏峰": 2,
+  "王更": 2,
+  "高叶盛": 0,
+  "马伯文": 1,
+  "吴龟灵": 5,
+  "宋磊": 2,
+  "熊刚": 0,
+  "阎威武": 1,
+  "郑毅": 1,
+  "朱茂然": 1,
+  "陈立鹏": 1
+ },
+ "unexpected_missing": [
+  "高叶盛",
+  "黄秋"
+ ],
+ "diagnosis": "Reviewed calendar-year quote omits person literal; native named-source safeguard correctly rejects it. Requesting independent expanded-verbatim quote review; no gate relaxation or canonical writes.",
+ "native_output_hashes": {
+  "report.json": "e70d02c1044111b8669440f7f4521d3759de431fb7d52a2e74157c68d43fbfce",
+  "students.json": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+  "lab_papers.jsonl.gz": "47630fc54c0c709128f1cd52ddc39151b06cdb23170711b92bdcf3e504e8a70a",
+  "student_papers.jsonl.gz": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9",
+  "pis.json": "c90e4becacbf1fd56fa7978ede1bbd289086770160ee0b7d0d3f7eb89a9c2095"
+ },
+ "canonical_writes": false
+}
