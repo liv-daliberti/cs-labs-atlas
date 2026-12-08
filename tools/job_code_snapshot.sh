@@ -25,7 +25,14 @@ if [ -z "${SNAPSHOT_DIR:-}" ]; then
   SNAPSHOT_DIR=$_base/atlas-code-${USER:-u}-${SLURM_JOB_ID:-$$}; _own=1; unset _base _avail
 fi
 snapshot_remove() { [ -n "${CS_ATLAS_SNAPSHOT:-}" ] && rm -rf "$CS_ATLAS_SNAPSHOT"; }
-mkdir -p "$SNAPSHOT_DIR" && git -C "${SNAPSHOT_REPO:-$CS_ATLAS_CODE}" archive "$_c" | tar -x -C "$SNAPSHOT_DIR" || { echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
+_extract() { mkdir -p "$SNAPSHOT_DIR" && git -C "${SNAPSHOT_REPO:-$CS_ATLAS_CODE}" archive "$_c" | tar -x -C "$SNAPSHOT_DIR"; }
+# 2026-12-08: a /tmp that fills between the check and the extraction (node010, node807, node913 killed seven school loops) gets one retry in /dev/shm
+if ! _extract; then
+  [ -n "$_own" ] && [ -d /dev/shm ] && [ "${SNAPSHOT_DIR#/dev/shm/}" = "$SNAPSHOT_DIR" ] || { echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
+  rm -rf "$SNAPSHOT_DIR"; SNAPSHOT_DIR=/dev/shm/${SNAPSHOT_DIR##*/}; echo "job_code_snapshot: extraction failed, retrying in /dev/shm" >&2
+  _extract || { rm -rf "$SNAPSHOT_DIR"; echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
+fi
+unset -f _extract
 [ -z "$_own" ] || [ -n "$(trap -p EXIT)" ] || trap snapshot_remove EXIT
 export CS_ATLAS_SNAPSHOT=$SNAPSHOT_DIR CS_ATLAS_SNAPSHOT_COMMIT=$_c
 export CS_ATLAS_TOOLS=$SNAPSHOT_DIR/tools CS_ATLAS_TESTS=$SNAPSHOT_DIR/tests CS_ATLAS_VENDOR=$SNAPSHOT_DIR/vendor

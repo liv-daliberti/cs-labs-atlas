@@ -78,6 +78,21 @@ def test_a_full_tmp_falls_back_to_dev_shm(tmp_path):
     assert run(r, 'echo "$CS_ATLAS_SNAPSHOT"').stdout.splitlines()[-1].startswith(str(tmp_path))
 
 
+def test_a_tmp_that_fills_during_the_extraction_gets_one_retry_in_dev_shm(tmp_path):
+    r = repo_with_code(tmp_path)
+    fake = tmp_path / 'bin'
+    fake.mkdir()
+    (fake / 'tar').write_text('#!/bin/bash\ncase "$*" in *${TAR_OK:-/dev/shm}*) exec /usr/bin/tar "$@";; esac\ncat >/dev/null; echo "No space left on device" >&2; exit 2\n')
+    (fake / 'tar').chmod(0o755)
+    path = {'PATH': f'{fake}:{os.environ["PATH"]}'}
+    p = run(r, 'echo "$CS_ATLAS_SNAPSHOT"; cat "$CS_ATLAS_TOOLS/x.py"', path)
+    assert p.returncode == 0 and 'retrying in /dev/shm' in p.stderr, p.stderr
+    assert p.stdout.splitlines()[-2].startswith('/dev/shm/atlas-code-') and p.stdout.splitlines()[-1] == 'print("v1")'
+    assert not Path(p.stdout.splitlines()[-2]).exists()                               # removed by the EXIT trap
+    bad = run(r, 'echo not-reached', dict(path, TAR_OK='/nowhere'))
+    assert bad.returncode == 9 and 'could not extract' in bad.stderr and 'not-reached' not in bad.stdout
+
+
 def test_provenance_checks_the_snapshot_source_not_data_overlay_links(tmp_path, monkeypatch):
     import provenance
     source = repo_with_code(tmp_path)
