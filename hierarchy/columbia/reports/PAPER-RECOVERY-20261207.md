@@ -29,3 +29,5 @@ Native rebuild 32774751 uses code commit `78a0e78ea286624b13f87a75bd7f87af767b4a
 Native identity, own-school authorship, faculty-date, genre and edition rules remain mandatory. This paper-recovery pass does not certify completion of every school stage. Charter Wayback-only hosts were not contacted live; Academic Commons, live DBLP and ORCID endpoints were never requested. Blocked sources were not bypassed.
 
 Evidence: `paper-recovery-audit-20261207.json`, `author-proposal-review-20261207.json`, `lab-paper-coverage-followup-20261207.csv`, and `paper-gap-followup-20261207.json`.
+
+The native provenance predates a rebase over unrelated AI-writing changes. `native-code-rebase-equivalence-20261207.json` proves identical runtime trees and all8 frozen reviewed inputs at reachable commit `56dc7982ceb048379763b0178a517d8985edf286`; the actual native provenance is unchanged.
