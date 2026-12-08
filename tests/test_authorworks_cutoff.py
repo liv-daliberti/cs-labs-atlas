@@ -34,3 +34,53 @@ def test_author_bibliography_preserves_snapshot_and_holds_new_or_undated_records
     retain_author_works(native, source, records, '2026-10-14')
     assert source.execute('select count(*) from records').fetchone()[0] == len(records)
     assert native.execute('select count(*) from works').fetchone()[0] == 2
+
+
+def test_author_collection_resumes_the_unfinished_page_without_admitting_newer_work(tmp_path, monkeypatch, capsys):
+    import oa_api
+    import pi_fulltext_affiliation as module
+
+    native_path, source_path = tmp_path / 'native.sqlite', tmp_path / 'sources.sqlite'
+    con = sqlite3.connect(native_path)
+    con.execute('create table works (id text primary key, body blob)')
+    con.close()
+    monkeypatch.setattr(module.P, 'data', lambda name, school: native_path if name == 'pi-works.sqlite' else tmp_path / 'pis.json')
+    monkeypatch.setattr(module, 'db', lambda school: sqlite3.connect(native_path))
+    monkeypatch.setattr(module, 'read', lambda path: [dict(oaAuthorIds=['https://openalex.org/A1'], reviewedOpenAlex=[])])
+    seen = []
+    first = dict(id='W1', publication_year=2026, created_date='2026-01-01')
+    newer = dict(id='W2', publication_year=2026, created_date='2026-11-01')
+    outcomes = [(dict(results=[first], meta=dict(next_cursor='page-two')), {}), oa_api.Spent('test budget floor'),
+                (dict(results=[newer], meta=dict(next_cursor=None)), {})]
+
+    class Client:
+        requests = 0
+        used = 0
+        remaining = 9000
+
+        def __init__(self, **kwargs):
+            assert kwargs['floor'] >= 6000
+
+        def get(self, endpoint, params):
+            assert endpoint == 'works' and 'select' not in params
+            seen.append(params['cursor'])
+            result = outcomes.pop(0)
+            self.requests += 1
+            self.used += 1
+            if isinstance(result, Exception):
+                raise result
+            return result
+
+    monkeypatch.setattr(oa_api, 'Client', Client)
+    module.works_before_cutoff('school', '2026-10-14', source_path)
+    first_receipt = json.loads(capsys.readouterr().out.splitlines()[-1])
+    assert first_receipt['status'] == 'partial' and first_receipt['completed_batches'] == 0
+    module.works_before_cutoff('school', '2026-10-14', source_path)
+    second_receipt = json.loads(capsys.readouterr().out.splitlines()[-1])
+    assert second_receipt['status'] == 'complete' and second_receipt['completed_batches'] == 1
+    assert seen == ['*', 'page-two', 'page-two']
+    with sqlite3.connect(native_path) as con:
+        assert con.execute('select id from works').fetchall() == [('W1',)]
+    with sqlite3.connect(source_path) as con:
+        assert con.execute('select count(*) from records').fetchone()[0] == 2
+        assert con.execute('select disposition from records where id=?', ('W2',)).fetchone()[0] == 'held_post_snapshot_review'
