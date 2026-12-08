@@ -21,7 +21,7 @@ rule     page 1 ties the school to the PI (the same institutional pattern as pi_
            footnote (R8, 2026-10-29) the PI's symbol marker opens a footnote line at the foot of page 1 that names the
                    school (mathematics papers: 'Jacob Fox∗' ... '∗ Stanford University, Stanford, CA.').
 usage: pi_fulltext_affiliation.py works <school> | pdf <school> [--workers 4] | retie <school>
-       works <school> --snapshot-cutoff YYYY-MM-DD --source-cache PATH
+       works <school> --snapshot-cutoff YYYY-MM-DD --source-cache PATH [--orcid ID]
        retains full API source records separately, adds only pre-cutoff records,
        preserves existing native bodies, and holds newer/undated works for review.
 """
@@ -102,7 +102,7 @@ def retain_author_works(native, source, records, cutoff):
     return dict(counts)
 
 
-def works_before_cutoff(school, cutoff, source_cache):
+def works_before_cutoff(school, cutoff, source_cache, orcids=()):
     """Budgeted, resumable author bibliographies with a separate post-snapshot queue."""
     import oa_api
     datetime.date.fromisoformat(cutoff)
@@ -118,6 +118,9 @@ def works_before_cutoff(school, cutoff, source_cache):
                            floor=int(os.environ.get('OPENALEX_FLOOR') or 6000))
     counts, stopped = collections.Counter(), None
     batches = ['|'.join(ids[i:i + 25]) for i in range(0, len(ids), 25)]
+    query_orcids = sorted({re.sub(r'^https?://orcid.org/', '', value).rstrip('/') for value in orcids})
+    assert all(re.fullmatch(r'\d{4}-\d{4}-\d{4}-\d{3}[\dX]', value) for value in query_orcids)
+    batches += ['author.orcid:' + value for value in query_orcids]
     try:
         for batch in batches:
             previous = source.execute('select cursor,done from queries where batch=?', (batch,)).fetchone()
@@ -125,7 +128,8 @@ def works_before_cutoff(school, cutoff, source_cache):
                 continue
             cursor = previous[0] if previous else '*'
             while cursor:
-                response, _headers = client.get('works', dict(filter=f'author.id:{batch},publication_year:2016-2026',
+                identity_filter = batch if batch.startswith('author.orcid:') else 'author.id:' + batch
+                response, _headers = client.get('works', dict(filter=f'{identity_filter},publication_year:2016-2026',
                                                             **{'per-page': 200, 'cursor': cursor}))
                 if not response or not isinstance(response.get('results'), list):
                     raise oa_api.OAError('Author query returned no result list; batch remains open')
@@ -139,7 +143,7 @@ def works_before_cutoff(school, cutoff, source_cache):
         stopped = oa_api.redact(str(error))
     complete = sum(bool(source.execute('select done from queries where batch=?', (batch,)).fetchone()[0])
                    for batch in batches if source.execute('select done from queries where batch=?', (batch,)).fetchone())
-    print(json.dumps(dict(school=school, cutoff=cutoff, author_ids=len(ids), batches=len(batches), completed_batches=complete,
+    print(json.dumps(dict(school=school, cutoff=cutoff, author_ids=len(ids), query_orcids=query_orcids, batches=len(batches), completed_batches=complete,
                           status='complete' if complete == len(batches) else 'partial', stopped=stopped,
                           calls=client.requests, credits=client.used, remaining=client.remaining, counts=dict(counts),
                           native_works=native.execute('select count(*) from works').fetchone()[0], source_cache=str(cache_path))), flush=True)
@@ -156,8 +160,9 @@ def works(school):
         parser = argparse.ArgumentParser(description=works_before_cutoff.__doc__)
         parser.add_argument('--snapshot-cutoff', required=True)
         parser.add_argument('--source-cache', required=True)
+        parser.add_argument('--orcid', action='append', default=[], help='Also retrieve source works for this exact ORCID; grants no identity binding')
         args = parser.parse_args(sys.argv[3:])
-        works_before_cutoff(school, args.snapshot_cutoff, args.source_cache)
+        works_before_cutoff(school, args.snapshot_cutoff, args.source_cache, args.orcid)
         return
     key = os.environ['OPENALEX_API_KEY']; floor = int(os.environ.get('OPENALEX_FLOOR') or 1500)
     c = db(school); s = requests.Session(); s.headers['User-Agent'] = UA

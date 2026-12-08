@@ -84,3 +84,35 @@ def test_author_collection_resumes_the_unfinished_page_without_admitting_newer_w
     with sqlite3.connect(source_path) as con:
         assert con.execute('select count(*) from records').fetchone()[0] == 2
         assert con.execute('select disposition from records where id=?', ('W2',)).fetchone()[0] == 'held_post_snapshot_review'
+
+
+def test_explicit_orcid_query_keeps_the_same_cutoff_and_source_requirements(tmp_path, monkeypatch, capsys):
+    import oa_api
+    import pi_fulltext_affiliation as module
+
+    native_path = tmp_path / 'native.sqlite'
+    with sqlite3.connect(native_path) as con:
+        con.execute('create table works (id text primary key, body blob)')
+    monkeypatch.setattr(module.P, 'data', lambda name, school: native_path if name == 'pi-works.sqlite' else tmp_path / 'pis.json')
+    monkeypatch.setattr(module, 'db', lambda school: sqlite3.connect(native_path))
+    monkeypatch.setattr(module, 'read', lambda path: [])
+
+    class Client:
+        requests, used, remaining = 0, 0, 9000
+
+        def __init__(self, **kwargs):
+            pass
+
+        def get(self, endpoint, params):
+            assert params['filter'] == 'author.orcid:0000-0001-2345-678X,publication_year:2016-2026'
+            return dict(results=[dict(id='W-before', created_date='2026-10-14', publication_year=2026),
+                                 dict(id='W-after', created_date='2026-10-15', publication_year=2026)], meta={}), {}
+
+    monkeypatch.setattr(oa_api, 'Client', Client)
+    module.works_before_cutoff('school', '2026-10-14', tmp_path / 'sources.sqlite', ['https://orcid.org/0000-0001-2345-678X'])
+    receipt = json.loads(capsys.readouterr().out.splitlines()[-1])
+    assert receipt['query_orcids'] == ['0000-0001-2345-678X'] and receipt['completed_batches'] == 1
+    with sqlite3.connect(native_path) as con:
+        assert con.execute('select id from works').fetchall() == [('W-before',)]
+    with sqlite3.connect(tmp_path / 'sources.sqlite') as con:
+        assert con.execute('select count(*) from records').fetchone()[0] == 2
