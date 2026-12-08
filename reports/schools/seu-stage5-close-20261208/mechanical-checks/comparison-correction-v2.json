@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-08T22:31:08.723378+00:00",
+  "checker_sha256": "fbcc53f3ce760179d6be9eff04213436603dce31c02e93f04d71cb20997bf92c",
+  "failed_receipt_sha256": "753f9d783b7e3e3508d766980d3661a9f140f2ee8ff8d1145b5716108c9099b6",
+  "scientific_inputs_or_native_outputs_changed": false,
+  "root_cause": "Checker passed a bare institution token instead of the builder full URL and treated equivalent repeated provider authorship flags as distinct people.",
+  "checks": {
+    "actual_equivalent_duplicate_collapses": true,
+    "different_id_fails": true,
+    "missing_id_fails": true,
+    "different_affiliation_fails": true,
+    "different_work_version_fails": true,
+    "full_url_replays_exact_native_school_basis": true
+  },
+  "source_duplicate": {
+    "work": "https://openalex.org/W4409090369",
+    "compressed_page_sha256": "c8f2d71a6d3f447fab76b1dd6b233a0b2f541b798215f4ca9c11a8bf9bfd4aa9",
+    "positions": [
+      8,
+      9
+    ],
+    "same_provider_id": "https://openalex.org/A5017286061",
+    "only_different_field": "is_corresponding"
+  },
+  "evidence_bar": "Same existing stock rules; different IDs, missing IDs, affiliation facts or whole-work versions remain distinct/failing."
+}

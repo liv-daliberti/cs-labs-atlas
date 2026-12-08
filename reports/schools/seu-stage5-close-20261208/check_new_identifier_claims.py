@@ -53,6 +53,22 @@ def atom(row):
     return encoded({key: row.get(key) for key in ATOM})
 
 
+def source_position_groups(matches):
+    """Replay the stock identity reader's equivalent-provider duplicate rule.
+
+    Preserve every original position; only position/corresponding annotations
+    may differ for the same nonempty ID and otherwise identical identity facts.
+    Different whole-work versions remain separate, even with the same OA ID.
+    """
+    groups = set()
+    for _, work, position, author in matches:
+        aid = (author.get('author') or {}).get('id')
+        identity = {k: v for k, v in author.items() if k not in {'author_position', 'is_corresponding'}}
+        key = ('provider', aid, encoded(identity)) if aid else ('position', position)
+        groups.add((digest(encoded(work).encode()), key))
+    return groups
+
+
 def write(path, value):
     # Exclusive creation preserves failures and earlier runs.
     with Path(path).open('x') as stream:
@@ -318,7 +334,7 @@ def main():
         if overlay not in path.resolve().parents or C.fingerprint(path) != entry['fingerprint']:
             raise ValueError('Native output path/hash mismatch: ' + logical)
     controls = {}
-    for rel in ('pihier/common.py', 'pihier/periods.py', 'pihier/papers.py',
+    for rel in ('pihier/common.py', 'pihier/census.py', 'pihier/identity.py', 'pihier/periods.py', 'pihier/papers.py',
                 'pihier/publication_dates.py', 'pihier/publisher_issue_dates.py', 'school_config.py'):
         h = sha(tools / rel)
         original = subprocess.run(['git', '-C', str(repository), 'show', seal['code_commit'] + ':tools/' + rel],
@@ -400,6 +416,9 @@ def main():
     ctx.pis, ctx.pid0, ctx.dblp_persons = [pis[n] for n in PEOPLE], pis, {'persons': dblp}
     papers.venue_tables(ctx)
     aff = re.compile(common.AFF['seu'], re.I)
+    # census.load gives the builder the complete institution URL, not its bare
+    # charter token. The exact same value is required for derived lineage ties.
+    ctx.inst, ctx.aff = 'https://openalex.org/' + common.INST['seu'], aff
     cases = {}
     for n in PEOPLE:
         checks = []
@@ -415,23 +434,23 @@ def main():
                                       raw_affiliations=a.get('raw_affiliation_strings') or [])
                     if projection == {k: au.get(k) for k in projection}:
                         matches.append((ref, w, pos, a))
-            # Identical work copies across source pages are one source authorship;
-            # two matching positions in a byline remain an explicit ambiguity.
-            signatures = {(digest(encoded(w).encode()), pos) for _, w, pos, _ in matches}
-            if len(signatures) != 1:
-                failures.append('raw source/authorship tuple selects ' + str(len(signatures)) + ' exact positions, expected one')
+            groups = source_position_groups(matches)
+            unambiguous = len(groups) == 1
+            matched_positions = sorted({pos for _, _, pos, _ in matches})
+            if not unambiguous:
+                failures.append('raw source/authorship tuple selects ' + str(len(groups)) + ' distinct identity/work groups, expected one')
             own_school, source_checks = False, []
             date_checks = {'checked': False, 'pass': False}
             for ref, w, pos, a in matches:
                 scoped = common.school_scope_work(w, 'seu')
                 a_scoped = scoped['authorships'][pos]
-                own = papers._authorship_school_via(scoped, a_scoped, common.INST['seu'], aff, school='seu')
+                own = papers._authorship_school_via(scoped, a_scoped, ctx.inst, ctx.aff, school='seu')
                 own_school = own_school or bool(own)
                 source_checks.append(dict(raw_page=ref, original_work_sha256=digest(encoded(w).encode()),
                                           authorship_index_zero_based=pos, raw_authorship=a,
                                           stock_individual_school_via=own,
                                           raw_publication_date=w.get('publication_date'), raw_publication_year=w.get('publication_year')))
-            if matches and len(signatures) == 1:
+            if matches and unambiguous:
                 w = matches[0][1]
                 rawdate = w.get('publication_date') or str(w.get('publication_year') or '')
                 date_checks = dict(checked=True, raw_date=rawdate, claim_date=r.get('date'), dated_by=r.get('dated_by'), **{'pass': False})
@@ -461,7 +480,10 @@ def main():
             checks.append(dict(claim={k: r.get(k) for k in ATOM}, claim_sha256=digest(atom(r).encode()),
                                known_pair_metadata_change=(n, r.get('work'), r.get('oa')) in old_pairs,
                                native_identity=r.get('identity'), native_authorship=au,
-                               raw_authorship_checked=len(signatures) == 1,
+                               raw_authorship_checked=unambiguous,
+                               matched_raw_authorship_positions=matched_positions,
+                               selected_raw_position=min(matched_positions) if unambiguous else None,
+                               equivalent_duplicate_positions_collapsed=matched_positions if unambiguous and len(matched_positions) > 1 else [],
                                individual_school_affiliated=own_school, native_school_route=via,
                                source_records=source_checks, date_check=date_checks,
                                appointment_check=app, failures=failures, verdict='fail' if failures else 'pass'))
