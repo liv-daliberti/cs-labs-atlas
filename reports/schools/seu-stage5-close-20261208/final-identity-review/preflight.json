@@ -1,0 +1,127 @@
+{
+  "school": "seu",
+  "candidate": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/broad-native-32786613",
+  "reviewer": "codex-seu-final-audit-1208",
+  "input_seal_sha256": "419b21aaba3602304090f51e9011460ea8d15a4527d7d6c002c9df684644e3a4",
+  "native_output_manifest_sha256": "20bb7361d55d702d0bf2237e5f16fe08e08222984a46262268ee5492fde20796",
+  "output_receipt_sha256": "99aebf5a8b575309f773856ecf7668b8db00b5b5909fa5cafef66ae32b98b6f5",
+  "accounting": "32786613|COMPLETED|0:0\n32786613.batch|COMPLETED|0:0\n32786613.extern|COMPLETED|0:0\n",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 24,
+      "snapshot_works": 194849
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [
+            "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 1
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 1298,
+      "accepted": 105,
+      "census_alias": 153,
+      "faculty_not_computing": 423,
+      "not_faculty_listed": 32,
+      "research_or_other_rank": 19,
+      "excluded_unresolved": 768,
+      "faculty_no_pi_evidence": 19,
+      "excluded_unresolved_by_reason": {
+        "computing_hand_review_pending": 1,
+        "no_source_covers_window": 710,
+        "identity_collision": 57
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "seu-classfix-20261129-b9402163",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 202,
+      "homes": 202,
+      "audit_homes_rows": 202,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "seu-homes-s3-r5-20261202",
+      "audit_websites_rows": 202,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 2,
+      "audit_websites_seed": "seu-websites-s3-r3-20261202"
+    },
+    "4": {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "gap_reviewed_unproven": 46,
+      "period": 45,
+      "contiguous_listings": 111
+    },
+    "5": {
+      "stage": 5,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "identity audit missing: 41 rows (stage_audit.py draw seu identity, review the page with a fresh independent reviewer, record)"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "identity audit missing: 41 rows (stage_audit.py draw seu identity, review the page with a fresh independent reviewer, record)"
+      ],
+      "openalex": 42,
+      "dblp+orcid": 53,
+      "dblp+openalex": 17,
+      "dblp": 46,
+      "owned_per_work": 41,
+      "dblp+orcid+openalex": 3,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 20,
+      "pi_cov_students_gap": 202,
+      "pi_cov_links_gap": 202,
+      "audit_identity_rows": 41
+    }
+  },
+  "population": 41,
+  "mandatory": 41,
+  "manifest_hashes_verified": true
+}
