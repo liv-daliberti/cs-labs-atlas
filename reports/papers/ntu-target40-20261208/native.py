@@ -12,10 +12,10 @@ import overlay_root as O
 import school_closeout as C
 
 B = P.SCRATCH / 'ntu-target40-20261208'
-OUT = B / 'native-five'
+OUT = B / 'native-final-five'
 OUT.mkdir(exist_ok=False)
 ROOT = Path(os.environ['CS_ATLAS_TOOLS']).parent
-PLAN = json.loads((B / 'materialization-five.json').read_text())
+PLAN = json.loads((B / 'materialization-final-five.json').read_text())
 specs = C.input_specs('ntu')
 
 

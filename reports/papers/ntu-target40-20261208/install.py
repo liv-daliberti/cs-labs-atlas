@@ -19,7 +19,7 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-plan = read(B / 'materialization-five.json')
+plan = read(B / 'materialization-final-five.json')
 proof = read(B / 'integration-validation.json')
 assert proof['canonical']['after_empty'] == 39 and proof['canonical']['schemas_passed'] == 6
 assert sha(P.data('identity-bindings-school.json', 'ntu')) == plan['reviewed_sha256'], 'land reviewed inputs first'
