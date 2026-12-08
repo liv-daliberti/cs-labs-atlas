@@ -7,7 +7,7 @@ import hashlib
 import re
 import unicodedata
 
-RECIPE = 'article-main-body-native-prose-cls-and-fixed4-v2'
+RECIPE = 'article-main-body-native-cls-and-fixed4-v2'
 ADMISSION_VERSION = 'article-scope-v1'
 WINDOW_TOKENS = 510
 FIXED_WINDOWS = 4
@@ -156,6 +156,31 @@ def numbered_bibliography_start(layout):
         if author and len(re.findall(r'\b(?:19|20)\d\d\b',segment))>=4:
             return match.start()
     return None
+
+
+def strip_running_page_matter(layout):
+    """Remove repeated page-edge headers/footers; preserve section boundaries."""
+    from collections import Counter
+    pages=[p.splitlines() for p in layout.split('\f')]
+    counts=Counter()
+    for lines in pages:
+        nonempty=[i for i,line in enumerate(lines) if line.strip()]
+        edges=set(nonempty[:3]+nonempty[-3:])
+        for value in {lines[i].strip() for i in edges if 8<=len(lines[i].strip())<=180}:
+            counts[value]+=1
+    protected=re.compile(r'(?i)\b(?:references|bibliography|appendix|appendices|supplementary|supplemental|introduction)\b')
+    repeated={v for v,n in counts.items() if n>=3 and not protected.search(v)}
+    removed=0;output=[]
+    for lines in pages:
+        nonempty=[i for i,line in enumerate(lines) if line.strip()]
+        edges=set(nonempty[:3]+nonempty[-3:]);keep=[]
+        for i,line in enumerate(lines):
+            value=line.strip()
+            number=bool(re.fullmatch(r'(?:\d{1,8}[-–])?\d{1,5}',value))
+            if i in edges and (value in repeated or number):removed+=1
+            else:keep.append(line)
+        output.append('\n'.join(keep))
+    return '\f'.join(output),dict(page_edge_lines_removed=removed,repeated_page_edge_patterns=len(repeated))
 
 
 def windows(token_ids, size=WINDOW_TOKENS):

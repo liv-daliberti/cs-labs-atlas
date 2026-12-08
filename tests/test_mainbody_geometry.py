@@ -134,3 +134,11 @@ def test_unheaded_bibliography_needs_sequential_dated_author_entries():
     refs='\n'+''.join(f'[{i}] A. Author, Scientific work, Journal (2020).\n' for i in range(1,6))
     assert M.numbered_bibliography_start(body+refs)==len(body)+1
     assert M.numbered_bibliography_start(body+'\n[1] We discuss one result in detail.') is None
+
+
+def test_running_headers_removed_but_reference_and_appendix_boundaries_kept():
+    pages=[f'JOURNAL OF SCIENTIFIC METHODS\nResearch prose page {i}\nReferences\nAppendix\n{i}' for i in range(1,5)]
+    text,flags=M.strip_running_page_matter('\f'.join(pages))
+    assert 'JOURNAL OF SCIENTIFIC METHODS' not in text
+    assert text.count('References')==4 and text.count('Appendix')==4
+    assert 'Research prose page 2' in text and flags['page_edge_lines_removed']>=8
