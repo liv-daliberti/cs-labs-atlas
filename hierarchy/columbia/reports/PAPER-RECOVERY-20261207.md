@@ -17,7 +17,7 @@ Conservation: all 158 original PI collection person IDs are partitioned into 153
 
 Campus exclusions are Paulo Blikstein (Teachers College), Emily Black, Corey Toler-Franklin, Lucy Simko and Tiffany Tseng (Barnard). Original courtesy-listing captures and independently read appointing-college/owned profiles support each explicit decision. The coverage CSV includes all 158 original labels, including these five exclusions.
 
-Native rebuild 32774751 uses code commit `78a0e78ea286624b13f87a75bd7f87af767b4aa4` with 8 frozen reviewed inputs. Schema validation checked 16 files with 0 violations. Optional absent files are reported separately. The standard full-suite landing gate and lint/charter/history-scan gates are required before the development push.
+Native rebuild 32775134 uses code commit `b86ed6bcb62f701544bf85a33a76338a14be6914` with 8 frozen reviewed inputs. Schema validation checked 16 files with 0 violations. Optional absent files are reported separately. The standard full-suite landing gate and lint/charter/history-scan gates are required before the development push.
 
 ## Remaining 4 paper gaps
 
@@ -30,5 +30,4 @@ Native identity, own-school authorship, faculty-date, genre and edition rules re
 
 Evidence: `paper-recovery-audit-20261207.json`, `author-proposal-review-20261207.json`, `lab-paper-coverage-followup-20261207.csv`, and `paper-gap-followup-20261207.json`.
 
-
-The final native scope check finds38 Tian Zheng entries, each linked to an approved exact work ID; the wrong Tian Zeng byline and all6 held date/genre records are absent.
+The final integrated-code rebuild preserves all 4,931 complete paper records by normalized JSON digest. Its native output has 38 Tian Zheng entries, each linked to an approved exact work ID; the wrong Tian Zeng byline and all 6 held date/genre records are absent.
