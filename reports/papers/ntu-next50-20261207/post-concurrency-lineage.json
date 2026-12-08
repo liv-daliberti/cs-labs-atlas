@@ -1,0 +1,666 @@
+{
+  "status": "post_concurrency_read_only_lineage_verified_partial_site_route_conditional",
+  "prepared_by": "codex-sjtu-finish-c-1207",
+  "at_utc": "2026-12-08T06:30:26.727777+00:00",
+  "prior_checkpoint_preserved": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/preflight-c/integration-plan/current-landed-equivalence.json",
+    "sha256": "aceb81fca5b0dfef953951df82925413b973b51b0b328f21e7159a63d9d5400a",
+    "historical_zero_mismatch_checkpoint_not_rewritten_or_claimed_current_canonical_state": true
+  },
+  "canonical_owner_promotion": {
+    "source_run": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native",
+    "source_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef",
+    "producer_output_receipt": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native/output-receipt.json",
+      "sha256": "81a87fc3f992471903399414949800559781604d0bdcee460d55d3b2790fcf38"
+    },
+    "canonical5_hash_checks": [
+      {
+        "name": "pis.json",
+        "current_canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+        "current_sha256": "8c7487845ab25d7a31684e4eb71c80bc1436c73e7ee67225aae104356e02e8be",
+        "native10_sha256": "8c7487845ab25d7a31684e4eb71c80bc1436c73e7ee67225aae104356e02e8be",
+        "matches_native10": true,
+        "old_preimage_sha256": "479ef1ef8ceaf2b8f357e630b3efccd2c5b368e9bc93913436bcb88c65f26088",
+        "matches_root_preimage": false
+      },
+      {
+        "name": "students.json",
+        "current_canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+        "current_sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+        "native10_sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+        "matches_native10": true,
+        "old_preimage_sha256": "846568d0a9ac2d9e457c51a7c68982415b021e6a66c11d7200cc23bb0d383d10",
+        "matches_root_preimage": false
+      },
+      {
+        "name": "lab_papers.jsonl.gz",
+        "current_canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+        "current_sha256": "f85b7ea6756ca55b616b956b9cd9231135a437acddf95a99ddccfae9a39621bc",
+        "native10_sha256": "f85b7ea6756ca55b616b956b9cd9231135a437acddf95a99ddccfae9a39621bc",
+        "matches_native10": true,
+        "old_preimage_sha256": "2cbc4e923e75f700bec510ae2f58d4822e3b4bdba37cac0cf1c79f5a501ed131",
+        "matches_root_preimage": false
+      },
+      {
+        "name": "student_papers.jsonl.gz",
+        "current_canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+        "current_sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+        "native10_sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+        "matches_native10": true,
+        "old_preimage_sha256": "2e10439aed086574bfb1c5a941294c6dae5d28e6ab5526cfafa9b49274857a54",
+        "matches_root_preimage": false
+      },
+      {
+        "name": "report.json",
+        "current_canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+        "current_sha256": "08871207ec3a61198617971a962843ace30b2fb2d2a995e4e8566574b4afea6a",
+        "native10_sha256": "08871207ec3a61198617971a962843ace30b2fb2d2a995e4e8566574b4afea6a",
+        "matches_native10": true,
+        "old_preimage_sha256": "ae4ce7fef0c72adc05977c3eeaeea278d4130aafbe09468210a1f9f94effde06",
+        "matches_root_preimage": false
+      }
+    ],
+    "all5_current_exact_native10": true,
+    "root_old_preimage_mismatches": 5,
+    "root_additive_apply_per_root_statement": false,
+    "installer": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/ntu_install.py",
+      "sha256": "8593c1b206257846d7233ed0ebd4695c8cf2dcde766552488cb350b3cc1cd9bc",
+      "run": "unit-history10-native apply",
+      "behavior": "After fulla54land, copies4sealedprivateproducer sourcefiles and5derivednative10files into canonical with backup; no copies.json install."
+    },
+    "owner_land_script": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/land_ntu.sh",
+      "sha256": "b73dde91fefd28cc383d455f5ea7bcd090d35c8c1eec3d327d1ae822703de11f",
+      "session": "claude-cohort-stage3-1204"
+    },
+    "owner_log": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/land-ntu.log",
+      "sha256": "de5ddc1e99a054ffc6595ac9f59eb3f98f54603b8a121c04c0a629fbf9b8ae5b",
+      "observed_lines": "land rc=0; installed4source+5derived; backup main-before-install-20261208T011940; lab-paperlinks18186->33830,gone21"
+    },
+    "current_owner_land_lock": "land-lock: held (claude-cohort-stage3-1204, renewed 2026-12-08T06:17:56Z, ttl 3600 s)",
+    "do_not_overwrite_current_canonical": true
+  },
+  "retained_old_baseline4_scientific_files": [
+    {
+      "name": "pis.json",
+      "old_preimage_sha256": "479ef1ef8ceaf2b8f357e630b3efccd2c5b368e9bc93913436bcb88c65f26088",
+      "owner_backup": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/main-before-install-20261208T011940/pis.json",
+        "sha256": "479ef1ef8ceaf2b8f357e630b3efccd2c5b368e9bc93913436bcb88c65f26088"
+      },
+      "native10_baseline": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native/baseline-pis.json",
+        "sha256": "479ef1ef8ceaf2b8f357e630b3efccd2c5b368e9bc93913436bcb88c65f26088"
+      },
+      "both_retained_copies_match_exact_preimage": true
+    },
+    {
+      "name": "students.json",
+      "old_preimage_sha256": "846568d0a9ac2d9e457c51a7c68982415b021e6a66c11d7200cc23bb0d383d10",
+      "owner_backup": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/main-before-install-20261208T011940/students.json",
+        "sha256": "846568d0a9ac2d9e457c51a7c68982415b021e6a66c11d7200cc23bb0d383d10"
+      },
+      "native10_baseline": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native/baseline-students.json",
+        "sha256": "846568d0a9ac2d9e457c51a7c68982415b021e6a66c11d7200cc23bb0d383d10"
+      },
+      "both_retained_copies_match_exact_preimage": true
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "old_preimage_sha256": "2cbc4e923e75f700bec510ae2f58d4822e3b4bdba37cac0cf1c79f5a501ed131",
+      "owner_backup": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/main-before-install-20261208T011940/lab_papers.jsonl.gz",
+        "sha256": "2cbc4e923e75f700bec510ae2f58d4822e3b4bdba37cac0cf1c79f5a501ed131"
+      },
+      "native10_baseline": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native/baseline-lab_papers.jsonl.gz",
+        "sha256": "2cbc4e923e75f700bec510ae2f58d4822e3b4bdba37cac0cf1c79f5a501ed131"
+      },
+      "both_retained_copies_match_exact_preimage": true
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "old_preimage_sha256": "2e10439aed086574bfb1c5a941294c6dae5d28e6ab5526cfafa9b49274857a54",
+      "owner_backup": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/main-before-install-20261208T011940/student_papers.jsonl.gz",
+        "sha256": "2e10439aed086574bfb1c5a941294c6dae5d28e6ab5526cfafa9b49274857a54"
+      },
+      "native10_baseline": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/unit-history10-native/baseline-student_papers.jsonl.gz",
+        "sha256": "2e10439aed086574bfb1c5a941294c6dae5d28e6ab5526cfafa9b49274857a54"
+      },
+      "both_retained_copies_match_exact_preimage": true
+    }
+  ],
+  "retained_old_report_also_matches_preimage": true,
+  "counts": {
+    "published_v74_paper_labs": 300,
+    "old_preimage_paper_labs": 304,
+    "frozen_view_paper_labs": 354,
+    "frozen_view_empty": 86,
+    "owner_current_canonical_paper_labs": 396,
+    "owner_current_canonical_empty": 44,
+    "our_exact_new_recoveries": 50,
+    "prior_canonical_not_yet_v74_recoveries": [
+      "Davide Benvenuti",
+      "Peter M A Sloot",
+      "Saifuddin Ahmed",
+      "Xijie Gao"
+    ],
+    "prior_published_paper_labs_lost": [],
+    "owner_additional_covered_labs_omitted_from_frozen_view": [
+      "Anandasivam GOPAL",
+      "BELOPOLSKI Ilya",
+      "Beng Kang TAY",
+      "CHONG Yidong",
+      "CHUA Chek Beng",
+      "Cuong Dang",
+      "DING Jiatao",
+      "Farhan Ali",
+      "GAO Weibo",
+      "GARBET, Xavier",
+      "Geoffrey CHUA",
+      "Georgios Christopoulos",
+      "Goh Kim Huat",
+      "Guo Zhan Lum",
+      "Hirotaka Sato",
+      "John Qi DONG",
+      "Jordan Boyd-Graber Ying",
+      "Khoo Soo Guan, Christopher",
+      "Kwan Min Lee",
+      "Kwok Hung Li",
+      "LIEW, Timothy C.H",
+      "Lam Yeng Ming",
+      "Li Shuzhou",
+      "Munho KIM",
+      "Nguyen Ta Toan Khoa",
+      "Owen Noel Newton Fernando",
+      "PANAGOPOULOS, Christos",
+      "Robert Tiong",
+      "S Viswanathan",
+      "Shuping DANG",
+      "Soo Jay Phee",
+      "Suzy Styles",
+      "Tanmay Sinha",
+      "TÖRÖK, Peter",
+      "WANG Qijie",
+      "WEBER, Bent",
+      "WILKOWSKI, David",
+      "Wai Tuck Chow",
+      "Yan Qingyu",
+      "ZHANG Baile",
+      "Zheng LIU",
+      "Zhenzhen Yan"
+    ],
+    "frozen_view_is_own_baseline_plus_exact50_only": true,
+    "frozen_354_package_retained_but_not_selected_for_publication": true,
+    "chosen_final_publication_paper_labs": 350,
+    "chosen_final_publication_empty_labs": 90,
+    "prior4canonicalrecoveries_excluded_from_final_publication": [
+      "Davide Benvenuti",
+      "Peter M A Sloot",
+      "Saifuddin Ahmed",
+      "Xijie Gao"
+    ]
+  },
+  "all50_current_native10_witnesses": [
+    {
+      "pi": "WU Hongjun",
+      "work": "https://openalex.org/W7147177004",
+      "doi": "10.48550/arxiv.2603.28313",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "XIANG Liming",
+      "work": "https://openalex.org/W3156238919",
+      "doi": "10.1016/j.csda.2021.107248",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Guohua Wu",
+      "work": "https://openalex.org/W2938901789",
+      "doi": "10.1007/978-3-030-14812-6_40",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "WANG Li-Lian",
+      "work": "https://openalex.org/W4416382351",
+      "doi": "10.1137/25m1751372",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Alexander Ruggles COBB",
+      "work": "https://openalex.org/W7161823190",
+      "doi": "10.1007/s11104-026-08654-w",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "CHEW Lock Yue",
+      "work": "https://openalex.org/W7128546019",
+      "doi": "10.1016/j.jocs.2026.102807",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "DING Shilei",
+      "work": "https://openalex.org/W7143645878",
+      "doi": "10.1039/d6nr00460a",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Eleanor SLADE",
+      "work": "https://openalex.org/W7163987073",
+      "doi": "10.1111/1755-0998.70151",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Guangwei HU",
+      "work": "https://openalex.org/W7130350243",
+      "doi": "10.1002/adma.202520890",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Hyunsu LEE",
+      "work": "https://openalex.org/W7214210051",
+      "doi": "10.1109/jssc.2026.3731204",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "LEW Wen Siang",
+      "work": "https://openalex.org/W7211991114",
+      "doi": "10.1002/pssr.70255",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "PHAN Anh Tuân",
+      "work": "https://openalex.org/W7119716398",
+      "doi": "10.1073/pnas.2507065123",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "PICA CIAMARRA, Massimo",
+      "work": "https://openalex.org/W3122306199",
+      "doi": "10.1103/physreve.103.022607",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Peng SONG",
+      "work": "https://openalex.org/W7125390222",
+      "doi": "10.1021/acsnano.5c16388",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "SONG Yongcun",
+      "work": "https://openalex.org/W7119481902",
+      "doi": "10.48550/arxiv.2601.04120",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "SU Rui",
+      "work": "https://openalex.org/W7125679385",
+      "doi": "10.1038/s41467-026-76785-w",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Sanghoon CHAE",
+      "work": "https://openalex.org/W7161712062",
+      "doi": "10.1021/acsnano.6c02532",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "TAN Howe Siang",
+      "work": "https://openalex.org/W7163690139",
+      "doi": "10.1002/cphc.202500903",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "TONG Ping",
+      "work": "https://openalex.org/W3119843760",
+      "doi": "10.1029/2020gl090853",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Wei Lin LEONG",
+      "work": "https://openalex.org/W4386689581",
+      "doi": "10.1016/j.nanoen.2023.108900",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "YANG Bo",
+      "work": "https://openalex.org/W7138152196",
+      "doi": "10.48550/arxiv.2603.13489",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Elvis Liu Sze Yeung",
+      "work": "https://openalex.org/W4236131381",
+      "doi": "10.1109/wsc.2016.7822348",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "GAY-BALMAZ, Francois Joachim Marcel",
+      "work": "https://openalex.org/W7155377358",
+      "doi": "10.48550/arxiv.2604.20635",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Hsu Wen-Jing",
+      "work": "https://openalex.org/W2507022166",
+      "doi": "10.1145/2897512",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "NG Huei Ying, Nelly",
+      "work": "https://openalex.org/W2995937385",
+      "doi": "10.1038/s42005-020-00503-1",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "SENGUPTA, Pinaki",
+      "work": "https://openalex.org/W7164819952",
+      "doi": "10.48550/arxiv.2606.14101",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Weiran ZHANG",
+      "work": "https://openalex.org/W7220684627",
+      "doi": "10.1002/adma.75231",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Chen Xiaodong",
+      "work": "https://openalex.org/W3173442016",
+      "doi": "10.1002/aisy.202100071",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "DUMKE, Rainer",
+      "work": "https://openalex.org/W4409641231",
+      "doi": "10.1109/mwc.015.2400381",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Frederique Elise Oggier",
+      "work": "https://openalex.org/W4313334653",
+      "doi": "10.1007/s10623-022-01181-6",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Mohammed Yakoob Siyal",
+      "work": "https://openalex.org/W4412567324",
+      "doi": "10.1109/access.2025.3591249",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Bongjin Kim",
+      "work": "https://openalex.org/W3017968097",
+      "doi": "10.1109/cicc48029.2020.9075883",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Gang Wang",
+      "work": "https://openalex.org/W2519711346",
+      "doi": "10.1007/978-3-319-46448-0_17",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Bo Dai",
+      "work": "https://openalex.org/W4312946625",
+      "doi": "10.1109/cvpr52688.2022.00297",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Qing Song",
+      "work": "https://openalex.org/W2584778571",
+      "doi": "10.1007/s11517-017-1614-1",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Wei XIAO",
+      "work": "https://openalex.org/W7164319557",
+      "doi": "10.1109/lcsys.2026.3702677",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Yi Li [SPMS]",
+      "work": "https://openalex.org/W4310883950",
+      "doi": "10.1145/3801912",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "TYAGI Hemant",
+      "work": "https://openalex.org/W4413142106",
+      "doi": "10.1093/imaiai/iaaf026",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "SHEN Yijie",
+      "work": "https://openalex.org/W7132825431",
+      "doi": "10.1002/adma.202518268",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "PIRAMANAYAGAM, S.N.",
+      "work": "https://openalex.org/W7208816383",
+      "doi": "10.1002/adom.71738",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "WANG Xiao, Renshaw",
+      "work": "https://openalex.org/W7128772863",
+      "doi": "10.1002/adma.202521388",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "CHANG Guoqing",
+      "work": "https://openalex.org/W7202228165",
+      "doi": "10.1002/smll.75106",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Francis Bond",
+      "work": "https://openalex.org/W3154610211",
+      "doi": "10.18653/v1/2021.gwc-1.11",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Krishna Savani",
+      "work": "https://openalex.org/W4223512546",
+      "doi": "10.1007/s10551-022-05113-1",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "QU Zhisong",
+      "work": "https://openalex.org/W4415889746",
+      "doi": "10.1016/j.jcp.2026.115070",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "LIM Kyungtak",
+      "work": "https://openalex.org/W4415889746",
+      "doi": "10.1016/j.jcp.2026.115070",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "CHENG Yanyan",
+      "work": "https://openalex.org/W7128027090",
+      "doi": "10.1029/2025gl119587",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Yawei LI",
+      "work": "https://openalex.org/W7171954586",
+      "doi": "10.1007/978-3-032-38239-9_48",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Shuhao Zhang",
+      "work": "https://openalex.org/W4392939453",
+      "doi": "10.1109/tkde.2024.3377710",
+      "entire_approved_witness_row_matches_current_native10": true
+    },
+    {
+      "pi": "Perrine HAMEL",
+      "work": "https://openalex.org/W7131675662",
+      "doi": "10.5194/nhess-26-925-2026",
+      "entire_approved_witness_row_matches_current_native10": true
+    }
+  ],
+  "partial_publication_policy": {
+    "decision": "Supported as explicit in-progress whole-school interim snapshot with honest frozen source lineage; not as stale canonical apply/currentcanonical-equivalence claim.",
+    "runbook": {
+      "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/docs/PUBLISHING.md",
+      "sha256": "17d20928b5e79739b38d5ecc343e85616a9240a3a8af50d4ed4e79e10c72d965",
+      "section": "Explicit interim school publication",
+      "facts": [
+        "--all-approved --in-progress supports approved schools already in frozen base.",
+        "Explicit mode captures package sourcecommit/diff; does not certify research or accuracy gates complete.",
+        "Changing from/to zero papers requires whole-school snapshot so coverage diagnosis refreshes, not selected-PI refresh mode.",
+        "Validate reuses exact captured snapshot and never rereads active research packages."
+      ]
+    },
+    "implementation": {
+      "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/scripts/interim_publication.py",
+      "sha256": "8fb3fe7efb0105ea7d5e162f8b0970fb443ee9f8f755b86b655c496e919d6459",
+      "snapshot_function": "Uses explicit args.hierarchy source packages; copies/checksums package bytes into private immutablepublicationinputs. source_code(in_progress) requires sourcecommit/diff provenance, not equality to currentcanonicalpaths.",
+      "publication_label": "Interim records with known gaps; coverage and accuracy review remain in progress."
+    },
+    "source_conflict_caveat": "SiteAGENTS forbids replaying frozen imports overnewerevidence withoutreconciliation. Rootchosenpublication startslastpublishedv74andaddsreviewed50 only, omitting4unpublishedoldcanonicalrecoveries/~1kotherpriorchanges. Bmustvalidate2actualLu2017negativecorrections andretain9validoldleads/allpublishedstudentlinks. Baselinehashes alone are notscientific approval.",
+    "stale_view_receipt": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-view-receipt.json",
+      "sha256": "974b6a1157423759e948b3afbcd74cd5a57b4fcf773cfc5f188657b29c1721a0",
+      "old_field": "publishing_requires_completed_git_and_canonical_apply=true",
+      "required_action": "Root creates a superseding post-concurrency lineage receipt explaining canonicalownerfullpromotion and rootnoapply, frozenoldbaseline hashes and reviewed50/projection provenance. Never falselymark oldcanonicalapply completed or rewrite oldreceipt/manifest history."
+    },
+    "required_publication_conditions": [
+      "No rootcanonical apply; keep current396/44 and ownerlock untouched.",
+      "Use frozen six-file package and its matching standard whole-school interim snapshot, with all ordinary attribution/source/reader/build/upload/live checks and reviewed source corrections.",
+      "Preserve and label B successor independent transform/baseline/correction review; originalBholdreport remains historical.",
+      "Publish GitHub/report and Site as reviewed additivepublicview350/90 = LASTPUBLISHEDv74old300+our50; exclude4priorunpublishedcanonicalrecoveries and~1kotherpriorchanges; not currentcanonical396state.",
+      "No whole-native/classaudit pass, recall/accuracy certification or promotion-source equiv atcurrentcanonicaloldpreimage claimed.",
+      "Final350sourceview must be based on the actualpublishedv74manifest/preimagechecks above, not unpublishedoldcanonical304 orownerfull396. Maintain allother publishedschool assets andreaderallowlist; runfullstandardinterimvalidation/upload/ready/livechecks."
+    ]
+  },
+  "no_new_sources_fetches_jobs_owner_canonical_Site_worktree_writes": true,
+  "retained_unused_304_to354_package": [
+    {
+      "name": "pis.json",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/pis.json",
+      "sha256": "1cfdfed8a0039e18428d20c7acb5cf7d3332918287491be3c13f309e175b8994",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/hierarchy/ntu/derived/pis.json",
+      "site_view_bytes_equal": true
+    },
+    {
+      "name": "students.json",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/students.json",
+      "sha256": "ba7dea84241bb2311ad36bbbdec8d818307475b18f2a592a60bae4945e8811be",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/hierarchy/ntu/derived/students.json",
+      "site_view_bytes_equal": true
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/lab_papers.jsonl.gz",
+      "sha256": "34635ff8b8062552dc20bcc9a2f26165c6765154f7a0a0d26870a7a75e77f194",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/hierarchy/ntu/derived/lab_papers.jsonl.gz",
+      "site_view_bytes_equal": true
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/student_papers.jsonl.gz",
+      "sha256": "2e10439aed086574bfb1c5a941294c6dae5d28e6ab5526cfafa9b49274857a54",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/hierarchy/ntu/derived/student_papers.jsonl.gz",
+      "site_view_bytes_equal": true
+    },
+    {
+      "name": "report.json",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/report.json",
+      "sha256": "9c2ef4629670ae417f12ef9f63f3d12bca257b291711430dd0533d51be6fbabc",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/hierarchy/ntu/derived/report.json",
+      "site_view_bytes_equal": true
+    },
+    {
+      "name": "copies.json",
+      "promotion_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/promotion/copies.json",
+      "sha256": "7077d6f4ae5b8f7e8ef609bb7474ab3da9a8347da126548e6fb5db0185384a87",
+      "prepared_apply_digest_unchanged": true,
+      "site_view_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/site-inputs/copy-inventories/ntu/derived/copies.json",
+      "site_view_bytes_equal": true
+    }
+  ],
+  "chosen_final_publication_route": {
+    "status": "conditional_private_preparation_not_deployed_by_this_agent",
+    "baseline": "LASTPUBLISHEDSitev74interim-all-20261208T045707Z",
+    "baseline_paper_labs": 300,
+    "baseline_empty_labs": 140,
+    "new_independently_reviewed_labs": 50,
+    "expected_paper_labs": 350,
+    "expected_empty_labs": 90,
+    "known_source_negative_corrections": "ExactlytwoLuShijian2017wrong-target-affiliation links onlyafterBapprovesactualprimaryevidence; retain9validoldleadversions andallpublishedstudentlinks.",
+    "prior_unpublished_canonical_recoveries_excluded": 4,
+    "canonical_owner_current_paper_labs_untouched": 396,
+    "rootcanonical_apply": false,
+    "published_preimage_checks": [
+      {
+        "name": "pis.json",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/hierarchy/ntu/pis.json",
+        "sha256": "96140b49d3271eaca943bbbebda06386d5eb8ecdc4347f71a0660bcee270659c",
+        "exact_published_v74_preimage_verified": true
+      },
+      {
+        "name": "students.json",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/hierarchy/ntu/students.json",
+        "sha256": "ba7dea84241bb2311ad36bbbdec8d818307475b18f2a592a60bae4945e8811be",
+        "exact_published_v74_preimage_verified": true
+      },
+      {
+        "name": "lab_papers.jsonl.gz",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/hierarchy/ntu/lab_papers.jsonl.gz",
+        "sha256": "5e72f9738fddb5796605a6434f1af99ad2175bd3d0a6d620379ec458673809ce",
+        "exact_published_v74_preimage_verified": true
+      },
+      {
+        "name": "student_papers.jsonl.gz",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/hierarchy/ntu/student_papers.jsonl.gz",
+        "sha256": "fc41f2290fe61f17c1121569aa2e4b6c82f1f232a709c116e989fd4e5af7a807",
+        "exact_published_v74_preimage_verified": true
+      },
+      {
+        "name": "report.json",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/hierarchy/ntu/report.json",
+        "sha256": "ee050ea33355bafbc44b59c9d2c29d9cf5302362515428c7b152bd2309c07896",
+        "exact_published_v74_preimage_verified": true
+      },
+      {
+        "name": "copies.json",
+        "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T045707Z/inputs/copies/ntu.json",
+        "sha256": "cd30f5052eb90a415c0c5d5f0a4a4bc399ce76f2e7ad30a9352d4133153b9073",
+        "exact_published_v74_preimage_verified": true
+      }
+    ],
+    "preparation_script": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/prepare_published50.py",
+      "sha256": "c13d9c211e8498fc821226ad1735e944fc294e931b8451993569e687d0c9c913"
+    },
+    "new_package_path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/publication50",
+    "new_package_present_files": [
+      "copies.json",
+      "lab_papers.jsonl.gz",
+      "pis.json",
+      "report.json",
+      "student_papers.jsonl.gz",
+      "students.json"
+    ],
+    "full_native10_actual_source_lineage_required": "Keep sourcecommit/seal/all5nativeoutputs and independently approved50exactselectors immutable. Later concurrentcanonicalderivedwrites do not erase actualproducer lineage; neverclaimoldC553checkpoint proves currentcanonicalpreimageequality.",
+    "final_B_transform_and_two_primary_correction_review": "Pending separate successorreceipt; thisreport doesnotapprove the new transform or correction facts.",
+    "old_354_site_inputs_not_usable_as_final_350": "Create a fresh standard whole-school interim snapshot whose fivepackagefiles andcopiesinventory bind publication50, not previouspromotion/site-inputs354. Supersede oldconditionalcanonicalapply viewreceipt explicitly; preserve itashistory."
+  }
+}

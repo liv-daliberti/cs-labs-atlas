@@ -1,0 +1,125 @@
+{
+  "status": "reviewable_source_correction_proposal_awaiting_user_approval_no_corrected_view_prepared",
+  "reviewer": "codex-sjtu-finish-b-1207",
+  "at_utc": "2026-12-08T06:44:38.870257+00:00",
+  "six_exact_proposed_removals": [
+    {
+      "pi": "Lu Shijian",
+      "work": "https://openalex.org/W2613030841",
+      "doi": "10.1109/wacv.2017.113",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Actual physical first page explicitly affiliates Shijian Lu to I2R/A*STAR; the NTU school is assigned to coauthor Jianfei Cai.",
+      "source_decision": "approve_exact_published_relationship_removal_R29_own_elsewhere",
+      "affected_student_links": 0
+    },
+    {
+      "pi": "Lu Shijian",
+      "work": "https://openalex.org/W2614453579",
+      "doi": "10.1109/icip.2017.8296476",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Actual physical first page explicitly affiliates Shijian Lu to I2R/A*STAR; the NTU school is assigned to coauthor Jianfei Cai.",
+      "source_decision": "approve_exact_published_relationship_removal_R29_own_elsewhere",
+      "affected_student_links": 0
+    },
+    {
+      "pi": "Guan Cuntai",
+      "work": "https://openalex.org/W2344196261",
+      "doi": "10.1109/iww-bci.2016.7457447",
+      "title": "Adaptation in motor imagery brain-computer interfaces and its implication in rehabilitation",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Official event speakers page places exact Cuntai Guan/title under Invited Talks; retained actual program names same presentation. Retained independently identified DBLP95/7006 exact conf/bci3/Guan16 record has sole Cuntai Guan, exact DOI10.1109/iww-bci.2016.7457447, pages1–2. Existing R-PAP27 excludes this short invited abstract. This decision does not infer departure or use I2R affiliation as its reason.",
+      "source_decision": "approve_exact_published_relation_removal_existing_R27",
+      "affected_student_links": 0
+    },
+    {
+      "pi": "Zhang Hanwang",
+      "work": "https://openalex.org/W2808543292",
+      "doi": "10.1145/3206025.3210496",
+      "title": "Objects, Relationships, and Context in Visual Data",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Actual SIGMM TOC explicitly SESSION: Tutorials; exact title/byline Hanwang Zhang/Qianru Sun, abstract In this tutorial. Actual official ICMR program identifies Tutorial1 same title. Actual unchanged publisher deposit exact DOI/title/byline has page7–7. A tutorial abstract, not research-paper genre.",
+      "source_decision": "approve_exact_published_relation_removal_existing_R33",
+      "affected_student_links": 0
+    },
+    {
+      "pi": "Li Mo",
+      "work": "https://openalex.org/W2887259824",
+      "doi": "10.1109/mnet.2018.8425293",
+      "title": "Exploring Deep Learning for Efficient and Reliable Mobile Sensing",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Actual unchanged publisher deposit exact DOI/title, Mo Li in full author byline, IEEE Network32(4), pages6–7, July2018. Existing exact-venue short-magazine rule excludes a piece of at most3pages. No invented title exception or missing-affiliation inference.",
+      "source_decision": "approve_exact_published_relation_removal_existing_R27",
+      "affected_student_links": 0
+    },
+    {
+      "pi": "Cai Jianfei",
+      "work": "https://openalex.org/W3009499121",
+      "doi": "10.48550/arxiv.2003.03923",
+      "title": "Deconfounded Image Captioning: A Causal Retrospect",
+      "proposed_action": "remove_exact_published_PI_work_relationship",
+      "reason": "Actual retained DBLP exact journal source spells full Xu Yang/Hanwang Zhang/Jianfei Cai, exact matching title, TPAMI45(11),12996–13010, year2023,November, DOI10.1109/TPAMI.2021.3121705. Existing R-PAP26 dates this old arXiv-DOI preprint by the matching owned non-CoRR DBLP venue year for appointment checking; prior independent rule replay reproduced2023. Actual retained native PI has no periods and only2016–2020 listing points, no2023 faculty support. Decision is only exact old-row R26/outside-appointment disposition. 2023 is the venue issue year, not a claim about earliest online publication. Actual preprintv1 author block assigns Jianfei Cai2 to Monash, but no R29/R66 rejection is being invented.",
+      "source_decision": "approve_exact_old_arxiv_relation_removal_existing_R26_appointment",
+      "affected_student_links": 0
+    }
+  ],
+  "retain_Lin": {
+    "pi": "Lin Feng",
+    "work": "https://openalex.org/W2552572902",
+    "title": "Encoding Image Features",
+    "chapters_folded": 9,
+    "action": "Retain unchanged published representative of one book; do not import IntroductionW4230931156/12 or relabel chapters as editions.",
+    "rule": "R-PAP15 expressly allows one chapter standing for the book. No specific replacement chapter is mandated for the frozen finite corpus."
+  },
+  "existing_private_package": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/publication50",
+    "status": "held_unused_private_package_with_only2Lu_corrections; not approved for publication",
+    "paper_rows": 17195,
+    "covered_labs": 350,
+    "empty_labs": 90
+  },
+  "approved_source_facts_and_transform_findings": {
+    "exact50_previously_empty_published_labs": true,
+    "final_manifest_sha256": "8fe1660a0f69b24b933d5f7e734026bf153789535b488b896557decf8dd2fd75",
+    "entire50rows_match_native6_native10": true,
+    "distinct_new_works": 49,
+    "all_9_other_published_leads_preserved": true,
+    "all_5405_published_student_links_preserved": true,
+    "all_1950_nested_student_records_preserved": true,
+    "appointment_additions_required_by_witnesses": 18,
+    "generic_old_holds_archived_exactscope": 46,
+    "new_global_identifiers_or_aliases": 0,
+    "Peng_bad_DBLP_already_absent_in_published_baseline_and_stays_absent": true,
+    "actual_existing_package_schemas_passed": 6
+  },
+  "conditional_future_corrected_view": {
+    "no_package_or_recipe_created_or_executed_by_this_agent": true,
+    "requires_user_approval_for_all_six_old_relation_removals": true,
+    "paper_rows": "17147-6+50=17191",
+    "covered_labs": "300+50=350",
+    "empty_labs": "140-50=90",
+    "student_links_unchanged": 5405,
+    "conditions": [
+      "Bind exact frozen v74 six-file baseline SHA receipts and final50 manifest; current canonical396/44 remains untouched.",
+      "After explicit approval, prepare a distinct versioned package; preserve every old row except exact six source-supported removals, all nine valid old leads and Lin folded9 rollup, all old students/memberships/student links.",
+      "Revalidate actual new six output schemas, counts, only exact approved PI/work selectors, appointment18 and archived46holds, protected exclusions, no global ID/alias growth, and all old copy decisions. Existing v1 schema checks do not certify future v2 bytes.",
+      "Retain immutable native10 output/source lineage and a54 equivalence checkpoint plus explicit post-concurrency lineage; do not claim current canonical matches old frozen preimages.",
+      "Native10 whole-school gate0 fail11, gate5 fail1 and old preservation failures remain failures. No whole-school admission/accuracy/recall certification.",
+      "Root completes standard fresh whole-school interim snapshot, attribution/reader/sourcecommit/diff, Git/report, build/upload/ready/live validation. No publication approval is conferred by source facts alone."
+    ]
+  },
+  "approval_requirement": {
+    "origin": "Parent reported automatic approval review rejection of preparing/executing six-removal view",
+    "blocked_action": "Preparing/executing corrected six-old-paper-removal publication view before explicit user approval",
+    "reason": "Old published paper removals exceed the requested new50 scope without explicit approval",
+    "review_only_work": "Completed finite evidence and proposed selectors; no correction execution or retry/bypass."
+  },
+  "review_receipts": {
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/two-lu-corrections-source-review.json": "2fad3fc5b5f1a801d2a18144b47385434a031e008bb1526a7a8d8f1e0fd7cafa",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/four-corrections-and-lin-book-review.json": "8a08c6f4c64c529f0b0c8beb8c99c5d9e0cbacef4ba1c59a11d2d8f807ea0f2c",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/native-promotion-review.json": "5e537aa30d43ae8d605acfc8af3ea628ba5f7d91cc0f8a9fd90189c54c964019",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/initial-seven-findings.json": "5e537aa30d43ae8d605acfc8af3ea628ba5f7d91cc0f8a9fd90189c54c964019",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/native-promotion-review-v2.json": "a8a9492fc1cd0e6fac302bfd8857c00e43cb1d405f4e516647c7841fc516a5a1",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/native-promotion-review.json": "72a2ae5e7010322456b47c38b22b3e8d9f1d0339dc37b5d987f20746b29bfa48"
+  },
+  "source_or_canonical_or_Site_mutations": false
+}

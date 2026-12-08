@@ -1,0 +1,67 @@
+{
+  "status": "approve_two_exact_source_corrections_only",
+  "reviewer": "codex-sjtu-finish-b-1207",
+  "at_utc": "2026-12-08T06:34:20.450324+00:00",
+  "prior_independent_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/code/reports/schools/ntu-stage5-20261206/seven-prior-relationships-independent-review-final.json",
+    "sha256": "5ee1f61f717ef99cbd314d3fc95ec6695f9f11b50219a8153e24122c8be48e52"
+  },
+  "cases": [
+    {
+      "pi": "Lu Shijian",
+      "work": "https://openalex.org/W2613030841",
+      "doi": "10.1109/wacv.2017.113",
+      "decision": "approve_exact_published_relationship_removal_R29_own_elsewhere",
+      "source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/c84758a92f368ad1441689d60b1aae8a3abedb433158847850a978193992d125",
+        "sha256": "c84758a92f368ad1441689d60b1aae8a3abedb433158847850a978193992d125",
+        "physical_page": 1,
+        "unchanged_original": true
+      },
+      "visual_render": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/lu-edram.png",
+        "sha256": "2441dd789e874e3428279ba9a17756d9b9bf2dfebd3287b04bd43c809a5db7ee",
+        "independently_viewed": true
+      },
+      "literal_byline_affiliation_quote": "Artsiom Ablavatski; Shijian Lu; Visual Attention Lab, Institute for Infocomm Research (I2R), Singapore; stuaa@i2r.a-star.edu.sg, slu@i2r.a-star.edu.sg; Jianfei Cai; School of Computer Engineering, Nanyang Technological University, Singapore; asjfcai@ntu.edu.sg",
+      "first_page_text": "Enriched Deep Recurrent Visual Attention Model for Multiple Object\nRecognition\nArtsiom Ablavatski\nShijian Lu\nVisual Attention Lab, Institute for Infocomm Research (I2 R), Singapore\n\narXiv:1706.03581v1 [cs.CV] 12 Jun 2017\n\nstuaa@i2r.a-star.edu.sg, slu@i2r.a-star.edu.sg\n\nJianfei Cai\nSchool of Computer Engineering, Nanyang Technological University, Singapore\nasjfcai@ntu.edu.sg\n\nAbstract\nWe design an Enriched Deep Recurrent Visual Attention\nModel (EDRAM) — an improved attention-based architecture for multiple object recognition. The proposed model is\na fully differentiable unit that can be optimized end-to-end\nby using Stochastic Gradient Descent (SGD). The Spatial\nTransformer (ST) was employed as visual attention mechanism which allows to learn the geometric transformation\nof objects within images. With the combination of the Spatial Transformer and the powerful recurrent architecture,\nthe proposed EDRAM can localize and recognize objects\nsimultaneously. EDRAM has been evaluated on two publicly available datasets including MNIST Cluttered (with\n70K cluttered digits) and SVHN (with up to 250k real world\nimages of house numbers). Experiments show that it obtains\nsuperior performance as compared with the state-of-the-art\nmodels.\n\n1. Introduction\nRecurrent models of visual attention have demonstrated\nsuperior performance on a variety of recognition and classification tasks [16, 2, 19, 22] in recent year. A recurrent\nmodel of visual attention is a task-driven agent interacting\nwith a visual environment which observes the environment\nvia a bandwidth-limited sensor at each time stamp. Recurrent models consist of two crucial components: an attention mechanism and a recurrent network. The first component, a simple attention mechanism as introduced by Mnih\net al. [16], has demonstrated great success on recognizing digits within the Street View House Number (SVHN)\ndataset [6]. However, this mechanism is restricted by its\nPubliished as a conference paper at 2017 IEEE Winter Conference on\nApplications of Computer Vision (WACV)\n\nsimplicity which extracts a fixed amount of patches on each\niteration with predefined scales. The recently introduced\nmore flexible and sophisticated visual attention mechanisms\n[7, 12] achieved state-of-the-art results on the 60 × 60\nMNIST Cluttered dataset [19]. The attention mechanisms\nadvance in the patch extraction allowing to cover any 2D\naffine transformation of objects in the image. Hence the\nmechanisms are robust to most geometric transformations\nand have demonstrated superior performance comparable\nwith the humans. The second component, the recurrent\nnetwork also plays an essential in the recurrent models of\nvisual attention. More powerful recurrent architecture employed in the Deep Recurrent Visual Attention Model [2]\nsignificantly outperformed the original Recurrent Attention\nModel proposed by Mnih et al. [16] while leaving the rest\nof the systems identical.\nInspired by deep recurrent visual attention model and\nthe power of the visual attention mechanism [12], we propose an Enriched Deep Recurrent Visual Attention model\n(EDRAM) that consists of a flexible and powerful attention\nmechanism along with a smart and light-weight recurrent\nneural network. The proposed technique is fully differentiable and has been trained end-to-end by using Stochastic\nGradient Descent (SGD). It obtained superior performance\nas evaluated on two publicly available datasets including the\nmulti-digit SVHN dataset [6] as illustrated in Fig. 1a and the\nMNIST Cluttered [16] as illustrated in Fig. 1b.\n\n2. Related work\nRecurrent models of visual attention have been attracting increasing interest in recent years. The Recurrent Attention Model (RAM) proposed by Mnih et al. [16] employs a recurrent neural network (RNN) to integrate visual\ninformation (image patch or glimpse) over time. By REINFORCE optimization of the network [21], they achieved\n\n\f",
+      "visible_version_date": "arXiv:1706.03581v1 [cs.CV] 12 Jun 2017",
+      "physical_identity": "Shijian Lu is the explicitly named target author. Institute for Infocomm Research is his own affiliation; Nanyang is explicitly attached to Jianfei Cai.",
+      "school_decision": "Own target school is elsewhere; do not borrow the coauthor Nanyang block.",
+      "time_decision": "This is an affiliation correction from actual same-work primary evidence, not a faculty appointment date inference.",
+      "genre_decision": "Research article content; genre is not the exclusion reason.",
+      "limitations": "Physical first-page footer also states Published as a conference paper at 2017 IEEE Winter Conference on Applications of Computer Vision (WACV). The displayed arXiv version date is not a replacement conference date."
+    },
+    {
+      "pi": "Lu Shijian",
+      "work": "https://openalex.org/W2614453579",
+      "doi": "10.1109/icip.2017.8296476",
+      "decision": "approve_exact_published_relationship_removal_R29_own_elsewhere",
+      "source": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+        "sha256": "0ba1485bbbdc0ec0861aedf0e16afee8d1360aac2f02376c42a5ca205d73dd42",
+        "physical_page": 1,
+        "unchanged_original": true
+      },
+      "visual_render": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/publication50-review/lu-wordfence.png",
+        "sha256": "a3d080bbaeca7b6ccb0457e1e151fff58ad8684b649a588147418aaff4180cba",
+        "independently_viewed": true
+      },
+      "literal_byline_affiliation_quote": "Andrei Polzounov¹, Artsiom Ablavatski², Sergio Escalera³, Shijian Lu², Jianfei Cai⁴; ² A*STAR Institute for Infocomm Research; ⁴ Nanyang Technological University",
+      "first_page_text": "WORDFENCE: TEXT DETECTION IN NATURAL IMAGES WITH BORDER AWARENESS\nAndrei Polzounov1 , Artsiom Ablavatski2 , Sergio Escalera3 , Shijian Lu2 , Jianfei Cai4\nUniverstitat Politècnica da Catalunya, 2 A*STAR Institute for Infocomm Research,\n3\nUniversitat de Barcelona and Computer Vision Center, 4 Nanyang Technological University\n\narXiv:1705.05483v1 [cs.CV] 15 May 2017\n\n1\n\nABSTRACT\nIn recent years, text recognition has achieved remarkable success in recognizing scanned document text. However, word\nrecognition in natural images is still an open problem, which\ngenerally requires time consuming post-processing steps. We\npresent a novel architecture for individual word detection in\nscene images based on semantic segmentation. Our contributions are twofold: the concept of WordFence, which detects border areas surrounding each individual word and a\nnovel pixelwise weighted softmax loss function which penalizes background and emphasizes small text regions. WordFence ensures that each word is detected individually, and the\nnew loss function provides a strong training signal to both text\nand word border localization. The proposed technique avoids\nintensive post-processing, producing an end-to-end word detection system. We achieve superior localization recall on\ncommon benchmark datasets - 92% recall on ICDAR11 and\nICDAR13 and 63% recall on SVT. Furthermore, our end-toend word recognition system achieves state-of-the-art 86% FScore on ICDAR13.\n\nFig. 1. Word detection bounding box results on ICDAR2011\n(top), ICDAR2013 (middle) and SVT (bottom) datasets.\nBounding boxes are the output of the proposed method.\n\nIndex Terms— CNN, segmentation, word detection\n1. INTRODUCTION AND RELATED WORK\nDetection and recognition of text in natural images has long\nbeen an outstanding challenge in the computer vision and\nmachine learning communities. Text recognition in the wild\ncan provide context and semantic information for scene understanding, object classification or action recognition in images or video. The task has attracted the interest of many\nresearchers [1, 2, 3, 4, 5, 6]. Due to the difficulty of text detection in natural images, even state-of-the-art systems struggle with word localization because of the staggering variety\nof text sizes and fonts, potentially poor image quality, low\ncontrast, image distortions, or presence of patterns visually\nsimilar to text such as: signs, icons or textures. Most works\nemploy knowledge-based algorithms and heuristics in order\nto tackle these challenges. Common techniques include: text\nline extraction [6, 3], character candidate detection [4] or secondary classifiers to remove false positive detections [2].\nRecent successes in computer vision are centered on convolutional neural networks (CNNs). Some of the problems\n\nbeing addressed with CNNs include: object-classification in\nnatural images, pixelwise semantic segmentation [7, 8, 9],\nbounding box detection [10, 11, 12] and text detection in\nscene images [2, 1, 13, 5, 14, 15].\nA major limitation of CNNs is that networks have trouble taking different scales of images into account. Networks\ngenerally use max-pooling layers to reduce the search space\nfor training - this operation reduces resolution and loses spatial information between different features. Yu and Koltun\n[9] argued that max-pooling does not maintain global scale\ninformation and propose dilated convolutions to increase the\neffective receptive field of convolutional operations. Other\nworks tackled the scale problem with methods such as fully\nconvolutional networks (FCNs) [7] or with atrous convolutions [12, 8]. Another challenge addressed by CNNs is semantic segmentation - where each pixel in the image has to\nbe matched to a specific label. Semantic segmentation has recently been enhanced by dilated convolutions [9], FCNs [7]\nand probabilistic graphical models [8].\nTraditionally text recognition has focused on documents\nand several optical character recognition (OCR) techniques\n\n\f",
+      "visible_version_date": "arXiv:1705.05483v1 [cs.CV] 15 May 2017",
+      "physical_identity": "Shijian Lu is the explicitly named target author. Institute for Infocomm Research is his own affiliation; Nanyang is explicitly attached to Jianfei Cai.",
+      "school_decision": "Own target school is elsewhere; do not borrow the coauthor Nanyang block.",
+      "time_decision": "This is an affiliation correction from actual same-work primary evidence, not a faculty appointment date inference.",
+      "genre_decision": "Research article content; genre is not the exclusion reason.",
+      "limitations": "Read actual retained preprint page, not publisher fulltext. Exact-work correspondence to ICIP edition follows independently reviewed frozen receipt and matching full title/byline, not an invented date override."
+    }
+  ],
+  "scope": "Only the two Lu Shijian 2017 published PI/work relationships. No broad native preservation pass, no other old-row loss or negative case approved; no canonical or source edits.",
+  "published_student_relationships": "Preserve all old published student relationships, including Luo Jun/Tianyue Zheng old edition.",
+  "preserved_failed_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-b25/native-promotion-review.json",
+    "sha256": "72a2ae5e7010322456b47c38b22b3e8d9f1d0339dc37b5d987f20746b29bfa48"
+  }
+}
