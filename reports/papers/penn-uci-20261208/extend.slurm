@@ -21,6 +21,5 @@ REPORT="$CS_ATLAS_SNAPSHOT/reports/papers/penn-uci-20261208"
 "$CS_ATLAS_PY" "$REPORT/preflight.py" "$SCHOOL" > "$TASKROOT/$SCHOOL-extended-preflight.log" 2>&1
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/incremental_build.py" "$SCHOOL" --force > "$TASKROOT/$SCHOOL-identity-build.log" 2>&1
 "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/pi_fulltext_affiliation.py" works "$SCHOOL" --from-snapshot > "$TASKROOT/$SCHOOL-pi-works.log" 2>&1
-"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/incremental_build.py" "$SCHOOL" --force > "$TASKROOT/$SCHOOL-extended-build.log" 2>&1
 "$CS_ATLAS_PY" "$REPORT/audit.py" "$SCHOOL" --out "$TASKROOT/extended"
 echo "DONE $SCHOOL $(date -u +%FT%TZ); author-index coverage limits are recorded in source log"
