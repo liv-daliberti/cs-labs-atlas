@@ -21,8 +21,13 @@ rule     page 1 ties the school to the PI (the same institutional pattern as pi_
            footnote (R8, 2026-10-29) the PI's symbol marker opens a footnote line at the foot of page 1 that names the
                    school (mathematics papers: 'Jacob Fox∗' ... '∗ Stanford University, Stanford, CA.').
 usage: pi_fulltext_affiliation.py works <school> | pdf <school> [--workers 4] | retie <school>
+       works <school> --snapshot-cutoff YYYY-MM-DD --source-cache PATH
+       retains full API source records separately, adds only pre-cutoff records,
+       preserves existing native bodies, and holds newer/undated works for review.
 """
 import unicodedata
+import collections
+import datetime
 import hashlib, json, os, re, sqlite3, subprocess, sys, tempfile, time, zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -64,9 +69,95 @@ def works_from_snapshot(school):
     return missing
 
 
+def retain_author_works(native, source, records, cutoff):
+    """Keep original API bodies; only dated pre-cutoff works may fill the native cache.
+
+    Existing native records are never replaced. Newer or undated records remain
+    research candidates in the separate source cache (D-0073), without admission.
+    """
+    limit = datetime.date.fromisoformat(cutoff)
+    source.execute('create table if not exists records (id text, sha256 text, body blob, disposition text, fetched_at text, primary key(id, sha256))')
+    counts = collections.Counter()
+    for work in records:
+        raw = json.dumps(work, sort_keys=True, ensure_ascii=False).encode()
+        try:
+            created = datetime.date.fromisoformat(str(work.get('created_date') or '')[:10])
+        except ValueError:
+            created = None
+        if created is None:
+            disposition = 'held_missing_creation_date'
+        elif created > limit:
+            disposition = 'held_post_snapshot_review'
+        elif not 2016 <= int(work.get('publication_year') or 0) <= 2026:
+            disposition = 'held_outside_window'
+        else:
+            inserted = native.execute('insert or ignore into works values (?,?)', (work['id'], zlib.compress(raw))).rowcount
+            disposition = 'native_cache_added' if inserted else 'existing_native_preserved'
+        source.execute('insert or ignore into records values (?,?,?,?,?)',
+                       (work['id'], hashlib.sha256(raw).hexdigest(), zlib.compress(raw), disposition,
+                        datetime.datetime.now(datetime.timezone.utc).isoformat()))
+        counts[disposition] += 1
+    native.commit()
+    source.commit()
+    return dict(counts)
+
+
+def works_before_cutoff(school, cutoff, source_cache):
+    """Budgeted, resumable author bibliographies with a separate post-snapshot queue."""
+    import oa_api
+    datetime.date.fromisoformat(cutoff)
+    cache_path = Path(source_cache)
+    assert cache_path.resolve() != P.data('pi-works.sqlite', school).resolve()
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    source = sqlite3.connect(cache_path)
+    source.execute('create table if not exists queries (batch text primary key, cursor text, done integer)')
+    native = db(school)
+    pis = read(P.data('pis.json', school))
+    ids = sorted({a.rsplit('/', 1)[-1] for p in pis for a in (p.get('oaAuthorIds') or [])[:6] + (p.get('reviewedOpenAlex') or [])})
+    client = oa_api.Client(cap=int(os.environ.get('OPENALEX_CAP') or 400), kind='author-works-before-snapshot',
+                           floor=int(os.environ.get('OPENALEX_FLOOR') or 6000))
+    counts, stopped = collections.Counter(), None
+    batches = ['|'.join(ids[i:i + 25]) for i in range(0, len(ids), 25)]
+    try:
+        for batch in batches:
+            previous = source.execute('select cursor,done from queries where batch=?', (batch,)).fetchone()
+            if previous and previous[1]:
+                continue
+            cursor = previous[0] if previous else '*'
+            while cursor:
+                response, _headers = client.get('works', dict(filter=f'author.id:{batch},publication_year:2016-2026',
+                                                            **{'per-page': 200, 'cursor': cursor}))
+                if not response or not isinstance(response.get('results'), list):
+                    raise oa_api.OAError('Author query returned no result list; batch remains open')
+                records = response['results']
+                counts.update(retain_author_works(native, source, records, cutoff))
+                cursor = (response.get('meta') or {}).get('next_cursor') if records else None
+                source.execute('insert or replace into queries values (?,?,?)', (batch, cursor, int(not cursor)))
+                source.commit()
+                print(json.dumps(dict(school=school, captured=len(records), counts=dict(counts), completed_batch=not cursor)), flush=True)
+    except (oa_api.Spent, oa_api.OAError) as error:
+        stopped = oa_api.redact(str(error))
+    complete = sum(bool(source.execute('select done from queries where batch=?', (batch,)).fetchone()[0])
+                   for batch in batches if source.execute('select done from queries where batch=?', (batch,)).fetchone())
+    print(json.dumps(dict(school=school, cutoff=cutoff, author_ids=len(ids), batches=len(batches), completed_batches=complete,
+                          status='complete' if complete == len(batches) else 'partial', stopped=stopped,
+                          calls=client.requests, credits=client.used, remaining=client.remaining, counts=dict(counts),
+                          native_works=native.execute('select count(*) from works').fetchone()[0], source_cache=str(cache_path))), flush=True)
+    native.close()
+    source.close()
+
+
 def works(school):
     if '--from-snapshot' in sys.argv:
         works_from_snapshot(school)
+        return
+    if '--snapshot-cutoff' in sys.argv:
+        import argparse
+        parser = argparse.ArgumentParser(description=works_before_cutoff.__doc__)
+        parser.add_argument('--snapshot-cutoff', required=True)
+        parser.add_argument('--source-cache', required=True)
+        args = parser.parse_args(sys.argv[3:])
+        works_before_cutoff(school, args.snapshot_cutoff, args.source_cache)
         return
     key = os.environ['OPENALEX_API_KEY']; floor = int(os.environ.get('OPENALEX_FLOOR') or 1500)
     c = db(school); s = requests.Session(); s.headers['User-Agent'] = UA

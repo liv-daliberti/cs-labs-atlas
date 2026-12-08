@@ -21,6 +21,6 @@ if [ -r "$HOME/.config/cs-atlas/openalex.env" ]; then set -a; source "$HOME/.con
 export OPENALEX_FLOOR=6000
 cd "$CS_ATLAS_CODE"
 RESULT=0
-timeout --kill-after=30s 48m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/pi_fulltext_affiliation.py" works "$SCHOOL" > "$TASKROOT/$SCHOOL-authorworks-api.log" 2>&1 || RESULT=$?
+timeout --kill-after=30s 48m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/pi_fulltext_affiliation.py" works "$SCHOOL" --snapshot-cutoff 2026-10-14 --source-cache "$TASKROOT/$SCHOOL-authorworks-source.sqlite" > "$TASKROOT/$SCHOOL-authorworks-api.log" 2>&1 || RESULT=$?
 case "$RESULT" in 0|124|137) ;; *) exit "$RESULT" ;; esac
-echo "DONE $SCHOOL $(date -u +%FT%TZ); inspect completed queries, API credit floor and any partial batch"
+echo "DONE $SCHOOL $(date -u +%FT%TZ); inspect completed queries, API credit floor and held newer/undated source records"
