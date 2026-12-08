@@ -1,0 +1,4640 @@
+{
+  "status": "source_projection_review_passed",
+  "reviewer": "codex-sjtu-finish-b-1207",
+  "reviewed_at_utc": "2026-12-08T03:57:33.752454+00:00",
+  "scope": "Bounded independent read-only review of private materialization against frozen approved source facts; no new research, canonical edits, APIs or pushes.",
+  "native_admission": "PENDING; this review does not inspect or claim native32774574 output or final coverage",
+  "counts": {
+    "positive_pis": 17,
+    "exact_PI_work_scopes": 23,
+    "unique_OpenAlex_works": 22,
+    "publisher_records": 1,
+    "checks": 739,
+    "passed": 739,
+    "findings": 0
+  },
+  "positive_pis": [
+    "卢俊国",
+    "吴奇",
+    "吴晓燕",
+    "吴龟灵",
+    "宋磊",
+    "徐异凌",
+    "朱茂然",
+    "柳宁",
+    "段苏峰",
+    "王更",
+    "郑毅",
+    "阎威武",
+    "陈立鹏",
+    "韩晓东",
+    "马伯文",
+    "高叶盛",
+    "黄秋"
+  ],
+  "faculty_projection": [
+    {
+      "pi": "韩晓东",
+      "kind": "faculty_period",
+      "year": null,
+      "start": "2023-05",
+      "asof": "2026-11-21",
+      "literal_role": "研究员",
+      "source_sha256": "e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6",
+      "quote": "202305～至今 上海交通大学自动化与感知学院，研究员、博士生导师、全重实验室副主任"
+    },
+    {
+      "pi": "宋磊",
+      "kind": "faculty_period",
+      "year": null,
+      "start": "2021-08",
+      "asof": "2025-03-03",
+      "literal_role": "助理研究员、副研究员",
+      "source_sha256": "0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460",
+      "quote": "2 021.08 至今，上海交通大学电子信息与电气工程学院，助理研究员、副研究员"
+    },
+    {
+      "pi": "宋磊",
+      "kind": "faculty_calendar_year",
+      "year": 2025,
+      "start": null,
+      "asof": null,
+      "literal_role": "副研究员",
+      "source_sha256": "0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460",
+      "quote": "宋磊现为上海交通大学自动化与感知学院副研究员、博士生导师"
+    },
+    {
+      "pi": "阎威武",
+      "kind": "faculty_calendar_year",
+      "year": 2020,
+      "start": null,
+      "asof": null,
+      "literal_role": "副教授",
+      "source_sha256": "a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523",
+      "quote": "阎威武：工学博士, 上海交通大学副教授."
+    },
+    {
+      "pi": "郑毅",
+      "kind": "faculty_calendar_year",
+      "year": 2024,
+      "start": null,
+      "asof": null,
+      "literal_role": "Associate Professor",
+      "source_sha256": "dc4db92867d5e42f0c4de45ea9311f56e05feb9003f9d400da34920389e92fe9",
+      "quote": "Yi Zheng (Member, IEEE) received the Ph.D. degree in control theory and engineering from Shanghai Jiao Tong University in 2010. He once was as a Postdoctoral Fellow in University of Alberta, Canada, from 2014 to 2015, and as Visiting Scholar in University of California, USA, during 2019. Since 2012, he has been with Shanghai Jiao Tong University, where his is currently an Associate Professor."
+    },
+    {
+      "pi": "黄秋",
+      "kind": "faculty_calendar_year",
+      "year": 2020,
+      "start": null,
+      "asof": null,
+      "literal_role": null,
+      "source_sha256": "6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076",
+      "quote": "上海交通大学生物医学工程学院长聘教轨副教授，博士生导师"
+    },
+    {
+      "pi": "吴晓燕",
+      "kind": "faculty_period",
+      "year": null,
+      "start": "2021",
+      "asof": "2026-11-21",
+      "literal_role": null,
+      "source_sha256": "d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f",
+      "quote": "2021-至今 上海交通大学 副研究员"
+    },
+    {
+      "pi": "吴龟灵",
+      "kind": "faculty_calendar_year",
+      "year": 2022,
+      "start": null,
+      "asof": null,
+      "literal_role": null,
+      "source_sha256": "6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8",
+      "quote": "博士导师：吴龟灵教授"
+    },
+    {
+      "pi": "吴龟灵",
+      "kind": "faculty_calendar_year",
+      "year": 2023,
+      "start": null,
+      "asof": null,
+      "literal_role": null,
+      "source_sha256": "8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169",
+      "quote": "上海交通大学电子信息与电气工程学院电子工程系吴龟灵教授研究组"
+    },
+    {
+      "pi": "王更",
+      "kind": "faculty_calendar_year",
+      "year": 2024,
+      "start": null,
+      "asof": null,
+      "literal_role": "助理研究员",
+      "source_sha256": "8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0",
+      "quote": "上海交通大学王更助理研究员、汪哲东助理教授、张驰助理研究员和中科院软件所曹伟琼助理研究员分别就各自方向的计划和阶段进展进行了汇报。"
+    },
+    {
+      "pi": "高叶盛",
+      "kind": "faculty_calendar_year",
+      "year": 2018,
+      "start": null,
+      "asof": null,
+      "literal_role": "晨星-讲师",
+      "source_sha256": "af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17",
+      "quote": "上海交通大学晨星-优秀青年学者奖励计划晨星-讲师（2018年）"
+    },
+    {
+      "pi": "柳宁",
+      "kind": "faculty_calendar_year",
+      "year": 2021,
+      "start": null,
+      "asof": null,
+      "literal_role": "副研究员",
+      "source_sha256": "e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761",
+      "quote": "柳宁, 男, 副研究员, 主要研究方向为多媒体通信与信息处理。E-mail: ningliu@sjtu.edu.cn"
+    }
+  ],
+  "page_receipt_checks": [
+    {
+      "pi": "卢俊国",
+      "work": "https://openalex.org/W2501248078",
+      "physical_pdf_page": 1,
+      "article_page_index": 1,
+      "pdf_sha256": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65",
+      "text_sha256": "13775f63efb7528835b64b164246086d5da228e77729f2561ec7b751f015c28c",
+      "review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/review-2b3ee0b3a.json",
+        "sha256": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c"
+      }
+    },
+    {
+      "pi": "徐异凌",
+      "work": "https://openalex.org/W7166502760",
+      "physical_pdf_page": 1,
+      "article_page_index": 1,
+      "pdf_sha256": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe",
+      "text_sha256": "9821cc082978d7051a1fd49c988f5838eba9f6f33142c0eb1481e008174fbc24",
+      "review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/review-2b3ee0b3a.json",
+        "sha256": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c"
+      }
+    },
+    {
+      "pi": "柳宁",
+      "work": "https://openalex.org/W4403264114",
+      "physical_pdf_page": 5,
+      "article_page_index": 1,
+      "pdf_sha256": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b",
+      "text_sha256": "3435e1e5be1bdf7af552c893953a49b0deb7d386fd38e76604cd38c0c2143cd4",
+      "review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-liu-offset/review-liu-article-first-page-offset.json",
+        "sha256": "31089727f30356ccffe05e8fdc2c6758acdd91112543ba327357204837f87b84"
+      }
+    }
+  ],
+  "hashes": {
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/review-index.json": "6180fc84a21936e5c019352550fbb2eca67816f0b88640c03c76ff31ed273e53",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/applied.json": "824f68f8e091570ce89ee5c6843a0b7fefa6e9dab1a9342bbdbbbc008728d854",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/native-input-receipt.json": "c0dffdbc3fb53411d2fedf50b3d422277cffaa0e41aac999cb64c0b0207ceeae",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/review-c-source-proposals.json": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/c-proposals-frozen.json": "44d4500b0256d359b4b88ce731bc03f5aac482dd68dc228af80ea3e70f97541f",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/review-b/source-facts-receipt.json": "b64d4c2211467d5e59d7bdf0f6413ad344162cf88cc0375c21681d794d8bcb4f",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/source-proposals.json": "2b4966b25790183abbd4638b3a55e23d8bff09709259f3e1d47cb46eac47f05e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/frozen-a-proposals.json": "9d779bd174a846c8b02069556881440eabb142482f82f1434c7724f3a0eeea89",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/review-b/gao-liu-source-facts-receipt.json": "42dd831b6dd71d86f4aa0a4b01d9347d56152c199152135c086c76e10fb68f12",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/gao-liu-delta-v1.json": "fde6a3eb278528dbe3f64709fb6a2e9d046f85791f050eed325efac7f28ab3fe",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-wang2024/review-wang2024-two-work-delta.json": "ac3c9ad6b2a301ad19cf3cb32f8494525adfc7aa6b4cbed204f1369740c61a9c",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-wang2024/frozen-wang-delta-v2.json": "c9c4b4e4c0f956870a666651879aa9b59eacc1404beadccb5e43b44615f455d3",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6.raw": "e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/6c2d7427792124b4e214b4a8903cbc229493cf4d4945344310f3080234f87cb2.raw": "6c2d7427792124b4e214b4a8903cbc229493cf4d4945344310f3080234f87cb2",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/primary-search-original.json": "dc4db92867d5e42f0c4de45ea9311f56e05feb9003f9d400da34920389e92fe9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/69ce6c88d2730b99a805a2395cf2c6632dc26e1b46347afd906e41b5aca451a5.response.json": "69ce6c88d2730b99a805a2395cf2c6632dc26e1b46347afd906e41b5aca451a5",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cec572368b624d4eeeec365ca31c03444744c0beb55eff4bbbbab6cc7decc273.raw": "cec572368b624d4eeeec365ca31c03444744c0beb55eff4bbbbab6cc7decc273",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460.raw": "0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/173caf4dfcd82d93fda67a5a12f773ea8be74943d90794d300b32978fa98a0ec.pdf": "173caf4dfcd82d93fda67a5a12f773ea8be74943d90794d300b32978fa98a0ec",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/b3fb7fa4392f93aa94d6f5b66402c9f10cac773353b82aeec2ab2a97bea53a44.raw": "b3fb7fa4392f93aa94d6f5b66402c9f10cac773353b82aeec2ab2a97bea53a44",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523.raw": "a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/e3fdd8d78cd02e5473faf1884ef644384b599e7420de9eaff80a0f6d1e6a3b21.pdf": "e3fdd8d78cd02e5473faf1884ef644384b599e7420de9eaff80a0f6d1e6a3b21",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6f39ced7ef7768ea5f2047c2781adc92ab352b7ffd105885fc1ec819fc186732.raw": "6f39ced7ef7768ea5f2047c2781adc92ab352b7ffd105885fc1ec819fc186732",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/93a0258e280c42fa047000e727a1c4a65c03272f4167529f9dae5e5a126e6cde.raw": "93a0258e280c42fa047000e727a1c4a65c03272f4167529f9dae5e5a126e6cde",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/e8413b7166f405af7cefe1634f6eb459afdb7fc8a48a112969763d7b38c10415.raw": "e8413b7166f405af7cefe1634f6eb459afdb7fc8a48a112969763d7b38c10415",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/64c6b9c10ff68137f3fa6b8a8ad2982c0dd86be693d5fc90b96f4a14ada237ad.raw": "64c6b9c10ff68137f3fa6b8a8ad2982c0dd86be693d5fc90b96f4a14ada237ad",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/e975d583e45d508848a656093e43214f2360dfd7df1ed849d8c3d9dbaf9f6687.jpg": "e975d583e45d508848a656093e43214f2360dfd7df1ed849d8c3d9dbaf9f6687",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-c/ef669b60ea24a4bb27946c09fffb76df4f3229f087cf199cb82c49b227c45abd.raw": "ef669b60ea24a4bb27946c09fffb76df4f3229f087cf199cb82c49b227c45abd",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/metadata/8bee67028d9814f9ec2a3b327fe72907be662d922cad79f364263d556d5bd562.json": "8bee67028d9814f9ec2a3b327fe72907be662d922cad79f364263d556d5bd562",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/92b11b47c236125c7354c92621598ff4f346dc08201237dd4833270450eda98e.raw": "92b11b47c236125c7354c92621598ff4f346dc08201237dd4833270450eda98e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/da08b9ab03d6db93ac3ab47d9d4ab8c0c563244f3211d634782e817bd0ce8c4a.pdf": "da08b9ab03d6db93ac3ab47d9d4ab8c0c563244f3211d634782e817bd0ce8c4a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/35c4e343e90e7fac5358970d614814fc0dc5160b07084fef35f9dc13990a2394.raw": "35c4e343e90e7fac5358970d614814fc0dc5160b07084fef35f9dc13990a2394",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/519dd48b40c8ce7f070da2b61958a52dc522e443e4237e2907d6c4fe429e935b.pdf": "519dd48b40c8ce7f070da2b61958a52dc522e443e4237e2907d6c4fe429e935b",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/dde9d32ce79c9cad26bdf89dfef4011f50186599da7d982b19ecbcab36352f7a.raw": "dde9d32ce79c9cad26bdf89dfef4011f50186599da7d982b19ecbcab36352f7a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076.raw": "6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337.response.json": "c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/04b6cbd4bdc70288a367dbbb186aeaaefc4866f69ef8d6b283ce1397136dd8c1.pdf": "04b6cbd4bdc70288a367dbbb186aeaaefc4866f69ef8d6b283ce1397136dd8c1",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/bc38bcb98ab690ab7a1d0a7c01e67787e872016fe2cc8b88b36bc20dc8d37b26.raw": "bc38bcb98ab690ab7a1d0a7c01e67787e872016fe2cc8b88b36bc20dc8d37b26",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f.raw": "d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/c2f8ceee738d13a05c070b0c57f27996f532c5dbfaaf9708706bc0016cc3bdc0.raw": "c2f8ceee738d13a05c070b0c57f27996f532c5dbfaaf9708706bc0016cc3bdc0",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8.raw": "6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169.raw": "8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/f7e290719cbdf4417dfce6fa1d6fe1e040e782eac9ad978fcab41a0c2b1ed90b.response.json": "f7e290719cbdf4417dfce6fa1d6fe1e040e782eac9ad978fcab41a0c2b1ed90b",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/12c8be30ab9d7a15b86385f3e04189532432607d6c6e3434da4d9d0cc6fdbeb5.raw": "12c8be30ab9d7a15b86385f3e04189532432607d6c6e3434da4d9d0cc6fdbeb5",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/d88baa7513811d7d26e6e8fe8c5d60756f6c6df2871d1d3c01c344189a0a00aa.raw": "d88baa7513811d7d26e6e8fe8c5d60756f6c6df2871d1d3c01c344189a0a00aa",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/86a8de4fcf8c0a9b288fd0c87eefa1d4a94f7d4237f1de90c0f1712e7259779f.raw": "86a8de4fcf8c0a9b288fd0c87eefa1d4a94f7d4237f1de90c0f1712e7259779f",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-c/W7138293574.oa.json": "caa2fa14e7a5fb0e85c5e9cef92229f88673d0bc9432555b837ecc959287d7c9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65.pdf": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/147843ef92ebfe1d9e872576290e2c42a7664ecacfeae6232554109173397df9.raw": "147843ef92ebfe1d9e872576290e2c42a7664ecacfeae6232554109173397df9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe.pdf": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/176f1f2ad0d32045865d6107a99bba1558c1ba7159c7051e5bc9a081b304fd64.raw": "176f1f2ad0d32045865d6107a99bba1558c1ba7159c7051e5bc9a081b304fd64",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454.raw": "9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.raw": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-under5-1119/sources/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.html": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5.raw": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/9264462d10152557633714287a539f71378ad31ea4c580e1b5955b9f23df2b0d.raw": "9264462d10152557633714287a539f71378ad31ea4c580e1b5955b9f23df2b0d",
+    "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/papers50-easy-multischool-20261207/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562.raw": "357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982.pdf": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35.raw": "7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816.raw": "cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/61d915fd138bc9deb2462e32222528a810d8fcee66f368e0f76dece6412591ba.raw": "61d915fd138bc9deb2462e32222528a810d8fcee66f368e0f76dece6412591ba",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/d1fbf41660beb607a1b492e29d65d650d264cc88461a85d38e98bfd50ba4a7c2.pdf": "d1fbf41660beb607a1b492e29d65d650d264cc88461a85d38e98bfd50ba4a7c2",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/7156a2bc786013e83d62bebfc573fe8a7dd5c6544d634a0731bdc8a9cedbbbba.raw": "7156a2bc786013e83d62bebfc573fe8a7dd5c6544d634a0731bdc8a9cedbbbba",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/5dd70698027097427a82440df31059a85508e2bc1398bbcd8f0c2732d59378c0.raw": "5dd70698027097427a82440df31059a85508e2bc1398bbcd8f0c2732d59378c0",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/0fd99834a2a2ab6d36ff4542740138794e5b6a762e2dcd1e7eb8fbf23348dcfa.raw": "0fd99834a2a2ab6d36ff4542740138794e5b6a762e2dcd1e7eb8fbf23348dcfa",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/1d295f3e9004830cbd5ee305cfcac080b0d65d99ae079df2952426282dcb41dd.raw": "1d295f3e9004830cbd5ee305cfcac080b0d65d99ae079df2952426282dcb41dd",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2.raw": "2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c.raw": "cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/95e7970154acf7bfc2a124cab8377a4811888ef4ab06167f2e7ea3beeaa971fe.raw": "95e7970154acf7bfc2a124cab8377a4811888ef4ab06167f2e7ea3beeaa971fe",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/caac6b62a2349e24c9465a6c73f721b9e91c095e0b2f89b1d69d0a90d342bf4a.raw": "caac6b62a2349e24c9465a6c73f721b9e91c095e0b2f89b1d69d0a90d342bf4a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/e18e8cfed66ef5803cb80d514e058c688a0a00ae98d7629e509a125ccc53d0d9.pdf": "e18e8cfed66ef5803cb80d514e058c688a0a00ae98d7629e509a125ccc53d0d9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/b19e54e528f1d63fbd50e193f75cbcc46e78e19649a937041220fb402cdd36b4.pdf": "b19e54e528f1d63fbd50e193f75cbcc46e78e19649a937041220fb402cdd36b4",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/8cd34ffd7cc2883ab59996955991dab7a25509a770b8aa58257f626aada81357.raw": "8cd34ffd7cc2883ab59996955991dab7a25509a770b8aa58257f626aada81357",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2405ee4d14550ec7b9640528dcbea38b05d52c51a84d268488c49cba216a58e5.pdf": "2405ee4d14550ec7b9640528dcbea38b05d52c51a84d268488c49cba216a58e5",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/ef9fd17a71c1f27caba174696fe81617aa4189ba7a1a6215b9c62fef20682b61.raw": "ef9fd17a71c1f27caba174696fe81617aa4189ba7a1a6215b9c62fef20682b61",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/d31ca0ca5ab6467701cbc4a44ea2583df4978f11ca092c545b3ed8d0950118eb.raw": "d31ca0ca5ab6467701cbc4a44ea2583df4978f11ca092c545b3ed8d0950118eb",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/807f4a3945b35415d633e6ba1ed340b183a785e267796cb92d181465524398c8.raw": "807f4a3945b35415d633e6ba1ed340b183a785e267796cb92d181465524398c8",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/457e95fe168d66c11a23c5e037af95fc5a4da643a4c2b520aa359435db83c6a9.raw": "457e95fe168d66c11a23c5e037af95fc5a4da643a4c2b520aa359435db83c6a9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/67225b21ff995ad508b59e6ff215c58861297238fdb6e05a2ccd322cde1ad8d4.raw": "67225b21ff995ad508b59e6ff215c58861297238fdb6e05a2ccd322cde1ad8d4",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0.raw": "8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17.raw": "af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/gao-el-exact-primary-search-original.json": "3ba903fc0a55c22a9373f3d4f7a0fd06c63c0b06b53f0474ea74f98ceb092368",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/06172a3be094299295cb764fcb91ff031fc090158aaf742055daf3d8b0b2b5d9.raw": "06172a3be094299295cb764fcb91ff031fc090158aaf742055daf3d8b0b2b5d9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/3717f422fe3bdb0d3e600a9ee368f535581ca79819d7178350cd6cf632171759.response.json": "3717f422fe3bdb0d3e600a9ee368f535581ca79819d7178350cd6cf632171759",
+    "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/422156adc100f94c3751a443603ffd2427f28bcf79dd74cb6083854de26e8a85.raw": "422156adc100f94c3751a443603ffd2427f28bcf79dd74cb6083854de26e8a85",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761.raw": "e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b.pdf": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/17a558ec9df426c65563a8399108e4118abad5c97ddf5b258fd0c21b1e44cde9.publication.xml": "17a558ec9df426c65563a8399108e4118abad5c97ddf5b258fd0c21b1e44cde9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/5ba312b163d1f3a232c26010c21bdea3ccbf1b391f1d6c42cafb6074615a49ac.publication.xml": "5ba312b163d1f3a232c26010c21bdea3ccbf1b391f1d6c42cafb6074615a49ac",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/b13231851c091deed4329c1e80ee9608415dfc24888785e269bc4132f7898d7b.publication.xml": "b13231851c091deed4329c1e80ee9608415dfc24888785e269bc4132f7898d7b",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/bebbc24bdaf4c0451911a8a553f18c272b281c69cdaa3074fd9d66cc8453c31e.publication.xml": "bebbc24bdaf4c0451911a8a553f18c272b281c69cdaa3074fd9d66cc8453c31e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/4b3db0d0b947be71dd87928035507517abb73d5de94e7e932d4aa7535b6581e4.publication.xml": "4b3db0d0b947be71dd87928035507517abb73d5de94e7e932d4aa7535b6581e4",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/identity-bindings-school.json": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/identity-bindings-school.json.after": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/identity-bindings-school.json.before": "5b98d694f2fab215d3a6137532e7bc950d53b5fcb0888006315edde37e52cde9",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/pi-publication-lists.json": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/pi-publication-lists.json.after": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/pi-publication-lists.json.before": "aa03e8b05a5542d6a52e458a6175d93fdf91d59ddd92653fd0fbdf7ed3235dd2",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/faculty-periods.json": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.after": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.before": "a01d7ea63f7c7ecd3702e2530d4ea383edae64a29b30f693ed240d67fa79d947",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/census-overrides-school.json": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/census-overrides-school.json.after": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/census-overrides-school.json.before": "0dceddbf3a9466fba6c862833dd0bdabc68cf24204756e0f40a9fe49e018227e",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/publisher-publications.json": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/publisher-publications.json.after": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/identity-bindings-school.json": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/pi-publication-lists.json": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/faculty-periods.json": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/census-overrides-school.json": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/publisher-publications.json": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/post-snapshot-works.json": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/post-snapshot-works.json": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/lab-coverage-reasons.json": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/lab-coverage-reasons.json": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e.unmodified-work.json": "c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/2146dbb1409519f9a8219686ed3fd801bed28e02fc3eb2689f73cf779269a841.unmodified-work.json": "2146dbb1409519f9a8219686ed3fd801bed28e02fc3eb2689f73cf779269a841",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/cf76c5ea9a9211c65ecaaa1df3308918b895d5e7414ea550d4beba049f63ea7a.unmodified-work.json": "cf76c5ea9a9211c65ecaaa1df3308918b895d5e7414ea550d4beba049f63ea7a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/863475b0c190e0e4bba1d0dfe182bb39fadeff325419e79be27ba50b0ab9d632.unmodified-work.json": "863475b0c190e0e4bba1d0dfe182bb39fadeff325419e79be27ba50b0ab9d632",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/59d0a5ed998fd026f7e631cb08b5b6e79e8a8ee125229a8d31e7751c4d75e207.unmodified-work.json": "59d0a5ed998fd026f7e631cb08b5b6e79e8a8ee125229a8d31e7751c4d75e207",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/991665ca20a1ce3fde777a49989eb3dd230857c362eda34226f13553b63299c2.unmodified-work.json": "991665ca20a1ce3fde777a49989eb3dd230857c362eda34226f13553b63299c2",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/2db561f14a47781b131b9d5befd9ac1085c612b15bcd279c26b1c9d9f3441b3a.unmodified-work.json": "2db561f14a47781b131b9d5befd9ac1085c612b15bcd279c26b1c9d9f3441b3a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/26415c038d060b778dd853143a126e0e5afcf2925a7ca17ea3de906bcab7a183.unmodified-work.json": "26415c038d060b778dd853143a126e0e5afcf2925a7ca17ea3de906bcab7a183",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/80a2cef5216be8c587d772e571ecb13f732623de1c4dfc1825e0f9321cc631e5.unmodified-work.json": "80a2cef5216be8c587d772e571ecb13f732623de1c4dfc1825e0f9321cc631e5",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/4af1a01f6ba5919367d2025d932b7d5ced5777dd9f03c88248f187fc154563d4.unmodified-work.json": "4af1a01f6ba5919367d2025d932b7d5ced5777dd9f03c88248f187fc154563d4",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e46ec0c7443a5f6d30ab16bf983ccf90945525be443590fa85f6f196e535af8a.unmodified-work.json": "e46ec0c7443a5f6d30ab16bf983ccf90945525be443590fa85f6f196e535af8a",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c96889d1f3e2fc63ad949bf6b6cabc9ca8cd70952006f95cbb18f88331f59d6c.unmodified-work.json": "c96889d1f3e2fc63ad949bf6b6cabc9ca8cd70952006f95cbb18f88331f59d6c",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/b2801d12caeb5b580a9a0270eb805a1659586d8d3562a1013c915d701bba0895.unmodified-work.json": "b2801d12caeb5b580a9a0270eb805a1659586d8d3562a1013c915d701bba0895",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/8cedc2f549293339295a0ea12c21f3791e3046d97dae81140c9be067c2e6ee5f.unmodified-work.json": "8cedc2f549293339295a0ea12c21f3791e3046d97dae81140c9be067c2e6ee5f",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/54b5be2d19e87d755fbc30e88ef3a38832f96abf3989e0e6dab2474b82f7b61e.unmodified-work.json": "54b5be2d19e87d755fbc30e88ef3a38832f96abf3989e0e6dab2474b82f7b61e",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e06307238b2cfbb85f9accb48db69a4313494b71c421d04d1f406090ff880fee.unmodified-work.json": "e06307238b2cfbb85f9accb48db69a4313494b71c421d04d1f406090ff880fee",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/373ddac32f18ac6bfddbeadfe5de023616af292c2bd1619061366dfb4e1a8627.unmodified-work.json": "373ddac32f18ac6bfddbeadfe5de023616af292c2bd1619061366dfb4e1a8627",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e4496802c2f44c7af575039b028d8080c7f8a16439fd49dc944aaf04dda8bae9.unmodified-work.json": "e4496802c2f44c7af575039b028d8080c7f8a16439fd49dc944aaf04dda8bae9",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/897d172a47c40b7479bda5b77f4a625585186236eec7fa8ec10a265d03efb002.unmodified-work.json": "897d172a47c40b7479bda5b77f4a625585186236eec7fa8ec10a265d03efb002",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/240b7ec6b142543a7affa58560a7ce3a36a36311b577a0dbccc1bb29b3f17938.unmodified-work.json": "240b7ec6b142543a7affa58560a7ce3a36a36311b577a0dbccc1bb29b3f17938",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/d13ffe11e81bcb03176bcf89038bdab5a949c5bb5f08a94a1ff8d7c4d001845d.unmodified-work.json": "d13ffe11e81bcb03176bcf89038bdab5a949c5bb5f08a94a1ff8d7c4d001845d",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/baseline23.json": "92470aed54fdb6d113d3ac93c9055e84bee2902f83792e4f54693be860dd9c0b",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/yan-publisher-proposal.json": "2dc3b025c83bc15f8a05c756960b10fe3dd16064b733c3aa91046a733f348657",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/review-2b3ee0b3a.json": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/frozen-proposals.json": "f535241b6a7bf045db6324270cbc30d9b5da5257824f461e1785388f0cb32c31",
+    "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-liu-offset/review-liu-article-first-page-offset.json": "31089727f30356ccffe05e8fdc2c6758acdd91112543ba327357204837f87b84",
+    "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/tools/pi_fulltext_affiliation.py": "3def10bf65a840fc2c014ada3bedadd8e40b3a5cd2b9405f6171c1dac7f9445b"
+  },
+  "checks": [
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/applied.json",
+      "passed": true,
+      "detail": {
+        "expected": "824f68f8e091570ce89ee5c6843a0b7fefa6e9dab1a9342bbdbbbc008728d854",
+        "actual": "824f68f8e091570ce89ee5c6843a0b7fefa6e9dab1a9342bbdbbbc008728d854"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/review-c-source-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643",
+        "actual": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/c-proposals-frozen.json",
+      "passed": true,
+      "detail": {
+        "expected": "44d4500b0256d359b4b88ce731bc03f5aac482dd68dc228af80ea3e70f97541f",
+        "actual": "44d4500b0256d359b4b88ce731bc03f5aac482dd68dc228af80ea3e70f97541f"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/review-b/source-facts-receipt.json",
+      "passed": true,
+      "detail": {
+        "expected": "b64d4c2211467d5e59d7bdf0f6413ad344162cf88cc0375c21681d794d8bcb4f",
+        "actual": "b64d4c2211467d5e59d7bdf0f6413ad344162cf88cc0375c21681d794d8bcb4f"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/source-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "2b4966b25790183abbd4638b3a55e23d8bff09709259f3e1d47cb46eac47f05e",
+        "actual": "2b4966b25790183abbd4638b3a55e23d8bff09709259f3e1d47cb46eac47f05e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "actual": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/frozen-a-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "9d779bd174a846c8b02069556881440eabb142482f82f1434c7724f3a0eeea89",
+        "actual": "9d779bd174a846c8b02069556881440eabb142482f82f1434c7724f3a0eeea89"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/review-b/gao-liu-source-facts-receipt.json",
+      "passed": true,
+      "detail": {
+        "expected": "42dd831b6dd71d86f4aa0a4b01d9347d56152c199152135c086c76e10fb68f12",
+        "actual": "42dd831b6dd71d86f4aa0a4b01d9347d56152c199152135c086c76e10fb68f12"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/gao-liu-delta-v1.json",
+      "passed": true,
+      "detail": {
+        "expected": "fde6a3eb278528dbe3f64709fb6a2e9d046f85791f050eed325efac7f28ab3fe",
+        "actual": "fde6a3eb278528dbe3f64709fb6a2e9d046f85791f050eed325efac7f28ab3fe"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-wang2024/review-wang2024-two-work-delta.json",
+      "passed": true,
+      "detail": {
+        "expected": "ac3c9ad6b2a301ad19cf3cb32f8494525adfc7aa6b4cbed204f1369740c61a9c",
+        "actual": "ac3c9ad6b2a301ad19cf3cb32f8494525adfc7aa6b4cbed204f1369740c61a9c"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-wang2024/frozen-wang-delta-v2.json",
+      "passed": true,
+      "detail": {
+        "expected": "c9c4b4e4c0f956870a666651879aa9b59eacc1404beadccb5e43b44615f455d3",
+        "actual": "c9c4b4e4c0f956870a666651879aa9b59eacc1404beadccb5e43b44615f455d3"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6.raw",
+      "passed": true,
+      "detail": {
+        "expected": "e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6",
+        "actual": "e41b9e8e3a8e83575c787c597f0c39e9f9772b048053383350980e966b3efcb6"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/6c2d7427792124b4e214b4a8903cbc229493cf4d4945344310f3080234f87cb2.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6c2d7427792124b4e214b4a8903cbc229493cf4d4945344310f3080234f87cb2",
+        "actual": "6c2d7427792124b4e214b4a8903cbc229493cf4d4945344310f3080234f87cb2"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/primary-search-original.json",
+      "passed": true,
+      "detail": {
+        "expected": "dc4db92867d5e42f0c4de45ea9311f56e05feb9003f9d400da34920389e92fe9",
+        "actual": "dc4db92867d5e42f0c4de45ea9311f56e05feb9003f9d400da34920389e92fe9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/69ce6c88d2730b99a805a2395cf2c6632dc26e1b46347afd906e41b5aca451a5.response.json",
+      "passed": true,
+      "detail": {
+        "expected": "69ce6c88d2730b99a805a2395cf2c6632dc26e1b46347afd906e41b5aca451a5",
+        "actual": "69ce6c88d2730b99a805a2395cf2c6632dc26e1b46347afd906e41b5aca451a5"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cec572368b624d4eeeec365ca31c03444744c0beb55eff4bbbbab6cc7decc273.raw",
+      "passed": true,
+      "detail": {
+        "expected": "cec572368b624d4eeeec365ca31c03444744c0beb55eff4bbbbab6cc7decc273",
+        "actual": "cec572368b624d4eeeec365ca31c03444744c0beb55eff4bbbbab6cc7decc273"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460.raw",
+      "passed": true,
+      "detail": {
+        "expected": "0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460",
+        "actual": "0091b8e1649e3f42931e14c7929e5a2d9baaebb49d9e52d5e3017b7200ac2460"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/173caf4dfcd82d93fda67a5a12f773ea8be74943d90794d300b32978fa98a0ec.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "173caf4dfcd82d93fda67a5a12f773ea8be74943d90794d300b32978fa98a0ec",
+        "actual": "173caf4dfcd82d93fda67a5a12f773ea8be74943d90794d300b32978fa98a0ec"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/b3fb7fa4392f93aa94d6f5b66402c9f10cac773353b82aeec2ab2a97bea53a44.raw",
+      "passed": true,
+      "detail": {
+        "expected": "b3fb7fa4392f93aa94d6f5b66402c9f10cac773353b82aeec2ab2a97bea53a44",
+        "actual": "b3fb7fa4392f93aa94d6f5b66402c9f10cac773353b82aeec2ab2a97bea53a44"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523.raw",
+      "passed": true,
+      "detail": {
+        "expected": "a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523",
+        "actual": "a2a86a48c6acf145c84069430741679e6d40d11bfa37d6f7b0ee1f8ecb97d523"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/e3fdd8d78cd02e5473faf1884ef644384b599e7420de9eaff80a0f6d1e6a3b21.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "e3fdd8d78cd02e5473faf1884ef644384b599e7420de9eaff80a0f6d1e6a3b21",
+        "actual": "e3fdd8d78cd02e5473faf1884ef644384b599e7420de9eaff80a0f6d1e6a3b21"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6f39ced7ef7768ea5f2047c2781adc92ab352b7ffd105885fc1ec819fc186732.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6f39ced7ef7768ea5f2047c2781adc92ab352b7ffd105885fc1ec819fc186732",
+        "actual": "6f39ced7ef7768ea5f2047c2781adc92ab352b7ffd105885fc1ec819fc186732"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/93a0258e280c42fa047000e727a1c4a65c03272f4167529f9dae5e5a126e6cde.raw",
+      "passed": true,
+      "detail": {
+        "expected": "93a0258e280c42fa047000e727a1c4a65c03272f4167529f9dae5e5a126e6cde",
+        "actual": "93a0258e280c42fa047000e727a1c4a65c03272f4167529f9dae5e5a126e6cde"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/e8413b7166f405af7cefe1634f6eb459afdb7fc8a48a112969763d7b38c10415.raw",
+      "passed": true,
+      "detail": {
+        "expected": "e8413b7166f405af7cefe1634f6eb459afdb7fc8a48a112969763d7b38c10415",
+        "actual": "e8413b7166f405af7cefe1634f6eb459afdb7fc8a48a112969763d7b38c10415"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/64c6b9c10ff68137f3fa6b8a8ad2982c0dd86be693d5fc90b96f4a14ada237ad.raw",
+      "passed": true,
+      "detail": {
+        "expected": "64c6b9c10ff68137f3fa6b8a8ad2982c0dd86be693d5fc90b96f4a14ada237ad",
+        "actual": "64c6b9c10ff68137f3fa6b8a8ad2982c0dd86be693d5fc90b96f4a14ada237ad"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/e975d583e45d508848a656093e43214f2360dfd7df1ed849d8c3d9dbaf9f6687.jpg",
+      "passed": true,
+      "detail": {
+        "expected": "e975d583e45d508848a656093e43214f2360dfd7df1ed849d8c3d9dbaf9f6687",
+        "actual": "e975d583e45d508848a656093e43214f2360dfd7df1ed849d8c3d9dbaf9f6687"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-c/ef669b60ea24a4bb27946c09fffb76df4f3229f087cf199cb82c49b227c45abd.raw",
+      "passed": true,
+      "detail": {
+        "expected": "ef669b60ea24a4bb27946c09fffb76df4f3229f087cf199cb82c49b227c45abd",
+        "actual": "ef669b60ea24a4bb27946c09fffb76df4f3229f087cf199cb82c49b227c45abd"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/metadata/8bee67028d9814f9ec2a3b327fe72907be662d922cad79f364263d556d5bd562.json",
+      "passed": true,
+      "detail": {
+        "expected": "8bee67028d9814f9ec2a3b327fe72907be662d922cad79f364263d556d5bd562",
+        "actual": "8bee67028d9814f9ec2a3b327fe72907be662d922cad79f364263d556d5bd562"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/92b11b47c236125c7354c92621598ff4f346dc08201237dd4833270450eda98e.raw",
+      "passed": true,
+      "detail": {
+        "expected": "92b11b47c236125c7354c92621598ff4f346dc08201237dd4833270450eda98e",
+        "actual": "92b11b47c236125c7354c92621598ff4f346dc08201237dd4833270450eda98e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/da08b9ab03d6db93ac3ab47d9d4ab8c0c563244f3211d634782e817bd0ce8c4a.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "da08b9ab03d6db93ac3ab47d9d4ab8c0c563244f3211d634782e817bd0ce8c4a",
+        "actual": "da08b9ab03d6db93ac3ab47d9d4ab8c0c563244f3211d634782e817bd0ce8c4a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/35c4e343e90e7fac5358970d614814fc0dc5160b07084fef35f9dc13990a2394.raw",
+      "passed": true,
+      "detail": {
+        "expected": "35c4e343e90e7fac5358970d614814fc0dc5160b07084fef35f9dc13990a2394",
+        "actual": "35c4e343e90e7fac5358970d614814fc0dc5160b07084fef35f9dc13990a2394"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/519dd48b40c8ce7f070da2b61958a52dc522e443e4237e2907d6c4fe429e935b.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "519dd48b40c8ce7f070da2b61958a52dc522e443e4237e2907d6c4fe429e935b",
+        "actual": "519dd48b40c8ce7f070da2b61958a52dc522e443e4237e2907d6c4fe429e935b"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/dde9d32ce79c9cad26bdf89dfef4011f50186599da7d982b19ecbcab36352f7a.raw",
+      "passed": true,
+      "detail": {
+        "expected": "dde9d32ce79c9cad26bdf89dfef4011f50186599da7d982b19ecbcab36352f7a",
+        "actual": "dde9d32ce79c9cad26bdf89dfef4011f50186599da7d982b19ecbcab36352f7a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076",
+        "actual": "6d072cf042254d2118e95ba3d5aefea8307a0c1e266ae0498e8186442c930076"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337.response.json",
+      "passed": true,
+      "detail": {
+        "expected": "c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337",
+        "actual": "c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/04b6cbd4bdc70288a367dbbb186aeaaefc4866f69ef8d6b283ce1397136dd8c1.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "04b6cbd4bdc70288a367dbbb186aeaaefc4866f69ef8d6b283ce1397136dd8c1",
+        "actual": "04b6cbd4bdc70288a367dbbb186aeaaefc4866f69ef8d6b283ce1397136dd8c1"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/bc38bcb98ab690ab7a1d0a7c01e67787e872016fe2cc8b88b36bc20dc8d37b26.raw",
+      "passed": true,
+      "detail": {
+        "expected": "bc38bcb98ab690ab7a1d0a7c01e67787e872016fe2cc8b88b36bc20dc8d37b26",
+        "actual": "bc38bcb98ab690ab7a1d0a7c01e67787e872016fe2cc8b88b36bc20dc8d37b26"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f.raw",
+      "passed": true,
+      "detail": {
+        "expected": "d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f",
+        "actual": "d9cf0781c0b0550b8a39839dc1c262dbf89e5eb44b9ee6d5cb14b4610950d77f"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/c2f8ceee738d13a05c070b0c57f27996f532c5dbfaaf9708706bc0016cc3bdc0.raw",
+      "passed": true,
+      "detail": {
+        "expected": "c2f8ceee738d13a05c070b0c57f27996f532c5dbfaaf9708706bc0016cc3bdc0",
+        "actual": "c2f8ceee738d13a05c070b0c57f27996f532c5dbfaaf9708706bc0016cc3bdc0"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8",
+        "actual": "6b45d397b4d408d2bb95e402849cdbfd7d42197dde9815ea39ed9170030cb5f8"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169.raw",
+      "passed": true,
+      "detail": {
+        "expected": "8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169",
+        "actual": "8bd75fb21cbf3c8556c59ac8ea38e7ed054a7c9779ece3cb09b499a4e8244169"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/f7e290719cbdf4417dfce6fa1d6fe1e040e782eac9ad978fcab41a0c2b1ed90b.response.json",
+      "passed": true,
+      "detail": {
+        "expected": "f7e290719cbdf4417dfce6fa1d6fe1e040e782eac9ad978fcab41a0c2b1ed90b",
+        "actual": "f7e290719cbdf4417dfce6fa1d6fe1e040e782eac9ad978fcab41a0c2b1ed90b"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/12c8be30ab9d7a15b86385f3e04189532432607d6c6e3434da4d9d0cc6fdbeb5.raw",
+      "passed": true,
+      "detail": {
+        "expected": "12c8be30ab9d7a15b86385f3e04189532432607d6c6e3434da4d9d0cc6fdbeb5",
+        "actual": "12c8be30ab9d7a15b86385f3e04189532432607d6c6e3434da4d9d0cc6fdbeb5"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/d88baa7513811d7d26e6e8fe8c5d60756f6c6df2871d1d3c01c344189a0a00aa.raw",
+      "passed": true,
+      "detail": {
+        "expected": "d88baa7513811d7d26e6e8fe8c5d60756f6c6df2871d1d3c01c344189a0a00aa",
+        "actual": "d88baa7513811d7d26e6e8fe8c5d60756f6c6df2871d1d3c01c344189a0a00aa"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/86a8de4fcf8c0a9b288fd0c87eefa1d4a94f7d4237f1de90c0f1712e7259779f.raw",
+      "passed": true,
+      "detail": {
+        "expected": "86a8de4fcf8c0a9b288fd0c87eefa1d4a94f7d4237f1de90c0f1712e7259779f",
+        "actual": "86a8de4fcf8c0a9b288fd0c87eefa1d4a94f7d4237f1de90c0f1712e7259779f"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-c/W7138293574.oa.json",
+      "passed": true,
+      "detail": {
+        "expected": "caa2fa14e7a5fb0e85c5e9cef92229f88673d0bc9432555b837ecc959287d7c9",
+        "actual": "caa2fa14e7a5fb0e85c5e9cef92229f88673d0bc9432555b837ecc959287d7c9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65",
+        "actual": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/147843ef92ebfe1d9e872576290e2c42a7664ecacfeae6232554109173397df9.raw",
+      "passed": true,
+      "detail": {
+        "expected": "147843ef92ebfe1d9e872576290e2c42a7664ecacfeae6232554109173397df9",
+        "actual": "147843ef92ebfe1d9e872576290e2c42a7664ecacfeae6232554109173397df9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe",
+        "actual": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/176f1f2ad0d32045865d6107a99bba1558c1ba7159c7051e5bc9a081b304fd64.raw",
+      "passed": true,
+      "detail": {
+        "expected": "176f1f2ad0d32045865d6107a99bba1558c1ba7159c7051e5bc9a081b304fd64",
+        "actual": "176f1f2ad0d32045865d6107a99bba1558c1ba7159c7051e5bc9a081b304fd64"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454.raw",
+      "passed": true,
+      "detail": {
+        "expected": "9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454",
+        "actual": "9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.raw",
+      "passed": true,
+      "detail": {
+        "expected": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+        "actual": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-under5-1119/sources/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.html",
+      "passed": true,
+      "detail": {
+        "expected": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+        "actual": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5.raw",
+      "passed": true,
+      "detail": {
+        "expected": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5",
+        "actual": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+        "actual": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/9264462d10152557633714287a539f71378ad31ea4c580e1b5955b9f23df2b0d.raw",
+      "passed": true,
+      "detail": {
+        "expected": "9264462d10152557633714287a539f71378ad31ea4c580e1b5955b9f23df2b0d",
+        "actual": "9264462d10152557633714287a539f71378ad31ea4c580e1b5955b9f23df2b0d"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/schools/sjtu/raw/papers50-easy-multischool-20261207/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw",
+      "passed": true,
+      "detail": {
+        "expected": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+        "actual": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562.raw",
+      "passed": true,
+      "detail": {
+        "expected": "357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562",
+        "actual": "357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982",
+        "actual": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35.raw",
+      "passed": true,
+      "detail": {
+        "expected": "7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35",
+        "actual": "7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816.raw",
+      "passed": true,
+      "detail": {
+        "expected": "cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816",
+        "actual": "cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/61d915fd138bc9deb2462e32222528a810d8fcee66f368e0f76dece6412591ba.raw",
+      "passed": true,
+      "detail": {
+        "expected": "61d915fd138bc9deb2462e32222528a810d8fcee66f368e0f76dece6412591ba",
+        "actual": "61d915fd138bc9deb2462e32222528a810d8fcee66f368e0f76dece6412591ba"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/d1fbf41660beb607a1b492e29d65d650d264cc88461a85d38e98bfd50ba4a7c2.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "d1fbf41660beb607a1b492e29d65d650d264cc88461a85d38e98bfd50ba4a7c2",
+        "actual": "d1fbf41660beb607a1b492e29d65d650d264cc88461a85d38e98bfd50ba4a7c2"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/7156a2bc786013e83d62bebfc573fe8a7dd5c6544d634a0731bdc8a9cedbbbba.raw",
+      "passed": true,
+      "detail": {
+        "expected": "7156a2bc786013e83d62bebfc573fe8a7dd5c6544d634a0731bdc8a9cedbbbba",
+        "actual": "7156a2bc786013e83d62bebfc573fe8a7dd5c6544d634a0731bdc8a9cedbbbba"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/5dd70698027097427a82440df31059a85508e2bc1398bbcd8f0c2732d59378c0.raw",
+      "passed": true,
+      "detail": {
+        "expected": "5dd70698027097427a82440df31059a85508e2bc1398bbcd8f0c2732d59378c0",
+        "actual": "5dd70698027097427a82440df31059a85508e2bc1398bbcd8f0c2732d59378c0"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/0fd99834a2a2ab6d36ff4542740138794e5b6a762e2dcd1e7eb8fbf23348dcfa.raw",
+      "passed": true,
+      "detail": {
+        "expected": "0fd99834a2a2ab6d36ff4542740138794e5b6a762e2dcd1e7eb8fbf23348dcfa",
+        "actual": "0fd99834a2a2ab6d36ff4542740138794e5b6a762e2dcd1e7eb8fbf23348dcfa"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/1d295f3e9004830cbd5ee305cfcac080b0d65d99ae079df2952426282dcb41dd.raw",
+      "passed": true,
+      "detail": {
+        "expected": "1d295f3e9004830cbd5ee305cfcac080b0d65d99ae079df2952426282dcb41dd",
+        "actual": "1d295f3e9004830cbd5ee305cfcac080b0d65d99ae079df2952426282dcb41dd"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw",
+      "passed": true,
+      "detail": {
+        "expected": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+        "actual": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw",
+      "passed": true,
+      "detail": {
+        "expected": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+        "actual": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2.raw",
+      "passed": true,
+      "detail": {
+        "expected": "2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2",
+        "actual": "2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c.raw",
+      "passed": true,
+      "detail": {
+        "expected": "cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c",
+        "actual": "cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/95e7970154acf7bfc2a124cab8377a4811888ef4ab06167f2e7ea3beeaa971fe.raw",
+      "passed": true,
+      "detail": {
+        "expected": "95e7970154acf7bfc2a124cab8377a4811888ef4ab06167f2e7ea3beeaa971fe",
+        "actual": "95e7970154acf7bfc2a124cab8377a4811888ef4ab06167f2e7ea3beeaa971fe"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/caac6b62a2349e24c9465a6c73f721b9e91c095e0b2f89b1d69d0a90d342bf4a.raw",
+      "passed": true,
+      "detail": {
+        "expected": "caac6b62a2349e24c9465a6c73f721b9e91c095e0b2f89b1d69d0a90d342bf4a",
+        "actual": "caac6b62a2349e24c9465a6c73f721b9e91c095e0b2f89b1d69d0a90d342bf4a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/e18e8cfed66ef5803cb80d514e058c688a0a00ae98d7629e509a125ccc53d0d9.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "e18e8cfed66ef5803cb80d514e058c688a0a00ae98d7629e509a125ccc53d0d9",
+        "actual": "e18e8cfed66ef5803cb80d514e058c688a0a00ae98d7629e509a125ccc53d0d9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/b19e54e528f1d63fbd50e193f75cbcc46e78e19649a937041220fb402cdd36b4.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "b19e54e528f1d63fbd50e193f75cbcc46e78e19649a937041220fb402cdd36b4",
+        "actual": "b19e54e528f1d63fbd50e193f75cbcc46e78e19649a937041220fb402cdd36b4"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/8cd34ffd7cc2883ab59996955991dab7a25509a770b8aa58257f626aada81357.raw",
+      "passed": true,
+      "detail": {
+        "expected": "8cd34ffd7cc2883ab59996955991dab7a25509a770b8aa58257f626aada81357",
+        "actual": "8cd34ffd7cc2883ab59996955991dab7a25509a770b8aa58257f626aada81357"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2405ee4d14550ec7b9640528dcbea38b05d52c51a84d268488c49cba216a58e5.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "2405ee4d14550ec7b9640528dcbea38b05d52c51a84d268488c49cba216a58e5",
+        "actual": "2405ee4d14550ec7b9640528dcbea38b05d52c51a84d268488c49cba216a58e5"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/ef9fd17a71c1f27caba174696fe81617aa4189ba7a1a6215b9c62fef20682b61.raw",
+      "passed": true,
+      "detail": {
+        "expected": "ef9fd17a71c1f27caba174696fe81617aa4189ba7a1a6215b9c62fef20682b61",
+        "actual": "ef9fd17a71c1f27caba174696fe81617aa4189ba7a1a6215b9c62fef20682b61"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/d31ca0ca5ab6467701cbc4a44ea2583df4978f11ca092c545b3ed8d0950118eb.raw",
+      "passed": true,
+      "detail": {
+        "expected": "d31ca0ca5ab6467701cbc4a44ea2583df4978f11ca092c545b3ed8d0950118eb",
+        "actual": "d31ca0ca5ab6467701cbc4a44ea2583df4978f11ca092c545b3ed8d0950118eb"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/807f4a3945b35415d633e6ba1ed340b183a785e267796cb92d181465524398c8.raw",
+      "passed": true,
+      "detail": {
+        "expected": "807f4a3945b35415d633e6ba1ed340b183a785e267796cb92d181465524398c8",
+        "actual": "807f4a3945b35415d633e6ba1ed340b183a785e267796cb92d181465524398c8"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/457e95fe168d66c11a23c5e037af95fc5a4da643a4c2b520aa359435db83c6a9.raw",
+      "passed": true,
+      "detail": {
+        "expected": "457e95fe168d66c11a23c5e037af95fc5a4da643a4c2b520aa359435db83c6a9",
+        "actual": "457e95fe168d66c11a23c5e037af95fc5a4da643a4c2b520aa359435db83c6a9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/67225b21ff995ad508b59e6ff215c58861297238fdb6e05a2ccd322cde1ad8d4.raw",
+      "passed": true,
+      "detail": {
+        "expected": "67225b21ff995ad508b59e6ff215c58861297238fdb6e05a2ccd322cde1ad8d4",
+        "actual": "67225b21ff995ad508b59e6ff215c58861297238fdb6e05a2ccd322cde1ad8d4"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0.raw",
+      "passed": true,
+      "detail": {
+        "expected": "8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0",
+        "actual": "8038503516c33e6800d06990eae19d8759b01d36d86192598865b812902414c0"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17.raw",
+      "passed": true,
+      "detail": {
+        "expected": "af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17",
+        "actual": "af2f3bdafb4f501229ae11ab3cce5434ba5885561c26ad2120959590ce0fde17"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/gao-el-exact-primary-search-original.json",
+      "passed": true,
+      "detail": {
+        "expected": "3ba903fc0a55c22a9373f3d4f7a0fd06c63c0b06b53f0474ea74f98ceb092368",
+        "actual": "3ba903fc0a55c22a9373f3d4f7a0fd06c63c0b06b53f0474ea74f98ceb092368"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/06172a3be094299295cb764fcb91ff031fc090158aaf742055daf3d8b0b2b5d9.raw",
+      "passed": true,
+      "detail": {
+        "expected": "06172a3be094299295cb764fcb91ff031fc090158aaf742055daf3d8b0b2b5d9",
+        "actual": "06172a3be094299295cb764fcb91ff031fc090158aaf742055daf3d8b0b2b5d9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/3717f422fe3bdb0d3e600a9ee368f535581ca79819d7178350cd6cf632171759.response.json",
+      "passed": true,
+      "detail": {
+        "expected": "3717f422fe3bdb0d3e600a9ee368f535581ca79819d7178350cd6cf632171759",
+        "actual": "3717f422fe3bdb0d3e600a9ee368f535581ca79819d7178350cd6cf632171759"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/422156adc100f94c3751a443603ffd2427f28bcf79dd74cb6083854de26e8a85.raw",
+      "passed": true,
+      "detail": {
+        "expected": "422156adc100f94c3751a443603ffd2427f28bcf79dd74cb6083854de26e8a85",
+        "actual": "422156adc100f94c3751a443603ffd2427f28bcf79dd74cb6083854de26e8a85"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761.raw",
+      "passed": true,
+      "detail": {
+        "expected": "e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761",
+        "actual": "e2418103e4c831519788c494755274e05094ededbed1e7b0c757789d9a7e7761"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b",
+        "actual": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/17a558ec9df426c65563a8399108e4118abad5c97ddf5b258fd0c21b1e44cde9.publication.xml",
+      "passed": true,
+      "detail": {
+        "expected": "17a558ec9df426c65563a8399108e4118abad5c97ddf5b258fd0c21b1e44cde9",
+        "actual": "17a558ec9df426c65563a8399108e4118abad5c97ddf5b258fd0c21b1e44cde9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/5ba312b163d1f3a232c26010c21bdea3ccbf1b391f1d6c42cafb6074615a49ac.publication.xml",
+      "passed": true,
+      "detail": {
+        "expected": "5ba312b163d1f3a232c26010c21bdea3ccbf1b391f1d6c42cafb6074615a49ac",
+        "actual": "5ba312b163d1f3a232c26010c21bdea3ccbf1b391f1d6c42cafb6074615a49ac"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/b13231851c091deed4329c1e80ee9608415dfc24888785e269bc4132f7898d7b.publication.xml",
+      "passed": true,
+      "detail": {
+        "expected": "b13231851c091deed4329c1e80ee9608415dfc24888785e269bc4132f7898d7b",
+        "actual": "b13231851c091deed4329c1e80ee9608415dfc24888785e269bc4132f7898d7b"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/bebbc24bdaf4c0451911a8a553f18c272b281c69cdaa3074fd9d66cc8453c31e.publication.xml",
+      "passed": true,
+      "detail": {
+        "expected": "bebbc24bdaf4c0451911a8a553f18c272b281c69cdaa3074fd9d66cc8453c31e",
+        "actual": "bebbc24bdaf4c0451911a8a553f18c272b281c69cdaa3074fd9d66cc8453c31e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/4b3db0d0b947be71dd87928035507517abb73d5de94e7e932d4aa7535b6581e4.publication.xml",
+      "passed": true,
+      "detail": {
+        "expected": "4b3db0d0b947be71dd87928035507517abb73d5de94e7e932d4aa7535b6581e4",
+        "actual": "4b3db0d0b947be71dd87928035507517abb73d5de94e7e932d4aa7535b6581e4"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/identity-bindings-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+        "actual": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/identity-bindings-school.json.after",
+      "passed": true,
+      "detail": {
+        "expected": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+        "actual": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/identity-bindings-school.json.before",
+      "passed": true,
+      "detail": {
+        "expected": "5b98d694f2fab215d3a6137532e7bc950d53b5fcb0888006315edde37e52cde9",
+        "actual": "5b98d694f2fab215d3a6137532e7bc950d53b5fcb0888006315edde37e52cde9"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/pi-publication-lists.json",
+      "passed": true,
+      "detail": {
+        "expected": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+        "actual": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/pi-publication-lists.json.after",
+      "passed": true,
+      "detail": {
+        "expected": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+        "actual": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/pi-publication-lists.json.before",
+      "passed": true,
+      "detail": {
+        "expected": "aa03e8b05a5542d6a52e458a6175d93fdf91d59ddd92653fd0fbdf7ed3235dd2",
+        "actual": "aa03e8b05a5542d6a52e458a6175d93fdf91d59ddd92653fd0fbdf7ed3235dd2"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/faculty-periods.json",
+      "passed": true,
+      "detail": {
+        "expected": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+        "actual": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.after",
+      "passed": true,
+      "detail": {
+        "expected": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+        "actual": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.before",
+      "passed": true,
+      "detail": {
+        "expected": "a01d7ea63f7c7ecd3702e2530d4ea383edae64a29b30f693ed240d67fa79d947",
+        "actual": "a01d7ea63f7c7ecd3702e2530d4ea383edae64a29b30f693ed240d67fa79d947"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/census-overrides-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+        "actual": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/census-overrides-school.json.after",
+      "passed": true,
+      "detail": {
+        "expected": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+        "actual": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/census-overrides-school.json.before",
+      "passed": true,
+      "detail": {
+        "expected": "0dceddbf3a9466fba6c862833dd0bdabc68cf24204756e0f40a9fe49e018227e",
+        "actual": "0dceddbf3a9466fba6c862833dd0bdabc68cf24204756e0f40a9fe49e018227e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/publisher-publications.json",
+      "passed": true,
+      "detail": {
+        "expected": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+        "actual": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/publisher-publications.json.after",
+      "passed": true,
+      "detail": {
+        "expected": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+        "actual": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/identity-bindings-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+        "actual": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/identity-bindings-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a",
+        "actual": "12caefd08112b775e1a55c764beb253a502cb29de9d4d5e3491bc03ab1d5131a"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/pi-publication-lists.json",
+      "passed": true,
+      "detail": {
+        "expected": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+        "actual": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/pi-publication-lists.json",
+      "passed": true,
+      "detail": {
+        "expected": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27",
+        "actual": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/faculty-periods.json",
+      "passed": true,
+      "detail": {
+        "expected": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+        "actual": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/faculty-periods.json",
+      "passed": true,
+      "detail": {
+        "expected": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e",
+        "actual": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/census-overrides-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+        "actual": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/census-overrides-school.json",
+      "passed": true,
+      "detail": {
+        "expected": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198",
+        "actual": "6adb58d8d7086704e29f480ace3111f19133e627334893a7d14d723b0f83d198"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/publisher-publications.json",
+      "passed": true,
+      "detail": {
+        "expected": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+        "actual": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/publisher-publications.json",
+      "passed": true,
+      "detail": {
+        "expected": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959",
+        "actual": "e47639eab39144fac2c077153ce9cc2f2c5aa422e5de7a0df133808eea442959"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/post-snapshot-works.json",
+      "passed": true,
+      "detail": {
+        "expected": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0",
+        "actual": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/post-snapshot-works.json",
+      "passed": true,
+      "detail": {
+        "expected": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0",
+        "actual": "30d734305d26f808aa45687de30f4a8d167f36c0a2a8a37e9c8313ecb5cbacd0"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/lab-coverage-reasons.json",
+      "passed": true,
+      "detail": {
+        "expected": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8",
+        "actual": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/lab-coverage-reasons.json",
+      "passed": true,
+      "detail": {
+        "expected": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8",
+        "actual": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8"
+      }
+    },
+    {
+      "check": "17_distinct_positive_PIs",
+      "passed": true,
+      "detail": [
+        "卢俊国",
+        "吴奇",
+        "吴晓燕",
+        "吴龟灵",
+        "宋磊",
+        "徐异凌",
+        "朱茂然",
+        "柳宁",
+        "段苏峰",
+        "王更",
+        "郑毅",
+        "阎威武",
+        "陈立鹏",
+        "韩晓东",
+        "马伯文",
+        "高叶盛",
+        "黄秋"
+      ]
+    },
+    {
+      "check": "23_exact_PI_work_scopes",
+      "passed": true,
+      "detail": {
+        "distinct_work_ids": 22
+      }
+    },
+    {
+      "check": "one_Yan_publisher_record",
+      "passed": true,
+      "detail": [
+        {
+          "pi": "阎威武",
+          "id": "sjtu_finish23_yan_2020_actual_publisher",
+          "doi": "10.16383/j.aas.c180712"
+        }
+      ]
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e",
+        "actual": "c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e"
+      }
+    },
+    {
+      "check": "approved_exact_scope:韩晓东:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:韩晓东:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e",
+        "actual": "c35ce79d90eb3713678861c8efe3d33278010840b8339c10fb2eba437306114e"
+      }
+    },
+    {
+      "check": "approved_exact_scope:宋磊:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:宋磊:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/2146dbb1409519f9a8219686ed3fd801bed28e02fc3eb2689f73cf779269a841.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "2146dbb1409519f9a8219686ed3fd801bed28e02fc3eb2689f73cf779269a841",
+        "actual": "2146dbb1409519f9a8219686ed3fd801bed28e02fc3eb2689f73cf779269a841"
+      }
+    },
+    {
+      "check": "approved_exact_scope:宋磊:W4399806389",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:宋磊:W4399806389",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/cf76c5ea9a9211c65ecaaa1df3308918b895d5e7414ea550d4beba049f63ea7a.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "cf76c5ea9a9211c65ecaaa1df3308918b895d5e7414ea550d4beba049f63ea7a",
+        "actual": "cf76c5ea9a9211c65ecaaa1df3308918b895d5e7414ea550d4beba049f63ea7a"
+      }
+    },
+    {
+      "check": "approved_exact_scope:郑毅:W4391765509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:郑毅:W4391765509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/863475b0c190e0e4bba1d0dfe182bb39fadeff325419e79be27ba50b0ab9d632.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "863475b0c190e0e4bba1d0dfe182bb39fadeff325419e79be27ba50b0ab9d632",
+        "actual": "863475b0c190e0e4bba1d0dfe182bb39fadeff325419e79be27ba50b0ab9d632"
+      }
+    },
+    {
+      "check": "approved_exact_scope:朱茂然:W7214620897",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:朱茂然:W7214620897",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/59d0a5ed998fd026f7e631cb08b5b6e79e8a8ee125229a8d31e7751c4d75e207.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "59d0a5ed998fd026f7e631cb08b5b6e79e8a8ee125229a8d31e7751c4d75e207",
+        "actual": "59d0a5ed998fd026f7e631cb08b5b6e79e8a8ee125229a8d31e7751c4d75e207"
+      }
+    },
+    {
+      "check": "approved_exact_scope:陈立鹏:W7203908580",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:陈立鹏:W7203908580",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/991665ca20a1ce3fde777a49989eb3dd230857c362eda34226f13553b63299c2.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "991665ca20a1ce3fde777a49989eb3dd230857c362eda34226f13553b63299c2",
+        "actual": "991665ca20a1ce3fde777a49989eb3dd230857c362eda34226f13553b63299c2"
+      }
+    },
+    {
+      "check": "approved_exact_scope:黄秋:W3015278335",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:黄秋:W3015278335",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/2db561f14a47781b131b9d5befd9ac1085c612b15bcd279c26b1c9d9f3441b3a.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "2db561f14a47781b131b9d5befd9ac1085c612b15bcd279c26b1c9d9f3441b3a",
+        "actual": "2db561f14a47781b131b9d5befd9ac1085c612b15bcd279c26b1c9d9f3441b3a"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴晓燕:W4287148449",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴晓燕:W4287148449",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/26415c038d060b778dd853143a126e0e5afcf2925a7ca17ea3de906bcab7a183.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "26415c038d060b778dd853143a126e0e5afcf2925a7ca17ea3de906bcab7a183",
+        "actual": "26415c038d060b778dd853143a126e0e5afcf2925a7ca17ea3de906bcab7a183"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴龟灵:W4312901504",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴龟灵:W4312901504",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/80a2cef5216be8c587d772e571ecb13f732623de1c4dfc1825e0f9321cc631e5.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "80a2cef5216be8c587d772e571ecb13f732623de1c4dfc1825e0f9321cc631e5",
+        "actual": "80a2cef5216be8c587d772e571ecb13f732623de1c4dfc1825e0f9321cc631e5"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴龟灵:W4283220730",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴龟灵:W4283220730",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/4af1a01f6ba5919367d2025d932b7d5ced5777dd9f03c88248f187fc154563d4.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "4af1a01f6ba5919367d2025d932b7d5ced5777dd9f03c88248f187fc154563d4",
+        "actual": "4af1a01f6ba5919367d2025d932b7d5ced5777dd9f03c88248f187fc154563d4"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴龟灵:W4205491639",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴龟灵:W4205491639",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e46ec0c7443a5f6d30ab16bf983ccf90945525be443590fa85f6f196e535af8a.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "e46ec0c7443a5f6d30ab16bf983ccf90945525be443590fa85f6f196e535af8a",
+        "actual": "e46ec0c7443a5f6d30ab16bf983ccf90945525be443590fa85f6f196e535af8a"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴龟灵:W4225692567",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴龟灵:W4225692567",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c96889d1f3e2fc63ad949bf6b6cabc9ca8cd70952006f95cbb18f88331f59d6c.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "c96889d1f3e2fc63ad949bf6b6cabc9ca8cd70952006f95cbb18f88331f59d6c",
+        "actual": "c96889d1f3e2fc63ad949bf6b6cabc9ca8cd70952006f95cbb18f88331f59d6c"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴龟灵:W4221147624",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴龟灵:W4221147624",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-c/W7138293574.oa.json",
+      "passed": true,
+      "detail": {
+        "expected": "caa2fa14e7a5fb0e85c5e9cef92229f88673d0bc9432555b837ecc959287d7c9",
+        "actual": "caa2fa14e7a5fb0e85c5e9cef92229f88673d0bc9432555b837ecc959287d7c9"
+      }
+    },
+    {
+      "check": "approved_exact_scope:马伯文:W7138293574",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:马伯文:W7138293574",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/b2801d12caeb5b580a9a0270eb805a1659586d8d3562a1013c915d701bba0895.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "b2801d12caeb5b580a9a0270eb805a1659586d8d3562a1013c915d701bba0895",
+        "actual": "b2801d12caeb5b580a9a0270eb805a1659586d8d3562a1013c915d701bba0895"
+      }
+    },
+    {
+      "check": "approved_exact_scope:卢俊国:W2501248078",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:卢俊国:W2501248078",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/primary-plan/8cedc2f549293339295a0ea12c21f3791e3046d97dae81140c9be067c2e6ee5f.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "8cedc2f549293339295a0ea12c21f3791e3046d97dae81140c9be067c2e6ee5f",
+        "actual": "8cedc2f549293339295a0ea12c21f3791e3046d97dae81140c9be067c2e6ee5f"
+      }
+    },
+    {
+      "check": "approved_exact_scope:徐异凌:W7166502760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:徐异凌:W7166502760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/54b5be2d19e87d755fbc30e88ef3a38832f96abf3989e0e6dab2474b82f7b61e.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "54b5be2d19e87d755fbc30e88ef3a38832f96abf3989e0e6dab2474b82f7b61e",
+        "actual": "54b5be2d19e87d755fbc30e88ef3a38832f96abf3989e0e6dab2474b82f7b61e"
+      }
+    },
+    {
+      "check": "approved_exact_scope:吴奇:W7204075469",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:吴奇:W7204075469",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e06307238b2cfbb85f9accb48db69a4313494b71c421d04d1f406090ff880fee.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "e06307238b2cfbb85f9accb48db69a4313494b71c421d04d1f406090ff880fee",
+        "actual": "e06307238b2cfbb85f9accb48db69a4313494b71c421d04d1f406090ff880fee"
+      }
+    },
+    {
+      "check": "approved_exact_scope:段苏峰:W7214727135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:段苏峰:W7214727135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/373ddac32f18ac6bfddbeadfe5de023616af292c2bd1619061366dfb4e1a8627.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "373ddac32f18ac6bfddbeadfe5de023616af292c2bd1619061366dfb4e1a8627",
+        "actual": "373ddac32f18ac6bfddbeadfe5de023616af292c2bd1619061366dfb4e1a8627"
+      }
+    },
+    {
+      "check": "approved_exact_scope:段苏峰:W7117577276",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:段苏峰:W7117577276",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/e4496802c2f44c7af575039b028d8080c7f8a16439fd49dc944aaf04dda8bae9.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "e4496802c2f44c7af575039b028d8080c7f8a16439fd49dc944aaf04dda8bae9",
+        "actual": "e4496802c2f44c7af575039b028d8080c7f8a16439fd49dc944aaf04dda8bae9"
+      }
+    },
+    {
+      "check": "approved_exact_scope:高叶盛:W2808360001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:高叶盛:W2808360001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/897d172a47c40b7479bda5b77f4a625585186236eec7fa8ec10a265d03efb002.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "897d172a47c40b7479bda5b77f4a625585186236eec7fa8ec10a265d03efb002",
+        "actual": "897d172a47c40b7479bda5b77f4a625585186236eec7fa8ec10a265d03efb002"
+      }
+    },
+    {
+      "check": "approved_exact_scope:柳宁:W4403264114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:柳宁:W4403264114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/240b7ec6b142543a7affa58560a7ce3a36a36311b577a0dbccc1bb29b3f17938.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "240b7ec6b142543a7affa58560a7ce3a36a36311b577a0dbccc1bb29b3f17938",
+        "actual": "240b7ec6b142543a7affa58560a7ce3a36a36311b577a0dbccc1bb29b3f17938"
+      }
+    },
+    {
+      "check": "approved_exact_scope:王更:W4395093992",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:王更:W4395093992",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/d13ffe11e81bcb03176bcf89038bdab5a949c5bb5f08a94a1ff8d7c4d001845d.unmodified-work.json",
+      "passed": true,
+      "detail": {
+        "expected": "d13ffe11e81bcb03176bcf89038bdab5a949c5bb5f08a94a1ff8d7c4d001845d",
+        "actual": "d13ffe11e81bcb03176bcf89038bdab5a949c5bb5f08a94a1ff8d7c4d001845d"
+      }
+    },
+    {
+      "check": "approved_exact_scope:王更:W4398244080",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged_target_present:王更:W4398244080",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hard_negative_fields_unchanged:identity-bindings-school.json",
+      "passed": true,
+      "detail": {
+        "preserved_fields": 171
+      }
+    },
+    {
+      "check": "hard_negative_fields_unchanged:census-overrides-school.json",
+      "passed": true,
+      "detail": {
+        "preserved_fields": 9
+      }
+    },
+    {
+      "check": "ORCID_unchanged:连文昭",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:闵雄阔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴晓燕",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:吴晓燕",
+      "passed": true,
+      "detail": [
+        "Xiaoyan Wu"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:吴晓燕:A5100639323",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4287148449"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:吴晓燕:A5100639323",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4287148449"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:金耀辉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈游旻",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:俞 勇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨佳苗",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:贺光辉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:义理林",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李钟毓",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:应臣浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘佩林",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郑毅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:郑毅",
+      "passed": true,
+      "detail": [
+        "Yi Zheng",
+        "ZHENG Yi"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:郑毅:A5100717636",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4391765509"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:郑毅:A5100717636",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4391765509"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:徐胤",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱诗友",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵沛霖",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘方鑫",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘成良",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钟浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:姜雪",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈靖峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:沈备军",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙舒",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:魏星达",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何哲陟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴开杰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:明新国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李德伟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李建华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈卫东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张王优",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李 颉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王延峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:易 冉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邢朝平",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:余甘",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王嘉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:应忍冬",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王更",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:王更",
+      "passed": true,
+      "detail": [
+        "Geng Wang"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:王更:A5029083300",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4395093992"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:王更:A5101530796",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4398244080"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:王更:A5029083300",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4395093992"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:王更:A5101530796",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4398244080"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:黄林庆",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:舒汀",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:宋磊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:宋磊",
+      "passed": true,
+      "detail": [
+        "Lei Song"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:宋磊:A5002543242",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4399806389",
+        "https://openalex.org/W4410038293"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:宋磊:A5002543242",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4399806389",
+        "https://openalex.org/W4410038293"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:卢宏涛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:沈红斌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵 海",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:回 红",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙卫强",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:朱善迎",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郑冠杰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:穆 尧",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李彦玮",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:肖双九",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:林俐",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张媛媛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:林 夕",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:方涛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:白婷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张卫东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:归琳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴 旋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:马艺馨",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:金荣洪",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陶梅霞",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:马进",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱忱",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李 阳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:宋卓然",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:过敏意",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:金海明",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨根科",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:董益宏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李林森",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:胡卫生",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈震",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:管海兵",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:苏翼凯",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:谷国迎",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郁文贤",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:曹钦翔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张晗",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王琴",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:崔少波",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:马伯文",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:马伯文",
+      "passed": true,
+      "detail": [
+        "Bowen Ma"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:马伯文:A5129749338",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7138293574"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:马伯文:A5129749338",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7138293574"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:夏纫秋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈 谐",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张少霆",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙健华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴安邦",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蔡鸿明",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:朱茂然",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:朱茂然",
+      "passed": true,
+      "detail": [
+        "Maoran Zhu"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:朱茂然:A5153268584",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7214620897"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:朱茂然:A5153268584",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7214620897"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:丁烨",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘生钟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈秀真",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:韩 帅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:许齐敏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蔡盼盼",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:糜泽羽",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:顾磊磊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈玉泉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘若楠",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王琳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:罗欣剑",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈 榕",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:周林杰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张维夏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张立箎",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蒋剑飞",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:梁晓峣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王军锋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张执南",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张一鸣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:夏虞斌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张涛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:姚江超",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈思衡",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王士林",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵俊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钟志航",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:傅洛伊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴建华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:丁良辉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王遥",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:高晓沨",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:丁 宁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蒋祖华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李高磊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:乐心怡",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴超逸",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:黄 征",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:冯二虎",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:唐 灯",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:黄林鹏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:关新平",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:董笑菊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邬晶",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴小宝",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:胡宏盛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨理欣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:卢俊国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:卢俊国",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "scope_additions_exact:卢俊国:A5007452056",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ORCID_unchanged:杨学",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:夏斌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱久超",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:薛 质",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郑紫阳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孔令和",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:胡 畔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈昊鹏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何建平",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:任麒冰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:程远",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:顾力栩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:姚建国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张宇昊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:戚正伟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:武庆庆",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:熊刚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李 超",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:叶瑶瑶",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:胡洁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:殷翔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴越",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:肖太龙",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴明瑜",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨 旸",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:黄秋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:黄秋",
+      "passed": true,
+      "detail": [
+        "Qiu Huang"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:黄秋:A5073105215",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W3015278335"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:黄秋:A5073105215",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W3015278335"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:闫浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:朱怡飞",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:梁诗宇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:严骏驰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:金梦",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王倩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙锬锋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:温颖",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱彦旻",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张晓凡",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王 东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:顾尚定",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘鹏飞",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李冕",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈翌佳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何大治",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李成林",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张娅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王浩洋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何迪",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:景乃锋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:傅育熙",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴海军",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵涵",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王 烁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:许岩岩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杜冬冬",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱烨强",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邹君妮",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:林洲汉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:华志超",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈彩莲",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵健",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘冉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:贺可强",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:彭 博",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王 磊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王肇国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郑国焱",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:申丽萍",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:龙承念",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王皓",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:段苏峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:段苏峰",
+      "passed": true,
+      "detail": [
+        "Sufeng Duan"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:段苏峰:A5074561776",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7117577276",
+        "https://openalex.org/W7214727135"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:段苏峰:A5074561776",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7117577276",
+        "https://openalex.org/W7214727135"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:付庄",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:绳伟光",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:盛 斌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:裴凌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈立鹏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:陈立鹏",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "new_author_is_exact_scoped:陈立鹏:A5147715883",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7203908580"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:陈立鹏:A5147715883",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7203908580"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:刘卫文",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘哲",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何广强",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:魏红江",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:范 磊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈文",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何卫锋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:徐异凌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:徐异凌",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "scope_additions_exact:徐异凌:A5139619507",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ORCID_unchanged:宋涛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王易因",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郭为忠",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:牛 力",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张志鹏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:潘常春",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴亚东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨小康",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:黄鹏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:任明俊",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵波",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:戴文睿",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郭鑫斐",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:倪冰冰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘胜利",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:韩晓东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:韩晓东",
+      "passed": true,
+      "detail": [
+        "Xiaodong Han"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:韩晓东:A5103911053",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4410038293"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:韩晓东:A5103911053",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4410038293"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:林巍峣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:管云峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:许可",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李 伟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张拳石",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张增辉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:宋利",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:汪哲东",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陆梁军",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:董明凯",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘满华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:宫辰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:谢威",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张小嫚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:熊红凯",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈铭易",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邵晓巍",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:阎威武",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:阎威武",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ORCID_unchanged:王景川",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:阮娜",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙世轩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:符芳诚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:文飞",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:高叶盛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:高叶盛",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "scope_additions_exact:高叶盛:A5053820108",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W2808360001"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:袁肖赟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:甘小莺",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:白 石",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:谷朝臣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:臧斌宇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:戴文斌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:胡川",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:卢策吾",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:郭遥",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张希",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:娄炯",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:周晓",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:高安柱",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:肖帅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱炜慷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:叶通",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘伟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈新",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孟岩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:戴国浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:于文彬",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:林 云",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:熊振华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:黄晓霖",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王钰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李小勇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:何清波",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴奇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:吴奇",
+      "passed": true,
+      "detail": [
+        "Edmond Qi Wu"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:吴奇:A5147973890",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7204075469"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:吴奇:A5147973890",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W7204075469"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:刘松桦",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:丁显廷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:朱弘恣",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邹应天",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张驰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:薛栋梁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:高峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:金晶",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王贺升",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈晓军",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李少远",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨一博",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蒋兴浩",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张林峰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王涛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:汶川",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴龟灵",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:吴龟灵",
+      "passed": true,
+      "detail": [
+        "Guiling Wu"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:吴龟灵:A5024255536",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4205491639",
+        "https://openalex.org/W4221147624",
+        "https://openalex.org/W4225692567",
+        "https://openalex.org/W4283220730",
+        "https://openalex.org/W4312901504"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:吴龟灵:A5024255536",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4205491639",
+        "https://openalex.org/W4221147624",
+        "https://openalex.org/W4225692567",
+        "https://openalex.org/W4283220730",
+        "https://openalex.org/W4312901504"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:潘鹿鹿",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:田晓华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张文甲",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:相里元博",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李宋宋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘雨桐",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:宁超",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:贡亮",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李承璋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈贵海",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘彦",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:柳宁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "literal_aliases_only:柳宁",
+      "passed": true,
+      "detail": [
+        "Ning Liu"
+      ]
+    },
+    {
+      "check": "new_author_is_exact_scoped:柳宁:A5101526755",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4403264114"
+      ]
+    },
+    {
+      "check": "scope_additions_exact:柳宁:A5101526755",
+      "passed": true,
+      "detail": [
+        "https://openalex.org/W4403264114"
+      ]
+    },
+    {
+      "check": "ORCID_unchanged:钱晓华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:洪 义",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李沁雅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张谦",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:唐旻",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:武元新",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李生红",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:尹 强",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张重阳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨博",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:龙 环",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邹媛媛",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈明达",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:唐飞龙",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:熊国钧",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:赵旭",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:熊箭",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙士锋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:苏剑波",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:朱开元",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李贤伟",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:钱大宏",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘功申",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:毛志刚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王景成",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邹丹平",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:谢伟迪",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王 铮",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李柠",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:姜丽红",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙亚男",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:孙建奇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴 刚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:顾运",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李永露",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蔡云泽",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王德泉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:古金宇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:王辉",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:蒋力",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:袁 晨",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:杨杰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘锦阳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴梦玥",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邓倩妮",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈智勇",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:徐宁仪",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:向立瑶",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:洪佳楠",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:邵海滨",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:夏彬",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:柯晶",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:唐俊华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:陈露",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:张小云",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:曾贵华",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:刘思学",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:吴泳澎",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:柴新禹",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:纪幸辰",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:李健",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ORCID_unchanged:高 岳",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_held_PI_binding_unchanged:熊刚",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_held_PI_binding_unchanged:肖帅",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_held_PI_binding_unchanged:李承璋",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_held_PI_binding_unchanged:任庆生",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:韩晓东:faculty_period:2023-05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:宋磊:faculty_period:2021-08",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:宋磊:faculty_calendar_year:2025",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:阎威武:faculty_calendar_year:2020",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:郑毅:faculty_calendar_year:2024",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:黄秋:faculty_calendar_year:2020",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:吴晓燕:faculty_period:2021",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:吴龟灵:faculty_calendar_year:2022",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:吴龟灵:faculty_calendar_year:2023",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:王更:faculty_calendar_year:2024",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:高叶盛:faculty_calendar_year:2018",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "faculty_fact_within_approval:柳宁:faculty_calendar_year:2021",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:韩晓东:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:韩晓东:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:宋磊:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:宋磊:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:宋磊:W4399806389",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:宋磊:W4399806389",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:郑毅:W4391765509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:郑毅:W4391765509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:朱茂然:W7214620897",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:朱茂然:W7214620897",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:陈立鹏:W7203908580",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:陈立鹏:W7203908580",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:黄秋:W3015278335",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:黄秋:W3015278335",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴晓燕:W4287148449",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴晓燕:W4287148449",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴龟灵:W4312901504",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴龟灵:W4312901504",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴龟灵:W4283220730",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴龟灵:W4283220730",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴龟灵:W4205491639",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴龟灵:W4205491639",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴龟灵:W4225692567",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴龟灵:W4225692567",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴龟灵:W4221147624",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴龟灵:W4221147624",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:马伯文:W7138293574",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:马伯文:W7138293574",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:卢俊国:W2501248078",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:卢俊国:W2501248078",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:徐异凌:W7166502760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:徐异凌:W7166502760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:吴奇:W7204075469",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:吴奇:W7204075469",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:段苏峰:W7214727135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:段苏峰:W7214727135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:段苏峰:W7117577276",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:段苏峰:W7117577276",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:高叶盛:W2808360001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:高叶盛:W2808360001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:柳宁:W4403264114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:柳宁:W4403264114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:王更:W4395093992",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:王更:W4395093992",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_scope_not_original_hard_block:王更:W4398244080",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_provider_record_unchanged:王更:W4398244080",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/yan-publisher-proposal.json",
+      "passed": true,
+      "detail": {
+        "expected": "2dc3b025c83bc15f8a05c756960b10fe3dd16064b733c3aa91046a733f348657",
+        "actual": "2dc3b025c83bc15f8a05c756960b10fe3dd16064b733c3aa91046a733f348657"
+      }
+    },
+    {
+      "check": "Yan_publisher_all_source_fields_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "prior_faculty_periods_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "only_three_approved_new_periods",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_raw_store_is_real_copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:韩晓东:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:宋磊:W4410038293",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:宋磊:W4399806389",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:郑毅:W4391765509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:朱茂然:W7214620897",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:陈立鹏:W7203908580",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:黄秋:W3015278335",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴晓燕:W4287148449",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴龟灵:W4312901504",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴龟灵:W4283220730",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴龟灵:W4205491639",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴龟灵:W4225692567",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴龟灵:W4221147624",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:马伯文:W7138293574",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:卢俊国:W2501248078",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:徐异凌:W7166502760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:吴奇:W7204075469",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:段苏峰:W7214727135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:段苏峰:W7117577276",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:高叶盛:W2808360001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:柳宁:W4403264114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:王更:W4395093992",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "private_frozen_work_matches_exact_record:王更:W4398244080",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "frozen_work_change_scopes_match_plan",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "frozen_page_row:卢俊国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/review-2b3ee0b3a.json",
+      "passed": true,
+      "detail": {
+        "expected": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c",
+        "actual": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/frozen-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "f535241b6a7bf045db6324270cbc30d9b5da5257824f461e1785388f0cb32c31",
+        "actual": "f535241b6a7bf045db6324270cbc30d9b5da5257824f461e1785388f0cb32c31"
+      }
+    },
+    {
+      "check": "approved_physical_page1:卢俊国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65",
+        "actual": "3975a0c669ba559890004a5e88e26724e685a6031fd43f48ca65ae5aa8db1e65"
+      }
+    },
+    {
+      "check": "exact_page_text:卢俊国",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "frozen_page_row:徐异凌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/review-2b3ee0b3a.json",
+      "passed": true,
+      "detail": {
+        "expected": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c",
+        "actual": "777219da2f0a4f68bb5fab8f09d6ddb1d54bcedbdbe817d7667198b4877ad16c"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-root-page1/2b3ee0b3a/frozen-proposals.json",
+      "passed": true,
+      "detail": {
+        "expected": "f535241b6a7bf045db6324270cbc30d9b5da5257824f461e1785388f0cb32c31",
+        "actual": "f535241b6a7bf045db6324270cbc30d9b5da5257824f461e1785388f0cb32c31"
+      }
+    },
+    {
+      "check": "approved_physical_page1:徐异凌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-a/fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe",
+        "actual": "fe4a11d36ee526b6247efd406c920bf9731663fdf9706edc1d84f4b083560abe"
+      }
+    },
+    {
+      "check": "exact_page_text:徐异凌",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "frozen_page_row:柳宁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-liu-offset/review-liu-article-first-page-offset.json",
+      "passed": true,
+      "detail": {
+        "expected": "31089727f30356ccffe05e8fdc2c6758acdd91112543ba327357204837f87b84",
+        "actual": "31089727f30356ccffe05e8fdc2c6758acdd91112543ba327357204837f87b84"
+      }
+    },
+    {
+      "check": "Liu_honest_approved_offset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/tools/pi_fulltext_affiliation.py",
+      "passed": true,
+      "detail": {
+        "expected": "3def10bf65a840fc2c014ada3bedadd8e40b3a5cd2b9405f6171c1dac7f9445b",
+        "actual": "3def10bf65a840fc2c014ada3bedadd8e40b3a5cd2b9405f6171c1dac7f9445b"
+      }
+    },
+    {
+      "check": "retained_hash:/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b.pdf",
+      "passed": true,
+      "detail": {
+        "expected": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b",
+        "actual": "276060a8b081b8c73b41cf4ee5881fe022b0a32edbffa21fee7112c912de198b"
+      }
+    },
+    {
+      "check": "exact_page_text:柳宁",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "page_scope_exactly_Lu_Xu_Liu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source_fact_and_binding_counts",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Six unresolved labs and individual work holds remain subject to root native outputs; no completeness claim inferred from source availability.",
+    "Legacy no_identity observations retained where appropriate; new positive identity is exact-work scoped only. Existing Chen ORCID is unchanged, not newly granted.",
+    "Earlier Gao/Liu frozen broad hold entries are superseded only for exact separately approved delta works; they are not universal no-publications conclusions."
+  ]
+}
