@@ -118,5 +118,78 @@
    ],
    "reason": "Distinct lecturer/assistant-professor source cards and profiles; independently source-reviewed by review_census_middle before root integration."
   }
+ ],
+ "native_pi_merges": [
+  {
+   "canonical": "Ali Ghodsi",
+   "aliases": [
+    "Ali Ghodsi Boushehri"
+   ],
+   "reviewed_by": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-08",
+   "why": "One person: the 2016 CS faculty list links Ali Ghodsi Boushehri to the profile page cs.uwaterloo.ca/about/people/aghodsib, and that page names Ali Ghodsi.",
+   "gate_counts_once": true,
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+     "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+     "quote": "Ali Ghodsi Boushehri Associate Professor"
+    },
+    {
+     "url": "https://cs.uwaterloo.ca/about/people/aghodsib",
+     "sha256": "8aa4dd16a4be41fabdf23b3a02466dbbfe479feff88ac88c7c4483e0d78af66a",
+     "quote": "Ali Ghodsi Professor, Statistics and Actuarial Science"
+    }
+   ]
+  },
+  {
+   "canonical": "Michele Mosca",
+   "aliases": [
+    "Mike Mosca"
+   ],
+   "reviewed_by": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-08",
+   "why": "One person: the 2016 and 2017 CS lists link Mike Mosca to the profile page cs.uwaterloo.ca/about/people/mmosca, and its 2022 archived copy names Michele Mosca with the title the 2017 list prints for Mike Mosca.",
+   "gate_counts_once": true,
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160904234054id_/https://cs.uwaterloo.ca/about/people/faculty",
+     "sha256": "9a0791364e5a4c8fded6be3bf5cb6e7883ace9f37c42db9e728d068f1095c7c2",
+     "quote": "Mike Mosca Professor"
+    },
+    {
+     "url": "https://web.archive.org/web/20221003181828id_/https://cs.uwaterloo.ca/about/people/mmosca",
+     "sha256": "738cd756c915c2b90a21900150f0a8752b0561a50b367c2667fc4b524986e750",
+     "quote": "Michele Mosca Professor, Combinatorics and Optimization and Quantum Computing"
+    }
+   ]
+  },
+  {
+   "canonical": "Oussama Damen",
+   "aliases": [
+    "Mohamed Oussama Damen"
+   ],
+   "reviewed_by": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-08",
+   "why": "One person: the ECE profile page headed Oussama Damen starts its biography with Mohamed Oussama Damen; the 2016 ECE list prints the longer name.",
+   "gate_counts_once": true,
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160328072923id_/https://uwaterloo.ca/electrical-computer-engineering/people-profiles",
+     "sha256": "210555b7a32aaac6e71645a7a61ca66d5829e1aaf2ba326cdcc0636cd5e4922c",
+     "quote": "Mohamed Oussama Damen Associate Professor"
+    },
+    {
+     "url": "https://uwaterloo.ca/electrical-computer-engineering/profile/mdamen",
+     "sha256": "1e84274041c1e9e64cdda9bcd6966ce88f8c35a645b0f9daf1bfb6c36d920f0d",
+     "quote": "Oussama Damen Professor"
+    },
+    {
+     "url": "https://uwaterloo.ca/electrical-computer-engineering/profile/mdamen",
+     "sha256": "1e84274041c1e9e64cdda9bcd6966ce88f8c35a645b0f9daf1bfb6c36d920f0d",
+     "quote": "Mohamed Oussama Damen is a professor in the Department of Electrical and Computer Engineering (ECE) at the University of Waterloo"
+    }
+   ]
+  }
  ]
 }
