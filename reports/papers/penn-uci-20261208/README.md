@@ -27,3 +27,20 @@ The saved Irvine GitHub lab page linked a student ORCID inside the exact table c
 The stock automatic author proposals were inspected for raw names, publication years, ORCIDs and venues: [128 selected Penn proposals](own-decisions/upenn-auto-selection.json) and [200 selected Irvine proposals](own-decisions/uci-auto-selection.json). Application follows the stable first build and preserves every prior reviewed decision and identity hold. Two Irvine clusters are deferred: John L. Crawford has a dance/informatics faculty record while the proposed cluster contains only 2025 neurosurgery records; Jing Zhang retains the primary ORCID but the proposed cluster needs per-work review across sleep and computing venues. These deferrals are not claims of zero papers or exhausted research. Ambiguous and unmatched author candidates remain open.
 
 Independent source review is tracked as `PENN-UCI-IDENTITY-REVIEW-1208`. No source worker certifies this trial as independently audited or canonically promoted.
+
+## Validated first native trials
+
+| School | Lab–paper links | Unique papers | Labs with papers | Native schema violations | Original links retained |
+|---|---:|---:|---:|---:|---:|
+| Penn | 6,093 | 5,266 | 107/156 | 0 | 123/123 |
+| UC Irvine | 8,376 | 7,483 | 156/241 | 0 | 0/0 |
+
+Each schema checked six available native files. Five optional downstream files are absent. All original links were compared by exact DOI/OpenAlex/work identifiers including retained editions; no unexplained losses occurred. [Penn inventory](upenn-first-labs.csv) · [Irvine inventory](uci-first-labs.csv) · [Penn conservation](upenn-first-conservation.json) · [Irvine conservation](uci-first-conservation.json). These are provisional inventories, not independently audited canonical packages.
+
+Two further bibliography bindings are supported by prior positive ORCIDs, the official DBLP person records and their matching school homepage URLs: [Stephan/Steve Zdancewic at Penn](own-decisions/upenn-source-bibliography-binding.json) and [Sandra/Sandy Irani at Irvine](own-decisions/uci-source-bibliography-binding.json). Both full publication lists were already extracted. The complete production identity graph still passes without changing lab membership. No blocked school page was fetched; the DBLP source metadata was read independently. These additions feed the next native trial and are not counted in the first table.
+
+## Continuing recovery jobs
+
+Array index 0 is Penn and index 1 is Irvine. Extension `32783622` freezes the existing native frame, preserves all existing reviewed author decisions and holds, applies the hash-bound inspected automatic selections and rebuilds the native identities before gathering local author-snapshot works. Publication-page recovery `32783647` and exact DBLP gap recovery `32783648` follow it. Final native rebuild, schema, exact conservation and immutable review frames run in `32783652` after both recovery arrays finish, including bounded partial outcomes. Follow-up jobs are pinned to `f1296c772`.
+
+The cluster was fully allocated when the follow-up stages were queued; the scheduler could not forecast a free allocation in the dependent dry-run. The same 32 GiB/two-CPU configuration had already completed both collection trials. Jobs remain in the normal queue with explicit dependencies. Inspect `squeue`, `sacct`, `PIPELINE.json` and the actual stage logs before restarting anything; do not duplicate an active stage or treat job completion as independent source certification. Exact final counts remain pending those stages.
