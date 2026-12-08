@@ -42,6 +42,20 @@ try:
         receipt = dict(school=school, fetched_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
                        status='Source date facts only; grants no identity or paper admission', records=records, missing=missing)
         out.write_text(json.dumps(receipt, ensure_ascii=False, indent=1) + '\n')
+    # A work returned by a DOI singleton can be absent from default list queries.
+    # Ask its exact endpoint; never infer a creation date from its identifier.
+    for wid in need:
+        if wid in records:
+            continue
+        work, _headers = client.get('works/' + wid.rsplit('/', 1)[-1], tries=2)
+        if work and work.get('id') == wid:
+            raw = json.dumps(work, sort_keys=True, ensure_ascii=False).encode()
+            records.setdefault(wid, dict(url=wid.replace('https://openalex.org/', 'https://api.openalex.org/'),
+                                         sha256=hashlib.sha256(raw).hexdigest(), record=work))
+        receipt = dict(school=school, fetched_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                       status='Source date facts only; grants no identity or paper admission', records=records,
+                       missing=[value for value in coverage['unknown'] if value not in records])
+        out.write_text(json.dumps(receipt, ensure_ascii=False, indent=1) + '\n')
 except (oa_api.Spent, oa_api.OAError) as error:
     stopped = oa_api.redact(str(error))
 missing = [wid for wid in coverage['unknown'] if wid not in records]
