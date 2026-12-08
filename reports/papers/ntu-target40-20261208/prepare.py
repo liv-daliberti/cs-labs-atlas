@@ -132,7 +132,7 @@ prior = read(B / 'published-v75-config.json')
 parent_manifest = SITE / prior['inputManifest']
 assert sha(parent_manifest) == prior['inputManifestSha256']
 parent = parent_manifest.parent
-public = {n: read(parent / 'hierarchy/ntu' / n) for n in FILES if n != 'copies.json'}
+public = {n: read(parent / 'hierarchy/ntu' / n) for n in FILES if n != 'copies.json'}  # route-ok: immutable website flat export
 public['copies.json'] = read(parent / 'copies/ntu.json')
 assert sum(bool(p['counts']['labPapers']) for p in public['pis.json']) == 350
 assert len(public['lab_papers.jsonl.gz']) == 17197

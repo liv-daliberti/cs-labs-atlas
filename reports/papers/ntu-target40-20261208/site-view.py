@@ -57,7 +57,7 @@ if sys.argv[1] == 'project':
     reviewed = hierarchy / 'reviewed'
     reviewed.mkdir(exist_ok=True)
     for name in ['home-departments.json', 'zero-paper-review.json']:
-        shutil.copyfile(parent.parent / 'hierarchy' / name, reviewed / name)
+        shutil.copyfile(parent.parent / 'hierarchy' / name, reviewed / name)  # route-ok: shared files in immutable website export
     (V / 'tools').symlink_to(P.ROOT / 'worktrees/ntu-target40-1208/tools', target_is_directory=True)
     (V / 'schools').symlink_to(parent.parent / 'charters', target_is_directory=True)
     save(B / 'site-view-receipt.json', dict(parent=prior, view=str(V), missing_inventories=missing, canonical_writes=False))
