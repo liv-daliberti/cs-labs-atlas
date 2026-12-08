@@ -1,5 +1,20 @@
 # Penn and UC Irvine full lab bibliographies
 
+## Final bounded recovery checkpoint
+
+Both final native trials passed schema validation on six available files with zero violations, and original-link conservation has zero unexplained losses. Every integrated author ID and both source-backed DBLP spelling variants were verified in the actual final native PI records. All final native/source files are frozen with hashes under `scratch/penn-uci-papers-20261208/final-frames/`.
+
+| School | Baseline links | Final lab–paper links | Unique papers | Labs with papers | Full DBLP lab inventories |
+|---|---:|---:|---:|---:|---:|
+| Penn | 123 | 7,021 | 6,092 | 145/156 | 109 |
+| UC Irvine | 0 | 10,451 | 9,381 | 220/241 | 155 |
+
+[Final Penn per-lab inventory](upenn-final-labs.csv) · [summary](upenn-final-summary.json) · [schema](upenn-final-validation.json) · [conservation](upenn-final-conservation.json). [Final Irvine per-lab inventory](uci-final-labs.csv) · [summary](uci-final-summary.json) · [schema](uci-final-validation.json) · [conservation](uci-final-conservation.json).
+
+These are provisional bibliography inventories, not canonical research packages or complete lab bibliographies. Penn retains 2,537 unmatched DBLP candidates and Irvine 2,671; appointment, affiliation, publication type and identity review determine which are eligible school papers. Independent review `PENN-UCI-IDENTITY-REVIEW-1208` remains open. No new blanket `no_identity` or `no_papers` claims were added.
+
+The chronological checkpoints below retain the exact first measurements, failures and restarts. The author review ledger required a separate native integration step: `32783924` attached captured school-work evidence and source spelling aliases to the actual native override layer, preserving existing decisions and holds. The final rebuild was gated on that step as well as the completed publication-page and exact-DOI recovery arrays. Local author-snapshot coverage was limited: six of 196 Penn IDs supplied 878 works, and two of 237 Irvine IDs supplied 215 works. This was recorded as limited coverage rather than a complete author search. All bounded source stages completed; source suggestions were not promoted by job success or schema validation.
+
 The owner requested recovering as many eligible papers as possible for every lab, following the Nanjing/Waterloo checkpoint pushed to `dev` at `cfa20c58c` on December 8, 2026. The study window is 2016–2026. A lab with one paper is not considered complete.
 
 | Baseline | Lab records | Labs with papers | Lab–paper links |
