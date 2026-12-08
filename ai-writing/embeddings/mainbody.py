@@ -8,6 +8,7 @@ import re
 import unicodedata
 
 RECIPE = 'article-main-prose-token-weighted-cls-and-fixed4-v1'
+ADMISSION_VERSION = 'article-scope-v1'
 WINDOW_TOKENS = 510
 FIXED_WINDOWS = 4
 
@@ -39,6 +40,8 @@ def article_scope(raw, title, doi=''):
     first = '\n'.join(pages[:2])
     fingerprint = normal(title)
     identity = len(fingerprint) >= 20 and fingerprint[:80] in normal(first[:14000])
+    if 8 <= len(fingerprint) < 20:
+        identity = any(normal(line) == fingerprint for line in first[:8000].splitlines())
     doi = canonical_doi(doi)
     doi_head = doi and doi in first.lower()
     if not identity and not doi_head:

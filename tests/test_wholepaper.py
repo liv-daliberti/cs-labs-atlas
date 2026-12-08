@@ -104,8 +104,9 @@ def test_export_two_kinds_roundtrip_and_unavailable_rows(tmp_path):
     d.commit()
     d.close()
     d = W.connect(run / 'texts/texts-000.sqlite')
-    d.execute('create table texts(paper_id text,text_hash text,status text)')
-    d.execute('insert into texts values(?,?,?)', ('p1', 'body', 'ready'))
+    d.execute('create table texts(paper_id text,text_hash text,status text,flags text)')
+    d.execute('insert into texts values(?,?,?,?)', ('p1', 'body', 'ready', json.dumps(dict(
+        source_admission_version=W.M.ADMISSION_VERSION, article_scope={'admitted': True}))))
     d.commit()
     d.close()
     d = W.result_db(run / 'vectors/vectors-000.sqlite')
@@ -157,3 +158,13 @@ def test_new_abstract_after_worker_completion_is_scheduled(tmp_path):
     d.commit()
     d.close()
     assert W.pending_gpu_shards(run,4) == sorted({W.shard_of('new',4),W.shard_of('old',4)})
+
+
+def test_supplement_only_copy_is_not_full_paper_even_with_matching_title(tmp_path,monkeypatch):
+    path=tmp_path/'supplement.pdf';path.write_bytes(b'pdf')
+    title='Solar Modulation of Cosmic Nuclei over a Solar Cycle'
+    text=title+'\n- SUPPLEMENTAL MATERIAL -\nTables\n'+('1.0 2.0 3.0\n'*100)
+    monkeypatch.setattr(W.subprocess,'run',lambda *a,**kw:type('Result',(),{'returncode':0,'stdout':text.encode()})())
+    _,body,status,flags=W.extract_one(('p',str(path),'pdf',title))
+    assert not body and status=='supplement_only'
+    assert flags['source_admission_version']==W.M.ADMISSION_VERSION

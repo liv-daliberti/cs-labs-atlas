@@ -25,6 +25,7 @@ from pathlib import Path
 import numpy as np
 
 import ecommon as C
+import mainbody as M
 
 P = C.P
 MODEL = 'specter2_proximity'
@@ -271,7 +272,8 @@ def recover(a):
 
 def extract_one(job):
     """Extract every page and section. Never substitute a cached, truncated body."""
-    pid, path, kind, title = job
+    pid, path, kind, title, *extra = job
+    doi = extra[0] if extra else ''
     try:
         file = Path(path)
         before = file.stat()
@@ -281,12 +283,21 @@ def extract_one(job):
                 return pid, '', 'extraction_failed', {'returncode': proc.returncode}
             text = proc.stdout.decode('utf-8', 'replace')
             pages = text.count('\x0c')
+            text, article_scope = M.article_scope(text, title, doi)
+            if not article_scope['admitted']:
+                status = 'title_mismatch' if article_scope['status'] == 'title_or_doi_unverified' else article_scope['status']
+                return pid, '', status, dict(path=str(file), source_admission_version=M.ADMISSION_VERSION,
+                                             article_scope=article_scope)
             abstract = explicit_abstract(text)
         else:
             from lxml import etree
             parser = etree.XMLParser(resolve_entities=False, no_network=True, recover=True)
             root = etree.parse(str(file), parser)
+            articles = root.xpath("//*[local-name()='article']")
+            if len(articles) > 1 or root.getroot().get('article-type', '').lower() in {'supplementary-material', 'supplement'}:
+                return pid, '', 'non_article_or_multi_article_xml', dict(source_admission_version=M.ADMISSION_VERSION)
             text = ' '.join(root.getroot().itertext())
+            article_scope = dict(admitted=True, status='single_article_xml')
             abstract_nodes = root.xpath("//*[local-name()='abstract']")
             abstract = ' '.join(' '.join(n.itertext()) for n in abstract_nodes)
             abstract = ' '.join(abstract.split())
@@ -299,7 +310,8 @@ def extract_one(job):
         title_match = bool(normal(title)) and normal(title)[:40] in normal(text[:12000])
         text = ' '.join(text.replace('ﬁ', 'fi').replace('ﬂ', 'fl').split())
         flags = dict(path=str(file), bytes=before.st_size, mtime_ns=before.st_mtime_ns, pages=pages, title_found=title_match,
-                     abstract_text=abstract, includes_references=True, includes_appendices=True, page_cap=None, character_cap=None)
+                     abstract_text=abstract, includes_references=True, includes_appendices=True, page_cap=None, character_cap=None,
+                     source_admission_version=M.ADMISSION_VERSION, article_scope=article_scope)
         if not text or len(text.split()) < 10:
             return pid, '', 'no_extractable_text', flags
         if not title_match:
@@ -315,8 +327,9 @@ def extract(a):
     inputs = ro(a.run / 'inputs.sqlite')
     db = connect(a.run / 'texts' / f'texts-{a.shard:03d}.sqlite')
     db.execute('create table if not exists texts(paper_id text primary key,body blob,text_hash text,status text,flags text)')
-    done = {r[0] for r in db.execute('select paper_id from texts')}
-    jobs = [r for r in inputs.execute("select paper_id,copy_path,copy_kind,title from papers where copy_path!='' order by paper_id")
+    done = {pid for pid, flags in db.execute('select paper_id,flags from texts')
+            if json.loads(flags or '{}').get('source_admission_version') == M.ADMISSION_VERSION}
+    jobs = [r for r in inputs.execute("select paper_id,copy_path,copy_kind,title,doi from papers where copy_path!='' order by paper_id")
             if r[0] not in done and shard_of(r[0], a.of) == a.shard]
     inputs.close()
     t0 = time.time()
@@ -328,6 +341,7 @@ def extract(a):
                 yield from pool.map(extract_one, jobs[offset:offset + a.workers * 4], chunksize=1)
 
         for i, (pid, text, status, flags) in enumerate(results(), 1):
+            flags['source_admission_version'] = M.ADMISSION_VERSION
             db.execute('insert or replace into texts values(?,?,?,?,?)', (pid, zlib.compress(text.encode(), 3) if text else None,
                        digest(text) if text else '', status, dump(flags)))
             if i % 100 == 0:
@@ -342,7 +356,8 @@ def extract(a):
     db.close()
     if incomplete:
         raise SystemExit(75)
-    (a.run / 'texts' / f'complete-{a.shard:03d}.json').write_text(dump(counts))
+    (a.run / 'texts' / f'complete-{a.shard:03d}.json').write_text(dump(dict(
+        counts=counts, source_admission_version=M.ADMISSION_VERSION)))
     C.log(stage='extract_complete', shard=a.shard, counts=counts)
 
 
@@ -449,15 +464,23 @@ def export(a):
     statuses, body_hash = {}, {}
     for source in sorted((run / 'texts').glob('texts-*.sqlite')):
         with ro(source) as d:
-            for pid, h, status in d.execute('select paper_id,text_hash,status from texts'):
+            has_flags = 'flags' in {r[1] for r in d.execute('pragma table_info(texts)')}
+            query = 'select paper_id,text_hash,status,' + ('flags' if has_flags else "'{}'") + ' from texts'
+            for pid, h, status, flags in d.execute(query):
                 if pid in statuses:
                     raise RuntimeError(f'duplicate extraction ID: {pid}')
+                proof = json.loads(flags or '{}')
+                if status == 'ready' and (proof.get('source_admission_version') != M.ADMISSION_VERSION
+                        or not proof.get('article_scope', {}).get('admitted')):
+                    status = 'pending_source_admission_review'
                 statuses[pid], body_hash[pid] = status, h
     vectors, metadata = {}, []
     for source in sorted((run / 'vectors').glob('vectors-*.sqlite')):
         with ro(source) as d:
             metadata.append(dict(d.execute('select key,value from meta')))
             for pid, kind, h, v, chunks, tokens in d.execute('select * from vectors'):
+                if kind == 'whole_paper' and statuses.get(pid) != 'ready':
+                    continue  # retain the checkpoint; never export a held source
                 expected = ab_hash.get(pid) if kind == 'abstract' else body_hash.get(pid)
                 if h != expected:
                     raise RuntimeError(f'stale text hash: {pid}/{kind}')
@@ -592,6 +615,26 @@ def advance(a):
                                              '--output=' + str(a.run / 'logs/control-%j.out'), str(script), 'advance'], env=env, text=True).strip()
         (a.run / 'GPU_JOBS.json').write_text(dump(dict(gpu=gpu_job, controller=controller)))
         C.log(stage='gpu_submitted', gpu=gpu_job, controller=controller, shards=shards)
+
+    # Old extraction completion markers certify token coverage, not article
+    # admission. Rescreen them before any new full-document export.
+    unreviewed = []
+    for shard in range(a.of):
+        marker = a.run / 'texts' / f'complete-{shard:03d}.json'
+        if marker.exists() and json.loads(marker.read_text()).get('source_admission_version') != M.ADMISSION_VERSION:
+            unreviewed.append(shard)
+    if unreviewed:
+        env = dict(os.environ, WHOLE_PHASE='extract')
+        for shard in unreviewed:
+            (a.run / 'texts' / f'complete-{shard:03d}.json').unlink()
+        worker = subprocess.check_output(common + ['--job-name=specter2-whole-extract',
+            '--array=' + ','.join(map(str, unreviewed)) + '%' + str(a.of),
+            '--output=' + str(a.run / 'logs/source-admission-%A_%a.out'), str(script), 'extract'], env=env, text=True).strip()
+        controller = subprocess.check_output(common + ['--job-name=specter2-whole-control',
+            '--dependency=afterany:' + worker, '--output=' + str(a.run / 'logs/control-%j.out'),
+            str(script), 'advance'], env=env, text=True).strip()
+        C.log(stage='source_admission_submitted', worker=worker, controller=controller, shards=unreviewed)
+        return
 
     if present < a.of:
         active = subprocess.run(['squeue', '--noheader', '--name', 'specter2-whole-' + phase, '--format=%i'], capture_output=True, text=True, check=True).stdout.strip()
