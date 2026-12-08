@@ -3580,6 +3580,69 @@
         "receipt_sha256": "8b32a63b7ef5ce555c2ec43ffb260512ff5104b826ad50a1db2c241bad6aa687",
         "reviewer": "codex-ntu-rosters-1115"
       }
+    },
+    "papers": {
+      "code": "reviewed_bounded_retained_source_yield",
+      "why": "No qualifying work was verified for Marouane Kessentini in the retained 119037-work NTU cache and supported 2017/2018 faculty points. The complete retained PID90/382 catalogue has170records/165normalizedtitles/154DOIs, including28bibliographicitems in2017/2018. The one exact-name own-NTU cached work, Guest Editorial Special Issue on Search-Based Software Engineering (10.1109/tevc.2018.2832282), passes identity and2018facultytime but the native genre filter removes the editorial. The actual complete GVSU individual profile, all5recent2024/2025citationblocks andallliteral links were read; no CV link is present there, and the retained completeDBLPperson object has no homepageURLs. The actual ASE2017committee independently names him atNTU but supplies neither rank nor a researchpaper. This is only a bounded searched-source/retained-cache yield finding, not globalpublicationabsence, a person exclusion, an affiliation reassignment, or a continuousfacultyperiod; new primary qualifying work requires renewed review.",
+      "sources_checked": [
+        {
+          "url": "https://www.gvsu.edu/computing/deans-corner-42",
+          "sha256": "fff08448aaa4de37a2ae0ebf40b6115d010df28de8fc1463d383ba44b1b2680b",
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/fff08448aaa4de37a2ae0ebf40b6115d010df28de8fc1463d383ba44b1b2680b",
+          "quote": "Marouane Kessentini serves as Dean of the College of Computing at Grand Valley State University",
+          "result": "Completeactualindividualprofile/all5recent2024/2025citationblocks/allliteral links personallyread; publicresearchpositive, noCVlinkonthispage only, no widerCVabsenceclaim."
+        },
+        {
+          "url": "https://www.se.cs.uni-saarland.de/conferences/ASE/ase2017/program_committee.html",
+          "sha256": "3679f6580088dfcaddaf1caa3ba5d10a273b0d1295d17c6601686708ee4078fc",
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/3679f6580088dfcaddaf1caa3ba5d10a273b0d1295d17c6601686708ee4078fc",
+          "quote": "Marouane Kessentini ,\n      Nanyang Technological University,\n      Singapore",
+          "result": "ActualprimaryASE2017committee explicitlynamespersonandNTU. Identitycontextonly; norank/period/papergrant."
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/class20-preserved-dblp-persons.json.gz",
+          "sha256": "ae9bb84e7d994b6d4d86683ea21604f6104f385138d9dc9e2c99d84d5f127cb5",
+          "representation": "complete_parsed_retained_DBLP_person_object_in_hashed_corpus_not_original_XML",
+          "person": "https://dblp.org/pid/90/382",
+          "result": "All170retainedbibliographicrecords/165normalizedtitles/154DOIs examinedascatalogue;28items2017/18. Notallfulltextsread; no globalprovider/affiliationabsence conclusion."
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/six-zero-actual-cause-inventory.json",
+          "sha256": "84a5cd00512d7910b852977bed7911666d31658f4164e73b3b8088126bb5a0c9",
+          "representation": "preserved_actual_raw_cache_and_native_filter_diagnostic",
+          "result": "Exact119037cachedworkscope givesoneownNTU2018editorial; identity/timepositive butnativegenre filter drops it. Futurequalifyingwork remainsallowed."
+        }
+      ],
+      "native_diagnostic": {
+        "job": 32758813,
+        "commit": "4853cc6501d8c8564f3ae71871c68fbe215b3e87",
+        "funnel": {
+          "name_hits": 1,
+          "school_affiliated": 1,
+          "identity": 1,
+          "in_appointment": 1,
+          "dblpTitles": 165,
+          "dblpDois": 154,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        }
+      },
+      "source_scope": "Nonfiltering sourcechecked explanation of boundedretainedcache/year/genre yield only. Existingpersonidentity/PID/historicalfacultypositive/knownpublications staypositive. Allfuture normallyqualifyingpaper admissionsremainallowed andtakeprecedence. Notglobalpublicationabsence/sourceexhaustion/newperiod/classcompletion.",
+      "independent_review": {
+        "receipt": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-marouane-independent-20261207/independent-bounded-yield-verdict.json",
+        "sha256": "ef48e836247e7186fbbefd535de9a11ff1d109e0293571e452f096e1e7dd886d",
+        "reviewed_by": "codex-ucsd-review-20261206",
+        "reviewed_on": "2026-12-07",
+        "proposal": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/marouane-bounded-sources-checked-proposal-v3.json",
+        "proposal_sha256": "96cd1896df564ffedded4714056eabfcf9ec524cf3ce8e1669a6f1882e7be550",
+        "decision": "PASS_BOUNDED_NONFILTERING_RETAINED_PACKAGE_PAPERS_REASON_ONLY"
+      }
     }
   },
   "Chen Chun-Hsien": {
@@ -3752,6 +3815,175 @@
         "reviewer": "codex-sjtu-ntu-1115 / root independent of filler"
       },
       "independent_review_required": false
+    }
+  },
+  "Erkan Kayacan": {
+    "papers": {
+      "code": "reviewed_bounded_retained_cache_and_supported_year_gap",
+      "why": "No qualifying work was verified for Erkan Kayacan in the retained NTU cache under the supported 2026 faculty point. The actual owned publication page positively credits 42 journal/conference citations through2023; the retained selected DBLP person object has52 catalogue records through2023, including repeated editions. A full119037-work cache replay by all44 normalized title forms,32 literal catalogueDOIs and the exact full name finds five2016/2018/2019 works. The last native route accepts three own-school identities but rejects their dates outside the sole supported2026 point. Actual owned Team and Home pages were read: current Assistant Professor is positive, and the group moved to NTU inJanuary2025, but group relocation/grants are not an individual faculty interval or a new research citation. This bounded source/cache and supported-year gap does not establish global publication absence or nonfaculty status; new dated faculty or qualifying current-work evidence requires renewed review. The native own-school labels are not newly certified historical author-affiliation proofs: same-family Erdal and duplicated/mixed literal Erkan raw contexts remain unresolved, so a new faculty date alone would not settle those bylines.",
+      "sources_checked": [
+        {
+          "url": "https://sites.google.com/view/clearlab/team",
+          "sha256": "81124eaf1fa330d3179af43857a32e82d90a8c9bf079d6c41da6527dfbc3d0e7",
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/81124eaf1fa330d3179af43857a32e82d90a8c9bf079d6c41da6527dfbc3d0e7",
+          "quote": "Erkan Kayacan is currently an Assistant Professor in the School of Mechanical and Aerospace Engineering at Nanyang technological University .",
+          "result": "Entire actual named primary Team page read, positive current faculty/research identity. No CV or biography link on this page; this is not a wider CV absence claim or inferred hire date.",
+          "representation": "html_text"
+        },
+        {
+          "url": "https://sites.google.com/view/clearlab/publications",
+          "sha256": "909d18a6fbde82dad9f437c7acbc3bbdfee7c0fa4c9378c0bb40a8bd82a8f4cc",
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/909d18a6fbde82dad9f437c7acbc3bbdfee7c0fa4c9378c0bb40a8bd82a8f4cc",
+          "quote": "J26. Joseph Chai and Erkan Kayacan , \"Nonlinear Simulation and Performance Characterisation of an Adaptive Model Predictive Control Method for Booster Separation and Re-Entry\", Electronics, 2023, 12, 1488. PDF URL",
+          "result": "All 42 personally credited primary citation blocks read (J26–J1 and C16–C1), latest printed year2023. This page may be outdated; it is not worldwide publication absence. Forty titles have paired literal quote marks; two unclosed citation titles remain verbatim and are also represented by exact full catalogue titles.",
+          "representation": "html_text"
+        },
+        {
+          "url": "https://sites.google.com/view/clearlab/home",
+          "sha256": "fbe0d93e7157e7213e057b1c385714da3381e74ad3a66a8fdac763bcc110de5a",
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/source-bytes/fbe0d93e7157e7213e057b1c385714da3381e74ad3a66a8fdac763bcc110de5a",
+          "quote": "01/2025, the CLeAR research group relocated to Nanyang Technological University, Singapore, becoming part of the Robotics Research Centre (RRC) within the School of Mechanical and Aerospace Engineering.",
+          "result": "Entire actual Home page/news read. Positive group moveJanuary2025, March2025 grant and speaker news. These are not an individually dated regular faculty appointment or a new personally credited research paper.",
+          "representation": "html_text"
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/owned2-preserved-dblp-persons.json.gz",
+          "sha256": "f43ac8ef4d63fdfa08221248c29132bd2f48801df6acb922dc4c104f0a50239b",
+          "representation": "complete_parsed_retained_DBLP_person_object_not_original_XML",
+          "person": "https://dblp.org/pid/118/0740",
+          "result": "All52 retained catalogue title/full byline records examined as catalogue, including repeated preprint/journal editions. Latest catalogue year2023; no fulltext/date/edition identity inference. Existing selected person identity approval is reused unchanged."
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/erkan-bounded-source-cache-discovery.json",
+          "sha256": "7c809b0e2147ff3cc1841071db572f20bc60303661b56a48409005eadf869b5f",
+          "representation": "complete_retained_cache_title_DOI_full_name_search",
+          "result": "Completed pinned32759796 replay scans601pages/119037works using44normalized title forms/32literal catalogueDOIs and exactfull ErkanKayacan name. Exactly5 retained works,2016/2018/2019; full work objects/raw target authorships and source page hashes retained. No qualifying2026 candidate in this bounded retained scope."
+        }
+      ],
+      "native_diagnostic": {
+        "job": 32759335,
+        "commit": "b7abbaf98e5b34f05f39247c571865647b8b6858",
+        "actual_pi_funnel": {
+          "name_hits": 5,
+          "school_affiliated": 3,
+          "identity": 3,
+          "outside_appointment_2016": 1,
+          "outside_appointment_2018": 1,
+          "outside_appointment_2019": 1,
+          "dblpTitles": 39,
+          "dblpDois": 32,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "supported_years": [
+          2026
+        ],
+        "periods": []
+      },
+      "source_scope": "Nonfiltering coverage explanation only. Keep existing positive person/PID/faculty2026 point and public research; future ordinarily qualifying papers remain allowed and take precedence. Do not infer global absence, a faculty start/span, source exhaustion or genre/affiliation waiver. Explicit raw same-family/coauthor ambiguity is retained; no source byline has been corrected or certified by this reason.",
+      "independent_review_required": false,
+      "reviewed_by": "codex-ntu-three-source-review-20261207",
+      "reviewed_on": "2026-12-07",
+      "independent_review": {
+        "reviewer": "codex-ntu-three-source-review-20261207",
+        "reviewed_on": "2026-12-07",
+        "commit": "447929723",
+        "verdict": "PASS_BOUNDED_NONFILTERING_PAPERS_REASON_WITH_EXPLICIT_CONTEXT_QUALIFICATIONS",
+        "qualifications": [
+          "Accept V2 only with its final rawambiguity warning; cb84draft is superseded, not a standalone new historical-affiliation grant.",
+          "Current named-group context is a qualified source-ownership interpretation. No official→GoogleSite hyperlink or target contact match is claimed.",
+          "Keep prior person/PID and faculty2026point decisions unchanged; no new identifier/ORCID/date/period or publication grant, no Erdal role borrowing.",
+          "January2025grouprelocation, Marchgrant/speakernews, historical native funnel and cached author affiliations cannot become faculty dates or primary school-author proofs.",
+          "No global absence/no_papers/no_identity flag, filtering, paper deletion, fullweb/CV exhaustion,94distinctworks or94fulltexts assertion."
+        ]
+      }
+    }
+  },
+  "BAZHENOV Nikolay": {
+    "papers": {
+      "code": "new_hire_2025_or_later",
+      "why": "Recent arrival: the Mathematics faculty list names the person in 2026, and none of the eight archived copies of that list from 2018 to July 2025 does. The person's own DBLP record holds 64 titles, but no work we hold prints NTU as the person's affiliation, so none can be counted as an NTU paper.",
+      "sources_checked": [
+        {
+          "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+          "sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+          "quote": "BAZHENOV Nikolay Associate Professor",
+          "result": "named on the 2026 list"
+        },
+        {
+          "url": "https://web.archive.org/web/20250715135257id_/https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+          "result": "latest archived list before that: the name is not on it"
+        },
+        {
+          "url": "https://bazhenov.droppages.site",
+          "sha256": "5daf69d269f69937d173035488e142a2fb0712704862eeac79bbf506b2143b8c",
+          "quote": "Associate Professor Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University",
+          "result": "the person's own homepage confirms the post"
+        }
+      ],
+      "native_diagnostic": {
+        "job": 32774820,
+        "commit": "b05563885",
+        "funnel": {
+          "name_hits": 8,
+          "dblpTitles": 64,
+          "dblpDois": 65,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0
+        }
+      },
+      "source_scope": "Explains why the build has no NTU papers for this person yet. It does not say the person has no publications. If a later build finds papers, they take precedence.",
+      "reviewed_by": "claude-cohort-stage3-1204",
+      "reviewed_on": "2026-12-08"
+    }
+  },
+  "Polly KANG": {
+    "papers": {
+      "code": "new_hire_2025_or_later",
+      "why": "Recent arrival: the first dated faculty list that names the person is from November 2025; the archived lists from 2022 to May 2025 do not. The two selected publications on the person's own page are both from 2022, before the NTU post, and no NTU-affiliated work we hold carries this name.",
+      "sources_checked": [
+        {
+          "url": "https://web.archive.org/web/20251117073109id_/https://www.ntu.edu.sg/business/academic-divisions/lmo/our-faculty",
+          "sha256": "7cbf271d296c4e39172690df7cc665a4fe1dc13ca169597423c0aeb081865a2d",
+          "quote": "Polly KANG Assistant Professor",
+          "result": "first dated list that names the person"
+        },
+        {
+          "url": "https://web.archive.org/web/20250516083314id_/https://www.ntu.edu.sg/business/academic-divisions/lmo/our-faculty",
+          "result": "the name is not on it"
+        },
+        {
+          "url": "https://kangpolly.wixsite.com/mysite",
+          "sha256": "a5c47875a6cc53c5ce3253c443ca75059a2d718e9b84a4c78a1e826507b4771b",
+          "quote": "Polly is currently an Assistant Professor at Nanyang Technological University",
+          "result": "two selected publications, both 2022; three working papers"
+        }
+      ],
+      "native_diagnostic": {
+        "job": 32774820,
+        "commit": "b05563885",
+        "funnel": {
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0
+        }
+      },
+      "source_scope": "Explains why the build has no NTU papers for this person yet. It does not say the person has no publications. If a later build finds papers, they take precedence.",
+      "reviewed_by": "claude-cohort-stage3-1204",
+      "reviewed_on": "2026-12-08"
     }
   }
 }

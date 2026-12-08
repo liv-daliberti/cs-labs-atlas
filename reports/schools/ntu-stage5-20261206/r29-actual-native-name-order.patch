@@ -1,0 +1,25 @@
+--- a/tools/pihier/papers.py
++++ b/tools/pihier/papers.py
+@@ -677,7 +677,13 @@
+     flat = re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', text or ''))
+     ab = re.search(r'\babstract\b', flat[:6000], re.I)
+     head = flat[:ab.start()] if ab else flat[:2500]
++    forms = list(names or [])
+     for n in names or []:
++        for first, last in sorted(Name([n]).forms):
++            form = first + ' ' + last
++            if sorted(name_toks(form)) == sorted(name_toks(n)) and form not in forms:
++                forms.append(form)
++    for n in forms:
+         t = name_toks(n)
+         if len(t) < 2:
+             continue
+@@ -688,7 +694,7 @@
+             lines = []
+             if mk and mk.group(1).strip(' ,'):
+                 for sym in [x for x in re.split(r'[,\s]+', mk.group(1)) if x]:
+-                    lines += [ln.group(1) for ln in re.finditer(r'(?:^|\s)' + re.escape(sym) + r'\s?([^0-9\u2217*\u2020\u2021\u00a7\u00b6]{5,160})', tail[len(mk.group(0)):])]
++                    lines += [ln.group(1) for ln in re.finditer(r'(?:^|\s)' + re.escape(sym) + r'\s?((?:[^0-9\u2217*\u2020\u2021\u00a7\u00b6]|(?<=[A-Za-z])\*(?=[A-Za-z])){5,160})', tail[len(mk.group(0)):])]
+             else:
+                 lines = [re.split(r'[.;]\s', tail[:160])[0]]   # no marker: the affiliation follows the name directly, up to the end of the sentence
+             for ln in lines:

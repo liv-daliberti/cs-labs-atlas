@@ -137,7 +137,7 @@ code = "EEE"
 name = "School of Electrical and Electronic Engineering"
 url = "https://www.ntu.edu.sg/eee"
 listings = ["www.ntu.edu.sg/eee/about-us/our-people"]
-note = "live read 2026-11-10 (robots allowed; proves 2026 only; no Wayback history); individual computing relevance still required (owner scope rule: computing-related faculty in any unit)"
+note = "live read 2026-11-10 (robots allowed; proves 2026 only); dated lists for 2016-2025 come from the archived pages in hierarchy/ntu/reviewed/unit-history-sources.json (2026-12-07); individual computing relevance still required (owner scope rule: computing-related faculty in any unit)"
 
 [[affiliated_units]]
 code = "MAE"
@@ -483,7 +483,7 @@ purpose = "Root-authorized 2026-11-15 finite official ASE2023 scientist metadata
 host = "www.ntu.edu.sg"
 use = "live"
 probe = "https://www.ntu.edu.sg/"
-purpose = "Official/owned page of a reviewed NTU PI or the NTU faculty site: robots allowed (school_hosts 2026-11-10); live reads honour robots and stop at a challenge; Wayback is not used."
+purpose = "Official/owned page of a reviewed NTU PI or the NTU faculty site: robots allowed (school_hosts 2026-11-10); live reads honour robots and stop at a challenge; the yearly unit faculty lists are read from Wayback, the standard stage 1 route (docs/SCHOOL-PROCESS.md), as the accepted 2022-2026 unit listings already were (2026-12-07)."
 
 [[hosts]]
 host = "www.qcri.com"
@@ -545,3 +545,69 @@ host = "zjzac.github.io"
 use = "live"
 probe = "https://zjzac.github.io/"
 purpose = "Official/owned page of a reviewed NTU PI or the NTU faculty site: robots allowed (school_hosts 2026-11-10); live reads honour robots and stop at a challenge; Wayback is not used."
+
+[[hosts]]
+host = "www.eee.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.eee.ntu.edu.sg/aboutus/FacultyandStaff/Pages/Professor.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; archived robots.txt 2015-2018 leaves the lists open; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "spms.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://spms.ntu.edu.sg/MathematicalSciences/People/Pages/Faculty.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; no robots.txt served 200 in the 40 archived captures checked; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.spms.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.spms.ntu.edu.sg/mas/Home/Faculty.html"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; no robots.txt served 200 in the 40 archived captures checked; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www1.spms.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www1.spms.ntu.edu.sg/~physics/Home/Faculty.html"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; no robots.txt served 200 in the 40 archived captures checked; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.mse.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.mse.ntu.edu.sg/AboutUs/Organisation/Staff/Pages/FacultyStaff.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; archived robots.txt 2014 leaves the lists open; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.mae.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.mae.ntu.edu.sg/aboutus/FacultyandStaff/Faculty/Pages/A-H.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; archived robots.txt 2015 leaves the lists open; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.cee.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.cee.ntu.edu.sg/aboutus/FacultyDir/Pages/Faculty_Directory.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; no robots.txt served 200 in the archive; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.wkwsci.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.wkwsci.ntu.edu.sg/aboutus/OurPeople/Faculty/Pages/Home.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; archived robots.txt 2019 leaves the list open; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.nbs.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.nbs.ntu.edu.sg/Faculty_Research/Academic_Divisions/IT_%20Operations_Management/Pages/Home.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; the archived robots.txt leaves the list open; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.sss.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.sss.ntu.edu.sg/Programmes/psychology/facultystaff/Pages/Home.aspx"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; no robots.txt served 200 in the 40 archived captures checked; shared archive pacing (2026-12-07)."
+
+[[hosts]]
+host = "www.ase.ntu.edu.sg"
+use = "wayback-only"
+probe = "http://www.ase.ntu.edu.sg/people/faculty"
+purpose = "Retired NTU school site: yearly faculty lists named in hierarchy/ntu/reviewed/unit-history-sources.json only; the archived robots.txt leaves the list open; shared archive pacing (2026-12-07)."
