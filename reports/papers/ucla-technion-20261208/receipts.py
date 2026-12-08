@@ -76,6 +76,10 @@ def publish():
         packet['post_snapshot_gate']['full_receipt'] = dict(path=str(ROOT / f'{school}-post-snapshot-gate.json'), sha256=sha(ROOT / f'{school}-post-snapshot-gate.json'))
         packet['primary_source_coverage'] = read(ROOT / f'{school}-primary-source-coverage.json')
         assert packet['primary_source_coverage']['discovery']['complete']
+        audit_path = ROOT / ('technion-complete-pages-audit.log' if school == 'technion' else 'ucla-pages-audit.log')
+        packet['primary_source_audit'] = dict(
+            timing='Source audit before the final native frame; unresolved entries remain open, not negative findings',
+            summary=read(audit_path)[school], path=str(audit_path), sha256=sha(audit_path))
         dates_path = ROOT / f'{school}-recovery-date-validation.json'
         dates = read(dates_path)
         assert dates['status'] == 'pass' and not dates['unproven']

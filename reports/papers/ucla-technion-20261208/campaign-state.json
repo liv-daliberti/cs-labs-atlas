@@ -1,0 +1,876 @@
+{
+  "status": "Provisional private native inventories; no independent source certification or canonical promotion",
+  "predecessor_dev": "0a9d8aa59ec580420d74a1a012105a8541a54cdc",
+  "pipeline": {
+    "task": "UCLA-TECHNION-PAPERS-1208",
+    "session": "codex-ucla-technion-20261208",
+    "branch": "agent/ucla-technion-papers-1208",
+    "created_at": "2026-12-08T20:08:29.815238+00:00",
+    "predecessor_dev": "0a9d8aa59ec580420d74a1a012105a8541a54cdc",
+    "schools": [
+      "ucla",
+      "technion"
+    ],
+    "window": [
+      2016,
+      2026
+    ],
+    "jobs": [
+      {
+        "id": "32784534",
+        "array": [
+          0,
+          1
+        ],
+        "script": "collect.slurm",
+        "code": "e648ba0d708fe9ef4bff32a0d6c699abd8572459",
+        "purpose": "Saved homepage links, complete DBLP identifiers/persons/page ranges, production census preflight and author proposals only"
+      },
+      {
+        "id": "32784704",
+        "script": "discover.slurm",
+        "code": "712f0c7e29f292bb32ed2bf85d9c530d3f41a91e",
+        "dependency": "afterok:32784534",
+        "purpose": "Capture-only primary publication-page discovery"
+      },
+      {
+        "id": "32785063",
+        "script": "native.slurm",
+        "code": "517344530f52e8af0e8157d8d35a2488518c57fe",
+        "status": "failed before native paper build",
+        "failures": {
+          "ucla": "SQLite temporary sort disk full",
+          "technion": "Actual native uptake assertion: Joseph Keshet display label was not the underlying census override key"
+        },
+        "retained": "Original logs and application receipts retained. No paper frame or schema claimed."
+      },
+      {
+        "id": "32785075",
+        "script": "pages.slurm",
+        "status": "cancelled pending failed parent; no execution"
+      },
+      {
+        "id": "32785077",
+        "script": "recover.slurm",
+        "status": "cancelled pending failed parent; no execution"
+      },
+      {
+        "id": "32785088",
+        "script": "native.slurm",
+        "code": "dba44fe125f55359a961d2198fd8c7f572c50846",
+        "purpose": "Restart with replay-safe selected decisions, source censusName routing and TMPDIR=/dev/shm"
+      },
+      {
+        "id": "32785090",
+        "script": "pages.slurm",
+        "code": "dba44fe125f55359a961d2198fd8c7f572c50846",
+        "dependency": "afterok:32785088:32784704"
+      },
+      {
+        "id": "32785092",
+        "script": "recover.slurm",
+        "code": "dba44fe125f55359a961d2198fd8c7f572c50846",
+        "dependency": "afterok:32785088"
+      },
+      {
+        "id": "32785088",
+        "status": "failed both native input-stability guards",
+        "reason": "Capture-only prefetch still changes registered raw/native source inputs; all raw/reviewed source writers must stop during guarded native build.",
+        "unsealed_draft_counts": {
+          "ucla": 8243,
+          "technion": 4327
+        },
+        "retained": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/failed-32785088"
+      },
+      {
+        "id": "32784704",
+        "status": "cancelled after 17m47; captured records preserved",
+        "reason": "Stop mutable source input writes before native restart"
+      },
+      {
+        "id": "32785090",
+        "status": "cancelled pending; replaced with expanded-source page pass"
+      },
+      {
+        "id": "32785100",
+        "status": "cancelled pending; dependency update"
+      },
+      {
+        "id": "32785215",
+        "script": "pages.slurm",
+        "code": "fb9889d4b969b3d1d5687210af163ab03b615700",
+        "status": "cancelled pending failed native parent"
+      },
+      {
+        "id": "32785225",
+        "script": "finalize.slurm",
+        "code": "fb9889d4b969b3d1d5687210af163ab03b615700",
+        "status": "cancelled pending failed native parent"
+      },
+      {
+        "id": "32785092",
+        "status": "cancelled pending failed native parent"
+      },
+      {
+        "id": "32785436",
+        "script": "native.slurm",
+        "code": "fb9889d4b969b3d1d5687210af163ab03b615700",
+        "purpose": "Stable source inputs; replay verified selections, native build/check/audit/schema/conservation/freeze, then local snapshot author works"
+      },
+      {
+        "id": "32785462",
+        "script": "pages.slurm",
+        "code": "fb9889d4b969b3d1d5687210af163ab03b615700",
+        "dependency": "afterok:32785436",
+        "purpose": "Resume missing labs first, then revisit negative pages with full DBLP identities; recover and audit proposals"
+      },
+      {
+        "id": "32785464",
+        "script": "recover.slurm",
+        "code": "fb9889d4b969b3d1d5687210af163ab03b615700",
+        "dependency": "afterok:32785436",
+        "purpose": "Exact bibliography gap metadata/first-page recovery; retain bounded partial tries"
+      },
+      {
+        "id": "32785476",
+        "script": "finalize.slurm",
+        "code": "1dcb9ed056db795f15ab46e14a40abab5ba9de7d",
+        "dependency": "afterany:32785462:32785464",
+        "purpose": "Final stable native frame after both source writers stop; actual identity uptake/schema/conservation/freeze"
+      },
+      {
+        "id": "32785464",
+        "status": "cancelled pending: put full author works ahead of gap resolution"
+      },
+      {
+        "id": "32785476",
+        "status": "cancelled pending: dependency update"
+      },
+      {
+        "id": "32785621",
+        "script": "authorworks.slurm",
+        "code": "3704c1c7700b289cb3ad8979a591171042fd1cb7",
+        "dependency": "afterok:32785436",
+        "purpose": "Full selected-author bibliographies from OpenAlex; snapshot has zero Technion coverage; 6000 shared credit floor"
+      },
+      {
+        "id": "32785623",
+        "script": "recover.slurm",
+        "code": "3704c1c7700b289cb3ad8979a591171042fd1cb7",
+        "dependency": "afterany:32785621"
+      },
+      {
+        "id": "32785621",
+        "status": "cancelled pending: legacy live collector omits creation dates; require D-0073-preserving mode"
+      },
+      {
+        "id": "32785623",
+        "status": "cancelled pending dependency update"
+      },
+      {
+        "id": "32785628",
+        "status": "cancelled pending dependency update"
+      },
+      {
+        "id": "32785760",
+        "script": "authorworks.slurm",
+        "code": "32bb5765fe2305c75d262013adb6c80b23528e08",
+        "dependency": "afterok:32785436",
+        "purpose": "Safe full author bibliographies: original source JSON/hash separately cached; pre-cutoff inserts only; no existing native record replaced; newer/undated works held for review; 400 credits per school and shared floor6000"
+      },
+      {
+        "id": "32785763",
+        "script": "recover.slurm",
+        "code": "32bb5765fe2305c75d262013adb6c80b23528e08",
+        "dependency": "afterany:32785760"
+      },
+      {
+        "id": "32785766",
+        "script": "finalize.slurm",
+        "code": "32bb5765fe2305c75d262013adb6c80b23528e08",
+        "dependency": "afterany:32785462:32785763"
+      },
+      {
+        "id": "32785766",
+        "status": "cancelled pending: bind per-work source review and known newer-record gate"
+      },
+      {
+        "id": "32786005",
+        "script": "finalize.slurm",
+        "code": "8b6fdf4d6293aa1bfcb49312f00258e19c324f9b",
+        "dependency": "afterany:32785462:32785763",
+        "purpose": "Retain unreviewed newer recoveries as source proposals; build stable native inventories, actual identities, schemas, original conservation and immutable frames"
+      },
+      {
+        "id": "32786005",
+        "status": "cancelled pending: extend source spelling bibliography before native final"
+      },
+      {
+        "id": "32786154",
+        "script": "capture_names.slurm",
+        "code": "f3b0855043763ffdfed11981c49e7c91ed408771",
+        "status": "completed; official profile200, catalog shell200not treated as roster proof"
+      },
+      {
+        "id": "32786215",
+        "script": "extend_spelling.slurm",
+        "code": "88dfe883e6de74bd591fcea457f3f493909a936f",
+        "status": "completed;1new person501fullpubs, all1137prior people and keys retained"
+      },
+      {
+        "id": "32786225",
+        "script": "spelling_authorworks.slurm",
+        "code": "42d34d1d8ca83eeaff834fbbd0a6dbcd3d50beb6",
+        "dependency": "afterok:32786215",
+        "status": "complete12/12 querybatches including sourceORCID;2newcalls286newprecutoffcacheworks"
+      },
+      {
+        "id": "32786251",
+        "script": "finalize.slurm",
+        "code": "c6ed8a4bbec8e3e12b909c5704deae64bfd86175",
+        "dependency": "afterany:32785462:32785763:32786225",
+        "purpose": "Stable post-recovery native frame; Tech4803links/49originals retained; pending completion of all primary searches before its last frame"
+      },
+      {
+        "id": "32786495",
+        "script": "archive_technion.slurm",
+        "code": "ee6adf1eff2d607e232073a8ec65d12f9e87c140",
+        "dependency": "afterany:32786251"
+      },
+      {
+        "id": "32786505",
+        "script": "complete_technion_discovery.slurm",
+        "code": "ee6adf1eff2d607e232073a8ec65d12f9e87c140",
+        "dependency": "afterok:32786495",
+        "purpose": "61missingTechprimary searches in3disjoint name-hash shards; no source writer overlaps native"
+      },
+      {
+        "id": "32786521",
+        "script": "finish_technion_pages.slurm",
+        "code": "ee6adf1eff2d607e232073a8ec65d12f9e87c140",
+        "dependency": "afterok:32786505",
+        "status": "completed 15m28; all159 primary searches recorded; bounded publication resolver has no completion receipt",
+        "limitation": "Resolver last emitted openalex_doi before the 15-minute bound. Subsequent primary source audit retains533 unresolved entries; no negative paper conclusion or full resolution claimed."
+      },
+      {
+        "id": "32786525",
+        "script": "finalize.slurm",
+        "code": "b61f52581451cc3b165a3278882a87179453ad7c",
+        "status": "cancelled pending before execution; replace with creation-date assertion"
+      },
+      {
+        "id": "32786601",
+        "script": "recovery_dates.slurm",
+        "code": "eaab6d4d58823792d22b2b910a39f634c5bdce65",
+        "status": "completed both;65/68 UCLA and36/43 Technion missing creation dates resolved by batched list queries"
+      },
+      {
+        "id": "32786649",
+        "script": "recovery_dates.slurm",
+        "code": "5ebf889027c875d5e8aa2b47e63fe541e32de2bd",
+        "status": "completed both; exact singleton fallback resolved all111/111 missing date records; all before cutoff"
+      },
+      {
+        "id": "32786724",
+        "script": "finalize.slurm",
+        "array": [
+          1
+        ],
+        "code": "ae505e21ed307af42d497dd76861958e8918dc22",
+        "dependency": "afterok:32786521",
+        "purpose": "Stable Technion final native refresh after all source writers; creation-date assertion, actual identities, schema, original conservation and immutable final frame",
+        "status": "completed;4803links4475distinct151/159nonempty;135selectedIDs verified;6schemas0violations49originals retained24frozen files"
+      }
+    ],
+    "pending_stages": [],
+    "promotion": "Provisional private trials. Independent identity review and canonical promotion remain separate.",
+    "restart": "Inspect squeue/sacct and actual logs before restarting. Never duplicate an active stage. Preserve original positive identifiers, existing holds, captured source bodies and every failed or unjudged stage. Capturing raw pages is a source-input write: it MUST NOT overlap guarded native builds, even when no reviewed decisions are edited.",
+    "updated_at": "2026-12-08T22:37:09.239993+00:00",
+    "identity_source_corrections": [
+      "technion-meir-coreference-deferral.json",
+      "technion-source-bindings.json"
+    ],
+    "selected_auto": {
+      "ucla": {
+        "selected": 151,
+        "deferred": {
+          "Christopher J. Lee": "Stock match omits middle initial and is dominated by orthopaedic clinical venues; source identity/field check pending.",
+          "Yizhou Sun": "Proposed author cluster includes raw name Ying Nian Wu, a separate UCLA PI; mixed-cluster source review pending.",
+          "Yong Chen": "Common name and materials/biochemical venues require source identity/field check before this trial."
+        }
+      },
+      "technion": {
+        "selected": 135,
+        "deferred": {}
+      }
+    },
+    "first_native": {
+      "ucla": {
+        "school": "ucla",
+        "measured_at": "2026-12-08T20:50:27.332535+00:00",
+        "labs": 180,
+        "labs_with_papers": 165,
+        "lab_paper_links": 8243,
+        "unique_papers": 7559,
+        "labs_with_dblp": 130,
+        "labs_with_full_dblp": 130,
+        "known_gap_records": 3781,
+        "gap_reasons": {
+          "needs_affiliation_or_metadata_review": 1962,
+          "appointment_year_unresolved_or_outside": 1819
+        },
+        "next_steps": {
+          "check_primary_publication_list": 47,
+          "resolve_author_identity": 9,
+          "resolve_known_bibliography_gaps": 124
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/pis.json": "9be85515e0bfb63af4380570234d2660b5ce14d9d54156a1fbe4c9eb537b6fe1",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/lab_papers.jsonl.gz": "be37850479795d52484a37b4a8657a1ad47612c8e708245654aa31f101f4bfa8",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/raw/dblp-dump-persons-school.json.gz": "f7153f354b8766d39c7dff3ff7c44a83ed6c3d271f3efc32407db99c4ec231b4"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      },
+      "technion": {
+        "school": "technion",
+        "measured_at": "2026-12-08T20:47:08.666716+00:00",
+        "labs": 159,
+        "labs_with_papers": 150,
+        "lab_paper_links": 4327,
+        "unique_papers": 4033,
+        "labs_with_dblp": 133,
+        "labs_with_full_dblp": 133,
+        "known_gap_records": 3666,
+        "gap_reasons": {
+          "appointment_year_unresolved_or_outside": 2771,
+          "needs_affiliation_or_metadata_review": 895
+        },
+        "next_steps": {
+          "resolve_known_bibliography_gaps": 131,
+          "check_primary_publication_list": 24,
+          "resolve_author_identity": 4
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/pis.json": "dc92039887857cd15fc1432f5eac525b39d3c27510aede6f257396d87f3ee0fa",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/lab_papers.jsonl.gz": "3ecff116014dfcb428bea3bfd06ac97d9b37551d5bb3578abd279d6fb640d5bb",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/raw/dblp-dump-persons-school.json.gz": "823e34790a047d09708be6ac2c02e5e406995b2d5cf37e5caea35a1fcaf8997d"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      }
+    },
+    "author_works": {
+      "ucla": {
+        "school": "ucla",
+        "cutoff": "2026-10-14",
+        "author_ids": 267,
+        "batches": 11,
+        "completed_batches": 11,
+        "status": "complete",
+        "stopped": null,
+        "calls": 108,
+        "credits": 108,
+        "remaining": 8146,
+        "counts": {
+          "native_cache_added": 18263,
+          "existing_native_preserved": 1872,
+          "held_post_snapshot_review": 376
+        },
+        "native_works": 18897,
+        "source_cache": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/ucla-authorworks-source.sqlite"
+      },
+      "technion": {
+        "school": "technion",
+        "cutoff": "2026-10-14",
+        "author_ids": 172,
+        "batches": 7,
+        "completed_batches": 7,
+        "status": "complete",
+        "stopped": null,
+        "calls": 57,
+        "credits": 57,
+        "remaining": 8202,
+        "counts": {
+          "native_cache_added": 9652,
+          "held_post_snapshot_review": 251,
+          "existing_native_preserved": 889
+        },
+        "native_works": 9652,
+        "source_cache": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/technion-authorworks-source.sqlite"
+      }
+    },
+    "source_reference_updates": {
+      "ucla": {
+        "reviewed_pairs": 1,
+        "receipt": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/ucla-reference-update-review.json"
+      },
+      "technion": {
+        "reviewed_pairs": 14,
+        "receipt": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/technion-reference-update-review.json"
+      }
+    },
+    "submission_note": "Final Tech test-only dependency on already-completed32786649 rejected by Slurm; no job submitted from that failed test. Successful test-only and submission32786724 depend only on active32786521; completed creation-date receipts independently validated on disk.",
+    "primary_searches": {
+      "ucla": {
+        "school": "ucla",
+        "discovery": {
+          "complete": true,
+          "recorded": 180,
+          "expected": 180,
+          "missing": [],
+          "marker": true
+        },
+        "interpretation": "Every lab needs a recorded source search; access failures remain access gaps. Search completion is not publication-list or scientific source acceptance.",
+        "unaccepted_primary_proposals": {
+          "students": 4,
+          "papers": 0
+        },
+        "discovery_files": [
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/raw/labpage-audit-discovery.jsonl"
+        ]
+      },
+      "technion": {
+        "school": "technion",
+        "discovery": {
+          "complete": true,
+          "recorded": 159,
+          "expected": 159,
+          "missing": [],
+          "marker": true
+        },
+        "interpretation": "Every lab needs a recorded source search; access failures remain access gaps. Search completion is not publication-list or scientific source acceptance.",
+        "unaccepted_primary_proposals": {
+          "students": 47,
+          "papers": 0
+        },
+        "discovery_files": [
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/raw/labpage-audit-discovery.jsonl"
+        ]
+      }
+    },
+    "recovery_creation_dates": {
+      "ucla": {
+        "status": "pass",
+        "before_cutoff_rows": 170,
+        "reviewed_newer_rows": 1,
+        "unproven": [],
+        "receipt": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/ucla-recovery-date-validation.json",
+          "sha256": "b0a8c3bf02e1a6354074fd93cec78e4020a91ee0bf2b4f1f5460cae3bc06c786"
+        }
+      },
+      "technion": {
+        "status": "pass",
+        "before_cutoff_rows": 167,
+        "reviewed_newer_rows": 6,
+        "unproven": [],
+        "receipt": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/technion-recovery-date-validation.json",
+          "sha256": "3f7ccf46c0b3c507746025866fc209e13c5ccb44f71dae548726ccb711f9b398"
+        }
+      }
+    },
+    "observed_job_results": [
+      {
+        "job": "32784534_0",
+        "state": "COMPLETED",
+        "elapsed": "00:17:45",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32784534_1",
+        "state": "COMPLETED",
+        "elapsed": "00:16:01",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32784704_0",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:17:47",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32784704_1",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:17:47",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785063_0",
+        "state": "FAILED",
+        "elapsed": "00:00:19",
+        "exit_code": "1:0"
+      },
+      {
+        "job": "32785063_1",
+        "state": "FAILED",
+        "elapsed": "00:00:52",
+        "exit_code": "1:0"
+      },
+      {
+        "job": "32785075_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785077_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785088_0",
+        "state": "FAILED",
+        "elapsed": "00:08:04",
+        "exit_code": "1:0"
+      },
+      {
+        "job": "32785088_1",
+        "state": "FAILED",
+        "elapsed": "00:06:18",
+        "exit_code": "1:0"
+      },
+      {
+        "job": "32785090_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785092_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785100_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785215_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785225_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785436_0",
+        "state": "COMPLETED",
+        "elapsed": "00:10:16",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785436_1",
+        "state": "COMPLETED",
+        "elapsed": "00:05:07",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785462_0",
+        "state": "COMPLETED",
+        "elapsed": "00:45:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785462_1",
+        "state": "COMPLETED",
+        "elapsed": "00:50:21",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785464_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785476_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785621_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785623_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785628_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785760_0",
+        "state": "COMPLETED",
+        "elapsed": "00:04:09",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785760_1",
+        "state": "COMPLETED",
+        "elapsed": "00:02:02",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785763_0",
+        "state": "COMPLETED",
+        "elapsed": "00:35:47",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785763_1",
+        "state": "COMPLETED",
+        "elapsed": "00:14:43",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32785766_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786005_[0-1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786154",
+        "state": "COMPLETED",
+        "elapsed": "00:00:19",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786215",
+        "state": "COMPLETED",
+        "elapsed": "00:07:17",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786225",
+        "state": "COMPLETED",
+        "elapsed": "00:00:33",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786251_0",
+        "state": "COMPLETED",
+        "elapsed": "00:14:34",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786251_1",
+        "state": "COMPLETED",
+        "elapsed": "00:07:26",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786495",
+        "state": "COMPLETED",
+        "elapsed": "00:00:08",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786505_0",
+        "state": "COMPLETED",
+        "elapsed": "00:05:20",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786505_1",
+        "state": "COMPLETED",
+        "elapsed": "00:12:41",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786505_2",
+        "state": "COMPLETED",
+        "elapsed": "00:05:47",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786521",
+        "state": "COMPLETED",
+        "elapsed": "00:15:28",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786525_[1]",
+        "state": "CANCELLED by 363432",
+        "elapsed": "00:00:00",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786601_0",
+        "state": "COMPLETED",
+        "elapsed": "00:00:12",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786601_1",
+        "state": "COMPLETED",
+        "elapsed": "00:00:11",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786649_0",
+        "state": "COMPLETED",
+        "elapsed": "00:00:13",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786649_1",
+        "state": "COMPLETED",
+        "elapsed": "00:00:15",
+        "exit_code": "0:0"
+      },
+      {
+        "job": "32786724_1",
+        "state": "COMPLETED",
+        "elapsed": "00:07:48",
+        "exit_code": "0:0"
+      }
+    ],
+    "final_native": {
+      "ucla": {
+        "school": "ucla",
+        "measured_at": "2026-12-08T21:58:09.593381+00:00",
+        "labs": 180,
+        "labs_with_papers": 166,
+        "lab_paper_links": 9446,
+        "unique_papers": 8642,
+        "labs_with_dblp": 131,
+        "labs_with_full_dblp": 131,
+        "known_gap_records": 3270,
+        "gap_reasons": {
+          "needs_affiliation_or_metadata_review": 1411,
+          "appointment_year_unresolved_or_outside": 1859
+        },
+        "next_steps": {
+          "check_primary_publication_list": 55,
+          "resolve_author_identity": 8,
+          "resolve_known_bibliography_gaps": 117
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/pis.json": "32990e2f774c74b88b3cbe990e1661af6cd1f0951335202efb3aed9681440b76",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/lab_papers.jsonl.gz": "650df0cdd1ccc3bb6283cf673c5832a00610dafae6ff148fd547f0e531a8ab2d",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/raw/dblp-dump-persons-school.json.gz": "8d7b285693a179fb2d74e49fa309287b3cef2594716944662e3b52a19a0811b3"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      },
+      "technion": {
+        "school": "technion",
+        "measured_at": "2026-12-08T22:35:40.313208+00:00",
+        "labs": 159,
+        "labs_with_papers": 151,
+        "lab_paper_links": 4803,
+        "unique_papers": 4475,
+        "labs_with_dblp": 133,
+        "labs_with_full_dblp": 133,
+        "known_gap_records": 3349,
+        "gap_reasons": {
+          "appointment_year_unresolved_or_outside": 2766,
+          "needs_affiliation_or_metadata_review": 583
+        },
+        "next_steps": {
+          "resolve_known_bibliography_gaps": 128,
+          "check_primary_publication_list": 27,
+          "resolve_author_identity": 4
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/pis.json": "9515ea046df49698bad81f14024e7527d3736b863fc0b0c227a8efbe0bb587d1",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/lab_papers.jsonl.gz": "4c29b8c03ff2eb82f4d7243b29e3b9b512d0d89897d477f3df9f827cd57cc275",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/raw/dblp-dump-persons-school.json.gz": "823e34790a047d09708be6ac2c02e5e406995b2d5cf37e5caea35a1fcaf8997d"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      }
+    },
+    "collection_status": "Recovery pass finished with documented open source gaps; no scientific completeness or canonical promotion claimed",
+    "landing_validation": "Full repository test, lint and charter gate must pass before local main landing; result recorded separately in coordination log"
+  },
+  "schools": {
+    "ucla": {
+      "summary": {
+        "school": "ucla",
+        "measured_at": "2026-12-08T21:58:09.593381+00:00",
+        "labs": 180,
+        "labs_with_papers": 166,
+        "lab_paper_links": 9446,
+        "unique_papers": 8642,
+        "labs_with_dblp": 131,
+        "labs_with_full_dblp": 131,
+        "known_gap_records": 3270,
+        "gap_reasons": {
+          "needs_affiliation_or_metadata_review": 1411,
+          "appointment_year_unresolved_or_outside": 1859
+        },
+        "next_steps": {
+          "check_primary_publication_list": 55,
+          "resolve_author_identity": 8,
+          "resolve_known_bibliography_gaps": 117
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/pis.json": "32990e2f774c74b88b3cbe990e1661af6cd1f0951335202efb3aed9681440b76",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/derived/lab_papers.jsonl.gz": "650df0cdd1ccc3bb6283cf673c5832a00610dafae6ff148fd547f0e531a8ab2d",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-ucla/school-data/ucla/raw/dblp-dump-persons-school.json.gz": "8d7b285693a179fb2d74e49fa309287b3cef2594716944662e3b52a19a0811b3"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      },
+      "frozen_manifest": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/final-frames/ucla/MANIFEST.json",
+        "sha256": "1a2683f32e80620bb06f021786cacc9572ee048173b524e3282d558efd057d5b"
+      },
+      "original_links_retained": 21
+    },
+    "technion": {
+      "summary": {
+        "school": "technion",
+        "measured_at": "2026-12-08T22:35:40.313208+00:00",
+        "labs": 159,
+        "labs_with_papers": 151,
+        "lab_paper_links": 4803,
+        "unique_papers": 4475,
+        "labs_with_dblp": 133,
+        "labs_with_full_dblp": 133,
+        "known_gap_records": 3349,
+        "gap_reasons": {
+          "appointment_year_unresolved_or_outside": 2766,
+          "needs_affiliation_or_metadata_review": 583
+        },
+        "next_steps": {
+          "resolve_known_bibliography_gaps": 128,
+          "check_primary_publication_list": 27,
+          "resolve_author_identity": 4
+        },
+        "source_sha256": {
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/pis.json": "9515ea046df49698bad81f14024e7527d3736b863fc0b0c227a8efbe0bb587d1",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/derived/lab_papers.jsonl.gz": "4c29b8c03ff2eb82f4d7243b29e3b9b512d0d89897d477f3df9f827cd57cc275",
+          "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/private-technion/school-data/technion/raw/dblp-dump-persons-school.json.gz": "823e34790a047d09708be6ac2c02e5e406995b2d5cf37e5caea35a1fcaf8997d"
+        },
+        "interpretation": "DBLP gaps are candidates, not automatically school papers. No lab is certified complete. Appointment gaps are not evidence that a paper belongs to another school."
+      },
+      "frozen_manifest": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/final-frames/technion/MANIFEST.json",
+        "sha256": "d9206fc266b8fe11a2281523749d4e807359ca66094ce66aaa319b5650d87470"
+      },
+      "original_links_retained": 49
+    }
+  },
+  "independent_review_task": "UCLA-TECHNION-IDENTITY-REVIEW-1208"
+}
