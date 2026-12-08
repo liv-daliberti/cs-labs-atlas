@@ -1,0 +1,108 @@
+{
+  "status": "independent_existing_period_provenance_review",
+  "decision": "approve_source_supported_unchanged_existing_interval",
+  "reviewer": "codex-sjtu-finish-b-1207",
+  "reviewed_at_utc": "2026-12-08T04:24:12.078624+00:00",
+  "pi": "段苏峰",
+  "period_id": "sjtu_next50_1207_a19bb6ee917616c1",
+  "period_object_sha256": "5704450ef599faa1ea58a36ad9bfdef07edb1342c68f74b761a4aa8d7751c50b",
+  "period_object_hash_serialization": "UTF-8 json.dumps(period, ensure_ascii=False, sort_keys=True, separators=(comma,colon)); no trailing newline",
+  "period_object": {
+    "id": "sjtu_next50_1207_a19bb6ee917616c1",
+    "name": "段苏峰",
+    "school": "sjtu",
+    "personId": null,
+    "unitIds": [],
+    "facultyStart": "2023-12",
+    "facultyEnd": null,
+    "facultyLastConfirmed": "2026-11-21",
+    "ongoingAsOf": "2026-11-21",
+    "labStart": null,
+    "labEnd": null,
+    "datePrecision": "month",
+    "endDatePrecision": "day",
+    "facultyPeriodStatus": "supported_interval",
+    "labPeriodStatus": "unresolved",
+    "boundaryYearUncertain": true,
+    "evidence": [
+      {
+        "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/duansufeng.html",
+        "sha256": "cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c",
+        "raw_path": "/n/fs/resemble/homogenizing-science/reports/papers/sjtu-next50-20261207/provenance/originals/cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c.raw",
+        "original_source_file": "/n/fs/resemble/homogenizing-science/reports/papers/sjtu-next50-20261207/provenance/originals/cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c.raw",
+        "quote": "2023.12 至今， 上海交通大学，助理研究员、硕导",
+        "kind": "literal_source_faculty_role_and_dates",
+        "literal_role": "助理研究员"
+      }
+    ],
+    "reviewed_by": "codex-root-source-replay-1207",
+    "reviewed_on": "2026-12-07",
+    "review_note": "Literal dated faculty role. Research-faculty titles retain their source wording; no postdoc or bare join date is promoted."
+  },
+  "unchanged_object_locations": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.before",
+      "file_sha256": "a01d7ea63f7c7ecd3702e2530d4ea383edae64a29b30f693ed240d67fa79d947"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/materialization/faculty-periods.json.after",
+      "file_sha256": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/sjtu-finish-1207/hierarchy/sjtu/reviewed/faculty-periods.json",
+      "file_sha256": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/overlay/hierarchy/sjtu/reviewed/faculty-periods.json",
+      "file_sha256": "727089b5bbff605b2497ca4e6746f485908d33167b295459082bb2af2d1d902e"
+    }
+  ],
+  "source": {
+    "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/duansufeng.html",
+    "path": "/n/fs/resemble/homogenizing-science/reports/papers/sjtu-next50-20261207/provenance/originals/cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c.raw",
+    "sha256": "cf699f85432bd5fa9eebd329fb845f986d742f35338eb418f34a2ab5f809465c",
+    "format": "original_HTTP_HTML_bytes",
+    "page_title": "段苏峰-上海交通大学计算机学院（网络空间安全学院、密码学院）",
+    "verified_literal_quote": "2023.12 至今， 上海交通大学，助理研究员、硕导",
+    "physical_identity_context": "段苏峰，上海交通大学计算机学院（网络空间安全学院、密码学院）助理研究员、硕士生导师。",
+    "individual_profile_heading": "段苏峰 助理研究员",
+    "individual_email_literal": "1140339019dsf@sjtu.edu.cn",
+    "source_observed_at": "2026-11-21T15:27:07",
+    "observation_timezone": "Not specified by retained original receipt; not relabelled UTC.",
+    "source_asof_date": "2026-11-21",
+    "receipt": {
+      "path": "/n/fs/resemble/homogenizing-science/reports/papers/sjtu-next50-20261207/provenance/originals/e8ad87c9f95eba42a7ed4bcee0b36ce0b3c2880dba9af18e3b38e5bb5f0e8c83.source-proposals.json",
+      "sha256": "e8ad87c9f95eba42a7ed4bcee0b36ce0b3c2880dba9af18e3b38e5bb5f0e8c83",
+      "pointer": "cases[pi=段苏峰].sources[sha256=cf699f...].observed_at"
+    }
+  },
+  "identity_decision": "The original is the official individual CS faculty profile: its title, teacher-directory breadcrumb, individual name heading, unique school email and personal biography name段苏峰. The work-history line is inside this same individual profile, not a departmental membership list or an unnamed fragment. No new bibliographic alias or identifier follows from this review.",
+  "role_decision": "Explicit助理研究员、硕导 in dated工作履历 is a named research faculty appointment. No Professor conversion, postdoc inference, general employer membership inference or generic doctoral degree is used.",
+  "time_decision": {
+    "facultyStart": "2023-12",
+    "start_precision": "month",
+    "facultyEnd": null,
+    "facultyLastConfirmed": "2026-11-21",
+    "ongoingAsOf": "2026-11-21",
+    "basis": "Literal2023.12至今 plus retained actual2026-11-21 observation. Current review date does not extend source asof. Boundary-year uncertainty retained.",
+    "no_earlier_period_inferred": true
+  },
+  "paper_scope_preserved": {
+    "no_new_paper_admission_approval": true,
+    "additional_approved_work_ids": [],
+    "extra_2025_work_approved": false,
+    "existing_two_2026_exact_work_scopes_unchanged": [
+      "https://openalex.org/W7214727135",
+      "https://openalex.org/W7117577276"
+    ],
+    "prior_independent_review": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+      "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489"
+    },
+    "limitation": "The interval provenance is reviewed explicitly for PI-record reconciliation only. Prior NOT-approved2025work scope remains in force; period support alone does not approve any additional paper."
+  },
+  "canonical_edits": false,
+  "source_fetches": false,
+  "new_source_dates_aliases_ORCID": false,
+  "native_admission": "Not assessed by this review; root owns native32774937 validation and promotion guard."
+}

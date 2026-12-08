@@ -9,26 +9,51 @@
    ]
   },
   "papers": {
-   "code": "reviewed_appointment_limited_yield",
-   "why": "白 石: no paper is admitted in the current native build: verifiedWorks0, labPapers0; owned DBLP bibliography has 31 matched titles. Only the official2026faculty listing/profile is evidenced; there is no proven earlier appointment. The22school-affiliated name hits have0identity matches. Earlier papers remain outside the evidenced appointment. This is an individual source/appointment limitation, not a claim that the person has no research. It carries forward the existing reviewed no_papers decision into the chain-audit coverage ledger.",
+   "code": "held_no_qualified_post_join_work_in_reviewed_sources",
+   "why": "Owned homepage states SJTU faculty start in November2025. The reviewed pinned bibliography has four2026 proceedings-editor records; those are excluded as research papers. The reviewed2025 research chapter predates the join. Bounded reviewed-source result; does not establish absence of other eligible papers.",
    "sources_checked": [
     {
-     "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/baishi.html",
-     "sha256": "9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454",
-     "quote": "白石 长聘教授",
-     "result": "Named faculty source and its evidenced appointment context checked against the existing reviewed period/listings."
+     "url": "https://shi-bai.github.io/",
+     "sha256": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.raw",
+     "quote": "In November 2025, I joined Shanghai Jiao Tong University as a full professor.",
+     "result": "Independently reviewed source; bounded paper-case disposition."
     },
     {
-     "url": "https://dblp.org/pid/25/4561-1",
-     "source_file": "hierarchy/sjtu/raw/dblp-dump-persons-school.json.gz",
-     "sha256": "5caa6ded64ee5cef6d915d3c2fbbefac2fd833a9102464b1500252a00b1c4284",
-     "quote": "Shi Bai 0001",
-     "result": "Owned local DBLP person record checked; normal native identity/appointment filtering yields no lab paper."
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/bai-local-dblp-person.json",
+     "sha256": "dead3da05916584f40ced51174deaad569d153a08607d75661fd1eae3725ff32",
+     "result": "Pinned DBLP candidate25/4561-1,49records; no global person/ORCID binding inferred."
     }
    ],
-   "reviewed_by": "codex-sjtu-ntu-1115",
-   "reviewed_on": "2026-11-15",
-   "prior_reviewed_no_papers": "Reviewed 2026-11-11: the only dated appointment evidence for this PI is the official 2026 department directory and profile (no facultyStart, no earlier listing), so the reviewed appointment covers 2026 only; the build's funnel for the bound DBLP person (27 titles) shows no work in an appointment year with SJTU authorship (identity 0 of 22 school-affiliated name hits). Papers before 2026 are outside the appointment (R-PAP-01); none is attributed. Revisit when an earlier SJTU appointment is evidenced."
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+    "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "case": "白 石"
+   },
+   "prior_reviewed_paper_reason": {
+    "code": "reviewed_appointment_limited_yield",
+    "why": "白 石: no paper is admitted in the current native build: verifiedWorks0, labPapers0; owned DBLP bibliography has 31 matched titles. Only the official2026faculty listing/profile is evidenced; there is no proven earlier appointment. The22school-affiliated name hits have0identity matches. Earlier papers remain outside the evidenced appointment. This is an individual source/appointment limitation, not a claim that the person has no research. It carries forward the existing reviewed no_papers decision into the chain-audit coverage ledger.",
+    "sources_checked": [
+     {
+      "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/baishi.html",
+      "sha256": "9560df3225d0f8b465e9d324720167bdd93ede1c37fe45c4a213d7f689838454",
+      "quote": "白石 长聘教授",
+      "result": "Named faculty source and its evidenced appointment context checked against the existing reviewed period/listings."
+     },
+     {
+      "url": "https://dblp.org/pid/25/4561-1",
+      "source_file": "hierarchy/sjtu/raw/dblp-dump-persons-school.json.gz",
+      "sha256": "5caa6ded64ee5cef6d915d3c2fbbefac2fd833a9102464b1500252a00b1c4284",
+      "quote": "Shi Bai 0001",
+      "result": "Owned local DBLP person record checked; normal native identity/appointment filtering yields no lab paper."
+     }
+    ],
+    "reviewed_by": "codex-sjtu-ntu-1115",
+    "reviewed_on": "2026-11-15",
+    "prior_reviewed_no_papers": "Reviewed 2026-11-11: the only dated appointment evidence for this PI is the official 2026 department directory and profile (no facultyStart, no earlier listing), so the reviewed appointment covers 2026 only; the build's funnel for the bound DBLP person (27 titles) shows no work in an appointment year with SJTU authorship (identity 0 of 22 school-affiliated name hits). Papers before 2026 are outside the appointment (R-PAP-01); none is attributed. Revisit when an earlier SJTU appointment is evidenced."
+   }
   }
  },
  "陈 博": {
@@ -41,26 +66,63 @@
    ]
   },
   "papers": {
-   "code": "reviewed_appointment_limited_yield",
-   "why": "陈 博: no paper is admitted in the current native build: verifiedWorks0, labPapers0; owned DBLP bibliography has 42 matched titles. The official profile explicitly starts the SJTU appointment inMay2026. All23identity-confirmed works are dated2016–2025 and remain outside this appointment; none is in2026. This is an individual source/appointment limitation, not a claim that the person has no research. It carries forward the existing reviewed no_papers decision into the chain-audit coverage ledger.",
+   "code": "held_inspected_editions_target_other_institution",
+   "why": "Official chronology starts SJTU faculty in May2026. Actual2026 ICNP GSSR-Stream program lists target Bo Chen at UIUC. Retained AquaScope arXivv1 also credits target to UIUC; that February2025 edition cannot establish the affiliation of every2026 camera-ready edition. Other editions remain unresolved. Coauthor SJTU affiliations cannot supply target own-school evidence; no all-work absence claim.",
    "sources_checked": [
     {
      "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenbo.html",
-     "sha256": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5",
-     "quote": "陈博 长聘教轨副教授",
-     "result": "Named faculty source and its evidenced appointment context checked against the existing reviewed period/listings."
+     "sha256": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw",
+     "quote": "2026年5月至今 上海交通大学计算机学院，长聘教轨副教授、博士生导师",
+     "result": "Independently reviewed source; bounded paper-case disposition."
     },
     {
-     "url": "https://dblp.org/pid/89/5615-25",
-     "source_file": "hierarchy/sjtu/raw/dblp-dump-persons-school.json.gz",
-     "sha256": "5caa6ded64ee5cef6d915d3c2fbbefac2fd833a9102464b1500252a00b1c4284",
-     "quote": "Bo Chen 0025",
-     "result": "Owned local DBLP person record checked; normal native identity/appointment filtering yields no lab paper."
+     "url": "https://icnp26.cs.ucr.edu/acceptedpapers.html",
+     "sha256": "357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562.raw",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "url": "https://www.beitongtian.com/uploads/AquaScope.pdf",
+     "sha256": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982.pdf",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/chen-local-dblp-person.json",
+     "sha256": "f6ebc46dca741bf04bcf8b7950043e900f5c5b02d03c186cae3e94102d357584",
+     "result": "Candidate metadata only; no global identity grant."
     }
    ],
-   "reviewed_by": "codex-sjtu-ntu-1115",
-   "reviewed_on": "2026-11-15",
-   "prior_reviewed_no_papers": "Reviewed 2026-11-11: the official profile chronology states '2026年5月至今 上海交通大学计算机学院，长聘教轨副教授' (appointment from 2026-05); all 23 identity-confirmed works of the bound DBLP person fall in 2016-2025 (funnel outside_appointment_2016..2025) and none in 2026. Papers before the appointment are outside it (R-PAP-01); none is attributed."
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+    "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "case": "陈 博"
+   },
+   "prior_reviewed_paper_reason": {
+    "code": "reviewed_appointment_limited_yield",
+    "why": "陈 博: no paper is admitted in the current native build: verifiedWorks0, labPapers0; owned DBLP bibliography has 42 matched titles. The official profile explicitly starts the SJTU appointment inMay2026. All23identity-confirmed works are dated2016–2025 and remain outside this appointment; none is in2026. This is an individual source/appointment limitation, not a claim that the person has no research. It carries forward the existing reviewed no_papers decision into the chain-audit coverage ledger.",
+    "sources_checked": [
+     {
+      "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenbo.html",
+      "sha256": "791f201ac7efb4f5a28d7c6906a297d82b49f3008e17cb260de29eb449b105d5",
+      "quote": "陈博 长聘教轨副教授",
+      "result": "Named faculty source and its evidenced appointment context checked against the existing reviewed period/listings."
+     },
+     {
+      "url": "https://dblp.org/pid/89/5615-25",
+      "source_file": "hierarchy/sjtu/raw/dblp-dump-persons-school.json.gz",
+      "sha256": "5caa6ded64ee5cef6d915d3c2fbbefac2fd833a9102464b1500252a00b1c4284",
+      "quote": "Bo Chen 0025",
+      "result": "Owned local DBLP person record checked; normal native identity/appointment filtering yields no lab paper."
+     }
+    ],
+    "reviewed_by": "codex-sjtu-ntu-1115",
+    "reviewed_on": "2026-11-15",
+    "prior_reviewed_no_papers": "Reviewed 2026-11-11: the official profile chronology states '2026年5月至今 上海交通大学计算机学院，长聘教轨副教授' (appointment from 2026-05); all 23 identity-confirmed works of the bound DBLP person fall in 2016-2025 (funnel outside_appointment_2016..2025) and none in 2026. Papers before the appointment are outside it (R-PAP-01); none is attributed."
+   }
   }
  },
  "陈黎兴": {
@@ -423,6 +485,32 @@
     "SJTU Graduate School excellent-doctoral-thesis and nominee register https://www.gs.sjtu.edu.cn/post/detail/Z3MzNDk (SHA-256 6a5043357094f6c282656781adf07b6d20a0a112c96e7336e6805a3eeacf8a52): 李承璋 does not occur as a listed adviser; the register is selective and is not a complete student census.",
     "Reviewed SJTU faculty-website sweep hierarchy/sjtu/reviewed/lab-websites.json (2026-11-11): 李承璋 is profile_only_no_homepage; no linked lab-member page was located."
    ]
+  },
+  "papers": {
+   "code": "held_current_qualifying_work_unresolved",
+   "why": "Retained CS faculty profile lists prior NSF AI-EDGE Research Scientist work through December2025 and personally listed papers ending2025. No current SJTU work was approved in the frozen review. Literal English identity is supported by the official CS card. Prior employment is not an inferred SJTU appointment interval. The Antai namesake is excluded. Unretained MobiHoc browser claim is omitted; missing approved work does not prove no2026 publication exists.",
+   "sources_checked": [
+    {
+     "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/lichengzhang.html",
+     "sha256": "cb9ff5af104e3085617b3f27bdf018c8c1b6e22ac5c4a04546a1b13a6c2626db",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cb9ff5af104e3085617b3f27bdf018c8c1b6e22ac5c4a04546a1b13a6c2626db.raw",
+     "quote": "2024-09至2025-12，美国，NSF人工智能-边缘网络研究所（NSF AI-EDGE Institute），研究科学家（Research Scientist）",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/lichengzhang.html",
+     "sha256": "9c0486db356e2d3bdcb768ba76213a4fdebf1777b93906ca43346aa6479b82d0",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/9c0486db356e2d3bdcb768ba76213a4fdebf1777b93906ca43346aa6479b82d0.raw",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    }
+   ],
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+    "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "case": "李承璋"
+   }
   }
  },
  "李建华": {
@@ -489,6 +577,37 @@
     "SJTU Graduate School excellent-doctoral-thesis and nominee register https://www.gs.sjtu.edu.cn/post/detail/Z3MzNDk (SHA-256 6a5043357094f6c282656781adf07b6d20a0a112c96e7336e6805a3eeacf8a52): 任庆生 does not occur as a listed adviser; the register is selective and is not a complete student census.",
     "Reviewed SJTU faculty-website sweep hierarchy/sjtu/reviewed/lab-websites.json (2026-11-11): 任庆生 is profile_only_no_homepage; no linked lab-member page was located."
    ]
+  },
+  "papers": {
+   "code": "held_no_in_window_candidate_in_reviewed_bibliography",
+   "why": "Named official profile emphasizes teaching. The retained local DBLP candidate contains20works dated2004–2009, outside the2016–2026 study window. No in-window personally credited work was approved. Teaching focus and bounded bibliography do not prove absence of other research. Same-name engineers/student papers are excluded.",
+   "sources_checked": [
+    {
+     "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/renqingsheng.html",
+     "sha256": "7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35.raw",
+     "quote": "专注教学，专注敲代码",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/renqingsheng.html",
+     "sha256": "cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816.raw",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/ren-local-dblp-person.json",
+     "sha256": "03240bedd4b30c783e4ba63f44629a54003606fd88adea9ccb24b75770dfea45",
+     "result": "Pinned candidate47/829;20works dated2004–2009. No global DBLP anchor is granted by this candidate receipt."
+    }
+   ],
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+    "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "case": "任庆生"
+   }
   }
  },
  "申丽萍": {
@@ -1522,6 +1641,54 @@
    "reviewed_by": "codex-sjtu-release-papers-1117",
    "reviewed_on": "2026-11-17",
    "scope": "Individual public-source limitation after full available current/alumni review and independent student/official-source followups; not a zero-student census or proof that all possible sources are exhausted."
+  }
+ },
+ "肖帅": {
+  "papers": {
+   "code": "held_retained_primary_target_Alibaba",
+   "why": "Owned publication list was rechecked unchanged. Actual arXiv2605.10523v1 maps target Shuai Xiao to Alibaba, while separate coauthors hold SJTU affiliations; those cannot repair target own-school evidence. This is a retained-edition own-school hold, not a claim that no eligible2026 work exists. The OpenReview browser challenge is an access hold, not negative publication evidence.",
+   "sources_checked": [
+    {
+     "url": "https://xiaoshuai09.github.io/publications.html",
+     "sha256": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    },
+    {
+     "url": "https://arxiv.org/html/2605.10523v1",
+     "sha256": "2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2.raw",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    }
+   ],
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+    "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+    "case": "肖帅"
+   }
+  }
+ },
+ "熊刚": {
+  "papers": {
+   "code": "held_hard_notOpenAlex_exclusion",
+   "why": "Positive personally owned publication credits exist, and the two reviewed exact metadata records contain target own-school affiliation. Both exact target authorships use A5103191915, which remains an explicit hard notOpenAlex exclusion. No override or alternate publication route around that exclusion is admitted. This is an identity exclusion hold, not absence of publications, not absence of identity, and not grounds to delete the hard negative.",
+   "sources_checked": [
+    {
+     "url": "https://isn.sjtu.edu.cn/web/personal-page/5e1570c7991da836f4933cd5",
+     "sha256": "4f5ffedaabeff85dc7af4dbcc680c7cea015c8efa9070923f7f23dde5011b961",
+     "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-b/originals/4f5ffedaabeff85dc7af4dbcc680c7cea015c8efa9070923f7f23dde5011b961.json",
+     "result": "Independently reviewed source; bounded paper-case disposition."
+    }
+   ],
+   "reviewed_by": "codex-sjtu-finish-1207",
+   "reviewed_on": "2026-12-08",
+   "independent_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/review-c-source-proposals.json",
+    "sha256": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643",
+    "case": "熊刚"
+   }
   }
  }
 }
