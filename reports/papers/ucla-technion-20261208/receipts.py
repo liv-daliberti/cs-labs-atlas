@@ -2,6 +2,7 @@
 import hashlib
 import json
 import shutil
+import sqlite3
 from pathlib import Path
 
 import atlas_paths as P
@@ -73,6 +74,17 @@ def publish():
         packet['post_snapshot_gate'] = {key: value for key, value in gate.items() if key not in ('artifacts', 'prior_runs')}
         packet['post_snapshot_gate']['artifacts'] = [{key: value for key, value in row.items() if key != 'held'} for row in gate['artifacts']]
         packet['post_snapshot_gate']['full_receipt'] = dict(path=str(ROOT / f'{school}-post-snapshot-gate.json'), sha256=sha(ROOT / f'{school}-post-snapshot-gate.json'))
+        with sqlite3.connect((ROOT / f'{school}-authorworks-source.sqlite').as_uri() + '?mode=ro', uri=True) as con:
+            packet['distinct_author_source_records'] = con.execute('select count(distinct id) from records').fetchone()[0]
+        spelling_path = ROOT / f'{school}-hsieh-spelling-review.json'
+        if spelling_path.exists():
+            spelling = read(spelling_path)
+            packet['source_spelling_review'] = spelling
+            packet['source_spelling_bibliography'] = read(ROOT / f'{school}-spelling-bibliography-extension.json')
+            packet['source_spelling_native'] = {key: native[spelling['pi']].get(key) for key in ('pi', 'names', 'dblp', 'dblpSignal', 'orcid', 'counts')}
+            extra = ROOT / f'{school}-spelling-authorworks-api.log'
+            if extra.exists():
+                packet['additional_source_orcid_queries'] = json.loads(extra.read_text().splitlines()[-1])
         (OUT / 'own-decisions' / f'{school}-identity-packet.json').write_text(json.dumps(packet, ensure_ascii=False, indent=2) + '\n')
         schools[school] = dict(summary=summary, frozen_manifest=packet['frozen_manifest'],
                               original_links_retained=conservation['original_links_retained'])
