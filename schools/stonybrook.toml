@@ -35,7 +35,7 @@ legacy_sweep = ""
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
-home_units = {}
+home_units = { "Computer Science" = 'computer science', "Applied Mathematics and Statistics" = 'applied math', "Electrical and Computer Engineering" = 'electrical (?:and|&) computer engineering', "Biomedical Informatics" = 'biomedical informatics', "Psychology" = 'psychology', "Mechanical Engineering" = 'mechanical engineering', "Linguistics" = 'linguistics', "Technology and Society" = 'technology (?:and|&) society', "Music" = '^(?:department of )?music$', "Radiology" = 'radiology', "Economics" = '^(?:department of )?economics$', "Chemistry" = '^(?:department of )?chemistry$', "Physics and Astronomy" = 'physics (?:and|&) astronomy', "Materials Science and Engineering" = 'materials science', "Civil Engineering" = 'civil engineering', "School of Marine and Atmospheric Sciences" = 'marine (?:and|&) atmospheric' }
 [site]
 depts = { CS = "Computer Science", AMS = "Applied Mathematics and Statistics", ECE = "Electrical and Computer Engineering" }
 full_codes = ["CS"]
@@ -151,6 +151,6 @@ probe = "https://bmi.stonybrookmedicine.edu/people"
 
 [[hosts]]
 host = "www.math.stonybrook.edu"
-use = "none"
+use = "live"
 purpose = "Faculty roster and computing-unit discovery"
 probe = "https://www.math.stonybrook.edu/departmentmembers"

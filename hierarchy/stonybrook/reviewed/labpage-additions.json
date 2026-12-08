@@ -1,0 +1,2617 @@
+{
+ "school": "stonybrook",
+ "generated_at": "2026-12-04T22:05:15+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Yunfan Li",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Yunfan Li, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xiaojie Fan",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Xiaojie Fan, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yukun Yang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Yukun Yang, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ashutosh Tiwari",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Ashutosh Tiwari, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bibhusa Rawal",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Bibhusa Rawal, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zian Wang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Zian Wang, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Avishka Shamendra",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hgupta.org/members/",
+   "sha256": "1ffe37f030361393caf46b62690d4c9de964a265019fc10ec89ace4178351877",
+   "quote": "Avishka Shamendra, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: CURRENT MEMBERS",
+   "pi": "Himanshu Gupta",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bhavya Ghai",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2025 Towards Human-AI Collaborative Exploration of Empty Spaces in High-Dimensional Data and Parameter Spaces Shandong University, China Meta Arjun Krishna 2025 A Unified Framework for High-Resolution CT Image Synthesis via Conditioned Modeling of Anatomy, Pathology, and Texture SRM University, India and U Texas Johns Hopkins University Bhavya Ghai",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2025",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Anjul Tyagi",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2022 Towards Fair and Explainable AI using a Human-Centered Approach Indian Institute of Information Technology, India Amazon Anjul Tyagi",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2022",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Hyunjung Jenny Lee",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2022 Exploring Large Parameter Spaces with Machine Learning and Data Visualization Indian Institute of Information Technology, India Meta Hyunjung Jenny Lee",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2022",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Darius Coelho",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2021 Understanding the Black Box: A Methodology for Interpreting Deep Neural Networks for Domain Scientists Tsinghua University, China China Academy of Space Technology Darius Coelho",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2021",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Ayush Kumar",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2021 Methodologies and Implementations to Enable General Participation in Visualization Goa University, India Linköping University (Sweden) Ayush Kumar",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2021",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Cong Xie",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2018 Visual Causality Analysis Shandong University, China Google Cong Xie",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2018",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Shenghui Cheng",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2018 Visual Analytics of Heterogeneous High-Dimensional Datasets to Support Machine Learning Tasks Zhejiang University, China Meta Shenghui Cheng",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2018",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Salman Mahmood",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2018 Visual Analytics for Relation Discovery in Multivariate Data Shandong University, China Jinan University, China Salman Mahmood",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2018",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Eric Papenhausen",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2017 SAFE: A Safe, Accurate, Flexible, and Efficient Computed Tomographic System Ajou University, Korea Meta Eric Papenhausen",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2017",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Zhiyuan Zhang",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2016 Integrating Visualizations Into the Authoring of Narratives Chulalongkorn University, Thailand and Tokyo University, Japan Chulalongkorn University, Thailand Zhiyuan Zhang",
+   "note": "lab-page audit 2026-12-04; section: PhD graduates > 2016",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Wen Zhong",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2020 Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making U Maryland, College Park Wen Zhong",
+   "note": "lab-page audit 2026-12-04; section: MS graduates > 2020",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Dan Zhang",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2018 Evolutionary Visual Analysis of Deep Neural Networks Google Dan Zhang",
+   "note": "lab-page audit 2026-12-04; section: MS graduates > 2018",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Nafees Ahmed",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2016 VIS for NLP Texas A&M Nafees Ahmed",
+   "note": "lab-page audit 2026-12-04; section: MS graduates > 2016",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Jaewoo Pi",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~mueller/people/index.html",
+   "sha256": "8d6af5506301041d942ab5f0365432ac0ada6246434aa926281eada31423381b",
+   "quote": "2016 Gamification for Visual Analytics Waymo Jaewoo Pi",
+   "note": "lab-page audit 2026-12-04; section: MS graduates > 2016",
+   "pi": "Klaus Mueller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Thomas Huffstutler",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Thomas Huffstutler PhD",
+   "note": "lab-page audit 2026-12-04; section: Group members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Samruddhi Pednekar",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Samruddhi Pednekar PhD",
+   "note": "lab-page audit 2026-12-04; section: Group members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Leon Rode",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Leon Rode Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Group members",
+   "pi": "Supartha Podder",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Miloschewsky",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "David Miloschewsky PhD",
+   "note": "lab-page audit 2026-12-04; section: Group members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Oliver Bryan",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Oliver Bryan PhD",
+   "note": "lab-page audit 2026-12-04; section: Group members",
+   "pi": "Supartha Podder",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Christos Psimadas",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Christos Psimadas CS Honors undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohtisham Saqib",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Mohtisham Saqib SUNY SOAR undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zeynep Tasoglu",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2026
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Zeynep Tasoglu CS Honors undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Justin Roberts",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Justin Roberts Cornell undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nick Santos",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Nick Santos CS Honors undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shabnam Jafarzadeh",
+   "role": "other",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://suparthapodder.com/#group",
+   "sha256": "6038d07d55afe3889509b2ed692e32fc0ccbfb52b70436b24894dcf612360402",
+   "quote": "Shabnam Jafarzadeh Graduate research assistant",
+   "note": "lab-page audit 2026-12-04; section: Past members",
+   "pi": "Supartha Podder",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Prantik Howlader",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Prantik Howlader 2026 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sounak Mondal",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Sounak Mondal 2026 (Capital One, co-advised with Minh Hoai)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoyu Wu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Haoyu Wu 2026 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingwei Zhang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Jingwei Zhang 2026 (Google)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qiaomu Miao",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Qiaomu Miao 2026 (Meta)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aggelina Chatziagapi",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Aggelina Chatziagapi 2025 (Apple)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vu Nguyen",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Vu Nguyen 2025 (Meta)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Souradeep Chakraborty",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Souradeep Chakraborty 2025 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jingyi Xu",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Jingyi Xu 2024 (SpreeAI)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shahira Abousamra",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Shahira Abousamra 2024 (Google)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Viresh Ranjan",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Viresh Ranjan 2022 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhibo Yang",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Zhibo Yang 2022 (Waymo)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ke Ma",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Ke Ma 2022 (Adobe)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Boyu Wang",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Boyu Wang 2021 (Google)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Maozheng Zhao",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Maozheng Zhao 2021 (NewsBreak)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huidong Liu",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Huidong Liu 2021 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hieu Le Minh",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Hieu Le Minh 2020 (UNC Charlotte)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zijun Wei",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Zijun Wei 2019 (Adobe)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhixin Shu",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Zhixin Shu 2019 (Adobe)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Le Hou",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Le Hou 2019 (Google)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tomas F. Yago Vicente",
+   "role": null,
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Tomas F. Yago Vicente 2018 (Amazon)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chen-Ping Yu",
+   "role": null,
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Chen-Ping Yu 2016 (Harvard)",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yun Zeng",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~samaras/group.html",
+   "sha256": "b55479317d4cbd447bee2b4a10c435860e5321245a7de826e68030e09f58016a",
+   "quote": "Yun Zeng 2012 (Google) Alexandros Panagopoulos 2011 (Google) Wei Zhang 2008 (Google) Yang Wang 2006",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. alumni > 2024",
+   "pi": "Dimitris Samaras",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Dung Phan",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Dung Phan (2018)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Thang Bui",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Thang Bui (2021)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Usama Mehmood",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Usama Mehmood (2021)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shouvik Roy",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Shouvik Roy (2023)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amol Damare",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Amol Damare (2024)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sanaz Sheikhi",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Sanaz Sheikhi (2024)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ertai Luo",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Ertai Luo (2025 )",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shubham Singhal",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Shubham Singhal (2016)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiajie Li",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Jiajie Li (2017)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rahul Gadi",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Rahul Gadi (2017)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shikhar Sharma",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Shikhar Sharma (2017)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shalaka Sidmul",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Shalaka Sidmul (2018)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Swetha Tatavarthy",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Swetha Tatavarthy (2018)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Radhika Dhawan",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Radhika Dhawan (2019)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Giorgian Borca-Tascluc",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Giorgian Borca-Tascluc (2022)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Balaji Jayasankar",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Balaji Jayasankar (2022)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Adithya Guduru",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Adithya Guduru (2022)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Abhinav Chawla",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Abhinav Chawla (2023)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ojas Natu",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Ojas Natu (2024)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaustubh Funde",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Kaustubh Funde (2024)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Priyanka Borwanker",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Priyanka Borwanker (2024)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dhruv Charan",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Dhruv Charan (2025)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Murtaza Mister",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Murtaza Mister (2025)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ha-Eun Park",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "Ha-Eun Park. (2023)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Lai",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://sites.google.com/cs.stonybrook.edu/rsl/people",
+   "sha256": "1d88c9ef694aa311a85c72140c63a721f0ea82e21db80d7b7851639c24a079a9",
+   "quote": "David Lai (2025)",
+   "note": "lab-page audit 2026-12-04; section: People > Undergraduate Students",
+   "pi": "Scott Stoller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Grace Han",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Grace Han — MSTP student, Biomedical Informatics, Stony Brook University Research area: AI for Healthcare",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tyler Osborne",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Tyler Osborne — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zihan Ding",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Zihan Ding — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chenran Li",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Chenran Li — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Lu Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Lu Chen — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Shi Zhan",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Shi Zhan — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Rui Liu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Rui Liu — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yifan Qi",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Yifan Qi — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xinyu Dong",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Xinyu Dong — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jianyuan Deng",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Jianyuan Deng — Ph.D. in Biomedical Informatics, Stony Brook University Research area: AI Driven Drug Discovery",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mousumi Roy",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Mousumi Roy — Ph.D. in Computer Science, Stony Brook University Research area: Medical Image Analysis and Compu",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Hongyi Duanmu",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Hongyi Duanmu — Ph.D. in Computer Science, Stony Brook University Research area: Medical Image Analytics, Compute",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Dejun Teng",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Dejun Teng — Ph.D. in Computer Science, Stony Brook University Research area: Big Data Management Systems and",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Furqan Baig",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Furqan Baig — Ph.D. in Computer Science, Stony Brook University Research area: Big Data Management Systems for",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Yu Wang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Yu Wang — Ph.D. in Computer Science, Stony Brook University Research area: AI for Healthcare · First employ",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sina Rashidian",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Sina Rashidian — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Hoang Vo",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Hoang Vo — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pengyue Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Pengyue Zhang — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xin Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Xin Chen — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanhui Liang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://www3.cs.stonybrook.edu/~fuswang/lab.html",
+   "sha256": "cf72d9fe7949feb7a0a85598607f45edc3cf072ef4aa6ed32377a9c3baac3073",
+   "quote": "Yanhui Liang — Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Fusheng Wang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Songzhu Zheng",
+   "role": null,
+   "years": [
+    2017,
+    2022
+   ],
+   "url": "https://chaochen.github.io/group.html",
+   "sha256": "e4a28623652a724972315456143fa38e23e874eb59961b717b26087bffab676d",
+   "quote": "Songzhu Zheng , 2017-2022, AMS@SBU, Current position: Machine Learning Researcher at Morgan Stanley",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Chao Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weimin Lyu",
+   "role": null,
+   "years": [
+    2020,
+    2025
+   ],
+   "url": "https://chaochen.github.io/group.html",
+   "sha256": "e4a28623652a724972315456143fa38e23e874eb59961b717b26087bffab676d",
+   "quote": "Weimin Lyu , 2020-2025, CS@SBU, current position: Research Scientist at Amazon",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Chao Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiachen Yao",
+   "role": null,
+   "years": [
+    2020,
+    2026
+   ],
+   "url": "https://chaochen.github.io/group.html",
+   "sha256": "e4a28623652a724972315456143fa38e23e874eb59961b717b26087bffab676d",
+   "quote": "Jiachen Yao, 2020-2026, CS@SBU, joined Waymo",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Chao Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Saumya Gupta",
+   "role": null,
+   "years": [
+    2020,
+    2026
+   ],
+   "url": "https://chaochen.github.io/group.html",
+   "sha256": "e4a28623652a724972315456143fa38e23e874eb59961b717b26087bffab676d",
+   "quote": "Saumya Gupta, 2020-2026, CS Department, joined Meta Page generated by jemdoc .",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Chao Chen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Souradeep Chakraborty",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Souradeep Chakraborty , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Seoyoung Ahn",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Seoyoung Ahn , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yupei Chen",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Yupei Chen , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hossein Adeli",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Hossein Adeli , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Justin Maxfield",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Justin Maxfield, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chen-Ping Yu",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://you.stonybrook.edu/zelinsky/who-we-are/",
+   "sha256": "7b6f4ccaec18c1501b680898f7746fac94b6a7126725336a31ec9f0c1bce9eab",
+   "quote": "Chen-Ping Yu, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Gregory Zelinsky",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huy Vu",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://haschwartz.com/",
+   "sha256": "4f59cea955d7ba97abdabd22c7dfc6f18fbab641dd7171cf84f6e0e12cb88972",
+   "quote": "Huy Vu , PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD and Postdoc Alumni (Graduated Lab Members):",
+   "pi": "H. Andrew Schwartz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matthew Matero",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://haschwartz.com/",
+   "sha256": "4f59cea955d7ba97abdabd22c7dfc6f18fbab641dd7171cf84f6e0e12cb88972",
+   "quote": "Matthew Matero , PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD and Postdoc Alumni (Graduated Lab Members):",
+   "pi": "H. Andrew Schwartz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohammadzaman Zamani",
+   "role": "phd",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://haschwartz.com/",
+   "sha256": "4f59cea955d7ba97abdabd22c7dfc6f18fbab641dd7171cf84f6e0e12cb88972",
+   "quote": "Mohammadzaman Zamani , PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD and Postdoc Alumni (Graduated Lab Members):",
+   "pi": "H. Andrew Schwartz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Veronica Lynn",
+   "role": "phd",
+   "years": [
+    2019,
+    null
+   ],
+   "url": "https://haschwartz.com/",
+   "sha256": "4f59cea955d7ba97abdabd22c7dfc6f18fbab641dd7171cf84f6e0e12cb88972",
+   "quote": "Veronica Lynn , PhD",
+   "note": "lab-page audit 2026-12-04; section: , PhD - Fall 2020 (Now with Facebook, Palo Alto)",
+   "pi": "H. Andrew Schwartz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vivek Kulkarni",
+   "role": "phd",
+   "years": [
+    2017,
+    null
+   ],
+   "url": "https://haschwartz.com/",
+   "sha256": "4f59cea955d7ba97abdabd22c7dfc6f18fbab641dd7171cf84f6e0e12cb88972",
+   "quote": "Vivek Kulkarni , PhD",
+   "note": "lab-page audit 2026-12-04; section: , PhD - Fall 2020 (Now with Facebook, Palo Alto)",
+   "pi": "H. Andrew Schwartz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Christopher Ebsch",
+   "role": "other",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://theozanos.wixsite.com/neuraldatascience",
+   "sha256": "c070a9280014e53e67a58622a0a82b2d56e76a2c78970e4cae3f95a82224013f",
+   "quote": "Christopher Ebsch, PhD",
+   "note": "lab-page audit 2026-12-04; section: Lab Alumni",
+   "pi": "Theodoros Zanos",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liam Connolly",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Liam Connolly (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sebastian Ramirez Villarreal",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Sebastian Ramirez Villarreal (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Bernard Tenreiro",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Bernard Tenreiro (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haochun Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Haochun Wang (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Georgios Kementzidis",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Georgios Kementzidis (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruichen Xu",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://you.stonybrook.edu/yuefandeng",
+   "sha256": "81f82501f1d27cf4a4d57ddabafb39b95d7a63b0d36d135fe3b3095142705eef",
+   "quote": "Ruichen Xu (Ph. D",
+   "note": "lab-page audit 2026-12-04; section: Students Supervision :",
+   "pi": "Yuefan Deng",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohamed Wali",
+   "role": null,
+   "years": [
+    2015,
+    2017
+   ],
+   "url": "https://www.stonybrook.edu/commcms/gxlab/people.php",
+   "sha256": "e5d288da8642041ac894f013ad8a0a701aac9eedaabb12ae88a7158db3968761",
+   "quote": "Mohamed Wali Technician",
+   "note": "lab-page audit 2026-12-04; section: Former lab members",
+   "pi": "Qiaode Jeffrey Ge",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xueting Deng",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Xueting Deng, PhD",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhijie Lyu",
+   "role": "other",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Zhijie Lyu, PhD",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Robotics Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shashank Sharma",
+   "role": "other",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Shashank Sharma, PhD",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Robotics Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Robert Casal",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Robert Casal, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Robotics Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Digvijay Patil",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Digvijay Patil, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sean Vierling",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Sean Vierling, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Prerna Kothari",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Prerna Kothari, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amol Loya",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Amol Loya, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pranav Mahamuni",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Pranav Mahamuni, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anshul Lodha",
+   "role": "masters",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Anshul Lodha, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rumit Desai",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Rumit Desai, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Banu Sajja",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Banu Sajja, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vikas Desai",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Vikas Desai, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Apoorva Godse",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://www.stonybrook.edu/designintelligence/people/index.html",
+   "sha256": "673dd378e95430bb65974bb389e3073bd63ac39354702b81929d1aeddf509fd6",
+   "quote": "Apoorva Godse, MS",
+   "note": "lab-page audit 2026-12-04; section: Current Students Amro Halwah PhD Student Email Amro's research specializes in the motion generation of single DOF planar mechanisms using machine learning. Visit LinkedIn Samar Singh Graduate Student Email Samar's research interests are robotics, mechanical design, and prototyping. Visit LinkedIn Quan Miao Graduate Student Email Quan's research interests lie in mechanism design and AI. Visit LinkedIn Dylan Sosa Undergraduate Student Email Dylan's research interests are robotics, mechatronics, and computer vision. Visit LinkedIn Past Students > Molding Engineer",
+   "pi": "Anurag Purwar",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
