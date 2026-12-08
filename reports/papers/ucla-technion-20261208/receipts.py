@@ -40,6 +40,23 @@ def publish():
             assert set(row['openalex']) <= set(native[name]['reviewedOpenAlex']), name
         for binding in integration['aliases']:
             assert binding['pid'] in native[binding['pi']]['dblp'], binding
+        zero_labs = []
+        for name, pi in native.items():
+            if pi['counts']['labPapers']:
+                continue
+            funnel = pi.get('funnel') or {}
+            outside = sum(value for key, value in funnel.items() if key.startswith('outside_appointment_'))
+            action = ('Research dated faculty listing/appointment sources; retain existing time gates'
+                      if outside else 'Resolve source person identity and owned bibliography identifiers'
+                      if not any(pi.get(key) for key in ('dblp', 'orcid', 'reviewedOpenAlex'))
+                      else 'Check full author works, source name forms and per-work affiliation evidence')
+            zero_labs.append(dict(pi=name, next_action=action, funnel=funnel,
+                                  names=pi['names'], dblp=pi.get('dblp'),
+                                  reviewed_openalex=pi.get('reviewedOpenAlex'),
+                                  listing_years=sorted({row['year'] for row in pi.get('listings') or [] if row.get('year')})))
+        (OUT / 'own-decisions' / f'{school}-zero-paper-followup.json').write_text(json.dumps(
+            dict(status='Open source research cases, not no-paper or no-identity conclusions', labs=zero_labs),
+            ensure_ascii=False, indent=2) + '\n')
         for suffix in ('summary.json', 'validation.json', 'conservation.json', 'labs.csv'):
             shutil.copy2(ROOT / 'final' / f'{school}-{suffix}', OUT / f'{school}-{suffix}')
             shutil.copy2(ROOT / 'first-build' / f'{school}-{suffix}', OUT / f'{school}-first-{suffix}')
