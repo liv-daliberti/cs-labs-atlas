@@ -10799,9 +10799,9 @@
       "label": "NTU",
       "pis": 440,
       "pis_with_students": 173,
-      "pis_with_papers": 396,
+      "pis_with_papers": 401,
       "student_percent": 39.31818181818182,
-      "paper_percent": 90.0,
+      "paper_percent": 91.13636363636364,
       "student_rows": 1703,
       "pis_student_count_agrees": true,
       "stored_pis_with_students": 173,
@@ -10837,8 +10837,8 @@
         "counted_at": "2026-12-08T06:43:20Z"
       },
       "published": true,
-      "unique_papers": 30661,
-      "pi_paper_rows": 33830,
+      "unique_papers": 30663,
+      "pi_paper_rows": 33835,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -11073,12 +11073,12 @@
         }
       },
       "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+        "pis.json": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/pis.json",
         "students.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/report.json",
         "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/home-departments.json",
         "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
@@ -11087,16 +11087,16 @@
       },
       "source_signatures": {
         "pis.json": [
-          1796710847830831000,
-          2557250
+          1796747027332739000,
+          2555774
         ],
         "students.json": [
           1796710847969055000,
           1201387
         ],
         "report.json": [
-          1796710848720909000,
-          863328
+          1796747030249775000,
+          865407
         ],
         "home-departments-school.json": [
           1796197823274881000,
@@ -11107,8 +11107,8 @@
           1228418
         ],
         "lab_papers.jsonl.gz": [
-          1796710848185217000,
-          6138153
+          1796747030012233000,
+          6139967
         ],
         "census-faculty.json": [
           1796180283949064000,
@@ -11136,7 +11136,40 @@
       "seconds": 94.5,
       "gates_measured_at_utc": "2026-12-08T06:43:44.865448+00:00",
       "gates_code_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef",
-      "measurement_code_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef"
+      "measurement_code_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef",
+      "paper_only_refresh": {
+        "measured_at_utc": "2026-12-08T16:25:09.224886+00:00",
+        "code_commit": "0afdabb505cef6e2e6322a9c72332ee0f0a5cbc1",
+        "outputs": {
+          "pis.json": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/pis.json",
+            "sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393"
+          },
+          "students.json": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/students.json",
+            "sha256": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19"
+          },
+          "lab_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/lab_papers.jsonl.gz",
+            "sha256": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6"
+          },
+          "student_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/student_papers.jsonl.gz",
+            "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
+          },
+          "report.json": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/report.json",
+            "sha256": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab"
+          },
+          "copies.json": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/copies.json",
+            "sha256": "a603123e35487c581f43f40f47ef3c7609cf619cec97095a9903e2114b433d3e"
+          }
+        },
+        "research_empty": 39,
+        "public_empty": 40,
+        "scope": "Only paper coverage/counts remeasured. Existing student, copy, home, gate and audit measurements retain their earlier timestamps. Public excludes Ding pending source year."
+      }
     },
     {
       "school": "cornell",
