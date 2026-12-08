@@ -1,0 +1,1920 @@
+{
+  "reviewer": "codex-sjtu-finish-a-1207",
+  "reviewed_on": "2026-12-08",
+  "status": "finite_selection_and_static_projection_preflight; native5_and_actual_output_review_pending",
+  "scope": "45 exact carryover witnesses plus held Ding; projection logic inspected without executing prepare.py or writing canonical/native inputs. Own priorA10 reused, C35 independently checked against actual retained metadata, faculty material and review pins.",
+  "helper": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/ntu-target40-1208/reports/papers/ntu-target40-20261208/prepare.py",
+    "sha256": "90a8bf328a6c80d565063d99e44f0c4fa1d0066baf76de75ba38f465cf8eec2d",
+    "parent_reported_commit": "0215acb8f"
+  },
+  "baseline_canonical": {
+    "pis.json": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/pis.json",
+      "sha256": "8c7487845ab25d7a31684e4eb71c80bc1436c73e7ee67225aae104356e02e8be"
+    },
+    "students.json": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/students.json",
+      "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75"
+    },
+    "lab_papers.jsonl.gz": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/lab_papers.jsonl.gz",
+      "sha256": "f85b7ea6756ca55b616b956b9cd9231135a437acddf95a99ddccfae9a39621bc"
+    },
+    "student_papers.jsonl.gz": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/student_papers.jsonl.gz",
+      "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
+    },
+    "report.json": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/report.json",
+      "sha256": "08871207ec3a61198617971a962843ace30b2fb2d2a995e4e8566574b4afea6a"
+    },
+    "copies.json": {
+      "canonical_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/copies.json",
+      "snapshot": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/baseline/copies.json",
+      "sha256": "cd30f5052eb90a415c0c5d5f0a4a4bc399ce76f2e7ad30a9352d4133153b9073"
+    }
+  },
+  "public_v75_manifest": {
+    "path": "/n/fs/resemble/homogenizing-science/site-worktrees/site-top45-20261207/.sites-checkout/outputs/publishing/interim-all-20261208T065122Z/inputs/MANIFEST.json",
+    "sha256": "d828bbff16a69a314987bcc5ba3f62b962c0e60d7e13d213525621ebdcb8bc43"
+  },
+  "source_pins_rehashed": {
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/provisional46.json": {
+      "exists": true,
+      "expected": "7832707b95f88c4cf58d5bed1642962e79c1220cdc60402cb35e67657a4cbe2a",
+      "actual": "7832707b95f88c4cf58d5bed1642962e79c1220cdc60402cb35e67657a4cbe2a"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz": {
+      "exists": true,
+      "expected": "f85b7ea6756ca55b616b956b9cd9231135a437acddf95a99ddccfae9a39621bc",
+      "actual": "f85b7ea6756ca55b616b956b9cd9231135a437acddf95a99ddccfae9a39621bc"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/ntu/reviewed/identity-bindings-school.json": {
+      "exists": true,
+      "expected": "595d5d5d5f6143aea8f09d559687ce18cef9337bbf898012302798cf96953b10",
+      "actual": "595d5d5d5f6143aea8f09d559687ce18cef9337bbf898012302798cf96953b10"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/ntu/reviewed/census-overrides-school.json": {
+      "exists": true,
+      "expected": "66570281b608f705321ee5ff51787ab5ca260f12e22f1a253efee7e422e93d9d",
+      "actual": "66570281b608f705321ee5ff51787ab5ca260f12e22f1a253efee7e422e93d9d"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/selected26-metadata.json": {
+      "exists": true,
+      "expected": "df003e9a026565d0080c2e36f0db18743f317a8ba1c81d901ddbfe3c2c0021aa",
+      "actual": "df003e9a026565d0080c2e36f0db18743f317a8ba1c81d901ddbfe3c2c0021aa"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review2-1207/belopolski-ilya.json": {
+      "exists": true,
+      "expected": "75067fc5aa9eeab686048834f47ecd72084aadf4dc6aebcd6024a256cc8457c1",
+      "actual": "75067fc5aa9eeab686048834f47ecd72084aadf4dc6aebcd6024a256cc8457c1"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review2-1207/verdicts.json": {
+      "exists": true,
+      "expected": "2e99e7927bad543f92e67f361e0aee1a38f39c694631bc3b5452b3b1a49ca22a",
+      "actual": "2e99e7927bad543f92e67f361e0aee1a38f39c694631bc3b5452b3b1a49ca22a"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/beng-kang-tay.json": {
+      "exists": true,
+      "expected": "3f0b369da01a384f1a25b3aa9f466b57b315e2025c8b659fce3e9610a727712b",
+      "actual": "3f0b369da01a384f1a25b3aa9f466b57b315e2025c8b659fce3e9610a727712b"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/verdicts.json": {
+      "exists": true,
+      "expected": "b343c7b8c7d415d31786445506a67b9509445c0e0f86cc6c668ddd7a66336baf",
+      "actual": "b343c7b8c7d415d31786445506a67b9509445c0e0f86cc6c668ddd7a66336baf"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/chong-yidong.json": {
+      "exists": true,
+      "expected": "ddb9269124b530444ec37fc9fa0e490cc7f5ec0613f4450eacc7c40e7ef4c571",
+      "actual": "ddb9269124b530444ec37fc9fa0e490cc7f5ec0613f4450eacc7c40e7ef4c571"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/cuong-dang.json": {
+      "exists": true,
+      "expected": "de3792e8b670d9add90289106fc16e024fb895a8c84e81e47d744a91af44ec3a",
+      "actual": "de3792e8b670d9add90289106fc16e024fb895a8c84e81e47d744a91af44ec3a"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/gao-weibo.json": {
+      "exists": true,
+      "expected": "7f26973d3a262212cfbbe23b2e044df33c1d6e9b770c185175119400f25f1092",
+      "actual": "7f26973d3a262212cfbbe23b2e044df33c1d6e9b770c185175119400f25f1092"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-five-primary-independent-review.json": {
+      "exists": true,
+      "expected": "3a05ba84409e7dc858d3dad69e14d8152e6b5f45589c9d3a458e7a2404a78534",
+      "actual": "3a05ba84409e7dc858d3dad69e14d8152e6b5f45589c9d3a458e7a2404a78534"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/guo-zhan-lum.json": {
+      "exists": true,
+      "expected": "e4743d4cf5a0d5fb6f383ddf616f4857fc9c9c1d903bd3c1febd4e543224475e",
+      "actual": "e4743d4cf5a0d5fb6f383ddf616f4857fc9c9c1d903bd3c1febd4e543224475e"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/hirotaka-sato.json": {
+      "exists": true,
+      "expected": "a5a8b13b5f896522dd595595b2614d7306647323b2f1db47a98f93653bf852c7",
+      "actual": "a5a8b13b5f896522dd595595b2614d7306647323b2f1db47a98f93653bf852c7"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-jordan-independent-one-work-review.json": {
+      "exists": true,
+      "expected": "a6b6ca19c025da2630c0216b41dfc06d735ad9c4d0da457a8e69697d303bd273",
+      "actual": "a6b6ca19c025da2630c0216b41dfc06d735ad9c4d0da457a8e69697d303bd273"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/jordan.page1.txt": {
+      "exists": true,
+      "expected": "a9b52366a24baf547b0d226eabd684be33b884b4559567fa5a2743147452acf7",
+      "actual": "a9b52366a24baf547b0d226eabd684be33b884b4559567fa5a2743147452acf7"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-next50-20261207/review-a25/reserves/source-facts-review.json": {
+      "exists": true,
+      "expected": "130ea29b9e495395df2239f64b72553662d0622b3d6d4a804fcd962358a57002",
+      "actual": "130ea29b9e495395df2239f64b72553662d0622b3d6d4a804fcd962358a57002"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-khoo-bodai-independent-rolepoints-review.json": {
+      "exists": true,
+      "expected": "45af5d51134c9f1bdf4d018df897d2ecc80a42c90c441090e72f4e1b7c761d76",
+      "actual": "45af5d51134c9f1bdf4d018df897d2ecc80a42c90c441090e72f4e1b7c761d76"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/kwan-min-lee.json": {
+      "exists": true,
+      "expected": "fed5d9cd18ff304023ffa702c0f47e135befc1881023872951cbee3ce21302b5",
+      "actual": "fed5d9cd18ff304023ffa702c0f47e135befc1881023872951cbee3ce21302b5"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review2-1207/liew-timothy-c-h.json": {
+      "exists": true,
+      "expected": "4de9ead9b8a0ad17524ec89ee0ece5c5587d1ccb9d0c9354766225dd900e3217",
+      "actual": "4de9ead9b8a0ad17524ec89ee0ece5c5587d1ccb9d0c9354766225dd900e3217"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/lam-yeng-ming.json": {
+      "exists": true,
+      "expected": "4cc40906da36f56601c93613bc5f27eef4f4cbab91407c4fa958367318c4356e",
+      "actual": "4cc40906da36f56601c93613bc5f27eef4f4cbab91407c4fa958367318c4356e"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/li-shuzhou.json": {
+      "exists": true,
+      "expected": "51063ae114f20c7fe68072b42a384ec59bc0acf35742152878c33c4d4dedbbaf",
+      "actual": "51063ae114f20c7fe68072b42a384ec59bc0acf35742152878c33c4d4dedbbaf"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/munho-kim.json": {
+      "exists": true,
+      "expected": "722b9b1c2456230e5e2bcbe942f2ae73c16a7958360eb322d91a3dc443d42411",
+      "actual": "722b9b1c2456230e5e2bcbe942f2ae73c16a7958360eb322d91a3dc443d42411"
+    },
+    "/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206/reports/schools/ntu-stage5-class20-review-20261206/casewise-verdicts.json": {
+      "exists": true,
+      "expected": "10b40195df864afe3757113f398dd3c7d8d4e1385c5b75fefa018a209178be97",
+      "actual": "10b40195df864afe3757113f398dd3c7d8d4e1385c5b75fefa018a209178be97"
+    },
+    "/n/fs/resemble/homogenizing-science/worktrees/ucsd-stage5-review-20261206/reports/schools/ntu-khoa2020-review-20261206/casewise-verdict.json": {
+      "exists": true,
+      "expected": "7661c74116683c09a79ba5d36e3c811ca54309b42eb8e24e6a87f7a6c066a1ef",
+      "actual": "7661c74116683c09a79ba5d36e3c811ca54309b42eb8e24e6a87f7a6c066a1ef"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-gang-khoa-independent-point-review.json": {
+      "exists": true,
+      "expected": "97d15e217ad38692bdd4c2af9d6f3929905a931c94e3e8ecd175c4460eb7de6d",
+      "actual": "97d15e217ad38692bdd4c2af9d6f3929905a931c94e3e8ecd175c4460eb7de6d"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review2-1207/panagopoulos-christos.json": {
+      "exists": true,
+      "expected": "eea5ffae05b8455801b1d3675ae7052b68e2bfff93b57469bc85e43aab642eae",
+      "actual": "eea5ffae05b8455801b1d3675ae7052b68e2bfff93b57469bc85e43aab642eae"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/soo-jay-phee.json": {
+      "exists": true,
+      "expected": "5af512ffd61ec5553b16603707965968175b05fd6a69f3fdb1beca0d2801a930",
+      "actual": "5af512ffd61ec5553b16603707965968175b05fd6a69f3fdb1beca0d2801a930"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/t-r-k-peter.json": {
+      "exists": true,
+      "expected": "4b5278f222f0212a9378a2a9555a7dfb2f73708bbc86df40e92c2e202b475384",
+      "actual": "4b5278f222f0212a9378a2a9555a7dfb2f73708bbc86df40e92c2e202b475384"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/wang-qijie.json": {
+      "exists": true,
+      "expected": "f270ccccfb33400c311ee6b4ebedd018d57e1e59e37046ad7847e552bc3a2167",
+      "actual": "f270ccccfb33400c311ee6b4ebedd018d57e1e59e37046ad7847e552bc3a2167"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/weber-bent.json": {
+      "exists": true,
+      "expected": "db1e81b8d07f57f21ad2696c8bafe1f2675a9236ecd9b474cb763a68fb75cdce",
+      "actual": "db1e81b8d07f57f21ad2696c8bafe1f2675a9236ecd9b474cb763a68fb75cdce"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/weber.page1.txt": {
+      "exists": true,
+      "expected": "4f842420707e4f580869bdf8799694d59c4251cfb6db51774586a5544c274b62",
+      "actual": "4f842420707e4f580869bdf8799694d59c4251cfb6db51774586a5544c274b62"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/wilkowski-david.json": {
+      "exists": true,
+      "expected": "6981822e995ae8d0b231eada2687dddbffd9e342728e519172569e5b8bc11e91",
+      "actual": "6981822e995ae8d0b231eada2687dddbffd9e342728e519172569e5b8bc11e91"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/yan-qingyu.json": {
+      "exists": true,
+      "expected": "38343fad64959e1b6f0a29942da412d9ce2d088bcd3488102020bc9b5197f8fd",
+      "actual": "38343fad64959e1b6f0a29942da412d9ce2d088bcd3488102020bc9b5197f8fd"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/zhang-baile.json": {
+      "exists": true,
+      "expected": "1888f5507844142d9e50c914f4544e667934d282aff70ea8446bb7ca4365dde7",
+      "actual": "1888f5507844142d9e50c914f4544e667934d282aff70ea8446bb7ca4365dde7"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/zheng-liu.json": {
+      "exists": true,
+      "expected": "f435511117f1ae67e9fe5f7b48c4b672d848ae9e562882909f841dd99b450e1e",
+      "actual": "f435511117f1ae67e9fe5f7b48c4b672d848ae9e562882909f841dd99b450e1e"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/selected10-inventory.json": {
+      "exists": true,
+      "expected": "ba2ec76732ac22084d613274a7ade67e83e400cd171d1b72c5f56d261456027b",
+      "actual": "ba2ec76732ac22084d613274a7ade67e83e400cd171d1b72c5f56d261456027b"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/selected10-metadata.json": {
+      "exists": true,
+      "expected": "e4afd1b93fe8892858fa6c88d2451606f52db658ac4a47f4b52cd66a5efc3781",
+      "actual": "e4afd1b93fe8892858fa6c88d2451606f52db658ac4a47f4b52cd66a5efc3781"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json": {
+      "exists": true,
+      "expected": "8c7487845ab25d7a31684e4eb71c80bc1436c73e7ee67225aae104356e02e8be",
+      "actual": "8c7487845ab25d7a31684e4eb71c80bc1436c73e7ee67225aae104356e02e8be"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json": {
+      "exists": true,
+      "expected": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668",
+      "actual": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/robert.page13.png": {
+      "exists": true,
+      "expected": "af047f2602ad7e8f63f4cd02c10a062e6eccb16442203aa58087c7185eaa1838",
+      "actual": "af047f2602ad7e8f63f4cd02c10a062e6eccb16442203aa58087c7185eaa1838"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/robert.page13.txt": {
+      "exists": true,
+      "expected": "0b2638d24b68ac6a1fc59491b06fd43b3c01dfdab287745f482d5a8edab43096",
+      "actual": "0b2638d24b68ac6a1fc59491b06fd43b3c01dfdab287745f482d5a8edab43096"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/sloot.cv.txt": {
+      "exists": true,
+      "expected": "73594f348513a4af8469e76c44f8b1a59299da1dfaa05bf92d086637933a2f9d",
+      "actual": "73594f348513a4af8469e76c44f8b1a59299da1dfaa05bf92d086637933a2f9d"
+    },
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/ntu/tmp/codex-gates19-1115/SLOOT-PERIOD-AND-SOURCE-LIMIT-INDEPENDENT-REVIEW-20261116.json": {
+      "exists": true,
+      "expected": "8b9efbebd5f54eee6fedefe1220896c40ffc9ac932247b366e168d97341b0034",
+      "actual": "8b9efbebd5f54eee6fedefe1220896c40ffc9ac932247b366e168d97341b0034"
+    },
+    "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-persons-school.json.gz": {
+      "exists": true,
+      "expected": "f43ac8ef4d63fdfa08221248c29132bd2f48801df6acb922dc4c104f0a50239b",
+      "actual": "f43ac8ef4d63fdfa08221248c29132bd2f48801df6acb922dc4c104f0a50239b"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/owen.cv.txt": {
+      "exists": true,
+      "expected": "7e8d9fad75aadbc7da0867e021f9d0a81f2428262834a2615cd3f96364dde946",
+      "actual": "7e8d9fad75aadbc7da0867e021f9d0a81f2428262834a2615cd3f96364dde946"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/drntu-review-1207/wai-tuck-chow.json": {
+      "exists": true,
+      "expected": "96d8a6f11c32563ee2c36168129b9900cbc48d5c856709ab02526975a6dc4ed8",
+      "actual": "96d8a6f11c32563ee2c36168129b9900cbc48d5c856709ab02526975a6dc4ed8"
+    },
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/shuping.sps.article.txt": {
+      "exists": true,
+      "expected": "f3dcacaba1068ac71fc38fb6878147772f01d3dc6757e3701c44b87efda37488",
+      "actual": "f3dcacaba1068ac71fc38fb6878147772f01d3dc6757e3701c44b87efda37488"
+    }
+  },
+  "source_form_warnings": [
+    {
+      "pi": "Robert Tiong",
+      "kind": "context_excerpt_not_literal_full_substring",
+      "note": "Manual review needed for intentionally shortened or PDF-normalized excerpt."
+    },
+    {
+      "pi": "Peter M A Sloot",
+      "kind": "context_excerpt_not_literal_full_substring",
+      "note": "Manual review needed for intentionally shortened or PDF-normalized excerpt."
+    },
+    {
+      "pi": "Owen Noel Newton Fernando",
+      "kind": "context_excerpt_not_literal_full_substring",
+      "note": "Manual review needed for intentionally shortened or PDF-normalized excerpt."
+    }
+  ],
+  "cases": [
+    {
+      "pi": "Anandasivam GOPAL",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7160040783",
+      "doi": "10.1287/isre.2024.1041",
+      "row_semantic_sha256": "ef8bbca21dbece676c61533983fb95fb47744e5cadb40f06c691371fead22436",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Anandasivam Gopal"
+        ],
+        "faculty_original_sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
+        "source_caveats": "The selected record has the full meaningful field-experiment title and a randomized field-experiment abstract. W7164702827, the malformed title beginning to..., is not selected. Existing nine-owned-title identity review is reused, not broadened."
+      }
+    },
+    {
+      "pi": "CHUA Chek Beng",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4416595440",
+      "doi": "10.1007/s10107-026-02411-8",
+      "row_semantic_sha256": "85f8490248f1e77c4e77503c85f3b9f0134702b085f74b9cfa68924f55f59a00",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Chek Beng Chua"
+        ],
+        "faculty_original_sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+        "source_caveats": "Literal archived-profile ORCID matches this exact authorship. Selected journal edition is 2026, not the linked 2025 arXiv version; no edition date substitution. No abstract retained in the selected raw record; research genre rests on the specific optimization title and published journal-article record, not a full-text reading."
+      }
+    },
+    {
+      "pi": "Davide Benvenuti",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7122601058",
+      "doi": "10.1016/j.pec.2026.109480",
+      "row_semantic_sha256": "bd30e9b9fe2636e7c702f6894f3eb0945160642eeaaf59ac8de32f5f39c77716",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Davide Benvenuti"
+        ],
+        "faculty_original_sha256": "b24d28a5bc8ab7a196021d5f277b500d9ccb164e2c8a206750182e761f3a31bb",
+        "source_caveats": "Existing independently reviewed strict-name/own-school identity binding is reused without adding an ORCID or DBLP grant. Actual current ADM faculty email dbenvenuti@ntu.edu.sg also equals the target raw affiliation electronic address. No abstract/full text was retained for this exact article; genre is the specific research title and published journal-article record."
+      }
+    },
+    {
+      "pi": "Farhan Ali",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7135174761",
+      "doi": "10.1111/bjep.70071",
+      "row_semantic_sha256": "7bb75a887b9d86dd6bcf683c95166e85b2888c3abd7f3965f6ed9fd8a701b12b",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Farhan Ali"
+        ],
+        "faculty_original_sha256": "8942950b1afde53f9c8f83c109f94cde461e1549ae7953980796a1763f011267",
+        "source_caveats": "Archived-profile ORCID equals this exact target authorship. Retained abstract states representative samples and hierarchical linear modelling. Actual NIE faculty PDF page 1 visually verifies the named Assistant Professor row."
+      }
+    },
+    {
+      "pi": "Geoffrey CHUA",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7221564244",
+      "doi": "10.1016/j.cie.2026.112445",
+      "row_semantic_sha256": "f21c71e972feef89120bfd9c599d44dc6717c32fcfea3a3b65875d14b4c830d2",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Geoffrey A. Chua"
+        ],
+        "faculty_original_sha256": "4882c41e741eeebce0c9d1030ea189dfc241791f6d436507302ed779b014ddb8",
+        "source_caveats": "Existing seven-owned-title review explicitly bridges archived Chua Geoffrey Bryan Ang to paper credit Geoffrey A. Chua. This finite record has the target own NBS and HP-NTU affiliations. No abstract/full-text reading is claimed; genre is the specific scheduling research title and journal-article record."
+      }
+    },
+    {
+      "pi": "Georgios Christopoulos",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7220740296",
+      "doi": "10.1038/s44384-026-00072-7",
+      "row_semantic_sha256": "b1882646bf98c8078a6c5f74a7128e720a30d1d65f70f310a22420467d9351d2",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Georgios Christopoulos"
+        ],
+        "faculty_original_sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
+        "source_caveats": "Archived named profile ORCID equals the target authorship. This exact raw author name is Georgios Christopoulos even though the author-cluster display name is George I. Christopoulos; neither display-name normalization nor new alias is needed. Retained abstract describes a controlled field experiment and physiological outcomes. Prior review odd work W4413550774 is not selected or cleared."
+      }
+    },
+    {
+      "pi": "Goh Kim Huat",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7119162316",
+      "doi": "10.1038/s41746-025-02304-8",
+      "row_semantic_sha256": "91d1a898e7bbc385070e699ac4465f45b5051c39a0330fb034b8c6d405b6cdf6",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Goh Kim Huat"
+        ],
+        "faculty_original_sha256": "b53db2342465512bc4abd1d76e4987b4a07b049e3ae0dcac7ef63db5c4becaa8",
+        "source_caveats": "Named archived-profile ORCID equals exact authorship. DOI contains 025 but actual publication date and year are 2026-01-07/2026. The retained abstract describes benchmark and real-world evaluation; no 2025 faculty point is inferred."
+      }
+    },
+    {
+      "pi": "John Qi DONG",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4413279336",
+      "doi": "10.1287/isre.2023.0580",
+      "row_semantic_sha256": "16a3ad95cf08a4fabb6251ba4fd54d287eca4435570e027f08b4d55276afbb3e",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "John Qi Dong"
+        ],
+        "faculty_original_sha256": "aa45a7f3dac076a606a943295199ee3c13c0582130a70e83a12b8585bf6b27f2",
+        "source_caveats": "Existing five-owned-title identity review is reused. This selected record has actual DOI 10.1287/isre.2023.0580 and date 2025-08-18; neither DOI year component nor no-DOI nominal 2025 alternatives override that date. Faculty year uses actual April 2025 archive, not its December 2026 retrieval date. Abstract describes field study and randomized experiment."
+      }
+    },
+    {
+      "pi": "Suzy Styles",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7151835292",
+      "doi": "10.1177/07342829261440789",
+      "row_semantic_sha256": "d39d6915a80e64dcac861b260f7d8eaaca49508b4299cd104cb0a1fa0ca9df23",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Suzy Styles"
+        ],
+        "faculty_original_sha256": "96f1722d7c08afe72a40d873fbbb376d05b5b2527eccf826645831b56663450b",
+        "source_caveats": "Existing independently reviewed DBLP person239/0549 is finite source identity. Its exact DOI10.21437/interspeech.2021-82 credit Suzy J. Styles joins retained OpenAlex W3197380209 target A5072241540 with own NTU affiliation. Selected2026 paper uses same anchored ID and literal full Suzy Styles; no DBLP-derived ORCID grant added. Selected raw affiliation typo Unversity is preserved alongside separate correctly spelled Nanyang Technological University. Abstract specifies137children, Rasch models and ANOVAs."
+      }
+    },
+    {
+      "pi": "Tanmay Sinha",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7165943872",
+      "doi": "10.1007/978-3-032-29791-4_2",
+      "row_semantic_sha256": "24266b2401de0083a5dd149b64d2cd86dec304338d3c80f0f4eb959f6b4a6655",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-a10/source-facts-review.json",
+        "sha256": "54720a5dcd0d7bf4e1985d260bcf5858ae19a6a677f34e6eaf73cd864dc6adec"
+      },
+      "source_checks": {
+        "prior_self_review_reused": true,
+        "raw_target_names": [
+          "Tanmay Sinha"
+        ],
+        "faculty_original_sha256": "8942950b1afde53f9c8f83c109f94cde461e1549ae7953980796a1763f011267",
+        "source_caveats": "Archived-profile ORCID equals exact authorship. Exact chapter DOI ends _2; biblio17–32, research-specific prototyping/evaluation title, Crossref raw_type book-chapter and NIE repository raw_type Conference Paper identify an individual research chapter rather than a whole volume or front matter. Exact2026-01-01 is retained provider date; January1 is not independently verified as a day of online release. Actual NIEfacultyPDFpage1 visually verifies named AssistantProfessor row."
+      }
+    },
+    {
+      "pi": "BELOPOLSKI Ilya",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7156312486",
+      "doi": "10.1021/acs.nanolett.6c00242",
+      "row_semantic_sha256": "a8876e8950358150f09a56e7c4fbaab77344f10a1bcc41c564e7ab7a4aeb7ee3",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "6c618b20aee7471806969259c48ef81e8150ceec06aecae07edaec9a19603347",
+        "raw_target_names": [
+          "Ilya Belopolski"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University",
+            "School of Electrical and Electronic Engineering"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Beng Kang TAY",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7134833850",
+      "doi": "10.1021/acsami.5c21695",
+      "row_semantic_sha256": "820636f9587761d3a5635a9f2c36640676b975fafec683c8d0ac518c8934fc67",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "e858bc68e59844aa0c1248f2c8b5e8b2ba17baaeaf0b3bb65d2d4de56d6d9ab9",
+        "raw_target_names": [
+          "Beng Kang Tay"
+        ],
+        "own_affiliations": [
+          [
+            "Centre for Micro- and Nano-Electronics (CMNE), School of Electrical and Electronics Engineering",
+            "IRL 3288 CINTRA (CNRS-International-NTU-THALES Research Alliance), Nanyang Technological University",
+            "Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "CHONG Yidong",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4414762066",
+      "doi": "10.1103/hzf9-wmwt",
+      "row_semantic_sha256": "160517eb2a005380a4d135c28543c372c59b6c0ca4c484b99a476612a14fc294",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "dd5ce846cb752cacd6c5fc0705ab6301f54ef003a7e08c6ca8213338e43a14de",
+        "raw_target_names": [
+          "Y. D. Chong"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Cuong Dang",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4417353104",
+      "doi": "10.1515/nanoph-2025-0393",
+      "row_semantic_sha256": "bf827935bd4c8de50919324cc65486ef2529491ab72387c75f5c50c6fd91dabc",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "6e72af36ab59ee092ca1e3c818abf289e54fb64cfdc47cbaa15b4c642ad0a0b6",
+        "raw_target_names": [
+          "Cuong Dang"
+        ],
+        "own_affiliations": [
+          [
+            "CNRS‐International‐NTU‐Thales Research Alliance (CINTRA) IRL 3288 Singapore 637553 Singapore",
+            "Centre for OptoElectronics and Biophotonics (COEB) School of Electrical and Electronic Engineering Nanyang Technological University Singapore 639798 Singapore",
+            "CNRS-International-NTU-Thales Research Alliance (CINTRA) , IRL 3288 , Singapore , 637553 , Singapore",
+            "Centre for OptoElectronics and Biophotonics (COEB), School of Electrical and Electronic Engineering , Nanyang Technological University , Singapore , 639798 , Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "GAO Weibo",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4409493000",
+      "doi": "10.1021/acsnano.4c18833",
+      "row_semantic_sha256": "635be228ce93a955aa69eb5f0a26ef89178f50157a30d92db910d5e08cec95bc",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "e052a0b3b50b3136cd0150daa703a2aa58dc69ab3d5c14a283df9f4a43723aa0",
+        "raw_target_names": [
+          "Weibo Gao"
+        ],
+        "own_affiliations": [
+          [
+            "Centre for Quantum Technologies",
+            "Division of Physics and Applied Physics, School of Physical and Mathematical Sciences",
+            "Nanyang Technological University",
+            "National University of Singapore",
+            "The Photonics Institute and Centre for Disruptive Photonic Technologies"
+          ]
+        ],
+        "faculty_original_sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "GARBET, Xavier",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7171954135",
+      "doi": "10.1088/2058-6272/ae936d",
+      "row_semantic_sha256": "b07cbb527f46d635e4bcc109a19bbff762af2e35f939b13045a7a352a7b7fc6d",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "8a1dc2b8d25382ebe7dbed2b51c6810c92d165631b8105d2994fd5c63f8a20a5",
+        "raw_target_names": [
+          "Xavier Garbet"
+        ],
+        "own_affiliations": [
+          [
+            "School of Physical and Mathematical Sciences (SPMS), , Nanyang Technological University, Singapore, 637371,"
+          ]
+        ],
+        "faculty_original_sha256": "c50556e51dcd4116d1ebdf6ef472047a2ab05a84cbde29b91f7167bafa977f28",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school.",
+          "Owned bibliography says Oct2026; provider July31 unchanged. Only matching 2026 year, not exact day/month, approved. Prior HAL conferenceObject witness remains held for genre."
+        ]
+      }
+    },
+    {
+      "pi": "Guo Zhan Lum",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4414699104",
+      "doi": "10.1002/adma.202523056",
+      "row_semantic_sha256": "2b9d456be4d67197d2949d6183616fb237b922cff5ed0020ec5ce9dbf8b398d7",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "3a225b472a1e0c814b00693f91a2a4281e4f8c20673be8b7cda5b7f31d19de88",
+        "raw_target_names": [
+          "Guo Zhan Lum"
+        ],
+        "own_affiliations": [
+          [
+            "Rehabilitation Research Institute of Singapore Nanyang Technological University  Singapore Singapore",
+            "School of Mechanical and Aerospace Engineering Nanyang Technological University  Singapore Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "57ab0c4121272bc7694ed34dea78f35fbebb99d8975007d746b2dae31e559fe8",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Hirotaka Sato",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7203766110",
+      "doi": "10.1126/sciadv.aeg8849",
+      "row_semantic_sha256": "4b90920ffbadf03846b60cae10804716fbff4cc28f8d4fda95bf51cf3310a87e",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "62a08bdb2ecaf393d36805fd2e6c1ec4d18fdf38a66073961a8cdbcc31772e5b",
+        "raw_target_names": [
+          "Hirotaka Sato"
+        ],
+        "own_affiliations": [
+          [
+            "School of Mechanical &amp; Aerospace Engineering, Nanyang Technological University, Singapore, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "ae93ec7aa7a1b128bd0b535a3ddb744fcef05fd08a16ee02233c8c7017a7d9e6",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Jordan Boyd-Graber Ying",
+      "decision": "approve_finite_source_selection_with_public_only_appointment_pointer_delta",
+      "work_id": "https://openalex.org/W7220408558",
+      "doi": "10.48550/arxiv.2610.02826",
+      "row_semantic_sha256": "89bb079ffc4ab6dbfae6ec889f31da2e6db0a33e5a907476644502fa865bd5fb",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "e080b79122096b92562f792acd00d04af8cf7c84d64a0b9389edb44d763c75a3",
+        "raw_target_names": [
+          "Boyd-Graber, Jordan"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "edd7b67064593f4bc9d9148bd6757bed0344eee06fa0b020ef7a7e0ad31e49f7",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": false,
+        "research_type": "preprint",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school.",
+          "Primary version/internal dates differ within2026; no exact-day override. No preprint identity silently transferred to a different journal title/edition."
+        ],
+        "required_delta": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/review-a-target40/jordan-source-pointer-delta.json",
+          "sha256": "677367712298b2b8425fb135a2cc928a8b016e897c9aa98f9fdab3fca4d72db1"
+        }
+      }
+    },
+    {
+      "pi": "Khoo Soo Guan, Christopher",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4408981531",
+      "doi": "10.1016/j.ipm.2025.104160",
+      "row_semantic_sha256": "c418e6fc588b35371b891241f0d0ddfaffe8b50c7574728f385d1eca2f7ab370",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "7ddf18e5d6bd90299dd8e3630a32e422482fb011168e81130bb01ba22be6bc02",
+        "raw_target_names": [
+          "Christopher S.G. Khoo"
+        ],
+        "own_affiliations": [
+          [
+            "Wee Kim Wee School of Communication & Information, Nanyang Technological University, 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "68b6de87a6b50864b4d9d3e79cdf02603c07317d9821fe8457673056b423f8d9",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": false,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school.",
+          "Provider March30 is Crossref creation; actual publisher-deposited print monthJuly2025. Prior A receipt approves year only, no exact day."
+        ]
+      }
+    },
+    {
+      "pi": "Kwan Min Lee",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4414154935",
+      "doi": "10.1080/21670811.2025.2553157",
+      "row_semantic_sha256": "ad6767ab5575b9c285c00515caba3f1f665ec5f352e37d50c0b3ecd0bae76179",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "09e228b1c53634e6cb0d57e7f197752ae55f32b4d0ac4175b3b9b40e1a6313d2",
+        "raw_target_names": [
+          "Kwan Min Lee"
+        ],
+        "own_affiliations": [
+          [
+            "Wee Kim Wee School of Communication and Information, Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "LIEW, Timothy C.H",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7206198390",
+      "doi": "10.1021/acsphotonics.6c01259",
+      "row_semantic_sha256": "b06af3b300f2913b1d3576ba02f5c6ec4b00e787b61526ed9d9d0149441696ff",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "86a23c5ee5ba411aa27679951f193c57e6cce67670df5321b9c5266a13f2ade8",
+        "raw_target_names": [
+          "T. C. H. Liew"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University , , ,"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Lam Yeng Ming",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7158178983",
+      "doi": "10.1002/adma.73234",
+      "row_semantic_sha256": "aa9e3083af74b1529444212ba3b86ddd47bd803cc18c2a97b6c8708a630d1655",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "4cf524f44afbf7215454548aa63c4d4218ef22caafb3abc3ebd8e4e301608005",
+        "raw_target_names": [
+          "Yeng Ming Lam"
+        ],
+        "own_affiliations": [
+          [
+            "Facility for Analysis Characterisation Testing and Simulation (FACTS) Nanyang Technological University  Singapore Singapore",
+            "School of Materials Science and Engineering Nanyang Technological University  Singapore Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Li Shuzhou",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7119787622",
+      "doi": "10.1021/acs.jpcc.5c06380",
+      "row_semantic_sha256": "629eefef9fd65042d4fb2efe1e8846c6c37af6604addff3374227b4941e74350",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "2906d203787c60a4e020b839d4bd150868cd9ad11b77ff8a0009e935d0286c3f",
+        "raw_target_names": [
+          "Shuzhou Li"
+        ],
+        "own_affiliations": [
+          [
+            "School of Materials Science and Engineering, Nanyang Technological University, 50 Nanyang Avenue, Singapore 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Munho KIM",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7135081507",
+      "doi": "10.1021/acsami.5c24023",
+      "row_semantic_sha256": "c02e2c5176c2f0a030f45724dc34f5c55edabe33d75de256b467ea55725cc26a",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "7b2e4a11979f5578874050221d912bfb7b89d499bc78a5c5a908e0b20ff42edd",
+        "raw_target_names": [
+          "Munho Kim"
+        ],
+        "own_affiliations": [
+          [
+            "School of Electrical and Electronic Engineering, Nanyang Technological University, 50 Nanyang Avenue, Singapore 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "b13f708a3eb1c6eb0a6d964cca50e209aafa9edf16af3d55265f642004bb1689",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Nguyen Ta Toan Khoa",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W3007043454",
+      "doi": "10.1109/tit.2020.2976073",
+      "row_semantic_sha256": "6bcf395f35e4dbb7431e893bcd219991a2e70014cf501df5e7bd1985a1af7097",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "77d0ae3e1ded82ce7f6cf3be67d8c788598e2f9282df2003a74a7fae9b840732",
+        "raw_target_names": [
+          "Khoa Nguyen"
+        ],
+        "own_affiliations": [
+          [
+            "Division of Mathematical Sciences, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "6fa8d3a90b875c23c0a48edc38b44716ecca156b9c831103ce76789a84f634d9",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "PANAGOPOULOS, Christos",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7123817994",
+      "doi": "10.1002/smll.202512268",
+      "row_semantic_sha256": "dd2ad6caa4b4194203e55ace9cfc9fb3f6a65955cac3a96b20892e4e6acb997e",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "49b4771abb2104d2b3054c7d9158038aaa9023fc5aa28a847df08a69b6ff8fa5",
+        "raw_target_names": [
+          "Christos Panagopoulos"
+        ],
+        "own_affiliations": [
+          [
+            "Division of Physics and Applied Physics School of Physical and Mathematical Sciences Nanyang Technological University  Singapore Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Soo Jay Phee",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7133339632",
+      "doi": "10.1038/s41598-026-40087-4",
+      "row_semantic_sha256": "82ace9cf0557b4bd9d35ae763226741e518f21b3548314916d8c9c53607a3469",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "cb81e30b420446d56a1c606d703cd95e45b1d6eda798fb46d2e9524e08842df0",
+        "raw_target_names": [
+          "Soo Jay Phee"
+        ],
+        "own_affiliations": [
+          [
+            "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore, Singapore",
+            "Smart Grippers for Soft Robotics, Campus for Research Excellence and Technological Enterprise, Singapore, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "57ab0c4121272bc7694ed34dea78f35fbebb99d8975007d746b2dae31e559fe8",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "TÖRÖK, Peter",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7140618023",
+      "doi": "10.1038/s41598-026-45224-7",
+      "row_semantic_sha256": "2929374df9258212342e21e432c51b0210a06c182a81d8f30d2f691f7afd7537",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "7ec85689cc02d5266a9321d22174063b74147b008d92fa11d4c0e7b9b082860d",
+        "raw_target_names": [
+          "Peter Török"
+        ],
+        "own_affiliations": [
+          [
+            "Lee Kong Chian School of Medicine, Nanyang Technological University, 59 Nanyang Drive, Singapore, 639798, Singapore. peter.torok@ntu.edu.sg",
+            "School of Physical and Mathematical Sciences, Nanyang Technological University, 50 Nanyang Drive, Singapore, 639798, Singapore. peter.torok@ntu.edu.sg",
+            "Singapore Centre for Environmental Life Sciences Engineering (SCELSE), Nanyang Technological University, 60 Nanyang Drive, Singapore, 637551, Singapore. peter.torok@ntu.edu.sg"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "WANG Qijie",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4416185894",
+      "doi": "10.1038/s41467-025-64912-y",
+      "row_semantic_sha256": "f2a73dc9db7617758cdb687d2fe313330e49bd128d37aa7cd5e32b917363672d",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "e5de16199011c3f0043d78033f046102679b16abc49dd08632e3cf389ea3fbd0",
+        "raw_target_names": [
+          "Qi Jie Wang"
+        ],
+        "own_affiliations": [
+          [
+            "Centre for Disruptive Photonic Technologies, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore, Singapore. qjwang@ntu.edu.sg",
+            "School of Electrical & Electronic Engineering, Nanyang Technological University, Singapore, Singapore. qjwang@ntu.edu.sg",
+            "Centre for Disruptive Photonic Technologies, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "WEBER, Bent",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7135053197",
+      "doi": "10.48550/arxiv.2603.10447",
+      "row_semantic_sha256": "fc9bae01f47b423449e1cc6f601854ecf530ef4311c6ccb3672329567b1ea247",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "f2f6a5eabfd3b89afcc457a8d777bc6cf74e52feafb1e6bb34970b4225a72334",
+        "raw_target_names": [
+          "Weber, Bent"
+        ],
+        "own_affiliations": [
+          [
+            "Division of Physics and Applied Physics , School of Physical and Mathematical Sciences , Nanyang Technological University , Singapore 637371 , Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "preprint",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school.",
+          "Primary version/internal dates differ within2026; no exact-day override. No preprint identity silently transferred to a different journal title/edition."
+        ]
+      }
+    },
+    {
+      "pi": "WILKOWSKI, David",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4414540193",
+      "doi": "10.1038/s41467-025-63142-6",
+      "row_semantic_sha256": "c7a13fd10c453639266497cb02f106ef5293cc239671ad1be1d4e502d4057fc3",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "40f08fbb35d22363dcb44d71d9ce1b2168f06a4b5b197aea73cf6b6cc999999d",
+        "raw_target_names": [
+          "David Wilkowski"
+        ],
+        "own_affiliations": [
+          [
+            "Centre for Quantum Technologies, National University of Singapore, Singapore, Singapore. david.wilkowski@ntu.edu.sg",
+            "MajuLab, International Joint Research Unit IRL 3654, CNRS, Université Côte d'Azur, Sorbonne Université, National University of Singapore, Nanyang Technological University, Singapore, Singapore. david.wilkowski@ntu.edu.sg",
+            "Nanyang Quantum Hub, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore, Singapore. david.wilkowski@ntu.edu.sg",
+            "Centre for Quantum Technologies, National University of Singapore, Singapore, Singapore",
+            "MajuLab, International Joint Research Unit IRL 3654, CNRS, Université Côte d'Azur, Sorbonne Université, National University of Singapore, Nanyang Technological University, Singapore, Singapore",
+            "Nanyang Quantum Hub, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "0fd6a172091df49baddac4059bcce6f722fca0744dfdff8738826b5e8a62a91c",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Yan Qingyu",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7167786979",
+      "doi": "10.1002/advs.76540",
+      "row_semantic_sha256": "59bfaef6fb73558f780ca7dd83936acfcde2a5604abe159aa52784c35a4dc8df",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "480f93fabf0361045ee57e00c61599d48fa0fea405384d8b204ae10cfa65294e",
+        "raw_target_names": [
+          "Qingyu Yan"
+        ],
+        "own_affiliations": [
+          [
+            "Institute of Materials Research and Engineering (IMRE), Agency for Science Technology and Research (A*STAR)  Singapore Singapore",
+            "School of Materials Science and Engineering Nanyang Technological University  Singapore Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "ZHANG Baile",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4409157173",
+      "doi": "10.1126/sciadv.ads5113",
+      "row_semantic_sha256": "4c991b8c41b1beae1e7e944c9b862e9feb9f9c73877e67591d91eba09d14ff6a",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "d35fb7f74c80ad921cca90da619a2ae3c2fd30906e22ed6f92ab6e6cc178ec7a",
+        "raw_target_names": [
+          "Baile Zhang"
+        ],
+        "own_affiliations": [
+          [
+            "Centre for Disruptive Photonic Technologies, Nanyang Technological University, Singapore 637371, Singapore",
+            "Division of Physics and Applied Physics, School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore 637371, Singapore",
+            "Interdisciplinary Center for Quantum Information, State Key Laboratory of Extreme Photonics and Instrumentation, Zhejiang Key Laboratory of Intelligent Electromagnetic Control and Advanced Electronic Integration, College of Information Science &amp; Electronic Engineering, Zhejiang University, Hangzhou 310027, China",
+            "International Joint Innovation Center, The Electromagnetics Academy at Zhejiang University, Zhejiang University, Haining 314400, China"
+          ]
+        ],
+        "faculty_original_sha256": "0fd6a172091df49baddac4059bcce6f722fca0744dfdff8738826b5e8a62a91c",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Zheng LIU",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7133854852",
+      "doi": "10.1002/adma.202519961",
+      "row_semantic_sha256": "aa2e97c4a1dbe224dc0eb17b768fd8bf4ef1743e77294946db80b24990aee103",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/source-facts-review.json",
+        "sha256": "c79330a3c0d36668a44fbd44a4d08151c2f2c161867be13cf8ac4c5086447668"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "b53daa7544ee7c8c93d048a658b6384ad047a422e6498a8ac75dd36993713e39",
+        "raw_target_names": [
+          "Zheng Liu"
+        ],
+        "own_affiliations": [
+          [
+            "School of Materials Science and Engineering Nanyang Technological University  Singapore Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Finite exact witness source facts only; no admission/native pass, full PI bibliography approval, source application, school class audit or publication.",
+          "Unchanged provider exact date retained, not independently certified as actual publication day.",
+          "Own-school decision uses this target authorship raw strings, never another author school."
+        ]
+      }
+    },
+    {
+      "pi": "Robert Tiong",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W2900588688",
+      "doi": "10.1016/j.undsp.2018.10.002",
+      "row_semantic_sha256": "3fa31b66d727b0b1b7ef59ff86932df42fa05bcacbdafa16d44a3ffbb594aebd",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "6210de1a1d56724608113af82a91b2d06ae304b3a819d549863a0ad5cf9d44b3",
+        "raw_target_names": [
+          "Tiong Lee Kong Robert"
+        ],
+        "own_affiliations": [
+          [
+            "School of Civil & Environmental Engineering, Nanyang Technological University, Singapore 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "3d856e67e68d5c71dfca9d90fc6d7da7882c6ebce0b3e044d8af73b488cd62ca",
+        "faculty_context_literal": false,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "No MAE home-department grant from DBLP note; actual role source says CEE. No rank/role borrowed from adjacent officer cards."
+        ],
+        "manual_context_resolution": "Original annual report physical PDFpage13 (printed10) rendered and visually read here: own right-column DrRobertTiong card explicitly AssociateProfessor, NTUCEE. Adjacent officers not borrowed."
+      }
+    },
+    {
+      "pi": "Peter M A Sloot",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W3022020573",
+      "doi": "10.1021/acs.est.0c00716",
+      "row_semantic_sha256": "c8ebf56ed54cecc76f70cb9e3c5bb6a0eb61e5ad0460a54182be1d8610992e85",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "f05fc193a2137dea57ccd8088580ad26c7d7348af6454c6b6a231f30b84fce88",
+        "raw_target_names": [
+          "Peter M. A. Sloot"
+        ],
+        "own_affiliations": [
+          [
+            "ITMO University , ,",
+            "Nanyang Technological University , , ,",
+            "University of Amsterdam , , ,",
+            "Complexity Institute, Nanyang Technological University, 639798, Singapore",
+            "ITMO University, 197101 St. Petersburg, Russian Federation",
+            "Institute for Advanced Study, University of Amsterdam, 1012 GC Amsterdam, The Netherlands"
+          ]
+        ],
+        "faculty_original_sha256": "963a3a9b48b9de7a48ac145e29ee98d73bd744df5310e45c698533e3e894a960",
+        "faculty_context_literal": false,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Year-only closed appointment used for2020 work; no departure month or2026 NTU role inferred.20years computational science editorial not used."
+        ],
+        "manual_context_resolution": "Actual retained CVPDF newly extracted independently: literal FullProfessorComplexSystems,NTU,Singapore(2014–2020); selected2020 year only, no departure month/current appointment inferred."
+      }
+    },
+    {
+      "pi": "Kwok Hung Li",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4399426057",
+      "doi": "10.1109/lwc.2024.3411394",
+      "row_semantic_sha256": "b54048da56cd1bee9e3bc5beca2e5ab796ff67de6ecc48eeadddd7c20c0453dd",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "6f029ca9a664f65309e57d02a0cf7b8aca617a43f12472ff8a10dd44b4dc4eb9",
+        "raw_target_names": [
+          "Kwok Hung Li"
+        ],
+        "own_affiliations": [
+          [
+            "School of Electrical and Electronic Engineering, Nanyang Technological University, Jurong West, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged."
+        ]
+      }
+    },
+    {
+      "pi": "Xijie Gao",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W4407218593",
+      "doi": "10.1287/isre.2023.0410",
+      "row_semantic_sha256": "27f818d7dd620d58eaea39e25eda125adf2ef3621858a8dcb7c62c6789676935",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "3b4490ccf85605103c1f879caa20f83d15daf5467f685a3c509f9fd37b5239c7",
+        "raw_target_names": [
+          "Xijie Gao"
+        ],
+        "own_affiliations": [
+          [
+            "School of Social Sciences, Nanyang Technological University, Singapore 639798"
+          ]
+        ],
+        "faculty_original_sha256": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Actual2025 archived official owned appointment card names Xijie Gao/AssistantProfessorSSS; no generic2026SSRNdate used."
+        ]
+      }
+    },
+    {
+      "pi": "Owen Noel Newton Fernando",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7128386302",
+      "doi": "10.1016/j.patcog.2026.113251",
+      "row_semantic_sha256": "8df9980416f4f872023cdfebdf4e9895a2890a712fe2b83347ceb157e051ab82",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "c5384b7f3a807352fdd9da741c646f0c08f688f7a639f91385fc76012ac297e7",
+        "raw_target_names": [
+          "Owen Noel Newton Fernando"
+        ],
+        "own_affiliations": [
+          [
+            "College of Computing and Data Science, Nanyang Technological University, 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+        "faculty_context_literal": false,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": false,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Retained actual owned citation plus exact complete DBLP record journals/pr/LiQTWCFL26 confirm this journal edition; generic ResearchSquare preprint not used."
+        ],
+        "manual_context_resolution": "Actual retained ownedCVPDF newly extracted independently: full name/SeniorLecturer, Jan2015–Present NTU; own current PhDtable row YeoShiJing2025–2029 Co-Supervisor/Ongoing read across linewrap. Existing advises_phd basis/2026 point reused, no faculty-rank upgrade or new student row."
+      }
+    },
+    {
+      "pi": "S Viswanathan",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7128679492",
+      "doi": "10.1016/j.renene.2026.125402",
+      "row_semantic_sha256": "d799adb9aae679cde9bd846d12b467d644d12d8d0f9df3a97f1076422008c2e9",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "51bd77702323ff6baac8e5d0ec85d0cb50c435215bfb6186de658dfd1d5f02a0",
+        "raw_target_names": [
+          "S. Viswanathan"
+        ],
+        "own_affiliations": [
+          [
+            "Energy Research Institute @ NTU (ERI@N), Nanyang Technological University, Singapore 637141",
+            "Nanyang Business School, Nanyang Technological University, Singapore 639956"
+          ]
+        ],
+        "faculty_original_sha256": "9c9d8a99717649f8ab5859e6ac23c4e3d969a714855ac465204d43793f862186",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": false,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "No retained ScienceDirect original HTML body: primary research label/method/year read via browser search projection, raw provider full record+faculty originals retained. No direct host retry or alternate fulltext endpoint."
+        ]
+      }
+    },
+    {
+      "pi": "Saifuddin Ahmed",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7152063593",
+      "doi": "10.1177/14614448261430019",
+      "row_semantic_sha256": "9e7b1ae81c409b6ddedb0a1bd5b30b447d828fa67f5ac53621094834cc495a25",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "89b58777e4f780b65cdf4b4bda96dba9aef934cf9db0f19e9db8b9d4d9449244",
+        "raw_target_names": [
+          "Saifuddin Ahmed"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged."
+        ]
+      }
+    },
+    {
+      "pi": "Zhenzhen Yan",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7161736857",
+      "doi": "10.24963/ijcai.2026/58",
+      "row_semantic_sha256": "ffa5dfbce16198301e1694d9ea351af2cf21281ce1add71dcfcfd0f99792c1ba",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "d56cb19a1a75758e32585d7925acfdb40991f8b5243c0c3489fb86b36d210b84",
+        "raw_target_names": [
+          "Zhenzhen Yan"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "conference-paper",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Current generic census no_identity=true preserved as source-backed stale generic metadata for root integration only; existing reviewed DBLP identity already active. No hard exclusion retired."
+        ]
+      }
+    },
+    {
+      "pi": "Wai Tuck Chow",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7163710479",
+      "doi": "10.3390/act15060318",
+      "row_semantic_sha256": "e03dde3a53b1e58005776db777d4993b74ec210058d80967010d173d581a2ab0",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "d251a9958dedd732d4a4ac20e64132c3356cc03a49d0e58fef6d7f1066c7e7bc",
+        "raw_target_names": [
+          "Wai Tuck Chow"
+        ],
+        "own_affiliations": [
+          [
+            "School of Mechanical and Aerospace Engineering, Nanyang Technological University, 50 Nanyang Ave, Singapore 639798, Singapore"
+          ]
+        ],
+        "faculty_original_sha256": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": true,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Existing PI basis is own_group, appointment rank teaching/SeniorLecturer. Actual named Cable Actuated Robots Group head page dated observation2026 is preserved; no ladder-faculty title promoted."
+        ]
+      }
+    },
+    {
+      "pi": "Shuping DANG",
+      "decision": "approve_finite_source_selection",
+      "work_id": "https://openalex.org/W7202257169",
+      "doi": "10.1109/tifs.2026.3723198",
+      "row_semantic_sha256": "c9862b816f011151f7857ffd703b8b203354f7bd3e558d38cf60609982e2e512",
+      "row_in_frozen_canonical": true,
+      "public_v75_PI_empty": true,
+      "public_v75_PI_paper_rows": 0,
+      "exact_source_packet": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/source-facts-review.json",
+        "sha256": "f119469b6ebf895f3237991dd16832d10a7568c893a08bf8cc02c254c36dd59b"
+      },
+      "source_checks": {
+        "metadata_work_semantic_sha256": "f7de91435b878e51ff0400b9df28cc5ca07fe6619e90247c9de1152da6d98d20",
+        "raw_target_names": [
+          "Shuping Dang"
+        ],
+        "own_affiliations": [
+          [
+            "Nanyang Technological University"
+          ]
+        ],
+        "faculty_original_sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+        "faculty_context_literal": true,
+        "faculty_appointment_pointer_same_as_read_original": true,
+        "research_type": "article",
+        "abstract_available": false,
+        "source_caveats": [
+          "Single exact witness source facts only; no approval of entire PI bibliography, native admission, schoolwide class audit, canonical mutation or publication.",
+          "Unchanged provider exact date retained without asserting primary verification of the exact day.",
+          "Target own-school raw affiliation checked independently of other authors; current hard exclusions unchanged.",
+          "Primary publisher society monthSeptember2026 provesyear only. Provider Jan1 unchanged and NOT approved as publicationday. IEEE staging host not fetched; no alternate fulltext endpoint used.",
+          "Current generic census no_identity=true preserved as source-backed stale generic metadata for root integration only; existing reviewed DBLP identity already active. No hard exclusion retired."
+        ]
+      }
+    }
+  ],
+  "holds": [
+    {
+      "pi": "DING Jiatao",
+      "reason": "Actual owned complete working-paper citation/credited name/SSRN5160335 link approved; no actual dated primary version proves2025 year. Raw2025-01-01 not upgraded.",
+      "source_packet": "carryover-c/source-facts-review.json"
+    }
+  ],
+  "six_explicitly_authorized_removals": [
+    [
+      "Cai Jianfei",
+      "https://openalex.org/W3009499121"
+    ],
+    [
+      "Guan Cuntai",
+      "https://openalex.org/W2344196261"
+    ],
+    [
+      "Li Mo",
+      "https://openalex.org/W2887259824"
+    ],
+    [
+      "Lu Shijian",
+      "https://openalex.org/W2613030841"
+    ],
+    [
+      "Lu Shijian",
+      "https://openalex.org/W2614453579"
+    ],
+    [
+      "Zhang Hanwang",
+      "https://openalex.org/W2808543292"
+    ]
+  ],
+  "public_memory_replay_without_fresh5": {
+    "before_links": 17197,
+    "exact_removed": 6,
+    "exact_added": 45,
+    "after_links": 17236,
+    "covered_PI": 395,
+    "empty_PI": 45,
+    "all_other_public_v75_rows_equal": true,
+    "student_additions": 0
+  },
+  "static_projection_findings": {
+    "only_carry45_and_fresh5_rows_selected": true,
+    "no_native_cluster_or_global_identifier_field_import": true,
+    "only_exact_referenced_appointment_fact_import": true,
+    "nonselected_PI_objects_preserved_except_six_affected_counts": true,
+    "old_student_rows_written_unchanged": true,
+    "old_student_paper_rows_written_unchanged": true,
+    "six_exact_authorized_paper_relationships_only_removed": true,
+    "all_existing_copy_decisions_preserved": true,
+    "generic_identity_hold_retirement_external_receipt_preserves_exact_old_object_and_exactwork_scope": true,
+    "fresh5_native_completion_and_actual_outputs_not_yet_reviewed": true
+  },
+  "limitations": [
+    "No whole-school/PI-bibliography certificate or new scientific identity grants.",
+    "D-0115 archived DRNTU source is permitted typed name/post/ORCID/title projection only; no full body claimed.",
+    "Actual final50 projection and native5 outputs await independent review after completion."
+  ],
+  "source_form_warnings_resolved": {
+    "Robert Tiong": "PDF multicolumn normalization; actual visual owncard verifies finite fact.",
+    "Peter M A Sloot": "Receipt context is summary; literal originalCV period checked.",
+    "Owen Noel Newton Fernando": "Receipt context is explicit summary; originalCV role/advising rows independently checked."
+  },
+  "additional_actual_source_originals_rehashed": {
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923": "ec13435ac97b64d2636e3546efef87ef602eac8f0d9873f0c10931cdeda80923",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7": "d2288662b836cd7240fbef8162824064895927540f372ee30b84680ea3e0e5d7",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/aa45a7f3dac076a606a943295199ee3c13c0582130a70e83a12b8585bf6b27f2": "aa45a7f3dac076a606a943295199ee3c13c0582130a70e83a12b8585bf6b27f2",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/c50556e51dcd4116d1ebdf6ef472047a2ab05a84cbde29b91f7167bafa977f28": "c50556e51dcd4116d1ebdf6ef472047a2ab05a84cbde29b91f7167bafa977f28",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/9bffe7272da2e8d2d1119707bdb2b4638748ad5b41ba94a8649ef2ada856abde": "9bffe7272da2e8d2d1119707bdb2b4638748ad5b41ba94a8649ef2ada856abde",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/57ab0c4121272bc7694ed34dea78f35fbebb99d8975007d746b2dae31e559fe8": "57ab0c4121272bc7694ed34dea78f35fbebb99d8975007d746b2dae31e559fe8",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/ae93ec7aa7a1b128bd0b535a3ddb744fcef05fd08a16ee02233c8c7017a7d9e6": "ae93ec7aa7a1b128bd0b535a3ddb744fcef05fd08a16ee02233c8c7017a7d9e6",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/eb37e225cbc0daa0de9bb6183802b44ef72188e119d7281e60fe3555953defed": "eb37e225cbc0daa0de9bb6183802b44ef72188e119d7281e60fe3555953defed",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/edd7b67064593f4bc9d9148bd6757bed0344eee06fa0b020ef7a7e0ad31e49f7": "edd7b67064593f4bc9d9148bd6757bed0344eee06fa0b020ef7a7e0ad31e49f7",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/24ae4ec47493767e335db1c7d342a90726da3114cb41b461ccc63052a85b9281": "24ae4ec47493767e335db1c7d342a90726da3114cb41b461ccc63052a85b9281",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/899b52efa5105aac66acb2dfefc55890126bff3dfd4aee681621a6c5bda7d412": "899b52efa5105aac66acb2dfefc55890126bff3dfd4aee681621a6c5bda7d412",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/7307ca860b587d036efe44ff594a8ef5c0e7abe2811c347ce3dd0b01135543a4": "7307ca860b587d036efe44ff594a8ef5c0e7abe2811c347ce3dd0b01135543a4",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/68b6de87a6b50864b4d9d3e79cdf02603c07317d9821fe8457673056b423f8d9": "68b6de87a6b50864b4d9d3e79cdf02603c07317d9821fe8457673056b423f8d9",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1": "55cf7e5796ec46f79461f55753772752fd5a1f1970ba866c64a3b92c61b984f1",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/b13f708a3eb1c6eb0a6d964cca50e209aafa9edf16af3d55265f642004bb1689": "b13f708a3eb1c6eb0a6d964cca50e209aafa9edf16af3d55265f642004bb1689",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/6fa8d3a90b875c23c0a48edc38b44716ecca156b9c831103ce76789a84f634d9": "6fa8d3a90b875c23c0a48edc38b44716ecca156b9c831103ce76789a84f634d9",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/28325270e022107333aa4a654abced14e0803624346a2f12a70ceb6dd99c6cee": "28325270e022107333aa4a654abced14e0803624346a2f12a70ceb6dd99c6cee",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c/materials/0fd6a172091df49baddac4059bcce6f722fca0744dfdff8738826b5e8a62a91c": "0fd6a172091df49baddac4059bcce6f722fca0744dfdff8738826b5e8a62a91c",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/3d856e67e68d5c71dfca9d90fc6d7da7882c6ebce0b3e044d8af73b488cd62ca": "3d856e67e68d5c71dfca9d90fc6d7da7882c6ebce0b3e044d8af73b488cd62ca",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/963a3a9b48b9de7a48ac145e29ee98d73bd744df5310e45c698533e3e894a960": "963a3a9b48b9de7a48ac145e29ee98d73bd744df5310e45c698533e3e894a960",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2": "5594a01a339fee4d8b24fc469d9764f15be59f1d63b40d67046c91fa6658bfa2",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689": "dc6e50272d891542c73971a65f85c53e4493b579e9c80f00941fb18b97eb4689",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da": "5bb6dc487c95ea526c10c19338106d795d180a8515194dfbc47a01b73d2a85da",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/d0764dac3b7f45ec865c45efcaf4ad8d746dd38902001ce653b0bb89f962de57": "d0764dac3b7f45ec865c45efcaf4ad8d746dd38902001ce653b0bb89f962de57",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/9c9d8a99717649f8ab5859e6ac23c4e3d969a714855ac465204d43793f862186": "9c9d8a99717649f8ab5859e6ac23c4e3d969a714855ac465204d43793f862186",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73": "89f4c563267633c122d6798f4d53f7871a53743baa499bcdf6e51e08d9efaa73",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65": "ffa438a195b845295e5410da9883a66fcb15da0ee73d6495d33ff85059b34f65",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8": "920e793bc131b35a0c1b46394a5b1dd8efc8b5714273b22aa0cd08898bfb35e8",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/carryover-c10/materials/ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5"
+  },
+  "finding_requires_parent_materialization": {
+    "pi": "Jordan Boyd-Graber Ying",
+    "old_helper_behavior": "Copies old canonical a01 appointment citation although C source review actually read edd7 alternate officialcard.",
+    "approved_remedy": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/review-a-target40/jordan-source-pointer-delta.json",
+      "sha256": "677367712298b2b8425fb135a2cc928a8b016e897c9aa98f9fdab3fca4d72db1"
+    },
+    "scope": "Only Jordan exact new publicwitness appointment citation and matching appended PIlisting; oldcanonicalrow remains.",
+    "normal_engine_listing_at_verification_pending": true
+  },
+  "conclusion": "45 exact research-work source facts approved, Ding held. Static projection preserves existing public rows except six explicitly authorized corrections and preserves students; approve projection after the single finite Jordan public-only source-pointer remedy and independent actual native5/output validation.",
+  "not_a_whole_class_pass": true
+}
