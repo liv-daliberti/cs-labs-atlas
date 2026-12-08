@@ -100,7 +100,7 @@ assert replacement['appointment'] == dict(listing=delta['approved_listing'])
 entry.update(row=replacement, supplemental_listing=delta['approved_listing'],
              source_pointer_delta=dict(path=str(jordan_delta), sha256=sha(jordan_delta),
                                        unchanged_native_original_row=entry['row'], normal_same_year_check=True))
-native_dir = B / 'native-five'
+native_dir = B / 'native-final-five'
 receipt = read(native_dir / 'output-receipt.json')
 assert receipt['canonical_unchanged'] and not receipt['changed_inputs']
 D = O.out_part(native_dir / 'overlay', 'ntu', 'derived', layout='school')
@@ -108,9 +108,10 @@ for name, ref in receipt['outputs'].items():
     assert sha(D / name) == ref['sha256']
 native_pis = {p['pi']: p for p in read(D / 'pis.json')}
 native_rows = {selector(r): r for r in read(D / 'lab_papers.jsonl.gz')}
-plan = read(B / 'materialization-five.json')
-material_review = B / 'sources-b/materialization-five-review.json'
-assert sha(material_review) == 'bef417c713477e82c4b1e2fccb44aefe493243028e3a2a4201508769c9aff190'
+plan = read(B / 'materialization-final-five.json')
+material_review = B / 'sources-b/materialization-final-five-review.json'
+assert read(material_review)['status'] == 'approve_private_final_five_inputs_for_fresh_native_only'
+assert read(material_review)['materialization']['sha256'] == sha(B / 'materialization-final-five.json')
 fresh = []
 for case in plan['changes']:
     name, work = case['pi'], case['work']
@@ -194,7 +195,7 @@ def project(old, chosen, *, label, remove=frozenset()):
     rc.update({'identity:' + key: val for key, val in collections.Counter(r['identity'] for r in rows).items()})
     report['pisWithoutPapers'] = sorted(p for p in by_name if not counts[p])
     report['builtAt'] = dt.datetime.now(dt.timezone.utc).isoformat()
-    for evidence in [B / 'materialization-five.json', material_review,
+    for evidence in [B / 'materialization-final-five.json', material_review,
                      native_dir / 'input-seal.json', native_dir / 'output-receipt.json', jordan_delta] + [B / rel for rel in PACKETS]:
         report['provenance']['inputs'][str(evidence)] = dict(sha256=sha(evidence), bytes=evidence.stat().st_size,
                                                            modified=report['builtAt'])
