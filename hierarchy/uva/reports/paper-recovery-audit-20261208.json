@@ -1,0 +1,382 @@
+{
+ "school": "uva",
+ "reviewed_on": "2026-12-08",
+ "reviewed_by": "codex-usc-followup-20261207",
+ "before": {
+  "labs": 114,
+  "labs_with_papers": 0,
+  "pi_paper_entries": 0,
+  "distinct_work_ids": 0
+ },
+ "after": {
+  "labs": 114,
+  "labs_with_papers": 112,
+  "pi_paper_entries": 1636,
+  "distinct_work_ids": 1502
+ },
+ "original_collection_person_ids_accounted_for": 114,
+ "collection_input_byte_identical": true,
+ "unretained_baseline_pi_paper_rows": [],
+ "reviewed_input_manifest": {
+  "audit-homes.json": "5ef3d25e1435408fd12a3bbd51c1746dcc4d587b9ef5aae3afaeaea38f45dd39",
+  "labpage-additions.json": "8f7e492a360fb17d9eee53a3c867ebc63c5d9392f78e7a7879833743beee17c9",
+  "census-additions.json": "1cb06282e0b373188e6ce68c078b8ae294ace97d6bc751ba542f9685b79e5bab",
+  "excluded-unresolved-audit.json": "c83114324b8673947793efdd97b5390f4971adbdee6b1f152af50e8192e13525",
+  "lab-websites.json": "31af0846ed865311792dbc8844c2a3080f3c0f86858d36bd69cf274bafc9d0de",
+  "person-website-review.json": "56a4c75fb3bde3984e61354037874260797315ed0282bad40004d720068262d5",
+  "census-overrides-school.json": "ee844e76a3e7c0d5bc4ebc9a621dbaee44ade3e52f911d79fb3346e952e65aca",
+  "live-listing-sources.json": "432889a3ce123a712a884add1bc576021971d6c986bec7b2fc6ee782391449d8",
+  "cs-related-review.json": "fc36aeb5b54f2f786808e4594d9d1beb95be1ae4fbab581c5482708f288a1fbe",
+  "cs-related-hand.json": "2b273a68c1f764c687a9edbabcfcd4db73319f486a6942d404aca07a381c6d1f",
+  "audit-websites.json": "e89a49192c11e9f99508554ead3dd4be73b9990ef4bcb6598218137b396746f0",
+  "pi-basis-evidence.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "paper-claim-review.json": "73ee6b868e15b1318259c0fc5e6857ff4237a4abb042ededfdccab77837a1ac4",
+  "openalex-identity-review.json": "4ae92474f3e5443dce5cfde7174876eba1ab572bb37381331abe22e4d1622103",
+  "identity-bindings-school.json": "2d20e6ba936d12836b50541409325808abcdefde07640ebb9ad2cca304dffd07"
+ },
+ "closed_original_periods_preserved": true,
+ "complete_dblp_bindings": 83,
+ "hand_reviewed_openalex_people": 110,
+ "gap_count": 2,
+ "validation": {
+  "schools": [
+   "uva"
+  ],
+  "files_checked": 17,
+  "violations": 0,
+  "files": {
+   "shared census-overrides": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/census-overrides.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared chain-reasons": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/chain-reasons.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva copies": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/copies.json",
+    "status": "missing"
+   },
+   "uva cs-related-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/cs-related-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared evidence-whitelist": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/docs/evidence-whitelist.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva few-students-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/few-students-evidence.json",
+    "status": "missing"
+   },
+   "uva gap-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/gap-evidence.json",
+    "status": "missing"
+   },
+   "uva group-source-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/group-source-evidence.json",
+    "status": "missing"
+   },
+   "uva home-department-decisions": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/home-department-decisions.json",
+    "status": "missing"
+   },
+   "shared home-departments": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/home-departments.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva lab_papers": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/lab_papers.jsonl.gz",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva labpage-additions": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/labpage-additions.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva link-diagnosis": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/link-diagnosis.json",
+    "status": "missing"
+   },
+   "uva member_paper_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/member-paper-review.json",
+    "status": "missing"
+   },
+   "uva missing-pi-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/missing-pi-review.json",
+    "status": "missing"
+   },
+   "uva openalex-identity-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/openalex-identity-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva paper_source_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/paper-source-review.json",
+    "status": "missing"
+   },
+   "uva paper_title_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/paper-title-review.json",
+    "status": "missing"
+   },
+   "uva pis": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/pis.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva reader": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/reader.jsonl.gz",
+    "status": "missing"
+   },
+   "uva relation-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/relation-evidence.json",
+    "status": "missing"
+   },
+   "uva report": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/report.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-corrections": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/student-corrections.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-identity-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/student-identity-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-name-candidates": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/reviewed/student-name-candidates.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva student_authorship_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/reviewed/student-authorship-review.json",
+    "status": "missing"
+   },
+   "uva student_papers": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/student_papers.jsonl.gz",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva students": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/students.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva sweep-check": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/sweep-check.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uva unavailable-summary": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/unavailable-summary.json",
+    "status": "missing"
+   },
+   "uva unavailable": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/school-data/uva/derived/unavailable.jsonl.gz",
+    "status": "missing"
+   },
+   "shared zero-paper-labs": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/uva-papers-followup-20261208/uva-overlay/hierarchy/derived/zero-paper-labs.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   }
+  }
+ },
+ "coverage_percent": 98.25,
+ "native_code_commit": "a700aab1f552611fe8d8ea383929085368751e47",
+ "new_appointment_quotes_replayed": 20,
+ "new_appointment_people": 19,
+ "primary_replay": [
+  {
+   "pi": "Michael Albert",
+   "url": "https://www.michaelalbert.co/CV/Michael Albert - CV.pdf",
+   "sha256": "8c954e07f86ebcbcdf6b75948a4b611c5dccbd1b36ceaf957ac82b275ea55e19"
+  },
+  {
+   "pi": "Camille L. Bilodeau",
+   "url": "https://web.archive.org/web/20251015174334id_/https://engineering.virginia.edu/faculty/camille-bilodeau",
+   "sha256": "76476515ab071e8c26279aee6eee225a49a1504627d4ac0c0d0a0cc1d5d71fe0"
+  },
+  {
+   "pi": "Felix Xiaozhu Lin",
+   "url": "https://fxlin.github.io/cv.pdf",
+   "sha256": "ff43b5d24ffae0ae6bfce30569331b6524c2ecd0b6c5cf170249249ab521e631"
+  },
+  {
+   "pi": "Haifeng Xu",
+   "url": "https://web.archive.org/web/20220122194554id_/https://www.haifeng-xu.com/files/cv-xu.pdf",
+   "sha256": "f8265445c6079ede4f859ecb048257d517cc374260ad7325895de269c7313554"
+  },
+  {
+   "pi": "Matthew B. Dwyer",
+   "url": "https://matthewbdwyer.github.io/cv/matthewbdwyer-cv.pdf",
+   "sha256": "5fc966b07bd21e93b95bf15c36ddd45fefa6f82dc035c624b5a13c437beabd8e"
+  },
+  {
+   "pi": "Michael Porter",
+   "url": "https://mdporter.github.io/porterCV.pdf",
+   "sha256": "a33f210cffa1e3d97243c0a4d0b056d62d499ff34b4a53598fab7ce00a04e69a"
+  },
+  {
+   "pi": "Rohan Chandra",
+   "url": "https://cral-uva.github.io/documents/CV_Chandra.pdf",
+   "sha256": "0fed56ce6fa5a575366187e68e946b54376fc114a6ea69303b0a90c0cb06cd99"
+  },
+  {
+   "pi": "Seongkook Heo",
+   "url": "https://seongkookheo.com/seongkook_CV.pdf",
+   "sha256": "8368d08381d0d8d6b0c62c02765dd64511a20d8ba48984ed4c28e6dc9cae6dc9"
+  },
+  {
+   "pi": "Tianhao Wang",
+   "url": "https://tianhao.wang/files/cv.pdf",
+   "sha256": "f8bace865dc236bcea6baa879423ee4a10b10429e55eb808df6f33cc532cb703"
+  },
+  {
+   "pi": "Xiaoxuan Yang",
+   "url": "https://xiaoxuan-yang.github.io/misc/Xiaoxuan_CV.pdf",
+   "sha256": "f73532334174a4b0a5c34d0a37cdf94a68b513fd4f471ddc9842095455caaf5f"
+  },
+  {
+   "pi": "Yen-Ling Kuo",
+   "url": "https://yenlingkuo.com/doc/CV_Yen-Ling_Kuo.pdf",
+   "sha256": "892a2ab853a6ea541ec8fcc8be43bb2e08e90844a259795406668d22092c7958"
+  },
+  {
+   "pi": "Yue Cheng",
+   "url": "https://tddg.github.io/assets/pdf/YueCheng_CV.pdf",
+   "sha256": "610ec2400bd61cc81c16aa41f383d3e82184ca6bc6738caf62883550be7fc053"
+  },
+  {
+   "pi": "Ferdinando Fioretto",
+   "url": "https://nandofioretto.github.io/assets/cv/cvFioretto.pdf",
+   "sha256": "7fcc0650264fe07e981d7c843f3a0902d4c943fd4a67cbb4bef91d1e43a21200"
+  },
+  {
+   "pi": "Shangtong Zhang",
+   "url": "https://shangtongzhang.github.io/assets/pdf/resume/resume.pdf",
+   "sha256": "4d2603229b07165995b9182ddcd15728fdbc785f92303c6961d9643f85056a35"
+  },
+  {
+   "pi": "Chen-Yu Wei",
+   "url": "https://bahh723.github.io/document/cv.pdf",
+   "sha256": "440b25f4594ba64c66e1bac8cab883b8513c3c2c462b4f512face42cdf4825ce"
+  },
+  {
+   "pi": "Tom Hartvigsen",
+   "url": "https://www.tomhartvigsen.com/",
+   "sha256": "605835a9474e9be8cf13b4d563c7180743c4f2315b068d56c5f680499e6bf47a"
+  },
+  {
+   "pi": "J. Randall Moorman",
+   "url": "https://sepsisalliance.elevate.gocadmium.com/speakers/13564?refer_id=29306",
+   "sha256": "8c37acb692af25ea372a3a42dbe23d503bdd8d8f294dd594566b4730a57495a4"
+  },
+  {
+   "pi": "Arthur Delarue",
+   "url": "https://adelarue.github.io/files/cv.pdf",
+   "sha256": "dd9e20a0a2c767931ef2f8a6f7b03a6d5c1f4c57c671c6373fb2323f0e6d7585"
+  },
+  {
+   "pi": "Arthur Delarue",
+   "url": "https://news.darden.virginia.edu/articles/meet-the-eleven-new-faculty-members-joining-darden-in-2025-2026",
+   "sha256": "bf0a96740ca322dd0f2735a3541918f4412718f43dc8d6e7685b1a864d125dd7"
+  },
+  {
+   "pi": "Vicente Ordonez-Roman",
+   "url": "https://web.archive.org/web/20220120182051id_/https://www.vicenteordonez.com/",
+   "sha256": "ae543240174c7f0dafb33759d10f9b95d000510ae558a19eea14cf4254babed1"
+  }
+ ],
+ "scoped_identity_output_check": true,
+ "exact_source_holds": 7,
+ "exact_unconfirmed_genre_holds": 3,
+ "post_closed_appointment_holds": 4,
+ "explicit_edition_merges": 1,
+ "closed_appointment_output_check": true,
+ "zhe_zeng_individual_primary_pdf_replayed": true,
+ "zhe_zeng_recovered_entries": [
+  {
+   "pi": "Zhe Zeng",
+   "work": null,
+   "oa": "https://dblp.org/rec/journals/corr/abs-2606-01509",
+   "doi": "10.48550/arxiv.2606.01509",
+   "title": "ProbMoE: Differentiable Probabilistic Routing for Mixture-of-Experts",
+   "year": 2026,
+   "date": "2026",
+   "type": "preprint",
+   "venue": "CoRR",
+   "landing": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2606/2606.01509v1.pdf",
+   "byline": [
+    "Heng Zhao",
+    "Zilei Shao",
+    "Guy Van den Broeck",
+    "Zhe Zeng"
+   ],
+   "byline_school": [],
+   "authorship": {
+    "position": null,
+    "raw_name": null,
+    "author_id": null,
+    "institutions": [],
+    "raw_affiliations": [],
+    "school_via": [
+     "page1_dblp: journals/corr/abs-2606-01509",
+     "page 1 (footnote): Zhe Zeng 1 … 1 Department of Computer Science, University of Virginia, Charlottesville, USA"
+    ],
+    "page1": {
+     "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2606/2606.01509v1.pdf",
+     "pdf_sha256": "df57c3afd56677c6949e64761d492a2d2efbcc4b4adadcbd0ce5be0870a6c6a8",
+     "how": "footnote",
+     "quotes": [
+      "Zhe Zeng 1",
+      "1 Department of Computer Science, University of Virginia, Charlottesville, USA"
+     ],
+     "dblp_key": "journals/corr/abs-2606-01509",
+     "fetched_at": "2026-12-08T15:20:43.508626+00:00"
+    }
+   },
+   "identity": "dblp_person_page",
+   "appointment": {
+    "listing": {
+     "url": "https://web.archive.org/web/20260228103402id_/https://engineering.virginia.edu/department/computer-science/people",
+     "sha256": "04e980a9d4eca02c32ad36d377a9dd3300e0b1ff85c782383b1a9e652e600a54",
+     "quote": "Zhe Zeng ﻿ Assistant Professor, Computer Science",
+     "kind": "unit_listing:CS",
+     "year": 2026
+    }
+   },
+   "source": "dblp_recover:page1_arxiv",
+   "editions": []
+  }
+ ],
+ "student_date_fields_preserved": true,
+ "inherited_student_labels_corrected": 28
+}
