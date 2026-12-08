@@ -4,7 +4,7 @@ The existing wrapper still owns robots, redirects, pacing, identity, retries and
 catalog locks. Reject an inadequate asset before its successful result is saved;
 other candidates remain available. Running collector processes are untouched.
 """
-import importlib.util, os, sys
+import importlib.util, json, os, sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -93,11 +93,16 @@ def main():
     quality = _load('copy_quality', paths.TOOLS / 'copy_quality.py')
     wrapper = _load('collector_wrapper', paths.vendor('cmu_tools') / 'collector_wrapper.py')
     install(wrapper, quality)
+    robots = _load('robots_papers', Path(__file__).resolve().parent / 'robots_papers.py')
+    robots.install(wrapper)  # owner 2026-12-08 (D-0130): the relaxed paper rule is standard in the school loops too; ATLAS_ROBOTS_PAPERS=0 turns it off
     out = Path(sys.argv[sys.argv.index('--out') + 1]) if '--out' in sys.argv else None
     if out:
         import store_layout
         store_layout.ensure(out)
         wrapper.requeue(out)
+        reopened = robots.reopen(out, wrapper)
+        if reopened is not None:
+            print(json.dumps(dict(robots_reopened=reopened)), flush=True)
     wrapper.c.main()
 
 

@@ -352,7 +352,7 @@ def test_relaxed_robots_reopens_only_strict_robots_refusals(tmp_path, monkeypatc
     for k, d in urls.items():
         db.execute("insert into candidates values('a',?)", (f"https://repo.example.edu/{k}",))
         db.execute("insert into attempts values('a',?,'unavailable',?)", (f"https://repo.example.edu/{k}", d))
-    monkeypatch.delenv(R.RP.ENV, raising=False)
+    monkeypatch.setenv(R.RP.ENV, "0")  # strict only when switched off since 2026-12-08 (D-0130)
     assert not R.choose_pending(db, ["a"])
     monkeypatch.setenv(R.RP.ENV, "1")
     assert [r["url"] for r in R.choose_pending(db, ["a"])["a"]] == ["https://repo.example.edu/robots"]
@@ -392,7 +392,7 @@ def test_relaxed_robots_keeps_publisher_login_and_pacing_rules(monkeypatch):
 def test_never_asked_urls_reopen_once_and_refusals_stay_closed(tmp_path, monkeypatch):
     import json
 
-    monkeypatch.delenv(R.RP.ENV, raising=False)
+    monkeypatch.setenv(R.RP.ENV, "0")
     rows = {
         "https://hdl.handle.net/2117/1": "source_paused: Repeated access or network failures",
         "https://a.example.edu/cool.pdf": "source_paused: a.example.edu cooling down for 90s; deferred to a later pass",
