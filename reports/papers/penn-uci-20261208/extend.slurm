@@ -18,6 +18,9 @@ unset CS_ATLAS_SCHOOLS_TREE
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
 REPORT="$CS_ATLAS_SNAPSHOT/reports/papers/penn-uci-20261208"
+"$CS_ATLAS_PY" "$REPORT/checkpoint.py" "$SCHOOL" --stage first
+"$CS_ATLAS_PY" "$REPORT/conservation.py" "$SCHOOL" --out "$TASKROOT/first-build"
+"$CS_ATLAS_PY" "$REPORT/apply_auto.py" "$SCHOOL" --selection "$TASKROOT/$SCHOOL-auto-selection.json"
 "$CS_ATLAS_PY" "$REPORT/preflight.py" "$SCHOOL" > "$TASKROOT/$SCHOOL-extended-preflight.log" 2>&1
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/incremental_build.py" "$SCHOOL" --force > "$TASKROOT/$SCHOOL-identity-build.log" 2>&1
 "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/pi_fulltext_affiliation.py" works "$SCHOOL" --from-snapshot > "$TASKROOT/$SCHOOL-pi-works.log" 2>&1

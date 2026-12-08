@@ -22,4 +22,5 @@ REPORT="$CS_ATLAS_SNAPSHOT/reports/papers/penn-uci-20261208"
 "$CS_ATLAS_PY" "$REPORT/audit.py" "$SCHOOL" --out "$TASKROOT/final"
 "$CS_ATLAS_PY" "$CS_ATLAS_TOOLS/validate.py" "$SCHOOL" --json "$TASKROOT/final/$SCHOOL-validation.json"
 "$CS_ATLAS_PY" "$REPORT/conservation.py" "$SCHOOL" --out "$TASKROOT/final"
+"$CS_ATLAS_PY" "$REPORT/checkpoint.py" "$SCHOOL" --stage final
 echo "DONE $SCHOOL $(date -u +%FT%TZ); inspect schema and conservation receipts, no independent source certification"
