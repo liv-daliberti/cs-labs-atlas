@@ -1,0 +1,34 @@
+{
+  "kind": "mechanical_promotion_helper_preparation_handoff",
+  "session": "codex-seu-delivery-helper-1208",
+  "at_utc": "2026-12-08T21:15:37.868404+00:00",
+  "helper": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/seu-stage5-close-20261208/reports/schools/seu-stage5-close-20261208/promote_native.py",
+    "sha256": "d82871c63f2606a5665f00e1cd6ae5aa41d98ffbf5fb886424c0ae9f2d3c5d85"
+  },
+  "tests": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/delivery-helper/guard-checks.json",
+    "sha256": "289e4a56241dc617d0b84591bf0f07488a191e0ebd58b6066e7ead8693b86da5"
+  },
+  "schema": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/delivery-helper/schema-contract.json",
+    "sha256": "ce83606802b342933925bafbdb779cc054c65e908cfa6685588bcc5f0eaefa90"
+  },
+  "checks": 16,
+  "lint": "bin/atlas lint reports/schools/seu-stage5-close-20261208/promote_native.py passed",
+  "syntax": "compile + isolated helper import passed",
+  "scope": "Only exact promotion helper Python file and disjoint delivery-helper scratch. Helper uncommitted for root review/commit.",
+  "plan_called": false,
+  "apply_called": false,
+  "scientific_inputs_changed": false,
+  "audits_drawn_or_signed": false,
+  "notes": [
+    "Job-independent broad-native-N route; exact successful sacct root job required.",
+    "Native seal/manifest/output/readiness plus all source/audit hashes bound; exactfive human independence and complete hashed per-person mechanical checks required.",
+    "Snapshot config normalization precedes input specs comparison and collision check.",
+    "All outputs/aliases checked/deduplicated before writes in plan/apply; canonical output file symlinks refused.",
+    "Actual admitted atomic fact sets recomputed rather than trusting preservation counts.",
+    "Worktree producer controls and actual imported runtime controls must equal producer; helper itself frozen by SHA.",
+    "No ready/native/final audit inputs fabricated or changed. Native32785970schemafailure remains historical; next successful candidate qualifies only via real final receipts."
+  ]
+}

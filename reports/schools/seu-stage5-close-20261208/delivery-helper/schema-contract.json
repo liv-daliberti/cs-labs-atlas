@@ -1,0 +1,125 @@
+{
+  "kind": "agreed_schema_contract_not_a_review",
+  "school": "seu",
+  "worker": "codex-stage5-20261208",
+  "reviewer": "REQUIRED_DIFFERENT_INDEPENDENT_WORKER",
+  "verdict": "pass",
+  "candidate": "ABSOLUTE_FINAL_broad-native-JOB_PATH",
+  "input_seal_sha256": "ACTUAL_SHA",
+  "native_output_manifest_sha256": "ACTUAL_SHA",
+  "output_receipt_sha256": "ACTUAL_SHA",
+  "cases": [
+    {
+      "person": "王红兵",
+      "verdict": "pass",
+      "source_read_receipts": [
+        {
+          "path": "ABSOLUTE_IMMUTABLE_SOURCE_REVIEW_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      ],
+      "limits": "NONEMPTY_CASE_SPECIFIC_SOURCE_AND_IDENTITY_LIMITS",
+      "native_admission_checks": {
+        "verdict": "pass",
+        "all_new_claims_checked": true,
+        "all_dates_checked": true,
+        "all_raw_author_positions_checked": true,
+        "failures": [],
+        "receipt": {
+          "path": "ABSOLUTE_MECHANICAL_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      }
+    },
+    {
+      "person": "蒋嶷川",
+      "verdict": "pass",
+      "source_read_receipts": [
+        {
+          "path": "ABSOLUTE_IMMUTABLE_SOURCE_REVIEW_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      ],
+      "limits": "NONEMPTY_CASE_SPECIFIC_SOURCE_AND_IDENTITY_LIMITS",
+      "native_admission_checks": {
+        "verdict": "pass",
+        "all_new_claims_checked": true,
+        "all_dates_checked": true,
+        "all_raw_author_positions_checked": true,
+        "failures": [],
+        "receipt": {
+          "path": "ABSOLUTE_MECHANICAL_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      }
+    },
+    {
+      "person": "Chau Vincent",
+      "verdict": "pass",
+      "source_read_receipts": [
+        {
+          "path": "ABSOLUTE_IMMUTABLE_SOURCE_REVIEW_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      ],
+      "limits": "NONEMPTY_CASE_SPECIFIC_SOURCE_AND_IDENTITY_LIMITS",
+      "native_admission_checks": {
+        "verdict": "pass",
+        "all_new_claims_checked": true,
+        "all_dates_checked": true,
+        "all_raw_author_positions_checked": true,
+        "failures": [],
+        "receipt": {
+          "path": "ABSOLUTE_MECHANICAL_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      }
+    },
+    {
+      "person": "邢方圆",
+      "verdict": "pass",
+      "source_read_receipts": [
+        {
+          "path": "ABSOLUTE_IMMUTABLE_SOURCE_REVIEW_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      ],
+      "limits": "NONEMPTY_CASE_SPECIFIC_SOURCE_AND_IDENTITY_LIMITS",
+      "native_admission_checks": {
+        "verdict": "pass",
+        "all_new_claims_checked": true,
+        "all_dates_checked": true,
+        "all_raw_author_positions_checked": true,
+        "failures": [],
+        "receipt": {
+          "path": "ABSOLUTE_MECHANICAL_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      }
+    },
+    {
+      "person": "张金霞",
+      "verdict": "pass",
+      "source_read_receipts": [
+        {
+          "path": "ABSOLUTE_IMMUTABLE_SOURCE_REVIEW_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      ],
+      "limits": "NONEMPTY_CASE_SPECIFIC_SOURCE_AND_IDENTITY_LIMITS",
+      "native_admission_checks": {
+        "verdict": "pass",
+        "all_new_claims_checked": true,
+        "all_dates_checked": true,
+        "all_raw_author_positions_checked": true,
+        "failures": [],
+        "receipt": {
+          "path": "ABSOLUTE_MECHANICAL_RECEIPT",
+          "sha256": "ACTUAL_SHA"
+        }
+      }
+    }
+  ],
+  "mechanical_receipt_contract": "Same school/candidate/input_seal_sha256/native_output_manifest_sha256/output_receipt_sha256. per_person[caseperson] must match verdict/failures/three complete-check flags. Counts/checkrows and explicitly held works are mechanical identity evidence, not human paper-accuracy audits. Zero eligible works is permitted.",
+  "final_gates_contract": "school=seu,native_producer_commit=actual seal code_commit,all_0_to_5_pass=true,gates exact0–5 strictpass/no findings/no waivers; expected_reviewed_hashes maps exact logical filenames for four scientific source files plus every actual refreshed stage2/3/5 audit. Native pending-audits.json classes must all have refresh hashes. All other sealed input_specs audits remain unchanged."
+}
