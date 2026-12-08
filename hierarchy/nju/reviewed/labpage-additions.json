@@ -1,0 +1,508 @@
+{
+ "school": "nju",
+ "generated_at": "2026-12-04T21:37:44+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Zirui Huang",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2023 - Zirui Huang",
+   "note": "lab-page audit 2026-12-04; section: Students > 2023 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xiaoyue Yu",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2024 - Xiaoyue Yu",
+   "note": "lab-page audit 2026-12-04; section: Students > 2024 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chengcheng Zhu",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2024 - Chengcheng Zhu",
+   "note": "lab-page audit 2026-12-04; section: Students > 2024 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Qiangqiang Zhang",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Qiangqiang Zhang",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yifan Jia",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2026 - Yifan Jia",
+   "note": "lab-page audit 2026-12-04; section: Students > 2026 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xinyue Guo",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2026 - Xinyue Guo",
+   "note": "lab-page audit 2026-12-04; section: Students > 2026 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Ziyan Huang",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Ziyan Huang",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chengxi Li",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Chengxi Li",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yuanwei Wu",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Yuanwei Wu",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Xinyue Zhao",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Xinyue Zhao",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yuejuan Zhu",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Yuejuan Zhu",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Shiyu Miao",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2025 - Shiyu Miao",
+   "note": "lab-page audit 2026-12-04; section: Students > 2025 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Ziyi Wu",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2026 - Ziyi Wu",
+   "note": "lab-page audit 2026-12-04; section: Students > 2026 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yicheng Li",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://ylmao.github.io/student.html",
+   "sha256": "ae9f8abd2b06ba29f1bbb136dc9d1d931c60e9da1fb5baf6ea32a22cc793376e",
+   "quote": "2026 - Yicheng Li",
+   "note": "lab-page audit 2026-12-04; section: Students > 2026 -",
+   "pi": "毛云龙",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Wenze Jin",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Wenze Jin (CS PhD; with Prof. Chang Xu; general context management; starting from 2026 Fall)",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Weijie Sun",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Weijie Sun (CS PhD; with Prof. Chang Xu and Ying Wang; general dependency management; starting from 2023 Fall)",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Lingyu Zhang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Lingyu Zhang (CS PhD; with Prof. Chang Xu; context inconsistency detection; starting from 2021 Fall)",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tianwei Mi",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Tianwei Mi (SE MsC",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hanyu Wang",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Hanyu Wang (SE MsC",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sijing Zhang",
+   "role": "masters",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Sijing Zhang (SE MsC",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yingying Jiang",
+   "role": "masters",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Yingying Jiang (CS MSc",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sicheng Lu",
+   "role": "masters",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Sicheng Lu (CS MSc",
+   "note": "lab-page audit 2026-12-04; section: Present (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhiyuan Liu",
+   "role": "masters",
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Zhiyuan Liu (SE BSc; LLM stylometry; 2024-2026; 南京大学本科",
+   "note": "lab-page audit 2026-12-04; section: Past (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Keying Zhu",
+   "role": "masters",
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Keying Zhu (SE MSc; with Prof. Xiaoxing Ma; fuzzing; 2024-2026)",
+   "note": "lab-page audit 2026-12-04; section: Past (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chuyang Chen",
+   "role": "masters",
+   "years": [
+    2020,
+    2023
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Chuyang Chen (MSc; with Prof. Chang Xu; context inconsistency detection; 2020-2023; RA in ECNU)",
+   "note": "lab-page audit 2026-12-04; section: Past (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ziqi Chen",
+   "role": "masters",
+   "years": [
+    2019,
+    2022
+   ],
+   "url": "http://www.why.ink:8080/",
+   "sha256": "01a2b6f8abe262334f5eba1f77d661eae597180355e4420c132ed43d73068249",
+   "quote": "Ziqi Chen (MSc; with Prof. Chang Xu; DNN testing; 2019-2022; Google Beijing)",
+   "note": "lab-page audit 2026-12-04; section: Past (MSc and PhD)",
+   "pi": "王慧妍",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
