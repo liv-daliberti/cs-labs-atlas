@@ -113,3 +113,17 @@ def test_cosine_matches_squared_euclidean_on_unit_vectors_and_ignores_paper_scal
     b=M.pairwise_metrics(scaled,np.sum(scaled*scaled,axis=1),z)
     np.testing.assert_allclose(a['centroid_pair_cosine'],b['centroid_pair_cosine'])
     assert not np.isclose(a['centroid_pair_euclidean'],b['centroid_pair_euclidean'])
+
+
+def test_whole_abstract_match_disambiguates_a_repeated_conclusion_sentence():
+    abstract='We study '+('careful measurement '*10)+'with reproducible methods and a validated scientific conclusion.'
+    layout=abstract+'\nMain research text.\nConclusion: '+abstract[-120:]
+    offset=M.abstract_end_offset(layout,abstract)
+    assert offset is not None and offset<len(abstract)+1
+
+
+def test_window_normalization_before_pooling_is_not_normalization_after_pooling():
+    pooled=M.pool([[10.,0.],[0.,1.]],[510,510])
+    raw_direction=pooled['mean']/np.linalg.norm(pooled['mean'])
+    unit_window_direction=pooled['unit_mean']/np.linalg.norm(pooled['unit_mean'])
+    assert not np.allclose(raw_direction,unit_window_direction)

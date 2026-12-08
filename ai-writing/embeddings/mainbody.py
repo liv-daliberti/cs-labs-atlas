@@ -123,11 +123,11 @@ def abstract_end_offset(layout, abstract):
     if len(fingerprint) < 100:
         return None
     prefix = layout[:60000]
-    suffix = fingerprint[-120:]
     compact = normal(prefix)
-    if compact.count(suffix) != 1:
+    anchor = next((value for value in [fingerprint, fingerprint[-120:]] if compact.count(value) == 1), None)
+    if anchor is None:
         return None
-    target = compact.index(suffix)+len(suffix)
+    target = compact.index(anchor)+len(anchor)
     low, high = 0, len(prefix)
     while low < high:
         middle = (low+high)//2
