@@ -15,6 +15,7 @@ from pathlib import Path
 import atlas_paths as P
 from pi_hierarchy import ndoi, norm_title
 from pihier.periods import contains
+from pihier.common import TODAY
 
 
 def read(path, fallback):
@@ -67,7 +68,7 @@ def audit(school, out):
                 counts['preprint_records'] += 1
                 continue
             counts['published_records_window'] += 1
-            supported = int(year) in years or any(contains(x.get('start'), x.get('end'), str(year)) == 'supported' for x in pi.get('periods', []))
+            supported = int(year) in years or any(contains(x.get('start'), x.get('end'), str(year), x.get('asof') or TODAY) == 'supported' for x in pi.get('periods', []))
             have = bool(dois.intersection(ndoi(d) for d in rec.get('dois', []) if d)) or norm_title(rec.get('title')) in titles
             if have:
                 counts['matched_records'] += 1
