@@ -74,6 +74,8 @@ def publish():
         packet['post_snapshot_gate'] = {key: value for key, value in gate.items() if key not in ('artifacts', 'prior_runs')}
         packet['post_snapshot_gate']['artifacts'] = [{key: value for key, value in row.items() if key != 'held'} for row in gate['artifacts']]
         packet['post_snapshot_gate']['full_receipt'] = dict(path=str(ROOT / f'{school}-post-snapshot-gate.json'), sha256=sha(ROOT / f'{school}-post-snapshot-gate.json'))
+        packet['primary_source_coverage'] = read(ROOT / f'{school}-primary-source-coverage.json')
+        assert packet['primary_source_coverage']['discovery']['complete']
         with sqlite3.connect((ROOT / f'{school}-authorworks-source.sqlite').as_uri() + '?mode=ro', uri=True) as con:
             packet['distinct_author_source_records'] = con.execute('select count(distinct id) from records').fetchone()[0]
         spelling_path = ROOT / f'{school}-hsieh-spelling-review.json'
