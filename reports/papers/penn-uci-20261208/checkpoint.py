@@ -14,7 +14,7 @@ def checkpoint(school, stage):
     out.mkdir(parents=True, exist_ok=True)
     files = []
     for name in ('pis.json', 'lab_papers.jsonl.gz', 'students.json', 'student_papers.jsonl.gz',
-                 'report.json', 'proposals.json', 'census-faculty.json', 'dblp-ids.json',
+                 'report.json', 'census-faculty.json', 'dblp-ids.json',
                  'homepage-identity.json', 'openalex-identity-review.json', 'census-overrides.json',
                  'dblp-dump-persons-school.json.gz', 'dblp-dump-pages-school.json.gz',
                  'dblp-recovered.jsonl.gz', 'labpage-recovered.jsonl.gz'):
