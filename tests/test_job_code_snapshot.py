@@ -82,7 +82,7 @@ def test_a_tmp_that_fills_during_the_extraction_gets_one_retry_in_dev_shm(tmp_pa
     r = repo_with_code(tmp_path)
     fake = tmp_path / 'bin'
     fake.mkdir()
-    (fake / 'tar').write_text('#!/bin/bash\ncase "$*" in *${TAR_OK:-/dev/shm}*) exec /usr/bin/tar "$@";; esac\ncat >/dev/null; echo "No space left on device" >&2; exit 2\n')
+    (fake / 'tar').write_text('#!/bin/bash\ncase "$*" in *${TAR_OK:-/dev/shm/atlas-code-}*) exec /usr/bin/tar "$@";; esac\ncat >/dev/null; echo "No space left on device" >&2; exit 2\n')
     (fake / 'tar').chmod(0o755)
     path = {'PATH': f'{fake}:{os.environ["PATH"]}'}
     p = run(r, 'echo "$CS_ATLAS_SNAPSHOT"; cat "$CS_ATLAS_TOOLS/x.py"', path)

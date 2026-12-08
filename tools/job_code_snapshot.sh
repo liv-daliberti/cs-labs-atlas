@@ -28,7 +28,7 @@ snapshot_remove() { [ -n "${CS_ATLAS_SNAPSHOT:-}" ] && rm -rf "$CS_ATLAS_SNAPSHO
 _extract() { mkdir -p "$SNAPSHOT_DIR" && git -C "${SNAPSHOT_REPO:-$CS_ATLAS_CODE}" archive "$_c" | tar -x -C "$SNAPSHOT_DIR"; }
 # 2026-12-08: a /tmp that fills between the check and the extraction (node010, node807, node913 killed seven school loops) gets one retry in /dev/shm
 if ! _extract; then
-  [ -n "$_own" ] && [ -d /dev/shm ] && [ "${SNAPSHOT_DIR#/dev/shm/}" = "$SNAPSHOT_DIR" ] || { echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
+  [ -n "$_own" ] && [ -d /dev/shm ] && [ "${SNAPSHOT_DIR%/*}" != /dev/shm ] || { echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
   rm -rf "$SNAPSHOT_DIR"; SNAPSHOT_DIR=/dev/shm/${SNAPSHOT_DIR##*/}; echo "job_code_snapshot: extraction failed, retrying in /dev/shm" >&2
   _extract || { rm -rf "$SNAPSHOT_DIR"; echo "job_code_snapshot: could not extract $_c" >&2; return 1; }
 fi
