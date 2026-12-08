@@ -76,6 +76,11 @@ def publish():
         packet['post_snapshot_gate']['full_receipt'] = dict(path=str(ROOT / f'{school}-post-snapshot-gate.json'), sha256=sha(ROOT / f'{school}-post-snapshot-gate.json'))
         packet['primary_source_coverage'] = read(ROOT / f'{school}-primary-source-coverage.json')
         assert packet['primary_source_coverage']['discovery']['complete']
+        dates_path = ROOT / f'{school}-recovery-date-validation.json'
+        dates = read(dates_path)
+        assert dates['status'] == 'pass' and not dates['unproven']
+        packet['recovery_creation_dates'] = {key: value for key, value in dates.items() if key != 'evidence'}
+        packet['recovery_creation_dates']['full_receipt'] = dict(path=str(dates_path), sha256=sha(dates_path))
         with sqlite3.connect((ROOT / f'{school}-authorworks-source.sqlite').as_uri() + '?mode=ro', uri=True) as con:
             packet['distinct_author_source_records'] = con.execute('select count(distinct id) from records').fetchone()[0]
         spelling_path = ROOT / f'{school}-hsieh-spelling-review.json'

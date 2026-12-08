@@ -20,6 +20,7 @@ export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
 REPORT="$CS_ATLAS_SNAPSHOT/reports/papers/ucla-technion-20261208"
 "$CS_ATLAS_PY" "$REPORT/gate_recovered_updates.py" "$SCHOOL"
+"$CS_ATLAS_PY" "$REPORT/verify_recovery_dates.py" "$SCHOOL"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/incremental_build.py" "$SCHOOL" --force > "$TASKROOT/$SCHOOL-final-build.log" 2>&1
 "$CS_ATLAS_PY" "$REPORT/check_native.py" "$SCHOOL"
 "$CS_ATLAS_PY" "$REPORT/audit.py" "$SCHOOL" --out "$TASKROOT/final"
