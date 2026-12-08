@@ -155,6 +155,7 @@ def main():
         append_unique(b.setdefault('aliases', []), proposal.get('aliases') or proposal['proposed_aliases'])
         append_unique(b.setdefault('dblp', []), proposal.get('dblp') or proposal['proposed_dblp'])
         b['dblp_orcid_review'] = proposal['dblp_orcid_review']
+        b['dblp_orcid_review'].setdefault('evidence', [])
         b['reviewer'], b['reviewed_on'] = WORKER, DATE
         b['dblp_identity_review'] = proposal.get('dblp_identity_review') or dict(decision='matched', reviewed_by=WORKER, reviewed_on=DATE, why=proposal['why'], evidence=[proposal['source']])
 
