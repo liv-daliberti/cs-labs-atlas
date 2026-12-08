@@ -110,6 +110,7 @@ native_pis = {p['pi']: p for p in read(D / 'pis.json')}
 native_rows = {selector(r): r for r in read(D / 'lab_papers.jsonl.gz')}
 plan = read(B / 'materialization-final-five.json')
 material_review = B / 'sources-b/materialization-final-five-review.json'
+assert sha(material_review) == 'cc82fcc2ca001565b362f1fb8a9f5fa0d4d9d558d7b0e8618976bc585135b75d'
 assert read(material_review)['status'] == 'approve_private_final_five_inputs_for_fresh_native_only'
 assert read(material_review)['materialization']['sha256'] == sha(B / 'materialization-final-five.json')
 fresh = []
@@ -249,6 +250,8 @@ summary = dict(status='bounded_projection_validated_not_yet_installed_or_publish
                source_reviews={str(B / k): v for k, v in PACKETS.items()}, held=[dict(pi=h['pi'], reason=h.get('reason')) for h in holds],
                public_only_faculty_source_pointer_delta=dict(path=str(jordan_delta), sha256=sha(jordan_delta),
                                                               original_canonical_row_preserved=True, same_year_eligibility_unchanged=True),
+               known_source_variant_hold=dict(pi='GLUZA, Marek', initial_native_job=32780789,
+                                               reason='Older same-work sweep variant has null author ID and 2025 date; normal pipeline suppresses the newer 2026 pi-works variant. Source evidence retained, no rule change or paper admission.'),
                scope='Only fifty selected public witnesses, five selected canonical additions and six approved public relationship corrections. Other research rows and all student rows preserved. No full-school certification; broad native output is not promoted wholesale.')
 save(B / 'integration-validation.json', summary)
 save(R / 'integration-validation.json', summary)
@@ -256,4 +259,6 @@ save(R / 'final-selection.json', [dict(pi=s['pi'], work=s['work'], source=s['sou
                                       **({'source_pointer_delta': s['source_pointer_delta']} if s.get('source_pointer_delta') else {})) for s in selection])
 save(R / 'six-corrected-relationships.json', removed)
 save(R / 'source-review-pins.json', summary['source_reviews'])
+save(R / 'remaining-public-empty-labs.json', sorted(p['pi'] for p in public['pis.json']
+                                                   if p['pi'] not in {s['pi'] for s in selection} and not p['counts']['labPapers']))
 print(json.dumps(dict(canonical_empty=39, public_empty=40, recovered=50, corrections=6, schemas_passed=12)), flush=True)
