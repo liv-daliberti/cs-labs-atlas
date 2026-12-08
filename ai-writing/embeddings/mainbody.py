@@ -35,7 +35,7 @@ def article_scope(raw, title, doi=''):
     pages = raw.split('\f')
     if pages and not pages[-1].strip():
         pages.pop()
-    head = '\n'.join(pages[:5])
+    head = '\n'.join(pages[:12])
     first = '\n'.join(pages[:2])
     fingerprint = normal(title)
     identity = len(fingerprint) >= 20 and fingerprint[:80] in normal(first[:14000])
