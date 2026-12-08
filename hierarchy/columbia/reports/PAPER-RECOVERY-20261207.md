@@ -30,4 +30,6 @@ Native identity, own-school authorship, faculty-date, genre and edition rules re
 
 Evidence: `paper-recovery-audit-20261207.json`, `author-proposal-review-20261207.json`, `lab-paper-coverage-followup-20261207.csv`, and `paper-gap-followup-20261207.json`.
 
-The native provenance predates a rebase over unrelated AI-writing changes. `native-code-rebase-equivalence-20261207.json` proves identical runtime trees and all8 frozen reviewed inputs at reachable commit `56dc7982ceb048379763b0178a517d8985edf286`; the actual native provenance is unchanged.
+The native provenance predates a rebase over unrelated AI-writing changes. `native-code-rebase-equivalence-20261207.json` proves identical runtime trees and all8 frozen reviewed inputs at reachable commit `1e81785dac6a65a64ba5c08ea219233ddf91fd63`; the actual native provenance is unchanged.
+
+The final native scope check finds38 Tian Zheng entries, each linked to an approved exact work ID; the wrong Tian Zeng byline and all6 held date/genre records are absent.
