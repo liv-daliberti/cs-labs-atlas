@@ -4,6 +4,7 @@ This checks source consistency only. Its receipt does not sign a human review,
 grant an identity, or admit any paper.
 """
 import argparse
+import collections
 import datetime
 import hashlib
 import importlib.util
@@ -12,6 +13,7 @@ import os
 from pathlib import Path
 import re
 import sqlite3
+from types import SimpleNamespace
 import zlib
 
 from bs4 import BeautifulSoup
@@ -22,6 +24,7 @@ spec.loader.exec_module(W)
 import atlas_paths as P
 import school_config as S
 from pihier.common import norm_title
+from pihier.identity import owned_work_byline_candidates, owned_work_credit_index
 
 
 def digest(body):
@@ -82,10 +85,19 @@ def check(packet, output):
                 author = authors[0]
                 affiliations = author.get('raw_affiliation_strings') or [a.get('raw_affiliation_string', '') for a in author.get('affiliations') or []]
                 assert any(S.aff_rx('seu').search(a) for a in affiliations), (proposal['person'], affiliations)
+                name = proposal['person']
+                review = dict(decision='owned_per_work_only', reviewed_by='mechanical_consistency_probe', reviewed_on='2026-12-08',
+                              evidence=[dict(url=credit['url'], sha256=sha, quote=credit['quote'])])
+                ctx = SimpleNamespace(ov={name: dict(source_owned_publication_review=review)},
+                                      pid0={name: dict(identityHold=False)}, n=collections.Counter())
+                ctx.owned_work_credits = owned_work_credit_index(ctx, {name: [credit]})
+                selected = owned_work_byline_candidates(ctx, work)
+                assert len(selected) == 1 and next(iter(selected.values())) == {name}, (name, 'Stock credited-name ingress is absent or ambiguous', credit['title'])
+                assert work['authorships'][next(iter(selected))].get('raw_author_name') == claimed
                 checks.append(dict(person=proposal['person'], title=credit['title'], year=credit['year'],
                                    source=str(path), source_sha256=sha, literal_quote=credit['quote'],
                                    raw_work=work['id'], raw_author_name=claimed, derived_display_name=(author.get('author') or {}).get('display_name'),
-                                   raw_affiliations=affiliations, compressed_page_sha256=page_sha))
+                                   raw_affiliations=affiliations, compressed_page_sha256=page_sha, stock_credited_byline_ingress_pass=True))
     output.write_text(json.dumps(dict(checked_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
                                      packet=str(packet), packet_sha256=digest(packet.read_bytes()),
                                      source_consistency_pass=True, human_review_signed=False,

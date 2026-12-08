@@ -27,7 +27,7 @@ out.mkdir(parents=True)
 overlay = out / 'overlay'
 board_path = source / 'reports/schools/seu-stage5-close-20261208/repair-board.json'
 board = json.loads(board_path.read_text())
-assert board['all_non_audit_source_findings_resolved'], 'Finish the complete broad source batch before building or auditing'
+assert board['all_source_cases_researched'], 'Finish the complete broad source research batch before building or auditing'
 assert all(c['status'] == 'resolved' for c in board['source_cases'])
 for c in board['source_cases']:
     for receipt in c['receipts']:
@@ -127,6 +127,19 @@ assert not missing, 'Preservation findings require individual review before any 
 print('SEU_BROAD_SOURCE_BATCH_NATIVE_FINISHED', out, flush=True)
 
 gates = json.loads((out / 'gates.json').read_text())
-non_audit_findings = {i: [x for x in g.get('unwaived_items', g.get('items', [])) if not (i == '5' and x.startswith('identity audit'))] for i, g in gates.items()}
-assert not any(non_audit_findings.values()), ('Finish every real source finding before drawing the final identity audit', non_audit_findings)
-(out / 'ready-for-final-identity-review.json').write_text(json.dumps(dict(school=key, source_batch_complete=True, canonical_unchanged=True, all_admitted_facts_preserved=True, no_non_audit_gate_findings=True, overlay=str(overlay), native_producer_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], supplemental_identity_cases=board.get('supplemental_identity_cases', []), supplemental_review_required='The stock identity population omits positive identifier bindings and already-anchored finite additions. Independently review each new positive binding and newly eligible work in addition to the mandatory stock sample.'), ensure_ascii=False, indent=2) + '\n')
+pending_classes = {'2': ('excluded_unresolved',), '3': ('homes', 'websites'), '5': ('identity',)}
+
+
+def pending_audit(stage, finding):
+    return any(finding.startswith(cls + ' audit ' + status + ':')
+               for cls in pending_classes.get(stage, ()) for status in ('missing', 'stale'))
+
+
+non_audit_findings = {i: [x for x in g.get('unwaived_items', g.get('items', [])) if not pending_audit(i, x)] for i, g in gates.items()}
+pending = {i: [x for x in g.get('unwaived_items', g.get('items', [])) if pending_audit(i, x)] for i, g in gates.items()}
+(out / 'pending-audits.json').write_text(json.dumps(pending, ensure_ascii=False, indent=2) + '\n')
+(out / 'non-audit-findings.json').write_text(json.dumps(non_audit_findings, ensure_ascii=False, indent=2) + '\n')
+if any(non_audit_findings.values()):
+    print('SOURCE_GATES_REMAIN_OPEN_NO_AUDIT_DRAW', non_audit_findings, flush=True)
+else:
+    (out / 'ready-for-final-identity-review.json').write_text(json.dumps(dict(school=key, source_batch_complete=True, canonical_unchanged=True, all_admitted_facts_preserved=True, no_non_audit_gate_findings=True, overlay=str(overlay), native_producer_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], supplemental_identity_cases=board.get('supplemental_identity_cases', []), supplemental_review_required='The stock identity population omits positive identifier bindings and already-anchored finite additions. Independently review each new positive binding and newly eligible work in addition to the mandatory stock sample.'), ensure_ascii=False, indent=2) + '\n')
