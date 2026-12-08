@@ -28,3 +28,13 @@ PYTHONPATH="$CS_ATLAS_TOOLS" "$CS_ATLAS_PY" audit.py uwaterloo --out /path/to/re
 ```
 
 The next work is to reconcile all supported source bibliographies against the trial inventory, research ambiguous identities and appointment gaps, and recover source-confirmed papers missing from the indexes. Shared census, homes, websites and the progress table remain with their current owners while these private trials run.
+
+## Measured Waterloo trial
+
+The December 8 private automated trial preserves all 305 lab records and has 8,979 lab–paper links, 8,152 unique papers, and 288 labs with papers (from 300 links, 300 unique papers and eight labs). These results have not been promoted to the canonical package or progress table, and the new identities have no independent Stage 5 audit certificate.
+
+The full DBLP source holds 875 person records and 47,566 publication records; 220 admitted labs have a full extracted DBLP list. The report identifies 1,621 unmatched publication records with a supported appointment year and 4,682 with an unresolved/outside appointment year. These are bibliography candidates, not automatically research papers missing from Waterloo.
+
+All 296 still-qualifying original links are retained. Four original records are set aside with explicit source-backed explanations: a 2015 venue version outside the window; a one-page tutorial abstract; a 2017 venue version whose appointment year remains unproven; and a three-page magazine column. There are no unexplained original-link losses. Native schema validation checked six available files with zero violations; five optional downstream files are absent.
+
+Evidence: [per-lab CSV](uwaterloo-trial-labs.csv), [summary and source hashes](uwaterloo-trial-summary.json), [original-paper conservation](uwaterloo-trial-conservation.json), [schema validation](uwaterloo-trial-validation.json). The immutable native frame and full bibliography remain in the run's `identity-trial/` directory. The 67 added automatic OpenAlex proposals and all original identity holds are retained in the private run; automatic proposals are not presented as an independent human source audit.
