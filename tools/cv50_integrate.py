@@ -197,12 +197,72 @@ def apply(school):
         with P.gzip_text(directory / 'added-papers.jsonl.gz') as stream:
             for row in added:
                 stream.write(json.dumps(row, ensure_ascii=False) + '\n')
-        with (directory / 'copies.log').open('w') as log:
-            subprocess.run([str(P.PY), str(P.TOOLS / 'lab_paper_copies.py'), school],
-                           env=dict(os.environ, CS_ATLAS_CODE=str(P.CODE)), stdout=log, stderr=subprocess.STDOUT, check=True)
+        if os.environ.get('CV50_MEASURE_COPIES') == '1':
+            with (directory / 'copies.log').open('w') as log:
+                subprocess.run([str(P.PY), str(P.TOOLS / 'lab_paper_copies.py'), school],
+                               env=dict(os.environ, CS_ATLAS_CODE=str(P.CODE)), stdout=log, stderr=subprocess.STDOUT, check=True)
         result = dict(school=school, status='integrated', inserted=inserted, labs=labs, recovered=len(added),
                       admission_mode='canonical_normal_build',
+                      copy_measurement='measured' if os.environ.get('CV50_MEASURE_COPIES') == '1' else 'deferred',
                       scientific_inputs=before, package_hashes={name: hashlib.sha256(P.data(name, school).read_bytes()).hexdigest() for name in PACKAGE})
+    receipt.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(result, ensure_ascii=False), flush=True)
+    return result
+
+
+def published_checkpoint(school, directory):
+    """Only a complete, published, schema-valid build may be finalized."""
+    built = directory / 'current-build' / school
+    checkpoint = directory / 'added-papers.jsonl.gz'
+    report = built / 'report.json'
+    if not checkpoint.exists() or not report.exists() or checkpoint.stat().st_mtime_ns < report.stat().st_mtime_ns:
+        raise ValueError('No completed native publication checkpoint')
+    for name in PACKAGE:
+        file = P.data(name, school)
+        if not file.exists() or file.read_bytes() != (built / name).read_bytes():
+            raise ValueError('Native package is not completely published: ' + name)
+    validate_package(school, built)
+    return built
+
+
+def finalize_published(school):
+    """Resume after admission when an optional catalogue measurement was stopped."""
+    import provenance
+    directory = DEST / school
+    receipt = directory / 'result.json'
+    if receipt.exists():
+        return json.loads(receipt.read_text())
+    built = published_checkpoint(school, directory)
+    recorded = json.loads((built / 'report.json').read_text())['provenance']
+    current = provenance.block(school)
+    if R.scientific_provenance(recorded, school) != R.scientific_provenance(current, school):
+        raise ValueError('Native scientific inputs changed after publication')
+    for name in ('dblp-recovered.jsonl.gz', 'labpage-recovered.jsonl.gz'):
+        path = str(P.data(name, school))
+        if (recorded['inputs'].get(path) or {}).get('sha256') != (current['inputs'].get(path) or {}).get('sha256'):
+            raise ValueError('Native recovery inputs changed after publication')
+    selected = qualified_inputs(school)
+    old = collections.defaultdict(list); new = collections.defaultdict(list)
+    for file, groups in ((directory / 'canonical-before/lab_papers.jsonl.gz', old), (built / 'lab_papers.jsonl.gz', new)):
+        for row in rows(file):
+            groups[row['pi']].append(row)
+    labs = []; added = []
+    for p in R.packets():
+        if p['school'] != school:
+            continue
+        pi = p['pi']
+        additions = R.new_paper_rows(old[pi], new[pi])
+        source_keys = set().union(*(source_ids(row, kind) for kind, values in selected.items() for row in values if row['pi'] == pi))
+        recovered = [row for row in additions if R.edition_ids(row) & source_keys]
+        added += [dict(row, cv50_rank=p['rank']) for row in recovered]
+        labs.append(dict(rank=p['rank'], school=school, pi=pi, native_before=len(old[pi]), native_after=len(new[pi]),
+                         recovered_new_distinct=len(recovered), total_refresh_additions=len(additions)))
+    if rows(directory / 'added-papers.jsonl.gz') != added:
+        raise ValueError('Published addition checkpoint does not match the native package')
+    result = dict(school=school, status='integrated', labs=labs, recovered=len(added),
+                  admission_mode='canonical_normal_build', copy_measurement='deferred', resumed_after_publication=True,
+                  scientific_inputs=R.scientific_provenance(current, school),
+                  package_hashes={name: provenance.sha256(P.data(name, school)) for name in PACKAGE})
     receipt.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(result, ensure_ascii=False), flush=True)
     return result
@@ -211,9 +271,10 @@ def apply(school):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--school')
+    parser.add_argument('--finalize-published', action='store_true')
     args = parser.parse_args()
     if args.school:
-        apply(args.school)
+        (finalize_published if args.finalize_published else apply)(args.school)
         return
     from concurrent.futures import ThreadPoolExecutor
     schools = sorted({p['school'] for p in R.packets()})

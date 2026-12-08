@@ -30,6 +30,24 @@ def test_package_validation_loads_the_actual_snapshot_schema(tmp_path):
         I.validate_package('mit', tmp_path)
 
 
+def test_finalize_rejects_an_unpublished_native_build(tmp_path):
+    with pytest.raises(ValueError, match='No completed native publication checkpoint'):
+        I.published_checkpoint('mit', tmp_path)
+
+
+def test_finalize_rejects_partial_package_publication(tmp_path, monkeypatch):
+    built = tmp_path / 'current-build' / 'mit'
+    built.mkdir(parents=True)
+    (built / 'report.json').write_text('{}')
+    (tmp_path / 'added-papers.jsonl.gz').write_bytes(gzip.compress(b''))
+    (built / 'pis.json').write_text('[]')
+    current = tmp_path / 'current'
+    current.write_text('[{"different":true}]')
+    monkeypatch.setattr(I.P, 'data', lambda *a, **kw: current)
+    with pytest.raises(ValueError, match='not completely published'):
+        I.published_checkpoint('mit', tmp_path)
+
+
 def test_merge_preserves_existing_evidence_and_is_idempotent():
     old = dict(pi='PI', dblp_key='conf/example/Old', evidence={'original': True})
     changed = dict(old, evidence={'replacement': True})
