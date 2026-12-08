@@ -71,6 +71,10 @@ def pis_of(key):
     add = fold_dblp_ids(add, read(P.data('dblp-ids.json', key), {}) or {})
     by_name = {}
     by_source = set()
+    _al = read(P.data('census-name-aliases.json', key), {}) or {}
+    # a name a reviewed native merge names is kept even when its basis repeats another row's: dropping it made merge_census_rows
+    # refuse the merge, and the gate fell back to every unmerged row (USC 2026-12-08: 'Nestor Perez-Arancibia', 188 rows instead of 183)
+    merge_names = {n for m in (_al.get('native_pi_merges', []) if isinstance(_al, dict) else []) for n in [m.get('canonical'), *(m.get('aliases') or [])] if n}
     for x in cen + add:
         if x.get('is_pi'):
             basis = x.get('pi_basis') or {}
@@ -79,7 +83,7 @@ def pis_of(key):
                 ascii_name = ''.join(c for c in unicodedata.normalize('NFKD', x['name']) if not unicodedata.combining(c))
                 source_key = (re.sub(r'\b[A-Z]\.\s*', '', ascii_name).casefold().strip(),
                               basis['sha256'], basis['quote'])
-            if source_key is not None and source_key in by_source:
+            if source_key is not None and source_key in by_source and x['name'] not in merge_names:
                 continue
             by_name.setdefault(x['name'], x)  # a later addition may already be in the dated census
             if source_key is not None:
