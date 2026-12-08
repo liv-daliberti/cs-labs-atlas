@@ -1,0 +1,493 @@
+{
+  "scope": "Pre-candidate schema/source-location inspection only; no new-claim, audit or scientific verdict",
+  "script_sha256": "036a5e016a44fe13b22a902b2aa93076f3c8c77e1aa8b2a2a23a5ad78066a528",
+  "formats": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite",
+      "table": "captures",
+      "supported": true,
+      "body_column": "content",
+      "encoding": "zlib",
+      "status_column": "status",
+      "url_columns": [
+        "url",
+        "capture_url",
+        "final_url"
+      ],
+      "columns": [
+        "capture_url",
+        "content",
+        "content_type",
+        "copied_from",
+        "error",
+        "fetched_at",
+        "final_url",
+        "id",
+        "sha256",
+        "status",
+        "url"
+      ]
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+      "table": "live",
+      "supported": true,
+      "body_column": "raw_zlib",
+      "encoding": "zlib",
+      "status_column": "status",
+      "url_columns": [
+        "url"
+      ],
+      "columns": [
+        "content_type",
+        "fetched_at",
+        "raw_zlib",
+        "sha256",
+        "status",
+        "text",
+        "url"
+      ]
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+      "table": "captures",
+      "supported": true,
+      "body_column": "raw_zlib",
+      "encoding": "zlib",
+      "status_column": "http_status",
+      "url_columns": [
+        "capture_url",
+        "page_url",
+        "final_url"
+      ],
+      "columns": [
+        "blocks_json",
+        "capture_url",
+        "content_type",
+        "department",
+        "fetched_at",
+        "final_url",
+        "http_status",
+        "nbytes",
+        "note",
+        "page_url",
+        "raw_zlib",
+        "sha256",
+        "text",
+        "wayback_timestamp"
+      ]
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+      "table": "captures",
+      "supported": true,
+      "body_column": "raw_zlib",
+      "encoding": "zlib",
+      "status_column": "http_status",
+      "url_columns": [
+        "capture_url",
+        "page_url",
+        "final_url"
+      ],
+      "columns": [
+        "blocks_json",
+        "capture_url",
+        "content_type",
+        "department",
+        "fetched_at",
+        "final_url",
+        "http_status",
+        "nbytes",
+        "note",
+        "page_url",
+        "raw_zlib",
+        "sha256",
+        "text",
+        "wayback_timestamp"
+      ]
+    }
+  ],
+  "cases": {
+    "王红兵": {
+      "evidence_rows": 14,
+      "unique_original_shas": 9,
+      "missing": [
+        {
+          "url": "http://cse.seu.edu.cn/22624/list.htm",
+          "sha256": "e47318dafa8939b8dd569d1c04d50e39629d64fa04321768bef70b622319c1d4",
+          "quote": "no archived faculty listing of CS for 2020 names anyone (6 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CS before and after (hierarchy/seu/reviewed/department-gap-years.json)",
+          "observed": "2020-07-01",
+          "kind": "interpolated_department_gap"
+        },
+        {
+          "url": "http://cse.seu.edu.cn/22624/list.htm",
+          "sha256": "e47318dafa8939b8dd569d1c04d50e39629d64fa04321768bef70b622319c1d4",
+          "quote": "no archived faculty listing of CS for 2020 names anyone (6 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CS before and after (hierarchy/seu/reviewed/department-gap-years.json)",
+          "observed": "2020-07-01",
+          "kind": "interpolated_department_gap"
+        }
+      ]
+    },
+    "蒋嶷川": {
+      "evidence_rows": 16,
+      "unique_original_shas": 12,
+      "missing": [
+        {
+          "url": "http://cse.seu.edu.cn/22624/list.htm",
+          "sha256": "e47318dafa8939b8dd569d1c04d50e39629d64fa04321768bef70b622319c1d4",
+          "quote": "no archived faculty listing of CS for 2020 names anyone (6 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CS before and after (hierarchy/seu/reviewed/department-gap-years.json)",
+          "observed": "2020-07-01",
+          "kind": "interpolated_department_gap"
+        },
+        {
+          "url": "http://cse.seu.edu.cn/22624/list.htm",
+          "sha256": "e47318dafa8939b8dd569d1c04d50e39629d64fa04321768bef70b622319c1d4",
+          "quote": "no archived faculty listing of CS for 2020 names anyone (6 listing pages checked in the CDX: 0 captures with status 200; stored captures naming people: 0); the PI is listed by CS before and after (hierarchy/seu/reviewed/department-gap-years.json)",
+          "observed": "2020-07-01",
+          "kind": "interpolated_department_gap"
+        }
+      ]
+    },
+    "Chau Vincent": {
+      "evidence_rows": 3,
+      "unique_original_shas": 3,
+      "missing": []
+    },
+    "邢方圆": {
+      "evidence_rows": 1,
+      "unique_original_shas": 1,
+      "missing": []
+    },
+    "张金霞": {
+      "evidence_rows": 4,
+      "unique_original_shas": 1,
+      "missing": []
+    }
+  },
+  "proofs": {
+    "ccef1925e04f9d5e38e985b05f43f6d9279a0b434b1fbc65b89f7f154c207aee": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/root/primary-bridges/ccef1925e04f9d5e38e985b05f43f6d9279a0b434b1fbc65b89f7f154c207aee",
+        "sha256": "ccef1925e04f9d5e38e985b05f43f6d9279a0b434b1fbc65b89f7f154c207aee",
+        "kind": "declared_original_file"
+      }
+    ],
+    "9fd450935822574cf16d0b78c456a9db461f8ee9a714ba0fe43778fa665415eb": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20250321074321id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20250321074321id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "9fd450935822574cf16d0b78c456a9db461f8ee9a714ba0fe43778fa665415eb",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "ab74d8ae35b9184950c1df95ecbd08a2abaede446d72393f986788b901e95ff0": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20170510144514id_/http://cse.seu.edu.cn:80/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "page_url": "cse.seu.edu.cn/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "final_url": "https://web.archive.org/web/20170510144514id_/http://cse.seu.edu.cn:80/CSE/UI/Teacher/TeacherDepartment.aspx"
+        },
+        "status": 200,
+        "sha256": "ab74d8ae35b9184950c1df95ecbd08a2abaede446d72393f986788b901e95ff0",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "715160f82dad35175276cb53c40eef5dc86b1f19464ea55251a349196edd5541": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20160328031353id_/http://cse.seu.edu.cn/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "page_url": "cse.seu.edu.cn/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "final_url": "https://web.archive.org/web/20160328031353id_/http://cse.seu.edu.cn/CSE/UI/Teacher/TeacherDepartment.aspx"
+        },
+        "status": 200,
+        "sha256": "715160f82dad35175276cb53c40eef5dc86b1f19464ea55251a349196edd5541",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "5eee5c9c78ca4d08bc7858cb6f621dfb8885c987c36d76a61ddb13c8673e8e4d": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20260525235418id_/https://cs.seu.edu.cn/54820/list.htm",
+          "page_url": "https://cs.seu.edu.cn/54820/list.htm",
+          "final_url": "https://web.archive.org/web/20260525235418id_/https://cs.seu.edu.cn/54820/list.htm"
+        },
+        "status": 200,
+        "sha256": "5eee5c9c78ca4d08bc7858cb6f621dfb8885c987c36d76a61ddb13c8673e8e4d",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "373f5ed6f05fbb5496309f39580a13b291fe14e9bc4e083f5e39e6d93e44f9ce": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "url": "https://cyber.seu.edu.cn/xfy/list.htm",
+          "capture_url": null,
+          "final_url": "https://cyber.seu.edu.cn/xfy/list.htm"
+        },
+        "status": 200,
+        "sha256": "373f5ed6f05fbb5496309f39580a13b291fe14e9bc4e083f5e39e6d93e44f9ce",
+        "body_column": "content",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "url": "https://cyber.seu.edu.cn/xfy/list.htm",
+          "capture_url": null,
+          "final_url": "https://cyber.seu.edu.cn/xfy/list.htm"
+        },
+        "status": 200,
+        "sha256": "373f5ed6f05fbb5496309f39580a13b291fe14e9bc4e083f5e39e6d93e44f9ce",
+        "body_column": "content",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+        "table": "live",
+        "urls": {
+          "url": "https://cyber.seu.edu.cn/xfy/list.htm"
+        },
+        "status": 200,
+        "sha256": "373f5ed6f05fbb5496309f39580a13b291fe14e9bc4e083f5e39e6d93e44f9ce",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "c9dbaefa3e2fd1b1872efbe66387dd331ac1065d9c819d2b640c8d4fbb661fe3": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20230604110719id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20230604110719id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "c9dbaefa3e2fd1b1872efbe66387dd331ac1065d9c819d2b640c8d4fbb661fe3",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "3d200a7b964db046b57847bc9e8d629e7fad29e2b1641f93bd4bf90ed83eeaac": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20211128210407id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20211128210407id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "3d200a7b964db046b57847bc9e8d629e7fad29e2b1641f93bd4bf90ed83eeaac",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "d837e890a340d202046fa9bb866b7d6d798a827726cb2ffd4b75b604d37657f7": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20180223085356id_/http://cse.seu.edu.cn:80/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "page_url": "cse.seu.edu.cn/CSE/UI/Teacher/TeacherDepartment.aspx",
+          "final_url": "https://web.archive.org/web/20180223085356id_/http://cse.seu.edu.cn:80/CSE/UI/Teacher/TeacherDepartment.aspx"
+        },
+        "status": 200,
+        "sha256": "d837e890a340d202046fa9bb866b7d6d798a827726cb2ffd4b75b604d37657f7",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "ef19c4a71becc0416b6ce76213292f5f0b1b09651df377828c52a1278c0c94aa": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20240223004051id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20240223004051id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "ef19c4a71becc0416b6ce76213292f5f0b1b09651df377828c52a1278c0c94aa",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "e47318dafa8939b8dd569d1c04d50e39629d64fa04321768bef70b622319c1d4": [],
+    "429d267273a782934d983ae64e25282c488c4c6d4b31a65dd805b1384b7e0a0a": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-b/originals/张金霞.html",
+        "sha256": "429d267273a782934d983ae64e25282c488c4c6d4b31a65dd805b1384b7e0a0a",
+        "kind": "declared_original_file"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+        "table": "live",
+        "urls": {
+          "url": "https://automation.seu.edu.cn/zjx/list.htm"
+        },
+        "status": 200,
+        "sha256": "429d267273a782934d983ae64e25282c488c4c6d4b31a65dd805b1384b7e0a0a",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "5fdba68c053b062704d0035f1b760b66ca7c1c8cbc32c04c0dc29f5fca0caf69": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20220528202350id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20220528202350id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "5fdba68c053b062704d0035f1b760b66ca7c1c8cbc32c04c0dc29f5fca0caf69",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20220528202350id_/https://cse.seu.edu.cn/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20220528202350id_/https://cse.seu.edu.cn/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "5fdba68c053b062704d0035f1b760b66ca7c1c8cbc32c04c0dc29f5fca0caf69",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "41036a7af2a9d085af126d79afb7784b6180c456a42b67433be78f332623b558": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-a/originals/41036a7af2a9d085af126d79afb7784b6180c456a42b67433be78f332623b558",
+        "sha256": "41036a7af2a9d085af126d79afb7784b6180c456a42b67433be78f332623b558",
+        "kind": "declared_original_file"
+      }
+    ],
+    "2fdbb7d93d5dcca74d4f2bfefc061be847b1a6bdba66e5a7774fb54aca2d3615": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20251203045204id_/https://cs.seu.edu.cn/54820/list.htm",
+          "page_url": "https://cs.seu.edu.cn/54820/list.htm",
+          "final_url": "https://web.archive.org/web/20251203045204id_/https://cs.seu.edu.cn/54820/list.htm"
+        },
+        "status": 200,
+        "sha256": "2fdbb7d93d5dcca74d4f2bfefc061be847b1a6bdba66e5a7774fb54aca2d3615",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "0ce32b4425986463022a31fcc8ff2cf535f51c7771e60f1f042e98a314d529c9": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20240812204629id_/https://cs.seu.edu.cn/54820/list.htm",
+          "page_url": "https://cs.seu.edu.cn/54820/list.htm",
+          "final_url": "https://web.archive.org/web/20250405081041id_/https://cs.seu.edu.cn/54820/list.htm"
+        },
+        "status": 200,
+        "sha256": "0ce32b4425986463022a31fcc8ff2cf535f51c7771e60f1f042e98a314d529c9",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20240812204629id_/https://cs.seu.edu.cn/54820/list.htm",
+          "page_url": "https://cs.seu.edu.cn/54820/list.htm",
+          "final_url": "https://web.archive.org/web/20250405081041id_/https://cs.seu.edu.cn/54820/list.htm"
+        },
+        "status": 200,
+        "sha256": "0ce32b4425986463022a31fcc8ff2cf535f51c7771e60f1f042e98a314d529c9",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20250405081041id_/https://cs.seu.edu.cn/54820/list.htm",
+          "page_url": "https://cs.seu.edu.cn/54820/list.htm",
+          "final_url": "https://web.archive.org/web/20250405081041id_/https://cs.seu.edu.cn/54820/list.htm"
+        },
+        "status": 200,
+        "sha256": "0ce32b4425986463022a31fcc8ff2cf535f51c7771e60f1f042e98a314d529c9",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ],
+    "f2336521374d4cc07263ba7cec6e4ea4da858390d42ee4336f927865a0e5f24e": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20190426095616id_/http://cse.seu.edu.cn:80/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20190426095616id_/http://cse.seu.edu.cn:80/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "f2336521374d4cc07263ba7cec6e4ea4da858390d42ee4336f927865a0e5f24e",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "urls": {
+          "capture_url": "https://web.archive.org/web/20190426095616id_/http://cse.seu.edu.cn:80/22624/list.htm",
+          "page_url": "http://cse.seu.edu.cn/22624/list.htm",
+          "final_url": "https://web.archive.org/web/20190426095616id_/http://cse.seu.edu.cn:80/22624/list.htm"
+        },
+        "status": 200,
+        "sha256": "f2336521374d4cc07263ba7cec6e4ea4da858390d42ee4336f927865a0e5f24e",
+        "body_column": "raw_zlib",
+        "encoding": "zlib",
+        "kind": "rehashed_original_capture_blob"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "scope": "isolated fixtures only; no candidate read or native check",
+  "script_sha256": "3f0c29d6fa3cfc99b600598996f1f1cbb33eea923d3bcd7d7254b7be625f4286",
+  "checks": [
+    "own-affiliation month boundary retained by stock rule",
+    "same month boundary without own affiliation fails",
+    "date outside period fails",
+    "missing rehashable appointment source fails",
+    "wrong capture bytes fail despite matching stored SHA label",
+    "route scanner finds no hand-joined school-data path"
+  ]
+}

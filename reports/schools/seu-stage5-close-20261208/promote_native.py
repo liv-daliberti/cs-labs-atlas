@@ -32,7 +32,7 @@ SCIENTIFIC = {'census-overrides-school.json', 'identity-bindings-school.json',
 AUDITS = {'excluded-unresolved-audit.json', 'audit-homes.json', 'audit-websites.json', 'audit-identity.json'}
 OUTPUTS = {'pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json',
            'report.md', 'home-departments-school.json', 'census-faculty.json', 'collection.json.gz',
-           'listings.json', 'census-report.md'}
+           'listings.json', 'census-report.md', 'dblp-dump-persons-school.json.gz'}
 
 
 def read(path):
@@ -157,10 +157,28 @@ def promote(candidate, supplemental, apply):
     supplemental_proof = supplemental_checks(supplement, candidate)
 
     source = Path(__file__).resolve().parents[3]
+    cache_spec = importlib.util.spec_from_file_location('cache_preservation', source / 'reports/schools/seu-stage5-close-20261208/cache_preservation.py')
+    cache = importlib.util.module_from_spec(cache_spec)
+    cache_spec.loader.exec_module(cache)
+    cache_patch = seal['private_cache_patch']
+    cache_review_path = source / 'reports/schools/seu-stage5-close-20261208/dblp-materialization.json'
+    assert sha(cache_review_path) == cache_patch['review_sha256']
+    cache_review = read(cache_review_path)
+    assert cache_patch['logical_name'] == cache.CACHE_NAME
+    assert cache_review['packet'] == cache_patch['packet'] and cache_review['delta'] == cache_patch['delta']
+    for ref in (cache_review['packet'], cache_review['delta']):
+        hashed_receipt(ref)
+    cache_before = target(cache.CACHE_NAME)
+    cache_after = Path(manifest[cache.CACHE_NAME]['path'])
+    assert sha(cache_before) == cache_review['canonical_before_sha256']
+    assert sha(cache_after) == cache_review['packet']['sha256'] == cache_patch['private_sha256']
+    cache_preservation = cache.verify(cache_before, cache_after, Path(cache_review['delta']['path']))
+    assert cache_preservation == cache_patch['preservation']
     controls = ['tools', 'atlas_cli', 'vendor', 'schools',
                 'reports/schools/seu-stage5-close-20261208/native_stage5.py',
                 'reports/schools/seu-stage5-close-20261208/native_stage5.slurm',
-                'reports/schools/seu-stage5-close-20261208/positive_facts.py']
+                'reports/schools/seu-stage5-close-20261208/positive_facts.py',
+                'reports/schools/seu-stage5-close-20261208/cache_preservation.py']
     changed_code = subprocess.check_output(['git', '-C', str(source), 'diff', '--name-only',
                                            seal['code_commit'], '--', *controls], text=True).splitlines()
     untracked_code = subprocess.check_output(['git', '-C', str(source), 'ls-files', '--others',
@@ -256,6 +274,7 @@ def promote(candidate, supplemental, apply):
     checks = dict(school=SCHOOL, candidate=str(candidate), producer_commit=seal['code_commit'], producer_slurm=slurm,
                   code_differences=changed_code, landed_reviewed_sha256=expected_paths,
                   runtime_code_differences=runtime_delta, promotion_helper_sha256=sha(__file__),
+                  private_cache_patch=cache_patch, cache_preservation_rechecked=cache_preservation,
                   seal_sha256=sha(candidate / 'input-seal.json'), native_receipt_sha256=sha(candidate / 'output-receipt.json'),
                   native_output_manifest_sha256=sha(candidate / 'native-output-manifest.json'),
                   ready_receipt_sha256=sha(candidate / 'ready-for-final-identity-review.json'),

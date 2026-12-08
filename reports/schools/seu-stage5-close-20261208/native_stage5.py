@@ -20,6 +20,9 @@ import school_closeout as C
 spec = importlib.util.spec_from_file_location('positive_facts', source / 'reports/schools/seu-stage5-close-20261208/positive_facts.py')
 F = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(F)
+spec = importlib.util.spec_from_file_location('cache_preservation', source / 'reports/schools/seu-stage5-close-20261208/cache_preservation.py')
+K = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(K)
 key = 'seu'
 out = P.SCRATCH / 'seu-stage5-close-20261208' / ('broad-native-' + os.environ['SLURM_JOB_ID'])
 assert not out.exists(), 'Retain each run; a restart requires an explicitly versioned output.'
@@ -42,7 +45,7 @@ def state():
 before = state()
 output_names = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json',
                 'report.md', 'home-departments-school.json', 'census-faculty.json', 'collection.json.gz',
-                'listings.json', 'census-report.md')
+                'listings.json', 'census-report.md', K.CACHE_NAME)
 
 
 def output_path(name):
@@ -75,6 +78,19 @@ for name in ('census-overrides-school.json', 'identity-bindings-school.json', 'p
     assert overlay.resolve() in dst.resolve().parents and not dst.is_symlink()
     shutil.copy2(src, dst)
     patches[name] = dict(sha256=hashlib.sha256(src.read_bytes()).hexdigest(), changed_people=changed)
+cache_review_path = source / 'reports/schools/seu-stage5-close-20261208/dblp-materialization.json'
+cache_review = json.loads(cache_review_path.read_text())
+for ref in (cache_review['packet'], cache_review['delta']):
+    assert hashlib.sha256(Path(ref['path']).read_bytes()).hexdigest() == ref['sha256']
+cache_before = P.data(K.CACHE_NAME, key)
+assert hashlib.sha256(cache_before.read_bytes()).hexdigest() == cache_review['canonical_before_sha256']
+cache_check = K.verify(cache_before, Path(cache_review['packet']['path']), Path(cache_review['delta']['path']))
+cache_dst = O.out_part(overlay, key, 'raw', layout=O.layout_of()) / K.CACHE_NAME
+assert overlay.resolve() in cache_dst.resolve().parents and not cache_dst.is_symlink()
+shutil.copy2(cache_review['packet']['path'], cache_dst)
+cache_patch = dict(logical_name=K.CACHE_NAME, packet=cache_review['packet'], delta=cache_review['delta'],
+                   review_sha256=hashlib.sha256(cache_review_path.read_bytes()).hexdigest(),
+                   private_sha256=hashlib.sha256(cache_dst.read_bytes()).hexdigest(), preservation=cache_check)
 homes = P.data('audit-homes.json', key, root=source, layout='split')
 home_audit = json.loads(homes.read_text())
 assert home_audit['reviewer'] != home_audit['worker'] and len(home_audit['sample']) == 50
@@ -100,7 +116,7 @@ child("from pathlib import Path;import atlas_paths as P,sys;r=Path(sys.argv[1]).
 for tool in ('census_build.py', 'home_departments_school.py'):
     child("import runpy,sys;sys.argv=[sys.argv[1],'seu'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools' / tool)
 child("import stage_audit as A;items,counts=A.findings('seu','identity');print('PENDING_CURRENT_IDENTITY_AUDIT',items,counts)")
-seal = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before,
+seal = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before, private_cache_patch=cache_patch,
             private_patches_pending_current_independent_audit=patches, overlay=str(overlay), independent_homes_audit_sha256=hashlib.sha256(home_dst.read_bytes()).hexdigest(), repair_board_sha256=hashlib.sha256(board_path.read_bytes()).hexdigest(),
             canonical_output_preimages=output_preimages,
             baseline_fact_counts={k: len(v) for k, v in baseline.items()}, started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())

@@ -120,6 +120,10 @@ def main():
             # A provider DOI narrows a finite work; it never expands a name or dates.
             if credit.get('indexed_doi') and not credit.get('doi'):
                 credit['doi'] = credit['indexed_doi']
+            if person == '曹玖新' and credit.get('credited_name') == 'Cao, Jiuxin':
+                credit['credited_name_as_listed'] = credit['credited_name']
+                credit['credited_name'] = 'Cao Jiuxin'
+                credit['credited_name_normalization'] = 'Comma punctuation removed from literal family-first credit only; no new full name, order, alias or identifier inferred.'
         o = overrides.setdefault(person, {})
         assert not o.get('no_identity') and not o.get('no_papers'), ('Do not silently replace a prior hold', person)
         review = dict(decision='owned_per_work_only', reviewed_by=WORKER, reviewed_on=DATE,

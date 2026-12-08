@@ -1,0 +1,4848 @@
+{
+  "school": "seu",
+  "producer": "codex-seu-dblp-materialization-1208",
+  "verdict": "pass",
+  "code_commit": "2772bd84f63f059adc6b239ef174e548520d141b",
+  "job": "32786197",
+  "driver": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/materialize_exact_four.py",
+    "sha256": "129d8c5047a6c766496202c91bcae825cd1fc22da773182735931b79450555fc"
+  },
+  "stock_parser": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/job-code-32786197/tools/dblp_dump_persons.py",
+    "sha256": "938c47aaa88b775ed298387b688311787b5e99e0cea805dfbb2270609213703c"
+  },
+  "immutable_source_handoff": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/handoff.json",
+    "sha256": "88ce63b50f27c8186d95fd2c39e80d53fcb905fcee14835de4a71f1bcf64b505"
+  },
+  "input": {
+    "path": "/n/fs/resemble/homogenizing-science/schools/seu/raw/dblp-dump-persons-school.json.gz",
+    "sha256": "0e2d010895db4b7b86505ad426f6c9742ab9538ab7e5103cfa4bb46134d2eeea",
+    "persons": 2464,
+    "publications": 71782,
+    "by_name_keys": 141
+  },
+  "output": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/dblp-dump-persons-school.json.gz",
+    "sha256": "a829b0f4b164686b91a202ad97724d3c072dfb066a56bcade239417f5a3ae2ca",
+    "persons": 2468,
+    "publications": 72175,
+    "by_name_keys": 145
+  },
+  "source_archives": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/matching-publication-originals.jsonl.gz",
+      "sha256": "ffbc0144d30e5c735e46c2020fb8220f9cd34db9ccf5215e31331f83ff8b072d",
+      "index_receipt": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/dblp-receipt.json",
+        "sha256": "d77668f12b088443c1334dbe0ace26c1b2d65266b25271e9ffbebdeb5e30388e"
+      },
+      "complete_pinned_dump_stream_records": 12928181,
+      "expected_archive_rows": 29132,
+      "actual_archive_rows_read": 29132
+    }
+  ],
+  "cases": {
+    "https://dblp.org/pid/62/2365": {
+      "person": "王红兵",
+      "pid": "https://dblp.org/pid/62/2365",
+      "expected_publications": 131,
+      "candidate_index": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/王红兵.json.gz",
+        "sha256": "231ea899fcc29b74825e3a291d214edb5735cf7be6e6aae35c47ae9c3d5546c6"
+      },
+      "person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/person-originals/e614c5a502abbc84e24c7d1165dd4da26dc4c6ec2fe49dbefead009adee41874",
+        "sha256": "e614c5a502abbc84e24c7d1165dd4da26dc4c6ec2fe49dbefead009adee41874",
+        "record_key": "homepages/62/2365"
+      },
+      "exact_names": [
+        "Hongbing Wang"
+      ],
+      "source_orcid_metadata": [],
+      "actual_publications": 131,
+      "window_publications": 64,
+      "doi_count": 126,
+      "publication_originals": [
+        {
+          "key": "conf/iscid/MoKWLG17",
+          "type": "inproceedings",
+          "record_sha256": "f2344b1d42467356b916cdd593ebd7a3f5940bcf59245521aff8f889cc497f4d",
+          "year": 2017,
+          "dois": [
+            "10.1109/iscid.2017.165"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/apsec/WangL21",
+          "type": "inproceedings",
+          "record_sha256": "2037839c6f122589dfe1dff495ebfe04396863f1d0ee170c0dac63e2305a6a27",
+          "year": 2021,
+          "dois": [
+            "10.1109/apsec53868.2021.00016"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/bigdata/WangWY13",
+          "type": "inproceedings",
+          "record_sha256": "2f829972567dbf5b6245b1d407ac3ebf604eda1c378a0ef4d904242ecb85fa98",
+          "year": 2013,
+          "dois": [
+            "10.1109/bigdata.congress.2013.38"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangZY16",
+          "type": "inproceedings",
+          "record_sha256": "2a08f4eaf902573d35a96a36cd580b8c795aa51b86573e8b8965b0d155189cf9",
+          "year": 2016,
+          "dois": [
+            "10.1007/978-3-319-46295-0_47"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/LuoWPWWYG25",
+          "type": "inproceedings",
+          "record_sha256": "85d0b879d31ae1bf6abbfc480b7854c0edc833c3ce3038a10b9ab662fecfe320",
+          "year": 2025,
+          "dois": [
+            "10.1007/978-981-95-5015-9_15"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangZZLLB10",
+          "type": "inproceedings",
+          "record_sha256": "544f2459c9ce6def1213919aee3ab32240df0d2204a0e18d043719c1fff0e4ba",
+          "year": 2010,
+          "dois": [
+            "10.1007/978-3-642-17358-5_7"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangWYSB13",
+          "type": "inproceedings",
+          "record_sha256": "63514292b44ce100d0761c93916e3f7ae1aff776f4b2540a0bdc43081914bce4",
+          "year": 2013,
+          "dois": [
+            "10.1007/978-3-642-45005-1_30"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangGYFLT17",
+          "type": "inproceedings",
+          "record_sha256": "2b0a0d6a3550fad655061eb174cba287634679775ca8e7dbca13b22ce858425c",
+          "year": 2017,
+          "dois": [
+            "10.1007/978-3-319-69035-3_27"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangCWYZB14",
+          "type": "inproceedings",
+          "record_sha256": "49829b66fc5e14b7148203fb8fd3c53ed4aacc11faf15238365b01c390793a38",
+          "year": 2014,
+          "dois": [
+            "10.1007/978-3-662-45391-9_11"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/2016w",
+          "type": "proceedings",
+          "record_sha256": "688603e213428e868dd435bbfcb2330f2972e140868517df2cf8d1de452fe206",
+          "year": 2017,
+          "dois": [
+            "10.1007/978-3-319-68136-8"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangSZWB09",
+          "type": "inproceedings",
+          "record_sha256": "763521c90fa7e20c107184f242c32e5301b5ba4bd5ce9187e8c9622c78e9cab6",
+          "year": 2009,
+          "dois": [
+            "10.1007/978-3-642-10383-4_6"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangWCY15",
+          "type": "inproceedings",
+          "record_sha256": "88503927e29bcaa8c527334bbbbabb5896ce991f376bc88b4aeed85f3e8518e8",
+          "year": 2015,
+          "dois": [
+            "10.1007/978-3-662-48616-0_13"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsoc/WangZSSGZ12",
+          "type": "inproceedings",
+          "record_sha256": "2f439e5a58b028ec52f1ba3ac120202788da1c15d4b2bb93a95abf9fa49beeed",
+          "year": 2012,
+          "dois": [
+            "10.1007/978-3-642-34321-6_20"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ccs/LiWZ19",
+          "type": "inproceedings",
+          "record_sha256": "fe93de75903338ceb97dceea01ffdfa3e0831bd095c239c6f2a0f6febd7c9c1e",
+          "year": 2019,
+          "dois": [
+            "10.1145/3321705.3329829"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/services/WangHCZNCHKGCSH20",
+          "type": "inproceedings",
+          "record_sha256": "78d91d16e6dad8234f5b80380fb7d5acfd6f00e30e10942e4be2b1e018728565",
+          "year": 2020,
+          "dois": [
+            "10.1109/services48979.2020.00038"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/services/WangWL09",
+          "type": "inproceedings",
+          "record_sha256": "cc93292c183a5f3ad04a19c20054e49a1485453079b44491317f1545574f8dd6",
+          "year": 2009,
+          "dois": [
+            "10.1109/services-2.2009.12"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/services/KangW09",
+          "type": "inproceedings",
+          "record_sha256": "a16356dc1047632351cde7aee62205e8280575cbb9180ec721fe92086e69f1f8",
+          "year": 2009,
+          "dois": [
+            "10.1109/services-i.2009.64"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/services/WangG10",
+          "type": "inproceedings",
+          "record_sha256": "f3312b2237db4a637de1c13c3fd815a45a94864f3c72236aad6d788c87739881",
+          "year": 2010,
+          "dois": [
+            "10.1109/services.2010.20"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/services/WangTH08",
+          "type": "inproceedings",
+          "record_sha256": "94ab980f67e130786d14c43c7147780c213beca81c7cb8606ac84d10efc28c33",
+          "year": 2008,
+          "dois": [
+            "10.1109/services-2.2008.15"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icmtel/ZhangDZWLW23",
+          "type": "inproceedings",
+          "record_sha256": "db24e7844c3ef745575df95bc9de59e4aad6b1c4837180e3630b48f04b791b9e",
+          "year": 2023,
+          "dois": [
+            "10.1007/978-3-031-50574-4_13"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/gcc/WangQX03",
+          "type": "inproceedings",
+          "record_sha256": "029eaa66abf63186335f7e89a6465d882fcf5d0b644557fe9eca9d5a988675d4",
+          "year": 2003,
+          "dois": [
+            "10.1007/978-3-540-24679-4_181"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/edoc/WangWX06",
+          "type": "inproceedings",
+          "record_sha256": "b259a236c8197e6df76b4e0c533ab373930a33be4579e56280f625a647445c35",
+          "year": 2006,
+          "dois": [
+            "10.1109/edocw.2006.76"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/edoc/ZhengCWH07",
+          "type": "inproceedings",
+          "record_sha256": "30d645195c3e6f835903c6df447aa024c55740d509085291bfae0c86085628aa",
+          "year": 2007,
+          "dois": [
+            "10.1109/edocw.2007.32"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/cikm/WangZCM12",
+          "type": "inproceedings",
+          "record_sha256": "d658bfba2ac99d56cbfa74deea9dee1cf49d17e7da9b592ad34457f22879af6c",
+          "year": 2012,
+          "dois": [
+            "10.1145/2396761.2398576"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/WangZGZY15",
+          "type": "inproceedings",
+          "record_sha256": "84a514af0aea85131ff577daae0f500612711fe3071b370bc526ea53b0c24fd1",
+          "year": 2015,
+          "dois": [
+            "10.1109/icws.2015.106"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/WangWCYZB14",
+          "type": "inproceedings",
+          "record_sha256": "f1397d1af3e513a1bd3882a3289a4a9e0043be7e3bdc7f3d27acf338c067bd7f",
+          "year": 2014,
+          "dois": [
+            "10.1109/icws.2014.70"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/WangLG08",
+          "type": "inproceedings",
+          "record_sha256": "12f2059dfebce7320c1c6646955e4301dbcbab3554359da349f6d97dac24ffe1",
+          "year": 2008,
+          "dois": [
+            "10.1109/icws.2008.72"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/WangZY15",
+          "type": "inproceedings",
+          "record_sha256": "bb402eb2510bc2b738137fc74cab8001bcc036dae37107ec3652ac36fa541e81",
+          "year": 2015,
+          "dois": [
+            "10.1109/icws.2015.52"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/YuZW13",
+          "type": "inproceedings",
+          "record_sha256": "b2d0a8ab7a89364226ac86233693070f51a14fee7ce14a30c04db4d01e8e235e",
+          "year": 2013,
+          "dois": [
+            "10.1109/icws.2013.15"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/icws/WangWYZ14",
+          "type": "inproceedings",
+          "record_sha256": "2f171eaef44224f978eccf8b65a010ff6908e30748658504f18ea67e7275cc7b",
+          "year": 2014,
+          "dois": [
+            "10.1109/icws.2014.87"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/PengWY17",
+          "type": "inproceedings",
+          "record_sha256": "c1b6223fb904243a9dbc5601d47a3dc4b0aa9dcf3b9f283efe51974078292f7a",
+          "year": 2017,
+          "dois": [
+            "10.1109/icws.2017.23"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icws/Wang014",
+          "type": "inproceedings",
+          "record_sha256": "e59ba2c64fd1d0194185faf98303aea072c1a84025afe0e355533842b13f972b",
+          "year": 2014,
+          "dois": [
+            "10.1109/icws.2014.85"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/KangWH07",
+          "type": "inproceedings",
+          "record_sha256": "07cd016e3050d75ded62f06149cce16fb719b2b30d2ac5a7782b28d647fe3c3a",
+          "year": 2007,
+          "dois": [
+            "10.1109/icws.2007.196"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icws/WangHY16",
+          "type": "inproceedings",
+          "record_sha256": "8b13d3c17967d9638b53be811b932c10518a434c674afb131147a2a3c17cc9fc",
+          "year": 2016,
+          "dois": [
+            "10.1109/icws.2016.17"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icws/YuWC15",
+          "type": "inproceedings",
+          "record_sha256": "4735a0888a29125e39593b9f8b0da56f346a925c26b29d14d08c076520707533",
+          "year": 2015,
+          "dois": [
+            "10.1109/icws.2015.36"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icws/WangYY17",
+          "type": "inproceedings",
+          "record_sha256": "f19da55389bbb178a2161a5984847adc51eb6308d59f4fbf357fd6c57e22158f",
+          "year": 2017,
+          "dois": [
+            "10.1109/icws.2017.19"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/apweb/WangW13",
+          "type": "inproceedings",
+          "record_sha256": "6bf718c5f1b2d38021ae6aed5e1fcb49368c9673a2ec4d594fa6b1b37f97f09c",
+          "year": 2013,
+          "dois": [
+            "10.1007/978-3-642-37401-2_23"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ispec/WangLZZ16",
+          "type": "inproceedings",
+          "record_sha256": "32fb14d29a1f890089d9f0954a90c4c1bce779834680fd35d5e8b78766981b2d",
+          "year": 2016,
+          "dois": [
+            "10.1007/978-3-319-49151-6_18"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/isnn/YanXKCW05",
+          "type": "inproceedings",
+          "record_sha256": "637be25c31169c4863fc077907b372260f444d3ecfe0bb7c87409b6d48f52a32",
+          "year": 2005,
+          "dois": [
+            "10.1007/11427469_107"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/icebe/WangTT07",
+          "type": "inproceedings",
+          "record_sha256": "4bb41e5f6399194cdc5c6b8d8ed742ee7c193359fbb9a7aea81fd264c98ebfd2",
+          "year": 2007,
+          "dois": [
+            "10.1109/icebe.2007.109"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangT08",
+          "type": "inproceedings",
+          "record_sha256": "78881f218e251692c5715f52f378ca9328419799353169080e9c8951a15d3fdf",
+          "year": 2008,
+          "dois": [
+            "10.1109/ictai.2008.31"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangZZLL10",
+          "type": "inproceedings",
+          "record_sha256": "d92ce9b9efe939bd24cc8149f3e9f5f7fb0c52481797c0aca5e05c9ce8c3af59",
+          "year": 2010,
+          "dois": [
+            "10.1109/ictai.2010.28"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangZTS11",
+          "type": "inproceedings",
+          "record_sha256": "a372197a7a68bae06ee173759748dd682556e7e628d6a320af51577425fc8737",
+          "year": 2011,
+          "dois": [
+            "10.1109/ictai.2011.17"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangSZZSB10",
+          "type": "inproceedings",
+          "record_sha256": "9ec11eb0025b29f5630cca3aa66ce56bd2c17ae7428885b10bc2c352c40c158a",
+          "year": 2010,
+          "dois": [
+            "10.1109/ictai.2010.9"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangLZ12a",
+          "type": "inproceedings",
+          "record_sha256": "767e612aa3881e19a1620c62c73d79927e538118aeeed89bc1b9aa163332a677",
+          "year": 2012,
+          "dois": [
+            "10.1109/ictai.2012.165"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/sose/ShiXYZRLHWZ21",
+          "type": "inproceedings",
+          "record_sha256": "02f83a778b5a138c1e41d8a3996abda59936691c9f1733a94117417779b75902",
+          "year": 2021,
+          "dois": [
+            "10.1109/sose52839.2021.00023"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "conf/imaging/WangWQ22",
+          "type": "inproceedings",
+          "record_sha256": "164862ce762df2bb021d34a97a507d4f2ab87dc25e6953d6e0fd8ccc2ab9e882",
+          "year": 2022,
+          "dois": [
+            "10.2352/cic.2022.30.1.16"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/imaging/WangW22",
+          "type": "inproceedings",
+          "record_sha256": "c22287b25ab6fb2477bab20144f128ca050c668a8f05332b221b3212f84d0963",
+          "year": 2022,
+          "dois": [
+            "10.2352/cic.2022.30.1.07"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/WangZWTG12",
+          "type": "inproceedings",
+          "record_sha256": "f3999d3c2bd90c07eb1d6fc8546a93b990c053fca78ca77a0e5ced05156b3c80",
+          "year": 2012,
+          "dois": [
+            "10.1109/wi-iat.2012.60"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/WangL11",
+          "type": "inproceedings",
+          "record_sha256": "4f39f5563784cbe728845cc37a5f9feec65ad0fde9057e66ad72127053fff3af",
+          "year": 2011,
+          "dois": [
+            "10.1109/wi-iat.2011.68"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/WangZZ12",
+          "type": "inproceedings",
+          "record_sha256": "ae412f70dbcd5aaa9c7a373036d1f277abc007f1e5e7363ceded94fae97133a5",
+          "year": 2012,
+          "dois": [
+            "10.1109/wi-iat.2012.59"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/WangZWSCXL10",
+          "type": "inproceedings",
+          "record_sha256": "ddf885e132c62441526458f63e04e45764bc8d90ae90ca5e0f59025e419da786",
+          "year": 2010,
+          "dois": [
+            "10.1109/wi-iat.2010.27"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/WangLWH07",
+          "type": "inproceedings",
+          "record_sha256": "572e50a27f1161c0e58209fc5df633c0ea1cc7b4888373473b5f0ec2afd338c3",
+          "year": 2007,
+          "dois": [
+            "10.1109/wi.2007.50"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/iat/LiuW10",
+          "type": "inproceedings",
+          "record_sha256": "d11b147dd897125756e23b7e129375e60bb4022412657172ac27bfb618e985f7",
+          "year": 2010,
+          "dois": [
+            "10.1109/wi-iat.2010.299"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/iat/WangG09",
+          "type": "inproceedings",
+          "record_sha256": "a3379b193fb5b2e75d50a30488a3ee1ccdffa8aa435b305c69ba456f6e8e3ebd",
+          "year": 2009,
+          "dois": [
+            "10.1109/wi-iat.2009.291"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/iat/WangLG08",
+          "type": "inproceedings",
+          "record_sha256": "c03fee33144544e43bd60ad8950a108a57f62cc07057df2d649bfbcb267b42cf",
+          "year": 2008,
+          "dois": [
+            "10.1109/wiiat.2008.223"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/iat/WangWHX06",
+          "type": "inproceedings",
+          "record_sha256": "3e1418afc7aeb99421ed86e8e35ba74fe339f8aa3467e2da99180164a653816e",
+          "year": 2006,
+          "dois": [
+            "10.1109/wi-iatw.2006.122"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/KangW13",
+          "type": "inproceedings",
+          "record_sha256": "e5535895fcf602294751d33fdecff1fd526ea2c2692ac81f60dac0f12fe322e9",
+          "year": 2013,
+          "dois": [
+            "10.1109/scc.2013.109"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WanW07",
+          "type": "inproceedings",
+          "record_sha256": "cbc47cfefd19e396e7be32b5508552b1c4cec4fa92c128a178cbe722aa0a6b43",
+          "year": 2007,
+          "dois": [
+            "10.1109/scc.2007.122"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/ChengW07",
+          "type": "inproceedings",
+          "record_sha256": "d0503bc198df5a62644bd2f739e1cfd05e23067b8f641a1524e86e7e798ed1ae",
+          "year": 2007,
+          "dois": [
+            "10.1109/services.2007.71"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangSY13",
+          "type": "inproceedings",
+          "record_sha256": "dc68231392e1358f7d7c0a43c62ba0621da47d4442598d1d433f13f76f775df1",
+          "year": 2013,
+          "dois": [
+            "10.1109/scc.2013.45"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangWY14",
+          "type": "inproceedings",
+          "record_sha256": "6c41c1b02c9521c94ebe5adc27ccb533e1c205fe3bde92e7d511bc6da12589d7",
+          "year": 2014,
+          "dois": [
+            "10.1109/scc.2014.47"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangMZ12",
+          "type": "inproceedings",
+          "record_sha256": "e16520a95bbdb55282e83b817d8aa60f87c299aa166e90e2cd7b6b3fced0f92c",
+          "year": 2012,
+          "dois": [
+            "10.1109/scc.2012.16"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangWZ12",
+          "type": "inproceedings",
+          "record_sha256": "d2194f0d92ba52ae04e6d3105713aee09bc9103d98dafeb1072c09499be869db",
+          "year": 2012,
+          "dois": [
+            "10.1109/scc.2012.58"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangZS10",
+          "type": "inproceedings",
+          "record_sha256": "d0d091409e716a27576a7c82e12f27e78b77a524d41e905bbf883becd2c60bc4",
+          "year": 2010,
+          "dois": [
+            "10.1109/scc.2010.28"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/IEEEscc/WangXL08",
+          "type": "inproceedings",
+          "record_sha256": "284c7b196c957fad7e8541ec8a0cb0f7dee2fcf97b1a30d4b9933f2f35ba008c",
+          "year": 2008,
+          "dois": [
+            "10.1109/scc.2008.49"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ndss/WuNSWC22",
+          "type": "inproceedings",
+          "record_sha256": "ca1a2d6049ecc55aae4561c9d31b35355f132d6f2b651c2d2e2c685ecd80651c",
+          "year": 2022,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/skg/KangW05",
+          "type": "inproceedings",
+          "record_sha256": "795495d6edecd0e3a39924d9bad3eac29e2b8ed625051e9cfdea89f3843c8206",
+          "year": 2005,
+          "dois": [
+            "10.1109/skg.2005.81"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/skg/WangWX05",
+          "type": "inproceedings",
+          "record_sha256": "b8cddf20a624549a84d4c154b45ed0ebf69a5954428077a7f60c936e1dfca686",
+          "year": 2005,
+          "dois": [
+            "10.1109/skg.2005.144"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/soca/WangLWKLWB09",
+          "type": "inproceedings",
+          "record_sha256": "a85d0f095d7e687d268e4aea8a83f23f1bdea6c7793de725c3f98824a96cc32b",
+          "year": 2009,
+          "dois": [
+            "10.1109/soca.2009.5410266"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/isf/KangWH07",
+          "type": "article",
+          "record_sha256": "62ce2992f7961227f2c18aab265508c204153acf4f7a1343137b6c317fa00c78",
+          "year": 2007,
+          "dois": [
+            "10.1007/s10796-007-9041-8"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tnn/ZhangCZQW24",
+          "type": "article",
+          "record_sha256": "968092d82a8d3afaae1fc0cefb45a11d299bd5c9f456699e054be1e23ce428f7",
+          "year": 2024,
+          "dois": [
+            "10.1109/tnnls.2023.3294064"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/kbs/WangYYT18",
+          "type": "article",
+          "record_sha256": "de89a7a6f5923dc8337b755f28d04ff59fca28fb67140843af26640b31605126",
+          "year": 2018,
+          "dois": [
+            "10.1016/j.knosys.2017.10.027"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kbs/WangYYHL18",
+          "type": "article",
+          "record_sha256": "99f460f404d5d4e7b427957b2d5225faff50b85ca4b321c074c2031e73beb293",
+          "year": 2018,
+          "dois": [
+            "10.1016/j.knosys.2018.07.006"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kbs/WangWZYH16",
+          "type": "article",
+          "record_sha256": "38ae3d7fa3468ad22c474c82f7faa731fd82e4e03a2aa67861b372e088d897d1",
+          "year": 2016,
+          "dois": [
+            "10.1016/j.knosys.2015.10.022"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kbs/WangSZWB16",
+          "type": "article",
+          "record_sha256": "39181e511327c059856290424b2d7a53d997df47969962763c96d581f1f850a5",
+          "year": 2016,
+          "dois": [
+            "10.1016/j.knosys.2016.02.016"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kbs/WangTYHXW19",
+          "type": "article",
+          "record_sha256": "4c51f21b3b144c2f82766b8896251aa4f49f18c3836d6955d629d4c79933a410",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.knosys.2018.10.040"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kbs/WangGYTLFYZH19",
+          "type": "article",
+          "record_sha256": "8a2eee90529d715e74a3d805028d8785fa98b666e5caa38738b6e5d96fee74f0",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.knosys.2019.05.020"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jss/WangF0ZYH19",
+          "type": "article",
+          "record_sha256": "8b0f75ad57b55c4027219f54916201d558c4d4e1d8a98fb425706cd7d23faa6a",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.jss.2019.02.023"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jss/WangKZL10",
+          "type": "article",
+          "record_sha256": "6163b68ed66261635c5aa9c693027483b306af1cc6dbfd217f5914852d7ca526",
+          "year": 2010,
+          "dois": [
+            "10.1016/j.jss.2010.03.076"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ipm/PengZHWWYG26",
+          "type": "article",
+          "record_sha256": "f9994e3780b316ef52824e9e192c3f8113f4763fd64af959a9c95b04b72416c3",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.ipm.2026.104879"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/itiis/LiuWW17",
+          "type": "article",
+          "record_sha256": "7462041a9285922c49979397fb2f4ecd2d10589bfb2e181776fdabb31310f481",
+          "year": 2017,
+          "dois": [
+            "10.3837/tiis.2017.04.023"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/fgcs/WangPY19",
+          "type": "article",
+          "record_sha256": "a09daff931ef96dfa05ab3f9c228745fc4bb8fd42ad7abd6bb5ccfab624eb438",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.future.2019.03.053"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/fgcs/WangLYHYZ20",
+          "type": "article",
+          "record_sha256": "1ea6d0af221750e9ec852f212de08ab48a0e7e45a9f12e52c57b7eb8d5321fbe",
+          "year": 2020,
+          "dois": [
+            "10.1016/j.future.2020.02.030"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tcs/ShenWZ22",
+          "type": "article",
+          "record_sha256": "2352f92b4dd7109b9f3c0e14fb3b33fd22896f222622e45077ddf51caff689dd",
+          "year": 2022,
+          "dois": [
+            "10.1016/j.tcs.2021.11.014"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tse/WangWYZBL17",
+          "type": "article",
+          "record_sha256": "75be16c9df3f340d77e7386458160b9396d4c81189f0c6ef76fc12659c2740e9",
+          "year": 2017,
+          "dois": [
+            "10.1109/tse.2016.2615615"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/wias/WangZWSC13",
+          "type": "article",
+          "record_sha256": "b2932eaee935da024c4ac2f40086cad4dce5fecfd9320a58e46804786df9ca3f",
+          "year": 2013,
+          "dois": [
+            "10.3233/wia-130274"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jdim/LiW14",
+          "type": "article",
+          "record_sha256": "b7ba556a6eb4c208387658fa5d9d939d541ba5ba27a86cdb8b7f98a1451b5f95",
+          "year": 2014,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tnsm/YuanHZW26",
+          "type": "article",
+          "record_sha256": "c566acba66d1a98124088414adcbfc173b015ca4512631e645f9752b2e8d25d1",
+          "year": 2026,
+          "dois": [
+            "10.1109/tnsm.2026.3697106"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tpds/GaoXW22",
+          "type": "article",
+          "record_sha256": "e0ec8e4278a6c0c84e4178740564543dcb9f46fba989f47cb96866a6861a4af8",
+          "year": 2022,
+          "dois": [
+            "10.1109/tpds.2021.3097277"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tpds/WangKW16",
+          "type": "article",
+          "record_sha256": "e28cbd1d5567ea7e44f4bc27369eb01385ce04a358781cea460ea35ddd89e81f",
+          "year": 2016,
+          "dois": [
+            "10.1109/tpds.2015.2426188"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/cacm/BouguettayaSHSD17",
+          "type": "article",
+          "record_sha256": "5678b47a28ebd11cba13bd1679dbfbec005566c2963f119ba3a4991efc6d8c91",
+          "year": 2017,
+          "dois": [
+            "10.1145/2983528"
+          ],
+          "credited_positions_zero_based": [
+            13
+          ]
+        },
+        {
+          "key": "journals/taas/WangCWYHZB17",
+          "type": "article",
+          "record_sha256": "e76088d440e8da8891305aba94e73b179df61978ee745bcae715b766d900be27",
+          "year": 2017,
+          "dois": [
+            "10.1145/3058592"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ijcse/WangHFBTZ24",
+          "type": "article",
+          "record_sha256": "6332700718ff4b0adac1dead2147e22d289ae80ea8344ab83a1e1cc128403a56",
+          "year": 2024,
+          "dois": [
+            "10.1504/ijcse.2024.138421"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ejivp/LiOWWZ25",
+          "type": "article",
+          "record_sha256": "34941ee605b9573c2a37ac4b426ff8bea292f4692b5fee92d2e34d5a974abe28",
+          "year": 2025,
+          "dois": [
+            "10.1186/s13640-025-00683-2"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/nca/OuZZW26",
+          "type": "article",
+          "record_sha256": "370484118eca3cf5f6caa25d0b43ed62bb19bb160f702eaab3725b5ab66e84bb",
+          "year": 2026,
+          "dois": [
+            "10.1007/s00521-025-11768-4"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tsc/WangWYZ19",
+          "type": "article",
+          "record_sha256": "90edf34c76a8a9fa8a7f87c175a8ce43c4aae79bd1b60b97a450dd265177c007",
+          "year": 2019,
+          "dois": [
+            "10.1109/tsc.2016.2633264"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsc/WangYWY18",
+          "type": "article",
+          "record_sha256": "fefb07818a422488dbc4a8bd05dea0b24ed8afac90e0897bada580e270b94a61",
+          "year": 2018,
+          "dois": [
+            "10.1109/tsc.2015.2480393"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsc/BouguettayaNSZWCLLWL10",
+          "type": "article",
+          "record_sha256": "d50ff1fd251f5541ba838f9cafd9bd697c688a65e347a121f2e89e24fe220569",
+          "year": 2010,
+          "dois": [
+            "10.1109/tsc.2010.34"
+          ],
+          "credited_positions_zero_based": [
+            8
+          ]
+        },
+        {
+          "key": "journals/tsc/WangZGYZ17",
+          "type": "article",
+          "record_sha256": "dadd91ef624a2f1cbc68f618f3685b5a8f229bab17f6f2c170a3b23a55b31572",
+          "year": 2017,
+          "dois": [
+            "10.1109/tsc.2015.2491926"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jnsm/WuOLW26",
+          "type": "article",
+          "record_sha256": "9e53086b4c60ea6d110496cf87f01414989182de5a364bc6b33c7ab5293ede94",
+          "year": 2026,
+          "dois": [
+            "10.1007/s10922-025-09995-0"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/ws/WangHQX04",
+          "type": "article",
+          "record_sha256": "c64f6c9e0987f1cdb84e775f2e84fafea5d8ad738244bcd3acac9aa068f5bd12",
+          "year": 2004,
+          "dois": [
+            "10.1016/j.websem.2004.02.001"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tim/XiangCWWZ25",
+          "type": "article",
+          "record_sha256": "042c60f271d35b417131f0461f77d2239858e76a412778811be187bf60684c92",
+          "year": 2025,
+          "dois": [
+            "10.1109/tim.2025.3552868"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/eaai/HanZWLX26",
+          "type": "article",
+          "record_sha256": "cb80cf23fbd9d56b3a16e6883ed35c963ecf1d6148f85bc553fe628a3e636b8e",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.engappai.2026.114846"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/ijitm/WangWHX10",
+          "type": "article",
+          "record_sha256": "363133651aa4c566f517be57ee0a3dd0b106c312561edd3fed3971df9758d477",
+          "year": 2010,
+          "dois": [
+            "10.1504/ijitm.2010.029436"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ijcomsys/WuWZ17",
+          "type": "article",
+          "record_sha256": "970a3d6ccba99b0c4e25cd903e745263dfd835ada631c494cc17a8622760024b",
+          "year": 2017,
+          "dois": [
+            "10.1002/dac.3138"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/jifs/MoWC97",
+          "type": "article",
+          "record_sha256": "3c518f5d7ef7f9b073cd65c2a75e18815652467b4f8484a2af10705debac6959",
+          "year": 1997,
+          "dois": [
+            "10.3233/ifs-1997-5305"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/access/PengWY20",
+          "type": "article",
+          "record_sha256": "eb5a38768794f66393d192cbad8dac7ad1e3b9c6e64646ba5520d65cd0f8a401",
+          "year": 2020,
+          "dois": [
+            "10.1109/access.2020.2979892"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/scn/WangCW14",
+          "type": "article",
+          "record_sha256": "98ceb0810dce0132fb10aadd6a93c7c8624c093614b02a842747874bf3b0370a",
+          "year": 2014,
+          "dois": [
+            "10.1002/sec.720"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/scn/WangZC14",
+          "type": "article",
+          "record_sha256": "a84e57c460907c1a7c2c5e11686e77e9c34d4a43fe0d166116e35e92aaa61c53",
+          "year": 2014,
+          "dois": [
+            "10.1002/sec.861"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/scn/WangC13",
+          "type": "article",
+          "record_sha256": "1463443c6904dc7a908f55f9336225b5ceb213066d6950e2218a7074c84cdb6a",
+          "year": 2013,
+          "dois": [
+            "10.1002/sec.552"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/informaticaLT/WangZCW15",
+          "type": "article",
+          "record_sha256": "7e7af0099346d8b77cd75c2a5c3b1f28c91edb9ff515ef446d4863246907eb90",
+          "year": 2015,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/aei/DongCWZ26",
+          "type": "article",
+          "record_sha256": "a7c721f68f2da31302d9938e488d2b484bd4bcb7766cbe065d67cb14c8f4958f",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.aei.2026.104377"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/comcom/YuanZLWW26",
+          "type": "article",
+          "record_sha256": "f2e1cca7f213a11dafa9303b0073f54851ac84049c9263d75f2d9e299fe7adb0",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.comcom.2026.108456"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/jcde/ZhangLTYHW24",
+          "type": "article",
+          "record_sha256": "c9de3b6efc899cb592013104e2165ab8f940d4c85d0106501c5ace3a4defcd25",
+          "year": 2024,
+          "dois": [
+            "10.1093/jcde/qwae032"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/iacr/XuGLWC21",
+          "type": "article",
+          "record_sha256": "77850e97e2958c30081b9497389365a0e78dad4a4a0a94f6fe199c28c11f1b0c",
+          "year": 2021,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/iacr/WangZ19a",
+          "type": "article",
+          "record_sha256": "c5ed2543472a92d66f4551ed115fada6d3ad6580e860b7a7a3eb3a4e7c02420b",
+          "year": 2019,
+          "dois": [],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/iotj/YanZHFLWOWL25",
+          "type": "article",
+          "record_sha256": "24a4bf7ba310104f4bc6f1bdedd13f6656e7ec629d82c510d4654c28614733d7",
+          "year": 2025,
+          "dois": [
+            "10.1109/jiot.2025.3554228"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "journals/eswa/WangLLTW15",
+          "type": "article",
+          "record_sha256": "0c50038fb640d49e0e3c9e26ba1cbda82539d37fe9bf592a76e8fdcce3b05672",
+          "year": 2015,
+          "dois": [
+            "10.1016/j.eswa.2014.11.026"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/tdsc/CaoWZ19",
+          "type": "article",
+          "record_sha256": "fb405fb2d116ed578d26b5c727cdd05f672909c34adc18383bf4ecb06a97fb85",
+          "year": 2019,
+          "dois": [
+            "10.1109/tdsc.2017.2714166"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/jpdc/WangTYLH18",
+          "type": "article",
+          "record_sha256": "b7d7fb5c07b7bd56a088d8aa3c324af1207912014a3c27c6f30fdff7b12ac79c",
+          "year": 2018,
+          "dois": [
+            "10.1016/j.jpdc.2017.12.005"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jpdc/WangWYZY18",
+          "type": "article",
+          "record_sha256": "fd28d8d387f2d3784b928d19a62d630c4d82714086445a496ac34f043e6ec4f4",
+          "year": 2018,
+          "dois": [
+            "10.1016/j.jpdc.2017.12.006"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jpdc/WangMYYLF17",
+          "type": "article",
+          "record_sha256": "360684dfcc77beb4ea29f4c4aa26ba8d5eb57510988525bd554f8faa24d3d5dd",
+          "year": 2017,
+          "dois": [
+            "10.1016/j.jpdc.2016.10.013"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/kais/WangWGTZ17",
+          "type": "article",
+          "record_sha256": "60c40c50ce2ad3c16873ea26e411deda07735508ce8321370a31938d0c256a55",
+          "year": 2017,
+          "dois": [
+            "10.1007/s10115-016-0985-1"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/isci/WangWHZG16",
+          "type": "article",
+          "record_sha256": "27e58bb6646211291b7b02e512a6349fd7c24cc3fc4e24eb80da06ed701d13fe",
+          "year": 2016,
+          "dois": [
+            "10.1016/j.ins.2016.05.002"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/isci/WangCW10",
+          "type": "article",
+          "record_sha256": "efd62a12c029cb216113273307658a01e54c111d5375ef5f1b6ff550d04c42dc",
+          "year": 2010,
+          "dois": [
+            "10.1016/j.ins.2010.06.029"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/isci/WangHYGZYH20",
+          "type": "article",
+          "record_sha256": "ad199df420ed69618caa09538574a3b7a7a53fe6d7a053ddffa0d486ca96706d",
+          "year": 2020,
+          "dois": [
+            "10.1016/j.ins.2020.01.039"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/cnsns/LiWWD21",
+          "type": "article",
+          "record_sha256": "8695ea175a02da0dced8d8a909a620335541b39d16504b9c81d0fa2070ec9fcf",
+          "year": 2021,
+          "dois": [
+            "10.1016/j.cnsns.2020.105603"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/cea/ZhaoPYKLWJS26",
+          "type": "article",
+          "record_sha256": "b78ebb32d1334186eac9134e15e97f8a60a5e76f8abf64f6eda2718d6def3626",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.compag.2026.112045"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2606-27908",
+          "type": "article",
+          "record_sha256": "22d0de042c9101008f30373daa69a8b3cb930a45861ff17063870f625644bdbc",
+          "year": 2026,
+          "dois": [
+            "10.48550/arxiv.2606.27908"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2606-20055",
+          "type": "article",
+          "record_sha256": "5b9434252265a51d633bc88d6659af709e7adf226ca4b9a3a3a8989e1c2c2c99",
+          "year": 2026,
+          "dois": [
+            "10.48550/arxiv.2606.20055"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        }
+      ],
+      "exact_numbered_byline_membership_verified": true,
+      "original_parser_semantics_equal": true,
+      "stock_venue_titles": 127,
+      "copied_person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/person-originals/e614c5a502abbc84e24c7d1165dd4da26dc4c6ec2fe49dbefead009adee41874",
+        "sha256": "e614c5a502abbc84e24c7d1165dd4da26dc4c6ec2fe49dbefead009adee41874"
+      }
+    },
+    "https://dblp.org/pid/10/3757": {
+      "person": "蒋嶷川",
+      "pid": "https://dblp.org/pid/10/3757",
+      "expected_publications": 140,
+      "candidate_index": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/蒋嶷川.json.gz",
+        "sha256": "ad20bea022a60948712451829ae6633dabfa3710a678453b1ab07ca4aace0de3"
+      },
+      "person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/person-originals/00ce122dc596e03c5cf05390e933b65c3943269556914a23e4d25caa699af656",
+        "sha256": "00ce122dc596e03c5cf05390e933b65c3943269556914a23e4d25caa699af656",
+        "record_key": "homepages/10/3757"
+      },
+      "exact_names": [
+        "Yichuan Jiang"
+      ],
+      "source_orcid_metadata": [],
+      "actual_publications": 140,
+      "window_publications": 83,
+      "doi_count": 126,
+      "publication_originals": [
+        {
+          "key": "conf/ccscw/LiCWZWJ23",
+          "type": "inproceedings",
+          "record_sha256": "9e36b8dab20a0f30347309a0d67e47ee09fa2a4299c1b30518ce206cd3a57279",
+          "year": 2023,
+          "dois": [
+            "10.1007/978-981-99-9640-7_5"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/ccscw/Yu0LJ22",
+          "type": "inproceedings",
+          "record_sha256": "39a73393a4c52978d8190cb676c965c486d471fc0f39dcad2a32b91f8be31e22",
+          "year": 2022,
+          "dois": [
+            "10.1007/978-981-99-2356-4_35"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/ccscw/ChenDJJ22",
+          "type": "inproceedings",
+          "record_sha256": "77a5a807ecde7362514b7a1557d0d09bd1d2f522f3a61e73a40c485e7c25cb33",
+          "year": 2022,
+          "dois": [
+            "10.1007/978-981-99-2385-4_38"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/ccscw/LiCZWJ23",
+          "type": "inproceedings",
+          "record_sha256": "1a841b5cdf2a9c033a39bdaf2ab3022d9158ff736cb9c949ba14bca37323400c",
+          "year": 2023,
+          "dois": [
+            "10.1007/978-981-99-9640-7_1"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/aaai/WangAJ18",
+          "type": "inproceedings",
+          "record_sha256": "c8eed2ef3ff960e7b54c1d2b801efad5f171243da781b84eb90bae89ad284ba6",
+          "year": 2018,
+          "dois": [
+            "10.1609/aaai.v32i1.11336"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/msn/CheLPWJ23",
+          "type": "inproceedings",
+          "record_sha256": "b1b427f328fcd6ba2064a6debb3cd9eabec8b5232ad8c8a257ca4e942ec83f28",
+          "year": 2023,
+          "dois": [
+            "10.1109/msn60784.2023.00081"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/icsoc/HuDWZJLL25",
+          "type": "inproceedings",
+          "record_sha256": "8f3d79320274633d4df179703b51d587182b83b28d72561b7c7f6c5d98fb571c",
+          "year": 2025,
+          "dois": [
+            "10.1007/978-981-95-5015-9_16"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/iccS/JiangXZZ04",
+          "type": "inproceedings",
+          "record_sha256": "157d75b442b7b23cb03056595618f6ff8e1449ff1de5849ea08e5dfd26873f01",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-24688-6_77"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/admi/LiYJ14",
+          "type": "inproceedings",
+          "record_sha256": "e360bac37c6cf12ddd9a2e8b2fdd65ac81e009ff790a2e3e68661e59726d9e05",
+          "year": 2014,
+          "dois": [
+            "10.1007/978-3-319-20230-3_3"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/iip/ZhouDDJ22",
+          "type": "inproceedings",
+          "record_sha256": "18426b0c318c0ec59e24a0059bec089b634d2a26ac24cab5664f2530c246dc5b",
+          "year": 2022,
+          "dois": [
+            "10.1007/978-3-031-03948-5_15"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/bhi/JiangKWG19",
+          "type": "inproceedings",
+          "record_sha256": "450bac2836aa6b3e433e03b38c2650bcf2e669d4d7bd0bef745796b55a5da658",
+          "year": 2019,
+          "dois": [
+            "10.1109/bhi.2019.8834616"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/isi/XiaJZZ04",
+          "type": "inproceedings",
+          "record_sha256": "f324b6f93b38249210512579a4890faea789b7d6ed869d79ff386fb84694897d",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-25952-7_4"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/isi/XiaJW05",
+          "type": "inproceedings",
+          "record_sha256": "e3857c7892adfddf64dae849d5f5828391865264650490733b865cd863d1b71e",
+          "year": 2005,
+          "dois": [
+            "10.1007/11427995_86"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/isi/JiangXZZ04",
+          "type": "inproceedings",
+          "record_sha256": "12e7d33647d624ffaa50cd3816ffb2b927fa6746147f8b637395724db434ae2e",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-25952-7_5"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/atal/LiJ14",
+          "type": "inproceedings",
+          "record_sha256": "64dc72ca3e0f0c6cee67a68d15c50399a5a9d4e9baa4c927ed65a3a09cf61c88",
+          "year": 2014,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/atal/JiangJI07",
+          "type": "inproceedings",
+          "record_sha256": "36a04c8367819e4af352fcc2692a22e623aa95ad872719ab16c072f3728f4790",
+          "year": 2007,
+          "dois": [
+            "10.1145/1329125.1329219"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/atal/YanJ17",
+          "type": "inproceedings",
+          "record_sha256": "e3515d9fa050f53f409bda8b097b81fb0c7154dd1e6a1fbe38b1d4fec2c5a384",
+          "year": 2017,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/atal/JiangJ08",
+          "type": "inproceedings",
+          "record_sha256": "dd56fa281e8fca88381aa78c8ca97b9a3cdf6831690a427ed0489f29912c0b80",
+          "year": 2008,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/atal/JiangI06",
+          "type": "inproceedings",
+          "record_sha256": "cab7a13399d5a65a84ed90bf445706ca6249f617265ee7e0366c501706406ba8",
+          "year": 2006,
+          "dois": [
+            "10.1007/978-3-540-85449-4_6"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/atal/CheWWQLJ0J23",
+          "type": "inproceedings",
+          "record_sha256": "e7604ee92cd052bc74f7cfc71a0543fcc3d25df0ccad778e46113f8650afe1b9",
+          "year": 2023,
+          "dois": [],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "conf/atal/WangW0J022",
+          "type": "inproceedings",
+          "record_sha256": "3774c288927f9d4f150fd9ec7f1c6d23ece1629008a6917ace374d2376a4f9e4",
+          "year": 2022,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/atal/WangHSWJ16",
+          "type": "inproceedings",
+          "record_sha256": "09599e76b1d6d77bc2cb3ac2340d77f98057a9c647e7fd646e91374cf42d5cd2",
+          "year": 2016,
+          "dois": [],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/atal/LiJW17",
+          "type": "inproceedings",
+          "record_sha256": "273da0957c59e9df7a4871fb9c8480e4044b3b627a8735fbc977e5ccaa807b11",
+          "year": 2017,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/atal/WangDAJ19",
+          "type": "inproceedings",
+          "record_sha256": "da1a194a9a927ea85f367bb2cc6233291e238bfcd392b4227250980a7353a60d",
+          "year": 2019,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/rcar/MaJCZ22",
+          "type": "inproceedings",
+          "record_sha256": "4a1f23610abc5bf2aeefc758ee68f56d46382e24847c116a769d4d1d820d7977",
+          "year": 2022,
+          "dois": [
+            "10.1109/rcar54675.2022.9872213"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/acri/XiaJ04",
+          "type": "inproceedings",
+          "record_sha256": "f446b6aa7c95cb870808e25272ac2361f7088f8613df4e115d1752bee4dbf4a9",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-30479-1_67"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/gcc/JiangZZ04",
+          "type": "inproceedings",
+          "record_sha256": "0aaad79d65a53c1c6810f9b164371271147ff8a6289645e1a69dea9ba366b08c",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-30207-0_42"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/gcc/XiaJ04",
+          "type": "inproceedings",
+          "record_sha256": "8274a025b54d8f16ccf40cd4956019b63ff4f35605720d4c141a9985be864bab",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-30208-7_51"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icws/DiZLJCJ25",
+          "type": "inproceedings",
+          "record_sha256": "2742505c0a58e7eb7ea16a6bbb3c95de1d3f11855cff82a607ef7ac91289af3f",
+          "year": 2025,
+          "dois": [
+            "10.1109/icws67624.2025.00128"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/icws/LiZJCDJ25",
+          "type": "inproceedings",
+          "record_sha256": "c9ad2c15d697702705a6effc36296d28b53f79163f429eddc1e489d1c549ba8c",
+          "year": 2025,
+          "dois": [
+            "10.1109/icws67624.2025.00032"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/icws/ZuoDJCLJ25",
+          "type": "inproceedings",
+          "record_sha256": "3a317f0a19232cf77af370edde0d350b6842bf9ada6caf1048c0481f080b143f",
+          "year": 2025,
+          "dois": [
+            "10.1109/icws67624.2025.00069"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/icws/LiJ16",
+          "type": "inproceedings",
+          "record_sha256": "622ec0c6aa4bbfb828339093a5a396c6d60b674100a80baf3f1fe83f098dc234",
+          "year": 2016,
+          "dois": [
+            "10.1109/icws.2016.47"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icws/ChenZDJLJ25",
+          "type": "inproceedings",
+          "record_sha256": "bef24012783120602c6b5edf4c5538fe476d19dd55b61724186e4603ea6be776",
+          "year": 2025,
+          "dois": [
+            "10.1109/icws67624.2025.00065"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/ausai/JiangZ04",
+          "type": "inproceedings",
+          "record_sha256": "c8e3534243866c6e895bcb8cdbe67afae98b5b831bbd78b8abf77c589340b4ac",
+          "year": 2004,
+          "dois": [
+            "10.1007/978-3-540-30549-1_80"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/pdcat/XingCZLDWCJC24",
+          "type": "inproceedings",
+          "record_sha256": "dcbe9532fb6e1cc3f8184175ef9e856252c1579c64e16826233c47bdae6da9e6",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_17"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "conf/pdcat/WangSAJDH24",
+          "type": "inproceedings",
+          "record_sha256": "5fe2ea59ffc3fc2ef7c3eec536b96dd878d7473fc23c365af4422d3bc2b2034b",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_29"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/pdcat/WuJLXDWLCJC24",
+          "type": "inproceedings",
+          "record_sha256": "18e48e506de6c9b1048ac932c8c15c1324b42d8ae709e4ec191850725ea3a797",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_18"
+          ],
+          "credited_positions_zero_based": [
+            8
+          ]
+        },
+        {
+          "key": "conf/pdcat/YuDJC24",
+          "type": "inproceedings",
+          "record_sha256": "35e19d1cf22f14748b99f95bd1e13d4d3f259e54bd60550abdf18da8ded48a2d",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_5"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/pdcat/XingLZJDWJJC24",
+          "type": "inproceedings",
+          "record_sha256": "b15676693472865c76adb33cc52799b15184089ca7640d97edaffc68f258b181",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_16"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "conf/pdcat/AnHJ25",
+          "type": "inproceedings",
+          "record_sha256": "0027367707f2b117220741ac96c6684a2ce9333477488ffe9cc3bb4e2f0106fc",
+          "year": 2025,
+          "dois": [
+            "10.1007/978-981-95-9846-5_9"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/ijcai/DiZLJCJ25",
+          "type": "inproceedings",
+          "record_sha256": "61d200a8adc0fb6883ccc4ee566b67bf10cfcb21cd4e31845c1cf86c944fa276",
+          "year": 2025,
+          "dois": [
+            "10.24963/ijcai.2025/971"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/ijcai/JiangI07",
+          "type": "inproceedings",
+          "record_sha256": "fd2485c2444e503b3b2d6cdc95f56884bf18a4a4bd706984ac8b72a023d11f47",
+          "year": 2007,
+          "dois": [],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ijcai/LvLJ15",
+          "type": "inproceedings",
+          "record_sha256": "078543eca0d782efbcdbd78a7f7f5b900bc7353234506438d76207cae15f4d2f",
+          "year": 2015,
+          "dois": [],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/csae/JiangCLLYLGWIG18",
+          "type": "inproceedings",
+          "record_sha256": "5334fc9ad9ec2fabde6b0ea386a8c11d623a809dfc633cdf90c9bbeddd8d3ac0",
+          "year": 2018,
+          "dois": [
+            "10.1145/3207677.3278051"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/iconip/JiangWLG19",
+          "type": "inproceedings",
+          "record_sha256": "90454dc0cdd3d8e3a673ec31a3666e60e6a285d7ee2de029b251caf59f533b3c",
+          "year": 2019,
+          "dois": [
+            "10.1007/978-3-030-36808-1_61"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/iscc/ZhengyouYYS04",
+          "type": "inproceedings",
+          "record_sha256": "a2b9587614136c511a5dee498a49670c00083124a9c8192e1bbddc810a87369b",
+          "year": 2004,
+          "dois": [
+            "10.1109/iscc.2004.1358432"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/iscc/JiangXZZ04",
+          "type": "inproceedings",
+          "record_sha256": "3b996d517fafbf01d2c05de922db9a86f5fc2f17b4952017d252d0e3f85f7b24",
+          "year": 2004,
+          "dois": [
+            "10.1109/iscc.2004.1358372"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/ictai/WangJ13",
+          "type": "inproceedings",
+          "record_sha256": "dc80a5191b9917e2ce61661c81f61d3018837e47e8d94534488192f51b6c5e99",
+          "year": 2013,
+          "dois": [
+            "10.1109/ictai.2013.29"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/ictai/WangJ14",
+          "type": "inproceedings",
+          "record_sha256": "dd132ddf90a6077966b8cb5fd58de14bf9c4e1c62907162ee628901a57528b65",
+          "year": 2014,
+          "dois": [
+            "10.1109/ictai.2014.59"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/ictai/ZhouJ14",
+          "type": "inproceedings",
+          "record_sha256": "6be3f968befdbba45891af8f80f7e995d210d40112c02da964118188101e4c56",
+          "year": 2014,
+          "dois": [
+            "10.1109/ictai.2014.66"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/ictai/JiangZL13",
+          "type": "inproceedings",
+          "record_sha256": "aacd5f19ec97d043dd549ed5e238090ed450a474a4014f7f97bef994fa87092c",
+          "year": 2013,
+          "dois": [
+            "10.1109/ictai.2013.100"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/prima/ZhangZJ14",
+          "type": "inproceedings",
+          "record_sha256": "353cf07e843bbc694b91659f85a3c307a2831788c262e1430541efbb22900090",
+          "year": 2014,
+          "dois": [
+            "10.1007/978-3-319-13191-7_3"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/prima/JiangI06",
+          "type": "inproceedings",
+          "record_sha256": "7ea6bfcbf54f78505f335209502e07e521a20c2042f1d4d34e04d6ea3fd1e330",
+          "year": 2006,
+          "dois": [
+            "10.1007/11802372_26"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/webi/ZhengZWJ14",
+          "type": "inproceedings",
+          "record_sha256": "5c497a889662d9ac13765d74e7c25f0600883cf8bbeef6d6fb06d6f4931c0606",
+          "year": 2014,
+          "dois": [
+            "10.1109/wi-iat.2014.160"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/iat/LiJ12",
+          "type": "inproceedings",
+          "record_sha256": "aa64cca7ff263709581dc87348064a9840fcac0765ac2f13b9f5be594b6f8bd0",
+          "year": 2012,
+          "dois": [
+            "10.1109/wi-iat.2012.112"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/iat/ZhouJ12",
+          "type": "inproceedings",
+          "record_sha256": "221bf0975ad0d6026fb21c7b10b390fbc5774808c2a35e867f87eebaebf2a93f",
+          "year": 2012,
+          "dois": [
+            "10.1109/wi-iat.2012.93"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/ecai/YanLJ14",
+          "type": "inproceedings",
+          "record_sha256": "fa9a977d505f44e9f3e1cdcfd5291741db4822c7deb49f42974b736973e5be89",
+          "year": 2014,
+          "dois": [
+            "10.3233/978-1-61499-419-0-1129"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/saint/YiJZZ05",
+          "type": "inproceedings",
+          "record_sha256": "b9d125c6a54c3428d336ada77dfd0ad5fbd9ead6d7ef3e67152a017dc1bf9b64",
+          "year": 2005,
+          "dois": [
+            "10.1109/saintw.2005.1619986"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/skg/JiangI06",
+          "type": "inproceedings",
+          "record_sha256": "4b98a14c107c3e19b4c985164c3e7fc39787bd7318faac2505f301492cc49f92",
+          "year": 2006,
+          "dois": [
+            "10.1109/skg.2006.7"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/aamas/RuiFLJ12",
+          "type": "inproceedings",
+          "record_sha256": "2d900b8d26b2d896a4959d999a3ab493ecaef189608e470afffb2401e57bff31",
+          "year": 2012,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/cai/XiaWJ05",
+          "type": "article",
+          "record_sha256": "7c7a98387ba8b493e221c38990ade8d9313014e50286ca32caf1da3f793d0c26",
+          "year": 2005,
+          "dois": [],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/cai/Jiang10",
+          "type": "article",
+          "record_sha256": "5fb714da580c613ed5472ccc8cff956687e6779ae025f8a2ee3c390959ac6bc1",
+          "year": 2010,
+          "dois": [],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tist/DiZLJJ26",
+          "type": "article",
+          "record_sha256": "ac1e030818c4f1dc04c85a2bd05c7ea27fb829b543331687ebaf406964055690",
+          "year": 2026,
+          "dois": [
+            "10.1145/3787457"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/tist/ZuoDLJ26",
+          "type": "article",
+          "record_sha256": "5868c65d0fad3636e43ab6e8eb2c0f20701b14289cfb7e30a134e1d2560b95f7",
+          "year": 2026,
+          "dois": [
+            "10.1145/3776560"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tist/DiZYJYJ22",
+          "type": "article",
+          "record_sha256": "4cafe54e8e1985340177b75ed261be3bf206465da21be40da12d01e13b090a37",
+          "year": 2022,
+          "dois": [
+            "10.1145/3514499"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tmc/WangHSWJAHC19",
+          "type": "article",
+          "record_sha256": "6c37be3eeb38c582181b8000931e79eb6a998e643267abb1d6b9fd64d53487ab",
+          "year": 2019,
+          "dois": [
+            "10.1109/tmc.2018.2860978"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/kbs/ShiZWZJZJH19",
+          "type": "article",
+          "record_sha256": "a3fbb3edef2b0ff3ed112e9f9cea5fe047b7fe432d98a9ebef643cc6e9e95585",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.knosys.2018.10.030"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/kbs/JiangZJBC20",
+          "type": "article",
+          "record_sha256": "f6903320f54283c8dddee45dea980280efe6b79515449659f6195d23d201d3b0",
+          "year": 2020,
+          "dois": [
+            "10.1016/j.knosys.2020.105522"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/kbs/AnHJJ24",
+          "type": "article",
+          "record_sha256": "7f84a99148e3f066e59da4bcbbb84902e62f2955869d6eea87f521882979e370",
+          "year": 2024,
+          "dois": [
+            "10.1016/j.knosys.2024.112639"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/kbs/AiJYJ21",
+          "type": "article",
+          "record_sha256": "8e9ed75d97666d7014054902220a7f1051d12532fffca1660c25f045d1f99c87",
+          "year": 2021,
+          "dois": [
+            "10.1016/j.knosys.2021.107554"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/mam/JiangXZ05",
+          "type": "article",
+          "record_sha256": "1d7b443d4dccf3ee63252fded5b9cdc09e3270fa6ae8362f3addea750529b6c5",
+          "year": 2005,
+          "dois": [
+            "10.1016/j.micpro.2004.10.007"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/mam/JiangXZZ05",
+          "type": "article",
+          "record_sha256": "3cdda393fc574fd6a1d85b6c4d89380da49cdfc660ccf05f485ed7a4e81a1ff6",
+          "year": 2005,
+          "dois": [
+            "10.1016/j.micpro.2004.06.001"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/mam/JiangXZZ04",
+          "type": "article",
+          "record_sha256": "0f3a64a039f196bd68c776ea7d4912ca4d88f91d6bfa54a2aa0c80462826d444",
+          "year": 2004,
+          "dois": [
+            "10.1016/j.micpro.2004.08.008"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/jirs/YanJDJH19",
+          "type": "article",
+          "record_sha256": "44e7ad6623a5460f8a78d8edd0a8f8c500270a58eb42e438e944b68617f429a0",
+          "year": 2019,
+          "dois": [
+            "10.1007/s10846-018-0841-5"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/jirs/DiYWYXJJ19",
+          "type": "article",
+          "record_sha256": "eb16b7461c7e9db1332b7c88b7033fcf5a7a31501018cf3b5b65e7b0439a15e8",
+          "year": 2019,
+          "dois": [
+            "10.1007/s10846-019-00996-1"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/tcss/DiZHJL26",
+          "type": "article",
+          "record_sha256": "408f88fa9c6b915d6f48e20a7ce1b1369f8b846ebd7fcf6eae2d9eb48a1c040d",
+          "year": 2026,
+          "dois": [
+            "10.1109/tcss.2025.3636476"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcss/HuJAJ26",
+          "type": "article",
+          "record_sha256": "00b61dfe4d603cdcd58b43ee2e56ddfa2b4d0e8f6fabdef40d95b1b433126098",
+          "year": 2026,
+          "dois": [
+            "10.1109/tcss.2025.3598232"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcss/WangAJ20",
+          "type": "article",
+          "record_sha256": "85124419d24033ec0608ed4793fd58cc4ebb4e9dc388005555bb573bc96697b5",
+          "year": 2020,
+          "dois": [
+            "10.1109/tcss.2020.2998732"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tcss/ZuoLHJD26",
+          "type": "article",
+          "record_sha256": "96fee9abdc9d01a6084905fb1d9e691fbcafb808f91d20d9472738baba9ecd75",
+          "year": 2026,
+          "dois": [
+            "10.1109/tcss.2026.3673373"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcss/CheWLZJJ24",
+          "type": "article",
+          "record_sha256": "ecabbc9fc752983a55b22837938f91eda5638c25b3eb9d1b93dfb6e9fabd64ea",
+          "year": 2024,
+          "dois": [
+            "10.1109/tcss.2023.3280494"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/ijcis/JiangLLZZ20",
+          "type": "article",
+          "record_sha256": "5346584cfc368ca2233ba3e00d7db4b89a5015a896e043a98ec6097aecf4e0b7",
+          "year": 2020,
+          "dois": [
+            "10.1142/s0218843020020013"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ahswn/LiJ13",
+          "type": "article",
+          "record_sha256": "ad31bfc9dbf4189a85d864db335cfb0ccf6767a2d885a67771db13ee6e2ee734",
+          "year": 2013,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tpds/JiangAJSBC19",
+          "type": "article",
+          "record_sha256": "2f3b41aeea0358b1bc7c9d42c092134d6afcbf36d91fc0fa1dec757471b6daee",
+          "year": 2019,
+          "dois": [
+            "10.1109/tpds.2019.2894146"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tpds/JiangJ14",
+          "type": "article",
+          "record_sha256": "93e6000f547b36a010978361b04acbd0becd6fc957bffea7d85d855405d63806",
+          "year": 2014,
+          "dois": [
+            "10.1109/tpds.2013.254"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tpds/JiangDAJBC22",
+          "type": "article",
+          "record_sha256": "aa42d8ad48178046027b9cc23d75c2043d55172edf01a928ea7277e0eba2817a",
+          "year": 2022,
+          "dois": [
+            "10.1109/tpds.2022.3161019"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tpds/JiangZW13",
+          "type": "article",
+          "record_sha256": "bde43de0957a43b6ebc7d2522deebc3c4d02f44feab9d04cc2d90046aa633d52",
+          "year": 2013,
+          "dois": [
+            "10.1109/tpds.2012.249"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tpds/Jiang16",
+          "type": "article",
+          "record_sha256": "597abb2f5b5a441b750ec7cb40134e78ac3409a054f2482e9825f5fc3def59b0",
+          "year": 2016,
+          "dois": [
+            "10.1109/tpds.2015.2407900"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tpds/JiangJ09",
+          "type": "article",
+          "record_sha256": "51623832313e16b629ed81b71a1f368398bac816e0b28e7e86c3e2b7e48d9062",
+          "year": 2009,
+          "dois": [
+            "10.1109/tpds.2008.133"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/taas/JiangZL15",
+          "type": "article",
+          "record_sha256": "fca00853ec0eb02d0a02bc3e0672a4f6b8eb89f952a5c8ebd6e5ca52159fa590",
+          "year": 2015,
+          "dois": [
+            "10.1145/2700327"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/taas/DiZJYYJ21",
+          "type": "article",
+          "record_sha256": "e90b17a66d6a3255e320fcc621e9147cb87f8ffc4f75796aa258cc4848a25b0c",
+          "year": 2021,
+          "dois": [
+            "10.1145/3514251"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/taas/JiangAJLBCH18",
+          "type": "article",
+          "record_sha256": "6b5dac54e27120f77cdfee0c01256cf7efd9490ee6ecb16ab80edee05dcc6016",
+          "year": 2018,
+          "dois": [
+            "10.1145/3226028"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/cee/ChenDJLJ24a",
+          "type": "article",
+          "record_sha256": "6ab5e4141c7002d061e7145af3a5c42f3b4f9ba796f0f4c25adf19452f79f06a",
+          "year": 2024,
+          "dois": [
+            "10.1016/j.compeleceng.2024.109097"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/cee/ChenDJLJ24",
+          "type": "article",
+          "record_sha256": "d66bf9e2741002e1688fb9e43e57a3d59c1e0edf6d4a7e4fd3cec3eb97d3b496",
+          "year": 2024,
+          "dois": [
+            "10.1016/j.compeleceng.2024.109096"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/aes/JiangXZZ05",
+          "type": "article",
+          "record_sha256": "5539b5d7fa674a67bbe81fadf1acd5898e1cb8aedd003f8e8110aba525694ef6",
+          "year": 2005,
+          "dois": [
+            "10.1016/j.advengsoft.2004.09.001"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsmc/JiangHL11",
+          "type": "article",
+          "record_sha256": "a7e660a58dd24bb0b8cbb42dacdb696dbb7a78f09e33aaefd9acf2371773662f",
+          "year": 2011,
+          "dois": [
+            "10.1109/tsmca.2011.2114343"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsmc/JiangAJZBC21",
+          "type": "article",
+          "record_sha256": "d9ecf683480f97d12993fc78ec0284c3a2d5fc57578dc5f27aa44d8bde92e55c",
+          "year": 2021,
+          "dois": [
+            "10.1109/tsmc.2019.2933327"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tsmc/JiangJ15",
+          "type": "article",
+          "record_sha256": "11a19178325b250acb7ce1dbd95d684876470e8c19afccdf96b2ec8efc228143",
+          "year": 2015,
+          "dois": [
+            "10.1109/tsmc.2014.2339198"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsmc/LinWHJWMHZZ21",
+          "type": "article",
+          "record_sha256": "8e54a69266f3a2b50a80ea36cad8dd0c051055119fb8641f6e6c855fd1d962ed",
+          "year": 2021,
+          "dois": [
+            "10.1109/tsmc.2019.2930908"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tsmc/JiangAJL20",
+          "type": "article",
+          "record_sha256": "0b596c6c4733e6dacbabf0400d8c385b0dee4959221bfd823b1655cacf085d2a",
+          "year": 2020,
+          "dois": [
+            "10.1109/tsmc.2017.2777447"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tsmc/JiangH12",
+          "type": "article",
+          "record_sha256": "07b0b6ce4a53dd5c48a445a463ffaf29dca901678d884677e65f1c7fdc45a7ca",
+          "year": 2012,
+          "dois": [
+            "10.1109/tsmca.2012.2186439"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsmc/Jiang09",
+          "type": "article",
+          "record_sha256": "c71cfe3baedbef584aee545f956d99fd765f79bc042e84a6fe1c0c3bd4019410",
+          "year": 2009,
+          "dois": [
+            "10.1109/tsmcc.2009.2013474"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tsmc/WangJW17",
+          "type": "article",
+          "record_sha256": "8e702bf3b5321c60b51690fa33b68562dc9b149366f50c9b2df7f2aa22a931d9",
+          "year": 2017,
+          "dois": [
+            "10.1109/tsmc.2016.2523910"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/csi/JiangYZZ05",
+          "type": "article",
+          "record_sha256": "c0a4879b72260801a54da58f199df54b3696a18f540b47769fbf25ebddd5d4a5",
+          "year": 2005,
+          "dois": [
+            "10.1016/j.csi.2004.09.003"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tase/ZuoLDJWL26",
+          "type": "article",
+          "record_sha256": "cd91b008bafd8634d85b4acc175a75526337917377dd5fb5c4603803f10ea39a",
+          "year": 2026,
+          "dois": [
+            "10.1109/tase.2026.3687096"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/ijitm/JiangZZ05",
+          "type": "article",
+          "record_sha256": "d40977ed3f0c367be74cd589c1a3eb485d65bfb1184fb4da9f396c99334e87c6",
+          "year": 2005,
+          "dois": [
+            "10.1504/ijitm.2005.006406"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/access/LiJWJF19",
+          "type": "article",
+          "record_sha256": "e9a0abba986b250a65e16d5fc718fca255ceacfb0b3848d07f2079a8d2782c80",
+          "year": 2019,
+          "dois": [
+            "10.1109/access.2019.2907708"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tetc/WangJ15",
+          "type": "article",
+          "record_sha256": "8a6a6798e6fb04f42e622128ef2ee0ef2400e178582d5d7e279611e78041f734",
+          "year": 2015,
+          "dois": [
+            "10.1109/tetc.2015.2403200"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tetc/DiCJLLJ24",
+          "type": "article",
+          "record_sha256": "8421f910ce7690f20ce8a5e8aa4475704760b35317e157c11cba72bc553f9b17",
+          "year": 2024,
+          "dois": [
+            "10.1109/tetc.2024.3364703"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tnse/AnHWJJCJ26",
+          "type": "article",
+          "record_sha256": "87529694417c10ac1a55905d926bb7565829c27aa5289fb19dd7ea65065f27c8",
+          "year": 2026,
+          "dois": [
+            "10.1109/tnse.2025.3588318"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/tnse/ZuoLLJD26",
+          "type": "article",
+          "record_sha256": "eef3eb50621d1950c65e5eb10d2494ba7eed3d58c27fe181d8651e54ff8ebb7f",
+          "year": 2026,
+          "dois": [
+            "10.1109/tnse.2026.3704047"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcyb/HuJPDGT25",
+          "type": "article",
+          "record_sha256": "92be546f36b6ed70c60ea0b8c8e2892a2ef84bba529f19f65e1eff9033f91376",
+          "year": 2025,
+          "dois": [
+            "10.1109/tcyb.2025.3537108"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tcyb/WangJ14",
+          "type": "article",
+          "record_sha256": "ffc91062c1e23d44ce55cb7c0d38dfb156d5f5007753932bd321e8d659ca7742",
+          "year": 2014,
+          "dois": [
+            "10.1109/tcyb.2013.2289327"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tcyb/BuWCJ16",
+          "type": "article",
+          "record_sha256": "6d15570357191583b266404ba3b1e376a94ce4b16e7928d7249465b8687f6437",
+          "year": 2016,
+          "dois": [
+            "10.1109/tcyb.2015.2419263"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcyb/WangJAJC17",
+          "type": "article",
+          "record_sha256": "6d2c87bf8c52788961403732c8ee2bb954a200277df8721754667eddf8b0d451",
+          "year": 2017,
+          "dois": [
+            "10.1109/tcyb.2016.2602498"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tfs/HuCC0PJ25",
+          "type": "article",
+          "record_sha256": "1fae59f5874075440994621231c5f7138f145fe8c49aa2ebc27b5b24173e4c31",
+          "year": 2025,
+          "dois": [
+            "10.1109/tfuzz.2025.3597439"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tfs/HuTPDJJ23",
+          "type": "article",
+          "record_sha256": "164475564509d8e58ad9b0be85dffdd6e1fc1001b4298f8e6964e8bb7cb5af37",
+          "year": 2023,
+          "dois": [
+            "10.1109/tfuzz.2022.3195033"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/jsac/WuWLWFJL17",
+          "type": "article",
+          "record_sha256": "74a760c5f53369d31d33e0d50d0834c99f38161ddaf774cdd97bfe7b2f826499",
+          "year": 2017,
+          "dois": [
+            "10.1109/jsac.2017.2659278"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/cmc/HuTPJJ24",
+          "type": "article",
+          "record_sha256": "b79e0fd7710946d232a8e1725d3a5516639517b4ad711eead51c0da19801eef5",
+          "year": 2024,
+          "dois": [
+            "10.32604/cmc.2024.054775"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/titb/ChenFWSMJZ22",
+          "type": "article",
+          "record_sha256": "2592d1aff5d56760f1331779bb0b6aad707a2e9026c6d0663eb234f5d861b7eb",
+          "year": 2022,
+          "dois": [
+            "10.1109/jbhi.2022.3224506"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/comintsys/WuJTD24",
+          "type": "article",
+          "record_sha256": "b4e2cdf113279b3de8aac512d708e59899db248f28e9e64e8272106b99ccc43c",
+          "year": 2024,
+          "dois": [
+            "10.1007/s40747-024-01526-9"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/eis/ShiWZJJHY19",
+          "type": "article",
+          "record_sha256": "4a21c5a3bfa36905dab471b6b18f64b77a5015293da369750e071bdee41c743e",
+          "year": 2019,
+          "dois": [
+            "10.1080/17517575.2018.1493539"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/tamd/SunJLSZ23",
+          "type": "article",
+          "record_sha256": "4087e6af0e20039f84c9ef0470080ce272f9d9af9dd22a41dce18b47ab567c38",
+          "year": 2023,
+          "dois": [
+            "10.1109/tcds.2022.3187777"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/ras/YanDJJF19",
+          "type": "article",
+          "record_sha256": "a98aa3fd0399ed2cf26b26a2b162c35cea213babc215ce11e3243833ed2be73b",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.robot.2019.01.017"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/eswa/JiangJ05",
+          "type": "article",
+          "record_sha256": "20504d43da5b3ddfd684c20d5e92219f7a52bd35d777cc38852627c873b58426",
+          "year": 2005,
+          "dois": [
+            "10.1016/j.eswa.2005.04.015"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/eswa/JiangJI09",
+          "type": "article",
+          "record_sha256": "93192b3260a3ac70cf6207fcabcfbddb373532089a82b794331926bbdc591a7f",
+          "year": 2009,
+          "dois": [
+            "10.1016/j.eswa.2008.05.006"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/eswa/JiangH11",
+          "type": "article",
+          "record_sha256": "72192c4c884ba36a2da41ed15cb2dc470ee9bfde493805fd8f81e1b47b430743",
+          "year": 2011,
+          "dois": [
+            "10.1016/j.eswa.2010.08.086"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/eswa/LiHJWJZF19",
+          "type": "article",
+          "record_sha256": "d3536aa8cd24111c2c0970ed27915c05ce3eeaf6e116f207741eef41481c1b14",
+          "year": 2019,
+          "dois": [
+            "10.1016/j.eswa.2019.01.071"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/eswa/JiangI08",
+          "type": "article",
+          "record_sha256": "9e6393c77d8562c0452ee3ad19dcdb10794c7e1a3caf732adaa434773eb8967d",
+          "year": 2008,
+          "dois": [
+            "10.1016/j.eswa.2006.08.019"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/eswa/Jiang08",
+          "type": "article",
+          "record_sha256": "cb3ddba98b36f12e281d2f8290bfd2736c73e9997834de028d8e05a2ff768f56",
+          "year": 2008,
+          "dois": [
+            "10.1016/j.eswa.2007.02.039"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/expert/AiWHJJZ21",
+          "type": "article",
+          "record_sha256": "7bbb9092c4983cfecfd037c2e67767abef1c9ce0d7d746e23d61c7d0901b7d16",
+          "year": 2021,
+          "dois": [
+            "10.1109/mis.2020.2987779"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/ccfthpc/DiLZCJKJC25",
+          "type": "article",
+          "record_sha256": "00c209f00324acdd6d367225425279130dcbe9dd5dd9e8394b677d95d3ceb674",
+          "year": 2025,
+          "dois": [
+            "10.1007/s42514-025-00237-y"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/jpdc/JiangL11",
+          "type": "article",
+          "record_sha256": "aa0afd9a22aaec48abfef495894051a288dda3635522d6b1d2fbc80962959df9",
+          "year": 2011,
+          "dois": [
+            "10.1016/j.jpdc.2011.01.006"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tits/WangTJ22",
+          "type": "article",
+          "record_sha256": "45ebc10c259ffcb3de48b1ab41436334286fac5ee17e607e8c9fad2f96adc381",
+          "year": 2022,
+          "dois": [
+            "10.1109/tits.2021.3128934"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tits/WangZQMJLWJ24",
+          "type": "article",
+          "record_sha256": "30cce3df21d6e41908beff7ec907f3291d1892074e3665c88484c1082d1af40a",
+          "year": 2024,
+          "dois": [
+            "10.1109/tits.2024.3468295"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "journals/tits/WangDAJ21",
+          "type": "article",
+          "record_sha256": "175e4699356de17d13c9b6340214e6e146211cf68fcd8017eb467ff607d3a90f",
+          "year": 2021,
+          "dois": [
+            "10.1109/tits.2019.2955989"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/isci/BuZCJJ23",
+          "type": "article",
+          "record_sha256": "605c57af0ff05f1559e61551befcd1925048df96924c8911e8c543afe6027d7d",
+          "year": 2023,
+          "dois": [
+            "10.1016/j.ins.2023.119248"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/aamas/WangCZWAJ24",
+          "type": "article",
+          "record_sha256": "f5fb48e35e51646f86596fe7a2874402a7ffc2001258118844396eba2c889c7e",
+          "year": 2024,
+          "dois": [
+            "10.1007/s10458-024-09650-z"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/aamas/LiYJ15",
+          "type": "article",
+          "record_sha256": "013ea33a83ab8c739ac488da7dd48eda4161987a3205b2184263d02f097354fa",
+          "year": 2015,
+          "dois": [
+            "10.1007/s10458-015-9305-5"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2306-08843",
+          "type": "article",
+          "record_sha256": "4bbd2694d8638fcdd29a164beeea91b001af802138ff3bd91255a0425ed9c3d4",
+          "year": 2023,
+          "dois": [
+            "10.48550/arxiv.2306.08843"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/scientometrics/Jiang08",
+          "type": "article",
+          "record_sha256": "456500c43a047af879dc0243c8250d80ede626b41a1f5b8e807d08d4adfa0941",
+          "year": 2008,
+          "dois": [
+            "10.1007/s11192-007-1587-1"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        }
+      ],
+      "exact_numbered_byline_membership_verified": true,
+      "original_parser_semantics_equal": true,
+      "stock_venue_titles": 138,
+      "copied_person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/person-originals/00ce122dc596e03c5cf05390e933b65c3943269556914a23e4d25caa699af656",
+        "sha256": "00ce122dc596e03c5cf05390e933b65c3943269556914a23e4d25caa699af656"
+      }
+    },
+    "https://dblp.org/pid/85/11145": {
+      "person": "Chau Vincent",
+      "pid": "https://dblp.org/pid/85/11145",
+      "expected_publications": 65,
+      "candidate_index": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/Chau Vincent.json.gz",
+        "sha256": "e4b80ca29c3211aba8c0fecfddfa021514efcd1c68a13ea954e31d013f556efa"
+      },
+      "person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/person-originals/716d17cada45d2ad3ee34461c4085a9687d6659de718de128a27d98a9df0afb2",
+        "sha256": "716d17cada45d2ad3ee34461c4085a9687d6659de718de128a27d98a9df0afb2",
+        "record_key": "homepages/85/11145"
+      },
+      "exact_names": [
+        "Vincent Chau"
+      ],
+      "source_orcid_metadata": [
+        "0000-0002-3362-2063"
+      ],
+      "actual_publications": 65,
+      "window_publications": 52,
+      "doi_count": 59,
+      "publication_originals": [
+        {
+          "key": "conf/aaai/ShaBCCFL25",
+          "type": "inproceedings",
+          "record_sha256": "2821baef4383684fa14a1541fd1b83bfcafb9a5119eadd35ac206208961ed58a",
+          "year": 2025,
+          "dois": [
+            "10.1609/aaai.v39i13.33542"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/aaai/LiCLDHZC0W25",
+          "type": "inproceedings",
+          "record_sha256": "b63b3f2477f776bae6f8df37e769283b50affcef5d05345996e4b6baf724b7df",
+          "year": 2025,
+          "dois": [
+            "10.1609/aaai.v39i25.34916"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "conf/aaai/WangCCFL23",
+          "type": "inproceedings",
+          "record_sha256": "12745eddd83b66f96e153dbd5f13dca070299e76113b163a23e8cd8b7fceecb3",
+          "year": 2023,
+          "dois": [
+            "10.1609/aaai.v37i5.25725"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/tamc/AngelBCL13",
+          "type": "inproceedings",
+          "record_sha256": "15d4c028a0799b7eb49421071b21f02796f98828d34f5f80d20400095064819a",
+          "year": 2013,
+          "dois": [
+            "10.1007/978-3-642-38236-9_2"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/tamc/ChauLW17",
+          "type": "inproceedings",
+          "record_sha256": "3f4371e0c3a93e156897740a33cdf164b0fd8b15b9fc06708e638f7ddac8481f",
+          "year": 2017,
+          "dois": [
+            "10.1007/978-3-319-55911-7_11"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/tamc/ChauFLWZ22",
+          "type": "inproceedings",
+          "record_sha256": "6b64fa25fd9751a02a3a4547faab5fa25ae54a923c9ce9eeb098fc565d5b161c",
+          "year": 2022,
+          "dois": [
+            "10.1007/978-3-031-20350-3_3"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/wads/ChauFLWZ019",
+          "type": "inproceedings",
+          "record_sha256": "96599fd7e14c567523fcc12ea573854437be594488b3097390be0b98b593fb91",
+          "year": 2019,
+          "dois": [
+            "10.1007/978-3-030-24766-9_23"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/aaim/ChenCCZ20",
+          "type": "inproceedings",
+          "record_sha256": "f5816b453080f9d66203df754eb1e085b0df0137ecfb6ca0a6c55388fb00ced1",
+          "year": 2020,
+          "dois": [
+            "10.1007/978-3-030-57602-8_26"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/spaa/ChauLMW17",
+          "type": "inproceedings",
+          "record_sha256": "32c1c223e568da580bd581a2a2f0dc2b731d85b1ea6126baac5e878e276290ee",
+          "year": 2017,
+          "dois": [
+            "10.1145/3087556.3087573"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/cocoon/ChauLWZZ19",
+          "type": "inproceedings",
+          "record_sha256": "3715b07f70a0836ec83f4ab140ac807549ce430504d4afeb13a2c85207917ce8",
+          "year": 2019,
+          "dois": [
+            "10.1007/978-3-030-26176-4_7"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/cocoon/ChauFLW16",
+          "type": "inproceedings",
+          "record_sha256": "b4825831345fa0f4d1161d65b77e985af455027910dae71fb8225c5cde707df4",
+          "year": 2016,
+          "dois": [
+            "10.1007/978-3-319-42634-1_42"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/birthday/ChauL20",
+          "type": "inproceedings",
+          "record_sha256": "47a61f8e92c466099ab22c3a9357a1ba87e461765660a5a795d1af5727242bc4",
+          "year": 2020,
+          "dois": [
+            "10.1007/978-3-030-41672-0_13"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/isaac/AngelBCT14",
+          "type": "inproceedings",
+          "record_sha256": "e09c04022e09eb1f2981650579f5f2382e1cf5307a090185ea8d4a24d725facd",
+          "year": 2014,
+          "dois": [
+            "10.1007/978-3-319-13075-0_20"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/isaac/AngelBCK15",
+          "type": "inproceedings",
+          "record_sha256": "e5c473ec87f0c89cc98ef17128802aaa8b8cc72c2a56b4ec317a791bd76b94b8",
+          "year": 2015,
+          "dois": [
+            "10.1007/978-3-662-48971-0_32"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/eenergy/ChauCLL17",
+          "type": "inproceedings",
+          "record_sha256": "9501128cb2be3f3dc9efe789f6ce6b86f6bedda27254c31636030c0c26f76042",
+          "year": 2017,
+          "dois": [
+            "10.1145/3077839.3077855"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/faw/ChauFLWZ20",
+          "type": "inproceedings",
+          "record_sha256": "9508e5c313add3786924764177ac54e072dcdb649763acc8270db48c039e72de",
+          "year": 2020,
+          "dois": [
+            "10.1007/978-3-030-59901-0_8"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/faw/HanCF22",
+          "type": "inproceedings",
+          "record_sha256": "392f5cb600062aef0744f4944e08e9f8dad5217c943b4194c6dede970f2c2449",
+          "year": 2022,
+          "dois": [
+            "10.1007/978-3-031-20796-9_16"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/faw/FongSCCL24",
+          "type": "inproceedings",
+          "record_sha256": "0634af9d6d5257424478ea2b6d90a648b19564f2adffaae7b6bc72e6351b9d06",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-97-7752-5_17"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/faw/2025",
+          "type": "proceedings",
+          "record_sha256": "09002bba3e8174b1562e2e8455f0f0af90f49395a5e4b9c5a08c4a0b10fa6809",
+          "year": 2025,
+          "dois": [
+            "10.1007/978-981-96-8312-3"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/faw/AngelBCZ17",
+          "type": "inproceedings",
+          "record_sha256": "e7fadd3e0371fd8f9f56693172aae9848b7eff90c2a719a953a1268ae7e51561",
+          "year": 2017,
+          "dois": [
+            "10.1007/978-3-319-59605-1_1"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/latin/ChauFT18",
+          "type": "inproceedings",
+          "record_sha256": "592178c423ad308f1c526f822aa88f2e22ac3ee035742b553e9586f99e4d5c7b",
+          "year": 2018,
+          "dois": [
+            "10.1007/978-3-319-77404-6_23"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/latin/AngelBC12",
+          "type": "inproceedings",
+          "record_sha256": "a55d52803fa2d520d27f0d192d2a4a5d0fdeff9805332eefcee5d33bd9d2f2bd",
+          "year": 2012,
+          "dois": [
+            "10.1007/978-3-642-29344-3_2"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/wea/BampisCLLM13",
+          "type": "inproceedings",
+          "record_sha256": "7508b5186a4876202f16d51e8214f716f7e3a6a6bc228f5f2d81076de9356798",
+          "year": 2013,
+          "dois": [
+            "10.1007/978-3-642-38527-8_32"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/pdcat/LiHFDLCW24",
+          "type": "inproceedings",
+          "record_sha256": "53ed1b6b4b3b4547ec5d1a0f66cbad128a237bf39103bd01b9944f35b779d500",
+          "year": 2024,
+          "dois": [
+            "10.1007/978-981-96-4207-6_31"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/paap/2020",
+          "type": "proceedings",
+          "record_sha256": "1c2d057658145e079fbc4dc9126fbc5b8e12b1f21a6fb2f602b762f6543b4a41",
+          "year": 2021,
+          "dois": [
+            "10.1007/978-981-16-0010-4"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/rtss/Qiu0FYC023",
+          "type": "inproceedings",
+          "record_sha256": "64e9c1af5ac419057b583489963be088dbbe61f0425cf6b248e939e121897472",
+          "year": 2023,
+          "dois": [
+            "10.1109/rtss59052.2023.00038"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/ecai/ShaCCFLL25",
+          "type": "inproceedings",
+          "record_sha256": "4e01fad2f1d80e2ab4d282a08b29046eed7b07fb12ccb816019b08cba7ed4430",
+          "year": 2025,
+          "dois": [
+            "10.3233/faia250954"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/europar/AngelBCT15",
+          "type": "inproceedings",
+          "record_sha256": "3d64e254132ea61323ebb29664fad65282cab8a938b909c5b33381deba3839bb",
+          "year": 2015,
+          "dois": [
+            "10.1007/978-3-662-48096-0_14"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/europar/BampisCLLMZ14",
+          "type": "inproceedings",
+          "record_sha256": "3dac1667025604b38bba182d3fcdc97ff4d33ed9d53bc21ba8a1a788d33c030a",
+          "year": 2014,
+          "dois": [
+            "10.1007/978-3-319-09873-9_17"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/cbd/XiaLXXWCF024",
+          "type": "inproceedings",
+          "record_sha256": "735fbd0a7bc35cd9bdd2d8bd0c5dc87eb6948db1aea3e3a46a50db179645a1b0",
+          "year": 2024,
+          "dois": [
+            "10.1109/cbd65573.2024.00012"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "conf/stacs/AngelBC14",
+          "type": "inproceedings",
+          "record_sha256": "0668f1884563535da0d55aea5177959d511ab7112fe229619adb78851536239e",
+          "year": 2014,
+          "dois": [
+            "10.4230/lipics.stacs.2014.53"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/scheduling/AngelBCL16",
+          "type": "article",
+          "record_sha256": "3ce848602de8f267412b74012c8c0d8faff67f90741050f7cf2b2dcab4aefe96",
+          "year": 2016,
+          "dois": [
+            "10.1007/s10951-015-0452-y"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/scheduling/AngelBCZ21",
+          "type": "article",
+          "record_sha256": "44652f5560cf09997fc89c9ef92434a08257eaaf5da56cfd5a023e7596f2e904",
+          "year": 2021,
+          "dois": [
+            "10.1007/s10951-021-00688-5"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/scheduling/ChauFN23",
+          "type": "article",
+          "record_sha256": "2db73e4243248bfacbd5ce579b2c52a0f46741423290e37d0e43c218e507680b",
+          "year": 2023,
+          "dois": [
+            "10.1007/s10951-021-00690-x"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/scheduling/WangCL18",
+          "type": "article",
+          "record_sha256": "c720496bc1fd650bd5bc4258b9860ea8b029b9feb6efaad1132c89e1ddc85e55",
+          "year": 2018,
+          "dois": [
+            "10.1007/s10951-018-0563-3"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tmc/LiuFWLWCL23",
+          "type": "article",
+          "record_sha256": "1ab23bc4b09c4d20876ad449173c4a1a2cf7c3953a916cd79f74a7108978ee0c",
+          "year": 2023,
+          "dois": [
+            "10.1109/tmc.2022.3201260"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tmc/HuangWFCLWL24",
+          "type": "article",
+          "record_sha256": "bbaf8a670c0866dac986836d708e425b19bdaccacc3bf151dca6b755e6ac1753",
+          "year": 2024,
+          "dois": [
+            "10.1109/tmc.2024.3367869"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/informs/ChauDKLSZ26",
+          "type": "article",
+          "record_sha256": "b74b71fb66310f570e7a4103598b675cfbb77d0baea2e01e9887ae756b358c65",
+          "year": 2026,
+          "dois": [
+            "10.1287/ijoc.2023.0430"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/cor/LiuCCMB25",
+          "type": "article",
+          "record_sha256": "837d9b247209fcfeb898250744aa4372da670c18a87fe1e836cb215dd61e181a",
+          "year": 2025,
+          "dois": [
+            "10.1016/j.cor.2025.107139"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/ton/LyuFJGXCW26",
+          "type": "article",
+          "record_sha256": "5279c007a4e5d1b95c2106629f9eb68cb282dbd136a64c6d58e7bb5998623255",
+          "year": 2026,
+          "dois": [
+            "10.1109/ton.2026.3712947"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tcs/ChauFLWZ21",
+          "type": "article",
+          "record_sha256": "bdf4ded097cd1ea84de3181124760d8e25db0a78c4e83c59bcbdce1f1f90e513",
+          "year": 2021,
+          "dois": [
+            "10.1016/j.tcs.2021.03.030"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tcs/ChauCFLW20",
+          "type": "article",
+          "record_sha256": "5488ec749ef47d7a45bcc4bd695bfe2e95810ce53a153dc10368f329f2dd485f",
+          "year": 2020,
+          "dois": [
+            "10.1016/j.tcs.2017.09.014"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tcs/ChauLWZZ20",
+          "type": "article",
+          "record_sha256": "3a5a7953843b28e6eb2931772b7291e03e91711b548717dd9aaa2153551ea788",
+          "year": 2020,
+          "dois": [
+            "10.1016/j.tcs.2020.04.020"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tcs/ChenCZC21",
+          "type": "article",
+          "record_sha256": "5d6a6211fa0094d42b04946791109047743737c1522fb3bc47549bb497576001",
+          "year": 2021,
+          "dois": [
+            "10.1016/j.tcs.2021.07.021"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/tcs/AngelBCT16",
+          "type": "article",
+          "record_sha256": "6647481b04b3e4a1a02fdab6a5f185c66e4f43839e213686bf3c6b05eb8718da",
+          "year": 2016,
+          "dois": [
+            "10.1016/j.tcs.2016.03.020"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/tkde/FuQCYXWLH24",
+          "type": "article",
+          "record_sha256": "fccdd46aafa4deb50ffd5cdb71d52621fb431d9e245ded46a2902cb91635b286",
+          "year": 2024,
+          "dois": [
+            "10.1109/tkde.2023.3348473"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/algorithmica/XuCWZZZ24",
+          "type": "article",
+          "record_sha256": "73490bdadd715372741fd50eba8b092a5723cf326b3aff440bba77dd36050480",
+          "year": 2024,
+          "dois": [
+            "10.1007/s00453-023-01158-4"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/cee/XuCM22",
+          "type": "article",
+          "record_sha256": "fd5a6a9afa4b9b0af98f173fed621472a4a0c2f0ba29469964de26b83a3069ca",
+          "year": 2022,
+          "dois": [
+            "10.1016/j.compeleceng.2022.107929"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/cee/FuGWCWXL22",
+          "type": "article",
+          "record_sha256": "e982925ccd0e8c7ebc4aefd9ba6cf9f48e1bffdd5935fb174282c4f750cc9003",
+          "year": 2022,
+          "dois": [
+            "10.1016/j.compeleceng.2022.108397"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/jco/FuCLX18",
+          "type": "article",
+          "record_sha256": "84e88f8a58435ca32ddd0c1a0c3bef1a8012b4c99018eee6e0bae36e089b0329",
+          "year": 2018,
+          "dois": [
+            "10.1007/s10878-017-0229-7"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tosn/HuangWCWLW25",
+          "type": "article",
+          "record_sha256": "49f3c116e535a21e3392ce9b687294348605c81c6fb4c87d27b648b406add10d",
+          "year": 2025,
+          "dois": [
+            "10.1145/3717834"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/jimaging/FuSWCXW25",
+          "type": "article",
+          "record_sha256": "b975d9602857c8af25e0d395750c7a0b9288807b972bfba56a65c3173af9546f",
+          "year": 2025,
+          "dois": [
+            "10.3390/jimaging11070218"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/jsac/QiuFSDCWLH25",
+          "type": "article",
+          "record_sha256": "7bb1471a1ddfcbf05f89dff2469f5d61d81e2769b01c7e90fd644517cf3ebeee",
+          "year": 2025,
+          "dois": [
+            "10.1109/jsac.2025.3574613"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/iotj/XuCWZZ20",
+          "type": "article",
+          "record_sha256": "c16f8c064dbc29a7fb0d98bb527aebff874b859cbc7dc518b2d6bf65d71acaa3",
+          "year": 2020,
+          "dois": [
+            "10.1109/jiot.2020.2990412"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/candie/ChenCXSB17",
+          "type": "article",
+          "record_sha256": "3dcdce86c3be5507b89640428ff76fb45f65abf61008ce582bde0d518f7e2254",
+          "year": 2017,
+          "dois": [
+            "10.1016/j.cie.2017.07.016"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/dam/AngelBC14",
+          "type": "article",
+          "record_sha256": "ca5fa2abb23e2a8ba701fc9f5247d38c9287add097815b64b1d46bf55478c021",
+          "year": 2014,
+          "dois": [
+            "10.1016/j.dam.2014.05.023"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2504-08405",
+          "type": "article",
+          "record_sha256": "5b4293436b53e2de9195f1f3c82a98865e1bde499a164857813bdf18c7ec663e",
+          "year": 2025,
+          "dois": [
+            "10.48550/arxiv.2504.08405"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2501-00307",
+          "type": "article",
+          "record_sha256": "04ed2fe1ac06a80c666a61b742aa3575323e827d6a4c15ce694ed4a3cd256521",
+          "year": 2025,
+          "dois": [
+            "10.48550/arxiv.2501.00307"
+          ],
+          "credited_positions_zero_based": [
+            6
+          ]
+        },
+        {
+          "key": "journals/corr/AngelBCZ15",
+          "type": "article",
+          "record_sha256": "ea2f9de13cdbdeb07d98316cf95fa89a671f36877824c786b914b16016b236e6",
+          "year": 2015,
+          "dois": [],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/AngelBCT14",
+          "type": "article",
+          "record_sha256": "0e167178a0b04627f45512236d7048f75cf8b09e59830155f829b5867543a55e",
+          "year": 2014,
+          "dois": [],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/BampisCLLMZ14",
+          "type": "article",
+          "record_sha256": "a1d1466937c8ac31dad356a3225809ea7e765cdf166b93c8495817072cc7cb4e",
+          "year": 2014,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2009-07417",
+          "type": "article",
+          "record_sha256": "bf87949d1589a0399dc6f9d5f9c9f6920e4d9191b91b9d850a36a129e7657cf6",
+          "year": 2020,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/AngelBC13",
+          "type": "article",
+          "record_sha256": "84495a6b489edadaba42a8a29daaa5f4cf274b8d9acab7be8aa1dfc66d6d80ab",
+          "year": 2013,
+          "dois": [],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2001-02349",
+          "type": "article",
+          "record_sha256": "705147521f1d11350d5d1563b2efb9668e776be6db2ab02bc8e34c528ab20977",
+          "year": 2020,
+          "dois": [],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2312-04943",
+          "type": "article",
+          "record_sha256": "adaf7cfe81d2d27fbf2287b96020fa6105b37b6293e46a83806fbfd6353391ed",
+          "year": 2023,
+          "dois": [
+            "10.48550/arxiv.2312.04943"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        }
+      ],
+      "exact_numbered_byline_membership_verified": true,
+      "original_parser_semantics_equal": true,
+      "stock_venue_titles": 51,
+      "copied_person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/person-originals/716d17cada45d2ad3ee34461c4085a9687d6659de718de128a27d98a9df0afb2",
+        "sha256": "716d17cada45d2ad3ee34461c4085a9687d6659de718de128a27d98a9df0afb2"
+      }
+    },
+    "https://dblp.org/pid/89/1778": {
+      "person": "张金霞",
+      "pid": "https://dblp.org/pid/89/1778",
+      "expected_publications": 57,
+      "candidate_index": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/张金霞.json.gz",
+        "sha256": "7ac3ed1f4c0c3a9086b73d2bebdc80fcaf953f58c21b8d80588d3ea4f8df8116"
+      },
+      "person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/source-index/complete-32783960/person-originals/3f938f91d5db17530c88f9a30f7f2a432bfbd73ed083b6e4afee154c44abf6be",
+        "sha256": "3f938f91d5db17530c88f9a30f7f2a432bfbd73ed083b6e4afee154c44abf6be",
+        "record_key": "homepages/89/1778"
+      },
+      "exact_names": [
+        "Jinxia Zhang"
+      ],
+      "source_orcid_metadata": [],
+      "actual_publications": 57,
+      "window_publications": 52,
+      "doi_count": 54,
+      "publication_originals": [
+        {
+          "key": "conf/aaai/WangGYJZYC25",
+          "type": "inproceedings",
+          "record_sha256": "1b5e09047b8c750d188f1bf15b5bf083f09232f5bb8d36ee6aaaf9281cfac575",
+          "year": 2025,
+          "dois": [
+            "10.1609/aaai.v39i8.32869"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/prcv/ShenCZXZW20",
+          "type": "inproceedings",
+          "record_sha256": "50bb8e64ad32438338066f91b5422139ebaeeb1d4c67293486bb14b6b22267c8",
+          "year": 2020,
+          "dois": [
+            "10.1007/978-3-030-60633-6_59"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/vr/WangXWZZ20",
+          "type": "inproceedings",
+          "record_sha256": "d4edd61a0a1f99f914e785f1c449a1ef59284b42b721f90151011e9cb38874e7",
+          "year": 2020,
+          "dois": [
+            "10.1109/vrw50115.2020.00200"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/dicta/ZhaoHZ17",
+          "type": "inproceedings",
+          "record_sha256": "9fb35bc6847d266f1dcd82f6e54df4dda557105c265ce4f7563f78c02b9a305b",
+          "year": 2017,
+          "dois": [
+            "10.1109/dicta.2017.8227414"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/icycs/ShaoWCZ08",
+          "type": "inproceedings",
+          "record_sha256": "6dd281ae60dde6a5c825001c073494be43dabc9cf9753c388243bfff6f8ddb4f",
+          "year": 2008,
+          "dois": [
+            "10.1109/icycs.2008.89"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/icip/WuMZWJ18",
+          "type": "inproceedings",
+          "record_sha256": "6950f67d6e9ee8bab63d22dc2be6d9a0a76a1e8266a76a3c4f1f78aa187016cc",
+          "year": 2018,
+          "dois": [
+            "10.1109/icip.2018.8451169"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/icip/ZhangEDY14",
+          "type": "inproceedings",
+          "record_sha256": "53ccce73d5e61c83ce77132e430e1a700181f2dc6630644664adbf6ae8a669de",
+          "year": 2014,
+          "dois": [
+            "10.1109/icip.2014.7025234"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icip/0001ZZXWZGZ24",
+          "type": "inproceedings",
+          "record_sha256": "be225a26bb5febf2d88c30d6a8302e17a83bd3f3232e6c5a0b8d66e85c0d2487",
+          "year": 2024,
+          "dois": [
+            "10.1109/icip51287.2024.10648145"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/icassp/HuangGZZHW25",
+          "type": "inproceedings",
+          "record_sha256": "beecf46b6b1b6185c40ed842f12829a30e7112a100d564a4eb6323d2ea468eb9",
+          "year": 2025,
+          "dois": [
+            "10.1109/icassp49660.2025.10889957"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/icassp/WangGLLYCYZY025",
+          "type": "inproceedings",
+          "record_sha256": "13224ae74a1c7ea27e51e27ece1e53d6ddcfe4aa3aa0565db830333ee9904908",
+          "year": 2025,
+          "dois": [
+            "10.1109/icassp49660.2025.10889170"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        },
+        {
+          "key": "conf/icassp/HuZZYHZW25",
+          "type": "inproceedings",
+          "record_sha256": "04cef7820b4ffd0d6c5f5af80e685558e3cf55ce4eb37f803e86ae0b78768db0",
+          "year": 2025,
+          "dois": [
+            "10.1109/icassp49660.2025.10888376"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "conf/icassp/ZhanGZHHW25",
+          "type": "inproceedings",
+          "record_sha256": "9ebe80daf5e2f6118da187d8c2b6c173025526bea579c86c3c69831bd9e4f19b",
+          "year": 2025,
+          "dois": [
+            "10.1109/icassp49660.2025.10888988"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/acl/LuDZZT26",
+          "type": "inproceedings",
+          "record_sha256": "d201ca6ecce89e69cc62886d561bba7ea36af340a3c5939a5dbaa0c49f1514ea",
+          "year": 2026,
+          "dois": [
+            "10.18653/v1/2026.acl-long.2036"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/icmai2/ZhangJCLGC19",
+          "type": "inproceedings",
+          "record_sha256": "2220f609aa0a4fea8bfabcf53bdbcb68d015e07c33a60dfae33ce9b0a26eba28",
+          "year": 2019,
+          "dois": [
+            "10.1145/3325730.3325735"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/pris2/ChenSXWZ20",
+          "type": "inproceedings",
+          "record_sha256": "5a9a14e890367d5355b34b50023c56d546c49ce5042dd87d23e9b2114290b47e",
+          "year": 2020,
+          "dois": [],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "conf/pris2/HuaZWZX20",
+          "type": "inproceedings",
+          "record_sha256": "01ec92a1d2acbfd694bcd975de464b44371e5b15f6eb43d88cd90752d92478ec",
+          "year": 2020,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/acpr/XieGZSW19",
+          "type": "inproceedings",
+          "record_sha256": "4f4471bbe8a221fdb78b2cc44290feda0f78b67dc707e5c11185a59706c6820e",
+          "year": 2019,
+          "dois": [
+            "10.1007/978-3-030-41299-9_53"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/acpr/ZhaoHZ17",
+          "type": "inproceedings",
+          "record_sha256": "a0d6d34f5070aa803e6fe98e7dc31003b80f7a022a8357d8f9436a55ab818bde",
+          "year": 2017,
+          "dois": [
+            "10.1109/acpr.2017.25"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "conf/iscide/ZhangFEGYW17",
+          "type": "inproceedings",
+          "record_sha256": "2a20785afab320e1579e64edd078b97e3c80a57fc5906b55283ca45f46d1c6fd",
+          "year": 2017,
+          "dois": [
+            "10.1007/978-3-319-67777-4_32"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "conf/icsse/DouSZZZW20",
+          "type": "inproceedings",
+          "record_sha256": "c108f61d7024fee8e20e6ca16056355c88edf59425a24f3329f4fef44282d381",
+          "year": 2020,
+          "dois": [
+            "10.1109/icsse50014.2020.9219316"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/coling/Lu0ZZT25",
+          "type": "inproceedings",
+          "record_sha256": "eb25ea7514a88bdca05657d8920bf64924b3af1040de3635c9226153b0845e01",
+          "year": 2025,
+          "dois": [],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "conf/emnlp/LuDCLZZT25",
+          "type": "inproceedings",
+          "record_sha256": "ec938fc7e101a262409443f9cf18727f9778da3cb74affdbbb61d8e4d664894f",
+          "year": 2025,
+          "dois": [
+            "10.18653/v1/2025.findings-emnlp.1304"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/ijprai/LuZWTXZ24",
+          "type": "article",
+          "record_sha256": "a2b7f6fd29268d7fcbd9190166e7037b95c9bfd4979c980140b611cce1721340",
+          "year": 2024,
+          "dois": [
+            "10.1142/s0218001424500046"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/ijprai/LuZWTXZ24a",
+          "type": "article",
+          "record_sha256": "ef138c61e7e372281ebbc749a3b2fa3c2826195b1ba4917645b96c7b2dc50ff3",
+          "year": 2024,
+          "dois": [
+            "10.1142/s0218001424920010"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/midm/ChenDLCZ24",
+          "type": "article",
+          "record_sha256": "3fa290ca4a3f80e84d61516af5bf25403ef200343f4b86cd5c07dcf97059d9e1",
+          "year": 2024,
+          "dois": [
+            "10.1186/s12911-024-02624-x"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/jei/ZhangFZLWCZ18",
+          "type": "article",
+          "record_sha256": "dd0c9d581ffeafa21f643c601a6920483322954515e4c178b7fcff8af75cf10c",
+          "year": 2018,
+          "dois": [
+            "10.1117/1.jei.27.5.051227"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/mva/YinWZ21",
+          "type": "article",
+          "record_sha256": "23d83a8ea3777f0aa82f7c08b8af931de205ea565c11768b25d7ddda0f4ac6e9",
+          "year": 2021,
+          "dois": [
+            "10.1007/s00138-021-01233-2"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/mva/LiuWWZ23",
+          "type": "article",
+          "record_sha256": "f3d79c26b4ea0cbffc899c9ae1b2d9d0bfb4ac942266bea58495adf2aad25b4c",
+          "year": 2023,
+          "dois": [
+            "10.1007/s00138-023-01440-z"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/ijaeis/BaiZPT14",
+          "type": "article",
+          "record_sha256": "68ceedd9f6d222777ba004f0ce39a960b52577676afb15a3b9da46408a7910c9",
+          "year": 2014,
+          "dois": [
+            "10.4018/ijaeis.2014100103"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/cee/BaiZ22",
+          "type": "article",
+          "record_sha256": "c6c7bb3d8219c770a13eec7a6e04cbd67c846609ba7077d95e2d8d11ec4dc971",
+          "year": 2022,
+          "dois": [
+            "10.1016/j.compeleceng.2022.108390"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tase/HeZZC26",
+          "type": "article",
+          "record_sha256": "4d5a918333e49026eae1c9add250569f976a092d7f04cda57c27e2711fa88d26",
+          "year": 2026,
+          "dois": [
+            "10.1109/tase.2026.3685808"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/eaai/NiuWZNSZW25",
+          "type": "article",
+          "record_sha256": "7cbf390904bb9a0485ef17597b53a47dd2c79c3e8418ba476e501f971df09fc5",
+          "year": 2025,
+          "dois": [
+            "10.1016/j.engappai.2025.110343"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/pr/ZhangEWZY17a",
+          "type": "article",
+          "record_sha256": "8e82548c0d08be793cd63a2ff326036d86a16bddb26dd165f06f650e63f479f9",
+          "year": 2017,
+          "dois": [
+            "10.1016/j.patcog.2017.05.016"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/pr/ZhangYZHZ26",
+          "type": "article",
+          "record_sha256": "c7ebcd9fe59b20ba83b41dc6b1c32db9991444a97f851507d97f8f14009ad9c3",
+          "year": 2026,
+          "dois": [
+            "10.1016/j.patcog.2025.112637"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/pr/ZhangEWZY17",
+          "type": "article",
+          "record_sha256": "a0d4ecf9460078cc2260ee86b6f3664350b3e54a59994c3ec3c2f4cd6e9ce39f",
+          "year": 2017,
+          "dois": [
+            "10.1016/j.patcog.2016.10.025"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/pr/DengZHWJZCYW23",
+          "type": "article",
+          "record_sha256": "ecc9fbda832bd17c49d468e8282e44139668437170cbdd5f130b63bb1310e8ca",
+          "year": 2023,
+          "dois": [
+            "10.1016/j.patcog.2022.109251"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/iet-cvi/WuMZJ19",
+          "type": "article",
+          "record_sha256": "0130fc1ed2104f8d0993be3e07cfec0d0f2dd5106456bb5d8c05f62d97a2887b",
+          "year": 2019,
+          "dois": [
+            "10.1049/iet-cvi.2018.5013"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/access/ZhangFEWYZY18",
+          "type": "article",
+          "record_sha256": "02e16779d6a16bce9b915a69be21bb123393032b66eea6e6df6843017e8c3794",
+          "year": 2018,
+          "dois": [
+            "10.1109/access.2018.2834545"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ijon/ZhangZHWFZ25",
+          "type": "article",
+          "record_sha256": "f7040712e3b101962fa1a1529d5e7a65fe2f7e5dfbd06f7d90ed7151182b10a1",
+          "year": 2025,
+          "dois": [
+            "10.1016/j.neucom.2025.130715"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/ijon/GuoZZWSZ18",
+          "type": "article",
+          "record_sha256": "bec198308ec953f97b97a4405908afc02306e81e5c4f72a536368b826dee4acb",
+          "year": 2018,
+          "dois": [
+            "10.1016/j.neucom.2017.12.018"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/ijon/ZhangDY14",
+          "type": "article",
+          "record_sha256": "023052eaf6ea12e9864ef84833f02d7f0d345d980e4a7e3123eed21924940eb8",
+          "year": 2014,
+          "dois": [
+            "10.1016/j.neucom.2014.04.003"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/hij/LuCZPXZ24",
+          "type": "article",
+          "record_sha256": "c95b3a442517c91fcab549250564ab31a6cf60846e7389dc5d772947c992f9a8",
+          "year": 2024,
+          "dois": [
+            "10.1177/14604582241274762"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/tii/ZhangSJFCYLZWG23",
+          "type": "article",
+          "record_sha256": "1639350796342ec80a332c3c0b519771901bf3b7a319eb677509ecb25e163142",
+          "year": 2023,
+          "dois": [
+            "10.1109/tii.2022.3211088"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/tii/DongZSG25",
+          "type": "article",
+          "record_sha256": "4ab4badff17944b3b08ae5bf4882d4a8f86bd3c031ae3ced6be2891e37164e5a",
+          "year": 2025,
+          "dois": [
+            "10.1109/tii.2025.3567396"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/tmm/RenLZH21",
+          "type": "article",
+          "record_sha256": "8b4935f9b55f7e1f9534088ed634dfcd2a40c8c4e5fafed99595d7fe246d3ed8",
+          "year": 2021,
+          "dois": [
+            "10.1109/tmm.2020.2997178"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/jcm/YangZH13",
+          "type": "article",
+          "record_sha256": "3260016124a36a3e1b2b91451a8ae79457fbc5bdf14aec0ffff9a927d808d933",
+          "year": 2013,
+          "dois": [
+            "10.12720/jcm.8.7.456-462"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/bspc/PengXZZYW22",
+          "type": "article",
+          "record_sha256": "26d650a0bf38bdbde23f4b66f6ad90fc245ebc76c349bcf58210fce6228dc286",
+          "year": 2022,
+          "dois": [
+            "10.1016/j.bspc.2022.103555"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2409-14335",
+          "type": "article",
+          "record_sha256": "e81a870e797a3437ef0a97a1e9705c34fecdbf969665685b1d1c98aae1d547c4",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2409.14335"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2302-07455",
+          "type": "article",
+          "record_sha256": "6f688eecae8f067f18c1e97ccb2f0d6a6af2c274d4be945dc805ec60a60aeb06",
+          "year": 2023,
+          "dois": [
+            "10.48550/arxiv.2302.07455"
+          ],
+          "credited_positions_zero_based": [
+            0
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2412-19997",
+          "type": "article",
+          "record_sha256": "230161dcaab88b00a600fca4d8a158bbdefe48827b9aa9c6103881eb22ec0a35",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2412.19997"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2404-08936",
+          "type": "article",
+          "record_sha256": "335387038addfc3ff8ec355976569e42ad15f75e0ed08f1252fede5f5816989f",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2404.08936"
+          ],
+          "credited_positions_zero_based": [
+            1
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2412-20062",
+          "type": "article",
+          "record_sha256": "d8db3b8bff5c6bfa23e0defc505183e2a2321b5140ef81afd885c2ffcde64408",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2412.20062"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2509-24681",
+          "type": "article",
+          "record_sha256": "3db67ccbb3fc134e74f9ec5914013179834bb641adea4d2fd404dfca5a4ff147",
+          "year": 2025,
+          "dois": [
+            "10.48550/arxiv.2509.24681"
+          ],
+          "credited_positions_zero_based": [
+            2
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2601-12979",
+          "type": "article",
+          "record_sha256": "d5ffdf44d36e913cdbe0f4e194fb4a725155437cd6b8017ca62f17b3c32d539d",
+          "year": 2026,
+          "dois": [
+            "10.48550/arxiv.2601.12979"
+          ],
+          "credited_positions_zero_based": [
+            3
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2412-10029",
+          "type": "article",
+          "record_sha256": "1da4e7d19c6172fcd95b260f1cd11fd0a22f219222683c64e69271930a50495f",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2412.10029"
+          ],
+          "credited_positions_zero_based": [
+            4
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2505-17616",
+          "type": "article",
+          "record_sha256": "836fd338a4218f9e98d396e87e4e62d0f8cd6f9d015c801aeb21a0c016158a8a",
+          "year": 2025,
+          "dois": [
+            "10.48550/arxiv.2505.17616"
+          ],
+          "credited_positions_zero_based": [
+            5
+          ]
+        },
+        {
+          "key": "journals/corr/abs-2412-16869",
+          "type": "article",
+          "record_sha256": "042532cab8bf4ab323bfeb704c15c906786a6b0082b5f41376c1bb028a5905dd",
+          "year": 2024,
+          "dois": [
+            "10.48550/arxiv.2412.16869"
+          ],
+          "credited_positions_zero_based": [
+            7
+          ]
+        }
+      ],
+      "exact_numbered_byline_membership_verified": true,
+      "original_parser_semantics_equal": true,
+      "stock_venue_titles": 47,
+      "copied_person_original": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/person-originals/3f938f91d5db17530c88f9a30f7f2a432bfbd73ed083b6e4afee154c44abf6be",
+        "sha256": "3f938f91d5db17530c88f9a30f7f2a432bfbd73ed083b6e4afee154c44abf6be"
+      }
+    }
+  },
+  "copied_publication_originals": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/dbpl-materialization/proposed-v1/exact-four-publication-originals.jsonl.gz",
+    "sha256": "0b84f294ea44ab58ec099d9b99f786ef20c83b16cad8a0b71fa0c60e6c81eb71",
+    "records": 393
+  },
+  "checks": {
+    "all_prior_person_records_unchanged": true,
+    "all_prior_publications_unchanged": true,
+    "all_prior_by_name_entries_preserved_in_order": true,
+    "dump_identifier_unchanged": true,
+    "exactly_four_approved_pids_appended": true,
+    "complete_expected_publication_inventory": true,
+    "all_original_xml_hashes_verified": true,
+    "stock_schema_and_venue_parser_pass": true,
+    "canonical_input_unchanged": true
+  },
+  "limits": "Mechanical materialization only of the four previously approved PIDs. Literal numbered DBLP bylines remain separate. Original ORCID metadata remains source data and grants no ORCID or identity acceptance; withholding policies are unchanged. No network, full-dump rescan, appointment extension, admission, audit, native build or canonical write was performed.",
+  "completed_at_utc": "2026-12-08T21:27:21.970075+00:00"
+}
