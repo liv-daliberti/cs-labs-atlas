@@ -1,0 +1,233 @@
+{
+  "reviewer": "codex-whu-final-audit-1208",
+  "all_admitted_atomic_facts_preserved": true,
+  "missing": {},
+  "before_counts": {
+    "pis": 233,
+    "pi_role_facts": 233,
+    "pi_period_facts": 245,
+    "pi_listing_facts": 1307,
+    "pi_after_move_listing_facts": 0,
+    "pi_names": 438,
+    "pi_anchors": 348,
+    "student_rows": 77,
+    "lab_paper_claims": 6459,
+    "lab_paper_edition_identifiers": 13162,
+    "student_paper_claims": 163
+  },
+  "after_counts": {
+    "pis": 233,
+    "pi_role_facts": 233,
+    "pi_period_facts": 245,
+    "pi_listing_facts": 1307,
+    "pi_after_move_listing_facts": 0,
+    "pi_names": 439,
+    "pi_anchors": 349,
+    "student_rows": 77,
+    "lab_paper_claims": 6460,
+    "lab_paper_edition_identifiers": 13164,
+    "student_paper_claims": 163
+  },
+  "added": {
+    "pi_names": [
+      "{\"name\":\"Nian Huai\",\"pi\":\"怀念\"}"
+    ],
+    "pi_anchors": [
+      "{\"identifier\":\"https://openalex.org/A5076436026\",\"kind\":\"reviewedOpenAlex\",\"pi\":\"怀念\"}"
+    ],
+    "lab_paper_claims": [
+      "{\"date\":\"2023-05-22\",\"doi\":\"10.1111/cgf.14844\",\"oa\":\"https://openalex.org/W4377226110\",\"pi\":\"怀念\",\"title\":\"A Survey of Personalized Interior Design\",\"work\":null,\"year\":2023}"
+    ],
+    "lab_paper_edition_identifiers": [
+      "{\"identifier\":\"10.1111/cgf.14844\",\"kind\":\"doi\",\"pi\":\"怀念\"}",
+      "{\"identifier\":\"https://openalex.org/W4377226110\",\"kind\":\"oa\",\"pi\":\"怀念\"}"
+    ]
+  },
+  "new_native_claims": [
+    {
+      "pi": "怀念",
+      "work": null,
+      "oa": "https://openalex.org/W4377226110",
+      "doi": "10.1111/cgf.14844",
+      "title": "A Survey of Personalized Interior Design",
+      "year": 2023,
+      "date": "2023-05-22",
+      "type": "article",
+      "venue": "Computer Graphics Forum",
+      "landing": "https://doi.org/10.1111/cgf.14844",
+      "byline": [
+        "Y.T. Wang",
+        "C. Liang",
+        "N. Huai",
+        "J. Chen",
+        "C.J. Zhang"
+      ],
+      "byline_school": [
+        "Y.T. Wang",
+        "C. Liang",
+        "N. Huai",
+        "J. Chen"
+      ],
+      "authorship": {
+        "position": "middle",
+        "raw_name": "N. Huai",
+        "author_id": "https://openalex.org/A5076436026",
+        "institutions": [
+          "Wuhan University"
+        ],
+        "raw_affiliations": [
+          "Hubei Key Laboratory of Multimedia and Network Communication Engineering Wuhan China",
+          "National Engineering Research Center for Multimedia Software Wuhan China",
+          "School of Computer Science Wuhan University Wuhan China",
+          "Hubei Key Laboratory of Multimedia and Network Communication Engineering, Wuhan, China",
+          "National Engineering Research Center for Multimedia Software, Wuhan, China",
+          "School of Computer Science, Wuhan University, Wuhan, China"
+        ],
+        "school_via": [
+          "Wuhan University",
+          "text: School of Computer Science Wuhan University Wuhan China",
+          "text: School of Computer Science, Wuhan University, Wuhan, China"
+        ],
+        "page1": null
+      },
+      "identity": "reviewed_openalex_author_id",
+      "appointment": {
+        "listing": {
+          "url": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+          "sha256": "efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+          "quote": "怀念 男 副研究员 (硕导)",
+          "kind": "dept_listing:CS",
+          "year": 2023,
+          "rank": "research"
+        }
+      },
+      "editions": []
+    }
+  ],
+  "huai_native_pi": {
+    "pi": "怀念",
+    "personIds": [
+      "whu_fac_name-9b48447d1d065bd611fb7a73"
+    ],
+    "names": [
+      "怀念",
+      "Nian Huai"
+    ],
+    "dblp": [],
+    "reviewedOpenAlex": [
+      "https://openalex.org/A5076436026"
+    ],
+    "orcid": [],
+    "notOpenAlex": [],
+    "mixedOpenAlex": [],
+    "blockedClusters": [],
+    "notPapers": [],
+    "mergedCensusRows": [],
+    "rank": "research",
+    "title": "副研究员",
+    "departments": [
+      "CS"
+    ],
+    "piBasis": {
+      "kind": "ladder_faculty",
+      "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+      "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+      "quote": "怀念 男 副教授",
+      "observed": "20200609004848",
+      "role": "副教授"
+    },
+    "lab": {
+      "unitId": null,
+      "name": "怀念 group",
+      "url": "../info/1019/2478.htm",
+      "basis": "new_own_lab",
+      "evidence": {
+        "kind": "ladder_faculty",
+        "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+        "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+        "quote": "怀念 男 副教授",
+        "observed": "20200609004848",
+        "role": "副教授"
+      },
+      "collectives": []
+    },
+    "periods": [],
+    "listings": [
+      {
+        "url": "https://web.archive.org/web/20200609004848id_/http://cs.whu.edu.cn/teacher.aspx?showtype=jobtitle&typename=%E5%89%AF%E6%95%99%E6%8E%88",
+        "sha256": "890063bffa1d7172c42d68e5b2a7baddf4b41aa982051db76f6175bb730caef5",
+        "quote": "怀念 男 副教授",
+        "kind": "dept_listing:CS",
+        "year": 2020,
+        "rank": "ladder"
+      },
+      {
+        "url": "https://web.archive.org/web/20221103122653id_/http://cs.whu.edu.cn/szdw/zrjs.htm",
+        "sha256": "58ddf37b8676cb9e04f0756c51646c217dd462278f36f58efc8763e613dcf506",
+        "quote": "怀念 男 副研究员 (硕导)",
+        "kind": "dept_listing:CS",
+        "year": 2022,
+        "rank": "research"
+      },
+      {
+        "url": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+        "sha256": "efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+        "quote": "怀念 男 副研究员 (硕导)",
+        "kind": "dept_listing:CS",
+        "year": 2023,
+        "rank": "research"
+      },
+      {
+        "url": "https://web.archive.org/web/20240225142303id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+        "sha256": "6d1832c1e09837520858d3d158ae042419086e193093013fb9c962c44271225a",
+        "quote": "怀念 男 副研究员",
+        "kind": "dept_listing:CS",
+        "year": 2024,
+        "rank": "research"
+      },
+      {
+        "url": "https://web.archive.org/web/20250417054049id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+        "sha256": "e55a170c2e8177d673e9611a08de4a10b07d1941b49aa4d7f3931e52f13a6c8b",
+        "quote": "怀念 男 副研究员",
+        "kind": "dept_listing:CS",
+        "year": 2025,
+        "rank": "research"
+      }
+    ],
+    "listingsAfterMove": [],
+    "dblpHeld": [
+      {
+        "pid": "https://dblp.org/pid/69/2729",
+        "why": "name only: the record carries no school affiliation or homepage and fewer than 3 records with the school's other PIs"
+      }
+    ],
+    "oaAuthorIds": [
+      "https://openalex.org/A5076436026"
+    ],
+    "funnel": {
+      "name_hits": 3,
+      "school_affiliated": 3,
+      "identity": 3,
+      "outside_appointment_2019": 2,
+      "in_appointment": 1,
+      "dblpTitles": 0,
+      "dblpDois": 0,
+      "verifiedWorks": 0
+    },
+    "counts": {
+      "verifiedWorks": 0,
+      "labPapers": 1,
+      "students": 0,
+      "members": 0,
+      "studentPaperLinks": 0
+    },
+    "latinAliases": [
+      "Nian Huai"
+    ],
+    "dblpPids": [],
+    "orcidIds": [],
+    "openalexIds": [
+      "A5076436026"
+    ]
+  }
+}

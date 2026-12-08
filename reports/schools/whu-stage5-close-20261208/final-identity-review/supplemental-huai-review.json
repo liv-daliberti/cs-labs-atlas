@@ -1,0 +1,56 @@
+{
+  "school": "whu",
+  "person": "怀念",
+  "worker": "codex-stage5-20261208",
+  "reviewer": "codex-whu-final-audit-1208",
+  "reviewed_at_utc": "2026-12-08T18:40:19.785078+00:00",
+  "verdict": "pass",
+  "confidence": "medium",
+  "basis": "Existing ownerD0011/Q0354 pinyin-unique school-affiliated OpenAlex identity, computing share3/3",
+  "source_measurement_sha256": "d36dc892c6d034b1379529c773c701ca1b1350796328300545dc56946e904f64",
+  "binding": {
+    "openalex": [
+      "https://openalex.org/A5076436026"
+    ],
+    "aliases": [
+      "Nian Huai"
+    ],
+    "census_name_matches": [
+      "怀念"
+    ],
+    "retained_matching_author_ids": [
+      "https://openalex.org/A5076436026"
+    ],
+    "school_works": 3,
+    "computing_works": 3,
+    "computing_share": 1.0,
+    "stock_oa_bind_accepts": true
+  },
+  "native_work_verdicts": [
+    {
+      "oa": "https://openalex.org/W4377226110",
+      "work_id": "https://openalex.org/W4377226110",
+      "doi": "10.1111/cgf.14844",
+      "title": "A Survey of Personalized Interior Design",
+      "year": 2023,
+      "date": "2023-05-22",
+      "verdict": "pass",
+      "reason": "Same independently reviewed thin OpenAlex ID; the exact target N.Huai authorship individually lists WHUComputer/NERC, not a coauthor affiliation. The original2023faculty roster was independently located, rehashed and read and explicitly names 怀念; native appointment cites that same-year source. The2023CGFarticle passes the existing calendar/genre checks. No2019faculty inference is made.",
+      "raw_source_page_sha256": "4ee04787d33d2247cec4f284bf3359f6ad0f5959f99a64ef814daef71ba3d40b",
+      "appointment_source": {
+        "source_db": "/n/fs/resemble/homogenizing-science/schools/whu/listings/raw/captures.sqlite",
+        "table": "captures",
+        "url": "https://web.archive.org/web/20230325120100id_/https://cs.whu.edu.cn/szdw/zrjs.htm",
+        "sha256": "efc59c5b94f97ac52d7f557c0fd04ce2eb0b09258b29c58ae28e28618706942b",
+        "actual_named_quote": "怀念 男 副研究员 (硕导) 信号处理算法，多媒体通信技术、",
+        "original_rehashed": true
+      }
+    }
+  ],
+  "known2019_candidate_works_not_admitted": 2,
+  "all_admitted_atomic_facts_preserved": true,
+  "source_override_sha256": "8d152b43f515fdf30558ee7077d5682b91c546d5092e889025a1b6734b0c56a5",
+  "not_in_stock_identity_population": true,
+  "no_scientific_source_decisions_changed": true,
+  "limitations": "Thin three-work medium-confidence identity, within existing owner authority; no ORCID/globalDBLP/initial-only alias or extra faculty interval granted. Only one2023claim was newly admitted; both2019candidates remain outside the supported appointment."
+}
