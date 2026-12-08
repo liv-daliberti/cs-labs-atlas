@@ -30,6 +30,10 @@ prior = read(B / 'published-v75-config.json')
 parent = SITE / prior['inputManifest']
 assert sha(parent) == prior['inputManifestSha256']
 if sys.argv[1] == 'project':
+    assert subprocess.check_output(['git', '-C', str(SITE), 'rev-parse', 'HEAD'], text=True).strip() == SOURCE
+    assert read(SITE / 'deployment/interim.json') == prior, 'Site baseline changed; preserve the newer publication first'
+    subprocess.run(['git', '-C', str(SITE), 'diff', '--quiet'], check=True)
+    subprocess.run(['git', '-C', str(SITE), 'diff', '--cached', '--quiet'], check=True)
     proof = read(B / 'integration-validation.json')
     assert proof['public']['after_empty'] == 40 and proof['public']['schemas_passed'] == 6
     V.mkdir(exist_ok=False)
