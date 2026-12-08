@@ -29,7 +29,10 @@ bounded() {
   *) return "$RESULT" ;;
  esac
 }
-bounded 40m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/labpage_audit.py" discover "$SCHOOL" --live-first > "$TASKROOT/$SCHOOL-pages-discover.log" 2>&1
+bounded 15m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/labpage_audit.py" discover "$SCHOOL" --live-first > "$TASKROOT/$SCHOOL-pages-discover.log" 2>&1
+# The prefetch read the baseline PI identities. Revisit negative/profile-only
+# results now that the native frame exposes full DBLP homepage identifiers.
+bounded 25m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/labpage_audit.py" discover "$SCHOOL" --live-first --redo-unrecorded > "$TASKROOT/$SCHOOL-pages-expanded-discover.log" 2>&1
 bounded 10m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/labpage_audit.py" recover "$SCHOOL" --title-credits 300 > "$TASKROOT/$SCHOOL-pages-recover.log" 2>&1
 bounded 7m "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/labpage_audit.py" audit "$SCHOOL" > "$TASKROOT/$SCHOOL-pages-audit.log" 2>&1
 "$CS_ATLAS_PY" "$CS_ATLAS_SNAPSHOT/reports/papers/ucla-technion-20261208/audit.py" "$SCHOOL" --out "$TASKROOT/pages"
