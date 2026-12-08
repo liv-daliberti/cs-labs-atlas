@@ -22,9 +22,14 @@ def wire(school):
     original = json.loads(target.read_text()) if target.exists() else {}
     local = copy.deepcopy(original)
     effective = CO.section(school)
+    initial = Ctx(school)
+    for stage in (census.load, census.reviewed_inputs, census.pi_records, census.index_pis):
+        stage(initial)
+    initial_native = {p['pi']: p for p in initial.pis}
     applied, skipped = {}, {}
     for name, row in selected.items():
-        old = effective.get(name) or {}
+        source_name = initial_native[name].get('censusName', name)
+        old = effective.get(source_name) or {}
         ids = [a for a in row['openalex'] if a in observed]
         blocked = {str(a).rsplit('/', 1)[-1] for key in ('not_openalex', 'mixed_openalex') for a in old.get(key) or []}
         if old.get('no_identity') or old.get('no_papers') or old.get('blocked_clusters') or any(a.rsplit('/', 1)[-1] in blocked for a in ids):
@@ -33,23 +38,31 @@ def wire(school):
         if not ids:
             skipped[name] = 'no captured school-work evidence; decision remains a proposal'
             continue
-        entry = local.setdefault(name, {})
+        entry = local.setdefault(source_name, {})
         entry['openalex'] = list(dict.fromkeys(as_list(old.get('openalex')) + ids))
         entry.setdefault('why_openalex', 'Private bibliography trial: ' + row['why'])
-        entry['openalex_evidence'] = list(old.get('openalex_evidence') or []) + [dict(author_id=a, **observed[a]) for a in ids]
-        applied[name] = dict(openalex=ids, evidence=[dict(author_id=a, **observed[a]) for a in ids])
+        entries = list(old.get('openalex_evidence') or [])
+        for a in ids:
+            item = dict(author_id=a, **observed[a])
+            if item not in entries:
+                entries.append(item)
+        entry['openalex_evidence'] = entries
+        applied[name] = dict(openalex=ids, source_override_name=source_name, evidence=[dict(author_id=a, **observed[a]) for a in ids])
     alias_path = root / f'{school}-source-bindings.json'
     aliases = json.loads(alias_path.read_text()) if alias_path.exists() else []
     for binding in aliases:
         name, pid = binding['pi'], binding['pid']
         assert binding.get('evidence') and binding.get('aliases')
-        entry = local.setdefault(name, {})
-        old = effective.get(name) or {}
+        source_name = initial_native[name].get('censusName', name)
+        entry = local.setdefault(source_name, {})
+        old = effective.get(source_name) or {}
         assert not old.get('no_identity') and pid not in as_list(old.get('dblp_drop'))
         entry['dblp'] = list(dict.fromkeys(as_list(old.get('dblp')) + [pid]))
         entry['aliases'] = list(dict.fromkeys(as_list(old.get('aliases')) + binding['aliases']))
         entry['bibliography_source_alias_review'] = binding
-    (root / f'{school}-local-overrides-before-integration.json').write_text(json.dumps(original, ensure_ascii=False, indent=2) + '\n')
+    before_path = root / f'{school}-local-overrides-before-integration.json'
+    if not before_path.exists():
+        before_path.write_text(json.dumps(original, ensure_ascii=False, indent=2) + '\n')
     temp = target.with_name(target.name + '.integration.tmp')
     temp.write_text(json.dumps(local, ensure_ascii=False, indent=1) + '\n')
     temp.replace(target)

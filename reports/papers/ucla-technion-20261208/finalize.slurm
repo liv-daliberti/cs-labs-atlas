@@ -7,6 +7,7 @@
 #SBATCH --time=00:59:00
 #SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/ucla-technion-papers-20261208/finalize-%A_%a.log
 set -euo pipefail
+export TMPDIR=/dev/shm
 source /n/fs/resemble/homogenizing-science/code/paths.sh
 source "$CS_ATLAS_TOOLS/job_code_snapshot.sh"
 TASKROOT="$CS_ATLAS_SCRATCH/ucla-technion-papers-20261208"
