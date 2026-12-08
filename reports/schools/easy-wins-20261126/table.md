@@ -1,6 +1,6 @@
 # All-school progress refresh
 
-Partial update 2026-12-07T20:36:34.444411-05:00. Newly measured: mpg, ucr. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `9e98c16ca0e1c3edeed9b99c5d8cb46b0bf080ca`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial update 2026-12-07T21:43:08.667458-05:00. Newly measured: uwmadison. Other rows retain their earlier individual measurement times and source snapshots. Updated-row code: `5f681583ca90b50c902294c57c5ed49fc409d197`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 21 onboarding schools, checked 2026-12-04T13:51:18.674671-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -56,8 +56,8 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 48 | UC Irvine | 28.0 | 241 | 0.0% | 0.0% | 100% (241/241) | 0% | — | 0–3 | 4 (4), 5 (472), 6 (7), 7 (2), 8 (1), 9 (1) | 0/0 | 0/0 |
 | 49 | UVA | 28.0 | 114 | 0.0% | 0.0% | 100% (114/114) | 0% | — | 0–3 | 4 (1), 5 (204), 6 (7), 7 (2), 8 (1), 9 (1) | 0/0 | 0/0 |
 | 50 | USC | 26.3 | 179 | 0.0% | 98.9% | 3% (5/188) | 0% | — | 0–2 | 3 (224), 4 (46), 5 (10), 6 (7), 7 (2), 8 (2), 9 (1) | 0/3,966 | 0/3,966 |
-| 51 | Stony Brook | 23.9 | 125 | 0.0% | 89.6% | 0% (0/125) | 0% | — | 0–2 | 3 (137), 4 (2), 5 (15), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2,372 | 0/2,372 |
-| 52 | UW-Madison | 7.0 | 348 | 0.0% | 5.2% | 0% (0/348) | 0% | — | 0–2 | 3 (388), 4 (37), 5 (645), 6 (7), 7 (2), 8 (2), 9 (1) | stale | stale |
+| 51 | UW-Madison | 25.0 | 344 | 0.0% | 95.1% | 0% (0/344) | 0% | — | 0–2 | 3 (384), 4 (37), 5 (34), 6 (7), 7 (2), 8 (2), 9 (2) | 0/9,996 | 0/9,996 |
+| 52 | Stony Brook | 23.9 | 125 | 0.0% | 89.6% | 0% (0/125) | 0% | — | 0–2 | 3 (137), 4 (2), 5 (15), 6 (7), 7 (2), 8 (2), 9 (1) | 0/2,372 | 0/2,372 |
 | 53 | Nanjing | 6.9* | 532 | 0.0% | 4.3% | 0% (0/532) | 0% | — | 0–2 | 3 (534), 4 (25), 5 (1,015), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1,070 | 0/1,070 |
 | 54 | Columbia | 6.5 | 158 | 0.0% | 2.5% | 0% (0/158) | 0% | — | 0–2 | 3 (175), 4 (36), 5 (269), 6 (7), 7 (2), 8 (2), 9 (1) | 0/83 | 0/83 |
 | 55 | Waterloo | 6.5 | 319 | 0.0% | 2.5% | 0% (0/319) | 0% | — | 0–2 | 3 (375), 4 (155), 5 (605), 6 (7), 7 (2), 8 (2), 9 (1) | 0/300 | 0/300 |

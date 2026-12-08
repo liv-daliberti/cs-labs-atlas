@@ -1,0 +1,294 @@
+{
+ "before": {
+  "labs": 348,
+  "labs_with_papers": 18,
+  "pi_paper_entries": 713,
+  "distinct_work_ids": 649
+ },
+ "after": {
+  "labs": 344,
+  "labs_with_papers": 327,
+  "pi_paper_entries": 11437,
+  "distinct_work_ids": 9996
+ },
+ "original_collection_person_ids_preserved": 349,
+ "four_source_proven_duplicate_merges": [
+  {
+   "canonical": "Karthikeyan Sankaralingam",
+   "aliases": [
+    "Karhikeyan Sankaralingam"
+   ],
+   "person_ids": [
+    "uwmadison_fac_karhikeyan-sankaralingam",
+    "uwmadison_fac_karthikeyan-sankaralingam"
+   ]
+  },
+  {
+   "canonical": "Barry Van Veen",
+   "aliases": [
+    "Barry D. Vanveen"
+   ],
+   "person_ids": [
+    "uwmadison_fac_barry-d-vanveen",
+    "uwmadison_fac_barry-van-veen"
+   ]
+  },
+  {
+   "canonical": "Grigorios Chrysos",
+   "aliases": [
+    "Grigoris Chrysos"
+   ],
+   "person_ids": [
+    "uwmadison_fac_grigorios-chrysos",
+    "uwmadison_fac_grigoris-chrysos"
+   ]
+  },
+  {
+   "canonical": "Dharmaraj (\"Raj\") Veeramani",
+   "aliases": [
+    "Raj Veeramani"
+   ],
+   "person_ids": [
+    "uwmadison_fac_dharmaraj-raj-veeramani",
+    "uwmadison_fac_raj-veeramani"
+   ]
+  }
+ ],
+ "credited_original_quotes_replayed": 51,
+ "unretained_baseline_pi_paper_rows": [],
+ "reviewed_input_manifest": {
+  "commit": "5f681583ca90b50c902294c57c5ed49fc409d197",
+  "files": {
+   "hierarchy/uwmadison/reviewed/census-additions.json": "dddf90336e1cb7b843f2c9636bdb3a4b9ae0c852ef38f904bd36707f4cb79cdf",
+   "hierarchy/uwmadison/reviewed/census-name-aliases.json": "337b76832da929c5b3a09204e4e9e04c108327fb81e8ad8f4ee5f2ce25a18a37",
+   "hierarchy/uwmadison/reviewed/census-overrides-school.json": "d7fd2ab9e71cf5a19b0f44a32dfa0170e712d40657ddca6ce45e0a1f746fb55a",
+   "hierarchy/uwmadison/reviewed/cs-related-hand.json": "3c02e893eef6e06ddf38ac792c27dd4680d8cd31c864a04a94be915805cd7828",
+   "hierarchy/uwmadison/reviewed/cs-related-review.json": "e1819c97c4d24937717ae4648288a25b8397dac541c0ff757b13fc7afab23a64",
+   "hierarchy/uwmadison/reviewed/excluded-unresolved-audit.json": "5542ccfa9b58a40fca359b604d4abb1fc460c2dade1f81c1767b76fe5184f54d",
+   "hierarchy/uwmadison/reviewed/identity-bindings-school.json": "86baefbb5327d59010a6a2b99eab1fe443e732f62477303fed3025d4f12736e9",
+   "hierarchy/uwmadison/reviewed/openalex-identity-review.json": "140bd36868e1cabc2f6cc1fe46c7012594b584c25d3bab223d1cd143febde52b",
+   "hierarchy/uwmadison/reviewed/pi-publication-lists.json": "b8746d8e957436f22044822cfdec8023ced00dfd40f3034e0e29e06431b4a0a8"
+  }
+ },
+ "validation": {
+  "schools": [
+   "uwmadison"
+  ],
+  "files_checked": 16,
+  "violations": 0,
+  "files": {
+   "shared census-overrides": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/census-overrides.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared chain-reasons": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/chain-reasons.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison copies": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/copies.json",
+    "status": "missing"
+   },
+   "uwmadison cs-related-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/cs-related-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared evidence-whitelist": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/docs/evidence-whitelist.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison few-students-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/few-students-evidence.json",
+    "status": "missing"
+   },
+   "uwmadison gap-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/gap-evidence.json",
+    "status": "missing"
+   },
+   "uwmadison group-source-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/group-source-evidence.json",
+    "status": "missing"
+   },
+   "uwmadison home-department-decisions": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/home-department-decisions.json",
+    "status": "missing"
+   },
+   "shared home-departments": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/home-departments.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison lab_papers": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/lab_papers.jsonl.gz",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison labpage-additions": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/labpage-additions.json",
+    "status": "missing"
+   },
+   "uwmadison link-diagnosis": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/link-diagnosis.json",
+    "status": "missing"
+   },
+   "uwmadison member_paper_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/member-paper-review.json",
+    "status": "missing"
+   },
+   "uwmadison missing-pi-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/missing-pi-review.json",
+    "status": "missing"
+   },
+   "uwmadison openalex-identity-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/openalex-identity-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison paper_source_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/paper-source-review.json",
+    "status": "missing"
+   },
+   "uwmadison paper_title_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/paper-title-review.json",
+    "status": "missing"
+   },
+   "uwmadison pis": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/pis.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison reader": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/reader.jsonl.gz",
+    "status": "missing"
+   },
+   "uwmadison relation-evidence": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/relation-evidence.json",
+    "status": "missing"
+   },
+   "uwmadison report": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/report.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-corrections": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/student-corrections.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-identity-review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/student-identity-review.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "shared student-name-candidates": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/reviewed/student-name-candidates.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison student_authorship_review": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/reviewed/student-authorship-review.json",
+    "status": "missing"
+   },
+   "uwmadison student_papers": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/student_papers.jsonl.gz",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison students": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/students.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison sweep-check": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/sweep-check.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   },
+   "uwmadison unavailable-summary": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/unavailable-summary.json",
+    "status": "missing"
+   },
+   "uwmadison unavailable": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/unavailable.jsonl.gz",
+    "status": "missing"
+   },
+   "shared zero-paper-labs": {
+    "file": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/hierarchy/derived/zero-paper-labs.json",
+    "status": "ok",
+    "violations": 0,
+    "examples": []
+   }
+  }
+ },
+ "unresolved_labs": 17,
+ "native_coverage_percent": 95.06,
+ "canonical_promotion": [
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/pis.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/pis.json",
+   "before_sha256": "1befd770cd4feb47dc6f8e415f16435e20572c17ce6ef882aeaa9c4d4c7e6e28",
+   "after_sha256": "6140005047abcc839de82e8b27bbe40af4b70ee7ca6fa5fa54618e43601aa3a6"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/students.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/students.json",
+   "before_sha256": "b04b58ed25b87877afde33737cb511cbf5389fc0b074a3c7a3317a56723b6428",
+   "after_sha256": "0e26eaa99f5eb34c9c3bf03d7f858b003226cbd9923ac3e2ca5fd206c4ae2fb1"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/report.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/report.json",
+   "before_sha256": "27e8f8303a9f286736cf244be9643c6c897424d7a783ace8561db361250db67e",
+   "after_sha256": "a324c5e66fa3b1c311e61b7a5ce9606a0a4c317beb183978ab0c690f33f84384"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/lab_papers.jsonl.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/lab_papers.jsonl.gz",
+   "before_sha256": "9ef0f24df657124157d43b1d0f99879ca43b9950d8a7dd5910736abeb96c515f",
+   "after_sha256": "42f5d9ca440316c84124d1859bc21737a87ad2a4381d22f0b1f68b9bc7c52171"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/student_papers.jsonl.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/student_papers.jsonl.gz",
+   "before_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+   "after_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/raw/dblp-dump-persons-school.json.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/raw/dblp-dump-persons-school.json.gz",
+   "before_sha256": "f17821aebb85a3bc3a6d50edd2d4024e8aeab70cd84568ff8f03f7cf54fd6447",
+   "after_sha256": "32399bb5d36702db143492f6ec8136b440e4ff5fb6b833a37601f9f1e8c2e3fc"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/report.md",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/report.md",
+   "before_sha256": "be8607881b9d34f1990596f0aed494a96bd0dc495532aa859b35e32aedc1789e",
+   "after_sha256": "be8607881b9d34f1990596f0aed494a96bd0dc495532aa859b35e32aedc1789e"
+  },
+  {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/usc-uwmadison-followup-20261207/uwmadison-overlay/school-data/uwmadison/derived/.incremental-build.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/uwmadison/derived/.incremental-build.json",
+   "before_sha256": "afb5baa2cfa7ec5828c6012ebea98167908de917936089068cff4c70709355c3",
+   "after_sha256": "de3db12b4229bfde404d3a487ca8932ba329c4a7806cbc71607f6e179f8d1c11"
+  }
+ ]
+}
