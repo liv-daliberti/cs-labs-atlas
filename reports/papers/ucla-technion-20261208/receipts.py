@@ -66,6 +66,13 @@ def publish():
                       native_integration=integration,
                       frozen_manifest=dict(path=str(manifest_path), sha256=sha(manifest_path)),
                       original_inputs=dict(path=str(ROOT / 'INPUTS.json'), sha256=sha(ROOT / 'INPUTS.json')))
+        packet['author_works'] = json.loads((ROOT / f'{school}-authorworks-api.log').read_text().splitlines()[-1])
+        assert packet['author_works']['status'] == 'complete', packet['author_works']
+        packet['reference_update_review'] = read(ROOT / f'{school}-reference-update-review.json')
+        gate = read(ROOT / f'{school}-post-snapshot-gate.json')
+        packet['post_snapshot_gate'] = {key: value for key, value in gate.items() if key not in ('artifacts', 'prior_runs')}
+        packet['post_snapshot_gate']['artifacts'] = [{key: value for key, value in row.items() if key != 'held'} for row in gate['artifacts']]
+        packet['post_snapshot_gate']['full_receipt'] = dict(path=str(ROOT / f'{school}-post-snapshot-gate.json'), sha256=sha(ROOT / f'{school}-post-snapshot-gate.json'))
         (OUT / 'own-decisions' / f'{school}-identity-packet.json').write_text(json.dumps(packet, ensure_ascii=False, indent=2) + '\n')
         schools[school] = dict(summary=summary, frozen_manifest=packet['frozen_manifest'],
                               original_links_retained=conservation['original_links_retained'])
