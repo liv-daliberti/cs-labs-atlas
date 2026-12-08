@@ -43,7 +43,13 @@ before = state()
 output_names = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json',
                 'report.md', 'home-departments-school.json', 'census-faculty.json', 'collection.json.gz',
                 'listings.json', 'census-report.md')
-output_preimages = {n: dict(path=str(P.data(n, key)), fingerprint=C.fingerprint(P.data(n, key))) for n in output_names}
+
+
+def output_path(name):
+    return P.school_part(key, 'derived') / name if name == 'report.md' else P.data(name, key)
+
+
+output_preimages = {n: dict(path=str(output_path(n)), fingerprint=C.fingerprint(output_path(n))) for n in output_names}
 admitted = out / 'admitted'
 admitted.mkdir()
 for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json'):
@@ -100,7 +106,7 @@ seal = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], cano
             baseline_fact_counts={k: len(v) for k, v in baseline.items()}, started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (out / 'input-seal.json').write_text(json.dumps(seal, ensure_ascii=False, indent=2) + '\n')
 child("import runpy,sys;sys.argv=[sys.argv[1],'whu'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools/pi_hierarchy.py')
-child("import json,sys;from pathlib import Path;import atlas_paths as P,school_closeout as C;names=json.loads(sys.argv[2]);out={n:dict(path=str(P.data(n,'whu')),fingerprint=C.fingerprint(P.data(n,'whu')))for n in names};Path(sys.argv[1]).write_text(json.dumps(out,indent=2)+'\\n')", out / 'native-output-manifest.json', json.dumps(output_names))
+child("import json,sys;from pathlib import Path;import atlas_paths as P,school_closeout as C;names=json.loads(sys.argv[2]);paths={n:P.school_part('whu','derived')/n if n=='report.md' else P.data(n,'whu')for n in names};out={n:dict(path=str(p),fingerprint=C.fingerprint(p))for n,p in paths.items()};Path(sys.argv[1]).write_text(json.dumps(out,indent=2)+'\\n')", out / 'native-output-manifest.json', json.dumps(output_names))
 child("import json,sys;from pathlib import Path;import stage_gate as G;g={str(i):G.evaluate('whu',str(i))for i in range(6)};Path(sys.argv[1]).write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\\n');print('GATES',{i:(v['gate'],len(v.get('unwaived_items',v.get('items',[]))))for i,v in g.items()})", out / 'gates.json')
 folder = O.out_part(overlay, key, 'derived', layout=O.layout_of())
 actual = F.facts(folder)
