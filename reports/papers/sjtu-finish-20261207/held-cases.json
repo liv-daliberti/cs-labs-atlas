@@ -1,0 +1,237 @@
+{
+  "schema": "sjtu_six_held_case_disposition_v1",
+  "status": "bounded_existing_reviewed_source_synthesis",
+  "prepared_at": "2026-12-08T03:49:44.627375+00:00",
+  "prepared_by": "codex-sjtu-finish-a-1207",
+  "scope": "Only the six remaining held cases; no new research/source claims, canonical writes, API calls, or publication actions.",
+  "source_packets": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/source-proposals.json",
+      "sha256": "9d779bd174a846c8b02069556881440eabb142482f82f1434c7724f3a0eeea89"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/proposal-batch-v1.json",
+      "sha256": "44d4500b0256d359b4b88ce731bc03f5aac482dd68dc228af80ea3e70f97541f"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+      "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/review-c-source-proposals.json",
+      "sha256": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643"
+    }
+  ],
+  "case_count": 6,
+  "cases": [
+    {
+      "pi": "白 石",
+      "english_name": "Shi Bai",
+      "disposition": "held_no_qualified_post_join_work_in_reviewed_sources",
+      "reason": "Owned homepage states SJTU faculty start in November2025. The reviewed pinned bibliography has four2026 proceedings-editor records; those are excluded as research papers. The reviewed2025 research chapter predates the join.",
+      "sources": [
+        {
+          "url": "https://shi-bai.github.io/",
+          "sha256": "bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/bf601252059ca6b39cb3e458eb371b064796589531aceb5146f6a5f08280e8c8.raw",
+          "quote": "In November 2025, I joined Shanghai Jiao Tong University as a full professor."
+        }
+      ],
+      "bibliography_receipt": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/bai-local-dblp-person.json",
+        "sha256": "dead3da05916584f40ced51174deaad569d153a08607d75661fd1eae3725ff32",
+        "scope": "Pinned DBLP candidate25/4561-1,49records; no global person/ORCID binding inferred."
+      },
+      "primary_browser_only_reference": {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-01878-6_14",
+        "fact": "Independent reviewer read FirstOnline2025-08-17 and ShiBai/FloridaAtlanticUniversity.",
+        "limitation": "No locally retained HTTP body hash exists; rely on independently pinned review record, never label its hash as publisher body hash."
+      },
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+        "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "case": "白 石"
+      },
+      "limits": "Bounded reviewed-source result; does not establish absence of other eligible papers."
+    },
+    {
+      "pi": "陈 博",
+      "english_name": "Bo Chen",
+      "disposition": "held_inspected_editions_target_other_institution",
+      "reason": "Official chronology starts SJTU faculty in May2026. Actual2026 ICNP GSSR-Stream program lists target Bo Chen at UIUC. Retained AquaScope arXivv1 also credits target to UIUC; that February2025 edition cannot establish the affiliation of every2026 camera-ready edition.",
+      "sources": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenbo.html",
+          "sha256": "6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/6e8f47732d343c663d09c9723f351d69a1c075743acdc789f773672b4bbd22af.raw",
+          "quote": "2026年5月至今 上海交通大学计算机学院，长聘教轨副教授、博士生导师"
+        },
+        {
+          "url": "https://icnp26.cs.ucr.edu/acceptedpapers.html",
+          "sha256": "357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/357e9ea40dcf04d198a26796bdb88de5189415ba3ac1b5f00754d5531c00a562.raw"
+        },
+        {
+          "url": "https://www.beitongtian.com/uploads/AquaScope.pdf",
+          "sha256": "07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/07971497aabf55fa96393ad53d0e013e6ede18608b7a00dfc122c01f212bc982.pdf"
+        }
+      ],
+      "bibliography_receipt": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/chen-local-dblp-person.json",
+        "sha256": "f6ebc46dca741bf04bcf8b7950043e900f5c5b02d03c186cae3e94102d357584",
+        "scope": "Candidate metadata only; no global identity grant."
+      },
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+        "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "case": "陈 博"
+      },
+      "limits": "Other editions remain unresolved. Coauthor SJTU affiliations cannot supply target own-school evidence; no all-work absence claim."
+    },
+    {
+      "pi": "李承璋",
+      "english_name": "Chengzhang Li",
+      "disposition": "held_current_qualifying_work_unresolved",
+      "reason": "Retained CS faculty profile lists prior NSF AI-EDGE Research Scientist work through December2025 and personally listed papers ending2025. No current SJTU work was approved in the frozen review. Literal English identity is supported by the official CS card.",
+      "sources": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/lichengzhang.html",
+          "sha256": "cb9ff5af104e3085617b3f27bdf018c8c1b6e22ac5c4a04546a1b13a6c2626db",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/cb9ff5af104e3085617b3f27bdf018c8c1b6e22ac5c4a04546a1b13a6c2626db.raw",
+          "quote": "2024-09至2025-12，美国，NSF人工智能-边缘网络研究所（NSF AI-EDGE Institute），研究科学家（Research Scientist）"
+        },
+        {
+          "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/lichengzhang.html",
+          "sha256": "9c0486db356e2d3bdcb768ba76213a4fdebf1777b93906ca43346aa6479b82d0",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/9c0486db356e2d3bdcb768ba76213a4fdebf1777b93906ca43346aa6479b82d0.raw"
+        }
+      ],
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+        "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "case": "李承璋"
+      },
+      "limits": "Prior employment is not an inferred SJTU appointment interval. The Antai namesake is excluded. Unretained MobiHoc browser claim is omitted; missing approved work does not prove no2026 publication exists."
+    },
+    {
+      "pi": "任庆生",
+      "english_name": "Qingsheng Ren",
+      "disposition": "held_no_in_window_candidate_in_reviewed_bibliography",
+      "reason": "Named official profile emphasizes teaching. The retained local DBLP candidate contains20works dated2004–2009, outside the2016–2026 study window. No in-window personally credited work was approved.",
+      "sources": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/renqingsheng.html",
+          "sha256": "7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-20261207/sjtu-sourceoriginals/7eda1ab7a1282c4fbdbe7f253d47c15b2636068487bbdbea83e5c7e7f4d72f35.raw",
+          "quote": "专注教学，专注敲代码"
+        },
+        {
+          "url": "https://www.cs.sjtu.edu.cn/en/jiaoshiml/renqingsheng.html",
+          "sha256": "cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/cbddc0f4687d202ff1a15f875abc0191a540549459194bc3e36782a6d95b0816.raw"
+        }
+      ],
+      "bibliography_receipt": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/ren-local-dblp-person.json",
+        "sha256": "03240bedd4b30c783e4ba63f44629a54003606fd88adea9ccb24b75770dfea45",
+        "scope": "Pinned candidate47/829;20works dated2004–2009. No global DBLP anchor is granted by this candidate receipt."
+      },
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+        "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "case": "任庆生"
+      },
+      "limits": "Teaching focus and bounded bibliography do not prove absence of other research. Same-name engineers/student papers are excluded."
+    },
+    {
+      "pi": "肖帅",
+      "english_name": "Shuai Xiao",
+      "disposition": "held_retained_primary_target_Alibaba",
+      "reason": "Owned publication list was rechecked unchanged. Actual arXiv2605.10523v1 maps target Shuai Xiao to Alibaba, while separate coauthors hold SJTU affiliations; those cannot repair target own-school evidence.",
+      "sources": [
+        {
+          "url": "https://xiaoshuai09.github.io/publications.html",
+          "sha256": "029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/029e8c7cd49c3eb77b94cfcc2be7bed4f43e7fdb47c33d754398f2bd57bceee7.raw"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.10523v1",
+          "sha256": "2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-a/2ac8b470b987bd100f36cd4b05311fae605670360e45d5cd85ab1a2fc4b76db2.raw"
+        }
+      ],
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-c/review-a/review-a-source-proposals.json",
+        "sha256": "d476bbc1aea384b340f10b90aa7699230d72be45c0cf1f74aed6de4a79439489",
+        "case": "肖帅"
+      },
+      "limits": "This is a retained-edition own-school hold, not a claim that no eligible2026 work exists. The OpenReview browser challenge is an access hold, not negative publication evidence."
+    },
+    {
+      "pi": "熊刚",
+      "english_name": "Gang Xiong",
+      "disposition": "held_hard_notOpenAlex_exclusion",
+      "reason": "Positive personally owned publication credits exist, and the two reviewed exact metadata records contain target own-school affiliation. Both exact target authorships use A5103191915, which remains an explicit hard notOpenAlex exclusion. No override or alternate publication route around that exclusion is admitted.",
+      "sources": [
+        {
+          "url": "https://isn.sjtu.edu.cn/web/personal-page/5e1570c7991da836f4933cd5",
+          "sha256": "4f5ffedaabeff85dc7af4dbcc680c7cea015c8efa9070923f7f23dde5011b961",
+          "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/sources-b/originals/4f5ffedaabeff85dc7af4dbcc680c7cea015c8efa9070923f7f23dde5011b961.json"
+        }
+      ],
+      "hard_exclusion": {
+        "author_id": "https://openalex.org/A5103191915",
+        "baseline": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/baseline23.json",
+          "sha256": "92470aed54fdb6d113d3ac93c9055e84bee2902f83792e4f54693be860dd9c0b"
+        },
+        "field": "pi=熊刚.notOpenAlex",
+        "preserved": true
+      },
+      "held_exact_candidates": [
+        {
+          "doi": "https://doi.org/10.1007/s11071-016-2793-2",
+          "work_id": "https://openalex.org/W2346404608",
+          "target_author_id": "https://openalex.org/A5103191915",
+          "raw_author_name": "Gang Xiong",
+          "metadata_record": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/538d4a6813afc43db65be192b076ab0afbcd07538956501bb64523c4cb796ee4.unmodified-work.json",
+            "sha256": "538d4a6813afc43db65be192b076ab0afbcd07538956501bb64523c4cb796ee4"
+          },
+          "original_api_source": {
+            "url": "https://api.openalex.org/works?filter=doi:10.3390/s20082172|10.19734/j.issn.1001-3695.2018.12.0895|10.1364/oe.26.026663|10.1109/jlt.2022.3220553|10.16383/j.aas.c180712|10.1007/s11071-016-2793-2|10.1088/1742-6596/1169/1/012008|10.18653/2026.emnlp-main.186|10.3390/atmos17090816",
+            "sha256": "c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337",
+            "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337.response.json"
+          },
+          "disposition": "held_hard_notOpenAlex"
+        },
+        {
+          "doi": "https://doi.org/10.1088/1742-6596/1169/1/012008",
+          "work_id": "https://openalex.org/W2920825377",
+          "target_author_id": "https://openalex.org/A5103191915",
+          "raw_author_name": "Gang Xiong",
+          "metadata_record": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/4290b980e6211198e2801d3e1d0b745e0a5932f130aad19c5620d1f9f6911e4e.unmodified-work.json",
+            "sha256": "4290b980e6211198e2801d3e1d0b745e0a5932f130aad19c5620d1f9f6911e4e"
+          },
+          "original_api_source": {
+            "url": "https://api.openalex.org/works?filter=doi:10.3390/s20082172|10.19734/j.issn.1001-3695.2018.12.0895|10.1364/oe.26.026663|10.1109/jlt.2022.3220553|10.16383/j.aas.c180712|10.1007/s11071-016-2793-2|10.1088/1742-6596/1169/1/012008|10.18653/2026.emnlp-main.186|10.3390/atmos17090816",
+            "sha256": "c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337",
+            "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/metadata/c8477b8a57dd68b06b625741f212d59abbacacfdc5a4053b5a90cd087e54a337.response.json"
+          },
+          "disposition": "held_hard_notOpenAlex"
+        }
+      ],
+      "independent_review": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/sources-b/review-c-source-proposals.json",
+        "sha256": "dc343d2942e077092a9adfc67a1004c7dced40f7366761b90bb728aaad0ae643",
+        "case": "熊刚"
+      },
+      "limits": "This is an identity exclusion hold, not absence of publications, not absence of identity, and not grounds to delete the hard negative."
+    }
+  ],
+  "global_limit": "A zero in the current admitted-paper data is not a claim that a lab has no papers. Root owns final native outcome and publication."
+}
