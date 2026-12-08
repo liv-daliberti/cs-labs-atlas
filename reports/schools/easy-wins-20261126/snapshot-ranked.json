@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-06T17:06:00.103496+00:00",
-  "generated_at_eastern": "2026-12-08T15:07:46.967731-05:00",
-  "main_commit": "b4a3714822af115e740298e9b3a6a3ef9a003da0",
+  "generated_at_eastern": "2026-12-08T18:08:53.391758-05:00",
+  "main_commit": "28f9ca27d179b49ea101f836e58ef9c13e6a4ba1",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -27836,6 +27836,314 @@
       }
     },
     {
+      "school": "seu",
+      "label": "SEU",
+      "pis": 202,
+      "pis_with_students": 0,
+      "pis_with_papers": 176,
+      "student_percent": 0.0,
+      "paper_percent": 87.12871287128714,
+      "student_rows": 0,
+      "pis_student_count_agrees": true,
+      "stored_pis_with_students": 0,
+      "report_pis_with_members": 0,
+      "built_at": "2026-12-08T22:16:12.607530Z",
+      "stage3_done": 202,
+      "stage3_total": 202,
+      "stage3_open_pi_names": [],
+      "copies": {
+        "school": "seu",
+        "lab_papers": 6101,
+        "local": 1528,
+        "queued": 3643,
+        "not_in_catalog": 352,
+        "access_cause:None": 565,
+        "needs_access_review": 565,
+        "identity_unconfirmed": 13,
+        "local_share": 0.25,
+        "counted_at": "2026-12-08T23:08:49Z"
+      },
+      "published": true,
+      "unique_papers": 6101,
+      "pi_paper_rows": 7342,
+      "formal_release_included": false,
+      "gates": {
+        "0": {
+          "stage": 0,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "hosts": 24,
+          "snapshot_works": 194849
+        },
+        "1": {
+          "stage": 1,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "departments": 1,
+          "reviewed_gap_years": 0,
+          "roster_coverage": {
+            "CS": {
+              "partial_or_uncovered": [
+                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+              ],
+              "has_roster_source": true
+            }
+          },
+          "roster_years_open": 1
+        },
+        "2": {
+          "stage": 2,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "candidates": 1298,
+          "accepted": 105,
+          "census_alias": 153,
+          "faculty_not_computing": 423,
+          "not_faculty_listed": 32,
+          "research_or_other_rank": 19,
+          "excluded_unresolved": 768,
+          "faculty_no_pi_evidence": 19,
+          "excluded_unresolved_by_reason": {
+            "computing_hand_review_pending": 1,
+            "no_source_covers_window": 710,
+            "identity_collision": 57
+          },
+          "audit_sample": 50,
+          "audit_failed": 0,
+          "audit_seed": "seu-classfix-20261129-b9402163",
+          "unresolved_roster_source_groups": 0,
+          "unresolved_roster_source_observations": 0
+        },
+        "3": {
+          "stage": 3,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "pis": 202,
+          "homes": 202,
+          "audit_homes_rows": 202,
+          "audit_homes_sample": 50,
+          "audit_homes_failed": 0,
+          "audit_homes_seed": "seu-homes-s3-r5-20261202",
+          "audit_websites_rows": 202,
+          "audit_websites_sample": 50,
+          "audit_websites_failed": 2,
+          "audit_websites_seed": "seu-websites-s3-r3-20261202"
+        },
+        "4": {
+          "stage": 4,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "gap_reviewed_unproven": 46,
+          "period": 45,
+          "contiguous_listings": 111
+        },
+        "5": {
+          "stage": 5,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "openalex": 42,
+          "dblp+orcid": 53,
+          "dblp+openalex": 17,
+          "dblp": 46,
+          "owned_per_work": 41,
+          "dblp+orcid+openalex": 3,
+          "anchors_yield_checked": true,
+          "pi_cov_lab_papers_gap": 20,
+          "pi_cov_students_gap": 202,
+          "pi_cov_links_gap": 202,
+          "audit_identity_rows": 41,
+          "audit_identity_sample": 41,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "5ad5337a249a"
+        },
+        "6": {
+          "stage": 6,
+          "gate": "fail",
+          "open": 7,
+          "items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 181 unexplained of 202",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 202 of 202 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw seu; read 30 sampled member-list pages; student_recall.py check seu)",
+            "PI coverage students: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 151, website_without_members 45, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 20, students 202, links 202 (reason lab_papers 27, students 0, links 0). Ledger: pi_coverage.py report seu",
+            "PI coverage links: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 202. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 20, students 202, links 202 (reason lab_papers 27, students 0, links 0). Ledger: pi_coverage.py report seu"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
+            "students: 181 unexplained of 202",
+            "one_person: 1 unexplained of 1",
+            "recall Z: 202 of 202 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
+            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw seu; read 30 sampled member-list pages; student_recall.py check seu)",
+            "PI coverage students: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 151, website_without_members 45, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 20, students 202, links 202 (reason lab_papers 27, students 0, links 0). Ledger: pi_coverage.py report seu",
+            "PI coverage links: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 202. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 20, students 202, links 202 (reason lab_papers 27, students 0, links 0). Ledger: pi_coverage.py report seu"
+          ],
+          "students": 0,
+          "one_person": 0,
+          "recall_pis_with_current_phd": 0,
+          "recall_zero_recorded_unreasoned": 202,
+          "recall_r1": null,
+          "recall_u": null,
+          "recall_r2": null,
+          "pi_cov_lab_papers_gap": 20,
+          "pi_cov_students_gap": 202,
+          "pi_cov_links_gap": 202,
+          "audit_students_rows": 0
+        },
+        "7": {
+          "stage": 7,
+          "gate": "fail",
+          "open": 1,
+          "items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)"
+          ],
+          "papers": 176,
+          "links": 0
+        },
+        "8": {
+          "stage": 8,
+          "gate": "pass",
+          "open": 0,
+          "items": [],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [],
+          "lab_papers": 5377,
+          "local": 1301,
+          "local_share": 0.242,
+          "copy_target": 0.85,
+          "copy_target_met": false
+        },
+        "9": {
+          "stage": 9,
+          "gate": "fail",
+          "open": 3,
+          "items": [
+            "accuracy: accuracy/summary-seu.json missing (accuracy/sample.py --school seu, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate seu 3 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate seu 5 --record` re-evaluates and records it)"
+          ],
+          "waiver": null,
+          "waived_items": [],
+          "unwaived_items": [
+            "accuracy: accuracy/summary-seu.json missing (accuracy/sample.py --school seu, then the verdicts and summarize.py)",
+            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate seu 3 --record` re-evaluates and records it)",
+            "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate seu 5 --record` re-evaluates and records it)"
+          ]
+        }
+      },
+      "sources": {
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/pis.json",
+        "students.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/students.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/report.json",
+        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/home-departments.json",
+        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-websites.json",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/seu/derived/lab_papers.jsonl.gz",
+        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/census-faculty.json",
+        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-year-evidence.json",
+        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-overrides-school.json",
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/copy-counts/seu/copies.json"
+      },
+      "source_signatures": {
+        "pis.json": [
+          1796771149845853000,
+          932642
+        ],
+        "students.json": [
+          1796771150024085000,
+          3471
+        ],
+        "report.json": [
+          1796771155862672000,
+          160959
+        ],
+        "home-departments-school.json": [
+          1796771156447413000,
+          319509
+        ],
+        "lab-websites.json": [
+          1796205088978433000,
+          555894
+        ],
+        "lab_papers.jsonl.gz": [
+          1796771150138524000,
+          1189362
+        ],
+        "census-faculty.json": [
+          1796771156713528000,
+          1086308
+        ],
+        "gap-year-evidence.json": [
+          1796183938129440000,
+          3026
+        ],
+        "shared_census_overrides": [
+          1796229885832167000,
+          1514140
+        ],
+        "school_census_overrides": [
+          1796771127394292000,
+          390225
+        ],
+        "copies.json": [
+          1796771329839123000,
+          1145143
+        ]
+      },
+      "inputs_changed_during_read": [],
+      "measured_at_utc": "2026-12-08T23:08:53.371768+00:00",
+      "seconds": 13.78,
+      "score_components": {
+        "students": 0.0,
+        "papers": 0.8712871287128714,
+        "homes_websites": 1.0,
+        "gates": 0.7,
+        "copies": 0.2504507457793804
+      },
+      "completion_score": 53.930250032051234,
+      "unmeasured_components": [],
+      "score_provisional": false,
+      "completion_score_max": 53.930250032051234,
+      "rank": 39,
+      "paper_code": {
+        "gate": "stale",
+        "summary": null,
+        "measured_at": "2026-12-04T18:57:20+00:00"
+      }
+    },
+    {
       "school": "uestc",
       "label": "UESTC",
       "pis": 266,
@@ -28634,7 +28942,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 52.788000242541834,
-      "rank": 39,
+      "rank": 40,
       "paper_code": {
         "gate": "stale",
         "summary": null,
@@ -30585,7 +30893,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 52.32769729998292,
-      "rank": 40,
+      "rank": 41,
       "paper_code": {
         "school": "rutgers",
         "stage": 11,
@@ -32522,7 +32830,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 51.28991477930249,
-      "rank": 41,
+      "rank": 42,
       "paper_code": {
         "school": "northwestern",
         "stage": 11,
@@ -34460,7 +34768,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 49.77777777777777,
-      "rank": 42,
+      "rank": 43,
       "paper_code": {
         "gate": "stale",
         "summary": null,
@@ -36400,7 +36708,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 49.64912280701755,
-      "rank": 43,
+      "rank": 44,
       "paper_code": {
         "school": "uva",
         "stage": 11,
@@ -38285,7 +38593,7 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 49.578947368421055,
-      "rank": 44,
+      "rank": 45,
       "paper_code": {
         "school": "edinburgh",
         "stage": 11,
@@ -40304,864 +40612,11 @@
       "unmeasured_components": [],
       "score_provisional": false,
       "completion_score_max": 48.100712010492785,
-      "rank": 45,
-      "paper_code": {
-        "gate": "stale",
-        "summary": null,
-        "measured_at": "2026-12-07T08:49:30+00:00"
-      }
-    },
-    {
-      "school": "seu",
-      "label": "SEU",
-      "pis": 202,
-      "pis_with_students": 0,
-      "pis_with_papers": 134,
-      "student_percent": 0.0,
-      "paper_percent": 66.33663366336634,
-      "student_rows": 0,
-      "pis_student_count_agrees": true,
-      "stored_pis_with_students": 0,
-      "report_pis_with_members": 0,
-      "built_at": "2026-12-02T04:02:08.079764Z",
-      "stage3_done": 202,
-      "stage3_total": 202,
-      "stage3_open_pi_names": [],
-      "copies": {
-        "school": "seu",
-        "lab_papers": 4962,
-        "local": 1298,
-        "queued": 2567,
-        "access_cause:None": 635,
-        "needs_access_review": 635,
-        "not_in_catalog": 450,
-        "identity_unconfirmed": 12,
-        "local_share": 0.262,
-        "counted_at": "2026-12-06T17:12:20Z"
-      },
-      "published": true,
-      "unique_papers": 4962,
-      "pi_paper_rows": 6119,
-      "formal_release_included": false,
-      "gates": {
-        "0": {
-          "stage": 0,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "hosts": 24,
-          "snapshot_works": 194849
-        },
-        "1": {
-          "stage": 1,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "departments": 1,
-          "reviewed_gap_years": 0,
-          "roster_coverage": {
-            "CS": {
-              "partial_or_uncovered": [
-                "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
-              ],
-              "has_roster_source": true
-            }
-          },
-          "roster_years_open": 1
-        },
-        "2": {
-          "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "candidates": 1298,
-          "accepted": 105,
-          "census_alias": 153,
-          "faculty_not_computing": 423,
-          "not_faculty_listed": 32,
-          "research_or_other_rank": 19,
-          "excluded_unresolved": 768,
-          "faculty_no_pi_evidence": 19,
-          "excluded_unresolved_by_reason": {
-            "computing_hand_review_pending": 1,
-            "no_source_covers_window": 710,
-            "identity_collision": 57
-          },
-          "audit_sample": 50,
-          "audit_failed": 0,
-          "audit_seed": "seu-classfix-20261129-b9402163",
-          "unresolved_roster_source_groups": 0,
-          "unresolved_roster_source_observations": 0
-        },
-        "3": {
-          "stage": 3,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "pis": 202,
-          "homes": 202,
-          "audit_homes_rows": 202,
-          "audit_homes_sample": 50,
-          "audit_homes_failed": 0,
-          "audit_homes_seed": "seu-homes-s3-r5-20261202",
-          "audit_websites_rows": 202,
-          "audit_websites_sample": 50,
-          "audit_websites_failed": 2,
-          "audit_websites_seed": "seu-websites-s3-r3-20261202"
-        },
-        "4": {
-          "stage": 4,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "gap_reviewed_unproven": 43,
-          "period": 22,
-          "contiguous_listings": 137
-        },
-        "5": {
-          "stage": 5,
-          "gate": "fail",
-          "open": 114,
-          "items": [
-            "王红兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹玖新: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋嶷川: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陶军: no DBLP id, ORCID or reviewed OpenAlex id",
-            "胡轶宁: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈巍巍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李幼平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王帅 [shuaiwang]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Chau Vincent: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李松泽: no DBLP id, ORCID or reviewed OpenAlex id",
-            "邢方圆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张静: no DBLP id, ORCID or reviewed OpenAlex id",
-            "赵涵韬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "周强: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈立全: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄杰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "嘉炬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "米思娅: no DBLP id, ORCID or reviewed OpenAlex id",
-            "申冠雄: no DBLP id, ORCID or reviewed OpenAlex id",
-            "孙雯: no DBLP id, ORCID or reviewed OpenAlex id",
-            "万长胜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄风义: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄永明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "翟军勇: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈从颜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "柴琳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹向辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈泓材: no DBLP id, ORCID or reviewed OpenAlex id",
-            "盖绍彦: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄广斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "洪丹枫: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李新德: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李俊: no DBLP id, ORCID or reviewed OpenAlex id",
-            "牛丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "欧阳庭辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "苏金亚: no DBLP id, ORCID or reviewed OpenAlex id",
-            "魏海坤: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪峥: no DBLP id, ORCID or reviewed OpenAlex id",
-            "谢利萍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨兴晨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张侃健: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张金霞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张开华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "朱鹏飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李冰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "单伟伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王红兵: anchors yield 0 papers (no anchor)",
-            "曹玖新: anchors yield 0 papers (no anchor)",
-            "蒋嶷川: anchors yield 0 papers (no anchor)",
-            "陶军: anchors yield 0 papers (no anchor)",
-            "胡轶宁: anchors yield 0 papers (no anchor)",
-            "陈巍巍: anchors yield 0 papers (no anchor)",
-            "李幼平: anchors yield 0 papers (no anchor)",
-            "王帅 [shuaiwang]: anchors yield 0 papers (no anchor)",
-            "Chau Vincent: anchors yield 0 papers (no anchor)",
-            "赵 普: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP+ORCID)",
-            "邱远: anchors yield 0 papers (DBLP+ORCID)",
-            "达飞鹏: anchors yield 0 papers (DBLP)",
-            "杜松林: anchors yield 0 papers (DBLP+OpenAlex)",
-            "李松泽: anchors yield 0 papers (no anchor)",
-            "路小波: anchors yield 0 papers (DBLP+OpenAlex)",
-            "蒲自源: anchors yield 0 papers (DBLP+ORCID)",
-            "童飞: anchors yield 0 papers (DBLP+ORCID)",
-            "邢方圆: anchors yield 0 papers (no anchor)",
-            "曹阳: anchors yield 0 papers (DBLP+ORCID)",
-            "董璐: anchors yield 0 papers (DBLP+ORCID)",
-            "公鑫: anchors yield 0 papers (DBLP+ORCID)",
-            "张静: anchors yield 0 papers (no anchor)",
-            "赵涵韬: anchors yield 0 papers (no anchor)",
-            "周强: anchors yield 0 papers (no anchor)",
-            "陈立全: anchors yield 0 papers (no anchor)",
-            "黄杰: anchors yield 0 papers (no anchor)",
-            "嘉炬: anchors yield 0 papers (no anchor)",
-            "米思娅: anchors yield 0 papers (no anchor)",
-            "申冠雄: anchors yield 0 papers (no anchor)",
-            "孙雯: anchors yield 0 papers (no anchor)",
-            "万长胜: anchors yield 0 papers (no anchor)",
-            "黄风义: anchors yield 0 papers (no anchor)",
-            "黄永明: anchors yield 0 papers (no anchor)",
-            "王家恒: anchors yield 0 papers (DBLP+ORCID)",
-            "翟军勇: anchors yield 0 papers (no anchor)",
-            "温广辉: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "陈从颜: anchors yield 0 papers (no anchor)",
-            "柴琳: anchors yield 0 papers (no anchor)",
-            "曹向辉: anchors yield 0 papers (no anchor)",
-            "陈泓材: anchors yield 0 papers (no anchor)",
-            "房芳: anchors yield 0 papers (DBLP+ORCID)",
-            "盖绍彦: anchors yield 0 papers (no anchor)",
-            "黄广斌: anchors yield 0 papers (no anchor)",
-            "洪丹枫: anchors yield 0 papers (no anchor)",
-            "李新德: anchors yield 0 papers (no anchor)",
-            "李俊: anchors yield 0 papers (no anchor)",
-            "陆慧敏: anchors yield 0 papers (OpenAlex)",
-            "牛丹: anchors yield 0 papers (no anchor)",
-            "欧阳庭辉: anchors yield 0 papers (no anchor)",
-            "苏金亚: anchors yield 0 papers (no anchor)",
-            "魏海坤: anchors yield 0 papers (no anchor)",
-            "汪峥: anchors yield 0 papers (no anchor)",
-            "王辰星: anchors yield 0 papers (DBLP+ORCID)",
-            "王腾: anchors yield 0 papers (DBLP+ORCID)",
-            "谢利萍: anchors yield 0 papers (no anchor)",
-            "杨万扣: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "杨兴晨: anchors yield 0 papers (no anchor)",
-            "张侃健: anchors yield 0 papers (no anchor)",
-            "张金霞: anchors yield 0 papers (no anchor)",
-            "张开华: anchors yield 0 papers (no anchor)",
-            "朱鹏飞: anchors yield 0 papers (no anchor)",
-            "李冰: anchors yield 0 papers (no anchor)",
-            "单伟伟: anchors yield 0 papers (no anchor)",
-            "曹鹏: anchors yield 0 papers (DBLP+ORCID)",
-            "张志胜: anchors yield 0 papers (OpenAlex)",
-            "史金飞: anchors yield 0 papers (OpenAlex)",
-            "刘国华: anchors yield 0 papers (OpenAlex)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "王红兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹玖新: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋嶷川: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陶军: no DBLP id, ORCID or reviewed OpenAlex id",
-            "胡轶宁: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈巍巍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李幼平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王帅 [shuaiwang]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Chau Vincent: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李松泽: no DBLP id, ORCID or reviewed OpenAlex id",
-            "邢方圆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张静: no DBLP id, ORCID or reviewed OpenAlex id",
-            "赵涵韬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "周强: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈立全: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄杰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "嘉炬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "米思娅: no DBLP id, ORCID or reviewed OpenAlex id",
-            "申冠雄: no DBLP id, ORCID or reviewed OpenAlex id",
-            "孙雯: no DBLP id, ORCID or reviewed OpenAlex id",
-            "万长胜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄风义: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄永明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "翟军勇: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈从颜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "柴琳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹向辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈泓材: no DBLP id, ORCID or reviewed OpenAlex id",
-            "盖绍彦: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄广斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "洪丹枫: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李新德: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李俊: no DBLP id, ORCID or reviewed OpenAlex id",
-            "牛丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "欧阳庭辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "苏金亚: no DBLP id, ORCID or reviewed OpenAlex id",
-            "魏海坤: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪峥: no DBLP id, ORCID or reviewed OpenAlex id",
-            "谢利萍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨兴晨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张侃健: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张金霞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张开华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "朱鹏飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李冰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "单伟伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王红兵: anchors yield 0 papers (no anchor)",
-            "曹玖新: anchors yield 0 papers (no anchor)",
-            "蒋嶷川: anchors yield 0 papers (no anchor)",
-            "陶军: anchors yield 0 papers (no anchor)",
-            "胡轶宁: anchors yield 0 papers (no anchor)",
-            "陈巍巍: anchors yield 0 papers (no anchor)",
-            "李幼平: anchors yield 0 papers (no anchor)",
-            "王帅 [shuaiwang]: anchors yield 0 papers (no anchor)",
-            "Chau Vincent: anchors yield 0 papers (no anchor)",
-            "赵 普: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP+ORCID)",
-            "邱远: anchors yield 0 papers (DBLP+ORCID)",
-            "达飞鹏: anchors yield 0 papers (DBLP)",
-            "杜松林: anchors yield 0 papers (DBLP+OpenAlex)",
-            "李松泽: anchors yield 0 papers (no anchor)",
-            "路小波: anchors yield 0 papers (DBLP+OpenAlex)",
-            "蒲自源: anchors yield 0 papers (DBLP+ORCID)",
-            "童飞: anchors yield 0 papers (DBLP+ORCID)",
-            "邢方圆: anchors yield 0 papers (no anchor)",
-            "曹阳: anchors yield 0 papers (DBLP+ORCID)",
-            "董璐: anchors yield 0 papers (DBLP+ORCID)",
-            "公鑫: anchors yield 0 papers (DBLP+ORCID)",
-            "张静: anchors yield 0 papers (no anchor)",
-            "赵涵韬: anchors yield 0 papers (no anchor)",
-            "周强: anchors yield 0 papers (no anchor)",
-            "陈立全: anchors yield 0 papers (no anchor)",
-            "黄杰: anchors yield 0 papers (no anchor)",
-            "嘉炬: anchors yield 0 papers (no anchor)",
-            "米思娅: anchors yield 0 papers (no anchor)",
-            "申冠雄: anchors yield 0 papers (no anchor)",
-            "孙雯: anchors yield 0 papers (no anchor)",
-            "万长胜: anchors yield 0 papers (no anchor)",
-            "黄风义: anchors yield 0 papers (no anchor)",
-            "黄永明: anchors yield 0 papers (no anchor)",
-            "王家恒: anchors yield 0 papers (DBLP+ORCID)",
-            "翟军勇: anchors yield 0 papers (no anchor)",
-            "温广辉: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "陈从颜: anchors yield 0 papers (no anchor)",
-            "柴琳: anchors yield 0 papers (no anchor)",
-            "曹向辉: anchors yield 0 papers (no anchor)",
-            "陈泓材: anchors yield 0 papers (no anchor)",
-            "房芳: anchors yield 0 papers (DBLP+ORCID)",
-            "盖绍彦: anchors yield 0 papers (no anchor)",
-            "黄广斌: anchors yield 0 papers (no anchor)",
-            "洪丹枫: anchors yield 0 papers (no anchor)",
-            "李新德: anchors yield 0 papers (no anchor)",
-            "李俊: anchors yield 0 papers (no anchor)",
-            "陆慧敏: anchors yield 0 papers (OpenAlex)",
-            "牛丹: anchors yield 0 papers (no anchor)",
-            "欧阳庭辉: anchors yield 0 papers (no anchor)",
-            "苏金亚: anchors yield 0 papers (no anchor)",
-            "魏海坤: anchors yield 0 papers (no anchor)",
-            "汪峥: anchors yield 0 papers (no anchor)",
-            "王辰星: anchors yield 0 papers (DBLP+ORCID)",
-            "王腾: anchors yield 0 papers (DBLP+ORCID)",
-            "谢利萍: anchors yield 0 papers (no anchor)",
-            "杨万扣: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "杨兴晨: anchors yield 0 papers (no anchor)",
-            "张侃健: anchors yield 0 papers (no anchor)",
-            "张金霞: anchors yield 0 papers (no anchor)",
-            "张开华: anchors yield 0 papers (no anchor)",
-            "朱鹏飞: anchors yield 0 papers (no anchor)",
-            "李冰: anchors yield 0 papers (no anchor)",
-            "单伟伟: anchors yield 0 papers (no anchor)",
-            "曹鹏: anchors yield 0 papers (DBLP+ORCID)",
-            "张志胜: anchors yield 0 papers (OpenAlex)",
-            "史金飞: anchors yield 0 papers (OpenAlex)",
-            "刘国华: anchors yield 0 papers (OpenAlex)"
-          ],
-          "openalex": 41,
-          "dblp+orcid": 53,
-          "dblp+openalex": 17,
-          "dblp": 42,
-          "dblp+orcid+openalex": 3,
-          "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 79,
-          "pi_cov_students_gap": 202,
-          "pi_cov_links_gap": 202,
-          "audit_identity_rows": 0
-        },
-        "6": {
-          "stage": 6,
-          "gate": "fail",
-          "open": 7,
-          "items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 178 unexplained of 202",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 202 of 202 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw seu; read 30 sampled member-list pages; student_recall.py check seu)",
-            "PI coverage students: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 151, website_without_members 45, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 79, students 202, links 202 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report seu",
-            "PI coverage links: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 202. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 79, students 202, links 202 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report seu"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page students acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "students: 178 unexplained of 202",
-            "one_person: 1 unexplained of 1",
-            "recall Z: 202 of 202 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
-            "recall record: reviewed/student-recall-check.json missing (student_recall.py draw seu; read 30 sampled member-list pages; student_recall.py check seu)",
-            "PI coverage students: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 151, website_without_members 45, website_host_off_limits 6. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 79, students 202, links 202 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report seu",
-            "PI coverage links: 202 of 202 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 202. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: seu: 202 PIs; gap lab_papers 79, students 202, links 202 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report seu"
-          ],
-          "students": 0,
-          "one_person": 0,
-          "recall_pis_with_current_phd": 0,
-          "recall_zero_recorded_unreasoned": 202,
-          "recall_r1": null,
-          "recall_u": null,
-          "recall_r2": null,
-          "pi_cov_lab_papers_gap": 79,
-          "pi_cov_students_gap": 202,
-          "pi_cov_links_gap": 202,
-          "audit_students_rows": 0
-        },
-        "7": {
-          "stage": 7,
-          "gate": "fail",
-          "open": 2,
-          "items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 62 unexplained of 202"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "lab-page papers acceptance: labpage-acceptance.json missing (docs/LAB-PAGES.md rounds)",
-            "papers: 62 unexplained of 202"
-          ],
-          "papers": 134,
-          "links": 0
-        },
-        "8": {
-          "stage": 8,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [],
-          "lab_papers": 4591,
-          "local": 1299,
-          "local_share": 0.283,
-          "copy_target": 0.85,
-          "copy_target_met": false
-        },
-        "9": {
-          "stage": 9,
-          "gate": "fail",
-          "open": 3,
-          "items": [
-            "accuracy: accuracy/summary-seu.json missing (accuracy/sample.py --school seu, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate seu 3 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than openalex-identity-review.json; the recorded gate no longer describes the data (`atlas stage-gate seu 5 --record` re-evaluates and records it)"
-          ],
-          "waiver": null,
-          "waived_items": [],
-          "unwaived_items": [
-            "accuracy: accuracy/summary-seu.json missing (accuracy/sample.py --school seu, then the verdicts and summarize.py)",
-            "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate seu 3 --record` re-evaluates and records it)",
-            "stale: stage-5-gate.json is older than openalex-identity-review.json; the recorded gate no longer describes the data (`atlas stage-gate seu 5 --record` re-evaluates and records it)"
-          ]
-        }
-      },
-      "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/pis.json",
-        "students.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/report.json",
-        "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/home-departments.json",
-        "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/seu/derived/lab_papers.jsonl.gz",
-        "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/census-faculty.json",
-        "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-year-evidence.json",
-        "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
-        "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/seu/copy-counts/seu/copies.json"
-      },
-      "source_signatures": {
-        "pis.json": [
-          1796184127053886000,
-          889391
-        ],
-        "students.json": [
-          1796184127208898000,
-          3471
-        ],
-        "report.json": [
-          1796184129849741000,
-          134214
-        ],
-        "home-departments-school.json": [
-          1796222752328926000,
-          319509
-        ],
-        "lab-websites.json": [
-          1796205088978433000,
-          555894
-        ],
-        "lab_papers.jsonl.gz": [
-          1796184127942787000,
-          985955
-        ],
-        "census-faculty.json": [
-          1796179613123693000,
-          1082520
-        ],
-        "gap-year-evidence.json": [
-          1796183938129440000,
-          3026
-        ],
-        "shared_census_overrides": [
-          1796229885832167000,
-          1514140
-        ],
-        "school_census_overrides": [
-          1796183938125018000,
-          169465
-        ],
-        "copies.json": [
-          1796577140690605000,
-          936008
-        ]
-      },
-      "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-06T17:12:29.886550+00:00",
-      "seconds": 28.1,
-      "measurement_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_measured_at_utc": "2026-12-06T17:12:29.886550+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/census-faculty.json": {
-            "bytes": 1082520,
-            "sha256": "efe7f724971ff653d37bc05c144a742765ef5b8764a73526e151812b0922963c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/collection.json.gz": {
-            "bytes": 7158,
-            "sha256": "d7ed217207a03a38774993311de8c7c4f2ccb56ee4560182ab52ea6405aad438"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/derived/listings.json": {
-            "bytes": 547197,
-            "sha256": "ff2a9bea8c5df9dec7cc51a9100b3923cfcae7b85c84bbd09b949a1192599fd8"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/derived/coverage.json": {
-            "bytes": 16943,
-            "sha256": "6ca7ffa006b83706f7c0aef405470f3854d1d7e4792b0c42def50ae26a14f7f7"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/work/dblp-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/work/labpage-recovered.jsonl.gz": {
-            "bytes": 1518,
-            "sha256": "a9c32fb620a0d3d8449c5b7194c4c9f26c079329ac9d31bd3f73e8e8d2563faf"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/hosts.json": {
-            "bytes": 10017,
-            "sha256": "f4c01d9588f7b3131c381e3f0a0fe4a6b1c5832b25f82f4b74698d0886434269"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/openalex-sweep.sqlite": {
-            "bytes": 109936640,
-            "modified_ns": 1794965084108593000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pi-works.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite": {
-            "bytes": 3026944,
-            "modified_ns": 1796183002135789000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite": {
-            "bytes": 6860800,
-            "modified_ns": 1796202902182099000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite": {
-            "bytes": 700416,
-            "modified_ns": 1794458855227054000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/live-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/few-students-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/thesis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/roster-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/group-source-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/student-decisions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-coverage-reasons.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/labpage-additions.json": {
-            "bytes": 1351,
-            "sha256": "09cb33ceb25161fa9c70b70c942c8652ceb14529ff7d4294de436868366441ef"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/labpage-acceptance.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-websites.json": {
-            "bytes": 555894,
-            "sha256": "f98ef1b3e7defd1a1d10ff81001205776970d7c7bac0bc657fc8ca1916dc43e5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/person-websites.json": {
-            "bytes": 98242,
-            "sha256": "574454bd38811ab4d337c8091161c8f5cea6ccd3dfe529a79344450424c8b993"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/person-website-review.json": {
-            "bytes": 71286,
-            "sha256": "a1b841bfcf7588e37e86adcf9c4cfaadccc9b667e4421ebb0db873586fd2720a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-websites-sweep.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/pi-publication-lists.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/cs-related-review.json": {
-            "bytes": 4749652,
-            "sha256": "d1573c1a39849902b17713b6d1aa19050684c218f228e175527d92e48788f22e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/excluded-unresolved-audit.json": {
-            "bytes": 74649,
-            "sha256": "06fceb2bf7620b90a013e71d9ab7dc3e1d7d7362022a0f8a0da1342656016cd6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/audit-homes.json": {
-            "bytes": 29418,
-            "sha256": "b6c44d1829092eee94cb94e5566dd057aeb9272849b466107b53b7c5d6ea2f87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/audit-websites.json": {
-            "bytes": 27408,
-            "sha256": "571b01d248c8aa316fb4c8d851098db07fb5288ada5b30b3626e6ea080c9d4cc"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/audit-identity.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/openalex-identity-review.json": {
-            "bytes": 15436,
-            "sha256": "872f5976652b1ed6a0d2ff1a7200bca1fa92d31749c8aa9607a0126aceb5ce5b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-overrides-school.json": {
-            "bytes": 169465,
-            "sha256": "ed239d3bc85661efca8634be7675e7a736a630a5cafed33a565aad67fc5e0cdd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/identity-bindings-school.json": {
-            "bytes": 95159,
-            "sha256": "1339444d36cee5704c88b3d50de4f3c90d3bf83495450a1916c3b4a2c98fab5c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-additions.json": {
-            "bytes": 581198,
-            "sha256": "398afd2a97b96814ec9dbe00e7f316e8ff567e2a99c6e9d23dbb9d086a8781f0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/paper-claim-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/student-link-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/paper-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/cs-related-hand.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-name-aliases.json": {
-            "bytes": 839721,
-            "sha256": "0920e7e67893ad3743ded28d6af019b0e8a30cb7049207a692b72c79e9c3f3cd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/faculty-periods.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 2764151,
-            "sha256": "2ce200ceeb12ad9e8de22282f5d48c701ab3e9d9c28e8528b3288d5407eb5d37"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 6339869,
-            "modified_ns": 1796179896394441000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/dblp-dump-pages-school.json.gz": {
-            "bytes": 644401,
-            "modified_ns": 1796180008838057000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/pi-basis-evidence.json": {
-            "bytes": 87012,
-            "sha256": "9148a42cb19f90e01ad7797814fca8e894fbb50454a2424cddbd95af652de7d2"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-year-evidence.json": {
-            "bytes": 3026,
-            "sha256": "c825e2d8b2781020787f0a0415b3c1a11f3df00f2e8bebadb8f2eb44ee37b6fd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/home-department-decisions.json": {
-            "bytes": 240686,
-            "sha256": "1e2c6903bf8b3ffce73fe30b8bc3a8b5842c9339807e8b1ebfbca2b9fbefd434"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-discovery.jsonl": {
-            "bytes": 262800,
-            "sha256": "c29d6d234260d62b21041e2334eae0011b6849c30577999f37cb462c3022b18c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-discovery.done.json": {
-            "bytes": 163,
-            "sha256": "8db6afc8aaa7d6dd49e8aec7358b163374cd1b530048bdd05f9640436b83aed6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/labpage-handcheck.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/home-departments.json": {
-            "bytes": 319509,
-            "sha256": "51422bbe66d8a2f77c36290405d885a711a86f1b4e94bd8c9b9f13562cc3f70e"
-          },
-          "/dev/shm/atlas-code-od2961-32753800/schools/seu.toml": {
-            "bytes": 14802,
-            "sha256": "c41aa01c451e4e01144e12888e0b56e72035c2d11d61cc03526c2531e17c228c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-seu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-seu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-seu.json": null,
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-seu.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/pis.json": {
-            "bytes": 889391,
-            "sha256": "55570f33a7ead3aa0f7b28c2ca9d521463b38b80659b33c20ffa2776795d76be"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/students.json": {
-            "bytes": 3471,
-            "sha256": "23a877f65584a5d0d276aedb307a1f241f6bfa12104a569839054c4b3e20c91f"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/lab_papers.jsonl.gz": {
-            "bytes": 985955,
-            "sha256": "84b515df66abc3697a5371dc2bf527f624e1f17195671025f86cf9ba8363d901"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/student_papers.jsonl.gz": {
-            "bytes": 25,
-            "sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/report.json": {
-            "bytes": 134214,
-            "sha256": "8ca4c0bc019371305f929484437a28957621b1235b413b4d48c388f9f0e6853e"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/seu/derived/copies.json": {
-            "bytes": 2385748,
-            "sha256": "ac862aa8419d168396b6ad59dfc6b0507914e8e9ce8c1d11e3ef75fa84dd5252"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      },
-      "score_components": {
-        "students": 0.0,
-        "papers": 0.6633663366336634,
-        "homes_websites": 1.0,
-        "gates": 0.6,
-        "copies": 0.26158806932688433
-      },
-      "completion_score": 47.88320742594211,
-      "unmeasured_components": [],
-      "score_provisional": false,
-      "completion_score_max": 47.88320742594211,
       "rank": 46,
       "paper_code": {
         "gate": "stale",
         "summary": null,
-        "measured_at": "2026-12-04T18:57:20+00:00"
+        "measured_at": "2026-12-07T08:49:30+00:00"
       }
     },
     {
@@ -70343,31 +69798,9 @@
       "completion_score_max": 88.0,
       "rank": 51,
       "paper_code": {
-        "school": "nju",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:35+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/nju/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796361468193146000,
-          "bytes": 166186,
-          "inventory_sha256": "44fbce52799c6124275d6b765b6a7b714f2c7f5c19848b5212175b11b9b90d63"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 1070,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 1070,
-          "candidates": 0,
-          "open": 1070,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
+        "gate": "stale",
+        "summary": null,
+        "measured_at": "2026-12-04T18:57:35+00:00"
       }
     },
     {
@@ -82950,31 +82383,9 @@
       "completion_score_max": 28.524590163934427,
       "rank": 52,
       "paper_code": {
-        "school": "uwaterloo",
-        "stage": 11,
-        "measured_at": "2026-12-04T18:57:36+00:00",
-        "gate": "fail",
-        "source": {
-          "path": "/n/fs/resemble/homogenizing-science/schools/uwaterloo/derived/lab_papers.jsonl.gz",
-          "available": true,
-          "mtime_ns": 1796362335216201000,
-          "bytes": 44565,
-          "inventory_sha256": "5d7d57809415e205b0e518b4d6d6e07867286733ff4d2c746c74bc755403cf63"
-        },
-        "review_signature": null,
-        "summary": {
-          "papers": 300,
-          "searched": 0,
-          "found": 0,
-          "not_found": 0,
-          "not_applicable": 0,
-          "blocked": 0,
-          "pending": 300,
-          "candidates": 0,
-          "open": 300,
-          "search_share": 0.0,
-          "code_share": 0.0
-        }
+        "gate": "stale",
+        "summary": null,
+        "measured_at": "2026-12-04T18:57:36+00:00"
       }
     },
     {
@@ -126223,9 +125634,11 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "nju"
+      "seu"
     ],
-    "note": "Other scientific observations retain their recorded measurement times and source snapshots."
+    "other_school_measurements_retained": true,
+    "measurement_source": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/snapshot.json",
+    "prior_snapshot_sha256": "4dd3d5017ab310d3629722ab50c768224edb8af792a26bc8308cba1232a90c3c"
   },
   "generated_at_utc": "2026-12-08T20:07:46.967731+00:00",
   "onboarding": {

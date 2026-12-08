@@ -1,0 +1,133 @@
+{
+  "recorded_at_utc": "2026-12-08T22:52:35.277046+00:00",
+  "school": "seu",
+  "producer_commit": "a0812fc9028cd8d1883f726764f46a5a36c424c9",
+  "integration_commit": "28f9ca27d179b49ea101f836e58ef9c13e6a4ba1",
+  "changed_controls": [
+    "tools/pi_fulltext_affiliation.py"
+  ],
+  "changed_module_sha256": {
+    "producer": "3def10bf65a840fc2c014ada3bedadd8e40b3a5cd2b9405f6171c1dac7f9445b",
+    "integrated": "6c100fea599bb276f5a6613b7e376faccb75c2a928fff04fa683b0eddeb4fc80"
+  },
+  "default_ast_identical_after_removing_only_opt_in_additions": true,
+  "new_globals_unused_by_original_code": true,
+  "optional_flag_absent": true,
+  "candidate_overlay": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/broad-native-32786613/overlay",
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 24,
+      "snapshot_works": 194849
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [
+            "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 1
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 1298,
+      "accepted": 105,
+      "census_alias": 153,
+      "faculty_not_computing": 423,
+      "not_faculty_listed": 32,
+      "research_or_other_rank": 19,
+      "excluded_unresolved": 768,
+      "faculty_no_pi_evidence": 19,
+      "excluded_unresolved_by_reason": {
+        "computing_hand_review_pending": 1,
+        "no_source_covers_window": 710,
+        "identity_collision": 57
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "seu-classfix-20261129-b9402163",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    },
+    "3": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 202,
+      "homes": 202,
+      "audit_homes_rows": 202,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "seu-homes-s3-r5-20261202",
+      "audit_websites_rows": 202,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 2,
+      "audit_websites_seed": "seu-websites-s3-r3-20261202"
+    },
+    "4": {
+      "stage": 4,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "gap_reviewed_unproven": 46,
+      "period": 45,
+      "contiguous_listings": 111
+    },
+    "5": {
+      "stage": 5,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "openalex": 42,
+      "dblp+orcid": 53,
+      "dblp+openalex": 17,
+      "dblp": 46,
+      "owned_per_work": 41,
+      "dblp+orcid+openalex": 3,
+      "anchors_yield_checked": true,
+      "pi_cov_lab_papers_gap": 20,
+      "pi_cov_students_gap": 202,
+      "pi_cov_links_gap": 202,
+      "audit_identity_rows": 41,
+      "audit_identity_sample": 41,
+      "audit_identity_failed": 0,
+      "audit_identity_seed": "5ad5337a249a"
+    }
+  },
+  "all_0_to_5_pass": true,
+  "delivery_runtime": "Exact reviewed checkout 36037834c, without code-guard exceptions"
+}
