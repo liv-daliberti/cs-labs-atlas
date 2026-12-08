@@ -1,0 +1,70 @@
+{
+  "school": "technion",
+  "pi": "Reshef Meir",
+  "created_at": "2026-12-08T20:27:22.210241+00:00",
+  "status": "Provisional source-coreference deferral; independent review pending",
+  "prior_positive_binding": false,
+  "deferred_new_binding": {
+    "pid": "https://dblp.org/pid/m/RonMeir",
+    "basis": "school_affiliation",
+    "url": "https://dblp.org/pid/m/RonMeir",
+    "dump": "dblp-2026-09-01.xml.gz",
+    "sha256": "5dab11213bc756fda14dfbe97e3b88e8fb7c8ad19f9c1d0235975d19482dddfd",
+    "quote": "Technion - Israel Institute of Technology, Haifa, Israel",
+    "orcid": [
+      "0000-0001-6990-7274"
+    ],
+    "names": [
+      "Ron Meir",
+      "Ronny Meir",
+      "R. S. Meir"
+    ],
+    "candidates": 2,
+    "n_window": 55
+  },
+  "derived_after": {
+    "pid": null,
+    "basis": "held_source_coreference",
+    "proposal": {
+      "pid": "https://dblp.org/pid/m/RonMeir",
+      "basis": "school_affiliation",
+      "url": "https://dblp.org/pid/m/RonMeir",
+      "dump": "dblp-2026-09-01.xml.gz",
+      "sha256": "5dab11213bc756fda14dfbe97e3b88e8fb7c8ad19f9c1d0235975d19482dddfd",
+      "quote": "Technion - Israel Institute of Technology, Haifa, Israel",
+      "orcid": [
+        "0000-0001-6990-7274"
+      ],
+      "names": [
+        "Ron Meir",
+        "Ronny Meir",
+        "R. S. Meir"
+      ],
+      "candidates": 2,
+      "n_window": 55
+    },
+    "why": "The new initial-compatible school-affiliation assignment binds Reshef Meir to Ron/Ronny Meir and collapses separate source faculty records. Defer this binding pending direct identity evidence; not a no-identity or no-paper decision."
+  },
+  "override_before": {},
+  "override_after": {
+    "dblp_drop": [
+      "https://dblp.org/pid/m/RonMeir"
+    ],
+    "bibliography_source_identity_deferral": "Private trial: prevent automatic rebound to the unproven Ron Meir person; keep independent Reshef Meir source record and all future research open."
+  },
+  "native_preflight": {
+    "status": "pass",
+    "effective_rows": 281,
+    "labs": 159,
+    "separate_ron_and_reshef_records_retained": true
+  },
+  "distinct_exact_name_reference_candidate": {
+    "pid": "https://dblp.org/pid/24/5865",
+    "names": [
+      "Reshef Meir"
+    ],
+    "publication_records": 129,
+    "window_records_with_school_colleagues": 8,
+    "interpretation": "Candidate for the standard exact-name plus school-coauthor rule, not automatically declared school papers."
+  }
+}
