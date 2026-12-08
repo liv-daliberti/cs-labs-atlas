@@ -1,5 +1,6 @@
 """Refresh NTU's paper measurements only; retain every other observation."""
 import copy
+import csv
 import datetime as dt
 import gzip
 import json
@@ -55,4 +56,26 @@ note = (f'NTU paper-only refresh {stamp}: research coverage is 401/440 (39 empty
         'Other NTU measurements and all other schools retain their recorded snapshots.\n\n')
 text = text.replace('# All-school progress refresh\n\n', '# All-school progress refresh\n\n' + note, 1)
 table.write_text(text)
+plain = FOLDER / 'table.txt'
+lines = [item for item in plain.read_text().splitlines() if '| NTU |' in item]
+assert len(lines) == 1
+plain.write_text(plain.read_text().replace(lines[0], '|'.join(fields)))
+csv_path = FOLDER / 'table.csv'
+with csv_path.open(newline='') as handle:
+    reader = csv.DictReader(handle)
+    columns, records = reader.fieldnames, list(reader)
+others = copy.deepcopy([record for record in records if record['School'] != 'NTU'])
+record = next(record for record in records if record['School'] == 'NTU')
+record['Score'] = fields[3].strip()
+record['PIs w/ papers'] = f'{percent:.1f}%'
+assert others == [record for record in records if record['School'] != 'NTU']
+with csv_path.open('w', newline='') as handle:
+    writer = csv.DictWriter(handle, fieldnames=columns, lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(records)
+validation_path = FOLDER / 'validation.json'
+validation = json.loads(validation_path.read_text())
+validation['ntu_paper_only_refresh'] = dict(research_covered=401, public_covered=400, paper_measurement_at_utc=stamp,
+                                          other_metrics_retained=True, other_school_rows_preserved=True)
+validation_path.write_text(json.dumps(validation, ensure_ascii=False, indent=2) + '\n')
 print('NTU paper-only progress updated; all other school observations preserved.', flush=True)
