@@ -7,7 +7,7 @@ import hashlib
 import re
 import unicodedata
 
-RECIPE = 'article-main-prose-token-weighted-cls-and-fixed4-v1'
+RECIPE = 'article-main-body-native-prose-cls-and-fixed4-v2'
 ADMISSION_VERSION = 'article-scope-v1'
 WINDOW_TOKENS = 510
 FIXED_WINDOWS = 4
@@ -96,8 +96,8 @@ def article_scope(raw, title, doi=''):
 def eligible_prose(main, passages, quality, normalize, operating_point):
     """Exactly the non-abstained v3 passages, used by BOTH score and vector.
 
-    Preserve per-passage normalization for detector compatibility. The embedding
-    text is their normalized concatenation; the source main-body hash is separate.
+    Pass normalize=None to retain native scientific text for SPECTER2. Detector
+    normalization is model specific and must not be imposed on its encoder.
     """
     selected = []
     abstained = 0
@@ -107,9 +107,35 @@ def eligible_prose(main, passages, quality, normalize, operating_point):
                 quality(passage)['midcap'] > operating_point['midcap_cut']):
             abstained += 1
         else:
-            selected.append(normalize(passage))
+            selected.append(normalize(passage) if normalize is not None else passage)
     return selected, dict(candidate_passages=len(candidates), abstained=abstained,
                            scored_passages=len(selected), passage_cap=100)
+
+
+def abstract_end_offset(layout, abstract):
+    """Locate a unique supplied abstract ending without assuming a header.
+
+    A normalized suffix tolerates PDF line breaks, ligatures and hyphenation.
+    The returned offset addresses the original layout, not normalized text.
+    Ambiguous matches stay unresolved rather than slicing arbitrary prose.
+    """
+    fingerprint = normal(abstract)
+    if len(fingerprint) < 100:
+        return None
+    prefix = layout[:60000]
+    suffix = fingerprint[-120:]
+    compact = normal(prefix)
+    if compact.count(suffix) != 1:
+        return None
+    target = compact.index(suffix)+len(suffix)
+    low, high = 0, len(prefix)
+    while low < high:
+        middle = (low+high)//2
+        if len(normal(prefix[:middle])) < target:
+            low = middle+1
+        else:
+            high = middle
+    return low
 
 
 def windows(token_ids, size=WINDOW_TOKENS):
@@ -165,8 +191,12 @@ def pairwise_metrics(means, second_moments, unit_means):
         raise ValueError('Invalid document second moments')
     z = x/np.linalg.norm(x, axis=1)[:, None]
     centroid_cosine = float(n/(n-1)*(1-np.sum(z.mean(0)**2)))
+    squared = np.sum(x*x, axis=1)
+    distance_sq = squared[:, None]+squared[None, :]-2*x@x.T
+    raw_pair_euclidean = float(np.sqrt(np.maximum(0., distance_sq[np.triu_indices(n, 1)])).mean())
     cross_unit_dot = (np.sum(u.sum(0)**2)-np.sum(u*u))/(n*(n-1))
     return dict(centroid_pair_half_squared=half,
+                centroid_pair_euclidean=raw_pair_euclidean,
                 centroid_pair_cosine=centroid_cosine,
                 cross_window_pair_half_squared=half+float(within.mean()),
                 cross_window_pair_cosine=float(1-cross_unit_dot),

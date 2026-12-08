@@ -86,3 +86,30 @@ def test_monograph_without_article_abstract_is_held_separately():
     title='The Principles of Computing and Learning'
     raw='\f'.join([title+'\nISBN 123456']+['Textbook prose']*80)
     assert not M.article_scope(raw,title)[1]['admitted']
+
+
+def test_native_prose_retains_scientific_citations_for_encoder_preprocessing():
+    p='The result [14] follows from equation $x=2$ in this study.'
+    selected,_=M.eligible_prose(p,lambda _:[p],lambda _:{'midcap':0},None,
+                              {'abstain_words':1,'midcap_cut':.3})
+    assert selected==[p]
+
+
+def test_abstract_end_mapping_skips_front_matter_and_preserves_original_offsets():
+    abstract='We study '+('reliable scientific measurement '*6)+'with reproducible methods and careful validation.'
+    layout='Article title\nMany Authors and Affiliations\n'+abstract.replace('scientific','scien-\ntific')+'\nDOI: 10.1/test\nMain research begins.'
+    offset=M.abstract_end_offset(layout,abstract)
+    assert layout[offset:].lstrip().startswith('.\nDOI:')
+    assert M.abstract_end_offset(layout+'\n'+abstract,abstract) is None
+
+
+def test_cosine_matches_squared_euclidean_on_unit_vectors_and_ignores_paper_scale():
+    x=np.array([[1.,2.,3.],[3.,2.,1.],[1.,3.,2.]])
+    z=x/np.linalg.norm(x,axis=1)[:,None]
+    r=M.pairwise_metrics(z,np.ones(3),z)
+    np.testing.assert_allclose(r['centroid_pair_half_squared'],r['centroid_pair_cosine'])
+    scaled=x*np.array([.1,10.,100.])[:,None]
+    a=M.pairwise_metrics(x,np.sum(x*x,axis=1),z)
+    b=M.pairwise_metrics(scaled,np.sum(scaled*scaled,axis=1),z)
+    np.testing.assert_allclose(a['centroid_pair_cosine'],b['centroid_pair_cosine'])
+    assert not np.isclose(a['centroid_pair_euclidean'],b['centroid_pair_euclidean'])
