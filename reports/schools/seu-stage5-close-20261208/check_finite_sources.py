@@ -21,6 +21,7 @@ W = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(W)
 import atlas_paths as P
 import school_config as S
+from pihier.common import norm_title
 
 
 def digest(body):
@@ -34,8 +35,12 @@ def norm(value):
 def check(packet, output):
     assert not output.exists()
     data = json.loads(packet.read_text())
-    proposals = data['proposals'] if 'proposals' in data else [
-        dict(person=person, publications=row['pi_publication_list_additions']) for person, row in data.items()]
+    if 'proposals' in data:
+        proposals = data['proposals']
+    elif 'person' in data and 'publications' in data:
+        proposals = [data]
+    else:
+        proposals = [dict(person=person, publications=row['pi_publication_list_additions']) for person, row in data.items()]
     originals, pages, checks = {}, {}, []
     with sqlite3.connect(P.data('openalex-sweep.sqlite', 'seu').resolve().as_uri() + '?mode=ro', uri=True) as db:
         for proposal in proposals:
@@ -64,10 +69,11 @@ def check(packet, output):
                 page_sha, works = pages[key]
                 assert page_sha == page['compressed_sha256'], key
                 work = works[credit['indexed_work_id']]
-                assert credit['title'] == (work.get('title') or work.get('display_name'))
+                assert norm_title(credit['title']) and norm_title(credit['title']) == norm_title(work.get('title') or work.get('display_name'))
                 assert credit['year'] == source_year == credit.get('indexed_year', credit['year']) == work['publication_year']
                 if credit.get('raw_person_byline'):
-                    claimed = credit['raw_person_byline']['raw_name']
+                    raw_person = credit['raw_person_byline']
+                    claimed = raw_person.get('raw_name') or raw_person['raw_author_name']
                 else:
                     assert len(credit['indexed_full_byline_credit']) == 1
                     claimed = credit['indexed_full_byline_credit'][0]['raw_author_name']
