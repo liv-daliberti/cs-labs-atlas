@@ -18,7 +18,7 @@ import school_closeout as C
 
 KEY = 'ntu'
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-02'
+OUT = ROOT / 'native-03'
 NAMES = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json']
 
 
@@ -75,7 +75,7 @@ def prepare():
     raw = O.out_part(overlay, KEY, 'raw', layout='school')
     store = raw / P.data('pi-works.sqlite', KEY).name
     assert not store.is_symlink()
-    additions, variants, visited = [], [], {}
+    additions, variants, visited, retained_unselected = [], [], {}, []
     with sqlite3.connect(store) as db:
         db.execute('CREATE TABLE IF NOT EXISTS source_variants(store text,id text,compressed_sha256 text,body blob,primary key(store,id))')
         originals = dict(db.execute('SELECT id,body FROM works'))
@@ -106,7 +106,9 @@ def prepare():
                 work = read(source)
                 assert work['id'] == evidence['work']
                 pair = (evidence['author_id'], work['id'])
-                assert pair in expected
+                if pair not in expected:
+                    retained_unselected.append(dict(pi=case['pi'], pair=pair, artifact=evidence['artifact'], sha256=evidence['sha256'], disposition='Retained prior evidence outside the accepted exact scope; not materialized or granted.'))
+                    continue
                 assert any((author.get('author') or {}).get('id') == evidence['author_id'] for author in work['authorships'])
                 observed.add(pair)
                 retain(work, dict(path=str(source), sha256=sha(source), pi=case['pi'], exact_reviewed_pair=pair))
@@ -158,10 +160,27 @@ def prepare():
     assert canonical_state() == before
     seal = dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before, baseline=baseline_refs,
                 overlay=str(overlay), reviewed={p.name:sha(p) for p in reviewed.glob('*.json')}, raw_additions=additions,
-                raw_variants_retained_without_overwrite=variants, canonical_raw_rows_retained=len(originals), bibliography=bibliography,
+                raw_variants_retained_without_overwrite=variants, retained_evidence_outside_accepted_scope=retained_unselected, canonical_raw_rows_retained=len(originals), bibliography=bibliography,
                 scope='Only the29finite original-sourced identity cases plus exactSuhas and threeAlok ownedDOI raw metadata; every prior active raw blob/person/page/edge retained.')
-    (OUT / 'input-seal.json').write_text(json.dumps(seal, ensure_ascii=False, indent=1) + '\n')
+    (OUT / 'preparation.json').write_text(json.dumps(seal, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps(dict(phase='prepared', raw_additions=len(additions), raw_variants=len(variants), approved_dblp_pids=pids, output=str(OUT))), flush=True)
+
+
+def seal():
+    prepared = read(OUT / 'preparation.json')
+    assert canonical_state() == prepared['canonical_inputs']
+    reviewed = O.out_part(Path(prepared['overlay']), KEY, 'reviewed', layout='school')
+    actual = {p.name:sha(p) for p in reviewed.glob('*.json')}
+    assert {k:v for k,v in actual.items() if k != 'audit-identity.json'} == {k:v for k,v in prepared['reviewed'].items() if k != 'audit-identity.json'}
+    audit = ROOT / 'final-identity-frame/audit-identity.json'
+    signed = read(audit)
+    assert signed.get('reviewer') and len(signed.get('verdicts', [])) == 50, 'Independent default identity verdicts required before final native seal.'
+    assert signed['sample_hash'] == 'd4ba66c1f1e772d6' and len(signed['population']) == 59
+    shutil.copy2(audit, reviewed / 'audit-identity.json')
+    actual['audit-identity.json'] = sha(reviewed / 'audit-identity.json')
+    sealed = dict(prepared, raw_preparation_code_commit=prepared['code_commit'], code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], reviewed=actual, preparation_sha256=sha(OUT / 'preparation.json'))
+    (OUT / 'input-seal.json').write_text(json.dumps(sealed, ensure_ascii=False, indent=1) + '\n')
+    print('NTU_FINAL_INPUTS_SEALED', flush=True)
 
 
 def environment(overlay):
@@ -188,6 +207,6 @@ def build():
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['prepare','build'])
+    parser.add_argument('phase', choices=['prepare','seal','build'])
     args = parser.parse_args()
-    {'prepare':prepare, 'build':build}[args.phase]()
+    {'prepare':prepare, 'seal':seal, 'build':build}[args.phase]()
