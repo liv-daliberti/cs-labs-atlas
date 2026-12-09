@@ -105,7 +105,24 @@
     "scope": "Named official card -> actual owned primary homepage -> exact actual DBLP person hyperlink. No guessed bibliography anchor, unowned ORCID/OA, or host-alias inference."
    },
    "why": "Named official card -> actual owned primary homepage -> exact actual DBLP person hyperlink. No guessed bibliography anchor, unowned ORCID/OA, or host-alias inference."
-  }
+  },
+  "home_department": "Electrical and Computer Engineering (Viterbi)",
+  "home_department_evidence": [
+   {
+    "url": "https://keshet.technion.ac.il/",
+    "sha256": "d89a616dd25cc7b4055c4e6fef60de22d037793cac31e2ab2a48b3a8f5135cd0",
+    "quote": "I am an Associate Professor in the Viterbi Faculty of Electrical and Computer Engineering at the Technion"
+   },
+   {
+    "url": "https://keshet.technion.ac.il/",
+    "sha256": "d89a616dd25cc7b4055c4e6fef60de22d037793cac31e2ab2a48b3a8f5135cd0",
+    "quote": "I am also a Courtesy Faculty Member with the Faculty of Data and Decision Sciences"
+   }
+  ],
+  "why_home_department": "Homes audit r1 (failed row): his own Technion page gives his post as Associate Professor in the Viterbi Faculty of Electrical and Computer Engineering and, separately, a courtesy appointment with Data and Decision Sciences, recorded as a secondary unit (not his reporting home). (reviewed by claude-cohort-stage3-1204, 2026-12-08)",
+  "also_home_departments": [
+   "Data and Decision Sciences"
+  ]
  },
  "(Joseph) Keshet Yossi": {
   "is_pi": true,
@@ -207,5 +224,130 @@
    },
    "why": "Named official card -> actual owned primary homepage -> exact actual DBLP person hyperlink. No guessed bibliography anchor, unowned ORCID/OA, or host-alias inference."
   }
+ },
+ "Davide Schaumann": {
+  "home_department": "Architecture and Town Planning",
+  "home_department_evidence": [
+   {
+    "url": "https://architecture.technion.ac.il/members/davide-schaumann/",
+    "sha256": "668aed91ca2c16f2e74087d0bd274ed1893e6d278807ee497122580ba98187ee",
+    "quote": "Dr. Davide Schaumann Assistant Professor Architecture Track"
+   }
+  ],
+  "why_home_department": "The Faculty of Architecture and Town Planning's own faculty page lists him as an assistant professor in its architecture track. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Yoav Sterman": {
+  "home_department": "Architecture and Town Planning",
+  "home_department_evidence": [
+   {
+    "url": "https://t3.technion.ac.il/researcher/yoav-sterman/",
+    "sha256": "cba8a2b29f38ffcc8a0755369526e3f207fb98787fd41df729140cd40eb9bf5d",
+    "quote": "Yoav Sterman is an assistant professor at the Faculty of Architecture and Town Planning at the Technion"
+   }
+  ],
+  "why_home_department": "His Technion research profile names the faculty. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Leonid Mirkin": {
+  "home_department": "Aerospace Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://aerospace.technion.ac.il/person/leonid-mirkin/",
+    "sha256": "6fa468ce96f446bb3f9737a89c96fcfcb8f7fa3fcff30cd268b04c4f9bc17ac1",
+    "quote": "Faculty Members Category > Faculty > Leonid Mirkin"
+   }
+  ],
+  "why_home_department": "The Faculty of Aerospace Engineering's own site lists him among its faculty members. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Moshe Idan": {
+  "home_department": "Aerospace Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://mosheidan.technion.ac.il/",
+    "sha256": "96a53c2ca68753059cab1441aec0726d4ea09934602a5454e0ccc7778d4815c6",
+    "quote": "Professor Department of Aerospace Engineering Technion – Israel Institute of Technology"
+   }
+  ],
+  "why_home_department": "His own Technion homepage gives his post in Aerospace Engineering. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Moti Freiman": {
+  "home_department": "Biomedical Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://bme.technion.ac.il/en/team/dr-freiman-moti/",
+    "sha256": "239ffd0f4cdc52ec517a49570b296c98cfc0bc08cef0a2de9f4cebbac01e4798",
+    "quote": "2025 Associate Professor, Faculty of Biomedical Engineering, Technion, Israel"
+   }
+  ],
+  "why_home_department": "The Faculty of Biomedical Engineering's own page gives his current appointment there. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Sagi Dalyot": {
+  "home_department": "Civil and Environmental Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://ecsl.net.technion.ac.il/members/asst-prof-sagi-dalyot/",
+    "sha256": "af3db1192799ac3e777409bb279c6162f093e93564e072c805449a824e52dc8e",
+    "quote": "I am an Assistant Professor at the Mapping and Geoinformation Engineering Department, Faculty of Civil and Environmental Engineering, Technion"
+   }
+  ],
+  "why_home_department": "His lab page gives his post: Mapping and Geoinformation Engineering is a department within the Faculty of Civil and Environmental Engineering. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Fadi Kizel": {
+  "home_department": "Civil and Environmental Engineering",
+  "home_department_evidence": [
+   {
+    "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+    "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+    "quote": "Associate Professor, Civil and Environmental Engineering"
+   }
+  ],
+  "why_home_department": "The Technion research portal gives his current post in Civil and Environmental Engineering. (reviewed by claude-cohort-stage3-1204, 2026-12-08)",
+  "superseded_also_home_departments": [
+   {
+    "home_department": "University-wide faculty directory; department unresolved",
+    "why": "A label for the source document (the university-wide research portal), not an academic unit.",
+    "evidence": [
+     {
+      "url": "https://cris.technion.ac.il/en/persons/fadi-kizel/",
+      "sha256": "c0c905d69de8fd6ebf5b30e7f85315d22f5539b5021e0bba48d37b44a69951c1",
+      "quote": "Associate Professor, Civil and Environmental Engineering"
+     }
+    ]
+   }
+  ]
+ },
+ "Orit Hazzan": {
+  "home_department": "Education in Science and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://edu.technion.ac.il/en/member/orit-hazzan/",
+    "sha256": "b677a1888eed94a2e53b42551657d0e2439f139c9e19aaa026f8f75aeb1020f2",
+    "quote": "Professor Orit Hazzan is a faculty member at the Technion’s Department of Education in Science and Technology"
+   }
+  ],
+  "why_home_department": "The Department of Education in Science and Technology's own page names it as her department. (reviewed by claude-cohort-stage3-1204, 2026-12-08)"
+ },
+ "Yoram Moses": {
+  "home_department": "Electrical and Computer Engineering (Viterbi)",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20260716105730id_/https://ece.technion.ac.il/people/faculty-members/",
+    "sha256": "146eb2e2739280111c7a7a1746072d2aacf16eec90716dc04c6cc34c2b376dfb",
+    "quote": "Website: Moses Yoram"
+   },
+   {
+    "url": "https://web.archive.org/web/20260716105730id_/https://ece.technion.ac.il/people/faculty-members/",
+    "sha256": "146eb2e2739280111c7a7a1746072d2aacf16eec90716dc04c6cc34c2b376dfb",
+    "quote": "Meyer, 919 Professor Emeritus Research Interests: Distributed and multi-agent systems"
+   },
+   {
+    "url": "https://web.archive.org/web/20261005155448id_/https://www.cs.technion.ac.il/people/faculty/",
+    "sha256": "7fcffb8a8626ab978ddcbb410c2da1946a423ed2102cf92496f0e46f3c45f549",
+    "quote": "Secondary-Appointment Faculty (9) Aran, Dvir Drachsler Cohen, Dana Kishony, Roy Lamm, Ayelet Mandel-Gutfreund, Yael Moran, Shay Moses, Yoram"
+   }
+  ],
+  "why_home_department": "Homes audit r2 (failed row): the ECE faculty listing (July 2026) lists him in its own faculty (Meyer building, Professor Emeritus), while the CS faculty listing (October 2026) puts him under Secondary-Appointment Faculty, so ECE is his home and CS a secondary unit. (reviewed by claude-cohort-stage3-1204, 2026-12-08)",
+  "also_home_departments": [
+   "Computer Science (Taub)"
+  ]
  }
 }

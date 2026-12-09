@@ -1,0 +1,868 @@
+{
+  "school": "snu",
+  "retained_under": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209",
+  "keep_marker": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/KEEP",
+  "sources": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/listings/raw/captures.sqlite",
+      "sha256": "32031c5c306fc393503799b1e9db7b82674ef0a6e69a68a83173de7ea122d1bb",
+      "bytes": 3903488
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/raw/school-captures.sqlite",
+      "sha256": "0bbfc9dab50c0c33e3fd13fcd39ca112a7fb20d588d5811c2d16de83f22b2640",
+      "bytes": 11145216
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/raw/dblp-dump-persons-school.json.gz",
+      "sha256": "695eda00365e4542bd454b7ea7379226c062c520b3e92ad176fddfc225f58e59",
+      "bytes": 2602001
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/raw/dblp-dump-pages-school.json.gz",
+      "sha256": "fa1cad0514d10708e5d1d4fecb3ed26fd9fe9a690fec7a3bafb70eb8987e8d48",
+      "bytes": 272416
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/derived/oa-author-stats.json.gz",
+      "sha256": "54021cf97c5415555fae49c818bfa5cc72ec67e3a3cb205310540abfb832cb1b",
+      "bytes": 6953668
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/private-snu/school-data/snu/raw/openalex-sweep.sqlite",
+      "sha256": "f9dae7daa2019435538114381b8bb633fefe1eda2c4c7bd76416ee9bb60835e6",
+      "bytes": 281079808
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/dblp-snu-homepages.json.gz",
+      "sha256": "eb35b0e43f6b874d2b6875f797ff0d8d7b642f4048287a9aefff901f1e100540",
+      "bytes": 7095
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/original-person-catalog.json.gz",
+      "sha256": "25aee80d4057b3e2f98a3821baefe7206974f3432a5480a40786c7b6d8d2a49c",
+      "bytes": 89544
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/named-roster-homepage-proofs.json",
+      "sha256": "b8675dca6ed41cacdf39ce657b009e0762b067f8699ff84add6317ef3f8e1cab",
+      "bytes": 117404
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/homepage-identifier-proposals.json",
+      "sha256": "c63dabcc1dc83b9121c127320444570ea1e7a73b8d508530de59cc326afbd47a",
+      "bytes": 645970
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-proposals.json",
+      "sha256": "04d70c1d08264e170128acff2927561433135d9a1fccda54a8b6332d5b6c94cd",
+      "bytes": 176815
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/official-email-proposals.json",
+      "sha256": "1ff2101d57a8bfe53a3c358eea130f6a5d59571bcab9074e7d4088618e6454f7",
+      "bytes": 64615
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/self-spellings-review.json",
+      "sha256": "2405b747621f4011f3db58b0263ec0ca762d7680b1db70e9d78a6e117376708e",
+      "bytes": 2884
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/owned-pid-proposals.json",
+      "sha256": "1da051e6b57adf1ff0b4d111bb6f1140bf071bea54873b42f3a0fb4286a3f83d",
+      "bytes": 7957
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/follow-url-approved.json",
+      "sha256": "eaf54d227d51ae0b70162dc8d51ef39c991a47d60e7366f4bd19380c19a7c09c",
+      "bytes": 48433
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/follow-url-held.json",
+      "sha256": "878476c2817f5f27531ed8dbbfbfbbb699de4fb2325286421680bf6d342ade3f",
+      "bytes": 16220
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/mixed-author-source.json",
+      "sha256": "fd7b2465fa0220b449698cbdc4894a7645366232ef56543edd82c95fd42fa8be",
+      "bytes": 31544
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/mixed-author-review.json",
+      "sha256": "c6609218faf5d496cb47f0ffc3ce581dc28ef63cd5908cd9729d647ed0ce9945",
+      "bytes": 1963
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2010.10986v1.page1.txt",
+      "sha256": "c5a83fedd24cf6b3a16d7e75ed015200bdcd67902543b5105bcbbe0784d81844",
+      "bytes": 894
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2010.10986v1.pdf",
+      "sha256": "a4ab0cec34de0827b72e88c46f225eefad7ba744b8609e530226df15b96327cf",
+      "bytes": 1915447
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2011.11851v1.page1.txt",
+      "sha256": "877c1d24e1dd3b81ece1661e06cb805969425d7a47cb61b2904b413a141fb8e7",
+      "bytes": 3912
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2011.11851v1.pdf",
+      "sha256": "59695f65baf69324bf5f332fbed99161894c9ceb43e0a2b92f1b8271d6c45c76",
+      "bytes": 688609
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2108.02584v1.page1.txt",
+      "sha256": "37b98ac3e347dbe2445461da70bf077cc42c6ed1778d53a219e11f62ac98fb0c",
+      "bytes": 6064
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2108.02584v1.pdf",
+      "sha256": "f7556ef0e9bd9a548df40df180d2c674ccdc379a1a8842f11b55968fd93c5a31",
+      "bytes": 2452253
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2201.00138v1.page1.txt",
+      "sha256": "5c1db93597c93688dbc2261c9e5dcdaec5861fc6cc1c483fcdeeaf6903a6a78a",
+      "bytes": 5916
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2201.00138v1.pdf",
+      "sha256": "004cc10babdc39314cba01d5e18410ff27704ccc0a1cb046d96f740255f8394c",
+      "bytes": 2431090
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2203.15899v1.page1.txt",
+      "sha256": "aa60f0b1f1e4712ead61413bc411c1425c53f892ea1ded4b064950978b71071d",
+      "bytes": 5806
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2203.15899v1.pdf",
+      "sha256": "9b36f539d321231c06822f492f2f68fcc66e7bd0b83eb8cf3679eead230f1c14",
+      "bytes": 6332055
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2208.02251v1.page1.txt",
+      "sha256": "c6d360e78a16ac6989a14d25b65d6517d9f087ac4aaa7186168de5941068c3e0",
+      "bytes": 1633
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2208.02251v1.pdf",
+      "sha256": "a2c1a66e8ba4264e7fd3e414ca325eaf1063dd0442454148ed233f6ffdc70af4",
+      "bytes": 2140910
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.01388v1.page1.txt",
+      "sha256": "b1c2cfd28a8cfde5740b04b9280029b230c3f4c6e96e74c6a8b5faa75a3c42c4",
+      "bytes": 6028
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.01388v1.pdf",
+      "sha256": "d7fa98b1981d42d2e93807d07ec8b54fc639e8e97a45dc8249448f9d0115ed5b",
+      "bytes": 1231969
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.05291v1.page1.txt",
+      "sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+      "bytes": 1
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.05291v1.pdf",
+      "sha256": "79809578b4287ad467565b4dc92d0960fdffcf599319612d1305ad62458d2f93",
+      "bytes": 2335814
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.12946v1.page1.txt",
+      "sha256": "184ade52ffc2d7200b16a33929c0f34a24ac81d52d0d71a54cb8c56abf61e2b4",
+      "bytes": 5560
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2306.12946v1.pdf",
+      "sha256": "1b4a2b915da0c02ec36a053cd3fc45da075b5adc869ec0460b2ea4038924bcc7",
+      "bytes": 1584096
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2309.01356v1.page1.txt",
+      "sha256": "127397a063d800a74599a12cff03bd753f1190ebecc7697f8fb1247c477a1a99",
+      "bytes": 5354
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2309.01356v1.pdf",
+      "sha256": "d933a0180cca78ba1a01471b958b92475cd27aac433d6a452e2a711db12a3084",
+      "bytes": 1756413
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2401.08178v1.page1.txt",
+      "sha256": "0b7fd7e975ecbdc3d7a969c62ed1b56f57be360c18ef203508b8c64e9351edaf",
+      "bytes": 4472
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2401.08178v1.pdf",
+      "sha256": "3a155e5e57ae96099be36112fcd7cc6b064590a3f2b12210974306d494624f5b",
+      "bytes": 45780169
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2404.11810v1.page1.txt",
+      "sha256": "8268d9f9e24d17f4b691a0b16b2859a167b9b7e320825c2fd43a28d9bdbf7a77",
+      "bytes": 4768
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2404.11810v1.pdf",
+      "sha256": "f5ab0dd1c708c03947e8276641de23692ffc569b2d244d89cec931fcbea5398c",
+      "bytes": 24451025
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2405.09935v1.page1.txt",
+      "sha256": "100d5e7c75d802d638bf5a6673a8de1ecdb819b3dc3e90da88908ebdd1e64d79",
+      "bytes": 4272
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2405.09935v1.pdf",
+      "sha256": "c66a17d257aab4384a4a07e54258107ea329e704d344ab423c36340daeef350f",
+      "bytes": 2273516
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2503.00447v1.page1.txt",
+      "sha256": "5e6a505429b6ec3f7c319a1a02fd1ac183e276ce66b4ed44865237bcc6cf8aeb",
+      "bytes": 3565
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2503.00447v1.pdf",
+      "sha256": "1bd06f1fb2232488495a51f41b09454d40e2d78d520a89ac24612a1bd8c73c91",
+      "bytes": 1243210
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2505.00333v1.page1.txt",
+      "sha256": "f12aa582c8eff7de39f43203615b975814d78e037298f7549cbe47363b129b55",
+      "bytes": 5163
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2505.00333v1.pdf",
+      "sha256": "578092ffa9efe8c54ccbe4292cc0cb9b0418affa7bc60663510d061de2c85318",
+      "bytes": 695680
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2505.22222v1.page1.txt",
+      "sha256": "e4988bcf43975b28845e2b56e2f2e00a9b02f6bde69f8b528a260d963b5ae5f5",
+      "bytes": 4203
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2505.22222v1.pdf",
+      "sha256": "11f08f98d65a69ea566d59648ad2c898b6f70747a2a5e773d6e176bc61b6da3f",
+      "bytes": 356055
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2507.11038v1.page1.txt",
+      "sha256": "27e9f045956701160b765efd854727a051da06bd56a6dbec4a8c1781a1c9c6b0",
+      "bytes": 4147
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2507.11038v1.pdf",
+      "sha256": "51a1d5f7bb0024fcc99b717465f61ea0d6cf947dee79f5a7109f7f9f9c5a7898",
+      "bytes": 2631907
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2507.18632v1.page1.txt",
+      "sha256": "f12fd605c800b1aa3d6ef67d54b442a0ec9ad0a03aa34c5d131d995ba8dc80d1",
+      "bytes": 4146
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2507.18632v1.pdf",
+      "sha256": "f19f0dddb2a522873fd539d65682d469babae51546e73a02a1175cf0cfb2897c",
+      "bytes": 1573222
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2510.04622v1.page1.txt",
+      "sha256": "38c7dabb841993b885062276f8d42427bc9b51204d568772720ad463a6ac5e12",
+      "bytes": 1815
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2510.04622v1.pdf",
+      "sha256": "0f8f694b791bd0ebb56c70dad2d6787d682c070a7de3de39449f4b904e8b2abb",
+      "bytes": 1534012
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2510.27137v1.page1.txt",
+      "sha256": "3107c6de57a105dccbd354e3b0f7267158648c0a2d28c8d8d3d084f05152999b",
+      "bytes": 5640
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2510.27137v1.pdf",
+      "sha256": "2b33c918c94c0aca3b6334fe2d113b4f34526db53eb44d120a790fd5a8a6157a",
+      "bytes": 2048439
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.00125v1.page1.txt",
+      "sha256": "f04f1a6538cecdfc620acd13f5b52a06cbe142e73971cc6f2ec8bbd9fb96691a",
+      "bytes": 4409
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.00125v1.pdf",
+      "sha256": "dde348faa5096bfd73b56ff9dcb494bbaf3c28d7bf92836a48baa00564726c9c",
+      "bytes": 14184191
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.07371v1.page1.txt",
+      "sha256": "21cf39984578cbdac5956f2995d3b19cc3b8673995bf35373260710ff1b0b40a",
+      "bytes": 4969
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.07371v1.pdf",
+      "sha256": "03dbd28a09b592063081f28bef7c3a0f9415111621e949305c020a2b899f87e6",
+      "bytes": 4695692
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.22633v1.page1.txt",
+      "sha256": "ccbd9343f0c4a02b827717a7b4e2db1f774afa9460c6d0377dc5c4e4054d386f",
+      "bytes": 5220
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.22633v1.pdf",
+      "sha256": "b6271b7d495601069aca8deb5d2366bc590ccbf2334a1c7057c05d331d075240",
+      "bytes": 1085913
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.23736v1.page1.txt",
+      "sha256": "4dd6bc4f1563090b033ea86480b5cea7bf8996fabd13437f8b35a315019db939",
+      "bytes": 2693
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2512.23736v1.pdf",
+      "sha256": "7483face221345a73979e28516014d722fe58a5b8ca48654699d1677b61f3d20",
+      "bytes": 4204231
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.02970v1.page1.txt",
+      "sha256": "e6679c897905f2f25e88debefbcc82262cfc215a1ded45200ca8f2edde4f3c0e",
+      "bytes": 3944
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.02970v1.pdf",
+      "sha256": "404c1076917c7427119a956363998bb420b06409fb48a3e37a4a3e80b92ded90",
+      "bytes": 1476068
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.06211v1.page1.txt",
+      "sha256": "4132a8ab1a35668fc4e2c7dd4ea7fb3a414302abb3508983214b2673cc7c74e6",
+      "bytes": 5270
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.06211v1.pdf",
+      "sha256": "984905f6ee223e8f4abc7a111831efcf7791b33ff35b0d7ec3f33325bd94aa80",
+      "bytes": 2022660
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.06471v1.page1.txt",
+      "sha256": "c95d2577ddac358b15823a621430b38c83e7fbf2eeb518cfe03d73b96fc2f96c",
+      "bytes": 3495
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.06471v1.pdf",
+      "sha256": "5034c03f99230777a605c841e866208c720f700d22244cb18c464be83c53d0d7",
+      "bytes": 1399729
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.13537v1.page1.txt",
+      "sha256": "39b78c35fd0151b385412ef6725a3fca4f812d28488a38d3edd92a28024ad164",
+      "bytes": 4449
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.13537v1.pdf",
+      "sha256": "c5dbbfb22eb25063ae2522da0c1e7760dcd3dc72ad6b92e6b0ede822fd9b47b8",
+      "bytes": 1006502
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.14766v1.page1.txt",
+      "sha256": "e99a6e620d7be9e6f8e84afd172070575a6e090a4922758ca54ca773ab15db3d",
+      "bytes": 5237
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2601.14766v1.pdf",
+      "sha256": "397444f6fc8ef0eb9dc0edfc639a8e3fac676ccb78e2658227f8a52d6c731e82",
+      "bytes": 18450861
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03066v1.page1.txt",
+      "sha256": "da332b9ff6823e0976d8a263aff52365d77c9e0f70dc8c66c9d0f0606aec88ba",
+      "bytes": 3442
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03066v1.pdf",
+      "sha256": "b2a200c1f955378406941aa19df411bf23ece83842e07459b8865b9b8d4cbeb5",
+      "bytes": 17712692
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03076v1.page1.txt",
+      "sha256": "381bb4f73c1da590359f58a963e28261edff1a25ab81a200cdc1e9a32bd68283",
+      "bytes": 1246
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03076v1.pdf",
+      "sha256": "d435f4828528db718829db0d6f5ed2b478c0e71694554d1c65d2325ceab7f3cb",
+      "bytes": 3602844
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03216v1.page1.txt",
+      "sha256": "0b1eaba3567793dacc3d6cb6dd719a33a74473bd77087c6148d0245f4a43974e",
+      "bytes": 3724
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.03216v1.pdf",
+      "sha256": "b6a13af08c9f6a90d04f455184a1530acc81e7fd0d9f57788ca75e9d60bd5d7c",
+      "bytes": 1837067
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.07959v1.page1.txt",
+      "sha256": "5de8453ac7d7cc8eabd99e9eaea9910b95fb9db839a9748bf167b545865964e0",
+      "bytes": 5238
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.07959v1.pdf",
+      "sha256": "d2b6ea8dafbd5b0f804a2be36c10bf1138163596328e0c632113f77d0d0ef0c9",
+      "bytes": 989979
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.15543v1.page1.txt",
+      "sha256": "6e3c8341a88816bdc5f624e686277335dec18498958a2c8521c09653a7a4a661",
+      "bytes": 2585
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.15543v1.pdf",
+      "sha256": "690f263b7b24b4707494dd327ed43a9b5485f5839c7742de3fc5e7895bdfd52b",
+      "bytes": 25277444
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.17055v1.page1.txt",
+      "sha256": "76a7aa45f3a5ea324f0ac977f7e746047839f209ca71de11c6471601f012575f",
+      "bytes": 4047
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.17055v1.pdf",
+      "sha256": "391befae22380f8743b89d30308a178015331662019c0b731cf1117f9f1eece8",
+      "bytes": 21825616
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.17738v1.page1.txt",
+      "sha256": "eec4ceceee2ffc336a73307429b9f2d63155b43a7ee1ae60cf70fc1ea5f7b80f",
+      "bytes": 5440
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.17738v1.pdf",
+      "sha256": "2464ee9c4e109a84fc2c1416e9164f6b2a9e67f39b2dcfcc98de6d0ad32b5940",
+      "bytes": 431378
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.18813v1.page1.txt",
+      "sha256": "aa4a76c54763cf44d5da927bb7f4415d44be4b8984ddc854adfeb631ad937df3",
+      "bytes": 3988
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.18813v1.pdf",
+      "sha256": "6e2f1f2e64bc587eea71631620bdf77617c08ca71ab30b7d4af81fbc14f584c4",
+      "bytes": 20680067
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.21636v1.page1.txt",
+      "sha256": "f16fc7f48915e238cc1ea3c8bf8e454c0c5c51cf276b0233713e01750e536e07",
+      "bytes": 2501
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2602.21636v1.pdf",
+      "sha256": "6e81d61a8fae8f2b028c3f6cd1b90a736bb0b5eedc3558391382ffc44d733aba",
+      "bytes": 333506
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.01761v1.page1.txt",
+      "sha256": "498d691588cfa730fdc7f03016af22ef5e8a3d6f12e3ff3d829acf7f79e50fbb",
+      "bytes": 4719
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.01761v1.pdf",
+      "sha256": "e1073cb9595cc7ade847377b1565c3b37e6e1d0823eadf84ed7d2c57d7e4e35f",
+      "bytes": 522666
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.03045v1.page1.txt",
+      "sha256": "3ec878dc6761a99c97cc09b0ca16950b81789352150233ef7479873cb5e3d2f8",
+      "bytes": 5584
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.03045v1.pdf",
+      "sha256": "d45cacd03bb4b9b62dc05f7d6df7afc7844e9f970b19c6659117475e9a2b1b91",
+      "bytes": 579868
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.12607v1.page1.txt",
+      "sha256": "920ce11eb40ec3b2de1e9063b80aaa84f3502857d7db71f79435697953345474",
+      "bytes": 4792
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.12607v1.pdf",
+      "sha256": "8e2394f3c71db5d4f290f6dad128ef31893119a93e5e64892b2fcab4a2c7bc7b",
+      "bytes": 1969946
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.17979v1.page1.txt",
+      "sha256": "5d04babdfca119606dc10ba7f0dd8c1bfba8ff044fd42ad65577d80836d45223",
+      "bytes": 4282
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.17979v1.pdf",
+      "sha256": "6f46bcb752d80a17d075ceae542d2bc0376ff13963107d069fa91c2007d63a64",
+      "bytes": 2514547
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.18290v1.page1.txt",
+      "sha256": "706fda177ed726f9b639a2aea254ca1964f5e682279810940c2d623fee01f23e",
+      "bytes": 2569
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.18290v1.pdf",
+      "sha256": "735eef452bc6ac2d892d534e613bd1e44c36437cc3f7033c53077c9961069aae",
+      "bytes": 1342590
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.23186v1.page1.txt",
+      "sha256": "bee689ee35f8dce0d79a381c6f91f6cd5cbe2c4dee84e041a3167d04e4d1376e",
+      "bytes": 3912
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.23186v1.pdf",
+      "sha256": "685dc91fadf9cbb3f2729b0ff1bd11f88fde5e953d0abf00973f7f42fa9408ee",
+      "bytes": 3866096
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.29449v1.page1.txt",
+      "sha256": "be57314cc452f3a9ee3c9dcf73a7c743e326e775c03abe6c9ea4ff69e4e4038d",
+      "bytes": 2351
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.29449v1.pdf",
+      "sha256": "216bc58faf22addaff8661742b0130cb125e8515be394b8dcd86be620c397790",
+      "bytes": 1346214
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.29492v1.page1.txt",
+      "sha256": "a08360870c56c56e0bc8ef96d66521022e6bf4cdc52448cc95569099f59fd1b1",
+      "bytes": 2600
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2603.29492v1.pdf",
+      "sha256": "4822f12ae8d005d2cd2e98f9f31b10352e0dd9554a831aae3295fab9222197bd",
+      "bytes": 596348
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.00061v1.page1.txt",
+      "sha256": "a0304b398ff31bb49a2e6a0f6d47d37b3258fd579821d2d23ef992b489b77364",
+      "bytes": 6890
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.00061v1.pdf",
+      "sha256": "59f27e643e775de05d314bc5209315aedca316bde292d5df25e6d4a136c8b310",
+      "bytes": 40882882
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.00381v1.page1.txt",
+      "sha256": "c40bc20446b5a45f6443c332c38dcae992959c030ae84a5fa59f7382fb18c3f6",
+      "bytes": 3746
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.00381v1.pdf",
+      "sha256": "ed7974ff0973f6dc65374927283118b0b933aaf9e99f543fff8ee77efbbb991a",
+      "bytes": 30845836
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.02071v1.page1.txt",
+      "sha256": "162b33f4aab08ea3825c01dbcaf5717c3f49ac22fc24e9d2fac81fe99da4e5b7",
+      "bytes": 4201
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.02071v1.pdf",
+      "sha256": "91b3e9c8386b9490373f28de644bee3ccf9612c8c0a7c80e7191864214424803",
+      "bytes": 9656067
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.04484v1.page1.txt",
+      "sha256": "2fa34e726e12985497f758945e019688708af52b7335e91ef7e4bd7f8d0d9f70",
+      "bytes": 3143
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.04484v1.pdf",
+      "sha256": "bedab9103e1ddfdb2bbf3f2cf15e6ada67765ccc2160d086eba8349968757e7d",
+      "bytes": 4916433
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.10084v1.page1.txt",
+      "sha256": "f78e8075c71daec0e314f6ada9188f5582cbdebba4968bd7a31917b70b72d817",
+      "bytes": 4546
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.10084v1.pdf",
+      "sha256": "4d453a1752151ed3f6d28db6b9217af7ffd40df8a48f3ca4a597c525f2698afa",
+      "bytes": 15914157
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.12420v1.page1.txt",
+      "sha256": "7deb8b254ab84c9c888e9265bbd1202c2ff5abe608ca67a32ad815a6fe468f55",
+      "bytes": 6144
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.12420v1.pdf",
+      "sha256": "8f0a5dc0afad690db875f9b81679364b3487f8503dc56b3fd6f6c9b6db07953f",
+      "bytes": 3487570
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.15128v1.page1.txt",
+      "sha256": "4de86056d068f0f78759b4f8120b06609bd63d9b97b632e5bbad9b7514c84e73",
+      "bytes": 5080
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.15128v1.pdf",
+      "sha256": "ebd58ada234d4ecdcacd59111b10cc64df8ff6a260b2e7d9553f013da18c7c09",
+      "bytes": 871610
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.16503v1.page1.txt",
+      "sha256": "bc3521346d239543bfa85ac35d4eceaba11b98ac9866036056f2110c2ab7e15c",
+      "bytes": 4658
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.16503v1.pdf",
+      "sha256": "a8e769efbfe40816e8dd6834bfe986c65df6344bac09e63e96796e9eda24fdd3",
+      "bytes": 16853106
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.22235v1.page1.txt",
+      "sha256": "8e9b07d9d9357533555bd311515dd9c52b014bcb7e10b6e3eaddc5b2ce125e2b",
+      "bytes": 1523
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2604.22235v1.pdf",
+      "sha256": "24e0b43fa235e43ffc27d28a7d588cfcbba6a26e151db62339f9b95d9e0573f1",
+      "bytes": 12689235
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.01399v1.page1.txt",
+      "sha256": "bafa612f7cb335617e9f06dfccc4b88d8ddafa13caa20fcc9c0ffd3789430954",
+      "bytes": 4293
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.01399v1.pdf",
+      "sha256": "a990116d39d0afc8f2ad473f69c51a4d53d99b69e78ae456454ea04b96745517",
+      "bytes": 1508144
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.07211v1.page1.txt",
+      "sha256": "a52d79ef45d80afe95d45ae7d6fed6ea951d5e204220091336831809036e22b9",
+      "bytes": 4427
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.07211v1.pdf",
+      "sha256": "026ffadb3cd652011ae20cf7eab33cec8d30eef0d92f0a34944724dd59f72b05",
+      "bytes": 2292898
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.08975v1.page1.txt",
+      "sha256": "a2a003d303267f3b3d513d704cfc58d4a9145ae299a688b86dd5e6453817f0a6",
+      "bytes": 6057
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.08975v1.pdf",
+      "sha256": "6df57cfd6a0e518d02ac38e5588e7a1a1444aebaff3f567193f54dad1b4be8c8",
+      "bytes": 2601260
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.11704v1.page1.txt",
+      "sha256": "70da628be6d9b3c6907b666d919edcc12f44d5814f7acfb0adb1277c428aa84f",
+      "bytes": 2333
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.11704v1.pdf",
+      "sha256": "184f13467347f3b60bb0a71040b53c257079e7baf0ca6781cd31fb4c544246e6",
+      "bytes": 3775107
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.13041v1.page1.txt",
+      "sha256": "8aee86c58e45f9ecec9dd09f7826bd5fadd0b114e8d8a408dafff81d85a6dc84",
+      "bytes": 3281
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.13041v1.pdf",
+      "sha256": "21636f98252e938e0d2915999423e43a8e16face15c7e66851eb4b1e3cffc730",
+      "bytes": 2929561
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.15574v1.page1.txt",
+      "sha256": "bf9b7d2e47d78a76e7f55c9f49d46f38eb50ec896162aa47097b2db3e142a0af",
+      "bytes": 4142
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.15574v1.pdf",
+      "sha256": "a5a55ec94e02be0afa3afb5afa6074d9adce157b85227e433cb58186b47619d2",
+      "bytes": 8976159
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.20609v1.page1.txt",
+      "sha256": "3a60e2762fed72dd1da07116195e7db57562572832a1c0470634f2f3d75529b4",
+      "bytes": 4086
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.20609v1.pdf",
+      "sha256": "a25092b1877fa3cecebc4652413dff008ed2947d4646e77d6efb5252d24b6441",
+      "bytes": 6627706
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.20668v1.page1.txt",
+      "sha256": "1180fb01ef9e499261b3ec41f26a6e74145c79a59ab44092d45ad3f1fae55bb3",
+      "bytes": 4357
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.20668v1.pdf",
+      "sha256": "18ffa7bd771b31e7c47f1e153348ebe9ea5970332fb442f2dfe0bdafe9405126",
+      "bytes": 3534032
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.29565v1.page1.txt",
+      "sha256": "a32b7b31e7a3364f71367d69807d481bfad4808893d402cf6058254c904399d0",
+      "bytes": 5249
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2605.29565v1.pdf",
+      "sha256": "4e41819afb83f3f27e32ce8e26b971316641246bec91ef87404944d8c5c20ce7",
+      "bytes": 2089823
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.05660v1.page1.txt",
+      "sha256": "eeb600862d2480ff9102f5609703e76c0f3aa8aff1659900a842dc06e5aa6573",
+      "bytes": 2914
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.05660v1.pdf",
+      "sha256": "520d7db2bb02daf3a0878adc0b28d5f5bfebd90405cb456aed956211ae5b8d5e",
+      "bytes": 4912863
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.06907v1.page1.txt",
+      "sha256": "cc6d6895427e75dbcd1fc942ae57ab02e9c8d89331312ac07f84f24e8bb4daa2",
+      "bytes": 5562
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.06907v1.pdf",
+      "sha256": "a4e6a35894025495a42f85a0a763541c29b1d43747122998ca1c5c39709f89be",
+      "bytes": 1164235
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.08538v1.page1.txt",
+      "sha256": "437f474c70e69f60b378ee1af6a2375ebc887e84f1d08598fd31b317b576255f",
+      "bytes": 7432
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.08538v1.pdf",
+      "sha256": "2b70f04553d2474bb9a1aa3056f78431e6e4d6a07bbd7377333b6b1601dda511",
+      "bytes": 5644904
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.09124v1.page1.txt",
+      "sha256": "b1f1c90523e2762af15c2ce7339a03a126fe7e9492770feee18289b9fec37242",
+      "bytes": 4473
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.09124v1.pdf",
+      "sha256": "a30f8cf51d44d5ae8c2b4fb370eefb4fd8a38a5ed4ed63a96b4117b27e52aedf",
+      "bytes": 4805395
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.11827v1.page1.txt",
+      "sha256": "f0bfe81507ce9474bd653b9e4bd7fd388fd39d337c078d1c22240d69d8fdf428",
+      "bytes": 3159
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.11827v1.pdf",
+      "sha256": "731cb9739e13ecf5456c68125effed5aea0b7727b8160fbcf3a54533d08bd961",
+      "bytes": 3150633
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.15332v1.page1.txt",
+      "sha256": "7b800b8cda8ad2435175f53dcac9b0260ec7b73ad705dc46f74a56d25c6fb9d0",
+      "bytes": 3612
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.15332v1.pdf",
+      "sha256": "c0141cc3d6c4fc07a3a6561f2c4321574a99facba55072c5555efbb570ac708a",
+      "bytes": 5452130
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.22838v1.page1.txt",
+      "sha256": "fbef1da03ba911412c21718afa4f331644b76a210968eb5ccf20f04c3d87564a",
+      "bytes": 5134
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2606.22838v1.pdf",
+      "sha256": "5452c0ef920d65f62a177d9b113d3708b9fdb17202fdfe9dff65d6d74e9a3d96",
+      "bytes": 4298028
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.00666v1.page1.txt",
+      "sha256": "eee97fed2ecba057cf015d9042ff1b823339465bceb65ca71486fd7c5a1d4801",
+      "bytes": 2579
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.00666v1.pdf",
+      "sha256": "db5249e8253fdf739c5cd1702ffd9de5447b9cc9eda30948ee1f3ca7d040fa98",
+      "bytes": 5262939
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.11986v1.page1.txt",
+      "sha256": "490e50a7a530a4d77eec98f6c7d920ba0d483898f68ad3cffd39a2424b7dc9f5",
+      "bytes": 5513
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.11986v1.pdf",
+      "sha256": "90d59231fa1742be58f2a127e56377a3fc6ccc6c6619c2e7ba33d3af7090d7c1",
+      "bytes": 587405
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.16388v1.page1.txt",
+      "sha256": "bd8f0ef647d7ee2d7458a7217615c96e2f386127e6e6b0a497fa4f61d6da7722",
+      "bytes": 6136
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.16388v1.pdf",
+      "sha256": "3ecc3aa5354ca0c8bdf170a71f3428dbd0076577701305a51cde1a55497edb1b",
+      "bytes": 2296452
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.17067v1.page1.txt",
+      "sha256": "13ae6fb58864975e472a0db8ddd79eb4b6108704608c28165e8951e574888eff",
+      "bytes": 5154
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.17067v1.pdf",
+      "sha256": "99eb60c66929bfc91246aabb895d4be1e082cfc86ae527b5618feff13710a27c",
+      "bytes": 170539
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.17561v1.page1.txt",
+      "sha256": "e3f4ec951dfb804a5b4dcd732e570ebf3d7172a1a3077bf2e07de12e62b2c1d4",
+      "bytes": 4487
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.17561v1.pdf",
+      "sha256": "736e2f6bc843b68e87fe791f62b1690a13dc7a3227098bb613e8a0cae59d88e0",
+      "bytes": 8389437
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.19384v1.page1.txt",
+      "sha256": "e97889480c7774647459e450b049bae65a3db77fc2a3d6fcf46b31b5567f6839",
+      "bytes": 2494
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/snu-papers-20261209/primary-email-papers/2607.19384v1.pdf",
+      "sha256": "70bb6a12a0256c1bdea004ba7ecb049a73060d4f0cba56ebe1c3560442295766",
+      "bytes": 1768604
+    }
+  ],
+  "source_writers_stopped": true
+}

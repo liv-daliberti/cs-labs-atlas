@@ -28,7 +28,7 @@ import collector_quality as Q
 import robots_papers as RP
 from publisher_licence import licensed_copy_risk
 
-SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit northwestern tau edinburgh mpg rutgers stonybrook usc ucr tum uwmadison columbia".split()
+SCHOOLS = "epfl mit cmu jhu princeton stanford berkeley oxford uwashington toronto cambridge uchicago harvard tsinghua gatech purdue utaustin uiuc hkust vt michigan ethz cornell umd washu sjtu nus nyu cuhk zju ntu northeastern ustc ucsd pku whu uestc seu kaist hit northwestern tau edinburgh mpg rutgers stonybrook usc ucr tum uwmadison columbia nju uwaterloo upenn uva uci technion ucla umass cas".split()
 LOCAL = ("downloaded", "fulltext_xml")
 # Owner decision D-0110: this recovery campaign may use primary storage down to 100 GiB free.
 MIN_FREE_GIB = 100

@@ -1,0 +1,17 @@
+# UMass Amherst lab bibliographies
+
+The owner requested this recovery after Penn, Irvine, UCLA and Technion were reviewed, integrated and pushed to `dev` at `f94da0a1c649f2fec38ee89236528ce397484e5f`.
+
+Baseline: 122 admitted labs; one has papers, with four lab–paper links. Most faculty observations establish 2026 only. The target is the supported 2016–2026 bibliography of each admitted lab, preserving the Amherst-only charter and all existing census, home, website, identity and appointment decisions.
+
+The isolated run is `scratch/umass-papers-20261209`. It freezes original canonical packages and reviewed source bytes before collecting complete DBLP person/page metadata and reviewing stock author proposals. Medium-evidence DBLP proposals and unresolved homepage ORCIDs remain held. Appointment statements are captured separately; no period is accepted merely because an extractor suggests it. A paper outside a supported appointment year remains held. Captures, failures and code/source hashes are retained.
+
+Collection and source checks do not certify complete bibliographies, paper accuracy, full-text acquisition or school release readiness. Canonical integration follows successful native schema and baseline-preservation checks.
+
+The reviewed native build (`32791393`, source commit `7f9067bbeb2bc71115b2d7d9d204adcc5dcb9906`) has **122 labs, 100 with papers, and 1,753 lab–paper links**. It preserves all 122 prior PI role records, 138 dated listings, 167 name observations, 27 existing identity anchors, and all four prior paper claims and their eight edition identifiers. It adds 20 explicit appointment periods; no publication re-dating was needed. Native validation reports zero violations.
+
+Identity inputs comprise 63 preserved/stock strong DBLP bindings, one additional literal Katrin Erk profile-to-personal-homepage ownership chain, and 91 stock automatic OpenAlex decisions. All 91 OpenAlex witnesses were replayed against their stored work hashes and literal authorships. Complete affiliation strings were also read for mixed-institution witnesses (Anna Green, Chuang Gan, Hong Yu, Jie Xiong, Lee Spector, Luc Rey-Bellet and Paul Siqueira); each explicitly names Amherst. Ina Fiterau Brostean's low-volume witness was checked against the original machine-learning paper and its named CICS affiliation. The source worker's checks are labelled as such and do not claim independent accuracy signoff.
+
+`lab-paper-coverage.csv` covers all five requested schools; `remaining-paper-gaps.csv` names the 76 labs still without admitted papers: Penn 11, Irvine 21, UCLA 14, Technion 8, UMass 22. For UMass, eleven gaps have unresolved identity evidence and eleven have an identity but no paper passing all current rules. These are open cases, not judgments that the labs publish nothing. Dated appointment and source coverage remain incomplete.
+
+Sources were collected by jobs `32791145` and `32791147`; original bodies, proposals, baseline snapshots and delivery backups remain under the retained scratch bundle. `native-verification.json`, `native-validation.json` and `native-delivery-plan.json` bind the candidate and its guards. `promote.py` rechecks exact canonical preimages, unchanged upstream UMass reviews, landed source controls and successful Slurm completion before installing. Concurrent unrelated shared home-department edits are preserved; the UMass section must remain identical. The actual canonical installation receipt is retained in scratch after application.
