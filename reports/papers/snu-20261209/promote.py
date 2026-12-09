@@ -33,7 +33,7 @@ def job_passed(job):
 
 def runtime_check(commit, repo):
     subprocess.run(['git', '-C', str(repo), 'diff', '--exit-code', commit, 'HEAD', '--',
-                    'tools', 'schemas', 'docs/RULES.md', 'schools', 'hierarchy/snu/reviewed',
+                    'tools', 'schemas', 'docs/RULES.md', 'schools/snu.toml', 'hierarchy/snu/reviewed',
                     'reports/papers/snu-20261209/promote.py', 'reports/papers/snu-20261209/preservation.py',
                     'reports/papers/snu-20261209/source-corrections.json', 'reports/papers/snu-20261209/verify_native.py'], check=True)
 
