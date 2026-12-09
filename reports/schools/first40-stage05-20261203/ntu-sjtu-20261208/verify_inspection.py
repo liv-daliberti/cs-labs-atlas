@@ -45,7 +45,9 @@ def verify(source, candidate, applied, producer, producer_job):
     assert snapshot == validation['inspection_snapshot_commit']
     subprocess.run(['git', '-C', str(source), 'merge-base', '--is-ancestor', snapshot, 'HEAD'], check=True)
     assert not subprocess.check_output(['git', '-C', str(source), 'diff', '--name-only', producer, snapshot,
-        '--', 'tools', 'atlas_cli', 'vendor', 'schools/ntu.toml'], text=True).strip()
+        '--', 'tools', 'atlas_cli', 'vendor', 'schools/ntu.toml',
+        'reports/schools/seu-stage5-close-20261208/positive_facts.py',
+        'reports/schools/ntu-stage5-finish-20261208/check_new_claims.py'], text=True).strip()
     helper = 'reports/schools/ntu-stage5-finish-20261208/inspect_native.py'
     original = subprocess.check_output(['git', '-C', str(source), 'show', snapshot + ':' + helper])
     assert hashlib.sha256(original).hexdigest() == digest(source / helper) == validation['inspection_helper_sha256']
