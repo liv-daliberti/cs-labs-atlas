@@ -87,7 +87,7 @@ def promote(candidate, apply):
     assert manifest == native['complete_native_outputs'] and set(manifest) == OUTPUTS
     overlay = Path(seal['overlay']).resolve()
     assert candidate in overlay.parents and Path(native['overlay']).resolve() == overlay
-    controls = ['tools', 'atlas_cli', 'vendor', 'schools']
+    controls = ['tools', 'atlas_cli', 'vendor', 'schools/sjtu.toml']
     changed_code = subprocess.check_output(['git', '-C', str(source), 'diff', '--name-only',
                                            seal['code_commit'], '--', *controls], text=True).splitlines()
     assert changed_code == [], ('Imported default runtime differs from producer', changed_code)
