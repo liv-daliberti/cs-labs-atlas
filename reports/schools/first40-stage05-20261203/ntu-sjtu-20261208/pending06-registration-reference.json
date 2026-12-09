@@ -1,0 +1,78 @@
+{
+  "schema": "pending_ntu06_actual_producer_registration_reference_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent": "/root/final_review",
+  "snapshot_kind": "CURRENT_CANONICAL_REGISTRATION_PREIMAGE_NOT_A_NATIVE_INPUT_SEAL",
+  "native_job": "32792573",
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "actual_native_input_seal_observed": false,
+  "native_completion_asserted": false,
+  "canonical_delivery_asserted": false,
+  "registration_snapshot": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/pending06-canonical-registration.json",
+    "sha256": "0d1443c8885b078abbabc02750956a8c268511d5951f757a84ad372c2c878421",
+    "recorded_at_utc": "2026-12-09T08:43:30.126688+00:00",
+    "canonical_input_records": 146,
+    "baseline_output_preimages": 5,
+    "canonical_state_double_observation_equal": true,
+    "native_prepare_or_build_called": false
+  },
+  "actual_producer_registration_source": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/d1fd-native_run.py.source",
+    "tracked_path": "reports/schools/ntu-stage5-finish-20261208/native_run.py",
+    "sha256": "2d6df11064d0ced5b57523bcf94b1de3f1cec186088a276facc083b2c3d61e01"
+  },
+  "exact_imported_registration_dependencies": {
+    "school_closeout": "ffc2adf0b76cc06f174989b92de28b4345c86ed73eb922b61b39047045df6f35",
+    "overlay_root": "5f6c2591c49579dd80616b929f7300974244e0a247392d1a622d6eb3a8f22ff3",
+    "atlas_paths": "68596b099e9cd677fbb78ede67b042fd20724f74405d99c21805a30edc43872b"
+  },
+  "baseline_hashes": {
+    "pis.json": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+    "students.json": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19",
+    "lab_papers.jsonl.gz": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6",
+    "student_papers.jsonl.gz": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+    "report.json": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab"
+  },
+  "proposed_reviewed_source_hashes": {
+    "census-overrides-school.json": "df6109d8512d3f2886fe8e2b0d502af1696273f989458afcf18deed3c2175062",
+    "pi-publication-lists.json": "44cf42cce7ce7aa349362d7eff0f178dd97efff8f8cc4b7c1710a78c32fe4d42",
+    "identity-bindings-school.json": "b817e049597d0c94a4d0471353d9970d99c2afe95b7da043721da16aa0b12c3a",
+    "audit-identity.json": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5"
+  },
+  "proof": {
+    "path": "pending06-bidirectional-proof.json",
+    "sha256": "e256614009d1fb6b24fd33665e6ab86d08af3269962707e40005bafdb2e45b45"
+  },
+  "private_review_utilities": {
+    "capture_pending_registration.py": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/capture_pending_registration.py",
+      "sha256": "232cdeec6b7d7491f3b4ee0543cb3e953b17386e3b00e71ba1fe1bb342257a8f"
+    },
+    "prove_stagger.py": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/prove_stagger.py",
+      "sha256": "92ac4636edee443c1a5efda103a82b662623909d6c78ce50186f9e6fd61a8329"
+    },
+    "recheck_preimages.py": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/recheck_preimages.py",
+      "sha256": "ad92136dd6dd7e23e847fd776e02a85806fdbb0eb272438c17b8da124c0b0615"
+    }
+  },
+  "actual_read_only_rechecks": {
+    "ntu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/pending06-current-ntu-recheck.json",
+      "sha256": "c5970a3251e237a965a40818509b440563f25e14174afa9d0b4fb84e8158f4ac"
+    },
+    "sjtu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/pending06-current-sjtu-recheck.json",
+      "sha256": "6d7fca2f8730c2712619009c44f03c06f9dab7c38975aab8db1866b109f6cdb2"
+    }
+  },
+  "limits": [
+    "This is actual current canonical_state() registration evidence from exact producer d1fd. No NTU06 directory or input-seal was observed.",
+    "Rebind immediately to actual fresh06 input seal; require normalized registered map andbaselinepreimages agree or stopandre-review.",
+    "Afterlatest-mainrebase/rootnormalfullsuite landing, recompute exactfinalHEADfootprint/preimages beforeanyoppositeschoolpromotion.",
+    "Strictnative terminal/privateidentity/gates/conservation andactualproducer/imported-runtime parity remain mandatory; this report grants no waiver."
+  ],
+  "canonical_or_scientific_writes": false
+}
