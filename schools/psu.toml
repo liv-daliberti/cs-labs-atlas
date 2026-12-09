@@ -1,0 +1,241 @@
+# Penn State (University Park) charter. Owner scope D-0135 (2026-12-09), refining D-0099/D-0103: the legal university's domestic campuses count unless GRAS ranks them
+# separately; Penn State Erie, The Behrend College is ranked separately and stays OUT (OpenAlex holds no institution of its own for it, so it is kept out by the regex's
+# negative lookahead, excluded_regex and excluded_hosts). Computing: School of Electrical Engineering and Computer Science (EECS, formed 2023 from CSE + EE) is full;
+# College of Information Sciences and Technology (IST) is affiliated (as UMSI / iSchool). Medicine only through the CS-related rule; the Hershey Medical Center is related, regex-only.
+# Trap: "Penn State" or "Pennsylvania State" alone can be Erie/Behrend; "PSU" alone is Portland State / Plymouth State etc. and is never matched bare.
+key = "psu"
+name = "The Pennsylvania State University"
+short = "Penn State"
+site_uni = "pennsylvania-state-university-university-park"
+status = "onboarding"
+order = 1116
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I130769515", "I4405270512", "I4388482640"]
+openalex_related = ["I82783531"]
+openalex_excluded = ["I4210128234", "I4210109596", "I4210150080"]
+ror = "https://ror.org/04p491231"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Pennsylvania State' / 'Penn State' and lineage I130769515): I130769515 'Pennsylvania State University', ROR 04p491231, US, education, no parent. The ROR id is the snapshot's; the live ROR API was not queried in this run. Owner scope D-0135.
+Lineage children read and placed. In scope (lineage, same legal university and not ranked separately by GRAS): Pennsylvania State University - Greater Allegheny I4405270512 (the McKeesport campus; ROR 00v1rqk12; flagged as an owner question), Applied Research Laboratory at Penn State I4388482640 (type facility, ROR 03jdj0g52: a University Park research unit of the university, a Navy University Affiliated Research Center; it is not a national laboratory and not a separate legal entity; flagged).
+Lineage children excluded (consortium or joint programmes hosted at Penn State, not computing units, D-0099 'separately incorporated or joint entities out'): Pennsylvania Sea Grant I4210128234 (state-level Sea Grant consortium), Pennsylvania Space Grant Consortium I4210109596 (multi-institution NASA consortium), Center for Dielectrics & Piezoelectrics I4210150080 (an NSF industry-university centre run jointly with North Carolina State University). Their authors keep the Penn State id only when a work also names Penn State itself.
+Related, regex-only (OpenAlex 'related' association, not a child): Penn State Milton S. Hershey Medical Center I82783531 (ROR 01h22ap11). It credits papers of in-scope PIs and never adds a PI; medicine faculty count only through the CS-related rule. Not swept as related: Penn State Cancer Institute I4405268258 and Penn State Health Children's Hospital I4405268783 (no association to the university in the snapshot; their raw strings match the regex by the name 'Penn State' anyway) and Lebanon VA Medical Center I4210093033 (a related VA hospital, not Penn State).
+Penn State Erie, The Behrend College has no OpenAlex institution in the snapshot (searched 'Behrend', 'Erie'; the other Commonwealth campuses Abington, Altoona, Berks, Harrisburg, Hazleton, Brandywine, Great Valley etc. have none either except Greater Allegheny): their authorships carry I130769515 or only the raw string. Erie-Behrend is therefore excluded by raw-string rules only.
+Never Penn State: Pennsylvania State System of Higher Education I29957033 (PASSHE: Kutztown, West Chester, Slippery Rock ...), University of Pennsylvania, Lehigh University I186143895, Pennsylvania College of Technology (Penn College, a special affiliate, not a campus)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["psu.edu"]
+email_domains = ["psu.edu", "cse.psu.edu", "ee.psu.edu", "eecs.psu.edu", "ist.psu.edu", "arl.psu.edu", "stat.psu.edu", "math.psu.edu", "pennstatehealth.psu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["behrend.psu.edu", "passhe.edu", "upenn.edu", "lehigh.edu", "temple.edu", "pitt.edu", "cmu.edu", "pct.edu", "pdx.edu", "osu.edu"]
+
+[affiliation]
+regex = '''\bpennsylvania\s+state\s+univ(?:ersity|\.|(?=\W|$))(?![\s,(\-–—]*(?:at\s+)?(?:the\s+)?(?:erie|behrend)\b)|(?<![\w.-])penn\.?\s*state\b(?![\s,(\-–—]*(?:at\s+)?(?:the\s+)?(?:erie|behrend)\b)|(?<![\w.-])(?!(?:[\w-]+\.)*behrend\.psu\.edu)(?:[\w-]+\.)*psu\.edu\b|\bmilton\s+s\.?\s+hershey\s+medical\s+center\b|\bcollege\s+of\s+information\s+sciences\s+(?:and|&)\s+technology\b(?!.{0,40}\berie\b)|\binstitute\s+for\s+(?:computational\s+(?:and|&)\s+data\s+sciences|cyberscience)\b'''
+excluded_regex = '''\bbehrend\b|\bpenn(?:sylvania)?\.?\s*state\b[\s,(\-–—]*(?:univ(?:ersity|\.)?)?[\s,(\-–—]*(?:at\s+)?(?:the\s+)?erie\b|\bpsu\s+(?:erie|behrend)\b|(?:[\w-]+\.)*behrend\.psu\.edu\b'''
+loose = '''\bpenn(?:sylvania)?\.?\s*state\b|\bpsu\.edu\b|\buniversity\s+park,?\s+(?:pa|pennsylvania)\b|\bstate\s+college,?\s+(?:pa|pennsylvania)\b.{0,40}\b168\d\d\b|\bcollege\s+of\s+information\s+sciences\s+(?:and|&)\s+technology\b'''
+own_units = '''\bcollege\s+of\s+information\s+sciences\s+(?:and|&)\s+technology\b|\bschool\s+of\s+electrical\s+engineering\s+and\s+computer\s+science\b.{0,40}\b(?:penn|university\s+park)|\bapplied\s+research\s+laboratory\b.{0,60}\b(?:penn|university\s+park)|\bhuck\s+institutes?\s+of\s+the\s+life\s+sciences\b|\binstitute\s+for\s+(?:computational\s+(?:and|&)\s+data\s+sciences|cyberscience)\b|\bmaterials\s+research\s+institute\b.{0,40}\b(?:penn|university\s+park)'''
+must_match = [
+  "The Pennsylvania State University",
+  "Pennsylvania State University, University Park, PA 16802, USA",
+  "Department of Computer Science and Engineering, The Pennsylvania State University, University Park",
+  "Pennsylvania State Univ., University Park",
+  "Pennsylvania State University - University Park",
+  "Pennsylvania State University at Harrisburg",
+  "Pennsylvania State University - Greater Allegheny",
+  "Penn State",
+  "Penn State University",
+  "Penn State University Park",
+  "PennState",
+  "Penn. State University",
+  "Penn State College of Medicine, Hershey, PA",
+  "Penn State Health Milton S. Hershey Medical Center",
+  "Milton S. Hershey Medical Center, Hershey, PA",
+  "Penn State Hershey Medical Center",
+  "Applied Research Laboratory, The Pennsylvania State University",
+  "College of Information Sciences and Technology",
+  "College of Information Sciences and Technology, Penn State",
+  "School of Electrical Engineering and Computer Science, Penn State",
+  "Institute for Computational and Data Sciences, Penn State",
+  "Institute for CyberScience",
+  "Penn State Abington",
+  "Penn State Dickinson Law",
+  "psu.edu",
+  "person@psu.edu",
+  "person@cse.psu.edu",
+  "person@eecs.psu.edu",
+  "https://www.eecs.psu.edu/departments/faculty-staff-list.aspx",
+  "https://ist.psu.edu/about/directory",
+]
+must_not_match = [
+  "Pennsylvania State University, Erie",
+  "The Pennsylvania State University, Erie, The Behrend College",
+  "Penn State Erie, The Behrend College",
+  "Penn State Behrend",
+  "Penn State Erie",
+  "Pennsylvania State University, Behrend College, Cyber Security Lab, College of Information Sciences and Technology, Erie, PA, USA",
+  "York College of Pennsylvania, PA, USA",
+  "Temple University, Department of Computer and Information Sciences",
+  "Behrend College, Erie, PA",
+  "person@behrend.psu.edu",
+  "https://behrend.psu.edu/school-of-engineering",
+  "Pennsylvania State System of Higher Education",
+  "University of Pennsylvania",
+  "Univ. of Pennsylvania, Philadelphia, PA",
+  "Penn",
+  "Pennsylvania",
+  "Pennsylvania Western University",
+  "West Chester University of Pennsylvania",
+  "Slippery Rock University of Pennsylvania",
+  "Indiana University of Pennsylvania",
+  "Pennsylvania College of Technology",
+  "Lehigh University, Bethlehem, PA",
+  "Temple University, Philadelphia, PA",
+  "University of Pittsburgh",
+  "Carnegie Mellon University",
+  "Portland State University (PSU)",
+  "PSU",
+  "Plymouth State University",
+  "Ohio State University",
+  "Michigan State University",
+  "State College, PA",
+  "Pennsylvania State Police",
+  "person@pdx.edu",
+  "person@upenn.edu",
+  "https://notpsu.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Pennsylvania State University", "The Pennsylvania State University", "Penn State University", "Penn State", "Pennsylvania State University, University Park", "Pennsylvania State University, State College", "Applied Research Laboratory"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["EECS", "IST"]
+center_units = []
+home_units = { "School of Electrical Engineering and Computer Science" = 'electrical engineering and computer science|computer science and engineering|\beecs\b|\bcse\b', "Electrical Engineering" = '^electrical engineering', "College of Information Sciences and Technology" = 'information sciences|\bist\b', "Applied Research Laboratory" = 'applied research lab', "Statistics" = '^statistics', "Mathematics" = '^mathematics' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { EECS = "School of Electrical Engineering and Computer Science", IST = "College of Information Sciences and Technology" }
+full_codes = ["EECS"]
+
+[periods]
+school_regex = '''\bpennsylvania\s+state\s+univ(?:ersity|\.)?(?![\s,(\-–—]*(?:at\s+)?(?:the\s+)?(?:erie|behrend)\b)|\bpenn\.?\s*state\b(?![\s,(\-–—]*(?:at\s+)?(?:the\s+)?(?:erie|behrend)\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# EECS: formed 2023 by merging the Department of Computer Science and Engineering (CSE) and the School of Electrical Engineering and Computer Science's EE half; combined = full.
+# Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+[[departments]]
+code = "EECS"
+name = "School of Electrical Engineering and Computer Science"
+unit = "College of Engineering, University Park (formed 2023 from the Department of Computer Science and Engineering and the School of Electrical Engineering and Computer Science)"
+title_match = 'computer science|electrical engineering|\beecs\b|\bcse\b'
+coverage = "full"
+url = "https://www.eecs.psu.edu/departments/faculty-staff-list.aspx"
+  [[departments.listings]]
+  slot = "CSE faculty (to 2023)"
+  kind = "main"
+  url = "www.cse.psu.edu/people/faculty/"
+  from = "20160101"
+  to = "20231231"
+  format = ""
+  [[departments.listings]]
+  slot = "EECS faculty (from 2023)"
+  kind = "main"
+  url = "www.eecs.psu.edu/departments/faculty-staff-list.aspx"
+  from = "20230101"
+  to = "20261231"
+  format = ""
+
+# Pre-2023 Electrical Engineering was a separate school: affiliated (computing as object or method), as Michigan / Stanford EE.
+[[affiliated_units]]
+code = "EE"
+name = "School of Electrical Engineering and Computer Science (electrical engineering faculty, to 2023)"
+url = "https://www.ee.psu.edu/people/faculty"
+listings = ["www.ee.psu.edu/people/faculty"]
+
+# IST: an information school (HCI, cybersecurity, social/organisational informatics next to data science and ML): affiliated, as UMSI and Illinois iSchool.
+[[affiliated_units]]
+code = "IST"
+name = "College of Information Sciences and Technology"
+url = "https://ist.psu.edu/about/directory"
+listings = ["ist.psu.edu/about/directory"]
+
+[thesis]
+kind = "none"
+base_url = "https://etda.libraries.psu.edu/"
+endpoints = []
+robots = "allowed"
+note = "Electronic Theses and Dissertations for Graduate Education (ETDA, etda.libraries.psu.edu, Penn State University Libraries). robots.txt returned HTTP 200 and allows (tools/school_hosts.py 2026-12-09, Crawl-delay 2; hierarchy/psu/hosts.json). No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["ETDA doctoral dissertations with adviser metadata", "EECS PhD defense and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.eecs.psu.edu/research", "https://ist.psu.edu/research"]
+
+[repository]
+name = "ETDA Electronic Theses and Dissertations and ScholarSphere (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'etda\.libraries\.psu\.edu|scholarsphere\.psu\.edu|doi\.org/10\.26207/'
+
+[store]
+path = "stores/psu"
+
+[[hosts]]
+host = "www.eecs.psu.edu"
+use = "live"
+purpose = "School of Electrical Engineering and Computer Science: faculty directory and research pages"
+probe = "https://www.eecs.psu.edu/departments/faculty-staff-list.aspx"
+
+[[hosts]]
+host = "www.cse.psu.edu"
+use = "wayback-only"
+purpose = "Legacy Department of Computer Science and Engineering host; historical captures"
+probe = "https://www.cse.psu.edu/people/faculty/"
+
+[[hosts]]
+host = "www.ee.psu.edu"
+use = "wayback-only"
+purpose = "Legacy School of Electrical Engineering and Computer Science host (EE half); historical captures"
+probe = "https://www.ee.psu.edu/people/faculty"
+
+[[hosts]]
+host = "ist.psu.edu"
+use = "live"
+purpose = "College of Information Sciences and Technology: faculty directory"
+probe = "https://ist.psu.edu/about/directory"
+
+[[hosts]]
+host = "www.arl.psu.edu"
+use = "live"
+purpose = "Applied Research Laboratory: unit pages"
+probe = "https://www.arl.psu.edu/"
+
+[[hosts]]
+host = "etda.libraries.psu.edu"
+use = "live"
+purpose = "ETDA: Penn State electronic theses and dissertations"
+probe = "https://etda.libraries.psu.edu/"
