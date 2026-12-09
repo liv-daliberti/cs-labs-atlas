@@ -2,13 +2,13 @@
 import argparse
 import datetime
 import hashlib
-import importlib.util
 import json
 from pathlib import Path
 import shutil
 import subprocess
 
 import atlas_paths as P
+from preservation import compare
 
 SCHOOLS = ('upenn', 'uci', 'ucla', 'technion')
 ROOT = P.SCRATCH / 'four-schools-integrate-20261208'
@@ -21,14 +21,6 @@ def read(path):
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
-
-
-def facts(folder):
-    source = Path(__file__).resolve().parents[3] / 'reports/schools/seu-stage5-close-20261208/positive_facts.py'
-    spec = importlib.util.spec_from_file_location('positive_facts', source)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module.facts(folder)
 
 
 def job_passed(job):
@@ -60,10 +52,11 @@ def plan():
                         'hierarchy/' + school + '/reviewed'], check=True)
         for name, before in baseline[school].items():
             assert sha(P.data(name, school)) == before['sha256'], ('Canonical changed since baseline', school, name)
-        old = facts(ROOT / 'canonical-before' / school)
         folder = Path(receipt['outputs']['pis.json']['path']).parent
-        new = facts(folder)
-        assert not {k for k in old if old[k] - new[k]}, ('Missing admitted facts', school)
+        preservation = compare(ROOT / 'canonical-before' / school, folder,
+                               Path(receipt['outputs']['dblp-dump-persons-school.json.gz']['path']))
+        assert not preservation['missing'], ('Missing admitted facts', school)
+        assert preservation['source_supported_publication_date_updates'] == receipt['source_supported_publication_date_updates']
         receipts[school] = dict(path=str(receipt_path), sha256=sha(receipt_path),
                                labs=receipt['labs'], labs_with_papers=receipt['labs_with_papers'],
                                lab_paper_links=receipt['lab_paper_links'], native_job=receipt['native_job'],
@@ -126,13 +119,15 @@ def apply():
         temp.replace(target)
         assert sha(target) == row['after']
     for school in SCHOOLS:
-        old = facts(ROOT / 'canonical-before' / school)
-        new = facts(P.data('pis.json', school).parent)
-        assert not {k for k in old if old[k] - new[k]}, ('Post-delivery preservation failed', school)
+        preservation = compare(ROOT / 'canonical-before' / school, P.data('pis.json', school).parent,
+                               P.data('dblp-dump-persons-school.json.gz', school))
+        assert not preservation['missing'], ('Post-delivery preservation failed', school)
     result = dict(doc, canonical_writes=True, installed_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                  backup=str(backup), all_output_hashes_verified=True, all_admitted_facts_preserved=True)
+                  backup=str(backup), all_output_hashes_verified=True, all_original_paper_identifiers_preserved=True,
+                  all_other_admitted_facts_preserved=True,
+                  source_supported_publication_date_updates={school: read(doc['receipts'][school]['path'])['source_supported_publication_date_updates'] for school in SCHOOLS})
     (ROOT / 'promotion-receipt.json').write_text(json.dumps(result, indent=2) + '\n')
-    print('Installed all four inventories; every output hash and original admitted fact verified.')
+    print('Installed all four inventories; every output hash and original identifier verified; exact publication redatings documented.')
 
 
 if __name__ == '__main__':
