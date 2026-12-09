@@ -20,6 +20,36 @@ def passing():
 
 
 class StrictEvidence(unittest.TestCase):
+    def test_absent_report_aliases_are_accounted_without_fabricated_files(self):
+        account = M.runpy.run_path(str(Path(__file__).with_name('account_targets.py')))['account']
+        with tempfile.TemporaryDirectory(prefix='og40-absent-output-') as temporary:
+            root = Path(temporary)
+            candidate = root / 'candidate'
+            names = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz',
+                     'report.json', 'report.md', 'home-departments-school.json', 'census-faculty.json',
+                     'collection.json.gz', 'listings.json', 'census-report.md']
+            def canonical(name):
+                return root / ('report.md' if name == 'census-report.md' else name)
+            manifest = {name: dict(path=str(candidate / name),
+                                  fingerprint=None if name.endswith('report.md') else {'sha256': 'fixture'})
+                        for name in names}
+            preimages = {name: dict(path=str(canonical(name)), fingerprint=copy.deepcopy(row['fingerprint']))
+                         for name, row in manifest.items()}
+            delivered = [dict(destination=str(canonical(name))) for name in names if not name.endswith('report.md')]
+            absent = account(manifest, preimages, delivered, canonical, candidate)
+            self.assertEqual(len(absent), 1)
+            self.assertEqual(set(absent[0]['logical_names']), {'report.md', 'census-report.md'})
+            preimages['report.md']['fingerprint'] = {'sha256': 'prior meaningful report'}
+            with self.assertRaises(AssertionError):
+                account(manifest, preimages, delivered, canonical, candidate)
+            preimages['report.md']['fingerprint'] = None
+            canonical('report.md').write_bytes(b'unexpected report')
+            with self.assertRaises(AssertionError):
+                account(manifest, preimages, delivered, canonical, candidate)
+            canonical('report.md').unlink()
+            with self.assertRaises(AssertionError):
+                account(manifest, preimages, delivered[:-1], canonical, candidate)
+
     def test_both_signed_evidence_schemas_are_rehashed(self):
         helper = M.runpy.run_path(str(Path(__file__).with_name('recheck_evidence.py')))
         with tempfile.TemporaryDirectory(prefix='og40-review-originals-') as temporary:
