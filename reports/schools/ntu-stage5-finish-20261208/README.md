@@ -23,7 +23,11 @@ Alok Prakash's actual independent research-PI evidence supports the conservative
 February–21 December 2018 intersection; his existing 2020 point remains. An
 actual 2017 TVLSI date is retained despite its 2018 issue. His separately reviewed
 finite scope contains exactly three author/work pairs; normal source, date and
-individual affiliation rules decide their yield. The unowned global DBLP
+individual affiliation rules decide their yield. The actual native HEART paper
+qualifies. The owned ICCS work remains a later paper-date recovery case: the
+ordinary sweep-first observation reports 2018-01-01, while the retained piworks
+observation reports 2018-06-12. Both observations remain intact; no proper
+publication day or scientific ineligibility is asserted from that conflict. The unowned global DBLP
 candidate 58/7646 remains withheld as unreviewed, with all 69 profile entries and
 all eight provisional attempt-05 paper observations preserved as leads. Those
 observations are not asserted to be invalid papers.
@@ -60,31 +64,42 @@ his exact finite author/work scope was independently approved.
 Native and delivery checks
 --------------------------
 
-Current running ordinary attempt:
+Completed ordinary native attempt:
 `scratch/ntu-stage5-finish-20261208/native-06`.
-Native job 32792824 started at 04:52:33 on node203 with 2 CPUs, 16 GB and 90
-minutes on the normal nonpreempting cs partition, with requeue disabled. Its
-actual startup and input seal confirm exact producer d1fd and frame v3. The
-input seal SHA256 is
-`2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d`.
-Dependent inspection 32792825 requests 2 CPUs, 8 GB and 30 minutes, and requires
-terminal `COMPLETED 0:0` plus exact job/attempt, source and fresh-output bindings.
-The inspection memory adjustment preserves its original job ID, dependency and
-source pins; prior measured full inspection peak RSS was below 5 GiB.
+Job 32792824 completed `0:0` in 46:17 on node203 using exact producer d1fd and
+frame v3. Its input seal SHA256 is
+`2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d`;
+its completion receipt SHA256 is
+`aa8680295a7eb9ed0e79d36ee8187dfb11e0d53e22b0711198ad9f7fb64915ee`.
+Actual output contains 440 PIs, 432 paper-bearing labs and 35,440 paper
+relationships. Independent review signed the final six-case outcomes, including
+Alok's qualifying HEART work and the explicit ICCS date-priority gap.
+
+The original inspection 32792825 failed an overly strict equality guard. Its
+reports, actual failed accounting and hashes remain unchanged. Every prior fact
+was present in all 11 positive-fact categories; all 1,605 new claims passed their
+mechanical source/scope/calendar checks; stages 0–5 passed with empty findings
+and waivers. Fourteen added full spellings already present in the signed source
+bindings were classified as changed identity fields. The independently reviewed
+finite correction permits exactly those 14 additions across 11 people, retains
+all 738 old aliases, and keeps every other stable PI field exact. All 1,951
+student rows match as a whole-row multiset with multiplicity; only serialization
+bytes differ. No scientific output or source file is edited for this correction.
+
+A fresh inspection must explicitly select `NTU_STAGE5_INSPECTION_TAG=inspection-02`
+and write under `native-06/inspection-02/`. It records its own new snapshot and
+Slurm job separately from the immutable native producer d1fd. Delivery requires
+that actual inspection to finish `COMPLETED 0:0`, with fresh bound reports and
+the independently signed exact alias approval. The earlier failed diagnostics
+are never overwritten or relabeled.
 
 The separately isolated 60-minute attempt 07, job 32792865, timed out after
 1:00:19 on node016. Its batch step was CANCELLED with exit 0:15. It produced no
 completion receipt; all five unvalidated derived files still equal the copied
 prior baseline bytes. Its complete directory remains preserved. Its never-run
-inspector 32792867 was canceled after the timeout. There will be no further short
-retries, relabeling or partial promotion.
-
-All 146 canonical inputs, 36 reviewed hashes and five prior derived hashes in
-attempts 06 and 07 match exactly. Complete pi-works bytes and decoded complete
-DBLP payloads also match. Relative to preserved attempt 05, only Alok's approved
-finite binding and the v3 audit changed among reviewed inputs. This source
-comparison is not native certification. Actual ordinary attempt 05 took 50:24
-with peak RSS 9,947,652 KiB (about 9.49 GiB); observed timing varied on node016.
+inspector 32792867 was canceled after the timeout. There were no further short
+retries or partial promotions. Complete input and raw-content equivalence with
+attempt 06 is retained as provenance, not success evidence.
 
 Inspection compares every atomic admitted fact with the prior canonical package,
 including PI roles, periods, listings, names, anchors, members, papers, edition
@@ -106,7 +121,7 @@ rewriting historical seals. Authentic unit-gap proofs preserve actual original
 brackets, configured source ranges, all retained positive nonlist captures and
 CDX observations; zero-SHA annotations are derived values, never primary sources.
 
-`promote_guarded.py` is read-only by default. With the actual successful attempt explicitly selected,
+`promote_guarded.py` is read-only by default. With the actual successful attempt and fresh inspection tag explicitly selected,
 the coordinator can review its concrete plan and later invoke `--apply`. It
 checks all sealed canonical inputs, exact producer runtime/charter parity, every
 validation dependency hash, raw and native output preimages, and preservation

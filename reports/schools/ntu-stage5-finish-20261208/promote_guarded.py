@@ -25,6 +25,12 @@ import school_closeout as C
 ATTEMPT=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
 assert re.fullmatch(r'native-\d{2}',ATTEMPT)
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208' / ATTEMPT
+INSPECTION_TAG = os.environ.get('NTU_STAGE5_INSPECTION_TAG')
+if INSPECTION_TAG:
+    assert re.fullmatch(r'inspection-\d{2}', INSPECTION_TAG) and int(INSPECTION_TAG[-2:]) >= 2
+if int(ATTEMPT[-2:]) >= 6:
+    assert INSPECTION_TAG, 'Select the fresh successful inspection explicitly'
+RESULTS = ROOT / INSPECTION_TAG if INSPECTION_TAG else ROOT
 
 
 def read(path):
@@ -48,9 +54,9 @@ def strict(gates):
 
 
 def plan():
-    validation = read(ROOT/'validation.json')
+    validation = read(RESULTS/'validation.json')
     assert all(validation[k] for k in ('conservation_pass','exact_positive_facts_preserved','strict_gates_0_to_5_pass','gong_zero'))
-    claims = read(ROOT/'new-claims-check.json')
+    claims = read(RESULTS/'new-claims-check.json')
     assert claims['pass'] and claims['all_new_target_claims_checked']
     native, seal, raw = (read(ROOT/name) for name in ('output-receipt.json','input-seal.json','raw-preimages.json'))
     raw_seal=read(ROOT/'raw-candidate-seal.json')
@@ -60,13 +66,43 @@ def plan():
     assert raw_seal['raw_preimages_sha256']==sha(ROOT/'raw-preimages.json')
     assert validation['native_receipt_sha256']==sha(ROOT/'output-receipt.json')==claims['native_output_receipt_sha256']
     for key,name in (('positive_facts_sha256','positive-facts.json'),('conservation_sha256','conservation.json'),('gates_sha256','gates.json'),('new_claims_check_sha256','new-claims-check.json')):
-        assert validation[key]==sha(ROOT/name)
-    assert strict(read(ROOT/'gates.json'))
-    assert not any(x['missing'] for x in read(ROOT/'positive-facts.json').values())
-    assert read(ROOT/'conservation.json')['all_prior_facts_preserved']
+        assert validation[key]==sha(RESULTS/name)
+    assert strict(read(RESULTS/'gates.json'))
+    assert not any(x['missing'] for x in read(RESULTS/'positive-facts.json').values())
+    conservation=read(RESULTS/'conservation.json')
+    assert conservation['all_prior_facts_preserved']
     repository=P.CODE.resolve()
     assert Path(os.environ['CS_ATLAS_TOOLS']).resolve()==repository/'tools', 'Run canonical delivery with canonical tools, after landing'
     assert Path(P.__file__).resolve()==repository/'tools/atlas_paths.py'
+    inspection_job=None
+    if INSPECTION_TAG:
+        assert RESULTS.resolve()==ROOT.resolve()/INSPECTION_TAG
+        assert validation['inspection_tag']==INSPECTION_TAG and validation['inspection_directory']==str(RESULTS)
+        assert validation['native_producer_commit']==validation['canonical_source_producer']==native['code_commit']
+        helper=Path(__file__).with_name('inspect_native.py')
+        assert sha(helper)==validation['inspection_helper_sha256']
+        source=subprocess.run(['git','-C',str(repository),'show',validation['inspection_snapshot_commit']+':reports/schools/ntu-stage5-finish-20261208/inspect_native.py'],check=True,capture_output=True)
+        assert hashlib.sha256(source.stdout).hexdigest()==validation['inspection_helper_sha256']
+        inspection_id=validation['inspection_job_id']
+        assert inspection_id!=validation['native_job']['job_id']
+        inspection_account=subprocess.run(['sacct','-j',inspection_id,'--noheader','--parsable2','--format=JobIDRaw,State,ExitCode'],check=True,capture_output=True,text=True)
+        assert [line.split('|')[:3] for line in inspection_account.stdout.splitlines() if line.split('|')[0]==inspection_id]==[[inspection_id,'COMPLETED','0:0']]
+        inspection_job=dict(job_id=inspection_id,state='COMPLETED',exit_code='0:0',snapshot_commit=validation['inspection_snapshot_commit'],accounting=inspection_account.stdout)
+        student=conservation['exact_student_row_multiset']
+        assert student['equal'] and student['before_rows']==student['after_rows']==1951
+        assert student['missing_with_multiplicity']==student['added_with_multiplicity']==0
+        alias=conservation['approved_additive_aliases']
+        assert alias['exact_added_count']==14 and alias['all_prior_aliases_preserved']
+        assert not conservation['unapproved_stable_pi_identity_changes']
+        here=Path(__file__).parent
+        assert sha(here/'native-receipts/native06-additive-aliases-proposal.json')==alias['proposal_sha256']
+        assert sha(here/'independent-reviews/native06-additive-aliases.json')==alias['independent_review_sha256']
+        finite=validation['finite_alias_approval']
+        assert finite['sha256']==alias['independent_review_sha256'] and finite['proposal_sha256']==alias['proposal_sha256'] and finite['exact_added_count']==14
+        assert finite['repository_path']=='reports/schools/ntu-stage5-finish-20261208/independent-reviews/native06-additive-aliases.json'
+        assert finite['proposal_repository_path']=='reports/schools/ntu-stage5-finish-20261208/native-receipts/native06-additive-aliases-proposal.json'
+        mechanical_source=validation['mechanical_claim_check_source']
+        assert sha(mechanical_source['path'])==mechanical_source['sha256']==validation['new_claims_check_sha256']
     subprocess.run(['git','-C',str(repository),'diff','--exit-code',native['code_commit'],'--','tools','atlas_cli','vendor','schools/ntu.toml'],check=True,capture_output=True)
     untracked=subprocess.run(['git','-C',str(repository),'ls-files','--others','--exclude-standard','--','tools','atlas_cli','vendor'],check=True,capture_output=True,text=True)
     assert not untracked.stdout.strip(), ('Unexpected runtime files',untracked.stdout)
@@ -115,7 +151,7 @@ def plan():
             assert all(new[section].get(k)==v for k,v in old[section].items())
             if section=='persons':
                 assert all(set(v)<=set(new['by_name'].get(k,[])) for k,v in old['by_name'].items())
-    return dict(school='ntu',status='ready',applied=False,producer_commit=native['code_commit'],native_job=validation['native_job'],native_validation=dict(path=str(ROOT/'validation.json'),sha256=sha(ROOT/'validation.json')),new_claims_check=dict(path=str(ROOT/'new-claims-check.json'),sha256=sha(ROOT/'new-claims-check.json')),outputs=entries,counts=validation['counts'])
+    return dict(school='ntu',status='ready',applied=False,producer_commit=native['code_commit'],native_job=validation['native_job'],inspection_job=inspection_job,finite_alias_approval=validation.get('finite_alias_approval'),native_validation=dict(path=str(RESULTS/'validation.json'),sha256=sha(RESULTS/'validation.json')),new_claims_check=dict(path=str(RESULTS/'new-claims-check.json'),sha256=sha(RESULTS/'new-claims-check.json')),outputs=entries,counts=validation['counts'])
 
 
 def main():

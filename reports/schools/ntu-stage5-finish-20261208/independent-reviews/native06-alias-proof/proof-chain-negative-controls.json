@@ -1,0 +1,28 @@
+{
+  "helper": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208/reports/schools/ntu-stage5-finish-20261208/inspect_native.py",
+    "sha256": "944952ca84071a240915e8351e1acd5cf7ae99830bf8bd514032451938c19a7e"
+  },
+  "method": "Compile actual read/digest/finite review guard AST; use private copies of pinned evidence, read-only actual native inputs and scoped binding copy. Mutations never touch original sources.",
+  "positive_exact_proof_chain_pass": true,
+  "negative_controls": [
+    {
+      "mutation": "native-receipts/native06-additive-aliases-proposal.json",
+      "rejected": true
+    },
+    {
+      "mutation": "independent-reviews/native06-additive-aliases.json",
+      "rejected": true
+    },
+    {
+      "mutation": "independent-reviews/new29-source-review.json",
+      "rejected": true
+    },
+    {
+      "mutation": "binding-copy.json",
+      "rejected": true
+    }
+  ],
+  "negative_controls_rejected": 4,
+  "no_canonical_writes": true
+}
