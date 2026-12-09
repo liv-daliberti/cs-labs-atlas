@@ -176,14 +176,17 @@ def seal():
     reviewed = O.out_part(Path(prepared['overlay']), KEY, 'reviewed', layout='school')
     actual = {p.name:sha(p) for p in reviewed.glob('*.json')}
     assert {k:v for k,v in actual.items() if k != 'audit-identity.json'} == {k:v for k,v in prepared['reviewed'].items() if k != 'audit-identity.json'}
-    audit = ROOT / 'final-identity-frame-v2/audit-identity.json'
+    frame_name=os.environ.get('NTU_STAGE5_IDENTITY_FRAME','final-identity-frame-v2')
+    assert re.fullmatch(r'final-identity-frame-v\d+',frame_name)
+    audit = ROOT / frame_name / 'audit-identity.json'
     signed = read(audit)
     assert signed.get('reviewer') and len(signed.get('verdicts', [])) == 50, 'Independent default identity verdicts required before final native seal.'
-    assert signed['sample_hash'] == read(ROOT / 'final-identity-frame-v2/receipt.json')['sample_hash'] and len(signed['population']) == 59
-    assert signed['sample'] == read(ROOT / 'final-identity-frame/audit-identity.json')['sample'], 'Same default sample names after the bounded Gong reason refresh'
+    frame_receipt=read(ROOT/frame_name/'receipt.json')
+    assert signed['sample_hash']==frame_receipt['sample_hash'] and len(signed['population'])==frame_receipt['population']
+    assert signed['n']==50 and signed['seed']=='ntu-identity-stage5-20261206'
     shutil.copy2(audit, reviewed / 'audit-identity.json')
     actual['audit-identity.json'] = sha(reviewed / 'audit-identity.json')
-    sealed = dict(prepared, raw_preparation_code_commit=prepared['code_commit'], code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], reviewed=actual, preparation_sha256=sha(OUT / 'preparation.json'))
+    sealed = dict(prepared, raw_preparation_code_commit=prepared['code_commit'], code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], reviewed=actual, preparation_sha256=sha(OUT / 'preparation.json'),identity_frame=frame_name,identity_frame_receipt_sha256=sha(ROOT/frame_name/'receipt.json'))
     (OUT / 'input-seal.json').write_text(json.dumps(sealed, ensure_ascii=False, indent=1) + '\n')
     print('NTU_FINAL_INPUTS_SEALED', flush=True)
 

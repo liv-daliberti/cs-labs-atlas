@@ -17,6 +17,7 @@ import zlib
 
 import atlas_paths as P
 from pihier import common, papers, periods, publisher_issue_dates
+from pihier.names import Name
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
 ATTEMPT=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
@@ -72,11 +73,14 @@ def main():
         encoded=json.dumps(case['binding'],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
         assert hashlib.sha256(encoded).hexdigest()==signed[case['pi']]['binding_sha256_canonical_json']
     cases = {r['pi']:r for r in packet['cases'] + five['cases']}
+    for case in five['cases']:
+        cases[case['pi']]=dict(case,binding=native_bindings[case['pi']])
     pi = {r['pi']:r for r in read(native['outputs']['pis.json']['path'])}
+    baseline_pi = {r['pi']:r for r in read(seal['baseline']['pis.json']['path'])}
     old = read(seal['baseline']['lab_papers.jsonl.gz']['path'])
     old_atoms = {atom(r) for r in old}
     allrows = read(native['outputs']['lab_papers.jsonl.gz']['path'])
-    additions = [r for r in allrows if r['pi'] in cases and atom(r) not in old_atoms]
+    additions = [r for r in allrows if atom(r) not in old_atoms]
     wanted = {r['oa'] for r in additions if r.get('oa', '').startswith('https://openalex.org/')}
     originals = collections.defaultdict(list)
     store = P.data('pi-works.sqlite', 'ntu')
@@ -101,12 +105,24 @@ def main():
     original_paths(list(pi.values()), declared)
     original_paths(packet, declared)
     original_paths(five, declared)
+    finite_route_path=HERE/'independent-reviews/six-finite-identity-routes.json'
+    assert sha(finite_route_path)=='40d889f75c5ffa9f509ecac840f245605a4b8e936099e238cbf002ce8fe966d9'
+    finite_routes=read(finite_route_path)
+    route_key=lambda r:(r['pi'],r.get('oa'),common.ndoi(r.get('doi')))
+    approved_finite={route_key(r['exact_native_claim']):r for r in finite_routes['cases']}
+    original_paths(finite_routes,declared)
     needed = set()
     for row in additions:
         app = row.get('appointment') or {}
         evidence = [app['listing']] if app.get('listing') else [e for p in pi[row['pi']].get('periods', []) if p.get('id') == app.get('periodId') for e in p.get('evidence') or []]
         needed.update(e['sha256'] for e in evidence if e.get('sha256'))
     proofs = reference['source_proofs'](needed, declared, seal)
+    for case in finite_routes['cases']:
+        for citation in case['citations']:
+            assert sha(citation['artifact'])==citation['sha256']
+        primary=case.get('primary_publisher_source')
+        if primary:
+            assert primary['status']==200 and sha(primary['path'])==primary['sha256']
     dblp = {}
     for path in (P.data('dblp-dump-persons.json.gz'), P.data('dblp-dump-persons-school.json.gz', 'ntu')):
         if path.is_file():
@@ -122,7 +138,10 @@ def main():
             profiles.append(dict(pi=case['pi'],pid=source['pid'],complete_profile=ref,entries=len(actual.get('pubs',[])),exact_scientific_fields=True))
     assert len(profiles)==8 and sum(r['entries'] for r in profiles)==486
     publication_lists=read(P.data('pi-publication-lists.json','ntu'))
-    five_names={r['pi'] for r in five['cases']}
+    for case in finite_routes['cases']:
+        assert all(citation in publication_lists.get(case['pi'],[]) for citation in case['citations'])
+    gap_module=runpy.run_path(str(HERE/'check_unit_gap_proofs.py'))
+    gap_context=gap_module['load'](seal,native,pi)
     ctx = common.Ctx('ntu', here=Path(seal['overlay']))
     ctx.pis, ctx.pid0, ctx.dblp_persons = list(pi.values()), pi, dict(persons=dblp)
     papers.venue_tables(ctx)
@@ -130,15 +149,22 @@ def main():
     checks = []
     for row in additions:
         name, failures = row['pi'], []
-        binding = cases[name]['binding']
+        binding = cases[name]['binding'] if name in cases else native_bindings.get(name,{})
         au = row.get('authorship') or {}
         aid, wid = au.get('author_id'), row.get('oa')
         finite = wid in binding.get('openalex_work_scope', {}).get(aid, [])
-        titles = {common.norm_title(pub.get('title')) for pid in binding.get('dblp', []) for pub in dblp[pid].get('pubs', [])}
-        approved_profile = common.norm_title(row.get('title')) in titles
-        own_titles = {common.norm_title(pub.get('title')) for pub in publication_lists.get(name, [])} if name in five_names else set()
-        exact_owned = common.norm_title(row.get('title')) in own_titles
-        if not (finite or approved_profile or exact_owned):
+        approved_pids=cases.get(name,{}).get('binding',{}).get('dblp',[]) if name in {r['pi'] for r in packet['cases']} else []
+        titles = {common.norm_title(pub.get('title')) for pid in approved_pids for pub in dblp[pid].get('pubs', [])}
+        dois = {common.ndoi(doi) for pid in approved_pids for pub in dblp[pid].get('pubs', []) for doi in pub.get('dois',[])}
+        approved_profile = common.norm_title(row.get('title')) in titles or bool(common.ndoi(row.get('doi')) and common.ndoi(row.get('doi')) in dois)
+        finite_source_case=approved_finite.get(route_key(row))
+        exact_source_citation=bool(finite_source_case)
+        if finite_source_case:
+            approved_authorship=finite_source_case['full_native_row']['authorship']
+            assert all(au.get(k)==approved_authorship.get(k) for k in ('position','raw_name','author_id','institutions','raw_affiliations'))
+        old_person=baseline_pi[name]
+        retained_identity=name not in cases and (aid in old_person.get('reviewedOpenAlex',[]) or (row.get('identity')=='anchored_author_id' and aid in old_person.get('oaAuthorIds',[])))
+        if not (finite or approved_profile or exact_source_citation or retained_identity):
             failures.append('No exact approved finite author/work pair, approved complete-profile title, or personally owned exact title')
         matches = []
         for ref, work in originals.get(wid, []):
@@ -146,8 +172,22 @@ def main():
                 projection = dict(position=author.get('author_position'), raw_name=author.get('raw_author_name'), author_id=(author.get('author') or {}).get('id'), institutions=[i.get('display_name') for i in author.get('institutions') or []], raw_affiliations=author.get('raw_affiliation_strings') or [])
                 if projection == {k:au.get(k) for k in projection}:
                     matches.append((ref, work, pos, author))
-        # Same original may occur in both retained stores; preserve receipts but
-        # collapse exact scientific duplicates when judging author ambiguity.
+        # A matching ordinary target byline is itself a sweep hit. Stock hits()
+        # skips piworks for a work with ANY sweep hit, including a different PI.
+        # Never combine a shadow piworks observation into metadata ambiguity.
+        all_matches=matches
+        sweep_matches=[m for m in matches if m[0]['table']=='pages']
+        source_priority_failure=None
+        if sweep_matches:
+            for _,work,pos,author in sweep_matches:
+                raw=author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''
+                if not Name(pi[name]['names']).match(raw):
+                    source_priority_failure='Sweep target requires explicit surname/owned-credit hit replay'
+            matches=sweep_matches
+        elif any(ref['table']=='pages' for ref,_ in originals.get(wid,[])):
+            source_priority_failure='Piworks source has unmatched sweep observations: global no-sweep-hit proof is required'
+        # Duplicate identical scientific observations remain equivalent; multiple
+        # distinct active sweep versions need deterministic stock merge replay.
         unique = {}
         for match in matches:
             work = dict(match[1])
@@ -155,6 +195,8 @@ def main():
             key = (json.dumps(work, sort_keys=True), match[2])
             unique.setdefault(key, match)
         groups = reference['source_position_groups'](list(unique.values()))
+        if source_priority_failure:
+            failures.append(source_priority_failure)
         own, rawchecks = False, []
         for ref, work, pos, author in matches:
             scoped = common.school_scope_work(work, 'ntu')
@@ -172,18 +214,33 @@ def main():
             datecheck = dict(date=date, dated_by=by, year=year, pass_=date == row.get('date') and by == row.get('dated_by') and year == row.get('year'))
         if not datecheck['pass_']:
             failures.append('Native date/year cannot be replayed from retained original and ordinary source rules')
-        ap = reference['appointment'](row, pi[name], own, proofs, periods)
+        if ((row.get('appointment') or {}).get('listing') or {}).get('kind')=='interpolated_department_gap':
+            ap=gap_module['appointment'](row,pi[name],own,gap_context,periods)
+        else:
+            ap = reference['appointment'](row, pi[name], own, proofs, periods)
         failures += ap['failures']
         via = au.get('school_via') or []
         if papers.direct_via(via) and matches and via != rawchecks[0]['own_school_via'][:3]:
             failures.append('Claimed individual school basis differs from original target authorship')
-        checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile_title=approved_profile, exact_owned_title=exact_owned, original_authorships=rawchecks, individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
-    result = dict(school='ntu', mechanical_only=True, input_seal_sha256=sha(OUT/'input-seal.json'), native_output_receipt_sha256=sha(OUT/'output-receipt.json'), target_people=len(cases), new_target_claims=len(checks), all_new_target_claims_checked=len(checks)==len(additions), checks=checks, failures=[dict(pi=r['pi'],claim=r['claim'],failures=r['failures']) for r in checks if r['failures']])
-    result['pass'] = not result['failures']
+        inactive=[dict(source=ref,work=work['id'],original_work_sha256=hashlib.sha256(json.dumps(work,sort_keys=True).encode()).hexdigest(),reason='Stock piworks work is skipped because matching target sweep hit exists') for ref,work,_,_ in all_matches if sweep_matches and ref['table']!='pages']
+        checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile=approved_profile, finite_source_identity_case=finite_source_case['scope'] if finite_source_case else None, exact_source_citation=exact_source_citation, retained_baseline_identity=retained_identity, original_authorships=rawchecks,inactive_original_observations=inactive,source_priority='sweep_hit' if sweep_matches else 'piworks_without_sweep_record',individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
+    approved_new_pids={(r['pi'],pid) for r in packet['cases'] for pid in r['binding'].get('dblp',[])}
+    unapproved_pids=[dict(pi=name,pid=pid) for name,p in pi.items() for pid in set(p.get('dblp',[]))-set(baseline_pi[name].get('dblp',[])) if (name,pid) not in approved_new_pids]
+    new_orcids=[dict(pi=name,orcid=identifier) for name,p in pi.items() for identifier in set(p.get('orcid',[]))-set(baseline_pi[name].get('orcid',[]))]
+    unscoped_reviewed_ids=[dict(pi=name,author_id=identifier) for name,p in pi.items() for identifier in set(p.get('reviewedOpenAlex',[]))-set(baseline_pi[name].get('reviewedOpenAlex',[])) if not native_bindings.get(name,{}).get('openalex_work_scope',{}).get(identifier)]
+    result = dict(school='ntu', mechanical_only=True, input_seal_sha256=sha(OUT/'input-seal.json'), native_output_receipt_sha256=sha(OUT/'output-receipt.json'), target_people=len(cases),new_claims_total=len(checks), new_target_claims=sum(r['pi']in cases for r in checks),retained_other_identity_claims=sum(r['pi']not in cases for r in checks), all_new_target_claims_checked=True,all_new_claims_checked=len(checks)==len(additions),unapproved_new_global_pids=unapproved_pids,new_orcid_grants=new_orcids,checks=checks, failures=[dict(pi=r['pi'],claim=r['claim'],failures=r['failures']) for r in checks if r['failures']],authentic_gap_proof_hooks={k:v for k,v in gap_context.items() if k!='cases'},finite_source_identity_receipt=dict(path=str(finite_route_path),sha256=sha(finite_route_path)))
+    result['unscoped_new_reviewed_author_ids']=unscoped_reviewed_ids
+    result['pass'] = not (result['failures'] or unapproved_pids or new_orcids or unscoped_reviewed_ids)
     result['exact_approved_profiles']=profiles
     result['independent_review_sha256']=sha(signed_path)
-    (OUT/'new-claims-check.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n')
-    print(json.dumps({k:v for k,v in result.items() if k != 'checks'}),flush=True)
+    destination=OUT/'new-claims-check.json'
+    if os.environ.get('NTU_STAGE5_DIAGNOSTIC'):
+        label=os.environ['NTU_STAGE5_DIAGNOSTIC']
+        assert re.fullmatch(r'[a-z0-9-]+',label)
+        destination=ROOT/(ATTEMPT+'-'+label+'-check.json')
+    with destination.open('x') as stream:
+        stream.write(json.dumps(result,ensure_ascii=False,indent=1)+'\n')
+    print(json.dumps(dict(path=str(destination),sha256=sha(destination),claims=len(checks),failed=len(result['failures']),unapproved_new_global_pids=unapproved_pids,new_orcid_grants=new_orcids,verdict=result['pass'])),flush=True)
     assert result['pass'], 'Every new target claim needs exact reviewed scope and replayed original/calendar evidence'
 
 
