@@ -5,11 +5,11 @@ import importlib.util
 import json
 from pathlib import Path
 import shutil
-import sys
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-import reconcile_native as R
+_spec = importlib.util.spec_from_file_location('reconcile_native', HERE / 'reconcile_native.py')
+R = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(R)
 
 
 def main():
