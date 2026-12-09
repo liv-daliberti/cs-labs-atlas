@@ -1,7 +1,6 @@
 """Capture bounded original publication evidence under ordinary school-web policy."""
 import hashlib
 import json
-from pathlib import Path
 import zlib
 import atlas_paths as P
 import school_web as W
@@ -23,7 +22,7 @@ for url in urls:
         item = dict(url=url, robots_allowed=allowed, crawl_delay=delay)
         if allowed:
             result = W.live(db, url)
-            record = db.execute('select fetched_at,http_status,sha256,raw_zlib from live where url=?', (url,)).fetchone()
+            record = db.execute('select fetched_at,status,sha256,raw_zlib from live where url=?', (url,)).fetchone()
             if record:
                 raw = zlib.decompress(record[3]) if record[3] else b''
                 checksum = hashlib.sha256(raw).hexdigest()
