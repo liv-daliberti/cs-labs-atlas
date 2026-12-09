@@ -1,0 +1,111 @@
+"""Independently read back both canonical stage-five deliveries without rebuilding."""
+import argparse
+import datetime as dt
+import hashlib
+import importlib.util
+import json
+import os
+from pathlib import Path
+import runpy
+import subprocess
+
+if not __debug__:
+    raise RuntimeError('Delivery verification requires assertions enabled.')
+
+source = Path(os.environ['CS_ATLAS_TOOLS']).parent
+runpy.run_path(str(source / 'tools/school_web.py'), run_name='trusted_bootstrap')
+import atlas_paths as P
+import stage_audit as A
+import stage_gate as G
+
+spec = importlib.util.spec_from_file_location(
+    'positive_facts', source / 'reports/schools/seu-stage5-close-20261208/positive_facts.py')
+F = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(F)
+NAMES = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json')
+
+
+def read(path):
+    return json.loads(Path(path).read_text())
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def verify(key, candidate, job):
+    status = subprocess.check_output(['sacct', '-n', '-P', '-j', job,
+                                     '--format=JobIDRaw,State,ExitCode'], text=True)
+    assert [r.split('|')[1:3] for r in status.splitlines()
+            if r.split('|')[0] == job] == [['COMPLETED', '0:0']], status
+    seal = read(candidate / 'input-seal.json')
+    receipt = read(candidate / 'output-receipt.json')
+    producer = receipt['code_commit']
+    assert producer == seal['code_commit']
+    controls = ['tools', 'atlas_cli', 'vendor', 'schools/' + key + '.toml']
+    assert not subprocess.check_output(['git', '-C', str(P.CODE), 'diff', '--name-only',
+                                        producer, '--', *controls], text=True).strip()
+    outputs = receipt['outputs'] if key == 'ntu' else receipt['complete_native_outputs']
+    hashes = {}
+    for name in NAMES:
+        original = Path(outputs[name]['path'])
+        expected = outputs[name].get('sha256', outputs[name].get('fingerprint', {}).get('sha256'))
+        assert expected and sha(original) == expected
+        canonical = P.data(name, key)
+        assert sha(canonical) == expected, ('Canonical differs from exact producer output', key, name)
+        hashes[name] = dict(path=str(canonical), sha256=expected)
+    old = F.facts(candidate / ('baseline' if key == 'ntu' else 'admitted'))
+    actual = F.facts(P.data('pis.json', key).parent)
+    missing = {k: sorted(v - actual[k]) for k, v in old.items() if v - actual[k]}
+    assert not missing, ('Prior admitted atomic facts require explicit resolution', key, missing)
+    gates = {str(i): G.evaluate(key, str(i)) for i in range(6)}
+    assert all(g['gate'] == 'pass' and g.get('open', 0) == 0 and not any(
+        g.get(field) for field in ('items', 'unwaived_items', 'waived_items', 'waiver'))
+        for g in gates.values()), gates
+    audit_path = P.data('audit-identity.json', key)
+    audit = read(audit_path)
+    assert audit['worker'] != audit['reviewer'] and audit['reviewer'].strip()
+    assert len(audit['verdicts']) == (50 if key == 'ntu' else 47)
+    assert all(row['verdict'] == 'pass' for row in audit['verdicts'])
+    findings, counts = A.findings(key, 'identity')
+    assert not findings, findings
+    if key == 'ntu':
+        gong = [p for p in F.read(P.data('pis.json', key)) if p['pi'] == 'Gong Tiantian']
+        assert len(gong) == 1
+        assert not [r for r in F.read(P.data('lab_papers.jsonl.gz', key)) if r['pi'] == 'Gong Tiantian'], (
+            'A new qualifying Gong paper requires retirement and independent re-review of the yield reason.')
+    report = read(P.data('report.json', key))
+    assert report['provenance']['code']['commit'] == producer
+    return dict(school=key, canonical=True, candidate=str(candidate), producer_job=job,
+                producer_state='COMPLETED', producer_exit_code='0:0', producer_commit=producer,
+                all_0_to_5_pass=True, all_admitted_facts_preserved=True, gates=gates,
+                before={k: len(v) for k, v in old.items()},
+                after={k: len(v) for k, v in actual.items()}, missing=missing,
+                canonical_outputs=hashes, native_counts=report['counts'], identity_audit=counts,
+                independently_signed_audit_sha256=sha(audit_path),
+                source_audit_landing_commit=subprocess.check_output(
+                    ['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip())
+
+
+ap = argparse.ArgumentParser(description=__doc__)
+ap.add_argument('--ntu-candidate', required=True, type=Path)
+ap.add_argument('--ntu-job', required=True)
+ap.add_argument('--sjtu-candidate', required=True, type=Path)
+ap.add_argument('--sjtu-job', required=True)
+ap.add_argument('--out', required=True, type=Path)
+args = ap.parse_args()
+assert P.overlay_main() is None
+assert (P.SCRATCH.resolve() in args.out.resolve().parents) and not args.out.exists()
+results = {key: verify(key, getattr(args, key + '_candidate'), getattr(args, key + '_job'))
+           for key in ('ntu', 'sjtu')}
+args.out.parent.mkdir(parents=True, exist_ok=True)
+with args.out.open('x') as stream:
+    stream.write(json.dumps(dict(recorded_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                                canonical=True, all_0_to_5_pass=True,
+                                all_admitted_facts_preserved=True, schools=results),
+                            ensure_ascii=False, indent=2) + '\n')
+print('BOTH_CANONICAL_DELIVERIES_VERIFIED', args.out, flush=True)
