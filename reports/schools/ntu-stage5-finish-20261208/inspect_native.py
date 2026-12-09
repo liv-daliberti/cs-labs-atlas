@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import runpy
 import subprocess
 import sys
 
@@ -42,6 +43,10 @@ def links(rows):
 
 
 def main():
+    job = os.environ['NTU_STAGE5_BUILD_JOB']
+    account = subprocess.run(['sacct', '-j', job, '--noheader', '--parsable2', '--format=JobIDRaw,State,ExitCode'], check=True, capture_output=True, text=True)
+    terminal = [line.split('|')[:3] for line in account.stdout.splitlines() if line.split('|')[0] == job]
+    assert terminal == [[job, 'COMPLETED', '0:0']], terminal
     seal = read(OUT / 'input-seal.json')
     receipt = read(OUT / 'output-receipt.json')
     assert receipt['ordinary_native_build'] and receipt['canonical_inputs_unchanged']
@@ -81,16 +86,32 @@ def main():
     conserved = not (conservation['pis']['removed'] or conservation['pis']['added'] or conservation['memberships']['removed'] or conservation['paper_relationships']['unexplained'] or conservation['student_links']['unexplained'] or changed_identity)
     conservation['all_prior_facts_preserved'] = conserved
     (OUT / 'conservation.json').write_text(json.dumps(conservation,ensure_ascii=False,indent=1)+'\n')
+    facts = runpy.run_path(str(Path(__file__).parent.parent / 'seu-stage5-close-20261208/positive_facts.py'))['facts']
+    baseline_facts = facts(OUT / 'baseline')
+    candidate_facts = facts(paths['pis.json'].parent)
+    positive = {key:dict(before=len(values), after=len(candidate_facts[key]), missing=sorted(values-candidate_facts[key]), added_count=len(candidate_facts[key]-values)) for key,values in baseline_facts.items()}
+    exact_positive = not any(row['missing'] for row in positive.values())
+    (OUT / 'positive-facts.json').write_text(json.dumps(positive,ensure_ascii=False,indent=1)+'\n')
+    gong = after_pi['Gong Tiantian']
+    gong_rows = [r for r in new['lab_papers.jsonl.gz'] if r['pi'] == 'Gong Tiantian']
+    gong_check = dict(verifiedWorks=gong['counts'].get('verifiedWorks'), labPapers=gong['counts'].get('labPapers'), exact_rows=len(gong_rows))
+    gong_zero = gong_check == dict(verifiedWorks=0, labPapers=0, exact_rows=0)
     overlay = Path(seal['overlay'])
     env = dict(os.environ, CS_ATLAS_CODE=str(overlay),CS_ATLAS_WORK=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_CENSUS=str(overlay/'census'),CS_ATLAS_LISTINGS=str(overlay/'listings'),CS_ATLAS_PERIODS=str(overlay/'periods'),CS_ATLAS_CAPTURES=str(overlay/'captures'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
     bootstrap = str(Path(os.environ['CS_ATLAS_TOOLS'])/'school_web.py')
     code = 'import runpy,sys,json;from pathlib import Path;runpy.run_path(sys.argv[1],run_name="trusted_school_web_bootstrap");import stage_gate as G;g={str(i):G.evaluate("ntu",str(i))for i in range(6)};Path(sys.argv[2]).write_text(json.dumps(g,ensure_ascii=False,indent=1)+"\\n");print(json.dumps({k:{x:v[x]for x in ["gate","open"]}for k,v in g.items()}))'
     subprocess.run([sys.executable,'-I','-u','-c',code,bootstrap,str(OUT/'gates.json')],env=env,check=True)
     gates = read(OUT/'gates.json')
-    result=dict(canonical_source_producer=receipt['code_commit'],native_receipt_sha256=digest(OUT/'output-receipt.json'),conservation_sha256=digest(OUT/'conservation.json'),conservation_pass=conserved,strict_gates_0_to_5_pass=all(r['gate']=='pass' and r['open']==0 and not r.get('waiver')for r in gates.values()),gates_sha256=digest(OUT/'gates.json'),counts=dict(pis=len(after_pi),paper_relationships=len(new_papers),paper_labs=len({p['pi']for p in new['lab_papers.jsonl.gz']}),student_links=len(new_links)))
+    check_code = 'import runpy,sys;runpy.run_path(sys.argv[1],run_name="trusted_school_web_bootstrap");runpy.run_path(sys.argv[2],run_name="__main__")'
+    subprocess.run([sys.executable,'-I','-u','-c',check_code,bootstrap,str(Path(__file__).with_name('check_new_claims.py'))],env=env,check=True)
+    result=dict(school='ntu',native_job=dict(job_id=job,state='COMPLETED',exit_code='0:0',accounting=account.stdout),canonical_source_producer=receipt['code_commit'],native_receipt_sha256=digest(OUT/'output-receipt.json'),conservation_sha256=digest(OUT/'conservation.json'),conservation_pass=conserved,exact_positive_facts_preserved=exact_positive,positive_facts_sha256=digest(OUT/'positive-facts.json'),gong=gong_check,gong_zero=gong_zero,strict_gates_0_to_5_pass=all(r['gate']=='pass' and r['open']==0 and not any(r.get(k) for k in ('waiver','items','unwaived_items','waived_items'))for r in gates.values()),gates_sha256=digest(OUT/'gates.json'),counts=dict(pis=len(after_pi),paper_relationships=len(new_papers),paper_labs=len({p['pi']for p in new['lab_papers.jsonl.gz']}),student_links=len(new_links)))
+    result['new_claims_check_sha256'] = digest(OUT/'new-claims-check.json')
+    result['new_claims_check_pass'] = read(OUT/'new-claims-check.json')['pass']
     (OUT/'validation.json').write_text(json.dumps(result,indent=1)+'\n')
     print(json.dumps(result),flush=True)
     assert conserved, 'Prior scientific fact changes require individual explanation and approval; never silently project them away.'
+    assert exact_positive, 'Exact positive facts require individual explanation and approval.'
+    assert gong_zero, 'Gong yield changed: retire or rebind the independently reviewed zero-yield reason.'
     assert result['strict_gates_0_to_5_pass'], 'Native gate findings must be resolved before delivery.'
 
 
