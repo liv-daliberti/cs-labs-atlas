@@ -18,7 +18,7 @@ import school_closeout as C
 
 KEY = 'ntu'
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-03'
+OUT = ROOT / 'native-04'
 NAMES = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json']
 
 
@@ -129,7 +129,7 @@ def prepare():
     # by-name edge and page value. Different complete observations stay separate.
     bindings = [case['binding'] for case in packet['cases']]
     pids = sorted({pid for binding in bindings for pid in binding.get('dblp', [])})
-    source_raw = P.SCRATCH / 'ntu-full-bibliography-20261208/native-staged-final/overlay/school-data/ntu/raw'
+    source_raw = O.out_part(P.SCRATCH / 'ntu-full-bibliography-20261208/native-staged-final/overlay', KEY, 'raw', layout='school')
     bibliography = {}
     for filename, section in [('dblp-dump-persons-school.json.gz', 'persons'), ('dblp-dump-pages-school.json.gz', 'pages')]:
         target = raw / filename
@@ -172,10 +172,11 @@ def seal():
     reviewed = O.out_part(Path(prepared['overlay']), KEY, 'reviewed', layout='school')
     actual = {p.name:sha(p) for p in reviewed.glob('*.json')}
     assert {k:v for k,v in actual.items() if k != 'audit-identity.json'} == {k:v for k,v in prepared['reviewed'].items() if k != 'audit-identity.json'}
-    audit = ROOT / 'final-identity-frame/audit-identity.json'
+    audit = ROOT / 'final-identity-frame-v2/audit-identity.json'
     signed = read(audit)
     assert signed.get('reviewer') and len(signed.get('verdicts', [])) == 50, 'Independent default identity verdicts required before final native seal.'
-    assert signed['sample_hash'] == 'd4ba66c1f1e772d6' and len(signed['population']) == 59
+    assert signed['sample_hash'] == read(ROOT / 'final-identity-frame-v2/receipt.json')['sample_hash'] and len(signed['population']) == 59
+    assert signed['sample'] == read(ROOT / 'final-identity-frame/audit-identity.json')['sample'], 'Same default sample names after the bounded Gong reason refresh'
     shutil.copy2(audit, reviewed / 'audit-identity.json')
     actual['audit-identity.json'] = sha(reviewed / 'audit-identity.json')
     sealed = dict(prepared, raw_preparation_code_commit=prepared['code_commit'], code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], reviewed=actual, preparation_sha256=sha(OUT / 'preparation.json'))
