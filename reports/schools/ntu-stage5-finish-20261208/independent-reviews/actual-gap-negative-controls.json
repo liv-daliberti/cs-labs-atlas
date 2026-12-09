@@ -1,0 +1,37 @@
+{
+  "reviewer": "codex-sjtu-final-review-1208",
+  "agent": "/root/final_review",
+  "actual_module": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208/reports/schools/ntu-stage5-finish-20261208/check_unit_gap_proofs.py",
+    "sha256": "5e3bc93983bd10088fa40bcaa20e42641e3cecf25e179c6514a4a471067d365e"
+  },
+  "real_56_gap_hooks_loaded": true,
+  "negative_controls": [
+    {
+      "case": "native_gap_annotation_not_in_person_listings",
+      "rejected": true
+    },
+    {
+      "case": "failed_CDX_response_cannot_prove_absence",
+      "rejected": true
+    },
+    {
+      "case": "changed_original_capture_cannot_pass_hash_guard",
+      "rejected": true
+    },
+    {
+      "case": "exact_gap_atom_mutated_title",
+      "rejected": true
+    },
+    {
+      "case": "exact_gap_atom_mutated_doi",
+      "rejected": true
+    },
+    {
+      "case": "exact_gap_atom_mutated_year",
+      "rejected": true
+    }
+  ],
+  "zeroSHA_never_primary": true,
+  "source_or_canonical_writes": false
+}

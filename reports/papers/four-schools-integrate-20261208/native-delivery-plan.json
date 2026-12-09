@@ -1,0 +1,661 @@
+{
+  "prepared_at": "2026-12-09T05:12:13.635886+00:00",
+  "independent_review": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/four-schools-integrate-1208/reports/papers/four-schools-integrate-20261208/independent-identity-review.json",
+    "sha256": "cbe5cfdc18c3931cc90b5aba9662d4c099813ad361a6882cc158fd80127391ef"
+  },
+  "receipts": {
+    "upenn": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/upenn-rebuild-receipt.json",
+      "sha256": "672c28954bacecc958d27cf30ad3cad2ba038252ac5b30124cf12dd9c2041c1b",
+      "labs": 156,
+      "labs_with_papers": 145,
+      "lab_paper_links": 7021,
+      "native_job": "32790836",
+      "code_commit": "be9948ec4200283537de659c9af9ae81289833c5"
+    },
+    "uci": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/uci-rebuild-receipt.json",
+      "sha256": "afdfc21c39ae906370dd8c04bf1fc499f02670f7bb77264cb5e5d3a85bd7c322",
+      "labs": 241,
+      "labs_with_papers": 220,
+      "lab_paper_links": 10451,
+      "native_job": "32790837",
+      "code_commit": "be9948ec4200283537de659c9af9ae81289833c5"
+    },
+    "ucla": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/ucla-rebuild-receipt.json",
+      "sha256": "4f56bfdd66ad8e192c4615451a2d903855c28af6ab2ba08378b23db3f0a55685",
+      "labs": 180,
+      "labs_with_papers": 166,
+      "lab_paper_links": 9446,
+      "native_job": "32790838",
+      "code_commit": "be9948ec4200283537de659c9af9ae81289833c5"
+    },
+    "technion": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/technion-rebuild-receipt.json",
+      "sha256": "668ad78beb9fc33bb6f9cfd17b8caab6c14079af7ccddec0f4330570ac38f34c",
+      "labs": 159,
+      "labs_with_papers": 151,
+      "lab_paper_links": 4803,
+      "native_job": "32790897",
+      "code_commit": "570527febbd911a3e49e087c4d35665121ad66a7"
+    }
+  },
+  "outputs": [
+    {
+      "school": "upenn",
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/pis.json",
+      "before": "3733aa06c3178c9a535f6961a3c1450d6cac483e35d23d8845da861dfab7bb2b",
+      "after": "442f388ff0c4946af1edcd3b7800f0e6a8aa996f85ea0eab92c65f740d5800ab"
+    },
+    {
+      "school": "upenn",
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/students.json",
+      "before": "8e1c7654bcf21c236edf238b0fa58945e9f877cbe8bd0442523ced91c68940da",
+      "after": "8e1c7654bcf21c236edf238b0fa58945e9f877cbe8bd0442523ced91c68940da"
+    },
+    {
+      "school": "upenn",
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/lab_papers.jsonl.gz",
+      "before": "669b7d1c4746a4628428838270faa55e7097d36143be0390931fea51beefb02b",
+      "after": "669b7d1c4746a4628428838270faa55e7097d36143be0390931fea51beefb02b"
+    },
+    {
+      "school": "upenn",
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/student_papers.jsonl.gz",
+      "before": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "after": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+    },
+    {
+      "school": "upenn",
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/report.json",
+      "before": "e64ba8032e98670c4f37214db232ec9f75c7473566296ad4a349c0eaebd734bc",
+      "after": "b155d06af08085b6c18e660e084bd72e14706bfb398fd07cc752cf6de909f8bb"
+    },
+    {
+      "school": "upenn",
+      "name": "home-departments-school.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/home-departments.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/home-departments.json",
+      "before": "38c7222f101bddb2e40dcea7be543275b87c284d69ab4c2bb148c70544eb94d2",
+      "after": "38c7222f101bddb2e40dcea7be543275b87c284d69ab4c2bb148c70544eb94d2"
+    },
+    {
+      "school": "upenn",
+      "name": "census-faculty.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/census-faculty.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/census-faculty.json",
+      "before": "379b0770be5ed074bcba2ca8de64049e34f48d298f79660427c3187523de8a55",
+      "after": "29d22cdbb27653333909dae81b7386bc69a7786fbdc3236c8ba0e3a3c0d0d5a4"
+    },
+    {
+      "school": "upenn",
+      "name": "dblp-ids.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/dblp-ids.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/dblp-ids.json",
+      "before": "8334d294294046efbba006caf54afe208e3f91d54a43877db7beab4a076a308f",
+      "after": "8334d294294046efbba006caf54afe208e3f91d54a43877db7beab4a076a308f"
+    },
+    {
+      "school": "upenn",
+      "name": "homepage-identity.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/derived/homepage-identity.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/derived/homepage-identity.json",
+      "before": "01d63adb7f620cc917f42003e33da78255b71bba0c5451d7d88eb561c8b04a47",
+      "after": "01d63adb7f620cc917f42003e33da78255b71bba0c5451d7d88eb561c8b04a47"
+    },
+    {
+      "school": "upenn",
+      "name": "dblp-dump-persons-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/raw/dblp-dump-persons-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/raw/dblp-dump-persons-school.json.gz",
+      "before": "27281417dbf3d783f21df76e71588f0e89071563ca4d73a26cf7dda5faec8e87",
+      "after": "27281417dbf3d783f21df76e71588f0e89071563ca4d73a26cf7dda5faec8e87"
+    },
+    {
+      "school": "upenn",
+      "name": "dblp-dump-pages-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/raw/dblp-dump-pages-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/raw/dblp-dump-pages-school.json.gz",
+      "before": "c34d0d7fde15ce193042702f3ef49b26739dc7fcf848de5f7ce07db1afac30a8",
+      "after": "c34d0d7fde15ce193042702f3ef49b26739dc7fcf848de5f7ce07db1afac30a8"
+    },
+    {
+      "school": "upenn",
+      "name": "dblp-recovered.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/work/dblp-recovered.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/work/dblp-recovered.jsonl.gz",
+      "before": "ec208d14894c310d2dac10141e7e5c4eadfb2d49d55788836090d58679eca1e0",
+      "after": "ec208d14894c310d2dac10141e7e5c4eadfb2d49d55788836090d58679eca1e0"
+    },
+    {
+      "school": "upenn",
+      "name": "pi-works.sqlite",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-upenn/school-data/upenn/raw/pi-works.sqlite",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/upenn/raw/pi-works.sqlite",
+      "before": "4ee14eff6cbc303c4d5dc1f6e967e18ffc9ce8920ce6041d98f4d8612d3691d1",
+      "after": "4ee14eff6cbc303c4d5dc1f6e967e18ffc9ce8920ce6041d98f4d8612d3691d1"
+    },
+    {
+      "school": "uci",
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/pis.json",
+      "before": "47bc6f3e7659b48bfba040ba97d0e1bbfcc5fb2297b27b0b61477b8cf1710406",
+      "after": "338298f3cfa0e0845ab2836f5490619643d8a41ca526cf139a5fb042f2fc6f01"
+    },
+    {
+      "school": "uci",
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/students.json",
+      "before": "8f319ffe5126a2b191944b96ead864db58116e05711fc5909581d3bf312b317c",
+      "after": "8f319ffe5126a2b191944b96ead864db58116e05711fc5909581d3bf312b317c"
+    },
+    {
+      "school": "uci",
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/lab_papers.jsonl.gz",
+      "before": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "after": "f70c98c6c6097b8bd6ec44176876a74e7edf966a093596aaf89e6b27ff5ad819"
+    },
+    {
+      "school": "uci",
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/student_papers.jsonl.gz",
+      "before": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "after": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+    },
+    {
+      "school": "uci",
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/report.json",
+      "before": "dbcb26937c6bd43c4ab5970b6f1d697e017ee18701717bd2f20e47aca96d9fd0",
+      "after": "fb886214ce1001f25579388927b48716620aef594aed72b8632c18ca3696b314"
+    },
+    {
+      "school": "uci",
+      "name": "home-departments-school.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/home-departments.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/home-departments.json",
+      "before": "a46fb0d9e3add04da378f6d69b687ff51ea450f806662b683c1b1ebf6633d9ff",
+      "after": "a46fb0d9e3add04da378f6d69b687ff51ea450f806662b683c1b1ebf6633d9ff"
+    },
+    {
+      "school": "uci",
+      "name": "census-faculty.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/census-faculty.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/census-faculty.json",
+      "before": "a428881c64601f1c1eaba431f5e9b724303357fcecc59f3c71d9a0a5e45d17b8",
+      "after": "c7af75021f772670dd6fecde2e64495bcf64d448a3be01bbd40cd3c819863dee"
+    },
+    {
+      "school": "uci",
+      "name": "dblp-ids.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/dblp-ids.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/dblp-ids.json",
+      "before": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "after": "f6b8c4b15aff92054c60e063fc06a33ec255a07eeb93a14afc5419ea11dfc847"
+    },
+    {
+      "school": "uci",
+      "name": "homepage-identity.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/derived/homepage-identity.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/derived/homepage-identity.json",
+      "before": null,
+      "after": "ea3970da62f573d28069e75711fb5a844c7361754a2ec72f1f7656d1698922db"
+    },
+    {
+      "school": "uci",
+      "name": "dblp-dump-persons-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/raw/dblp-dump-persons-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/raw/dblp-dump-persons-school.json.gz",
+      "before": null,
+      "after": "f82fb03fe1bb9d907dfdaa1624a76114e7ecd7c2717204ed4808d259003871a7"
+    },
+    {
+      "school": "uci",
+      "name": "dblp-dump-pages-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/raw/dblp-dump-pages-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/raw/dblp-dump-pages-school.json.gz",
+      "before": null,
+      "after": "c54fc31551d9979d63f8a1b17706ff977bc87f69e905eb70655d47dd7316a224"
+    },
+    {
+      "school": "uci",
+      "name": "dblp-recovered.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/work/dblp-recovered.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/work/dblp-recovered.jsonl.gz",
+      "before": null,
+      "after": "0d14c8e8089179cf28085f72d184ea722fbc17a7ac496dbe3081e369d2b61622"
+    },
+    {
+      "school": "uci",
+      "name": "pi-works.sqlite",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-uci/school-data/uci/raw/pi-works.sqlite",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/uci/raw/pi-works.sqlite",
+      "before": null,
+      "after": "f82737722ce9f25855eef18b4ad6393efa8bb4b7c5d4e70ab2e19b70f2c5885a"
+    },
+    {
+      "school": "ucla",
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/pis.json",
+      "before": "368fb30816c33d38889c4a6b2e0c83dbcd507a5b3bc972868030b7832c6bffb4",
+      "after": "32990e2f774c74b88b3cbe990e1661af6cd1f0951335202efb3aed9681440b76"
+    },
+    {
+      "school": "ucla",
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/students.json",
+      "before": "6ec9b6cdb0feca1d1c3f7398c27e72fa3fe0f7e472c571b4c9a2c06d6f6fa414",
+      "after": "6ec9b6cdb0feca1d1c3f7398c27e72fa3fe0f7e472c571b4c9a2c06d6f6fa414"
+    },
+    {
+      "school": "ucla",
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/lab_papers.jsonl.gz",
+      "before": "fc312b5e99a6847ccd7540e9c3b5b0082664dcd13557aed92e9ae4215a77c085",
+      "after": "650df0cdd1ccc3bb6283cf673c5832a00610dafae6ff148fd547f0e531a8ab2d"
+    },
+    {
+      "school": "ucla",
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/student_papers.jsonl.gz",
+      "before": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "after": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+    },
+    {
+      "school": "ucla",
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/report.json",
+      "before": "3ee5b90b902e42a4ec23b6211b14fe966b94e424caf48361416a7c9caf1f381f",
+      "after": "837fc74dcd5d8c74795705fd8f713be387300f1d517f19a94a698af360c69ff9"
+    },
+    {
+      "school": "ucla",
+      "name": "home-departments-school.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/home-departments.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/home-departments.json",
+      "before": "6e32bc6d9980133203c648793f4584abd2311bb5cbeb97bfb25362ff67779a31",
+      "after": "6e32bc6d9980133203c648793f4584abd2311bb5cbeb97bfb25362ff67779a31"
+    },
+    {
+      "school": "ucla",
+      "name": "census-faculty.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/census-faculty.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/census-faculty.json",
+      "before": "ae2e3aeaad21a0d83f83f281558f72733f2d76afeb7db5dc237c2616b7ee7b21",
+      "after": "81102a2295b63acd7bdd441ddd0771a3bf7a25dac1410b4c38a0c10d6d2f6291"
+    },
+    {
+      "school": "ucla",
+      "name": "dblp-ids.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/dblp-ids.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/dblp-ids.json",
+      "before": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "after": "c3e5b600a5e927d54a1dbfbc284e47197d439088c5a711ccc3ab1657db560fba"
+    },
+    {
+      "school": "ucla",
+      "name": "homepage-identity.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/derived/homepage-identity.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/derived/homepage-identity.json",
+      "before": null,
+      "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "school": "ucla",
+      "name": "dblp-dump-persons-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/raw/dblp-dump-persons-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/raw/dblp-dump-persons-school.json.gz",
+      "before": null,
+      "after": "8d7b285693a179fb2d74e49fa309287b3cef2594716944662e3b52a19a0811b3"
+    },
+    {
+      "school": "ucla",
+      "name": "dblp-dump-pages-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/raw/dblp-dump-pages-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/raw/dblp-dump-pages-school.json.gz",
+      "before": null,
+      "after": "fcd98acd77fcf90754ebe54e8705afb49997fd6ec1cfd5268e995f48cfce5e4d"
+    },
+    {
+      "school": "ucla",
+      "name": "dblp-recovered.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/work/dblp-recovered.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/work/dblp-recovered.jsonl.gz",
+      "before": null,
+      "after": "3f5a061d3500fdd8d38a3c7fd4f992a6b6531422f5e0b237d12ba5033cf12993"
+    },
+    {
+      "school": "ucla",
+      "name": "pi-works.sqlite",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-ucla/school-data/ucla/raw/pi-works.sqlite",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/ucla/raw/pi-works.sqlite",
+      "before": null,
+      "after": "f904240cc88a4517964ed2e841abd0a937c7c9d22d7a80a0d2363910c3728794"
+    },
+    {
+      "school": "technion",
+      "name": "pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/pis.json",
+      "before": "a2391fffdf7c3ac704e638f8013b4b5db2dd3537fad11e84ea3aa5e28217a450",
+      "after": "9515ea046df49698bad81f14024e7527d3736b863fc0b0c227a8efbe0bb587d1"
+    },
+    {
+      "school": "technion",
+      "name": "students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/students.json",
+      "before": "54bfbe1e1a44e0dda6a7445cd309dd6d36e26b51b3ff08da0230f664cc058bb4",
+      "after": "54bfbe1e1a44e0dda6a7445cd309dd6d36e26b51b3ff08da0230f664cc058bb4"
+    },
+    {
+      "school": "technion",
+      "name": "lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/lab_papers.jsonl.gz",
+      "before": "6d9dd756b8f21f449f4eedbf04b9665480541d72884608be79dff2a2fb026ca8",
+      "after": "4c29b8c03ff2eb82f4d7243b29e3b9b512d0d89897d477f3df9f827cd57cc275"
+    },
+    {
+      "school": "technion",
+      "name": "student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/student_papers.jsonl.gz",
+      "before": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+      "after": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+    },
+    {
+      "school": "technion",
+      "name": "report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/report.json",
+      "before": "42b4fcf3f9096be02d63068d2c616c86c3e37018d116daafacf08037ca43b87c",
+      "after": "cc5948ee56f1f9b2ae406f65b601ae6b7d8ec071eac5f08ea838130a7be212f7"
+    },
+    {
+      "school": "technion",
+      "name": "home-departments-school.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/home-departments.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/home-departments.json",
+      "before": "8e9a987a290064f7570cb6f7f3383ea016086c6ba9a651a3402c4269aef7c7cd",
+      "after": "8e9a987a290064f7570cb6f7f3383ea016086c6ba9a651a3402c4269aef7c7cd"
+    },
+    {
+      "school": "technion",
+      "name": "census-faculty.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/census-faculty.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/census-faculty.json",
+      "before": "1b9ab45d3ddb854a0f8be3c443fc5fb42079da99784d096c5dc056e47cfbd4cc",
+      "after": "49be2e723088bffbd03cccd438635d2884146079b373325798914305e7a8e65e"
+    },
+    {
+      "school": "technion",
+      "name": "dblp-ids.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/dblp-ids.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/dblp-ids.json",
+      "before": "3f148d48c014b0abef3c634c7435f13fddb9949e6cd78df8637f29c551d1448a",
+      "after": "1a7f189d884634ddd20ea19f0c8903942797ddbc4af34524bae6faad8e016536"
+    },
+    {
+      "school": "technion",
+      "name": "homepage-identity.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/derived/homepage-identity.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/derived/homepage-identity.json",
+      "before": null,
+      "after": "41c5960087b4878937e239c14c5b5493415d9eb741e042ec8bcf0680ebacd829"
+    },
+    {
+      "school": "technion",
+      "name": "dblp-dump-persons-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/raw/dblp-dump-persons-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/raw/dblp-dump-persons-school.json.gz",
+      "before": null,
+      "after": "823e34790a047d09708be6ac2c02e5e406995b2d5cf37e5caea35a1fcaf8997d"
+    },
+    {
+      "school": "technion",
+      "name": "dblp-dump-pages-school.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/raw/dblp-dump-pages-school.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/raw/dblp-dump-pages-school.json.gz",
+      "before": null,
+      "after": "849129132ddff28b421c2c5fb4d78b0c5ec3f66b5aa527562b398b8e25804daf"
+    },
+    {
+      "school": "technion",
+      "name": "dblp-recovered.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/work/dblp-recovered.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/work/dblp-recovered.jsonl.gz",
+      "before": null,
+      "after": "2b79fd165af954f0d662767178534cc6ad04e5e0e38ac22ec65c9423f7cae9b3"
+    },
+    {
+      "school": "technion",
+      "name": "pi-works.sqlite",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/private-technion/school-data/technion/raw/pi-works.sqlite",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/technion/raw/pi-works.sqlite",
+      "before": null,
+      "after": "6d2732ff8d202e80095a08a96cb886f50e3336120fc5b094e684aee90ddcc114"
+    }
+  ],
+  "delivery_baselines": {
+    "upenn": {
+      "folder": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/delivery-preimages-20261209T051203906874Z/upenn",
+      "hashes": {
+        "pis.json": "3733aa06c3178c9a535f6961a3c1450d6cac483e35d23d8845da861dfab7bb2b",
+        "students.json": "8e1c7654bcf21c236edf238b0fa58945e9f877cbe8bd0442523ced91c68940da",
+        "lab_papers.jsonl.gz": "669b7d1c4746a4628428838270faa55e7097d36143be0390931fea51beefb02b",
+        "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "report.json": "e64ba8032e98670c4f37214db232ec9f75c7473566296ad4a349c0eaebd734bc"
+      },
+      "preservation": {
+        "missing": {},
+        "source_supported_publication_date_updates": [],
+        "before": {
+          "pis": 156,
+          "pi_role_facts": 156,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 986,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 206,
+          "pi_anchors": 313,
+          "student_rows": 0,
+          "lab_paper_claims": 7021,
+          "lab_paper_edition_identifiers": 14388,
+          "student_paper_claims": 0
+        },
+        "after": {
+          "pis": 156,
+          "pi_role_facts": 156,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 986,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 206,
+          "pi_anchors": 313,
+          "student_rows": 0,
+          "lab_paper_claims": 7021,
+          "lab_paper_edition_identifiers": 14388,
+          "student_paper_claims": 0
+        }
+      }
+    },
+    "uci": {
+      "folder": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/delivery-preimages-20261209T051203906874Z/uci",
+      "hashes": {
+        "pis.json": "47bc6f3e7659b48bfba040ba97d0e1bbfcc5fb2297b27b0b61477b8cf1710406",
+        "students.json": "8f319ffe5126a2b191944b96ead864db58116e05711fc5909581d3bf312b317c",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "report.json": "dbcb26937c6bd43c4ab5970b6f1d697e017ee18701717bd2f20e47aca96d9fd0"
+      },
+      "preservation": {
+        "missing": {},
+        "source_supported_publication_date_updates": [],
+        "before": {
+          "pis": 241,
+          "pi_role_facts": 241,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1995,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 274,
+          "pi_anchors": 11,
+          "student_rows": 0,
+          "lab_paper_claims": 0,
+          "lab_paper_edition_identifiers": 0,
+          "student_paper_claims": 0
+        },
+        "after": {
+          "pis": 241,
+          "pi_role_facts": 241,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1995,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 275,
+          "pi_anchors": 463,
+          "student_rows": 0,
+          "lab_paper_claims": 10451,
+          "lab_paper_edition_identifiers": 21457,
+          "student_paper_claims": 0
+        }
+      }
+    },
+    "ucla": {
+      "folder": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/delivery-preimages-20261209T051203906874Z/ucla",
+      "hashes": {
+        "pis.json": "368fb30816c33d38889c4a6b2e0c83dbcd507a5b3bc972868030b7832c6bffb4",
+        "students.json": "6ec9b6cdb0feca1d1c3f7398c27e72fa3fe0f7e472c571b4c9a2c06d6f6fa414",
+        "lab_papers.jsonl.gz": "fc312b5e99a6847ccd7540e9c3b5b0082664dcd13557aed92e9ae4215a77c085",
+        "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "report.json": "3ee5b90b902e42a4ec23b6211b14fe966b94e424caf48361416a7c9caf1f381f"
+      },
+      "preservation": {
+        "missing": {},
+        "source_supported_publication_date_updates": [],
+        "before": {
+          "pis": 180,
+          "pi_role_facts": 180,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1281,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 233,
+          "pi_anchors": 19,
+          "student_rows": 0,
+          "lab_paper_claims": 21,
+          "lab_paper_edition_identifiers": 42,
+          "student_paper_claims": 0
+        },
+        "after": {
+          "pis": 180,
+          "pi_role_facts": 180,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1281,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 234,
+          "pi_anchors": 356,
+          "student_rows": 0,
+          "lab_paper_claims": 9446,
+          "lab_paper_edition_identifiers": 19414,
+          "student_paper_claims": 0
+        }
+      }
+    },
+    "technion": {
+      "folder": "/n/fs/resemble/homogenizing-science/scratch/four-schools-integrate-20261208/delivery-preimages-20261209T051203906874Z/technion",
+      "hashes": {
+        "pis.json": "a2391fffdf7c3ac704e638f8013b4b5db2dd3537fad11e84ea3aa5e28217a450",
+        "students.json": "54bfbe1e1a44e0dda6a7445cd309dd6d36e26b51b3ff08da0230f664cc058bb4",
+        "lab_papers.jsonl.gz": "6d9dd756b8f21f449f4eedbf04b9665480541d72884608be79dff2a2fb026ca8",
+        "student_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "report.json": "42b4fcf3f9096be02d63068d2c616c86c3e37018d116daafacf08037ca43b87c"
+      },
+      "preservation": {
+        "missing": {},
+        "source_supported_publication_date_updates": [
+          {
+            "pi": "Oded Shmueli",
+            "oa": "https://openalex.org/W2969294089",
+            "doi": "10.48550/arxiv.1908.07723",
+            "title": "Improved Cardinality Estimation by Learning Queries Containment Rates",
+            "before_year": 2019,
+            "before_date": "2019-08-21",
+            "after_year": 2020,
+            "after_date": "2020",
+            "rule": "R-PAP-26",
+            "owned_dblp_pid": "https://dblp.org/pid/s/OShmueli",
+            "owned_dblp_key": "conf/edbt/HayekS20",
+            "owned_dblp_title": "Improved Cardinality Estimation by Learning Queries Containment Rates.",
+            "owned_dblp_byline": [
+              [
+                "Rojeh Hayek",
+                null
+              ],
+              [
+                "Oded Shmueli",
+                null
+              ]
+            ]
+          }
+        ],
+        "before": {
+          "pis": 159,
+          "pi_role_facts": 159,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1002,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 193,
+          "pi_anchors": 23,
+          "student_rows": 0,
+          "lab_paper_claims": 49,
+          "lab_paper_edition_identifiers": 105,
+          "student_paper_claims": 0
+        },
+        "after": {
+          "pis": 159,
+          "pi_role_facts": 159,
+          "pi_period_facts": 0,
+          "pi_listing_facts": 1002,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 193,
+          "pi_anchors": 352,
+          "student_rows": 0,
+          "lab_paper_claims": 4803,
+          "lab_paper_edition_identifiers": 10478,
+          "student_paper_claims": 0
+        }
+      }
+    }
+  },
+  "concurrent_updates": {
+    "upenn": {
+      "changed_files": [
+        "pis.json",
+        "lab_papers.jsonl.gz",
+        "report.json"
+      ],
+      "meaning": "Current canonical update is retained only after complete fact-set comparison with the candidate."
+    }
+  },
+  "canonical_writes": false
+}

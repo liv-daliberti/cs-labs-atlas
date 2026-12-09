@@ -5,13 +5,16 @@ import json
 import os
 from pathlib import Path
 import runpy
+import re
 import subprocess
 import sys
 
 import atlas_paths as P
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-04'
+ATTEMPT = os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+assert re.fullmatch(r'native-\d{2}',ATTEMPT)
+OUT = ROOT / ATTEMPT
 
 
 def read(path):
@@ -49,6 +52,10 @@ def main():
     assert terminal == [[job, 'COMPLETED', '0:0']], terminal
     seal = read(OUT / 'input-seal.json')
     receipt = read(OUT / 'output-receipt.json')
+    if ATTEMPT=='native-04' and 'job_id' not in receipt:
+        assert job=='32790948', 'Only the known legacy producer may omit its job field'
+    else:
+        assert receipt['job_id']==job and receipt['attempt']==ATTEMPT
     assert receipt['ordinary_native_build'] and receipt['canonical_inputs_unchanged']
     assert digest(OUT / 'input-seal.json') == receipt['input_seal_sha256']
     paths = {name: Path(ref['path']) for name, ref in receipt['outputs'].items()}
@@ -97,6 +104,19 @@ def main():
     gong_check = dict(verifiedWorks=gong['counts'].get('verifiedWorks'), labPapers=gong['counts'].get('labPapers'), exact_rows=len(gong_rows))
     gong_zero = gong_check == dict(verifiedWorks=0, labPapers=0, exact_rows=0)
     overlay = Path(seal['overlay'])
+    identity_audit=None
+    if seal.get('identity_frame')=='final-identity-frame-v3':
+        audit_path=P.reviewed_path('audit-identity.json','ntu',overlay)
+        audit=read(audit_path)
+        assert digest(audit_path)=='eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5'
+        frame=read(ROOT/'final-identity-frame-v3/receipt.json')
+        assert digest(ROOT/'final-identity-frame-v3/receipt.json')==seal['identity_frame_receipt_sha256']
+        assert len(audit['population'])==frame['population']==58 and frame['mandatory']==42
+        assert audit['n']==len(audit['sample'])==len(audit['verdicts'])==50
+        assert audit['sample_hash']==frame['sample_hash']=='225848f4713482f0'
+        assert audit['seed']=='ntu-identity-stage5-20261206'
+        assert all(v['verdict']=='pass' for v in audit['verdicts']) and not audit.get('owner_independence_waiver')
+        identity_audit=dict(population=58,mandatory=42,sample=50,sample_hash=audit['sample_hash'],seed=audit['seed'],reviewer=audit['reviewer'],sha256=digest(audit_path))
     env = dict(os.environ, CS_ATLAS_CODE=str(overlay),CS_ATLAS_WORK=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_CENSUS=str(overlay/'census'),CS_ATLAS_LISTINGS=str(overlay/'listings'),CS_ATLAS_PERIODS=str(overlay/'periods'),CS_ATLAS_CAPTURES=str(overlay/'captures'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
     bootstrap = str(Path(os.environ['CS_ATLAS_TOOLS'])/'school_web.py')
     code = 'import runpy,sys,json;from pathlib import Path;runpy.run_path(sys.argv[1],run_name="trusted_school_web_bootstrap");import stage_gate as G;g={str(i):G.evaluate("ntu",str(i))for i in range(6)};Path(sys.argv[2]).write_text(json.dumps(g,ensure_ascii=False,indent=1)+"\\n");print(json.dumps({k:{x:v[x]for x in ["gate","open"]}for k,v in g.items()}))'
@@ -107,6 +127,7 @@ def main():
     result=dict(school='ntu',native_job=dict(job_id=job,state='COMPLETED',exit_code='0:0',accounting=account.stdout),canonical_source_producer=receipt['code_commit'],native_receipt_sha256=digest(OUT/'output-receipt.json'),conservation_sha256=digest(OUT/'conservation.json'),conservation_pass=conserved,exact_positive_facts_preserved=exact_positive,positive_facts_sha256=digest(OUT/'positive-facts.json'),gong=gong_check,gong_zero=gong_zero,strict_gates_0_to_5_pass=all(r['gate']=='pass' and r['open']==0 and not any(r.get(k) for k in ('waiver','items','unwaived_items','waived_items'))for r in gates.values()),gates_sha256=digest(OUT/'gates.json'),counts=dict(pis=len(after_pi),paper_relationships=len(new_papers),paper_labs=len({p['pi']for p in new['lab_papers.jsonl.gz']}),student_links=len(new_links)))
     result['new_claims_check_sha256'] = digest(OUT/'new-claims-check.json')
     result['new_claims_check_pass'] = read(OUT/'new-claims-check.json')['pass']
+    result['independent_identity_audit']=identity_audit
     (OUT/'validation.json').write_text(json.dumps(result,indent=1)+'\n')
     print(json.dumps(result),flush=True)
     assert conserved, 'Prior scientific fact changes require individual explanation and approval; never silently project them away.'
