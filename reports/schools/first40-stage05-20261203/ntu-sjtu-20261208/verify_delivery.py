@@ -38,6 +38,11 @@ def sha(path):
 
 
 def verify(key, candidate, job):
+    task = (P.SCRATCH / (key + '-stage5-finish-20261208')).resolve()
+    candidate = candidate.resolve()
+    assert task in candidate.parents
+    if key == 'sjtu':
+        assert candidate.name == 'native-' + job
     status = subprocess.check_output(['sacct', '-n', '-P', '-j', job,
                                      '--format=JobIDRaw,State,ExitCode'], text=True)
     assert [r.split('|')[1:3] for r in status.splitlines()
@@ -48,6 +53,10 @@ def verify(key, candidate, job):
     assert producer == seal['code_commit']
     if key == 'ntu':
         assert receipt['input_seal_sha256'] == sha(candidate / 'input-seal.json')
+        if candidate.name == 'native-04':
+            assert job == '32790948'
+        else:
+            assert receipt['job_id'] == job and receipt['attempt'] == candidate.name
         applied_path = candidate / 'canonical-delivery/receipt.json'
         applied = read(applied_path)
         assert applied['applied'] and applied['canonical_verified']
