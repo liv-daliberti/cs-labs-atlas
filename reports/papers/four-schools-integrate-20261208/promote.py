@@ -35,7 +35,9 @@ def plan():
     baseline = read(ROOT / 'canonical-before/MANIFEST.json')
     independent = BRANCH / 'reports/papers/four-schools-integrate-20261208/independent-identity-review.json'
     audit = read(independent)
-    rows, receipts = [], {}
+    rows, receipts, delivery_baselines, concurrent_updates = [], {}, {}, {}
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+    baseline_folder = ROOT / ('delivery-preimages-' + stamp)
     for school in SCHOOLS:
         review = audit[school]
         assert review['reviewer'] != review['source_worker']
@@ -50,13 +52,25 @@ def plan():
         subprocess.run(['git', '-C', str(BRANCH), 'diff', '--exit-code', receipt['code_commit'], 'HEAD',
                         '--', 'tools', 'schemas', 'docs/RULES.md', 'schools',
                         'hierarchy/' + school + '/reviewed'], check=True)
-        for name, before in baseline[school].items():
-            assert sha(P.data(name, school)) == before['sha256'], ('Canonical changed since baseline', school, name)
+        current_folder = baseline_folder / school
+        current_folder.mkdir(parents=True)
+        before_hashes = {name: sha(P.data(name, school)) for name in baseline[school]}
+        for name in baseline[school]:
+            shutil.copy2(P.data(name, school), current_folder / name)
+        assert before_hashes == {name: sha(P.data(name, school)) for name in baseline[school]}, ('Canonical changed during plan', school)
+        assert before_hashes == {name: sha(current_folder / name) for name in baseline[school]}
+        delivery_baselines[school] = dict(folder=str(current_folder), hashes=before_hashes)
+        changed = [name for name, item in baseline[school].items() if before_hashes[name] != item['sha256']]
+        if changed:
+            concurrent_updates[school] = dict(changed_files=changed, meaning='Current canonical update is retained only after complete fact-set comparison with the candidate.')
         folder = Path(receipt['outputs']['pis.json']['path']).parent
         preservation = compare(ROOT / 'canonical-before' / school, folder,
                                Path(receipt['outputs']['dblp-dump-persons-school.json.gz']['path']))
         assert not preservation['missing'], ('Missing admitted facts', school)
         assert preservation['source_supported_publication_date_updates'] == receipt['source_supported_publication_date_updates']
+        current_preservation = compare(current_folder, folder, Path(receipt['outputs']['dblp-dump-persons-school.json.gz']['path']))
+        assert not current_preservation['missing'], ('Candidate would regress concurrent canonical facts', school, current_preservation['missing'])
+        delivery_baselines[school]['preservation'] = current_preservation
         receipts[school] = dict(path=str(receipt_path), sha256=sha(receipt_path),
                                labs=receipt['labs'], labs_with_papers=receipt['labs_with_papers'],
                                lab_paper_links=receipt['lab_paper_links'], native_job=receipt['native_job'],
@@ -73,7 +87,8 @@ def plan():
     assert len(destinations) == len(set(destinations)), 'Output aliases require explicit reconciliation.'
     result = dict(prepared_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
                   independent_review=dict(path=str(independent), sha256=sha(independent)),
-                  receipts=receipts, outputs=rows, canonical_writes=False)
+                  receipts=receipts, outputs=rows, delivery_baselines=delivery_baselines,
+                  concurrent_updates=concurrent_updates, canonical_writes=False)
     (ROOT / 'promotion-plan.json').write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps({s: {k: v for k, v in r.items() if k in ('labs', 'labs_with_papers', 'lab_paper_links', 'native_job')}
                       for s, r in receipts.items()}))
@@ -122,6 +137,9 @@ def apply():
         preservation = compare(ROOT / 'canonical-before' / school, P.data('pis.json', school).parent,
                                P.data('dblp-dump-persons-school.json.gz', school))
         assert not preservation['missing'], ('Post-delivery preservation failed', school)
+        current_preservation = compare(Path(doc['delivery_baselines'][school]['folder']),
+                                       P.data('pis.json', school).parent, P.data('dblp-dump-persons-school.json.gz', school))
+        assert not current_preservation['missing'], ('Concurrent canonical facts lost', school)
     result = dict(doc, canonical_writes=True, installed_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
                   backup=str(backup), all_output_hashes_verified=True, all_original_paper_identifiers_preserved=True,
                   all_other_admitted_facts_preserved=True,
