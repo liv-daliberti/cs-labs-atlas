@@ -1,0 +1,39 @@
+"""Bind SNU native outputs and preserve the complete previously admitted fact set."""
+import collections
+import importlib.util
+import json
+import os
+from pathlib import Path
+import hashlib
+
+import atlas_paths as P
+
+source = Path(__file__).resolve().parents[1] / 'four-schools-integrate-20261208/preservation.py'
+spec = importlib.util.spec_from_file_location('preservation', source)
+preserve = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(preserve)
+root = P.SCRATCH / 'snu-papers-20261209'
+folder = P.data('pis.json', 'snu').parent
+check = preserve.compare(root / 'canonical-before/snu', folder, P.data('dblp-dump-persons-school.json.gz', 'snu'))
+F = preserve._module()
+pis = F.read(folder / 'pis.json')
+papers = F.read(folder / 'lab_papers.jsonl.gz')
+counts = collections.Counter(r['pi'] for r in papers)
+schema = json.loads((root / 'native-validation.json').read_text())
+outputs = {}
+for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz',
+             'report.json', 'home-departments-school.json', 'census-faculty.json',
+             'dblp-ids.json', 'homepage-identity.json', 'dblp-dump-persons-school.json.gz',
+             'dblp-dump-pages-school.json.gz', 'dblp-recovered.jsonl.gz', 'labpage-recovered.jsonl.gz', 'pi-works.sqlite'):
+    path = P.data(name, 'snu')
+    if path.exists():
+        outputs[name] = dict(path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+result = dict(school='snu', native_job=os.environ.get('SLURM_JOB_ID'),
+              code_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),
+              labs=len(pis), labs_with_papers=len(counts), lab_paper_links=len(papers),
+              preservation=check, schema=schema, outputs=outputs,
+              status='pass' if not check['missing'] and not schema['violations'] else 'needs review')
+(root / 'native-receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+print(json.dumps({k: v for k, v in result.items() if k not in ('preservation', 'schema', 'outputs')}))
+assert not check['missing'], check['missing']
+assert not schema['violations']
