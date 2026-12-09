@@ -97,6 +97,7 @@ def verify(key, candidate, job):
     controls = ['tools', 'atlas_cli', 'vendor', 'schools/' + key + '.toml']
     if key == 'sjtu':
         controls.append('reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py')
+        controls.append('reports/schools/seu-stage5-close-20261208/positive_facts.py')
     assert not subprocess.check_output(['git', '-C', str(P.CODE), 'diff', '--name-only',
                                         producer, '--', *controls], text=True).strip()
     outputs = receipt['outputs'] if key == 'ntu' else receipt['complete_native_outputs']
@@ -124,6 +125,7 @@ def verify(key, candidate, job):
             'reconcile_native', source / 'reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py')
         R = importlib.util.module_from_spec(review_spec)
         review_spec.loader.exec_module(R)
+        runpy.run_path(str(Path(__file__).with_name('recheck_evidence.py')))['recheck'](R)
         reconciled = R.reconcile(candidate)
         assert reconciled == read(candidate / 'reconciliation.json')
         assert reconciled['literal_missing'] == missing

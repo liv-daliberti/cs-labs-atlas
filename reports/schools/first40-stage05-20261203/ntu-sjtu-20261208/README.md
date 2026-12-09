@@ -19,6 +19,6 @@ Run the committed `refresh_progress.slurm` only after canonical delivery and roo
   --output /path/to/new/report-bundle
 ```
 
-Root `verify_delivery.py` receipts are accepted directly. An applied worker delivery receipt with named destination hashes is also accepted. Every delivered file is rehashed and must resolve through `atlas_paths.data` to the actual canonical destination. The two fresh progress rows must still match their recorded source signatures. Historical WHU/SEU source bodies are rehashed against their accepted measurement receipts, without changing their observation times or claiming a new recount.
+Root `verify_delivery.py` canonical readback receipts are required; worker apply receipts alone do not certify the final checkpoint. Every delivered file is rehashed and must resolve through `atlas_paths.data` to the actual canonical destination. The two fresh progress rows must still match their recorded source signatures. Historical WHU/SEU source bodies are rehashed against their accepted measurement receipts, without changing their observation times or claiming a new recount.
 
 Review `final-progress-receipt.json`, generated tables, the four reconciled cohort rows and retained history. Repeat with a new output directory and `--apply` only when the report bundle is ready to install. The integration receipt records actual counts, native delivery provenance, measurement hashes, terminal progress job, preserved rows and before/after report hashes. Stages 6 and later remain separate.

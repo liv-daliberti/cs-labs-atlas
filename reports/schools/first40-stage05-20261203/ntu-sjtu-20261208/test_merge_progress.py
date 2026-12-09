@@ -20,6 +20,27 @@ def passing():
 
 
 class StrictEvidence(unittest.TestCase):
+    def test_both_signed_evidence_schemas_are_rehashed(self):
+        helper = M.runpy.run_path(str(Path(__file__).with_name('recheck_evidence.py')))
+        with tempfile.TemporaryDirectory(prefix='og40-review-originals-') as temporary:
+            root = Path(temporary)
+            original = root / 'original'
+            original.write_bytes(b'actual synthetic source')
+            ledger = root / 'ledger.json'
+            document = {'evidence': {'named_source': M.source_ref(original),
+                                     str(original): M.digest(original)},
+                        'source_checks': M.source_ref(original)}
+            M.dump(ledger, document)
+            checker = types.SimpleNamespace(HERE=root, APPROVALS={'ledger.json': M.digest(ledger)})
+            self.assertEqual(helper['recheck'](checker), {str(original): M.digest(original)})
+            original.write_bytes(b'changed source')
+            with self.assertRaises(AssertionError):
+                helper['recheck'](checker)
+            original.write_bytes(b'actual synthetic source')
+            ledger.write_text(ledger.read_text() + ' ')
+            with self.assertRaises(AssertionError):
+                helper['recheck'](checker)
+
     def test_finite_reconciliation_requires_replay_and_unchanged_receipts(self):
         # Exercise the report boundary with synthetic receipts; the actual
         # school checker has separate full-source regression controls.
@@ -39,6 +60,13 @@ class StrictEvidence(unittest.TestCase):
                 reviewed_conservation=result, missing=result['literal_missing'],
                 applied_receipt=M.source_ref(applied))
             checker = types.SimpleNamespace(reconcile=lambda unused: copy.deepcopy(result))
+            evidence = root / 'original'
+            evidence.write_bytes(b'exact synthetic evidence')
+            ledger = root / 'ledger.json'
+            M.dump(ledger, {'evidence': {str(evidence): M.digest(evidence)},
+                            'source_checks': M.source_ref(evidence)})
+            checker.HERE = root
+            checker.APPROVALS = {'ledger.json': M.digest(ledger)}
             loader = types.SimpleNamespace(exec_module=lambda unused: None)
             with patch.object(M, 'ROOT', root), \
                  patch.object(M.subprocess, 'check_output', return_value=''), \
@@ -96,17 +124,24 @@ class StrictEvidence(unittest.TestCase):
             names = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'report.json']
             for name in names:
                 (root / name).write_bytes(name.encode())
+            (root / 'audit-identity.json').write_bytes(b'independently signed synthetic audit')
             class Routes:
                 @staticmethod
                 def data(name, key):
                     return root / name
             verification = dict(passing(), canonical=True, all_0_to_5_pass=True,
-                all_admitted_facts_preserved=True, missing={}, producer_state='COMPLETED',
+                all_admitted_facts_preserved=True, literal_native_facts_preserved=True,
+                all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+                unexplained_missing={}, independently_signed_audit_sha256=M.digest(root / 'audit-identity.json'),
+                missing={}, producer_state='COMPLETED',
                 producer_exit_code='0:0', canonical_outputs={name: dict(path=str(root / name),
                     sha256=M.digest(root / name)) for name in names})
             path = root / 'verification.json'
             def save(value):
                 path.write_text(json.dumps({'schools': {'ntu': value}}))
+            audit_pins = patch.dict(M.SIGNED_AUDITS, ntu=M.digest(root / 'audit-identity.json'))
+            audit_pins.start()
+            self.addCleanup(audit_pins.stop)
             save(verification)
             self.assertEqual(set(M.delivery_proof(path, 'ntu', Routes)['verified_canonical_files']), set(names))
             for field, value in [('missing', {'old_fact': ['removed']}), ('producer_state', 'RUNNING'),
@@ -127,6 +162,17 @@ class StrictEvidence(unittest.TestCase):
             (root / 'pis.json').write_bytes(b'changed after verification')
             with self.assertRaises(AssertionError):
                 M.delivery_proof(path, 'ntu', Routes)
+
+    def test_direct_or_legacy_receipts_cannot_skip_independent_conservation(self):
+        with tempfile.TemporaryDirectory(prefix='og40-legacy-receipt-') as temporary:
+            path = Path(temporary) / 'proof.json'
+            for receipt in [dict(applied=True, checks={}, rows=[]),
+                            dict(passing(), canonical=True, files=[]),
+                            dict(passing(), canonical=True, all_0_to_5_pass=True,
+                                 canonical_outputs={}, all_admitted_facts_preserved=True)]:
+                M.dump(path, receipt)
+                with self.subTest(receipt=receipt), self.assertRaises((AssertionError, KeyError)):
+                    M.delivery_proof(path, 'ntu', types.SimpleNamespace())
 
     def test_fixture_bundle_preserves_38_rows_and_previous_checkpoint(self):
         # Entirely synthetic temporary evidence: no real school is certified.

@@ -24,6 +24,10 @@ if not __debug__:
 ROOT = Path(__file__).resolve().parents[4]
 TARGETS = ('ntu', 'sjtu')
 RECONCILED = ('whu', 'seu') + TARGETS
+SIGNED_AUDITS = {
+    'ntu': 'eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5',
+    'sjtu': '4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824',
+}
 PROGRESS_FILES = ('snapshot.json', 'snapshot-ranked.json', 'table.md', 'table.csv', 'table.txt', 'validation.json')
 
 
@@ -75,11 +79,13 @@ def reviewed_conservation(key, record):
     assert record['unexplained_missing'] == {}
     module_path = ROOT / 'reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py'
     delta = subprocess.check_output(['git', '-C', str(ROOT), 'diff', '--name-only',
-                                    record['producer_commit'], '--', str(module_path.relative_to(ROOT))], text=True)
+                                    record['producer_commit'], '--', str(module_path.relative_to(ROOT)),
+                                    'reports/schools/seu-stage5-close-20261208/positive_facts.py'], text=True)
     assert not delta.strip(), 'Finite conservation checker differs from the producer.'
     spec = importlib.util.spec_from_file_location('reconcile_native', module_path)
     checker = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(checker)
+    runpy.run_path(str(Path(__file__).with_name('recheck_evidence.py')))['recheck'](checker)
     candidate = Path(record['candidate'])
     result = checker.reconcile(candidate)
     assert result == record['reviewed_conservation'] == load(candidate / 'reconciliation.json')
@@ -90,54 +96,24 @@ def reviewed_conservation(key, record):
 
 
 def delivery_proof(path, key, P):
-    """Accept an applied output receipt, or explicit independent canonical check.
-
-    Independent format: {school, canonical:true, gates, files:[{name,path,sha256}]}.
-    A multi-school verification may instead contain a schools mapping.
-    """
+    """Require the independent canonical readback from verify_delivery.py."""
     document = load(path)
     record = document.get('schools', {}).get(key, document)
-    if record.get('applied') is True:
-        if record.get('checks', {}).get('school'):
-            assert record['checks']['school'] == key
-        if 'canonical_gates' in record:
-            strict_gates(dict(school=key, gates=record['canonical_gates']))
-        if 'school' in record:
-            assert record['school'] == key
-        applied = record.get('exact_apply_receipt', record)
-        assert applied['applied'] is True
-        checks = applied.get('checks', {})
-        if checks.get('literal_native_facts_preserved') is False:
-            candidate = Path(checks['candidate'])
-            reviewed_conservation(key, dict(
-                all_admitted_facts_preserved=False, literal_native_facts_preserved=False,
-                all_valid_admitted_facts_preserved=checks['all_valid_admitted_facts_preserved'],
-                prior_observations_archived=checks['prior_observations_archived'],
-                unexplained_missing=checks['unexplained_missing'], missing=checks['literal_missing'],
-                producer_commit=checks['producer_commit'], candidate=str(candidate),
-                reviewed_conservation=load(candidate / 'reconciliation.json'),
-                applied_receipt=source_ref(path)))
-        if 'outputs' in applied:
-            assert record['status'] == 'complete' and record['canonical_verified'] is True
-            strict_gates(record)
-            assert record['native_job']['state'] == 'COMPLETED' and record['native_job']['exit_code'] == '0:0'
-            files = [dict(v, name=name, path=v['destination']) for name, v in applied['outputs'].items()]
-        else:
-            files = [{'name': r['name'], 'path': r['destination'], 'sha256': r['after']['sha256']}
-                     for r in applied['rows']]
+    assert record['school'] == key and record['canonical'] is True
+    strict_gates(record)
+    assert record['all_0_to_5_pass'] is True
+    assert record['all_valid_admitted_facts_preserved'] is True
+    assert record['prior_observations_archived'] is True and record['unexplained_missing'] == {}
+    literal = record['all_admitted_facts_preserved']
+    assert isinstance(literal, bool) and record['literal_native_facts_preserved'] is literal
+    if literal:
+        assert record['missing'] == {}
     else:
-        assert record['school'] == key and record['canonical'] is True
-        strict_gates(record)
-        if 'canonical_outputs' in record:
-            assert record['all_0_to_5_pass'] is True
-            if record['all_admitted_facts_preserved'] is True:
-                assert record['missing'] == {}
-            else:
-                reviewed_conservation(key, record)
-            assert record['producer_state'] == 'COMPLETED' and record['producer_exit_code'] == '0:0'
-            files = [dict(v, name=name) for name, v in record['canonical_outputs'].items()]
-        else:
-            files = record['files']
+        reviewed_conservation(key, record)
+    assert record['producer_state'] == 'COMPLETED' and record['producer_exit_code'] == '0:0'
+    assert record['independently_signed_audit_sha256'] == SIGNED_AUDITS[key]
+    assert digest(P.data('audit-identity.json', key)) == SIGNED_AUDITS[key]
+    files = [dict(v, name=name) for name, v in record['canonical_outputs'].items()]
     verified = {}
     for file in files:
         expected = (P.school_part(key, 'derived') / 'report.md' if file['name'] == 'report.md'
@@ -147,9 +123,6 @@ def delivery_proof(path, key, P):
         assert digest(actual) == file['sha256'], (key, 'stale delivery proof', file['name'])
         verified[file['name']] = file
     assert {'pis.json', 'students.json', 'lab_papers.jsonl.gz', 'report.json'} <= set(verified)
-    audit_sha = record.get('independently_signed_audit_sha256') or record.get('checks', {}).get('signed_identity_audit_sha256')
-    if audit_sha:
-        assert digest(P.data('audit-identity.json', key)) == audit_sha, (key, 'signed audit changed after canonical verification')
     return dict(source_ref(path), verified_canonical_files=verified, original_verification_record=record)
 
 
