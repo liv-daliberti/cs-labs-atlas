@@ -23,6 +23,10 @@ spec = importlib.util.spec_from_file_location(
 F = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(F)
 NAMES = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json')
+SIGNED_AUDITS = {
+    'ntu': 'eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5',
+    'sjtu': '4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824',
+}
 
 
 def read(path):
@@ -135,6 +139,7 @@ def verify(key, candidate, job):
         for g in gates.values()), gates
     audit_path = P.data('audit-identity.json', key)
     audit = read(audit_path)
+    assert sha(audit_path) == SIGNED_AUDITS[key], 'Canonical audit differs from the exact independent review.'
     assert audit['worker'] != audit['reviewer'] and audit['reviewer'].strip()
     assert len(audit['verdicts']) == (50 if key == 'ntu' else 47)
     assert all(row['verdict'] == 'pass' for row in audit['verdicts'])
