@@ -91,13 +91,15 @@ child("from pathlib import Path;import atlas_paths as P,sys;r=Path(sys.argv[1]).
       "assert all(r in P.data(n,'sjtu').resolve().parents for n in "
       "('pis.json','students.json','lab_papers.jsonl.gz','census-faculty.json','audit-identity.json'));"
       "print('PRIVATE_SJTU_ROUTES_VERIFIED')", overlay)
-for tool in ('census_build.py', 'home_departments_school.py'):
-    child("import runpy,sys;sys.argv=[sys.argv[1],'sjtu'];runpy.run_path(sys.argv[0],run_name='__main__')",
-          source / 'tools' / tool)
+# This finite contract repair adds no census admission, identifier, alias, faculty
+# interval or home. Preserve the exact existing admitted census and homes as inputs.
+# The earlier pre-step attempt is retained as native-32790735: rebuilding the census
+# from broader unresolved raw profiles would be unrelated stage-two research.
 seal = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
             canonical_inputs=before, private_patches=patches, overlay=str(overlay),
             canonical_output_preimages=preimages,
             baseline_fact_counts={k: len(v) for k, v in baseline.items()},
+            census_policy='Exact unchanged admitted census and homes; no census-affecting source change',
             started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (out / 'input-seal.json').write_text(json.dumps(seal, ensure_ascii=False, indent=2) + '\n')
 # This is only a source-class frame, not a signed audit or a completion claim.
