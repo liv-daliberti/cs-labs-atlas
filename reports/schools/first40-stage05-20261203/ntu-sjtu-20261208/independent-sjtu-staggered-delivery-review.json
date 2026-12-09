@@ -1,0 +1,234 @@
+{
+  "schema": "sjtu_only_final_reverse_stagger_independent_review_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent_task": "/root/final_review",
+  "recorded_at_utc": "2026-12-09T06:31:08.146837+00:00",
+  "decision": "PASS_EXACT_SJTU_ONLY_BRANCH_ISOLATION_WITH_PENDING_OWN_NATIVE_CERTIFICATION",
+  "completion_asserted": false,
+  "reviewed_sjtu_delivery_branch_commit": "343bd1b83c57cd71582af830f22f609f72dfdfdf",
+  "original_sjtu_producer_commit": "268a62a9e3ce566ffdb93d28cfcfff461126fb95",
+  "original_producer_is_ancestor_of_prepared_branch": true,
+  "active_sjtu_job": "32791218",
+  "active_sjtu_input_seal_sha256": "bc2aee2fd3a95046b4ad0eaf4fd585e9fb9c6e56bbc8a4ed7d68eb5d8de2f28b",
+  "protected_ntu_attempt": "native-05",
+  "protected_ntu_job": "32791491",
+  "protected_ntu_producer": "31f6f80b603897f0134fbe6d424cb604a5383ee1",
+  "protected_ntu_input_seal_sha256": "c8730889864932417993069c90631111737ef5765cf0dcdf0b08c2683798cf0f",
+  "counts": {
+    "sjtu_worker_tracked_paths": 13,
+    "sjtu_reviewed_source_paths": 3,
+    "sjtu_report_paths": 10,
+    "including_selected_root_verifier_tracked_paths": 14,
+    "logical_sjtu_promotion_destinations": 11,
+    "physical_sjtu_promotion_destinations": 10,
+    "protected_ntu_sealed_inputs": 146,
+    "protected_ntu_core_baseline_preimages": 5,
+    "protected_records": 151,
+    "protected_shared_reviewed_globals": 12
+  },
+  "resolved_path_intersections": [],
+  "existing_inode_intersections": [],
+  "sealed_directory_metadata_impacts": [],
+  "current_ntu_fingerprint_mismatches": [],
+  "runtime_control_differences": [],
+  "sjtu_changed_tracked_paths": [
+    "hierarchy/sjtu/reviewed/audit-identity.json",
+    "hierarchy/sjtu/reviewed/census-overrides-school.json",
+    "hierarchy/sjtu/reviewed/pi-publication-lists.json",
+    "reports/schools/sjtu-stage5-finish-20261208/certify_private.py",
+    "reports/schools/sjtu-stage5-finish-20261208/independent-review/final-independent-review-receipt.json",
+    "reports/schools/sjtu-stage5-finish-20261208/independent-review/final-source-checks.json",
+    "reports/schools/sjtu-stage5-finish-20261208/independent-review/two-case-independent-originals.json",
+    "reports/schools/sjtu-stage5-finish-20261208/independent-review/verdicts.json",
+    "reports/schools/sjtu-stage5-finish-20261208/native_stage5.py",
+    "reports/schools/sjtu-stage5-finish-20261208/native_stage5.slurm",
+    "reports/schools/sjtu-stage5-finish-20261208/prepare_review_contract.py",
+    "reports/schools/sjtu-stage5-finish-20261208/promote_native.py",
+    "reports/schools/sjtu-stage5-finish-20261208/two-case-source-receipt.json",
+    "reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/verify_delivery.py"
+  ],
+  "sjtu_logical_native_destinations": [
+    {
+      "name": "pis.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json"
+    },
+    {
+      "name": "students.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json"
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz"
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz"
+    },
+    {
+      "name": "report.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json"
+    },
+    {
+      "name": "report.md",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md"
+    },
+    {
+      "name": "home-departments-school.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json"
+    },
+    {
+      "name": "census-faculty.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json"
+    },
+    {
+      "name": "collection.json.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/collection.json.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/collection.json.gz"
+    },
+    {
+      "name": "listings.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/listings.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/listings.json"
+    },
+    {
+      "name": "census-report.md",
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md"
+    }
+  ],
+  "protected_shared_global_reviewed_paths": [
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl"
+  ],
+  "reviewed_source_byte_checks": [
+    {
+      "name": "census-overrides-school.json",
+      "branch_sha256": "c6d8e8731c27b5c3460247f5889dadfdfd7b855d785261111767154a1f52affe",
+      "current_private_sha256": "c6d8e8731c27b5c3460247f5889dadfdfd7b855d785261111767154a1f52affe",
+      "decision": "EXACT_BRANCH_PRIVATE_SEALED_SCIENTIFIC_PATCH"
+    },
+    {
+      "name": "pi-publication-lists.json",
+      "branch_sha256": "db065f2aa42c8643631ecdbaf428653655da5e8589baad3bc5e2df0bd5f7ad5d",
+      "current_private_sha256": "db065f2aa42c8643631ecdbaf428653655da5e8589baad3bc5e2df0bd5f7ad5d",
+      "decision": "EXACT_BRANCH_PRIVATE_SEALED_SCIENTIFIC_PATCH"
+    },
+    {
+      "name": "audit-identity.json",
+      "branch_sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824",
+      "current_private_sha256": "87294ac87f8fe2dcba90711038686210f261dee2133c6556192993c467f2c8bd",
+      "decision": "EXACT_SIGNED_AUDIT_BRANCH_READY_PRIVATE_INSTALL_PENDING_POST_NATIVE_CERTIFICATION"
+    }
+  ],
+  "signed_audit_lifecycle": "Both scientific patches exactly equal their sealed private bytes. Branch audit4051 is the unchanged independent47-person signed document. Current private audit87294 is the older document intentionally retained until certify_private.py verifies terminal success,full admitted preservation,and exact post-native47 fingerprints; only then may it copy4051 into private scope and certify final gates. No already-installed private audit or native pass is asserted here.",
+  "root_canonical_readback": {
+    "helper_sha256": "5fb1d022913a3903298d04a54b53dbba013635dad8c4cd9a6853be1c4479c302",
+    "all_installed_source_backup_loop_contracts": [
+      {
+        "case": "correct_target_source_backup",
+        "passed": true
+      },
+      {
+        "case": "modified_source_rejected",
+        "passed": true
+      },
+      {
+        "case": "modified_backup_rejected",
+        "passed": true
+      },
+      {
+        "case": "source_outside_candidate_rejected",
+        "passed": true
+      },
+      {
+        "case": "noncanonical_destination_rejected",
+        "passed": true
+      }
+    ],
+    "complete_deduplicated_destination_set_contracts": [
+      {
+        "case": "complete10",
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "case": "missing9",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "case": "duplicate10",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "case": "foreign10",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "case": "logical11_with_alias",
+        "expected_acceptance": false,
+        "passed": true
+      }
+    ],
+    "prior_SJTU_coverage_finding_resolved": true,
+    "method": "Execute the actual guard AST blocks using temporary fixtures; no real canonical data written or certified by these tests."
+  },
+  "indirect_write_review": [
+    "The prepared branch changes3 own SJTU reviewed files,10 own SJTU report/helper files and1 selected-school root readback report helper. No tools,atlas_cli,vendor,charter,shared review or global registry path is changed.",
+    "SJTU promotion has11 logical native outputs but10 distinct physical destinations because report.md/census-report.md share a registered alias. No raw store promotion is included.",
+    "Read-only canonical verification and normal full-suite source checks introduce no required shared-data import,collector,sync,evidence-store update or registry migration. Live original tests read data and mutation tests use temporary or mocked roots. Before/after guarded fingerprint checks detect unanticipated external writes."
+  ],
+  "conditions": [
+    "Prepare/rebase/test a strictly SJTU-only branch from latest main; recompute its complete path delta after preparation. Any additional source/runtime/shared path needs review.",
+    "Do not land SJTU own3 reviewed source files while producer32791218 runs: its own final canonical-input comparison would fail. Require actual terminal COMPLETED0:0 and successful private certification including exact independently signed47 source fingerprints,strict0–5 gates and full admitted fact preservation before its source landing and promotion.",
+    "Leave every protected freshNTU05 sealed canonical input and5 baseline preimages unchanged while32791491 runs. This includes the12 shared global reviewed inputs and NTU own charter. Source/Git/report-only changes in the inspected write set have no intersection.",
+    "Normal full-suite locked landing and SJTU guarded promotion may proceed after its own certification while NTU05 continues. No collector,sync,evidence-store import,shared registry write or common data migration is part of this sequence.",
+    "Read back SJTU alone with --school sjtu and its actual32791218 candidate/job. Root verifier must check complete deduplicated physical target coverage,installed/candidate bytes,backups,atomic facts,live audit and strict gates. No combined completion credit is implied.",
+    "Fingerprint all protected NTU records immediately before and after SJTU source landing and promotion to catch unrelated external writes. Preserve all other-school data.",
+    "Combined progress/final report and authorized dev push await both independently verified canonical deliveries.",
+    "The branch carries the exact405 signed audit,but current private audit remains the older87294… document until certify_private.py confirms successful producer,full preservation and exact post-native47 population. That intentional pending private installation must complete before final private gates/promotion; no current native pass is claimed."
+  ],
+  "evidence": {
+    "full_resolved_path_and_inode_review": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-reverse-stagger-independent-20261209/final-branch-343bd1b8/review.json",
+      "sha256": "0121385ba63e1194ca6cca3c326403ca2206440f67f062733239e2a4a91a3b3c"
+    },
+    "current_fresh_ntu_guard": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-reverse-stagger-independent-20261209/final-branch-343bd1b8/current-ntu-guard.json",
+      "sha256": "3b2efd3cf17a28e013dbef89e9f244676fe78028b7f433dae59d22586a2927e1"
+    },
+    "read_only_recheck_utility": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-reverse-stagger-independent-20261209/recheck_ntu_guard.py",
+      "sha256": "2a64f8ebfa405ab401926990a95b8619ada6e62441e666955a8096b167d54d18"
+    }
+  },
+  "read_only_recheck_default": "Final branch343bd1b8 versus freshNTU05; optional --out must name a fresh receipt.",
+  "canonical_writes_by_reviewer": false,
+  "pending": [
+    "SJTU32791218 actual terminal successful producer and full native preservation",
+    "Exact post-native47 fingerprint comparison,private405 audit installation and final strict gates",
+    "SJTU-only normal full-suite source landing,guarded canonical apply and independent readback",
+    "FreshNTU32791491 terminal native/inspection/final source review and canonical verification",
+    "Combined progress,full-suite final report landing,history scan and authorized dev push"
+  ]
+}
