@@ -18,6 +18,14 @@ check = preserve.compare(root / 'canonical-before/snu', folder, P.data('dblp-dum
 F = preserve._module()
 pis = F.read(folder / 'pis.json')
 papers = F.read(folder / 'lab_papers.jsonl.gz')
+baseline = {p['pi']: p for p in F.read(root / 'canonical-before/snu/pis.json')}
+review = F.read(root / 'identity-application.json')
+for p in pis:
+    approved = {r['pid'] for r in review['strong_dblp'].get(p['pi'], [])}
+    assert set(p['dblp']) <= set(baseline[p['pi']]['dblp']) | approved, ('Unreviewed native PID', p['pi'], p['dblp'])
+    approved_oa = set((review['openalex'].get(p['pi']) or {}).get('openalex', []))
+    assert set(p['reviewedOpenAlex']) <= set(baseline[p['pi']]['reviewedOpenAlex']) | approved_oa, ('Unreviewed native OpenAlex ID', p['pi'])
+assert len(pis) == len(baseline), 'This paper recovery must preserve every native PI role.'
 counts = collections.Counter(r['pi'] for r in papers)
 schema = json.loads((root / 'native-validation.json').read_text())
 outputs = {}
