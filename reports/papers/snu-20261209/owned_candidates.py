@@ -7,6 +7,7 @@ import gzip
 import hashlib
 import json
 import sqlite3
+import sys
 import unicodedata
 from urllib.parse import urljoin, urlsplit, unquote
 
@@ -100,6 +101,19 @@ def main():
                     break
         return min(result, key=lambda e: len(e['quote'])) if result else None
 
+    if '--proof-only' in sys.argv:
+        wanted = {(r['pi'], norm(r['url'])) for r in json.loads((root / 'homepage-targets.json').read_text())}
+        proved = {}
+        for row in sorted(observations, key=lambda r: r['source']['year'], reverse=True):
+            token = row['name'], norm(row['url'])
+            if token not in wanted or token in proved:
+                continue
+            proof = card(row)
+            if proof:
+                proved[token] = dict(pi=row['name'], url=row['url'], evidence=proof)
+        (root / 'named-roster-homepage-proofs.json').write_text(json.dumps(list(proved.values()), ensure_ascii=False, indent=2) + '\n')
+        print(json.dumps(dict(named_roster_homepage_proofs=len(proved), homepage_targets=len(wanted))))
+        return
     cache = root / 'dblp-snu-homepages.json.gz'
     records = json.load(gzip.open(cache, 'rt'))['persons']
     by_url = collections.defaultdict(dict)

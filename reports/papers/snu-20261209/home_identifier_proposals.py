@@ -38,9 +38,13 @@ def main():
         if p['lab'].get('url'):
             links[norm(p['lab']['url'])].add(p['pi'])
     follow_path = root / 'follow-url-approved.json'
+    follow = {}
     if follow_path.exists():
         for row in json.loads(follow_path.read_text()):
             links[norm(row['url'])].update(links[norm(row['source_url'])] or {row['pi']})
+            follow[norm(row['url'])] = row
+    proofs_path = root / 'named-roster-homepage-proofs.json'
+    proofs = {(r['pi'], norm(r['url'])): r for r in json.loads(proofs_path.read_text())} if proofs_path.exists() else {}
     # Host-partitioned workers append transactionally to this shared PRIVATE
     # capture database; their code-root aliases resolve into private-snu.
     stores = [P.data('school-captures.sqlite', 'snu')]
@@ -95,14 +99,22 @@ def main():
             title_review = None
             if len(matches) >= 10:
                 population = {q: dict(names=d['names'], keys={r['key'] for r in d.get('pubs') or []}) for q, d in candidates.items()}
-                # The source chain proves ownership of the child page. For
-                # title-only binds require the actual DBLP SNU note as well;
-                # do not pretend the directory directly linked this child URL.
+                # Carry the actual named directory href and each literal
+                # same-site link; no claim that a directory linked a child URL.
                 school_note = next((a for a in rec.get('affiliations') or [] if S.aff_rx('snu').search(a)), None)
+                owner = proofs.get((name, norm(page['url'])))
+                chain = [owner] if owner else []
+                step = follow.get(norm(page['url']))
+                if step and not owner:
+                    owner = proofs.get((name, norm(step['source_url'])))
+                    if owner:
+                        chain = [owner, step]
+                owned_page = dict(url=page['url'], sha256=page['sha256'], ownership_chain=chain) if chain else None
                 accepted, why = decide([r['key'] for r in matches], population, pid, affiliated=bool(school_note),
-                                       listing_linked_page=None, pi_aliases=aliases)
+                                       listing_linked_page=owned_page, pi_aliases=aliases)
                 if accepted:
-                    evidence.append(dict(kind='R-PAP-44', rule=why, distinct_exact_long_titles=len(matches), school_note=school_note))
+                    evidence.append(dict(kind='R-PAP-44', rule=why, distinct_exact_long_titles=len(matches),
+                                         school_note=school_note, owned_page=owned_page))
                     title_review = matches
             if not evidence:
                 continue

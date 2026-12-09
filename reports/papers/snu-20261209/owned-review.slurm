@@ -15,4 +15,4 @@ export CS_ATLAS_HIERARCHY="$CS_ATLAS_CODE/hierarchy"
 unset CS_ATLAS_SCHOOLS_TREE
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
-"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/snu-20261209/owned_candidates.py" > "$TASKROOT/owned-candidates.log" 2>&1
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/snu-20261209/owned_candidates.py" --proof-only > "$TASKROOT/named-roster-homepage-proofs.log" 2>&1
