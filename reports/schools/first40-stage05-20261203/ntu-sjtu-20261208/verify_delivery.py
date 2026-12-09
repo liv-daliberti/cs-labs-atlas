@@ -60,6 +60,11 @@ def verify(key, candidate, job):
         applied_path = candidate / 'canonical-delivery/receipt.json'
         applied = read(applied_path)
         assert applied['applied'] and applied['canonical_verified']
+        delivered = [dict(name=name, destination=item['destination'], source=item['source'],
+                          sha256=item['sha256'], prior_sha256=item['prior_sha256'],
+                          backup=item['backup']) for name, item in applied['outputs'].items()]
+        assert {r['name'] for r in delivered} == set(NAMES) | {
+            'pi-works.sqlite', 'dblp-dump-persons-school.json.gz', 'dblp-dump-pages-school.json.gz'}
     else:
         applied_path = candidate.parent / 'promotion/applied.json'
         applied = read(applied_path)
@@ -67,6 +72,19 @@ def verify(key, candidate, job):
         for name in ('input-seal.json', 'output-receipt.json', 'native-output-manifest.json'):
             assert applied['checks']['receipt_sha256'][name] == sha(candidate / name)
         assert receipt['complete_native_outputs'] == read(candidate / 'native-output-manifest.json')
+        delivered = [dict(name=r['name'], destination=r['destination'], source=r['source'],
+                          sha256=r['after']['sha256'],
+                          prior_sha256=(r['before'] or {}).get('sha256'),
+                          backup=str(applied_path.parent / 'before' / r['name']))
+                     for r in applied['unique_rows']]
+    for row in delivered:
+        expected_path = (P.school_part(key, 'derived') / 'report.md' if row['name'] == 'report.md'
+                         else P.data(row['name'], key))
+        assert Path(row['destination']).resolve() == expected_path.resolve()
+        assert sha(row['destination']) == sha(row['source']) == row['sha256']
+        assert candidate in Path(row['source']).resolve().parents
+        if row['prior_sha256']:
+            assert sha(row['backup']) == row['prior_sha256'], ('Original backup changed', key, row['name'])
     controls = ['tools', 'atlas_cli', 'vendor', 'schools/' + key + '.toml']
     assert not subprocess.check_output(['git', '-C', str(P.CODE), 'diff', '--name-only',
                                         producer, '--', *controls], text=True).strip()
@@ -119,6 +137,7 @@ def verify(key, candidate, job):
                 input_seal_sha256=sha(candidate / 'input-seal.json'),
                 output_receipt_sha256=sha(candidate / 'output-receipt.json'),
                 applied_receipt=dict(path=str(applied_path), sha256=sha(applied_path)),
+                all_delivery_targets_and_backups_verified=delivered,
                 source_audit_landing_commit=subprocess.check_output(
                     ['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip())
 
