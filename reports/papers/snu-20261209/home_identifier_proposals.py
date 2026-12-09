@@ -30,9 +30,9 @@ def main():
     links = collections.defaultdict(set)
     for r in targets:
         links[norm(r['url'])].add(r['pi'])
+    # Host-partitioned workers append transactionally to this shared PRIVATE
+    # capture database; their code-root aliases resolve into private-snu.
     stores = [P.data('school-captures.sqlite', 'snu')]
-    for index in range(4):
-        stores.append(P.data('school-captures.sqlite', 'snu', root=root / ('capture-' + str(index)), layout='split'))
     pages = {}
     for store in stores:
         con = sqlite3.connect(store.as_uri() + '?mode=ro', uri=True)
