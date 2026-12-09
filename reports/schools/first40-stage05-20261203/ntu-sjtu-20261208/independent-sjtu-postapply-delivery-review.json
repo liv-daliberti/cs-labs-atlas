@@ -1,0 +1,196 @@
+{
+  "schema": "sjtu_postapply_independent_delivery_review_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent": "/root/final_review",
+  "reviewed_at_utc": "2026-12-09T09:17:04.991128+00:00",
+  "decision": "SJTU_CANONICAL_DELIVERY_VERIFIED_NTU_NATIVE_STILL_PENDING",
+  "landed_sjtu_commit": "67f920ae1f07d7beb2084d175d4ed11678b7092c",
+  "actual_sjtu_producer": "25992f6bf9454f4f776f32dc32dfb118603974c2",
+  "actual_sjtu_job": {
+    "job": "32792191",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "independently_observed_accounting": "32792191|COMPLETED|0:0\n32792191.batch|COMPLETED|0:0\n32792191.extern|COMPLETED|0:0\n"
+  },
+  "root_canonical_verification": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/sjtu-canonical-32792191.json",
+    "sha256": "16918970f354bdacf3b58fb9d03cfe3fb36821ad5bb10f8effcfa33edf095ad5"
+  },
+  "applied_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/applied.json",
+    "sha256": "89b518037d8f62c14febd74d0a278c1cf82d8acdcfbab9c509eb51a7aa052403"
+  },
+  "strict_gates_0_to_5_empty_findings_and_waivers": true,
+  "actual_identity_audit": {
+    "audit_identity_rows": 47,
+    "audit_identity_sample": 47,
+    "audit_identity_failed": 0,
+    "audit_identity_seed": "08877cc42365"
+  },
+  "signed_identity_audit_sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824",
+  "exact_source_landing_changes": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/pi-publication-lists.json",
+      "sealed_before": {
+        "bytes": 3144027,
+        "sha256": "50b7a24d334063cce54f555a4c3cc5838b1b7339be7e2a9f63f425798d766c27"
+      },
+      "actual_after": {
+        "bytes": 3144558,
+        "sha256": "db065f2aa42c8643631ecdbaf428653655da5e8589baad3bc5e2df0bd5f7ad5d"
+      },
+      "exact_completed_source_landing": {
+        "name": "pi-publication-lists.json",
+        "sha256": "db065f2aa42c8643631ecdbaf428653655da5e8589baad3bc5e2df0bd5f7ad5d"
+      }
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/audit-identity.json",
+      "sealed_before": {
+        "bytes": 97787,
+        "sha256": "87294ac87f8fe2dcba90711038686210f261dee2133c6556192993c467f2c8bd"
+      },
+      "actual_after": {
+        "bytes": 82962,
+        "sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824"
+      },
+      "exact_completed_source_landing": {
+        "name": "audit-identity.json",
+        "sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824"
+      }
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-overrides-school.json",
+      "sealed_before": {
+        "bytes": 1093875,
+        "sha256": "41d233b6514d1914681fee7cdca403fc4dd3da2d84e5ea68239dc8b3dd09a33f"
+      },
+      "actual_after": {
+        "bytes": 1096541,
+        "sha256": "c6d8e8731c27b5c3460247f5889dadfdfd7b855d785261111767154a1f52affe"
+      },
+      "exact_completed_source_landing": {
+        "name": "census-overrides-school.json",
+        "sha256": "c6d8e8731c27b5c3460247f5889dadfdfd7b855d785261111767154a1f52affe"
+      }
+    }
+  ],
+  "present_physical_delivery_rows_rehashed": [
+    {
+      "name": "pis.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/pis.json",
+      "sha256": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+      "prior_sha256": "5b807fca544f3f167b1dc088d155d13b09f9430b7d7ad92e751a7d567a1681a4",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/pis.json"
+    },
+    {
+      "name": "students.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/students.json",
+      "sha256": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+      "prior_sha256": "11b4420f1474e718c019c57d4107b778f48414c0211f3a586c3146dcd186433a",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/students.json"
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/lab_papers.jsonl.gz",
+      "sha256": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+      "prior_sha256": "690d6a0d25bdef18aa54c243d27d8f1c310b70b5e4060c5c204a555f528a9ac8",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/lab_papers.jsonl.gz"
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/student_papers.jsonl.gz",
+      "sha256": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9",
+      "prior_sha256": "dd997abe752032f060725037f104ed235be343ad771a44c9cfc8c2d7cd3767b0",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/student_papers.jsonl.gz"
+    },
+    {
+      "name": "report.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.json",
+      "sha256": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72",
+      "prior_sha256": "115adef61bef5526e0541bec8424414873d819355e54a38497df991563ddf3b7",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/report.json"
+    },
+    {
+      "name": "home-departments-school.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/home-departments.json",
+      "sha256": "bb8707e99bd8d6fe60d8d51c6d6ab10ad04b97a7ac9470c9a14d7a849c5e2f2d",
+      "prior_sha256": "bb8707e99bd8d6fe60d8d51c6d6ab10ad04b97a7ac9470c9a14d7a849c5e2f2d",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/home-departments-school.json"
+    },
+    {
+      "name": "census-faculty.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/census-faculty.json",
+      "sha256": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+      "prior_sha256": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/census-faculty.json"
+    },
+    {
+      "name": "collection.json.gz",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/collection.json.gz",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/collection.json.gz",
+      "sha256": "35c6a098a16f1111bda30ca23f325f23470fdbec161accfced0276bc9e16d198",
+      "prior_sha256": "35c6a098a16f1111bda30ca23f325f23470fdbec161accfced0276bc9e16d198",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/collection.json.gz"
+    },
+    {
+      "name": "listings.json",
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/listings.json",
+      "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/listings/derived/listings.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "prior_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/listings.json"
+    }
+  ],
+  "absent_physical_alias_accounting": [
+    {
+      "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md",
+      "logical_names": [
+        "report.md",
+        "census-report.md"
+      ],
+      "sources": [
+        "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.md",
+        "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.md"
+      ],
+      "baseline_fingerprint": null,
+      "native_fingerprint": null,
+      "canonical_absent": true
+    }
+  ],
+  "literal_native_facts_preserved": false,
+  "all_valid_admitted_facts_preserved": true,
+  "prior_observations_archived": true,
+  "unexplained_missing": {},
+  "literal_missing_counts": {
+    "lab_paper_claims": 10,
+    "lab_paper_edition_identifiers": 42
+  },
+  "finite_conservation_scope": "Root independently replayed exact5date+5nonresearch+42identifier signedledger protocol. This reviewer previously exercised actual finitechecker negativecontrols and now verifies canonical bytes equal those exact native outputs, sourcefiletransitions and all9original backups.",
+  "preapply_geometry": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/postland-sjtu67-actual07-preapply-proof.json",
+    "sha256": "92423d8f3f85f6cba7e62ea35dc1300be4d1cf3cbfa8ba1865b4710c069377c5"
+  },
+  "actual07_seal_binding": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/actual07-seal-binding-review.json",
+    "sha256": "71e8e2ac2d14db531a632de7af3d475f9f72aa062335d905ff2133f34ba615f1"
+  },
+  "afterapply_ntu_protection": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/postapply-sjtu67-actual07-ntu-recheck.json",
+    "sha256": "b7b0f239b028a7b431488139eff0b89ede2f3bf604b86d0e4b235816017cb025",
+    "records_checked": 151,
+    "all_unchanged": true
+  },
+  "protected_ntu_attempt": "native-07",
+  "protected_ntu_job": "32792865",
+  "ntu_native_completion_asserted": false,
+  "overall_two_school_completion_asserted": false,
+  "canonical_writes_by_reviewer": false
+}
