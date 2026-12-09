@@ -227,12 +227,10 @@ def main():
         # skips piworks for a work with ANY sweep hit, including a different PI.
         # Never combine a shadow piworks observation into metadata ambiguity.
         all_matches=matches
-        sweep_matches=[m for m in matches if m[0]['table']=='pages']
+        sweep_matches=[m for m in matches if m[0]['table']=='pages' and m[1].get('type') not in common.NOT_PAPERS and not reviewed_claims.excluded(ctx,name,m[1])]
         source_priority_failure=None
         if sweep_matches:
             for _,work,pos,author in sweep_matches:
-                if work.get('type') in common.NOT_PAPERS or reviewed_claims.excluded(ctx,name,work):
-                    source_priority_failure='Matching sweep observation is excluded before the stock identity hit'
                 raw=author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''
                 if not Name(pi[name]['names']).match(raw):
                     source_aid=(author.get('author') or {}).get('id')
@@ -244,6 +242,7 @@ def main():
             global_hits=[dict(source=ref,hits=possible_sweep_hits(ctx,work)) for ref,work in originals[wid] if ref['table']=='pages']
             if any(r['hits'] for r in global_hits):
                 source_priority_failure='Piworks source has a possible global sweep hit and cannot be certified by this restricted replay'
+            matches=[m for m in all_matches if m[0]['table']=='works']
         else:
             global_hits=[]
         # Duplicate identical scientific observations remain equivalent; multiple
@@ -282,7 +281,19 @@ def main():
         via = au.get('school_via') or []
         if papers.direct_via(via) and matches and via != rawchecks[0]['own_school_via'][:3]:
             failures.append('Claimed individual school basis differs from original target authorship')
-        inactive=[dict(source=ref,work=work['id'],original_work_sha256=hashlib.sha256(json.dumps(work,sort_keys=True).encode()).hexdigest(),reason='Stock piworks work is skipped because matching target sweep hit exists') for ref,work,_,_ in all_matches if sweep_matches and ref['table']!='pages']
+        active_tuple_ids={id(m) for m in matches}
+        inactive=[]
+        for match in all_matches:
+            if id(match) in active_tuple_ids:
+                continue
+            ref,work,_,_=match
+            if ref['table']=='pages' and work.get('type') in common.NOT_PAPERS:
+                reason='Ordinary sweep skips original source type '+str(work.get('type'))
+            elif ref['table']=='pages' and reviewed_claims.excluded(ctx,name,work):
+                reason='Ordinary sweep skips explicit reviewed source exclusion'
+            else:
+                reason='Ordinary piworks skips a work with an actual sweep hit'
+            inactive.append(dict(source=ref,work=work['id'],original_work_sha256=hashlib.sha256(json.dumps(work,sort_keys=True).encode()).hexdigest(),reason=reason))
         checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile=approved_profile, finite_source_identity_case=finite_source_case['scope'] if finite_source_case else None, exact_source_citation=exact_source_citation,independently_reviewed_five_owned_work=approved_five_owned,retained_baseline_identity=retained_identity, original_authorships=rawchecks,inactive_original_observations=inactive,global_sweep_no_hit_proof=global_hits if not sweep_matches else None,source_priority='sweep_hit' if sweep_matches else 'piworks_after_global_no_hit',individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
     approved_new_pids={(r['pi'],pid) for r in packet['cases'] for pid in r['binding'].get('dblp',[])}
     unapproved_pids=[dict(pi=name,pid=pid) for name,p in pi.items() for pid in set(p.get('dblp',[]))-set(baseline_pi[name].get('dblp',[])) if (name,pid) not in approved_new_pids]
