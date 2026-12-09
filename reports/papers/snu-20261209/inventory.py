@@ -1,5 +1,6 @@
 """Report the verified private SNU candidate by lab."""
 import csv
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -34,4 +35,22 @@ for name, selected in (('lab-paper-coverage.csv', rows), ('remaining-paper-gaps.
         writer.writeheader()
         writer.writerows(selected)
 (DEST / 'coverage-sources.json').write_text(json.dumps(sources, indent=2) + '\n')
+receipt = json.loads((ROOT / 'native-receipt.json').read_text())
+current = [json.loads(line) for line in gzip.open(receipt['outputs']['lab_papers.jsonl.gz']['path'], 'rt')]
+covered = {(r['pi'], e.get('oa'), e.get('doi')) for r in current for e in [r] + (r.get('editions') or [])}
+previous = ROOT / 'native-before-cluster-hold/lab_papers.jsonl.gz'
+held = []
+for line in gzip.open(previous, 'rt') if previous.exists() else []:
+    r = json.loads(line)
+    if r['pi'] != 'Jae-Joon KIM' or (r['pi'], r.get('oa'), r.get('doi')) in covered:
+        continue
+    held.append(dict(pi=r['pi'], oa=r.get('oa'), doi=r.get('doi'), title=r['title'], year=r['year'],
+                     status='Candidate held pending owned per-work evidence; not a negative authorship judgment',
+                     previous_candidate_identity=r['identity'],
+                     candidate_row_sha256=hashlib.sha256(json.dumps(r, ensure_ascii=False, sort_keys=True).encode()).hexdigest()))
+with (DEST / 'held-author-cluster-papers.csv').open('w', newline='') as stream:
+    writer = csv.DictWriter(stream, fieldnames=('pi', 'oa', 'doi', 'title', 'year', 'status', 'previous_candidate_identity', 'candidate_row_sha256'))
+    writer.writeheader()
+    writer.writerows(held)
+print(json.dumps(dict(held_author_cluster_candidates=len(held))))
 print(json.dumps(sources, indent=2))
