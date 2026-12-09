@@ -1,0 +1,257 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "duke"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Duke University"                 # full official name ("University of Michigan")
+short = "Duke"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1116                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I170897317"]
+openalex_related = ["I4210144876", "I4210153043", "I4210132277", "I4210126298", "I4210107628", "I2801279066", "I4390039326", "I4210124077", "I4405273150"]
+openalex_excluded = ["I4210159968", "I4210126319", "I4210097409", "I180297670", "I4210120329", "I4396570550", "I4396570572", "I4210090676", "I69048370", "I4387153507"]
+ror = "https://ror.org/00py81415"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Duke and lineage I170897317; no API call, no live ROR query): I170897317 'Duke University', ROR 00py81415, US, education, no parent; its own lineage is itself. Scope D-0135 (refining D-0099/D-0103): the legal university and its domestic campuses (Durham only); medicine only through the CS-related rule; hospitals related, regex-only; abroad or separately incorporated entities out.
+Lineage children read and excluded (a lineage sweep would otherwise take their works): Duke Kunshan University I4210159968 (China, separately incorporated joint-venture university, lineage carries I170897317); Duke-NUS Medical School I4210126319 (Singapore, separately incorporated with NUS) and SingHealth Duke-NUS Academic Medical Centre I4210097409 (Singapore); RTI International I180297670, RTI Health Solutions I4210120329, RTI Press I4396570550 and NSF CI Compass I4396570572 (Research Triangle Institute, an independent nonprofit); Triangle Universities Nuclear Laboratory I4210090676 (consortium of Duke, NC State, UNC and NCCU on its own); Renaissance Computing Institute I69048370 (UNC-led, multi-university); Triangle Center for Evolutionary Medicine I4387153507 (multi-institution consortium). Their authors count only through a Duke appointment and a paper credits Duke only where the author's own byline names Duke (R-PAP-40). The parent I170897317 is never excluded.
+Related, regex-only (D-0135: Duke Health hospitals): Duke University Health System I4210144876, Duke University Hospital I4210153043, Duke Children's Hospital and Health Center I4210132277, Duke Medical Center I4210126298, Duke Raleigh Hospital I4210107628, Duke Regional Hospital I2801279066, Duke Cancer Institute I4390039326; also Duke Institute for Health Innovation I4210124077 and Duke Lemur Center I4405273150 (Duke units with an id of their own, not children). They are swept; an authorship tagged only with them counts when its raw string matches the regex and they never add a PI.
+Not Duke and never swept: Durham VA Medical Center I4210139568 (federal), Lord Foundation of North Carolina I4405281900, Hubbard Brook LTER I4387152556, Moorea Coral Reef LTER I4387156131, Center for Statistics and Applications in Forensic Evidence I4400008993 (OpenAlex 'associated' links only); Duke Energy I36194607, Doris Duke Charitable Foundation I4210152915, Duke Endowment I3023062904 (look-alike names).
+Gates: GRAS 2025 CS&E list. The ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["duke.edu", "dukehealth.org"]
+email_domains = ["duke.edu", "cs.duke.edu", "ece.duke.edu", "stat.duke.edu", "dm.duke.edu", "dukehealth.org"]
+wayback_only_suffixes = []
+excluded_hosts = ["dukekunshan.edu.cn", "duke-nus.edu.sg", "tunl.duke.edu", "rti.org", "renci.org", "dukeenergy.com", "duke-energy.com", "dorisduke.org", "dukeendowment.org", "durham.ac.uk", "unc.edu", "ncsu.edu", "nccu.edu"]
+
+[affiliation]
+regex = '''\bduke\s+univ(?:ersity|\.|(?=\W|$))(?!\s*[-–—/,(]*\s*(?:kunshan|nus\b|national\s+univ\w*\s+of\s+singapore|singapore)|\s+press\b)|\bduke\s+(?:health|medicine|medical\s+(?:center|centre|school)|center\s+for\s+health\s+informatics|cancer\s+institute|clinical\s+research\s+institute|children'?s|regional\s+hospital|raleigh\s+hospital|lemur\s+center|institute\s+for\s+health\s+innovation)\b|(?<![\w.-])(?:[\w-]+\.)*duke\.edu\b(?!\.cn)|\bdukehealth\.org\b|\bpratt\s+school\s+of\s+engineering\b|\bfuqua\s+school\s+of\s+business\b|\bsanford\s+school\s+of\s+public\s+policy\b|\bnicholas\s+school\s+of\s+the\s+environment\b'''
+excluded_regex = '''\bduke[\s-]*kunshan\b|\bdukekunshan\.edu\.cn\b|\bduke[\s-]*nus\b|\bduke-nus\.edu\.sg\b|\bduke\s+univ(?:ersity|\.)?\s*[-–—/]\s*(?:nus\b|national\s+univ\w*\s+of\s+singapore)|\bsinghealth\s+duke\b|\bduke\s+energy\b|\bdoris\s+duke\b|\bduke\s+endowment\b|\bresearch\s+triangle\s+institute\b|\bRTI\s+international\b|\btriangle\s+universities\s+nuclear\b|\brenaissance\s+computing\s+institute\b'''
+loose = '''\bduke\s+univ(?:ersity|\.|(?=\W|$))|\bduke\s+health\b|\bduke\.edu\b|\bdurham\b.{0,40}\bnorth\s+carolina\b.{0,20}\b27708\b'''
+own_units = '''\bpratt\s+school\s+of\s+engineering\b|\bfuqua\s+school\s+of\s+business\b|\bsanford\s+school\s+of\s+public\s+policy\b|\bnicholas\s+school\s+of\s+the\s+environment\b|\bduke\s+(?:cancer|clinical\s+research|global\s+health|brain)\s+institute\b|\bduke\s+clinical\s+research\s+institute\b|\bduke\s+institute\s+for\s+health\s+innovation\b|\bduke\s+lemur\s+center\b|\bduke\s+human\s+vaccine\s+institute\b|\bduke\s+center\s+for\s+computational\s+evolutionary\s+intelligence\b'''
+must_match = [
+  "Duke University",
+  "Duke University, Durham, NC 27708, USA",
+  "Duke Univ., Durham, NC",
+  "Department of Computer Science, Duke University",
+  "Duke University Medical Center",
+  "Duke University School of Medicine",
+  "Duke University Hospital",
+  "Duke Health",
+  "Duke Cancer Institute",
+  "Duke Center for Health Informatics, Durham, NC, USA",
+  "Duke Clinical Research Institute",
+  "Duke Raleigh Hospital",
+  "Duke Lemur Center",
+  "Pratt School of Engineering, Duke University",
+  "Pratt School of Engineering",
+  "Fuqua School of Business",
+  "Sanford School of Public Policy, Duke University",
+  "Nicholas School of the Environment",
+  "cs.duke.edu",
+  "faculty@cs.duke.edu",
+  "ece.duke.edu",
+  "https://stat.duke.edu/people/appointed-faculty/primary-faculty",
+  "scholars.duke.edu",
+  "dukehealth.org",
+  "Department of Statistical Science, Duke University, Durham",
+]
+must_not_match = [
+  "Duke Kunshan University",
+  "Duke University Kunshan",
+  "Duke Kunshan University, Kunshan, Jiangsu, China",
+  "DKU",
+  "dukekunshan.edu.cn",
+  "faculty@dukekunshan.edu.cn",
+  "https://www.dukekunshan.edu.cn/faculty/",
+  "Duke-NUS Medical School",
+  "Duke-NUS Graduate Medical School Singapore",
+  "Duke University-National University of Singapore Graduate Medical School",
+  "Duke University - NUS Graduate Medical School",
+  "duke-nus.edu.sg",
+  "faculty@duke-nus.edu.sg",
+  "SingHealth Duke-NUS Academic Medical Centre",
+  "Duke Energy",
+  "Duke Energy Corporation, Charlotte, NC",
+  "Doris Duke Charitable Foundation",
+  "Duke Endowment",
+  "Duke University Press",
+  "RTI International, Research Triangle Park, NC",
+  "Research Triangle Institute",
+  "Triangle Universities Nuclear Laboratory",
+  "Renaissance Computing Institute",
+  "Durham VA Medical Center",
+  "University of North Carolina at Chapel Hill",
+  "North Carolina State University",
+  "North Carolina Central University",
+  "Durham University",
+  "Durham University, UK",
+  "Duke of Edinburgh",
+  "Dukes University",
+  "https://notduke.edu.example.org/",
+  "faculty@duke.edu.cn",
+  "Duke Medical College, Hubei",
+]
+
+[dblp]
+affiliation_strings = ["Duke University", "Duke Univ", "Duke Health", "Duke University Medical Center", "Duke University School of Medicine", "Pratt School of Engineering", "Duke Cancer Institute", "Duke Clinical Research Institute"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Statistical Science" = 'statistical science' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bprofessor of the practice|\bassociate\s+professor of the practice|\bassistant\s+professor of the practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering (Pratt)", STAT = "Statistical Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\bduke\s+univ(?:ersity|\.|(?=\W|$))(?!\s*[-–—/,(]*\s*(?:kunshan|nus\b|national\s+univ\w*\s+of\s+singapore|singapore)|\s+press\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Trinity College of Arts and Sciences"
+title_match = 'computer science'
+coverage = "full"
+url = "https://cs.duke.edu/people/appointed-faculty/primary-faculty"
+  [[departments.listings]]
+  slot = "CS primary faculty"
+  kind = "main"
+  url = "cs.duke.edu/people/appointed-faculty/primary-faculty"
+  from = "20160101"
+  to = "20261231"
+
+  [[departments.listings]]
+  slot = "CS secondary faculty"
+  kind = "courtesy"
+  url = "cs.duke.edu/people/appointed-faculty/secondary-faculty"
+  from = "20160101"
+  to = "20261231"
+
+  [[departments.listings]]
+  slot = "CS adjunct and visiting"
+  kind = "adjunct"
+  url = "cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty"
+  from = "20160101"
+  to = "20261231"
+
+  [[departments.listings]]
+  slot = "CS emeriti"
+  kind = "emeritus"
+  url = "cs.duke.edu/people/other-faculty/emeriti"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Pratt School of Engineering"
+title_match = 'electrical|computer engineering'
+coverage = "affiliated"
+url = "https://ece.duke.edu/people/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.duke.edu/people/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "STAT"
+name = "Statistical Science"
+unit = "Trinity College of Arts and Sciences"
+title_match = 'statistical science'
+coverage = "affiliated"
+url = "https://stat.duke.edu/people/appointed-faculty/primary-faculty"
+  [[departments.listings]]
+  slot = "STAT primary faculty"
+  kind = "main"
+  url = "stat.duke.edu/people/appointed-faculty/primary-faculty"
+  from = "20160101"
+  to = "20261231"
+
+[thesis]
+kind = "dspace"
+base_url = "https://dukespace.lib.duke.edu"
+endpoints = []
+robots = "allowed"
+note = "DukeSpace (DSpace 7) holds Duke dissertations; robots.txt checked 2026-12-09 allows generic agents outside search/admin paths (no AI-agent group). Stage 0 only: no records read; theses are read through OpenAlex and CORE until a stage-8 adapter is reviewed."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.duke.edu/research", "https://ece.duke.edu/research"]
+
+[repository]
+name = "DukeSpace (dukespace.lib.duke.edu; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'dukespace\.lib\.duke\.edu|\bDukeSpace\b'
+
+[store]
+path = "stores/duke"
+
+[[hosts]]
+host = "cs.duke.edu"
+use = "live"
+purpose = "Computer Science faculty directory (primary, secondary, adjunct, emeriti)"
+probe = "https://cs.duke.edu/people/appointed-faculty/primary-faculty"
+
+[[hosts]]
+host = "ece.duke.edu"
+use = "live"
+purpose = "Pratt ECE faculty directory (affiliated)"
+probe = "https://ece.duke.edu/people/"
+
+[[hosts]]
+host = "stat.duke.edu"
+use = "live"
+purpose = "Statistical Science faculty directory (affiliated)"
+probe = "https://stat.duke.edu/people/appointed-faculty/primary-faculty"
+
+[[hosts]]
+host = "scholars.duke.edu"
+use = "live"
+purpose = "Scholars@Duke profiles (discovery source)"
+probe = "https://scholars.duke.edu/"
+
+[[hosts]]
+host = "dukespace.lib.duke.edu"
+use = "live"
+purpose = "DukeSpace thesis repository (robots-checked; not read at stage 0)"
+probe = "https://dukespace.lib.duke.edu/"
