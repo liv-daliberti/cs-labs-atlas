@@ -2,7 +2,7 @@ NTU stage 5 source repair, 8–9 December 2026
 =========================================
 
 The final source package is frozen at producer commit
-`d1fd5effb307f50ed0843750622f79cb199005ba`. Ordinary native attempt 06 and its
+`d1fd5effb307f50ed0843750622f79cb199005ba`. An ordinary native attempt and its
 post-build inspection must certify the private package before canonical delivery.
 The coordinator owns landing, canonical promotion, final verification and the
 authorized dev push. This report currently records source readiness, not completion.
@@ -60,14 +60,25 @@ his exact finite author/work scope was independently approved.
 Native and delivery checks
 --------------------------
 
-Final private attempt directory, created only when its job starts:
-`scratch/ntu-stage5-finish-20261208/native-06`.
-Current ordinary native job 32792824 has 2 CPUs, 16 GB and 90 minutes on the normal
-nonpreempting cs partition, with requeue disabled. Dependent inspection job
-32792825 requires terminal `COMPLETED 0:0`, explicit job/attempt binding, exact
-sealed inputs and fresh outputs before proceeding. The prior ordinary attempt
-completed in 50:24 with measured peak RSS 9,947,652 KiB (about 9.49 GiB); the final
-allocation retains time and memory headroom above those measurements.
+Current running isolated attempt:
+`scratch/ntu-stage5-finish-20261208/native-07`.
+Ordinary native job 32792865 runs on node016 with 2 CPUs, 16 GB and 60 minutes on
+the normal nonpreempting all partition, with requeue disabled. Its actual startup
+log confirms exact producer d1fd and its input seal SHA256 is
+`5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353`.
+Dependent inspection 32792867 requires terminal `COMPLETED 0:0` and exact
+job/attempt, source-seal and fresh-output bindings. All 146 canonical inputs and
+five prior derived content hashes equal preserved attempt 05. Only Alok's
+approved finite binding and the v3 audit changed among reviewed inputs; raw
+pi-works bytes and complete decoded DBLP payloads remain exactly equal.
+
+Longer backup attempt 06, job 32792824 with dependent inspection 32792825, remains
+queued with the same producer and sources, 2 CPUs, 16 GB and 90 minutes. The prior
+ordinary attempt completed in 50:24 with measured peak RSS 9,947,652 KiB (about
+9.49 GiB). The coordinator authorized exactly one isolated 60-minute attempt to
+use the broader normal partition. Any timeout or failure remains an honest failed
+attempt, with no repeated short retries or partial promotion. A running producer
+is never canceled; a still-pending backup can be canceled after complete success.
 
 Inspection compares every atomic admitted fact with the prior canonical package,
 including PI roles, periods, listings, names, anchors, members, papers, edition
@@ -89,13 +100,13 @@ rewriting historical seals. Authentic unit-gap proofs preserve actual original
 brackets, configured source ranges, all retained positive nonlist captures and
 CDX observations; zero-SHA annotations are derived values, never primary sources.
 
-`promote_guarded.py` is read-only by default. With explicit attempt 06 selected,
+`promote_guarded.py` is read-only by default. With the actual successful attempt explicitly selected,
 the coordinator can review its concrete plan and later invoke `--apply`. It
 checks all sealed canonical inputs, exact producer runtime/charter parity, every
 validation dependency hash, raw and native output preimages, and preservation
 before replacements. It saves prior bytes, verifies canonical positive facts
 and strict live gates, then writes
-`native-06/canonical-delivery/receipt.json` after successful verification.
+`<selected-attempt>/canonical-delivery/receipt.json` after successful verification.
 Failed application preserves the plan/backups and attempts guarded rollback.
 
 Retained earlier attempts
