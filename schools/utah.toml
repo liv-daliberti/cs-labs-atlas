@@ -1,0 +1,227 @@
+# University of Utah charter (stage 0, 2026-12-09). Owner scope D-0135 (refining D-0099 / D-0103): the main legal university and its domestic campuses;
+# medicine only through the CS-related rule; University of Utah Health / Hospital / Huntsman Cancer Institute related, regex-only; national labs and
+# separately incorporated or multi-institution entities excluded; the Utah Asia Campus (Incheon, Korea) is abroad and out. The CS unit is the Kahlert School
+# of Computing (formerly the School of Computing, formerly the Department of Computer Science); ECE is a separate department (affiliated). Trap: Utah State,
+# Utah Valley, Southern Utah, Utah Tech and BYU are other universities; a bare "Utah" is never enough.
+key = "utah"
+name = "University of Utah"
+short = "Utah"
+site_uni = "university-of-utah"
+status = "onboarding"
+order = 1116
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I223532165"]
+openalex_related = ["I2803026726", "I4210148268", "I2801159745"]
+openalex_excluded = ["I4210086494", "I4396570572", "I4405256350", "I2801365484", "I121980950", "I197572798", "I110496330", "I218822139", "I1324574813", "I4401726913"]
+ror = "https://ror.org/03r0ha626"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Utah' / 'Asia Campus' / 'Huntsman' and lineage I223532165): I223532165 'University of Utah', ROR 03r0ha626, US, education; lineage = itself only. Primary id from scratch/onboard44-1209/primary-ids.json.
+Lineage children, read and excluded (D-0135 / D-0099: multi-institution or separately incorporated entities; none is a computing unit of the university): Utah Space Grant Consortium I4210086494 (NASA state consortium; lineage also runs to the national Space Grant network I4210124779), NSF CI Compass I4396570572 (an NSF cyberinfrastructure centre of excellence run by a ten-institution team, type facility), NSF-Simons AI Institute for Cosmic Origins I4405256350 (a nine-institution NSF-Simons institute). Works of these carry I223532165 in their lineage anyway, so no paper is lost by excluding the ids themselves.
+Related, regex-only (D-0135 hospitals rule; they are associated, not children, so listing them in openalex_related makes the snapshot filter gate them by the affiliation regex): University of Utah Hospital I2803026726, University of Utah Health Care I4210148268, Huntsman Cancer Institute I2801159745 (its own lineage runs to Utah Health Care). An authorship tagged only with one of them counts only when its raw string names the university (or Utah Health / Huntsman), and they never add a PI by themselves.
+Excluded, never swept: Primary Children's Hospital I1324574813 (Intermountain Healthcare I108785884 lineage, a different system), Rocky Mountain Advanced Computing Consortium I4401726913 (multi-institution consortium), Utah System of Higher Education I2801365484 (the state system, parent); VA Salt Lake City Healthcare System I4210089864 and Intermountain Medical Center I2803061204 (other systems); look-alikes Utah State University I121980950, Utah Valley University I197572798, Southern Utah University I110496330, Utah Tech University I218822139, Utah State University Eastern I2800557468, Salt Lake Community College I201917954 (other lineages).
+Utah Asia Campus (Incheon Global Campus, Korea): no OpenAlex institution of its own in the local snapshot (search 'Asia Campus' finds none; its authorships carry I223532165 or raw strings). It is abroad, so it is out by D-0099 / D-0103 (NYU Abu Dhabi/Shanghai precedent); its raw strings are caught by [affiliation].excluded_regex and its host asia.utah.edu is excluded. Open question for the owner in reports/STAGE-0.md.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["utah.edu"]
+email_domains = ["utah.edu", "cs.utah.edu", "ece.utah.edu", "sci.utah.edu", "math.utah.edu", "hsc.utah.edu", "utah.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["asia.utah.edu", "usu.edu", "uvu.edu", "suu.edu", "utahtech.edu", "snow.edu", "weber.edu", "slcc.edu", "byu.edu", "westminsteru.edu", "usuhs.edu", "utah.gov", "intermountainhealthcare.org", "primarychildrens.org", "ugs.utah.gov"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?utah\b(?!\s+(?:state|valley|tech|asia))|(?<![\w.-])(?:[\w-]+\.)*utah\.edu\b|\bkahlert\s+school\s+of\s+computing\b|\bscientific\s+computing\s+(?:and|&)\s+imaging\s+institute\b|\bhuntsman\s+cancer\s+institute\b|\bu\s*of\s*u\s+health\b|\bwarnock\s+engineering\s+building\b'''
+excluded_regex = '''\butah\s+asia\s+campus\b|\buniv(?:ersity|\.)?\s+of\s+utah\s+asia\b|\butah\s+state\s+univ|\butah\s+valley\s+univ|\bsouthern\s+utah\s+univ|\butah\s+tech\s+univ|\bbrigham\s+young\b|\bweber\s+state\b'''
+loose = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?utah\b|\bsalt\s+lake\s+city\b.{0,40}\butah\b.{0,20}\b(?:univ|college\s+of\s+engineering)|\b[\w-]*\.?utah\.edu\b|\bkahlert\b|\bsci\s+institute\b.{0,30}\butah\b'''
+own_units = '''\bkahlert\s+school\s+of\s+computing\b|\bscientific\s+computing\s+(?:and|&)\s+imaging\s+institute\b|\bhuntsman\s+cancer\s+institute\b|\butah\s+robotics\s+center\b|\bcenter\s+for\s+high\s+performance\s+computing\b'''
+must_match = [
+  "University of Utah",
+  "University of Utah, Salt Lake City, UT 84112, USA",
+  "Univ. of Utah",
+  "Univ Utah",
+  "The University of Utah, Salt Lake City, Utah",
+  "Kahlert School of Computing, University of Utah",
+  "School of Computing, University of Utah, Salt Lake City",
+  "Scientific Computing and Imaging Institute, University of Utah",
+  "Scientific Computing & Imaging Institute, Salt Lake City, UT",
+  "Department of Electrical and Computer Engineering, University of Utah",
+  "Huntsman Cancer Institute, Salt Lake City, UT",
+  "University of Utah Health, Salt Lake City",
+  "University of Utah Hospital",
+  "faculty@cs.utah.edu",
+  "https://www.cs.utah.edu/people/faculty/",
+  "Computer Science, University of Utah (DBLP note)",
+]
+must_not_match = [
+  "Utah State University",
+  "Utah State University, Logan, UT",
+  "Utah Valley University",
+  "Southern Utah University",
+  "Utah Tech University",
+  "Weber State University, Ogden, Utah",
+  "Brigham Young University, Provo, Utah",
+  "Salt Lake Community College",
+  "Westminster College, Salt Lake City",
+  "Utah Geological Survey",
+  "Utah Department of Health",
+  "Intermountain Medical Center, Murray, Utah",
+  "Primary Children's Hospital, Salt Lake City",
+  "VA Salt Lake City Health Care System",
+  "University of Utah Asia Campus, Incheon, Korea",
+  "Utah Asia Campus, Songdo, South Korea",
+  "University of Texas at Dallas, Utah",
+  "Salt Lake City, Utah",
+  "faculty@usu.edu",
+  "faculty@byu.edu",
+  "https://notutah.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Utah", "Univ. of Utah", "Univ. Utah", "Kahlert School of Computing", "Scientific Computing and Imaging Institute", "SCI Institute", "Huntsman Cancer Institute"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "SCI", "MATH", "BMI", "ME"]
+center_units = ["SCI"]
+home_units = { "Kahlert School of Computing" = 'kahlert|school of computing|^computer science$|^computing$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Scientific Computing and Imaging Institute" = 'scientific computing', "Mathematics" = '^mathematics', "Biomedical Informatics" = '^biomedical informatics$', "Mechanical Engineering" = '^mechanical engineering$' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Kahlert School of Computing", ECE = "Electrical and Computer Engineering", SCI = "Scientific Computing and Imaging Institute", MATH = "Mathematics", BMI = "Biomedical Informatics", ME = "Mechanical Engineering" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?utah\b(?!\s+(?:state|valley|tech|asia))|\bkahlert\s+school\s+of\s+computing\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Kahlert School of Computing"
+unit = "John and Marcia Price College of Engineering (formerly the School of Computing, and before that the Department of Computer Science)"
+title_match = 'computer science|computing|\bprofessor\b'
+coverage = "full"
+url = "https://www.cs.utah.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty (current, Kahlert School of Computing)"
+  kind = "main"
+  url = "www.cs.utah.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Affiliated units: separate ECE (affiliated, not combined EECS) and computing-heavy units. Listing URLs are the ones known at stage 0 (probed 2026-12-09); stage 1 finds the era URLs.
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://www.ece.utah.edu/faculty/"
+listings = ["www.ece.utah.edu/faculty/"]
+
+[[affiliated_units]]
+code = "SCI"
+name = "Scientific Computing and Imaging Institute"
+url = "https://sci.utah.edu/people/"
+listings = ["sci.utah.edu/people/"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://www.math.utah.edu/people/"
+listings = ["www.math.utah.edu/people/"]
+
+[[affiliated_units]]
+code = "BMI"
+name = "Biomedical Informatics"
+url = "https://medicine.utah.edu/dbmi/people"
+listings = ["medicine.utah.edu/dbmi/people"]
+
+[[affiliated_units]]
+code = "ME"
+name = "Mechanical Engineering"
+url = "https://www.mech.utah.edu/directory/faculty/"
+listings = ["www.mech.utah.edu/directory/faculty/"]
+
+[thesis]
+kind = "none"
+base_url = "https://collections.lib.utah.edu/"
+endpoints = []
+robots = "allowed"
+note = "Utah theses and dissertations are in the Marriott Library's Digital Library (collections.lib.utah.edu; content.lib.utah.edu redirects there). Its robots.txt (HTTP 200, no AI-agent group, Disallow: /file only) allows the catalogue, but a plain request got HTTP 418 (a bot block) on 2026-12-09, so the host is wayback-only under the 2026-11-05 owner rule. No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["Marriott Library Digital Library ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "Kahlert School of Computing PhD graduates and defense announcements", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.utah.edu/research/", "https://sci.utah.edu/research/", "https://www.ece.utah.edu/research/"]
+
+[repository]
+name = "University of Utah Marriott Library Digital Library / ThesisWorks (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'collections\.lib\.utah\.edu|content\.lib\.utah\.edu|\bARK:\s*/?87278|doi\.org/10\.26053|utah\.primo\.exlibrisgroup'
+
+[store]
+path = "stores/utah"
+
+[[hosts]]
+host = "www.cs.utah.edu"
+use = "live"
+purpose = "Kahlert School of Computing faculty directory (all categories)"
+probe = "https://www.cs.utah.edu/people/faculty/"
+
+[[hosts]]
+host = "www.ece.utah.edu"
+use = "live"
+purpose = "Electrical and Computer Engineering: faculty directory (affiliated unit)"
+probe = "https://www.ece.utah.edu/faculty/"
+
+[[hosts]]
+host = "sci.utah.edu"
+use = "live"
+purpose = "Scientific Computing and Imaging Institute: people directory (affiliated unit)"
+probe = "https://sci.utah.edu/people/"
+
+[[hosts]]
+host = "www.math.utah.edu"
+use = "live"
+purpose = "Mathematics: people directory (affiliated unit)"
+probe = "https://www.math.utah.edu/people/"
+
+[[hosts]]
+host = "medicine.utah.edu"
+use = "live"
+purpose = "Biomedical Informatics (School of Medicine department): people directory (affiliated unit)"
+probe = "https://medicine.utah.edu/dbmi/people"
+
+[[hosts]]
+host = "www.mech.utah.edu"
+use = "live"
+purpose = "Mechanical Engineering: faculty directory (affiliated unit)"
+probe = "https://www.mech.utah.edu/directory/faculty/"
+
+[[hosts]]
+host = "collections.lib.utah.edu"
+use = "wayback-only"
+purpose = "Marriott Library Digital Library (ETDs): plain request answered HTTP 418"
+probe = "https://collections.lib.utah.edu/"
