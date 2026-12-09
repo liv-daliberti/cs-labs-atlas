@@ -9,6 +9,7 @@ import copy
 import csv
 import datetime as dt
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -66,6 +67,28 @@ def source_ref(path):
     return {'path': str(Path(path).resolve()), 'sha256': digest(path)}
 
 
+def reviewed_conservation(key, record):
+    """Accept only the independently signed finite SJTU transition protocol."""
+    assert key == 'sjtu' and record['all_admitted_facts_preserved'] is False
+    assert record['literal_native_facts_preserved'] is False
+    assert record['all_valid_admitted_facts_preserved'] and record['prior_observations_archived']
+    assert record['unexplained_missing'] == {}
+    module_path = ROOT / 'reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py'
+    delta = subprocess.check_output(['git', '-C', str(ROOT), 'diff', '--name-only',
+                                    record['producer_commit'], '--', str(module_path.relative_to(ROOT))], text=True)
+    assert not delta.strip(), 'Finite conservation checker differs from the producer.'
+    spec = importlib.util.spec_from_file_location('reconcile_native', module_path)
+    checker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(checker)
+    candidate = Path(record['candidate'])
+    result = checker.reconcile(candidate)
+    assert result == record['reviewed_conservation'] == load(candidate / 'reconciliation.json')
+    assert result['literal_missing'] == record['missing'] and result['unexplained_missing'] == {}
+    applied = load(record['applied_receipt']['path'])
+    assert digest(record['applied_receipt']['path']) == record['applied_receipt']['sha256']
+    assert digest(candidate / 'reconciliation.json') == applied['checks']['receipt_sha256']['reconciliation.json']
+
+
 def delivery_proof(path, key, P):
     """Accept an applied output receipt, or explicit independent canonical check.
 
@@ -83,6 +106,17 @@ def delivery_proof(path, key, P):
             assert record['school'] == key
         applied = record.get('exact_apply_receipt', record)
         assert applied['applied'] is True
+        checks = applied.get('checks', {})
+        if checks.get('literal_native_facts_preserved') is False:
+            candidate = Path(checks['candidate'])
+            reviewed_conservation(key, dict(
+                all_admitted_facts_preserved=False, literal_native_facts_preserved=False,
+                all_valid_admitted_facts_preserved=checks['all_valid_admitted_facts_preserved'],
+                prior_observations_archived=checks['prior_observations_archived'],
+                unexplained_missing=checks['unexplained_missing'], missing=checks['literal_missing'],
+                producer_commit=checks['producer_commit'], candidate=str(candidate),
+                reviewed_conservation=load(candidate / 'reconciliation.json'),
+                applied_receipt=source_ref(path)))
         if 'outputs' in applied:
             assert record['status'] == 'complete' and record['canonical_verified'] is True
             strict_gates(record)
@@ -95,15 +129,19 @@ def delivery_proof(path, key, P):
         assert record['school'] == key and record['canonical'] is True
         strict_gates(record)
         if 'canonical_outputs' in record:
-            assert record['all_0_to_5_pass'] is True and record['all_admitted_facts_preserved'] is True
-            assert record['missing'] == {}
+            assert record['all_0_to_5_pass'] is True
+            if record['all_admitted_facts_preserved'] is True:
+                assert record['missing'] == {}
+            else:
+                reviewed_conservation(key, record)
             assert record['producer_state'] == 'COMPLETED' and record['producer_exit_code'] == '0:0'
             files = [dict(v, name=name) for name, v in record['canonical_outputs'].items()]
         else:
             files = record['files']
     verified = {}
     for file in files:
-        expected = P.data(file['name'], key)
+        expected = (P.school_part(key, 'derived') / 'report.md' if file['name'] == 'report.md'
+                    else P.data(file['name'], key))
         actual = Path(file['path'])
         assert actual.resolve() == expected.resolve(), (key, 'noncanonical proof path', file)
         assert digest(actual) == file['sha256'], (key, 'stale delivery proof', file['name'])

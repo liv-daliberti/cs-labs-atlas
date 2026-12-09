@@ -91,6 +91,8 @@ def verify(key, candidate, job):
         if row['prior_sha256']:
             assert sha(row['backup']) == row['prior_sha256'], ('Original backup changed', key, row['name'])
     controls = ['tools', 'atlas_cli', 'vendor', 'schools/' + key + '.toml']
+    if key == 'sjtu':
+        controls.append('reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py')
     assert not subprocess.check_output(['git', '-C', str(P.CODE), 'diff', '--name-only',
                                         producer, '--', *controls], text=True).strip()
     outputs = receipt['outputs'] if key == 'ntu' else receipt['complete_native_outputs']
@@ -112,7 +114,21 @@ def verify(key, candidate, job):
     old = F.facts(baseline)
     actual = F.facts(P.data('pis.json', key).parent)
     missing = {k: sorted(v - actual[k]) for k, v in old.items() if v - actual[k]}
-    assert not missing, ('Prior admitted atomic facts require explicit resolution', key, missing)
+    reconciled = None
+    if key == 'sjtu':
+        review_spec = importlib.util.spec_from_file_location(
+            'reconcile_native', source / 'reports/schools/sjtu-stage5-finish-20261208/reconcile_native.py')
+        R = importlib.util.module_from_spec(review_spec)
+        review_spec.loader.exec_module(R)
+        reconciled = R.reconcile(candidate)
+        assert reconciled == read(candidate / 'reconciliation.json')
+        assert reconciled['literal_missing'] == missing
+        assert reconciled['all_valid_admitted_facts_preserved'] and reconciled['prior_observations_archived']
+        assert reconciled['unexplained_missing'] == {}
+        assert sha(candidate / 'reconciliation.json') == receipt['reconciliation_sha256']
+        assert sha(candidate / 'reconciliation.json') == applied['checks']['receipt_sha256']['reconciliation.json']
+    else:
+        assert not missing, ('Prior admitted atomic facts require explicit resolution', key, missing)
     gates = {str(i): G.evaluate(key, str(i)) for i in range(6)}
     assert all(g['gate'] == 'pass' and g.get('open', 0) == 0 and not any(
         g.get(field) for field in ('items', 'unwaived_items', 'waived_items', 'waiver'))
@@ -133,7 +149,10 @@ def verify(key, candidate, job):
     assert report['provenance']['code']['commit'] == producer
     return dict(school=key, canonical=True, candidate=str(candidate), producer_job=job,
                 producer_state='COMPLETED', producer_exit_code='0:0', producer_commit=producer,
-                all_0_to_5_pass=True, all_admitted_facts_preserved=True, gates=gates,
+                all_0_to_5_pass=True, all_admitted_facts_preserved=not missing,
+                literal_native_facts_preserved=not missing,
+                all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+                unexplained_missing={}, reviewed_conservation=reconciled, gates=gates,
                 before={k: len(v) for k, v in old.items()},
                 after={k: len(v) for k, v in actual.items()}, missing=missing,
                 canonical_outputs=hashes, native_counts=report['counts'], identity_audit=counts,
@@ -168,7 +187,9 @@ args.out.parent.mkdir(parents=True, exist_ok=True)
 with args.out.open('x') as stream:
     stream.write(json.dumps(dict(recorded_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                                 canonical=True, all_0_to_5_pass=True,
-                                all_admitted_facts_preserved=True,
+                                all_admitted_facts_preserved=all(r['all_admitted_facts_preserved'] for r in results.values()),
+                                all_valid_admitted_facts_preserved=True,
+                                prior_observations_archived=True,
                                 verified_schools=list(results), schools=results),
                             ensure_ascii=False, indent=2) + '\n')
 print('CANONICAL_DELIVERIES_VERIFIED', ','.join(results), args.out, flush=True)
