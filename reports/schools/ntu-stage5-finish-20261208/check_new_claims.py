@@ -60,6 +60,14 @@ def main():
         assert sha(entry['path']) == entry['sha256']
     packet = read(HERE / 'new29-source-packet.json')
     five = read(HERE / 'final-five-source-packet.json')
+    signed_path=HERE/'independent-reviews/new29-source-review.json'
+    assert sha(signed_path)=='70776b0ed19f65dddae8c7affeb1c6b548ef4a39be6ee411fea803679ae4784b'
+    signed={r['pi']:r for r in read(signed_path)['cases']}
+    native_bindings=read(P.data('identity-bindings-school.json','ntu'))
+    for case in packet['cases']:
+        assert native_bindings[case['pi']]==case['binding']
+        encoded=json.dumps(case['binding'],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+        assert hashlib.sha256(encoded).hexdigest()==signed[case['pi']]['binding_sha256_canonical_json']
     cases = {r['pi']:r for r in packet['cases'] + five['cases']}
     pi = {r['pi']:r for r in read(native['outputs']['pis.json']['path'])}
     old = read(seal['baseline']['lab_papers.jsonl.gz']['path'])
@@ -100,6 +108,18 @@ def main():
     for path in (P.data('dblp-dump-persons.json.gz'), P.data('dblp-dump-persons-school.json.gz', 'ntu')):
         if path.is_file():
             dblp.update(read(path).get('persons', {}))
+    profiles=[]
+    for case in packet['cases']:
+        for review in case['binding'].get('whole_bibliography_reviews',[]):
+            ref=review['complete_profile']
+            assert sha(ref['path'])==ref['sha256']
+            source=read(ref['path'])
+            actual=dblp[source['pid']]
+            assert all(actual.get(k)==source.get(k) for k in ('pubs','names','affiliations'))
+            profiles.append(dict(pi=case['pi'],pid=source['pid'],complete_profile=ref,entries=len(actual.get('pubs',[])),exact_scientific_fields=True))
+    assert len(profiles)==8 and sum(r['entries'] for r in profiles)==486
+    publication_lists=read(P.data('pi-publication-lists.json','ntu'))
+    five_names={r['pi'] for r in five['cases']}
     ctx = common.Ctx('ntu', here=Path(seal['overlay']))
     ctx.pis, ctx.pid0, ctx.dblp_persons = list(pi.values()), pi, dict(persons=dblp)
     papers.venue_tables(ctx)
@@ -113,7 +133,7 @@ def main():
         finite = wid in binding.get('openalex_work_scope', {}).get(aid, [])
         titles = {common.norm_title(pub.get('title')) for pid in binding.get('dblp', []) for pub in dblp[pid].get('pubs', [])}
         approved_profile = common.norm_title(row.get('title')) in titles
-        own_titles = {common.norm_title(pub.get('title')) for pub in read(P.data('pi-publication-lists.json', 'ntu')).get(name, [])} if name in {r['pi'] for r in five['cases']} else set()
+        own_titles = {common.norm_title(pub.get('title')) for pub in publication_lists.get(name, [])} if name in five_names else set()
         exact_owned = common.norm_title(row.get('title')) in own_titles
         if not (finite or approved_profile or exact_owned):
             failures.append('No exact approved finite author/work pair, approved complete-profile title, or personally owned exact title')
@@ -157,6 +177,8 @@ def main():
         checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile_title=approved_profile, exact_owned_title=exact_owned, original_authorships=rawchecks, individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
     result = dict(school='ntu', mechanical_only=True, input_seal_sha256=sha(OUT/'input-seal.json'), native_output_receipt_sha256=sha(OUT/'output-receipt.json'), target_people=len(cases), new_target_claims=len(checks), all_new_target_claims_checked=len(checks)==len(additions), checks=checks, failures=[dict(pi=r['pi'],claim=r['claim'],failures=r['failures']) for r in checks if r['failures']])
     result['pass'] = not result['failures']
+    result['exact_approved_profiles']=profiles
+    result['independent_review_sha256']=sha(signed_path)
     (OUT/'new-claims-check.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k != 'checks'}),flush=True)
     assert result['pass'], 'Every new target claim needs exact reviewed scope and replayed original/calendar evidence'
