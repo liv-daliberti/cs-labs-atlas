@@ -8,7 +8,7 @@ import hashlib
 
 import atlas_paths as P
 
-source = Path(__file__).resolve().parents[1] / 'four-schools-integrate-20261208/preservation.py'
+source = Path(__file__).with_name('preservation.py')
 spec = importlib.util.spec_from_file_location('preservation', source)
 preserve = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(preserve)
@@ -41,6 +41,7 @@ result = dict(school='snu', native_job=os.environ.get('SLURM_JOB_ID'),
               labs=len(pis), labs_with_papers=len(counts), lab_paper_links=len(papers),
               preservation=check, schema=schema, outputs=outputs,
               status='pass' if not check['missing'] and not schema['violations'] else 'needs review')
+result['output_producing_provenance'] = F.read(folder / 'report.json').get('provenance')
 (root / 'native-receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 print(json.dumps({k: v for k, v in result.items() if k not in ('preservation', 'schema', 'outputs')}))
 assert not check['missing'], check['missing']

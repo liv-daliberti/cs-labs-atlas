@@ -12,7 +12,7 @@ import atlas_paths as P
 
 ROOT = P.SCRATCH / 'snu-papers-20261209'
 BRANCH = P.ROOT / 'worktrees/snu-papers-1209'
-spec = importlib.util.spec_from_file_location('preservation', Path(__file__).resolve().parents[1] / 'four-schools-integrate-20261208/preservation.py')
+spec = importlib.util.spec_from_file_location('preservation', Path(__file__).with_name('preservation.py'))
 preserve = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(preserve)
 
