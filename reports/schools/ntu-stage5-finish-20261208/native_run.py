@@ -18,7 +18,7 @@ import school_closeout as C
 
 KEY = 'ntu'
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-01'
+OUT = ROOT / 'native-02'
 NAMES = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json']
 
 
@@ -82,10 +82,11 @@ def prepare():
         def retain(work, source):
             wid = work['id']
             assert isinstance(work.get('authorships'), list)
-            observation = hashlib.sha256(json.dumps(work, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+            scientific = dict(work)
+            scientific.pop('relevance_score', None)  # Provider query rank is not native scientific metadata.
+            observation = hashlib.sha256(json.dumps(scientific, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
             if wid in visited:
-                assert visited[wid] == observation, ('Conflicting reviewed versions require adjudication', wid)
-                return
+                assert visited[wid] == observation, ('Conflicting reviewed scientific versions require adjudication', wid)
             visited[wid] = observation
             blob = zlib.compress(json.dumps(work, ensure_ascii=False).encode())
             old = db.execute('SELECT body FROM works WHERE id=?', (wid,)).fetchone()
