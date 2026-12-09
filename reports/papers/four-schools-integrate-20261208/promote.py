@@ -56,7 +56,8 @@ def plan():
         job_passed(receipt['native_job'])
         # Report/helper-only commits may follow the build; its runtime must be identical.
         subprocess.run(['git', '-C', str(BRANCH), 'diff', '--exit-code', receipt['code_commit'], 'HEAD',
-                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools'], check=True)
+                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools',
+                        'hierarchy/' + school + '/reviewed'], check=True)
         for name, before in baseline[school].items():
             assert sha(P.data(name, school)) == before['sha256'], ('Canonical changed since baseline', school, name)
         old = facts(ROOT / 'canonical-before' / school)
@@ -99,9 +100,11 @@ def apply():
         assert sha(receipt['path']) == receipt['sha256']
         job_passed(receipt['native_job'])
         subprocess.run(['git', '-C', str(P.CODE), 'diff', '--exit-code', receipt['code_commit'], 'HEAD',
-                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools'], check=True)
+                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools',
+                        'hierarchy/' + school + '/reviewed'], check=True)
         subprocess.run(['git', '-C', str(P.CODE), 'diff', '--exit-code',
-                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools'], check=True)
+                        '--', 'tools', 'schemas', 'docs/RULES.md', 'schools',
+                        'hierarchy/' + school + '/reviewed'], check=True)
     for row in doc['outputs']:
         target = Path(row['destination'])
         assert not target.is_symlink()
