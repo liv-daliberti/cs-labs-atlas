@@ -22,7 +22,7 @@ def name_key(value):
 
 def url_key(value):
     value = urlsplit(value)
-    return urlunsplit((value.scheme, value.netloc.lower(), value.path.rstrip('/'), value.query, ''))
+    return urlunsplit(('', value.netloc.lower(), value.path.rstrip('/'), value.query, ''))
 
 
 def main():
@@ -48,13 +48,35 @@ def main():
         if len(page['pi_candidates']) == 1:
             pages[page['pi_candidates'][0]].append(page)
     dossiers = []
+    targets = collections.defaultdict(list)
+    for target in packet['targets']:
+        targets[target['pi']].append(target)
+    title_owners = collections.defaultdict(set)
+    for pid, rec in persons.items():
+        for pub in rec.get('pubs') or []:
+            title = norm_title(pub['title'])
+            if len(title) >= 40:
+                title_owners[title].add(pid)
     for pi in pis:
         candidates = collections.defaultdict(list)
         for name in pi['names']:
             if name.isascii() and len(name_key(name).split()) >= 2:
                 for pid in by_name[name_key(name)]:
                     candidates[pid].append(dict(kind='existing_full_native_name', name=name))
+        for target in targets[pi['pi']]:
+            for pid in by_url[url_key(target['url'])]:
+                candidates[pid].append(dict(kind='declared_profile_uri_candidate_protocol_insensitive',
+                    url=target['url'], ownership_candidates=target['ownership_candidates']))
         for page in pages[pi['pi']]:
+            text = Path(page['text_path']).read_text()
+            assert hashlib.sha256(text.encode()).hexdigest() == page['text_sha256']
+            normalized = norm_title(text)
+            hits = collections.Counter(pid for title, owners in title_owners.items()
+                if title in normalized for pid in owners)
+            for pid, count in hits.items():
+                if count >= 3:
+                    candidates[pid].append(dict(kind='owned_page_title_overlap_candidate_only',
+                        distinct_long_titles=count, source_url=page['url'], sha256=page['sha256']))
             header = re.split(r'[|–—]', page.get('title') or '', maxsplit=1)[0].strip()
             header = re.sub(r"(?i)(?:'s|’s)?\s+(?:home\s?page|personal\s+page)$", '', header).strip()
             if header.isascii() and 2 <= len(name_key(header).split()) <= 5:
@@ -69,6 +91,9 @@ def main():
             base = page.get('alternate_url') or page['url']
             for link in page['links']:
                 literal = urljoin(base, link['url'])
+                for pid in by_url[url_key(literal)]:
+                    candidates[pid].append(dict(kind='profile_href_uri_candidate_protocol_insensitive',
+                        url=literal, label=link['label'], source_url=page['url'], sha256=page['sha256']))
                 matched = re.fullmatch(r'https?://(?:www\.)?dblp\.(?:org|uni-trier\.de)/pid/([\w/-]+?)(?:\.html)?/?', literal.split('#')[0])
                 if matched:
                     pid = 'https://dblp.org/pid/' + matched.group(1).rstrip('/')
