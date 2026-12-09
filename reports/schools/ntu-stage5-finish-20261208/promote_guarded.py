@@ -19,6 +19,7 @@ import tempfile
 
 import atlas_paths as P
 import overlay_root as O
+import school_closeout as C
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208/native-04'
 
@@ -49,8 +50,23 @@ def plan():
     claims = read(ROOT/'new-claims-check.json')
     assert claims['pass'] and claims['all_new_target_claims_checked']
     native, seal, raw = (read(ROOT/name) for name in ('output-receipt.json','input-seal.json','raw-preimages.json'))
+    raw_seal=read(ROOT/'raw-candidate-seal.json')
     assert native['input_seal_sha256']==sha(ROOT/'input-seal.json')==raw['input_seal_sha256']
+    assert raw_seal['input_seal_sha256']==native['input_seal_sha256']
+    assert raw_seal['preparation_sha256']==seal['preparation_sha256']==sha(ROOT/'preparation.json')
+    assert raw_seal['raw_preimages_sha256']==sha(ROOT/'raw-preimages.json')
     assert validation['native_receipt_sha256']==sha(ROOT/'output-receipt.json')==claims['native_output_receipt_sha256']
+    for key,name in (('positive_facts_sha256','positive-facts.json'),('conservation_sha256','conservation.json'),('gates_sha256','gates.json'),('new_claims_check_sha256','new-claims-check.json')):
+        assert validation[key]==sha(ROOT/name)
+    assert strict(read(ROOT/'gates.json'))
+    assert not any(x['missing'] for x in read(ROOT/'positive-facts.json').values())
+    assert read(ROOT/'conservation.json')['all_prior_facts_preserved']
+    repository=P.CODE.resolve()
+    assert Path(os.environ['CS_ATLAS_TOOLS']).resolve()==repository/'tools', 'Run canonical delivery with canonical tools, after landing'
+    assert Path(P.__file__).resolve()==repository/'tools/atlas_paths.py'
+    subprocess.run(['git','-C',str(repository),'diff','--exit-code',native['code_commit'],'--','tools','atlas_cli','vendor','schools/ntu.toml'],check=True,capture_output=True)
+    untracked=subprocess.run(['git','-C',str(repository),'ls-files','--others','--exclude-standard','--','tools','atlas_cli','vendor'],check=True,capture_output=True,text=True)
+    assert not untracked.stdout.strip(), ('Unexpected runtime files',untracked.stdout)
     job = validation['native_job']['job_id']
     account = subprocess.run(['sacct','-j',job,'--noheader','--parsable2','--format=JobIDRaw,State,ExitCode'],check=True,capture_output=True,text=True)
     assert [line.split('|')[:3] for line in account.stdout.splitlines() if line.split('|')[0]==job]==[[job,'COMPLETED','0:0']]
@@ -58,6 +74,13 @@ def plan():
     for name, expected in seal['reviewed'].items():
         assert sha(reviewed/name)==expected
         assert sha(P.reviewed_path(name,'ntu',P.CODE))==expected, ('Land exact reviewed input first',name)
+    canonical_reviewed=P.reviewed_path('','ntu',P.CODE).resolve()
+    for name,spec in seal['canonical_inputs'].items():
+        path=Path(name)
+        if path.resolve().parent==canonical_reviewed and path.name in seal['reviewed']:
+            assert sha(path)==seal['reviewed'][path.name]
+        else:
+            assert C.fingerprint(path,spec['content'])==spec['fingerprint'], ('Unapproved canonical input change',name)
     entries = {}
     for name, ref in native['outputs'].items():
         source, destination = Path(ref['path']), P.data(name,'ntu')
@@ -67,6 +90,9 @@ def plan():
     private_raw = O.out_part(Path(seal['overlay']),'ntu','raw',layout='school')
     for name, ref in raw['raw_preimages'].items():
         destination, source = P.data(name,'ntu'), private_raw/name
+        assert sha(source)==raw_seal['raw'][name]['sha256'], ('Candidate raw changed after exhaustive accepted-set check',name)
+        if name in seal['bibliography']:
+            assert sha(source)==seal['bibliography'][name]['sha256']
         assert str(destination)==ref['source'] and sha(destination)==ref['prior_sha256']==sha(ref['baseline'])
         entries[name]=dict(source=str(source),destination=str(destination),sha256=sha(source),prior_sha256=ref['prior_sha256'])
         if name.endswith('.sqlite'):
