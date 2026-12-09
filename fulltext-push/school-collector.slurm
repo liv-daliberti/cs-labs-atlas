@@ -18,6 +18,7 @@
 : "${SCHOOL:?set SCHOOL}"
 export CS_ATLAS_COLLECTOR_PY="$CS_ATLAS_PY"
 export FTP_PY="$CS_ATLAS_COLLECTOR_PY"
+export SQLITE_TMPDIR="${SQLITE_TMPDIR:-/dev/shm}"   # 2026-12-09: sqlite sorts spilled to node /tmp (32G, shared) and the round export died "database or disk is full"
 . "$CS_ATLAS_CODE/fulltext-push/job_snapshot.sh" || exit 1
 cd "$CS_ATLAS_FULLTEXT_PUSH"
 . "$CS_ATLAS_CODE/fulltext-push/loop_job.sh"
