@@ -232,6 +232,73 @@
     "uwmadison_fac_raj-veeramani"
    ],
    "person_id_review": "Exactly the existing census collection IDs of both explicitly co-referenced native rows. No collection person or faculty observation is discarded."
+  },
+  {
+   "canonical": "Jerry Zhu",
+   "aliases": [
+    "Xiaojin Zhu"
+   ],
+   "reviewed_by": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-08",
+   "why": "One CS professor under two names: the CS faculty listing names 'Jerry Zhu' with the Stephen Kleene Professor title, and his own CS homepage, the source of the stage-2 'Xiaojin Zhu' row (a DBLP affiliation candidate), is headed 'Xiaojin (Jerry) Zhu' and lists his Stephen C. Kleene Professorship at UW-Madison (2021). Found in the stage-3 websites rework (both rows pointed at pages.cs.wisc.edu/~jerryzhu/).",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20260405213018id_/https://www.cs.wisc.edu/people/faculty-2/",
+     "sha256": "930a57ea149e91abc34de10240f9ddbe40a487a3e0ce218c6fd65ea43373304d",
+     "quote": "Jerry Zhu Position title: Stephen Kleene Professor",
+     "observed": "20260405213018"
+    },
+    {
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/index.html",
+     "sha256": "1bc5f66a924d44d67669e5a8cc468a24892d336be48d7258c683b7810d988782",
+     "quote": "Xiaojin (Jerry) Zhu Professor University of Wisconsin-Madison"
+    },
+    {
+     "url": "https://pages.cs.wisc.edu/~jerryzhu/index.html",
+     "sha256": "1bc5f66a924d44d67669e5a8cc468a24892d336be48d7258c683b7810d988782",
+     "quote": "Stephen C. Kleene Professorship, University of Wisconsin-Madison, 2021"
+    }
+   ],
+   "person_ids": [
+    "uwmadison_fac_jerry-zhu",
+    "uwmadison_fac_xiaojin-zhu"
+   ],
+   "person_id_review": "Retain both existing collection person IDs of this source-proven duplicate; the listing name is canonical and the DBLP record of the Xiaojin Zhu row is carried over by the merge.",
+   "gate_counts_once": true
+  },
+  {
+   "canonical": "Laura Albert",
+   "aliases": [
+    "Laura Albert McLay"
+   ],
+   "reviewed_by": "claude-cohort-stage3-1204",
+   "reviewed_on": "2026-12-09",
+   "why": "One ISyE professor under two names (owner decision 2026-12-09): the 2016 ISyE directory lists 'Laura Albert McLay' (Associate Professor, profile /ie/Faculty/Albert-mclay_Laura/) and the 2019-2025 listings list 'Laura Albert' (Associate Professor and Assistant Dean, then Professor, profile /ie/Faculty/Albert_Laura/); her Wikipedia article, which links the Albert_Laura directory profile as her website, states 'Laura Albert (formerly Laura McLay)'. The current name is canonical.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160326061233id_/http://directory.engr.wisc.edu:80/ie/faculty",
+     "sha256": "1dd42be5d8786a6a7d82faafa8347fcb0a6006f4769bcc6dce23492122e316d3",
+     "quote": "Laura Albert McLay Associate Professor",
+     "observed": "20160326061233"
+    },
+    {
+     "url": "https://web.archive.org/web/20190412160416id_/https://directory.engr.wisc.edu/ie",
+     "sha256": "34400347ab56ad6085e0cf47cedc1cd586200f0f0b7126d8060e0674606087b2",
+     "quote": "Laura Albert Associate Professor and Assistant Dean for Graduate Affairs",
+     "observed": "20190412160416"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Laura_Albert_(academic)",
+     "sha256": "9c8a8827f185ef61621da2db233b37323a12bca380b2fa65b3f780e5dbca6fc9",
+     "quote": "Laura Albert (formerly Laura McLay) is a professor of Industrial and Systems Engineering at the University of Wisconsin-Madison"
+    }
+   ],
+   "person_ids": [
+    "uwmadison_fac_laura-albert",
+    "uwmadison_fac_laura-albert-mclay"
+   ],
+   "person_id_review": "Retain both existing collection person IDs of this source-proven duplicate; the current listing name is canonical.",
+   "gate_counts_once": true
   }
  ]
 }
