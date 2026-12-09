@@ -62,11 +62,12 @@ Native and delivery checks
 
 Final private attempt directory, created only when its job starts:
 `scratch/ntu-stage5-finish-20261208/native-06`.
-Current ordinary native job 32792705 has 2 CPUs, 32 GB and 90 minutes on the normal
+Current ordinary native job 32792824 has 2 CPUs, 16 GB and 90 minutes on the normal
 nonpreempting cs partition, with requeue disabled. Dependent inspection job
-32792706 requires terminal `COMPLETED 0:0`, explicit job/attempt binding, exact
+32792825 requires terminal `COMPLETED 0:0`, explicit job/attempt binding, exact
 sealed inputs and fresh outputs before proceeding. The prior ordinary attempt
-completed in 50:24; the final allocation retains headroom above that measurement.
+completed in 50:24 with measured peak RSS 9,947,652 KiB (about 9.49 GiB); the final
+allocation retains time and memory headroom above those measurements.
 
 Inspection compares every atomic admitted fact with the prior canonical package,
 including PI roles, periods, listings, names, anchors, members, papers, edition
@@ -113,8 +114,12 @@ The first attempt-06 allocation 32792573 and dependent inspection 32792589 were
 canceled only while pending with zero elapsed time and before an attempt-06
 directory existed. The site rejects pending walltime changes; the authorized
 replacement uses the identical producer, source frame and full CPU/memory
-allocation with 90 minutes instead of two hours. Scheduler predictions are
-recorded as predictions, not start guarantees.
+allocation with 90 minutes instead of two hours. The next unstarted allocation
+32792705 and dependency 32792706 were replaced with the measured-memory 16 GB
+allocation. A submission selecting the later report-only HEAD, 32792821, was
+also canceled before execution so the final job retains exact producer d1fd.
+Every cancellation was pending with zero elapsed time and no attempt directory.
+Scheduler predictions are recorded as predictions, not start guarantees.
 
 Earlier source-capture and preparation failures, the never-executed inspection
 submissions, and the rejected full-bibliography projection 32788388 remain in
