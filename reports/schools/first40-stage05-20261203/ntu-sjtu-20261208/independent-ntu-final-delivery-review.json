@@ -1,0 +1,91 @@
+{
+  "schema": "independent_ntu_stage5_actual_delivery_review_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent_task": "/root/final_review",
+  "recorded_at_utc": "2026-12-09T11:29:58.602548+00:00",
+  "decision": "PASS_ACTUAL_CANONICAL_NTU_DELIVERY_AND_SJTU_PROTECTION",
+  "school": "ntu",
+  "actual_main_at_apply_and_review": "656cc499060fc1e797e60bdabdb16d8fd4ee817c",
+  "native_producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "native_job": "32792824",
+  "native_input_seal_sha256": "2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d",
+  "native_output_receipt_sha256": "aa8680295a7eb9ed0e79d36ee8187dfb11e0d53e22b0711198ad9f7fb64915ee",
+  "fresh_inspector_job": "32793596",
+  "fresh_inspection_snapshot": "410a35576114536d4016ab3552817fa14e9abe26",
+  "fresh_validation": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/inspection-02/validation.json",
+    "sha256": "936aa958dc08b682f86dca02ab93bf2085eecb80db87a87228a67934897f852a"
+  },
+  "actual_terminal_accounting": "32792824|COMPLETED|0:0|00:46:17\n32792824.batch|COMPLETED|0:0|00:46:17\n32792824.extern|COMPLETED|0:0|00:46:17\n32792825|FAILED|1:0|00:04:34\n32792825.batch|FAILED|1:0|00:04:34\n32792825.extern|COMPLETED|0:0|00:04:34\n32793596|COMPLETED|0:0|00:05:06\n32793596.batch|COMPLETED|0:0|00:05:06\n32793596.extern|COMPLETED|0:0|00:05:06\n32793699|COMPLETED|0:0|00:13:18\n32793699.extern|COMPLETED|0:0|00:13:18\n32793699.0|COMPLETED|0:0|00:13:18\n",
+  "canonical_applied_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/receipt.json",
+    "sha256": "befb3306d65e0c9d86d17a069d00d7d214923343c8b799c8426c3c52f9339044"
+  },
+  "canonical_independent_readback": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-two-final-report-1209/reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/independent-ntu06-canonical-readback.json",
+    "sha256": "c2da5dbac80f9e057fa5e2500b802884511b1f29f0f22ca7ebda69b2cd62aba7"
+  },
+  "postland_before_apply": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-two-final-report-1209/reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/independent-ntu-postland-preapply-proof.json",
+    "sha256": "f180b22e98af4262738a92fba62bd0c484b455c00f3e9b93d690d3e193879694"
+  },
+  "postapply_installed_sjtu_protection": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-two-final-report-1209/reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/independent-ntu-postapply-sjtu-protection.json",
+    "sha256": "71490c43d593e29ee5fe7db518776c855f32e0ec46292408607c6975ccecad6b"
+  },
+  "exact_source_approvals": {
+    "additive14_aliases": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-additive-aliases-independent-20261209/signed-exact-alias-review.json",
+      "sha256": "79d92e8927d7b9ca2e63a4ac4084de9d5b63f2273b9a41f49862c5dda14ca327"
+    },
+    "inspection_code": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-additive-aliases-independent-20261209/signed-inspection-code-review.json",
+      "sha256": "d46b63ec8cc6998300b5a4856b6bdeb3ab49ea63dcc6e408936644acb179928e"
+    },
+    "finite_alias_negative_controls": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-additive-aliases-independent-20261209/finite-guard-negative-controls.json",
+      "sha256": "54831312041bfc08b2c39b8055356116a8b91b8665ddca284a4e4d8d28a92c6f"
+    },
+    "evidence_chain_negative_controls": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-additive-aliases-independent-20261209/proof-chain-negative-controls.json",
+      "sha256": "2872889d05af6de6402d482a549946e3851efe7e4ef6ed17cb243132d7cc916f"
+    },
+    "root_readback_negative_controls": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-staggered-native06-independent-20261209/actual-fresh-inspection-readback-controls.json",
+      "sha256": "266c56baacaeda600ddca49504c3e0ab7d6b12bc2493d6e8887676a544597e2d"
+    }
+  },
+  "actual_checks": {
+    "four_and_only_four_approved_reviewed_source_landing_transitions": true,
+    "other142_canonical_input_records_unchanged_before_apply": true,
+    "all36_reviewed_source_hashes_exact": true,
+    "five_native_and_three_raw_original_preimages_verified_before_apply": true,
+    "all8_actual_installed_native_raw_destinations_and_exact_backups_rehashed": true,
+    "all11_prior_atomic_fact_categories_zero_missing": true,
+    "live_strict_0_to_5_pass_with_empty_findings_and_waivers": true,
+    "exact_independent_identity_audit_sha256": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5",
+    "stock_identity_population": 58,
+    "stock_mandatory": 42,
+    "stock_sample": 50,
+    "stock_sample_hash": "225848f4713482f0",
+    "stock_seed": "ntu-identity-stage5-20261206",
+    "exact14_source_backed_alias_additions": true,
+    "all738_prior_aliases_retained": true,
+    "all1951_PI_owned_complete_student_rows_preserved_with_multiplicities": true,
+    "all1605_new_native_claims_source_replayed": true,
+    "Gong_Tiantian_zero_qualifying_native_rows": true,
+    "installed_SJTU_162_records_unchanged_after_NTU_apply": true,
+    "installed_SJTU_physical_outputs_present": 9,
+    "installed_SJTU_absent_physical_report_alias_preserved": true,
+    "native_D1_and_inspection410_original_ancestors_retained": true,
+    "native_runtime_fact_and_claim_helpers_exact": true,
+    "original_failed_inspection825_artifacts_unchanged": true
+  },
+  "historical_failures": "Native04 and native07 timeouts, earlier05 diagnostic failures and original native06 inspector825 FAILED1:0 remain retained. Fresh inspection596 is a separate successful run over unchanged completed native06 outputs; no failed result is relabeled.",
+  "scientific_or_canonical_writes_by_reviewer": false,
+  "remaining_root_work": [
+    "Finish concrete two-school OG40 progress/report measurement and normal report landing.",
+    "Complete repository history/secret checks and explicitly authorized dev push; confirm remote result."
+  ],
+  "delivery_review_findings": []
+}
