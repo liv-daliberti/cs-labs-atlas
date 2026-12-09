@@ -6,6 +6,8 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
+import runpy
 import shutil
 import sqlite3
 import subprocess
@@ -18,7 +20,9 @@ import school_closeout as C
 
 KEY = 'ntu'
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-04'
+ATTEMPT = os.environ.get('NTU_STAGE5_ATTEMPT', 'native-04')
+assert re.fullmatch(r'native-\d{2}', ATTEMPT), 'Use a bounded named NTU native attempt'
+OUT = ROOT / ATTEMPT
 NAMES = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz', 'report.json']
 
 
@@ -202,12 +206,39 @@ def build():
     subprocess.run([sys.executable, '-I', '-u', '-c', command, bootstrap], env=environment(overlay), check=True)
     assert canonical_state() == seal['canonical_inputs']
     derived = O.out_part(overlay, KEY, 'derived', layout='school')
-    (OUT/'output-receipt.json').write_text(json.dumps(dict(school=KEY, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], input_seal_sha256=sha(OUT/'input-seal.json'), canonical_inputs_unchanged=True, ordinary_native_build=True, outputs={name:dict(path=str(derived/name),sha256=sha(derived/name))for name in NAMES}, finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()),indent=1)+'\n')
+    (OUT/'output-receipt.json').write_text(json.dumps(dict(school=KEY, job_id=os.environ['SLURM_JOB_ID'], attempt=ATTEMPT, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], input_seal_sha256=sha(OUT/'input-seal.json'), canonical_inputs_unchanged=True, ordinary_native_build=True, outputs={name:dict(path=str(derived/name),sha256=sha(derived/name))for name in NAMES}, finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()),indent=1)+'\n')
     print('NTU_NATIVE_COMPLETE', flush=True)
+
+
+def fresh():
+    assert int(ATTEMPT.removeprefix('native-')) >= 5, 'Preserve native-04 and every prior attempt untouched'
+    assert not OUT.exists(), 'A fresh attempt must use a new directory'
+    prepare()
+    seal()
+    frozen = read(OUT/'input-seal.json')
+    raw_baseline = OUT/'baseline/raw'
+    raw_baseline.mkdir()
+    refs = {}
+    for name in ('pi-works.sqlite','dblp-dump-persons-school.json.gz','dblp-dump-pages-school.json.gz'):
+        source=P.data(name,KEY)
+        expected=frozen['canonical_inputs'][str(source)]['fingerprint']
+        assert C.fingerprint(source,False)==expected
+        target=raw_baseline/name
+        shutil.copy2(source,target)
+        assert sha(source)==sha(target) and C.fingerprint(source,False)==expected
+        refs[name]=dict(source=str(source),baseline=str(target),prior_sha256=sha(target),fingerprint=expected)
+    (OUT/'raw-preimages.json').write_text(json.dumps(dict(school=KEY,input_seal_sha256=sha(OUT/'input-seal.json'),raw_preimages=refs,limit='Exact preimages captured while canonical raw stats match the freshly sealed input.'),indent=1)+'\n')
+    old_argv=sys.argv
+    sys.argv=[str(Path(__file__).with_name('seal_raw_candidates.py'))]
+    try:
+        runpy.run_path(sys.argv[0],run_name='__main__')
+    finally:
+        sys.argv=old_argv
+    build()
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['prepare','seal','build'])
+    parser.add_argument('phase', choices=['prepare','seal','build','fresh'])
     args = parser.parse_args()
-    {'prepare':prepare, 'seal':seal, 'build':build}[args.phase]()
+    {'prepare':prepare, 'seal':seal, 'build':build, 'fresh':fresh}[args.phase]()

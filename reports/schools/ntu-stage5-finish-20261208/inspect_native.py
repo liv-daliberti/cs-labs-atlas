@@ -5,13 +5,16 @@ import json
 import os
 from pathlib import Path
 import runpy
+import re
 import subprocess
 import sys
 
 import atlas_paths as P
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-04'
+ATTEMPT = os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+assert re.fullmatch(r'native-\d{2}',ATTEMPT)
+OUT = ROOT / ATTEMPT
 
 
 def read(path):
@@ -49,6 +52,10 @@ def main():
     assert terminal == [[job, 'COMPLETED', '0:0']], terminal
     seal = read(OUT / 'input-seal.json')
     receipt = read(OUT / 'output-receipt.json')
+    if ATTEMPT=='native-04' and 'job_id' not in receipt:
+        assert job=='32790948', 'Only the known legacy producer may omit its job field'
+    else:
+        assert receipt['job_id']==job and receipt['attempt']==ATTEMPT
     assert receipt['ordinary_native_build'] and receipt['canonical_inputs_unchanged']
     assert digest(OUT / 'input-seal.json') == receipt['input_seal_sha256']
     paths = {name: Path(ref['path']) for name, ref in receipt['outputs'].items()}
