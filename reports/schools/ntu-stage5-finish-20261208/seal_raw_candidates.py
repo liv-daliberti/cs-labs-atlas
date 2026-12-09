@@ -3,6 +3,8 @@ import hashlib
 import json
 from pathlib import Path
 import sqlite3
+import sys
+import zlib
 
 import atlas_paths as P
 import overlay_root as O
@@ -35,6 +37,8 @@ def main():
                 assert not previous, 'An existing nonempty variant store needs explicit union proof'
                 assert {x[2] for x in actual}==variants and len(actual)==len(variants)
                 assert all(x[0]=='ntu-stage5-reviewed-variant:'+x[2] and hashlib.sha256(x[3]).hexdigest()==x[2] for x in actual)
+                assert {(x[1],x[2]) for x in actual}=={(x['work'],x['variant_compressed_sha256']) for x in seal['raw_variants_retained_without_overwrite']}
+                assert all(json.loads(zlib.decompress(x[3]))['id']==x[1] for x in actual)
                 oldtables=dict(old.execute("select name,sql from sqlite_master where type='table'"))
                 newtables=dict(new.execute("select name,sql from sqlite_master where type='table'"))
                 assert newtables==oldtables
@@ -46,8 +50,12 @@ def main():
             proof=dict(matches_sealed_bibliography_sha256=True)
         refs[name]=dict(path=str(path),sha256=sha(path),**proof)
     doc=dict(school='ntu',input_seal_sha256=sha(folder/'input-seal.json'),raw_preimages_sha256=sha(folder/'raw-preimages.json'),preparation_sha256=sha(folder/'preparation.json'),raw=refs)
-    with (folder/'raw-candidate-seal.json').open('x') as stream:
-        stream.write(json.dumps(doc,indent=1)+'\n')
+    if sys.argv[1:]==['--check-existing']:
+        assert json.loads((folder/'raw-candidate-seal.json').read_text())==doc
+    else:
+        assert not sys.argv[1:]
+        with (folder/'raw-candidate-seal.json').open('x') as stream:
+            stream.write(json.dumps(doc,indent=1)+'\n')
     print(json.dumps(doc,indent=1))
 
 
