@@ -14,6 +14,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 import atlas_paths as P
 from pi_hierarchy import Name, norm_title
+import school_config as S
 from title_only_binding import decide
 from owned_candidates import norm, flat
 
@@ -26,10 +27,20 @@ def main():
     cache = json.load(gzip.open(root / 'dblp-snu-homepages.json.gz', 'rt'))['persons']
     for rec in cache:
         persons.setdefault(rec['pid'], dict(rec, pubs=[]))
+    catalog_path = root / 'original-person-catalog.json.gz'
+    if catalog_path.exists():
+        for pid, rec in json.load(gzip.open(catalog_path, 'rt'))['persons'].items():
+            persons[pid] = dict(rec, pubs=(persons.get(pid) or {}).get('pubs') or [])
+    spellings = json.loads((root / 'self-spellings-review.json').read_text())
     targets = json.loads((root / 'homepage-targets.json').read_text())
     links = collections.defaultdict(set)
-    for r in targets:
-        links[norm(r['url'])].add(r['pi'])
+    for p in native.values():
+        if p['lab'].get('url'):
+            links[norm(p['lab']['url'])].add(p['pi'])
+    follow_path = root / 'follow-url-approved.json'
+    if follow_path.exists():
+        for row in json.loads(follow_path.read_text()):
+            links[norm(row['url'])].update(links[norm(row['source_url'])] or {row['pi']})
     # Host-partitioned workers append transactionally to this shared PRIVATE
     # capture database; their code-root aliases resolve into private-snu.
     stores = [P.data('school-captures.sqlite', 'snu')]
@@ -52,6 +63,7 @@ def main():
         name = next(iter(owners))
         p = native[name]
         aliases = [a for a in p.get('latinAliases') or [] if re.fullmatch(r"[A-Za-z][A-Za-z .,'\"-]*", a)]
+        aliases = list(dict.fromkeys(aliases + (spellings.get(name) or {}).get('aliases', [])))
         soup = BeautifulSoup(page['raw'], 'html.parser')
         for node in soup(['script', 'style', 'noscript']):
             node.decompose()
@@ -83,10 +95,14 @@ def main():
             title_review = None
             if len(matches) >= 10:
                 population = {q: dict(names=d['names'], keys={r['key'] for r in d.get('pubs') or []}) for q, d in candidates.items()}
-                accepted, why = decide([r['key'] for r in matches], population, pid, affiliated=False,
-                                       listing_linked_page=dict(url=page['url'], sha256=page['sha256']), pi_aliases=aliases)
+                # The source chain proves ownership of the child page. For
+                # title-only binds require the actual DBLP SNU note as well;
+                # do not pretend the directory directly linked this child URL.
+                school_note = next((a for a in rec.get('affiliations') or [] if S.aff_rx('snu').search(a)), None)
+                accepted, why = decide([r['key'] for r in matches], population, pid, affiliated=bool(school_note),
+                                       listing_linked_page=None, pi_aliases=aliases)
                 if accepted:
-                    evidence.append(dict(kind='R-PAP-44', rule=why, distinct_exact_long_titles=len(matches)))
+                    evidence.append(dict(kind='R-PAP-44', rule=why, distinct_exact_long_titles=len(matches), school_note=school_note))
                     title_review = matches
             if not evidence:
                 continue
