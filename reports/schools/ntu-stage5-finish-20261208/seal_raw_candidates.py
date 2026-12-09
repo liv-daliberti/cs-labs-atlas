@@ -1,7 +1,9 @@
 """Freeze exact candidate raw bytes after exhaustive prior-plus-approved row checks."""
 import hashlib
 import json
+import os
 from pathlib import Path
+import re
 import sqlite3
 import sys
 import zlib
@@ -15,7 +17,9 @@ def sha(path):
 
 
 def main():
-    folder=P.SCRATCH/'ntu-stage5-finish-20261208/native-04'
+    attempt=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+    assert re.fullmatch(r'native-\d{2}',attempt)
+    folder=P.SCRATCH/'ntu-stage5-finish-20261208'/attempt
     seal=json.loads((folder/'input-seal.json').read_text())
     prior=json.loads((folder/'raw-preimages.json').read_text())
     raw=O.out_part(Path(seal['overlay']),'ntu','raw',layout='school')

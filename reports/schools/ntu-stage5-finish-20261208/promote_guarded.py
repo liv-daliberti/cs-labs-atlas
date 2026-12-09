@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import runpy
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -21,7 +22,9 @@ import atlas_paths as P
 import overlay_root as O
 import school_closeout as C
 
-ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208/native-04'
+ATTEMPT=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+assert re.fullmatch(r'native-\d{2}',ATTEMPT)
+ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208' / ATTEMPT
 
 
 def read(path):
@@ -68,6 +71,10 @@ def plan():
     untracked=subprocess.run(['git','-C',str(repository),'ls-files','--others','--exclude-standard','--','tools','atlas_cli','vendor'],check=True,capture_output=True,text=True)
     assert not untracked.stdout.strip(), ('Unexpected runtime files',untracked.stdout)
     job = validation['native_job']['job_id']
+    if ATTEMPT=='native-04' and 'job_id' not in native:
+        assert job=='32790948'
+    else:
+        assert native['job_id']==job and native['attempt']==ATTEMPT
     account = subprocess.run(['sacct','-j',job,'--noheader','--parsable2','--format=JobIDRaw,State,ExitCode'],check=True,capture_output=True,text=True)
     assert [line.split('|')[:3] for line in account.stdout.splitlines() if line.split('|')[0]==job]==[[job,'COMPLETED','0:0']]
     reviewed = O.out_part(Path(seal['overlay']),'ntu','reviewed',layout='school')
