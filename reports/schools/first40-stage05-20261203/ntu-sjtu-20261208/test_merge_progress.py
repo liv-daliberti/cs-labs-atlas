@@ -1,0 +1,176 @@
+"""Focused rejection tests for final report provenance and no-waiver guards."""
+import copy
+import importlib.util
+import json
+from pathlib import Path
+import tempfile
+import types
+import sys
+import unittest
+from unittest.mock import patch
+
+spec = importlib.util.spec_from_file_location('two_progress_merge', Path(__file__).with_name('merge_progress.py'))
+M = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(M)
+
+
+def passing():
+    return dict(school='ntu', gates={str(i): dict(gate='pass', open=0, items=[],
+        unwaived_items=[], waived_items=[], waiver=None) for i in range(6)})
+
+
+class StrictEvidence(unittest.TestCase):
+    def test_all_finding_and_waiver_fields_are_rejected(self):
+        M.strict_gates(passing())
+        for field, value in [('gate', 'waived'), ('open', 1), ('items', ['finding']),
+                             ('unwaived_items', ['finding']), ('waived_items', ['finding']),
+                             ('waiver', {'reason': 'waived'})]:
+            with self.subTest(field=field):
+                row = passing()
+                row['gates']['5'][field] = value
+                with self.assertRaises(AssertionError):
+                    M.strict_gates(row)
+
+    def test_terminal_slurm_state_required(self):
+        for status in ['42|RUNNING|0:0\n', '42|FAILED|1:0\n', '42|COMPLETED|1:0\n', '43|COMPLETED|0:0\n']:
+            with self.subTest(status=status), patch.object(M.subprocess, 'check_output', return_value=status):
+                with self.assertRaises(AssertionError):
+                    M.successful_job('42')
+        with patch.object(M.subprocess, 'check_output', return_value='42|COMPLETED|0:0\n'):
+            self.assertEqual(M.successful_job('42')['state'], 'COMPLETED')
+
+    def test_canonical_hashes_paths_and_root_verification_contract(self):
+        with tempfile.TemporaryDirectory(prefix='og40-report-proof-') as temporary:
+            root = Path(temporary)
+            names = ['pis.json', 'students.json', 'lab_papers.jsonl.gz', 'report.json']
+            for name in names:
+                (root / name).write_bytes(name.encode())
+            class Routes:
+                @staticmethod
+                def data(name, key):
+                    return root / name
+            verification = dict(passing(), canonical=True, all_0_to_5_pass=True,
+                all_admitted_facts_preserved=True, missing={}, producer_state='COMPLETED',
+                producer_exit_code='0:0', canonical_outputs={name: dict(path=str(root / name),
+                    sha256=M.digest(root / name)) for name in names})
+            path = root / 'verification.json'
+            def save(value):
+                path.write_text(json.dumps({'schools': {'ntu': value}}))
+            save(verification)
+            self.assertEqual(set(M.delivery_proof(path, 'ntu', Routes)['verified_canonical_files']), set(names))
+            for field, value in [('missing', {'old_fact': ['removed']}), ('producer_state', 'RUNNING'),
+                                 ('all_admitted_facts_preserved', False)]:
+                bad = copy.deepcopy(verification)
+                bad[field] = value
+                save(bad)
+                with self.subTest(field=field), self.assertRaises(AssertionError):
+                    M.delivery_proof(path, 'ntu', Routes)
+            bad = copy.deepcopy(verification)
+            other = root / 'private-copy'
+            other.write_bytes((root / 'pis.json').read_bytes())
+            bad['canonical_outputs']['pis.json']['path'] = str(other)
+            save(bad)
+            with self.assertRaises(AssertionError):
+                M.delivery_proof(path, 'ntu', Routes)
+            save(verification)
+            (root / 'pis.json').write_bytes(b'changed after verification')
+            with self.assertRaises(AssertionError):
+                M.delivery_proof(path, 'ntu', Routes)
+
+    def test_fixture_bundle_preserves_38_rows_and_previous_checkpoint(self):
+        # Entirely synthetic temporary evidence: no real school is certified.
+        with tempfile.TemporaryDirectory(prefix='og40-report-bundle-fixture-') as temporary:
+            root = Path(temporary)
+            recipe = root / 'reports/schools/easy-wins-20261126'
+            cohort = root / 'reports/schools/first40-stage05-20261203'
+            recipe.mkdir(parents=True)
+            cohort.mkdir(parents=True)
+            names = ['ntu', 'sjtu', 'whu', 'seu', 'michigan', 'hit', 'kaist', 'uestc']
+            names += ['fixture_school_' + str(i) for i in range(32)]
+            old_progress = []
+            old_status = []
+            for name in names:
+                row = passing()
+                row.update(school=name, published=True, measured_at_utc='2026-12-08T00:00:00+00:00',
+                    pis=2, pis_with_papers=1, pi_paper_rows=1, unique_papers=1, student_rows=0,
+                    sources={}, source_signatures={}, inputs_changed_during_read=[])
+                if name in ('ntu', 'sjtu', 'michigan', 'hit', 'kaist', 'uestc'):
+                    row['gates']['5'].update(gate='fail', open=1, items=['fixture finding'], unwaived_items=['fixture finding'])
+                old_progress.append(row)
+                status = copy.deepcopy(row)
+                if name in ('whu', 'seu'):
+                    status['gates']['5'].update(gate='fail', open=1, items=['fixture finding'], unwaived_items=['fixture finding'])
+                complete = status['gates']['5']['gate'] == 'pass'
+                status.update(all_0_to_5_pass=complete, open_findings=[] if complete else [{'finding': 'fixture finding'}],
+                    finding_counts={} if complete else {'other': 1}, openalex_candidates=0)
+                old_status.append(status)
+            M.dump(recipe / 'snapshot.json', {'rows': old_progress})
+            for filename in M.PROGRESS_FILES:
+                if filename != 'snapshot.json':
+                    (recipe / filename).write_text('previous fixture report')
+            M.dump(recipe / 'onboarding-snapshot.json', {'rows': []})
+            M.dump(recipe / 'website-publication.json', {'schools': names})
+            M.dump(cohort / 'status.json', {'through_stage_5': 32, 'rows': old_status})
+            (cohort / 'status.csv').write_text('previous fixture CSV')
+            (cohort / 'README.md').write_text('Historical fixture checkpoint32')
+            originals = {str(p): p.read_bytes() for folder in (recipe, cohort) for p in folder.iterdir() if p.is_file()}
+            for key in ('whu', 'seu'):
+                measurement = root / (key + '-historical-measurement.json')
+                row = copy.deepcopy(next(r for r in old_progress if r['school'] == key))
+                row['published'] = False
+                M.dump(measurement, {'rows': [row], 'main_commit': 'fixture-history'})
+                M.dump(root / f'reports/schools/{key}-stage5-close-20261208/checks/progress-refresh.json',
+                    dict(school=key, state='COMPLETED', exit_code='0:0',
+                         measurement_source=str(measurement), measurement_sha256=M.digest(measurement)))
+            measurement_root = root / 'progress-42'
+            for key in M.TARGETS:
+                row = copy.deepcopy(next(r for r in old_progress if r['school'] == key))
+                row['gates'] = passing()['gates']
+                for name in ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'report.json'):
+                    path = root / (key + '__' + name)
+                    path.write_bytes(b'synthetic fixture')
+                    row['sources'][name] = str(path)
+                    row['source_signatures'][name] = [path.stat().st_mtime_ns, path.stat().st_size]
+                M.dump(measurement_root / key / 'snapshot.json', dict(rows=[row], main_commit='fixture-new',
+                    generated_at_eastern='2026-12-08T00:00:00-05:00'))
+            routes = types.SimpleNamespace(overlay_main=lambda: None,
+                data=lambda name, key: root / (key + '__' + name))
+            def render(path, **unused):
+                if str(path).endswith('render.py'):
+                    out = Path(M.os.environ['ATLAS_PROGRESS_OUT_DIR'])
+                    for name in M.PROGRESS_FILES:
+                        if name != 'snapshot.json':
+                            (out / name).write_text('synthetic renderer output')
+                    M.dump(out / 'validation.json', {'tracked_rows': 61, 'newly_measured_schools': list(M.TARGETS)})
+            arguments = types.SimpleNamespace(measurement_root=measurement_root, job='42',
+                verification=['ntu=fixture-proof', 'sjtu=fixture-proof'], output=root / 'bundle', apply=False)
+            with patch.object(M, 'ROOT', root), patch.dict(sys.modules, {'atlas_paths': routes}), \
+                 patch.object(M.runpy, 'run_path', side_effect=render), \
+                 patch.object(M, 'successful_job', return_value={'job': '42', 'state': 'COMPLETED', 'exit_code': '0:0'}), \
+                 patch.object(M, 'delivery_proof', return_value={'verified_canonical_files': {}}), \
+                 patch('builtins.print'):
+                M.main(arguments)
+            after = M.load(arguments.output / 'easy-wins-20261126/snapshot.json')
+            self.assertEqual([r for r in old_progress if r['school'] not in M.TARGETS],
+                             [r for r in after['rows'] if r['school'] not in M.TARGETS])
+            self.assertEqual(M.load(arguments.output / cohort.name / 'status.json')['through_stage_5'], 36)
+            self.assertFalse(M.load(arguments.output / 'final-progress-receipt.json')['applied_to_report_checkout'])
+            self.assertTrue(all(Path(p).read_bytes() == content for p, content in originals.items()))
+            self.assertEqual((arguments.output / 'history' / cohort.relative_to(root / 'reports/schools') / 'README.md').read_text(),
+                             'Historical fixture checkpoint32')
+
+    def test_cohort_row_retains_actual_observation(self):
+        with tempfile.TemporaryDirectory(prefix='og40-report-measurement-') as temporary:
+            path = Path(temporary) / 'snapshot.json'
+            path.write_bytes(b'actual fixture')
+            row = dict(passing(), measured_at_utc='2026-12-08T00:00:00+00:00',
+                       sources={}, source_signatures={})
+            result = M.cohort_row(row, path, {'main_commit': 'measured-code'})
+            self.assertEqual(result['measured_at_utc'], row['measured_at_utc'])
+            self.assertEqual(result['code_commit'], 'measured-code')
+            self.assertEqual(result['source_measurement']['sha256'], M.digest(path))
+            self.assertTrue(result['all_0_to_5_pass'])
+
+
+if __name__ == '__main__':
+    unittest.main()
