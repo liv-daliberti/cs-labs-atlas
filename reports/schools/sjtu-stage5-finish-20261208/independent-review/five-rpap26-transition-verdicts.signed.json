@@ -1,0 +1,1468 @@
+{
+  "schema": "sjtu_five_exact_rpap26_transition_independent_verdicts_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent_task": "/root/final_review",
+  "reviewed_at_utc": "2026-12-09T06:51:30.395704+00:00",
+  "decision": "APPROVE_ONLY_FIVE_EXACT_SOURCE_SUPPORTED_EXISTING_POLICY_TRANSITIONS",
+  "school": "sjtu",
+  "native_job": "32791218",
+  "native_job_status": "FAILED_CONSERVATION_NOT_CERTIFIED",
+  "canonical_unchanged": true,
+  "completion_asserted": false,
+  "input_seal_sha256": "bc2aee2fd3a95046b4ad0eaf4fd585e9fb9c6e56bbc8a4ed7d68eb5d8de2f28b",
+  "native_output_receipt_sha256": "cc764505fdbe621f458e32a654b539d10e2b3e51f1bd908ef9d6081bfe941b7f",
+  "immutable_failed_preservation": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/preservation.json",
+    "sha256": "0c9f09269bce891f52fd72216f8428744a619dab1f70648ddc117305a8a0337c",
+    "all_admitted_facts_preserved": false,
+    "literal_missing_claim_atoms": 10,
+    "literal_missing_edition_identifier_atoms": 42
+  },
+  "reviewed_transitions": [
+    {
+      "id": "sjtu-rpap26-1808.10724",
+      "pi": "杨杰",
+      "verdict": "approve_exact_existing_policy_date_projection_only",
+      "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+      "before_observation": {
+        "pi": "杨杰",
+        "work": null,
+        "oa": "https://openalex.org/W2889019627",
+        "doi": "10.48550/arxiv.1808.10724",
+        "title": "Learning Data-adaptive Nonparametric Kernels",
+        "year": 2018,
+        "date": "2018-08-31",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/1808.10724",
+        "byline": [
+          "Liu, Fanghui",
+          "Huang, Xiaolin",
+          "Gong, Chen",
+          "Yang, Jie",
+          "Li, Li"
+        ],
+        "byline_school": [
+          "Huang, Xiaolin",
+          "Yang, Jie"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yang, Jie",
+          "author_id": "https://openalex.org/A5100404947",
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "advisee_anchored_author_id",
+        "appointment": {
+          "periodId": "sjtu_explicit_professor_chronology_1124_66"
+        },
+        "editions": []
+      },
+      "after_observation": {
+        "pi": "杨杰",
+        "work": null,
+        "oa": "https://openalex.org/W2889019627",
+        "doi": "10.48550/arxiv.1808.10724",
+        "title": "Learning Data-adaptive Nonparametric Kernels",
+        "year": 2020,
+        "date": "2020",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/1808.10724",
+        "byline": [
+          "Liu, Fanghui",
+          "Huang, Xiaolin",
+          "Gong, Chen",
+          "Yang, Jie",
+          "Li, Li"
+        ],
+        "byline_school": [
+          "Huang, Xiaolin",
+          "Yang, Jie"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yang, Jie",
+          "author_id": "https://openalex.org/A5100404947",
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "dblp_person_page_title",
+        "appointment": {
+          "periodId": "sjtu_explicit_professor_chronology_1124_66"
+        },
+        "dated_by": {
+          "oa_date": "2018-08-31",
+          "venue_year": 2020,
+          "dblp_key": "journals/jmlr/LiuH00020"
+        },
+        "editions": []
+      },
+      "before_observation_sha256_canonical_json": "941b43e749fb2dedd116b7ce65a51b857aa09fae6b435eb41b3ad47815e301c2",
+      "after_observation_sha256_canonical_json": "96e9fa52735e613b3395565f001ac007e77143a0b8018fda6f59cedd860f64fc",
+      "exact_missing_atom_kind": "lab_paper_claims",
+      "exact_missing_atom": "{\"date\":\"2018-08-31\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2018}",
+      "exact_after_atom": "{\"date\":\"2020\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2020}",
+      "covered_missing_edition_identifier_atoms": [],
+      "changed_fields": [
+        "dated_by",
+        "year",
+        "date",
+        "identity"
+      ],
+      "unchanged_fields": [
+        "appointment",
+        "authorship",
+        "byline",
+        "byline_school",
+        "doi",
+        "editions",
+        "landing",
+        "oa",
+        "pi",
+        "title",
+        "type",
+        "venue",
+        "work"
+      ],
+      "original_openalex_sources": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite",
+          "table": "pages",
+          "year": 2018,
+          "page": 50,
+          "compressed_sha256": "7f289f534ccf831115cd64e5d24a46338d8cf1f869209dfdf8fbdb7a953ab1c6",
+          "decoded_sha256": "acc334c1f18741ab19948555a05b10288a875c18a24c16ca35a61790e0fd10e0",
+          "selected_work_id": "https://openalex.org/W2889019627",
+          "selected_work_sha256_canonical_json": "bf0296c7dda92a6b9123941a3ca3793aa22c4a994a25306df8e818fda1a3cdea",
+          "target_author_index": 3,
+          "original_publication_date": "2018-08-31",
+          "original_publication_year": 2018
+        }
+      ],
+      "original_dblp_profile_container": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz",
+        "sha256": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d"
+      },
+      "exact_owned_dblp_publication": {
+        "pid": "https://dblp.org/pid/12/1198-2",
+        "record": {
+          "authors": [
+            [
+              "Fanghui Liu 0001",
+              null
+            ],
+            [
+              "Xiaolin Huang",
+              null
+            ],
+            [
+              "Chen Gong 0002",
+              null
+            ],
+            [
+              "Jie Yang 0002",
+              null
+            ],
+            [
+              "Li Li 0013",
+              null
+            ]
+          ],
+          "dois": [],
+          "key": "journals/jmlr/LiuH00020",
+          "title": "Learning Data-adaptive Non-parametric Kernels.",
+          "type": "article",
+          "year": 2020
+        }
+      },
+      "all_eligible_same_title_dblp_records": [
+        {
+          "pid": "https://dblp.org/pid/12/1198-2",
+          "record": {
+            "authors": [
+              [
+                "Fanghui Liu 0001",
+                null
+              ],
+              [
+                "Xiaolin Huang",
+                null
+              ],
+              [
+                "Chen Gong 0002",
+                null
+              ],
+              [
+                "Jie Yang 0002",
+                null
+              ],
+              [
+                "Li Li 0013",
+                null
+              ]
+            ],
+            "dois": [],
+            "key": "journals/jmlr/LiuH00020",
+            "title": "Learning Data-adaptive Non-parametric Kernels.",
+            "type": "article",
+            "year": 2020
+          }
+        }
+      ],
+      "full_original_author_lists_equal": true,
+      "replayed_ordinary_date": "2020",
+      "replayed_ordinary_basis": {
+        "oa_date": "2018-08-31",
+        "venue_year": 2020,
+        "dblp_key": "journals/jmlr/LiuH00020"
+      },
+      "same_supported_appointment": {
+        "periodId": "sjtu_explicit_professor_chronology_1124_66"
+      },
+      "supported_period": {
+        "id": "sjtu_explicit_professor_chronology_1124_66",
+        "start": "1997",
+        "end": "2024",
+        "asof": null,
+        "evidence": [
+          {
+            "url": "https://sais.sjtu.edu.cn/faculty/yangjie.html",
+            "sha256": "c9fe3cb3921c9df75590051aee17a2716b57d31e12870ae1dd1b9e7c95b66458",
+            "observed": "2026-11-21T16:16:50",
+            "observedAt": "2026-11-21T16:16:50",
+            "quote": "1997-2024年，上海交通大学图像处理与模式识别研究所教授",
+            "kind": "faculty_role_chronology"
+          }
+        ]
+      },
+      "source_judgment": "The literal preprint date is unchanged in rehashed original metadata and explicitly retained as dated_by.oa_date. The PI-bound actual DBLP venue record has the same normalized title and complete author list and supplies the unique earliest eligible venue year. Unchanged R-PAP-26 deliberately uses that year for row/appointment; the same previously supported period remains supported. This approves only this exact before/after projection,not an identifier grant,date override,other loss,or gate waiver."
+    },
+    {
+      "id": "sjtu-rpap26-1809.09910",
+      "pi": "杨杰",
+      "verdict": "approve_exact_existing_policy_date_projection_only",
+      "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+      "before_observation": {
+        "pi": "杨杰",
+        "work": null,
+        "oa": "https://openalex.org/W3184139725",
+        "doi": "10.48550/arxiv.1809.09910",
+        "title": "Generalization Properties of hyper-RKHS and its Applications",
+        "year": 2018,
+        "date": "2018-09-26",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/1809.09910",
+        "byline": [
+          "Liu, Fanghui",
+          "Shi, Lei",
+          "Huang, Xiaolin",
+          "Yang, Jie",
+          "Suykens, Johan A. K."
+        ],
+        "byline_school": [
+          "Huang, Xiaolin",
+          "Yang, Jie",
+          "Suykens, Johan A. K."
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yang, Jie",
+          "author_id": "https://openalex.org/A5100404947",
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "KU Leuven"
+          ],
+          "raw_affiliations": [
+            "BE",
+            "Department of Electrical Engineering , ESAT-STADIUS , KU Leuven Kasteelpark Arenberg 10 , Leuven , B-3001 , Belgium",
+            "Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+            "Shanghai Jiao Tong University"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+            "text: Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "advisee_anchored_author_id",
+        "appointment": {
+          "periodId": "sjtu_explicit_professor_chronology_1124_66"
+        },
+        "editions": []
+      },
+      "after_observation": {
+        "pi": "杨杰",
+        "work": null,
+        "oa": "https://openalex.org/W3184139725",
+        "doi": "10.48550/arxiv.1809.09910",
+        "title": "Generalization Properties of hyper-RKHS and its Applications",
+        "year": 2021,
+        "date": "2021",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/1809.09910",
+        "byline": [
+          "Liu, Fanghui",
+          "Shi, Lei",
+          "Huang, Xiaolin",
+          "Yang, Jie",
+          "Suykens, Johan A. K."
+        ],
+        "byline_school": [
+          "Huang, Xiaolin",
+          "Yang, Jie",
+          "Suykens, Johan A. K."
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yang, Jie",
+          "author_id": "https://openalex.org/A5100404947",
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "KU Leuven"
+          ],
+          "raw_affiliations": [
+            "BE",
+            "Department of Electrical Engineering , ESAT-STADIUS , KU Leuven Kasteelpark Arenberg 10 , Leuven , B-3001 , Belgium",
+            "Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+            "Shanghai Jiao Tong University"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+            "text: Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "anchored_author_id",
+        "appointment": {
+          "periodId": "sjtu_explicit_professor_chronology_1124_66"
+        },
+        "dated_by": {
+          "oa_date": "2018-09-26",
+          "venue_year": 2021,
+          "dblp_key": "journals/jmlr/LiuSHYS21"
+        },
+        "editions": []
+      },
+      "before_observation_sha256_canonical_json": "4f532dcae070fb35af5be98c9b5a8705a429b124d9088bb9e8cf82dbde8ac96c",
+      "after_observation_sha256_canonical_json": "0ea0bd050bd8356371a75227d69d309698b408e065914e024bf4eb7ec7dd5983",
+      "exact_missing_atom_kind": "lab_paper_claims",
+      "exact_missing_atom": "{\"date\":\"2018-09-26\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2018}",
+      "exact_after_atom": "{\"date\":\"2021\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2021}",
+      "covered_missing_edition_identifier_atoms": [],
+      "changed_fields": [
+        "dated_by",
+        "year",
+        "date",
+        "identity"
+      ],
+      "unchanged_fields": [
+        "appointment",
+        "authorship",
+        "byline",
+        "byline_school",
+        "doi",
+        "editions",
+        "landing",
+        "oa",
+        "pi",
+        "title",
+        "type",
+        "venue",
+        "work"
+      ],
+      "original_openalex_sources": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite",
+          "table": "pages",
+          "year": 2018,
+          "page": 91,
+          "compressed_sha256": "ff9b0d0b03b681a01a12583b8648487b7704817d537dda68d58b5082d7e595f4",
+          "decoded_sha256": "4afb40c21a058f382e734ed3782e17513eb5e42e0f99ed69959ac30d35430773",
+          "selected_work_id": "https://openalex.org/W3184139725",
+          "selected_work_sha256_canonical_json": "3d94821bd03933abe6c6cae1c0a68b332131c6a3728446ab698fbcbf23c2159b",
+          "target_author_index": 3,
+          "original_publication_date": "2018-09-26",
+          "original_publication_year": 2018
+        }
+      ],
+      "original_dblp_profile_container": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz",
+        "sha256": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d"
+      },
+      "exact_owned_dblp_publication": {
+        "pid": "https://dblp.org/pid/12/1198-2",
+        "record": {
+          "authors": [
+            [
+              "Fanghui Liu 0001",
+              null
+            ],
+            [
+              "Lei Shi 0010",
+              null
+            ],
+            [
+              "Xiaolin Huang",
+              null
+            ],
+            [
+              "Jie Yang 0002",
+              null
+            ],
+            [
+              "Johan A. K. Suykens",
+              null
+            ]
+          ],
+          "dois": [],
+          "key": "journals/jmlr/LiuSHYS21",
+          "title": "Generalization Properties of hyper-RKHS and its Applications.",
+          "type": "article",
+          "year": 2021
+        }
+      },
+      "all_eligible_same_title_dblp_records": [
+        {
+          "pid": "https://dblp.org/pid/12/1198-2",
+          "record": {
+            "authors": [
+              [
+                "Fanghui Liu 0001",
+                null
+              ],
+              [
+                "Lei Shi 0010",
+                null
+              ],
+              [
+                "Xiaolin Huang",
+                null
+              ],
+              [
+                "Jie Yang 0002",
+                null
+              ],
+              [
+                "Johan A. K. Suykens",
+                null
+              ]
+            ],
+            "dois": [],
+            "key": "journals/jmlr/LiuSHYS21",
+            "title": "Generalization Properties of hyper-RKHS and its Applications.",
+            "type": "article",
+            "year": 2021
+          }
+        }
+      ],
+      "full_original_author_lists_equal": true,
+      "replayed_ordinary_date": "2021",
+      "replayed_ordinary_basis": {
+        "oa_date": "2018-09-26",
+        "venue_year": 2021,
+        "dblp_key": "journals/jmlr/LiuSHYS21"
+      },
+      "same_supported_appointment": {
+        "periodId": "sjtu_explicit_professor_chronology_1124_66"
+      },
+      "supported_period": {
+        "id": "sjtu_explicit_professor_chronology_1124_66",
+        "start": "1997",
+        "end": "2024",
+        "asof": null,
+        "evidence": [
+          {
+            "url": "https://sais.sjtu.edu.cn/faculty/yangjie.html",
+            "sha256": "c9fe3cb3921c9df75590051aee17a2716b57d31e12870ae1dd1b9e7c95b66458",
+            "observed": "2026-11-21T16:16:50",
+            "observedAt": "2026-11-21T16:16:50",
+            "quote": "1997-2024年，上海交通大学图像处理与模式识别研究所教授",
+            "kind": "faculty_role_chronology"
+          }
+        ]
+      },
+      "source_judgment": "The literal preprint date is unchanged in rehashed original metadata and explicitly retained as dated_by.oa_date. The PI-bound actual DBLP venue record has the same normalized title and complete author list and supplies the unique earliest eligible venue year. Unchanged R-PAP-26 deliberately uses that year for row/appointment; the same previously supported period remains supported. This approves only this exact before/after projection,not an identifier grant,date override,other loss,or gate waiver."
+    },
+    {
+      "id": "sjtu-rpap26-2305.05455",
+      "pi": "赵世振",
+      "verdict": "approve_exact_existing_policy_date_projection_only",
+      "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+      "before_observation": {
+        "pi": "赵世振",
+        "work": null,
+        "oa": "https://openalex.org/W4376123052",
+        "doi": "10.48550/arxiv.2305.05455",
+        "title": "ONCache: A Cache-Based Low-Overhead Container Overlay Network",
+        "year": 2023,
+        "date": "2023-05-04",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2305.05455",
+        "byline": [
+          "Lin, Shengkai",
+          "Zhao, Shizhen",
+          "Cao, Peirui",
+          "Han, Xinchi",
+          "Tian, Quan",
+          "Liu, Wenfeng",
+          "Wu, Qi",
+          "Han, Donghai",
+          "Wang, Xinbing"
+        ],
+        "byline_school": [
+          "Lin, Shengkai",
+          "Zhao, Shizhen",
+          "Cao, Peirui",
+          "Han, Xinchi",
+          "Tian, Quan",
+          "Liu, Wenfeng",
+          "Wu, Qi",
+          "Han, Donghai",
+          "Wang, Xinbing"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Zhao, Shizhen",
+          "author_id": null,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University ,"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University ,"
+          ],
+          "page1": null
+        },
+        "identity": "advisee_coauthor",
+        "appointment": {
+          "periodId": "sjtu_admit_1109_period_efe64c8a"
+        },
+        "editions": []
+      },
+      "after_observation": {
+        "pi": "赵世振",
+        "work": null,
+        "oa": "https://openalex.org/W4376123052",
+        "doi": "10.48550/arxiv.2305.05455",
+        "title": "ONCache: A Cache-Based Low-Overhead Container Overlay Network",
+        "year": 2025,
+        "date": "2025",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2305.05455",
+        "byline": [
+          "Lin, Shengkai",
+          "Zhao, Shizhen",
+          "Cao, Peirui",
+          "Han, Xinchi",
+          "Tian, Quan",
+          "Liu, Wenfeng",
+          "Wu, Qi",
+          "Han, Donghai",
+          "Wang, Xinbing"
+        ],
+        "byline_school": [
+          "Lin, Shengkai",
+          "Zhao, Shizhen",
+          "Cao, Peirui",
+          "Han, Xinchi",
+          "Tian, Quan",
+          "Liu, Wenfeng",
+          "Wu, Qi",
+          "Han, Donghai",
+          "Wang, Xinbing"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Zhao, Shizhen",
+          "author_id": null,
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University ,"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University ,"
+          ],
+          "page1": null
+        },
+        "identity": "dblp_person_page_doi",
+        "appointment": {
+          "periodId": "sjtu_admit_1109_period_efe64c8a"
+        },
+        "dated_by": {
+          "oa_date": "2023-05-04",
+          "venue_year": 2025,
+          "dblp_key": "conf/nsdi/LinZCHTLWHW25"
+        },
+        "editions": []
+      },
+      "before_observation_sha256_canonical_json": "3cc43de9d1af0eb9d64ca3fe577bd893f95d18a0926204237582ec7578b9b843",
+      "after_observation_sha256_canonical_json": "0c94fe8e2da1eab94075787880e11084c3415acf509a1ad67c220651819c06af",
+      "exact_missing_atom_kind": "lab_paper_claims",
+      "exact_missing_atom": "{\"date\":\"2023-05-04\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2023}",
+      "exact_after_atom": "{\"date\":\"2025\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2025}",
+      "covered_missing_edition_identifier_atoms": [],
+      "changed_fields": [
+        "dated_by",
+        "year",
+        "date",
+        "identity"
+      ],
+      "unchanged_fields": [
+        "appointment",
+        "authorship",
+        "byline",
+        "byline_school",
+        "doi",
+        "editions",
+        "landing",
+        "oa",
+        "pi",
+        "title",
+        "type",
+        "venue",
+        "work"
+      ],
+      "original_openalex_sources": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite",
+          "table": "pages",
+          "year": 2023,
+          "page": 47,
+          "compressed_sha256": "127bc37deeaa18c9fa166c968477f74d866a4c9fccf9e3de28316d0995f89127",
+          "decoded_sha256": "bbb9b2f493744ee4c82e9521f17274656011235cad30cbec3d800dc6ed9bc168",
+          "selected_work_id": "https://openalex.org/W4376123052",
+          "selected_work_sha256_canonical_json": "ac3155b652a0e058ed130cd8e02de024c34f0fb282c1d523d5e9d8b7a5a7532f",
+          "target_author_index": 1,
+          "original_publication_date": "2023-05-04",
+          "original_publication_year": 2023
+        }
+      ],
+      "original_dblp_profile_container": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz",
+        "sha256": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d"
+      },
+      "exact_owned_dblp_publication": {
+        "pid": "https://dblp.org/pid/90/10156",
+        "record": {
+          "authors": [
+            [
+              "Shengkai Lin",
+              null
+            ],
+            [
+              "Shizhen Zhao",
+              null
+            ],
+            [
+              "Peirui Cao",
+              null
+            ],
+            [
+              "Xinchi Han",
+              null
+            ],
+            [
+              "Quan Tian",
+              null
+            ],
+            [
+              "Wenfeng Liu",
+              null
+            ],
+            [
+              "Qi Wu",
+              null
+            ],
+            [
+              "Donghai Han",
+              null
+            ],
+            [
+              "Xinbing Wang",
+              null
+            ]
+          ],
+          "dois": [],
+          "key": "conf/nsdi/LinZCHTLWHW25",
+          "title": "ONCache: A Cache-Based Low-Overhead Container Overlay Network.",
+          "type": "inproceedings",
+          "year": 2025
+        }
+      },
+      "all_eligible_same_title_dblp_records": [
+        {
+          "pid": "https://dblp.org/pid/90/10156",
+          "record": {
+            "authors": [
+              [
+                "Shengkai Lin",
+                null
+              ],
+              [
+                "Shizhen Zhao",
+                null
+              ],
+              [
+                "Peirui Cao",
+                null
+              ],
+              [
+                "Xinchi Han",
+                null
+              ],
+              [
+                "Quan Tian",
+                null
+              ],
+              [
+                "Wenfeng Liu",
+                null
+              ],
+              [
+                "Qi Wu",
+                null
+              ],
+              [
+                "Donghai Han",
+                null
+              ],
+              [
+                "Xinbing Wang",
+                null
+              ]
+            ],
+            "dois": [],
+            "key": "conf/nsdi/LinZCHTLWHW25",
+            "title": "ONCache: A Cache-Based Low-Overhead Container Overlay Network.",
+            "type": "inproceedings",
+            "year": 2025
+          }
+        }
+      ],
+      "full_original_author_lists_equal": true,
+      "replayed_ordinary_date": "2025",
+      "replayed_ordinary_basis": {
+        "oa_date": "2023-05-04",
+        "venue_year": 2025,
+        "dblp_key": "conf/nsdi/LinZCHTLWHW25"
+      },
+      "same_supported_appointment": {
+        "periodId": "sjtu_admit_1109_period_efe64c8a"
+      },
+      "supported_period": {
+        "id": "sjtu_admit_1109_period_efe64c8a",
+        "start": "2019-02",
+        "end": null,
+        "asof": "2026-11-07",
+        "evidence": [
+          {
+            "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/zhaoshizhen.html",
+            "sha256": "df3641b40d681570f941c4600cc7343752246df3af28b8c0a011b276ed938702",
+            "observed": "2026-11-07T18:16:48",
+            "observedAt": "2026-11-07T18:16:48",
+            "quote": "2019/2-2024/12 上海交通大学 长聘教轨副教授",
+            "kind": "named_official_faculty_profile_chronology"
+          }
+        ]
+      },
+      "source_judgment": "The literal preprint date is unchanged in rehashed original metadata and explicitly retained as dated_by.oa_date. The PI-bound actual DBLP venue record has the same normalized title and complete author list and supplies the unique earliest eligible venue year. Unchanged R-PAP-26 deliberately uses that year for row/appointment; the same previously supported period remains supported. This approves only this exact before/after projection,not an identifier grant,date override,other loss,or gate waiver."
+    },
+    {
+      "id": "sjtu-rpap26-2311.01276",
+      "pi": "姚江超",
+      "verdict": "approve_exact_existing_policy_date_projection_only",
+      "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+      "before_observation": {
+        "pi": "姚江超",
+        "work": null,
+        "oa": "https://openalex.org/W4388327493",
+        "doi": "10.48550/arxiv.2311.01276",
+        "title": "Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel",
+        "year": 2023,
+        "date": "2023-11-02",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2311.01276",
+        "byline": [
+          "Li, Xuan",
+          "Zhou, Zhanke",
+          "Yao, Jiangchao",
+          "Rong, Yu",
+          "Zhang, Lu",
+          "Han, Bo"
+        ],
+        "byline_school": [
+          "Yao, Jiangchao"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yao, Jiangchao",
+          "author_id": "https://openalex.org/A5102922412",
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Artificial Intelligence Laboratory"
+          ],
+          "raw_affiliations": [
+            "CMIC , Shanghai Jiao Tong University",
+            "Shanghai AI Laboratory"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: CMIC , Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "advisee_anchored_author_id",
+        "appointment": {
+          "periodId": "sjtu_bounded_appointment_1124_23_2022"
+        },
+        "editions": []
+      },
+      "after_observation": {
+        "pi": "姚江超",
+        "work": null,
+        "oa": "https://openalex.org/W4388327493",
+        "doi": "10.48550/arxiv.2311.01276",
+        "title": "Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel",
+        "year": 2024,
+        "date": "2024",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2311.01276",
+        "byline": [
+          "Li, Xuan",
+          "Zhou, Zhanke",
+          "Yao, Jiangchao",
+          "Rong, Yu",
+          "Zhang, Lu",
+          "Han, Bo"
+        ],
+        "byline_school": [
+          "Yao, Jiangchao"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Yao, Jiangchao",
+          "author_id": "https://openalex.org/A5102922412",
+          "institutions": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Artificial Intelligence Laboratory"
+          ],
+          "raw_affiliations": [
+            "CMIC , Shanghai Jiao Tong University",
+            "Shanghai AI Laboratory"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: CMIC , Shanghai Jiao Tong University"
+          ],
+          "page1": null
+        },
+        "identity": "dblp_person_page_doi",
+        "appointment": {
+          "periodId": "sjtu_bounded_appointment_1124_23_2022"
+        },
+        "dated_by": {
+          "oa_date": "2023-11-02",
+          "venue_year": 2024,
+          "dblp_key": "conf/iclr/LiZYRZ024"
+        },
+        "editions": []
+      },
+      "before_observation_sha256_canonical_json": "2d2e06dac294e4e9825ee6952eaee500a5091b9db0ce6f010eb5c3a79b1da760",
+      "after_observation_sha256_canonical_json": "dd71129a069cfeb863b4979731204f9718cfbd2d4784277cc1d2d7efe51f2950",
+      "exact_missing_atom_kind": "lab_paper_claims",
+      "exact_missing_atom": "{\"date\":\"2023-11-02\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2023}",
+      "exact_after_atom": "{\"date\":\"2024\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2024}",
+      "covered_missing_edition_identifier_atoms": [],
+      "changed_fields": [
+        "dated_by",
+        "year",
+        "date",
+        "identity"
+      ],
+      "unchanged_fields": [
+        "appointment",
+        "authorship",
+        "byline",
+        "byline_school",
+        "doi",
+        "editions",
+        "landing",
+        "oa",
+        "pi",
+        "title",
+        "type",
+        "venue",
+        "work"
+      ],
+      "original_openalex_sources": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite",
+          "table": "pages",
+          "year": 2023,
+          "page": 118,
+          "compressed_sha256": "030265b0040e62a4daf815ff14dfc6d2be1fd7c905735ff908bf3631ab43fd6e",
+          "decoded_sha256": "ac221991b0ac5babcbafa9b83df8605fb8d2cb603565f400e51029527c8cf6b1",
+          "selected_work_id": "https://openalex.org/W4388327493",
+          "selected_work_sha256_canonical_json": "d3441d318e2bb2e54f2ec04ca4b5b38d6cfd81177436dbefd9c46702bbc6800c",
+          "target_author_index": 2,
+          "original_publication_date": "2023-11-02",
+          "original_publication_year": 2023
+        }
+      ],
+      "original_dblp_profile_container": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz",
+        "sha256": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d"
+      },
+      "exact_owned_dblp_publication": {
+        "pid": "https://dblp.org/pid/166/5900",
+        "record": {
+          "authors": [
+            [
+              "Xuan Li 0005",
+              null
+            ],
+            [
+              "Zhanke Zhou",
+              null
+            ],
+            [
+              "Jiangchao Yao",
+              null
+            ],
+            [
+              "Yu Rong 0001",
+              null
+            ],
+            [
+              "Lu Zhang 0060",
+              null
+            ],
+            [
+              "Bo Han 0003",
+              null
+            ]
+          ],
+          "dois": [],
+          "key": "conf/iclr/LiZYRZ024",
+          "title": "Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel.",
+          "type": "inproceedings",
+          "year": 2024
+        }
+      },
+      "all_eligible_same_title_dblp_records": [
+        {
+          "pid": "https://dblp.org/pid/166/5900",
+          "record": {
+            "authors": [
+              [
+                "Xuan Li 0005",
+                null
+              ],
+              [
+                "Zhanke Zhou",
+                null
+              ],
+              [
+                "Jiangchao Yao",
+                null
+              ],
+              [
+                "Yu Rong 0001",
+                null
+              ],
+              [
+                "Lu Zhang 0060",
+                null
+              ],
+              [
+                "Bo Han 0003",
+                null
+              ]
+            ],
+            "dois": [],
+            "key": "conf/iclr/LiZYRZ024",
+            "title": "Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel.",
+            "type": "inproceedings",
+            "year": 2024
+          }
+        }
+      ],
+      "full_original_author_lists_equal": true,
+      "replayed_ordinary_date": "2024",
+      "replayed_ordinary_basis": {
+        "oa_date": "2023-11-02",
+        "venue_year": 2024,
+        "dblp_key": "conf/iclr/LiZYRZ024"
+      },
+      "same_supported_appointment": {
+        "periodId": "sjtu_bounded_appointment_1124_23_2022"
+      },
+      "supported_period": {
+        "id": "sjtu_bounded_appointment_1124_23_2022",
+        "start": "2022",
+        "end": null,
+        "asof": "2026-11-21",
+        "evidence": [
+          {
+            "url": "https://icisee.sjtu.edu.cn/jiaoshiml/yaojiangchao.html",
+            "sha256": "f0f1bfd4dced50fc79c69b9957564be959a7ce79f2608a0ab9b29d813211b5b8",
+            "observed": "2026-11-21T16:20:45",
+            "observedAt": "2026-11-21T16:20:45",
+            "quote": "2022年加入上海交通大学任助理教授，2026至今副教授。",
+            "kind": "faculty_role_chronology"
+          }
+        ]
+      },
+      "source_judgment": "The literal preprint date is unchanged in rehashed original metadata and explicitly retained as dated_by.oa_date. The PI-bound actual DBLP venue record has the same normalized title and complete author list and supplies the unique earliest eligible venue year. Unchanged R-PAP-26 deliberately uses that year for row/appointment; the same previously supported period remains supported. This approves only this exact before/after projection,not an identifier grant,date override,other loss,or gate waiver."
+    },
+    {
+      "id": "sjtu-rpap26-2407.20651",
+      "pi": "涂仕奎",
+      "verdict": "approve_exact_existing_policy_date_projection_only",
+      "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+      "before_observation": {
+        "pi": "涂仕奎",
+        "work": null,
+        "oa": "https://openalex.org/W4401306270",
+        "doi": "10.48550/arxiv.2407.20651",
+        "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations",
+        "year": 2024,
+        "date": "2024-07-30",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2407.20651",
+        "byline": [
+          "Yang, Yupei",
+          "Huang, Biwei",
+          "Feng, Fan",
+          "Wang, Xinyue",
+          "Tu, Shikui",
+          "Xu, Lei"
+        ],
+        "byline_school": [
+          "Yang, Yupei",
+          "Tu, Shikui",
+          "Xu, Lei"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Tu, Shikui",
+          "author_id": "https://openalex.org/A5073963268",
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University ,"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University ,"
+          ],
+          "page1": null
+        },
+        "identity": "reviewed_openalex_author_id",
+        "appointment": {
+          "periodId": "sjtu_census_source_proposal_1108_139_0"
+        },
+        "editions": []
+      },
+      "after_observation": {
+        "pi": "涂仕奎",
+        "work": null,
+        "oa": "https://openalex.org/W4401306270",
+        "doi": "10.48550/arxiv.2407.20651",
+        "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations",
+        "year": 2025,
+        "date": "2025",
+        "type": "preprint",
+        "venue": "arXiv (Cornell University)",
+        "landing": "http://arxiv.org/abs/2407.20651",
+        "byline": [
+          "Yang, Yupei",
+          "Huang, Biwei",
+          "Feng, Fan",
+          "Wang, Xinyue",
+          "Tu, Shikui",
+          "Xu, Lei"
+        ],
+        "byline_school": [
+          "Yang, Yupei",
+          "Tu, Shikui",
+          "Xu, Lei"
+        ],
+        "authorship": {
+          "position": "middle",
+          "raw_name": "Tu, Shikui",
+          "author_id": "https://openalex.org/A5073963268",
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ],
+          "raw_affiliations": [
+            "Shanghai Jiao Tong University ,"
+          ],
+          "school_via": [
+            "Shanghai Jiao Tong University",
+            "text: Shanghai Jiao Tong University ,"
+          ],
+          "page1": null
+        },
+        "identity": "reviewed_openalex_author_id",
+        "appointment": {
+          "periodId": "sjtu_census_source_proposal_1108_139_0"
+        },
+        "dated_by": {
+          "oa_date": "2024-07-30",
+          "venue_year": 2025,
+          "dblp_key": "conf/iclr/YangHFWT025"
+        },
+        "editions": []
+      },
+      "before_observation_sha256_canonical_json": "57348220d65858ee518ef7ce6e01ec71d722b4be84d93caea47cbf68f528a333",
+      "after_observation_sha256_canonical_json": "1e3a4cb30eef9061806a5e9151816f7f5f41b12343062e187d87ce45eb94774e",
+      "exact_missing_atom_kind": "lab_paper_claims",
+      "exact_missing_atom": "{\"date\":\"2024-07-30\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2024}",
+      "exact_after_atom": "{\"date\":\"2025\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2025}",
+      "covered_missing_edition_identifier_atoms": [],
+      "changed_fields": [
+        "dated_by",
+        "year",
+        "date"
+      ],
+      "unchanged_fields": [
+        "appointment",
+        "authorship",
+        "byline",
+        "byline_school",
+        "doi",
+        "editions",
+        "identity",
+        "landing",
+        "oa",
+        "pi",
+        "title",
+        "type",
+        "venue",
+        "work"
+      ],
+      "original_openalex_sources": [
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pi-works.sqlite",
+          "table": "works",
+          "id": "https://openalex.org/W4401306270",
+          "compressed_sha256": "dafcbd6067d88767bf306ed24d0b5f5e53c58bc47d8d2878de0c18118262cb66",
+          "decoded_sha256": "3004d36fd80d3c0f03b0f94764a048d138e17579ccc01833518831e9b9cb9f3e",
+          "selected_work_id": "https://openalex.org/W4401306270",
+          "selected_work_sha256_canonical_json": "bc433eaccdeeba226a79851e747777700fc44999419667ba9e316c4551b25ad5",
+          "target_author_index": 4,
+          "original_publication_date": "2024-07-30",
+          "original_publication_year": 2024
+        },
+        {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite",
+          "table": "pages",
+          "year": 2024,
+          "page": 91,
+          "compressed_sha256": "8aeaaedb4aca44bf74d6f02ba1ea5e174314308ab0fa5056e698245b9f47e8cc",
+          "decoded_sha256": "6c0333cf8515893811eb7543111d0b8abb32c984dc0b20c016b6be77a45b93d0",
+          "selected_work_id": "https://openalex.org/W4401306270",
+          "selected_work_sha256_canonical_json": "895f74cccd4a9cfcaaa354c22d4c258da5e9786b3589011b55a0b3a6ec963797",
+          "target_author_index": 4,
+          "original_publication_date": "2024-07-30",
+          "original_publication_year": 2024
+        }
+      ],
+      "original_dblp_profile_container": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz",
+        "sha256": "2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d"
+      },
+      "exact_owned_dblp_publication": {
+        "pid": "https://dblp.org/pid/04/115",
+        "record": {
+          "authors": [
+            [
+              "Yupei Yang",
+              null
+            ],
+            [
+              "Biwei Huang",
+              null
+            ],
+            [
+              "Fan Feng",
+              null
+            ],
+            [
+              "Xinyue Wang",
+              null
+            ],
+            [
+              "Shikui Tu",
+              null
+            ],
+            [
+              "Lei Xu 0001",
+              null
+            ]
+          ],
+          "dois": [],
+          "key": "conf/iclr/YangHFWT025",
+          "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations.",
+          "type": "inproceedings",
+          "year": 2025
+        }
+      },
+      "all_eligible_same_title_dblp_records": [
+        {
+          "pid": "https://dblp.org/pid/04/115",
+          "record": {
+            "authors": [
+              [
+                "Yupei Yang",
+                null
+              ],
+              [
+                "Biwei Huang",
+                null
+              ],
+              [
+                "Fan Feng",
+                null
+              ],
+              [
+                "Xinyue Wang",
+                null
+              ],
+              [
+                "Shikui Tu",
+                null
+              ],
+              [
+                "Lei Xu 0001",
+                null
+              ]
+            ],
+            "dois": [],
+            "key": "conf/iclr/YangHFWT025",
+            "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations.",
+            "type": "inproceedings",
+            "year": 2025
+          }
+        }
+      ],
+      "full_original_author_lists_equal": true,
+      "replayed_ordinary_date": "2025",
+      "replayed_ordinary_basis": {
+        "oa_date": "2024-07-30",
+        "venue_year": 2025,
+        "dblp_key": "conf/iclr/YangHFWT025"
+      },
+      "same_supported_appointment": {
+        "periodId": "sjtu_census_source_proposal_1108_139_0"
+      },
+      "supported_period": {
+        "id": "sjtu_census_source_proposal_1108_139_0",
+        "start": "2023",
+        "end": null,
+        "asof": "2026-11-07",
+        "evidence": [
+          {
+            "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/tushikui.html",
+            "sha256": "299a3652b2285098c5fcc764a8ae0166853ce1a8d160a16e116f7f9115af91f9",
+            "observed": "2026-11-07T18:05:58",
+            "observedAt": "2026-11-07T18:05:58",
+            "quote": "2023-至今，上海交通大学，计算机学院（计算机科学与工程系），长聘副教授",
+            "kind": "faculty_role_chronology"
+          }
+        ]
+      },
+      "source_judgment": "The literal preprint date is unchanged in rehashed original metadata and explicitly retained as dated_by.oa_date. The PI-bound actual DBLP venue record has the same normalized title and complete author list and supplies the unique earliest eligible venue year. Unchanged R-PAP-26 deliberately uses that year for row/appointment; the same previously supported period remains supported. This approves only this exact before/after projection,not an identifier grant,date override,other loss,or gate waiver."
+    }
+  ],
+  "only_covered_missing_atoms": [
+    "{\"date\":\"2018-08-31\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2018}",
+    "{\"date\":\"2018-09-26\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2018}",
+    "{\"date\":\"2023-05-04\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2023}",
+    "{\"date\":\"2023-11-02\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2023}",
+    "{\"date\":\"2024-07-30\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2024}"
+  ],
+  "covered_missing_edition_identifier_atoms": [],
+  "outside_this_review": {
+    "other_missing_claim_atoms": [
+      "{\"date\":\"2018-02-15\",\"doi\":\"10.1145/3174243.3174965\",\"oa\":\"https://openalex.org/W2788614599\",\"pi\":\"蒋力\",\"title\":\"A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks\",\"work\":null,\"year\":2018}",
+      "{\"date\":\"2019-10-04\",\"doi\":\"10.1145/3349623.3355483\",\"oa\":\"https://openalex.org/W2979373623\",\"pi\":\"田晓华\",\"title\":\"Enabling OFDMA in Wireless Backscatter\",\"work\":null,\"year\":2019}",
+      "{\"date\":\"2021-11-01\",\"doi\":\"10.1109/mnet.2021.9687532\",\"oa\":\"https://openalex.org/W4205199077\",\"pi\":\"田晓华\",\"title\":\"Scanning the Literature – From AR/VR to Metaverse\",\"work\":null,\"year\":2021}",
+      "{\"date\":\"2024-07-14\",\"doi\":\"10.1109/icton62926.2024.10647674\",\"oa\":\"https://openalex.org/W4402124806\",\"pi\":\"孙卫强\",\"title\":\"Offloading computing from your headsets - how viable is a HomeCloud?\",\"work\":null,\"year\":2024}",
+      "{\"date\":\"2025-01-01\",\"doi\":\"10.1109/mnet.2024.3507413\",\"oa\":\"https://openalex.org/W4406354314\",\"pi\":\"田晓华\",\"title\":\"Scanning The Literature\",\"work\":null,\"year\":2025}"
+    ],
+    "all42_edition_identifier_atoms_remain_unapproved_by_this_receipt": [
+      "{\"identifier\":\"10.1109/icton62926.2024.10647674\",\"kind\":\"doi\",\"pi\":\"孙卫强\"}",
+      "{\"identifier\":\"10.1109/mnet.2019.8726064\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2020.9290748\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9355198\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9387957\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9454959\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9520370\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9606842\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2021.9687532\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2022.10004594\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2022.9740647\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2022.9785763\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2022.9919776\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2023.10110001\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2023.10242146\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2023.3332537\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2023.3336021\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2024.3365348\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1109/mnet.2024.3507413\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"10.1145/3174243.3174965\",\"kind\":\"doi\",\"pi\":\"蒋力\"}",
+      "{\"identifier\":\"10.1145/3349623.3355483\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W2525696212\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W2788614599\",\"kind\":\"oa\",\"pi\":\"蒋力\"}",
+      "{\"identifier\":\"https://openalex.org/W2979373623\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4205199077\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4221042313\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4233341308\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4238077486\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4242165430\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4244032245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4250959196\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4252839017\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4281773903\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4312603441\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4313306363\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4367281783\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4386472728\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4392211026\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4393305275\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4396782245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+      "{\"identifier\":\"https://openalex.org/W4402124806\",\"kind\":\"oa\",\"pi\":\"孙卫强\"}",
+      "{\"identifier\":\"https://openalex.org/W4406354314\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+    ]
+  },
+  "diagnosis": {
+    "core_date_bug_found": false,
+    "R_PAP_26_rule": "Preprint/arXiv/repository normalized-title venue version on the PI DBLP person is dated by earliest nonCoRR/nonECCC/nonIACR venue year for appointment and row.year; retain original OA date and exact DBLP key.",
+    "baseline_primary_code_commit": "1502a42fce68547cda202c598500c90d60574c39",
+    "baseline_primary_code_dirty_runtime_paths": [],
+    "baseline_to_current_venue_version_date_AST_identical": true,
+    "baseline_to_current_venue_tables_AST_identical": true,
+    "shared_DBLP_dump_source_sha256_unchanged": true,
+    "school_DBLP_venue_authority_is_actual_source_for_all5": true,
+    "baseline_already_projects_same_first_two_works_for_coauthor_Huang_Xiaolin_to_same2020_2021_keys": true,
+    "baseline_additive_construction_provenance": [
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/papers50-easy-multischool-20261207/trials/sjtu/additive-native-provenance.json",
+        "sha256": "02fe884912ade7fc8185fbfd04cbc1a14f6b503787a2a5a04d3ce2bfc878d840",
+        "native_code_commit": "05d4b19bbe6bcf5328ce1c1dfbc093eb068ed92f",
+        "at_utc": "2026-12-07T05:27:07.952915+00:00",
+        "status": null,
+        "scope": "Additive promotion of all eligible native-generated papers for the selected source-verified labs from the100 reviewed cases. All original PI/lab records outside the source-reviewed safe targets, paper rows, student memberships and prior student-paper links are preserved. Whole-school legacy diagnostic counters not explicitly recounted retain their prior values; no whole-school onboarding or completeness gate asserted.",
+        "original_paper_rows_preserved": true
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu144-20261207/additive-native-provenance.json",
+        "sha256": "2ac6bca4c78ca0c56bfdf33cede805001130c24606a58c33615cf3301acff4b9",
+        "native_code_commit": "5cd9eb78fd6e5a1339baa7a064f382490c8900eb",
+        "at_utc": "2026-12-07T22:08:08.335643+00:00",
+        "status": "prepared",
+        "scope": "All qualifying native paper links for144 previously empty SJTU labs. Existing rows and memberships remain unchanged.143 recoveries use independently reviewed restoration of already approved DBLP cache records; Wang Tao uses a previously committed exact owned-work approval. This is an additive recovery, not a whole-school completeness certification. Legacy diagnostic counters not recounted retain their former values.",
+        "original_paper_rows_preserved": true
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-next50-20261207/additive-native-provenance.json",
+        "sha256": "360a235513848dc292d088ba1b171b1d6f4683bf5266e9034bec6af621aacc60",
+        "native_code_commit": "45e912f57c07f4a8281927c7eeaa8c321922672a",
+        "at_utc": "2026-12-08T01:40:00.901438+00:00",
+        "status": "prepared_additive_native_recovery",
+        "scope": "Qualifying native papers for previously empty SJTU labs, using reviewed exact work credits, primary identity and faculty chronology. Existing rows and memberships preserved. No school-wide completeness certification. Legacy diagnostic counters not recounted retain former values.",
+        "original_paper_rows_preserved": true
+      },
+      {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-finish-20261207/additive-native-provenance.json",
+        "sha256": "78d8aacb1042d3f91febea3c8bc9db42447ab3dc42b6455a73ffe2ca7fe7c083",
+        "native_code_commit": "4c6486a87c9a278493adce2e248dc917a4070c9a",
+        "at_utc": "2026-12-08T04:51:25.626216+00:00",
+        "status": "prepared_additive_native_recovery",
+        "scope": "Qualifying native papers for previously empty SJTU labs, using reviewed exact work credits, primary identity and faculty chronology. Existing rows and memberships preserved. No school-wide completeness certification. Legacy diagnostic counters not recounted retain former values.",
+        "original_paper_rows_preserved": true
+      }
+    ],
+    "source_vintage_limit": "Baseline report directly records the old shared person dump and old smaller school page sidecar but does not retain the old school person-dump bytes in this receipt. The current exact venue authorities are source-verified. Do not claim a reconstructed old raw local cache or a new code regression from dates alone."
+  },
+  "method": [
+    "Independently rehash actual SQLite compressed blobs and decoded body hashes; exact source page/work object equality with retained supplement.",
+    "Compare complete original byline Counters to actual PI-bound venue-publication authors,ignoring only punctuation/token order and DBLP numeric disambiguation suffixes,not inventing aliases.",
+    "Read selected full DBLP person publication arrays to calculate every matching eligible normalized-title venue year; each of5 has exactly1 eligible venue authority.",
+    "Replay actual unchanged papers.venue_version_date on each original source observation and require exact candidate date and dated_by equality.",
+    "Compare full old/new native rows: only date/year/dated_by and4 stronger identity basis values differ; authorship,byline,appointment,DOI/OA/title/type/venue/landing/editions unchanged.",
+    "Check same appointment periodId,ordinary period containment supported,and independent PI date support; no new appointment interval introduced."
+  ],
+  "accounting_requirements": [
+    "Never alter the failed preservation.json,its raw10/42 missing lists,or the false literal preservation flag.",
+    "A separate checker may accept only these five exact old→new atoms after replaying sealed source hashes/policy and matching the independently signed receipt hash. Preserve full prior observations externally.",
+    "Keep literal_native_facts_preserved distinct from all_valid_admitted_facts_preserved and prior_observations_archived. No blanket subtraction,no fabricated old edition,no copy of stale date into a new native row to satisfy conservation.",
+    "All other five claims and all42 identifier losses need their own independently reviewed exact decisions before unexplained_missing can become empty; this ledger does not authorize them.",
+    "No change to core venue_version_date,no percase publication-date overrides,and no new identifier or global cluster grant is justified by these five observations."
+  ],
+  "meaningful_regression_cases": [
+    "Exact five real old/new pairs must classify only with their original source+PI-bound venue key and supported same appointment.",
+    "Reject changed original OA date,mismatched PI/DOI/OA/title/author list or source hash,foreign/unbound DBLP person,and non-earliest or excluded CoRR/ECCC/IACR venue.",
+    "Reject an unreviewed changed identity/authorship/appointment or edition/identifier loss being smuggled into a date-only transition.",
+    "Keep ordinary journal articles unchanged by R9; preserve existing Engelhardt2021→2023,Sandholm2018deposit→2009outside-window,and R-PAP-38 reprint tests.",
+    "A source projection taking a row outside appointment/window needs its own explicit exclusion accounting; it is not an automatic retained-positive exception.",
+    "The separate checker must retain raw10/42 failures,report exactly5 reviewed date transitions,and leave every uncovered loss unexplained."
+  ],
+  "evidence": {
+    "actual_source_checks": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-arxiv-date-regression-independent-20261209/actual-five-date-source-checks.json",
+      "sha256": "7107def2b63740442abd30d497eb6cd8dce919a6ead1fe691dbcb984b4b26e26"
+    },
+    "original_selected_DBLP_profiles": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-arxiv-date-regression-independent-20261209/original-selected-dblp-profiles.json",
+      "sha256": "cb0a75ef7f5b1fd4cbeb6f41ca21ec6d9833b62c69b1a4d959b09fc03ac97495"
+    },
+    "worker_loss_packet": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/loss-review/loss-packet.json",
+      "sha256": "8ea99782f04fcc387152719048237d43953f36a92adca8bfd6c2de13290b7e37"
+    },
+    "original_raw_supplement": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218/loss-review/exact-raw-loss-originals.json",
+      "sha256": "3abab2119e1b061a1ee11cf3e7fe65fc7aa87057bb19624a87aa528f9d4f93a4"
+    }
+  },
+  "source_or_canonical_decision_writes": false
+}

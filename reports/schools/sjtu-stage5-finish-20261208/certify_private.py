@@ -45,10 +45,19 @@ receipt = read(candidate / 'output-receipt.json')
 preservation = read(candidate / 'preservation.json')
 ready = read(candidate / 'ready-for-final-identity-review.json')
 assert receipt['canonical_unchanged'] and receipt['changed_inputs'] == []
-assert receipt['all_admitted_facts_preserved'] and preservation['all_admitted_facts_preserved']
-assert preservation['missing'] == {} and not receipt['canonical_promotion']
+spec = importlib.util.spec_from_file_location('reconcile_native', Path(__file__).with_name('reconcile_native.py'))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+reconciled = R.reconcile(candidate)
+assert reconciled == read(candidate / 'reconciliation.json')
+assert receipt['reconciliation_sha256'] == ready['reconciliation_sha256'] == sha(candidate / 'reconciliation.json')
+assert receipt['all_admitted_facts_preserved'] == preservation['all_admitted_facts_preserved'] is False
+assert receipt['literal_native_facts_preserved'] is False and not receipt['canonical_promotion']
+assert receipt['all_valid_admitted_facts_preserved'] and receipt['prior_observations_archived']
+assert reconciled['all_valid_admitted_facts_preserved'] and not reconciled['unexplained_missing']
 assert all(ready[k] for k in ('source_batch_complete', 'canonical_unchanged',
-                             'all_admitted_facts_preserved', 'no_non_audit_gate_findings'))
+                             'all_valid_admitted_facts_preserved', 'prior_observations_archived',
+                             'no_non_audit_gate_findings'))
 producer = seal['code_commit']
 assert producer == receipt['code_commit'] == ready['native_producer_commit']
 delta = subprocess.check_output(['git', '-C', str(source), 'diff', '--name-only',
@@ -97,7 +106,11 @@ result.update(school='sjtu', native_producer_commit=producer, candidate=str(cand
               actual_completed_producer=dict(job=job, state='COMPLETED', exit_code='0:0'),
               independently_signed_audit_sha256=sha(audit_path),
               exact_post_native_47_source_fingerprints_match=True,
-              all_admitted_facts_preserved=True,
+              all_admitted_facts_preserved=False, literal_native_facts_preserved=False,
+              all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+              literal_missing=preservation['missing'], unexplained_missing={},
+              reviewed_transition_receipt_hashes=reconciled['independent_review_receipt_hashes'],
+              reconciliation_sha256=sha(candidate / 'reconciliation.json'),
               expected_reviewed_hashes={name: sha(P.reviewed_path(name, 'sjtu', code=source))
                                        for name in ('census-overrides-school.json',
                                                     'pi-publication-lists.json', 'audit-identity.json')},

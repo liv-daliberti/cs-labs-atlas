@@ -21,6 +21,9 @@ spec = importlib.util.spec_from_file_location(
     'positive_facts', source / 'reports/schools/seu-stage5-close-20261208/positive_facts.py')
 F = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(F)
+spec = importlib.util.spec_from_file_location('reconcile_native', Path(__file__).with_name('reconcile_native.py'))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
 key = 'sjtu'
 out = P.SCRATCH / 'sjtu-stage5-finish-20261208' / ('native-' + os.environ['SLURM_JOB_ID'])
 assert not out.exists(), 'Preserve earlier attempts; every restart needs its own output.'
@@ -100,6 +103,7 @@ seal = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
             canonical_output_preimages=preimages,
             baseline_fact_counts={k: len(v) for k, v in baseline.items()},
             census_policy='Exact unchanged admitted census and homes; no census-affecting source change',
+            reconciliation_approval_receipts=R.APPROVALS,
             started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
 (out / 'input-seal.json').write_text(json.dumps(seal, ensure_ascii=False, indent=2) + '\n')
 # This is only a source-class frame, not a signed audit or a completion claim.
@@ -126,17 +130,23 @@ child("import json,sys;from pathlib import Path;import stage_gate as G;"
       "g={str(i):G.evaluate('sjtu',str(i))for i in range(6)};"
       "Path(sys.argv[1]).write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\\n');"
       "print('GATES',{i:(v['gate'],v['open'])for i,v in g.items()})", out / 'gates.json')
+reconciled = R.reconcile(out, output_dir=out)
 after = state()
 changed = [p for p in before if before[p] != after[p]]
 receipt = dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
                canonical_unchanged=not changed, changed_inputs=changed,
                all_admitted_facts_preserved=not missing, overlay=str(overlay),
+               literal_native_facts_preserved=not missing,
+               all_valid_admitted_facts_preserved=reconciled['all_valid_admitted_facts_preserved'],
+               prior_observations_archived=reconciled['prior_observations_archived'],
+               unexplained_missing=reconciled['unexplained_missing'],
+               reconciliation_sha256=R.sha(out / 'reconciliation.json'),
                complete_native_outputs=json.loads((out / 'native-output-manifest.json').read_text()),
                finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                canonical_promotion=False, acceptance_status='Private native finished; final independent current identity audit pending')
 (out / 'output-receipt.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
 assert not changed, changed
-assert not missing, 'Any preservation finding requires exact independent resolution before promotion.'
+assert reconciled['all_valid_admitted_facts_preserved'] and not reconciled['unexplained_missing']
 gates = json.loads((out / 'gates.json').read_text())
 other = {i: [s for s in g.get('unwaived_items', g.get('items', []))
              if not (i == '5' and s.startswith(('identity audit stale:', 'identity audit missing:')))]
@@ -144,6 +154,9 @@ other = {i: [s for s in g.get('unwaived_items', g.get('items', []))
 assert not any(other.values()), other
 (out / 'ready-for-final-identity-review.json').write_text(json.dumps(dict(
     school=key, source_batch_complete=True, canonical_unchanged=True,
-    all_admitted_facts_preserved=True, no_non_audit_gate_findings=True,
+    all_admitted_facts_preserved=not missing, literal_native_facts_preserved=not missing,
+    all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+    unexplained_missing={}, reconciliation_sha256=R.sha(out / 'reconciliation.json'),
+    no_non_audit_gate_findings=True,
     overlay=str(overlay), native_producer_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT']), indent=2) + '\n')
 print('SJTU_NATIVE_FINISHED_READY_FOR_INDEPENDENT_CURRENT_AUDIT', out, flush=True)
