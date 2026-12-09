@@ -46,6 +46,18 @@ def verify(key, candidate, job):
     receipt = read(candidate / 'output-receipt.json')
     producer = receipt['code_commit']
     assert producer == seal['code_commit']
+    if key == 'ntu':
+        assert receipt['input_seal_sha256'] == sha(candidate / 'input-seal.json')
+        applied_path = candidate / 'canonical-delivery/receipt.json'
+        applied = read(applied_path)
+        assert applied['applied'] and applied['canonical_verified']
+    else:
+        applied_path = candidate.parent / 'promotion/applied.json'
+        applied = read(applied_path)
+        assert applied['applied']
+        for name in ('input-seal.json', 'output-receipt.json', 'native-output-manifest.json'):
+            assert applied['checks']['receipt_sha256'][name] == sha(candidate / name)
+        assert receipt['complete_native_outputs'] == read(candidate / 'native-output-manifest.json')
     controls = ['tools', 'atlas_cli', 'vendor', 'schools/' + key + '.toml']
     assert not subprocess.check_output(['git', '-C', str(P.CODE), 'diff', '--name-only',
                                         producer, '--', *controls], text=True).strip()
@@ -58,7 +70,14 @@ def verify(key, candidate, job):
         canonical = P.data(name, key)
         assert sha(canonical) == expected, ('Canonical differs from exact producer output', key, name)
         hashes[name] = dict(path=str(canonical), sha256=expected)
-    old = F.facts(candidate / ('baseline' if key == 'ntu' else 'admitted'))
+    baseline = candidate / ('baseline' if key == 'ntu' else 'admitted')
+    baseline_hashes = {}
+    for name in NAMES:
+        expected = (seal['baseline'][name]['sha256'] if key == 'ntu' else
+                    seal['canonical_output_preimages'][name]['fingerprint']['sha256'])
+        assert sha(baseline / name) == expected, ('Sealed original baseline changed', key, name)
+        baseline_hashes[name] = expected
+    old = F.facts(baseline)
     actual = F.facts(P.data('pis.json', key).parent)
     missing = {k: sorted(v - actual[k]) for k, v in old.items() if v - actual[k]}
     assert not missing, ('Prior admitted atomic facts require explicit resolution', key, missing)
@@ -87,6 +106,10 @@ def verify(key, candidate, job):
                 after={k: len(v) for k, v in actual.items()}, missing=missing,
                 canonical_outputs=hashes, native_counts=report['counts'], identity_audit=counts,
                 independently_signed_audit_sha256=sha(audit_path),
+                sealed_baseline_hashes=baseline_hashes,
+                input_seal_sha256=sha(candidate / 'input-seal.json'),
+                output_receipt_sha256=sha(candidate / 'output-receipt.json'),
+                applied_receipt=dict(path=str(applied_path), sha256=sha(applied_path)),
                 source_audit_landing_commit=subprocess.check_output(
                     ['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip())
 
