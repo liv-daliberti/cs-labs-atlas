@@ -16,7 +16,9 @@ import sqlite3
 import zlib
 
 import atlas_paths as P
-from pihier import common, papers, periods, publisher_issue_dates
+import census_overrides as CO
+import stage_gate as SG
+from pihier import census, common, identity, papers, periods, publisher_issue_dates, reviewed_claims
 from pihier.names import Name
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
@@ -52,6 +54,35 @@ def original_paths(value, out):
     elif isinstance(value, list):
         for item in value:
             original_paths(item, out)
+
+
+def possible_sweep_hits(ctx, original):
+    """A conservative replay of hits that can populate stock in_sweep.
+
+    Native learned anchor keys may include weaker half-anchors. Treat these as
+    possible hits rather than claiming a no-hit result from incomplete counts.
+    """
+    work=common.school_scope_work(original,'ntu')
+    if work.get('type') in common.NOT_PAPERS:
+        return []
+    owned=identity.owned_work_byline_candidates(ctx,work)
+    found=[]
+    for position,author in enumerate(work.get('authorships') or []):
+        raw=author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''
+        aid=(author.get('author') or {}).get('id')
+        for name in sorted(set(identity.candidate_pis(ctx,raw))|owned.get(position,set())):
+            if reviewed_claims.excluded(ctx,name,work):
+                continue
+            conflict=identity.author_id_name_conflict(ctx.pid0[name]['names'],raw)
+            direct=ctx.nm[name].match(raw) or name in owned.get(position,set())
+            if direct:
+                found.append(dict(pi=name,position=position,route='direct_name_or_owned_credit',full_given_conflict=conflict,conservative_possible_only=bool(conflict)))
+            elif aid and aid not in ctx.blocked[name] and not conflict:
+                reviewed=identity.reviewed_author_matches(ctx,name,work,aid)
+                learned=aid in ctx.pid0[name].get('oaAuthorIds',[])
+                if reviewed or learned:
+                    found.append(dict(pi=name,position=position,route='reviewed_surname_only' if reviewed else 'native_learned_anchor_key',conservative_possible_only=not reviewed))
+    return found
 
 
 def main():
@@ -105,6 +136,8 @@ def main():
     original_paths(list(pi.values()), declared)
     original_paths(packet, declared)
     original_paths(five, declared)
+    for receipt_path in (HERE/'independent-reviews').glob('*.json'):
+        original_paths(read(receipt_path),declared)
     finite_route_path=HERE/'independent-reviews/six-finite-identity-routes.json'
     assert sha(finite_route_path)=='40d889f75c5ffa9f509ecac840f245605a4b8e936099e238cbf002ce8fe966d9'
     finite_routes=read(finite_route_path)
@@ -115,8 +148,16 @@ def main():
     for row in additions:
         app = row.get('appointment') or {}
         evidence = [app['listing']] if app.get('listing') else [e for p in pi[row['pi']].get('periods', []) if p.get('id') == app.get('periodId') for e in p.get('evidence') or []]
-        needed.update(e['sha256'] for e in evidence if e.get('sha256'))
-    proofs = reference['source_proofs'](needed, declared, seal)
+        needed.update(e['sha256'] for e in evidence if e.get('sha256') and e['sha256']!='0'*64)
+    # Rehash exact declared originals first; avoid rescanning unrelated SQLite
+    # archives after the same immutable bytes have already been verified.
+    direct={}
+    for h in needed:
+        refs=[dict(path=name,sha256=h,kind='declared_original_file') for name in declared.get(h,()) if Path(name).is_file() and sha(name)==h]
+        if refs:
+            direct[h]=refs
+    proofs=reference['source_proofs'](needed-set(direct),declared,seal)
+    proofs.update(direct)
     for case in finite_routes['cases']:
         for citation in case['citations']:
             assert sha(citation['artifact'])==citation['sha256']
@@ -144,6 +185,11 @@ def main():
     gap_context=gap_module['load'](seal,native,pi)
     ctx = common.Ctx('ntu', here=Path(seal['overlay']))
     ctx.pis, ctx.pid0, ctx.dblp_persons = list(pi.values()), pi, dict(persons=dblp)
+    ctx.ov=CO.section('ntu')
+    census.index_pis(ctx)
+    identity.id_sets(ctx)
+    ctx.owned_work_credits=identity.owned_work_credit_index(ctx,publication_lists)
+    reviewed_claims.prepare(ctx)
     papers.venue_tables(ctx)
     ctx.inst, ctx.aff = 'https://openalex.org/' + common.INST['ntu'], re.compile(common.AFF['ntu'], re.I)
     checks = []
@@ -162,9 +208,14 @@ def main():
         if finite_source_case:
             approved_authorship=finite_source_case['full_native_row']['authorship']
             assert all(au.get(k)==approved_authorship.get(k) for k in ('position','raw_name','author_id','institutions','raw_affiliations'))
+        owned_candidates=[r for r in publication_lists.get(name,[]) if common.norm_title(r.get('title'))==common.norm_title(row.get('title')) or (common.ndoi(row.get('doi')) and common.ndoi(r.get('doi'))==common.ndoi(row.get('doi')))]
+        approved_five_owned=name in {r['pi'] for r in five['cases']} and bool(owned_candidates) and all(SG.per_work_evidence(binding,[r]) for r in owned_candidates)
+        if approved_five_owned:
+            for citation in owned_candidates:
+                assert sha(citation['artifact'])==citation['sha256']
         old_person=baseline_pi[name]
         retained_identity=name not in cases and (aid in old_person.get('reviewedOpenAlex',[]) or (row.get('identity')=='anchored_author_id' and aid in old_person.get('oaAuthorIds',[])))
-        if not (finite or approved_profile or exact_source_citation or retained_identity):
+        if not (finite or approved_profile or exact_source_citation or approved_five_owned or retained_identity):
             failures.append('No exact approved finite author/work pair, approved complete-profile title, or personally owned exact title')
         matches = []
         for ref, work in originals.get(wid, []):
@@ -180,12 +231,21 @@ def main():
         source_priority_failure=None
         if sweep_matches:
             for _,work,pos,author in sweep_matches:
+                if work.get('type') in common.NOT_PAPERS or reviewed_claims.excluded(ctx,name,work):
+                    source_priority_failure='Matching sweep observation is excluded before the stock identity hit'
                 raw=author.get('raw_author_name') or (author.get('author') or {}).get('display_name') or ''
                 if not Name(pi[name]['names']).match(raw):
-                    source_priority_failure='Sweep target requires explicit surname/owned-credit hit replay'
+                    source_aid=(author.get('author') or {}).get('id')
+                    surname_hit=(name in identity.candidate_pis(ctx,raw) and source_aid not in ctx.blocked[name] and identity.reviewed_author_matches(ctx,name,work,source_aid) and not identity.author_id_name_conflict(pi[name]['names'],raw))
+                    if not surname_hit and name not in identity.owned_work_byline_candidates(ctx,work).get(pos,set()):
+                        source_priority_failure='Sweep target requires explicit surname/owned-credit hit replay'
             matches=sweep_matches
         elif any(ref['table']=='pages' for ref,_ in originals.get(wid,[])):
-            source_priority_failure='Piworks source has unmatched sweep observations: global no-sweep-hit proof is required'
+            global_hits=[dict(source=ref,hits=possible_sweep_hits(ctx,work)) for ref,work in originals[wid] if ref['table']=='pages']
+            if any(r['hits'] for r in global_hits):
+                source_priority_failure='Piworks source has a possible global sweep hit and cannot be certified by this restricted replay'
+        else:
+            global_hits=[]
         # Duplicate identical scientific observations remain equivalent; multiple
         # distinct active sweep versions need deterministic stock merge replay.
         unique = {}
@@ -223,7 +283,7 @@ def main():
         if papers.direct_via(via) and matches and via != rawchecks[0]['own_school_via'][:3]:
             failures.append('Claimed individual school basis differs from original target authorship')
         inactive=[dict(source=ref,work=work['id'],original_work_sha256=hashlib.sha256(json.dumps(work,sort_keys=True).encode()).hexdigest(),reason='Stock piworks work is skipped because matching target sweep hit exists') for ref,work,_,_ in all_matches if sweep_matches and ref['table']!='pages']
-        checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile=approved_profile, finite_source_identity_case=finite_source_case['scope'] if finite_source_case else None, exact_source_citation=exact_source_citation, retained_baseline_identity=retained_identity, original_authorships=rawchecks,inactive_original_observations=inactive,source_priority='sweep_hit' if sweep_matches else 'piworks_without_sweep_record',individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
+        checks.append(dict(pi=name, claim={k:row.get(k) for k in reference['ATOM']}, identity=row.get('identity'), finite_pair=finite, approved_complete_dblp_profile=approved_profile, finite_source_identity_case=finite_source_case['scope'] if finite_source_case else None, exact_source_citation=exact_source_citation,independently_reviewed_five_owned_work=approved_five_owned,retained_baseline_identity=retained_identity, original_authorships=rawchecks,inactive_original_observations=inactive,global_sweep_no_hit_proof=global_hits if not sweep_matches else None,source_priority='sweep_hit' if sweep_matches else 'piworks_after_global_no_hit',individual_ntu_affiliated=own, other_school_route=not own, date_check=datecheck, appointment_check=ap, failures=failures))
     approved_new_pids={(r['pi'],pid) for r in packet['cases'] for pid in r['binding'].get('dblp',[])}
     unapproved_pids=[dict(pi=name,pid=pid) for name,p in pi.items() for pid in set(p.get('dblp',[]))-set(baseline_pi[name].get('dblp',[])) if (name,pid) not in approved_new_pids]
     new_orcids=[dict(pi=name,orcid=identifier) for name,p in pi.items() for identifier in set(p.get('orcid',[]))-set(baseline_pi[name].get('orcid',[]))]
