@@ -41,8 +41,10 @@ result = dict(school='snu', native_job=os.environ.get('SLURM_JOB_ID'),
               labs=len(pis), labs_with_papers=len(counts), lab_paper_links=len(papers),
               preservation=check, schema=schema, outputs=outputs,
               status='pass' if not check['missing'] and not schema['violations'] else 'needs review')
-result['output_producing_provenance'] = F.read(folder / 'report.json').get('provenance')
+producer = F.read(folder / 'report.json').get('provenance') or {}
+result['output_producing_provenance'] = {k: producer[k] for k in ('at', 'code') if k in producer}
+result['source_corrections_sha256'] = hashlib.sha256(Path(__file__).with_name('source-corrections.json').read_bytes()).hexdigest()
 (root / 'native-receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
-print(json.dumps({k: v for k, v in result.items() if k not in ('preservation', 'schema', 'outputs')}))
+print(json.dumps({k: v for k, v in result.items() if k not in ('preservation', 'schema', 'outputs', 'output_producing_provenance')}))
 assert not check['missing'], check['missing']
 assert not schema['violations']

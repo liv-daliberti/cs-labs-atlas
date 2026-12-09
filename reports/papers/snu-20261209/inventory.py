@@ -8,7 +8,8 @@ import atlas_paths as P
 
 ROOT = P.SCRATCH / 'snu-papers-20261209'
 DEST = Path(__file__).resolve().parent
-fields = ('school', 'pi', 'lab_papers', 'reviewed_periods', 'listing_years', 'dblp_ids', 'reviewed_openalex_ids', 'orcid_ids', 'verified_works', 'gap_context')
+fields = ('school', 'pi', 'lab_papers_before', 'lab_papers', 'paper_links_change', 'reviewed_periods', 'listing_years', 'dblp_ids', 'reviewed_openalex_ids', 'orcid_ids', 'verified_works', 'gap_context')
+baseline = {p['pi']: p['counts']['labPapers'] for p in json.loads((ROOT / 'canonical-before/snu/pis.json').read_text())}
 rows, sources = [], {}
 for school in ('snu',):
     path = (Path(json.loads((ROOT / 'native-receipt.json').read_text())['outputs']['pis.json']['path'])
@@ -21,7 +22,8 @@ for school in ('snu',):
     for p in pis:
         count = p['counts']['labPapers']
         anchors = any(p.get(k) for k in ('dblp', 'reviewedOpenAlex', 'orcid'))
-        rows.append(dict(school=school, pi=p['pi'], lab_papers=count, reviewed_periods=len(p['periods']),
+        rows.append(dict(school=school, pi=p['pi'], lab_papers_before=baseline[p['pi']], lab_papers=count,
+                         paper_links_change=count-baseline[p['pi']], reviewed_periods=len(p['periods']),
                          listing_years=';'.join(map(str, sorted({s['year'] for s in p['listings']}))),
                          dblp_ids=';'.join(p['dblp']), reviewed_openalex_ids=';'.join(p['reviewedOpenAlex']),
                          orcid_ids=';'.join(p['orcid']), verified_works=p['counts']['verifiedWorks'],

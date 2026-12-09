@@ -33,7 +33,9 @@ def job_passed(job):
 
 def runtime_check(commit, repo):
     subprocess.run(['git', '-C', str(repo), 'diff', '--exit-code', commit, 'HEAD', '--',
-                    'tools', 'schemas', 'docs/RULES.md', 'schools', 'hierarchy/snu/reviewed'], check=True)
+                    'tools', 'schemas', 'docs/RULES.md', 'schools', 'hierarchy/snu/reviewed',
+                    'reports/papers/snu-20261209/promote.py', 'reports/papers/snu-20261209/preservation.py',
+                    'reports/papers/snu-20261209/source-corrections.json', 'reports/papers/snu-20261209/verify_native.py'], check=True)
 
 
 def check_controls(doc, landed):
@@ -54,6 +56,7 @@ def plan():
     assert receipt['status'] == 'pass' and not receipt['preservation']['missing'] and receipt['schema']['violations'] == 0
     job_passed(receipt['native_job'])
     runtime_check(receipt['code_commit'], BRANCH)
+    assert sha(Path(__file__).with_name('source-corrections.json')) == receipt['source_corrections_sha256']
     controls = []
     for row in read(ROOT / 'baseline-reviewed-inputs.json'):
         private = Path(row['path'])
@@ -99,6 +102,7 @@ def plan():
                   native_receipt_sha256=sha(ROOT / 'native-receipt.json'), source_controls=controls,
                   identity_review_sha256=sha(ROOT / 'identity-application.json'),
                   appointment_review_sha256=sha(ROOT / 'appointment-review.json'),
+                  source_corrections_sha256=receipt['source_corrections_sha256'],
                   preimages=str(preimages), current_preservation=current, outputs=rows, canonical_writes=False)
     (ROOT / 'promotion-plan.json').write_text(json.dumps(result, indent=2) + '\n')
     check_controls(result, False)
@@ -111,6 +115,7 @@ def apply():
     assert sha(ROOT / 'native-receipt.json') == doc['native_receipt_sha256']
     assert sha(ROOT / 'identity-application.json') == doc['identity_review_sha256']
     assert sha(ROOT / 'appointment-review.json') == doc['appointment_review_sha256']
+    assert sha(Path(__file__).with_name('source-corrections.json')) == doc['source_corrections_sha256']
     job_passed(doc['native_job'])
     runtime_check(doc['code_commit'], P.CODE)
     check_controls(doc, True)
