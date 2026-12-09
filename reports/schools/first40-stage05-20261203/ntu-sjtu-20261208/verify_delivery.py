@@ -115,20 +115,27 @@ def verify(key, candidate, job):
 
 
 ap = argparse.ArgumentParser(description=__doc__)
-ap.add_argument('--ntu-candidate', required=True, type=Path)
-ap.add_argument('--ntu-job', required=True)
-ap.add_argument('--sjtu-candidate', required=True, type=Path)
-ap.add_argument('--sjtu-job', required=True)
+ap.add_argument('--school', action='append', choices=('ntu', 'sjtu'),
+                help='Verify only selected schools; the default verifies both.')
+ap.add_argument('--ntu-candidate', type=Path)
+ap.add_argument('--ntu-job')
+ap.add_argument('--sjtu-candidate', type=Path)
+ap.add_argument('--sjtu-job')
 ap.add_argument('--out', required=True, type=Path)
 args = ap.parse_args()
 assert P.overlay_main() is None
 assert (P.SCRATCH.resolve() in args.out.resolve().parents) and not args.out.exists()
+keys = args.school or ['ntu', 'sjtu']
+assert len(keys) == len(set(keys)), 'Select each school only once.'
+assert all(getattr(args, key + '_candidate') and getattr(args, key + '_job') for key in keys), (
+    'Each selected school requires its exact candidate and successful producer job.')
 results = {key: verify(key, getattr(args, key + '_candidate'), getattr(args, key + '_job'))
-           for key in ('ntu', 'sjtu')}
+           for key in keys}
 args.out.parent.mkdir(parents=True, exist_ok=True)
 with args.out.open('x') as stream:
     stream.write(json.dumps(dict(recorded_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                                 canonical=True, all_0_to_5_pass=True,
-                                all_admitted_facts_preserved=True, schools=results),
+                                all_admitted_facts_preserved=True,
+                                verified_schools=list(results), schools=results),
                             ensure_ascii=False, indent=2) + '\n')
-print('BOTH_CANONICAL_DELIVERIES_VERIFIED', args.out, flush=True)
+print('CANONICAL_DELIVERIES_VERIFIED', ','.join(results), args.out, flush=True)
