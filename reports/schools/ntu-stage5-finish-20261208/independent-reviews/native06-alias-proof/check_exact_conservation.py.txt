@@ -1,0 +1,21 @@
+import pathlib,json,hashlib,collections,datetime
+R=pathlib.Path('/n/fs/resemble/homogenizing-science');D=R/'scratch/ntu-additive-aliases-independent-20261209'; N=R/'scratch/ntu-stage5-finish-20261208/native-06'; P=R/'scratch/ntu-stage5-finish-20261208/alias-conservation-20261209/proposal.json'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def can(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False)
+def read(p):return json.loads(p.read_text())
+p=read(P);s=read(N/'input-seal.json');o=read(N/'output-receipt.json');assert sha(P)=='ba3265639bf64273a38b3c7434ee5fe6a1a1bb97037b7ab5626b56150f242b29';assert sha(N/'input-seal.json')==p['input_seal_sha256'];assert sha(N/'output-receipt.json')==p['native_receipt_sha256'];refs=[]
+for name in ['pis.json','students.json']:
+ for ref in [s['baseline'][name],o['outputs'][name]]:
+  assert sha(pathlib.Path(ref['path']))==ref['sha256'];refs.append(ref)
+before=read(pathlib.Path(s['baseline']['pis.json']['path']));after=read(pathlib.Path(o['outputs']['pis.json']['path']));a={x['pi']:x for x in before};b={x['pi']:x for x in after};assert len(a)==len(before)==len(b)==len(after)==440;assert set(a)==set(b)
+cases={x['pi']:x for x in p['cases']};changed=[];stable=['personIds','lab','mergedCensusRows','rank','title','departments'];added=0
+bindpath=pathlib.Path(s['overlay'])/'hierarchy/ntu/reviewed/identity-bindings-school.json';assert sha(bindpath)==s['reviewed']['identity-bindings-school.json'];bind=read(bindpath);print('binding keys',list(bind)[:3]);bind=bind.get('bindings',bind)
+for pi in a:
+ for k in stable:assert a[pi].get(k)==b[pi].get(k),(pi,k)
+ old=a[pi]['names'];new=b[pi]['names'];assert len(old)==len(set(old)) and len(new)==len(set(new));assert set(old)<=set(new)
+ if old!=new:
+  assert pi in cases; c=cases[pi];assert old==c['before_names'];assert new==c['after_names'];assert sorted(set(new)-set(old))==sorted(c['added_aliases']);assert c['removed_aliases']==[];assert hashlib.sha256(can(bind[pi]).encode()).hexdigest()==c['binding_sha256_canonical_json']; assert set(c['added_aliases'])<=set(bind[pi]['aliases']);changed.append(pi);added+=len(set(new)-set(old))
+assert set(changed)==set(cases) and added==14
+studentbefore=read(pathlib.Path(s['baseline']['students.json']['path']));studentafter=read(pathlib.Path(o['outputs']['students.json']['path']));assert set(studentbefore)==set(studentafter);studentbefore=[{'pi':pi,'row':row} for pi,rows in studentbefore.items() for row in rows];studentafter=[{'pi':pi,'row':row} for pi,rows in studentafter.items() for row in rows];ca=collections.Counter(map(can,studentbefore));cb=collections.Counter(map(can,studentafter));assert ca==cb;assert len(studentbefore)==len(studentafter)==1951
+out={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'native_job':'32792824','proposal':{'path':str(P),'sha256':sha(P)},'input_seal':{'path':str(N/'input-seal.json'),'sha256':sha(N/'input-seal.json')},'native_output_receipt':{'path':str(N/'output-receipt.json'),'sha256':sha(N/'output-receipt.json')},'frozen_bindings':{'path':str(bindpath),'sha256':sha(bindpath)},'originals':refs,'pis':440,'old_name_count':sum(len(x['names']) for x in before),'new_name_count':sum(len(x['names']) for x in after),'unchanged_names_persons':429,'exact_additive_names_persons':11,'exact_added_aliases':14,'removed_aliases':0,'other_stable_fields_exact_for_all_pis':stable,'student_whole_rows':1951,'student_whole_row_counter_equal':True,'student_missing_with_multiplicity':sum((ca-cb).values()),'student_added_with_multiplicity':sum((cb-ca).values()),'cases':p['cases']}
+(D/'exact-conservation-proof.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n'); print({k:v for k,v in out.items() if k not in ['originals','cases','other_stable_fields_exact_for_all_pis']})
