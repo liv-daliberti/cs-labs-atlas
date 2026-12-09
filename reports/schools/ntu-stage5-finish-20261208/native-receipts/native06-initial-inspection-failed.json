@@ -1,0 +1,42 @@
+{
+  "school": "ntu",
+  "native_attempt": "native-06",
+  "native_job": 32792824,
+  "inspection_job": 32792825,
+  "inspection_producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "status": "failed_overstrict_exact_names_guard",
+  "at": "2026-12-09T10:48:47.352824+00:00",
+  "accounting": "32792825|FAILED|00:04:34|1:0|\n32792825.batch|FAILED|00:04:34|1:0|4863516K\n32792825.extern|COMPLETED|00:04:34|0:0|\n",
+  "artifacts_retained_in_original_locations": {
+    "conservation.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/conservation.json",
+      "sha256": "ee3566a5505021404b1320f98a8999fabfb38447f9a5ee63ddb422caf6c36690",
+      "bytes": 996
+    },
+    "positive-facts.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/positive-facts.json",
+      "sha256": "e74adcf05fc04c051a257b781bf2cd94b53307b18ebdd9fd0a7dfaa969bea08b",
+      "bytes": 1071
+    },
+    "gates.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/gates.json",
+      "sha256": "b504a24656ae3d5d257cfd1af44b3ac9d4c3833c4754b50b166f2ef8a18d3594",
+      "bytes": 3806
+    },
+    "new-claims-check.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/new-claims-check.json",
+      "sha256": "97a03ddd652e8c18dc71fc2c319eded57062115aba64f1151542642415e523c1",
+      "bytes": 9393394
+    },
+    "validation.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/validation.json",
+      "sha256": "e62f2276a0b1c426b9a8fbaedaaa0589e2a415d83dbc74140ad8dc2405ec96b1",
+      "bytes": 1383
+    }
+  },
+  "scientific_native_receipt_sha256": "aa8680295a7eb9ed0e79d36ee8187dfb11e0d53e22b0711198ad9f7fb64915ee",
+  "input_seal_sha256": "2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d",
+  "actual_mechanical_claim_check_pass": true,
+  "actual_new_claim_count": 1605,
+  "explanation": "No prior positive fact is missing. Original basic guard rejects14 additive aliases already contained in707-signed explicit source bindings. Student file bytes differ while whole-row multiset and1951count are exactly equal. Original diagnostics remain unchanged; any refinement uses a new inspection directory and separately recorded inspection snapshot/job."
+}

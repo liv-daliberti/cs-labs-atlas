@@ -1,0 +1,3355 @@
+{
+  "schema": 1,
+  "reviewer": "codex-sjtu-stage5-finish-1208",
+  "source_worker": "codex-ntu-stage5-finish-1208",
+  "reviewed_at_utc": "2026-12-09T10:49:23.216690+00:00",
+  "verdict": "PASS_BOUNDED_STAGE5_SIX_CASE_SOURCE_AUTHORITY_AND_ACTUAL_NATIVE_REPLAY",
+  "school": "ntu",
+  "actual_native_job": "32792824",
+  "actual_terminal_state": "COMPLETED",
+  "actual_exit_code": "0:0",
+  "native_producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "input_seal_sha256": "2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d",
+  "output_receipt_sha256": "aa8680295a7eb9ed0e79d36ee8187dfb11e0d53e22b0711198ad9f7fb64915ee",
+  "actual_outputs": {
+    "pis.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/pis.json",
+      "sha256": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4"
+    },
+    "students.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/students.json",
+      "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75"
+    },
+    "lab_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/lab_papers.jsonl.gz",
+      "sha256": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8"
+    },
+    "student_papers.jsonl.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/student_papers.jsonl.gz",
+      "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
+    },
+    "report.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/report.json",
+      "sha256": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072"
+    }
+  },
+  "actual_original_observations": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-finalfive-native-independent-check/native06-six-case-original-observations.json",
+    "sha256": "4eee500ace75cc40c47c0a4b32a074920798bdacc6f06ec4340e95f8c159fa3e"
+  },
+  "prior_independent_receipts_rehashed": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-alok-independent-check/independent-alok-research-pi-scope-review.json",
+      "sha256": "215768f40c67815283f6d0de14187e8536ab9eb68ae9419896bc3785e3a0aad5"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-gong-independent-check/gong-bounded-yield-source-review.json",
+      "sha256": "7538b8a7301c2f3ef15a58ec7bd7dd096a48265e479f3668615447b67a579eb1"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-finalfive-native-independent-check/alok-finite-followup-independent-review.json",
+      "sha256": "317edf285b60626af3c7cf3b23c399a0bb7e9b596eb662fc8b3421b7779ba707"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-finalfive-native-independent-check/alok-final-binding-metadata-confirmation.json",
+      "sha256": "4807cd46fe2bc71867fb5c543c4f4504d9aa546b4247e7c807946875e1af31a0"
+    }
+  ],
+  "actual_source_originals_rehashed": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+      "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+      "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/alok-three-owned-exact-doi-openalex-response.json",
+      "sha256": "d83f8507a938677a9d3909afe7f304c50489778a9eee5a6945cbf89db7efddfc"
+    }
+  ],
+  "cases": {
+    "Alok Prakash": {
+      "native_pi": {
+        "pi": "Alok Prakash",
+        "personIds": [
+          "ntu_fac_alok-prakash"
+        ],
+        "names": [
+          "Alok Prakash"
+        ],
+        "dblp": [],
+        "reviewedOpenAlex": [
+          "https://openalex.org/A5101468284"
+        ],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "research",
+        "title": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018.",
+        "departments": [
+          "CCDS"
+        ],
+        "piBasis": {
+          "kind": "advises_phd",
+          "unit": "CCDS",
+          "role": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018.",
+          "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+          "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+          "quote": "As an SRF in NTU, I also guide PhD students in their research.",
+          "observed": "2020-10-16",
+          "reviewed_by": "codex-three-stage2-20261128",
+          "reviewed_on": "2026-11-28",
+          "appointment_rank": "research",
+          "stage2_review": true
+        },
+        "lab": {
+          "unitId": null,
+          "name": "Alok Prakash group",
+          "url": null,
+          "basis": "new_own_lab",
+          "evidence": {
+            "kind": "advises_phd",
+            "unit": "CCDS",
+            "role": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018.",
+            "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+            "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+            "quote": "As an SRF in NTU, I also guide PhD students in their research.",
+            "observed": "2020-10-16",
+            "reviewed_by": "codex-three-stage2-20261128",
+            "reviewed_on": "2026-11-28",
+            "appointment_rank": "research",
+            "stage2_review": true
+          },
+          "collectives": []
+        },
+        "periods": [
+          {
+            "id": "reviewed_alok_research_pi_2018_feb_to_dated_cv",
+            "start": "2018-02",
+            "end": "2018-12-21",
+            "datePrecision": "month",
+            "endPrecision": "day",
+            "asof": "2018-12-21",
+            "evidence": [
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018."
+              },
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "As an SRF in NTU, I also guide PhD students in their research."
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "ACADEMICS &     • Senior Research Fellow (July 2018 - Present),\nEMPLOYMENTS       Research Fellow (January 2016 - June 2018), Nanyang Technological University\n                  (NTU), Singapore\n                  January 2016 - Present\n                • Part-time Teaching, NTU, Singapore.\n                  January 2017 - June 2018\n                • Post-Doctoral Researcher, National University of Singapore (NUS), Singapore\n                  September 2013 - December 2015\n                • Ph.D., NTU, Singapore\n                  January 2008 - September 2014\n                • Intern, CHiPES, NTU, Singapore\n                  August 2007 - December 2007\n                • Associate Application Programmer, IBM, Bangalore\n                  June 2006 - July 2007\n                • Bachelor of Technology, Electronics Engineering [First Class with Distinction]\n                  Indian Institute of Technology – IIT (Indian School of Mines), Dhanbad, India.\n                  August 2002 - May 2006",
+                "physical_pdf_page": 1
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "Last updated on December 21, 2018",
+                "physical_pdf_page": 3
+              }
+            ],
+            "reviewed_by": "codex-ntu-stage5-finish-1208",
+            "reviewed_on": "2026-12-08",
+            "appointment_type": "research_pi",
+            "note": "Conservative intersection of independently stated NTU Research Fellow/Senior Research Fellow appointment and source-stated independent SMAT PI sinceFebruary2018 with actual PhD research advising. Ends at the actual dated CV observation; no professor rank, named grant,preFebruary eligibility,2019extension or inferred later tenure. Existing2020point observation remains unchanged."
+          }
+        ],
+        "listings": [],
+        "listingsAfterMove": [],
+        "oaAuthorIds": [],
+        "funnel": {
+          "name_hits": 50,
+          "school_affiliated": 42,
+          "identity": 3,
+          "outside_appointment_2017": 1,
+          "outside_appointment_2018": 1,
+          "in_appointment": 1,
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "Alok Prakash"
+        ],
+        "dblpPids": [],
+        "orcidIds": [],
+        "openalexIds": [
+          "A5101468284"
+        ]
+      },
+      "native_rows": [
+        {
+          "pi": "Alok Prakash",
+          "work": null,
+          "oa": "https://openalex.org/W2895222162",
+          "doi": "10.1145/3241793.3241796",
+          "title": "Wibheda+",
+          "year": 2018,
+          "date": "2018-06-20",
+          "type": "conference-paper",
+          "venue": "International Symposium on Highly Efficient Accelerators and Reconfigurable Technologies (HEART)",
+          "landing": "https://doi.org/10.1145/3241793.3241796",
+          "byline": [
+            "Deshya Wijesundera",
+            "Alok Prakash",
+            "Thilina Perera",
+            "Kalindu Herath",
+            "Thambipillai Srikanthan"
+          ],
+          "byline_school": [
+            "Deshya Wijesundera",
+            "Alok Prakash",
+            "Thilina Perera",
+            "Kalindu Herath",
+            "Thambipillai Srikanthan"
+          ],
+          "authorship": {
+            "position": "middle",
+            "raw_name": "Alok Prakash",
+            "author_id": "https://openalex.org/A5101468284",
+            "institutions": [
+              "Nanyang Technological University"
+            ],
+            "raw_affiliations": [
+              "Nanyang Technological University, Singapore"
+            ],
+            "school_via": [
+              "Nanyang Technological University",
+              "text: Nanyang Technological University, Singapore"
+            ],
+            "page1": null
+          },
+          "identity": "reviewed_openalex_author_id",
+          "appointment": {
+            "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+          },
+          "editions": []
+        }
+      ],
+      "actual_frozen_binding": {
+        "periods": [
+          {
+            "id": "reviewed_alok_research_pi_2018_feb_to_dated_cv",
+            "start": "2018-02",
+            "end": "2018-12-21",
+            "datePrecision": "month",
+            "endPrecision": "day",
+            "asof": "2018-12-21",
+            "evidence": [
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018."
+              },
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "As an SRF in NTU, I also guide PhD students in their research."
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "ACADEMICS &     • Senior Research Fellow (July 2018 - Present),\nEMPLOYMENTS       Research Fellow (January 2016 - June 2018), Nanyang Technological University\n                  (NTU), Singapore\n                  January 2016 - Present\n                • Part-time Teaching, NTU, Singapore.\n                  January 2017 - June 2018\n                • Post-Doctoral Researcher, National University of Singapore (NUS), Singapore\n                  September 2013 - December 2015\n                • Ph.D., NTU, Singapore\n                  January 2008 - September 2014\n                • Intern, CHiPES, NTU, Singapore\n                  August 2007 - December 2007\n                • Associate Application Programmer, IBM, Bangalore\n                  June 2006 - July 2007\n                • Bachelor of Technology, Electronics Engineering [First Class with Distinction]\n                  Indian Institute of Technology – IIT (Indian School of Mines), Dhanbad, India.\n                  August 2002 - May 2006",
+                "physical_pdf_page": 1
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "Last updated on December 21, 2018",
+                "physical_pdf_page": 3
+              }
+            ],
+            "reviewed_by": "codex-ntu-stage5-finish-1208",
+            "reviewed_on": "2026-12-08",
+            "appointment_type": "research_pi",
+            "note": "Conservative intersection of independently stated NTU Research Fellow/Senior Research Fellow appointment and source-stated independent SMAT PI sinceFebruary2018 with actual PhD research advising. Ends at the actual dated CV observation; no professor rank, named grant,preFebruary eligibility,2019extension or inferred later tenure. Existing2020point observation remains unchanged."
+          }
+        ],
+        "research_pi_scope_review": {
+          "decision": "eligible_research_pi_source_intersection",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-08",
+          "basis_kind_unchanged": "advises_phd",
+          "source_asserted_pi_start": "2018-02",
+          "independently_stated_research_appointment": "NTUResearchFellowJan2016–Jun2018;SeniorResearchFellowJul2018–present asofDec21,2018",
+          "conservative_eligibility": {
+            "id": "reviewed_alok_research_pi_2018_feb_to_dated_cv",
+            "start": "2018-02",
+            "end": "2018-12-21",
+            "datePrecision": "month",
+            "endPrecision": "day",
+            "asof": "2018-12-21",
+            "evidence": [
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018."
+              },
+              {
+                "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+                "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+                "quote": "As an SRF in NTU, I also guide PhD students in their research."
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "ACADEMICS &     • Senior Research Fellow (July 2018 - Present),\nEMPLOYMENTS       Research Fellow (January 2016 - June 2018), Nanyang Technological University\n                  (NTU), Singapore\n                  January 2016 - Present\n                • Part-time Teaching, NTU, Singapore.\n                  January 2017 - June 2018\n                • Post-Doctoral Researcher, National University of Singapore (NUS), Singapore\n                  September 2013 - December 2015\n                • Ph.D., NTU, Singapore\n                  January 2008 - September 2014\n                • Intern, CHiPES, NTU, Singapore\n                  August 2007 - December 2007\n                • Associate Application Programmer, IBM, Bangalore\n                  June 2006 - July 2007\n                • Bachelor of Technology, Electronics Engineering [First Class with Distinction]\n                  Indian Institute of Technology – IIT (Indian School of Mines), Dhanbad, India.\n                  August 2002 - May 2006",
+                "physical_pdf_page": 1
+              },
+              {
+                "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+                "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+                "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+                "quote": "Last updated on December 21, 2018",
+                "physical_pdf_page": 3
+              }
+            ],
+            "reviewed_by": "codex-ntu-stage5-finish-1208",
+            "reviewed_on": "2026-12-08",
+            "appointment_type": "research_pi",
+            "note": "Conservative intersection of independently stated NTU Research Fellow/Senior Research Fellow appointment and source-stated independent SMAT PI sinceFebruary2018 with actual PhD research advising. Ends at the actual dated CV observation; no professor rank, named grant,preFebruary eligibility,2019extension or inferred later tenure. Existing2020point observation remains unchanged."
+          },
+          "evidence": [
+            {
+              "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+              "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+              "quote": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018."
+            },
+            {
+              "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+              "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+              "quote": "As an SRF in NTU, I also guide PhD students in their research."
+            },
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "ACADEMICS &     • Senior Research Fellow (July 2018 - Present),\nEMPLOYMENTS       Research Fellow (January 2016 - June 2018), Nanyang Technological University\n                  (NTU), Singapore\n                  January 2016 - Present\n                • Part-time Teaching, NTU, Singapore.\n                  January 2017 - June 2018\n                • Post-Doctoral Researcher, National University of Singapore (NUS), Singapore\n                  September 2013 - December 2015\n                • Ph.D., NTU, Singapore\n                  January 2008 - September 2014\n                • Intern, CHiPES, NTU, Singapore\n                  August 2007 - December 2007\n                • Associate Application Programmer, IBM, Bangalore\n                  June 2006 - July 2007\n                • Bachelor of Technology, Electronics Engineering [First Class with Distinction]\n                  Indian Institute of Technology – IIT (Indian School of Mines), Dhanbad, India.\n                  August 2002 - May 2006",
+              "physical_pdf_page": 1
+            },
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "Last updated on December 21, 2018",
+              "physical_pdf_page": 3
+            }
+          ]
+        },
+        "superseded_hold": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+        "retained_prior_identity_hold": {
+          "no_identity": true,
+          "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+        },
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-09",
+          "evidence": [
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "1. Alok Prakash, Christopher T Clarke, Siew-Kei Lam, Thambipillai Srikanthan,“Rapid\nPUBLICATIONS      Memory-Aware Selection of Hardware Accelerators in Programmable SoC De-\n                  sign”, IEEE Transactions on Very Large Scale Integration Systems (TVLSI), Vol-\n                  ume: 26, Issue: 3, pp. 445 – 456, March 2018"
+            },
+            {
+              "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+              "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+              "quote": "I am a Senior Research Fellow (SRF) in Nanyang Technological University (NTU) and the Principal Investigator (PI) for the SMAT team within TUMCREATE since February 2018."
+            },
+            {
+              "url": "https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/",
+              "sha256": "3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.html",
+              "quote": "As an SRF in NTU, I also guide PhD students in their research."
+            },
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "ACADEMICS &     • Senior Research Fellow (July 2018 - Present),\nEMPLOYMENTS       Research Fellow (January 2016 - June 2018), Nanyang Technological University\n                  (NTU), Singapore\n                  January 2016 - Present\n                • Part-time Teaching, NTU, Singapore.\n                  January 2017 - June 2018\n                • Post-Doctoral Researcher, National University of Singapore (NUS), Singapore\n                  September 2013 - December 2015\n                • Ph.D., NTU, Singapore\n                  January 2008 - September 2014\n                • Intern, CHiPES, NTU, Singapore\n                  August 2007 - December 2007\n                • Associate Application Programmer, IBM, Bangalore\n                  June 2006 - July 2007\n                • Bachelor of Technology, Electronics Engineering [First Class with Distinction]\n                  Indian Institute of Technology – IIT (Indian School of Mines), Dhanbad, India.\n                  August 2002 - May 2006",
+              "physical_pdf_page": 1
+            },
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "Last updated on December 21, 2018",
+              "physical_pdf_page": 3
+            }
+          ],
+          "why": "All8actualpersonallycreditedCVcitationsremainexactworkevidence. The3originalprovider-authorshippairs corroboratedbythoseownedcitationsareexplicitlyfiniteingress; completeDBLP58/7646iswithheldasunreviewed, notassertedasnamesake. Native05sevennonCVleadsareprovisionalunapprovedglobal-scopeproducts, notknowninvalidpapers. Theexistingreviewed2018researchPIintersectionand2020pointareunchanged. No globalOpenAlexcluster,ORCID,professorrank,grantornewintervalisinferred; ordinaryearliestdate/individualaffiliation/type/calendar rulesapply."
+        },
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "retained_pre_calendar_yield_diagnosis": {
+          "no_papers": true,
+          "why_no_papers": "Alok Prakash has a positively identified exact2018 authored work in his own CV. The current source census supplies a2020independent SMAT projectPI/research-advising observation; this researchPIbasis is eligible as its actual source states and is not restricted to professorial appointments. It does not establish eligibility for the inspected2016–2018CVworks. The CV explicitly gives Research Fellow January2016–June2018 and Senior Research Fellow July2018–present asofDecember2018, with projectPI/advising context retained. No earlier continuous researchPI or faculty interval is silently inferred from those separate roles. Current zero yield remains bounded to inspected works and the actual recorded appointment/PIbasis evidence, not publication or identity absence. Sources: https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf SHA256 f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f; https://www.tum-create.edu.sg/tum_news/people-behind-science-dr-alok-prakash/ SHA256 3a4e883dec8572696ef31fe3384514136273d4b87141dcb5e1d0ac586b17e10b.",
+          "no_papers_sources": [
+            {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "quote": "1. Alok Prakash, Christopher T Clarke, Siew-Kei Lam, Thambipillai Srikanthan,“Rapid\nPUBLICATIONS      Memory-Aware Selection of Hardware Accelerators in Programmable SoC De-\n                  sign”, IEEE Transactions on Very Large Scale Integration Systems (TVLSI), Vol-\n                  ume: 26, Issue: 3, pp. 445 – 456, March 2018"
+            },
+            {
+              "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+              "sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+              "proof_kind": "source_file"
+            }
+          ]
+        },
+        "dblp_drop": [
+          "https://dblp.org/pid/58/7646"
+        ],
+        "held_global_dblp_candidate": {
+          "pid": "https://dblp.org/pid/58/7646",
+          "decision": "withheld_unreviewed_global_candidate_not_a_namesake_verdict",
+          "complete_cached_entries": 69,
+          "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/alok-finite-followup-20261209/held-complete-dblp69.json",
+          "sha256": "dfd2d017fbc5d01433a6f2a8bb477e902308faace54ae5e09cd4821e5f036505",
+          "why": "No primaryownershiplink isretainedinthiscache. Completeprofilehasunresolveddistantcohorts;69observationsandall8native05leadsremainavailableforfutureidentityresearch. No worldwideabsenceorwrongpersonclaim ismade. Onlyseparatelyownedexactworksarecurrentlygranted.",
+          "provisional_native05_rows": [
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2883414960",
+              "doi": "10.1145/3195801",
+              "title": "Framework for Rapid Performance Estimation of Embedded Soft Core Processors",
+              "year": 2018,
+              "date": "2018-06-30",
+              "type": "article",
+              "venue": "ACM Transactions on Reconfigurable Technology and Systems",
+              "landing": "https://doi.org/10.1145/3195801",
+              "byline": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thambipillai Srikanthan",
+                "Achintha Ihalage"
+              ],
+              "byline_school": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thambipillai Srikanthan",
+                "Achintha Ihalage"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2885878775",
+              "doi": "10.1109/isvlsi.2018.00142",
+              "title": "Software Support for Heterogeneous Computing",
+              "year": 2018,
+              "date": "2018-07-01",
+              "type": "conference-paper",
+              "venue": "IEEE Computer Society Annual Symposium on VLSI",
+              "landing": "https://doi.org/10.1109/isvlsi.2018.00142",
+              "byline": [
+                "Siqi Wang",
+                "Alok Prakash",
+                "Tulika Mitra"
+              ],
+              "byline_school": [
+                "Alok Prakash"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2887191587",
+              "doi": "10.1109/isvlsi.2018.00047",
+              "title": "Communication-Aware Module Placement for Power Reduction in Large FPGA Designs",
+              "year": 2018,
+              "date": "2018-07-01",
+              "type": "conference-paper",
+              "venue": "IEEE Computer Society Annual Symposium on VLSI",
+              "landing": "https://doi.org/10.1109/isvlsi.2018.00047",
+              "byline": [
+                "Kalindu Herath",
+                "Alok Prakash",
+                "Udaree Kanewala",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Kalindu Herath",
+                "Alok Prakash",
+                "Udaree Kanewala",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2891961017",
+              "doi": "10.1109/fccm.2018.00047",
+              "title": "Wibheda: Framework for Data Dependency-Aware Multi-Constrained Hardware-Software Partitioning in FPGA-Based SoCs for IoT Devices",
+              "year": 2018,
+              "date": "2018-04-01",
+              "type": "conference-paper",
+              "venue": "IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)",
+              "landing": "https://doi.org/10.1109/fccm.2018.00047",
+              "byline": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thilina Perera",
+                "Kalindu Herath",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thilina Perera",
+                "Kalindu Herath",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2895222162",
+              "doi": "10.1145/3241793.3241796",
+              "title": "Wibheda+",
+              "year": 2018,
+              "date": "2018-06-20",
+              "type": "conference-paper",
+              "venue": "International Symposium on Highly Efficient Accelerators and Reconfigurable Technologies (HEART)",
+              "landing": "https://doi.org/10.1145/3241793.3241796",
+              "byline": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thilina Perera",
+                "Kalindu Herath",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Deshya Wijesundera",
+                "Alok Prakash",
+                "Thilina Perera",
+                "Kalindu Herath",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2905371445",
+              "doi": "10.1109/itsc.2018.8569281",
+              "title": "A Simulation Framework for a Real-Time Demand Responsive Public Transit System",
+              "year": 2018,
+              "date": "2018-11-01",
+              "type": "conference-paper",
+              "venue": "International Conference on Intelligent Transportation Systems",
+              "landing": "https://doi.org/10.1109/itsc.2018.8569281",
+              "byline": [
+                "Thilina Perera",
+                "Chathura Nagoda Gamage",
+                "Alok Prakash",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Thilina Perera",
+                "Chathura Nagoda Gamage",
+                "Alok Prakash",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2907791793",
+              "doi": "10.1109/icarcv.2018.8581345",
+              "title": "A Hybrid Methodology for Optimal Fleet Management in an Electric Vehicle Based Flexible Bus Service",
+              "year": 2018,
+              "date": "2018-11-01",
+              "type": "conference-paper",
+              "venue": "International Conference on Control, Automation, Robotics and Vision (ICARCV)",
+              "landing": "https://doi.org/10.1109/icarcv.2018.8581345",
+              "byline": [
+                "Thilina Perera",
+                "Alok Prakash",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Thilina Perera",
+                "Alok Prakash",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            },
+            {
+              "pi": "Alok Prakash",
+              "work": null,
+              "oa": "https://openalex.org/W2911247935",
+              "doi": "10.1109/reconfig.2018.8641731",
+              "title": "Ant Colony Optimization based Module Footprint Selection and Placement for Lowering Power in Large FPGA Designs",
+              "year": 2018,
+              "date": "2018-12-01",
+              "type": "conference-paper",
+              "venue": "International Conference on ReConFigurable Computing and FPGAs (ReConFig)",
+              "landing": "https://doi.org/10.1109/reconfig.2018.8641731",
+              "byline": [
+                "Kalindu Herath",
+                "Alok Prakash",
+                "Jiang Guiyuan",
+                "Thambipillai Srikanthan"
+              ],
+              "byline_school": [
+                "Kalindu Herath",
+                "Alok Prakash",
+                "Jiang Guiyuan",
+                "Thambipillai Srikanthan"
+              ],
+              "authorship": {
+                "position": "middle",
+                "raw_name": "Alok Prakash",
+                "author_id": "https://openalex.org/A5101468284",
+                "institutions": [
+                  "Nanyang Technological University"
+                ],
+                "raw_affiliations": [
+                  "Nanyang Technological University, Singapore"
+                ],
+                "school_via": [
+                  "Nanyang Technological University",
+                  "text: Nanyang Technological University, Singapore"
+                ],
+                "page1": null
+              },
+              "identity": "dblp_person_page_doi",
+              "appointment": {
+                "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+              },
+              "editions": []
+            }
+          ]
+        },
+        "openalex": [
+          "https://openalex.org/A5101468284"
+        ],
+        "openalex_work_scope": {
+          "https://openalex.org/A5101468284": [
+            "https://openalex.org/W2769934311",
+            "https://openalex.org/W2808633431",
+            "https://openalex.org/W2895222162"
+          ]
+        },
+        "openalex_evidence": [
+          {
+            "url": "https://api.openalex.org/works/W2808633431",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/alok-finite-followup-20261209/objects/ea984d086caae24d87b09739f7951c09a55b4b4fa8d044f8262a3589c969d646.json",
+            "sha256": "ea984d086caae24d87b09739f7951c09a55b4b4fa8d044f8262a3589c969d646",
+            "work": "https://openalex.org/W2808633431",
+            "author_id": "https://openalex.org/A5101468284",
+            "quote": "Alok Prakash",
+            "original_response": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/alok-three-owned-exact-doi-openalex-response.json",
+              "sha256": "d83f8507a938677a9d3909afe7f304c50489778a9eee5a6945cbf89db7efddfc",
+              "results_index": 0
+            },
+            "owned_cv_citation": {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "title": "Hybrid Genetic Algorithm for an On-Demand First Mile Transit System using Electric Vehicles",
+              "quote": "2. Thilina Perera, Alok Prakash, Chathura Nagoda Gamage, Thambipillai Srikan-\n                  than,“Hybrid Genetic Algorithm for an On-Demand First Mile Transit System us-\n                  ing Electric Vehicles”, 18th International Conference on Computational Science\n                  (ICCS), June 2018",
+              "pi_credited_as": "Alok Prakash",
+              "year": 2018,
+              "doi": "10.1007/978-3-319-93698-7_8"
+            },
+            "individual_authorship": {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5101468284",
+                "display_name": "Alok Prakash",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-8257-2974",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8257-2974"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Alok Prakash",
+              "raw_affiliation_strings": [
+                "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            },
+            "original_date": "2018-06-12",
+            "scope": "Only this literalauthor/workpair; no globalcluster orORCID permission"
+          },
+          {
+            "url": "https://api.openalex.org/works/W2769934311",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/alok-finite-followup-20261209/objects/02633a7efdac8f7f876cf97d382e620b37555a4704b8776c76aa2f64b01d5371.json",
+            "sha256": "02633a7efdac8f7f876cf97d382e620b37555a4704b8776c76aa2f64b01d5371",
+            "work": "https://openalex.org/W2769934311",
+            "author_id": "https://openalex.org/A5101468284",
+            "quote": "Alok Prakash",
+            "original_response": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/alok-three-owned-exact-doi-openalex-response.json",
+              "sha256": "d83f8507a938677a9d3909afe7f304c50489778a9eee5a6945cbf89db7efddfc",
+              "results_index": 1
+            },
+            "owned_cv_citation": {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "title": "Rapid Memory-Aware Selection of Hardware Accelerators in Programmable SoC Design",
+              "quote": "1. Alok Prakash, Christopher T Clarke, Siew-Kei Lam, Thambipillai Srikanthan,“Rapid\nPUBLICATIONS      Memory-Aware Selection of Hardware Accelerators in Programmable SoC De-\n                  sign”, IEEE Transactions on Very Large Scale Integration Systems (TVLSI), Vol-\n                  ume: 26, Issue: 3, pp. 445 – 456, March 2018",
+              "pi_credited_as": "Alok Prakash",
+              "year": 2018,
+              "doi": "10.1109/tvlsi.2017.2769125"
+            },
+            "individual_authorship": {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5101468284",
+                "display_name": "Alok Prakash",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-8257-2974",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8257-2974"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Alok Prakash",
+              "raw_affiliation_strings": [
+                "School of Computer Science and Engineering, Nanyang Technological University, Singapore"
+              ],
+              "raw_orcid": "https://orcid.org/0000-0001-8257-2974",
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "School of Computer Science and Engineering, Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            },
+            "original_date": "2017-11-16",
+            "scope": "Only this literalauthor/workpair; no globalcluster orORCID permission"
+          },
+          {
+            "url": "https://api.openalex.org/works/W2895222162",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/alok-finite-followup-20261209/objects/848a0e1bd63eff25f76a24f1d91e0274d884514250ca00e593d6fecedbd43ee7.json",
+            "sha256": "848a0e1bd63eff25f76a24f1d91e0274d884514250ca00e593d6fecedbd43ee7",
+            "work": "https://openalex.org/W2895222162",
+            "author_id": "https://openalex.org/A5101468284",
+            "quote": "Alok Prakash",
+            "original_response": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/alok-three-owned-exact-doi-openalex-response.json",
+              "sha256": "d83f8507a938677a9d3909afe7f304c50489778a9eee5a6945cbf89db7efddfc",
+              "results_index": 2
+            },
+            "owned_cv_citation": {
+              "url": "https://alokprakash.wordpress.com/wp-content/uploads/2019/02/cv-alok.pdf",
+              "sha256": "f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/f142a0b2dceec3eb57b111117109221d5e3f6cccecc377ce27433ce2faba717f.bin",
+              "title": "Wibheda+: Framework for Data Dependency-aware Multi-constrained Hardware-Software Partitioning in FPGA-based SoCs for IoT Applications",
+              "quote": "3. Deshya Wijesundera, Alok Prakash, Thilina Perera, Kalindu Herath and Tham-\n                  bipillai Srikanthan, “Wibheda+: Framework for Data Dependency-aware Multi-\n                  constrained Hardware-Software Partitioning in FPGA-based SoCs for IoT Appli-\n                  cations” 9th International Symposium on Highly Efficient Accelerators and Recon-\n                  figurable Technologies (HEART) June 2018\n                  Nominated for Best Paper Award",
+              "pi_credited_as": "Alok Prakash",
+              "year": 2018,
+              "doi": "10.1145/3241793.3241796"
+            },
+            "individual_authorship": {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5101468284",
+                "display_name": "Alok Prakash",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-8257-2974",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8257-2974"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Alok Prakash",
+              "raw_affiliation_strings": [
+                "Nanyang Technological University, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            },
+            "original_date": "2018-06-20",
+            "scope": "Only this literalauthor/workpair; no globalcluster orORCID permission"
+          }
+        ],
+        "finite_bibliography_reviews": [
+          {
+            "source_proposal": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/alok-finite-followup-20261209/proposal.json",
+              "sha256": "f7a0e041ad14ed7e0d6984784ed2d73ac36de6ef6d955362d1a3a57316e048e7"
+            },
+            "independent_review": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-finalfive-native-independent-check/alok-finite-followup-independent-review.json",
+              "sha256": "317edf285b60626af3c7cf3b23c399a0bb7e9b596eb662fc8b3421b7779ba707"
+            },
+            "decision": "approved_exact_three_owned_author_work_pairs_global_pid_withheld"
+          }
+        ],
+        "no_identity": false
+      },
+      "verdict": "pass_stage5_finite_owned_identity_and_nonzero_eligible_yield",
+      "actual_authority_fields_equal_approved_proposal": true,
+      "exact_owned_scope": {
+        "https://openalex.org/A5101468284": [
+          "https://openalex.org/W2769934311",
+          "https://openalex.org/W2808633431",
+          "https://openalex.org/W2895222162"
+        ]
+      },
+      "native_atoms": [
+        {
+          "kind": "top_level",
+          "doi": "10.1145/3241793.3241796",
+          "oa": "https://openalex.org/W2895222162",
+          "row": {
+            "pi": "Alok Prakash",
+            "work": null,
+            "oa": "https://openalex.org/W2895222162",
+            "doi": "10.1145/3241793.3241796",
+            "title": "Wibheda+",
+            "year": 2018,
+            "date": "2018-06-20",
+            "type": "conference-paper",
+            "venue": "International Symposium on Highly Efficient Accelerators and Reconfigurable Technologies (HEART)",
+            "landing": "https://doi.org/10.1145/3241793.3241796",
+            "byline": [
+              "Deshya Wijesundera",
+              "Alok Prakash",
+              "Thilina Perera",
+              "Kalindu Herath",
+              "Thambipillai Srikanthan"
+            ],
+            "byline_school": [
+              "Deshya Wijesundera",
+              "Alok Prakash",
+              "Thilina Perera",
+              "Kalindu Herath",
+              "Thambipillai Srikanthan"
+            ],
+            "authorship": {
+              "position": "middle",
+              "raw_name": "Alok Prakash",
+              "author_id": "https://openalex.org/A5101468284",
+              "institutions": [
+                "Nanyang Technological University"
+              ],
+              "raw_affiliations": [
+                "Nanyang Technological University, Singapore"
+              ],
+              "school_via": [
+                "Nanyang Technological University",
+                "text: Nanyang Technological University, Singapore"
+              ],
+              "page1": null
+            },
+            "identity": "reviewed_openalex_author_id",
+            "appointment": {
+              "periodId": "reviewed_alok_research_pi_2018_feb_to_dated_cv"
+            },
+            "editions": []
+          }
+        }
+      ],
+      "known_later_paper_stage_followup": {
+        "doi": "10.1007/978-3-319-93698-7_8",
+        "oa": "https://openalex.org/W2808633431",
+        "retained_observations": [
+          {
+            "source": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/pi-works.sqlite",
+              "table": "works",
+              "id": "https://openalex.org/W2808633431",
+              "compressed_sha256": "ff1cb5fa48dc3f2e82faed73fe4b32cd8f32ae560e6776bfe07df975d8687eb8",
+              "decoded_sha256": "4e4bdda35e6c4fd47962ed7c5303af164a10434eb0002cc86de470873c20b519"
+            },
+            "work": {
+              "id": "https://openalex.org/W2808633431",
+              "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+              "title": "Hybrid Genetic Algorithm for an On-Demand First Mile Transit System Using Electric Vehicles",
+              "display_name": "Hybrid Genetic Algorithm for an On-Demand First Mile Transit System Using Electric Vehicles",
+              "alternate_titles": [],
+              "publication_year": 2018,
+              "publication_date": "2018-06-12",
+              "publication_date_precision": "day",
+              "ids": {
+                "openalex": "https://openalex.org/W2808633431",
+                "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "mag": "2808633431"
+              },
+              "language": "en",
+              "primary_location": {
+                "id": "doi:10.1007/978-3-319-93698-7_8",
+                "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "is_oa": false,
+                "landing_page_url": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S106296714",
+                  "display_name": "Lecture notes in computer science",
+                  "issn_l": "0302-9743",
+                  "issn": [
+                    "0302-9743",
+                    "1611-3349"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "ki-jl-1",
+                    "norway-1",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310319900",
+                  "host_organization_name": "Springer Science+Business Media",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310319900",
+                    "https://openalex.org/P4310319965"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Springer Science+Business Media",
+                    "Springer Nature"
+                  ],
+                  "type": "book series"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Lecture Notes in Computer Science",
+                "raw_type": "book-chapter"
+              },
+              "parent_works": [
+                {
+                  "id": "https://openalex.org/W4300501090",
+                  "display_name": "Computational Science – ICCS 2018: 18th International Conference, Wuxi, China, June 11–13, 2018, Proceedings, Part I",
+                  "link_type": "subwork"
+                }
+              ],
+              "lineage": [
+                "https://openalex.org/W2808633431",
+                "https://openalex.org/W4300501090"
+              ],
+              "child_works_count": 0,
+              "pull_notice_works": [],
+              "type": "conference-paper",
+              "is_traditional": true,
+              "indexed_in": [
+                "crossref"
+              ],
+              "open_access": {
+                "is_oa": false,
+                "oa_status": "closed",
+                "oa_url": null,
+                "any_repository_has_fulltext": false
+              },
+              "authorships": [
+                {
+                  "author_position": "first",
+                  "author": {
+                    "id": "https://openalex.org/A5012410484",
+                    "display_name": "Thilina Perera",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-4905-585X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-4905-585X"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I172675005",
+                      "display_name": "Nanyang Technological University",
+                      "ror": "https://ror.org/02e7b5302",
+                      "country_code": "SG",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "SG"
+                  ],
+                  "is_corresponding": true,
+                  "contributor_roles": [],
+                  "raw_author_name": "Thilina Perera",
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore",
+                      "institution_ids": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5101468284",
+                    "display_name": "Alok Prakash",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0001-8257-2974",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8257-2974"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I172675005",
+                      "display_name": "Nanyang Technological University",
+                      "ror": "https://ror.org/02e7b5302",
+                      "country_code": "SG",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "SG"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Alok Prakash",
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore",
+                      "institution_ids": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "middle",
+                  "author": {
+                    "id": "https://openalex.org/A5057014822",
+                    "display_name": "Chathura Gamage",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0002-9161-7625",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-9161-7625"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I172675005",
+                      "display_name": "Nanyang Technological University",
+                      "ror": "https://ror.org/02e7b5302",
+                      "country_code": "SG",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "SG"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Chathura Nagoda Gamage",
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore",
+                      "institution_ids": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "author_position": "last",
+                  "author": {
+                    "id": "https://openalex.org/A5070475093",
+                    "display_name": "Thambipillai Srikanthan",
+                    "type": null,
+                    "orcid": "https://orcid.org/0000-0003-3664-4345",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-3664-4345"
+                    ]
+                  },
+                  "acted_on_behalf_of": [],
+                  "institutions": [
+                    {
+                      "id": "https://openalex.org/I172675005",
+                      "display_name": "Nanyang Technological University",
+                      "ror": "https://ror.org/02e7b5302",
+                      "country_code": "SG",
+                      "type": "education",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ],
+                  "countries": [
+                    "SG"
+                  ],
+                  "is_corresponding": false,
+                  "contributor_roles": [],
+                  "raw_author_name": "Thambipillai Srikanthan",
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_orcid": null,
+                  "affiliations": [
+                    {
+                      "raw_affiliation_string": "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore",
+                      "institution_ids": [
+                        "https://openalex.org/I172675005"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "institutions": [],
+              "countries_distinct_count": 1,
+              "institutions_distinct_count": 1,
+              "corresponding_author_ids": [
+                "https://openalex.org/A5012410484"
+              ],
+              "corresponding_institution_ids": [
+                "https://openalex.org/I172675005"
+              ],
+              "apc_list": {
+                "value": 5000,
+                "currency": "EUR",
+                "value_usd": 5392
+              },
+              "apc_paid": null,
+              "fwci": 2.759,
+              "is_authors_truncated": false,
+              "has_fulltext": false,
+              "cited_by_count": 23,
+              "reviewed_by_count": 0,
+              "citation_normalized_percentile": {
+                "value": 0.92149407,
+                "is_in_top_1_percent": false,
+                "is_in_top_10_percent": true
+              },
+              "cited_by_percentile_year": {
+                "min": 88,
+                "max": 89
+              },
+              "biblio": {
+                "volume": null,
+                "issue": null,
+                "first_page": "98",
+                "last_page": "113"
+              },
+              "is_retracted": false,
+              "is_pulled": false,
+              "is_paratext": false,
+              "is_xpac": false,
+              "primary_topic": {
+                "id": "https://openalex.org/T11942",
+                "display_name": "Transportation and Mobility Innovations",
+                "score": 0.7045999765396118,
+                "subfield": {
+                  "id": "https://openalex.org/subfields/3313",
+                  "display_name": "Transportation"
+                },
+                "field": {
+                  "id": "https://openalex.org/fields/33",
+                  "display_name": "Social Sciences"
+                },
+                "domain": {
+                  "id": "https://openalex.org/domains/2",
+                  "display_name": "Social Sciences"
+                }
+              },
+              "topics": [
+                {
+                  "id": "https://openalex.org/T11942",
+                  "display_name": "Transportation and Mobility Innovations",
+                  "score": 0.7045999765396118,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/3313",
+                    "display_name": "Transportation"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/33",
+                    "display_name": "Social Sciences"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/2",
+                    "display_name": "Social Sciences"
+                  }
+                },
+                {
+                  "id": "https://openalex.org/T10567",
+                  "display_name": "Vehicle Routing Optimization Methods",
+                  "score": 0.14869999885559082,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/2209",
+                    "display_name": "Industrial and Manufacturing Engineering"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/22",
+                    "display_name": "Engineering"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/3",
+                    "display_name": "Physical Sciences"
+                  }
+                },
+                {
+                  "id": "https://openalex.org/T10698",
+                  "display_name": "Transportation Planning and Optimization",
+                  "score": 0.1348000019788742,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/3313",
+                    "display_name": "Transportation"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/33",
+                    "display_name": "Social Sciences"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/2",
+                    "display_name": "Social Sciences"
+                  }
+                }
+              ],
+              "keywords": [
+                {
+                  "id": "https://openalex.org/keywords/demand-responsive-transport",
+                  "display_name": "demand-responsive transport",
+                  "score": 0.8989999890327454
+                },
+                {
+                  "id": "https://openalex.org/keywords/electric-vehicles",
+                  "display_name": "electric vehicles",
+                  "score": 0.7369999885559082
+                },
+                {
+                  "id": "https://openalex.org/keywords/memetic-algorithm",
+                  "display_name": "hybrid genetic algorithm",
+                  "score": 0.9520000219345093
+                },
+                {
+                  "id": "https://openalex.org/keywords/travel-time-reduction",
+                  "display_name": "travel time reduction",
+                  "score": 0.8569999933242798
+                },
+                {
+                  "id": "https://openalex.org/keywords/vehicle-routing-optimization",
+                  "display_name": "vehicle routing optimization",
+                  "score": 0.6240000128746033
+                }
+              ],
+              "concepts": [
+                {
+                  "id": "https://openalex.org/C539828613",
+                  "wikidata": "https://www.wikidata.org/wiki/Q178512",
+                  "display_name": "Public transport",
+                  "level": 2,
+                  "score": 0.7903497219085693
+                },
+                {
+                  "id": "https://openalex.org/C41008148",
+                  "wikidata": "https://www.wikidata.org/wiki/Q21198",
+                  "display_name": "Computer science",
+                  "level": 0,
+                  "score": 0.7230750322341919
+                },
+                {
+                  "id": "https://openalex.org/C2991774327",
+                  "wikidata": "https://www.wikidata.org/wiki/Q178512",
+                  "display_name": "Transit system",
+                  "level": 4,
+                  "score": 0.7069873809814453
+                },
+                {
+                  "id": "https://openalex.org/C2778022998",
+                  "wikidata": "https://www.wikidata.org/wiki/Q651136",
+                  "display_name": "Transit (satellite)",
+                  "level": 3,
+                  "score": 0.7036371231079102
+                },
+                {
+                  "id": "https://openalex.org/C186379835",
+                  "wikidata": "https://www.wikidata.org/wiki/Q253276",
+                  "display_name": "Mile",
+                  "level": 2,
+                  "score": 0.6599472761154175
+                },
+                {
+                  "id": "https://openalex.org/C45440154",
+                  "wikidata": "https://www.wikidata.org/wiki/Q6494801",
+                  "display_name": "Last mile (transportation)",
+                  "level": 3,
+                  "score": 0.6465572118759155
+                },
+                {
+                  "id": "https://openalex.org/C8880873",
+                  "wikidata": "https://www.wikidata.org/wiki/Q187787",
+                  "display_name": "Genetic algorithm",
+                  "level": 2,
+                  "score": 0.634352445602417
+                },
+                {
+                  "id": "https://openalex.org/C45374587",
+                  "wikidata": "https://www.wikidata.org/wiki/Q12525525",
+                  "display_name": "Computation",
+                  "level": 2,
+                  "score": 0.5133811235427856
+                },
+                {
+                  "id": "https://openalex.org/C62611344",
+                  "wikidata": "https://www.wikidata.org/wiki/Q1062658",
+                  "display_name": "Node (physics)",
+                  "level": 2,
+                  "score": 0.472960889339447
+                },
+                {
+                  "id": "https://openalex.org/C2992701429",
+                  "wikidata": "https://www.wikidata.org/wiki/Q3491904",
+                  "display_name": "Rail transit",
+                  "level": 2,
+                  "score": 0.43527504801750183
+                },
+                {
+                  "id": "https://openalex.org/C18762648",
+                  "wikidata": "https://www.wikidata.org/wiki/Q42213",
+                  "display_name": "Work (physics)",
+                  "level": 2,
+                  "score": 0.41190996766090393
+                },
+                {
+                  "id": "https://openalex.org/C126255220",
+                  "wikidata": "https://www.wikidata.org/wiki/Q141495",
+                  "display_name": "Mathematical optimization",
+                  "level": 1,
+                  "score": 0.38142386078834534
+                },
+                {
+                  "id": "https://openalex.org/C22212356",
+                  "wikidata": "https://www.wikidata.org/wiki/Q775325",
+                  "display_name": "Transport engineering",
+                  "level": 1,
+                  "score": 0.3649866580963135
+                },
+                {
+                  "id": "https://openalex.org/C42475967",
+                  "wikidata": "https://www.wikidata.org/wiki/Q194292",
+                  "display_name": "Operations research",
+                  "level": 1,
+                  "score": 0.34227821230888367
+                },
+                {
+                  "id": "https://openalex.org/C79403827",
+                  "wikidata": "https://www.wikidata.org/wiki/Q3988",
+                  "display_name": "Real-time computing",
+                  "level": 1,
+                  "score": 0.3351026177406311
+                },
+                {
+                  "id": "https://openalex.org/C11413529",
+                  "wikidata": "https://www.wikidata.org/wiki/Q8366",
+                  "display_name": "Algorithm",
+                  "level": 1,
+                  "score": 0.28894907236099243
+                },
+                {
+                  "id": "https://openalex.org/C127413603",
+                  "wikidata": "https://www.wikidata.org/wiki/Q11023",
+                  "display_name": "Engineering",
+                  "level": 0,
+                  "score": 0.13500440120697021
+                },
+                {
+                  "id": "https://openalex.org/C205649164",
+                  "wikidata": "https://www.wikidata.org/wiki/Q1071",
+                  "display_name": "Geography",
+                  "level": 0,
+                  "score": 0.07548803091049194
+                },
+                {
+                  "id": "https://openalex.org/C33923547",
+                  "wikidata": "https://www.wikidata.org/wiki/Q395",
+                  "display_name": "Mathematics",
+                  "level": 0,
+                  "score": 0.07364761829376221
+                },
+                {
+                  "id": "https://openalex.org/C119857082",
+                  "wikidata": "https://www.wikidata.org/wiki/Q2539",
+                  "display_name": "Machine learning",
+                  "level": 1,
+                  "score": 0.06320354342460632
+                },
+                {
+                  "id": "https://openalex.org/C78519656",
+                  "wikidata": "https://www.wikidata.org/wiki/Q101333",
+                  "display_name": "Mechanical engineering",
+                  "level": 1,
+                  "score": 0.0
+                },
+                {
+                  "id": "https://openalex.org/C66938386",
+                  "wikidata": "https://www.wikidata.org/wiki/Q633538",
+                  "display_name": "Structural engineering",
+                  "level": 1,
+                  "score": 0.0
+                },
+                {
+                  "id": "https://openalex.org/C13280743",
+                  "wikidata": "https://www.wikidata.org/wiki/Q131089",
+                  "display_name": "Geodesy",
+                  "level": 1,
+                  "score": 0.0
+                }
+              ],
+              "mesh": [],
+              "locations_count": 2,
+              "locations": [
+                {
+                  "id": "doi:10.1007/978-3-319-93698-7_8",
+                  "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                  "is_oa": false,
+                  "landing_page_url": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                  "pdf_url": null,
+                  "source": {
+                    "id": "https://openalex.org/S106296714",
+                    "display_name": "Lecture notes in computer science",
+                    "issn_l": "0302-9743",
+                    "issn": [
+                      "0302-9743",
+                      "1611-3349"
+                    ],
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": true,
+                    "is_suspected_hijacked": false,
+                    "listed_in": [
+                      "cwts-core",
+                      "jufo-1",
+                      "ki-jl-1",
+                      "norway-1",
+                      "vabb-shw"
+                    ],
+                    "host_organization": "https://openalex.org/P4310319900",
+                    "host_organization_name": "Springer Science+Business Media",
+                    "host_organization_lineage": [
+                      "https://openalex.org/P4310319900",
+                      "https://openalex.org/P4310319965"
+                    ],
+                    "host_organization_lineage_names": [
+                      "Springer Science+Business Media",
+                      "Springer Nature"
+                    ],
+                    "type": "book series"
+                  },
+                  "license": null,
+                  "license_id": null,
+                  "version": "publishedVersion",
+                  "is_accepted": true,
+                  "is_published": true,
+                  "raw_source_name": "Lecture Notes in Computer Science",
+                  "raw_type": "book-chapter"
+                },
+                {
+                  "id": "pmh:oai:dr.ntu.edu.sg:10356/147728",
+                  "doi": null,
+                  "is_oa": false,
+                  "landing_page_url": "https://hdl.handle.net/10356/147728",
+                  "pdf_url": null,
+                  "source": {
+                    "id": "https://openalex.org/S4306402609",
+                    "display_name": "DR-NTU (Nanyang Technological University)",
+                    "issn_l": null,
+                    "issn": null,
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": false,
+                    "is_suspected_hijacked": false,
+                    "listed_in": [],
+                    "host_organization": "https://openalex.org/I172675005",
+                    "host_organization_name": "Nanyang Technological University",
+                    "host_organization_lineage": [
+                      "https://openalex.org/I172675005"
+                    ],
+                    "host_organization_lineage_names": [],
+                    "type": "repository"
+                  },
+                  "license": null,
+                  "license_id": null,
+                  "version": "submittedVersion",
+                  "is_accepted": false,
+                  "is_published": false,
+                  "raw_source_name": null,
+                  "raw_type": "Conference Paper"
+                }
+              ],
+              "best_oa_location": null,
+              "sustainable_development_goals": [
+                {
+                  "score": 1.0,
+                  "display_name": "Industry, innovation and infrastructure",
+                  "id": "https://metadata.un.org/sdg/9"
+                },
+                {
+                  "score": 0.9333000183105469,
+                  "display_name": "Sustainable cities and communities",
+                  "id": "https://metadata.un.org/sdg/11"
+                }
+              ],
+              "study_designs": [],
+              "awards": [],
+              "funders": [],
+              "has_content": {
+                "grobid_xml": false,
+                "pdf": false
+              },
+              "content_urls": null,
+              "referenced_works_count": 27,
+              "referenced_works": [
+                "https://openalex.org/W133108139",
+                "https://openalex.org/W919230156",
+                "https://openalex.org/W1565170014",
+                "https://openalex.org/W1582644925",
+                "https://openalex.org/W1982169815",
+                "https://openalex.org/W1985290529",
+                "https://openalex.org/W2006538209",
+                "https://openalex.org/W2011884974",
+                "https://openalex.org/W2017893044",
+                "https://openalex.org/W2031102078",
+                "https://openalex.org/W2033211895",
+                "https://openalex.org/W2037992565",
+                "https://openalex.org/W2044596392",
+                "https://openalex.org/W2051358678",
+                "https://openalex.org/W2052558998",
+                "https://openalex.org/W2053576650",
+                "https://openalex.org/W2062147841",
+                "https://openalex.org/W2082284208",
+                "https://openalex.org/W2111581650",
+                "https://openalex.org/W2112686410",
+                "https://openalex.org/W2113953400",
+                "https://openalex.org/W2121180493",
+                "https://openalex.org/W2159281397",
+                "https://openalex.org/W2163396525",
+                "https://openalex.org/W2236494844",
+                "https://openalex.org/W2272624331",
+                "https://openalex.org/W2772240424"
+              ],
+              "related_works": [
+                "https://openalex.org/W2953548540",
+                "https://openalex.org/W2772240424",
+                "https://openalex.org/W2990462940",
+                "https://openalex.org/W3027155893",
+                "https://openalex.org/W2763973318",
+                "https://openalex.org/W4391769262",
+                "https://openalex.org/W4285805261",
+                "https://openalex.org/W2022540590",
+                "https://openalex.org/W2115802736",
+                "https://openalex.org/W4416183843"
+              ],
+              "abstract_inverted_index": null,
+              "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2808633431",
+              "counts_by_year": [
+                {
+                  "year": 2026,
+                  "cited_by_count": 1
+                },
+                {
+                  "year": 2025,
+                  "cited_by_count": 1
+                },
+                {
+                  "year": 2024,
+                  "cited_by_count": 3
+                },
+                {
+                  "year": 2023,
+                  "cited_by_count": 3
+                },
+                {
+                  "year": 2022,
+                  "cited_by_count": 6
+                },
+                {
+                  "year": 2021,
+                  "cited_by_count": 2
+                },
+                {
+                  "year": 2020,
+                  "cited_by_count": 2
+                },
+                {
+                  "year": 2019,
+                  "cited_by_count": 4
+                },
+                {
+                  "year": 2018,
+                  "cited_by_count": 1
+                }
+              ],
+              "updated_date": "2026-12-07T08:38:52.554165",
+              "created_date": "2018-06-21T00:00:00"
+            }
+          },
+          {
+            "source": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/openalex-sweep.sqlite",
+              "table": "pages",
+              "year": 2018,
+              "page": 17,
+              "array_index": 61,
+              "compressed_sha256": "a813573918339f9cd16150b74946c9cc134b9a62b0d7ba04762f6861fc6ca693",
+              "decoded_sha256": "007b0f64e2e447b6729aa2e9e0d828d80dbb742f544de3d3daab87bb5955ccbc"
+            },
+            "work": {
+              "id": "https://openalex.org/W2808633431",
+              "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+              "title": "Hybrid Genetic Algorithm for an On-Demand First Mile Transit System Using Electric Vehicles",
+              "display_name": "Hybrid Genetic Algorithm for an On-Demand First Mile Transit System Using Electric Vehicles",
+              "ids": {
+                "openalex": "https://openalex.org/W2808633431",
+                "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "mag": "2808633431"
+              },
+              "publication_year": 2018,
+              "publication_date": "2018-01-01",
+              "type": "conference-paper",
+              "language": "en",
+              "authorships": [
+                {
+                  "author": {
+                    "display_name": "Thilina Perera",
+                    "id": "https://openalex.org/A5012410484",
+                    "orcid": "https://orcid.org/0000-0002-4905-585X",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-4905-585X"
+                    ]
+                  },
+                  "author_position": "first",
+                  "institutions": [
+                    {
+                      "country_code": "SG",
+                      "display_name": "Nanyang Technological University",
+                      "id": "https://openalex.org/I172675005",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ],
+                      "ror": "https://ror.org/02e7b5302",
+                      "type": "education"
+                    }
+                  ],
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_author_name": "Thilina Perera",
+                  "is_corresponding": true
+                },
+                {
+                  "author": {
+                    "display_name": "Alok Prakash",
+                    "id": "https://openalex.org/A5101468284",
+                    "orcid": "https://orcid.org/0000-0001-8257-2974",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0001-8257-2974"
+                    ]
+                  },
+                  "author_position": "middle",
+                  "institutions": [
+                    {
+                      "country_code": "SG",
+                      "display_name": "Nanyang Technological University",
+                      "id": "https://openalex.org/I172675005",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ],
+                      "ror": "https://ror.org/02e7b5302",
+                      "type": "education"
+                    }
+                  ],
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_author_name": "Alok Prakash",
+                  "is_corresponding": false
+                },
+                {
+                  "author": {
+                    "display_name": "Chathura Gamage",
+                    "id": "https://openalex.org/A5057014822",
+                    "orcid": "https://orcid.org/0000-0002-9161-7625",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0002-9161-7625"
+                    ]
+                  },
+                  "author_position": "middle",
+                  "institutions": [
+                    {
+                      "country_code": "SG",
+                      "display_name": "Nanyang Technological University",
+                      "id": "https://openalex.org/I172675005",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ],
+                      "ror": "https://ror.org/02e7b5302",
+                      "type": "education"
+                    }
+                  ],
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_author_name": "Chathura Nagoda Gamage",
+                  "is_corresponding": false
+                },
+                {
+                  "author": {
+                    "display_name": "Thambipillai Srikanthan",
+                    "id": "https://openalex.org/A5070475093",
+                    "orcid": "https://orcid.org/0000-0003-3664-4345",
+                    "observed_orcids": [
+                      "https://orcid.org/0000-0003-3664-4345"
+                    ]
+                  },
+                  "author_position": "last",
+                  "institutions": [
+                    {
+                      "country_code": "SG",
+                      "display_name": "Nanyang Technological University",
+                      "id": "https://openalex.org/I172675005",
+                      "lineage": [
+                        "https://openalex.org/I172675005"
+                      ],
+                      "ror": "https://ror.org/02e7b5302",
+                      "type": "education"
+                    }
+                  ],
+                  "raw_affiliation_strings": [
+                    "Nanyang Technological University, 50 Nanyang Avenue, Singapore, 639798, Singapore"
+                  ],
+                  "raw_author_name": "Thambipillai Srikanthan",
+                  "is_corresponding": false
+                }
+              ],
+              "primary_location": {
+                "id": "10.1007/978-3-319-93698-7_8",
+                "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "source": {
+                  "id": "https://openalex.org/S106296714",
+                  "display_name": "Lecture notes in computer science",
+                  "issn_l": "0302-9743",
+                  "issn": [
+                    "0302-9743",
+                    "1611-3349"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "ki-jl-1",
+                    "norway-1",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310319900",
+                  "host_organization_name": "Springer Science+Business Media",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310319900",
+                    "https://openalex.org/P4310319965"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Springer Science+Business Media",
+                    "Springer Nature"
+                  ],
+                  "type": "book series"
+                },
+                "is_oa": false,
+                "is_published": true,
+                "landing_page_url": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                "pdf_url": null,
+                "raw_source_name": "Lecture Notes in Computer Science",
+                "raw_type": "book-chapter",
+                "provenance": "crossref",
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true
+              },
+              "locations": [
+                {
+                  "id": "10.1007/978-3-319-93698-7_8",
+                  "doi": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                  "source": {
+                    "id": "https://openalex.org/S106296714",
+                    "display_name": "Lecture notes in computer science",
+                    "issn_l": "0302-9743",
+                    "issn": [
+                      "0302-9743",
+                      "1611-3349"
+                    ],
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": true,
+                    "listed_in": [
+                      "cwts-core",
+                      "jufo-1",
+                      "ki-jl-1",
+                      "norway-1",
+                      "vabb-shw"
+                    ],
+                    "host_organization": "https://openalex.org/P4310319900",
+                    "host_organization_name": "Springer Science+Business Media",
+                    "host_organization_lineage": [
+                      "https://openalex.org/P4310319900",
+                      "https://openalex.org/P4310319965"
+                    ],
+                    "host_organization_lineage_names": [
+                      "Springer Science+Business Media",
+                      "Springer Nature"
+                    ],
+                    "type": "book series"
+                  },
+                  "is_oa": false,
+                  "is_published": true,
+                  "landing_page_url": "https://doi.org/10.1007/978-3-319-93698-7_8",
+                  "pdf_url": null,
+                  "raw_source_name": "Lecture Notes in Computer Science",
+                  "raw_type": "book-chapter",
+                  "provenance": "crossref",
+                  "license": null,
+                  "license_id": null,
+                  "version": "publishedVersion",
+                  "is_accepted": true
+                },
+                {
+                  "id": "oai:dr.ntu.edu.sg:10356/147728",
+                  "doi": null,
+                  "source": {
+                    "id": "https://openalex.org/S4306402609",
+                    "display_name": "DR-NTU (Nanyang Technological University)",
+                    "issn_l": null,
+                    "issn": null,
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": false,
+                    "listed_in": [],
+                    "host_organization": "https://openalex.org/I172675005",
+                    "host_organization_name": "Nanyang Technological University",
+                    "host_organization_lineage": [
+                      "https://openalex.org/I172675005"
+                    ],
+                    "host_organization_lineage_names": [],
+                    "type": "repository"
+                  },
+                  "is_oa": false,
+                  "is_published": false,
+                  "landing_page_url": "https://hdl.handle.net/10356/147728",
+                  "pdf_url": null,
+                  "raw_source_name": null,
+                  "raw_type": "Conference Paper",
+                  "provenance": "repo",
+                  "license": null,
+                  "license_id": null,
+                  "version": "submittedVersion",
+                  "is_accepted": false
+                }
+              ],
+              "best_oa_location": {
+                "id": null,
+                "doi": null,
+                "source": null,
+                "is_oa": null,
+                "is_published": null,
+                "landing_page_url": null,
+                "pdf_url": null,
+                "raw_source_name": null,
+                "raw_type": null,
+                "provenance": null,
+                "license": null,
+                "license_id": null,
+                "version": null,
+                "is_accepted": null
+              },
+              "open_access": {
+                "is_oa": false,
+                "oa_status": "closed",
+                "any_repository_has_fulltext": false,
+                "oa_url": null
+              },
+              "biblio": {
+                "volume": null,
+                "issue": null,
+                "first_page": "98",
+                "last_page": "113"
+              },
+              "cited_by_count": 15,
+              "is_retracted": false,
+              "is_paratext": false,
+              "created_date": "2025-10-10T00:00:00.000Z",
+              "updated_date": "2026-10-14T16:39:01.820Z",
+              "abstract_inverted_index": null,
+              "primary_topic": {
+                "id": "https://openalex.org/T11942",
+                "display_name": "Transportation and Mobility Innovations",
+                "score": 0.7046,
+                "subfield": {
+                  "id": "https://openalex.org/subfields/2203",
+                  "display_name": "Automotive Engineering"
+                },
+                "field": {
+                  "id": "https://openalex.org/fields/22",
+                  "display_name": "Engineering"
+                },
+                "domain": {
+                  "id": "https://openalex.org/domains/3",
+                  "display_name": "Physical Sciences"
+                }
+              },
+              "topics": [
+                {
+                  "id": "https://openalex.org/T11942",
+                  "display_name": "Transportation and Mobility Innovations",
+                  "score": 0.7046,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/2203",
+                    "display_name": "Automotive Engineering"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/22",
+                    "display_name": "Engineering"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/3",
+                    "display_name": "Physical Sciences"
+                  }
+                },
+                {
+                  "id": "https://openalex.org/T10567",
+                  "display_name": "Vehicle Routing Optimization Methods",
+                  "score": 0.1487,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/2209",
+                    "display_name": "Industrial and Manufacturing Engineering"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/22",
+                    "display_name": "Engineering"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/3",
+                    "display_name": "Physical Sciences"
+                  }
+                },
+                {
+                  "id": "https://openalex.org/T10698",
+                  "display_name": "Transportation Planning and Optimization",
+                  "score": 0.1348,
+                  "subfield": {
+                    "id": "https://openalex.org/subfields/3313",
+                    "display_name": "Transportation"
+                  },
+                  "field": {
+                    "id": "https://openalex.org/fields/33",
+                    "display_name": "Social Sciences"
+                  },
+                  "domain": {
+                    "id": "https://openalex.org/domains/2",
+                    "display_name": "Social Sciences"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ordinary_selected_date": "2018-01-01",
+        "retained_exact_doi_observation_date": "2018-06-12",
+        "reason": "Sweep-first hits take priority; identity.matched_authorships skips the same work ID from pi-works. The selected January1 observation is before the February2018 research-PI start. The separately retained June12 observation is within the reviewed interval.",
+        "disposition": "Retained date-priority discrepancy for later paper-stage recovery; not unowned, grouped, correctly dated, or scientifically ineligible. No overwrite, append, filter, or stage5 waiver."
+      },
+      "tvlsi_2017_outside_scope": {
+        "doi": "10.1109/tvlsi.2017.2769125",
+        "oa": "https://openalex.org/W2769934311",
+        "actual_retained_date": "2017-11-16"
+      }
+    },
+    "Suhas KUMAR": {
+      "native_pi": {
+        "pi": "Suhas KUMAR",
+        "personIds": [
+          "ntu_fac_suhas-kumar"
+        ],
+        "names": [
+          "Suhas KUMAR"
+        ],
+        "dblp": [],
+        "reviewedOpenAlex": [],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "ladder",
+        "title": "Suhas KUMAR Associate Professor",
+        "departments": [
+          "EEE"
+        ],
+        "piBasis": {
+          "kind": "ladder_faculty",
+          "unit": "EEE",
+          "role": "Suhas KUMAR Associate Professor",
+          "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+          "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+          "quote": "Suhas KUMAR Associate Professor",
+          "observed": "2026-11-11",
+          "point_observation_only": true,
+          "source_unit": "EEE",
+          "source_section": "associate-professor",
+          "reviewed_by": "codex-three-stage2-20261128",
+          "reviewed_on": "2026-11-28"
+        },
+        "lab": {
+          "unitId": null,
+          "name": "Suhas KUMAR group",
+          "url": null,
+          "basis": "new_own_lab",
+          "evidence": {
+            "kind": "ladder_faculty",
+            "unit": "EEE",
+            "role": "Suhas KUMAR Associate Professor",
+            "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+            "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+            "quote": "Suhas KUMAR Associate Professor",
+            "observed": "2026-11-11",
+            "point_observation_only": true,
+            "source_unit": "EEE",
+            "source_section": "associate-professor",
+            "reviewed_by": "codex-three-stage2-20261128",
+            "reviewed_on": "2026-11-28"
+          },
+          "collectives": []
+        },
+        "periods": [],
+        "listings": [
+          {
+            "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+            "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+            "quote": "Suhas KUMAR Associate Professor",
+            "kind": "unit_listing:EEE",
+            "year": 2026
+          }
+        ],
+        "listingsAfterMove": [],
+        "dblpHeld": [
+          {
+            "pid": "https://dblp.org/pid/238/1527",
+            "why": "name only: the record carries no school affiliation or homepage and fewer than 3 records with the school's other PIs"
+          }
+        ],
+        "oaAuthorIds": [],
+        "funnel": {
+          "name_hits": 35,
+          "school_affiliated": 11,
+          "identity": 1,
+          "in_appointment": 1,
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 1,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "Suhas KUMAR"
+        ],
+        "dblpPids": [],
+        "orcidIds": [],
+        "openalexIds": []
+      },
+      "native_rows": [
+        {
+          "pi": "Suhas KUMAR",
+          "work": null,
+          "oa": "https://openalex.org/W7160188079",
+          "doi": "10.21203/rs.3.rs-9465022/v1",
+          "title": "Distance-aware attention-inspired memristive networks for energy-efficient analog retrieval",
+          "year": 2026,
+          "date": "2026-05-04",
+          "type": "preprint",
+          "venue": "Research Square",
+          "landing": "https://doi.org/10.21203/rs.3.rs-9465022/v1",
+          "byline": [
+            "Minseong Park",
+            "Jinzhan Li",
+            "Arjuman Ara Mimi",
+            "Suhas Kumar",
+            "Su-in Yi"
+          ],
+          "byline_school": [
+            "Suhas Kumar"
+          ],
+          "authorship": {
+            "position": "middle",
+            "raw_name": "Suhas Kumar",
+            "author_id": "https://openalex.org/A5058291122",
+            "institutions": [
+              "Nanyang Technological University"
+            ],
+            "raw_affiliations": [
+              "Nanyang Technological University, Singapore; Rain AI, San Francisco, CA, USA"
+            ],
+            "school_via": [
+              "Nanyang Technological University",
+              "text: Nanyang Technological University, Singapore; Rain AI, San Francisco, CA, USA"
+            ],
+            "page1": null
+          },
+          "identity": "pi_institutional_publication_list",
+          "appointment": {
+            "listing": {
+              "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+              "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+              "quote": "Suhas KUMAR Associate Professor",
+              "kind": "unit_listing:EEE",
+              "year": 2026
+            }
+          },
+          "editions": []
+        }
+      ],
+      "actual_frozen_binding": {
+        "superseded_hold": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+        "retained_prior_identity_hold": {
+          "no_identity": true,
+          "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+        },
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-08",
+          "evidence": [
+            {
+              "url": "https://api.crossref.org/works/10.21203/rs.3.rs-9465022/v1",
+              "sha256": "9677b21d55b6a033e38c2d33d70e532fdd846be66d8e945cd2b3321d7efa67fa",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/9677b21d55b6a033e38c2d33d70e532fdd846be66d8e945cd2b3321d7efa67fa.json",
+              "quote": "Nanyang Technological University, Singapore; Rain AI, San Francisco, CA, USA",
+              "source_object_quote": "{\"ORCID\":\"https://orcid.org/0000-0002-6772-7250\",\"authenticated-orcid\":false,\"given\":\"Suhas\",\"family\":\"Kumar\",\"sequence\":\"additional\",\"affiliation\":[{\"name\":\"Nanyang Technological University, Singapore; Rain AI, San Francisco, CA, USA\"}],\"role\":[{\"role\":\"author\",\"vocabulary\":\"crossref\"}]}",
+              "quote_format": "exact parsed publisher-deposited author object; not a literal contiguous HTTP-text quote"
+            }
+          ],
+          "why": "The original publisher-deposited complete Crossref author array explicitly names Suhas Kumar and places NTU and Rain AI on his own author object for this exact May4,2026 preprint. The raw record and its multiple observed metadata ORCIDs remain unchanged; none is adopted. The robots-refused ResearchSquare page was not bypassed. Exact title/DOI ownership only."
+        },
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "no_identity": false
+      },
+      "verdict": "pass_stage5_owned_preprint_exact_native_source_affiliation_and_listing_replay"
+    },
+    "Bo PENG": {
+      "native_pi": {
+        "pi": "Bo PENG",
+        "personIds": [
+          "ntu_fac_bo-peng"
+        ],
+        "names": [
+          "Bo PENG"
+        ],
+        "dblp": [],
+        "reviewedOpenAlex": [],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "ladder",
+        "title": "Bo PENG Nanyang Assistant Professor",
+        "departments": [
+          "EEE"
+        ],
+        "piBasis": {
+          "kind": "ladder_faculty",
+          "unit": "EEE",
+          "role": "Bo PENG Nanyang Assistant Professor",
+          "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+          "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+          "quote": "Bo PENG Nanyang Assistant Professor",
+          "observed": "2026-11-11",
+          "point_observation_only": true,
+          "source_unit": "EEE",
+          "source_section": "assistant-professor",
+          "reviewed_by": "codex-three-stage2-20261128",
+          "reviewed_on": "2026-11-28"
+        },
+        "lab": {
+          "unitId": null,
+          "name": "Bo PENG group",
+          "url": null,
+          "basis": "new_own_lab",
+          "evidence": {
+            "kind": "ladder_faculty",
+            "unit": "EEE",
+            "role": "Bo PENG Nanyang Assistant Professor",
+            "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+            "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+            "quote": "Bo PENG Nanyang Assistant Professor",
+            "observed": "2026-11-11",
+            "point_observation_only": true,
+            "source_unit": "EEE",
+            "source_section": "assistant-professor",
+            "reviewed_by": "codex-three-stage2-20261128",
+            "reviewed_on": "2026-11-28"
+          },
+          "collectives": []
+        },
+        "periods": [],
+        "listings": [
+          {
+            "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+            "sha256": "ec6d3806779c6a31ad0fdd7d5a67e4632e02d74040176c20ba276cc0f6276eb5",
+            "quote": "Bo PENG Nanyang Assistant Professor",
+            "kind": "unit_listing:EEE",
+            "year": 2026
+          }
+        ],
+        "listingsAfterMove": [],
+        "oaAuthorIds": [],
+        "funnel": {
+          "name_hits": 41,
+          "school_affiliated": 15,
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "Bo PENG"
+        ],
+        "dblpPids": [],
+        "orcidIds": [],
+        "openalexIds": []
+      },
+      "native_rows": [],
+      "actual_frozen_binding": {
+        "superseded_hold": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+        "retained_prior_identity_hold": {
+          "no_identity": true,
+          "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+        },
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-08",
+          "evidence": [
+            {
+              "url": "https://sites.google.com/view/peng-lab-tcm/people",
+              "sha256": "920f687d422e5dc80ef2627fae176e4091cf6f0325cc020e110c74e5a66dfbb5",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/920f687d422e5dc80ef2627fae176e4091cf6f0325cc020e110c74e5a66dfbb5.bin",
+              "quote": "Group leader Bo Peng ( 彭 博 ) Principal Investigator bp432@cam.ac.uk Google Scholar ORCID Biography: 202 6 — present Nanyang Assistant Professor, School of Electrical and Electronic Engineering, Nanyang Technological University 2026 Visiting Researcher , Donostia International Physics Center 202 6 TCM Critical Mass Grant Research Associate, Cavendish Laboratory, University of Cambridge 2022 — 202 6 Nevile Research Fellow, Magdalene College, University of Cambridge 202 1 — 2022         Visiting Researcher, Institute of Structure of Matter, National Research Council of Italy (CNR-ISM) 2019 — 202 3         PhD in Physics, Cavendish Laboratory, University of Cambridge 2017 — 20 18 Visiting Student , Institute of Physics, Chinese Academy of Sciences 201 2 — 201 9         MSc + BSc in Optics, Department of Optical Science and Engineering, Fudan University "
+            },
+            {
+              "url": "https://sites.google.com/view/peng-lab-tcm/research",
+              "sha256": "8dfb3028187f973d8d619c840e75965f77da39ea2e42f27393138e100567cf90",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/8dfb3028187f973d8d619c840e75965f77da39ea2e42f27393138e100567cf90.bin",
+              "quote": "[40] BP* & Michele Pizzochero. Designing Antiferromagnetic Spin-1/2 Chains in Janus Fullerene Nanoribbons. Nano Letters 26, 6034 (2026)"
+            }
+          ],
+          "why": "The individual People page names group leader Bo Peng and the same personally owned research page credits BP as corresponding author. The exact title is reviewed only; no other Bo Peng, prior NTU physics PhD record, global author identifier or publication time is inferred."
+        },
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "no_papers": true,
+        "why_no_papers": "Bo PENG is the current group leader personally credited on the owned complete42citation list. The People page explicitly starts the NTU Nanyang Assistant Professor role in2026, following Cambridge roles. The list has one2026 journal title, Designing Antiferromagnetic Spin-1/2 Chains in Janus Fullerene Nanoribbons (10.1021/acs.nanolett.5c06318); retained metadata credits the individually named author to Cambridge only, and the direct ACS capture was403, which is not treated as absence. The remaining displayed2016–2025 works and2025arXiv records do not establish a qualifying NTU faculty paper in2026. Known work remains a positive identity with unverified NTU yield; no broad absence or retroactive school affiliation is asserted. Sources https://sites.google.com/view/peng-lab-tcm/people 920f687d422e5dc80ef2627fae176e4091cf6f0325cc020e110c74e5a66dfbb5 and https://sites.google.com/view/peng-lab-tcm/research 8dfb3028187f973d8d619c840e75965f77da39ea2e42f27393138e100567cf90.",
+        "no_papers_sources": [
+          {
+            "url": "https://sites.google.com/view/peng-lab-tcm/people",
+            "sha256": "920f687d422e5dc80ef2627fae176e4091cf6f0325cc020e110c74e5a66dfbb5",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/920f687d422e5dc80ef2627fae176e4091cf6f0325cc020e110c74e5a66dfbb5.bin",
+            "quote": "Group leader Bo Peng ( 彭 博 ) Principal Investigator bp432@cam.ac.uk Google Scholar ORCID Biography: 202 6 — present Nanyang Assistant Professor, School of Electrical and Electronic Engineering, Nanyang Technological University 2026 Visiting Researcher , Donostia International Physics Center 202 6 TCM Critical Mass Grant Research Associate, Cavendish Laboratory, University of Cambridge 2022 — 202 6 Nevile Research Fellow, Magdalene College, University of Cambridge 202 1 — 2022         Visiting Researcher, Institute of Structure of Matter, National Research Council of Italy (CNR-ISM) 2019 — 202 3         PhD in Physics, Cavendish Laboratory, University of Cambridge 2017 — 20 18 Visiting Student , Institute of Physics, Chinese Academy of Sciences 201 2 — 201 9         MSc + BSc in Optics, Department of Optical Science and Engineering, Fudan University "
+          },
+          {
+            "url": "https://sites.google.com/view/peng-lab-tcm/research",
+            "sha256": "8dfb3028187f973d8d619c840e75965f77da39ea2e42f27393138e100567cf90",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/8dfb3028187f973d8d619c840e75965f77da39ea2e42f27393138e100567cf90.bin",
+            "quote": "[40] BP* & Michele Pizzochero. Designing Antiferromagnetic Spin-1/2 Chains in Janus Fullerene Nanoribbons. Nano Letters 26, 6034 (2026)"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/bopeng-exact-doi-openalex-response.json",
+            "sha256": "6f88908d53b453bf6660b7c25c29cfb527b5c88657c28c0004f69239130ad3ab",
+            "proof_kind": "full_exact_provider_response"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/22a4b6ef31655808bcef67014e68bcfe09351d813725fdcb4292fc377e2d75d1.bin",
+            "sha256": "22a4b6ef31655808bcef67014e68bcfe09351d813725fdcb4292fc377e2d75d1",
+            "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.5c06318",
+            "status": 403,
+            "proof_kind": "acs_403_original"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/new-sources.jsonl",
+            "sha256": "6faef6a8b7b783e07a223878ecf67e763c3929db3e80ca8c32caad7a4b3ee97f",
+            "proof_kind": "acs_capture_receipt"
+          }
+        ],
+        "no_identity": false
+      },
+      "verdict": "pass_bounded_reviewed_source_reason_matches_actual_zero_native_yield"
+    },
+    "CHAN Chee Keong": {
+      "native_pi": {
+        "pi": "CHAN Chee Keong",
+        "personIds": [
+          "ntu_fac_chan-chee-keong"
+        ],
+        "names": [
+          "CHAN Chee Keong"
+        ],
+        "dblp": [],
+        "reviewedOpenAlex": [],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "ladder",
+        "title": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+        "departments": [
+          "EEE"
+        ],
+        "piBasis": {
+          "kind": "ladder_faculty",
+          "unit": "EEE",
+          "role": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+          "url": "https://www.ntu.edu.sg/docs/librariesprovider121/undergraduate/current_students/calculators/calculator_approval_form_sep2019.pdf",
+          "sha256": "19ed4f04a814bcfb2c6570a86f6c230c7549f3f85c8f00d6b21e56e5298b8850",
+          "quote": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+          "physical_page": 1,
+          "point_date_basis": "Official publisher filename Sep2019 and both original embedded PDF dates agree at September2019 precision. No printed body date; rendered calendar day varies with timezone. This is a document-version/rank point only.",
+          "observed": "2019",
+          "retrieved_at": "2026-11-28",
+          "point_observation_only": true,
+          "actual_unit_as_stated": "EEE",
+          "source_format": "embedded_pdf_document_version",
+          "source_document_month": "2019-09",
+          "pdf_metadata_raw_dates": [
+            "CreationDate:   D:20190911113727+08'00'",
+            "ModDate:        D:20190911113813+08'00'"
+          ],
+          "reviewed_by": "codex-three-stage2-20261128",
+          "reviewed_on": "2026-11-28"
+        },
+        "lab": {
+          "unitId": null,
+          "name": "CHAN Chee Keong group",
+          "url": null,
+          "basis": "new_own_lab",
+          "evidence": {
+            "kind": "ladder_faculty",
+            "unit": "EEE",
+            "role": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+            "url": "https://www.ntu.edu.sg/docs/librariesprovider121/undergraduate/current_students/calculators/calculator_approval_form_sep2019.pdf",
+            "sha256": "19ed4f04a814bcfb2c6570a86f6c230c7549f3f85c8f00d6b21e56e5298b8850",
+            "quote": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+            "physical_page": 1,
+            "point_date_basis": "Official publisher filename Sep2019 and both original embedded PDF dates agree at September2019 precision. No printed body date; rendered calendar day varies with timezone. This is a document-version/rank point only.",
+            "observed": "2019",
+            "retrieved_at": "2026-11-28",
+            "point_observation_only": true,
+            "actual_unit_as_stated": "EEE",
+            "source_format": "embedded_pdf_document_version",
+            "source_document_month": "2019-09",
+            "pdf_metadata_raw_dates": [
+              "CreationDate:   D:20190911113727+08'00'",
+              "ModDate:        D:20190911113813+08'00'"
+            ],
+            "reviewed_by": "codex-three-stage2-20261128",
+            "reviewed_on": "2026-11-28"
+          },
+          "collectives": []
+        },
+        "periods": [],
+        "listings": [
+          {
+            "url": "https://www.ntu.edu.sg/docs/librariesprovider121/undergraduate/current_students/calculators/calculator_approval_form_sep2019.pdf",
+            "sha256": "19ed4f04a814bcfb2c6570a86f6c230c7549f3f85c8f00d6b21e56e5298b8850",
+            "quote": "A/P Chan Chee Keong / Ms Madona Fernandez (EEE)",
+            "kind": "unit_listing:EEE",
+            "year": 2019
+          }
+        ],
+        "listingsAfterMove": [],
+        "dblpHeld": [
+          {
+            "pid": "https://dblp.org/pid/124/6755",
+            "why": "name only: the record carries no school affiliation or homepage and fewer than 3 records with the school's other PIs"
+          }
+        ],
+        "oaAuthorIds": [],
+        "funnel": {
+          "name_hits": 21,
+          "school_affiliated": 9,
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "CHAN Chee Keong"
+        ],
+        "dblpPids": [],
+        "orcidIds": [],
+        "openalexIds": []
+      },
+      "native_rows": [],
+      "actual_frozen_binding": {
+        "superseded_hold": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+        "retained_prior_identity_hold": {
+          "no_identity": true,
+          "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+        },
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-08",
+          "evidence": [
+            {
+              "url": "https://content.scirp.org/pdf/jcc_2017122808431255.pdf",
+              "sha256": "f2e96305e3974d6fa9938bb596498d65be29ad1fc487cfe26afe80fe53a8ef08",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/f2e96305e3974d6fa9938bb596498d65be29ad1fc487cfe26afe80fe53a8ef08.pdf",
+              "quote": "Chee Keong Chan, Alexander Weil Tine Yeoh\n\nSchool of Electrical and Electronic Engineering, Nanyang Technological University, Singapore",
+              "physical_pdf_page": 1
+            },
+            {
+              "url": "https://content.scirp.org/pdf/jcc_2018122515455587.pdf",
+              "sha256": "cec7d89b2298fb1d779f4e69d227215847b57ac3071fd674effb0b01dab390df",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/cec7d89b2298fb1d779f4e69d227215847b57ac3071fd674effb0b01dab390df.pdf",
+              "quote": "Chee Keong Chan, Yi Hong Ler\n\nSchool of Electrical and Electronic Engineering, Nanyang Technological University, Singapore",
+              "physical_pdf_page": 1
+            }
+          ],
+          "why": "Each original publisher PDF individually credits Chee Keong Chan at NTU EEE. These exact titles resolve per-work ownership without binding the older11-record candidate DBLP profile, borrowing an ORCID, or inventing faculty years."
+        },
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "no_papers": true,
+        "why_no_papers": "CHAN Chee Keong is personally identified on two original NTU EEE papers, but the native faculty evidence currently supplies only the separately reviewed September2019 point. The first PDF prints Published:December29,2017 while its issue/DOI says2018; the second prints December26,2018. Neither proves a2019 paper or a faculty appointment in2017/2018. Both original conflicting date observations and the two exact positive works remain retained. No appointment year is inferred from publication affiliation and no publication absence is claimed. Sources https://content.scirp.org/pdf/jcc_2017122808431255.pdf f2e96305e3974d6fa9938bb596498d65be29ad1fc487cfe26afe80fe53a8ef08 and https://content.scirp.org/pdf/jcc_2018122515455587.pdf cec7d89b2298fb1d779f4e69d227215847b57ac3071fd674effb0b01dab390df.",
+        "no_papers_sources": [
+          {
+            "url": "https://content.scirp.org/pdf/jcc_2017122808431255.pdf",
+            "sha256": "f2e96305e3974d6fa9938bb596498d65be29ad1fc487cfe26afe80fe53a8ef08",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/f2e96305e3974d6fa9938bb596498d65be29ad1fc487cfe26afe80fe53a8ef08.pdf",
+            "quote": "Chee Keong Chan, Alexander Weil Tine Yeoh\n\nSchool of Electrical and Electronic Engineering, Nanyang Technological University, Singapore",
+            "physical_pdf_page": 1
+          },
+          {
+            "url": "https://content.scirp.org/pdf/jcc_2018122515455587.pdf",
+            "sha256": "cec7d89b2298fb1d779f4e69d227215847b57ac3071fd674effb0b01dab390df",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/final-five-originals/cec7d89b2298fb1d779f4e69d227215847b57ac3071fd674effb0b01dab390df.pdf",
+            "quote": "Chee Keong Chan, Yi Hong Ler\n\nSchool of Electrical and Electronic Engineering, Nanyang Technological University, Singapore",
+            "physical_pdf_page": 1
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+            "sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+            "proof_kind": "source_file"
+          }
+        ],
+        "no_identity": false
+      },
+      "verdict": "pass_bounded_reviewed_source_reason_matches_actual_zero_native_yield"
+    },
+    "Ying Shirley Meng": {
+      "native_pi": {
+        "pi": "Ying Shirley Meng",
+        "personIds": [
+          "ntu_fac_ying-shirley-meng"
+        ],
+        "names": [
+          "Ying Shirley Meng"
+        ],
+        "dblp": [],
+        "reviewedOpenAlex": [],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "ladder",
+        "title": "Professor, School of Materials Science & Engineering",
+        "departments": [
+          "MSE"
+        ],
+        "piBasis": {
+          "kind": "ladder_faculty",
+          "unit": "MSE",
+          "role": "Professor, School of Materials Science & Engineering",
+          "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+          "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+          "quote": "Professor, School of Materials Science & Engineering",
+          "observed": "2026-11-28",
+          "point_observation_only": true,
+          "source_format": "owned_html_appointment_card",
+          "html_selector": "div.img-card__body",
+          "owner_heading_selector": "h3",
+          "owner_heading_quote": "Prof Ying Shirley Meng",
+          "owner_appointment_quote": "Vice President (Industry) and Distinguished University Professor\nProfessor, School of Materials Science & Engineering",
+          "owner_profile_href": "https://dr.ntu.edu.sg/entities/person/Ying-Shirley-Meng",
+          "owned_role_context_quote": "Prof Ying Shirley Meng School of Materials Science and Engineering [...] Professor Y. Shirley Meng is the Distinguished University Professor and Vice President (Industry) at Nanyang Technological University (NTU), Singapore. She is also the Liew Family Professor in Molecular Engineering at the Pritzker School of Molecular ... Appointments: Vice President (Industry) and Distinguished University Professor\nProfessor, School of Materials Science & Engineering Keywords: Additive and Advanced Manufacturing | Chemistry and Chemical Engineering | Circular Economy | Electronic, Optical and Magnetic Materials | Energy Engineering and Power Technology | Nanomaterials and Nanotechnology | Optimising Water and Energy Systems | Renewable Energy and Sustainability | Surfaces, Coatings and Films",
+          "source_unit": "MSE",
+          "role_limit": "Only actual owned Appointments determine rank; headline and biography do not override qualifiers. No continuous period or paper-author identity inferred.",
+          "reviewed_by": "codex-three-stage2-20261128",
+          "reviewed_on": "2026-11-28"
+        },
+        "lab": {
+          "unitId": null,
+          "name": "Ying Shirley Meng group",
+          "url": "https://dr.ntu.edu.sg/entities/person/Ying-Shirley-Meng",
+          "basis": "new_own_lab",
+          "evidence": {
+            "kind": "ladder_faculty",
+            "unit": "MSE",
+            "role": "Professor, School of Materials Science & Engineering",
+            "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+            "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+            "quote": "Professor, School of Materials Science & Engineering",
+            "observed": "2026-11-28",
+            "point_observation_only": true,
+            "source_format": "owned_html_appointment_card",
+            "html_selector": "div.img-card__body",
+            "owner_heading_selector": "h3",
+            "owner_heading_quote": "Prof Ying Shirley Meng",
+            "owner_appointment_quote": "Vice President (Industry) and Distinguished University Professor\nProfessor, School of Materials Science & Engineering",
+            "owner_profile_href": "https://dr.ntu.edu.sg/entities/person/Ying-Shirley-Meng",
+            "owned_role_context_quote": "Prof Ying Shirley Meng School of Materials Science and Engineering [...] Professor Y. Shirley Meng is the Distinguished University Professor and Vice President (Industry) at Nanyang Technological University (NTU), Singapore. She is also the Liew Family Professor in Molecular Engineering at the Pritzker School of Molecular ... Appointments: Vice President (Industry) and Distinguished University Professor\nProfessor, School of Materials Science & Engineering Keywords: Additive and Advanced Manufacturing | Chemistry and Chemical Engineering | Circular Economy | Electronic, Optical and Magnetic Materials | Energy Engineering and Power Technology | Nanomaterials and Nanotechnology | Optimising Water and Energy Systems | Renewable Energy and Sustainability | Surfaces, Coatings and Films",
+            "source_unit": "MSE",
+            "role_limit": "Only actual owned Appointments determine rank; headline and biography do not override qualifiers. No continuous period or paper-author identity inferred.",
+            "reviewed_by": "codex-three-stage2-20261128",
+            "reviewed_on": "2026-11-28"
+          },
+          "collectives": []
+        },
+        "periods": [],
+        "listings": [
+          {
+            "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+            "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+            "quote": "Prof Ying Shirley Meng School of Materials Science and Engineering [...]",
+            "kind": "reviewed_named_owned_official_faculty_card",
+            "year": 2026,
+            "rank": "Professor, School of Materials Science & Engineering"
+          }
+        ],
+        "listingsAfterMove": [],
+        "dblpHeld": [
+          {
+            "pid": "https://dblp.org/pid/311/9589",
+            "why": "name only: the record carries no school affiliation or homepage and fewer than 3 records with the school's other PIs"
+          }
+        ],
+        "oaAuthorIds": [],
+        "funnel": {
+          "name_hits": 6,
+          "dblpTitles": 0,
+          "dblpDois": 0,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "Ying Shirley Meng"
+        ],
+        "dblpPids": [],
+        "orcidIds": [],
+        "openalexIds": []
+      },
+      "native_rows": [],
+      "actual_frozen_binding": {
+        "year_proofs": [
+          {
+            "url": "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff",
+            "sha256": "aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/dated-point-originals/aabad3dc24e055107c9ac8501b9ca71888587fbf04ce8392eb42e113777aab1e.raw",
+            "quote": "Prof Ying Shirley Meng School of Materials Science and Engineering [...]",
+            "kind": "reviewed_named_owned_official_faculty_card",
+            "observed": "2026-11-28",
+            "rank": "Professor, School of Materials Science & Engineering",
+            "point_observation_only": true,
+            "actual_owned_card_text": "Prof Ying Shirley Meng School of Materials Science and Engineering [...] Professor Y. Shirley Meng is the Distinguished University Professor and Vice President (Industry) at Nanyang Technological University (NTU), Singapore. She is also the Liew Family Professor in Molecular Engineering at the Pritzker School of Molecular ... Appointments: Vice President (Industry) and Distinguished University Professor\nProfessor, School of Materials Science & Engineering Keywords: Additive and Advanced Manufacturing | Chemistry and Chemical Engineering | Circular Economy | Electronic, Optical and Magnetic Materials | Energy Engineering and Power Technology | Nanomaterials and Nanotechnology | Optimising Water and Energy Systems | Renewable Energy and Sustainability | Surfaces, Coatings and Films",
+            "actual_owned_regular_appointment_as_stated": "Professor, School of Materials Science & Engineering",
+            "source_date_scope": "Only actual2026owned current card capture; no earlier/later continuous faculty appointment or identity activation.",
+            "reviewed_by": "codex-stage5-20261206",
+            "reviewed_on": "2026-12-06",
+            "independent_review": {
+              "receipt": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-twenty-current-card-independent-source-review.json",
+              "sha256": "f0b3ab8be429fcfa78a793fdc29c2156787c264cafe08585478f5479f5c33d44",
+              "proposal_sha256": "4f76ac314252e2983840300dc3fa32d1c8796d17f4c93ba608b1ec63a278c827",
+              "verdict": "PASS_EXACT_CURRENT_NAMED_CARD_POINT_ONLY",
+              "scope": "Serialize only the original owned2026official faculty card point. No intervals, IDs, home/rank change or admission waiver."
+            }
+          }
+        ],
+        "superseded_hold": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5.",
+        "retained_prior_identity_hold": {
+          "no_identity": true,
+          "why_no_identity": "Stage-2 source-only faculty admission. Exact DBLP/OpenAlex paper-author ownership has not been reviewed for this repair; hold identifiers until stage 5."
+        },
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_by": "codex-ntu-stage5-finish-1208",
+          "reviewed_on": "2026-12-08",
+          "evidence": [
+            {
+              "url": "https://lescmeng.ai/people/",
+              "sha256": "97dd11cb78911ed05e9eaac40fe4e5415252e246f26394005e7abef30fb6550b",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/97dd11cb78911ed05e9eaac40fe4e5415252e246f26394005e7abef30fb6550b.bin",
+              "quote": "Y. Shirley Meng, Ph.D. Dr. Y. Shirley Meng is the Liew Family Professor of Molecular Engineering at the Pritzker School of Molecular Engineering at University of Chicago and is an Adjunct Professor at University of California San Diego since 2021. She served as the Chief Scientist for Argonne Collaborative Center for Energy Storage Science ( ACCESS"
+            },
+            {
+              "url": "https://lescmeng.ai/publications/",
+              "sha256": "e90118d104d5112dbbb99db6da4d25c3151671682996f39e55a6db381cb8abeb",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/e90118d104d5112dbbb99db6da4d25c3151671682996f39e55a6db381cb8abeb.bin",
+              "quote": "W. Kim, K. Hicks, W. Bao, Y. S. Meng (2026). Toward Dynamic Solvation Networks for Practical Lithium Metal Battery Electrolytes. Chem. Mater. 2026. https://doi.org/10.1021/acs.chemmater.6c02093"
+            }
+          ],
+          "why": "The actual owned lab biography names Y. Shirley Meng, and the personally owned bibliography credits the exact authored research title. No global author cluster, ORCID, Chicago/UCSD corpus or NTU-alumna appointment is admitted."
+        },
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "Exact personally credited works only. No DBLP/OpenAlex author cluster, ORCID or name alias is granted.",
+          "evidence": []
+        },
+        "no_papers": true,
+        "why_no_papers": "Ying Shirley Meng has positively reviewed personally owned works; native NTU paper yield is a school/date limitation. The actual official April22,2026 NTU announcement explicitly starts the appointment July1,2026. The complete22nonempty2026owned citations plus4archivedpreprints were source-researched; retained19exactDOIrecords and13actualprimaryPDFs credit this individual to Chicago/UCSD/Argonne only, including the postJuly papers. The own bibliography does not transfer coauthors school credits or olderNTU undergraduate history to this appointment. Two editorial genres and the2027issue/date ambiguity remain explicit. This is a bounded review of the saved sources, not worldwide bibliography completeness or an assertion that no qualifying paper can exist. Sources https://lescmeng.ai/publications/ e90118d104d5112dbbb99db6da4d25c3151671682996f39e55a6db381cb8abeb and https://lescmeng.ai/people/ 97dd11cb78911ed05e9eaac40fe4e5415252e246f26394005e7abef30fb6550b.",
+        "no_papers_sources": [
+          {
+            "url": "https://lescmeng.ai/people/",
+            "sha256": "97dd11cb78911ed05e9eaac40fe4e5415252e246f26394005e7abef30fb6550b",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/97dd11cb78911ed05e9eaac40fe4e5415252e246f26394005e7abef30fb6550b.bin",
+            "quote": "Y. Shirley Meng, Ph.D. Dr. Y. Shirley Meng is the Liew Family Professor of Molecular Engineering at the Pritzker School of Molecular Engineering at University of Chicago and is an Adjunct Professor at University of California San Diego since 2021. She served as the Chief Scientist for Argonne Collaborative Center for Energy Storage Science ( ACCESS"
+          },
+          {
+            "url": "https://lescmeng.ai/publications/",
+            "sha256": "e90118d104d5112dbbb99db6da4d25c3151671682996f39e55a6db381cb8abeb",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/e90118d104d5112dbbb99db6da4d25c3151671682996f39e55a6db381cb8abeb.bin",
+            "quote": "W. Kim, K. Hicks, W. Bao, Y. S. Meng (2026). Toward Dynamic Solvation Networks for Practical Lithium Metal Battery Electrolytes. Chem. Mater. 2026. https://doi.org/10.1021/acs.chemmater.6c02093"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/fd6f4e7fa6c54cda35a9d724663956ce965358c0116be6540b12be1490fc4bd8.bin",
+            "sha256": "fd6f4e7fa6c54cda35a9d724663956ce965358c0116be6540b12be1490fc4bd8",
+            "url": "https://www.ntu.edu.sg/news/detail/renowned-energy-storage-scientist-prof-shirley-meng-to-be-next-vice-president-for-industry",
+            "proof_kind": "official_appointment"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/proposal-meng-2026-full-owned-citations-v2.json",
+            "sha256": "ba62908be553ec4e188409fa024e3b713824397f1ee9faacbcb6023cbc09c76b",
+            "proof_kind": "owned_22_plus_4"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/review-b/meng-2026-full-owned-citations-review.json",
+            "sha256": "12f6b3131762f6e0df2dbfb267635e917df258e61002f7b61ae8f52894b1f1bc",
+            "proof_kind": "owned_population_independent_review"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/proposal-named7-complete-finite-dispositions.json",
+            "sha256": "767cc65c8048a35ca1f84482da1a12527959032d7c92d12203de9a9c9cb032a5",
+            "proof_kind": "nineteen_metadata_dispositions"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/proposal-batch2-meng-eight-postJuly-primary-holds.json",
+            "sha256": "9250e3cf95c0557ca5c06298f15ef1f2c1cd7d9bef492bec9c04f8d8fb9353fc",
+            "proof_kind": "eight_primary_originals_and_dispositions"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/review-b/batch2-meng-eight-postJuly-primary-holds-review.json",
+            "sha256": "d7897473dc06e6bc0d712b8754679cc4ae6ffc04a045113e884523beee6f20df",
+            "proof_kind": "eight_primary_independent_review"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/proposal-batch2-meng-remaining-five-primary-holds.json",
+            "sha256": "66bb5a26663d39bfe1a1107b97836cdccc26650be8a4f5bd7a71c422ec6fd4be",
+            "proof_kind": "five_primary_originals_and_dispositions"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/review-b/batch2-meng-remaining-five-primary-holds-review.json",
+            "sha256": "c531682e1c4c09e3c37b9b5d6da2c420b1bc0a96c6ddb992f5288f87b02e1b87",
+            "proof_kind": "five_primary_independent_review"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/proposal-batch2-later10-exact-metadata-dispositions.json",
+            "sha256": "025bd8e9a9edca005da3e65a3b15547e764719bdbc072a994add80bf30776efe",
+            "proof_kind": "later_metadata_dispositions"
+          }
+        ],
+        "no_identity": false
+      },
+      "verdict": "pass_bounded_reviewed_source_reason_matches_actual_zero_native_yield"
+    },
+    "Gong Tiantian": {
+      "native_pi": {
+        "pi": "Gong Tiantian",
+        "personIds": [],
+        "names": [
+          "Gong Tiantian",
+          "Tiantian Gong"
+        ],
+        "dblp": [
+          "https://dblp.org/pid/270/9951"
+        ],
+        "reviewedOpenAlex": [],
+        "orcid": [],
+        "dblpOrcidReview": {
+          "allowed": [],
+          "why": "This bibliography review authorizes no inherited ORCID. Separately reviewed identifiers retain their decisions.",
+          "evidence": []
+        },
+        "notOpenAlex": [],
+        "mixedOpenAlex": [],
+        "blockedClusters": [],
+        "notPapers": [],
+        "mergedCensusRows": [],
+        "rank": "ladder",
+        "title": "Assistant Professor",
+        "departments": [
+          "CCDS"
+        ],
+        "piBasis": {
+          "kind": "ladder_faculty",
+          "url": "https://www.ntu.edu.sg/computing/our-faculty",
+          "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+          "quote": "Gong Tiantian Computing Security, Cryptography & Digital Trust Assistant Professor",
+          "observedAt": "2026-11-07T17:42:34",
+          "evidence": [
+            {
+              "url": "https://www.ntu.edu.sg/computing/our-faculty",
+              "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+              "quote": "Gong Tiantian Computing Security, Cryptography & Digital Trust Assistant Professor",
+              "observedAt": "2026-11-07T17:42:34",
+              "kind": "named_individual_official_computing_faculty_card"
+            }
+          ],
+          "cs_related": {
+            "decision": "accepted",
+            "basis": "Named regular computing faculty on official university card; partial current computing census, not university-wide completion.",
+            "evidence": [
+              {
+                "url": "https://www.ntu.edu.sg/computing/our-faculty",
+                "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+                "quote": "Gong Tiantian Computing Security, Cryptography & Digital Trust Assistant Professor",
+                "observedAt": "2026-11-07T17:42:34",
+                "kind": "named_individual_official_computing_faculty_card"
+              }
+            ]
+          },
+          "observation_scope": "2026 source listing only; no historical faculty period inferred."
+        },
+        "lab": {
+          "unitId": null,
+          "name": "Gong Tiantian group",
+          "url": "https://www.ttiangong.com/",
+          "basis": "new_own_lab",
+          "evidence": {
+            "url": "https://www.ttiangong.com/",
+            "sha256": "291f00801d87216165eee50e68148d5e7e1adb02003349e2ec320851004287b0",
+            "quote": "I am an Assistant Professor in the College of Computing and Data Science, Nanyang Technological University .",
+            "observedAt": "2026-11-07T18:21:29"
+          },
+          "collectives": []
+        },
+        "periods": [],
+        "listings": [
+          {
+            "url": "https://www.ntu.edu.sg/computing/our-faculty",
+            "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+            "quote": "Gong Tiantian Computing Security, Cryptography & Digital Trust Assistant Professor",
+            "kind": "named_individual_official_computing_faculty_card",
+            "year": 2026
+          }
+        ],
+        "listingsAfterMove": [],
+        "oaAuthorIds": [],
+        "funnel": {
+          "dblpTitles": 35,
+          "dblpDois": 28,
+          "verifiedWorks": 0
+        },
+        "counts": {
+          "verifiedWorks": 0,
+          "labPapers": 0,
+          "students": 0,
+          "members": 0,
+          "studentPaperLinks": 0
+        },
+        "latinAliases": [
+          "Gong Tiantian",
+          "Tiantian Gong"
+        ],
+        "dblpPids": [
+          "270/9951"
+        ],
+        "orcidIds": [],
+        "openalexIds": []
+      },
+      "native_rows": [],
+      "actual_frozen_binding": {
+        "dblp_orcid_review": {
+          "allowed": [],
+          "why": "This bibliography review authorizes no inherited ORCID. Separately reviewed identifiers retain their decisions.",
+          "evidence": []
+        },
+        "collection_person_id": "ntu_fac_source_2dc999ee9915019f",
+        "collection_person_source": {
+          "profile_url": "https://dr.ntu.edu.sg/entities/person/Tiantian-Gong",
+          "sources": [
+            {
+              "url": "https://www.ntu.edu.sg/computing/our-faculty",
+              "sha256": "5dd779e3e641c422302d60e8bdbd0c97129d955bf34f52002b349cad8f6ada17",
+              "quote": "Gong Tiantian Computing Security, Cryptography & Digital Trust Assistant Professor",
+              "observedAt": "2026-11-07T17:42:34",
+              "kind": "named_individual_official_computing_faculty_card"
+            },
+            {
+              "url": "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+              "sha256": "a01dd5b00a1d876b95c57360136a9c1404c85d0c38dacf19cf3d5ce94983f097",
+              "quote": "Asst Prof Tiantian Gong",
+              "observedAt": "2026-11-07T17:47:31",
+              "kind": "named_individual_official_computing_faculty_card"
+            },
+            {
+              "url": "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+              "sha256": "a01dd5b00a1d876b95c57360136a9c1404c85d0c38dacf19cf3d5ce94983f097",
+              "quote": "Appointments: Assistant Professor, College of Computing & Data Science",
+              "observedAt": "2026-11-07T17:47:31"
+            }
+          ],
+          "basis": "One exact reviewed official faculty profile or unique original card. Source-derived faculty node, no scholar/author-ID join."
+        },
+        "dblp": [
+          "https://dblp.org/pid/270/9951"
+        ],
+        "why_dblp": "2026-11-23: independently reviewed the faculty-owned primary publication page against the original official September 2026 DBLP dump. At least two distinct literal long-title citations identify this bibliography; compatible names and the primary professional biography/account identify the faculty member. School affiliation, appointment, research-paper type and edition selection remain separate native gates.",
+        "dblp_identity_review": {
+          "by": "Codex",
+          "reviewed_on": "2026-11-23",
+          "candidate_pid": "https://dblp.org/pid/270/9951",
+          "compatible_names": [
+            "Tiantian Gong"
+          ],
+          "matching_unique_works_in_candidate_layer": 7,
+          "reviewed_works": [
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "ble Computation . 📄 [ FC 2 6 ] Athina Terzoglou , Tiantian Gong , Aniket Kate , Alexandros Psomas . Disincentivize Collusion in Verifiable Secret Sharing . 📄 [ Eurocrypt25 ] Tiantian Gong , Hai Hoang Nguyen , Hemanta K. Maji , Aniket Kate . Recover from Excessive Faults in BFT SMR . 📄 [USENIX Security25] Tiantian Gong *, Gustavo Ca",
+              "title": "Disincentivize Collusion in Verifiable Secret Sharing.",
+              "year": 2025,
+              "dblp_work_key": "journals/iacr/GongKMN25",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            },
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "SENIX Security25] Tiantian Gong *, Gustavo Camilo , Kartik Nayak , Andrew Lewis-Pye , Aniket Kate . Rational Secret Sharing with Competition . 📄 [FC25] Tiantian Gong , Zeyu Liu . The Case of FBA as a DEX Processing Model . [FC25] Tiantian Gong *, Zeyu Liu , Aniket Kate . More is Merrier: Relax the Non-Collusion Assumpt",
+              "title": "Rational Secret Sharing with Competition.",
+              "year": 2025,
+              "dblp_work_key": "journals/iacr/GongL25",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            },
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "lti-Server PIR . 📄 [ talk ] [S&P24] Tiantian Gong *, Ryan Henry , Alexandros Psomas , Aniket Kate . Front-Running Attack in Sharded Blockchains and Fair Cross-Shard Consensus . [NDSS24] Jianting Zhang *, Wuhui Chen, Sifu Luo, Tiantian Gong , Zicong Hong, Aniket Kate . FairPoS: Input Fairness in Permissionless Consensus . 📄 [AFT23] James Chiang , Bernan",
+              "title": "Front-running Attack in Sharded Blockchains and Fair Cross-shard Consensus.",
+              "year": 2024,
+              "dblp_work_key": "conf/ndss/ZhangCLGHK24",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            }
+          ],
+          "source_dump": "dblp-2026-09-01.xml.gz"
+        },
+        "no_papers": true,
+        "why_no_papers": "Source-specific yield review2026-12-08: Gong Tiantian has retained positive identity anchors and known personally owned publication leads. The actual canonical2026-12-08native observation has verifiedWorks0,labPapers0,35DBLPtitlecounter and0exactPI-paperrows; this is a measured native yield, not proof of publication absence or ownership of every candidate dump title. The complete retained ownedhome/list includes V3rified: Revelation vs Non-Revelation Mechanisms for Decentralized Verifiable Computation labelled FC2026 and Differentially Private Content Delivery Networks labelled PETS2027. The actual retained arXiv2408.07177v2 primary PDF dated2July2025 credits Gong to Yale, not NTU; its source header, date and affiliation remain unchanged and are not extrapolated to the unretained FC2026finaledition. The PETS2027lead has no actualPDFhref on the inspected ownedpages; earliestpublicationdate and individualNTUaffiliation remain unverified. Futurevenueyear alone is not a publicationdate. Retained rawDBLP image-retrievalnamesake leads confer no new personID, ORCID, ownschool or paper authority. Keep both knownpositive leads and exactedition/metadata availability gaps; no worldwidebibliography completeness, absenceclaim or retroactiveNTUaffiliation is asserted. Ordinarynative ownNTU, appointment,date,type and edition checks remain; remeasureyield on the finalbuild and retire/review this explanation if qualifyingpapersappear.",
+        "prior_no_papers_reviews": [
+          {
+            "no_papers": true,
+            "why_no_papers": "Reviewed 2026-11-11: the DBLP/ORCID anchor is a reviewed identity binding, but in the promoted native package (pis.json, 2026-11-10) it attributes no papers: 35 DBLP titles on the bound record; verifiedWorks 0, labPapers 0. No paper is attributed until a school-affiliated, in-period match exists; this is a recorded yield result, not a claim that the person has no papers."
+          }
+        ],
+        "no_papers_sources": [
+          {
+            "url": "https://www.ttiangong.com/",
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "bytes": 200147,
+            "scope_read": "Full owned professional biography and conference-publication list including actual known FC2026/PETS2027 leads",
+            "exact_v3rified_or_future_pets_pdf_hrefs": [],
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95"
+          },
+          {
+            "url": "https://www.ttiangong.com/home",
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/386303b8776378ec95591a20e7ab90b3f9a080a1bb76e88ce9a4a76a43ae68c7.bin",
+            "sha256": "386303b8776378ec95591a20e7ab90b3f9a080a1bb76e88ce9a4a76a43ae68c7",
+            "bytes": 199335,
+            "scope_read": "Full owned professional biography and conference-publication list including actual known FC2026/PETS2027 leads",
+            "exact_v3rified_or_future_pets_pdf_hrefs": [],
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/386303b8776378ec95591a20e7ab90b3f9a080a1bb76e88ce9a4a76a43ae68c7.bin"
+          },
+          {
+            "url": "https://www.ttiangong.com/",
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/e8c8c4e007e0dfc83a9a687b329736ba579a290752d9e9240ac342e24ff2b448.bin",
+            "sha256": "e8c8c4e007e0dfc83a9a687b329736ba579a290752d9e9240ac342e24ff2b448",
+            "bytes": 199196,
+            "scope_read": "Full owned professional biography and conference-publication list including actual known FC2026/PETS2027 leads",
+            "exact_v3rified_or_future_pets_pdf_hrefs": [],
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-full-bibliography-20261208/source-b/sources/e8c8c4e007e0dfc83a9a687b329736ba579a290752d9e9240ac342e24ff2b448.bin"
+          },
+          {
+            "url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2408/2408.07177v2.pdf",
+            "path": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/24241d79edff2e0fcce00f1f35cc569f8dc379659d48c9ecc400f69b547a170b.pdf",
+            "sha256": "24241d79edff2e0fcce00f1f35cc569f8dc379659d48c9ecc400f69b547a170b",
+            "pages": 15,
+            "actual_physical_pages_read": [
+              1,
+              2
+            ],
+            "actual_physical_pages_visually_read": [
+              1
+            ],
+            "version": "arXiv:2408.07177v2",
+            "literal_date": "2 Jul 2025",
+            "literal_own_author_affiliation": "Yale University. Email: tiantian.gong@yale.edu",
+            "scope": "This actual retained version only; no extrapolation to FC2026 final version",
+            "artifact": "/n/fs/resemble/homogenizing-science/schools/purdue/store/objects/24241d79edff2e0fcce00f1f35cc569f8dc379659d48c9ecc400f69b547a170b.pdf"
+          },
+          {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/ntu-gong-independent-check/gong-bounded-yield-source-review.json",
+            "sha256": "7538b8a7301c2f3ef15a58ec7bd7dd096a48265e479f3668615447b67a579eb1",
+            "reviewer": "codex-sjtu-stage5-finish-1208",
+            "verdict": "pass_bounded_yield_and_metadata_availability"
+          }
+        ],
+        "aliases": [
+          "Tiantian Gong"
+        ],
+        "dblp_evidence": [
+          {
+            "url": "https://www.ttiangong.com/",
+            "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "quote": "ble Computation . 📄 [ FC 2 6 ] Athina Terzoglou , Tiantian Gong , Aniket Kate , Alexandros Psomas . Disincentivize Collusion in Verifiable Secret Sharing . 📄 [ Eurocrypt25 ] Tiantian Gong , Hai Hoang Nguyen , Hemanta K. Maji , Aniket Kate . Recover from Excessive Faults in BFT SMR . 📄 [USENIX Security25] Tiantian Gong *, Gustavo Ca",
+            "title": "Disincentivize Collusion in Verifiable Secret Sharing.",
+            "year": 2025,
+            "dblp_work_key": "journals/iacr/GongKMN25",
+            "kind": "verified_owned_publication",
+            "representation": "html_text"
+          },
+          {
+            "url": "https://www.ttiangong.com/",
+            "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "quote": "SENIX Security25] Tiantian Gong *, Gustavo Camilo , Kartik Nayak , Andrew Lewis-Pye , Aniket Kate . Rational Secret Sharing with Competition . 📄 [FC25] Tiantian Gong , Zeyu Liu . The Case of FBA as a DEX Processing Model . [FC25] Tiantian Gong *, Zeyu Liu , Aniket Kate . More is Merrier: Relax the Non-Collusion Assumpt",
+            "title": "Rational Secret Sharing with Competition.",
+            "year": 2025,
+            "dblp_work_key": "journals/iacr/GongL25",
+            "kind": "verified_owned_publication",
+            "representation": "html_text"
+          },
+          {
+            "url": "https://www.ttiangong.com/",
+            "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+            "quote": "lti-Server PIR . 📄 [ talk ] [S&P24] Tiantian Gong *, Ryan Henry , Alexandros Psomas , Aniket Kate . Front-Running Attack in Sharded Blockchains and Fair Cross-Shard Consensus . [NDSS24] Jianting Zhang *, Wuhui Chen, Sifu Luo, Tiantian Gong , Zicong Hong, Aniket Kate . FairPoS: Input Fairness in Permissionless Consensus . 📄 [AFT23] James Chiang , Bernan",
+            "title": "Front-running Attack in Sharded Blockchains and Fair Cross-shard Consensus.",
+            "year": 2024,
+            "dblp_work_key": "conf/ndss/ZhangCLGHK24",
+            "kind": "verified_owned_publication",
+            "representation": "html_text"
+          }
+        ],
+        "source_owned_publication_review": {
+          "decision": "owned_per_work_only",
+          "reviewed_on": "2026-11-23",
+          "why": "Exact publication ownership gates remain enabled. A confirmed paper authorizes no unrestricted OpenAlex author-cluster expansion.",
+          "evidence": [
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "ble Computation . 📄 [ FC 2 6 ] Athina Terzoglou , Tiantian Gong , Aniket Kate , Alexandros Psomas . Disincentivize Collusion in Verifiable Secret Sharing . 📄 [ Eurocrypt25 ] Tiantian Gong , Hai Hoang Nguyen , Hemanta K. Maji , Aniket Kate . Recover from Excessive Faults in BFT SMR . 📄 [USENIX Security25] Tiantian Gong *, Gustavo Ca",
+              "title": "Disincentivize Collusion in Verifiable Secret Sharing.",
+              "year": 2025,
+              "dblp_work_key": "journals/iacr/GongKMN25",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            },
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "SENIX Security25] Tiantian Gong *, Gustavo Camilo , Kartik Nayak , Andrew Lewis-Pye , Aniket Kate . Rational Secret Sharing with Competition . 📄 [FC25] Tiantian Gong , Zeyu Liu . The Case of FBA as a DEX Processing Model . [FC25] Tiantian Gong *, Zeyu Liu , Aniket Kate . More is Merrier: Relax the Non-Collusion Assumpt",
+              "title": "Rational Secret Sharing with Competition.",
+              "year": 2025,
+              "dblp_work_key": "journals/iacr/GongL25",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            },
+            {
+              "url": "https://www.ttiangong.com/",
+              "sha256": "aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "artifact": "/n/fs/resemble/homogenizing-science/scratch/ntu-zero-1123/source-bytes/aded6a8a5a0a4e4e265483cf6ad6b671c858ac2cb7d441292d0cf82b4bd51c95",
+              "quote": "lti-Server PIR . 📄 [ talk ] [S&P24] Tiantian Gong *, Ryan Henry , Alexandros Psomas , Aniket Kate . Front-Running Attack in Sharded Blockchains and Fair Cross-Shard Consensus . [NDSS24] Jianting Zhang *, Wuhui Chen, Sifu Luo, Tiantian Gong , Zicong Hong, Aniket Kate . FairPoS: Input Fairness in Permissionless Consensus . 📄 [AFT23] James Chiang , Bernan",
+              "title": "Front-running Attack in Sharded Blockchains and Fair Cross-shard Consensus.",
+              "year": 2024,
+              "dblp_work_key": "conf/ndss/ZhangCLGHK24",
+              "kind": "verified_owned_publication",
+              "representation": "html_text"
+            }
+          ]
+        },
+        "no_identity": false
+      },
+      "verdict": "pass_bounded_reviewed_source_reason_matches_actual_zero_native_yield"
+    }
+  },
+  "source_authority_checks": {
+    "global_alok_dblp58_7646_absent": true,
+    "only_exact_three_owned_author_work_pairs": true,
+    "no_new_orcid_or_global_cluster": true,
+    "original_research_pi_interval_unchanged": true,
+    "no_manual_append_or_paper_specific_filter": true
+  },
+  "protocol_scope": {
+    "source": "docs/SCHOOL-PROCESS.md stages5 and7",
+    "stage5": "Owned per-work identity requires personally credited work evidence; yield requires a nonzero native work or bounded reviewed reason. HEART satisfies Alok identity/yield.",
+    "later_paper_stage": "Exact retained ICCS January1/June12 date-priority discrepancy remains explicit for recovery/date completeness; stage5 does not certify its date or complete paper recall."
+  },
+  "new_human_paper_accuracy_review": false,
+  "native_full_alias_and_conservation_inspection": "Separate inspector/root review, not granted by this six-case verdict",
+  "scientific_or_canonical_writes": false
+}

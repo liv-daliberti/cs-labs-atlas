@@ -1,0 +1,42 @@
+import json,pathlib,hashlib,re,subprocess,html
+R=pathlib.Path('/n/fs/resemble/homogenizing-science'); D=R/'scratch/ntu-additive-aliases-independent-20261209'; W=R/'worktrees/ntu-stage5-finish-1208'; P=R/'scratch/ntu-stage5-finish-20261208/alias-conservation-20261209/proposal.json'; prop=json.loads(P.read_text());packet=json.loads((W/'reports/schools/ntu-stage5-finish-20261208/new29-source-packet.json').read_text());review=json.loads((W/prop['source_review']['path']).read_text());cases={x['pi']:x for x in packet['cases']};reviews={x['pi']:x for x in review['cases']}
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def canon(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False)
+def refs(x):
+ if isinstance(x,dict):
+  path=x.get('artifact') or x.get('source_file'); h=x.get('sha256')
+  if path and h:yield x
+  for v in x.values():yield from refs(v)
+ elif isinstance(x,list):
+  for v in x:yield from refs(v)
+def textof(p):
+ b=p.read_bytes()
+ if b.startswith(b'%PDF'):return subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,check=True).stdout.decode(errors='replace')
+ s=b.decode(errors='replace');s=re.sub(r'<script\b.*?</script>|<style\b.*?</style>',' ',s,flags=re.S|re.I);return html.unescape(re.sub('<[^>]*>',' ',s))
+results=[]
+for c in prop['cases']:
+ name=c['pi'];b=cases[name]['binding'];assert hashlib.sha256(canon(b).encode()).hexdigest()==c['binding_sha256_canonical_json']==reviews[name]['binding_sha256_canonical_json'];assert c['exact_reviewed_binding_aliases']==b['aliases']; assert set(c['added_aliases'])<=set(b['aliases']); sources=[]
+ for v in b.get('literal_name_source_reviews',[]):
+  sources+=list(refs(v))
+  for key in ['source_proposal','proposal','literal_manifest']:
+   ref=v.get(key)
+   if ref:
+    path=pathlib.Path(ref['path']); assert sha(path)==ref['sha256'];sources+=list(refs(json.loads(path.read_text())))
+ seen=set(); good=[]
+ for ref in sources:
+  p=pathlib.Path(ref.get('artifact') or ref['source_file']);
+  if str(p) in seen or p.suffix=='.json':continue
+  seen.add(str(p));assert sha(p)==ref['sha256']; t=' '.join(textof(p).split());matches={a:[m.start() for m in re.finditer(re.escape(a),t)] for a in c['added_aliases']};
+  for alias,indices in matches.items():
+   if indices:
+    contexts=[t[max(0,i-130):i+len(alias)+320] for i in indices[:2]];good.append({'alias':alias,'source':ref,'contexts':contexts});print(name,alias,p.name,contexts)
+ # Actual original provider bylines, own target author rather than free-text name match.
+ provider=[]
+ for ref in c['original_byline_locators']:
+  p=pathlib.Path(ref['artifact']);assert sha(p)==ref['sha256'];d=json.loads(p.read_text());body=d.get('work',d);body=body if isinstance(body,dict) else d
+  authors=body.get('authorships',[]);target=[a for a in authors if str(a.get('author',{}).get('id','')).endswith(ref['author_id'])]
+  if not target: # stored original may wrap response field
+   print('PROVIDER_SCHEMA',name,list(d));raise AssertionError('target byline absent')
+  provider.append({'source':ref,'actual_target_authorships':target});print('BYLINE',name,ref['work'],[(a['author'].get('display_name'),a.get('raw_author_name'),a.get('raw_affiliation_strings')) for a in target])
+ results.append({'pi':name,'literal_originals':good,'provider_originals':provider,'binding_sha256_canonical_json':c['binding_sha256_canonical_json']})
+(D/'original-read-receipts.json').write_text(json.dumps(results,indent=2,ensure_ascii=False)+'\n')
