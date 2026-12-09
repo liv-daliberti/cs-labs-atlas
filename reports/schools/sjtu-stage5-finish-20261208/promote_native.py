@@ -78,10 +78,19 @@ def promote(candidate, apply):
     assert seal['school'] == native['school'] == ready['school'] == final['school'] == SCHOOL
     assert seal['code_commit'] == native['code_commit'] == ready['native_producer_commit'] == final['native_producer_commit']
     assert native['canonical_unchanged'] and native['changed_inputs'] == []
-    assert native['all_admitted_facts_preserved'] and not native['canonical_promotion']
-    assert preservation['all_admitted_facts_preserved'] and preservation['missing'] == {}
+    assert native['all_admitted_facts_preserved'] == preservation['all_admitted_facts_preserved'] is False
+    assert native['literal_native_facts_preserved'] is False and not native['canonical_promotion']
+    spec = importlib.util.spec_from_file_location('reconcile_native', Path(__file__).with_name('reconcile_native.py'))
+    R = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(R)
+    reconciled = R.reconcile(candidate)
+    assert reconciled == read(candidate / 'reconciliation.json')
+    assert native['reconciliation_sha256'] == ready['reconciliation_sha256'] == final['reconciliation_sha256'] == sha(candidate / 'reconciliation.json')
+    assert all(d['all_valid_admitted_facts_preserved'] and d['prior_observations_archived'] for d in (native, ready, final, reconciled))
+    assert not any(d.get('unexplained_missing') for d in (native, ready, final, reconciled))
     assert all(ready[k] for k in ('source_batch_complete', 'canonical_unchanged',
-                                 'all_admitted_facts_preserved', 'no_non_audit_gate_findings'))
+                                 'all_valid_admitted_facts_preserved', 'prior_observations_archived',
+                                 'no_non_audit_gate_findings'))
     assert final['all_0_to_5_pass'] and strict(final['gates'])
     assert final['exact_post_native_47_source_fingerprints_match']
     assert manifest == native['complete_native_outputs'] and set(manifest) == OUTPUTS
@@ -165,7 +174,8 @@ def promote(candidate, apply):
     after_facts = F.facts(Path(manifest['pis.json']['path']).parent)
     assert read(candidate / 'admitted-positive-facts.json') == {k: sorted(v) for k, v in before_facts.items()}
     missing = {k: sorted(v - after_facts[k]) for k, v in before_facts.items() if v - after_facts[k]}
-    assert missing == {}, ('Prior admitted facts lost', missing)
+    assert missing == preservation['missing'] == reconciled['literal_missing']
+    assert reconciled['unexplained_missing'] == {}
     assert preservation['before'] == {k: len(v) for k, v in before_facts.items()}
     assert preservation['after'] == {k: len(v) for k, v in after_facts.items()}
     checks = dict(school=SCHOOL, candidate=str(candidate), producer_commit=seal['code_commit'],
@@ -174,9 +184,13 @@ def promote(candidate, apply):
                   runtime_core_differences=changed_code, promotion_helper_sha256=sha(__file__),
                   receipt_sha256={name: sha(candidate / name) for name in (
                       'input-seal.json', 'output-receipt.json', 'native-output-manifest.json',
-                      'preservation.json', 'final-gates.json', 'ready-for-final-identity-review.json')},
+                      'preservation.json', 'reconciliation.json', 'final-gates.json', 'ready-for-final-identity-review.json')},
                   fact_counts_before=preservation['before'], fact_counts_after=preservation['after'],
-                  complete_admitted_facts_rechecked=True, final_private_gates=final['gates'])
+                  complete_admitted_facts_rechecked=True, literal_native_facts_preserved=False,
+                  all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+                  unexplained_missing={}, literal_missing=missing,
+                  reviewed_transition_receipt_hashes=reconciled['independent_review_receipt_hashes'],
+                  final_private_gates=final['gates'])
     output = task / 'promotion'
     output.mkdir(exist_ok=True)
     destination = output / ('applied.json' if apply else 'plan.json')

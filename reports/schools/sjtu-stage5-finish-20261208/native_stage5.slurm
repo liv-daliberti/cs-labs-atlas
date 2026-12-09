@@ -1,11 +1,12 @@
 #!/bin/bash
 #SBATCH --job-name=sjtu-stage5-native
-#SBATCH --partition=all
-#SBATCH --account=mltheory
+#SBATCH --partition=cs
+#SBATCH --account=allcs
+#SBATCH --no-requeue
 #SBATCH --exclude=node302,node014,node805,node808,node806
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=32G
-#SBATCH --time=00:59:00
+#SBATCH --time=02:00:00
 set -euo pipefail
 . "${ATLAS_TASK_SOURCE_ROOT:?}/paths.sh"
 export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/sjtu-stage5-finish-20261208/job-code-${SLURM_JOB_ID}"

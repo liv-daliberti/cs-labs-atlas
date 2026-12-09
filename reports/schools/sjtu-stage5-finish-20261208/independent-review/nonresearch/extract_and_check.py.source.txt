@@ -1,0 +1,59 @@
+import collections,gzip,hashlib,json,sqlite3,zlib
+from pathlib import Path
+from pihier import papers
+R=Path('/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32791218');O=Path(__file__).parent
+load=lambda p:json.loads(p.read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+packet=load(R/'loss-review/loss-packet.json');raw=load(R/'loss-review/exact-raw-loss-originals.json');pres=load(R/'preservation.json')
+readrows=lambda p:[json.loads(s)for s in gzip.decompress(p.read_bytes()).splitlines()if s.strip()]
+old=readrows(R/'admitted/lab_papers.jsonl.gz');new=readrows(R/'overlay/school-data/sjtu/derived/lab_papers.jsonl.gz');tokens=['3174965','3355483','10647674','9687532','3507413'];cases=[x for x in packet['losses']if any(t in str(x['before'].get('doi'))for t in tokens)]
+assert len(cases)==5
+needed={};mapping=[]
+for x in cases:
+ b=x['before'];assert sum(z==b for z in old)==1;assert not any(z.get('oa')==b['oa']and z['pi']==b['pi']for z in new)
+ for role,r in [('top_level',b)]+[('prior_edition',e)for e in b.get('editions',[])]:
+  wid=r['oa'];doi=papers.ndoi(r.get('doi'));key=(b['pi'],wid,doi);needed[key]=True
+  mapping.append(dict(pi=b['pi'],parent_doi=b['doi'],role=role,oa=wid,doi=doi,exact_old_observation=r))
+assert len(needed)==22
+not_missing_pairs=[k for k in needed if not any(json.loads(a)['identifier']==k[1] for a in packet['missing']['lab_paper_edition_identifiers'])]
+assert not_missing_pairs==[('田晓华','https://openalex.org/W4236395353','10.1109/mnet.2016.7579019')]
+for k in not_missing_pairs:del needed[k]
+cache=R/'overlay/school-data/sjtu/raw/dblp-dump-persons-school.json.gz';dump=json.loads(gzip.decompress(cache.read_bytes()));assert sha(cache)=='2b07d3a89fe20dfe7d8143c13acb740cf5ad27707118c9e271f5855ef1b60f6d'
+pagesources=[];allpages={}
+for p in [R/'overlay/school-data/sjtu/raw/dblp-dump-pages-school.json.gz',Path('/n/fs/resemble/homogenizing-science/code/hierarchy/raw/dblp-dump-pages.json.gz')]:
+ d=json.loads(gzip.decompress(p.read_bytes()));pagesources.append(dict(path=str(p),sha256=sha(p)));allpages.update(d['pages'])
+observations=[]
+for pi,wid,doi in sorted(needed):
+ oo=[]
+ for obs in raw['openalex_originals'][wid]:
+  ref=obs['source'];p=Path(ref['path'])
+  with sqlite3.connect(p.as_uri()+'?mode=ro',uri=True)as db:
+   if ref['table']=='works':rows=list(db.execute('select body from works where id=?',(ref['id'],)))
+   else:rows=list(db.execute('select body from pages where year=? and page=?',(ref['year'],ref['page'])))
+  assert len(rows)==1;blob=rows[0][0];body=zlib.decompress(blob);assert hashlib.sha256(blob).hexdigest()==ref['compressed_sha256'];assert hashlib.sha256(body).hexdigest()==ref['decoded_sha256'];d=json.loads(body);w=d if ref['table']=='works'else next(w for w in (d.get('results',[])if isinstance(d,dict)else d)if w['id']==wid);assert w==obs['work'];assert papers.ndoi(w.get('doi'))==doi
+  oo.append(dict(source=ref,full_original_work=w))
+ w=oo[0]['full_original_work'];matches=[]
+ for r in raw['dblp_records']:
+  if doi not in r['record'].get('dois',[]):continue
+  p=dump['persons'][r['pid']];actual=[z for z in p['pubs']if z['key']==r['record']['key']];assert len(actual)==1 and actual[0]==r['record'];assert allpages[r['record']['key']]==r['literal_pages'];matches.append(r)
+ binding='exact_doi'
+ if not matches:
+  binding='normalized_title_fallback_not_exact_doi'
+  for pub in dump['persons']['https://dblp.org/pid/89/1428']['pubs']:
+   if papers.norm_title(pub['title'])==papers.norm_title(w['title']) and pub['key']in allpages:
+    matches.append(dict(source=dict(path=str(cache),sha256=sha(cache)),pid='https://dblp.org/pid/89/1428',record=pub,literal_pages=allpages[pub['key']]))
+ assert matches,(wid,doi)
+ inv=w.get('abstract_inverted_index')or{};abstract=' '.join(t for _,t in sorted((i,t)for t,ns in inv.items()for i in ns));counts=[]
+ for r in matches:
+  s=r['literal_pages'];count=int(s.split('-')[-1])-int(s.split('-')[0])+1;counts.append(count)
+ pagecount=max(counts);r=dict(title=w['title'],type=w['type'],venue=((w.get('primary_location')or{}).get('source')or{}).get('display_name'),doi=doi,byline=[a.get('raw_author_name')or(a.get('author')or{}).get('display_name')for a in w['authorships']]);tag=papers.not_a_paper(r,pages=pagecount,bare=all('-'not in d['literal_pages']for d in matches))
+ # One exact record's type/location may have no display venue in OA. The old
+ # admission's venue is independently retained, not replaced with a guessed one.
+ oldrow=next(z for z in mapping if z['oa']==wid)['exact_old_observation'];r['venue']=oldrow.get('venue')or r['venue'];tag=papers.not_a_paper(r,pages=pagecount,bare=all('-'not in d['literal_pages']for d in matches))
+ observations.append(dict(pi=pi,oa=wid,doi=doi,full_original_observations=oo,dblp_binding=binding,original_dblp_records=matches,original_abstract=abstract,original_byline=r['byline'],page_count=pagecount,rule_replay_tag=tag,genre_input=r))
+ print(pi,doi,pagecount,tag,r['byline'],flush=True)
+ids=set()
+for pi,wid,doi in needed:
+ for kind,ident in [('oa',wid),('doi',doi)]:ids.add(json.dumps(dict(pi=pi,kind=kind,identifier=ident),ensure_ascii=False,sort_keys=True,separators=(',',':')))
+assert ids==set(packet['missing']['lab_paper_edition_identifiers']);assert packet['missing']==pres['missing'];assert pres['all_admitted_facts_preserved'] is False
+out=dict(reviewer='codex-sjtu-final-review-1208',agent='/root/final_review',artifacts={str(p):sha(p)for p in [R/'loss-review/loss-packet.json',R/'loss-review/exact-raw-loss-originals.json',R/'preservation.json',R/'admitted/lab_papers.jsonl.gz',R/'overlay/school-data/sjtu/derived/lab_papers.jsonl.gz',cache]},page_sources=pagesources,cases=cases,identifier_mapping=mapping,original_source_checks=observations,exact_42_identifier_atoms=sorted(ids),all_42_exactly_covered=True,literal_preservation_failure_unchanged=True)
+(O/'actual-21-source-checks.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n');print('SHA',sha(O/'actual-21-source-checks.json'))

@@ -1,0 +1,15 @@
+import hashlib,json,zlib
+from pathlib import Path
+import school_web
+out=Path(__file__).parent
+school_web.db_path=lambda key:out/'primary-cache.sqlite'
+c=school_web.con('sjtu')
+urls=['https://shyyhs.github.io/publications/','https://www.comsoc.org/publications/magazines/ieee-network/editorial-board','https://www.gov.pl/attachment/d952294d-9777-4d5c-ae42-84013645c31e','https://www.comsoc.org/system/files/2022-01/Publications_Contents_Digest_2022_Jan.pdf','https://www.comsoc.org/system/files/2025-01/Publications_Contents_Digest_2025_Jan.pdf','https://dblp.org/db/conf/mobicom/wintech2019.html']
+receipts=[]
+for url in urls:
+ r=school_web.live(c,url)
+ print(url, None if r is None else r[:2],flush=True)
+ if r:
+  row=c.execute('select status,sha256,raw_zlib,content_type from live where url=?',(url,)).fetchone();body=zlib.decompress(row[2]);assert hashlib.sha256(body).hexdigest()==row[1];suffix='.pdf' if body.startswith(b'%PDF')else'.html';p=out/(row[1]+suffix);p.write_bytes(body);receipts.append(dict(url=url,status=row[0],sha256=row[1],content_type=row[3],path=str(p),text=r[2]))
+ else:receipts.append(dict(url=url,status='not_fetched_policy_or_host_block'))
+(out/'primary-receipts.json').write_text(json.dumps(receipts,ensure_ascii=False,indent=2)+'\n')
