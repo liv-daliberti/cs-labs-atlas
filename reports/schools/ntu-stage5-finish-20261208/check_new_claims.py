@@ -233,6 +233,7 @@ def main():
     result['pass'] = not (result['failures'] or unapproved_pids or new_orcids or unscoped_reviewed_ids)
     result['exact_approved_profiles']=profiles
     result['independent_review_sha256']=sha(signed_path)
+    result['date_validation_scope']='Replay of unchanged ordinary native source/venue date rules and appointment membership only; indexed January1 is not asserted as a primary verified day or earliest electronic publication. Independent primary Tan2022 versus venue/index2023 observations remain separate and do not grant a date override.'
     destination=OUT/'new-claims-check.json'
     if os.environ.get('NTU_STAGE5_DIAGNOSTIC'):
         label=os.environ['NTU_STAGE5_DIAGNOSTIC']
