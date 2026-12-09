@@ -1,0 +1,121 @@
+{
+  "schema": "og40_two_school_independent_delivery_code_review_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent_task": "/root/final_review",
+  "reviewed_at_utc": "2026-12-09T05:30:01.254013+00:00",
+  "decision": "PASS_CODE_AND_SEQUENCE_SUBJECT_TO_PENDING_TERMINAL_NATIVE_AND_CANONICAL_VERIFICATION",
+  "completion_asserted": false,
+  "reviewed_integration_commit": "a40bfbc1d4fad8e9aa60e570f722e8a4a0044dd6",
+  "reviewed_tree_dirty_paths": [],
+  "reviewed_helper_hashes": {
+    "reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/verify_delivery.py": {
+      "sha256": "5b6f70c0644578ac167c9280cadb954a67abce14151d992da5cc4d4404ce3289",
+      "bytes": 6987
+    },
+    "reports/schools/sjtu-stage5-finish-20261208/promote_native.py": {
+      "sha256": "a7f0cef699658a06f63595f54de679bf9c604e814dac293fa9644112f9ac3f45",
+      "bytes": 12622
+    },
+    "reports/schools/ntu-stage5-finish-20261208/promote_guarded.py": {
+      "sha256": "cfda115644096a31773458073b321659c0cc435c0706c7f6d9164939f2fdf27d",
+      "bytes": 10179
+    },
+    "reports/schools/ntu-stage5-finish-20261208/check_new_claims.py": {
+      "sha256": "2b4167c15f1c0dc4ca13c419c08ed2feeb84168240d06b18cd8e421c31eb799b",
+      "bytes": 9693
+    },
+    "reports/schools/ntu-stage5-finish-20261208/inspect_native.py": {
+      "sha256": "cacbfb514ee38b618b551c9abd7b6a917bf59187814008d1499219f365a02a64",
+      "bytes": 8497
+    },
+    "reports/schools/ntu-stage5-finish-20261208/seal_raw_candidates.py": {
+      "sha256": "b72411fcf98e82d3cb41a1b74657b61a82e5c82dcd051d3a0d3bdef41d5e3619",
+      "bytes": 3618
+    },
+    "reports/schools/ntu-stage5-finish-20261208/native-inspect.slurm": {
+      "sha256": "7359428b98a096cb434f2f8c40a3205030bad2e0968b7578e23c074d64057813",
+      "bytes": 622
+    },
+    "reports/schools/seu-stage5-close-20261208/positive_facts.py": {
+      "sha256": "caafd68cd1b63200066d4b4633c928ebffda481eb9b49d1cc5eb952cbd7ed641",
+      "bytes": 1894
+    }
+  },
+  "unresolved_material_findings": [],
+  "resolved_findings": [
+    {
+      "finding": "NTU promotion did not validate the full sealed canonical input set or pre-apply imported-runtime parity.",
+      "resolution": "Current guard verifies all146 sealed records, permitting only exact landed reviewed hashes, checks the imported canonical tools location and producer/runtime control equality, and rejects untracked runtime files."
+    },
+    {
+      "finding": "NTU promotion trusted unbound validation booleans and mutable raw candidate content.",
+      "resolution": "Current guard binds positive-facts/conservation/gates/new-claims receipt hashes to validation/native/input seals, checks the exact supplemental raw candidate seal, and preserves every prior blob/person/page/edge."
+    },
+    {
+      "finding": "Root independent conservation reread was not hash-bound to the sealed original baseline.",
+      "resolution": "Current verifier rehashes all five baseline/admitted files against the producer seal, binds native/input/applied receipts, and independently compares complete atomic PI/role/calendar/name/anchor/member/paper/link sets."
+    },
+    {
+      "finding": "Supplemental raw variant check initially compared only compressed SHA sets.",
+      "resolution": "Current checker requires exact(work ID,compressed SHA) tuples and decompressed original body.id==row.id. Independently rechecked all99 actual variants and reran --check-existing successfully; existing seal unchanged."
+    }
+  ],
+  "actual_read_only_observations": {
+    "preterminal_input_comparison": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/og40-two-delivery-independent-review-20261209/preterminal-input-comparisons.json",
+      "sha256": "98474a6785b52cc3b7fcf7bf9d6c28a68c0f40670f24746e24cd040a18be88ef"
+    },
+    "ntu_canonical_inputs_exactly_match_sealed_originals": 146,
+    "sjtu_canonical_inputs_exactly_match_sealed_originals": 151,
+    "unexpected_input_mismatches": 0,
+    "ntu_root_reviewed_files_equal_frozen_seal": 36,
+    "producer_runtime_control_differences": {
+      "ntu": [],
+      "sjtu": []
+    },
+    "ntu_accepted_raw_union_replay": {
+      "method": "Independent read-only execution of current seal_raw_candidates.py --check-existing; receipt equality asserted, no seal rewrite. This is a mechanical byte/recordset check, not a new manual reading of every work body.",
+      "raw_candidate_seal_sha256": "6fb68a049a606587924d02ecf9fdd5423adf748593dff94cc33a8173b9a57dfa",
+      "raw_preimages_sha256": "a06aa1b915ae7740641a8406e5f806c47e560f5351cffc76aa0f6eb77dd9cf90",
+      "sealed_input_sha256": "128d0baedeb7b4edce7a8c8ea5bbaabc9ce75ab198c703733ea1c2c82b7df489",
+      "original_works": 27614,
+      "exact_approved_additions": 2805,
+      "exact_approved_variant_work_id_sha_body_id_matches": 99,
+      "other_database_tables_unchanged": true,
+      "DBLP_persons_and_pages_match_sealed_hashes": true
+    },
+    "native_job_observations": {
+      "32790744": {
+        "state": "RUNNING",
+        "elapsed": "00:53:50",
+        "exit_code": "0:0"
+      },
+      "32790948": {
+        "state": "RUNNING",
+        "elapsed": "00:24:43",
+        "exit_code": "0:0"
+      }
+    }
+  },
+  "approved_order_and_required_conditions": [
+    "Wait for both actual producers to be terminal COMPLETED0:0, then run their successful private inspections. Require exact final source/audit fingerprints, all admitted atomic facts preserved, all required new-claim checks passing, and unchanged independently reviewed Gong zero-yield condition. No producer outputs or native pass is claimed here.",
+    "Compare all handed-off source/audit/report hashes and own-school runtime controls against original tips. Rebase latest main while holding the land lock before provenance-only merges. An ancestry-only ours merge must leave the tree unchanged and explicitly retain original producer commits; confirm reachability after landing and again before push.",
+    "Land source/audit/delivery code only through the normal full-suite gate. Run guarded promotion plans and applies using landed canonical tools, as NTU explicitly requires; retain plans, exact preimages and backups.",
+    "Apply one school at a time only after its plan passes. A failed post-install check stops the sequence: do not run the progress update or publish. NTU automatically rolls back exact installed versions; SJTU retains every backup but has no automatic rollback, so a failed SJTU install requires controlled restoration of only its exact installed versions or explicit diagnosis before continuing.",
+    "Run root verify_delivery.py after both guarded applies. Require actual canonical files equal exact producer output hashes, sealed baseline conservation, live independent audit validity, strict gates0–5 with empty findings/waivers, and Gong remaining zero-yield.",
+    "Run the committed two-school canonical progress Slurm job. Only a successful terminal measurement may feed the report merger. Inspect the separate bundle before report-only apply; retain other38 raw progress rows, earlier observations, onboarding/website snapshots and historical cohort status.",
+    "Land final report artifacts through the full suite, perform history/secret checks, confirm original producer commits remain reachable, and push the explicitly authorized dev target. No child reviewer landing or push is authorized by this receipt."
+  ],
+  "limits": [
+    "This is independent delivery-code and sequencing review, not terminal native or canonical-delivery certification. Actual pending results must be reviewed in a separate later receipt.",
+    "The source identity reviews remain the separately signed SJTU47 audit, NTU29 bounded source review, root stock audit/final-five review and five spelling-bridge review; mechanical delivery checks do not substitute for those judgments.",
+    "Use the project interpreter with assertions enabled and trusted bootstrap. SJTU and root verifier explicitly reject optimization; NTU guard uses assertions and must also run without -O."
+  ],
+  "pending": [
+    "SJTU terminal native and post-native47-source fingerprint certification",
+    "NTU terminal native, full fact conservation/new-claim inspection and Gong-zero confirmation",
+    "Both guarded canonical applies and independent root verification",
+    "Successful two-school canonical progress measurement and final report installation",
+    "Full-suite landing, producer ancestry retention, history scan and authorized dev push"
+  ]
+}
