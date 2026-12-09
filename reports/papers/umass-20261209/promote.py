@@ -39,7 +39,13 @@ def runtime_check(commit, repo):
 def check_controls(doc, landed):
     for r in doc['source_controls']:
         path = Path(r['canonical'] if landed else r['branch'])
-        assert path.is_file() and sha(path) == r['sha256'], ('Source controls changed', path)
+        digest = selected_sha(path) if r.get('selection') else sha(path)
+        assert path.is_file() and digest == r['sha256'], ('Source controls changed', path)
+
+
+def selected_sha(path):
+    rows = [r for r in read(path) if r.get('school') == 'umass']
+    return hashlib.sha256(json.dumps(rows, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
 def plan():
@@ -56,8 +62,15 @@ def plan():
         canonical, branch = P.CODE / relative, BRANCH / relative
         if not branch.exists():
             branch = canonical  # an untracked retained review is read from main
-        assert sha(private) == row['sha256'] == sha(canonical) == sha(branch), ('Upstream review changed', relative)
-        controls.append(dict(canonical=str(canonical), branch=str(branch), sha256=row['sha256']))
+        assert sha(private) == row['sha256'], ('Frozen source changed', relative)
+        if private.name == 'home-departments.json':
+            digest = selected_sha(private)
+            assert digest == selected_sha(canonical) == selected_sha(branch), ('UMass shared home decisions changed', relative)
+            controls.append(dict(canonical=str(canonical), branch=str(branch), sha256=digest,
+                                 selection='school:umass', frozen_whole_file_sha256=row['sha256']))
+        else:
+            assert row['sha256'] == sha(canonical) == sha(branch), ('Upstream review changed', relative)
+            controls.append(dict(canonical=str(canonical), branch=str(branch), sha256=row['sha256']))
     for name in ('identity-bindings-school.json', 'openalex-identity-review.json'):
         private = ROOT / 'private-umass' / P.data(name, 'umass', root=BRANCH, layout='split').relative_to(BRANCH)
         branch = P.data(name, 'umass', root=BRANCH, layout='split')
