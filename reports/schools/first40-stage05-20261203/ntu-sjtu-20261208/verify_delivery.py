@@ -54,6 +54,7 @@ def verify(key, candidate, job):
     seal = read(candidate / 'input-seal.json')
     receipt = read(candidate / 'output-receipt.json')
     absent_targets = []
+    selected_inspection = None
     producer = receipt['code_commit']
     assert producer == seal['code_commit']
     if key == 'ntu':
@@ -65,6 +66,8 @@ def verify(key, candidate, job):
         applied_path = candidate / 'canonical-delivery/receipt.json'
         applied = read(applied_path)
         assert applied['applied'] and applied['canonical_verified']
+        selected_inspection = runpy.run_path(str(Path(__file__).with_name('verify_inspection.py')))['verify'](
+            source, candidate, applied, producer, job)
         delivered = [dict(name=name, destination=item['destination'], source=item['source'],
                           sha256=item['sha256'], prior_sha256=item['prior_sha256'],
                           backup=item['backup']) for name, item in applied['outputs'].items()]
@@ -173,6 +176,7 @@ def verify(key, candidate, job):
                 applied_receipt=dict(path=str(applied_path), sha256=sha(applied_path)),
                 all_delivery_targets_and_backups_verified=delivered,
                 absent_native_delivery_targets_verified=absent_targets,
+                selected_inspection=selected_inspection,
                 source_audit_landing_commit=subprocess.check_output(
                     ['git', '-C', str(P.CODE), 'rev-parse', 'HEAD'], text=True).strip())
 
