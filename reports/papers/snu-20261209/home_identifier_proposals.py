@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import sqlite3
+import subprocess
 import zlib
 from urllib.parse import urljoin
 
@@ -68,19 +69,28 @@ def main():
         p = native[name]
         aliases = [a for a in p.get('latinAliases') or [] if re.fullmatch(r"[A-Za-z][A-Za-z .,'\"-]*", a)]
         aliases = list(dict.fromkeys(aliases + (spellings.get(name) or {}).get('aliases', [])))
-        soup = BeautifulSoup(page['raw'], 'html.parser')
-        for node in soup(['script', 'style', 'noscript']):
-            node.decompose()
-        text = flat(soup.get_text(' ', strip=True))
+        is_pdf = page['raw'].startswith(b'%PDF')
+        if is_pdf:
+            parsed = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-', '-'], input=page['raw'], capture_output=True, timeout=60, check=True)
+            text = flat(parsed.stdout.decode('utf-8', 'replace'))
+            soup = None
+            page['decoded_text_sha256'] = hashlib.sha256(parsed.stdout).hexdigest()
+        else:
+            soup = BeautifulSoup(page['raw'], 'html.parser')
+            for node in soup(['script', 'style', 'noscript']):
+                node.decompose()
+            text = flat(soup.get_text(' ', strip=True))
         normalized = norm_title(text)
-        named = [a for a in aliases if norm_title(a) and norm_title(a) in normalized]
+        named = [a for a in aliases if norm_title(a) and (norm_title(a) in normalized
+                 or norm_title(' '.join(a.split()[-1:] + a.split()[:-1])) in normalized)]
         if not named:
             unresolved.append(dict(pi=name, url=page['url'], sha256=page['sha256'], why='Page needs explicit named-person/spelling review', excerpt=text[:800]))
             continue
         matcher = Name(aliases)
         candidates = {pid: rec for pid, rec in persons.items() if not rec.get('disambiguation')
                       and any(matcher.match(re.sub(r'\s+\d{4}$', '', n)) for n in rec['names'])}
-        anchors = [(urljoin(page['url'], a['href']), flat(a.get_text(' ', strip=True))) for a in soup.find_all('a', href=True)]
+        anchors = ([(urljoin(page['url'], a['href']), flat(a.get_text(' ', strip=True))) for a in soup.find_all('a', href=True)]
+                   if soup else [(u.rstrip('.,;)'), 'literal printed PDF URL') for u in re.findall(r'https?://[^\s<>]+', text)])
         external = {norm(url): (url, label) for url, label in anchors if url.startswith(('https://', 'http://'))}
         for pid, rec in candidates.items():
             evidence = []
