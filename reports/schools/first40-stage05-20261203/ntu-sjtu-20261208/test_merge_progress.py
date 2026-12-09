@@ -20,6 +20,57 @@ def passing():
 
 
 class StrictEvidence(unittest.TestCase):
+    def test_finite_reconciliation_requires_replay_and_unchanged_receipts(self):
+        # Exercise the report boundary with synthetic receipts; the actual
+        # school checker has separate full-source regression controls.
+        with tempfile.TemporaryDirectory(prefix='og40-finite-proof-') as temporary:
+            root = Path(temporary)
+            candidate = root / 'candidate'
+            candidate.mkdir()
+            result = dict(literal_missing={'lab_paper_claims': ['finite old atom']},
+                          unexplained_missing={}, reviewed_transitions=['finite transition'])
+            M.dump(candidate / 'reconciliation.json', result)
+            applied = root / 'applied.json'
+            M.dump(applied, {'checks': {'receipt_sha256': {
+                'reconciliation.json': M.digest(candidate / 'reconciliation.json')}}})
+            record = dict(all_admitted_facts_preserved=False, literal_native_facts_preserved=False,
+                all_valid_admitted_facts_preserved=True, prior_observations_archived=True,
+                unexplained_missing={}, producer_commit='synthetic-producer', candidate=str(candidate),
+                reviewed_conservation=result, missing=result['literal_missing'],
+                applied_receipt=M.source_ref(applied))
+            checker = types.SimpleNamespace(reconcile=lambda unused: copy.deepcopy(result))
+            loader = types.SimpleNamespace(exec_module=lambda unused: None)
+            with patch.object(M, 'ROOT', root), \
+                 patch.object(M.subprocess, 'check_output', return_value=''), \
+                 patch.object(M.importlib.util, 'spec_from_file_location', return_value=types.SimpleNamespace(loader=loader)), \
+                 patch.object(M.importlib.util, 'module_from_spec', return_value=checker):
+                M.reviewed_conservation('sjtu', record)
+                for field, value in [('all_valid_admitted_facts_preserved', False),
+                                     ('prior_observations_archived', False),
+                                     ('unexplained_missing', {'extra_loss': ['unreviewed']}),
+                                     ('missing', {'lab_paper_claims': ['extra loss']}),
+                                     ('reviewed_conservation', dict(result, reviewed_transitions=['changed']))]:
+                    bad = copy.deepcopy(record)
+                    bad[field] = value
+                    with self.subTest(field=field), self.assertRaises(AssertionError):
+                        M.reviewed_conservation('sjtu', bad)
+                with self.assertRaises(AssertionError):
+                    M.reviewed_conservation('ntu', record)
+                with patch.object(M.subprocess, 'check_output', return_value='changed-checker.py\n'), \
+                     self.assertRaises(AssertionError):
+                    M.reviewed_conservation('sjtu', record)
+                M.dump(candidate / 'reconciliation.json', dict(result, reviewed_transitions=['changed']))
+                with self.assertRaises(AssertionError):
+                    M.reviewed_conservation('sjtu', record)
+                M.dump(candidate / 'reconciliation.json', result)
+                applied.write_text(applied.read_text() + ' ')
+                with self.assertRaises(AssertionError):
+                    M.reviewed_conservation('sjtu', record)
+                M.dump(applied, {'checks': {'receipt_sha256': {'reconciliation.json': 'stale'}}})
+                record['applied_receipt'] = M.source_ref(applied)
+                with self.assertRaises(AssertionError):
+                    M.reviewed_conservation('sjtu', record)
+
     def test_all_finding_and_waiver_fields_are_rejected(self):
         M.strict_gates(passing())
         for field, value in [('gate', 'waived'), ('open', 1), ('items', ['finding']),

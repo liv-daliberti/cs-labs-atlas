@@ -1,6 +1,8 @@
 # NTU and SJTU final checkpoint integration
 
-The final report merger is prepared. Completion credit awaits both canonical deliveries, strict passing gates 0–5 with empty finding and waiver fields, and a successful terminal progress measurement. Native producer jobs are NTU `32790948` and SJTU `32790744`; their launch alone receives no completion credit.
+The final report merger is prepared. Completion credit awaits both canonical deliveries, strict passing gates 0–5 with empty finding and waiver fields, and a successful terminal progress measurement. Failed and timed-out attempts remain immutable; launching a replacement receives no completion credit.
+
+NTU requires literal conservation of all admitted positive facts. SJTU additionally has a finite, independently signed reconciliation of five existing-policy date projections and five nonresearch exclusions (ten claim atoms and 42 edition identifier atoms). Its literal conservation field remains false. The checker replays the exact signed transitions, archives the complete prior observations, and rejects every unexplained loss. Root delivery verification and the report merger both repeat this check against the actual producer and applied receipt.
 
 The accepted all-school progress snapshot already records **34/40** after WHU and SEU. The older cohort `status.json` and README record **32/40**. After both new deliveries are verified, `merge_progress.py` replaces only NTU and SJTU in the progress snapshot, then reconciles the cohort report using the accepted WHU/SEU receipts and the two new observations. Its expected result is **36/40**, leaving Michigan, HIT, KAIST and UESTC at their retained observation times.
 
