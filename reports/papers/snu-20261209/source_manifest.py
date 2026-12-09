@@ -14,7 +14,8 @@ sources = [P.data(name, 'snu') for name in
 sources += [root / name for name in ('dblp-snu-homepages.json.gz', 'original-person-catalog.json.gz',
             'named-roster-homepage-proofs.json', 'homepage-identifier-proposals.json',
             'primary-email-proposals.json', 'official-email-proposals.json', 'self-spellings-review.json',
-            'owned-pid-proposals.json', 'follow-url-approved.json', 'follow-url-held.json')]
+            'owned-pid-proposals.json', 'follow-url-approved.json', 'follow-url-held.json',
+            'mixed-author-source.json', 'mixed-author-review.json')]
 sources += sorted((root / 'primary-email-papers').glob('*'))
 rows = []
 for path in sources:

@@ -26,6 +26,18 @@ for p in pis:
     approved_oa = set((review['openalex'].get(p['pi']) or {}).get('openalex', []))
     assert set(p['reviewedOpenAlex']) <= set(baseline[p['pi']]['reviewedOpenAlex']) | approved_oa, ('Unreviewed native OpenAlex ID', p['pi'])
 assert len(pis) == len(baseline), 'This paper recovery must preserve every native PI role.'
+if review.get('held_openalex_clusters'):
+    import gzip
+    persons = json.load(gzip.open(P.data('dblp-dump-persons-school.json.gz', 'snu'), 'rt'))['persons']
+    for name in review['held_openalex_clusters']:
+        p = next(p for p in pis if p['pi'] == name)
+        assert not p['reviewedOpenAlex'] and not p['orcid'], 'Held broad anchors must not propagate.'
+        owned = [pub for pid in p['dblp'] for pub in persons[pid]['pubs']]
+        owned_dois = {doi.lower() for pub in owned for doi in pub['dois']}
+        owned_titles = {preserve.base._title(pub['title']) for pub in owned}
+        for row in papers:
+            if row['pi'] == name:
+                assert (row.get('doi') or '').lower() in owned_dois or preserve.base._title(row['title']) in owned_titles, ('Unowned paper from held author cluster', row)
 counts = collections.Counter(r['pi'] for r in papers)
 schema = json.loads((root / 'native-validation.json').read_text())
 outputs = {}
