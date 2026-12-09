@@ -43,6 +43,17 @@ def ndoi(s):
 
 
 def source_year(s):
+    # A reviewed historical role proves its explicitly supported year, even
+    # when the document was fetched or archived later. The document's own
+    # publication date is not necessarily that role year (a CV can describe a
+    # former appointment). Never turn a malformed/conflicting role-year proof
+    # back into a present-day observation.
+    supported = [s[k] for k in ('supported_appointment_year', 'supported_role_year') if k in s]
+    if supported:
+        if any(isinstance(y, bool) or not re.fullmatch(r'\d{4}', str(y)) for y in supported):
+            return None
+        years = {int(y) for y in supported}
+        return years.pop() if len(years) == 1 else None
     m = re.search(r'/web/(\d{4})\d{4,10}', s.get('url') or '')
     if m:
         return int(m.group(1))
