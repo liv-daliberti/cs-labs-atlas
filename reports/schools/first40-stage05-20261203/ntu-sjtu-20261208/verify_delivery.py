@@ -77,6 +77,11 @@ def verify(key, candidate, job):
                           prior_sha256=(r['before'] or {}).get('sha256'),
                           backup=str(applied_path.parent / 'before' / r['name']))
                      for r in applied['unique_rows']]
+        expected_targets = {str(Path(ref['path']).resolve())
+                            for ref in seal['canonical_output_preimages'].values()}
+        assert len(expected_targets) == 10
+        assert len(delivered) == 10 and {str(Path(r['destination']).resolve())
+                                       for r in delivered} == expected_targets
     for row in delivered:
         expected_path = (P.school_part(key, 'derived') / 'report.md' if row['name'] == 'report.md'
                          else P.data(row['name'], key))
