@@ -2,10 +2,11 @@ NTU stage 5 source repair, 8–9 December 2026
 =========================================
 
 The final source package is frozen at producer commit
-`d1fd5effb307f50ed0843750622f79cb199005ba`. An ordinary native attempt and its
-post-build inspection must certify the private package before canonical delivery.
+`d1fd5effb307f50ed0843750622f79cb199005ba`. The ordinary native build, independently reviewed finite inspection and
+canonical readback have certified the package through stages 0–5.
 The coordinator owns landing, canonical promotion, final verification and the
-authorized dev push. This report currently records source readiness, not completion.
+authorized dev push. Canonical integration is `656cc499060fc1e797e60bdabdb16d8fd4ee817c`. The
+coordinator owns the authorized dev push; no push is asserted by this worker.
 
 Source decisions and independent review
 ---------------------------------------
@@ -86,12 +87,15 @@ all 738 old aliases, and keeps every other stable PI field exact. All 1,951
 student rows match as a whole-row multiset with multiplicity; only serialization
 bytes differ. No scientific output or source file is edited for this correction.
 
-A fresh inspection must explicitly select `NTU_STAGE5_INSPECTION_TAG=inspection-02`
-and write under `native-06/inspection-02/`. It records its own new snapshot and
-Slurm job separately from the immutable native producer d1fd. Delivery requires
-that actual inspection to finish `COMPLETED 0:0`, with fresh bound reports and
-the independently signed exact alias approval. The earlier failed diagnostics
-are never overwritten or relabeled.
+Fresh inspection 32793596 completed `0:0` in 5:06 using snapshot 410 and
+`NTU_STAGE5_INSPECTION_TAG=inspection-02`. Its selected validation SHA256 is
+`936aa958dc08b682f86dca02ab93bf2085eecb80db87a87228a67934897f852a`.
+All 11 prior-positive categories have zero missing facts, including 440 PIs,
+1,951 complete student rows, 33,835 prior paper claims, 69,300 edition identifiers
+and 7,172 student links. Only the exact independently approved 14 alias additions
+are reconciled. All 1,605 new claims pass; there are no unapproved new global
+DBLP IDs, new ORCID grants or unscoped reviewed author IDs. Gong remains at zero.
+The earlier failed diagnostics remain unchanged.
 
 The separately isolated 60-minute attempt 07, job 32792865, timed out after
 1:00:19 on node016. Its batch step was CANCELLED with exit 0:15. It produced no
@@ -158,3 +162,26 @@ Earlier source-capture and preparation failures, the never-executed inspection
 submissions, and the rejected full-bibliography projection 32788388 remain in
 their original logs and receipts. Giant raw archives remain in their original
 content-addressed stores rather than this report.
+
+Canonical completion and retained receipts
+-----------------------------------------
+
+The coordinator's guarded installation completed on main 656cc499. The apply
+receipt SHA256 is
+`befb3306d65e0c9d86d17a069d00d7d214923343c8b799c8426c3c52f9339044`.
+Both canonical readback and strict stages 0–5 passed. The full repository suite
+32793699 completed `0:0` before installation.
+
+The terminal directory contains byte-exact native, inspection, guarded plan,
+apply, canonical positive-fact and gate receipts, plus the coordinator's complete
+both-school readback. Its actual literal `all_admitted_facts_preserved: false`
+field is retained alongside `all_valid_admitted_facts_preserved: true`; NTU has
+zero literal missing prior positive facts in every category. The full source
+readback remains available for the separate SJTU correction context.
+
+The hash manifest records every original artifact path and digest. The compact
+claim summary points to the complete mechanical ledger without duplicating its
+large contents. Raw archives and exact prior-byte backups stay in their original
+stores. Historical review scripts are retained as byte-exact text archives with
+a source/hash manifest. No scientific source or helper changed after tested
+inspection commit 410.

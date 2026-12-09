@@ -1,0 +1,90 @@
+{
+ "school": "ntu",
+ "status": "ready",
+ "applied": false,
+ "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+ "native_job": {
+  "job_id": "32792824",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "accounting": "32792824|COMPLETED|0:0\n32792824.batch|COMPLETED|0:0\n32792824.extern|COMPLETED|0:0\n"
+ },
+ "inspection_job": {
+  "job_id": "32793596",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "snapshot_commit": "410a35576114536d4016ab3552817fa14e9abe26",
+  "accounting": "32793596|COMPLETED|0:0\n32793596.batch|COMPLETED|0:0\n32793596.extern|COMPLETED|0:0\n"
+ },
+ "finite_alias_approval": {
+  "repository_path": "reports/schools/ntu-stage5-finish-20261208/independent-reviews/native06-additive-aliases.json",
+  "sha256": "79d92e8927d7b9ca2e63a4ac4084de9d5b63f2273b9a41f49862c5dda14ca327",
+  "proposal_repository_path": "reports/schools/ntu-stage5-finish-20261208/native-receipts/native06-additive-aliases-proposal.json",
+  "proposal_sha256": "ba3265639bf64273a38b3c7434ee5fe6a1a1bb97037b7ab5626b56150f242b29",
+  "exact_added_count": 14
+ },
+ "native_validation": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/inspection-02/validation.json",
+  "sha256": "936aa958dc08b682f86dca02ab93bf2085eecb80db87a87228a67934897f852a"
+ },
+ "new_claims_check": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/inspection-02/new-claims-check.json",
+  "sha256": "f98170c042334069e06aa1c58b3e68c4fcaf0ee06a2b606171db9903997a1c85"
+ },
+ "outputs": {
+  "pis.json": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/pis.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+   "sha256": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4",
+   "prior_sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393"
+  },
+  "students.json": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/students.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+   "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+   "prior_sha256": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19"
+  },
+  "lab_papers.jsonl.gz": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/lab_papers.jsonl.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+   "sha256": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8",
+   "prior_sha256": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6"
+  },
+  "student_papers.jsonl.gz": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/student_papers.jsonl.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+   "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+   "prior_sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
+  },
+  "report.json": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/report.json",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+   "sha256": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072",
+   "prior_sha256": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab"
+  },
+  "pi-works.sqlite": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/pi-works.sqlite",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/pi-works.sqlite",
+   "sha256": "99ac22a8d6a6addbffd4b7780452ebfbaf4872a0e145d5637858ebf28b28b918",
+   "prior_sha256": "dbfb729943259b2318e585c773b9adbab26543cc088052eadc528b4493d143b8"
+  },
+  "dblp-dump-persons-school.json.gz": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/dblp-dump-persons-school.json.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-persons-school.json.gz",
+   "sha256": "fd2018145a3e959620005c61cc2fc05badfc814cc120ac8d2304278efc466e1b",
+   "prior_sha256": "f43ac8ef4d63fdfa08221248c29132bd2f48801df6acb922dc4c104f0a50239b"
+  },
+  "dblp-dump-pages-school.json.gz": {
+   "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/dblp-dump-pages-school.json.gz",
+   "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-pages-school.json.gz",
+   "sha256": "fa1584dfa8f7aa53a6d8134754de67e9f62869482fa24dde280819e4ff034d59",
+   "prior_sha256": "11812a75eacc740e87a0cb81691d0a3922b4e64e20db0c073715579507628d5b"
+  }
+ },
+ "counts": {
+  "pis": 440,
+  "paper_relationships": 35440,
+  "paper_labs": 432,
+  "student_links": 7172
+ }
+}
