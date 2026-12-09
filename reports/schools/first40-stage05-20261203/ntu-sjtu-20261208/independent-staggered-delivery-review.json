@@ -2,10 +2,10 @@
   "schema": "ntu_only_staggered_delivery_independent_review_v1",
   "reviewer": "codex-sjtu-final-review-1208",
   "actual_agent_task": "/root/final_review",
-  "recorded_at_utc": "2026-12-09T05:55:55.059666+00:00",
+  "recorded_at_utc": "2026-12-09T06:13:22.333232+00:00",
   "decision": "PASS_EXACT_NTU_ONLY_BRANCH_DISJOINTNESS_WITH_PENDING_NATIVE_CONDITIONS",
   "completion_asserted": false,
-  "ntu_delivery_branch_commit": "764376017ea48824861fd5a5ac7aafc4a22e6230",
+  "ntu_delivery_branch_commit": "9ab24428fd33e5d370bbdc9ac24eeb54ee39a568",
   "original_ntu_producer_commit": "96bc9990712d51937193affca9a828c1b656698c",
   "producer_is_ancestor_of_reviewed_branch": true,
   "ntu_worker_handoff_tip": "794161dc2ce0727624a4fc1bd7116b7ce659a632",
@@ -30,7 +30,7 @@
     "scientific_patches_baseline_facts_output_preimages_and_frame_equal_prior_attempts": true
   },
   "path_observations": {
-    "ntu_tracked_changed_paths": 32,
+    "ntu_tracked_changed_paths": 33,
     "ntu_reviewed_changed_paths": 4,
     "ntu_native_destinations": 5,
     "ntu_raw_destinations": 3,
@@ -77,6 +77,7 @@
     "reports/schools/ntu-stage5-finish-20261208/new29-source-packet.json",
     "reports/schools/ntu-stage5-finish-20261208/non-native20-source-packet.json",
     "reports/schools/ntu-stage5-finish-20261208/promote_guarded.py",
+    "reports/schools/ntu-stage5-finish-20261208/restart-plan.json",
     "reports/schools/ntu-stage5-finish-20261208/seal_raw_candidates.py"
   ],
   "ntu_native_and_raw_destinations": [
@@ -284,7 +285,7 @@
   ],
   "single_school_readback_cli": {
     "path": "reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/verify_delivery.py",
-    "sha256": "04beee65c5d17e44604682b31906adec5777fe1783a4c186ed97bf72f0c83920",
+    "sha256": "fc48f88390984fa3b2637f6b6e6e2866f8202441fd46cc9326fd7044bb7aab35",
     "method": "Execute the actual CLI tail with a verifier spy and temporary output fixtures; no canonical school is certified by these tests.",
     "checks": [
       {
@@ -326,45 +327,118 @@
       }
     ],
     "selected_ntu_does_not_call_sjtu": true,
-    "default_requires_both": true
+    "default_requires_both": true,
+    "cli_selection_tail_exactly_unchanged": true,
+    "actual_fresh_job_attempt_binding_checks": [
+      {
+        "candidate": "native-04",
+        "job": "32790948",
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "candidate": "native-04",
+        "job": "999",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "candidate": "native-05",
+        "job": "32791491",
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "candidate": "native-05",
+        "job": "999",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "candidate": "native-05",
+        "job": "32791491",
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "candidate": "native-05",
+        "job": "32791491",
+        "expected_acceptance": false,
+        "passed": true
+      }
+    ]
   },
   "indirect_write_review": [
-    "The32-path branch changes only4 NTU tracked reviewed files,27 NTU report files,and the report-only selected-school verifier. It changes no tools,atlas_cli,vendor,charter or global registry.",
+    "The33-path branch changes only4 NTU tracked reviewed files,28 NTU report files,and the report-only selected-school verifier. It changes no tools,atlas_cli,vendor,charter or global registry.",
     "Guarded NTU promotion writes exactly5 own native products plus3 own raw stores; backups,receipts and temporary replacements remain in NTU-only scratch/destinations. No SJTU alias or existing inode is shared.",
     "Reviewed live NFS tests read originals; mutation tests route writes into temporary fixtures or mocked data roots. The normal land command invokes pytest and source/secret guards; no collector,evidence-store import,shared registry migration or source sync is required.",
     "Direct stage_gate.evaluate,stage_audit.findings and the selected-school verifier read data. Git,lease and test-cache metadata changes are outside the sealed SJTU input set. Before/after fingerprint checks remain mandatory to detect any unrelated external mutation."
   ],
   "required_order": [
-    "Prepare/rebase/test the exact isolated NTU branch without changing canonical inputs. Do not land NTU source while producer32790948 is running: native_run.build rechecks all146 original canonical preimages after building.",
-    "Only after NTU terminal COMPLETED0:0,successful inspection,and root final-five/Gong review,perform the normal full-suite locked NTU-only landing with merge ancestry preservation; verify original producer reachability afterward.",
+    "Prepare/rebase/test the exact isolated NTU branch without changing canonical inputs. Do not land NTU source while producer32791491 is running: fresh05 native_run.build rechecks all146 original canonical preimages after building.",
+    "Only after NTU32791491 terminal COMPLETED0:0,successful inspection32791494,and root final-five/Gong review,perform the normal full-suite locked NTU-only landing with merge ancestry preservation; verify actual producer31f6 and retained prior96 reachability afterward.",
     "Recompute the final rebased tracked path set and rerun the active18 guard immediately before/after landing and guarded promotion. Any additional shared/runtime/SJTU path invalidates this review until checked.",
     "Run exact NTU guarded plan/apply using landed canonical tools,then selected-school independent canonical hash/atomic-fact/live-gate readback. Stop and diagnose/restore on any failure.",
     "Leave SJTU scientific and canonical inputs untouched during32791218. Combined two-school completion,progress and final report remain pending until both actual deliveries are independently verified."
   ],
   "evidence": {
     "full_resolved_path_review": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/review-32791218.json",
-      "sha256": "9971022898d8bd3254e05b50a437319cbb048c7d824e894af16f5bf71b3a61af"
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-9ab24428/review.json",
+      "sha256": "2c66849f29636094e760fba2e95bc8cdcb448e0778d1ad1326a7c757694a85a1"
     },
-    "all36_frozen_source_comparison": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/frozen-ntu-reviewed-checks.json",
-      "sha256": "b2e01c26fb8b88309794b1ad9ed6a57f490a4e8b6c75d782de9890fffe08f4dd"
+    "independent_fresh05_source_equivalence": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-9ab24428/ntu05-source-equivalence-checks.json",
+      "sha256": "9e13cc8cbb814c1477b32a67968b3bcb34ed497d96873aac65423762c289afd0"
     },
     "active_sjtu_current_guard": {
-      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/stable18-current-guard.json",
-      "sha256": "43bd3655a1291993e2d17d124d239921e3d1b75ef09abc9208560c056657c04f"
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-9ab24428/current-sjtu-guard.json",
+      "sha256": "745b53995571c315a707778b82f43813bba65f77b876dd7431213075229df9b3"
     },
     "read_only_recheck_utility": {
       "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/recheck_sjtu_guard.py",
-      "sha256": "dfbdc21b4b37be2d9d024d91b0db5450f7b14b191d62ea53cd992a6ce46649fa"
+      "sha256": "6bb33842f64be88f2ab5fb70c4b88dc28ed898ce6deaf35e367618d24bd08c50"
     }
   },
-  "recheck_utility_default": "Active stable32791218 full review; use --out with a new receipt path to retain before/after observations.",
+  "recheck_utility_default": "Final9ab244 fresh05 branch review against active stable SJTU32791218; --out requires a fresh receipt path.",
   "canonical_writes_by_reviewer": false,
   "pending": [
-    "NTU terminal native and successful final inspection",
+    "Fresh NTU32791491 terminal native and successful inspection32791494",
     "Root final-five/Gong review and NTU canonical delivery/readback",
     "SJTU32791218 terminal native,post-native47-frame certification and canonical delivery",
     "Combined progress,full-suite final report landing,history scan and authorized dev push"
-  ]
+  ],
+  "supersedes_public_receipt_sha256": "73e51a83c707701d2aa15dda4c09878be7d855dce55f30bcd29e7e4fdc0f011d",
+  "ntu_current_attempt": "native-05",
+  "ntu_current_native_job": "32791491",
+  "ntu_current_inspection_job": "32791494",
+  "ntu_current_input_seal_sha256": "c8730889864932417993069c90631111737ef5765cf0dcdf0b08c2683798cf0f",
+  "ntu_current_producer_commit": "31f6f80b603897f0134fbe6d424cb604a5383ee1",
+  "both_original_and_current_producers_are_ancestors": true,
+  "ancestor_producers": [
+    "96bc9990712d51937193affca9a828c1b656698c",
+    "31f6f80b603897f0134fbe6d424cb604a5383ee1"
+  ],
+  "fresh05_vs_failed04_source_equivalence": {
+    "canonical146_inputs_exactly_equal": true,
+    "reviewed36_inputs_exactly_equal": true,
+    "baseline5_hashes_exactly_equal": true,
+    "raw_payload_checks": {
+      "pi-works.sqlite": {
+        "exact_bytes_equal": true,
+        "sha256": "99ac22a8d6a6addbffd4b7780452ebfbaf4872a0e145d5637858ebf28b28b918"
+      },
+      "dblp-dump-persons-school.json.gz": {
+        "decompressed_exact_bytes_equal": true,
+        "old_container_sha256": "559b4620e8d6ba8d6fe286293a9a5834cc422c8a80f9ae193dceafcd3902790f",
+        "new_container_sha256": "5c2da9e158075f4cb561b2eaf72eadb0d8165592a927bb4c7d23501923d46c0d"
+      },
+      "dblp-dump-pages-school.json.gz": {
+        "decompressed_exact_bytes_equal": true,
+        "old_container_sha256": "d66d34203bc83c5d0e2e71db06902d48c889a96e6c0c0f07cf055e6b410d1114",
+        "new_container_sha256": "c015d7289c43bab013299a84791fec3c9362d38aaadb57e00a64e7fd97675bbc"
+      }
+    },
+    "failed04_native_outputs_not_reused": true,
+    "method": "Independent rehash/byte comparisons of both actual sealed attempts and all36 files in final branch; no failed native output reused or certified."
+  }
 }
