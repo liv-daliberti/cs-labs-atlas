@@ -1,5 +1,6 @@
 """Resolve exact primary citations or personal ORCIDs to saved original records."""
 import argparse
+import collections
 import hashlib
 import json
 import os
@@ -23,7 +24,7 @@ def lookup(database, *, title=None, doi=None, orcid=None):
         else:
             where, value = 'w.id IN(SELECT work_row FROM orcids WHERE orcid=?)', orcid.rstrip('/').rsplit('/', 1)[-1]
         rows = index.execute('SELECT w.work,w.ordinal,w.title,w.doi,l.location FROM works w JOIN locations l ON l.id=w.location WHERE ' + where + ' ORDER BY w.id', (value,)).fetchall()
-    results, cached = [], {}
+    results, cached = [], collections.OrderedDict()
     for work_id, ordinal, expected_title, expected_doi, loc in rows:
         location = json.loads(loc)
         key = json.dumps(location, sort_keys=True)
@@ -38,6 +39,9 @@ def lookup(database, *, title=None, doi=None, orcid=None):
             assert hashlib.sha256(compressed).hexdigest() == location['compressed_sha256'], 'Original source version changed'
             payload = json.loads(zlib.decompress(compressed))
             cached[key] = ([payload] if location['kind'] == 'pi_works' else payload['results'] if isinstance(payload, dict) else payload)
+            if len(cached) > 8:
+                cached.popitem(last=False)
+        cached.move_to_end(key)
         work = cached[key][ordinal]
         assert work['id'] == work_id and norm_title(work.get('title') or work.get('display_name')) == expected_title and ndoi(work.get('doi')) == expected_doi
         positions = [i for i, a in enumerate(work.get('authorships') or []) if str((a.get('author') or {}).get('orcid') or '').rstrip('/').rsplit('/', 1)[-1] == value] if orcid else []
