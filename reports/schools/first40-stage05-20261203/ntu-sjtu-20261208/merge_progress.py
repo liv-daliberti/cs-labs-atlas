@@ -309,7 +309,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--measurement-root', type=Path, required=True, help='Terminal progress-JOB directory containing ntu/ and sjtu/.')
     parser.add_argument('--job', required=True, help='Actual completed progress measurement Slurm job, not a producer job.')
-    parser.add_argument('--verification', action='append', required=True, metavar='SCHOOL=PATH', help='Applied canonical delivery receipt or explicit independent canonical verification, once for each school.')
+    parser.add_argument('--verification', action='append', required=True, metavar='SCHOOL=PATH', help='Independent canonical readback receipt from verify_delivery.py, once for each school.')
     parser.add_argument('--output', type=Path, required=True, help='New reviewable report bundle directory.')
     parser.add_argument('--apply', action='store_true', help='Install only report outputs after all validation passes.')
     main(parser.parse_args())
