@@ -78,6 +78,13 @@ def inventory():
     for person in census:
         if len(owners[person['name']]) == 1:
             add(next(iter(owners[person['name']])), person.get('profile_url'), dict(kind='accepted_census_profile', name=person['name']))
+    listing_rows = json.loads(P.data('rows.json', 'nju').read_text())
+    for row in listing_rows:
+        for name in dict.fromkeys([row.get('name'), row.get('actual_name')]):
+            if len(owners[name]) == 1 and row.get('profile'):
+                add(next(iter(owners[name])), row['profile'], dict(kind='named_roster_profile_candidate',
+                    name=name, source_url=row.get('url'), source_sha256=row.get('sha256'), observed=row.get('observed'),
+                    year=row.get('year')))
     bodies = list(cache_rows())
     api_versions, invalid = [], []
     for page in bodies:

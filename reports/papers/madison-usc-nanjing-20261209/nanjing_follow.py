@@ -60,6 +60,11 @@ def propose():
             if parsed.hostname == urlsplit(base).hostname and parsed.path in ('', '/', '/index.htm', '/index.html', '/main.htm'):
                 continue
             add(page['pi_candidates'][0], url, page['url'], page['sha256'], link['label'], 'literal_profile_href')
+        text = Path(page['text_path']).read_text()
+        assert hashlib.sha256(text.encode()).hexdigest() == page['text_sha256']
+        for match in re.finditer(r'(?:个\s*人\s*主\s*页|个\s*人\s*网\s*页|personal\s+homepage)\s*[:：]?\s*(https?://[^\s<>"“”，。；]+)', text, re.I):
+            url = match.group(1).rstrip('.,;:)]）}')
+            add(page['pi_candidates'][0], url, page['url'], page['sha256'], match.group(0), 'literal_personal_homepage_text')
     result = dict(status='Fetch proposals only; no ownership, alias or identifier decisions', proposals=output)
     (ROOT / 'follow-source-proposals.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(dict(proposals=len(output), kinds=dict(collections.Counter(r['kind'] for r in output)))))
@@ -84,8 +89,12 @@ def capture():
         if S.host_use('nju', host) != 'live':
             counts['charter_deferred'] += 1
             continue
-        with W.shared_origin_slot(host, 2):
-            result = W.live(con, url, min_delay=2)
+        cached = con.execute('select status from live where url=?', (url,)).fetchone()
+        if cached and cached[0] != -1:
+            result = W.live(con, url)
+        else:
+            with W.shared_origin_slot(host, 2):
+                result = W.live(con, url, min_delay=2)
         counts[str(result[0]) if result else 'policy_deferred'] += 1
         print(json.dumps(dict(pi=item['pi'], url=url, status=result[0] if result else None, counts=dict(counts)), ensure_ascii=False), flush=True)
     print(json.dumps(dict(complete=True, attempted=len(seen), counts=dict(counts))), flush=True)
