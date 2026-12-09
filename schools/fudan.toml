@@ -1,0 +1,190 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "fudan"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Fudan University"                 # full official name ("University of Michigan")
+short = "Fudan"                # display name ("Michigan")
+site_uni = "fudan-university"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1116                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I24943067"]
+openalex_related = ["I4210127074", "I4210159575", "I4210099446", "I4210106542", "I4210091343", "I4210112065", "I4210162545", "I4210099941", "I4210159329", "I4210093194", "I4210146205"]
+openalex_excluded = ["I4210110560", "I4405268197", "I4210140493"]
+ror = "https://ror.org/013q1eq08"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Fudan, lineage I24943067): I24943067 'Fudan University', ROR 013q1eq08, CN, education, no parent; lineage = itself plus 9 children. The ROR id is the snapshot's; the live ROR API was not queried (hosts table). Scope D-0135 (refining D-0099/D-0103): the legal university and its domestic campuses (Handan, Jiangwan, Fenglin, Zhangjiang; OpenAlex holds no separate institution for any of them, all carry the Fudan name and regex); Shanghai Medical College only through the CS-related rule; hospitals related, regex-only; separately incorporated or joint institutes out.
+Kept (lineage children that are Fudan's own units): Shanghai Medical College of Fudan University I133868755 (the university's medical school; its own lineage lists only Fudan, with Jinshan and Children's hospitals as its related), and the five Fudan State Key Laboratories I4391767673 ASIC and System (the computing-relevant one), I4391768195 Medical Neurobiology, I4391768224 Surface Physics, I4391768242 Genetic Engineering, I4391767792 Macromolecular Engineering (each has Fudan as its only parent). They credit Fudan; only computing-related faculty enter through the CS-related rule.
+Lineage children excluded (D-0135, read one by one): Zhuhai Fudan Innovation Research Institute I4210110560 (a Zhuhai-based innovation institute with its own ROR 01tapk317, type facility, set up with the Zhuhai government: separately incorporated); Greater Bay Area Institute of Precision Medicine I4405268197 (Guangzhou; lineage also names the People's Government of Guangzhou Municipality I4210116885: a joint, separately incorporated institute); Collaborative Innovation Center of Advanced Microstructures I4210140493 (its lineage names eight universities: Fudan, Nanjing, SJTU, USTC and others: a joint centre). A person at any of these who also names Fudan University in their own byline is admitted only through the regex. NOTE: the snapshot's works table for this school was empty when written (extension ext-onboard44-1209 not yet merged), so children-counts could not show whether Fudan's own works carry these three ids; re-read oa_institutions.py children-counts after the merge and move an id out of the excluded list if Fudan-id-free works depend on it (CAS lesson).
+Related, regex-only (OpenAlex 'related' associations or Fudan-named hospitals, not children; an authorship tagged only with them counts when its raw string matches the regex): Zhongshan Hospital I4210127074, Huashan Hospital I4210159575, Huadong Hospital I4210099446, Shanghai Public Health Clinical Center I4210106542, Shanghai Stomatological Hospital I4210091343, Eye & ENT Hospital of Fudan University I4210112065, Children's Hospital of Fudan University Xiamen Branch I4210162545, Jinshan Hospital I4210099941, Children's Hospital of Fudan University I4210159329, Fudan University Shanghai Cancer Center I4210093194, Obstetrics and Gynecology Hospital of Fudan University I4210146205. They credit papers of in-scope PIs and never add a PI.
+Not Fudan (no id placed): Shanghai Fudan Microelectronics (company) I4210132426, Shanghai Artificial Intelligence Laboratory I4391012619, Shanghai Academy of AI for Science, Fudan University Press, Fudan University Affiliated Secondary School (复旦大学附属中学)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["fudan.edu.cn"]
+email_domains = ["fudan.edu.cn", "m.fudan.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["fudan.edu.cn.example.org", "fudanmicro.com", "fudanuniversity.com", "fdu.edu"]
+
+[affiliation]
+regex = '\bfudan\s+university\b(?!\s+(?:press|affiliated\s+(?:secondary|high|primary|middle)\s+school)\b)|复旦大学(?!出版社|附属中学|附属复旦小学)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*fudan\.edu\.cn(?![a-z0-9.-])'
+excluded_regex = '\bfudan\s+university\s+press\b|复旦大学出版社|复旦大学附属中学|复旦大学附属复旦小学|\bzhuhai\s+fudan\s+innovation\b|珠海复旦创新研究院|\bgreater\s+bay\s+area\s+institute\s+of\s+precision\s+medicine\b|大湾区精准医学研究院|\bshanghai\s+fudan\s+microelectronics\b|上海复旦微电子'
+loose = '\bfudan\s+univ(?:ersity|\.)?|复旦大学|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*fudan\.edu\.cn(?![a-z0-9.-])|\bFDU\b'
+own_units = ''
+must_match = ["Fudan University", "School of Computer Science, Fudan University, Shanghai 200433, China", "School of Computer Science and Technology, Fudan University", "School of Information Science and Technology, Fudan University", "School of Data Science, Fudan University", "Institute of Science and Technology for Brain-Inspired Intelligence, Fudan University", "Shanghai Key Laboratory of Intelligent Information Processing, Fudan University", "State Key Laboratory of ASIC and System, Fudan University", "Fudan University, Zhangjiang Campus", "Fudan University Shanghai Medical College", "Zhongshan Hospital, Fudan University", "Huashan Hospital, Fudan University, Shanghai", "Children's Hospital of Fudan University", "复旦大学", "复旦大学计算机科学技术学院", "复旦大学附属中山医院", "复旦大学张江校区", "person@fudan.edu.cn", "person@m.fudan.edu.cn", "https://cs.fudan.edu.cn", "https://www.fudan.edu.cn/"]
+must_not_match = ["Fudan ISTBI-ZJNU Algorithm Centre for Brain-inspired Intelligence, Zhejiang Normal University", "Fudan-Jilian Joint Research Center on Intelligent Video Technology", "Zhuhai Fudan Innovation Research Institute", "珠海复旦创新研究院", "Greater Bay Area Institute of Precision Medicine", "Fudan University Press", "复旦大学出版社", "Fudan University Affiliated Secondary School", "复旦大学附属中学", "Shanghai Fudan Microelectronics Group", "上海复旦微电子集团股份有限公司", "Fudan-Zhangjiang Bio-Pharmaceutical Co.", "Fudan Univeristy of Nottingham", "Shanghai Jiao Tong University", "上海交通大学", "Tongji University, Shanghai", "同济大学", "East China Normal University", "华东师范大学", "Shanghai University", "Fordham University", "Fudan School, Tokyo", "person@not-fudan.edu.cn", "person@fakefudan.edu.cn", "person@fudan.edu.cn.example.org", "person@sjtu.edu.cn"]
+
+[dblp]
+affiliation_strings = ["Fudan University"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = []
+home_units = {}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "School of Computer Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '\bfudan\s+university\b(?!\s+(?:press|affiliated)\b)|复旦大学(?!出版社|附属中学)'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Stage 0 charters name units and their home pages only; faculty listing URLs and eras are stage 1 (discovery), not guessed here.
+# The Software School (软件学院) is a separate school of the same legal university, founded 2001; owner question whether it counts as a computing department or is merged into CS in the site's reading (the owner's brief says merged into CS): kept as an owner question, no entry until stage 1 reads the faculty pages.
+[[departments]]
+code = "CS"
+name = "School of Computer Science (计算机科学技术学院)"
+unit = "Fudan University"
+title_match = '计算机科学技术学院|计算机学院|Computer Science'
+coverage = "full"
+url = "https://cs.fudan.edu.cn/"
+listing_gaps = {}
+
+[[affiliated_units]]
+code = "SIST"
+name = "School of Information Science and Technology (信息科学与工程学院; EE and microelectronics, separate from CS)"
+url = "https://sist.fudan.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SDS"
+name = "School of Data Science (大数据学院 / 数据科学学院)"
+url = "https://sds.fudan.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "ISTBI"
+name = "Institute of Science and Technology for Brain-Inspired Intelligence (类脑智能科学与技术研究院)"
+url = "https://istbi.fudan.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SMC"
+name = "Shanghai Medical College (computing-related faculty only, CS-related rule)"
+url = "https://shmc.fudan.edu.cn/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "Fudan theses are on campus or CNKI/Wanfang (paywalled): not used. Reached only through OpenAlex and CORE metadata."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (live where robots allows, else Wayback)", "OpenAlex / CORE thesis metadata only (CNKI and Wanfang are paywalled; never used)"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.fudan.edu.cn", "cs.fudan.edu.cn/<name>", "<name>.github.io"]
+
+[repository]
+name = "Fudan institutional repository (none public); reached through OpenAlex and CORE"
+pattern = '''fudan\.edu\.cn|Fudan University Library|cnki\.net'''
+
+[store]
+path = "stores/fudan"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "www.fudan.edu.cn"
+use = "live"
+purpose = "University site"
+probe = "https://www.fudan.edu.cn/"
+
+[[hosts]]
+host = "cs.fudan.edu.cn"
+use = "live"
+purpose = "School of Computer Science faculty"
+probe = "https://cs.fudan.edu.cn/"
+
+[[hosts]]
+host = "sist.fudan.edu.cn"
+use = "wayback-only"
+purpose = "School of Information Science and Technology. robots.txt unreachable from this host on 2026-12-09 (timeout), so no live fetch: Wayback captures only."
+probe = ""
+
+[[hosts]]
+host = "sds.fudan.edu.cn"
+use = "live"
+purpose = "School of Data Science"
+probe = "https://sds.fudan.edu.cn/"
+
+[[hosts]]
+host = "istbi.fudan.edu.cn"
+use = "live"
+purpose = "Institute of Science and Technology for Brain-Inspired Intelligence"
+probe = "https://istbi.fudan.edu.cn/"
+
+[[hosts]]
+host = "shmc.fudan.edu.cn"
+use = "live"
+purpose = "Shanghai Medical College"
+probe = "https://shmc.fudan.edu.cn/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
