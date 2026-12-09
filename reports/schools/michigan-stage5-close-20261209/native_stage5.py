@@ -1,0 +1,153 @@
+"""Build one sealed Michigan repair batch privately, preserving canonical inputs.
+
+Requires completed source research and independent pre-review. This command
+neither draws an audit nor installs its outputs or changes the canonical store.
+Literal differences remain findings until separately reconciled and reviewed.
+"""
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import runpy
+import shutil
+import subprocess
+import sys
+
+source = Path(os.environ['CS_ATLAS_TOOLS']).parent
+runpy.run_path(str(source / 'tools/school_web.py'), run_name='trusted_school_web_bootstrap')
+import atlas_paths as P
+import evidence_store as E
+import overlay_root as O
+import school_closeout as C
+
+facts = runpy.run_path(str(source / 'reports/schools/seu-stage5-close-20261208/positive_facts.py'))['facts']
+cache_verify = runpy.run_path(str(Path(__file__).with_name('cache_preservation.py')))['verify_receipt']
+key = 'michigan'
+task = P.SCRATCH / 'michigan-stage5-close-20261209'
+board_path = source / 'reports/schools/michigan-stage5-close-20261209/repair-board.json'
+board = json.loads(board_path.read_text())
+assert board['school'] == key and board['all84_source_cases_researched']
+assert len(board['source_cases']) == 84 and len({c['person'] for c in board['source_cases']}) == 84
+assert all(c['status'] == 'resolved' for c in board['source_cases'])
+
+
+def sha(path):
+    digest = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for block in iter(lambda: stream.read(1 << 20), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+for receipt in board['receipts']:
+    assert sha(receipt['path']) == receipt['sha256'], receipt
+assert board['independent_source_review']['reviewer'] not in board['source_workers']
+assert board['independent_source_review']['verdict'] == 'pass'
+store_ref = board['private_store']
+assert sha(store_ref['path']) == store_ref['sha256']
+stores = Path(store_ref['path']).parent.parent
+assert E.store_path(key, stores).resolve() == Path(store_ref['path']).resolve()
+cache = board['private_cache_receipt']
+assert sha(cache['path']) == cache['sha256']
+cache_verification = cache_verify(cache['path'])
+cache_receipt = json.loads(Path(cache['path']).read_text())
+assert not cache_receipt['by_name_additions']
+out = task / ('native-' + os.environ['SLURM_JOB_ID'])
+assert not out.exists(), 'Preserve previous runs; use a new version for any changed scientific input.'
+out.mkdir()
+overlay = out / 'overlay'
+
+
+def write(name, value):
+    with (out / name).open('x') as stream:
+        stream.write(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+
+specs = C.input_specs(key)
+names = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz',
+         'report.json', 'census-faculty.json')
+for name in names:
+    specs[str(P.data(name, key))] = dict(content=True)
+specs[str(E.store_path(key))] = dict(content=True)
+
+
+def state():
+    return {p: C.fingerprint(p, s['content']) for p, s in specs.items()}
+
+
+before = state()
+output_names = names + ('report.md', 'home-departments-school.json', 'collection.json.gz',
+                        'listings.json', 'census-report.md', 'dblp-dump-persons-school.json.gz',
+                        'dblp-dump-pages-school.json.gz')
+
+
+def output_path(name):
+    return P.school_part(key, 'derived') / name if name == 'report.md' else P.data(name, key)
+
+
+preimages = {n: dict(path=str(output_path(n)), fingerprint=C.fingerprint(output_path(n))) for n in output_names}
+admitted = out / 'admitted'
+admitted.mkdir()
+for name in names:
+    shutil.copy2(P.data(name, key), admitted / name)
+baseline = facts(admitted)
+write('admitted-positive-facts.json', {k: sorted(v) for k, v in baseline.items()})
+O.build(key, overlay, worktree=P.CODE, private=True)
+for folder in {O.out_part(overlay, key, 'reviewed', layout=O.layout_of()), P.data('census-overrides.json', root=overlay).parent}:
+    frozen = folder.with_name(folder.name + '-frozen')
+    shutil.copytree(folder, frozen, symlinks=False)
+    shutil.rmtree(folder)
+    frozen.rename(folder)
+E.sync(key, overlay, stores)
+assert not E.check_view(key, root=overlay, stores_dir=stores), 'Private export must match its store'
+for name, expected in board['private_reviewed_sha256'].items():
+    assert sha(P.data(name, key, root=overlay)) == expected, name
+for label in ('persons', 'pages'):
+    ref = cache_receipt['prepared_outputs'][label]
+    assert sha(ref['path']) == ref['sha256']
+    destination = P.data(Path(ref['path']).name, key, root=overlay)
+    assert overlay.resolve() in destination.resolve().parents and not destination.is_symlink()
+    shutil.copy2(ref['path'], destination)
+assert state() == before, 'Canonical inputs changed while freezing'
+env = dict(os.environ, CS_ATLAS_CODE=str(overlay), CS_ATLAS_WORK=str(overlay),
+           CS_ATLAS_HIERARCHY=str(overlay / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(overlay / 'school-data'),
+           CS_ATLAS_CENSUS=str(overlay / 'census'), CS_ATLAS_LISTINGS=str(overlay / 'listings'),
+           CS_ATLAS_PERIODS=str(overlay / 'periods'), CS_ATLAS_CAPTURES=str(overlay / 'captures'),
+           CS_ATLAS_SCHOOL_CONFIGS=str(source / 'schools'), CS_ATLAS_EVIDENCE_DIR=str(stores))
+prefix = 'import runpy;runpy.run_path(' + repr(str(source / 'tools/school_web.py')) + ',run_name="trusted_school_web_bootstrap");'
+
+
+def child(code, *args):
+    subprocess.run([sys.executable, '-I', '-u', '-c', prefix + code, *map(str, args)], env=env, check=True)
+
+
+child("from pathlib import Path;import atlas_paths as P,sys;r=Path(sys.argv[1]).resolve();assert all(r in P.data(n,'michigan').resolve().parents for n in ('pis.json','students.json','lab_papers.jsonl.gz','census-faculty.json','identity-bindings-school.json'));print('PRIVATE_MICHIGAN_ROUTES_VERIFIED')", overlay)
+for tool in ('census_build.py', 'home_departments_school.py'):
+    child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools' / tool)
+write('input-seal.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before,
+                            private_store=store_ref, private_cache_receipt=cache, cache_verification=cache_verification,
+                            private_reviewed_sha256=board['private_reviewed_sha256'], overlay=str(overlay),
+                            canonical_output_preimages=preimages, repair_board_sha256=sha(board_path),
+                            baseline_fact_counts={k: len(v) for k, v in baseline.items()},
+                            started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()))
+child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools/pi_hierarchy.py')
+child("import json,sys;from pathlib import Path;import atlas_paths as P,school_closeout as C;names=json.loads(sys.argv[2]);paths={n:P.school_part('michigan','derived')/n if n=='report.md' else P.data(n,'michigan')for n in names};out={n:dict(path=str(p),fingerprint=C.fingerprint(p))for n,p in paths.items()};Path(sys.argv[1]).write_text(json.dumps(out,indent=2)+'\\n')", out / 'native-output-manifest.json', json.dumps(output_names))
+child("import json,sys;from pathlib import Path;import stage_gate as G;g={str(i):G.evaluate('michigan',str(i))for i in range(6)};Path(sys.argv[1]).write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\\n');print('GATES',{i:(v['gate'],len(v.get('unwaived_items',v.get('items',[]))))for i,v in g.items()})", out / 'gates.json')
+folder = O.out_part(overlay, key, 'derived', layout=O.layout_of())
+actual = facts(folder)
+missing = {k: sorted(v - actual[k]) for k, v in baseline.items() if v - actual[k]}
+write('preservation.json', dict(all_admitted_facts_preserved=not missing,
+                                before={k: len(v) for k, v in baseline.items()},
+                                after={k: len(v) for k, v in actual.items()}, missing=missing))
+after = state()
+changed = [p for p in before if before[p] != after[p]]
+assert sha(store_ref['path']) == store_ref['sha256'], 'Private source store changed during build'
+write('output-receipt.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
+                                 canonical_unchanged=not changed, changed_inputs=changed,
+                                 all_admitted_facts_preserved=not missing, canonical_promotion=False,
+                                 complete_native_outputs=json.loads((out / 'native-output-manifest.json').read_text()),
+                                 finished_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                                 acceptance_status='Independent final identity/new-claim review and exact correction reconciliation remain required.'))
+assert not changed, changed
+print('MICHIGAN_PRIVATE_NATIVE_FINISHED', out, 'literal_missing_classes', list(missing), flush=True)
