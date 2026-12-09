@@ -121,7 +121,8 @@ OBF_EMAIL = re.compile(r'(?i)\b[\w.\-]+\s*(?:\[at\]|\(at\)|\{at\}|<at>| at )\s*[
                        r'|\b[\w.\-]+\s*(?:\[at\]|\(at\)|\{at\}|<at>)\s*[\w\-]+(?:\.[\w\-]+)+')
 PHONE = re.compile(r'(?i)\b(?:phone|tel|telephone|fax|mobile|cell)\b\.?\s*:?\s*[+\d(][\d\s().\-/]{6,}\d'
                    r'|\+\d{1,3}(?:[\s.\-/]?\(?\d{1,4}\)?){2,6}(?=\D|$)'
-                   r'|(?<!\d)\(\d{3}\)\s?\d{3}[\s.\-]\d{4}(?!\d)|(?<![\d./-])\d{3}[.\-]\d{3}[.\-]\d{4}(?![\d./-])')
+                   r'|(?<!\d)\(\d{3}\)\s?\d{3}[\s.\-]\d{4}(?!\d)|(?<![\d./-])\d{3}[.\-]\d{3}[.\-]\d{4}(?![\d./-])'
+                   r'|(?<!\d)\(0\d{1,2}\)\s?\d{3,4}[\s.\-]\d{4}(?!\d)|(?<![\d./-])0\d{1,2}[.\-]\d{3,4}[.\-]\d{4}(?![\d./-])')   # Korean (02) 880-1234 / 02-880-1234
 ADDRESS = re.compile(r'(?i)\b(?:campus address|office address|mailing address|office location|office|room|bureau)\s*:\s*[^.;|\n]{0,40}?\d+[A-Z]?\b'
                      r'|(?i:\bcampus address|\boffice address|\bmailing address|\boffice location)\s+[^.;|\n]{0,40}?\d+[A-Z]?\b')
 LOCAL_PATH = re.compile(r'(?:/n/fs|/u/[a-z0-9]+|/tmp/claude-\d+)/[^\s"\'<>]*')

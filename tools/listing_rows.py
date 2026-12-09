@@ -91,6 +91,30 @@ def page_links(page, e):
     return out
 
 
+# The release export's contact patterns (export_release.EMAIL / OBF_EMAIL / PHONE, which importing would run that module's setup).
+_PUB_EMAIL = re.compile(r'(?<![\w.%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b')
+_PUB_OBF_EMAIL = re.compile(r'(?i)\b[\w.\-]+\s*(?:\[at\]|\(at\)|\{at\}|<at>| at )\s*[\w\-]+(?:\s*(?:\[dot\]|\(dot\)|\{dot\}|<dot>| dot )\s*[\w\-]+)+'
+                            r'|\b[\w.\-]+\s*(?:\[at\]|\(at\)|\{at\}|<at>)\s*[\w\-]+(?:\.[\w\-]+)+')
+_PUB_PHONE = re.compile(r'(?i)\b(?:phone|tel|telephone|fax|mobile|cell)\b\.?\s*:?\s*[+\d(][\d\s().\-/]{6,}\d'
+                        r'|\+\d{1,3}(?:[\s.\-/]?\(?\d{1,4}\)?){2,6}(?=\D|$)'
+                        r'|(?<!\d)\(\d{3}\)\s?\d{3}[\s.\-]\d{4}(?!\d)|(?<![\d./-])\d{3}[.\-]\d{3}[.\-]\d{4}(?![\d./-])'
+                        r'|(?<!\d)\(0\d{1,2}\)\s?\d{3,4}[\s.\-]\d{4}(?!\d)|(?<![\d./-])0\d{1,2}[.\-]\d{3,4}[.\-]\d{4}(?![\d./-])')
+
+
+def public_quote(quote):
+    """The public form of a listing quote: e-mail addresses and phone numbers replaced as the release export replaces them
+    ('[email removed]', '[phone removed]'). A reviewed file in the public repository may record this form instead of the literal quote."""
+    if not quote:
+        return quote
+    q = _PUB_OBF_EMAIL.sub('[email removed]', _PUB_EMAIL.sub('[email removed]', quote))
+    return _PUB_PHONE.sub(lambda m: '[phone removed]' if sum(c.isdigit() for c in m.group(0)) >= 9 else m.group(0), q)
+
+
+def quote_matches(reviewed, computed):
+    """A reviewed quote names a listing entry when it equals the entry's computed quote or that quote's public form."""
+    return computed is not None and reviewed is not None and (reviewed == computed or reviewed == public_quote(computed))
+
+
 def quote_of(flat, e, raw=None):
     if 'quote_parts' in e:
         parts = e['quote_parts']

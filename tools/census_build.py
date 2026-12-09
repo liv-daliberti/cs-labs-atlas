@@ -198,7 +198,7 @@ def reviewed_source_names(key, rows, doc):
     if doc.get('school') != key:
         raise ValueError('source-name review school mismatch')
     import listing_formats as LF
-    from listing_rows import quote_of
+    from listing_rows import quote_of, quote_matches
     from school_web import body, wb
     def pointer(url):
         return profile_key(url) or url or None
@@ -242,10 +242,11 @@ def reviewed_source_names(key, rows, doc):
                     ev_profile = urllib.parse.urljoin(wayback_original(ev['url']), ev_profile)
                 matches = [e for e in entries if e['name_listed'] == ev['name_listed']
                            and pointer(e.get('profile')) == pointer(ev_profile)
-                           and quote_of(flat, e, html) == ev['quote']]
+                           and quote_matches(ev['quote'], quote_of(flat, e, html))]
                 if len({(e['name_listed'], pointer(e.get('profile')), quote_of(flat, e, html)) for e in matches}) != 1:
                     raise ValueError('source-name heading mismatch: ' + ev['url'])
-                binding = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev.get('profile'), ev['quote'])
+                # the saved listing row carries the literal quote; the reviewed file may hold its public form (listing_rows.public_quote)
+                binding = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev.get('profile'), quote_of(flat, matches[0], html))
                 if binding in mapping:
                     raise ValueError('duplicate reviewed source-name row: ' + ev['url'])
                 mapping[binding] = (name, item.get('identity_status'))
@@ -281,7 +282,7 @@ def reviewed_profile_names(key, rows):
         raise ValueError('profile-name review school mismatch')
     import listing_formats as LF
     from bs4 import BeautifulSoup
-    from listing_rows import quote_of
+    from listing_rows import quote_of, quote_matches
     from school_web import body, wb
     mapping, reviewed_spellings = {}, set()
     db = P.data('listings-captures.sqlite', key)
@@ -306,7 +307,7 @@ def reviewed_profile_names(key, rows):
                 _, entries = LF.parse(html, ev['format'])
                 matches = [e for e in entries if profile_key(e.get('profile')) == profile and e['name_listed'] == ev['name_listed']]
                 flat = ' '.join((saved[3] or '').split())
-                if len(matches) != 1 or ev['name_listed'] not in spellings or quote_of(flat, matches[0], html) != ev['quote']:
+                if len(matches) != 1 or ev['name_listed'] not in spellings or not quote_matches(ev['quote'], quote_of(flat, matches[0], html)):
                     raise ValueError('profile-name source card mismatch: ' + ev['url'])
                 cards = [card for card in BeautifulSoup(html, 'html.parser').select('.img-card--academic')
                          if (a := card.select_one('.img-card__title a')) and profile_key(a.get('href')) == profile]
