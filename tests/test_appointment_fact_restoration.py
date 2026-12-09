@@ -27,7 +27,7 @@ def case(tmp_path, monkeypatch):
     baseline = root / 'baseline/usc'
     baseline.mkdir(parents=True)
     (baseline / 'pis.json').write_text(json.dumps([dict(pi='Ada Example', names=['Ada Example'])]))
-    raw = b'Ada Example joined USC in August 2018.'
+    raw = b'Ada Example joined USC in August 2018 as a professor.'
     digest = hashlib.sha256(raw).hexdigest()
     source = tmp_path / 'source.json.gz'
     with gzip.open(source, 'wt') as stream:
@@ -94,3 +94,33 @@ def test_stale_report_nonempty_lab_count_cannot_pass_with_matching_paper_total()
     report = dict(counts=dict(pis=1,lab_papers=1,pis_with_lab_papers=0))
     with pytest.raises(AssertionError,match='report counter mismatch'):
         coherence(pis,[dict(pi='Ada Example')],report)
+
+
+def load_year_restore():
+    repository=Path(__file__).resolve().parents[1]
+    spec=importlib.util.spec_from_file_location('_year_proof_test',repository/'reports/papers/madison-usc-nanjing-20261209/restore_usc_year_proofs.py')
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_a_prior_calendar_observation_never_becomes_an_inferred_interval(case):
+    _,old,target,branch,period,root=case
+    proof=dict(period['evidence'][0],observed='2018-08',rank='ladder',reviewed_by='prior-source-worker')
+    old.write_text(json.dumps({'Ada Example':{'year_proofs':[proof]}}))
+    load_year_restore().main(old,root,root,apply=True)
+    row=json.loads(target.read_text())['Ada Example']
+    assert row['year_proofs']==[proof]
+    assert 'periods'not in row
+    assert row['home_department']=='Computer Science'
+    assert branch.read_bytes()==target.read_bytes()
+
+
+def test_a_year_observation_with_a_contradicted_source_cannot_be_restored(case):
+    _,old,target,branch,period,root=case
+    proof=dict(period['evidence'][0],observed='2018-08',rank='ladder',reviewed_by='prior-source-worker',quote='Ada Example joined another school.')
+    old.write_text(json.dumps({'Ada Example':{'year_proofs':[proof]}}))
+    before=target.read_bytes(),branch.read_bytes()
+    with pytest.raises(AssertionError):
+        load_year_restore().main(old,root,root,apply=True)
+    assert(target.read_bytes(),branch.read_bytes())==before

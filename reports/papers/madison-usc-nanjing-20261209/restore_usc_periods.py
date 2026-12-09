@@ -21,6 +21,17 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def original_proof(item, originals):
+    source = originals / item['original_file']
+    record = json.load(gzip.open(source, 'rt'))
+    digest = hashlib.sha256(base64.b64decode(record['raw_base64'], validate=True)).hexdigest()
+    assert digest == record['sha256'] == item['sha256'], source
+    quote = ' '.join(item['quote'].split())
+    texts = [' '.join(record.get(field, '').split()) for field in ('text', 'layout_text')]
+    return dict(url=item['url'], sha256=digest, original_file=str(source), quote=item['quote'],
+                literal_quote_matches=any(quote in text for text in texts))
+
+
 def recover(old_path, originals, worktree, apply=False):
     root = P.SCRATCH / 'madison-usc-nanjing-20261209'
     private = root / 'private-usc'
@@ -49,17 +60,10 @@ def recover(old_path, originals, worktree, apply=False):
         for period in periods:
             assert period.get('reviewed') and period.get('evidence'), (name, period)
             for item in period['evidence']:
-                source = originals / item['original_file']
-                record = json.load(gzip.open(source, 'rt'))
-                digest = hashlib.sha256(base64.b64decode(record['raw_base64'], validate=True)).hexdigest()
-                assert digest == record['sha256'] == item['sha256'], (name, source)
-                quote = ' '.join(item['quote'].split())
-                texts = [' '.join(record.get(field, '').split()) for field in ('text', 'layout_text')]
-                matched = any(quote in text for text in texts)
-                evidence.append(dict(url=item['url'], sha256=digest, original_file=str(source), quote=item['quote'],
-                                     literal_quote_matches=matched))
-                if not matched:
-                    proof_failures.append(dict(name=name, source=str(source), quote=item['quote'], why='Prior quote needs exact source replay inspection'))
+                proof = original_proof(item, originals)
+                evidence.append(proof)
+                if not proof['literal_quote_matches']:
+                    proof_failures.append(dict(name=name, source=proof['original_file'], quote=item['quote'], why='Prior quote needs exact source replay inspection'))
         updated.setdefault(key, {})['periods'] = periods
         restored.append(dict(name=name, current_key=key, periods=periods, original_evidence=evidence))
     packet = dict(status='Prior reviewed fact recovery; no new dates, roles or person identity decisions',
