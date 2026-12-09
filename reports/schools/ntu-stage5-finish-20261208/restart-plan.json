@@ -1,0 +1,20 @@
+{
+ "school": "ntu",
+ "status": "prepared_only_not_applied",
+ "condition": "Job32790948 reaches terminal non-success and its native-04 candidate cannot certify",
+ "preserve": "Keep all native-04 inputs, seals, partial outputs, logs and failed receipts immutable",
+ "fresh_attempt": "native-05",
+ "task_helper_environment": {
+  "NTU_STAGE5_ATTEMPT": "native-05",
+  "NTU_STAGE5_PHASE": "fresh",
+  "ATLAS_TASK_SOURCE_ROOT": "canonical source checkout resolved through atlas_paths.CODE"
+ },
+ "resources": {"account": "allcs", "partition": "cs", "cpus": 2, "mem": "32G", "time": "02:00:00"},
+ "native_route": "Fresh private overlay and exact canonical baselines, prepare selected accepted source rows, seal exact frozen independently reviewed audit, capture full raw preimages, verify exact accepted raw row sets, invoke unchanged ordinary pihier.build.build('ntu')",
+ "scientific_source_changes": false,
+ "pihier_core_or_schema_changes": false,
+ "checkpoint_or_projection": false,
+ "inspection": "Separate pinned normal inspection after successful new job, bound to native-05 exact input seal and native jobid",
+ "promotion": "Coordinator only; guarded exact preimages and complete canonical/runtime/source/positive-fact/gate verification before delivery receipt",
+ "test_only": "Stable2CPU32G2h accountallcs partitioncs preflight succeeds; predicted delay does not establish actual queue wait"
+}
