@@ -215,6 +215,8 @@ def build():
 
 def fresh():
     assert int(ATTEMPT.removeprefix('native-')) >= 5, 'Preserve native-04 and every prior attempt untouched'
+    if int(ATTEMPT.removeprefix('native-'))>=6:
+        assert os.environ.get('NTU_STAGE5_IDENTITY_FRAME')=='final-identity-frame-v3', 'Final source batch requires its independently reviewed new default frame'
     assert not OUT.exists(), 'A fresh attempt must use a new directory'
     prepare()
     seal()

@@ -41,6 +41,15 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def validate_finite_case(row,approval):
+    fields=('pi','work','oa','doi','title','year','date')
+    assert {k:row.get(k) for k in fields}==approval['exact_native_claim'], 'Finite identity approval does not cover this exact claim'
+    signed=approval['full_native_row']
+    assert row.get('byline')==signed.get('byline'), 'Finite identity approval does not cover this byline'
+    assert all((row.get('authorship') or {}).get(k)==signed['authorship'].get(k) for k in ('position','raw_name','author_id','institutions','raw_affiliations'))
+    return True
+
+
 def original_paths(value, out):
     if isinstance(value, dict):
         h = value.get('sha256')
@@ -141,6 +150,10 @@ def main():
     finite_route_path=HERE/'independent-reviews/six-finite-identity-routes.json'
     assert sha(finite_route_path)=='40d889f75c5ffa9f509ecac840f245605a4b8e936099e238cbf002ce8fe966d9'
     finite_routes=read(finite_route_path)
+    tan_policy_path=HERE/'independent-reviews/tan-date-attribution-policy.json'
+    assert sha(tan_policy_path)=='0b3cd167d5fe20495dba30e741da08ed0650bcf395321b3871982389b3a7c6ce'
+    tan_policy=read(tan_policy_path)
+    assert sha(tan_policy['faculty_2022']['path'])==tan_policy['faculty_2022']['sha256']
     route_key=lambda r:(r['pi'],r.get('oa'),common.ndoi(r.get('doi')))
     approved_finite={route_key(r['exact_native_claim']):r for r in finite_routes['cases']}
     original_paths(finite_routes,declared)
@@ -206,8 +219,7 @@ def main():
         finite_source_case=approved_finite.get(route_key(row))
         exact_source_citation=bool(finite_source_case)
         if finite_source_case:
-            approved_authorship=finite_source_case['full_native_row']['authorship']
-            assert all(au.get(k)==approved_authorship.get(k) for k in ('position','raw_name','author_id','institutions','raw_affiliations'))
+            validate_finite_case(row,finite_source_case)
         owned_candidates=[r for r in publication_lists.get(name,[]) if common.norm_title(r.get('title'))==common.norm_title(row.get('title')) or (common.ndoi(row.get('doi')) and common.ndoi(r.get('doi'))==common.ndoi(row.get('doi')))]
         approved_five_owned=name in {r['pi'] for r in five['cases']} and bool(owned_candidates) and all(SG.per_work_evidence(binding,[r]) for r in owned_candidates)
         if approved_five_owned:
@@ -216,7 +228,7 @@ def main():
         old_person=baseline_pi[name]
         retained_identity=name not in cases and (aid in old_person.get('reviewedOpenAlex',[]) or (row.get('identity')=='anchored_author_id' and aid in old_person.get('oaAuthorIds',[])))
         if not (finite or approved_profile or exact_source_citation or approved_five_owned or retained_identity):
-            failures.append('No exact approved finite author/work pair, approved complete-profile title, or personally owned exact title')
+            failures.append('No exact approved finite author/work pair, complete profile or independently reviewed work citation')
         matches = []
         for ref, work in originals.get(wid, []):
             for pos, author in enumerate(work.get('authorships') or []):
@@ -270,7 +282,7 @@ def main():
             date, by = papers.venue_version_date(work, ctx.dblp_venue[name], ctx)
             date, by = publisher_issue_dates.resolve(ctx, name, work, date, by)
             year = int(date[:4]) if by else work.get('publication_year')
-            datecheck = dict(date=date, dated_by=by, year=year, pass_=date == row.get('date') and by == row.get('dated_by') and year == row.get('year'))
+            datecheck = dict(date=date, dated_by=by, year=year, origin='stock_raw_indexed_date' if by is None else 'stock_review_or_venue_projection',primary_day_or_first_online_accuracy_asserted=False,pass_=date == row.get('date') and by == row.get('dated_by') and year == row.get('year'))
         if not datecheck['pass_']:
             failures.append('Native date/year cannot be replayed from retained original and ordinary source rules')
         if ((row.get('appointment') or {}).get('listing') or {}).get('kind')=='interpolated_department_gap':
@@ -305,6 +317,7 @@ def main():
     result['exact_approved_profiles']=profiles
     result['independent_review_sha256']=sha(signed_path)
     result['date_validation_scope']='Replay of unchanged ordinary native source/venue date rules and appointment membership only; indexed January1 is not asserted as a primary verified day or earliest electronic publication. Independent primary Tan2022 versus venue/index2023 observations remain separate and do not grant a date override.'
+    result['tan_attribution_policy']=dict(path=str(tan_policy_path),sha256=sha(tan_policy_path),original_index_date=tan_policy['original_index_date'],publisher_explicit_electronic_date=tan_policy['publisher_explicit_electronic_date'],publisher_bibliographic_issue=tan_policy['publisher_bibliographic_issue'],date_override_granted=False,r_pap26_direct_authority=False,later_paper_date_precision_review=True)
     destination=OUT/'new-claims-check.json'
     if os.environ.get('NTU_STAGE5_DIAGNOSTIC'):
         label=os.environ['NTU_STAGE5_DIAGNOSTIC']
