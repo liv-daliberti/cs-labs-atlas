@@ -18,5 +18,6 @@ export CS_ATLAS_HIERARCHY="$CS_ATLAS_CODE/hierarchy"
 unset CS_ATLAS_SCHOOLS_TREE
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
+"$CS_ATLAS_PY" "$CS_ATLAS_SNAPSHOT/reports/papers/madison-usc-nanjing-20261209/repair_controls.py" "$SCHOOL" --snapshot "$CS_ATLAS_SNAPSHOT" --worktree "$SNAPSHOT_REPO"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/incremental_build.py" "$SCHOOL" --force
 "$CS_ATLAS_PY" "$CS_ATLAS_TOOLS/validate.py" "$SCHOOL" --json "$ROOT/$SCHOOL-native-validation.json"
