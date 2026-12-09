@@ -9,6 +9,7 @@ import json
 import sqlite3
 import sys
 import unicodedata
+import zlib
 from urllib.parse import urljoin, urlsplit, unquote
 
 from bs4 import BeautifulSoup
@@ -77,8 +78,9 @@ def main():
             found = db.execute('select raw_zlib from captures where sha256=? and http_status=200 and raw_zlib is not null limit 1', (sha,)).fetchone()
             if not found:
                 return None
-            raw = W.body(found[0])
-            assert hashlib.sha256(raw).hexdigest() == sha
+            entity = zlib.decompress(found[0])
+            assert hashlib.sha256(entity).hexdigest() == sha
+            raw = W.body(found[0])  # archived HTTP entities may themselves be gzip
             bodies[sha] = raw
             soups[sha] = BeautifulSoup(raw, 'html.parser')
         result = []
