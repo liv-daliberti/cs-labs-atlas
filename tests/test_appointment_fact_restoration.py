@@ -70,3 +70,27 @@ def test_a_conflicting_current_period_is_preserved_for_review(case):
     with pytest.raises(AssertionError, match='inspect the conflicts'):
         module.recover(old, root, root, apply=True)
     assert (target.read_bytes(), branch.read_bytes()) == before
+
+
+def load_coherence():
+    repository = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location('_native_coherence_test', repository / 'reports/papers/madison-usc-nanjing-20261209/verify_native.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.coherence
+
+
+def test_partial_promotion_of_empty_lab_counter_cannot_hide_retained_papers():
+    coherence = load_coherence()
+    pis = [dict(pi='Ada Example', counts=dict(labPapers=0))]
+    report = dict(counts=dict(pis=1,lab_papers=0,pis_with_lab_papers=0))
+    with pytest.raises(AssertionError,match='lab/paper counter mismatch'):
+        coherence(pis,[dict(pi='Ada Example')],report)
+
+
+def test_stale_report_nonempty_lab_count_cannot_pass_with_matching_paper_total():
+    coherence = load_coherence()
+    pis = [dict(pi='Ada Example',counts=dict(labPapers=1))]
+    report = dict(counts=dict(pis=1,lab_papers=1,pis_with_lab_papers=0))
+    with pytest.raises(AssertionError,match='report counter mismatch'):
+        coherence(pis,[dict(pi='Ada Example')],report)
