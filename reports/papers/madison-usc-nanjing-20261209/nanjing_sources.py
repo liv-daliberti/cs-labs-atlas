@@ -101,6 +101,14 @@ def inventory():
                     source_url=page['url'], source_sha256=page['sha256'], source_store=page['source'], quote=person))
                 linked += 1
         api_versions.append(dict(url=page['url'], sha256=page['sha256'], entries=len(entries), linked_targets=linked))
+    approved_path = ROOT / 'approved-follow-sources.json'
+    if approved_path.exists():
+        approved = json.loads(approved_path.read_text())
+        assert approved.get('reviewed_by') and approved.get('why')
+        for item in approved['targets']:
+            add(item['pi'], item['url'], dict(kind='reviewed_literal_fetch_candidate',
+                source_url=item['source_url'], source_sha256=item['source_sha256'],
+                literal_label=item['literal_label'], candidate_kind=item['kind']))
     text_dir = ROOT / 'source-text'
     text_dir.mkdir(exist_ok=True)
     pages, seen = [], set()
