@@ -1,0 +1,48 @@
+{
+  "school": "ntu",
+  "attempt": "native-06",
+  "status": "submitted_not_certified",
+  "recorded_at": "2026-12-09T08:56:06.436455+00:00",
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "snapshot_repository": "/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208",
+  "submission_pin_method": "explicit CS_ATLAS_SNAPSHOT_COMMIT and SNAPSHOT_REPO environment; sbatch --export=ALL; ordinary snapshot bootstrap unchanged",
+  "job_id": 32792824,
+  "inspection_job": 32792825,
+  "resources": {
+    "cpus": 2,
+    "memory": "16G",
+    "walltime": "01:30:00",
+    "partition": "cs",
+    "account": "allcs",
+    "requeue": 0
+  },
+  "prior_ordinary_measurement": {
+    "job": 32791491,
+    "state": "COMPLETED",
+    "elapsed": "00:50:24",
+    "batch_maxrss_kib": 9947652,
+    "memory_requested": "32G"
+  },
+  "source_frame": "final-identity-frame-v3",
+  "signed_audit_sha256": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5",
+  "additional_canceled_pending_zero_elapsed_jobs": [
+    32792705,
+    32792706,
+    32792821
+  ],
+  "cancellation_receipts": [
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native06-unstarted-memory-allocation-replacement.json",
+    "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native06-report-head-pin-rejection.json"
+  ],
+  "native06_directory_exists_at_recording": false,
+  "scheduler_state_at_recording": {
+    "JobState": "PENDING",
+    "Reason": "Priority",
+    "RunTime": "00:00:00",
+    "StartTime": "2026-12-09T19:20:00",
+    "TimeLimit": "01:30:00",
+    "Requeue": "0",
+    "Restarts": "0"
+  },
+  "certification_requires": "Actual successful terminal ordinary native06, exact output receipt, complete inspection and independent final-case check; no success inferred from submission or prior05"
+}
