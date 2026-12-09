@@ -5,6 +5,7 @@ import hashlib
 import html
 import importlib.util
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -19,14 +20,17 @@ from dblp_dump_persons import AUTH,DOI,ORC,TITLE,YEAR,base,records,text  # noqa:
 def main():
     dest=P.data('dblp-dump-persons-school.json.gz','nju')
     page_dest=P.data('dblp-dump-pages-school.json.gz','nju')
-    archive=ROOT/'catalog-before-completion'
+    suffix=os.environ.get('NJU_SOURCE_ROUND','')
+    assert not suffix or re.fullmatch(r'[a-z0-9-]+',suffix)
+    suffix='-'+suffix if suffix else ''
+    archive=ROOT/('catalog-before-completion'+suffix)
     archive.mkdir(exist_ok=False)
     shutil.copy2(dest,archive/dest.name)
     if page_dest.exists():
         shutil.copy2(page_dest,archive/page_dest.name)
     prior=json.load(gzip.open(dest,'rt'))
     persons={pid:dict(row,pubs=[])for pid,row in prior['persons'].items()}
-    catalog=json.load(gzip.open(ROOT/'original-person-catalog.json.gz','rt'))['persons']
+    catalog=json.load(gzip.open(ROOT/('original-person-catalog'+suffix+'.json.gz'),'rt'))['persons']
     homes=json.load(gzip.open(ROOT/'dblp-owned-homepages.json.gz','rt'))['persons']
     for row in [*catalog.values(),*homes]:
         assert hashlib.sha256(row['xml'].encode()).hexdigest()==row['sha256']
@@ -75,7 +79,7 @@ def main():
     result=dict(prior_persons=len(prior['persons']),persons=len(persons),publications=len({p['key']for r in persons.values()for p in r['pubs']}),
                 page_ranges=len(pages),all_prior_persons_and_publications_preserved=True,
                 sources={str(p):hashlib.sha256(p.read_bytes()).hexdigest()for p in (dest,page_dest)})
-    (ROOT/'catalog-completion-verification.json').write_text(json.dumps(result,indent=2)+'\n')
+    (ROOT/('catalog-completion'+suffix+'-verification.json')).write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))
 
 

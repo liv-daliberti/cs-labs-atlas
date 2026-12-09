@@ -48,6 +48,11 @@ def main():
         if len(page['pi_candidates']) == 1:
             pages[page['pi_candidates'][0]].append(page)
     dossiers = []
+    names_path = ROOT / 'source-name-candidates.json'
+    source_names = collections.defaultdict(list)
+    if names_path.exists():
+        for row in json.loads(names_path.read_text())['candidates']:
+            source_names[row['pi']].append(row)
     targets = collections.defaultdict(list)
     for target in packet['targets']:
         targets[target['pi']].append(target)
@@ -63,6 +68,9 @@ def main():
             if name.isascii() and len(name_key(name).split()) >= 2:
                 for pid in by_name[name_key(name)]:
                     candidates[pid].append(dict(kind='existing_full_native_name', name=name))
+        for row in source_names[pi['pi']]:
+            for pid in by_name[name_key(row['name'])]:
+                candidates[pid].append(dict(kind='literal_professional_name_candidate', **row))
         for target in targets[pi['pi']]:
             for pid in by_url[url_key(target['url'])]:
                 candidates[pid].append(dict(kind='declared_profile_uri_candidate_protocol_insensitive',
