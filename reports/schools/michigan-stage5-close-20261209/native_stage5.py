@@ -57,6 +57,7 @@ out = task / ('native-' + os.environ['SLURM_JOB_ID'])
 assert not out.exists(), 'Preserve previous runs; use a new version for any changed scientific input.'
 out.mkdir()
 overlay = out / 'overlay'
+shutil.copy2(board_path, out / 'repair-board.json')
 
 
 def write(name, value):
