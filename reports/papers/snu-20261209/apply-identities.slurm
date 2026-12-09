@@ -16,3 +16,4 @@ unset CS_ATLAS_SCHOOLS_TREE
 export PYTHONPATH="$CS_ATLAS_TOOLS"
 cd "$CS_ATLAS_CODE"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/snu-20261209/apply_identities.py"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/snu-20261209/mixed_author_review.py"
