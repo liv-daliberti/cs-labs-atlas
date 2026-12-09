@@ -1,0 +1,53 @@
+{
+  "school": "ntu",
+  "attempt": "native-07",
+  "status": "input_equivalence_only_not_native_certification",
+  "actual_job": 32792865,
+  "inspection_job": 32792867,
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "at": "2026-12-09T09:05:16.528133+00:00",
+  "input_seal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-07/input-seal.json",
+    "sha256": "5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353"
+  },
+  "all146_canonical_inputs_exactly_equal_native05": true,
+  "all5_prior_derived_content_hashes_exactly_equal_native05": true,
+  "changed_reviewed_files": [
+    "audit-identity.json",
+    "identity-bindings-school.json"
+  ],
+  "changed_identity_persons": [
+    "Alok Prakash"
+  ],
+  "alok_final_binding_canonical_sha256": "0457749c7f4d50aa401dc80be79002731f8b59eb479aa3c370399b9a110c79ce",
+  "final_identity_audit": {
+    "population": 58,
+    "mandatory": 42,
+    "default_sample": 50,
+    "sample_hash": "225848f4713482f0",
+    "sha256": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5"
+  },
+  "raw_content_comparison": {
+    "pi-works.sqlite": {
+      "native05_sha256": "99ac22a8d6a6addbffd4b7780452ebfbaf4872a0e145d5637858ebf28b28b918",
+      "native07_sha256": "99ac22a8d6a6addbffd4b7780452ebfbaf4872a0e145d5637858ebf28b28b918"
+    },
+    "dblp-dump-persons-school.json.gz": {
+      "native05_sha256": "5c2da9e158075f4cb561b2eaf72eadb0d8165592a927bb4c7d23501923d46c0d",
+      "native07_sha256": "8cad79a6cec5c614725925e224eb65530b66fb105f858b180259c2d14a3388a3",
+      "native05_decoded_sha256": "fa7f4e51b100902661d37370e27be70cf019f223263e159f832981823fd74878",
+      "native07_decoded_sha256": "fa7f4e51b100902661d37370e27be70cf019f223263e159f832981823fd74878"
+    },
+    "dblp-dump-pages-school.json.gz": {
+      "native05_sha256": "c015d7289c43bab013299a84791fec3c9362d38aaadb57e00a64e7fd97675bbc",
+      "native07_sha256": "6f8f407a4b26f9db20e89300899c57a1af24afbeb96a60f4ca1dc6ca96440c23",
+      "native05_decoded_sha256": "a1027312e78c02c0636fd4440be51919bc5f4552dde8f5fe49916097cd420e27",
+      "native07_decoded_sha256": "a1027312e78c02c0636fd4440be51919bc5f4552dde8f5fe49916097cd420e27"
+    }
+  },
+  "preserved_attempts": [
+    "native-04",
+    "native-05"
+  ],
+  "note": "Whole gzip bytes may differ due creation metadata; decoded complete DBLP payloads are exactly equal. Actual ordinary native07 must still finish successfully and pass full inspection/reviewer/gates."
+}

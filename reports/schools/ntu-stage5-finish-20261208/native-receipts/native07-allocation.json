@@ -1,0 +1,31 @@
+{
+  "school": "ntu",
+  "attempt": "native-07",
+  "status": "running_not_certified",
+  "at": "2026-12-09T09:05:48.897447+00:00",
+  "job_id": 32792865,
+  "inspection_job": 32792867,
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "actual_snapshot_startup_log": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-07-32792865.out",
+  "input_seal": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-07/input-seal.json",
+  "input_seal_sha256": "5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353",
+  "resources": {
+    "cpus": 2,
+    "memory": "16G",
+    "walltime": "01:00:00",
+    "partition": "all",
+    "account": "allcs",
+    "requeue": 0
+  },
+  "start_time": "2026-12-09T04:01:25",
+  "node": "node016",
+  "authorization": "One additional fully isolated ordinary60min attempt based on actual05runtime50:24 and MaxRSS9947652K; no repeatedshortretries, shortcuts, waivers or partialpromotion",
+  "backup": {
+    "attempt": "native-06",
+    "job_id": 32792824,
+    "inspection_job": 32792825,
+    "state_at07_start": "PENDING",
+    "resources": "2CPU16G90minnormalcs"
+  },
+  "success_condition": "Only actual COMPLETED0:0 plus exact fresh outputs, complete conservation/strictgates/checker and independentfinalcase review cancertify. Preserve07timeoutorfailurehonestly. Nevercancelproductive runningproducer; after07certificationcancelonlystillpendingbackup/dependency."
+}

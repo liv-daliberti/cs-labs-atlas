@@ -1,0 +1,42 @@
+{
+  "school": "ntu",
+  "attempt": "native-06",
+  "status": "submitted_not_certified",
+  "recorded_at": "2026-12-09T08:48:34.752631+00:00",
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "job_id": 32792705,
+  "inspection_job": 32792706,
+  "resources": {
+    "cpus": 2,
+    "memory": "32G",
+    "walltime": "01:30:00",
+    "partition": "cs",
+    "account": "allcs",
+    "requeue": 0
+  },
+  "identity_frame": {
+    "name": "final-identity-frame-v3",
+    "population": 58,
+    "mandatory": 42,
+    "default_sample": 50,
+    "sample_hash": "225848f4713482f0",
+    "signed_document_sha256": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5"
+  },
+  "initial_pending_jobs_canceled_without_execution": [
+    32792573,
+    32792589
+  ],
+  "attempt_directory_exists_at_recording": false,
+  "resource_adjustment_receipt": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native06-pending-resource-adjustment.json",
+  "unstarted_replacement_receipt": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native06-unstarted-allocation-replacement.json",
+  "scheduler_state_at_recording": {
+    "JobState": "PENDING",
+    "Reason": "Priority",
+    "RunTime": "00:00:00",
+    "StartTime": "2026-12-09T19:00:00",
+    "TimeLimit": "01:30:00",
+    "Requeue": "0",
+    "Restarts": "0"
+  },
+  "certification_requires": "Actual successful terminal ordinary native06, fresh output receipt, complete inspection and independent final-case check; no success inferred from submission or prior05"
+}

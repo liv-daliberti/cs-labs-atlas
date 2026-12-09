@@ -1,13 +1,14 @@
 NTU stage 5 source repair, 8–9 December 2026
 =========================================
 
-This packet repairs the entire retained source class behind NTU's stale stage 5
-identity audit. The ordinary native build and its post-build inspection must
-certify the private package before canonical delivery. The coordinator owns
-landing, canonical promotion, final verification and the authorized dev push.
+The final source package is frozen at producer commit
+`d1fd5effb307f50ed0843750622f79cb199005ba`. An ordinary native attempt and its
+post-build inspection must certify the private package before canonical delivery.
+The coordinator owns landing, canonical promotion, final verification and the
+authorized dev push. This report currently records source readiness, not completion.
 
-Source decisions
-----------------
+Source decisions and independent review
+---------------------------------------
 
 The 29 newly resolved cases retain exactly 2,917 finite OpenAlex author/work
 pairs. Independent review traced every pair to prior signed finite membership
@@ -17,72 +18,121 @@ also read all 486 bibliography entries in the eight complete approved DBLP
 profiles, their primary personal ownership sources, and 33 distinct calendar
 originals for 20 people. No new global OpenAlex or ORCID permission was granted.
 
-Five further source-owned identities were resolved through exact personally
-credited works. Alok Prakash's actual independent research-PI evidence supports
-only the conservative February–21 December 2018 intersection; his existing 2020
-point remains. An earliest 2017 TVLSI date is retained despite its 2018 issue.
+Five further source-owned identities were resolved through exact credited works.
+Alok Prakash's actual independent research-PI evidence supports the conservative
+February–21 December 2018 intersection; his existing 2020 point remains. An
+actual 2017 TVLSI date is retained despite its 2018 issue. His separately reviewed
+finite scope contains exactly three author/work pairs; normal source, date and
+individual affiliation rules decide their yield. The unowned global DBLP
+candidate 58/7646 remains withheld as unreviewed, with all 69 profile entries and
+all eight provisional attempt-05 paper observations preserved as leads. Those
+observations are not asserted to be invalid papers.
+
 Bo Peng, Chan Chee Keong and Ying Shirley Meng retain independently reviewed,
-nonfiltering explanations of the exact source/date/individual-affiliation yield
-limits. Suhas Kumar has a publisher-deposited exact preprint byline; no author
-cluster or ORCID is inherited from it.
+nonfiltering explanations of exact source/date/individual-affiliation yield
+limits. Suhas Kumar has a publisher-deposited exact preprint byline. No author
+cluster or ORCID is inherited from that work. All 20 nonnative legacy hold keys
+remain; five proven spelling bridges align with existing reviewed people, while
+actual different-person collisions remain separate. Gong Tiantian's bounded
+yield explanation retains the known FC2026/PETS2027 leads and missing final
+edition metadata. It must be retired or reviewed again if the final build finds
+an eligible paper.
 
-All 20 nonnative legacy hold keys remain. Five proven spelling bridges align
-with existing reviewed people; actual different-person collisions remain
-separate. Gong Tiantian's refreshed bounded yield explanation retains the
-known FC2026/PETS2027 leads and the unavailable final-edition metadata. It must
-be retired or reviewed again if the final native build finds an eligible paper.
+Tan Seng Chee's finite identity is corroborated by the institutional bibliography
+and actual publisher full byline and NIE/NTU affiliation. The bibliography is not
+his personal publication list. The primary electronic publication date
+2022-06-20 remains distinct from the explicit issue citation 2023 and ordinary
+native index value 2023-01-01. Actual faculty observations support attribution in
+both years. This stage 0–5 package makes no first-online or day-precision claim;
+later paper-date review remains separate, with no date override or core change.
 
-Independent stock audit
------------------------
-
-The frozen v2 class has 59 rows and 43 mandatory perwork rows. The unchanged
-default seed selects 50 cases: the 43 mandatory rows plus seven held cases.
-The actual independent reviewer signed 50 pass / 0 fail. All original 38
-mandatory fingerprints are unchanged. The v2 sample hash is
-`131a9f84c63f15d8`; the signed document SHA256 is
-`c4469df28680b3c58769c365220c5022c17e5d17e7817ca1c5a2279e02b168e6`.
+The frozen v3 stock identity class contains 58 rows and 42 mandatory perwork
+rows. The unchanged default seed selects 50 cases: 42 mandatory and eight held
+cases. The independent reviewer signed 50 pass / 0 fail. All original 38
+mandatory fingerprints remain unchanged. The v3 sample hash is
+`225848f4713482f0`; signed document SHA256 is
+`eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5`.
 These 50 stock identity cases are a different review unit from the finite-pair
-trace and the 486 complete DBLP entries described above.
+trace and the 486 complete DBLP entries described above. Earlier v2 receipts
+remain preserved; v3 removes only Alok from its owned-only audit population after
+his exact finite author/work scope was independently approved.
 
 Native and delivery checks
 --------------------------
 
-Private native directory:
-`scratch/ntu-stage5-finish-20261208/native-04`.
-Preparation job 32790909 and seal job 32790942 completed successfully. Ordinary
-native job 32790948 uses producer commit 96bc99907 and unchanged scientific
-runtime/schema; inspection requires terminal `COMPLETED 0:0` before proceeding.
-Inspection compares all atomic admitted facts with the prior package, including
-PI roles, periods, listings, names, anchors, members, papers, edition identifiers
-and student links. It also requires strict stages 0–5 with no findings or
-waivers, a fresh Gong zero-yield measurement, and mechanical original authorship,
-date/calendar and exact scope reconciliation for new claims of the 34 targets.
+Current running isolated attempt:
+`scratch/ntu-stage5-finish-20261208/native-07`.
+Ordinary native job 32792865 runs on node016 with 2 CPUs, 16 GB and 60 minutes on
+the normal nonpreempting all partition, with requeue disabled. Its actual startup
+log confirms exact producer d1fd and its input seal SHA256 is
+`5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353`.
+Dependent inspection 32792867 requires terminal `COMPLETED 0:0` and exact
+job/attempt, source-seal and fresh-output bindings. All 146 canonical inputs and
+five prior derived content hashes equal preserved attempt 05. Only Alok's
+approved finite binding and the v3 audit changed among reviewed inputs; raw
+pi-works bytes and complete decoded DBLP payloads remain exactly equal.
+
+Longer backup attempt 06, job 32792824 with dependent inspection 32792825, remains
+queued with the same producer and sources, 2 CPUs, 16 GB and 90 minutes. The prior
+ordinary attempt completed in 50:24 with measured peak RSS 9,947,652 KiB (about
+9.49 GiB). The coordinator authorized exactly one isolated 60-minute attempt to
+use the broader normal partition. Any timeout or failure remains an honest failed
+attempt, with no repeated short retries or partial promotion. A running producer
+is never canceled; a still-pending backup can be canceled after complete success.
+
+Inspection compares every atomic admitted fact with the prior canonical package,
+including PI roles, periods, listings, names, anchors, members, papers, edition
+identifiers and student links. All categories must have zero missing facts. It
+also requires strict stages 0–5 with empty findings and waiver collections, a
+fresh Gong zero-yield measurement, and actual source, authorship, scoped identity,
+calendar and affiliation reconciliation for all new claims. The checker received
+independent code review and 11 independent negative controls. Its separate
+30 finite-claim mutation controls also reject changed title, date, year, work
+and full byline. Code readiness does not certify an unbuilt package.
 
 The raw candidate contains exactly 27,614 prior work blobs plus 2,805 approved
 additions. Every prior compressed blob and all prior queries/pages survive
 unchanged. There are 99 distinct non-active approved source variants (101
-manifest observations include repeats). The complete prior DBLP objects, page
-values and name edges remain. `raw-candidate-seal.json` binds exact raw bytes to
-the original input seal and accepted row sets; it does not rewrite earlier seals.
+manifest observations include repeats). Prior DBLP objects, page values and name
+edges remain. The raw candidate seal checks the exact retained variant pairs and
+decoded work IDs, and binds accepted raw bytes to the input seal without
+rewriting historical seals. Authentic unit-gap proofs preserve actual original
+brackets, configured source ranges, all retained positive nonlist captures and
+CDX observations; zero-SHA annotations are derived values, never primary sources.
 
-`promote_guarded.py` is read-only by default. After the reviewed inputs are
-landed, the coordinator can inspect its concrete plan, then invoke `--apply`.
-It checks all sealed canonical inputs, exact producer runtime/charter parity,
-every validation dependency hash, exact raw and native output preimages, and
-preservation before any replacements. It saves all prior bytes, verifies the
-canonical positive facts and strict live gates, and writes
-`native-04/canonical-delivery/receipt.json` only after successful verification.
+`promote_guarded.py` is read-only by default. With the actual successful attempt explicitly selected,
+the coordinator can review its concrete plan and later invoke `--apply`. It
+checks all sealed canonical inputs, exact producer runtime/charter parity, every
+validation dependency hash, raw and native output preimages, and preservation
+before replacements. It saves prior bytes, verifies canonical positive facts
+and strict live gates, then writes
+`<selected-attempt>/canonical-delivery/receipt.json` after successful verification.
 Failed application preserves the plan/backups and attempts guarded rollback.
 
-Earlier attempts
-----------------
+Retained earlier attempts
+-------------------------
 
-Retained logs include source-capture jobs 32790726/32790734/32790737 and narrow
-preparation attempts 32790816/32790818/32790823, followed by successful earlier
-preparation 32790842. The early failures exposed a capture-status field mismatch,
-a provider relevance-score-only observation difference, and two retained evidence
-pairs outside the accepted finite scope. Those two pairs remain evidence without
-materialization or permission. A canceled inspection submission 32791089 never
-executed; 32791090 preserves the correct pinned snapshot/environment. The earlier
-full-bibliography projection failure 32788388 was not adopted. Giant raw source
-archives remain in their original content-addressed stores rather than this report.
+Attempt 04 job 32790948 timed out after 59:23 and has no successful output
+receipt. Its directory remains immutable. Attempt 05 job 32791491 completed in
+50:24: all prior facts survived in every conservation category and ordinary gates
+0–5 passed. Its eight Alok papers exposed an automatically inferred unapproved
+global DBLP identity. The corrected checker deliberately rejects the seven
+out-of-scope provisional claims and that global identity, while the other 1,605
+new claim atoms pass. Attempt 05 is not certified or promoted. Its directory and
+the later read-only regression diagnostics remain preserved separately.
+
+The first attempt-06 allocation 32792573 and dependent inspection 32792589 were
+canceled only while pending with zero elapsed time and before an attempt-06
+directory existed. The site rejects pending walltime changes; the authorized
+replacement uses the identical producer, source frame and full CPU/memory
+allocation with 90 minutes instead of two hours. The next unstarted allocation
+32792705 and dependency 32792706 were replaced with the measured-memory 16 GB
+allocation. A submission selecting the later report-only HEAD, 32792821, was
+also canceled before execution so the final job retains exact producer d1fd.
+Every cancellation was pending with zero elapsed time and no attempt directory.
+Scheduler predictions are recorded as predictions, not start guarantees.
+
+Earlier source-capture and preparation failures, the never-executed inspection
+submissions, and the rejected full-bibliography projection 32788388 remain in
+their original logs and receipts. Giant raw archives remain in their original
+content-addressed stores rather than this report.
