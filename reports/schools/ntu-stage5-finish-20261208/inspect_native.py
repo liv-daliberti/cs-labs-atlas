@@ -52,7 +52,10 @@ def main():
     assert terminal == [[job, 'COMPLETED', '0:0']], terminal
     seal = read(OUT / 'input-seal.json')
     receipt = read(OUT / 'output-receipt.json')
-    assert receipt.get('job_id',job)==job
+    if ATTEMPT=='native-04' and 'job_id' not in receipt:
+        assert job=='32790948', 'Only the known legacy producer may omit its job field'
+    else:
+        assert receipt['job_id']==job and receipt['attempt']==ATTEMPT
     assert receipt['ordinary_native_build'] and receipt['canonical_inputs_unchanged']
     assert digest(OUT / 'input-seal.json') == receipt['input_seal_sha256']
     paths = {name: Path(ref['path']) for name, ref in receipt['outputs'].items()}
