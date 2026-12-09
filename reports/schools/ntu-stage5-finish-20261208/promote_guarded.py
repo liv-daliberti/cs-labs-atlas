@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import runpy
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -21,7 +22,9 @@ import atlas_paths as P
 import overlay_root as O
 import school_closeout as C
 
-ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208/native-04'
+ATTEMPT=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+assert re.fullmatch(r'native-\d{2}',ATTEMPT)
+ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208' / ATTEMPT
 
 
 def read(path):

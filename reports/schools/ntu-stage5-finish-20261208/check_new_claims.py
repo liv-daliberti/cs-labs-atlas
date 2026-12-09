@@ -8,6 +8,7 @@ import collections
 import gzip
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import runpy
@@ -18,7 +19,9 @@ import atlas_paths as P
 from pihier import common, papers, periods, publisher_issue_dates
 
 ROOT = P.SCRATCH / 'ntu-stage5-finish-20261208'
-OUT = ROOT / 'native-04'
+ATTEMPT=os.environ.get('NTU_STAGE5_ATTEMPT','native-04')
+assert re.fullmatch(r'native-\d{2}',ATTEMPT)
+OUT = ROOT / ATTEMPT
 HERE = Path(__file__).parent
 
 
