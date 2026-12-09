@@ -1,0 +1,5148 @@
+{
+ "school": "umass",
+ "generated_at": "2026-12-04T21:50:08+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Allison Poh",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Allison Poh Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current students",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Boming Zhang",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Boming Zhang Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current students",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Chloe Becquey",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Chloe Becquey MS/PhD",
+   "note": "lab-page audit 2026-12-04; section: Current students",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Injila Rasul",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "In Injila Rasul Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mengjuan Wang",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "In Mengjuan Wang Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mohammad Hadi Nezhad",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Mohammad Hadi Nezhad Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current students",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Will Lee",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Current students Allison Poh Research Assistant Email Email LinkedIn LinkedIn Boming Zhang Research Assistant Email Email LinkedIn LinkedIn Globe Globe Chloe Becquey MS/PhD Student, Teaching Associate Email Email LinkedIn LinkedIn Injila Rasul Research Assistant Email Email LinkedIn LinkedIn Mengjuan Wang Research Assistant Email Email Mohammad Hadi Nezhad Research Assistant Email Email Globe Globe Will Lee",
+   "note": "lab-page audit 2026-12-04; section: Current students",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sidharth Jain",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Sidharth Jain Undergraduate Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mihir Shinde",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://advancedlearningtech.com/",
+   "sha256": "e3b1dde3234ccf3afdf396128290f87ada089dc1b4ef0b433166f267b5f22cd1",
+   "quote": "Mihir Shinde Undergraduate Research Assistant",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Ivon Arroyo",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Juan Altmayer Pizzorno",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://plasma-umass.org/",
+   "sha256": "4b80ae9c15ca1603ef81c4f6bc720b5a410a4b50f38dc3c79d9ab68167f7379c",
+   "quote": "Current PhD Students Juan Altmayer Pizzorno",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Emery Berger",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Nicolas van Kempen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://plasma-umass.org/",
+   "sha256": "4b80ae9c15ca1603ef81c4f6bc720b5a410a4b50f38dc3c79d9ab68167f7379c",
+   "quote": "Current PhD Students Juan Altmayer Pizzorno Nicolas van Kempen",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Emery Berger",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Andrew Barto",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "Current Website Jay Buckingham Andrew Barto",
+   "note": "lab-page audit 2026-12-04; section: Current Website",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Dhawal Gupta",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "Current Website Dhawal Gupta",
+   "note": "lab-page audit 2026-12-04; section: Current Website",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Shreyas Chaudhari",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2026 link Shreyas Chaudhari",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2026",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Blossom Metevier",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2026 link Blossom Metevier",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2026",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "James Kostas",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2025 link James Kostas",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2025",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chris Nota",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2025 link Chris Nota",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2025",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Emma Jordan",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2023 link Emma Jordan",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2023",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yash Chandak",
+   "role": "phd",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2022 link Yash Chandak",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2022",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Stephen Giguere",
+   "role": "phd",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2022 link Stephen Giguere",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2022",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Francisco Garcia",
+   "role": "phd",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2021 link Francisco Garcia",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2021",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Clemens Rosenbaum",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2019 link Clemens Rosenbaum",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2019",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Ian Gemp",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2019 link Ian Gemp",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2019",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Thomas Boucher",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2019 link Thomas Boucher",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2019",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "CJ Carey",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2018 link CJ Carey",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2018",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Bo Liu",
+   "role": "phd",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "2017 link Bo Liu",
+   "note": "lab-page audit 2026-12-04; section: Current Website > 2017",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Jay Buckingham",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "Current Website Jay Buckingham",
+   "note": "lab-page audit 2026-12-04; section: Current Website",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Michael Kositsky",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://all.cs.umass.edu/",
+   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "quote": "Current Website Jay Buckingham Andrew Barto Michael Kositsky",
+   "note": "lab-page audit 2026-12-04; section: Current Website",
+   "pi": "Bruno Castro da Silva",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Han Yang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://embodied-agi.cs.umass.edu/people/",
+   "sha256": "9f4cca2b5d9b4f41b1730c39c8d4e82ce03d0c4153194397d3b14ac47267935f",
+   "quote": "Han Yang Ph.D. Student",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Chuang Gan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Xiao Liu",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Xiao Liu (Fall 2021)",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Hui Guan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qizheng Yang",
+   "role": "phd",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Qizheng Yang (Summer 2022)",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Hui Guan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohammad Mehdi Rastikerdar",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Mohammad Mehdi Rastikerdar (co-advised with Prof. Deepak Ganesan)",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Hui Guan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Steven Tang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Steven Tang (co-advised with Prof. Tongping Liu)",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Hui Guan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Tavonput Luangphasy",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Current Ph.D. Students Xiao Liu (Fall 2021) Qizheng Yang (Summer 2022) Mohammad Mehdi Rastikerdar (co-advised with Prof. Deepak Ganesan) Steven Tang (co-advised with Prof. Tongping Liu) Tavonput Luangphasy",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Hui Guan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Kunjal Panchal",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Kunjal Panchal , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Ph.D.",
+   "pi": "Hui Guan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sohaib Ahmad",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Sohaib Ahmad (Co-advised with Prof. Ramesh K. Sitaraman), Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Ph.D.",
+   "pi": "Hui Guan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Siddhant Garg",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://guanh01.github.io/students",
+   "sha256": "a5640d360dcd3701ac4512320cc6295ef7659884cb66edd3c8171dc6c8837405",
+   "quote": "Siddhant Garg , MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Master",
+   "pi": "Hui Guan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arisa Tajima",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Arisa Tajima (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sandeep Polisetty",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Sandeep Polisetty (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Brett Mullins",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Brett Mullins (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenghao Lyu",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Chenghao Lyu (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zafeiria (Iro) Moumoulidou",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Zafeiria (Iro) Moumoulidou (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Maliha Tashfia Islam",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Maliha Tashfia Islam (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ryan McKenna",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Ryan McKenna (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Joie Yeahuay Wu",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Joie Yeahuay Wu (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matteo Brucato",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Matteo Brucato (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anna Fariha",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Anna Fariha (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shivam Srivastava",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Shivam Srivastava (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dan Zhang",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Dan Zhang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaolan Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Xiaolan Wang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liping Peng",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Liping Peng (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenzhao Liu",
+   "role": "masters",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Wenzhao Liu (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yue Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Yue Wang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liudmila Elagina",
+   "role": "masters",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://dream.cs.umass.edu/people/",
+   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "quote": "Liudmila Elagina (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Laura Haas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pracheta Amaranath",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
+   "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
+   "quote": "Current PhD Students Cen Wang Pracheta Amaranath",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Peter Haas",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Aman Malali",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
+   "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
+   "quote": "Current PhD Students Cen Wang Pracheta Amaranath Aman Malali",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Peter Haas",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Vasileios Vittis",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
+   "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
+   "quote": "Current PhD Students Cen Wang Pracheta Amaranath Aman Malali Vasileios Vittis",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Students",
+   "pi": "Peter Haas",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jade Sheffey",
+   "role": "phd",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Jade Sheffey PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Zohaib",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Ali Zohaib PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ali Naseh",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Ali Naseh PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dzung Pham",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Dzung Pham PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuefeng Peng",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Yuefeng Peng PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jaechul Roh",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Jaechul Roh PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hyejun Jeong",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Hyejun Jeong PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohammadreza Teymoorianfard",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Mohammadreza Teymoorianfard PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kyra Helmbold",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Kyra Helmbold PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "John Hooker",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "John Hooker PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students & Postdocs",
+   "pi": "Amir Houmansadr",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arisa Tajima",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Arisa Tajima PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Alumni",
+   "pi": "Amir Houmansadr",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alireza Bahramali",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Alireza Bahramali PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Alumni",
+   "pi": "Amir Houmansadr",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Virat Shejwalkar",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Virat Shejwalkar PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Alumni",
+   "pi": "Amir Houmansadr",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Milad Nasr",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~amir/Research.html",
+   "sha256": "6a68da3cd88fc766feb17129d9bd61f67e8eead7fde39cb4785d0b57696c6130",
+   "quote": "Milad Nasr PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD (2023), Oracle Labs",
+   "pi": "Amir Houmansadr",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Akanksha Atrey",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel Reilly Grant Kenta Takatsu Emma Tosch Sam Witty Andy Zane",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Amanda Gentzel",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Current Graduate Students Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Kenta Takatsu",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Current Graduate Students Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel Reilly Grant Kenta Takatsu",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Emma Tosch",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Current Graduate Students Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel Reilly Grant Kenta Takatsu Emma Tosch",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sam Witty",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Current Graduate Students Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel Reilly Grant Kenta Takatsu Emma Tosch Sam Witty",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Andy Zane",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Current Graduate Students Akanksha Atrey Justin Clarke Kaleigh Clary Amanda Gentzel Reilly Grant Kenta Takatsu Emma Tosch Sam Witty Andy Zane",
+   "note": "lab-page audit 2026-12-04; section: Current Graduate Students",
+   "pi": "David Jensen",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Hüseyin Oktay",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://groups.cs.umass.edu/jensen/students/",
+   "sha256": "6b073dfec49fcfcaa77b69eb6ae1d6eb64001cb817ed72c7730becbfe7cf3090",
+   "quote": "Hüseyin Oktay (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated Students",
+   "pi": "David Jensen",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyi Cao",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://kalo-ai.github.io/#students",
+   "sha256": "3ede0969deb622971491866eb6d77be8d910b087aa0fab7b6d389cae8790484b",
+   "quote": "Junyi Cao (MS/PhD) Marios Louizou (postdoc",
+   "note": "lab-page audit 2026-12-04; section: Current students:",
+   "pi": "Vangelis Kalogerakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Dmitry Petrov",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://kalo-ai.github.io/#students",
+   "sha256": "3ede0969deb622971491866eb6d77be8d910b087aa0fab7b6d389cae8790484b",
+   "quote": "Dmitry Petrov (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated:",
+   "pi": "Vangelis Kalogerakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Abhay Sheel Anand",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~rkarkar/#pubs",
+   "sha256": "3de0d6c257caca8e637f30c0d39a12d2df62859f7f495384f6c21296447d282d",
+   "quote": "Abhay Sheel Anand (co-advised with Deepak Ganesan )",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Mentees:",
+   "pi": "Ravi Karkar",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Itir Sayar",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~rkarkar/#pubs",
+   "sha256": "3de0d6c257caca8e637f30c0d39a12d2df62859f7f495384f6c21296447d282d",
+   "quote": "Itir Sayar (co-advised with VP Nguyen )",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Mentees:",
+   "pi": "Ravi Karkar",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sabrina Zaman Ishita",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~rkarkar/#pubs",
+   "sha256": "3de0d6c257caca8e637f30c0d39a12d2df62859f7f495384f6c21296447d282d",
+   "quote": "Current PhD Mentees: Abhay Sheel Anand (co-advised with Deepak Ganesan ) Itir Sayar (co-advised with VP Nguyen ) Jeongah (Jasmine) Lee Sabrina Zaman Ishita",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Mentees:",
+   "pi": "Ravi Karkar",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sidharth Kaliappan",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~rkarkar/#pubs",
+   "sha256": "3de0d6c257caca8e637f30c0d39a12d2df62859f7f495384f6c21296447d282d",
+   "quote": "Current PhD Mentees: Abhay Sheel Anand (co-advised with Deepak Ganesan ) Itir Sayar (co-advised with VP Nguyen ) Jeongah (Jasmine) Lee Sabrina Zaman Ishita Sidharth Kaliappan",
+   "note": "lab-page audit 2026-12-04; section: Current PhD Mentees:",
+   "pi": "Ravi Karkar",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Cuong Than",
+   "role": "phd",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Cuong Than (Summer 2021) An La (Fall 2021)",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Hung Le",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuang Yang",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Shuang Yang (Fall 2023)",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Hung Le",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Purna Dutta",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Purna Dutta (Fall 2024), jointly advised by Andrew McGregor.",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Hung Le",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruchira Sharma",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Ruchira Sharma (ERSP 2021)",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students",
+   "pi": "Hung Le",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Julianna Nazzaro",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Julianna Nazzaro (ERSP 2021)",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students",
+   "pi": "Hung Le",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aadit Bhatia",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://hunglvosu.github.io/Students",
+   "sha256": "9960b97e65df8390c11e648be2882fbee600e667e4c068d4ea74218eba50e44f",
+   "quote": "Aadit Bhatia (ERSP 2021)",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students",
+   "pi": "Hung Le",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Deep Chakraborty",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Fabien Delattre",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty Fabien Delattre",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zitian Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty Fabien Delattre Zitian Chen",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ashish Singh",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty Fabien Delattre Zitian Chen Ashish Singh",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Zhipeng Tang",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty Fabien Delattre Zitian Chen Ashish Singh Zhipeng Tang",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "David Dirnfeld",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Current Ph.D. Students Deep Chakraborty Fabien Delattre Zitian Chen Ashish Singh Zhipeng Tang David Dirnfeld",
+   "note": "lab-page audit 2026-12-04; section: Current Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Huaizu Jiang",
+   "role": "phd",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~elm/papers_by_student.html",
+   "sha256": "73c99cc5bc0db35e82101ca6c8dc3fe6af61768fafa261381a85f1a29d270c7b",
+   "quote": "Huaizu Jiang , Faculty, Northeastern University (starting Fall, 2021)",
+   "note": "lab-page audit 2026-12-04; section: Former Ph.D. Students",
+   "pi": "Erik Learned-Miller",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Cody Richter",
+   "role": "masters",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Cody Richter, MS",
+   "note": "lab-page audit 2026-12-04; section: Graduate Student Alumni",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kimberly Ferguson-Walter",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Kimberly Ferguson-Walter, PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduate Student Alumni",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arta Razavi",
+   "role": "masters",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Arta Razavi, MS",
+   "note": "lab-page audit 2026-12-04; section: Graduate Student Alumni",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jon Rubio",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Jon Rubio, Summer 2023",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nhi Ha",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Nhi Ha, Summer 2023",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Manasa Karthik",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Manasa Karthik, Summer 2023",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Manan Talwar",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Manan Talwar, Fall 2022",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Steven Rossi",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Steven Rossi, Spring 2022",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gilbert Hoerrman",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Gilbert Hoerrman, Spring 2022",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Erica Pickard",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Erica Pickard, Fall 2021",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nicholas Sichalov",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~brian/students.php",
+   "sha256": "1fa42632f11bd1ff2a33319eecd1808285ed5dfab0cf37780eea9766eba9901c",
+   "quote": "Nicholas Sichalov, Spring 2020",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Researcher Alums",
+   "pi": "Brian Levine",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Iris Xia",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Iris Xia , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arjun Suresh",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Arjun Suresh , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aleksei Zhuravlev",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Aleksei Zhuravlev , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuni Jeong",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Yuni Jeong , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mustafa Chasmai",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Mustafa Chasmai , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aaron Sun",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Aaron Sun , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rangel Daroya",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Rangel Daroya , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Max Hamilton",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Max Hamilton , PhD",
+   "note": "lab-page audit 2026-12-04; section: Current advisees:",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tsung-Yu Lin",
+   "role": "other",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Tsung-Yu Lin → Research scientist, Meta, 2020",
+   "note": "lab-page audit 2026-12-04; section: Past PhD students (position, graduation year):",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jong-Chyi Su",
+   "role": "other",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Jong-Chyi Su → Research scientist, Meta, 2021",
+   "note": "lab-page audit 2026-12-04; section: Past PhD students (position, graduation year):",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chenyun Wu",
+   "role": "other",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Chenyun Wu → Research scientist, Google, 2021",
+   "note": "lab-page audit 2026-12-04; section: Past PhD students (position, graduation year):",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matheus Gadelha",
+   "role": "other",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Matheus Gadelha → Research scientist, Adobe, 2021 (w/ Rui Wang)",
+   "note": "lab-page audit 2026-12-04; section: Past PhD students (position, graduation year):",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Oindrila Saha",
+   "role": "other",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://people.cs.umass.edu/~smaji/group.html",
+   "sha256": "4ab6fdb58225a5f88a7e4fc172f11270520fbd1b305a07b20705775676aef9e8",
+   "quote": "Oindrila Saha → Research scientist, Adobe, 2025",
+   "note": "lab-page audit 2026-12-04; section: Past PhD students (position, graduation year):",
+   "pi": "Subhransu Maji",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Neha Kennard",
+   "role": "phd",
+   "years": [
+    2018,
+    null
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Neha Kennard (started 2018) My research interests are in Natural Language Processing. At the moment, I am",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Andrew McCallum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wenlong Zhao",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Wenlong Zhao (started 2021) My current research involves structured prediction and representation learning for",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Andrew McCallum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Benjamin Rozonoyer",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Benjamin Rozonoyer (started 2022) I am interested in theoretical machine learning and natural language processing,",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Andrew McCallum",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Belanger",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "David Belanger (finished 2017)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arvind Neelakantan",
+   "role": null,
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Arvind Neelakantan (finished 2017) Started as Research scientist in the Google Brain team. Not at OpenAI.",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Emma Strubell",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Emma Strubell (finished 2019) Assistant Professor in LTI at CMU",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Patrick Verga",
+   "role": null,
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Patrick Verga (finished 2019) Research Scientist at Google AI",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ari Kobren",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Ari Kobren (finished 2020) Research Scientist at Oracle Research Labs",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Craig Greenberg",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Craig Greenberg (finished 2020)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Luke Vilnis",
+   "role": null,
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Luke Vilnis (finished 2020) Research Scientist at Google",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nicholas Monath",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Nicholas Monath (finished 2021) Research Scientist at Google",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Trapit Bansal",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Trapit Bansal (finished 2021) Research Scientist at OpenAI",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiang Li",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Xiang Li (finished 2022) Postdoc at AI2",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Subendhu Rongali",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Subendhu Rongali (finished 2022) Research Scientist at Amazon Alexa AI",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dongxu Zhang",
+   "role": null,
+   "years": [
+    2017,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Dongxu Zhang (2017—2023) Now a research scientist at ASAPP labs.",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nishant Yadav",
+   "role": null,
+   "years": [
+    2017,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Nishant Yadav (2017—2023) Now a research engineer at Google DeepMind",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sheshera Mysore",
+   "role": null,
+   "years": [
+    2018,
+    2024
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Sheshera Mysore (2018—2024) Now a postdoc at Microsoft Research.",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Andrew Drozdov",
+   "role": null,
+   "years": [
+    2018,
+    2024
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Andrew Drozdov (2018—2024) Now a research scientist at Databricks.",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rico Angell",
+   "role": null,
+   "years": [
+    2019,
+    2024
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Rico Angell (2019—2024) Now a postdoc at NYU.",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shib Sankar Dasgupta",
+   "role": null,
+   "years": [
+    2019,
+    2025
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Shib Sankar Dasgupta (2019—2025) Now an applied scientist at Amazon AWS",
+   "note": "lab-page audit 2026-12-04; section: Alumni > PhD Alumni",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kate Silverstein",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Kate Silverstein (2016—2016) Now at Oracle",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tejas Chheda",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Tejas Chheda (2022—2023)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Siddhartha Mishra",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Siddhartha Mishra (2022—2023)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Parin Jhaveri",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Parin Jhaveri (2022—2023)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nikhil Agarwal",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Nikhil Agarwal (2022—2023)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pranay Yelugam",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2023
+   ],
+   "url": "http://www.iesl.cs.umass.edu/people",
+   "sha256": "009c401ec0c42b014dad371a1d6531e1e7919815107e5a59da5636e975707c74",
+   "quote": "Pranay Yelugam (2022—2023)",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Masters Students, Undergrads and Interns",
+   "pi": "Andrew McCallum",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanqi Chen",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Yanqi Chen (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Riddho Ridwanul Haque",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Riddho Ridwanul Haque (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Iro Moumoulidou",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Iro Moumoulidou (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Vasilis Vittis",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Vasilis Vittis (PhD",
+   "note": "lab-page audit 2026-12-04; section: Current PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Matteo Brucato",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Matteo Brucato (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anna Fariha",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Anna Fariha (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaolan Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Xiaolan Wang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yue Wang",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://people.cs.umass.edu/~ameli/#publications",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
+   "quote": "Yue Wang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Graduated PhD students and postdocs:",
+   "pi": "Alexandra Meliou",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohammadreza Daneshvaramoli",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Mohammadreza Daneshvaramoli , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Current:",
+   "pi": "Cameron Musco",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Rajarshi Bhattacharjee",
+   "role": "phd",
+   "years": [
+    2020,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Rajarshi Bhattacharjee , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Archan Ray",
+   "role": "phd",
+   "years": [
+    2019,
+    2024
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Archan Ray , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohit Yadav",
+   "role": "phd",
+   "years": [
+    2020,
+    2024
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Mohit Yadav , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sudhanshu Chanpuriya",
+   "role": "phd",
+   "years": [
+    2019,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Sudhanshu Chanpuriya , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Raghavendra Addanki",
+   "role": "phd",
+   "years": [
+    2019,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Raghavendra Addanki , Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Ph.D. Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shamanth Kuthpadi Seethakantha",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Shamanth Kuthpadi Seethakantha , Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate/Masters Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Adam Lechowicz",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~cmusco/?_gl=1*1ietj4v*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjQzOTE4MS43NS4xLjE3MjI0MzkxODQuMC4wLjA.#students",
+   "sha256": "fb2d6f1245ba963394b092ea6555a931b533db032d1744eb4ca4fcc1c72cea7a",
+   "quote": "Adam Lechowicz , Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate/Masters Alumni:",
+   "pi": "Cameron Musco",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sam O'Nuallain",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~rahimi/Students.html",
+   "sha256": "95a422761d8daa88c0495aa51db9b9c61a326ad0e47b0184771c1c86ead33982",
+   "quote": "Sam O'Nuallain Masters student BS",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Razieh Rahimi",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Kyle Whitecross",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~rahimi/Students.html",
+   "sha256": "95a422761d8daa88c0495aa51db9b9c61a326ad0e47b0184771c1c86ead33982",
+   "quote": "Kyle Whitecross PhD student 2024- BS",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Razieh Rahimi",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chang Zeng",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~rahimi/Students.html",
+   "sha256": "95a422761d8daa88c0495aa51db9b9c61a326ad0e47b0184771c1c86ead33982",
+   "quote": "Chang Zeng PhD student 2024- BS",
+   "note": "lab-page audit 2026-12-04; section: Current Members",
+   "pi": "Razieh Rahimi",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Md. Ashraful Islam",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://marcoserafini.github.io/",
+   "capture_url": "https://web.archive.org/web/20260812105213id_/https://marcoserafini.github.io/",
+   "sha256": "dd5402d23adc079c532fdad15cf1472189cc957a476acd951dbaf5e00a93206c",
+   "quote": "current Md. Ashraful Islam",
+   "note": "lab-page audit 2026-12-04; section: students > current",
+   "pi": "Marco Serafini",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Juelin Liu",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://marcoserafini.github.io/",
+   "capture_url": "https://web.archive.org/web/20260812105213id_/https://marcoserafini.github.io/",
+   "sha256": "dd5402d23adc079c532fdad15cf1472189cc957a476acd951dbaf5e00a93206c",
+   "quote": "current Md. Ashraful Islam Juelin Liu",
+   "note": "lab-page audit 2026-12-04; section: students > current",
+   "pi": "Marco Serafini",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Bhawana Chhaglani",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Bhawana Chhaglani (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Priyanka Mammen",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Priyanka Mammen (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Qianlin Liang",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Qianlin Liang (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Akanksha Atrey",
+   "role": "phd",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Akanksha Atrey (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "John Wamburu",
+   "role": "phd",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "John Wamburu (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amee Trivedi",
+   "role": "phd",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Amee Trivedi (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Stephen Lee",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Stephen Lee (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vani Gupta",
+   "role": "phd",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Vani Gupta (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Srinivasan Iyengar",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Srinivasan Iyengar (PhD, Fall 2018) Senior",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Prateek Sharma",
+   "role": "phd",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Prateek Sharma (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tian Guo",
+   "role": "phd",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Tian Guo (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xin He",
+   "role": "phd",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Xin He (PhD",
+   "note": "lab-page audit 2026-12-04; section: Past PhD Students and Post-Docs",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Prashanthi Kadambi",
+   "role": "visiting",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Prashanthi Kadambi (Visiting PhD",
+   "note": "lab-page audit 2026-12-04; section: Past Masters and Visiting Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Julia Köhlke",
+   "role": "visiting",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Julia Köhlke (Visiting PhD",
+   "note": "lab-page audit 2026-12-04; section: Past Masters and Visiting Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Filip Skogh",
+   "role": "visiting",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Filip Skogh (Visiting MS",
+   "note": "lab-page audit 2026-12-04; section: Past Masters and Visiting Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alexander Bridgwater",
+   "role": "visiting",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Alexander Bridgwater (Visiting MS",
+   "note": "lab-page audit 2026-12-04; section: Past Masters and Visiting Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mary-Alice Wieland",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Mary-Alice Wieland (REU",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tanush Vijayakumar Savadi",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Tanush Vijayakumar Savadi (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Riley Connell",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Riley Connell (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kaosi Nwosu",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Kaosi Nwosu (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Oluwole Fabikun",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Oluwole Fabikun (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Armaan Sheth",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Armaan Sheth (Honors Thesis, 2024) Next: Santander",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anupama Sitaraman",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Anupama Sitaraman (Honors Thesis, 2023) PhD",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tergel Molom-Ochir",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Tergel Molom-Ochir (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eric Gendreau",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Eric Gendreau (Honors Thesis, 2017) MS",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Murali Niketh",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Murali Niketh (Honors Thesis, 2017) MS",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ariel Reches",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://lass.cs.umass.edu/people.html",
+   "sha256": "65e36f7edcd18370ed1579a988acaec0e83cce661d3a6a3a9b482f7aabc8554f",
+   "quote": "Ariel Reches (Honors Thesis, 2016) MS",
+   "note": "lab-page audit 2026-12-04; section: Past Undergraduate Students",
+   "pi": "Prashant Shenoy",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Thashmitha B",
+   "role": "masters",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Thashmitha B (M.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Richard Beke",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Richard Beke (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Drusilla Twumasi",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Drusilla Twumasi (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tunmise Raji",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Tunmise Raji (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nathan Ware",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Nathan Ware (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lefu Maqelepo",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Lefu Maqelepo (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aggrey Muhebwa",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Aggrey Muhebwa (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "June Lukuyu",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "June Lukuyu (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Santiago Correa",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Santiago Correa (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Simone Fobi",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Simone Fobi (Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daksha Naik",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Daksha Naik (M.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuya Zhang",
+   "role": "masters",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Shuya Zhang (M.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kyle Taubert",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Kyle Taubert (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anvita Patel",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Anvita Patel (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aidas Jakubenas",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Aidas Jakubenas (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Berke Belge",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Berke Belge (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xavier Farrell",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Xavier Farrell (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alex Yen",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Alex Yen (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Joe Breda",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Joe Breda (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ajey Pandey",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://websites.umass.edu/jtaneja/",
+   "sha256": "6c55f5b17786b1a702905c15b35c7b5057fce779ed90f27b392b02fc2d00f4da",
+   "quote": "Ajey Pandey (B.S.",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Jay Taneja",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shreyas Chaudhari",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2026 Shreyas Chaudhari",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2026",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Blossom Metevier",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2026 Blossom Metevier",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2026",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "James E. Kostas",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2025 James E. Kostas",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2025",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Chris Nota",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2025 Chris Nota",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2025",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Emma Jordan",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2023 Emma Jordan",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2023",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Yash Chandak",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2022 Yash Chandak",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2022",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Stephen Giguere",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2022 Stephen Giguere",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2022",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Francisco Garcia",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://people.cs.umass.edu/~pthomas/",
+   "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
+   "quote": "2021 Francisco Garcia",
+   "note": "lab-page audit 2026-12-04; section: Doctoral > 2021",
+   "pi": "Philip Thomas",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Mohammad Mobayenjarihani",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://acquire.cs.umass.edu/members.html",
+   "sha256": "df7aaf132a8b1802399034309b7e6ad7000ab54219ffce5160efa77005c87336",
+   "quote": "Mohammad Mobayenjarihani Mohammad is a PhD",
+   "note": "lab-page audit 2026-12-04; section: PhD Students",
+   "pi": "Don Towsley",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Avni Gunjikar",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~gvardoyan/",
+   "sha256": "a73835ebdc7436d9d8efb237ef098a78228366230f2b2211b41507294955a0f2",
+   "quote": "Avni Gunjikar Last updated: September 24, 2026",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate (Past)",
+   "pi": "Gayane Vardoyan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Niall Emmart",
+   "role": "phd",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://people.cs.umass.edu/~weems/homepage/students.html",
+   "sha256": "b3a310e7f7d65c667d2d9e178b86a51189269ac0bb9c35718455af171017cdb6",
+   "quote": "Niall Emmart, Ph.D",
+   "note": "lab-page audit 2026-12-04; section: Doctoral Students Supervised",
+   "pi": "Chip Weems",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chris Samarinas",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Chris Samarinas , 2021 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Hansi Zeng",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Hansi Zeng , 2021 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yaxin Zhu",
+   "role": "phd",
+   "years": [
+    2021,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Yaxin Zhu , 2021 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mahta Rafiee",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Mahta Rafiee , 2022 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alireza Salemi",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Alireza Salemi , 2022 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Julian Killingback",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Julian Killingback , 2023 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zarif Alam",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Zarif Alam , 2024 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ozel Yilmazel",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://groups.cs.umass.edu/zamani/students/",
+   "sha256": "f8704fc6e305a4ae3a7e60ec9137ec08024485b40fa72cec92fe2f2dac35d6bc",
+   "quote": "Ozel Yilmazel , 2026 — current",
+   "note": "lab-page audit 2026-12-04; section: Search Google Appliance > Current Ph.D. Students:",
+   "pi": "Hamed Zamani",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Paula Navarrete Diaz",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~yzick/people.html",
+   "sha256": "8e1f31840c80e2943be93d82735f43e6bb7db8446128cee4729fd66c6511609b",
+   "quote": "Paula Navarrete Diaz Grad Student",
+   "note": "lab-page audit 2026-12-04; section: Current Lab Members",
+   "pi": "Yair Zick",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nick Perello",
+   "role": "phd",
+   "years": [
+    2020,
+    null
+   ],
+   "url": "https://people.cs.umass.edu/~yzick/people.html",
+   "sha256": "8e1f31840c80e2943be93d82735f43e6bb7db8446128cee4729fd66c6511609b",
+   "quote": "Nick Perello Grad Student",
+   "note": "lab-page audit 2026-12-04; section: Current Lab Members",
+   "pi": "Yair Zick",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vignesh Viswanathan",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://people.cs.umass.edu/~yzick/people.html",
+   "sha256": "8e1f31840c80e2943be93d82735f43e6bb7db8446128cee4729fd66c6511609b",
+   "quote": "Current Lab Members Paula Navarrete Diaz Grad Student (Fall 2023) + Webpage Elita Lobo Grad Student (Fall 2022) + Webpage Nick Perello Grad Student (Fall 2020) + Webpage Vignesh Viswanathan",
+   "note": "lab-page audit 2026-12-04; section: Current Lab Members",
+   "pi": "Yair Zick",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Abhinav Bhatia",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Abhinav Bhatia (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shuwa Miura",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Shuwa Miura ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Samer Nashed",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Samer Nashed ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Connor Basich",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Connor Basich ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sandhya Saisubramanian",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Sandhya Saisubramanian ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Justin Svegliato",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Justin Svegliato ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "John “Pete” Peterson",
+   "role": "masters",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "John “Pete” Peterson (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Minori Narita",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Minori Narita (MS",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Huy Hoang",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2022
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Huy Hoang (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ishan Khatri",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2020
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Ishan Khatri (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shane Parr",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2020
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Shane Parr (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rick Freedman",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Rick Freedman ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Luis Pineda",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Luis Pineda ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jason Zhuo",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Jason Zhuo (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yi Fung",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2018
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Yi Fung (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Roman Ganchin",
+   "role": "phd",
+   "years": [
+    2017,
+    2018
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Roman Ganchin (Graduate Student",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaojian Wu",
+   "role": "phd",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Xiaojian Wu ( PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Varan Culanathan",
+   "role": "undergraduate",
+   "years": [
+    2015,
+    2016
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Varan Culanathan (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nicholas Rose",
+   "role": "undergraduate",
+   "years": [
+    2015,
+    2016
+   ],
+   "url": "https://groups.cs.umass.edu/shlomo/people/",
+   "sha256": "c048ba3916ff85828ff05171aa18cd57f82695036c34f6ab0e22f3efbd1341a4",
+   "quote": "Nicholas Rose (Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Alumni > Kyle Wray ( PhD , 2019)",
+   "pi": "Shlomo Zilberstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiteshri Dasari",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "http://www.ecs.umass.edu/ece/labs/vlsicad/cadlab/people.html",
+   "capture_url": "https://web.archive.org/web/20260407055200id_/http://www.ecs.umass.edu/ece/labs/vlsicad/cadlab/people.html",
+   "sha256": "b29d8206feb896d3bf6b4d7c84c43e5b26792b01befc4ba64c6fa2903878f3b3",
+   "quote": "Jiteshri Dasari PhD",
+   "note": "lab-page audit 2026-12-04; section: Current Students",
+   "pi": "Maciej J. Ciesielski",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Atif Yasin",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "http://www.ecs.umass.edu/ece/labs/vlsicad/cadlab/people.html",
+   "capture_url": "https://web.archive.org/web/20260407055200id_/http://www.ecs.umass.edu/ece/labs/vlsicad/cadlab/people.html",
+   "sha256": "b29d8206feb896d3bf6b4d7c84c43e5b26792b01befc4ba64c6fa2903878f3b3",
+   "quote": "Atif Yasin PhD",
+   "note": "lab-page audit 2026-12-04; section: Former Students",
+   "pi": "Maciej J. Ciesielski",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Berent Aldikacti",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Berent Aldikacti, (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Harsh Dubey",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Harsh Dubey , (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anjali Albert",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Anjali Albert , (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Thomas Cook",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Thomas Cook , (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ji Ah Lee",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Ji Ah Lee , (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vishal Sarsani",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Vishal Sarsani (PhD 2022), Postdoctoral",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shai He",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://websites.umass.edu/pflaherty/team/",
+   "sha256": "c69289527ac1baebb77553f78cb01e43c9c73b98bd34f97413088343faaee76f",
+   "quote": "Shai He , (PhD",
+   "note": "lab-page audit 2026-12-04; section: Alumni",
+   "pi": "Patrick Flaherty",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Omer Mogultay",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://sites.google.com/site/leilishahriyari/members",
+   "sha256": "1ee1bbfe1e6df7a8cab37ecc79ba3fdf5436239f3aea0f08c5a2df9b85c8efb9",
+   "quote": "Omer Mogultay PhD",
+   "note": "lab-page audit 2026-12-04; section: MS student in Applied Mathematics, UMass Amherst",
+   "pi": "Leili Shahriyari",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Laila Sultana",
+   "role": "masters",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://sites.google.com/site/leilishahriyari/members",
+   "sha256": "1ee1bbfe1e6df7a8cab37ecc79ba3fdf5436239f3aea0f08c5a2df9b85c8efb9",
+   "quote": "Laila Sultana MS",
+   "note": "lab-page audit 2026-12-04; section: MS student in Applied Mathematics, UMass Amherst",
+   "pi": "Leili Shahriyari",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rahul Dwivedi",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://sites.google.com/site/leilishahriyari/members",
+   "sha256": "1ee1bbfe1e6df7a8cab37ecc79ba3fdf5436239f3aea0f08c5a2df9b85c8efb9",
+   "quote": "Rahul Dwivedi Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students:",
+   "pi": "Leili Shahriyari",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matthew Mitchell",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://sites.google.com/site/leilishahriyari/members",
+   "sha256": "1ee1bbfe1e6df7a8cab37ecc79ba3fdf5436239f3aea0f08c5a2df9b85c8efb9",
+   "quote": "Matthew Mitchell Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students:",
+   "pi": "Leili Shahriyari",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Addison Silva",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://sites.google.com/site/leilishahriyari/members",
+   "sha256": "1ee1bbfe1e6df7a8cab37ecc79ba3fdf5436239f3aea0f08c5a2df9b85c8efb9",
+   "quote": "Addison Silva Undergrad",
+   "note": "lab-page audit 2026-12-04; section: Undergraduate Students:",
+   "pi": "Leili Shahriyari",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}
