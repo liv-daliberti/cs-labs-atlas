@@ -13,7 +13,9 @@ A pair is requeued only when every attempt it has is transient and it has at mos
 left alone). Never requeued: robots.txt disallows, 401, 403, 404/410, login / paywall / publisher-host redirects, not a
 PDF, identity mismatches - anything else. Deletes run under the catalog's .collector.lock (non-blocking, polled every
 10 s), so no pass is running; the next lab pass asks again.
-usage: retry_transient.py <school> ... [--dry]
+usage: retry_transient.py <school> ... [--dry] [--uncopied]
+  --uncopied (2026-12-09, owner: retry the temporary failures of every paper without a local copy): take the papers from the
+  school's own catalog (every work whose status is not a local copy) instead of the 2026-10-29 inventory, which predates most schools.
 """
 import fcntl, gzip, json, re, sqlite3, sys, time
 from collections import Counter, defaultdict
@@ -36,6 +38,14 @@ SKIP_HOSTS = ('dl.acm.org', 'ieeexplore.ieee.org', 'www.sciencedirect.com', 'onl
               'journals.sagepub.com', 'papers.ssrn.com', 'www.ssrn.com', 'osf.io', 'psyarxiv.com', 'www.researchgate.net')
 
 
+def uncopied_works(out):
+    db = sqlite3.connect(f'file:{out / "catalog.sqlite"}?mode=ro', uri=True, timeout=120)
+    try:
+        return {i for i, s in F.chunks(db, 'works', 'id, status') if s not in F.LOCAL}
+    finally:
+        db.close()
+
+
 def missing_works(school):
     p = F.P.FT_LOCAL_REUSE / 'missing.jsonl.gz'
     have = {r['work_id'] for l in gzip.open(p, 'rt') if (r := json.loads(l))['school'] == school and r['work_id']}
@@ -46,9 +56,9 @@ def missing_works(school):
     return {r['work_id'] for l in gzip.open(led, 'rt') if (r := json.loads(l)).get('work_id')} if led.exists() else set()
 
 
-def run(school, dry):
+def run(school, dry, uncopied=False):
     out = F.FT / school
-    want = missing_works(school)
+    want = uncopied_works(out) if uncopied else missing_works(school)
     db = sqlite3.connect(f'file:{out / "catalog.sqlite"}?mode=ro', uri=True, timeout=120)
     cand = set()
     for w, u in F.chunks(db, 'candidates', 'work_id, url', n=20000):
@@ -98,7 +108,7 @@ def run(school, dry):
             F.write_batches(w, 'DELETE FROM attempts WHERE id=?', [(r['id'],) for r in rows])
             w.close()
     top = dict(sorted(((k, v) for k, v in n.items() if k.startswith('host:')), key=lambda kv: -kv[1])[:12])
-    rec = dict(at=F.now(), school=school, dry=dry, attempts_removed=0 if dry else len(rows), **{k: v for k, v in n.items() if not k.startswith('host:')}, top_hosts=top)
+    rec = dict(at=F.now(), school=school, dry=dry, uncopied=uncopied, attempts_removed=0 if dry else len(rows), **{k: v for k, v in n.items() if not k.startswith('host:')}, top_hosts=top)
     print(json.dumps(rec), flush=True)
     if not dry:
         with open(F.P.FT_LOGS / 'channels.jsonl', 'a') as f:
@@ -107,5 +117,6 @@ def run(school, dry):
 
 if __name__ == '__main__':
     dry = '--dry' in sys.argv
+    uncopied = '--uncopied' in sys.argv
     for s in [a for a in sys.argv[1:] if not a.startswith('--')]:
-        run(s, dry)
+        run(s, dry, uncopied)

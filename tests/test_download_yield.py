@@ -198,3 +198,24 @@ def test_priority_retry_asks_transient_failures_again_at_most_twice(tmp_path):
         PR.requeue_transient('s', ids, now=now, store=out)
     assert PR.requeue_transient('s', ids, now=now, store=out) == 0
     assert 'https://x.example/a.pdf' in [r[0] for r in sqlite3.connect(str(out / 'catalog.sqlite')).execute('SELECT url FROM attempts')]
+
+
+def test_retry_transient_uncopied_takes_every_uncopied_catalog_work(tmp_path, monkeypatch):
+    """2026-12-09 (owner: rerun the papers we don't have locally): --uncopied reads the papers from the catalog, not the 2026-10-29 inventory."""
+    import retry_transient as RT
+    out = _store(tmp_path)
+    db = sqlite3.connect(str(out / 'catalog.sqlite'))
+    db.execute('CREATE TABLE candidates (work_id TEXT, url TEXT, PRIMARY KEY(work_id, url))')
+    db.executemany('INSERT INTO candidates VALUES (?,?)', [(w, u) for w, u in db.execute('SELECT work_id, url FROM attempts').fetchall()])
+    db.commit(); db.close()
+    monkeypatch.setattr(RT.F, 'FT', tmp_path)
+    monkeypatch.setattr(RT.F.P, 'FT_LOGS', tmp_path)
+    assert RT.uncopied_works(out) == {'w1', 'w2', 'w4'}
+    RT.run('store', dry=True, uncopied=True)
+    assert sqlite3.connect(str(out / 'catalog.sqlite')).execute('SELECT count(*) FROM attempts').fetchone()[0] == 6
+    RT.run('store', dry=False, uncopied=True)
+    left = sorted(r[0] for r in sqlite3.connect(str(out / 'catalog.sqlite')).execute('SELECT url FROM attempts'))
+    # the copied work's timeout, the robots.txt refusal and the publisher host stay; the timeouts and the HTTP 500 of uncopied works go back to the queue
+    assert left == ['https://www.sciencedirect.com/x', 'https://x.example/b.pdf', 'https://x.example/d.pdf']
+    log = [json.loads(line) for line in (out / 'staged' / 'requeued-attempts.jsonl').read_text().splitlines()]
+    assert sorted(r['url'] for r in log) == ['https://x.example/a.pdf', 'https://x.example/c.pdf', 'https://y.example/e.pdf']
