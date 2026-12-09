@@ -1,0 +1,370 @@
+{
+  "schema": "ntu_only_staggered_delivery_independent_review_v1",
+  "reviewer": "codex-sjtu-final-review-1208",
+  "actual_agent_task": "/root/final_review",
+  "recorded_at_utc": "2026-12-09T05:55:55.059666+00:00",
+  "decision": "PASS_EXACT_NTU_ONLY_BRANCH_DISJOINTNESS_WITH_PENDING_NATIVE_CONDITIONS",
+  "completion_asserted": false,
+  "ntu_delivery_branch_commit": "764376017ea48824861fd5a5ac7aafc4a22e6230",
+  "original_ntu_producer_commit": "96bc9990712d51937193affca9a828c1b656698c",
+  "producer_is_ancestor_of_reviewed_branch": true,
+  "ntu_worker_handoff_tip": "794161dc2ce0727624a4fc1bd7116b7ce659a632",
+  "baseline_main_commit_for_path_diff": "dd8c7cd1f7977f8c31395a7ffd572ad3f4761c50",
+  "active_sjtu_retry": {
+    "job": "32791218",
+    "producer_commit": "268a62a9e3ce566ffdb93d28cfcfff461126fb95",
+    "input_seal_sha256": "bc2aee2fd3a95046b4ad0eaf4fd585e9fb9c6e56bbc8a4ed7d68eb5d8de2f28b",
+    "identity_source_frame_sha256": "d20666b40533194d3d6e8bcf5c87e6800bbc8eab256375efe97b7d5c03ee98ac",
+    "reviewed_population": 47,
+    "signed_identity_audit_sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824",
+    "actual_observed_execution": {
+      "state": "RUNNING",
+      "node": "node203",
+      "account": "allcs",
+      "partition": "cs",
+      "preempt_mode": "OFF",
+      "requeue": 0,
+      "time_limit": "02:00:00"
+    },
+    "normalized_input_guard_differences_from_retained_prior_retry": 0,
+    "scientific_patches_baseline_facts_output_preimages_and_frame_equal_prior_attempts": true
+  },
+  "path_observations": {
+    "ntu_tracked_changed_paths": 32,
+    "ntu_reviewed_changed_paths": 4,
+    "ntu_native_destinations": 5,
+    "ntu_raw_destinations": 3,
+    "sjtu_sealed_inputs": 151,
+    "sjtu_logical_output_preimages": 11,
+    "normalized_charter_records_added": 1,
+    "logical_sjtu_records_rechecked": 163,
+    "resolved_path_overlaps": 0,
+    "existing_inode_overlaps": 0,
+    "sealed_directory_metadata_impacts": 0,
+    "current_sjtu_fingerprint_mismatches": 0,
+    "current_sjtu_runtime_control_differences": [],
+    "shared_global_reviewed_inputs_untouched": 12
+  },
+  "ntu_changed_tracked_paths": [
+    "hierarchy/ntu/reviewed/audit-identity.json",
+    "hierarchy/ntu/reviewed/census-overrides-school.json",
+    "hierarchy/ntu/reviewed/identity-bindings-school.json",
+    "hierarchy/ntu/reviewed/pi-publication-lists.json",
+    "reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/verify_delivery.py",
+    "reports/schools/ntu-stage5-finish-20261208/README.md",
+    "reports/schools/ntu-stage5-finish-20261208/alok-research-pi-scope-proposal.json",
+    "reports/schools/ntu-stage5-finish-20261208/capture-final-sources.slurm",
+    "reports/schools/ntu-stage5-finish-20261208/capture_final_sources.py",
+    "reports/schools/ntu-stage5-finish-20261208/check_new_claims.py",
+    "reports/schools/ntu-stage5-finish-20261208/final-five-source-packet.json",
+    "reports/schools/ntu-stage5-finish-20261208/final-five-yield-proof-packet.json",
+    "reports/schools/ntu-stage5-finish-20261208/final-identity-frame-v2/facts.json",
+    "reports/schools/ntu-stage5-finish-20261208/final-identity-frame-v2/receipt.json",
+    "reports/schools/ntu-stage5-finish-20261208/final-identity-frame-v2/review.md",
+    "reports/schools/ntu-stage5-finish-20261208/gong-source-yield-refresh-v2.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/alok-research-pi-scope-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/audit-identity.signed.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/final-identity-independent-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/five-exact-identity-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/five-source-spelling-bridges.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/gong-bounded-yield-source-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/new29-source-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/independent-reviews/three-yield-explanations-review.json",
+    "reports/schools/ntu-stage5-finish-20261208/inspect_native.py",
+    "reports/schools/ntu-stage5-finish-20261208/native-inspect.slurm",
+    "reports/schools/ntu-stage5-finish-20261208/native-run.slurm",
+    "reports/schools/ntu-stage5-finish-20261208/native_run.py",
+    "reports/schools/ntu-stage5-finish-20261208/new29-source-packet.json",
+    "reports/schools/ntu-stage5-finish-20261208/non-native20-source-packet.json",
+    "reports/schools/ntu-stage5-finish-20261208/promote_guarded.py",
+    "reports/schools/ntu-stage5-finish-20261208/seal_raw_candidates.py"
+  ],
+  "ntu_native_and_raw_destinations": [
+    {
+      "name": "pis.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json"
+    },
+    {
+      "name": "students.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json"
+    },
+    {
+      "name": "lab_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz"
+    },
+    {
+      "name": "student_papers.jsonl.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz"
+    },
+    {
+      "name": "report.json",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json"
+    },
+    {
+      "name": "pi-works.sqlite",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/pi-works.sqlite",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/pi-works.sqlite"
+    },
+    {
+      "name": "dblp-dump-persons-school.json.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-persons-school.json.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-persons-school.json.gz"
+    },
+    {
+      "name": "dblp-dump-pages-school.json.gz",
+      "path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-pages-school.json.gz",
+      "resolved_path": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-pages-school.json.gz"
+    }
+  ],
+  "shared_global_reviewed_paths_untouched": [
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json",
+    "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json"
+  ],
+  "all36_frozen_ntu_reviewed_files_match": true,
+  "frozen_ntu_reviewed_file_checks": [
+    {
+      "name": "publisher-publications.json",
+      "sha256": "3afe361a90cbaf7173b13da4079757a2fb79d09e06ca945b19984399801fc43c"
+    },
+    {
+      "name": "audit-homes.json",
+      "sha256": "9a5ce062f6f376ec51d7d0ec8d68025768b0945a0e638d620f2c2f4ed1944ebc"
+    },
+    {
+      "name": "group-source-evidence.json",
+      "sha256": "9f58f11828a0a9b40dbcf784094e21b3109c4274f3c9592cfcc88884e10ee2bf"
+    },
+    {
+      "name": "unit-history.json",
+      "sha256": "16e222ab6f863bf8e7fa12588e5f4e074fcc49dfeb7355e30805f4a9b55bb0c3"
+    },
+    {
+      "name": "pi-publication-lists.json",
+      "sha256": "44cf42cce7ce7aa349362d7eff0f178dd97efff8f8cc4b7c1710a78c32fe4d42"
+    },
+    {
+      "name": "labpage-acceptance.json",
+      "sha256": "b28b663caa4565224c8d48cd5db521657950d62a6b9f7baad9ac1ddd83b4bdc1"
+    },
+    {
+      "name": "roster-evidence.json",
+      "sha256": "5a785f3f39aef1e917a5538b4af703c1b658905901a0152089c0691817b55b29"
+    },
+    {
+      "name": "faculty-periods.json",
+      "sha256": "ff4cf8f6e4931179baa80f46c92a7b2789c26480510dde052158a83272a0a6ee"
+    },
+    {
+      "name": "audit-identity.json",
+      "sha256": "c4469df28680b3c58769c365220c5022c17e5d17e7817ca1c5a2279e02b168e6"
+    },
+    {
+      "name": "department-gap-years.json",
+      "sha256": "7f9f9d272b497483f6789ab17558ec6a39befb4811fa0ef6b82ad2a1c05cbd3e"
+    },
+    {
+      "name": "census-name-aliases.json",
+      "sha256": "a7a5293b1331a177ad3222407d1ffec766a7fa2633bcfbc4795fe26371316b98"
+    },
+    {
+      "name": "excluded-converted-ledger.json",
+      "sha256": "63fc194145c7fe0c08c66663ad8a911d616b8ad9466266cd3eaeac1625546fab"
+    },
+    {
+      "name": "missing-pi-review.json",
+      "sha256": "ca2f70fb7617a8b897153ae56a52d47a5d14c9c6c8128da8a0523392c981f478"
+    },
+    {
+      "name": "labpage-additions.json",
+      "sha256": "9c008813d85d2a5eb86a35be4954cf0bc38b8b83bd3270aa989a47492f41fb16"
+    },
+    {
+      "name": "census-additions.json",
+      "sha256": "5a3d8889ebadfaa8a0572ec1df610dd931bbc738f3508962deb2cffe643a57ab"
+    },
+    {
+      "name": "excluded-unresolved-audit.json",
+      "sha256": "9bee275acb859f8de4c99f05b1e1afb3fe74999473c6d1a9817ebcf611d1f0d4"
+    },
+    {
+      "name": "lab-websites.json",
+      "sha256": "2a31edbf9c14adad9c1746febb6b1880271d23bbdc207314e7ceff3b25e7bed9"
+    },
+    {
+      "name": "person-website-review.json",
+      "sha256": "7d0b80a34714ed4ea2af23d9f8f054ffece32d139e488bf15f4313c123f84e14"
+    },
+    {
+      "name": "census-overrides-school.json",
+      "sha256": "df6109d8512d3f2886fe8e2b0d502af1696273f989458afcf18deed3c2175062"
+    },
+    {
+      "name": "audit-stage2-history.json",
+      "sha256": "076a809fe95a69f969ef394d44439deb572efc9dfffca856b6247b570fa4a73f"
+    },
+    {
+      "name": "home-department-decisions.json",
+      "sha256": "135464f4e6c6d74721e002fc307dd3f44982bd01f51583e99dd55881009e6a8b"
+    },
+    {
+      "name": "cs-related-review.json",
+      "sha256": "da0a0defb50824fdcd363b7c1406d9cab50b684f35d2de31f1709195efe23e24"
+    },
+    {
+      "name": "cs-related-hand.json",
+      "sha256": "8721708f0c5797f84583697842b81183c00fc6ec0e9d0d4298e55cbb09215001"
+    },
+    {
+      "name": "lab-coverage-reasons.json",
+      "sha256": "fa5c463b98feb4c027806011979c002ab2f8ead4022553648b8e61c44b663323"
+    },
+    {
+      "name": "labpage-handcheck.json",
+      "sha256": "cae3f7f318c2f13c35d58c92d0ae323dbfee8ed6ed0f1cd78abf178d61424104"
+    },
+    {
+      "name": "stage2-source-pi-corrections.json",
+      "sha256": "dbe3749cea91a982cf5983d6efd1e66a4aaaf716b817c21e6842a96c4928882d"
+    },
+    {
+      "name": "audit-websites.json",
+      "sha256": "2282b023bec8c22f4e29261775e9708576db4e165bbf489cd696294c60302034"
+    },
+    {
+      "name": "pi-basis-evidence.json",
+      "sha256": "bdc4e846b7d3c58c02297db3a5501a004bdc73d5fd68e3f64537aa2026248922"
+    },
+    {
+      "name": "paper-claim-review.json",
+      "sha256": "3340e6abc6335c6178c488e32a48c9768942e3c8343a5d39f1379f298341baac"
+    },
+    {
+      "name": "unit-history-sources.json",
+      "sha256": "2bf3f82f79bc10990b9005caa42a7eb14f38921796e4c7c89545de88d4386879"
+    },
+    {
+      "name": "zero-paper-recovery-review.json",
+      "sha256": "9fc835b4b9a4e6f587592e4f8fb192f301447dea4cf832379f0b532369e450e5"
+    },
+    {
+      "name": "stage2-class-rework.json",
+      "sha256": "535ba6f13aaab00f26dfa35454e52dc3c9ca9b710405d00d0153fb3286489cdd"
+    },
+    {
+      "name": "gap-year-evidence.json",
+      "sha256": "a30ff6a39aed8706695f82446fc478a53473b9b2d2670a2e975e4c326709dc68"
+    },
+    {
+      "name": "openalex-identity-review.json",
+      "sha256": "860c1c82ecc941d29257b6f456abf661c441161fba93d4597703bef34f13baa5"
+    },
+    {
+      "name": "paper-recovery-review.json",
+      "sha256": "f3de7d6a6e493c14fe6643c13efb0c4a1d31ee5da0fc56037ef4feb73626ee8a"
+    },
+    {
+      "name": "identity-bindings-school.json",
+      "sha256": "e77a17f3077d1090617e0ab02bf71f24d6841b06ea3ebefbbb00b668a35dbf48"
+    }
+  ],
+  "single_school_readback_cli": {
+    "path": "reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/verify_delivery.py",
+    "sha256": "04beee65c5d17e44604682b31906adec5777fe1783a4c186ed97bf72f0c83920",
+    "method": "Execute the actual CLI tail with a verifier spy and temporary output fixtures; no canonical school is certified by these tests.",
+    "checks": [
+      {
+        "case": "ntu_only",
+        "selected_verifier_calls": [
+          "ntu"
+        ],
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "case": "sjtu_only",
+        "selected_verifier_calls": [
+          "sjtu"
+        ],
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "case": "both_default",
+        "selected_verifier_calls": [
+          "ntu",
+          "sjtu"
+        ],
+        "expected_acceptance": true,
+        "passed": true
+      },
+      {
+        "case": "missing_selected_job",
+        "selected_verifier_calls": [],
+        "expected_acceptance": false,
+        "passed": true
+      },
+      {
+        "case": "duplicate_selection",
+        "selected_verifier_calls": [],
+        "expected_acceptance": false,
+        "passed": true
+      }
+    ],
+    "selected_ntu_does_not_call_sjtu": true,
+    "default_requires_both": true
+  },
+  "indirect_write_review": [
+    "The32-path branch changes only4 NTU tracked reviewed files,27 NTU report files,and the report-only selected-school verifier. It changes no tools,atlas_cli,vendor,charter or global registry.",
+    "Guarded NTU promotion writes exactly5 own native products plus3 own raw stores; backups,receipts and temporary replacements remain in NTU-only scratch/destinations. No SJTU alias or existing inode is shared.",
+    "Reviewed live NFS tests read originals; mutation tests route writes into temporary fixtures or mocked data roots. The normal land command invokes pytest and source/secret guards; no collector,evidence-store import,shared registry migration or source sync is required.",
+    "Direct stage_gate.evaluate,stage_audit.findings and the selected-school verifier read data. Git,lease and test-cache metadata changes are outside the sealed SJTU input set. Before/after fingerprint checks remain mandatory to detect any unrelated external mutation."
+  ],
+  "required_order": [
+    "Prepare/rebase/test the exact isolated NTU branch without changing canonical inputs. Do not land NTU source while producer32790948 is running: native_run.build rechecks all146 original canonical preimages after building.",
+    "Only after NTU terminal COMPLETED0:0,successful inspection,and root final-five/Gong review,perform the normal full-suite locked NTU-only landing with merge ancestry preservation; verify original producer reachability afterward.",
+    "Recompute the final rebased tracked path set and rerun the active18 guard immediately before/after landing and guarded promotion. Any additional shared/runtime/SJTU path invalidates this review until checked.",
+    "Run exact NTU guarded plan/apply using landed canonical tools,then selected-school independent canonical hash/atomic-fact/live-gate readback. Stop and diagnose/restore on any failure.",
+    "Leave SJTU scientific and canonical inputs untouched during32791218. Combined two-school completion,progress and final report remain pending until both actual deliveries are independently verified."
+  ],
+  "evidence": {
+    "full_resolved_path_review": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/review-32791218.json",
+      "sha256": "9971022898d8bd3254e05b50a437319cbb048c7d824e894af16f5bf71b3a61af"
+    },
+    "all36_frozen_source_comparison": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/frozen-ntu-reviewed-checks.json",
+      "sha256": "b2e01c26fb8b88309794b1ad9ed6a57f490a4e8b6c75d782de9890fffe08f4dd"
+    },
+    "active_sjtu_current_guard": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/final-branch-764376017/stable18-current-guard.json",
+      "sha256": "43bd3655a1291993e2d17d124d239921e3d1b75ef09abc9208560c056657c04f"
+    },
+    "read_only_recheck_utility": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-staggered-sjtu-independent-20261209/recheck_sjtu_guard.py",
+      "sha256": "dfbdc21b4b37be2d9d024d91b0db5450f7b14b191d62ea53cd992a6ce46649fa"
+    }
+  },
+  "recheck_utility_default": "Active stable32791218 full review; use --out with a new receipt path to retain before/after observations.",
+  "canonical_writes_by_reviewer": false,
+  "pending": [
+    "NTU terminal native and successful final inspection",
+    "Root final-five/Gong review and NTU canonical delivery/readback",
+    "SJTU32791218 terminal native,post-native47-frame certification and canonical delivery",
+    "Combined progress,full-suite final report landing,history scan and authorized dev push"
+  ]
+}
