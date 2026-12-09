@@ -9,7 +9,7 @@ import school_config as _S  # the school charters (R-PAP-15's foreign-title exce
 from .common import NOT_PAPERS, OWN_UNITS, SCHOOL_LOOSE, TODAY, WINDOW_START, accepted_additions, excluded_school_only, ndoi, norm_title, related_gate, school_scope_work
 from .identity import in_blocked_cluster
 from .names import NICK, _nick_pairs, byline_name, full_pair, name_toks, toks, Name, quotes_name_pi, tie_for_pi  # noqa: F401
-from .periods import _year, before_window, LISTING_BRIDGE, bridge_periods, listing_bridge_periods, contains, independent_pi_date_supported, same_year, transition_side, transition_status
+from .periods import _year, before_window, LISTING_BRIDGE, bridge_periods, departure_period, listing_bridge_periods, contains, independent_pi_date_supported, same_year, transition_side, transition_status
 from . import identity, primary_affiliations, recovery_reviews, reviewed_claims, source_metadata, title_enrichment, primary_publications, publisher_issue_dates, recovered_dates
 from dblp_dump_pages import page_count  # noqa: E402  (DBLP's `pages` string -> number of pages; R-PAP-27)
 
@@ -1870,7 +1870,7 @@ def continuity_bridges(ctx):
         elif a.get('institutions') and w.get('publication_year'):
             other[pi][int(w['publication_year'])] += 1  # R-PAP-29 guard: the PI's works of that year credited elsewhere
     for p in pis:
-        moved = bool(p.get('listingsAfterMove')) or any('end_moved' in (e.get('kind') or '') for q in p['periods'] for e in q.get('evidence') or [])
+        moved = bool(p.get('listingsAfterMove')) or any(departure_period(q) for q in p['periods'])
         new = bridge_periods(p['periods'], years[p['pi']], moved)
         if new:
             p['periods'] = p['periods'] + new
