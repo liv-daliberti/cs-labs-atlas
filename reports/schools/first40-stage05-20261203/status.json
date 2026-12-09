@@ -1,26 +1,22 @@
 {
-  "generated_at_utc": "2026-12-07T06:13:39.211068+00:00",
+  "generated_at_utc": "2026-12-09T11:39:05.125240+00:00",
   "target": "All original 40 schools pass every gate 0 through 5, without waivers.",
   "schools": 40,
-  "through_stage_5": 32,
+  "through_stage_5": 36,
   "all_through_stage_4": true,
   "outstanding_schools": [
     "michigan",
-    "ntu",
-    "sjtu",
-    "whu",
     "hit",
-    "seu",
     "kaist",
     "uestc"
   ],
   "finding_counts": {
-    "missing_anchor": 794,
-    "zero_yield": 1165,
-    "identity_audit": 4,
-    "other": 3
+    "missing_anchor": 689,
+    "zero_yield": 834,
+    "other": 2,
+    "identity_audit": 2
   },
-  "openalex_candidates": 145,
+  "openalex_candidates": 143,
   "caveat": "Identity proposals and refreshed bibliography artifacts do not count as completed gates.",
   "identity_proposals_source": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203",
   "source_directory": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/canonical-table-pku-final-1207",
@@ -2972,8 +2968,8 @@
     },
     {
       "school": "ntu",
-      "code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "measured_at_utc": "2026-12-06T17:35:29.086424+00:00",
+      "code_commit": "03c430519a2de2b48c0e325ac96fdf515ad22e56",
+      "measured_at_utc": "2026-12-09T11:36:35.729923+00:00",
       "stable_inputs": true,
       "changed_inputs": [],
       "gates": {
@@ -2985,7 +2981,7 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "hosts": 53,
+          "hosts": 64,
           "snapshot_works": 201689
         },
         "1": {
@@ -3087,278 +3083,104 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "contiguous_listings": 326,
-          "period": 107,
-          "gap_reviewed_unproven": 7
+          "contiguous_listings": 300,
+          "period": 128,
+          "gap_reviewed_unproven": 12
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 39,
-          "items": [
-            "He Bingsheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Hsu Wen-Jing: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Elvis Liu Sze Yeung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sundaram Suresh: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Nicholas Vun Chan Hua: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Wang Ping: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xiao Xiaokui: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xing Zhenchang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zheng Jie: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Marouane Kessentini: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Fan Xiuyi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zhang Mengmi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Themistoklis Gouleakis: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yi Li [SPMS]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yeshwanth Cherapanamjeri: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Jordan Boyd-Graber Ying: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lin Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Ng Yin Kwee, Eddie: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Cai Yiyu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Li Junting, Benjamin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Owen Noel Newton Fernando: anchors yield 0 papers (no anchor)",
-            "Hsu Wen-Jing: anchors yield 0 papers (no anchor)",
-            "Elvis Liu Sze Yeung: anchors yield 0 papers (no anchor)",
-            "Peter M A Sloot: anchors yield 0 papers (no anchor)",
-            "Marouane Kessentini: anchors yield 0 papers (no anchor)",
-            "Shuhao Zhang: anchors yield 0 papers (DBLP)",
-            "Xijie Gao: anchors yield 0 papers (no anchor)",
-            "Yi Li [SPMS]: anchors yield 0 papers (no anchor)",
-            "Jordan Boyd-Graber Ying: anchors yield 0 papers (no anchor)",
-            "Khoo Soo Guan, Christopher: anchors yield 0 papers (no anchor)",
-            "Saifuddin Ahmed: anchors yield 0 papers (no anchor)",
-            "Davide Benvenuti: anchors yield 0 papers (no anchor)",
-            "Zhenzhen Yan: anchors yield 0 papers (no anchor)",
-            "Kwok Hung Li: anchors yield 0 papers (no anchor)",
-            "BAZHENOV Nikolay: anchors yield 0 papers (no anchor)",
-            "Shuping DANG: anchors yield 0 papers (no anchor)",
-            "Peng SONG: anchors yield 0 papers (no anchor)",
-            "Bongjin Kim: anchors yield 0 papers (no anchor)",
-            "identity audit missing: 160 rows (stage_audit.py draw ntu identity, review the page with a fresh independent reviewer, record)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "He Bingsheng: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Hsu Wen-Jing: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Elvis Liu Sze Yeung: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Sundaram Suresh: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Nicholas Vun Chan Hua: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Wang Ping: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xiao Xiaokui: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Xing Zhenchang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zheng Jie: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Marouane Kessentini: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Fan Xiuyi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Zhang Mengmi: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Themistoklis Gouleakis: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yi Li [SPMS]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Yeshwanth Cherapanamjeri: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Jordan Boyd-Graber Ying: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Lin Wang: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Ng Yin Kwee, Eddie: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Cai Yiyu: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Li Junting, Benjamin: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Owen Noel Newton Fernando: anchors yield 0 papers (no anchor)",
-            "Hsu Wen-Jing: anchors yield 0 papers (no anchor)",
-            "Elvis Liu Sze Yeung: anchors yield 0 papers (no anchor)",
-            "Peter M A Sloot: anchors yield 0 papers (no anchor)",
-            "Marouane Kessentini: anchors yield 0 papers (no anchor)",
-            "Shuhao Zhang: anchors yield 0 papers (DBLP)",
-            "Xijie Gao: anchors yield 0 papers (no anchor)",
-            "Yi Li [SPMS]: anchors yield 0 papers (no anchor)",
-            "Jordan Boyd-Graber Ying: anchors yield 0 papers (no anchor)",
-            "Khoo Soo Guan, Christopher: anchors yield 0 papers (no anchor)",
-            "Saifuddin Ahmed: anchors yield 0 papers (no anchor)",
-            "Davide Benvenuti: anchors yield 0 papers (no anchor)",
-            "Zhenzhen Yan: anchors yield 0 papers (no anchor)",
-            "Kwok Hung Li: anchors yield 0 papers (no anchor)",
-            "BAZHENOV Nikolay: anchors yield 0 papers (no anchor)",
-            "Shuping DANG: anchors yield 0 papers (no anchor)",
-            "Peng SONG: anchors yield 0 papers (no anchor)",
-            "Bongjin Kim: anchors yield 0 papers (no anchor)",
-            "identity audit missing: 160 rows (stage_audit.py draw ntu identity, review the page with a fresh independent reviewer, record)"
-          ],
-          "dblp": 220,
-          "dblp+orcid": 65,
-          "openalex": 11,
-          "dblp+openalex": 3,
-          "reviewed_no_identity": 121,
+          "unwaived_items": [],
+          "dblp": 242,
+          "dblp+orcid": 68,
+          "owned_per_work": 42,
+          "openalex": 68,
+          "dblp+openalex": 12,
+          "orcid": 8,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 182,
+          "pi_cov_lab_papers_gap": 65,
           "pi_cov_students_gap": 313,
-          "pi_cov_links_gap": 310,
-          "audit_identity_rows": 160
+          "pi_cov_links_gap": 293,
+          "audit_identity_rows": 58,
+          "audit_identity_sample": 50,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "ntu-identity-stage5-20261206"
         }
       },
-      "all_0_to_5_pass": false,
-      "source_measurement": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/ntu/snapshot.json",
-      "source_input_guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/ntu/input-guard.json",
-      "open_findings": [
-        {
-          "stage": 5,
-          "finding": "He Bingsheng: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Hsu Wen-Jing: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Elvis Liu Sze Yeung: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Sundaram Suresh: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Nicholas Vun Chan Hua: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Wang Ping: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Xiao Xiaokui: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Xing Zhenchang: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Zheng Jie: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Marouane Kessentini: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Fan Xiuyi: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Zhang Mengmi: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Themistoklis Gouleakis: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Yi Li [SPMS]: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Yeshwanth Cherapanamjeri: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Jordan Boyd-Graber Ying: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Lin Wang: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Ng Yin Kwee, Eddie: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Cai Yiyu: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Li Junting, Benjamin: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Owen Noel Newton Fernando: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Hsu Wen-Jing: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Elvis Liu Sze Yeung: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Peter M A Sloot: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Marouane Kessentini: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Shuhao Zhang: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "Xijie Gao: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Yi Li [SPMS]: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Jordan Boyd-Graber Ying: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Khoo Soo Guan, Christopher: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Saifuddin Ahmed: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Davide Benvenuti: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Zhenzhen Yan: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Kwok Hung Li: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "BAZHENOV Nikolay: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Shuping DANG: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Peng SONG: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Bongjin Kim: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "identity audit missing: 160 rows (stage_audit.py draw ntu identity, review the page with a fresh independent reviewer, record)"
-        }
-      ],
-      "finding_counts": {
-        "missing_anchor": 20,
-        "zero_yield": 18,
-        "identity_audit": 1
+      "all_0_to_5_pass": true,
+      "source_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/ntu/snapshot.json",
+        "sha256": "8db7b14587b43d8995919a65c39fe8aecc4e3a3c827d93ec32bbcf0f6168571c"
       },
-      "openalex_candidates": 2,
-      "openalex_ambiguous": 7
+      "source_input_guard": {
+        "sources": {
+          "pis.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+          "students.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+          "report.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+          "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/home-departments.json",
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/lab-websites.json",
+          "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+          "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/census-faculty.json",
+          "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/gap-year-evidence.json",
+          "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+          "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/census-overrides-school.json",
+          "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/ntu/copy-counts/ntu/copies.json"
+        },
+        "source_signatures": {
+          "pis.json": [
+            1796812719963992000,
+            2600247
+          ],
+          "students.json": [
+            1796812720033159000,
+            1201387
+          ],
+          "report.json": [
+            1796812725886687000,
+            225899
+          ],
+          "home-departments-school.json": [
+            1796197823274881000,
+            293551
+          ],
+          "lab-websites.json": [
+            1796203512938719000,
+            1228418
+          ],
+          "lab_papers.jsonl.gz": [
+            1796812722709187000,
+            6516700
+          ],
+          "census-faculty.json": [
+            1796180283949064000,
+            794748
+          ],
+          "gap-year-evidence.json": [
+            1796261275461532000,
+            55648
+          ],
+          "shared_census_overrides": [
+            1796229885832167000,
+            1514140
+          ],
+          "school_census_overrides": [
+            1796815261469316000,
+            1279315
+          ],
+          "copies.json": [
+            1796816168005218000,
+            6165302
+          ]
+        }
+      },
+      "open_findings": [],
+      "finding_counts": {},
+      "openalex_candidates": 0,
+      "openalex_ambiguous": 0
     },
     {
       "school": "cornell",
@@ -3865,8 +3687,8 @@
     },
     {
       "school": "sjtu",
-      "code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "measured_at_utc": "2026-12-06T17:12:28.557429+00:00",
+      "code_commit": "03c430519a2de2b48c0e325ac96fdf515ad22e56",
+      "measured_at_utc": "2026-12-09T11:37:45.044501+00:00",
       "stable_inputs": true,
       "changed_inputs": [],
       "gates": {
@@ -3945,1349 +3767,104 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "period": 224,
-          "contiguous_listings": 235,
+          "period": 247,
+          "contiguous_listings": 212,
           "gap_reviewed_unproven": 2
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 217,
-          "items": [
-            "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李承璋: anchors yield 0 papers (no anchor)",
-            "华志超: anchors yield 0 papers (DBLP)",
-            "糜泽羽: anchors yield 0 papers (DBLP)",
-            "吴明瑜: anchors yield 0 papers (DBLP)",
-            "陈露: anchors yield 0 papers (DBLP)",
-            "吴梦玥: anchors yield 0 papers (DBLP)",
-            "宋涛: anchors yield 0 papers (DBLP)",
-            "许可: anchors yield 0 papers (DBLP)",
-            "柯晶: anchors yield 0 papers (no anchor)",
-            "吴越: anchors yield 0 papers (DBLP)",
-            "阮娜: anchors yield 0 papers (DBLP)",
-            "钱诗友: anchors yield 0 papers (DBLP)",
-            "张谦: anchors yield 0 papers (DBLP)",
-            "蒋力: anchors yield 0 papers (DBLP)",
-            "程远: anchors yield 0 papers (DBLP)",
-            "陈明达: anchors yield 0 papers (DBLP)",
-            "崔少波: anchors yield 0 papers (no anchor)",
-            "戴国浩: anchors yield 0 papers (DBLP)",
-            "钱忱: anchors yield 0 papers (no anchor)",
-            "任麒冰: anchors yield 0 papers (DBLP)",
-            "王延峰: anchors yield 0 papers (DBLP)",
-            "王钰: anchors yield 0 papers (no anchor)",
-            "相里元博: anchors yield 0 papers (DBLP)",
-            "肖帅: anchors yield 0 papers (DBLP)",
-            "杨理欣: anchors yield 0 papers (DBLP)",
-            "张志鹏: anchors yield 0 papers (DBLP)",
-            "钟志航: anchors yield 0 papers (DBLP)",
-            "周晓: anchors yield 0 papers (no anchor)",
-            "张小嫚: anchors yield 0 papers (DBLP)",
-            "顾力栩: anchors yield 0 papers (no anchor)",
-            "黄秋: anchors yield 0 papers (no anchor)",
-            "钱晓华: anchors yield 0 papers (no anchor)",
-            "魏红江: anchors yield 0 papers (no anchor)",
-            "张立箎: anchors yield 0 papers (no anchor)",
-            "赵俊: anchors yield 0 papers (DBLP)",
-            "戴文斌: anchors yield 0 papers (no anchor)",
-            "宫辰: anchors yield 0 papers (DBLP)",
-            "关新平: anchors yield 0 papers (DBLP)",
-            "何建平: anchors yield 0 papers (DBLP)",
-            "李少远: anchors yield 0 papers (DBLP)",
-            "刘伟: anchors yield 0 papers (no anchor)",
-            "龙承念: anchors yield 0 papers (no anchor)",
-            "宁超: anchors yield 0 papers (DBLP)",
-            "舒汀: anchors yield 0 papers (DBLP)",
-            "吴晓燕: anchors yield 0 papers (no anchor)",
-            "肖太龙: anchors yield 0 papers (no anchor)",
-            "杨根科: anchors yield 0 papers (no anchor)",
-            "杨学: anchors yield 0 papers (DBLP)",
-            "朱善迎: anchors yield 0 papers (DBLP)",
-            "邹丹平: anchors yield 0 papers (DBLP)",
-            "钱大宏: anchors yield 0 papers (no anchor)",
-            "陈卫东: anchors yield 0 papers (no anchor)",
-            "顾运: anchors yield 0 papers (no anchor)",
-            "戴文睿: anchors yield 0 papers (DBLP)",
-            "丁良辉: anchors yield 0 papers (no anchor)",
-            "姜雪: anchors yield 0 papers (DBLP)",
-            "蒋剑飞: anchors yield 0 papers (DBLP)",
-            "李成林: anchors yield 0 papers (DBLP)",
-            "林巍峣: anchors yield 0 papers (DBLP)",
-            "闵雄阔: anchors yield 0 papers (DBLP)",
-            "徐异凌: anchors yield 0 papers (no anchor)",
-            "徐胤: anchors yield 0 papers (DBLP)",
-            "杨峰: anchors yield 0 papers (DBLP)",
-            "义理林: anchors yield 0 papers (no anchor)",
-            "张重阳: anchors yield 0 papers (no anchor)",
-            "郑紫阳: anchors yield 0 papers (DBLP)",
-            "邹君妮: anchors yield 0 papers (DBLP)",
-            "董明凯: anchors yield 0 papers (DBLP)",
-            "杜冬冬: anchors yield 0 papers (DBLP)",
-            "古金宇: anchors yield 0 papers (DBLP)",
-            "归琳: anchors yield 0 papers (DBLP)",
-            "孟岩: anchors yield 0 papers (DBLP)",
-            "洪佳楠: anchors yield 0 papers (DBLP)",
-            "赵涵: anchors yield 0 papers (DBLP)",
-            "张维夏: anchors yield 0 papers (no anchor)",
-            "李沁雅: anchors yield 0 papers (DBLP)",
-            "李宋宋: anchors yield 0 papers (no anchor)",
-            "王更: anchors yield 0 papers (no anchor)",
-            "张驰: anchors yield 0 papers (DBLP)",
-            "娄炯: anchors yield 0 papers (DBLP)",
-            "钟浩: anchors yield 0 papers (DBLP)",
-            "陈文: anchors yield 0 papers (DBLP)",
-            "陈智勇: anchors yield 0 papers (DBLP)",
-            "甘小莺: anchors yield 0 papers (DBLP)",
-            "高叶盛: anchors yield 0 papers (no anchor)",
-            "管云峰: anchors yield 0 papers (DBLP)",
-            "何大治: anchors yield 0 papers (no anchor)",
-            "何广强: anchors yield 0 papers (no anchor)",
-            "何浩: anchors yield 0 papers (no anchor)",
-            "何卫锋: anchors yield 0 papers (DBLP)",
-            "贺光辉: anchors yield 0 papers (DBLP)",
-            "胡卫生: anchors yield 0 papers (no anchor)",
-            "金晶: anchors yield 0 papers (DBLP)",
-            "金荣洪: anchors yield 0 papers (DBLP)",
-            "刘佩林: anchors yield 0 papers (DBLP)",
-            "刘彦: anchors yield 0 papers (DBLP)",
-            "陆梁军: anchors yield 0 papers (no anchor)",
-            "马伯文: anchors yield 0 papers (no anchor)",
-            "倪冰冰: anchors yield 0 papers (DBLP)",
-            "宋利: anchors yield 0 papers (DBLP)",
-            "苏翼凯: anchors yield 0 papers (DBLP)",
-            "孙舒: anchors yield 0 papers (DBLP)",
-            "孙亚男: anchors yield 0 papers (DBLP)",
-            "唐旻: anchors yield 0 papers (no anchor)",
-            "陶梅霞: anchors yield 0 papers (DBLP)",
-            "王辉: anchors yield 0 papers (no anchor)",
-            "王嘉: anchors yield 0 papers (DBLP)",
-            "王军锋: anchors yield 0 papers (DBLP)",
-            "王琴: anchors yield 0 papers (DBLP)",
-            "文飞: anchors yield 0 papers (DBLP)",
-            "吴龟灵: anchors yield 0 papers (no anchor)",
-            "吴泳澎: anchors yield 0 papers (DBLP)",
-            "武庆庆: anchors yield 0 papers (DBLP)",
-            "夏彬: anchors yield 0 papers (no anchor)",
-            "熊红凯: anchors yield 0 papers (DBLP)",
-            "熊箭: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP)",
-            "杨华: anchors yield 0 papers (DBLP)",
-            "叶通: anchors yield 0 papers (DBLP)",
-            "叶瑶瑶: anchors yield 0 papers (DBLP)",
-            "应忍冬: anchors yield 0 papers (no anchor)",
-            "张文甲: anchors yield 0 papers (no anchor)",
-            "张小云: anchors yield 0 papers (DBLP)",
-            "蔡云泽: anchors yield 0 papers (no anchor)",
-            "陈彩莲: anchors yield 0 papers (DBLP)",
-            "陈新: anchors yield 0 papers (DBLP)",
-            "谷朝臣: anchors yield 0 papers (no anchor)",
-            "何迪: anchors yield 0 papers (DBLP)",
-            "黄鹏: anchors yield 0 papers (DBLP)",
-            "黄晓霖: anchors yield 0 papers (no anchor)",
-            "李德伟: anchors yield 0 papers (DBLP)",
-            "李柠: anchors yield 0 papers (no anchor)",
-            "李贤伟: anchors yield 0 papers (DBLP)",
-            "刘若楠: anchors yield 0 papers (no anchor)",
-            "潘鹿鹿: anchors yield 0 papers (DBLP)",
-            "裴凌: anchors yield 0 papers (no anchor)",
-            "钱烨强: anchors yield 0 papers (no anchor)",
-            "邵海滨: anchors yield 0 papers (DBLP)",
-            "邵晓巍: anchors yield 0 papers (no anchor)",
-            "沈红斌: anchors yield 0 papers (no anchor)",
-            "王贺升: anchors yield 0 papers (no anchor)",
-            "王景成: anchors yield 0 papers (no anchor)",
-            "王景川: anchors yield 0 papers (DBLP)",
-            "王琳: anchors yield 0 papers (DBLP)",
-            "王涛: anchors yield 0 papers (no anchor)",
-            "王易因: anchors yield 0 papers (DBLP)",
-            "邬晶: anchors yield 0 papers (DBLP)",
-            "吴开杰: anchors yield 0 papers (DBLP)",
-            "熊刚: anchors yield 0 papers (DBLP)",
-            "许齐敏: anchors yield 0 papers (no anchor)",
-            "殷翔: anchors yield 0 papers (DBLP)",
-            "于文彬: anchors yield 0 papers (DBLP)",
-            "曾贵华: anchors yield 0 papers (no anchor)",
-            "张晗: anchors yield 0 papers (no anchor)",
-            "张涛: anchors yield 0 papers (DBLP)",
-            "张卫东: anchors yield 0 papers (DBLP)",
-            "张增辉: anchors yield 0 papers (no anchor)",
-            "赵旭: anchors yield 0 papers (DBLP)",
-            "邹媛媛: anchors yield 0 papers (DBLP)",
-            "陈靖峰: anchors yield 0 papers (no anchor)",
-            "蔡盼盼: anchors yield 0 papers (DBLP)",
-            "陈立鹏: anchors yield 0 papers (ORCID)",
-            "符芳诚: anchors yield 0 papers (DBLP)",
-            "连文昭: anchors yield 0 papers (DBLP)",
-            "林洲汉: anchors yield 0 papers (DBLP)",
-            "刘松桦: anchors yield 0 papers (DBLP)",
-            "李彦玮: anchors yield 0 papers (DBLP)",
-            "孙健华: anchors yield 0 papers (DBLP)",
-            "汶川: anchors yield 0 papers (DBLP)",
-            "吴超逸: anchors yield 0 papers (DBLP)",
-            "夏纫秋: anchors yield 0 papers (DBLP)",
-            "杨一博: anchors yield 0 papers (DBLP)",
-            "张娅: anchors yield 0 papers (DBLP)",
-            "赵沛霖: anchors yield 0 papers (DBLP)",
-            "赵波: anchors yield 0 papers (no anchor)",
-            "张林峰: anchors yield 0 papers (DBLP)",
-            "张王优: anchors yield 0 papers (no anchor)",
-            "邹应天: anchors yield 0 papers (no anchor)",
-            "李冕: anchors yield 0 papers (DBLP)",
-            "郭鑫斐: anchors yield 0 papers (DBLP)",
-            "钱炜慷: anchors yield 0 papers (DBLP)",
-            "朱怡飞: anchors yield 0 papers (DBLP)",
-            "任明俊: anchors yield 0 papers (no anchor)",
-            "何清波: anchors yield 0 papers (no anchor)",
-            "王皓: anchors yield 0 papers (no anchor)",
-            "高峰: anchors yield 0 papers (DBLP)",
-            "郭为忠: anchors yield 0 papers (no anchor)",
-            "胡洁: anchors yield 0 papers (DBLP)",
-            "陈晓军: anchors yield 0 papers (DBLP)",
-            "丁烨: anchors yield 0 papers (DBLP)",
-            "付庄: anchors yield 0 papers (no anchor)",
-            "谷国迎: anchors yield 0 papers (DBLP)",
-            "吴建华: anchors yield 0 papers (DBLP)",
-            "熊振华: anchors yield 0 papers (DBLP)",
-            "刘成良: anchors yield 0 papers (DBLP)",
-            "贡亮: anchors yield 0 papers (no anchor)",
-            "胡川: anchors yield 0 papers (no anchor)",
-            "陈震: anchors yield 0 papers (no anchor)",
-            "蒋祖华: anchors yield 0 papers (no anchor)",
-            "刘冉: anchors yield 0 papers (DBLP)",
-            "明新国: anchors yield 0 papers (DBLP)",
-            "柴新禹: anchors yield 0 papers (no anchor)",
-            "丁显廷: anchors yield 0 papers (no anchor)",
-            "林俐: anchors yield 0 papers (no anchor)",
-            "孙建奇: anchors yield 0 papers (no anchor)",
-            "郑国焱: anchors yield 0 papers (no anchor)",
-            "高安柱: anchors yield 0 papers (no anchor)",
-            "余甘: anchors yield 0 papers (no anchor)",
-            "陈铭易: anchors yield 0 papers (no anchor)",
-            "周林杰: anchors yield 0 papers (no anchor)",
-            "吴海军: anchors yield 0 papers (no anchor)",
-            "张执南: anchors yield 0 papers (no anchor)",
-            "张希: anchors yield 0 papers (no anchor)",
-            "王倩: anchors yield 0 papers (no anchor)",
-            "PI coverage lab_papers: 231 of 461 PIs (50%) have neither evidence nor a researched reason (> 50%; ratchet level 1 of 3); top causes: appointment_window_too_new 98, no_identity_anchor_boilerplate_hold 81, anchor_yields_0_papers 34. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: sjtu: 461 PIs; gap lab_papers 231, students 220, links 319 (reason lab_papers 37, students 87, links 63). Ledger: pi_coverage.py report sjtu"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李承璋: anchors yield 0 papers (no anchor)",
-            "华志超: anchors yield 0 papers (DBLP)",
-            "糜泽羽: anchors yield 0 papers (DBLP)",
-            "吴明瑜: anchors yield 0 papers (DBLP)",
-            "陈露: anchors yield 0 papers (DBLP)",
-            "吴梦玥: anchors yield 0 papers (DBLP)",
-            "宋涛: anchors yield 0 papers (DBLP)",
-            "许可: anchors yield 0 papers (DBLP)",
-            "柯晶: anchors yield 0 papers (no anchor)",
-            "吴越: anchors yield 0 papers (DBLP)",
-            "阮娜: anchors yield 0 papers (DBLP)",
-            "钱诗友: anchors yield 0 papers (DBLP)",
-            "张谦: anchors yield 0 papers (DBLP)",
-            "蒋力: anchors yield 0 papers (DBLP)",
-            "程远: anchors yield 0 papers (DBLP)",
-            "陈明达: anchors yield 0 papers (DBLP)",
-            "崔少波: anchors yield 0 papers (no anchor)",
-            "戴国浩: anchors yield 0 papers (DBLP)",
-            "钱忱: anchors yield 0 papers (no anchor)",
-            "任麒冰: anchors yield 0 papers (DBLP)",
-            "王延峰: anchors yield 0 papers (DBLP)",
-            "王钰: anchors yield 0 papers (no anchor)",
-            "相里元博: anchors yield 0 papers (DBLP)",
-            "肖帅: anchors yield 0 papers (DBLP)",
-            "杨理欣: anchors yield 0 papers (DBLP)",
-            "张志鹏: anchors yield 0 papers (DBLP)",
-            "钟志航: anchors yield 0 papers (DBLP)",
-            "周晓: anchors yield 0 papers (no anchor)",
-            "张小嫚: anchors yield 0 papers (DBLP)",
-            "顾力栩: anchors yield 0 papers (no anchor)",
-            "黄秋: anchors yield 0 papers (no anchor)",
-            "钱晓华: anchors yield 0 papers (no anchor)",
-            "魏红江: anchors yield 0 papers (no anchor)",
-            "张立箎: anchors yield 0 papers (no anchor)",
-            "赵俊: anchors yield 0 papers (DBLP)",
-            "戴文斌: anchors yield 0 papers (no anchor)",
-            "宫辰: anchors yield 0 papers (DBLP)",
-            "关新平: anchors yield 0 papers (DBLP)",
-            "何建平: anchors yield 0 papers (DBLP)",
-            "李少远: anchors yield 0 papers (DBLP)",
-            "刘伟: anchors yield 0 papers (no anchor)",
-            "龙承念: anchors yield 0 papers (no anchor)",
-            "宁超: anchors yield 0 papers (DBLP)",
-            "舒汀: anchors yield 0 papers (DBLP)",
-            "吴晓燕: anchors yield 0 papers (no anchor)",
-            "肖太龙: anchors yield 0 papers (no anchor)",
-            "杨根科: anchors yield 0 papers (no anchor)",
-            "杨学: anchors yield 0 papers (DBLP)",
-            "朱善迎: anchors yield 0 papers (DBLP)",
-            "邹丹平: anchors yield 0 papers (DBLP)",
-            "钱大宏: anchors yield 0 papers (no anchor)",
-            "陈卫东: anchors yield 0 papers (no anchor)",
-            "顾运: anchors yield 0 papers (no anchor)",
-            "戴文睿: anchors yield 0 papers (DBLP)",
-            "丁良辉: anchors yield 0 papers (no anchor)",
-            "姜雪: anchors yield 0 papers (DBLP)",
-            "蒋剑飞: anchors yield 0 papers (DBLP)",
-            "李成林: anchors yield 0 papers (DBLP)",
-            "林巍峣: anchors yield 0 papers (DBLP)",
-            "闵雄阔: anchors yield 0 papers (DBLP)",
-            "徐异凌: anchors yield 0 papers (no anchor)",
-            "徐胤: anchors yield 0 papers (DBLP)",
-            "杨峰: anchors yield 0 papers (DBLP)",
-            "义理林: anchors yield 0 papers (no anchor)",
-            "张重阳: anchors yield 0 papers (no anchor)",
-            "郑紫阳: anchors yield 0 papers (DBLP)",
-            "邹君妮: anchors yield 0 papers (DBLP)",
-            "董明凯: anchors yield 0 papers (DBLP)",
-            "杜冬冬: anchors yield 0 papers (DBLP)",
-            "古金宇: anchors yield 0 papers (DBLP)",
-            "归琳: anchors yield 0 papers (DBLP)",
-            "孟岩: anchors yield 0 papers (DBLP)",
-            "洪佳楠: anchors yield 0 papers (DBLP)",
-            "赵涵: anchors yield 0 papers (DBLP)",
-            "张维夏: anchors yield 0 papers (no anchor)",
-            "李沁雅: anchors yield 0 papers (DBLP)",
-            "李宋宋: anchors yield 0 papers (no anchor)",
-            "王更: anchors yield 0 papers (no anchor)",
-            "张驰: anchors yield 0 papers (DBLP)",
-            "娄炯: anchors yield 0 papers (DBLP)",
-            "钟浩: anchors yield 0 papers (DBLP)",
-            "陈文: anchors yield 0 papers (DBLP)",
-            "陈智勇: anchors yield 0 papers (DBLP)",
-            "甘小莺: anchors yield 0 papers (DBLP)",
-            "高叶盛: anchors yield 0 papers (no anchor)",
-            "管云峰: anchors yield 0 papers (DBLP)",
-            "何大治: anchors yield 0 papers (no anchor)",
-            "何广强: anchors yield 0 papers (no anchor)",
-            "何浩: anchors yield 0 papers (no anchor)",
-            "何卫锋: anchors yield 0 papers (DBLP)",
-            "贺光辉: anchors yield 0 papers (DBLP)",
-            "胡卫生: anchors yield 0 papers (no anchor)",
-            "金晶: anchors yield 0 papers (DBLP)",
-            "金荣洪: anchors yield 0 papers (DBLP)",
-            "刘佩林: anchors yield 0 papers (DBLP)",
-            "刘彦: anchors yield 0 papers (DBLP)",
-            "陆梁军: anchors yield 0 papers (no anchor)",
-            "马伯文: anchors yield 0 papers (no anchor)",
-            "倪冰冰: anchors yield 0 papers (DBLP)",
-            "宋利: anchors yield 0 papers (DBLP)",
-            "苏翼凯: anchors yield 0 papers (DBLP)",
-            "孙舒: anchors yield 0 papers (DBLP)",
-            "孙亚男: anchors yield 0 papers (DBLP)",
-            "唐旻: anchors yield 0 papers (no anchor)",
-            "陶梅霞: anchors yield 0 papers (DBLP)",
-            "王辉: anchors yield 0 papers (no anchor)",
-            "王嘉: anchors yield 0 papers (DBLP)",
-            "王军锋: anchors yield 0 papers (DBLP)",
-            "王琴: anchors yield 0 papers (DBLP)",
-            "文飞: anchors yield 0 papers (DBLP)",
-            "吴龟灵: anchors yield 0 papers (no anchor)",
-            "吴泳澎: anchors yield 0 papers (DBLP)",
-            "武庆庆: anchors yield 0 papers (DBLP)",
-            "夏彬: anchors yield 0 papers (no anchor)",
-            "熊红凯: anchors yield 0 papers (DBLP)",
-            "熊箭: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP)",
-            "杨华: anchors yield 0 papers (DBLP)",
-            "叶通: anchors yield 0 papers (DBLP)",
-            "叶瑶瑶: anchors yield 0 papers (DBLP)",
-            "应忍冬: anchors yield 0 papers (no anchor)",
-            "张文甲: anchors yield 0 papers (no anchor)",
-            "张小云: anchors yield 0 papers (DBLP)",
-            "蔡云泽: anchors yield 0 papers (no anchor)",
-            "陈彩莲: anchors yield 0 papers (DBLP)",
-            "陈新: anchors yield 0 papers (DBLP)",
-            "谷朝臣: anchors yield 0 papers (no anchor)",
-            "何迪: anchors yield 0 papers (DBLP)",
-            "黄鹏: anchors yield 0 papers (DBLP)",
-            "黄晓霖: anchors yield 0 papers (no anchor)",
-            "李德伟: anchors yield 0 papers (DBLP)",
-            "李柠: anchors yield 0 papers (no anchor)",
-            "李贤伟: anchors yield 0 papers (DBLP)",
-            "刘若楠: anchors yield 0 papers (no anchor)",
-            "潘鹿鹿: anchors yield 0 papers (DBLP)",
-            "裴凌: anchors yield 0 papers (no anchor)",
-            "钱烨强: anchors yield 0 papers (no anchor)",
-            "邵海滨: anchors yield 0 papers (DBLP)",
-            "邵晓巍: anchors yield 0 papers (no anchor)",
-            "沈红斌: anchors yield 0 papers (no anchor)",
-            "王贺升: anchors yield 0 papers (no anchor)",
-            "王景成: anchors yield 0 papers (no anchor)",
-            "王景川: anchors yield 0 papers (DBLP)",
-            "王琳: anchors yield 0 papers (DBLP)",
-            "王涛: anchors yield 0 papers (no anchor)",
-            "王易因: anchors yield 0 papers (DBLP)",
-            "邬晶: anchors yield 0 papers (DBLP)",
-            "吴开杰: anchors yield 0 papers (DBLP)",
-            "熊刚: anchors yield 0 papers (DBLP)",
-            "许齐敏: anchors yield 0 papers (no anchor)",
-            "殷翔: anchors yield 0 papers (DBLP)",
-            "于文彬: anchors yield 0 papers (DBLP)",
-            "曾贵华: anchors yield 0 papers (no anchor)",
-            "张晗: anchors yield 0 papers (no anchor)",
-            "张涛: anchors yield 0 papers (DBLP)",
-            "张卫东: anchors yield 0 papers (DBLP)",
-            "张增辉: anchors yield 0 papers (no anchor)",
-            "赵旭: anchors yield 0 papers (DBLP)",
-            "邹媛媛: anchors yield 0 papers (DBLP)",
-            "陈靖峰: anchors yield 0 papers (no anchor)",
-            "蔡盼盼: anchors yield 0 papers (DBLP)",
-            "陈立鹏: anchors yield 0 papers (ORCID)",
-            "符芳诚: anchors yield 0 papers (DBLP)",
-            "连文昭: anchors yield 0 papers (DBLP)",
-            "林洲汉: anchors yield 0 papers (DBLP)",
-            "刘松桦: anchors yield 0 papers (DBLP)",
-            "李彦玮: anchors yield 0 papers (DBLP)",
-            "孙健华: anchors yield 0 papers (DBLP)",
-            "汶川: anchors yield 0 papers (DBLP)",
-            "吴超逸: anchors yield 0 papers (DBLP)",
-            "夏纫秋: anchors yield 0 papers (DBLP)",
-            "杨一博: anchors yield 0 papers (DBLP)",
-            "张娅: anchors yield 0 papers (DBLP)",
-            "赵沛霖: anchors yield 0 papers (DBLP)",
-            "赵波: anchors yield 0 papers (no anchor)",
-            "张林峰: anchors yield 0 papers (DBLP)",
-            "张王优: anchors yield 0 papers (no anchor)",
-            "邹应天: anchors yield 0 papers (no anchor)",
-            "李冕: anchors yield 0 papers (DBLP)",
-            "郭鑫斐: anchors yield 0 papers (DBLP)",
-            "钱炜慷: anchors yield 0 papers (DBLP)",
-            "朱怡飞: anchors yield 0 papers (DBLP)",
-            "任明俊: anchors yield 0 papers (no anchor)",
-            "何清波: anchors yield 0 papers (no anchor)",
-            "王皓: anchors yield 0 papers (no anchor)",
-            "高峰: anchors yield 0 papers (DBLP)",
-            "郭为忠: anchors yield 0 papers (no anchor)",
-            "胡洁: anchors yield 0 papers (DBLP)",
-            "陈晓军: anchors yield 0 papers (DBLP)",
-            "丁烨: anchors yield 0 papers (DBLP)",
-            "付庄: anchors yield 0 papers (no anchor)",
-            "谷国迎: anchors yield 0 papers (DBLP)",
-            "吴建华: anchors yield 0 papers (DBLP)",
-            "熊振华: anchors yield 0 papers (DBLP)",
-            "刘成良: anchors yield 0 papers (DBLP)",
-            "贡亮: anchors yield 0 papers (no anchor)",
-            "胡川: anchors yield 0 papers (no anchor)",
-            "陈震: anchors yield 0 papers (no anchor)",
-            "蒋祖华: anchors yield 0 papers (no anchor)",
-            "刘冉: anchors yield 0 papers (DBLP)",
-            "明新国: anchors yield 0 papers (DBLP)",
-            "柴新禹: anchors yield 0 papers (no anchor)",
-            "丁显廷: anchors yield 0 papers (no anchor)",
-            "林俐: anchors yield 0 papers (no anchor)",
-            "孙建奇: anchors yield 0 papers (no anchor)",
-            "郑国焱: anchors yield 0 papers (no anchor)",
-            "高安柱: anchors yield 0 papers (no anchor)",
-            "余甘: anchors yield 0 papers (no anchor)",
-            "陈铭易: anchors yield 0 papers (no anchor)",
-            "周林杰: anchors yield 0 papers (no anchor)",
-            "吴海军: anchors yield 0 papers (no anchor)",
-            "张执南: anchors yield 0 papers (no anchor)",
-            "张希: anchors yield 0 papers (no anchor)",
-            "王倩: anchors yield 0 papers (no anchor)",
-            "PI coverage lab_papers: 231 of 461 PIs (50%) have neither evidence nor a researched reason (> 50%; ratchet level 1 of 3); top causes: appointment_window_too_new 98, no_identity_anchor_boilerplate_hold 81, anchor_yields_0_papers 34. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: sjtu: 461 PIs; gap lab_papers 231, students 220, links 319 (reason lab_papers 37, students 87, links 63). Ledger: pi_coverage.py report sjtu"
-          ],
-          "dblp": 323,
-          "dblp+openalex": 18,
-          "openalex": 25,
+          "unwaived_items": [],
+          "dblp": 321,
+          "dblp+openalex": 20,
+          "openalex": 67,
           "dblp+orcid": 5,
-          "reviewed_no_identity": 35,
-          "owned_per_work": 51,
-          "orcid": 2,
+          "owned_per_work": 45,
+          "reviewed_no_identity": 1,
+          "orcid": 1,
+          "orcid+openalex": 1,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 231,
+          "pi_cov_lab_papers_gap": 113,
           "pi_cov_students_gap": 220,
-          "pi_cov_links_gap": 319,
-          "audit_identity_rows": 87,
-          "audit_identity_sample": 87,
+          "pi_cov_links_gap": 308,
+          "audit_identity_rows": 47,
+          "audit_identity_sample": 47,
           "audit_identity_failed": 0,
           "audit_identity_seed": "08877cc42365"
         }
       },
-      "all_0_to_5_pass": false,
-      "source_measurement": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/sjtu/snapshot.json",
-      "source_input_guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/sjtu/input-guard.json",
-      "open_findings": [
-        {
-          "stage": 5,
-          "finding": "李承璋: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "王 东: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李承璋: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "华志超: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "糜泽羽: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴明瑜: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈露: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴梦玥: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "宋涛: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "许可: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "柯晶: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴越: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "阮娜: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱诗友: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张谦: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋力: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "程远: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈明达: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "崔少波: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "戴国浩: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱忱: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "任麒冰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王延峰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王钰: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "相里元博: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "肖帅: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨理欣: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张志鹏: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钟志航: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "周晓: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张小嫚: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "顾力栩: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄秋: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱晓华: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "魏红江: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张立箎: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵俊: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "戴文斌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "宫辰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "关新平: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "何建平: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李少远: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘伟: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "龙承念: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "宁超: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "舒汀: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴晓燕: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "肖太龙: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨根科: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨学: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "朱善迎: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "邹丹平: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱大宏: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈卫东: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "顾运: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "戴文睿: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "丁良辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "姜雪: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋剑飞: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李成林: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "林巍峣: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "闵雄阔: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "徐异凌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "徐胤: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨峰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "义理林: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张重阳: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "郑紫阳: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "邹君妮: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "董明凯: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杜冬冬: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "古金宇: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "归琳: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "孟岩: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "洪佳楠: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵涵: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张维夏: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李沁雅: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李宋宋: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王更: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张驰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "娄炯: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钟浩: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈文: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈智勇: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "甘小莺: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "高叶盛: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "管云峰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "何大治: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "何广强: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "何浩: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "何卫锋: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "贺光辉: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "胡卫生: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "金晶: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "金荣洪: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘佩林: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘彦: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陆梁军: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "马伯文: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "倪冰冰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "宋利: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "苏翼凯: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "孙舒: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "孙亚男: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "唐旻: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陶梅霞: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王嘉: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王军锋: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王琴: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "文飞: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴龟灵: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴泳澎: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "武庆庆: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "夏彬: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "熊红凯: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "熊箭: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "闫浩: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨华: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "叶通: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "叶瑶瑶: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "应忍冬: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张文甲: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张小云: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "蔡云泽: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈彩莲: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈新: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "谷朝臣: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "何迪: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄鹏: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄晓霖: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李德伟: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李柠: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李贤伟: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘若楠: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "潘鹿鹿: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "裴凌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱烨强: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "邵海滨: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "邵晓巍: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "沈红斌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王贺升: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王景成: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王景川: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王琳: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "王涛: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王易因: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "邬晶: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴开杰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "熊刚: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "许齐敏: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "殷翔: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "于文彬: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "曾贵华: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张晗: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张涛: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张卫东: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张增辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵旭: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "邹媛媛: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈靖峰: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "蔡盼盼: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈立鹏: anchors yield 0 papers (ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "符芳诚: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "连文昭: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "林洲汉: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘松桦: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李彦玮: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "孙健华: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "汶川: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴超逸: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "夏纫秋: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨一博: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张娅: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵沛霖: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵波: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张林峰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "张王优: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "邹应天: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李冕: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "郭鑫斐: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "钱炜慷: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "朱怡飞: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "任明俊: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "何清波: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王皓: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "高峰: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "郭为忠: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "胡洁: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈晓军: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "丁烨: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "付庄: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "谷国迎: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴建华: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "熊振华: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘成良: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "贡亮: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "胡川: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈震: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋祖华: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘冉: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "明新国: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "柴新禹: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "丁显廷: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "林俐: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "孙建奇: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "郑国焱: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "高安柱: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "余甘: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈铭易: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "周林杰: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "吴海军: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张执南: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张希: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王倩: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "PI coverage lab_papers: 231 of 461 PIs (50%) have neither evidence nor a researched reason (> 50%; ratchet level 1 of 3); top causes: appointment_window_too_new 98, no_identity_anchor_boilerplate_hold 81, anchor_yields_0_papers 34. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: sjtu: 461 PIs; gap lab_papers 231, students 220, links 319 (reason lab_papers 37, students 87, links 63). Ledger: pi_coverage.py report sjtu"
-        }
-      ],
-      "finding_counts": {
-        "missing_anchor": 2,
-        "zero_yield": 214,
-        "other": 1
+      "all_0_to_5_pass": true,
+      "source_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/sjtu/snapshot.json",
+        "sha256": "914e05908a8f60c60b17b0acf01cd6b537ebf75419b6c1db8bd791641e5e23ab"
       },
+      "source_input_guard": {
+        "sources": {
+          "pis.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+          "students.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+          "report.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+          "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json",
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/lab-websites.json",
+          "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+          "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json",
+          "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gap-year-evidence.json",
+          "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+          "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-overrides-school.json",
+          "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/sjtu/copy-counts/sjtu/copies.json"
+        },
+        "source_signatures": {
+          "pis.json": [
+            1796807405330321000,
+            3732587
+          ],
+          "students.json": [
+            1796807405655825000,
+            2091333
+          ],
+          "report.json": [
+            1796807406737809000,
+            2509140
+          ],
+          "home-departments-school.json": [
+            1796183804455719000,
+            302486
+          ],
+          "lab-websites.json": [
+            1796192657320706000,
+            1074293
+          ],
+          "lab_papers.jsonl.gz": [
+            1796807406237461000,
+            3098375
+          ],
+          "census-faculty.json": [
+            1794335711267961000,
+            153
+          ],
+          "gap-year-evidence.json": [
+            1795713725532957000,
+            1909
+          ],
+          "shared_census_overrides": [
+            1796229885832167000,
+            1514140
+          ],
+          "school_census_overrides": [
+            1796807170432876000,
+            1096541
+          ],
+          "copies.json": [
+            1796816243662701000,
+            3062492
+          ]
+        }
+      },
+      "open_findings": [],
+      "finding_counts": {},
       "openalex_candidates": 0,
       "openalex_ambiguous": 0
     },
@@ -7102,8 +5679,8 @@
     },
     {
       "school": "whu",
-      "code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "measured_at_utc": "2026-12-06T17:11:16.388644+00:00",
+      "code_commit": "009fbed8ffd1d568e01074b23593e0a6c60f358b",
+      "measured_at_utc": "2026-12-08T19:17:27.999298+00:00",
       "stable_inputs": true,
       "changed_inputs": [],
       "gates": {
@@ -7172,11 +5749,11 @@
           "waived_items": [],
           "unwaived_items": [],
           "pis": 233,
-          "homes": 234,
-          "audit_homes_rows": 234,
+          "homes": 233,
+          "audit_homes_rows": 233,
           "audit_homes_sample": 50,
           "audit_homes_failed": 0,
-          "audit_homes_seed": "whu-homes-s3-r2-20261202",
+          "audit_homes_seed": "6689b1d3e041",
           "audit_websites_rows": 233,
           "audit_websites_sample": 50,
           "audit_websites_failed": 0,
@@ -7196,451 +5773,94 @@
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 69,
-          "items": [
-            "安杨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高建华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杭小庆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "贺莲: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄文斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋晶珏: no DBLP id, ORCID or reviewed OpenAlex id",
-            "康卓: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李春葆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李晖: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李艳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李宗福: no DBLP id, ORCID or reviewed OpenAlex id",
-            "罗云芳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "麦永浩: no DBLP id, ORCID or reviewed OpenAlex id",
-            "宁闽南: no DBLP id, ORCID or reviewed OpenAlex id",
-            "唐学兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪同庆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王汉飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "伍春香: no DBLP id, ORCID or reviewed OpenAlex id",
-            "夏启明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "肖忠付: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨运伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "姚爱国: no DBLP id, ORCID or reviewed OpenAlex id",
-            "殷朴: no DBLP id, ORCID or reviewed OpenAlex id",
-            "尹为民: no DBLP id, ORCID or reviewed OpenAlex id",
-            "应时: no DBLP id, ORCID or reviewed OpenAlex id",
-            "喻丹丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曾慧: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曾平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张晋东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "郑鹏: no DBLP id, ORCID or reviewed OpenAlex id",
-            "刘峰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "薛超英: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈珉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李晓剑: no DBLP id, ORCID or reviewed OpenAlex id",
-            "怀念: no DBLP id, ORCID or reviewed OpenAlex id",
-            "刘英: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高辉: anchors yield 0 papers (no anchor)",
-            "杭小庆: anchors yield 0 papers (no anchor)",
-            "黄竞伟: anchors yield 0 papers (DBLP)",
-            "黄文斌: anchors yield 0 papers (no anchor)",
-            "蒋晶珏: anchors yield 0 papers (no anchor)",
-            "李飞: anchors yield 0 papers (DBLP)",
-            "李晖: anchors yield 0 papers (no anchor)",
-            "李艳: anchors yield 0 papers (no anchor)",
-            "李宗福: anchors yield 0 papers (no anchor)",
-            "罗云芳: anchors yield 0 papers (no anchor)",
-            "麦永浩: anchors yield 0 papers (no anchor)",
-            "宁闽南: anchors yield 0 papers (no anchor)",
-            "唐学兵: anchors yield 0 papers (no anchor)",
-            "汪同庆: anchors yield 0 papers (no anchor)",
-            "王汉飞: anchors yield 0 papers (no anchor)",
-            "伍前红: anchors yield 0 papers (DBLP+ORCID)",
-            "夏启明: anchors yield 0 papers (no anchor)",
-            "肖忠付: anchors yield 0 papers (no anchor)",
-            "徐佑军: anchors yield 0 papers (DBLP)",
-            "杨运伟: anchors yield 0 papers (no anchor)",
-            "姚爱国: anchors yield 0 papers (no anchor)",
-            "殷朴: anchors yield 0 papers (no anchor)",
-            "尹为民: anchors yield 0 papers (no anchor)",
-            "曾慧: anchors yield 0 papers (no anchor)",
-            "曾平: anchors yield 0 papers (no anchor)",
-            "张晋东: anchors yield 0 papers (no anchor)",
-            "郑鹏: anchors yield 0 papers (no anchor)",
-            "薛超英: anchors yield 0 papers (no anchor)",
-            "李晓剑: anchors yield 0 papers (no anchor)",
-            "怀念: anchors yield 0 papers (no anchor)",
-            "刘英: anchors yield 0 papers (no anchor)",
-            "identity audit missing: 1 rows (stage_audit.py draw whu identity, review the page with a fresh independent reviewer, record)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "安杨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高建华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杭小庆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "贺莲: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄文斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋晶珏: no DBLP id, ORCID or reviewed OpenAlex id",
-            "康卓: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李春葆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李晖: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李艳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李宗福: no DBLP id, ORCID or reviewed OpenAlex id",
-            "罗云芳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "麦永浩: no DBLP id, ORCID or reviewed OpenAlex id",
-            "宁闽南: no DBLP id, ORCID or reviewed OpenAlex id",
-            "唐学兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪同庆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王汉飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "伍春香: no DBLP id, ORCID or reviewed OpenAlex id",
-            "夏启明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "肖忠付: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨运伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "姚爱国: no DBLP id, ORCID or reviewed OpenAlex id",
-            "殷朴: no DBLP id, ORCID or reviewed OpenAlex id",
-            "尹为民: no DBLP id, ORCID or reviewed OpenAlex id",
-            "应时: no DBLP id, ORCID or reviewed OpenAlex id",
-            "喻丹丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曾慧: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曾平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张晋东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "郑鹏: no DBLP id, ORCID or reviewed OpenAlex id",
-            "刘峰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "薛超英: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈珉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李晓剑: no DBLP id, ORCID or reviewed OpenAlex id",
-            "怀念: no DBLP id, ORCID or reviewed OpenAlex id",
-            "刘英: no DBLP id, ORCID or reviewed OpenAlex id",
-            "高辉: anchors yield 0 papers (no anchor)",
-            "杭小庆: anchors yield 0 papers (no anchor)",
-            "黄竞伟: anchors yield 0 papers (DBLP)",
-            "黄文斌: anchors yield 0 papers (no anchor)",
-            "蒋晶珏: anchors yield 0 papers (no anchor)",
-            "李飞: anchors yield 0 papers (DBLP)",
-            "李晖: anchors yield 0 papers (no anchor)",
-            "李艳: anchors yield 0 papers (no anchor)",
-            "李宗福: anchors yield 0 papers (no anchor)",
-            "罗云芳: anchors yield 0 papers (no anchor)",
-            "麦永浩: anchors yield 0 papers (no anchor)",
-            "宁闽南: anchors yield 0 papers (no anchor)",
-            "唐学兵: anchors yield 0 papers (no anchor)",
-            "汪同庆: anchors yield 0 papers (no anchor)",
-            "王汉飞: anchors yield 0 papers (no anchor)",
-            "伍前红: anchors yield 0 papers (DBLP+ORCID)",
-            "夏启明: anchors yield 0 papers (no anchor)",
-            "肖忠付: anchors yield 0 papers (no anchor)",
-            "徐佑军: anchors yield 0 papers (DBLP)",
-            "杨运伟: anchors yield 0 papers (no anchor)",
-            "姚爱国: anchors yield 0 papers (no anchor)",
-            "殷朴: anchors yield 0 papers (no anchor)",
-            "尹为民: anchors yield 0 papers (no anchor)",
-            "曾慧: anchors yield 0 papers (no anchor)",
-            "曾平: anchors yield 0 papers (no anchor)",
-            "张晋东: anchors yield 0 papers (no anchor)",
-            "郑鹏: anchors yield 0 papers (no anchor)",
-            "薛超英: anchors yield 0 papers (no anchor)",
-            "李晓剑: anchors yield 0 papers (no anchor)",
-            "怀念: anchors yield 0 papers (no anchor)",
-            "刘英: anchors yield 0 papers (no anchor)",
-            "identity audit missing: 1 rows (stage_audit.py draw whu identity, review the page with a fresh independent reviewer, record)"
-          ],
-          "openalex": 31,
+          "unwaived_items": [],
+          "openalex": 32,
+          "owned_per_work": 27,
           "dblp+orcid": 73,
           "dblp": 69,
           "dblp+openalex": 17,
+          "reviewed_no_identity": 10,
           "dblp+orcid+openalex": 5,
-          "owned_per_work": 1,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 77,
+          "pi_cov_lab_papers_gap": 47,
           "pi_cov_students_gap": 228,
           "pi_cov_links_gap": 229,
-          "audit_identity_rows": 1
+          "audit_identity_rows": 37,
+          "audit_identity_sample": 37,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "ed03cfb196a6"
         }
       },
-      "all_0_to_5_pass": false,
-      "source_measurement": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/whu/snapshot.json",
-      "source_input_guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/whu/input-guard.json",
-      "open_findings": [
-        {
-          "stage": 5,
-          "finding": "安杨: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "高辉: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "高建华: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "杭小庆: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "贺莲: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "黄文斌: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋晶珏: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "康卓: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李春葆: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李晖: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李艳: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李宗福: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "罗云芳: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "麦永浩: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "宁闽南: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "唐学兵: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "汪同庆: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "王汉飞: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "伍春香: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "夏启明: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "肖忠付: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "杨运伟: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "姚爱国: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "殷朴: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "尹为民: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "应时: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "喻丹丹: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "曾慧: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "曾平: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "张晋东: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "郑鹏: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "刘峰: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "薛超英: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陈珉: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李晓剑: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "怀念: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "刘英: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "高辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "杭小庆: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄竞伟: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄文斌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋晶珏: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李飞: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "李晖: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李艳: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李宗福: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "罗云芳: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "麦永浩: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "宁闽南: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "唐学兵: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "汪同庆: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王汉飞: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "伍前红: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "夏启明: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "肖忠付: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "徐佑军: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨运伟: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "姚爱国: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "殷朴: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "尹为民: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曾慧: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曾平: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张晋东: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "郑鹏: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "薛超英: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李晓剑: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "怀念: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘英: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "identity audit missing: 1 rows (stage_audit.py draw whu identity, review the page with a fresh independent reviewer, record)"
-        }
-      ],
-      "finding_counts": {
-        "missing_anchor": 37,
-        "zero_yield": 31,
-        "identity_audit": 1
+      "all_0_to_5_pass": true,
+      "source_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/whu-stage5-close-20261208/progress-measurement-32783897/snapshot.json",
+        "sha256": "86c5f7d66c6b3550aaed326a3d5829ec8884f7ddf5f525b0e771cc2233c152f0"
       },
+      "source_input_guard": {
+        "sources": {
+          "pis.json": "/n/fs/resemble/homogenizing-science/schools/whu/derived/pis.json",
+          "students.json": "/n/fs/resemble/homogenizing-science/schools/whu/derived/students.json",
+          "report.json": "/n/fs/resemble/homogenizing-science/schools/whu/derived/report.json",
+          "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/whu/derived/home-departments.json",
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/lab-websites.json",
+          "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/whu/derived/lab_papers.jsonl.gz",
+          "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/whu/derived/census-faculty.json",
+          "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/gap-year-evidence.json",
+          "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+          "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/whu/reviewed/census-overrides-school.json",
+          "copies.json": "/n/fs/resemble/homogenizing-science/scratch/whu-stage5-close-20261208/progress-measurement-32783897/copy-counts/whu/copies.json"
+        },
+        "source_signatures": {
+          "pis.json": [
+            1796757277756530000,
+            1545822
+          ],
+          "students.json": [
+            1796757278028908000,
+            51159
+          ],
+          "report.json": [
+            1796757279108685000,
+            207006
+          ],
+          "home-departments-school.json": [
+            1796757279294627000,
+            371219
+          ],
+          "lab-websites.json": [
+            1796251264457755000,
+            765686
+          ],
+          "lab_papers.jsonl.gz": [
+            1796757278777124000,
+            894115
+          ],
+          "census-faculty.json": [
+            1796757279462300000,
+            1824195
+          ],
+          "gap-year-evidence.json": null,
+          "shared_census_overrides": [
+            1796229885832167000,
+            1514140
+          ],
+          "school_census_overrides": [
+            1796757037595047000,
+            752120
+          ],
+          "copies.json": [
+            1796757432000673000,
+            947039
+          ]
+        }
+      },
+      "open_findings": [],
+      "finding_counts": {},
       "openalex_candidates": 0,
       "openalex_ambiguous": 0
     },
@@ -15281,8 +13501,8 @@
     },
     {
       "school": "seu",
-      "code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "measured_at_utc": "2026-12-06T17:12:29.886550+00:00",
+      "code_commit": "28f9ca27d179b49ea101f836e58ef9c13e6a4ba1",
+      "measured_at_utc": "2026-12-08T23:08:53.371768+00:00",
       "stable_inputs": true,
       "changed_inputs": [],
       "gates": {
@@ -15371,727 +13591,104 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "gap_reviewed_unproven": 43,
-          "period": 22,
-          "contiguous_listings": 137
+          "gap_reviewed_unproven": 46,
+          "period": 45,
+          "contiguous_listings": 111
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 114,
-          "items": [
-            "王红兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹玖新: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋嶷川: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陶军: no DBLP id, ORCID or reviewed OpenAlex id",
-            "胡轶宁: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈巍巍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李幼平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王帅 [shuaiwang]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Chau Vincent: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李松泽: no DBLP id, ORCID or reviewed OpenAlex id",
-            "邢方圆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张静: no DBLP id, ORCID or reviewed OpenAlex id",
-            "赵涵韬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "周强: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈立全: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄杰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "嘉炬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "米思娅: no DBLP id, ORCID or reviewed OpenAlex id",
-            "申冠雄: no DBLP id, ORCID or reviewed OpenAlex id",
-            "孙雯: no DBLP id, ORCID or reviewed OpenAlex id",
-            "万长胜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄风义: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄永明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "翟军勇: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈从颜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "柴琳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹向辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈泓材: no DBLP id, ORCID or reviewed OpenAlex id",
-            "盖绍彦: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄广斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "洪丹枫: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李新德: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李俊: no DBLP id, ORCID or reviewed OpenAlex id",
-            "牛丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "欧阳庭辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "苏金亚: no DBLP id, ORCID or reviewed OpenAlex id",
-            "魏海坤: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪峥: no DBLP id, ORCID or reviewed OpenAlex id",
-            "谢利萍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨兴晨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张侃健: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张金霞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张开华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "朱鹏飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李冰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "单伟伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王红兵: anchors yield 0 papers (no anchor)",
-            "曹玖新: anchors yield 0 papers (no anchor)",
-            "蒋嶷川: anchors yield 0 papers (no anchor)",
-            "陶军: anchors yield 0 papers (no anchor)",
-            "胡轶宁: anchors yield 0 papers (no anchor)",
-            "陈巍巍: anchors yield 0 papers (no anchor)",
-            "李幼平: anchors yield 0 papers (no anchor)",
-            "王帅 [shuaiwang]: anchors yield 0 papers (no anchor)",
-            "Chau Vincent: anchors yield 0 papers (no anchor)",
-            "赵 普: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP+ORCID)",
-            "邱远: anchors yield 0 papers (DBLP+ORCID)",
-            "达飞鹏: anchors yield 0 papers (DBLP)",
-            "杜松林: anchors yield 0 papers (DBLP+OpenAlex)",
-            "李松泽: anchors yield 0 papers (no anchor)",
-            "路小波: anchors yield 0 papers (DBLP+OpenAlex)",
-            "蒲自源: anchors yield 0 papers (DBLP+ORCID)",
-            "童飞: anchors yield 0 papers (DBLP+ORCID)",
-            "邢方圆: anchors yield 0 papers (no anchor)",
-            "曹阳: anchors yield 0 papers (DBLP+ORCID)",
-            "董璐: anchors yield 0 papers (DBLP+ORCID)",
-            "公鑫: anchors yield 0 papers (DBLP+ORCID)",
-            "张静: anchors yield 0 papers (no anchor)",
-            "赵涵韬: anchors yield 0 papers (no anchor)",
-            "周强: anchors yield 0 papers (no anchor)",
-            "陈立全: anchors yield 0 papers (no anchor)",
-            "黄杰: anchors yield 0 papers (no anchor)",
-            "嘉炬: anchors yield 0 papers (no anchor)",
-            "米思娅: anchors yield 0 papers (no anchor)",
-            "申冠雄: anchors yield 0 papers (no anchor)",
-            "孙雯: anchors yield 0 papers (no anchor)",
-            "万长胜: anchors yield 0 papers (no anchor)",
-            "黄风义: anchors yield 0 papers (no anchor)",
-            "黄永明: anchors yield 0 papers (no anchor)",
-            "王家恒: anchors yield 0 papers (DBLP+ORCID)",
-            "翟军勇: anchors yield 0 papers (no anchor)",
-            "温广辉: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "陈从颜: anchors yield 0 papers (no anchor)",
-            "柴琳: anchors yield 0 papers (no anchor)",
-            "曹向辉: anchors yield 0 papers (no anchor)",
-            "陈泓材: anchors yield 0 papers (no anchor)",
-            "房芳: anchors yield 0 papers (DBLP+ORCID)",
-            "盖绍彦: anchors yield 0 papers (no anchor)",
-            "黄广斌: anchors yield 0 papers (no anchor)",
-            "洪丹枫: anchors yield 0 papers (no anchor)",
-            "李新德: anchors yield 0 papers (no anchor)",
-            "李俊: anchors yield 0 papers (no anchor)",
-            "陆慧敏: anchors yield 0 papers (OpenAlex)",
-            "牛丹: anchors yield 0 papers (no anchor)",
-            "欧阳庭辉: anchors yield 0 papers (no anchor)",
-            "苏金亚: anchors yield 0 papers (no anchor)",
-            "魏海坤: anchors yield 0 papers (no anchor)",
-            "汪峥: anchors yield 0 papers (no anchor)",
-            "王辰星: anchors yield 0 papers (DBLP+ORCID)",
-            "王腾: anchors yield 0 papers (DBLP+ORCID)",
-            "谢利萍: anchors yield 0 papers (no anchor)",
-            "杨万扣: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "杨兴晨: anchors yield 0 papers (no anchor)",
-            "张侃健: anchors yield 0 papers (no anchor)",
-            "张金霞: anchors yield 0 papers (no anchor)",
-            "张开华: anchors yield 0 papers (no anchor)",
-            "朱鹏飞: anchors yield 0 papers (no anchor)",
-            "李冰: anchors yield 0 papers (no anchor)",
-            "单伟伟: anchors yield 0 papers (no anchor)",
-            "曹鹏: anchors yield 0 papers (DBLP+ORCID)",
-            "张志胜: anchors yield 0 papers (OpenAlex)",
-            "史金飞: anchors yield 0 papers (OpenAlex)",
-            "刘国华: anchors yield 0 papers (OpenAlex)"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "王红兵: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹玖新: no DBLP id, ORCID or reviewed OpenAlex id",
-            "蒋嶷川: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陶军: no DBLP id, ORCID or reviewed OpenAlex id",
-            "胡轶宁: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈巍巍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李幼平: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王帅 [shuaiwang]: no DBLP id, ORCID or reviewed OpenAlex id",
-            "Chau Vincent: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李松泽: no DBLP id, ORCID or reviewed OpenAlex id",
-            "邢方圆: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张静: no DBLP id, ORCID or reviewed OpenAlex id",
-            "赵涵韬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "周强: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈立全: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄杰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "嘉炬: no DBLP id, ORCID or reviewed OpenAlex id",
-            "米思娅: no DBLP id, ORCID or reviewed OpenAlex id",
-            "申冠雄: no DBLP id, ORCID or reviewed OpenAlex id",
-            "孙雯: no DBLP id, ORCID or reviewed OpenAlex id",
-            "万长胜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄风义: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄永明: no DBLP id, ORCID or reviewed OpenAlex id",
-            "翟军勇: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈从颜: no DBLP id, ORCID or reviewed OpenAlex id",
-            "柴琳: no DBLP id, ORCID or reviewed OpenAlex id",
-            "曹向辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "陈泓材: no DBLP id, ORCID or reviewed OpenAlex id",
-            "盖绍彦: no DBLP id, ORCID or reviewed OpenAlex id",
-            "黄广斌: no DBLP id, ORCID or reviewed OpenAlex id",
-            "洪丹枫: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李新德: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李俊: no DBLP id, ORCID or reviewed OpenAlex id",
-            "牛丹: no DBLP id, ORCID or reviewed OpenAlex id",
-            "欧阳庭辉: no DBLP id, ORCID or reviewed OpenAlex id",
-            "苏金亚: no DBLP id, ORCID or reviewed OpenAlex id",
-            "魏海坤: no DBLP id, ORCID or reviewed OpenAlex id",
-            "汪峥: no DBLP id, ORCID or reviewed OpenAlex id",
-            "谢利萍: no DBLP id, ORCID or reviewed OpenAlex id",
-            "杨兴晨: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张侃健: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张金霞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "张开华: no DBLP id, ORCID or reviewed OpenAlex id",
-            "朱鹏飞: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李冰: no DBLP id, ORCID or reviewed OpenAlex id",
-            "单伟伟: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王红兵: anchors yield 0 papers (no anchor)",
-            "曹玖新: anchors yield 0 papers (no anchor)",
-            "蒋嶷川: anchors yield 0 papers (no anchor)",
-            "陶军: anchors yield 0 papers (no anchor)",
-            "胡轶宁: anchors yield 0 papers (no anchor)",
-            "陈巍巍: anchors yield 0 papers (no anchor)",
-            "李幼平: anchors yield 0 papers (no anchor)",
-            "王帅 [shuaiwang]: anchors yield 0 papers (no anchor)",
-            "Chau Vincent: anchors yield 0 papers (no anchor)",
-            "赵 普: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP+ORCID)",
-            "邱远: anchors yield 0 papers (DBLP+ORCID)",
-            "达飞鹏: anchors yield 0 papers (DBLP)",
-            "杜松林: anchors yield 0 papers (DBLP+OpenAlex)",
-            "李松泽: anchors yield 0 papers (no anchor)",
-            "路小波: anchors yield 0 papers (DBLP+OpenAlex)",
-            "蒲自源: anchors yield 0 papers (DBLP+ORCID)",
-            "童飞: anchors yield 0 papers (DBLP+ORCID)",
-            "邢方圆: anchors yield 0 papers (no anchor)",
-            "曹阳: anchors yield 0 papers (DBLP+ORCID)",
-            "董璐: anchors yield 0 papers (DBLP+ORCID)",
-            "公鑫: anchors yield 0 papers (DBLP+ORCID)",
-            "张静: anchors yield 0 papers (no anchor)",
-            "赵涵韬: anchors yield 0 papers (no anchor)",
-            "周强: anchors yield 0 papers (no anchor)",
-            "陈立全: anchors yield 0 papers (no anchor)",
-            "黄杰: anchors yield 0 papers (no anchor)",
-            "嘉炬: anchors yield 0 papers (no anchor)",
-            "米思娅: anchors yield 0 papers (no anchor)",
-            "申冠雄: anchors yield 0 papers (no anchor)",
-            "孙雯: anchors yield 0 papers (no anchor)",
-            "万长胜: anchors yield 0 papers (no anchor)",
-            "黄风义: anchors yield 0 papers (no anchor)",
-            "黄永明: anchors yield 0 papers (no anchor)",
-            "王家恒: anchors yield 0 papers (DBLP+ORCID)",
-            "翟军勇: anchors yield 0 papers (no anchor)",
-            "温广辉: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "陈从颜: anchors yield 0 papers (no anchor)",
-            "柴琳: anchors yield 0 papers (no anchor)",
-            "曹向辉: anchors yield 0 papers (no anchor)",
-            "陈泓材: anchors yield 0 papers (no anchor)",
-            "房芳: anchors yield 0 papers (DBLP+ORCID)",
-            "盖绍彦: anchors yield 0 papers (no anchor)",
-            "黄广斌: anchors yield 0 papers (no anchor)",
-            "洪丹枫: anchors yield 0 papers (no anchor)",
-            "李新德: anchors yield 0 papers (no anchor)",
-            "李俊: anchors yield 0 papers (no anchor)",
-            "陆慧敏: anchors yield 0 papers (OpenAlex)",
-            "牛丹: anchors yield 0 papers (no anchor)",
-            "欧阳庭辉: anchors yield 0 papers (no anchor)",
-            "苏金亚: anchors yield 0 papers (no anchor)",
-            "魏海坤: anchors yield 0 papers (no anchor)",
-            "汪峥: anchors yield 0 papers (no anchor)",
-            "王辰星: anchors yield 0 papers (DBLP+ORCID)",
-            "王腾: anchors yield 0 papers (DBLP+ORCID)",
-            "谢利萍: anchors yield 0 papers (no anchor)",
-            "杨万扣: anchors yield 0 papers (DBLP+ORCID+OpenAlex)",
-            "杨兴晨: anchors yield 0 papers (no anchor)",
-            "张侃健: anchors yield 0 papers (no anchor)",
-            "张金霞: anchors yield 0 papers (no anchor)",
-            "张开华: anchors yield 0 papers (no anchor)",
-            "朱鹏飞: anchors yield 0 papers (no anchor)",
-            "李冰: anchors yield 0 papers (no anchor)",
-            "单伟伟: anchors yield 0 papers (no anchor)",
-            "曹鹏: anchors yield 0 papers (DBLP+ORCID)",
-            "张志胜: anchors yield 0 papers (OpenAlex)",
-            "史金飞: anchors yield 0 papers (OpenAlex)",
-            "刘国华: anchors yield 0 papers (OpenAlex)"
-          ],
-          "openalex": 41,
+          "unwaived_items": [],
+          "openalex": 42,
           "dblp+orcid": 53,
           "dblp+openalex": 17,
-          "dblp": 42,
+          "dblp": 46,
+          "owned_per_work": 41,
           "dblp+orcid+openalex": 3,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 79,
+          "pi_cov_lab_papers_gap": 20,
           "pi_cov_students_gap": 202,
           "pi_cov_links_gap": 202,
-          "audit_identity_rows": 0
+          "audit_identity_rows": 41,
+          "audit_identity_sample": 41,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "5ad5337a249a"
         }
       },
-      "all_0_to_5_pass": false,
-      "source_measurement": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/seu/snapshot.json",
-      "source_input_guard": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/seu/input-guard.json",
-      "open_findings": [
-        {
-          "stage": 5,
-          "finding": "王红兵: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "曹玖新: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋嶷川: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陶军: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "胡轶宁: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陈巍巍: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李幼平: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "王帅 [shuaiwang]: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "Chau Vincent: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李松泽: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "邢方圆: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "张静: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "赵涵韬: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "周强: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陈立全: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "黄杰: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "嘉炬: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "米思娅: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "申冠雄: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "孙雯: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "万长胜: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "黄风义: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "黄永明: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "翟军勇: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陈从颜: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "柴琳: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "曹向辉: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "陈泓材: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "盖绍彦: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "黄广斌: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "洪丹枫: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李新德: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李俊: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "牛丹: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "欧阳庭辉: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "苏金亚: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "魏海坤: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "汪峥: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "谢利萍: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "杨兴晨: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "张侃健: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "张金霞: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "张开华: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "朱鹏飞: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "李冰: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "单伟伟: no DBLP id, ORCID or reviewed OpenAlex id"
-        },
-        {
-          "stage": 5,
-          "finding": "王红兵: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曹玖新: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒋嶷川: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陶军: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "胡轶宁: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈巍巍: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李幼平: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王帅 [shuaiwang]: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "Chau Vincent: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵 普: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "闫浩: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "邱远: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "达飞鹏: anchors yield 0 papers (DBLP)"
-        },
-        {
-          "stage": 5,
-          "finding": "杜松林: anchors yield 0 papers (DBLP+OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "李松泽: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "路小波: anchors yield 0 papers (DBLP+OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "蒲自源: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "童飞: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "邢方圆: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曹阳: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "董璐: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "公鑫: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "张静: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "赵涵韬: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "周强: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈立全: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄杰: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "嘉炬: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "米思娅: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "申冠雄: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "孙雯: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "万长胜: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄风义: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄永明: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王家恒: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "翟军勇: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "温广辉: anchors yield 0 papers (DBLP+ORCID+OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈从颜: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "柴琳: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曹向辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陈泓材: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "房芳: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "盖绍彦: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "黄广斌: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "洪丹枫: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李新德: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李俊: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "陆慧敏: anchors yield 0 papers (OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "牛丹: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "欧阳庭辉: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "苏金亚: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "魏海坤: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "汪峥: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "王辰星: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "王腾: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "谢利萍: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨万扣: anchors yield 0 papers (DBLP+ORCID+OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "杨兴晨: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张侃健: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张金霞: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "张开华: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "朱鹏飞: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "李冰: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "单伟伟: anchors yield 0 papers (no anchor)"
-        },
-        {
-          "stage": 5,
-          "finding": "曹鹏: anchors yield 0 papers (DBLP+ORCID)"
-        },
-        {
-          "stage": 5,
-          "finding": "张志胜: anchors yield 0 papers (OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "史金飞: anchors yield 0 papers (OpenAlex)"
-        },
-        {
-          "stage": 5,
-          "finding": "刘国华: anchors yield 0 papers (OpenAlex)"
-        }
-      ],
-      "finding_counts": {
-        "missing_anchor": 46,
-        "zero_yield": 68
+      "all_0_to_5_pass": true,
+      "source_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/snapshot.json",
+        "sha256": "4f9aeca74a8cd8b7c68f2dfe296aef6f4cc1076fdcf0dee462b6535619e9bf1d"
       },
+      "source_input_guard": {
+        "sources": {
+          "pis.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/pis.json",
+          "students.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/students.json",
+          "report.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/report.json",
+          "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/home-departments.json",
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/lab-websites.json",
+          "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/seu/derived/lab_papers.jsonl.gz",
+          "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/seu/derived/census-faculty.json",
+          "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/gap-year-evidence.json",
+          "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
+          "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/seu/reviewed/census-overrides-school.json",
+          "copies.json": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/copy-counts/seu/copies.json"
+        },
+        "source_signatures": {
+          "pis.json": [
+            1796771149845853000,
+            932642
+          ],
+          "students.json": [
+            1796771150024085000,
+            3471
+          ],
+          "report.json": [
+            1796771155862672000,
+            160959
+          ],
+          "home-departments-school.json": [
+            1796771156447413000,
+            319509
+          ],
+          "lab-websites.json": [
+            1796205088978433000,
+            555894
+          ],
+          "lab_papers.jsonl.gz": [
+            1796771150138524000,
+            1189362
+          ],
+          "census-faculty.json": [
+            1796771156713528000,
+            1086308
+          ],
+          "gap-year-evidence.json": [
+            1796183938129440000,
+            3026
+          ],
+          "shared_census_overrides": [
+            1796229885832167000,
+            1514140
+          ],
+          "school_census_overrides": [
+            1796771127394292000,
+            390225
+          ],
+          "copies.json": [
+            1796771329839123000,
+            1145143
+          ]
+        }
+      },
+      "open_findings": [],
+      "finding_counts": {},
       "openalex_candidates": 0,
-      "openalex_ambiguous": 2
+      "openalex_ambiguous": 0
     },
     {
       "school": "kaist",
@@ -18728,5 +16325,20 @@
       "openalex_candidates": 0,
       "openalex_ambiguous": 0
     }
-  ]
+  ],
+  "refresh_scope": {
+    "reconciled_schools": [
+      "whu",
+      "seu",
+      "ntu",
+      "sjtu"
+    ],
+    "newly_measured_schools": [
+      "ntu",
+      "sjtu"
+    ],
+    "other_36_status_rows_unchanged": true,
+    "historical_observations_retained": true,
+    "previous_status_sha256": "b6dea54c27225782be4c415b86ee80bf50e1c515cdcd2f9956135a61c64c39c5"
+  }
 }

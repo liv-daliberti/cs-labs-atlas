@@ -1,0 +1,1946 @@
+{
+  "recorded_at_utc": "2026-12-09T11:39:05.125240+00:00",
+  "terminal_progress_job": {
+    "job": "32793859",
+    "state": "COMPLETED",
+    "exit_code": "0:0"
+  },
+  "canonical_proofs": {
+    "ntu": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/both-canonical-readback.json",
+      "sha256": "24cc22d0d52cb460e4d571d7fc042605165e9f5461b6dad13aac20660ebed4ba",
+      "verified_canonical_files": {
+        "pis.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+          "sha256": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4",
+          "name": "pis.json"
+        },
+        "students.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+          "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+          "name": "students.json"
+        },
+        "lab_papers.jsonl.gz": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+          "sha256": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8",
+          "name": "lab_papers.jsonl.gz"
+        },
+        "student_papers.jsonl.gz": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+          "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+          "name": "student_papers.jsonl.gz"
+        },
+        "report.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+          "sha256": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072",
+          "name": "report.json"
+        }
+      },
+      "original_verification_record": {
+        "school": "ntu",
+        "canonical": true,
+        "candidate": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06",
+        "producer_job": "32792824",
+        "producer_state": "COMPLETED",
+        "producer_exit_code": "0:0",
+        "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+        "all_0_to_5_pass": true,
+        "all_admitted_facts_preserved": true,
+        "literal_native_facts_preserved": true,
+        "all_valid_admitted_facts_preserved": true,
+        "prior_observations_archived": true,
+        "unexplained_missing": {},
+        "reviewed_conservation": null,
+        "gates": {
+          "0": {
+            "stage": 0,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "hosts": 64,
+            "snapshot_works": 201689
+          },
+          "1": {
+            "stage": 1,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "departments": 1,
+            "reviewed_gap_years": 9,
+            "roster_coverage": {
+              "CCDS": {
+                "partial_or_uncovered": [
+                  "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+                  "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+                ],
+                "has_roster_source": true
+              }
+            },
+            "roster_years_open": 2
+          },
+          "2": {
+            "stage": 2,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "candidates": 1232,
+            "excluded_unresolved": 1495,
+            "census_alias": 61,
+            "accepted": 300,
+            "not_faculty_listed": 2,
+            "excluded_scope": 2,
+            "faculty_no_pi_evidence": 2,
+            "excluded_unresolved_by_reason": {
+              "no_source_covers_window": 984,
+              "source_person_role_pi_basis_or_author_ownership_unverified": 45,
+              "ntu_pi_basis_unverified": 1,
+              "pi_basis_original_unverified": 66,
+              "inwindow_pi_basis_or_author_ownership_unverified": 1,
+              "ntu_individual_group_or_actual_research_advising_unverified": 1,
+              "individual_ntu_group_or_actual_research_advising_unverified": 3,
+              "computing_scope_identity_unresolved": 1,
+              "identity_unresolved": 4,
+              "rank_or_PI_basis_unverified": 13,
+              "pi_basis_unverified": 33,
+              "pi_basis_date_unverified": 2,
+              "identity_collision": 3,
+              "computing_scope_unverified": 188,
+              "ntu_owned_group_or_advising_PI_basis_unverified": 37,
+              "identity_scope_unverified": 2,
+              "rank_date_and_computing_scope_unverified": 1,
+              "rank_date_or_pi_basis_unverified": 7,
+              "rank_date_or_PI_basis_unverified": 2,
+              "inwindow_ntu_role_or_PI_basis_unverified_with_scope_component_preserved": 19,
+              "computing_scope_and_exact_ntu_group_context_unverified": 1,
+              "inwindow_academic_PI_eligibility_unverified": 1,
+              "ntu_academic_role_or_individual_research_PI_basis_unverified": 2,
+              "ntu_academic_appointment_or_rank_unverified": 1,
+              "ntu_individual_group_advising_scope_or_dated_role_unverified": 13,
+              "inwindow_ntu_role_or_individual_pi_basis_unverified": 3,
+              "computing_scope_or_source_person_binding_unverified": 40,
+              "ntu_individual_group_or_named_advising_scope_or_author_binding_unverified": 21
+            },
+            "audit_sample": 50,
+            "audit_failed": 1,
+            "audit_seed": "8b48df563b6d",
+            "unresolved_roster_source_groups": 0,
+            "unresolved_roster_source_observations": 0
+          },
+          "3": {
+            "stage": 3,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "pis": 440,
+            "homes": 441,
+            "audit_homes_rows": 441,
+            "audit_homes_sample": 50,
+            "audit_homes_failed": 0,
+            "audit_homes_seed": "ntu-homes-s3-r2-20261202",
+            "audit_websites_rows": 448,
+            "audit_websites_sample": 50,
+            "audit_websites_failed": 0,
+            "audit_websites_seed": "ntu-websites-s3-r2-20261202"
+          },
+          "4": {
+            "stage": 4,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "contiguous_listings": 300,
+            "period": 128,
+            "gap_reviewed_unproven": 12
+          },
+          "5": {
+            "stage": 5,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "dblp": 242,
+            "dblp+orcid": 68,
+            "owned_per_work": 42,
+            "openalex": 68,
+            "dblp+openalex": 12,
+            "orcid": 8,
+            "anchors_yield_checked": true,
+            "pi_cov_lab_papers_gap": 65,
+            "pi_cov_students_gap": 313,
+            "pi_cov_links_gap": 293,
+            "audit_identity_rows": 58,
+            "audit_identity_sample": 50,
+            "audit_identity_failed": 0,
+            "audit_identity_seed": "ntu-identity-stage5-20261206"
+          }
+        },
+        "before": {
+          "pis": 440,
+          "pi_role_facts": 440,
+          "pi_period_facts": 139,
+          "pi_listing_facts": 2706,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 738,
+          "pi_anchors": 452,
+          "student_rows": 1951,
+          "lab_paper_claims": 33835,
+          "lab_paper_edition_identifiers": 69300,
+          "student_paper_claims": 7172
+        },
+        "after": {
+          "pis": 440,
+          "pi_role_facts": 440,
+          "pi_period_facts": 146,
+          "pi_listing_facts": 2723,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 752,
+          "pi_anchors": 500,
+          "student_rows": 1951,
+          "lab_paper_claims": 35440,
+          "lab_paper_edition_identifiers": 72534,
+          "student_paper_claims": 7172
+        },
+        "missing": {},
+        "canonical_outputs": {
+          "pis.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+            "sha256": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4"
+          },
+          "students.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+            "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75"
+          },
+          "lab_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+            "sha256": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8"
+          },
+          "student_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+            "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
+          },
+          "report.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+            "sha256": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072"
+          }
+        },
+        "native_counts": {
+          "listing_years_after_move": 0,
+          "pis_excluded_by_review": 1,
+          "pis": 440,
+          "pis_without_person": 5,
+          "labs_reused": 0,
+          "labs_new": 440,
+          "labpage_additions_students_wired": 141,
+          "researched_students_without_window_year_held": 68,
+          "students_role_visiting": 201,
+          "students_role_withheld": 8,
+          "student_records_rekeyed_from_pi_person_id": 0,
+          "student_names_cleaned": 14,
+          "student_names_doubled_token_cleaned": 2,
+          "student_surname_typo_candidates": 0,
+          "student_records_merged": 23,
+          "program_adviser_groups": 0,
+          "pi_listed_as_own_student_dropped": 0,
+          "student_same_name_other_labs_unmerged": 0,
+          "pis_with_students": 176,
+          "students": 1891,
+          "lab_student_pairs": 1951,
+          "pis_with_reviewed_identity_hold": 0,
+          "dblp_ids_dropped_name_mismatch": 2,
+          "dblp_name_only_held": 42,
+          "dblp_ids_from_dump_name": 5,
+          "dblp_dump_titles_added": 54417,
+          "dblp_orcids_withheld_by_review": 156,
+          "pis_orcid_from_dblp": 4,
+          "pis_with_dblp_list": 322,
+          "pis_with_own_publication_list": 125,
+          "pis_with_lab_publication_page": 0,
+          "other_pi_reviewed_ids_blocked": 25023,
+          "author_id_full_given_name_conflicts": 6794,
+          "owned_work_duplicate_authorship_rows": 0,
+          "namesake_middle_name_conflicts": 4,
+          "owned_work_credited_byline_hits": 3,
+          "sweep_name_hits": 55695,
+          "surname_only_hits_by_anchored_id": 663,
+          "pi_work_page1_dblp_hits": 7,
+          "pi_work_list_hits": 10120,
+          "dblp_page_counts_titles": 45942,
+          "stale_listing_pi_years": 1,
+          "outside_appointment": 3358,
+          "transition_year_affiliated_inside": 758,
+          "hit_without_school_affiliation": 16993,
+          "hit_without_identity": 8727,
+          "school_via_cross_affiliation": 99,
+          "transition_year_affiliated_outside": 770,
+          "school_via_bare_unit": 43,
+          "school_excluded_child_only": 35,
+          "dated_by_venue_version": 401,
+          "transition_year_affiliated_undecided": 22,
+          "dated_before_window": 3,
+          "transition_year_affiliated_no_capture": 487,
+          "period_boundary_affiliated": 68,
+          "cross_affiliation_page1_pi_elsewhere": 2,
+          "school_via_advisee_coauthor": 14,
+          "cross_affiliation_nonprimary_appointment": 7,
+          "school_via_unaffiliated_byline_advisee": 57,
+          "unaffiliated_page1_read_kept": 35,
+          "unaffiliated_page1_unchecked": 22,
+          "recovered_source_quality:classified": 242,
+          "dblp_recovered_lab_papers": 223,
+          "recovered_source_quality:legacy_type_unproven": 8,
+          "labpage_recovered_lab_papers": 13,
+          "labpage_recovered_outside_appointment": 1,
+          "labpage_additions_papers_wired": 13,
+          "labpage_addition_recovered_lab_papers": 13,
+          "publisher_recovered_lab_papers": 1,
+          "paper_rows_withheld_by_identity_review": 0,
+          "namesake_claims_dropped": 0,
+          "not_paper:editorial": 213,
+          "not_paper:conference_abstract": 9,
+          "not_paper:invited_abstract": 8,
+          "not_paper:edited_volume": 27,
+          "not_paper:demo_abstract": 10,
+          "not_paper:meeting_abstract:venue": 8,
+          "not_paper:presentation_only": 20,
+          "not_paper:meeting_abstract:journal": 39,
+          "not_paper:proceedings_volume": 7,
+          "not_paper:column": 6,
+          "not_paper:machine_translation": 1,
+          "not_paper:software_record": 39,
+          "not_paper:meeting_abstract:single_author": 15,
+          "not_paper:book_review": 1,
+          "not_paper:planned_conference_session": 4,
+          "not_paper:repository_supplement": 11,
+          "not_paper:meeting_abstract:doi": 17,
+          "not_paper:front_matter": 1,
+          "not_paper:workshop_proposal": 16,
+          "not_paper:editor_message": 3,
+          "not_paper:commentary": 1,
+          "not_paper:meeting_abstract:congress": 1,
+          "not_paper:highlights_column": 2,
+          "not_paper:meeting_abstract:genre": 1,
+          "not_paper:dagstuhl_report": 2,
+          "not_paper:meeting_abstract:supplement": 2,
+          "not_paper_dropped": 464,
+          "established_source_metadata_disagreements": 79,
+          "book_chapters_folded": 554,
+          "book_chapters_folded_by_doi_prefix": 0,
+          "translated_editions_dropped": 1,
+          "edition_records_merged": 1181,
+          "new_oa_joins_withheld": 0,
+          "source_distinct_same_oa_records": 0,
+          "lab_papers": 35440,
+          "lab_papers_in_collection": 0,
+          "lab_papers_new": 35440,
+          "lab_papers_by_period": 14630,
+          "lab_papers_by_listing": 20810,
+          "paper_review_derived_school_flags_held": 2,
+          "paper_review_rows_held": 0,
+          "paper_review_rows_rejected": 0,
+          "paper_review_editions_merged": 0,
+          "paper_review_preferred_editions_selected": 0,
+          "paper_review_decisions_without_current_claim": 0,
+          "identity:dblp_person_page_doi": 11510,
+          "identity:anchored_author_id": 7792,
+          "identity:reviewed_openalex_author_id": 5086,
+          "identity:pi_orcid": 9887,
+          "identity:dblp_person_page_title": 681,
+          "identity:advisee_coauthor": 173,
+          "identity:pi_institutional_publication_list": 158,
+          "identity:dblp_person_page": 133,
+          "identity:labpage_listing": 19,
+          "identity:reviewed_primary_publisher": 1,
+          "link_guard_removed_different_full_given": 1892,
+          "link_guard_removed_hyphenated_given": 35,
+          "link_guard_kept_prefix_or_spelling_variant": 11,
+          "students_dropped_program_or_reader_only": 0,
+          "student_paper_links": 7172,
+          "labs_with_student_papers": 133,
+          "student_link:byline_name_with_school_affiliation": 5780,
+          "student_link:advisee_name_on_lab_paper_byline": 1087,
+          "student_link:within_lab_byline_match": 135,
+          "student_link:full_name_on_lab_paper_byline": 170,
+          "pis_with_lab_papers": 432,
+          "pis_complete_chain": 133
+        },
+        "identity_audit": {
+          "audit_identity_rows": 58,
+          "audit_identity_sample": 50,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "ntu-identity-stage5-20261206"
+        },
+        "independently_signed_audit_sha256": "eb58bfc5758116e62c5fd6c797a08ea6242434e9a9f977ff390c96ab519b54b5",
+        "sealed_baseline_hashes": {
+          "pis.json": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+          "students.json": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19",
+          "lab_papers.jsonl.gz": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6",
+          "student_papers.jsonl.gz": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+          "report.json": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab"
+        },
+        "input_seal_sha256": "2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d",
+        "output_receipt_sha256": "aa8680295a7eb9ed0e79d36ee8187dfb11e0d53e22b0711198ad9f7fb64915ee",
+        "applied_receipt": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/receipt.json",
+          "sha256": "befb3306d65e0c9d86d17a069d00d7d214923343c8b799c8426c3c52f9339044"
+        },
+        "all_delivery_targets_and_backups_verified": [
+          {
+            "name": "pis.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/pis.json",
+            "sha256": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4",
+            "prior_sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/pis.json"
+          },
+          {
+            "name": "students.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/students.json",
+            "sha256": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+            "prior_sha256": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/students.json"
+          },
+          {
+            "name": "lab_papers.jsonl.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/lab_papers.jsonl.gz",
+            "sha256": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8",
+            "prior_sha256": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/lab_papers.jsonl.gz"
+          },
+          {
+            "name": "student_papers.jsonl.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/student_papers.jsonl.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/student_papers.jsonl.gz",
+            "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+            "prior_sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/student_papers.jsonl.gz"
+          },
+          {
+            "name": "report.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/derived/report.json",
+            "sha256": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072",
+            "prior_sha256": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/report.json"
+          },
+          {
+            "name": "pi-works.sqlite",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/pi-works.sqlite",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/pi-works.sqlite",
+            "sha256": "99ac22a8d6a6addbffd4b7780452ebfbaf4872a0e145d5637858ebf28b28b918",
+            "prior_sha256": "dbfb729943259b2318e585c773b9adbab26543cc088052eadc528b4493d143b8",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/pi-works.sqlite"
+          },
+          {
+            "name": "dblp-dump-persons-school.json.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-persons-school.json.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/dblp-dump-persons-school.json.gz",
+            "sha256": "fd2018145a3e959620005c61cc2fc05badfc814cc120ac8d2304278efc466e1b",
+            "prior_sha256": "f43ac8ef4d63fdfa08221248c29132bd2f48801df6acb922dc4c104f0a50239b",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/dblp-dump-persons-school.json.gz"
+          },
+          {
+            "name": "dblp-dump-pages-school.json.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/ntu/raw/dblp-dump-pages-school.json.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/overlay/school-data/ntu/raw/dblp-dump-pages-school.json.gz",
+            "sha256": "fa1584dfa8f7aa53a6d8134754de67e9f62869482fa24dde280819e4ff034d59",
+            "prior_sha256": "11812a75eacc740e87a0cb81691d0a3922b4e64e20db0c073715579507628d5b",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/canonical-delivery/backups/dblp-dump-pages-school.json.gz"
+          }
+        ],
+        "absent_native_delivery_targets_verified": [],
+        "selected_inspection": {
+          "validation": {
+            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-06/inspection-02/validation.json",
+            "sha256": "936aa958dc08b682f86dca02ab93bf2085eecb80db87a87228a67934897f852a"
+          },
+          "inspection_job": {
+            "job_id": "32793596",
+            "state": "COMPLETED",
+            "exit_code": "0:0",
+            "snapshot_commit": "410a35576114536d4016ab3552817fa14e9abe26",
+            "accounting": "32793596|COMPLETED|0:0\n32793596.batch|COMPLETED|0:0\n32793596.extern|COMPLETED|0:0\n"
+          },
+          "finite_alias_approval": {
+            "repository_path": "reports/schools/ntu-stage5-finish-20261208/independent-reviews/native06-additive-aliases.json",
+            "sha256": "79d92e8927d7b9ca2e63a4ac4084de9d5b63f2273b9a41f49862c5dda14ca327",
+            "proposal_repository_path": "reports/schools/ntu-stage5-finish-20261208/native-receipts/native06-additive-aliases-proposal.json",
+            "proposal_sha256": "ba3265639bf64273a38b3c7434ee5fe6a1a1bb97037b7ab5626b56150f242b29",
+            "exact_added_count": 14
+          }
+        },
+        "source_audit_landing_commit": "656cc499060fc1e797e60bdabdb16d8fd4ee817c"
+      }
+    },
+    "sjtu": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/first40-stage05-20261203/ntu-sjtu-20261208/both-canonical-readback.json",
+      "sha256": "24cc22d0d52cb460e4d571d7fc042605165e9f5461b6dad13aac20660ebed4ba",
+      "verified_canonical_files": {
+        "pis.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+          "sha256": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+          "name": "pis.json"
+        },
+        "students.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+          "sha256": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+          "name": "students.json"
+        },
+        "lab_papers.jsonl.gz": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+          "sha256": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+          "name": "lab_papers.jsonl.gz"
+        },
+        "student_papers.jsonl.gz": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz",
+          "sha256": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9",
+          "name": "student_papers.jsonl.gz"
+        },
+        "report.json": {
+          "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+          "sha256": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72",
+          "name": "report.json"
+        }
+      },
+      "original_verification_record": {
+        "school": "sjtu",
+        "canonical": true,
+        "candidate": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191",
+        "producer_job": "32792191",
+        "producer_state": "COMPLETED",
+        "producer_exit_code": "0:0",
+        "producer_commit": "25992f6bf9454f4f776f32dc32dfb118603974c2",
+        "all_0_to_5_pass": true,
+        "all_admitted_facts_preserved": false,
+        "literal_native_facts_preserved": false,
+        "all_valid_admitted_facts_preserved": true,
+        "prior_observations_archived": true,
+        "unexplained_missing": {},
+        "reviewed_conservation": {
+          "literal_native_facts_preserved": false,
+          "all_admitted_facts_preserved": false,
+          "all_valid_admitted_facts_preserved": true,
+          "prior_observations_archived": true,
+          "literal_missing": {
+            "lab_paper_claims": [
+              "{\"date\":\"2018-02-15\",\"doi\":\"10.1145/3174243.3174965\",\"oa\":\"https://openalex.org/W2788614599\",\"pi\":\"蒋力\",\"title\":\"A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks\",\"work\":null,\"year\":2018}",
+              "{\"date\":\"2018-08-31\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2018}",
+              "{\"date\":\"2018-09-26\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2018}",
+              "{\"date\":\"2019-10-04\",\"doi\":\"10.1145/3349623.3355483\",\"oa\":\"https://openalex.org/W2979373623\",\"pi\":\"田晓华\",\"title\":\"Enabling OFDMA in Wireless Backscatter\",\"work\":null,\"year\":2019}",
+              "{\"date\":\"2021-11-01\",\"doi\":\"10.1109/mnet.2021.9687532\",\"oa\":\"https://openalex.org/W4205199077\",\"pi\":\"田晓华\",\"title\":\"Scanning the Literature – From AR/VR to Metaverse\",\"work\":null,\"year\":2021}",
+              "{\"date\":\"2023-05-04\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2023}",
+              "{\"date\":\"2023-11-02\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2023}",
+              "{\"date\":\"2024-07-14\",\"doi\":\"10.1109/icton62926.2024.10647674\",\"oa\":\"https://openalex.org/W4402124806\",\"pi\":\"孙卫强\",\"title\":\"Offloading computing from your headsets - how viable is a HomeCloud?\",\"work\":null,\"year\":2024}",
+              "{\"date\":\"2024-07-30\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2024}",
+              "{\"date\":\"2025-01-01\",\"doi\":\"10.1109/mnet.2024.3507413\",\"oa\":\"https://openalex.org/W4406354314\",\"pi\":\"田晓华\",\"title\":\"Scanning The Literature\",\"work\":null,\"year\":2025}"
+            ],
+            "lab_paper_edition_identifiers": [
+              "{\"identifier\":\"10.1109/icton62926.2024.10647674\",\"kind\":\"doi\",\"pi\":\"孙卫强\"}",
+              "{\"identifier\":\"10.1109/mnet.2019.8726064\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2020.9290748\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9355198\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9387957\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9454959\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9520370\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9606842\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2021.9687532\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2022.10004594\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2022.9740647\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2022.9785763\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2022.9919776\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2023.10110001\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2023.10242146\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2023.3332537\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2023.3336021\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2024.3365348\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1109/mnet.2024.3507413\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"10.1145/3174243.3174965\",\"kind\":\"doi\",\"pi\":\"蒋力\"}",
+              "{\"identifier\":\"10.1145/3349623.3355483\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W2525696212\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W2788614599\",\"kind\":\"oa\",\"pi\":\"蒋力\"}",
+              "{\"identifier\":\"https://openalex.org/W2979373623\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4205199077\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4221042313\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4233341308\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4238077486\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4242165430\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4244032245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4250959196\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4252839017\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4281773903\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4312603441\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4313306363\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4367281783\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4386472728\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4392211026\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4393305275\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4396782245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+              "{\"identifier\":\"https://openalex.org/W4402124806\",\"kind\":\"oa\",\"pi\":\"孙卫强\"}",
+              "{\"identifier\":\"https://openalex.org/W4406354314\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+            ]
+          },
+          "unexplained_missing": {},
+          "reviewed_transitions": [
+            {
+              "id": "sjtu-rpap26-1808.10724",
+              "pi": "杨杰",
+              "verdict": "approve_exact_existing_policy_date_projection_only",
+              "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+              "before_sha256": "941b43e749fb2dedd116b7ce65a51b857aa09fae6b435eb41b3ad47815e301c2",
+              "after_sha256": "96e9fa52735e613b3395565f001ac007e77143a0b8018fda6f59cedd860f64fc",
+              "missing_atom": "{\"date\":\"2018-08-31\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2018}",
+              "reviewed_receipt_sha256": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+              "covered_edition_identifier_atoms": []
+            },
+            {
+              "id": "sjtu-rpap26-1809.09910",
+              "pi": "杨杰",
+              "verdict": "approve_exact_existing_policy_date_projection_only",
+              "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+              "before_sha256": "4f532dcae070fb35af5be98c9b5a8705a429b124d9088bb9e8cf82dbde8ac96c",
+              "after_sha256": "0ea0bd050bd8356371a75227d69d309698b408e065914e024bf4eb7ec7dd5983",
+              "missing_atom": "{\"date\":\"2018-09-26\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2018}",
+              "reviewed_receipt_sha256": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+              "covered_edition_identifier_atoms": []
+            },
+            {
+              "id": "sjtu-rpap26-2305.05455",
+              "pi": "赵世振",
+              "verdict": "approve_exact_existing_policy_date_projection_only",
+              "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+              "before_sha256": "3cc43de9d1af0eb9d64ca3fe577bd893f95d18a0926204237582ec7578b9b843",
+              "after_sha256": "0c94fe8e2da1eab94075787880e11084c3415acf509a1ad67c220651819c06af",
+              "missing_atom": "{\"date\":\"2023-05-04\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2023}",
+              "reviewed_receipt_sha256": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+              "covered_edition_identifier_atoms": []
+            },
+            {
+              "id": "sjtu-rpap26-2311.01276",
+              "pi": "姚江超",
+              "verdict": "approve_exact_existing_policy_date_projection_only",
+              "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+              "before_sha256": "2d2e06dac294e4e9825ee6952eaee500a5091b9db0ce6f010eb5c3a79b1da760",
+              "after_sha256": "dd71129a069cfeb863b4979731204f9718cfbd2d4784277cc1d2d7efe51f2950",
+              "missing_atom": "{\"date\":\"2023-11-02\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2023}",
+              "reviewed_receipt_sha256": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+              "covered_edition_identifier_atoms": []
+            },
+            {
+              "id": "sjtu-rpap26-2407.20651",
+              "pi": "涂仕奎",
+              "verdict": "approve_exact_existing_policy_date_projection_only",
+              "policy": "R-PAP-26/R9 owner-approved2026-10-29",
+              "before_sha256": "57348220d65858ee518ef7ce6e01ec71d722b4be84d93caea47cbf68f528a333",
+              "after_sha256": "1e3a4cb30eef9061806a5e9151816f7f5f41b12343062e187d87ce45eb94774e",
+              "missing_atom": "{\"date\":\"2024-07-30\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2024}",
+              "reviewed_receipt_sha256": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+              "covered_edition_identifier_atoms": []
+            },
+            {
+              "id": "sjtu-finite-nonresearch-10.1145_3174243.3174965",
+              "pi": "蒋力",
+              "verdict": "approve_exact_existing_policy_exclusion_only",
+              "policy": "R-PAP-33 owner2026-11-05",
+              "before_sha256": "6873e516b6371ee4ee57d4732d7318c731085788b6285356106187a1b86562e6",
+              "after_sha256": null,
+              "missing_atom": "{\"date\":\"2018-02-15\",\"doi\":\"10.1145/3174243.3174965\",\"oa\":\"https://openalex.org/W2788614599\",\"pi\":\"蒋力\",\"title\":\"A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks\",\"work\":null,\"year\":2018}",
+              "reviewed_receipt_sha256": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1",
+              "covered_edition_identifier_atoms": [
+                "{\"identifier\":\"10.1145/3174243.3174965\",\"kind\":\"doi\",\"pi\":\"蒋力\"}",
+                "{\"identifier\":\"https://openalex.org/W2788614599\",\"kind\":\"oa\",\"pi\":\"蒋力\"}"
+              ]
+            },
+            {
+              "id": "sjtu-finite-nonresearch-10.1145_3349623.3355483",
+              "pi": "田晓华",
+              "verdict": "approve_exact_existing_policy_exclusion_only",
+              "policy": "R-PAP-27 owner2026-11-02",
+              "before_sha256": "85e4c29f9146e1275292a898b6df5d2f0c8ecfd332fd93dc2961193e765b66dc",
+              "after_sha256": null,
+              "missing_atom": "{\"date\":\"2019-10-04\",\"doi\":\"10.1145/3349623.3355483\",\"oa\":\"https://openalex.org/W2979373623\",\"pi\":\"田晓华\",\"title\":\"Enabling OFDMA in Wireless Backscatter\",\"work\":null,\"year\":2019}",
+              "reviewed_receipt_sha256": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1",
+              "covered_edition_identifier_atoms": [
+                "{\"identifier\":\"10.1145/3349623.3355483\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W2979373623\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+              ]
+            },
+            {
+              "id": "sjtu-finite-nonresearch-10.1109_mnet.2021.9687532",
+              "pi": "田晓华",
+              "verdict": "approve_exact_existing_policy_exclusion_only",
+              "policy": "R-PAP-27 owner2026-11-02",
+              "before_sha256": "fed349b6dab1dc3902db8622dacf0376291802ad26bb61a06d2240000cc31802",
+              "after_sha256": null,
+              "missing_atom": "{\"date\":\"2021-11-01\",\"doi\":\"10.1109/mnet.2021.9687532\",\"oa\":\"https://openalex.org/W4205199077\",\"pi\":\"田晓华\",\"title\":\"Scanning the Literature – From AR/VR to Metaverse\",\"work\":null,\"year\":2021}",
+              "reviewed_receipt_sha256": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1",
+              "covered_edition_identifier_atoms": [
+                "{\"identifier\":\"10.1109/mnet.2021.9687532\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4205199077\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+              ]
+            },
+            {
+              "id": "sjtu-finite-nonresearch-10.1109_icton62926.2024.10647674",
+              "pi": "孙卫强",
+              "verdict": "approve_exact_existing_policy_exclusion_only",
+              "policy": "R-PAP-33 owner2026-11-05",
+              "before_sha256": "8454e56cc4cd0dd42a8b116acc36406e00a1bd10aab045333f41e3df63ac63da",
+              "after_sha256": null,
+              "missing_atom": "{\"date\":\"2024-07-14\",\"doi\":\"10.1109/icton62926.2024.10647674\",\"oa\":\"https://openalex.org/W4402124806\",\"pi\":\"孙卫强\",\"title\":\"Offloading computing from your headsets - how viable is a HomeCloud?\",\"work\":null,\"year\":2024}",
+              "reviewed_receipt_sha256": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1",
+              "covered_edition_identifier_atoms": [
+                "{\"identifier\":\"10.1109/icton62926.2024.10647674\",\"kind\":\"doi\",\"pi\":\"孙卫强\"}",
+                "{\"identifier\":\"https://openalex.org/W4402124806\",\"kind\":\"oa\",\"pi\":\"孙卫强\"}"
+              ]
+            },
+            {
+              "id": "sjtu-finite-nonresearch-10.1109_mnet.2024.3507413",
+              "pi": "田晓华",
+              "verdict": "approve_exact_existing_policy_exclusion_only",
+              "policy": "R-PAP-27 owner2026-11-02",
+              "before_sha256": "c7b8dacecdd48ddddf665a4e1528dabefbb1cb92d132623d6ef39a5d1cb42ff4",
+              "after_sha256": null,
+              "missing_atom": "{\"date\":\"2025-01-01\",\"doi\":\"10.1109/mnet.2024.3507413\",\"oa\":\"https://openalex.org/W4406354314\",\"pi\":\"田晓华\",\"title\":\"Scanning The Literature\",\"work\":null,\"year\":2025}",
+              "reviewed_receipt_sha256": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1",
+              "covered_edition_identifier_atoms": [
+                "{\"identifier\":\"10.1109/mnet.2019.8726064\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2020.9290748\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2021.9355198\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2021.9387957\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2021.9454959\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2021.9520370\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2021.9606842\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2022.10004594\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2022.9740647\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2022.9785763\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2022.9919776\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2023.10110001\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2023.10242146\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2023.3332537\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2023.3336021\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2024.3365348\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"10.1109/mnet.2024.3507413\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W2525696212\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4221042313\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4233341308\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4238077486\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4242165430\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4244032245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4250959196\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4252839017\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4281773903\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4312603441\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4313306363\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4367281783\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4386472728\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4392211026\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4393305275\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4396782245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+                "{\"identifier\":\"https://openalex.org/W4406354314\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+              ]
+            }
+          ],
+          "independent_review_receipt_hashes": {
+            "independent-review/five-rpap26-transition-verdicts.signed.json": "24f50684678b7b6ac8dad00767e85641f2469c94efbeb8461040d675561213bd",
+            "independent-review/nonresearch/five-nonresearch-and-42-identifiers.signed.json": "31f190d925b1284f1e8099bcf0bfc8ec9df735566114838c2f2c5e7c872773b1"
+          },
+          "archive": {
+            "observations": [
+              {
+                "pi": "杨杰",
+                "work": null,
+                "oa": "https://openalex.org/W2889019627",
+                "doi": "10.48550/arxiv.1808.10724",
+                "title": "Learning Data-adaptive Nonparametric Kernels",
+                "year": 2018,
+                "date": "2018-08-31",
+                "type": "preprint",
+                "venue": "arXiv (Cornell University)",
+                "landing": "http://arxiv.org/abs/1808.10724",
+                "byline": [
+                  "Liu, Fanghui",
+                  "Huang, Xiaolin",
+                  "Gong, Chen",
+                  "Yang, Jie",
+                  "Li, Li"
+                ],
+                "byline_school": [
+                  "Huang, Xiaolin",
+                  "Yang, Jie"
+                ],
+                "authorship": {
+                  "position": "middle",
+                  "raw_name": "Yang, Jie",
+                  "author_id": "https://openalex.org/A5100404947",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_66"
+                },
+                "editions": []
+              },
+              {
+                "pi": "杨杰",
+                "work": null,
+                "oa": "https://openalex.org/W3184139725",
+                "doi": "10.48550/arxiv.1809.09910",
+                "title": "Generalization Properties of hyper-RKHS and its Applications",
+                "year": 2018,
+                "date": "2018-09-26",
+                "type": "preprint",
+                "venue": "arXiv (Cornell University)",
+                "landing": "http://arxiv.org/abs/1809.09910",
+                "byline": [
+                  "Liu, Fanghui",
+                  "Shi, Lei",
+                  "Huang, Xiaolin",
+                  "Yang, Jie",
+                  "Suykens, Johan A. K."
+                ],
+                "byline_school": [
+                  "Huang, Xiaolin",
+                  "Yang, Jie",
+                  "Suykens, Johan A. K."
+                ],
+                "authorship": {
+                  "position": "middle",
+                  "raw_name": "Yang, Jie",
+                  "author_id": "https://openalex.org/A5100404947",
+                  "institutions": [
+                    "Shanghai Jiao Tong University",
+                    "KU Leuven"
+                  ],
+                  "raw_affiliations": [
+                    "BE",
+                    "Department of Electrical Engineering , ESAT-STADIUS , KU Leuven Kasteelpark Arenberg 10 , Leuven , B-3001 , Belgium",
+                    "Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Institute of Medical Robotics , Shanghai Jiao Tong University Shanghai , 200240 , China",
+                    "text: Shanghai Jiao Tong University"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_66"
+                },
+                "editions": []
+              },
+              {
+                "pi": "赵世振",
+                "work": null,
+                "oa": "https://openalex.org/W4376123052",
+                "doi": "10.48550/arxiv.2305.05455",
+                "title": "ONCache: A Cache-Based Low-Overhead Container Overlay Network",
+                "year": 2023,
+                "date": "2023-05-04",
+                "type": "preprint",
+                "venue": "arXiv (Cornell University)",
+                "landing": "http://arxiv.org/abs/2305.05455",
+                "byline": [
+                  "Lin, Shengkai",
+                  "Zhao, Shizhen",
+                  "Cao, Peirui",
+                  "Han, Xinchi",
+                  "Tian, Quan",
+                  "Liu, Wenfeng",
+                  "Wu, Qi",
+                  "Han, Donghai",
+                  "Wang, Xinbing"
+                ],
+                "byline_school": [
+                  "Lin, Shengkai",
+                  "Zhao, Shizhen",
+                  "Cao, Peirui",
+                  "Han, Xinchi",
+                  "Tian, Quan",
+                  "Liu, Wenfeng",
+                  "Wu, Qi",
+                  "Han, Donghai",
+                  "Wang, Xinbing"
+                ],
+                "authorship": {
+                  "position": "middle",
+                  "raw_name": "Zhao, Shizhen",
+                  "author_id": null,
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University ,"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University ,"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_coauthor",
+                "appointment": {
+                  "periodId": "sjtu_admit_1109_period_efe64c8a"
+                },
+                "editions": []
+              },
+              {
+                "pi": "姚江超",
+                "work": null,
+                "oa": "https://openalex.org/W4388327493",
+                "doi": "10.48550/arxiv.2311.01276",
+                "title": "Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel",
+                "year": 2023,
+                "date": "2023-11-02",
+                "type": "preprint",
+                "venue": "arXiv (Cornell University)",
+                "landing": "http://arxiv.org/abs/2311.01276",
+                "byline": [
+                  "Li, Xuan",
+                  "Zhou, Zhanke",
+                  "Yao, Jiangchao",
+                  "Rong, Yu",
+                  "Zhang, Lu",
+                  "Han, Bo"
+                ],
+                "byline_school": [
+                  "Yao, Jiangchao"
+                ],
+                "authorship": {
+                  "position": "middle",
+                  "raw_name": "Yao, Jiangchao",
+                  "author_id": "https://openalex.org/A5102922412",
+                  "institutions": [
+                    "Shanghai Jiao Tong University",
+                    "Shanghai Artificial Intelligence Laboratory"
+                  ],
+                  "raw_affiliations": [
+                    "CMIC , Shanghai Jiao Tong University",
+                    "Shanghai AI Laboratory"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: CMIC , Shanghai Jiao Tong University"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_bounded_appointment_1124_23_2022"
+                },
+                "editions": []
+              },
+              {
+                "pi": "涂仕奎",
+                "work": null,
+                "oa": "https://openalex.org/W4401306270",
+                "doi": "10.48550/arxiv.2407.20651",
+                "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations",
+                "year": 2024,
+                "date": "2024-07-30",
+                "type": "preprint",
+                "venue": "arXiv (Cornell University)",
+                "landing": "http://arxiv.org/abs/2407.20651",
+                "byline": [
+                  "Yang, Yupei",
+                  "Huang, Biwei",
+                  "Feng, Fan",
+                  "Wang, Xinyue",
+                  "Tu, Shikui",
+                  "Xu, Lei"
+                ],
+                "byline_school": [
+                  "Yang, Yupei",
+                  "Tu, Shikui",
+                  "Xu, Lei"
+                ],
+                "authorship": {
+                  "position": "middle",
+                  "raw_name": "Tu, Shikui",
+                  "author_id": "https://openalex.org/A5073963268",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University ,"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University ,"
+                  ],
+                  "page1": null
+                },
+                "identity": "reviewed_openalex_author_id",
+                "appointment": {
+                  "periodId": "sjtu_census_source_proposal_1108_139_0"
+                },
+                "editions": []
+              },
+              {
+                "pi": "蒋力",
+                "work": null,
+                "oa": "https://openalex.org/W2788614599",
+                "doi": "10.1145/3174243.3174965",
+                "title": "A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks",
+                "year": 2018,
+                "date": "2018-02-15",
+                "type": "conference-abstract",
+                "venue": "ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA)",
+                "landing": "https://doi.org/10.1145/3174243.3174965",
+                "byline": [
+                  "Haiyue Song",
+                  "Xiang Song",
+                  "Tianjian Li",
+                  "Hao Dong",
+                  "Naifeng Jing",
+                  "Xiaoyao Liang",
+                  "Li Jiang"
+                ],
+                "byline_school": [
+                  "Haiyue Song",
+                  "Xiang Song",
+                  "Tianjian Li",
+                  "Hao Dong",
+                  "Naifeng Jing",
+                  "Xiaoyao Liang",
+                  "Li Jiang"
+                ],
+                "authorship": {
+                  "position": "last",
+                  "raw_name": "Li Jiang",
+                  "author_id": "https://openalex.org/A5053801300",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "page1": null
+                },
+                "identity": "pi_institutional_publication_list",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_2"
+                },
+                "editions": []
+              },
+              {
+                "pi": "田晓华",
+                "work": null,
+                "oa": "https://openalex.org/W2979373623",
+                "doi": "10.1145/3349623.3355483",
+                "title": "Enabling OFDMA in Wireless Backscatter",
+                "year": 2019,
+                "date": "2019-10-04",
+                "type": "conference-paper",
+                "venue": null,
+                "landing": "https://doi.org/10.1145/3349623.3355483",
+                "byline": [
+                  "Xiaohua Tian"
+                ],
+                "byline_school": [
+                  "Xiaohua Tian"
+                ],
+                "authorship": {
+                  "position": "first",
+                  "raw_name": "Xiaohua Tian",
+                  "author_id": "https://openalex.org/A5018442100",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_31"
+                },
+                "editions": []
+              },
+              {
+                "pi": "田晓华",
+                "work": null,
+                "oa": "https://openalex.org/W4205199077",
+                "doi": "10.1109/mnet.2021.9687532",
+                "title": "Scanning the Literature – From AR/VR to Metaverse",
+                "year": 2021,
+                "date": "2021-11-01",
+                "type": "article",
+                "venue": "IEEE Network",
+                "landing": "https://doi.org/10.1109/mnet.2021.9687532",
+                "byline": [
+                  "Xiaohua Tian"
+                ],
+                "byline_school": [
+                  "Xiaohua Tian"
+                ],
+                "authorship": {
+                  "position": "first",
+                  "raw_name": "Xiaohua Tian",
+                  "author_id": "https://openalex.org/A5018442100",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: Shanghai Jiao Tong University"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_31"
+                },
+                "editions": []
+              },
+              {
+                "pi": "孙卫强",
+                "work": null,
+                "oa": "https://openalex.org/W4402124806",
+                "doi": "10.1109/icton62926.2024.10647674",
+                "title": "Offloading computing from your headsets - how viable is a HomeCloud?",
+                "year": 2024,
+                "date": "2024-07-14",
+                "type": "conference-abstract",
+                "venue": "International Conference on Transparent Optical Networks",
+                "landing": "http://dx.doi.org/10.1109/icton62926.2024.10647674",
+                "byline": [
+                  "Xinghan Chen",
+                  "Weiqiang Sun"
+                ],
+                "byline_school": [
+                  "Xinghan Chen",
+                  "Weiqiang Sun"
+                ],
+                "authorship": {
+                  "position": "last",
+                  "raw_name": "Weiqiang Sun",
+                  "author_id": "https://openalex.org/A5101703557",
+                  "institutions": [
+                    "Shanghai Jiao Tong University",
+                    "State Key Laboratory of Advanced Optical Communication Systems and Networks"
+                  ],
+                  "raw_affiliations": [
+                    "State Key Laboratory of Advanced Optical Communications Systems and Networks Shanghai Jiao Tong University,Shanghai,China,200240"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "State Key Laboratory of Advanced Optical Communication Systems and Networks",
+                    "text: State Key Laboratory of Advanced Optical Communications Systems and Networks Shanghai Jiao Tong University,Shanghai,China,200240"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_owned_cv_1124_5"
+                },
+                "editions": []
+              },
+              {
+                "pi": "田晓华",
+                "work": null,
+                "oa": "https://openalex.org/W4406354314",
+                "doi": "10.1109/mnet.2024.3507413",
+                "title": "Scanning The Literature",
+                "year": 2025,
+                "date": "2025-01-01",
+                "type": "article",
+                "venue": "IEEE Network",
+                "landing": "https://doi.org/10.1109/mnet.2024.3507413",
+                "byline": [
+                  "Xiaohua Tian"
+                ],
+                "byline_school": [
+                  "Xiaohua Tian"
+                ],
+                "authorship": {
+                  "position": "first",
+                  "raw_name": "Xiaohua Tian",
+                  "author_id": "https://openalex.org/A5018442100",
+                  "institutions": [
+                    "Shanghai Jiao Tong University"
+                  ],
+                  "raw_affiliations": [
+                    "School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "school_via": [
+                    "Shanghai Jiao Tong University",
+                    "text: School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+                  ],
+                  "page1": null
+                },
+                "identity": "advisee_anchored_author_id",
+                "appointment": {
+                  "periodId": "sjtu_explicit_professor_chronology_1124_31"
+                },
+                "editions": [
+                  {
+                    "oa": "https://openalex.org/W4396782245",
+                    "work": null,
+                    "doi": "10.1109/mnet.2024.3365348",
+                    "year": 2024,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4367281783",
+                    "work": null,
+                    "doi": "10.1109/mnet.2023.10110001",
+                    "year": 2023,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4386472728",
+                    "work": null,
+                    "doi": "10.1109/mnet.2023.10242146",
+                    "year": 2023,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4392211026",
+                    "work": null,
+                    "doi": "10.1109/mnet.2023.3332537",
+                    "year": 2023,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4393305275",
+                    "work": null,
+                    "doi": "10.1109/mnet.2023.3336021",
+                    "year": 2023,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4221042313",
+                    "work": null,
+                    "doi": "10.1109/mnet.2022.9740647",
+                    "year": 2022,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4281773903",
+                    "work": null,
+                    "doi": "10.1109/mnet.2022.9785763",
+                    "year": 2022,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4312603441",
+                    "work": null,
+                    "doi": "10.1109/mnet.2022.9919776",
+                    "year": 2022,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4313306363",
+                    "work": null,
+                    "doi": "10.1109/mnet.2022.10004594",
+                    "year": 2022,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4233341308",
+                    "work": null,
+                    "doi": "10.1109/mnet.2021.9520370",
+                    "year": 2021,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4238077486",
+                    "work": null,
+                    "doi": "10.1109/mnet.2021.9355198",
+                    "year": 2021,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4242165430",
+                    "work": null,
+                    "doi": "10.1109/mnet.2021.9606842",
+                    "year": 2021,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4250959196",
+                    "work": null,
+                    "doi": "10.1109/mnet.2021.9454959",
+                    "year": 2021,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4252839017",
+                    "work": null,
+                    "doi": "10.1109/mnet.2021.9387957",
+                    "year": 2021,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4244032245",
+                    "work": null,
+                    "doi": "10.1109/mnet.2020.9290748",
+                    "year": 2020,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W2525696212",
+                    "work": null,
+                    "doi": "10.1109/mnet.2019.8726064",
+                    "year": 2019,
+                    "venue": "IEEE Network"
+                  },
+                  {
+                    "oa": "https://openalex.org/W4236395353",
+                    "work": null,
+                    "doi": "10.1109/mnet.2016.7579019",
+                    "year": 2016,
+                    "venue": "IEEE Network"
+                  }
+                ]
+              }
+            ],
+            "sha256": "a502daa0725f4997c4b0f44cd9a2f3bdae95afbb693da77ed34087bb5c789d6a"
+          },
+          "baseline_hashes": {
+            "pis.json": "5b807fca544f3f167b1dc088d155d13b09f9430b7d7ad92e751a7d567a1681a4",
+            "students.json": "11b4420f1474e718c019c57d4107b778f48414c0211f3a586c3146dcd186433a",
+            "lab_papers.jsonl.gz": "690d6a0d25bdef18aa54c243d27d8f1c310b70b5e4060c5c204a555f528a9ac8",
+            "student_papers.jsonl.gz": "dd997abe752032f060725037f104ed235be343ad771a44c9cfc8c2d7cd3767b0",
+            "report.json": "115adef61bef5526e0541bec8424414873d819355e54a38497df991563ddf3b7"
+          },
+          "native_output_hashes": {
+            "pis.json": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+            "students.json": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+            "lab_papers.jsonl.gz": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+            "student_papers.jsonl.gz": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9",
+            "report.json": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72"
+          },
+          "scientific_source_patches": {
+            "census-overrides-school.json": {
+              "sha256": "c6d8e8731c27b5c3460247f5889dadfdfd7b855d785261111767154a1f52affe",
+              "changed_people": [
+                "李承璋",
+                "王 东"
+              ]
+            },
+            "pi-publication-lists.json": {
+              "sha256": "db065f2aa42c8643631ecdbaf428653655da5e8589baad3bc5e2df0bd5f7ad5d",
+              "changed_people": [
+                "李承璋",
+                "王 东"
+              ]
+            }
+          },
+          "identity_source_frame_sha256": "d20666b40533194d3d6e8bcf5c87e6800bbc8eab256375efe97b7d5c03ee98ac"
+        },
+        "gates": {
+          "0": {
+            "stage": 0,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "hosts": 39,
+            "snapshot_works": 429551
+          },
+          "1": {
+            "stage": 1,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "departments": 1,
+            "reviewed_gap_years": 3,
+            "roster_coverage": {
+              "CS": {
+                "partial_or_uncovered": [],
+                "has_roster_source": true
+              }
+            },
+            "roster_years_open": 0
+          },
+          "2": {
+            "stage": 2,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "candidates": 0,
+            "accepted": 258,
+            "not_faculty_listed": 41,
+            "research_or_other_rank": 144,
+            "faculty_no_pi_evidence": 94,
+            "faculty_not_computing": 25,
+            "excluded_unresolved": 0,
+            "excluded_unresolved_by_reason": {},
+            "unresolved_roster_source_groups": 0,
+            "unresolved_roster_source_observations": 0
+          },
+          "3": {
+            "stage": 3,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "pis": 461,
+            "homes": 461,
+            "audit_homes_rows": 461,
+            "audit_homes_sample": 50,
+            "audit_homes_failed": 0,
+            "audit_homes_seed": "sjtu-homes-s3-r2-20261201",
+            "audit_websites_rows": 461,
+            "audit_websites_sample": 50,
+            "audit_websites_failed": 2,
+            "audit_websites_seed": "sjtu-websites-s3-20261201"
+          },
+          "4": {
+            "stage": 4,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "period": 247,
+            "contiguous_listings": 212,
+            "gap_reviewed_unproven": 2
+          },
+          "5": {
+            "stage": 5,
+            "gate": "pass",
+            "open": 0,
+            "items": [],
+            "waiver": null,
+            "waived_items": [],
+            "unwaived_items": [],
+            "dblp": 321,
+            "dblp+openalex": 20,
+            "openalex": 67,
+            "dblp+orcid": 5,
+            "owned_per_work": 45,
+            "reviewed_no_identity": 1,
+            "orcid": 1,
+            "orcid+openalex": 1,
+            "anchors_yield_checked": true,
+            "pi_cov_lab_papers_gap": 113,
+            "pi_cov_students_gap": 220,
+            "pi_cov_links_gap": 308,
+            "audit_identity_rows": 47,
+            "audit_identity_sample": 47,
+            "audit_identity_failed": 0,
+            "audit_identity_seed": "08877cc42365"
+          }
+        },
+        "before": {
+          "pis": 461,
+          "pi_role_facts": 461,
+          "pi_period_facts": 410,
+          "pi_listing_facts": 483,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 882,
+          "pi_anchors": 451,
+          "student_rows": 2869,
+          "lab_paper_claims": 18548,
+          "lab_paper_edition_identifiers": 37932,
+          "student_paper_claims": 4413
+        },
+        "after": {
+          "pis": 461,
+          "pi_role_facts": 461,
+          "pi_period_facts": 411,
+          "pi_listing_facts": 483,
+          "pi_after_move_listing_facts": 0,
+          "pi_names": 913,
+          "pi_anchors": 456,
+          "student_rows": 2869,
+          "lab_paper_claims": 19500,
+          "lab_paper_edition_identifiers": 39858,
+          "student_paper_claims": 4774
+        },
+        "missing": {
+          "lab_paper_claims": [
+            "{\"date\":\"2018-02-15\",\"doi\":\"10.1145/3174243.3174965\",\"oa\":\"https://openalex.org/W2788614599\",\"pi\":\"蒋力\",\"title\":\"A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks\",\"work\":null,\"year\":2018}",
+            "{\"date\":\"2018-08-31\",\"doi\":\"10.48550/arxiv.1808.10724\",\"oa\":\"https://openalex.org/W2889019627\",\"pi\":\"杨杰\",\"title\":\"Learning Data-adaptive Nonparametric Kernels\",\"work\":null,\"year\":2018}",
+            "{\"date\":\"2018-09-26\",\"doi\":\"10.48550/arxiv.1809.09910\",\"oa\":\"https://openalex.org/W3184139725\",\"pi\":\"杨杰\",\"title\":\"Generalization Properties of hyper-RKHS and its Applications\",\"work\":null,\"year\":2018}",
+            "{\"date\":\"2019-10-04\",\"doi\":\"10.1145/3349623.3355483\",\"oa\":\"https://openalex.org/W2979373623\",\"pi\":\"田晓华\",\"title\":\"Enabling OFDMA in Wireless Backscatter\",\"work\":null,\"year\":2019}",
+            "{\"date\":\"2021-11-01\",\"doi\":\"10.1109/mnet.2021.9687532\",\"oa\":\"https://openalex.org/W4205199077\",\"pi\":\"田晓华\",\"title\":\"Scanning the Literature – From AR/VR to Metaverse\",\"work\":null,\"year\":2021}",
+            "{\"date\":\"2023-05-04\",\"doi\":\"10.48550/arxiv.2305.05455\",\"oa\":\"https://openalex.org/W4376123052\",\"pi\":\"赵世振\",\"title\":\"ONCache: A Cache-Based Low-Overhead Container Overlay Network\",\"work\":null,\"year\":2023}",
+            "{\"date\":\"2023-11-02\",\"doi\":\"10.48550/arxiv.2311.01276\",\"oa\":\"https://openalex.org/W4388327493\",\"pi\":\"姚江超\",\"title\":\"Neural Atoms: Propagating Long-range Interaction in Molecular Graphs through Efficient Communication Channel\",\"work\":null,\"year\":2023}",
+            "{\"date\":\"2024-07-14\",\"doi\":\"10.1109/icton62926.2024.10647674\",\"oa\":\"https://openalex.org/W4402124806\",\"pi\":\"孙卫强\",\"title\":\"Offloading computing from your headsets - how viable is a HomeCloud?\",\"work\":null,\"year\":2024}",
+            "{\"date\":\"2024-07-30\",\"doi\":\"10.48550/arxiv.2407.20651\",\"oa\":\"https://openalex.org/W4401306270\",\"pi\":\"涂仕奎\",\"title\":\"Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations\",\"work\":null,\"year\":2024}",
+            "{\"date\":\"2025-01-01\",\"doi\":\"10.1109/mnet.2024.3507413\",\"oa\":\"https://openalex.org/W4406354314\",\"pi\":\"田晓华\",\"title\":\"Scanning The Literature\",\"work\":null,\"year\":2025}"
+          ],
+          "lab_paper_edition_identifiers": [
+            "{\"identifier\":\"10.1109/icton62926.2024.10647674\",\"kind\":\"doi\",\"pi\":\"孙卫强\"}",
+            "{\"identifier\":\"10.1109/mnet.2019.8726064\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2020.9290748\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9355198\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9387957\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9454959\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9520370\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9606842\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2021.9687532\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2022.10004594\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2022.9740647\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2022.9785763\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2022.9919776\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2023.10110001\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2023.10242146\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2023.3332537\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2023.3336021\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2024.3365348\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1109/mnet.2024.3507413\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"10.1145/3174243.3174965\",\"kind\":\"doi\",\"pi\":\"蒋力\"}",
+            "{\"identifier\":\"10.1145/3349623.3355483\",\"kind\":\"doi\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W2525696212\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W2788614599\",\"kind\":\"oa\",\"pi\":\"蒋力\"}",
+            "{\"identifier\":\"https://openalex.org/W2979373623\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4205199077\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4221042313\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4233341308\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4238077486\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4242165430\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4244032245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4250959196\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4252839017\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4281773903\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4312603441\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4313306363\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4367281783\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4386472728\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4392211026\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4393305275\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4396782245\",\"kind\":\"oa\",\"pi\":\"田晓华\"}",
+            "{\"identifier\":\"https://openalex.org/W4402124806\",\"kind\":\"oa\",\"pi\":\"孙卫强\"}",
+            "{\"identifier\":\"https://openalex.org/W4406354314\",\"kind\":\"oa\",\"pi\":\"田晓华\"}"
+          ]
+        },
+        "canonical_outputs": {
+          "pis.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+            "sha256": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d"
+          },
+          "students.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+            "sha256": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36"
+          },
+          "lab_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+            "sha256": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea"
+          },
+          "student_papers.jsonl.gz": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz",
+            "sha256": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9"
+          },
+          "report.json": {
+            "path": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+            "sha256": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72"
+          }
+        },
+        "native_counts": {
+          "listing_years_after_move": 0,
+          "pis_excluded_by_review": 0,
+          "pis": 461,
+          "pis_without_person": 461,
+          "labs_reused": 0,
+          "labs_new": 461,
+          "labpage_additions_students_wired": 734,
+          "researched_students_without_window_year_held": 209,
+          "students_role_visiting": 31,
+          "students_role_withheld": 23,
+          "student_records_rekeyed_from_pi_person_id": 0,
+          "student_names_cleaned": 1,
+          "student_corrections_drop": 1,
+          "student_surname_typo_candidates": 0,
+          "student_records_merged": 5,
+          "program_adviser_groups": 0,
+          "pi_listed_as_own_student_dropped": 0,
+          "student_same_name_other_labs_unmerged": 28,
+          "pis_with_students": 233,
+          "students": 2786,
+          "lab_student_pairs": 2869,
+          "pis_with_reviewed_identity_hold": 1,
+          "dblp_ids_dropped_name_mismatch": 0,
+          "dblp_name_only_held": 8,
+          "dblp_ids_from_dump_name": 10,
+          "dblp_dump_titles_added": 47850,
+          "dblp_orcids_withheld_by_review": 258,
+          "pis_with_dblp_list": 356,
+          "pis_with_own_publication_list": 198,
+          "pis_with_lab_publication_page": 0,
+          "other_pi_reviewed_ids_blocked": 37117,
+          "author_id_full_given_name_conflicts": 5404,
+          "paper_review_hits_withheld_before_identity": 1110,
+          "owned_work_duplicate_authorship_rows": 1,
+          "owned_work_credited_byline_hits": 199,
+          "post_snapshot_works_wired": 2,
+          "sweep_name_hits": 380388,
+          "surname_only_hits_by_anchored_id": 119,
+          "pi_work_page1_dblp_hits": 7,
+          "pi_work_list_hits": 8508,
+          "dblp_page_counts_titles": 21142,
+          "stale_listing_pi_years": 0,
+          "hit_without_school_affiliation": 283644,
+          "hit_without_identity": 68550,
+          "outside_appointment": 16787,
+          "school_via_advisee_coauthor": 29,
+          "period_boundary_affiliated": 843,
+          "school_excluded_child_only": 440,
+          "school_via_cross_affiliation": 173,
+          "school_via_bare_unit": 79,
+          "dated_by_venue_version": 426,
+          "dated_before_window": 8,
+          "transition_year_affiliated_no_capture": 2483,
+          "school_affiliation_explicit_other_author": 1,
+          "school_via_unaffiliated_byline_advisee": 25,
+          "unaffiliated_page1_read_kept": 11,
+          "unaffiliated_page1_unchecked": 14,
+          "recovered_source_quality:classified": 1787,
+          "dblp_recovered_lab_papers": 1460,
+          "recovered_source_quality:owned_publication_metadata_conflict": 8,
+          "labpage_additions_papers_wired": 396,
+          "labpage_addition_recovered_lab_papers": 375,
+          "labpage_addition_recovered_outside_appointment": 2,
+          "recovered_source_quality:legacy_type_unproven": 49,
+          "publisher_recovered_lab_papers": 1,
+          "paper_rows_withheld_by_identity_review": 0,
+          "namesake_claims_dropped": 0,
+          "source_metadata_projected": 1,
+          "not_paper:editorial": 51,
+          "not_paper:presentation_only": 1,
+          "not_paper:meeting_abstract:journal": 2,
+          "not_paper:conference_abstract": 14,
+          "not_paper:commentary": 2,
+          "not_paper:software_record": 58,
+          "not_paper:column": 18,
+          "not_paper:invited_abstract": 1,
+          "not_paper:workshop_proposal": 17,
+          "not_paper:edited_volume": 9,
+          "not_paper:meeting_abstract:journal_no_doi": 1,
+          "not_paper:meeting_abstract:genre": 6,
+          "not_paper:highlights_column": 2,
+          "not_paper:meeting_abstract:single_author": 2,
+          "not_paper:meeting_abstract:supplement": 1,
+          "not_paper:meeting_abstract:venue": 1,
+          "not_paper:repository_supplement": 8,
+          "not_paper:meeting_abstract:doi": 5,
+          "not_paper:proceedings_volume": 2,
+          "not_paper:book_review": 11,
+          "not_paper:editor_message": 1,
+          "not_paper:dagstuhl_report": 1,
+          "not_paper:repository_deliverable": 1,
+          "not_paper:demo_abstract": 2,
+          "not_paper:erratum": 4,
+          "not_paper_dropped": 221,
+          "established_source_metadata_disagreements": 239,
+          "book_chapters_folded": 123,
+          "book_chapters_folded_by_doi_prefix": 0,
+          "translated_editions_dropped": 0,
+          "edition_records_merged": 2018,
+          "new_oa_joins_withheld": 0,
+          "source_distinct_same_oa_records": 0,
+          "lab_papers": 19500,
+          "lab_papers_in_collection": 0,
+          "lab_papers_new": 19500,
+          "lab_papers_by_period": 17111,
+          "lab_papers_by_listing": 2389,
+          "paper_review_derived_school_flags_held": 0,
+          "paper_review_rows_held": 0,
+          "paper_review_rows_rejected": 0,
+          "paper_review_editions_merged": 0,
+          "paper_review_preferred_editions_selected": 0,
+          "paper_review_decisions_without_current_claim": 3,
+          "identity:dblp_person_page_doi": 12521,
+          "identity:anchored_author_id": 3435,
+          "identity:dblp_person_page_title": 795,
+          "identity:reviewed_openalex_author_id": 1713,
+          "identity:pi_institutional_publication_list": 326,
+          "identity:dblp_person_page": 472,
+          "identity:advisee_coauthor": 95,
+          "identity:pi_orcid": 88,
+          "identity:labpage_listing": 53,
+          "identity:advisee_anchored_author_id": 1,
+          "identity:reviewed_primary_publisher": 1,
+          "link_within_lab_spelling_variant": 7,
+          "link_guard_removed_different_full_given": 343,
+          "link_guard_kept_prefix_or_spelling_variant": 37,
+          "student_links_excluded": 42,
+          "student_link_exclusions_unmatched": 6,
+          "students_dropped_program_or_reader_only": 0,
+          "student_paper_links": 4774,
+          "labs_with_student_papers": 113,
+          "student_link:byline_name_with_school_affiliation": 4039,
+          "student_link:advisee_name_on_lab_paper_byline": 628,
+          "student_link:within_lab_byline_match": 25,
+          "student_link:full_name_on_lab_paper_byline": 82,
+          "pis_with_lab_papers": 455,
+          "pis_complete_chain": 113
+        },
+        "identity_audit": {
+          "audit_identity_rows": 47,
+          "audit_identity_sample": 47,
+          "audit_identity_failed": 0,
+          "audit_identity_seed": "08877cc42365"
+        },
+        "independently_signed_audit_sha256": "4051b6d7c81445c764435d89bab244d537e8c621469d3fe6c1c55a1c0b4df824",
+        "sealed_baseline_hashes": {
+          "pis.json": "5b807fca544f3f167b1dc088d155d13b09f9430b7d7ad92e751a7d567a1681a4",
+          "students.json": "11b4420f1474e718c019c57d4107b778f48414c0211f3a586c3146dcd186433a",
+          "lab_papers.jsonl.gz": "690d6a0d25bdef18aa54c243d27d8f1c310b70b5e4060c5c204a555f528a9ac8",
+          "student_papers.jsonl.gz": "dd997abe752032f060725037f104ed235be343ad771a44c9cfc8c2d7cd3767b0",
+          "report.json": "115adef61bef5526e0541bec8424414873d819355e54a38497df991563ddf3b7"
+        },
+        "input_seal_sha256": "7e2e28b51901c0a3834b9ee1641b8c567c5b222042f9a9ec5ee8d564c0e5314f",
+        "output_receipt_sha256": "ea364c4b124d1d9501c6e1d8812db3cff1324aa564c974ddae96d1879c8a4fb1",
+        "applied_receipt": {
+          "path": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/applied.json",
+          "sha256": "89b518037d8f62c14febd74d0a278c1cf82d8acdcfbab9c509eb51a7aa052403"
+        },
+        "all_delivery_targets_and_backups_verified": [
+          {
+            "name": "pis.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/pis.json",
+            "sha256": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+            "prior_sha256": "5b807fca544f3f167b1dc088d155d13b09f9430b7d7ad92e751a7d567a1681a4",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/pis.json"
+          },
+          {
+            "name": "students.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/students.json",
+            "sha256": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+            "prior_sha256": "11b4420f1474e718c019c57d4107b778f48414c0211f3a586c3146dcd186433a",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/students.json"
+          },
+          {
+            "name": "lab_papers.jsonl.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/lab_papers.jsonl.gz",
+            "sha256": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+            "prior_sha256": "690d6a0d25bdef18aa54c243d27d8f1c310b70b5e4060c5c204a555f528a9ac8",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/lab_papers.jsonl.gz"
+          },
+          {
+            "name": "student_papers.jsonl.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/student_papers.jsonl.gz",
+            "sha256": "cd6e8a1f8fc950543001ba6202b6d0b524eac91ac99ec54b383c23f7df415ee9",
+            "prior_sha256": "dd997abe752032f060725037f104ed235be343ad771a44c9cfc8c2d7cd3767b0",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/student_papers.jsonl.gz"
+          },
+          {
+            "name": "report.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.json",
+            "sha256": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72",
+            "prior_sha256": "115adef61bef5526e0541bec8424414873d819355e54a38497df991563ddf3b7",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/report.json"
+          },
+          {
+            "name": "home-departments-school.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/home-departments.json",
+            "sha256": "bb8707e99bd8d6fe60d8d51c6d6ab10ad04b97a7ac9470c9a14d7a849c5e2f2d",
+            "prior_sha256": "bb8707e99bd8d6fe60d8d51c6d6ab10ad04b97a7ac9470c9a14d7a849c5e2f2d",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/home-departments-school.json"
+          },
+          {
+            "name": "census-faculty.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/census-faculty.json",
+            "sha256": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+            "prior_sha256": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/census-faculty.json"
+          },
+          {
+            "name": "collection.json.gz",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/collection.json.gz",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/collection.json.gz",
+            "sha256": "35c6a098a16f1111bda30ca23f325f23470fdbec161accfced0276bc9e16d198",
+            "prior_sha256": "35c6a098a16f1111bda30ca23f325f23470fdbec161accfced0276bc9e16d198",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/collection.json.gz"
+          },
+          {
+            "name": "listings.json",
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/listings.json",
+            "source": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/listings/derived/listings.json",
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "prior_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "backup": "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/promotion/before/listings.json"
+          }
+        ],
+        "absent_native_delivery_targets_verified": [
+          {
+            "destination": "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.md",
+            "logical_names": [
+              "report.md",
+              "census-report.md"
+            ],
+            "sources": [
+              "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.md",
+              "/n/fs/resemble/homogenizing-science/scratch/sjtu-stage5-finish-20261208/native-32792191/overlay/school-data/sjtu/derived/report.md"
+            ],
+            "baseline_fingerprint": null,
+            "native_fingerprint": null,
+            "canonical_absent": true
+          }
+        ],
+        "selected_inspection": null,
+        "source_audit_landing_commit": "656cc499060fc1e797e60bdabdb16d8fd4ee817c"
+      }
+    },
+    "whu": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/whu-stage5-close-20261208/checks/progress-refresh.json",
+      "sha256": "82efa5fda967a90e00f3fd24582441d530cb1ed04a768f616197fbe7452eea5b",
+      "historical_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/whu-stage5-close-20261208/progress-measurement-32783897/snapshot.json",
+        "sha256": "86c5f7d66c6b3550aaed326a3d5829ec8884f7ddf5f525b0e771cc2233c152f0"
+      }
+    },
+    "seu": {
+      "path": "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/seu-stage5-close-20261208/checks/progress-refresh.json",
+      "sha256": "bfa46f7e8ded3d38ca8df99376ae167235cdf9be6f5e7b337462588304f351c6",
+      "historical_measurement": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/snapshot.json",
+        "sha256": "4f9aeca74a8cd8b7c68f2dfe296aef6f4cc1076fdcf0dee462b6535619e9bf1d"
+      }
+    }
+  },
+  "measured_sources": {
+    "whu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/whu-stage5-close-20261208/progress-measurement-32783897/snapshot.json",
+      "sha256": "86c5f7d66c6b3550aaed326a3d5829ec8884f7ddf5f525b0e771cc2233c152f0"
+    },
+    "seu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/seu-stage5-close-20261208/progress-measurement-32787123/snapshot.json",
+      "sha256": "4f9aeca74a8cd8b7c68f2dfe296aef6f4cc1076fdcf0dee462b6535619e9bf1d"
+    },
+    "ntu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/ntu/snapshot.json",
+      "sha256": "8db7b14587b43d8995919a65c39fe8aecc4e3a3c827d93ec32bbcf0f6168571c"
+    },
+    "sjtu": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/sjtu/snapshot.json",
+      "sha256": "914e05908a8f60c60b17b0acf01cd6b537ebf75419b6c1db8bd791641e5e23ab"
+    }
+  },
+  "other_38_progress_raw_rows_unchanged": true,
+  "other_36_cohort_status_rows_unchanged": true,
+  "onboarding_source_unchanged": true,
+  "website_publication_unchanged": true,
+  "historical_snapshots_retained": true,
+  "original_report_hashes": {
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/snapshot.json": "db6fb1d1d93023d1735bfe0bdd8fae8b2aabe522403356effcd374cc04b7dec9",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/snapshot-ranked.json": "034dfb8495003e3c3b7c432f557fd67317bcd85796ee5d4b4e4fa2dd6b001dea",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/table.md": "bcbab00d9a98f98c6bbcdbf1bf9575fddbb68226a1e95b48d69508173e1271c4",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/table.csv": "82443ebd5735c9f1a1a17f173e73169a38f5f2f644f7c7ec4870212511bdcebc",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/table.txt": "01fd6d632641492717d925112d9d8ee6c358284dd6546d937b22b25e1dfb4a5a",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/validation.json": "958ea60f0f864e59d7b88489ccfcd2d17514b1c5170ae8b60b40cd1bc9d4dc7b",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/onboarding-snapshot.json": "47146b701b35a8e08651f2d41329bcb4cb34fafe020f20bcc2fe382eea9fd181",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/easy-wins-20261126/website-publication.json": "bc6059a1245ab84538215334f624243998333457a45b91ae3524a6f3a70b3bf5",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/first40-stage05-20261203/status.json": "b6dea54c27225782be4c415b86ee80bf50e1c515cdcd2f9956135a61c64c39c5",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/first40-stage05-20261203/status.csv": "1ba77559f42cbc3abc31fb81b50d86428e8a59c50c4c6bb1c3e3ec6fecfa3a64",
+    "/n/fs/resemble/homogenizing-science/worktrees/og40-finish-1208/reports/schools/first40-stage05-20261203/README.md": "be420f2dcbf593eb07e257aaf2affb0b33348d490dbc54bc82775aaca1f35409"
+  },
+  "tracked_rows": 61,
+  "cohort_through_stage_5_before": 32,
+  "accepted_progress_before": 34,
+  "cohort_through_stage_5_after": 36,
+  "remaining_schools": [
+    "michigan",
+    "hit",
+    "kaist",
+    "uestc"
+  ],
+  "counts": {
+    "whu": {
+      "pis": 233,
+      "pis_with_papers": 203,
+      "pi_paper_rows": 6460,
+      "unique_papers": 5012,
+      "student_rows": 77,
+      "measured_at_utc": "2026-12-08T19:17:27.999298+00:00"
+    },
+    "seu": {
+      "pis": 202,
+      "pis_with_papers": 176,
+      "pi_paper_rows": 7342,
+      "unique_papers": 6101,
+      "student_rows": 0,
+      "measured_at_utc": "2026-12-08T23:08:53.371768+00:00"
+    },
+    "ntu": {
+      "pis": 440,
+      "pis_with_papers": 432,
+      "pi_paper_rows": 35440,
+      "unique_papers": 32115,
+      "student_rows": 1703,
+      "measured_at_utc": "2026-12-09T11:36:35.729923+00:00"
+    },
+    "sjtu": {
+      "pis": 461,
+      "pis_with_papers": 455,
+      "pi_paper_rows": 19500,
+      "unique_papers": 16124,
+      "student_rows": 2795,
+      "measured_at_utc": "2026-12-09T11:37:45.044501+00:00"
+    }
+  },
+  "applied_to_report_checkout": true,
+  "generated_report_hashes": {
+    "easy-wins-20261126/snapshot.json": "5681a77fe9b997df81caa763e5cbe81baa57f55ac5ef125e2e23f338adad3357",
+    "easy-wins-20261126/snapshot-ranked.json": "e51d78920bddc92f77f7b2718f7607ea90102cd9c7cbb52a98a600bd87705221",
+    "easy-wins-20261126/table.md": "2b878e68b6c792e9c1b48ec47f62e3564677c581e4828a0503f6e72a6794cfc3",
+    "easy-wins-20261126/table.csv": "040e60427c68002182cd1441ecb1821ef97de7c0af577dfc35fedd73b9456078",
+    "easy-wins-20261126/table.txt": "4d6cd44d56ad1a151f170d28a62c421da6016464829c9bd198df3feabd8f1c48",
+    "easy-wins-20261126/validation.json": "53fd3e1b21759be644742ea5ddc238bcb08c1f195c708a2a575787aba684fb18",
+    "first40-stage05-20261203/status.json": "0e4aef9df158e68d7842d7694bd92d870a7032d736c67fec051b31fca1d46627",
+    "first40-stage05-20261203/status.csv": "de572e0c916cb26a54932231ca4c876e2bd6c3a31c1aa774ee851b15164877b9",
+    "first40-stage05-20261203/README.md": "a176275e328ad2599a206f21d9eb1f662ee4d77d3c4316a89ef688efcc990ccd"
+  }
+}

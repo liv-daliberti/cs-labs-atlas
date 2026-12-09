@@ -1,5 +1,22 @@
 # Original forty schools through stage five
 
+**Final NTU/SJTU canonical checkpoint: 36/40 pass every gate 0–5. All 40 pass gates 0–4.**
+
+NTU and SJTU were recounted after canonical delivery and strict empty-finding, empty-waiver gate checks. WHU and SEU retain their previously accepted dated measurements; the older cohort report is reconciled from 32 to 36. The other 38 raw progress rows and other 36 cohort status rows are unchanged. Source hashes, exact counts and terminal measurement job are in [the integration receipt](ntu-sjtu-20261208/final-progress-receipt.json).
+
+| Remaining school | Recorded findings | Observation UTC |
+| --- | ---: | --- |
+| MICHIGAN | 157 | 2026-12-06T17:10:14.471223+00:00 |
+| HIT | 1,076 | 2026-12-06T17:33:16.297002+00:00 |
+| KAIST | 209 | 2026-12-06T17:12:40.883910+00:00 |
+| UESTC | 85 | 2026-12-06T17:14:47.367527+00:00 |
+
+Earlier school observations retain their dates. Stage 6 and later findings receive no completion credit here. All prior snapshots and the full previous report are retained in `ntu-sjtu-20261208/history/`.
+
+## Retained earlier checkpoints
+
+# Original forty schools through stage five
+
 **December 7 canonical checkpoint: 32/40 pass every gate 0–5. All 40 pass gates 0–4.**
 
 PKU is newly delivered from native run 32759697 and fresh stable canonical checks. All 179 PIs, 1,103 memberships and all original positive facts are preserved. Paper relationships increase 5,883→6,111. Three independently reviewed bounded paper-coverage explanations remain nonfiltering. Exact source and audit history is in [PKU delivery](../pku-stage5-20261206/report.md).

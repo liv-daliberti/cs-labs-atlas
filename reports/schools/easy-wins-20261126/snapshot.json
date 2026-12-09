@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-06T17:06:00.103496+00:00",
-  "generated_at_eastern": "2026-12-09T03:24:22.167166-05:00",
-  "main_commit": "0b66be60c0203205f7c0afad01b68cf942776baa",
+  "generated_at_eastern": "2026-12-09T06:37:45.086334-05:00",
+  "main_commit": "03c430519a2de2b48c0e325ac96fdf515ad22e56",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -10799,46 +10799,46 @@
       "label": "NTU",
       "pis": 440,
       "pis_with_students": 173,
-      "pis_with_papers": 401,
+      "pis_with_papers": 432,
       "student_percent": 39.31818181818182,
-      "paper_percent": 91.13636363636364,
+      "paper_percent": 98.18181818181819,
       "student_rows": 1703,
       "pis_student_count_agrees": true,
       "stored_pis_with_students": 173,
       "report_pis_with_members": 176,
-      "built_at": "2026-12-08T05:58:22.478048Z",
+      "built_at": "2026-12-09T10:38:42.943693Z",
       "stage3_done": 440,
       "stage3_total": 440,
       "stage3_open_pi_names": [],
       "copies": {
         "school": "ntu",
-        "lab_papers": 30661,
-        "not_in_catalog": 14919,
-        "local": 7067,
-        "access_cause:None": 2343,
-        "needs_access_review": 3423,
-        "queued": 5222,
+        "lab_papers": 32115,
+        "queued": 18536,
+        "local": 7356,
+        "not_in_catalog": 1452,
+        "access_cause:None": 3646,
+        "needs_access_review": 4723,
+        "identity_unconfirmed": 48,
         "access_cause:robots_unavailable": 9,
-        "access_cause:no_attempts": 299,
-        "identity_unconfirmed": 30,
-        "access_cause:robots_disallow": 102,
+        "access_cause:no_attempts": 298,
+        "access_cause:robots_disallow": 101,
         "access_cause:challenge": 36,
         "access_cause:landing_no_pdf": 82,
         "access_cause:transient_exhausted": 498,
         "access_cause:publisher_landing_no_pdf": 1,
         "access_cause:not_pdf": 4,
-        "access_cause:paywall_or_forbidden": 42,
+        "access_cause:paywall_or_forbidden": 41,
         "access_cause:transient": 3,
         "access_cause:tls_error": 1,
         "access_cause:policy_skip": 1,
         "access_cause:identity_mismatch": 1,
         "access_cause:unapproved_redirect": 1,
-        "local_share": 0.23,
-        "counted_at": "2026-12-08T06:43:20Z"
+        "local_share": 0.229,
+        "counted_at": "2026-12-09T11:36:07Z"
       },
       "published": true,
-      "unique_papers": 30663,
-      "pi_paper_rows": 33835,
+      "unique_papers": 32115,
+      "pi_paper_rows": 35440,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -10951,34 +10951,29 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "contiguous_listings": 306,
-          "period": 122,
+          "contiguous_listings": 300,
+          "period": 128,
           "gap_reviewed_unproven": 12
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 1,
-          "items": [
-            "identity audit stale: 36 rows added/changed and 58 removed since the draw (Alexander Ruggles COBB...); redraw and re-review"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "identity audit stale: 36 rows added/changed and 58 removed since the draw (Alexander Ruggles COBB...); redraw and re-review"
-          ],
+          "unwaived_items": [],
           "dblp": 242,
           "dblp+orcid": 68,
-          "owned_per_work": 38,
-          "openalex": 41,
-          "dblp+openalex": 4,
-          "reviewed_no_identity": 39,
+          "owned_per_work": 42,
+          "openalex": 68,
+          "dblp+openalex": 12,
           "orcid": 8,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 95,
+          "pi_cov_lab_papers_gap": 65,
           "pi_cov_students_gap": 313,
           "pi_cov_links_gap": 293,
-          "audit_identity_rows": 98,
+          "audit_identity_rows": 58,
           "audit_identity_sample": 50,
           "audit_identity_failed": 0,
           "audit_identity_seed": "ntu-identity-stage5-20261206"
@@ -10992,7 +10987,7 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 240 of 440 PIs (54.5%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ntu; read 30 sampled member-list pages; student_recall.py check ntu)",
-            "PI coverage students: 313 of 440 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 192, thin_students 55, website_without_members 54. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ntu: 440 PIs; gap lab_papers 95, students 313, links 293 (reason lab_papers 7, students 34, links 29). Ledger: pi_coverage.py report ntu",
+            "PI coverage students: 313 of 440 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 192, thin_students 55, website_without_members 54. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ntu: 440 PIs; gap lab_papers 65, students 313, links 293 (reason lab_papers 10, students 34, links 29). Ledger: pi_coverage.py report ntu",
             "students audit missing: 1951 rows (stage_audit.py draw ntu students, review the page with a fresh independent reviewer, record)"
           ],
           "waiver": null,
@@ -11002,7 +10997,7 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 240 of 440 PIs (54.5%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw ntu; read 30 sampled member-list pages; student_recall.py check ntu)",
-            "PI coverage students: 313 of 440 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 192, thin_students 55, website_without_members 54. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ntu: 440 PIs; gap lab_papers 95, students 313, links 293 (reason lab_papers 7, students 34, links 29). Ledger: pi_coverage.py report ntu",
+            "PI coverage students: 313 of 440 PIs (71%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 192, thin_students 55, website_without_members 54. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: ntu: 440 PIs; gap lab_papers 65, students 313, links 293 (reason lab_papers 10, students 34, links 29). Ledger: pi_coverage.py report ntu",
             "students audit missing: 1951 rows (stage_audit.py draw ntu students, review the page with a fresh independent reviewer, record)"
           ],
           "students": 176,
@@ -11012,7 +11007,7 @@
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
-          "pi_cov_lab_papers_gap": 95,
+          "pi_cov_lab_papers_gap": 65,
           "pi_cov_students_gap": 313,
           "pi_cov_links_gap": 293,
           "audit_students_rows": 1951
@@ -11020,16 +11015,18 @@
         "7": {
           "stage": 7,
           "gate": "fail",
-          "open": 1,
+          "open": 2,
           "items": [
+            "papers: 3 unexplained of 440",
             "links: 421 unexplained of 1951"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
+            "papers: 3 unexplained of 440",
             "links: 421 unexplained of 1951"
           ],
-          "papers": 396,
+          "papers": 432,
           "links": 946
         },
         "8": {
@@ -11040,7 +11037,7 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "lab_papers": 12741,
+          "lab_papers": 12746,
           "local": 5271,
           "local_share": 0.414,
           "copy_target": 0.85,
@@ -11051,7 +11048,7 @@
           "gate": "fail",
           "open": 6,
           "items": [
-            "accuracy: the included PIs changed since the draw (399 now, 122 drawn); redraw on the current subset",
+            "accuracy: the included PIs changed since the draw (438 now, 122 drawn); redraw on the current subset",
             "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
             "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate ntu 2 --record` re-evaluates and records it)",
             "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate ntu 4 --record` re-evaluates and records it)",
@@ -11061,7 +11058,7 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "accuracy: the included PIs changed since the draw (399 now, 122 drawn); redraw on the current subset",
+            "accuracy: the included PIs changed since the draw (438 now, 122 drawn); redraw on the current subset",
             "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
             "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate ntu 2 --record` re-evaluates and records it)",
             "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate ntu 4 --record` re-evaluates and records it)",
@@ -11073,30 +11070,30 @@
         }
       },
       "sources": {
-        "pis.json": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/pis.json",
+        "pis.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/pis.json",
         "students.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/students.json",
-        "report.json": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/report.json",
+        "report.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/report.json",
         "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/home-departments.json",
         "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/lab-websites.json",
-        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/lab_papers.jsonl.gz",
+        "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/ntu/derived/census-faculty.json",
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/ntu/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/stage5-ntu-20261206/table-ntu-1208/copy-counts/ntu/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/ntu/copy-counts/ntu/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1796747027332739000,
-          2555774
+          1796812719963992000,
+          2600247
         ],
         "students.json": [
-          1796710847969055000,
+          1796812720033159000,
           1201387
         ],
         "report.json": [
-          1796747030249775000,
-          865407
+          1796812725886687000,
+          225899
         ],
         "home-departments-school.json": [
           1796197823274881000,
@@ -11107,8 +11104,8 @@
           1228418
         ],
         "lab_papers.jsonl.gz": [
-          1796747030012233000,
-          6139967
+          1796812722709187000,
+          6516700
         ],
         "census-faculty.json": [
           1796180283949064000,
@@ -11123,53 +11120,17 @@
           1514140
         ],
         "school_census_overrides": [
-          1796710778969738000,
-          1105915
+          1796815261469316000,
+          1279315
         ],
         "copies.json": [
-          1796712201316884000,
-          5746266
+          1796816168005218000,
+          6165302
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-08T06:43:44.865448+00:00",
-      "seconds": 94.5,
-      "gates_measured_at_utc": "2026-12-08T06:43:44.865448+00:00",
-      "gates_code_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef",
-      "measurement_code_commit": "a54c411e9f13943c3124f7de9219d1f32d9b49ef",
-      "paper_only_refresh": {
-        "measured_at_utc": "2026-12-08T16:25:09.224886+00:00",
-        "code_commit": "0afdabb505cef6e2e6322a9c72332ee0f0a5cbc1",
-        "outputs": {
-          "pis.json": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/pis.json",
-            "sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393"
-          },
-          "students.json": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/students.json",
-            "sha256": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19"
-          },
-          "lab_papers.jsonl.gz": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/lab_papers.jsonl.gz",
-            "sha256": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6"
-          },
-          "student_papers.jsonl.gz": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/student_papers.jsonl.gz",
-            "sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c"
-          },
-          "report.json": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/report.json",
-            "sha256": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab"
-          },
-          "copies.json": {
-            "path": "/n/fs/resemble/homogenizing-science/scratch/ntu-target40-20261208/canonical-five/copies.json",
-            "sha256": "a603123e35487c581f43f40f47ef3c7609cf619cec97095a9903e2114b433d3e"
-          }
-        },
-        "research_empty": 39,
-        "public_empty": 40,
-        "scope": "Only paper coverage/counts remeasured. Existing student, copy, home, gate and audit measurements retain their earlier timestamps. Public excludes Ding pending source year."
-      }
+      "measured_at_utc": "2026-12-09T11:36:35.729923+00:00",
+      "seconds": 81.09
     },
     {
       "school": "cornell",
@@ -13706,27 +13667,28 @@
       "label": "SJTU",
       "pis": 461,
       "pis_with_students": 233,
-      "pis_with_papers": 210,
+      "pis_with_papers": 455,
       "student_percent": 50.54229934924078,
-      "paper_percent": 45.5531453362256,
+      "paper_percent": 98.69848156182212,
       "student_rows": 2795,
       "pis_student_count_agrees": true,
       "stored_pis_with_students": 233,
       "report_pis_with_members": 233,
-      "built_at": "2026-11-29T06:18:45.966492Z",
+      "built_at": "2026-12-09T08:44:21.697389Z",
       "stage3_done": 461,
       "stage3_total": 461,
       "stage3_open_pi_names": [],
       "copies": {
         "school": "sjtu",
-        "lab_papers": 10588,
-        "local": 5026,
-        "queued": 4705,
-        "access_cause:None": 474,
-        "needs_access_review": 793,
-        "access_cause:robots_disallow": 122,
+        "lab_papers": 16124,
+        "local": 6439,
+        "queued": 7982,
+        "access_cause:None": 790,
+        "needs_access_review": 1069,
+        "not_in_catalog": 565,
+        "access_cause:robots_disallow": 84,
         "access_cause:landing_no_pdf": 132,
-        "identity_unconfirmed": 64,
+        "identity_unconfirmed": 69,
         "access_cause:challenge": 10,
         "access_cause:transient": 4,
         "access_cause:paywall_or_forbidden": 27,
@@ -13734,16 +13696,15 @@
         "access_cause:robots_unavailable": 6,
         "access_cause:other": 1,
         "access_cause:identity_mismatch": 6,
-        "access_cause:not_pdf": 3,
+        "access_cause:not_pdf": 2,
         "access_cause:publisher_landing_no_pdf": 1,
-        "access_cause:tls_error": 1,
         "access_cause:no_attempts": 1,
-        "local_share": 0.475,
-        "counted_at": "2026-12-06T17:11:10Z"
+        "local_share": 0.399,
+        "counted_at": "2026-12-09T11:37:23Z"
       },
       "published": true,
-      "unique_papers": 10588,
-      "pi_paper_rows": 12689,
+      "unique_papers": 16124,
+      "pi_paper_rows": 19500,
       "formal_release_included": false,
       "gates": {
         "0": {
@@ -13821,467 +13782,32 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "period": 224,
-          "contiguous_listings": 235,
+          "period": 247,
+          "contiguous_listings": 212,
           "gap_reviewed_unproven": 2
         },
         "5": {
           "stage": 5,
-          "gate": "fail",
-          "open": 217,
-          "items": [
-            "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李承璋: anchors yield 0 papers (no anchor)",
-            "华志超: anchors yield 0 papers (DBLP)",
-            "糜泽羽: anchors yield 0 papers (DBLP)",
-            "吴明瑜: anchors yield 0 papers (DBLP)",
-            "陈露: anchors yield 0 papers (DBLP)",
-            "吴梦玥: anchors yield 0 papers (DBLP)",
-            "宋涛: anchors yield 0 papers (DBLP)",
-            "许可: anchors yield 0 papers (DBLP)",
-            "柯晶: anchors yield 0 papers (no anchor)",
-            "吴越: anchors yield 0 papers (DBLP)",
-            "阮娜: anchors yield 0 papers (DBLP)",
-            "钱诗友: anchors yield 0 papers (DBLP)",
-            "张谦: anchors yield 0 papers (DBLP)",
-            "蒋力: anchors yield 0 papers (DBLP)",
-            "程远: anchors yield 0 papers (DBLP)",
-            "陈明达: anchors yield 0 papers (DBLP)",
-            "崔少波: anchors yield 0 papers (no anchor)",
-            "戴国浩: anchors yield 0 papers (DBLP)",
-            "钱忱: anchors yield 0 papers (no anchor)",
-            "任麒冰: anchors yield 0 papers (DBLP)",
-            "王延峰: anchors yield 0 papers (DBLP)",
-            "王钰: anchors yield 0 papers (no anchor)",
-            "相里元博: anchors yield 0 papers (DBLP)",
-            "肖帅: anchors yield 0 papers (DBLP)",
-            "杨理欣: anchors yield 0 papers (DBLP)",
-            "张志鹏: anchors yield 0 papers (DBLP)",
-            "钟志航: anchors yield 0 papers (DBLP)",
-            "周晓: anchors yield 0 papers (no anchor)",
-            "张小嫚: anchors yield 0 papers (DBLP)",
-            "顾力栩: anchors yield 0 papers (no anchor)",
-            "黄秋: anchors yield 0 papers (no anchor)",
-            "钱晓华: anchors yield 0 papers (no anchor)",
-            "魏红江: anchors yield 0 papers (no anchor)",
-            "张立箎: anchors yield 0 papers (no anchor)",
-            "赵俊: anchors yield 0 papers (DBLP)",
-            "戴文斌: anchors yield 0 papers (no anchor)",
-            "宫辰: anchors yield 0 papers (DBLP)",
-            "关新平: anchors yield 0 papers (DBLP)",
-            "何建平: anchors yield 0 papers (DBLP)",
-            "李少远: anchors yield 0 papers (DBLP)",
-            "刘伟: anchors yield 0 papers (no anchor)",
-            "龙承念: anchors yield 0 papers (no anchor)",
-            "宁超: anchors yield 0 papers (DBLP)",
-            "舒汀: anchors yield 0 papers (DBLP)",
-            "吴晓燕: anchors yield 0 papers (no anchor)",
-            "肖太龙: anchors yield 0 papers (no anchor)",
-            "杨根科: anchors yield 0 papers (no anchor)",
-            "杨学: anchors yield 0 papers (DBLP)",
-            "朱善迎: anchors yield 0 papers (DBLP)",
-            "邹丹平: anchors yield 0 papers (DBLP)",
-            "钱大宏: anchors yield 0 papers (no anchor)",
-            "陈卫东: anchors yield 0 papers (no anchor)",
-            "顾运: anchors yield 0 papers (no anchor)",
-            "戴文睿: anchors yield 0 papers (DBLP)",
-            "丁良辉: anchors yield 0 papers (no anchor)",
-            "姜雪: anchors yield 0 papers (DBLP)",
-            "蒋剑飞: anchors yield 0 papers (DBLP)",
-            "李成林: anchors yield 0 papers (DBLP)",
-            "林巍峣: anchors yield 0 papers (DBLP)",
-            "闵雄阔: anchors yield 0 papers (DBLP)",
-            "徐异凌: anchors yield 0 papers (no anchor)",
-            "徐胤: anchors yield 0 papers (DBLP)",
-            "杨峰: anchors yield 0 papers (DBLP)",
-            "义理林: anchors yield 0 papers (no anchor)",
-            "张重阳: anchors yield 0 papers (no anchor)",
-            "郑紫阳: anchors yield 0 papers (DBLP)",
-            "邹君妮: anchors yield 0 papers (DBLP)",
-            "董明凯: anchors yield 0 papers (DBLP)",
-            "杜冬冬: anchors yield 0 papers (DBLP)",
-            "古金宇: anchors yield 0 papers (DBLP)",
-            "归琳: anchors yield 0 papers (DBLP)",
-            "孟岩: anchors yield 0 papers (DBLP)",
-            "洪佳楠: anchors yield 0 papers (DBLP)",
-            "赵涵: anchors yield 0 papers (DBLP)",
-            "张维夏: anchors yield 0 papers (no anchor)",
-            "李沁雅: anchors yield 0 papers (DBLP)",
-            "李宋宋: anchors yield 0 papers (no anchor)",
-            "王更: anchors yield 0 papers (no anchor)",
-            "张驰: anchors yield 0 papers (DBLP)",
-            "娄炯: anchors yield 0 papers (DBLP)",
-            "钟浩: anchors yield 0 papers (DBLP)",
-            "陈文: anchors yield 0 papers (DBLP)",
-            "陈智勇: anchors yield 0 papers (DBLP)",
-            "甘小莺: anchors yield 0 papers (DBLP)",
-            "高叶盛: anchors yield 0 papers (no anchor)",
-            "管云峰: anchors yield 0 papers (DBLP)",
-            "何大治: anchors yield 0 papers (no anchor)",
-            "何广强: anchors yield 0 papers (no anchor)",
-            "何浩: anchors yield 0 papers (no anchor)",
-            "何卫锋: anchors yield 0 papers (DBLP)",
-            "贺光辉: anchors yield 0 papers (DBLP)",
-            "胡卫生: anchors yield 0 papers (no anchor)",
-            "金晶: anchors yield 0 papers (DBLP)",
-            "金荣洪: anchors yield 0 papers (DBLP)",
-            "刘佩林: anchors yield 0 papers (DBLP)",
-            "刘彦: anchors yield 0 papers (DBLP)",
-            "陆梁军: anchors yield 0 papers (no anchor)",
-            "马伯文: anchors yield 0 papers (no anchor)",
-            "倪冰冰: anchors yield 0 papers (DBLP)",
-            "宋利: anchors yield 0 papers (DBLP)",
-            "苏翼凯: anchors yield 0 papers (DBLP)",
-            "孙舒: anchors yield 0 papers (DBLP)",
-            "孙亚男: anchors yield 0 papers (DBLP)",
-            "唐旻: anchors yield 0 papers (no anchor)",
-            "陶梅霞: anchors yield 0 papers (DBLP)",
-            "王辉: anchors yield 0 papers (no anchor)",
-            "王嘉: anchors yield 0 papers (DBLP)",
-            "王军锋: anchors yield 0 papers (DBLP)",
-            "王琴: anchors yield 0 papers (DBLP)",
-            "文飞: anchors yield 0 papers (DBLP)",
-            "吴龟灵: anchors yield 0 papers (no anchor)",
-            "吴泳澎: anchors yield 0 papers (DBLP)",
-            "武庆庆: anchors yield 0 papers (DBLP)",
-            "夏彬: anchors yield 0 papers (no anchor)",
-            "熊红凯: anchors yield 0 papers (DBLP)",
-            "熊箭: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP)",
-            "杨华: anchors yield 0 papers (DBLP)",
-            "叶通: anchors yield 0 papers (DBLP)",
-            "叶瑶瑶: anchors yield 0 papers (DBLP)",
-            "应忍冬: anchors yield 0 papers (no anchor)",
-            "张文甲: anchors yield 0 papers (no anchor)",
-            "张小云: anchors yield 0 papers (DBLP)",
-            "蔡云泽: anchors yield 0 papers (no anchor)",
-            "陈彩莲: anchors yield 0 papers (DBLP)",
-            "陈新: anchors yield 0 papers (DBLP)",
-            "谷朝臣: anchors yield 0 papers (no anchor)",
-            "何迪: anchors yield 0 papers (DBLP)",
-            "黄鹏: anchors yield 0 papers (DBLP)",
-            "黄晓霖: anchors yield 0 papers (no anchor)",
-            "李德伟: anchors yield 0 papers (DBLP)",
-            "李柠: anchors yield 0 papers (no anchor)",
-            "李贤伟: anchors yield 0 papers (DBLP)",
-            "刘若楠: anchors yield 0 papers (no anchor)",
-            "潘鹿鹿: anchors yield 0 papers (DBLP)",
-            "裴凌: anchors yield 0 papers (no anchor)",
-            "钱烨强: anchors yield 0 papers (no anchor)",
-            "邵海滨: anchors yield 0 papers (DBLP)",
-            "邵晓巍: anchors yield 0 papers (no anchor)",
-            "沈红斌: anchors yield 0 papers (no anchor)",
-            "王贺升: anchors yield 0 papers (no anchor)",
-            "王景成: anchors yield 0 papers (no anchor)",
-            "王景川: anchors yield 0 papers (DBLP)",
-            "王琳: anchors yield 0 papers (DBLP)",
-            "王涛: anchors yield 0 papers (no anchor)",
-            "王易因: anchors yield 0 papers (DBLP)",
-            "邬晶: anchors yield 0 papers (DBLP)",
-            "吴开杰: anchors yield 0 papers (DBLP)",
-            "熊刚: anchors yield 0 papers (DBLP)",
-            "许齐敏: anchors yield 0 papers (no anchor)",
-            "殷翔: anchors yield 0 papers (DBLP)",
-            "于文彬: anchors yield 0 papers (DBLP)",
-            "曾贵华: anchors yield 0 papers (no anchor)",
-            "张晗: anchors yield 0 papers (no anchor)",
-            "张涛: anchors yield 0 papers (DBLP)",
-            "张卫东: anchors yield 0 papers (DBLP)",
-            "张增辉: anchors yield 0 papers (no anchor)",
-            "赵旭: anchors yield 0 papers (DBLP)",
-            "邹媛媛: anchors yield 0 papers (DBLP)",
-            "陈靖峰: anchors yield 0 papers (no anchor)",
-            "蔡盼盼: anchors yield 0 papers (DBLP)",
-            "陈立鹏: anchors yield 0 papers (ORCID)",
-            "符芳诚: anchors yield 0 papers (DBLP)",
-            "连文昭: anchors yield 0 papers (DBLP)",
-            "林洲汉: anchors yield 0 papers (DBLP)",
-            "刘松桦: anchors yield 0 papers (DBLP)",
-            "李彦玮: anchors yield 0 papers (DBLP)",
-            "孙健华: anchors yield 0 papers (DBLP)",
-            "汶川: anchors yield 0 papers (DBLP)",
-            "吴超逸: anchors yield 0 papers (DBLP)",
-            "夏纫秋: anchors yield 0 papers (DBLP)",
-            "杨一博: anchors yield 0 papers (DBLP)",
-            "张娅: anchors yield 0 papers (DBLP)",
-            "赵沛霖: anchors yield 0 papers (DBLP)",
-            "赵波: anchors yield 0 papers (no anchor)",
-            "张林峰: anchors yield 0 papers (DBLP)",
-            "张王优: anchors yield 0 papers (no anchor)",
-            "邹应天: anchors yield 0 papers (no anchor)",
-            "李冕: anchors yield 0 papers (DBLP)",
-            "郭鑫斐: anchors yield 0 papers (DBLP)",
-            "钱炜慷: anchors yield 0 papers (DBLP)",
-            "朱怡飞: anchors yield 0 papers (DBLP)",
-            "任明俊: anchors yield 0 papers (no anchor)",
-            "何清波: anchors yield 0 papers (no anchor)",
-            "王皓: anchors yield 0 papers (no anchor)",
-            "高峰: anchors yield 0 papers (DBLP)",
-            "郭为忠: anchors yield 0 papers (no anchor)",
-            "胡洁: anchors yield 0 papers (DBLP)",
-            "陈晓军: anchors yield 0 papers (DBLP)",
-            "丁烨: anchors yield 0 papers (DBLP)",
-            "付庄: anchors yield 0 papers (no anchor)",
-            "谷国迎: anchors yield 0 papers (DBLP)",
-            "吴建华: anchors yield 0 papers (DBLP)",
-            "熊振华: anchors yield 0 papers (DBLP)",
-            "刘成良: anchors yield 0 papers (DBLP)",
-            "贡亮: anchors yield 0 papers (no anchor)",
-            "胡川: anchors yield 0 papers (no anchor)",
-            "陈震: anchors yield 0 papers (no anchor)",
-            "蒋祖华: anchors yield 0 papers (no anchor)",
-            "刘冉: anchors yield 0 papers (DBLP)",
-            "明新国: anchors yield 0 papers (DBLP)",
-            "柴新禹: anchors yield 0 papers (no anchor)",
-            "丁显廷: anchors yield 0 papers (no anchor)",
-            "林俐: anchors yield 0 papers (no anchor)",
-            "孙建奇: anchors yield 0 papers (no anchor)",
-            "郑国焱: anchors yield 0 papers (no anchor)",
-            "高安柱: anchors yield 0 papers (no anchor)",
-            "余甘: anchors yield 0 papers (no anchor)",
-            "陈铭易: anchors yield 0 papers (no anchor)",
-            "周林杰: anchors yield 0 papers (no anchor)",
-            "吴海军: anchors yield 0 papers (no anchor)",
-            "张执南: anchors yield 0 papers (no anchor)",
-            "张希: anchors yield 0 papers (no anchor)",
-            "王倩: anchors yield 0 papers (no anchor)",
-            "PI coverage lab_papers: 231 of 461 PIs (50%) have neither evidence nor a researched reason (> 50%; ratchet level 1 of 3); top causes: appointment_window_too_new 98, no_identity_anchor_boilerplate_hold 81, anchor_yields_0_papers 34. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: sjtu: 461 PIs; gap lab_papers 231, students 220, links 319 (reason lab_papers 37, students 87, links 63). Ledger: pi_coverage.py report sjtu"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "李承璋: no DBLP id, ORCID or reviewed OpenAlex id",
-            "王 东: no DBLP id, ORCID or reviewed OpenAlex id",
-            "李承璋: anchors yield 0 papers (no anchor)",
-            "华志超: anchors yield 0 papers (DBLP)",
-            "糜泽羽: anchors yield 0 papers (DBLP)",
-            "吴明瑜: anchors yield 0 papers (DBLP)",
-            "陈露: anchors yield 0 papers (DBLP)",
-            "吴梦玥: anchors yield 0 papers (DBLP)",
-            "宋涛: anchors yield 0 papers (DBLP)",
-            "许可: anchors yield 0 papers (DBLP)",
-            "柯晶: anchors yield 0 papers (no anchor)",
-            "吴越: anchors yield 0 papers (DBLP)",
-            "阮娜: anchors yield 0 papers (DBLP)",
-            "钱诗友: anchors yield 0 papers (DBLP)",
-            "张谦: anchors yield 0 papers (DBLP)",
-            "蒋力: anchors yield 0 papers (DBLP)",
-            "程远: anchors yield 0 papers (DBLP)",
-            "陈明达: anchors yield 0 papers (DBLP)",
-            "崔少波: anchors yield 0 papers (no anchor)",
-            "戴国浩: anchors yield 0 papers (DBLP)",
-            "钱忱: anchors yield 0 papers (no anchor)",
-            "任麒冰: anchors yield 0 papers (DBLP)",
-            "王延峰: anchors yield 0 papers (DBLP)",
-            "王钰: anchors yield 0 papers (no anchor)",
-            "相里元博: anchors yield 0 papers (DBLP)",
-            "肖帅: anchors yield 0 papers (DBLP)",
-            "杨理欣: anchors yield 0 papers (DBLP)",
-            "张志鹏: anchors yield 0 papers (DBLP)",
-            "钟志航: anchors yield 0 papers (DBLP)",
-            "周晓: anchors yield 0 papers (no anchor)",
-            "张小嫚: anchors yield 0 papers (DBLP)",
-            "顾力栩: anchors yield 0 papers (no anchor)",
-            "黄秋: anchors yield 0 papers (no anchor)",
-            "钱晓华: anchors yield 0 papers (no anchor)",
-            "魏红江: anchors yield 0 papers (no anchor)",
-            "张立箎: anchors yield 0 papers (no anchor)",
-            "赵俊: anchors yield 0 papers (DBLP)",
-            "戴文斌: anchors yield 0 papers (no anchor)",
-            "宫辰: anchors yield 0 papers (DBLP)",
-            "关新平: anchors yield 0 papers (DBLP)",
-            "何建平: anchors yield 0 papers (DBLP)",
-            "李少远: anchors yield 0 papers (DBLP)",
-            "刘伟: anchors yield 0 papers (no anchor)",
-            "龙承念: anchors yield 0 papers (no anchor)",
-            "宁超: anchors yield 0 papers (DBLP)",
-            "舒汀: anchors yield 0 papers (DBLP)",
-            "吴晓燕: anchors yield 0 papers (no anchor)",
-            "肖太龙: anchors yield 0 papers (no anchor)",
-            "杨根科: anchors yield 0 papers (no anchor)",
-            "杨学: anchors yield 0 papers (DBLP)",
-            "朱善迎: anchors yield 0 papers (DBLP)",
-            "邹丹平: anchors yield 0 papers (DBLP)",
-            "钱大宏: anchors yield 0 papers (no anchor)",
-            "陈卫东: anchors yield 0 papers (no anchor)",
-            "顾运: anchors yield 0 papers (no anchor)",
-            "戴文睿: anchors yield 0 papers (DBLP)",
-            "丁良辉: anchors yield 0 papers (no anchor)",
-            "姜雪: anchors yield 0 papers (DBLP)",
-            "蒋剑飞: anchors yield 0 papers (DBLP)",
-            "李成林: anchors yield 0 papers (DBLP)",
-            "林巍峣: anchors yield 0 papers (DBLP)",
-            "闵雄阔: anchors yield 0 papers (DBLP)",
-            "徐异凌: anchors yield 0 papers (no anchor)",
-            "徐胤: anchors yield 0 papers (DBLP)",
-            "杨峰: anchors yield 0 papers (DBLP)",
-            "义理林: anchors yield 0 papers (no anchor)",
-            "张重阳: anchors yield 0 papers (no anchor)",
-            "郑紫阳: anchors yield 0 papers (DBLP)",
-            "邹君妮: anchors yield 0 papers (DBLP)",
-            "董明凯: anchors yield 0 papers (DBLP)",
-            "杜冬冬: anchors yield 0 papers (DBLP)",
-            "古金宇: anchors yield 0 papers (DBLP)",
-            "归琳: anchors yield 0 papers (DBLP)",
-            "孟岩: anchors yield 0 papers (DBLP)",
-            "洪佳楠: anchors yield 0 papers (DBLP)",
-            "赵涵: anchors yield 0 papers (DBLP)",
-            "张维夏: anchors yield 0 papers (no anchor)",
-            "李沁雅: anchors yield 0 papers (DBLP)",
-            "李宋宋: anchors yield 0 papers (no anchor)",
-            "王更: anchors yield 0 papers (no anchor)",
-            "张驰: anchors yield 0 papers (DBLP)",
-            "娄炯: anchors yield 0 papers (DBLP)",
-            "钟浩: anchors yield 0 papers (DBLP)",
-            "陈文: anchors yield 0 papers (DBLP)",
-            "陈智勇: anchors yield 0 papers (DBLP)",
-            "甘小莺: anchors yield 0 papers (DBLP)",
-            "高叶盛: anchors yield 0 papers (no anchor)",
-            "管云峰: anchors yield 0 papers (DBLP)",
-            "何大治: anchors yield 0 papers (no anchor)",
-            "何广强: anchors yield 0 papers (no anchor)",
-            "何浩: anchors yield 0 papers (no anchor)",
-            "何卫锋: anchors yield 0 papers (DBLP)",
-            "贺光辉: anchors yield 0 papers (DBLP)",
-            "胡卫生: anchors yield 0 papers (no anchor)",
-            "金晶: anchors yield 0 papers (DBLP)",
-            "金荣洪: anchors yield 0 papers (DBLP)",
-            "刘佩林: anchors yield 0 papers (DBLP)",
-            "刘彦: anchors yield 0 papers (DBLP)",
-            "陆梁军: anchors yield 0 papers (no anchor)",
-            "马伯文: anchors yield 0 papers (no anchor)",
-            "倪冰冰: anchors yield 0 papers (DBLP)",
-            "宋利: anchors yield 0 papers (DBLP)",
-            "苏翼凯: anchors yield 0 papers (DBLP)",
-            "孙舒: anchors yield 0 papers (DBLP)",
-            "孙亚男: anchors yield 0 papers (DBLP)",
-            "唐旻: anchors yield 0 papers (no anchor)",
-            "陶梅霞: anchors yield 0 papers (DBLP)",
-            "王辉: anchors yield 0 papers (no anchor)",
-            "王嘉: anchors yield 0 papers (DBLP)",
-            "王军锋: anchors yield 0 papers (DBLP)",
-            "王琴: anchors yield 0 papers (DBLP)",
-            "文飞: anchors yield 0 papers (DBLP)",
-            "吴龟灵: anchors yield 0 papers (no anchor)",
-            "吴泳澎: anchors yield 0 papers (DBLP)",
-            "武庆庆: anchors yield 0 papers (DBLP)",
-            "夏彬: anchors yield 0 papers (no anchor)",
-            "熊红凯: anchors yield 0 papers (DBLP)",
-            "熊箭: anchors yield 0 papers (DBLP)",
-            "闫浩: anchors yield 0 papers (DBLP)",
-            "杨华: anchors yield 0 papers (DBLP)",
-            "叶通: anchors yield 0 papers (DBLP)",
-            "叶瑶瑶: anchors yield 0 papers (DBLP)",
-            "应忍冬: anchors yield 0 papers (no anchor)",
-            "张文甲: anchors yield 0 papers (no anchor)",
-            "张小云: anchors yield 0 papers (DBLP)",
-            "蔡云泽: anchors yield 0 papers (no anchor)",
-            "陈彩莲: anchors yield 0 papers (DBLP)",
-            "陈新: anchors yield 0 papers (DBLP)",
-            "谷朝臣: anchors yield 0 papers (no anchor)",
-            "何迪: anchors yield 0 papers (DBLP)",
-            "黄鹏: anchors yield 0 papers (DBLP)",
-            "黄晓霖: anchors yield 0 papers (no anchor)",
-            "李德伟: anchors yield 0 papers (DBLP)",
-            "李柠: anchors yield 0 papers (no anchor)",
-            "李贤伟: anchors yield 0 papers (DBLP)",
-            "刘若楠: anchors yield 0 papers (no anchor)",
-            "潘鹿鹿: anchors yield 0 papers (DBLP)",
-            "裴凌: anchors yield 0 papers (no anchor)",
-            "钱烨强: anchors yield 0 papers (no anchor)",
-            "邵海滨: anchors yield 0 papers (DBLP)",
-            "邵晓巍: anchors yield 0 papers (no anchor)",
-            "沈红斌: anchors yield 0 papers (no anchor)",
-            "王贺升: anchors yield 0 papers (no anchor)",
-            "王景成: anchors yield 0 papers (no anchor)",
-            "王景川: anchors yield 0 papers (DBLP)",
-            "王琳: anchors yield 0 papers (DBLP)",
-            "王涛: anchors yield 0 papers (no anchor)",
-            "王易因: anchors yield 0 papers (DBLP)",
-            "邬晶: anchors yield 0 papers (DBLP)",
-            "吴开杰: anchors yield 0 papers (DBLP)",
-            "熊刚: anchors yield 0 papers (DBLP)",
-            "许齐敏: anchors yield 0 papers (no anchor)",
-            "殷翔: anchors yield 0 papers (DBLP)",
-            "于文彬: anchors yield 0 papers (DBLP)",
-            "曾贵华: anchors yield 0 papers (no anchor)",
-            "张晗: anchors yield 0 papers (no anchor)",
-            "张涛: anchors yield 0 papers (DBLP)",
-            "张卫东: anchors yield 0 papers (DBLP)",
-            "张增辉: anchors yield 0 papers (no anchor)",
-            "赵旭: anchors yield 0 papers (DBLP)",
-            "邹媛媛: anchors yield 0 papers (DBLP)",
-            "陈靖峰: anchors yield 0 papers (no anchor)",
-            "蔡盼盼: anchors yield 0 papers (DBLP)",
-            "陈立鹏: anchors yield 0 papers (ORCID)",
-            "符芳诚: anchors yield 0 papers (DBLP)",
-            "连文昭: anchors yield 0 papers (DBLP)",
-            "林洲汉: anchors yield 0 papers (DBLP)",
-            "刘松桦: anchors yield 0 papers (DBLP)",
-            "李彦玮: anchors yield 0 papers (DBLP)",
-            "孙健华: anchors yield 0 papers (DBLP)",
-            "汶川: anchors yield 0 papers (DBLP)",
-            "吴超逸: anchors yield 0 papers (DBLP)",
-            "夏纫秋: anchors yield 0 papers (DBLP)",
-            "杨一博: anchors yield 0 papers (DBLP)",
-            "张娅: anchors yield 0 papers (DBLP)",
-            "赵沛霖: anchors yield 0 papers (DBLP)",
-            "赵波: anchors yield 0 papers (no anchor)",
-            "张林峰: anchors yield 0 papers (DBLP)",
-            "张王优: anchors yield 0 papers (no anchor)",
-            "邹应天: anchors yield 0 papers (no anchor)",
-            "李冕: anchors yield 0 papers (DBLP)",
-            "郭鑫斐: anchors yield 0 papers (DBLP)",
-            "钱炜慷: anchors yield 0 papers (DBLP)",
-            "朱怡飞: anchors yield 0 papers (DBLP)",
-            "任明俊: anchors yield 0 papers (no anchor)",
-            "何清波: anchors yield 0 papers (no anchor)",
-            "王皓: anchors yield 0 papers (no anchor)",
-            "高峰: anchors yield 0 papers (DBLP)",
-            "郭为忠: anchors yield 0 papers (no anchor)",
-            "胡洁: anchors yield 0 papers (DBLP)",
-            "陈晓军: anchors yield 0 papers (DBLP)",
-            "丁烨: anchors yield 0 papers (DBLP)",
-            "付庄: anchors yield 0 papers (no anchor)",
-            "谷国迎: anchors yield 0 papers (DBLP)",
-            "吴建华: anchors yield 0 papers (DBLP)",
-            "熊振华: anchors yield 0 papers (DBLP)",
-            "刘成良: anchors yield 0 papers (DBLP)",
-            "贡亮: anchors yield 0 papers (no anchor)",
-            "胡川: anchors yield 0 papers (no anchor)",
-            "陈震: anchors yield 0 papers (no anchor)",
-            "蒋祖华: anchors yield 0 papers (no anchor)",
-            "刘冉: anchors yield 0 papers (DBLP)",
-            "明新国: anchors yield 0 papers (DBLP)",
-            "柴新禹: anchors yield 0 papers (no anchor)",
-            "丁显廷: anchors yield 0 papers (no anchor)",
-            "林俐: anchors yield 0 papers (no anchor)",
-            "孙建奇: anchors yield 0 papers (no anchor)",
-            "郑国焱: anchors yield 0 papers (no anchor)",
-            "高安柱: anchors yield 0 papers (no anchor)",
-            "余甘: anchors yield 0 papers (no anchor)",
-            "陈铭易: anchors yield 0 papers (no anchor)",
-            "周林杰: anchors yield 0 papers (no anchor)",
-            "吴海军: anchors yield 0 papers (no anchor)",
-            "张执南: anchors yield 0 papers (no anchor)",
-            "张希: anchors yield 0 papers (no anchor)",
-            "王倩: anchors yield 0 papers (no anchor)",
-            "PI coverage lab_papers: 231 of 461 PIs (50%) have neither evidence nor a researched reason (> 50%; ratchet level 1 of 3); top causes: appointment_window_too_new 98, no_identity_anchor_boilerplate_hold 81, anchor_yields_0_papers 34. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: sjtu: 461 PIs; gap lab_papers 231, students 220, links 319 (reason lab_papers 37, students 87, links 63). Ledger: pi_coverage.py report sjtu"
-          ],
-          "dblp": 323,
-          "dblp+openalex": 18,
-          "openalex": 25,
+          "unwaived_items": [],
+          "dblp": 321,
+          "dblp+openalex": 20,
+          "openalex": 67,
           "dblp+orcid": 5,
-          "reviewed_no_identity": 35,
-          "owned_per_work": 51,
-          "orcid": 2,
+          "owned_per_work": 45,
+          "reviewed_no_identity": 1,
+          "orcid": 1,
+          "orcid+openalex": 1,
           "anchors_yield_checked": true,
-          "pi_cov_lab_papers_gap": 231,
+          "pi_cov_lab_papers_gap": 113,
           "pi_cov_students_gap": 220,
-          "pi_cov_links_gap": 319,
-          "audit_identity_rows": 87,
-          "audit_identity_sample": 87,
+          "pi_cov_links_gap": 308,
+          "audit_identity_rows": 47,
+          "audit_identity_sample": 47,
           "audit_identity_failed": 0,
           "audit_identity_seed": "08877cc42365"
         },
@@ -14310,27 +13836,25 @@
           "recall_r1": null,
           "recall_u": null,
           "recall_r2": null,
-          "pi_cov_lab_papers_gap": 231,
+          "pi_cov_lab_papers_gap": 113,
           "pi_cov_students_gap": 220,
-          "pi_cov_links_gap": 319,
+          "pi_cov_links_gap": 308,
           "audit_students_rows": 2869
         },
         "7": {
           "stage": 7,
           "gate": "fail",
-          "open": 2,
+          "open": 1,
           "items": [
-            "papers: 214 unexplained of 461",
-            "links: 498 unexplained of 2869"
+            "links: 638 unexplained of 2869"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "papers: 214 unexplained of 461",
-            "links: 498 unexplained of 2869"
+            "links: 638 unexplained of 2869"
           ],
-          "papers": 210,
-          "links": 834
+          "papers": 455,
+          "links": 954
         },
         "8": {
           "stage": 8,
@@ -14340,38 +13864,40 @@
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [],
-          "lab_papers": 10588,
-          "local": 5025,
-          "local_share": 0.475,
+          "lab_papers": 15564,
+          "local": 5026,
+          "local_share": 0.323,
           "copy_target": 0.85,
           "copy_target_met": false
         },
         "9": {
           "stage": 9,
           "gate": "fail",
-          "open": 9,
+          "open": 10,
           "items": [
-            "accuracy: the included PIs changed since the draw (229 now, 181 drawn); redraw on the current subset",
+            "accuracy: lab_coverage 0.6818 < 0.9",
+            "accuracy: the included PIs changed since the draw (444 now, 181 drawn); redraw on the current subset",
             "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
             "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 2 --record` re-evaluates and records it)",
             "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 4 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 4 --record` re-evaluates and records it)",
             "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 5 --record` re-evaluates and records it)",
             "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 7 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than lab-coverage-reasons.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 7 --record` re-evaluates and records it)",
             "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 8 --record` re-evaluates and records it)"
           ],
           "waiver": null,
           "waived_items": [],
           "unwaived_items": [
-            "accuracy: the included PIs changed since the draw (229 now, 181 drawn); redraw on the current subset",
+            "accuracy: lab_coverage 0.6818 < 0.9",
+            "accuracy: the included PIs changed since the draw (444 now, 181 drawn); redraw on the current subset",
             "accuracy: the included PIs' package content changed since the draw (subset files differ); redraw",
             "stale: stage-2-gate.json is older than census-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 2 --record` re-evaluates and records it)",
             "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 3 --record` re-evaluates and records it)",
-            "stale: stage-4-gate.json is older than faculty-periods.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 4 --record` re-evaluates and records it)",
+            "stale: stage-4-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 4 --record` re-evaluates and records it)",
             "stale: stage-5-gate.json is older than census-overrides-school.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 5 --record` re-evaluates and records it)",
             "stale: stage-6-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 6 --record` re-evaluates and records it)",
-            "stale: stage-7-gate.json is older than labpage-additions.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 7 --record` re-evaluates and records it)",
+            "stale: stage-7-gate.json is older than lab-coverage-reasons.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 7 --record` re-evaluates and records it)",
             "stale: stage-8-gate.json is older than copies.json; the recorded gate no longer describes the data (`atlas stage-gate sjtu 8 --record` re-evaluates and records it)"
           ],
           "n_verdicts": 180,
@@ -14389,20 +13915,20 @@
         "gap-year-evidence.json": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gap-year-evidence.json",
         "shared_census_overrides": "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json",
         "school_census_overrides": "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-overrides-school.json",
-        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/table40-refresh-20261206/shards/sjtu/copy-counts/sjtu/copies.json"
+        "copies.json": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/sjtu/copy-counts/sjtu/copies.json"
       },
       "source_signatures": {
         "pis.json": [
-          1795933119235711000,
-          3720892
+          1796807405330321000,
+          3732587
         ],
         "students.json": [
-          1795933122179670000,
+          1796807405655825000,
           2091333
         ],
         "report.json": [
-          1795933188604414000,
-          2465883
+          1796807406737809000,
+          2509140
         ],
         "home-departments-school.json": [
           1796183804455719000,
@@ -14413,8 +13939,8 @@
           1074293
         ],
         "lab_papers.jsonl.gz": [
-          1795933125690391000,
-          1884270
+          1796807406237461000,
+          3098375
         ],
         "census-faculty.json": [
           1794335711267961000,
@@ -14429,373 +13955,17 @@
           1514140
         ],
         "school_census_overrides": [
-          1796360969225016000,
-          1129120
+          1796807170432876000,
+          1096541
         ],
         "copies.json": [
-          1796577070873313000,
-          2030791
+          1796816243662701000,
+          3062492
         ]
       },
       "inputs_changed_during_read": [],
-      "measured_at_utc": "2026-12-06T17:12:28.557429+00:00",
-      "seconds": 206.71,
-      "measurement_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_code_commit": "540d976d9b8367ca69cd02cd3cb893a7fbddb556",
-      "gates_measured_at_utc": "2026-12-06T17:12:28.557429+00:00",
-      "gate_accuracy_data_root": "/n/fs/resemble/homogenizing-science/code/accuracy",
-      "live_evidence_guard": {
-        "before": {
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty.json": {
-            "bytes": 153,
-            "sha256": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/census-faculty-hierarchy.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/collection.json.gz": {
-            "bytes": 16433,
-            "sha256": "35c6a098a16f1111bda30ca23f325f23470fdbec161accfced0276bc9e16d198"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/listings.json": {
-            "bytes": 2,
-            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/derived/coverage.json": {
-            "bytes": 5424,
-            "sha256": "c5a9f0e5caf1bcb0827b7bbd9224edc4037fcfb6219cbd0534b711f1c0565dd6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/work/dblp-recovered.jsonl.gz": {
-            "bytes": 688123,
-            "sha256": "be65c974175696832782b36b41fd6ac7c9c6bbcc247f88197e4d54932a9f7028"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/work/labpage-recovered.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/work/labpage-pubs.jsonl.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/hosts.json": {
-            "bytes": 17102,
-            "sha256": "417b1758414af349e14f5fcf6800d357e1377708557b0799eab05b6f3c0f5323"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite": {
-            "bytes": 812593152,
-            "modified_ns": 1795131363976282000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/openalex-sweep.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pi-works.sqlite": {
-            "bytes": 34521088,
-            "modified_ns": 1795131082894190000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pi-works.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pi-works.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/dblp_pubs.json.gz": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/relation-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/relation-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/relation-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pubs-pages.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pubs-pages.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/pubs-pages.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/gap-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/gap-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/gap-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/few-students-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/few-students-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/few-students-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/thesis-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/thesis-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/thesis-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/cs-related-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/cs-related-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/cs-related-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-captures.sqlite": {
-            "bytes": 0,
-            "modified_ns": 1794723708691635000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-captures.sqlite": {
-            "bytes": 3166208,
-            "modified_ns": 1794760332483145000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/school-captures.sqlite": {
-            "bytes": 245760,
-            "modified_ns": 1795542728534675000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/school-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/school-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/captures.sqlite": {
-            "bytes": 1183744,
-            "modified_ns": 1794538920775243000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/bulletin-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/live-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/release-corrections.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gap-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/few-students-evidence.json": {
-            "bytes": 1320,
-            "sha256": "e00a215c0e6511263230d450df15b03527dbdc31ac7c213b7ea6ffee3f2537c9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/undated-capture-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/surname-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/thesis-evidence.json": {
-            "bytes": 59897,
-            "sha256": "c21ace8192bfed98cbd7eea3c1a41f0a8108ae282051ebd9d36c91aadedc7510"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/roster-evidence.json": {
-            "bytes": 2459224,
-            "sha256": "79a92af71103cda58ffd54aaeb05318226752feea473243f9d70e96d3abe7ebf"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/group-source-evidence.json": {
-            "bytes": 902009,
-            "sha256": "20a40b3742a9f30ed2b7a10ea2b6f4012b5a5032206d8ffd84838d0a997af4ee"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/defense-adviser-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/thesis-committee-chair-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/department-directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/thesis-held-years-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/labpage-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/extra-lab-pages.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/student-decisions.json": {
-            "bytes": 3569,
-            "sha256": "44f68c911571b1623f0e4eb87cf8c856c131d7147161aaf8f3b7caeb72143ff5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/cv-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/wikidata-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/lab-coverage-reasons.json": {
-            "bytes": 138783,
-            "sha256": "12eba6922a20bb108d227bed33bb299819516a14145d2f4e25d66a270fac66e8"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/publisher-publications.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/recovery-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/labpage-additions.json": {
-            "bytes": 2577063,
-            "sha256": "5be4294eddadf504a1f682dae784b1a3109c8485d19cb8399090dbae3374babe"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/labpage-acceptance.json": {
-            "bytes": 5580,
-            "sha256": "2d8d6d4661b440f0841c9865e82c856a2db83d23e3180c2842ebddbb8dff85f0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/lab-websites.json": {
-            "bytes": 1074293,
-            "sha256": "0b984d20a79e4b4a922276ddbeab621b7daaca7d7336ffbd5e5f0c2427c086a0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/host-alias-rule.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/person-websites.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/profile-links.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/person-website-review.json": {
-            "bytes": 2299,
-            "sha256": "9bbd974ed7b875841079bd9bde821eb9ee863e5c867e0d8208e10d3c69755eec"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/lab-websites-sweep.json": {
-            "bytes": 181962,
-            "sha256": "779a30d2efadcedba710fb720c912a0d0b3ecf427a299d687aef63ce373c2684"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/relation-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/pi-publication-lists.json": {
-            "bytes": 2161443,
-            "sha256": "45217e01f605d4741b3038ff59eb4cc5fb7cf4cbdd7a30e6132a15216d11ed32"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/cs-related-review.json": {
-            "bytes": 1346357,
-            "sha256": "339ff8a7ef4026fd0a9ba2172399160cbd6dca50b2b04e596fe6e0de5a600b4a"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/excluded-unresolved-audit.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/audit-homes.json": {
-            "bytes": 43536,
-            "sha256": "11c4018cb2620b7158591184a31f4c66d7d56fbac7c9b4f6023e8e5f945f1da9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/audit-websites.json": {
-            "bytes": 33650,
-            "sha256": "761c28bd7f185737bd19f10808804b0c6ca8ea457a94dc5b0d3830767c1ab331"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/audit-identity.json": {
-            "bytes": 97787,
-            "sha256": "87294ac87f8fe2dcba90711038686210f261dee2133c6556192993c467f2c8bd"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/audit-students.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/missing-pi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/openalex-identity-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-overrides-school.json": {
-            "bytes": 1129120,
-            "sha256": "0b2301b2bb838397616975263603284cd003c9d2cfe0839586517d912641fc05"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/identity-bindings-school.json": {
-            "bytes": 3274807,
-            "sha256": "78451de9be95fa26a929347875e8adc2e5dbb0783f1646dfe390a90656147e15"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/post-snapshot-works.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/person-urls.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-additions.json": {
-            "bytes": 1739844,
-            "sha256": "a21b6a64b6f85265d1248d709dacd0551c3cf7789e3ff9b9885e47274c21fdbf"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/paper-claim-review.json": {
-            "bytes": 1813965,
-            "sha256": "4bbd8ae9232911415bc1b8eeba4584e042a03a47421c3d5c47c0db773f14c377"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/publication-date-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/publication-page-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/student-link-exclusions.json": {
-            "bytes": 52425,
-            "sha256": "33b21d31a90c416b7468eab3a66ef8aa3a74cfbdfb63938def19811078b26236"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/paper-title-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/paper-source-review.json": {
-            "bytes": 3310,
-            "sha256": "797ba5065b5103408d35bb9fb4b46fddb0d5779911f710a7e79784359927429b"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/member-paper-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/student-authorship-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/cs-related-hand.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/cs-related-source-exclusions.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/census-name-aliases.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/profile-romanization.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/faculty-periods.json": {
-            "bytes": 449187,
-            "sha256": "0265c9b44eef4bcd053c989bdecd840fb01d39146b239aac8aa83f84b02d5824"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/census-overrides.json": {
-            "bytes": 1514140,
-            "sha256": "4007be4d9d7ab624048b309e504a3b713e976f040f3e749b1cd6f9a24f0b7289"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-corrections.json": {
-            "bytes": 229388,
-            "sha256": "e89337603303a16a40e466164b1c7876be72436505ce5c869bc4d21eb44aa5f2"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-identity-review.json": {
-            "bytes": 187283,
-            "sha256": "443355771b0d028fe6046f1b0e126ada1d8f9157afa69f668bc468a31887ed7c"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/student-name-candidates.json": {
-            "bytes": 24827,
-            "sha256": "31c7f7ee222c5fff450760e542dd808c9e45fbeb89303cb8ee95af3f6d4e9009"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/home-departments.json": {
-            "bytes": 2764151,
-            "sha256": "2ce200ceeb12ad9e8de22282f5d48c701ab3e9d9c28e8528b3288d5407eb5d37"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/chain-reasons.json": {
-            "bytes": 59420,
-            "sha256": "e9b1e30bbfafd2dffbef030585f0c905be7b6cae047479888397686dbe193f15"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/zero-paper-review.json": {
-            "bytes": 39227,
-            "sha256": "cf50ed14ca65381a7d774e50ea7a6a515f319649c5f1975d7da750b45e01fd42"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/cs-venues.json": {
-            "bytes": 84479,
-            "sha256": "8068588399cf1d555f8c652e85a4fa83ac11f4388906b2a2ba688967680321dd"
-          },
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/nicknames": {
-            "kind": "directory",
-            "modified_ns": 1794018234172490000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/dblp-dump-persons-school.json.gz": {
-            "bytes": 11609099,
-            "modified_ns": 1795113435134450000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/dblp-dump-pages-school.json.gz": {
-            "bytes": 6039,
-            "modified_ns": 1794416767513398000
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/pi-basis-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/defense-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/directory-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gap-year-evidence.json": {
-            "bytes": 1909,
-            "sha256": "6bbee7c2946f3b3be2474585c265fba024bd72ab12a3489bbf64339aebaaf4a5"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/profile-year-evidence.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/home-department-decisions.json": {
-            "bytes": 91206,
-            "sha256": "ba4a8278c202e284e15e2bf4e7e3087b0690762135b8819e58416bc5df490de9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/labpage-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-discovery.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-discovery.done.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/raw/labpage-audit-history.jsonl": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/labpage-handcheck.json": {
-            "bytes": 22854,
-            "sha256": "b474beb00f29fdf5a41a33c28f97b7d0cda9e4db34271e911b2167f207bd71e0"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gate-exceptions.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/labpage-departure-review.json": {
-            "bytes": 2883,
-            "sha256": "a1a3f382e4a7f1949bf32bd92bade82ba1b35983e390ab37ffd96bc8ef7ceb87"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/tobagi-review.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/status-packages.json": {
-            "bytes": 10833,
-            "sha256": "cb9ad140ef7e05ab5fb5008d94956da35ef5ef36891d71f201f9ada69b0e999c"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/listings-input.json": null,
-          "/n/fs/resemble/homogenizing-science/code/hierarchy/reviewed/reader/link-verdicts.jsonl": {
-            "bytes": 1139286,
-            "sha256": "689a16dac5f19d3c71a8c36af054ba64debeb41b463a6214a310ad3d0f5ab612"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/few-students-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/gap-input.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/cs-related-home-departments.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/departures-20261031.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/catalog-listing-sources.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/historical-source-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/faculty-directory-identity-matches.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/home-department-rules.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/reviewed/missed-labs-review.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/catalog-captures.sqlite": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/catalog-captures.sqlite-journal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/listings/raw/catalog-captures.sqlite-wal": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/home-departments.json": {
-            "bytes": 302486,
-            "sha256": "bb8707e99bd8d6fe60d8d51c6d6ab10ad04b97a7ac9470c9a14d7a849c5e2f2d"
-          },
-          "/dev/shm/atlas-code-od2961-32753769/schools/sjtu.toml": {
-            "bytes": 33251,
-            "sha256": "063d69a2409c185c3248b2b3b073bc64f9cbc5640b40a7d9555b7ea687819b91"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/summary-sjtu.json": {
-            "bytes": 17540,
-            "sha256": "9db871d56b16954ee930b4e3fc92f139d5ab66e7fc0e7809ee16e5b30daf80b7"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2b/summary-sjtu.json": {
-            "bytes": 8538,
-            "sha256": "1d5e1573aed2e9d039073278c25e072ea2d77675843a2d4d041fcd655bdfa7c0"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2c/summary-sjtu.json": {
-            "bytes": 9794,
-            "sha256": "2f86482338959846b8a0cdad29ac2baf9ed9b683eb64697fd6ca2815e10e3d58"
-          },
-          "/n/fs/resemble/homogenizing-science/code/accuracy/round-pi2d/summary-sjtu.json": null,
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/pis.json": {
-            "bytes": 3720892,
-            "sha256": "be6ccd5a115f264c245241f7133cfd7871513f850f14f1112614269ad0c2d0d6"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/students.json": {
-            "bytes": 2091333,
-            "sha256": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/lab_papers.jsonl.gz": {
-            "bytes": 1884270,
-            "sha256": "84ece8bc15b74d039751ae0d69f78b84d5a79d7f731416c72d7825d34c3286e9"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/student_papers.jsonl.gz": {
-            "bytes": 316575,
-            "sha256": "84376bd35f5009e62937d6f6c681cba0ae1090dfb3523259d58762078c01cd59"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/report.json": {
-            "bytes": 2465883,
-            "sha256": "7c735d36794e08cec566aedef937710a55f6eb64fc6020ab7f0ed04165a1fedf"
-          },
-          "/n/fs/resemble/homogenizing-science/schools/sjtu/derived/copies.json": {
-            "bytes": 4343944,
-            "sha256": "d50ddb4ad785a8dfe3d0ea1d59f3d6aaab8e77c62a0391d1af78622fbe2abbc0"
-          }
-        },
-        "after_equal": true,
-        "changed": [],
-        "captured_readonly_databases": {}
-      }
+      "measured_at_utc": "2026-12-09T11:37:45.044501+00:00",
+      "seconds": 68.82
     },
     {
       "school": "purdue",
@@ -28403,9 +27573,26 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "uwmadison"
+      "ntu",
+      "sjtu"
     ],
-    "note": "Other scientific observations retain their recorded measurement times and source snapshots."
+    "other_school_measurements_retained": true,
+    "measurement_sources": {
+      "ntu": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/ntu/snapshot.json",
+        "sha256": "8db7b14587b43d8995919a65c39fe8aecc4e3a3c827d93ec32bbcf0f6168571c"
+      },
+      "sjtu": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/first40-stage05-20261203/ntu-sjtu-final-20261208/progress-32793859/sjtu/snapshot.json",
+        "sha256": "914e05908a8f60c60b17b0acf01cd6b537ebf75419b6c1db8bd791641e5e23ab"
+      }
+    },
+    "prior_snapshot_sha256": "db6fb1d1d93023d1735bfe0bdd8fae8b2aabe522403356effcd374cc04b7dec9",
+    "terminal_job": {
+      "job": "32793859",
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    }
   },
-  "generated_at_utc": "2026-12-09T08:24:22.167166+00:00"
+  "generated_at_utc": "2026-12-09T11:37:45.044501+00:00"
 }

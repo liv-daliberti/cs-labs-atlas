@@ -183,5 +183,5 @@ The hash manifest records every original artifact path and digest. The compact
 claim summary points to the complete mechanical ledger without duplicating its
 large contents. Raw archives and exact prior-byte backups stay in their original
 stores. Historical review scripts are retained as byte-exact text archives with
-a source/hash manifest. No scientific source or helper changed after tested
-inspection commit 410.
+a source/hash manifest. No NTU scientific source or NTU inspection/promotion
+helper changed after tested inspection commit 410.
