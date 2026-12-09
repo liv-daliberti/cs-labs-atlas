@@ -1,0 +1,49 @@
+{
+  "school": "ntu",
+  "attempt": "native-07",
+  "job_id": 32792865,
+  "status": "failed_timeout_not_certified",
+  "at": "2026-12-09T10:03:00.131756+00:00",
+  "accounting": "32792865|TIMEOUT|01:00:19|0:0|\n32792865.batch|CANCELLED|01:00:20|0:15|9775744K\n32792865.extern|COMPLETED|01:00:20|0:0|\n",
+  "producer_commit": "d1fd5effb307f50ed0843750622f79cb199005ba",
+  "input_seal_sha256": "5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353",
+  "ordinary_build_success_receipt_exists": false,
+  "unvalidated_partial_outputs_retained": {
+    "pis.json": {
+      "exists": true,
+      "unvalidated_sha256": "2344aea87bb15b2a763cc69adf0f625136ba569f5bc59a3c282e25fc6ee6a393",
+      "equals_prior_baseline_bytes": true
+    },
+    "students.json": {
+      "exists": true,
+      "unvalidated_sha256": "467bb144cdbc25736dfeae48ea89ee29d3ec26468aff0a5c8d9527b0b4fc5a19",
+      "equals_prior_baseline_bytes": true
+    },
+    "lab_papers.jsonl.gz": {
+      "exists": true,
+      "unvalidated_sha256": "4cdf4bae3c94e1bebf3e8d62cea42e495ecb121e28b27f185f6f800c3e7939f6",
+      "equals_prior_baseline_bytes": true
+    },
+    "student_papers.jsonl.gz": {
+      "exists": true,
+      "unvalidated_sha256": "72d70620a61deca4f496e5acd010b3e88744963f52b721719fa5a0a1695c3e3c",
+      "equals_prior_baseline_bytes": true
+    },
+    "report.json": {
+      "exists": true,
+      "unvalidated_sha256": "2a3226cb83606f9a660969c56493f8453842e7488b6165d19d1e9ef272eef5ab",
+      "equals_prior_baseline_bytes": true
+    }
+  },
+  "canceled_never_started_inspector": 32792867,
+  "inspector_preimage": "JobId=32792867 JobName=ntu-stage5-inspect UserId=od2961(363432) GroupId=grad(930) MCS_label=N/A Priority=3982 Nice=0 Account=allcs QOS=none JobState=PENDING Reason=DependencyNeverSatisfied Dependency=afterok:32792865(failed) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:30:00 TimeMin=N/A SubmitTime=2026-12-09T04:01:06 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-09T04:01:06 Scheduler=Main Partition=all AllocNode:Sid=soak:1367398 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=2,mem=8G,node=1,billing=3 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=8G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208/reports/schools/ntu-stage5-finish-20261208/native-inspect.slurm SubmitLine=sbatch --export=ALL,CS_ATLAS_SNAPSHOT_COMMIT=d1fd5effb307f50ed0843750622f79cb199005ba,SNAPSHOT_REPO=/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208 --account=allcs --partition=all --cpus-per-task=2 --mem=24G --time=00:30:00 --no-requeue --dependency=afterok:32792865 --output=/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-07-inspect-%j.out reports/schools/ntu-stage5-finish-20261208/native-inspect.slurm WorkDir=/n/fs/resemble/homogenizing-science/worktrees/ntu-stage5-finish-1208 StdErr= StdIn=/dev/null StdOut=/n/fs/resemble/homogenizing-science/scratch/ntu-stage5-finish-20261208/native-07-inspect-32792867.out TresPerTask=cpu=2",
+  "all_native07_artifacts_preserved_without_mutation": true,
+  "continuing_attempt": {
+    "attempt": "native-06",
+    "job": 32792824,
+    "inspection_job": 32792825,
+    "input_seal_sha256": "2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d"
+  },
+  "no_more_short_retries": true,
+  "note": "TIMEOUT is failure despite parent ExitCode0:0; batch CANCELLED0:15. No partial output or old05 output is certified, promoted or relabeled."
+}

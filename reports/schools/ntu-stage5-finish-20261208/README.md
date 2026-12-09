@@ -60,25 +60,31 @@ his exact finite author/work scope was independently approved.
 Native and delivery checks
 --------------------------
 
-Current running isolated attempt:
-`scratch/ntu-stage5-finish-20261208/native-07`.
-Ordinary native job 32792865 runs on node016 with 2 CPUs, 16 GB and 60 minutes on
-the normal nonpreempting all partition, with requeue disabled. Its actual startup
-log confirms exact producer d1fd and its input seal SHA256 is
-`5a75be743de524a3698650815ae5d7aa22f93d62143bedbe56cbd761878c6353`.
-Dependent inspection 32792867 requires terminal `COMPLETED 0:0` and exact
-job/attempt, source-seal and fresh-output bindings. All 146 canonical inputs and
-five prior derived content hashes equal preserved attempt 05. Only Alok's
-approved finite binding and the v3 audit changed among reviewed inputs; raw
-pi-works bytes and complete decoded DBLP payloads remain exactly equal.
+Current running ordinary attempt:
+`scratch/ntu-stage5-finish-20261208/native-06`.
+Native job 32792824 started at 04:52:33 on node203 with 2 CPUs, 16 GB and 90
+minutes on the normal nonpreempting cs partition, with requeue disabled. Its
+actual startup and input seal confirm exact producer d1fd and frame v3. The
+input seal SHA256 is
+`2a857cdf6f75b3b1c57b67b1c884856b8a0a517c80b54871c5e0cee692c0b57d`.
+Dependent inspection 32792825 requests 2 CPUs, 8 GB and 30 minutes, and requires
+terminal `COMPLETED 0:0` plus exact job/attempt, source and fresh-output bindings.
+The inspection memory adjustment preserves its original job ID, dependency and
+source pins; prior measured full inspection peak RSS was below 5 GiB.
 
-Longer backup attempt 06, job 32792824 with dependent inspection 32792825, remains
-queued with the same producer and sources, 2 CPUs, 16 GB and 90 minutes. The prior
-ordinary attempt completed in 50:24 with measured peak RSS 9,947,652 KiB (about
-9.49 GiB). The coordinator authorized exactly one isolated 60-minute attempt to
-use the broader normal partition. Any timeout or failure remains an honest failed
-attempt, with no repeated short retries or partial promotion. A running producer
-is never canceled; a still-pending backup can be canceled after complete success.
+The separately isolated 60-minute attempt 07, job 32792865, timed out after
+1:00:19 on node016. Its batch step was CANCELLED with exit 0:15. It produced no
+completion receipt; all five unvalidated derived files still equal the copied
+prior baseline bytes. Its complete directory remains preserved. Its never-run
+inspector 32792867 was canceled after the timeout. There will be no further short
+retries, relabeling or partial promotion.
+
+All 146 canonical inputs, 36 reviewed hashes and five prior derived hashes in
+attempts 06 and 07 match exactly. Complete pi-works bytes and decoded complete
+DBLP payloads also match. Relative to preserved attempt 05, only Alok's approved
+finite binding and the v3 audit changed among reviewed inputs. This source
+comparison is not native certification. Actual ordinary attempt 05 took 50:24
+with peak RSS 9,947,652 KiB (about 9.49 GiB); observed timing varied on node016.
 
 Inspection compares every atomic admitted fact with the prior canonical package,
 including PI roles, periods, listings, names, anchors, members, papers, edition
@@ -112,7 +118,8 @@ Failed application preserves the plan/backups and attempts guarded rollback.
 Retained earlier attempts
 -------------------------
 
-Attempt 04 job 32790948 timed out after 59:23 and has no successful output
+Attempts 04 and 07 remain immutable failed builds. Attempt 04 job 32790948
+timed out after 59:23 and has no successful output
 receipt. Its directory remains immutable. Attempt 05 job 32791491 completed in
 50:24: all prior facts survived in every conservation category and ordinary gates
 0–5 passed. Its eight Alok papers exposed an automatically inferred unapproved
