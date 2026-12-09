@@ -39,9 +39,10 @@ def coherence(pis, rows, report):
     return expected
 
 
-def verify(school):
+def verify(school, *, canonical=False):
     root = P.SCRATCH / 'madison-usc-nanjing-20261209'
-    assert P.CODE.resolve() == (root / f'private-{school}').resolve()
+    if not canonical:
+        assert P.CODE.resolve() == (root / f'private-{school}').resolve()
     products = {name: P.data(name, school) for name in ('pis.json', 'report.json', 'lab_papers.jsonl.gz', 'students.json', 'student_papers.jsonl.gz')}
     pi_rows = json.loads(products['pis.json'].read_text())
     rows = papers(products['lab_papers.jsonl.gz'])
@@ -81,7 +82,8 @@ def verify(school):
             migrations[(old['pi'], target)] += 1
         if not target or not (identifiers(old) & credited[target]):
             missing.append(dict(pi=old['pi'], target=target, title=old.get('title'), year=old.get('year'), identifiers=sorted(identifiers(old))))
-    validation = json.loads((root / f'{school}-native-validation.json').read_text())
+    prefix = 'canonical-' if canonical else ''
+    validation = json.loads((root / f'{prefix}{school}-native-validation.json').read_text())
     assert validation['files_checked'] >= 6, 'Required native schema coverage is incomplete'
     result = dict(school=school, status='pass' if not prior_fact_losses and not missing and validation['violations']==0 else 'hold',
         interpretation='Exact coupled native counts and preservation, not a certificate that every real-world publication is indexed',
@@ -90,11 +92,11 @@ def verify(school):
         retained_alias_key_migrations=[dict(source=a,target=b,links=n,basis='Unique alias already present in the frozen current native lab before this work') for (a,b),n in migrations.items()],
         schema=dict(files_checked=validation['files_checked'], violations=validation['violations']),
         producer_code=(report.get('provenance') or {}).get('code',{}).get('commit'))
-    out = root / f'{school}-native-verification.json'
+    out = root / f'{prefix}{school}-native-verification.json'
     out.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n')
     print(json.dumps({k:v for k,v in result.items() if k not in ('prior_fact_losses','unexplained_paper_losses')}))
     assert result['status']=='pass', 'Inspect retained preservation failures before sealing or delivery'
-    frame = root / 'verified-native' / school
+    frame = root / ('verified-canonical' if canonical else 'verified-native') / school
     frame.mkdir(parents=True, exist_ok=False)
     files = []
     for name,path in products.items():
