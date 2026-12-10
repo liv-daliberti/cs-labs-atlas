@@ -41,3 +41,19 @@ def test_2025_teasers_and_registration():
     assert F.FORMATS['uic_cs_profile_teaser'][1].search(CS_2025)
     assert not F.is_paged(CS_2025)
     assert 'mailto' not in str(rows) and 'tel:' not in str(rows)
+
+
+# Fixture cut from the stored Wayback capture of catalog.uic.edu/ucat/the-university/faculty/ (2016-12-14), the Department of Computer Science section (full page: 36 names).
+CATALOG_2016 = '''<h3>Department of Engineering Example</h3><p><strong>Someone Else</strong> PhD, Elsewhere<br/></p><h3>Department of Computer Science</h3>
+<p><strong>John Bell</strong> PhD, University of Wisconsin<br/>
+<strong>Tanya Berger-Wolf</strong> PhD, University of Illinois at Urbana-Champaign<br/>
+<strong>Ugo A. Buy</strong> PhD, University of Massachusetts</p><h3>Department of Electrical</h3><p><strong>Not Counted</strong> PhD, Nowhere</p>'''
+
+
+def test_catalog_faculty_reads_only_the_cs_section_names_and_degrees():
+    rows = F.uic_catalog_faculty_cs(CATALOG_2016)
+    assert [r['name_listed'] for r in rows] == ['John Bell', 'Tanya Berger-Wolf', 'Ugo A. Buy']
+    assert rows[0]['quote_parts'] == ['John Bell', 'PhD, University of Wisconsin']
+    assert rows[0]['titles'] == [] and rows[0]['division'] == 'Department of Computer Science'
+    assert not F.is_paged(CATALOG_2016)
+    assert F.FORMATS['uic_catalog_faculty_cs'][1].search(CATALOG_2016)

@@ -8454,3 +8454,27 @@ def cityu_cs_any(h):
 
 
 FORMATS['cityu_cs_any'] = (cityu_cs_any, re.compile(r'cityu-staff-qualification|article class="person-card'))
+
+
+def uic_catalog_faculty_cs(h):
+    """UIC undergraduate catalog 'Faculty List' (catalog.uic.edu/ucat/the-university/faculty/), 2016-2017 captures: one page for the whole university, an <h3> per
+    department, then one <p> of `<strong>Name</strong> degree line<br/>` rows. Only the `Department of Computer Science` section is read. The catalog gives no
+    academic titles (names and degrees only), so titles stay empty except for a printed '(Emeritus)'; the degree line is kept as the quote."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.find_all('h3'):
+        if clean(head.get_text(' ')) != 'Department of Computer Science':
+            continue
+        for p in head.find_next_siblings():
+            if p.name == 'h3':
+                break
+            for strong in p.find_all('strong'):
+                name = clean(strong.get_text(' '))
+                rest = clean(strong.next_sibling) if strong.next_sibling is not None and isinstance(strong.next_sibling, str) else ''
+                if name:
+                    out.append(dict(name_listed=name, quote_name=name, titles=['Emeritus'] if 'emerit' in rest.lower() else [], profile=None, homepage=None,
+                                    division='Department of Computer Science', quote_parts=[name] + ([rest] if rest else [])))
+    return out
+
+
+FORMATS['uic_catalog_faculty_cs'] = (uic_catalog_faculty_cs, re.compile(r'<h3>Department of Computer Science</h3>'))
