@@ -1,0 +1,45 @@
+import hashlib
+import json
+import sqlite3
+import zlib
+
+import stage01_quality as Q
+
+
+def test_consistent_flag_does_not_hide_stale_charter_or_skipped_probe():
+    cfg = {'hosts': [{'host': 'u.edu', 'use': 'live', 'probe': 'https://u.edu/faculty'}]}
+    receipt = {'hosts': [{'host': 'u.edu', 'use': 'none', 'probe': '', 'probe_result': 'skipped', 'consistent': True}]}
+    issues = Q.host_findings(cfg, receipt)
+    assert {r['issue'] for r in issues} == {'receipt_differs_from_charter', 'live_probe_not_successful'}
+    assert {r['field'] for r in issues if 'field' in r} == {'use', 'probe'}
+
+
+def test_none_host_needs_no_probe():
+    cfg = {'hosts': [{'host': 'dblp.org', 'use': 'none'}]}
+    assert Q.host_findings(cfg, {'hosts': [{'host': 'dblp.org', 'use': 'none', 'probe_result': 'skipped', 'consistent': True}]}) == []
+
+
+def test_integrity_checks_raw_bytes_and_observed_year(tmp_path, monkeypatch):
+    raw = b'<p>Faculty</p>'
+    sha = hashlib.sha256(raw).hexdigest()
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(capture_url, http_status, sha256, raw_zlib)')
+        con.execute('insert into captures values (?,?,?,?)', ('u', 200, sha, zlib.compress(raw)))
+    monkeypatch.setattr(Q.P, 'data', lambda name, key: db if name == 'listings-captures.sqlite' else tmp_path / 'missing')
+    rows = [dict(capture_url='u', sha256=sha, year=2025, observed='20261201')]
+    result = Q.inspect_sources('u', rows)
+    assert result['verified_sources'] == 1
+    assert result['findings'][0]['issue'] == 'row_year_differs_from_observation'
+    with sqlite3.connect(db) as con:
+        con.execute('update captures set raw_zlib=?', (zlib.compress(b'changed'),))
+    assert Q.inspect_sources('u', rows)['verified_sources'] == 0
+    assert Q.inspect_sources('u', rows)['findings'][0]['issue'] == 'capture_bytes_or_status_invalid'
+
+
+def test_batches_are_three_in_order_and_last_school_is_retained(tmp_path, monkeypatch):
+    monkeypatch.setattr(Q.S, 'keys', lambda: ['a', 'b', 'c', 'd'])
+    monkeypatch.setattr(Q, 'review', lambda key, pos: dict(school=key, position=pos))
+    Q.main(['--out', str(tmp_path)])
+    assert [r['school'] for r in json.loads((tmp_path / 'batch-01.json').read_text())] == ['a', 'b', 'c']
+    assert json.loads((tmp_path / 'batch-02.json').read_text()) == [{'school': 'd', 'position': 4}]

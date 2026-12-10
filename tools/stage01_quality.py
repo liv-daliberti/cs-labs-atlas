@@ -1,0 +1,133 @@
+"""Offline evidence review of school gates 0 and 1, in ordered batches of three.
+
+This supplements the correctness gates; it never turns missing historical years
+into passes. Every finding names the school, source and repair needed. It reads
+saved bytes only and never changes a charter, reviewed decision or raw source.
+"""
+import argparse
+import collections
+import hashlib
+import json
+import sqlite3
+import zlib
+from pathlib import Path
+
+import atlas_paths as P
+import school_config as S
+import stage_gate as G
+
+
+def read(path, default=None):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def host_findings(cfg, receipt):
+    """Compare the evidence to today's charter rather than trusting consistent."""
+    out = []
+    saved = {h['host']: h for h in (receipt or {}).get('hosts', [])}
+    for spec in cfg.get('hosts', []):
+        host = spec['host']
+        row = saved.get(host)
+        if row is None:
+            out.append(dict(host=host, issue='missing_host_receipt'))
+            continue
+        for field in ('use', 'probe'):
+            if (spec.get(field) or ('live' if field == 'use' else '')) != (row.get(field) or ''):
+                out.append(dict(host=host, issue='receipt_differs_from_charter', field=field))
+        if spec.get('use', 'live') == 'live' and row.get('probe_result') != 'ok':
+            out.append(dict(host=host, issue='live_probe_not_successful', result=row.get('probe_result')))
+        if not row.get('consistent'):
+            out.append(dict(host=host, issue='inconsistent_host', problems=row.get('problems', [])))
+    return out
+
+
+def inspect_sources(key, rows):
+    """Hash each distinct cited original once, preserving unresolved legacy paths."""
+    by_source = collections.defaultdict(list)
+    for row in rows:
+        by_source[(row.get('capture_url'), row.get('sha256'))].append(row)
+    dbs = []
+    for name in ('listings-captures.sqlite', 'school-captures.sqlite'):
+        path = P.data(name, key)
+        if path.exists():
+            con = sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True)
+            tables = {r[0] for r in con.execute("select name from sqlite_master where type='table'")}
+            dbs.append((con, tables))
+    findings, verified = [], 0
+    try:
+        for (url, sha), people in by_source.items():
+            if not url or not sha:
+                findings.append(dict(issue='row_missing_source_receipt', rows=len(people), url=url))
+                continue
+            found = False
+            for con, tables in dbs:
+                for table, urlfield, statusfield in [('captures', 'capture_url', 'http_status'), ('live', 'url', 'status')]:
+                    if table not in tables:
+                        continue
+                    raw = con.execute(f'select {statusfield},sha256,raw_zlib from {table} where {urlfield}=? and sha256=?', (url, sha)).fetchone()
+                    if raw is None:
+                        continue
+                    found = True
+                    try:
+                        valid = raw[0] == 200 and raw[1] == sha and raw[2] and hashlib.sha256(zlib.decompress(raw[2])).hexdigest() == sha
+                    except zlib.error:
+                        valid = False
+                    if valid:
+                        verified += 1
+                    else:
+                        findings.append(dict(issue='capture_bytes_or_status_invalid', url=url, sha256=sha, rows=len(people)))
+                    break
+                if found:
+                    break
+            if not found:
+                findings.append(dict(issue='receipt_not_in_current_capture_stores', url=url, sha256=sha, rows=len(people),
+                                     action='Locate the retained legacy, catalog or rendered source; do not infer it is invalid.'))
+            for row in people:
+                observed = str(row.get('observed') or '')
+                if observed[:4].isdigit() and int(observed[:4]) != row.get('year'):
+                    findings.append(dict(issue='row_year_differs_from_observation', url=url, year=row.get('year'), observed=observed))
+    finally:
+        for con, _ in dbs:
+            con.close()
+    return dict(distinct_sources=len(by_source), verified_sources=verified, findings=findings)
+
+
+def review(key, position):
+    cfg = S.get(key)
+    bad, coverage = G.g1(key)
+    rows = read(P.data('rows.json', key), [])
+    if isinstance(rows, dict):
+        rows = rows.get('rows', [])
+    host_issues = host_findings(cfg, read(P.data('hosts.json', key), {}))
+    affiliation = cfg.get('affiliation', {})
+    return dict(position=position, school=key, charter_errors=S.check(key), host_findings=host_issues,
+                affiliation_cases=dict(positive=len(affiliation.get('must_match', [])), negative=len(affiliation.get('must_not_match', []))),
+                stage1_errors=bad, coverage=coverage, roster_rows=len(rows),
+                source_integrity=inspect_sources(key, rows))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--first', type=int, default=100)
+    ap.add_argument('--batch-size', type=int, default=3, choices=[3])
+    ap.add_argument('--out', type=Path, required=True)
+    args = ap.parse_args(argv)
+    args.out.mkdir(parents=True, exist_ok=True)
+    keys = S.keys()[:args.first]
+    results = []
+    for start in range(0, len(keys), args.batch_size):
+        batch = []
+        for pos, key in enumerate(keys[start:start + args.batch_size], start + 1):
+            try:
+                result = review(key, pos)
+            except (OSError, ValueError, KeyError, sqlite3.Error) as exc:
+                result = dict(position=pos, school=key, review_error=f'{type(exc).__name__}: {exc}')
+            batch.append(result)
+            print(json.dumps(dict(position=pos, school=key, done='review_error' not in result)), flush=True)
+        results.extend(batch)
+        (args.out / f'batch-{start // 3 + 1:02d}.json').write_text(json.dumps(batch, indent=1, ensure_ascii=False) + '\n')
+    (args.out / 'summary.json').write_text(json.dumps(results, indent=1, ensure_ascii=False) + '\n')
+
+
+if __name__ == '__main__':
+    main()
