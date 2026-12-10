@@ -7095,7 +7095,7 @@ def ubc_ischool_profile_cct(h):
 
 def ubc_ischool_profile_cards(h):
     """UBC School of Information 2023- (ischool.ubc.ca/people/): div.profile-card, p.name (inside the profile link) and p.title ('Rank | Role' printed
-    as one line). The default view lists the full-time faculty and visiting academics; every card is kept with its printed title."""
+    as one line). Early captures hold the full-time faculty only; from 2024 the page also carries adjunct professors/sessional lecturers, emeriti and visiting academics (the card's parent div class names the group, kept as `division`); every card is kept with its printed title."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for card in soup.select('div.profile-card'):
@@ -7104,8 +7104,9 @@ def ubc_ischool_profile_cards(h):
             continue
         a = card.select_one('a.profile-link')
         name, title = _ubc_t(n), _ubc_t(t)
+        group = next((x for x in (card.parent.get('class') or []) if x in ('full-time-faculty', 'visiting-academics', 'adjunct-professors-sessional-lecturers', 'emeriti')), None)
         if name and title:
-            out.append(dict(name_listed=name, titles=[title], profile=a.get('href') if a else None, homepage=None, division=None, quote_parts=[name, title]))
+            out.append(dict(name_listed=name, titles=[title], profile=a.get('href') if a else None, homepage=None, division=group, quote_parts=[name, title]))
     return out
 
 

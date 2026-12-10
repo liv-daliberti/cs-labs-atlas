@@ -93,7 +93,7 @@ affiliation_strings = ["University of British Columbia", "Univ. of British Colum
 legacy_sweep = ""
 
 [census]
-computing_departments = ["CS", "ECE", "STAT", "ISCHOOL", "CMPS"]
+computing_departments = ["CS", "ECE", "STAT", "ISCHOOL", "CMPS", "CSOK"]
 center_units = []
 home_units = { "Computer Science" = '^(?:department\s+of\s+)?computer\s+science$', "Electrical and Computer Engineering" = 'electrical\s+(?:and|&)\s+computer\s+engineering', "Statistics" = '^(?:department\s+of\s+)?statistics$', "School of Information" = 'school\s+of\s+information|ischool|library,?\s+archival', "Computer Science, Mathematics, Physics and Statistics (Okanagan)" = 'computer\s+science,?\s+mathematics,?\s+physics|\bcmps\b', "Mathematics" = '^(?:department\s+of\s+)?mathematics$' }
 rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit', teaching = '\bprofessor\s+of\s+teaching\b|\bassociate\s+professor\s+of\s+teaching\b|\bassistant\s+professor\s+of\s+teaching\b|\bsenior\s+instructor\b|\binstructor\b|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b|\bclinical\s+(?:assistant|associate)?\s*professor\b', visiting = '\bvisiting\b', courtesy = '\bcourtesy\b|\bhonorary\b' }
@@ -106,8 +106,8 @@ not_faculty = {}
 share_test_settles = []
 
 [site]
-depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics", ISCHOOL = "School of Information", CMPS = "Computer Science, Mathematics, Physics and Statistics (Okanagan)" }
-full_codes = ["CS"]
+depts = { CS = "Computer Science", CSOK = "Computer Science (Okanagan)", ECE = "Electrical and Computer Engineering", STAT = "Statistics", ISCHOOL = "School of Information", CMPS = "Computer Science, Mathematics, Physics and Statistics (Okanagan)" }
+full_codes = ["CS", "CSOK"]
 
 [periods]
 school_regex = '''\b(?:the\s+)?univ(?:ersity|\.)?\s+of\s+british\s+columbia\b|\bubc\.ca\b'''
@@ -123,6 +123,7 @@ unit = "Faculty of Science"
 title_match = 'computer\s+science'
 coverage = "full"
 url = "https://www.cs.ubc.ca/people/faculty"
+listing_gaps = {2016 = "2016 H2: exact-URL Wayback index lists no 200 capture of cs.ubc.ca/our-department/people/faculty between 2016-06 and 2017-01 (2016 H1 is archived). Searched 2026-12-10 with discover_listings.py; no other roster URL for these months is linked from the archived homepage", 2018 = "2018 H2: no 200 capture of cs.ubc.ca/our-department/people/faculty between 2018-06 and 2019-01 (2018 H1 is archived); same search"}
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
@@ -145,6 +146,7 @@ unit = "Faculty of Applied Science"
 title_match = 'electrical|computer\s+engineering|\bece\b'
 coverage = "affiliated"
 url = "https://ece.ubc.ca/people/faculty/"
+listing_gaps = {2026 = "2026 H2: the newest archived capture of ece.ubc.ca/people/faculty/ is 2026-08-21 and its sample was an empty or challenged body; no usable capture of the second half-year"}
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
@@ -167,6 +169,7 @@ unit = "Faculty of Science"
 title_match = 'statistics|\bstat\b'
 coverage = "affiliated"
 url = "https://stat.ubc.ca/faculty"
+listing_gaps = {2018 = "2018 H2: no 200 capture of stat.ubc.ca/People/ between 2018-06 and 2019-01 (the index lists 2018 H1 and 2019 H2 only)", 2019 = "2019 H1: no 200 capture of stat.ubc.ca/People/ between 2019-01 and 2019-06"}
   [[departments.listings]]
   slot = "STAT faculty"
   kind = "main"
@@ -189,6 +192,7 @@ unit = "Faculty of Arts"
 title_match = 'school\s+of\s+information|ischool|library,?\s+archival'
 coverage = "affiliated"
 url = "https://ischool.ubc.ca/people/"
+listing_gaps = {2018 = "2018 H2: no 200 capture of slais.ubc.ca/people/faculty/ between 2018-06 and 2019-01 (the index lists 2018 H1 and 2019 H1H2)"}
   [[departments.listings]]
   slot = "iSchool faculty"
   kind = "main"
@@ -221,11 +225,29 @@ unit = "Irving K. Barber Faculty of Science"
 title_match = 'computer\s+science|\bcmps\b|mathematics|physics|statistics'
 coverage = "affiliated"
 url = "https://cmps.ok.ubc.ca/about/contact/"
+listing_gaps = {2016 = "2016: the department's directory site cmps.ok.ubc.ca is first archived 2019-07; science.ok.ubc.ca is first archived 2020-07 and ok.ubc.ca 2016-2018 captures are redirect stubs. No earlier roster URL found (searched 2026-12-10)", 2017 = "2017: same as 2016", 2018 = "2018: same as 2016", 2019 = "2019 H1: first archived capture of cmps.ok.ubc.ca/about/contact/ is 2019-07-19", 2020 = "2020 H1: no 200 capture of cmps.ok.ubc.ca/about/contact/ between 2020-01 and 2020-06", 2026 = "2026 H2: the department split into cs.ok.ubc.ca (listed as CSOK) and mps.ok.ubc.ca; cmps.ok.ubc.ca redirects to mps.ok.ubc.ca and the CS part is covered by the CSOK live roster. The MPS (mathematics, physics, statistics) roster is outside computing"}
   [[departments.listings]]
   slot = "CMPS people"
   kind = "main"
   url = "cmps.ok.ubc.ca/about/contact/"
   from = "20190701"
+  to = "20261231"
+  format = "ubc_cmps_directory"
+
+# Okanagan Department of Computer Science: its own department and site (cs.ok.ubc.ca) since the 2026 split of CMPS (first archived 2026-07-19, no archived roster page);
+# the current roster enters through hierarchy/ubc/reviewed/live-listing-sources.json (observed 2026-12-10).
+[[departments]]
+code = "CSOK"
+name = "Department of Computer Science (Okanagan)"
+unit = "Irving K. Barber Faculty of Science"
+title_match = 'computer\s+science'
+coverage = "full"
+url = "https://cs.ok.ubc.ca/about/contact/"
+  [[departments.listings]]
+  slot = "CSOK people"
+  kind = "main"
+  url = "cs.ok.ubc.ca/about/contact/"
+  from = "20260701"
   to = "20261231"
   format = "ubc_cmps_directory"
 
@@ -296,9 +318,8 @@ probe = "https://open.library.ubc.ca/"
 
 [[hosts]]
 host = "cmps.ok.ubc.ca"
-use = "live"
-purpose = "Okanagan Computer Science, Mathematics, Physics and Statistics (CMPS): department contact directory 2019-2026"
-probe = "https://cmps.ok.ubc.ca/about/contact/"
+use = "wayback-only"
+purpose = "Okanagan Computer Science, Mathematics, Physics and Statistics (CMPS): department contact directory 2019-2026, archived only (the host now redirects to mps.ok.ubc.ca)"
 
 [[hosts]]
 host = "cs.ok.ubc.ca"
