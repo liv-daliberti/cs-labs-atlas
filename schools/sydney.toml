@@ -1,0 +1,183 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "sydney"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "The University of Sydney"                 # full official name ("University of Michigan")
+short = "Sydney"                # display name ("Michigan")
+site_uni = "the-university-of-sydney"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I129604602"]
+openalex_related = ["I2799732068", "I2800079252", "I2803024705", "I2802384191", "I2800249840", "I2799851941", "I2802601309", "I2801544000", "I2800681009", "I2801683031", "I2801688508", "I2802314053", "I2800903792", "I2800936089", "I2802293875", "I2799377600", "I4210140513"]
+openalex_excluded = ["I4210155937"]
+ror = "https://ror.org/0384j8v12"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py lineage I129604602, search Sydney --country AU); no API calls. I129604602 'The University of Sydney', ROR 0384j8v12, AU, education, no parent. Scope D-0135 / D-0099 / D-0103: the University of Sydney only, with its domestic campuses; NOT the University of Technology Sydney I114017466, UNSW Sydney I31746571, Western Sydney University I63525965 or Macquarie University (separate institutions, never swept, regex negatives).
+Lineage children read: Sydney Microscopy & Microanalysis I4387154357 and the Charles Perkins Centre Histology Facility I4405258618 are the University's own core facilities (kept, they add no PI by themselves); the ARC Centre of Excellence for All-sky Astrophysics (CAASTRO) I4210155937 was a multi-university centre led by Sydney (D-0135: joint entities out), so it is excluded as a child; the parent I129604602 is never excluded and a work that also carries it still counts through it.
+Related, regex-only (D-0135/D-0099): the teaching hospitals associated with the University in the snapshot (Royal Prince Alfred I2799732068, Royal North Shore I2800079252, Westmead I2803024705, Children's Hospital at Westmead I2802384191, Concord I2800249840, Royal Hospital for Women I2799851941, Sydney Hospital I2802601309, Sydney Dental Hospital I2801544000, Bankstown-Lidcombe I2800681009, Canterbury I2801683031, Nepean I2801688508, Blacktown and Mount Druitt I2802314053, Hornsby Ku-ring-gai I2800903792, Mona Vale I2800936089, King George V Memorial I2802293875, Sydney Adventist I2799377600) and Sydney Local Health District I4210140513 (owner named it). They credit papers of in-scope PIs and never add a PI.
+Associated but not listed (separately incorporated medical research institutes and colleges; D-0135 puts them out, nothing sweeps them): Children's Medical Research Institute I146584863, Centenary Institute I2800664540, Woolcock Institute I2800858616, Westmead Institute for Medical Research I4210145422, Sydney College of Divinity I2799716896, Royal Darwin Hospital I4210137971 (Northern Territory). Look-alikes never swept: UTS, UNSW, Western Sydney University, Macquarie, Sydney Water, Sydney Children's Hospitals Network, the other local health districts, Sydney Institute of Marine Science, St Vincent's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["sydney.edu.au", "usyd.edu.au"]
+email_domains = ["sydney.edu.au", "uni.sydney.edu.au", "usyd.edu.au", "it.usyd.edu.au", "eng.usyd.edu.au", "staff.usyd.edu.au"]
+wayback_only_suffixes = []
+excluded_hosts = ["uts.edu.au", "unsw.edu.au", "westernsydney.edu.au", "uws.edu.au", "mq.edu.au", "health.nsw.gov.au", "slhd.nsw.gov.au", "wslhd.health.nsw.gov.au"]
+
+[affiliation]
+regex = '''\b(?:the\s+)?univ(?:ersity|\.)?\s+of\s+sydney\b|(?<!western\s)\bsydney\s+univ(?:ersity\b|\.)(?!\s+(?:of\s+tech|press))|(?<![\w.-])(?:[\w-]+\.)*(?:sydney|usyd)\.edu\.au\b(?!\.[a-z])|\busyd\b[,\s]+(?:australia|nsw|sydney)|\b(?:school|faculty|department|dept\.?|centre|center)\b[^.;]{0,60}\busyd\b'''
+excluded_regex = '''\buniversity\s+of\s+technology,?\s+sydney\b|\bunsw\s+sydney\b|\buniversity\s+of\s+new\s+south\s+wales\b|\bwestern\s+sydney\s+univ|\buniversity\s+of\s+western\s+sydney\b|\bmacquarie\s+univ\w*\b|\bsydney\s+university\s+of\s+technology\b'''
+loose = '''\bsydney\b|\busyd\b|sydney\.edu\.au'''
+own_units = '''\bsydney\s+informatics\s+hub\b|\bsydney\s+nano\b|\bcharles\s+perkins\s+centre\b|\bsydney\s+ai\s+centre\b|\bbrain\s+and\s+mind\s+centre\b|\bsydney\s+quantum\s+academy\b'''
+must_match = [
+  "University of Sydney, Sydney, NSW, Australia",
+  "The University of Sydney, Australia",
+  "School of Computer Science, The University of Sydney",
+  "Univ. of Sydney, Australia",
+  "Sydney University, NSW",
+  "Faculty of Engineering, USYD, Australia",
+  "USYD, Australia",
+  "University of Sydney, Westmead Hospital, Westmead, NSW",
+  "Royal Prince Alfred Hospital and the University of Sydney",
+  "University of Sydney, Camden Campus, NSW",
+  "Sydney Informatics Hub, University of Sydney",
+  "person@sydney.edu.au",
+  "person@it.usyd.edu.au",
+  "University of Sydney and University of Technology Sydney (dual)",
+]
+must_not_match = [
+  "University of Technology Sydney, Ultimo, NSW",
+  "UNSW Sydney, Kensington, NSW, Australia",
+  "University of New South Wales, Sydney",
+  "Western Sydney University, Penrith, NSW",
+  "University of Western Sydney, NSW",
+  "Macquarie University, Sydney, Australia",
+  "Sydney University of Technology",
+  "Sydney University Press",
+  "Royal Prince Alfred Hospital, Camperdown, NSW",
+  "Sydney Local Health District, NSW",
+  "person@uts.edu.au",
+  "person@unsw.edu.au",
+  "person@westernsydney.edu.au",
+]
+
+[dblp]
+affiliation_strings = ["University of Sydney", "Univ. of Sydney", "Sydney University", "USYD"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = []
+home_units = { "Computer Science" = 'computer\s+science|information\s+technolog', "Electrical and Computer Engineering" = 'electrical\s+(?:and|&)\s+(?:computer|information)\s+engineering', "Mathematics and Statistics" = 'mathematics\s+(?:and|&)\s+statistics' }
+rank_words = { ladder = '\b(?:senior\s+lecturer|lecturer)\b', adjunct = '\b(?:conjoint|honorary|adjunct)\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\b(?:the\s+)?univ(?:ersity|\.)?\s+of\s+sydney\b|(?<!western\s)\bsydney\s+univ(?:ersity\b|\.)(?!\s+(?:of\s+tech|press))|(?<![\w.-])(?:[\w-]+\.)*(?:sydney|usyd)\.edu\.au\b(?!\.[a-z])'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# School of Computer Science (Faculty of Engineering; "School of Information Technologies" until the 2010s merger): full.
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "School of Computer Science, Faculty of Engineering"
+title_match = 'computer\s+science|information\s+technolog'
+coverage = "full"
+url = "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+# Separate ECE (formerly Electrical and Information Engineering): affiliated.
+[[affiliated_units]]
+code = "ECE"
+name = "School of Electrical and Computer Engineering"
+url = "https://www.sydney.edu.au/engineering/schools/school-of-electrical-and-computer-engineering.html"
+listings = ["www.sydney.edu.au/engineering/schools/school-of-electrical-and-computer-engineering.html"]
+
+# Affiliated: computing is the object or method of much of its research (data science, scientific computing); central research-computing service with academic staff.
+[[affiliated_units]]
+code = "SIH"
+name = "Sydney Informatics Hub"
+url = "https://www.sydney.edu.au/research/facilities/sydney-informatics-hub.html"
+listings = ["www.sydney.edu.au/research/facilities/sydney-informatics-hub.html"]
+
+# Affiliated: statistics, applied maths and mathematical computing PIs.
+[[affiliated_units]]
+code = "MATH"
+name = "School of Mathematics and Statistics"
+url = "https://www.sydney.edu.au/science/schools/school-of-mathematics-and-statistics.html"
+listings = ["www.sydney.edu.au/science/schools/school-of-mathematics-and-statistics.html"]
+
+[thesis]
+kind = "dspace"
+base_url = "https://ses.library.usyd.edu.au/"
+endpoints = []
+robots = "disallowed"
+note = "Sydney eScholarship Repository (DSpace). Robots value to be set from tools/school_hosts.py; collect explicit thesis supervisor statements only; repository authorship alone is not advising."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "europepmc", "pmc", "figshare", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository with explicit supervisor metadata", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html", "https://www.sydney.edu.au/engineering/research.html"]
+
+[repository]
+name = "Sydney eScholarship Repository (through permitted repository metadata, OpenAlex and CORE)"
+pattern = 'ses\.library\.usyd\.edu\.au|hdl\.handle\.net/2123|Sydney eScholarship'
+
+[store]
+path = "stores/sydney"
+
+[[hosts]]
+host = "www.sydney.edu.au"
+use = "live"
+purpose = "School and unit people pages, research groups; initial probe"
+probe = "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
+
+[[hosts]]
+host = "ses.library.usyd.edu.au"
+use = "none"
+purpose = "Sydney eScholarship thesis repository; initial probe"
+probe = "https://ses.library.usyd.edu.au/"
