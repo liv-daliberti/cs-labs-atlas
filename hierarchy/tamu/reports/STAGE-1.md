@@ -19,7 +19,9 @@ Links 32809201-32809206, then (after the 2016-2018 era was found and the plan fo
 ## Rows (distinct people per half-year, Faculty / Emeritus / Affiliated)
 2016H1 49, 2016H2 50, 2017H1 55, 2017H2 54, 2018H1 55 (Faculty only; the old page has no other groups).
 2019H1 58/12/21, 2019H2 60/13/20, 2020H1 59/14/11, 2020H2 64/14/11, 2022H1 69/15/8, 2022H2 78/16/7, 2023H1 78/17/7, 2024H1 79/17/9, 2024H2 79/17/9, 2025H1 87/17/12, 2025H2 91/17/11, 2026H1 90/12/11, 2026H2 88/13/13.
-Total: 1,587 rows, 169 distinct people in CSE; 68 feed entries are dropped for having no title.
+Total: 1,655 rows, 177 distinct people in CSE (listing_rows: 0 entries without a quote).
+
+The first run dropped 68 entries as `entries_without_quote`. They were 10 people WITH titles (groups: Faculty 7, Emeritus 1, Affiliated 2) in 2019-2026, not title-less or staff entries: their names or titles carry HTML entities in the feed (`&quot;`, `&#263;`, `&Uuml;`, `&#146;`) that the page text keeps, so the decoded quote did not match. The format now prints titles as the page does, decodes the name for `name_listed` and quotes the printed form (`quote_name`).
 
 ## Open years
 - 2021: no Wayback capture of the feed (index has 2020-07, then 2022-04); recorded in `listing_gaps`. 2018H2 and 2023H2 have no capture of their own; the year is covered by H1.

@@ -21,7 +21,7 @@ def _check(feed, n_rows, n_faculty):
     assert len(rows) == n_rows
     assert sum(1 for r in rows if r['division'] == 'Faculty') == n_faculty
     assert {r['division'] for r in rows} <= {'Faculty', 'Emeritus Faculty', 'Affiliated Faculty'}
-    assert all(r['name_listed'] and r['quote_parts'][0] == r['name_listed'] for r in rows)
+    assert all(r['name_listed'] and r['quote_parts'][0] == r['quote_name'] for r in rows)
     assert '@' not in str(rows) and 'phone' not in str(rows).lower()
     return rows
 
@@ -38,7 +38,7 @@ def test_feed_2022_tag_sets_and_titles():
 
 def test_feed_2025_csce_tag_set_and_html_entities():
     rows = _check(FEED_2025, 7, 3)
-    assert '&quot;' not in str(rows) and '&amp;' not in str(rows)
+    assert all('&' not in r['name_listed'] for r in rows)
 
 
 def test_non_json_page_is_not_this_format():
@@ -65,3 +65,10 @@ def test_records_2016_2018_names_titles_no_contact():
 def test_any_dispatches_both_eras():
     assert F.tamu_cse_any(RECORDS_2017) == F.tamu_cse_people_records(RECORDS_2017)
     assert F.tamu_cse_any(FEED_2022) == F.tamu_cse_profile_feed(FEED_2022)
+
+
+def test_feed_entities_kept_in_quote_and_decoded_in_name():
+    feed = '[{"name": "Zoran Budimli&#263;", "tag": ["cse", "Faculty"], "link": "/cse/profiles/zb.html", "titles": ["Professor, Eric D. Rubin &#146;06"]}]'
+    rows = F.tamu_cse_profile_feed(feed)
+    assert rows[0]['name_listed'] == 'Zoran Budimlić'
+    assert rows[0]['quote_parts'] == ['Zoran Budimli&#263;', 'Professor, Eric D. Rubin &#146;06']

@@ -6409,15 +6409,17 @@ def tamu_cse_profile_feed(h):
         if not tags & {'cse', 'csce'} or '_archive' in tags:
             continue
         group = next((g for g in ('Faculty', 'Emeritus Faculty', 'Affiliated Faculty') if g in tags), None)
-        name = ' '.join(_html.unescape(e.get('name') or '').split())
+        raw_name = ' '.join((e.get('name') or '').split())
+        name = ' '.join(_html.unescape(raw_name).split())
         if not group or not name:
             continue
-        titles = [' '.join(_html.unescape(t).split()) for t in e.get('titles') or [] if t and t.strip()]
+        # The page text keeps the feed's HTML entities (&quot;, &#263;, &Uuml;): titles stay as printed, the name is also given decoded, and the quote runs over the printed forms.
+        titles = [' '.join(t.split()) for t in e.get('titles') or [] if t and t.strip()]
         link = e.get('link') or None
         if (name, link) in seen:
             continue
         seen.add((name, link))
-        out.append(dict(name_listed=name, titles=titles, profile=link, homepage=None, division=group, quote_parts=[name] + titles))
+        out.append(dict(name_listed=name, quote_name=raw_name, titles=titles, profile=link, homepage=None, division=group, quote_parts=[raw_name] + titles))
     return out
 
 
