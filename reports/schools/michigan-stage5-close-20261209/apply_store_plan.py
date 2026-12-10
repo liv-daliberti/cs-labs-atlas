@@ -58,6 +58,10 @@ def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
         assert review['scientific_operations_sha256'] == operation_sha
     assert scientific_preimage(stores) == plan['scientific_preimage_sha256']
     assert not Path(receipt_path).exists(), 'Retain application receipts'
+    if E.shared_of('michigan') == 'store':
+        shared = E.shared_texts('michigan', view, stores)
+        assert all(cur is not None and cur == new for cur, new in shared.values()), (
+            'Seed the private shared reviewed files from the canonical baseline before any store writes')
     existing_layers = E.rendered('michigan', stores)
     new_layers = plan['new_layers']
     assert len({x['name'] for x in new_layers}) == len(new_layers)
