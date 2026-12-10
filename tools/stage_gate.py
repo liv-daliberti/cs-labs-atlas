@@ -15,8 +15,9 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
   4 periods   every PI has a reviewed period (periods/<key>-faculty-periods.json, census-overrides periods) or listing years
               that run without a gap from their first to their last listed year (a year with papers outside them is
               checked again at stage 7)
-  4 also      a span gap passes when census-overrides names it in unproven_years with why_unproven (searched, no
-              dated evidence; papers of those years stay outside the appointment)
+  4 also      a span gap that census-overrides names in unproven_years with why_unproven (searched, no dated evidence) is
+              UNRESOLVED, not settled: gate 4 lists it until the source ladder closes it with a reviewed period or proven years
+              (owner 2026-12-10, D-0143). It still counts as settled for downloads (R-PAP-28 bridges the papers).
   2 also      the bulk-pull sanity check passes (tools/sweep_check.py -> hierarchy/<key>/sweep-check.json)
   5 identity  every PI has an anchor: a DBLP id, an ORCID or a reviewed OpenAlex id (census, additions, census-overrides), or a reviewed
               `no_identity` + `why_no_identity` in the overrides (the person is a PI, no papers are attributed); and the anchors yield
@@ -433,15 +434,17 @@ def proven_years(key, name):
 
 
 def period_basis(key, x, have, ov):
-    """How a PI's appointment window is settled (stage 4's per-PI rule), or None: 'period' (a reviewed period), 'gap_reviewed_unproven',
-    'contiguous_listings' (a same-year listing proves each year from the first to the last listed year)."""
+    """How a PI's appointment window is settled (stage 4's per-PI rule), or None: 'period' (a reviewed period), 'gap_unresolved',
+    'contiguous_listings' (a same-year listing proves each year from the first to the last listed year).
+    'gap_unresolved' (unproven_years + why_unproven cover every gap) is truthy, so downloads_ready still bridges the papers (R-PAP-28),
+    but gate 4 holds it open: gaps are never accepted, the source ladder closes them (owner 2026-12-10, D-0143)."""
     if x['name'] in have:
         return 'period'
     ys = sorted(set(x.get('years_listed') or []))
     o = ov.get(x['name']) or {}
     gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]   # years a dated capture proves count as listed
     if ys and gaps and o.get('unproven_years') and o.get('why_unproven') and set(gaps) <= set(o['unproven_years']):
-        return 'gap_reviewed_unproven'   # searched, no dated evidence: those years prove nothing (R-PAP-01)
+        return 'gap_unresolved'   # searched, no dated evidence yet: those years prove nothing (R-PAP-01); gate 4 lists it (D-0143)
     if ys and not gaps:
         return 'contiguous_listings'
     return None
@@ -465,6 +468,12 @@ def g4(key):
     bad, n = [], collections.Counter()
     for x in pis_of(key):
         b = period_basis(key, x, have, ov)
+        if b == 'gap_unresolved':   # never accepted (owner 2026-12-10, D-0143)
+            n[b] += 1
+            gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]
+            bad.append(f"{x['name']}: UNRESOLVED gap years {gaps} (searched, not closed): work the source ladder "
+                       f"(other copies, other department pages, dated catalogs, archived JSON, profiles)")
+            continue
         if b:
             n[b] += 1
             continue

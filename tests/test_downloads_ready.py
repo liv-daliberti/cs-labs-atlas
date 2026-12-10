@@ -21,7 +21,7 @@ def test_period_and_identity_basis():
     assert SG.period_basis('x', pi('A', years=(2019, 2022)), set(), {}) is None   # a gap with no review
     assert SG.period_basis('x', pi('A', years=(2019, 2022)), {'A'}, {}) == 'period'
     ov = {'A': dict(unproven_years=[2020, 2021], why_unproven='searched')}
-    assert SG.period_basis('x', pi('A', years=(2019, 2022)), set(), ov) == 'gap_reviewed_unproven'
+    assert SG.period_basis('x', pi('A', years=(2019, 2022)), set(), ov) == 'gap_unresolved'   # truthy: downloads bridge it, gate 4 lists it (D-0143)
     assert SG.period_basis('x', pi('A', years=()), set(), {}) is None
     assert SG.identity_basis(pi('A', dblp='a/b'), {}) == 'dblp'
     assert SG.identity_basis(pi('A'), dict(orcid='0000')) == 'orcid'

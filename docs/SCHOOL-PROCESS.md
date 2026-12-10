@@ -523,7 +523,7 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
 - **v3 (2026-11-05).**
   - *Automated:* `periods_school.py fetch` (incremental: only URLs without a stored page; reviewed `extra-lab-pages.json`, `person-urls.json`), `gaps`, `extend`, `truncated`,
     `deep --work-years`, `proven_years`, ISO dates, `homepage-dive` pipeline.
-  - *Manual:* `unproven_years` + `why_unproven` for a gap searched and not closed (**debt**: the tool should write it, ROADMAP #55) [L-52]; a year-precision period from a live
+  - *Manual:* `unproven_years` + `why_unproven` for a gap searched and not closed (**debt**: the tool should write it, ROADMAP #55) [L-52]. Since 2026-12-10 (owner, D-0143) this records the search but does NOT settle the gap: gate 4 lists it as UNRESOLVED until the source ladder (other copies of the page, other department pages that year, dated catalogs/bulletins/annual reports, archived JSON, archived per-person profiles) closes it with a reviewed period or proven years; a year-precision period from a live
     page for a new hire ("Fall 2026", R-PAP-02) [L-53]; `faculty_end_moved` readings.
   - *Pitfalls:* truncated titles hide span gaps [L-29]; a PI listed in one year with works in others never reaches `deep` without `--work-years` [L-51]; homepage fetching is hours, start it
     when the census exists; Wayback refuses concurrent fetchers [L-28, L-49].
