@@ -4,7 +4,7 @@ Task UIC-S0-1209, branch agent/uic-onboard. Scope D-0135 (refining D-0099 / D-01
 
 ## Verified
 - Primary id I39422238 (University of Illinois Chicago, ROR 02mpq6x41, US, education) read from the local snapshot institutions table; no OpenAlex API call, no live ROR query. Snapshot works for the id: 193,179 (gate 0 PASS after merge job 32802514).
-- `school_config.py --check uic`: ok (22 must_match, 25 must_not_match cases, all with person@ style addresses).
+- `school_config.py --check uic`: ok (19 must_match, 19 must_not_match cases, all with person@ style addresses).
 - `school_hosts.py uic`: 6 hosts, 0 inconsistent. Four 301s were resolved by probing the redirect target (cs, ece, mscs, ahs); the old business.uic.edu guess was a 404 and was replaced by the IDS faculty page found from the College of Business faculty index. Crawl-delay 2 s on every host, honoured.
 - `dblp_affiliated.py uic --pubs` (local dump only): 222 persons. Notes checked against the regex: two UIC strings were first missed ("University of Illinois Cancer Center" and "University of Illinois, Department of Computer Science, Chicago"); the regex now covers both. UIUC, Illinois Institute of Technology and Northern Illinois notes are correctly out. DBLP confirms the unit name "Mathematics, Statistics and Computer Science" for CS-adjacent faculty.
 
