@@ -120,6 +120,7 @@ unit = "Faculty of Arts and Sciences, Yale University (School of Engineering and
 title_match = 'computer science|\bprofessor\b'
 coverage = "full"
 url = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
+listing_gaps = { "2018" = "2026-12-10 search: exact-URL CDX of cpsc.yale.edu/people/faculty (also the /people/faculty/<letter> filter pages and the www host) lists 200 captures 2018-01-18 and 2018-02-19, then none until 2019-07-18, so 2018H2 has no roster capture; the 2019-04-03 homepage links /people/faculty only and its other captures are 301/homepage; retained as open, no waiver.", "2019" = "2026-12-10 search: same exact-URL CDX as 2018H2: no 200 capture of the roster between 2018-02-19 and 2019-07-18, so 2019H1 has none; retained as open, no waiver.", "2025" = "2026-12-10 search: cpsc.yale.edu last 200 capture 2025-04-01 (2025H1 covered); the site moved to engineering.yale.edu in April 2025 where the roster is filled in the browser, so the archived pages of 2025H2 list nobody; the only feed capture (load_faculty, 2025-04-13) is 2025H1; 2025H2 retained as open, no waiver.", "2026" = "2026-12-10 search: engineering.yale.edu CS faculty is archived only as an empty shell (2026-07-18 capture), so 2026H1 has no roster; 2026H2 is covered by a rendered live capture of 2026-12-10; 2026H1 retained as open, no waiver." }
   # Stage 1 (2026-12-10): one era. cpsc.yale.edu/people/faculty (Drupal 7 table, one page, 20-39 people) has 200 captures 2016-01..2025-04-01.
   # The CS site moved to engineering.yale.edu in April 2025 (cpsc last 200 capture 2025-04-01, engineering CS faculty first 2025-04-11). The engineering page
   # fills its roster in the browser (Vue block POSTs .../faculty/load_faculty/4841), so its archived HTML holds no people: it is NOT a planner slot;
@@ -131,6 +132,16 @@ url = "https://engineering.yale.edu/academic-study/departments/computer-science/
   from = "20160101"
   to = "20250630"
   format = "yale_cpsc_table"
+  # engineering.yale.edu era (from the April 2025 move). Its archived HTML holds no people (Vue block, POST to load_faculty), so Wayback captures of this slot
+  # stay `unusable` by design; the roster of 2026H2 enters as a rendered live capture (reviewed/live-listing-sources.json). One Wayback capture of the
+  # load_faculty feed (2025-04-13, 2025H1) lists the same CS faculty as cpsc 2025-04-01 and adds nobody.
+  [[departments.listings]]
+  slot = "CS faculty (engineering.yale.edu)"
+  kind = "main"
+  url = "engineering.yale.edu/academic-study/departments/computer-science/faculty"
+  from = "20250701"
+  to = "20261231"
+  format = "yale_engineering_cards"
 
 # Affiliated units: Electrical Engineering is separate from CS (affiliated, never combined EECS). The others are computing-heavy units, each with one reason.
 # Listing URLs are those known at stage 0 (probed 2026-12-09); stage 1 finds the era URLs.
