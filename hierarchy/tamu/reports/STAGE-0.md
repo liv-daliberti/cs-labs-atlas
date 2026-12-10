@@ -15,7 +15,7 @@ Scope: D-0135 (refining D-0099/D-0103). College Station is the school. No stage-
 | I125029298 Health Science Center | lineage | medicine only via the CS-related rule |
 | I4391767840 TEES | related (regex-only) | state agency of the System; flagged |
 | I164185940 Galveston | excluded | not in lineage; legal status unsettled; flagged |
-| I173268674 System | excluded | parent |
+| I173268674 System | not swept, not excluded (a parent is never excluded) | parent |
 | Victoria, Texarkana, Kingsville, International, San Antonio, Central Texas, Corpus Christi, East Texas A&M (Commerce), West Texas A&M, Prairie View, Transportation Institute | excluded | separate universities / System agency |
 AgriLife and the Forest Service have no snapshot institution record. No owned hospital exists (clinical partners are independent systems; not related).
 
