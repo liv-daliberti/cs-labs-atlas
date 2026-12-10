@@ -325,3 +325,60 @@ def test_prefix_mode_one_cdx_call_for_a_shared_directory(pe_env):
 def test_sfu_personal_page_name_furniture_is_dropped():
     page = ('<html><body><h1>Brad McNeney’s Homepage</h1><p>Associate Professor, Department of Statistics and Actuarial Science</p></body></html>')
     assert PF.parse(page, 'sfu_stat_profile')['name_listed'] == 'Brad McNeney'
+
+
+# ---- reviewed dated evidence (ladder steps 3 and 5 share one row path) ----
+
+OUTLINE = '<html><body><h1>Data science</h1><p>Academic unit Computer Science</p><p>Teaching staff Coordinator Ali Anaissi, ali.anaissi@example.edu</p><p>Semester 1, 2020</p></body></html>'
+
+
+def dated_env(tmp_path_factory=None):
+    import hashlib
+    c = sqlite3.connect(':memory:')
+    c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')
+    raw = OUTLINE.encode()
+    url = 'https://www.example.edu/units/COMP5310/2020-S1C'
+    sha = hashlib.sha256(raw).hexdigest()
+    c.execute('insert into live values(?,?,?,?,?,?,?)', (url, '2026-12-10T14:57:21', 200, sha, 'text/html', zlib.compress(raw), ''))
+    src = dict(dept='CS', slot='unit outlines', source_kind='unit_outline_coordinator', url=url, sha256=sha, fetched_at='2026-12-10T14:57:21',
+               evidence_date=dict(year=2020, half='H1'), date_text='Semester 1, 2020',
+               entries=[dict(name='Ali Anaissi', title='Coordinator', quote='Coordinator Ali Anaissi')])
+    return c, src
+
+
+def dated(c, src, **kw):
+    import listing_rows as R
+    import school_web as sw
+    flat = lambda raw, ct, url: ' '.join(' '.join(t for _, t in sw.extract.blocks(sw.body(raw), ct, url)).split())  # noqa: E731
+    return PE.dated_evidence_rows(dict(sources=[src]), c, {'CS'}, {}, {'CS': __import__('re').compile('.')}, R.listing_rank, R.public_quote, flat, **kw)
+
+
+def test_dated_evidence_rows_keep_evidence_date_and_fetch_date_apart():
+    c, src = dated_env()
+    rows, cov, counts = dated(c, src)
+    r = rows[0]
+    assert (r['source_kind'], r['observed'], r['year'], r['half'], r['fetched_at'], r['name']) == (
+        'unit_outline_coordinator', '20200101', 2020, 'H1', '2026-12-10T14:57:21', 'Ali Anaissi')
+    assert r['quote'] == 'Coordinator Ali Anaissi' and r['titles'] == ['Coordinator'] and '@' not in r['quote']
+    assert cov == [('CS', 2020, 'unit_outline_coordinator H1', 'partial: unit_outline_coordinator (1 names)')]
+    src['complete'], src['expected_entries'] = True, 1
+    assert dated(c, src)[1][0][3] == 'ok'
+
+
+@pytest.mark.parametrize('change,msg', [(dict(sha256='0' * 64), 'receipt'), (dict(fetched_at='2026-12-11T00:00:00'), 'receipt'),
+                                        (dict(date_text='Semester 2, 2020'), 'date_text'), (dict(evidence_date=dict(year=2020)), 'exactly one of'),
+                                        (dict(entries=[dict(name='Ali Anaissi', quote='Coordinator Someone Else')]), 'not verbatim'),
+                                        (dict(source_kind='Bad Kind'), 'source_kind'), (dict(complete=True, expected_entries=3), 'expected_entries')])
+def test_dated_evidence_refuses_what_it_cannot_prove(change, msg):
+    c, src = dated_env()
+    with pytest.raises(ValueError, match=msg):
+        dated(c, dict(src, **change))
+
+
+def test_gate_counts_dated_evidence_as_covered_partial_and_reports_it_apart(tree):
+    tree({'STAT': {'2018': {'STAT faculty H1': 'ok'}, '2019': {'STAT faculty H1': 'nocapture: none', 'unit_outline_coordinator H1': 'partial: unit_outline_coordinator (30 names)'},
+                   '2020': {'STAT faculty H1': 'nocapture: none'}}})
+    bad, counts = G.g1('u')
+    rep = counts['roster_coverage']['STAT']
+    assert rep['partial_or_uncovered'] == ['2020: nocapture: none'] and rep['dated_evidence_halves'] == ['2019 H1: partial unit_outline_coordinator (30 names)']
+    assert counts['dated_evidence_halves'] == ['STAT 2019 H1: partial unit_outline_coordinator (30 names)'] and 'profile_evidence_halves' not in counts

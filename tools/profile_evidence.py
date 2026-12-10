@@ -38,11 +38,13 @@ Coverage: dept x year 'profile evidence H1' -> 'partial: profile evidence (N of 
 `profile_evidence_halves`; the year is covered-partial, not open).
 """
 import collections
+import hashlib
 import json
 import re
 import sys
 import time
 import unicodedata
+import zlib
 import urllib.parse
 from pathlib import Path
 
@@ -474,6 +476,14 @@ def process_url(sw, con, sc, key, dept, pe, url, items, names, log, rows_known=N
 
 # ---------------------------------------------------------------- rows and coverage (called by listing_rows.main)
 
+def evidence_row(dept, slot, year, half, observed, name_listed, titles, dept_title, rank, profile, capture_url, sha256, quote, source_kind, note, **extra):
+    """The one row shape of every partial dated source (archived profile pages here, tools/listing_rows.dated_evidence_rows for reviewed
+    dated evidence): a listing row whose source_kind says where it comes from and whose observed date is the EVIDENCE date."""
+    return dict(name=name_listed, name_listed=name_listed, dept=dept, slot=slot, kind='main', year=year, half=half, observed=observed, titles=titles,
+                dept_title=dept_title, rank=rank, division=None, homepage=None, profile=profile, capture_url=capture_url, sha256=sha256, quote=quote,
+                source_kind=source_kind, evidence_note=note, **extra)
+
+
 def rows_and_coverage(cfg, listing_db, rank_words, title_match, listing_rank, given_first, public_quote):
     """([row], [(dept, year, 'profile evidence H1', coverage string)], Counter) from the stored profile_plan.
 
@@ -497,15 +507,73 @@ def rows_and_coverage(cfg, listing_db, rank_words, title_match, listing_rank, gi
             n, m = len(h['found']), len(h['people'])
             for person, (cap, ts, name_found, titles, parts, sha, url) in sorted(h['found'].items()):
                 dt = [t for t in titles if title_match[dept].search(t)]
-                rows.append(dict(name=given_first(name_found) if ',' in name_found else name_found, name_listed=name_found, dept=dept,
-                                 slot=f'{dept} {SLOT_SUFFIX}', kind='main', year=year, half=half, observed=ts, titles=titles, dept_title=dt,
-                                 rank=listing_rank(titles, dt, 'main', rank_words, None, year), division=None, homepage=None, profile=url,
-                                 capture_url=cap, sha256=sha, quote=public_quote(' [...] '.join(parts)), source_kind=SOURCE_KIND,
-                                 evidence_note=f'archived profile page dated {ts[:8]}; person listed in an adjacent-half roster'))
+                rows.append(evidence_row(dept, f'{dept} {SLOT_SUFFIX}', year, half, ts, given_first(name_found) if ',' in name_found else name_found, titles, dt,
+                                         listing_rank(titles, dt, 'main', rank_words, None, year), url, cap, sha, public_quote(' [...] '.join(parts)), SOURCE_KIND,
+                                         f'archived profile page dated {ts[:8]}; person listed in an adjacent-half roster'))
+                rows[-1]['name_listed'] = name_found
                 counts['profile_rows'] += 1
             cov.append((dept, year, f'{SLOT_SUFFIX} {half}',
                         f'partial: profile evidence ({n} of {m} adjacent-roster people found)' if n else
                         f'nocapture: profile evidence found 0 of {m} adjacent-roster people'))
+    return rows, cov, counts
+
+
+# ---------------------------------------------------------------- reviewed dated evidence (ladder steps 3 and 5 share one row path)
+
+DATED_KINDS = re.compile(r'[a-z][a-z0-9_]{2,40}$')
+DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
+
+
+def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match, listing_rank, public_quote, flat_of, window=(2000, 2100)):
+    """([row], [(dept, year, coverage name, status)], Counter) from the reviewed hierarchy/<key>/reviewed/dated-evidence.json.
+
+    Evidence that was FETCHED now (school_web.live, table `live`) but PRINTS a past date: a live past unit outline, a live copy of a past catalog edition,
+    a PDF annual report. Each source: dept, slot, source_kind, url, sha256, fetched_at (the receipt of the stored page), evidence_date ({year, half} or
+    {year, academic_year}), date_text (text that proves the date: it must occur in the page text or its URL), entries [{name, title?, quote}], and
+    complete + expected_entries when the source is a whole roster. Every quote must be verbatim in the stored page, hold the name and title, and
+    the stored bytes must hash to sha256. Rows carry the source_kind, observed = the evidence date, fetched_at apart; coverage is
+    'partial: <source_kind> (N names)' unless every source of the half is complete (then 'ok'). flat_of(raw_zlib, content_type, url) -> page text.
+    """
+    rows, cov, counts = [], [], collections.Counter()
+    groups = collections.defaultdict(lambda: dict(names=set(), complete=True))
+    for src in manifest.get('sources') or []:
+        where = f"{src.get('dept')}/{src.get('source_kind')}/{src.get('url')}"
+        dept, kind, url, ev = src.get('dept'), src.get('source_kind'), src.get('url'), src.get('evidence_date') or {}
+        if dept not in dept_codes or not isinstance(kind, str) or not DATED_KINDS.match(kind) or not isinstance(src.get('slot'), str):
+            raise ValueError(f'dated evidence source needs a known dept, a slot and a source_kind: {where}')
+        year, half, ay = ev.get('year'), ev.get('half'), ev.get('academic_year')
+        if type(year) is not int or not window[0] <= year <= window[1] or (half not in ('H1', 'H2')) == (not re.fullmatch(r'\d{4}-\d{4}', ay or '')):
+            raise ValueError(f'dated evidence needs year plus exactly one of half (H1/H2) or academic_year (YYYY-YYYY): {where}')
+        complete, expected, entries = src.get('complete') is True, src.get('expected_entries'), src.get('entries') or []
+        if not entries or not isinstance(src.get('date_text'), str) or not src['date_text'].strip():
+            raise ValueError(f'dated evidence needs entries and the date_text that proves the date: {where}')
+        if complete and (type(expected) is not int or expected != len(entries)):
+            raise ValueError(f'complete dated evidence needs expected_entries equal to the entries: {where}')
+        saved = live_con.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
+        if not saved or saved[1] != 200 or not saved[3] or saved[2] != src.get('sha256') or saved[0] != src.get('fetched_at'):
+            raise ValueError(f'dated evidence receipt (sha256, fetched_at) does not match the stored live page: {where}')
+        if hashlib.sha256(zlib.decompress(saved[3])).hexdigest() != saved[2]:
+            raise ValueError(f'dated evidence stored bytes do not hash to the receipt: {where}')
+        flat = flat_of(saved[3], saved[4], url)
+        norm = lambda t: ' '.join((t or '').split())  # noqa: E731
+        if norm(src['date_text']) not in flat and norm(src['date_text']) not in url:
+            raise ValueError(f'dated evidence date_text is not in the page or its URL: {where}')
+        label = half if half else f'AY{ay}'
+        for e in entries:
+            name, title, quote = norm(e.get('name')), norm(e.get('title')), norm(e.get('quote'))
+            if not name or not quote or quote not in flat or name not in quote or (title and title not in flat):
+                raise ValueError(f'dated evidence entry quote/name/title is not verbatim in the page: {where}: {name!r}')
+            titles = [title] if title else []
+            dt = [t for t in titles if title_match[dept].search(t)]
+            observed = f'{year}{"0101" if half != "H2" else "0701"}'
+            extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **({'academic_year': ay} if ay else {}))
+            rows.append(evidence_row(dept, src['slot'], year, half, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, year),
+                                     url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {year} {label}, fetched {saved[0][:10]}', **extra))
+            counts['dated_rows'] += 1
+            groups[(dept, year, f'{kind} {label}')]['names'].add(name)
+        groups[(dept, year, f'{kind} {label}')]['complete'] &= complete
+    for (dept, year, name), g in sorted(groups.items()):
+        cov.append((dept, year, name, 'ok' if g['complete'] else f"partial: {name.rsplit(' ', 1)[0]} ({len(g['names'])} names)"))
     return rows, cov, counts
 
 

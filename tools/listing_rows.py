@@ -705,6 +705,19 @@ def profile_evidence_rows(key, cfg, rw, tm):
         return PE.rows_and_coverage(cfg, c, rw, tm, listing_rank, given_first, public_quote)
 
 
+def dated_evidence(key, cfg, rw, tm):
+    """Rows and coverage of the reviewed dated-evidence manifest (tools/profile_evidence.dated_evidence_rows); nothing without the file."""
+    import profile_evidence as PE
+    manifest = P.data('dated-evidence.json', key)
+    if not manifest.exists():
+        return [], [], collections.Counter()
+    def flat_of(raw, ct, url):
+        return ' '.join(' '.join(t for _, t in html_extract.blocks(wb_body(raw), ct, url)).split())
+    with sqlite3.connect(f'file:{P.data("school-captures.sqlite", key)}?mode=ro', uri=True) as c:
+        return PE.dated_evidence_rows(json.loads(manifest.read_text()), c, {d['code'] for d in S.listing_units(cfg)}, rw, tm, listing_rank, public_quote, flat_of,
+                                      tuple(cfg.get('window') or (2000, 2100)))
+
+
 def main(key, out_dir=None, live_manifest=None):
     """Replay saved originals; out_dir keeps a review separate from live outputs."""
     cfg = S.get(key)
@@ -799,10 +812,12 @@ def main(key, out_dir=None, live_manifest=None):
     n['paired_directory_rows'] += len(paired_rows)
     n['rows'] += len(paired_rows)
     profile_rows, profile_cov, profile_counts = profile_evidence_rows(key, cfg, rw, tm)   # ladder step 5: partial evidence only (tools/profile_evidence.py)
-    rows.extend(profile_rows)
+    dated_rows, dated_cov, dated_counts = dated_evidence(key, cfg, rw, tm)   # live pages that print a past date (reviewed dated-evidence.json)
+    rows.extend(profile_rows + dated_rows)
     n.update(profile_counts)
-    n['rows'] += len(profile_rows)
-    for dept, year, slot, status in live_coverage + catalog_coverage + profile_cov:
+    n.update(dated_counts)
+    n['rows'] += len(profile_rows) + len(dated_rows)
+    for dept, year, slot, status in live_coverage + catalog_coverage + profile_cov + dated_cov:
         cov[dept][year][slot] = status
     output = lambda name: Path(out_dir) / name if out_dir is not None else P.data(name, key)
     out = output('rows.json')

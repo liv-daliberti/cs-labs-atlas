@@ -225,6 +225,7 @@ def census_listing_years(key, code, lo, hi):
 
 
 PROFILE_EVIDENCE = re.compile(r'profile evidence (H[12])$')
+DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
 PROFILE_PARTIAL = re.compile(r'partial: profile evidence \((\d+) of (\d+) adjacent-roster people found\)')
 
 
@@ -235,6 +236,16 @@ def profile_evidence_in(year_cov):
         a, b = PROFILE_EVIDENCE.search(name), PROFILE_PARTIAL.fullmatch(status or '')
         if a and b:
             out.append((a.group(1), int(b.group(1)), int(b.group(2))))
+    return sorted(out)
+
+
+def dated_evidence_in(year_cov):
+    """[(label, source_kind, names)] of the year's reviewed dated-evidence coverage entries that are partial ('partial: <kind> (N names)')."""
+    out = []
+    for name, status in (year_cov or {}).items():
+        m = DATED_PARTIAL.fullmatch(status or '')
+        if m and name.startswith(m.group(1) + ' ') and not PROFILE_PARTIAL.fullmatch(status):
+            out.append((name[len(m.group(1)) + 1:], m.group(1), int(m.group(2))))
     return sorted(out)
 
 
@@ -254,13 +265,16 @@ def g1(key, coverage=None):
         if errors:
             bad.extend(errors)
             continue
-        open_years, any_source, profile_years, profile_halves = [], False, [], []
+        open_years, any_source, profile_years, profile_halves, dated_halves = [], False, [], [], []
         for y in range(max(lo, year or lo), hi + 1):
             v = (cov.get(d['code']) or {}).get(str(y)) or {}
             # Ladder step 5 (tools/profile_evidence.py): a half-year evidenced only by archived per-person profile pages is covered-partial.
             # Reported apart as profile_evidence_halves; absent for every school that does not declare profile evidence.
             pe = profile_evidence_in(v)
             profile_halves.extend(f'{y}{half}: partial {n} of {m} adjacent-roster people' for half, n, m in pe)
+            de = dated_evidence_in(v)
+            dated_halves.extend(f'{y} {label}: partial {kind} ({n} names)' for label, kind, n in de)
+            pe = pe or de
             n_open = len(open_years)
             groups = [g for g in d.get('listing_groups') or []
                       if g['from'] <= f'{y}1231' and g['to'] >= f'{y}0101']
@@ -294,13 +308,17 @@ def g1(key, coverage=None):
             any_source = bool(outside)
         coverage_report[d['code']] = dict(partial_or_uncovered=open_years, has_roster_source=any_source,
                                           **({'captured_outside_planner_years': outside} if outside else {}),
-                                          **({'profile_evidence_halves': profile_halves, 'profile_evidence_years': profile_years} if profile_halves else {}))
+                                          **({'profile_evidence_halves': profile_halves} if profile_halves else {}),
+                                          **({'dated_evidence_halves': dated_halves} if dated_halves else {}),
+                                          **({'profile_evidence_years': profile_years} if profile_years else {}))
         if not any_source:
             bad.append(f"{d['code']}: no roster source in any window year (a department needs at least one)")
     counts = dict(departments=len(departments), reviewed_gap_years=sum(len(d.get('listing_gaps') or {}) for d in departments))
     # Owner ruling 2026-11-17: roster year coverage is a reported metric, not a gate; only a department with NO roster source at all blocks.
     counts['roster_coverage'] = coverage_report
     counts['roster_years_open'] = sum(len(v['partial_or_uncovered']) for v in coverage_report.values())
+    if any(v.get('dated_evidence_halves') for v in coverage_report.values()):
+        counts['dated_evidence_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('dated_evidence_halves', [])]
     if any(v.get('profile_evidence_halves') for v in coverage_report.values()):   # only a school with profile evidence gets the key
         counts['profile_evidence_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('profile_evidence_halves', [])]
     if founded:
