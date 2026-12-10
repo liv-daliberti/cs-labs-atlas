@@ -432,3 +432,8 @@ def test_gate_counts_edition_dated_halves_as_covered_not_partial(tree):
     assert rep['partial_or_uncovered'] == [] and counts['roster_years_open'] == 0 and bad == []
     assert rep['edition_dated_halves'] == ['2020H1: edition 2019-2020 (STAT faculty)'] and counts['edition_dated_halves'] == ['STAT 2020H1: edition 2019-2020 (STAT faculty)']
     assert 'profile_evidence_halves' not in counts and 'dated_evidence_halves' not in counts
+
+
+def test_sfu_personal_page_web_site_furniture():
+    page = '<html><body><h1>Jean-François Bégin’s Web Site</h1><p>Assistant Professor, Statistics and Actuarial Science</p></body></html>'
+    assert PF.parse(page, 'sfu_stat_profile')['name_listed'] == 'Jean-François Bégin'
