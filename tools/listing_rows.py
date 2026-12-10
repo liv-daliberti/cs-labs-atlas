@@ -694,6 +694,17 @@ def archived_capture_problem(raw, sha, observed, year, half):
     return None
 
 
+def profile_evidence_rows(key, cfg, rw, tm):
+    """Rows and coverage of the archived per-person profile pages of a department that declares [departments.profile_evidence]; nothing for
+    any other school. Reads the profile_plan table of the listings container; see tools/profile_evidence.py."""
+    import profile_evidence as PE
+    db = P.data('listings-captures.sqlite', key)
+    if not db.exists() or not any(d.get('profile_evidence') for d in cfg.get('departments') or []):
+        return [], [], collections.Counter()
+    with sqlite3.connect(f'file:{db}?mode=ro', uri=True) as c:
+        return PE.rows_and_coverage(cfg, c, rw, tm, listing_rank, given_first, public_quote)
+
+
 def main(key, out_dir=None, live_manifest=None):
     """Replay saved originals; out_dir keeps a review separate from live outputs."""
     cfg = S.get(key)
@@ -787,7 +798,11 @@ def main(key, out_dir=None, live_manifest=None):
     rows.extend(paired_rows)
     n['paired_directory_rows'] += len(paired_rows)
     n['rows'] += len(paired_rows)
-    for dept, year, slot, status in live_coverage + catalog_coverage:
+    profile_rows, profile_cov, profile_counts = profile_evidence_rows(key, cfg, rw, tm)   # ladder step 5: partial evidence only (tools/profile_evidence.py)
+    rows.extend(profile_rows)
+    n.update(profile_counts)
+    n['rows'] += len(profile_rows)
+    for dept, year, slot, status in live_coverage + catalog_coverage + profile_cov:
         cov[dept][year][slot] = status
     output = lambda name: Path(out_dir) / name if out_dir is not None else P.data(name, key)
     out = output('rows.json')

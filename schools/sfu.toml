@@ -213,6 +213,16 @@ listing_gaps = {2019 = "UNRESOLVED 2019H1 (searched 2026-12-10). Ladder 1: exact
   to = "20261231"
   format = "sfu_stat_any"
 
+  # Ladder step 5 for the two STAT half-years with no archived roster (tools/profile_evidence.py): the archived profile/personal pages of the people
+  # the adjacent rosters (2018H2/2019H2 and 2023H2/2024H2) list. 2024 rows link the department profile (www.sfu.ca/stat-actsci/department/profiles/<id>.html);
+  # 2018-19 rows link personal pages, kept to sfu.ca hosts (other hosts would each need their own robots check).
+  [departments.profile_evidence]
+  halves = ["2019H1", "2024H1"]
+  format = "sfu_stat_profile"
+  link_fields = ["profile", "homepage"]
+  link_match = '^https?://(?:[\w-]+\.)*sfu\.ca/'
+  adjacent = {"2019H1" = ["2018H2", "2019H2"], "2024H1" = ["2023H2", "2024H2"]}
+
 [thesis]
 kind = "none"
 base_url = "https://summit.sfu.ca/"

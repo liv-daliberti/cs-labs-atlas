@@ -287,6 +287,20 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
     `hierarchy/dblp-dump-persons.json.gz` (`tools/dblp_dump_persons.py`) after the PI set changes, then its page counts
     `hierarchy/dblp-dump-pages.json.gz` (`tools/dblp_dump_pages.py`, R-PAP-27).
 
+- **Profile evidence, ladder step 5 (2026-12-10, `tools/profile_evidence.py`).** Owner: no accepted roster gaps. When steps 1-4 of the BRIEF ladder
+  leave a half-year open, the last resort is a PARTIAL roster from the archived per-person profile pages dated inside it, for the people the adjacent rosters list.
+  - *Charter:* `[departments.profile_evidence]` with `halves`, `format` (a `tools/profile_formats.py` format: one profile page -> name + titles), and the URLs as (a) the
+    adjacent rows' own `profile`/`homepage` links (`link_fields`, `link_match`) and/or (b) `[[departments.profile_evidence.patterns]]` (`url` with `{slug}`, `slug` from
+    `{first} {last} {f} {l}`). `max_people_per_half`, `adjacent`, `max_gap_halves` are optional; `school_config.py --check` validates it (template in `schools/TEMPLATE.toml`).
+  - *Capture:* run `listing_rows.py <key>` first (its rows name the adjacent-roster people), then `bin/atlas run tools/profile_evidence.py <key> [--max-requests N] [--budget S]` as a Slurm
+    job of 59 minutes, chained like the capture jobs (exit 3 = work remains, rerun; it is resumable). Per person and URL: ONE exact-URL CDX call over all the open halves, then a 200 capture
+    inside each half through the shared web.archive.org slot. A challenge, a redirect, a capture outside the half or a page that does not name the person never counts. Robots (D-0141):
+    a host whose live or that year's archived robots.txt names our crawler with a matching Disallow (or a charter `use = "none"` host) is refused, nothing requested.
+  - *Storage:* `listings/<key>/captures.sqlite`, new tables `profile_plan` (one row per half, person and URL, with its status) and `profile_robots`; existing tables keep their meaning.
+  - *Rows and gate:* `listing_rows.py` emits one row per person found (`source_kind: archived_profile`, `observed` = the capture timestamp, quote = the page's own name and title words,
+    contact fields never read) and the coverage entry `profile evidence H1: partial: profile evidence (N of M adjacent-roster people found)`. `stage_gate.py <key> 1` counts the half-year
+    as covered-partial (not in `roster_years_open`) and lists it in `profile_evidence_halves`; schools without the table see no change. The STAGE-1 report must say that these
+    half-years are partial, with N of M.
 - **Learned from UChicago (2026-11-02):**
   - **Work in a worktree** (`tools/agent_worktree.sh new <school>`); `bin/atlas` there reads the worktree's own `schools/`. A raw
     `$CS_ATLAS_PY tools/x.py` run needs `export CS_ATLAS_SCHOOL_CONFIGS=$PWD/schools`. Tools write reports and reviewed inputs into the main

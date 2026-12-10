@@ -1,0 +1,478 @@
+"""Profile evidence: the last-resort roster source of the stage-1 ladder (owner 2026-12-10, "no accepted gaps", step 5).
+
+A department half-year with no archived copy of its roster can still be PARTIALLY evidenced by the archived per-person profile pages of the
+people the adjacent rosters list: a dated capture of a person's own profile page, inside the open half-year, proves that person was listed there.
+Nothing here proves the whole roster; the coverage entry says so ('partial: profile evidence (N of M adjacent-roster people found)').
+
+Charter (schools/<key>.toml, one table per department; validated by school_config.profile_evidence_errors, `school_config.py --check`)
+
+    [departments.profile_evidence]
+    halves   = ["2019H1", "2024H1"]          # the open half-years that need profile evidence (required)
+    format   = "sfu_stat_profile"            # a tools/profile_formats.py format: profile HTML -> name + titles (required)
+    link_fields = ["profile"]                # (a) the adjacent-roster rows' own links: "profile" (default) and/or "homepage"
+    link_match  = '^https?://(www\\.)?sfu\\.ca/stat-actsci/'   # optional: only row links that match
+    max_people_per_half = 100                # per-half people cap (default 100); people beyond it are recorded 'capped', still counted in M
+    max_gap_halves = 4                       # an adjacent roster is the nearest half-year before/after that has rows, at most this far (default 4)
+    adjacent = {"2019H1" = ["2018H2", "2019H2"]}   # optional explicit adjacent half-years per open half
+    [[departments.profile_evidence.patterns]]      # (b) a URL pattern per person; may be combined with (a)
+    url  = "www.stat.sfu.ca/people/faculty/{slug}.html"   # no scheme
+    slug = "{f}{last}"                       # fields: {first} {last} {f} (first initial) {l} (last initial), ASCII-folded, lower-case
+    from = "20160101"                        # optional date window of the pattern
+    to   = "20201231"
+
+Capture (`profile_evidence.py <key> [--max-requests N] [--budget SECONDS]`, a resumable Slurm chain of 59-minute jobs; exit 3 = work remains)
+  * persons: the distinct people of the adjacent roster rows (listings/<key>/derived/rows.json), links from the rows (a) and from patterns (b)
+  * per person and URL ONE exact-URL CDX call covering all of the department's open halves that need it; a 200 capture inside each half-year
+    (nearest its middle) is fetched with listings/scripts/wb.py (the shared web.archive.org slot, 429 cooldown, id_ captures); a capture that reads
+    as a bot challenge, a redirect away, a capture outside the half or a page that does not name the person is recorded and never counts
+  * robots (D-0141): a host whose robots.txt, live (school_web.robots_row) or archived in that year, has a group naming OUR crawler with a matching
+    Disallow is refused, and so is a charter [[hosts]] entry with use = "none"; nothing is requested from it
+  * budgets: --max-requests (default 400 web.archive.org requests per run), max_people_per_half
+  * storage: listings/<key>/captures.sqlite (the listings container), NEW tables profile_plan and profile_robots; existing tables keep their meaning
+    (page captures go to `captures` as every other capture does, robots files too, CDX answers to `cdx`)
+
+Rows (tools/listing_rows.py profile_evidence_rows): one row per person found with source_kind 'archived_profile', observed = the capture timestamp,
+a verbatim quote from the page text (name; titles), the profile URL. Contact fields are never read (the format returns a name and titles only).
+Coverage: dept x year 'profile evidence H1' -> 'partial: profile evidence (N of M adjacent-roster people found)' (stage_gate reads it as
+`profile_evidence_halves`; the year is covered-partial, not open).
+"""
+import collections
+import json
+import re
+import sys
+import time
+import unicodedata
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import atlas_paths as P  # noqa: E402
+import school_config as S  # noqa: E402
+import profile_formats as PF  # noqa: E402
+import robots_d0106 as D0106  # noqa: E402
+
+HALF = re.compile(r'(\d{4})H([12])$')
+PARTIAL = re.compile(r'partial: profile evidence \((\d+) of (\d+) adjacent-roster people found\)')
+SOURCE_KIND = 'archived_profile'
+SLOT_SUFFIX = 'profile evidence'
+TERMINAL = ('ok', 'nocapture', 'unusable', 'challenge', 'robots_refused', 'nourl', 'capped')
+DEFAULTS = dict(link_fields=['profile'], max_people_per_half=100, max_gap_halves=4)
+
+TABLES = ["""create table if not exists profile_plan(
+    dept text, year integer, half text, person text, url text, origin text, status text, reason text,
+    capture_url text, wayback_timestamp text, name_found text, titles_json text, quote text, sha256 text, updated_at text,
+    primary key(dept, year, half, person, url))""",
+          """create table if not exists profile_robots(
+    host text, year integer, scope text, status integer, refused integer, reason text, capture_url text, checked_at text,
+    primary key(host, year, scope))"""]
+
+
+def parse_half(s):
+    m = HALF.fullmatch(s)
+    return int(m.group(1)), 'H' + m.group(2)
+
+
+def half_bounds(year, half):
+    """(first day, last day, middle) of a half-year as YYYYMMDD, the same windows listings/scripts/plan_fetch.py uses."""
+    return (f'{year}0101', f'{year}0630', f'{year}0401') if half == 'H1' else (f'{year}0701', f'{year}1231', f'{year}1001')
+
+
+def half_index(year, half):
+    return year * 2 + (half == 'H2')
+
+
+def half_name(index):
+    return f'{index // 2}H{1 + index % 2}'
+
+
+def settings(dept):
+    """The department's profile_evidence table with defaults, or None."""
+    pe = dept.get('profile_evidence')
+    return dict(DEFAULTS, **pe) if pe else None
+
+
+def fold(s):
+    return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower())
+
+
+def name_parts(name_listed, name=''):
+    """(given, family) of a roster row: 'Bingham, Derek' or, failing a comma, the last word of the given-first name."""
+    if ',' in (name_listed or ''):
+        last, first = name_listed.split(',', 1)
+    else:
+        words = (name or name_listed or '').split()
+        first, last = ' '.join(words[:-1]), (words[-1] if words else '')
+    return first.strip(), last.strip()
+
+
+def slug_of(template, name_listed, name=''):
+    first, last = name_parts(name_listed, name)
+    first_w = (first.split() or [''])[0]
+    vals = dict(first=fold(first_w), last=fold(last), f=fold(first_w)[:1], l=fold(last)[:1])
+    out = template.format(**vals)
+    return out if vals['last'] and vals['first'] else ''
+
+
+def adjacent_halves(half, available, override=None, max_gap=4):
+    """The adjacent roster half-years of an open half: the explicit charter list, else the nearest half-year before and after it
+    that has roster rows (`available`, a set of half names), at most `max_gap` half-years away."""
+    if override:
+        return [h for h in override if h in available]
+    y, h = parse_half(half)
+    i, out = half_index(y, h), []
+    for step in (-1, 1):
+        for d in range(1, max_gap + 1):
+            if half_name(i + step * d) in available:
+                out.append(half_name(i + step * d))
+                break
+    return out
+
+
+def people_of(rows, dept, halves):
+    """{person name: [rows]} of the roster rows of `dept` in the given half-years (profile-evidence rows themselves never count)."""
+    want, out = set(halves), collections.OrderedDict()
+    for r in sorted(rows, key=lambda r: (r['name'], r.get('observed') or '')):
+        if r['dept'] == dept and r.get('source_kind') != SOURCE_KIND and r.get('half') and f"{r['year']}{r['half']}" in want:
+            out.setdefault(r['name'], []).append(r)
+    return out
+
+
+def candidate_urls(cfg, name, rows, year, half):
+    """[(url without scheme... as the page spells it, origin)] for one person and open half: (a) the adjacent rows' links, (b) the patterns."""
+    out, seen = [], set()
+    match = re.compile(cfg['link_match']) if cfg.get('link_match') else None
+    for r in rows:
+        for f in cfg['link_fields']:
+            u = r.get(f)
+            if u and (not match or match.search(u)) and u not in seen:
+                seen.add(u)
+                out.append((u, 'row'))
+    lo, hi, _ = half_bounds(year, half)
+    for pat in cfg.get('patterns') or []:
+        if pat.get('from', '00000000') > hi or pat.get('to', '99999999') < lo:
+            continue
+        s = slug_of(pat['slug'], rows[0].get('name_listed') or '', name)
+        u = pat['url'].replace('{slug}', s) if s else None
+        if u and u not in seen:
+            seen.add(u)
+            out.append((u, 'pattern'))
+    return out
+
+
+def plan_people(cfg, dept, rows):
+    """{half: {person: [(url, origin)]}} and {half: [adjacent halves]} for the department's open halves, from its roster rows."""
+    available = {f"{r['year']}{r['half']}" for r in rows if r['dept'] == dept and r.get('half') and r.get('source_kind') != SOURCE_KIND}
+    plan, adj = {}, {}
+    for hn in cfg['halves']:
+        year, half = parse_half(hn)
+        adj[hn] = adjacent_halves(hn, available - {hn}, (cfg.get('adjacent') or {}).get(hn), cfg['max_gap_halves'])
+        plan[hn] = {p: candidate_urls(cfg, p, rs, year, half) for p, rs in people_of(rows, dept, adj[hn]).items()}
+    return plan, adj
+
+
+def ensure_tables(con):
+    for t in TABLES:
+        con.execute(t)
+    con.commit()
+
+
+def seed_plan(con, dept, cfg, plan):
+    """Insert the plan rows (status todo) that do not exist yet; people beyond the half's cap are 'capped', people without a URL 'nourl'."""
+    now = time.strftime('%Y-%m-%dT%H:%M:%S')
+    for hn, people in plan.items():
+        year, half = parse_half(hn)
+        for i, (person, urls) in enumerate(sorted(people.items())):
+            if i >= cfg['max_people_per_half']:
+                con.execute('insert or ignore into profile_plan(dept,year,half,person,url,origin,status,reason,updated_at) values(?,?,?,?,?,?,?,?,?)',
+                            (dept, year, half, person, '', '', 'capped', f"over max_people_per_half {cfg['max_people_per_half']}", now))
+            elif not urls:
+                con.execute('insert or ignore into profile_plan(dept,year,half,person,url,origin,status,reason,updated_at) values(?,?,?,?,?,?,?,?,?)',
+                            (dept, year, half, person, '', '', 'nourl', 'no row link and no pattern URL for this person', now))
+            for url, origin in urls if i < cfg['max_people_per_half'] else []:
+                con.execute('insert or ignore into profile_plan(dept,year,half,person,url,origin,status,updated_at) values(?,?,?,?,?,?,?,?)',
+                            (dept, year, half, person, url, origin, 'todo', now))
+    con.commit()
+
+
+def pending(con):
+    return con.execute("select count(*) from profile_plan where status in ('todo','planned')").fetchone()[0]
+
+
+def summary(con, dept=None):
+    """{half: dict(found=N people with an ok row, people=M distinct people, by_status={status: rows})} per open half."""
+    out = {}
+    for d, y, h, person, status in con.execute('select dept, year, half, person, status from profile_plan order by dept, year, half'):
+        if dept and d != dept:
+            continue
+        s = out.setdefault((d, f'{y}{h}'), dict(people=set(), found=set(), by_status=collections.Counter()))
+        s['people'].add(person)
+        s['by_status'][status] += 1
+        if status == 'ok':
+            s['found'].add(person)
+    return {k: dict(people=len(v['people']), found=len(v['found']), by_status=dict(v['by_status'])) for k, v in out.items()}
+
+
+# ---------------------------------------------------------------- robots (D-0141)
+
+def refuses(body, url):
+    """True when a readable robots.txt has a group naming OUR crawler with a Disallow matching the URL's path (D0106 BINDING list)."""
+    return bool(body) and D0106.readable(200, body) and D0106.ai_named_disallows(body, url)
+
+
+def robots_ok(con, sc, wb, key, url, year):
+    """(allowed, reason) for a profile URL in a half of `year`: charter use = none, the live robots.txt and the archived robots.txt of that
+    year (exact-URL CDX of host/robots.txt, the capture nearest the middle of the year). Decisions are cached in profile_robots."""
+    parts = urllib.parse.urlsplit(url if '//' in url else '//' + url)
+    host, path = (parts.hostname or '').lower(), (parts.path or '/') + ('?' + parts.query if parts.query else '')
+    use = S.host_use(key, host)
+    if use == 'none':
+        return False, f'charter host {host} has use = none'
+    for scope, yr in (('live', 0), ('archived', year)):
+        row = con.execute('select refused, reason from profile_robots where host=? and year=? and scope=?', (host, yr, scope)).fetchone()
+        if row is None:
+            refused, reason, cap, status = False, 'no rules read', None, 0
+            if scope == 'live':
+                if use == 'wayback-only':
+                    reason = 'wayback-only host: live robots not read'
+                else:
+                    status, body = sc_robots(sc, host)
+                    if status == 200 and refuses(body, f'https://{host}{path}'):
+                        refused, reason = True, 'live robots.txt names our crawler with a matching Disallow'
+                    else:
+                        reason = f'live robots status {status}, no group of ours disallows'
+            else:
+                rows = wb.cdx({'url': f'{host}/robots.txt', 'from': f'{year}0101', 'to': f'{year}1231', 'output': 'json',
+                               'fl': 'timestamp,original,statuscode,digest', 'filter': 'statuscode:200', 'collapse': 'timestamp:6'}, con)
+                if rows is None:
+                    return False, 'archived robots CDX failed (retry next run)'
+                if rows:
+                    mid = half_bounds(year, 'H2')[2]
+                    r = min(rows, key=lambda r: abs(int(r['timestamp'][:8]) - int(mid)))
+                    cap = wb.fetch_capture(r['timestamp'], r['original'], f'{host}/robots.txt', 'robots', con)
+                    st, raw = con.execute('select http_status, raw_zlib from captures where capture_url=?', (cap,)).fetchone()
+                    if st in (-1, 429) or (st or 0) >= 500:
+                        return False, 'archived robots fetch failed (retry next run)'
+                    status = st
+                    body = wb.text(wb.body(raw)) if raw else ''
+                    if refuses(body, f'https://{host}{path}'):
+                        refused, reason = True, f'archived robots.txt {r["timestamp"]} names our crawler with a matching Disallow'
+                    else:
+                        reason = f'archived robots.txt {r["timestamp"]} read, no group of ours disallows'
+                else:
+                    reason = f'no archived robots.txt in {year}'
+            con.execute('insert or replace into profile_robots values(?,?,?,?,?,?,?,?)',
+                        (host, yr, scope, status, int(refused), reason, cap, time.strftime('%Y-%m-%dT%H:%M:%S')))
+            con.commit()
+            row = (int(refused), reason)
+        if row[0]:
+            return False, row[1]
+    return True, ''
+
+
+def sc_robots(sc, host):
+    """(status, body) of the host's live robots.txt through school_web (cached in the school's robots table); unreachable -> (-1, '')."""
+    import school_web as sw
+    try:
+        st, body = sw.robots_row(sc, host)
+    except Exception:  # noqa: BLE001 (any network failure: unknown)
+        return -1, ''
+    return st, body or ''
+
+
+# ---------------------------------------------------------------- the capture run
+
+def pick_capture(rows, year, half):
+    """The 200 capture of a CDX answer inside the half-year nearest its middle, or None."""
+    lo, hi, mid = half_bounds(year, half)
+    ok = [r for r in rows if r.get('statuscode') in ('200', None) and lo <= r['timestamp'][:8] <= hi]
+    return min(ok, key=lambda r: abs(int(r['timestamp'][:8]) - int(mid))) if ok else None
+
+
+def flat_text(sw, raw, ct, cap):
+    """The capture's whitespace-collapsed page text, read as listing_rows reads a live page (sw.extract.blocks over the gunzipped bytes)."""
+    return ' '.join(' '.join(t for _, t in sw.extract.blocks(sw.body(raw), ct, cap)).split())
+
+
+def quote_parts(flat, parsed):
+    """[name, title, ...] as verbatim substrings of the page text (disjoint excerpts: whatever lies between them, contact lines included, is
+    never kept), or None when any of them is not in the text."""
+    parts = [' '.join(x.split()) for x in [parsed['name_listed']] + list(parsed['titles'])]
+    parts = list(dict.fromkeys(p for p in parts if p))
+    return parts if len(parts) > 1 and all(p in flat for p in parts) else None
+
+
+def judge(sw, con, cap, fmt, person, name_listed, year, half):
+    """(status, reason, parsed) of a fetched profile capture: moved away / outside the half / challenge / does not name the person / ok."""
+    st, raw, ct, fu = con.execute('select http_status, raw_zlib, content_type, final_url from captures where capture_url=?', (cap,)).fetchone()
+    if st in (-1, 429) or (st or 0) >= 500:
+        return 'todo', f'transient http {st}', None   # left for a re-run
+    if st != 200 or not raw:
+        return 'unusable', f'http status {st}', None
+    m = re.match(r'https://web\.archive\.org/web/(\d{14})id_/', fu or cap)
+    lo, hi, _ = half_bounds(year, half)
+    if not m or not lo <= m.group(1)[:8] <= hi:
+        return 'unusable', f'redirected away from the capture ({(fu or "")[:100]})', None
+    data = sw.body(raw)
+    html = sw.wb.text(data)
+    if sw.CHALLENGE.search(html):
+        return 'challenge', 'the capture reads as a bot challenge', None
+    parsed = PF.parse(html, fmt)
+    if not parsed:
+        return 'unusable', f'profile format {fmt} finds no person name and title', None
+    if not PF.same_person(parsed['name_listed'], person, name_listed):
+        return 'unusable', f"the page names {parsed['name_listed']!r}, not {person!r}", None
+    flat = flat_text(sw, raw, ct, cap)
+    parts = quote_parts(flat, parsed)
+    if not parts:
+        return 'unusable', 'the name and titles are not verbatim in the page text', None
+    return 'ok', None, dict(parsed, quote_parts=parts)
+
+
+def run(key, max_requests=400, budget=3300, only=None, log=print):
+    """Plan and capture profile evidence for every department that declares it. Returns 0 (all rows terminal) or 3 (work remains)."""
+    import school_web as sw
+    wb = sw.wb
+    cfg = S.get(key)
+    con = wb.db(key)          # the listings container (plan, captures, cdx); opened BEFORE sw.con, which re-points wb.db_path
+    ensure_tables(con)
+    sc = sw.con(key)
+    rows_path = P.data('rows.json', key)
+    if not rows_path.exists():
+        raise SystemExit(f'{rows_path} missing: run tools/listing_rows.py {key} first (the adjacent rosters name the people)')
+    rows = json.loads(rows_path.read_text())
+    deadline, used = time.time() + budget, [0]
+    real_get = wb.raw_get
+
+    def counted(*a, **k):
+        used[0] += 1
+        return real_get(*a, **k)
+    wb.raw_get = counted
+    try:
+        for d in cfg.get('departments') or []:
+            pe = settings(d)
+            if not pe or (only and d['code'] not in only):
+                continue
+            plan, adj = plan_people(pe, d['code'], rows)
+            seed_plan(con, d['code'], pe, plan)
+            for hn in pe['halves']:
+                log(f"{d['code']} {hn}: adjacent {adj[hn]}, {len(plan[hn])} people")
+            by_url = collections.defaultdict(list)    # url -> [(year, half, person)] still todo
+            for year, half, person, url in con.execute("select year, half, person, url from profile_plan where dept=? and status='todo' order by person, year, half", (d['code'],)):
+                by_url[url].append((year, half, person))
+            names = {p: rs[0].get('name_listed') or p for hn in plan for p, rs in people_of(rows, d['code'], adj[hn]).items()}
+            for url, items in by_url.items():
+                if used[0] >= max_requests or time.time() > deadline:
+                    log(f'stopping: requests {used[0]}/{max_requests}, budget left {int(deadline - time.time())}s')
+                    return 3
+                process_url(sw, con, sc, key, d['code'], pe, url, items, names, log)
+    finally:
+        wb.raw_get = real_get
+        log(f'web.archive.org requests this run: {used[0]}')
+        con.execute("insert or replace into meta values('profile_requests_last_run', ?)", (str(used[0]),))
+        con.commit()
+    return 3 if pending(con) else 0
+
+
+def set_status(con, dept, year, half, person, url, status, reason=None, **cols):
+    sets = ['status=?', 'reason=?', 'updated_at=?'] + [f'{k}=?' for k in cols]
+    con.execute(f'update profile_plan set {", ".join(sets)} where dept=? and year=? and half=? and person=? and url=?',
+                [status, reason, time.strftime('%Y-%m-%dT%H:%M:%S'), *cols.values(), dept, year, half, person, url])
+
+
+def process_url(sw, con, sc, key, dept, pe, url, items, names, log):
+    """One person URL: robots per half, ONE exact-URL CDX call over the halves still open, then a capture per half."""
+    wb = sw.wb
+    live = []
+    for year, half, person in items:
+        allowed, why = robots_ok(con, sc, wb, key, url, year)
+        if why.endswith('(retry next run)'):
+            continue
+        if allowed:
+            live.append((year, half, person))
+        else:
+            set_status(con, dept, year, half, person, url, 'robots_refused', why)
+    con.commit()
+    if not live:
+        return
+    lo = min(half_bounds(y, h)[0] for y, h, _ in live)
+    hi = max(half_bounds(y, h)[1] for y, h, _ in live)
+    rows = wb.cdx({'url': url.split('://', 1)[-1], 'from': lo, 'to': hi, 'output': 'json', 'fl': 'timestamp,original,statuscode,digest',
+                   'filter': 'statuscode:200', 'collapse': 'timestamp:8'}, con)
+    if rows is None:
+        log(f'  CDX failed for {url}; left for a re-run')
+        return
+    for year, half, person in live:
+        r = pick_capture(rows, year, half)
+        if not r:
+            set_status(con, dept, year, half, person, url, 'nocapture', 'no archived 200 capture of this URL in the half-year')
+            continue
+        cap = wb.fetch_capture(r['timestamp'], r['original'], url, dept, con)
+        status, reason, parsed = judge(sw, con, cap, pe['format'], person, names.get(person, person), year, half)
+        if status == 'ok':
+            sha = con.execute('select sha256 from captures where capture_url=?', (cap,)).fetchone()[0]
+            set_status(con, dept, year, half, person, url, 'ok', None, capture_url=cap, wayback_timestamp=r['timestamp'], name_found=parsed['name_listed'],
+                       titles_json=json.dumps(parsed['titles']), quote=json.dumps(parsed['quote_parts']), sha256=sha)
+        else:
+            set_status(con, dept, year, half, person, url, status, reason, capture_url=cap, wayback_timestamp=r['timestamp'])
+        log(f'  {year}{half} {person}: {status} {reason or ""}')
+    con.commit()
+
+
+# ---------------------------------------------------------------- rows and coverage (called by listing_rows.main)
+
+def rows_and_coverage(cfg, listing_db, rank_words, title_match, listing_rank, given_first, public_quote):
+    """([row], [(dept, year, 'profile evidence H1', coverage string)], Counter) from the stored profile_plan.
+
+    The quote parts (name, titles) were checked to be verbatim in the page text when the capture was judged (judge / quote_parts)."""
+    counts, rows, cov = collections.Counter(), [], []
+    if not any(d.get('profile_evidence') for d in cfg.get('departments') or []):
+        return rows, cov, counts
+    c = listing_db
+    if not c.execute("select 1 from sqlite_master where name='profile_plan'").fetchone():
+        return rows, cov, counts
+    for dept in (d['code'] for d in cfg.get('departments') or [] if d.get('profile_evidence')):
+        halves = collections.defaultdict(lambda: dict(people=set(), found={}))
+        for (year, half, person, status, cap, ts, name_found, titles, quote, sha, url) in c.execute(
+                'select year, half, person, status, capture_url, wayback_timestamp, name_found, titles_json, quote, sha256, url from profile_plan '
+                'where dept=? order by year, half, person, url', (dept,)):
+            h = halves[(year, half)]
+            h['people'].add(person)
+            if status == 'ok' and person not in h['found']:
+                h['found'][person] = (cap, ts, name_found, json.loads(titles), json.loads(quote), sha, url)
+        for (year, half), h in sorted(halves.items()):
+            n, m = len(h['found']), len(h['people'])
+            for person, (cap, ts, name_found, titles, parts, sha, url) in sorted(h['found'].items()):
+                dt = [t for t in titles if title_match[dept].search(t)]
+                rows.append(dict(name=given_first(name_found) if ',' in name_found else name_found, name_listed=name_found, dept=dept,
+                                 slot=f'{dept} {SLOT_SUFFIX}', kind='main', year=year, half=half, observed=ts, titles=titles, dept_title=dt,
+                                 rank=listing_rank(titles, dt, 'main', rank_words, None, year), division=None, homepage=None, profile=url,
+                                 capture_url=cap, sha256=sha, quote=public_quote(' [...] '.join(parts)), source_kind=SOURCE_KIND,
+                                 evidence_note=f'archived profile page dated {ts[:8]}; person listed in an adjacent-half roster'))
+                counts['profile_rows'] += 1
+            cov.append((dept, year, f'{SLOT_SUFFIX} {half}',
+                        f'partial: profile evidence ({n} of {m} adjacent-roster people found)' if n else
+                        f'nocapture: profile evidence found 0 of {m} adjacent-roster people'))
+    return rows, cov, counts
+
+
+def main(argv):
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap.add_argument('key')
+    ap.add_argument('--max-requests', type=int, default=400)
+    ap.add_argument('--budget', type=int, default=3300, help='seconds; no new person URL starts after it (a 59-minute job)')
+    ap.add_argument('--dept', action='append', help='only this department code (repeatable)')
+    ap.add_argument('--status', action='store_true', help='print the plan summary and exit')
+    a = ap.parse_args(argv)
+    if a.status:
+        import school_web as sw
+        con = sw.wb.db(a.key)
+        ensure_tables(con)
+        for (d, h), v in sorted(summary(con).items()):
+            print(d, h, json.dumps(v))
+        return 3 if pending(con) else 0
+    return run(a.key, a.max_requests, a.budget, set(a.dept or []))
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

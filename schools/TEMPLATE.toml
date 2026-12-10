@@ -105,6 +105,21 @@ url = ""
   format = ""             # tools/listing_formats.py format name; empty = detect
   title_filter = ''       # optional regex: keep only rows with a matching title, after capture/page completeness checks (school-wide directory feeding one department)
 
+  # Last resort for a half-year with no archived roster (stage-1 ladder step 5, tools/profile_evidence.py): the archived per-person
+  # profile pages of the people the adjacent rosters list. Optional; the half-year becomes covered-PARTIAL, never complete.
+  # [departments.profile_evidence]
+  # halves = ["2019H1"]                 # the open half-years ("YYYYH1" / "YYYYH2")
+  # format = ""                         # tools/profile_formats.py format: profile HTML -> name + titles
+  # link_fields = ["profile"]           # (a) links the adjacent-roster rows carry: "profile" and/or "homepage"
+  # link_match = ''                     # optional regex the row links must match (keeps off personal-site hosts)
+  # max_people_per_half = 100           # cap per half; people beyond it are recorded 'capped' and still counted in M
+  # adjacent = {"2019H1" = ["2018H2", "2019H2"]}   # optional; default: nearest half-year with roster rows before and after
+  # [[departments.profile_evidence.patterns]]      # (b) a URL pattern per person, no scheme
+  # url = "www.dept.edu/people/faculty/{slug}.html"
+  # slug = "{f}{last}"                  # fields {first} {last} {f} {l}, ASCII-folded lower case
+  # from = "20160101"                   # optional window
+  # to = "20201231"
+
   # When faculty categories live on separate pages, require every category.
   # During a group's era Stage 1 requires all its slots, rather than any one.
   # [[departments.listing_groups]]

@@ -1,0 +1,98 @@
+"""Profile-page formats: ONE person's archived profile page -> name and titles, for tools/profile_evidence.py (stage-1 ladder step 5).
+
+A format is a function html -> dict(name_listed, titles) or None, registered in FORMATS under a name that a charter's
+[departments.profile_evidence].format names. Rules (as for tools/listing_formats.py):
+  * the name and the titles are the page's own words, verbatim (the evidence quote is cut from them);
+  * contact details (e-mail, phone, office, address) are never returned and never read;
+  * return None when the page is not a profile of one person (a navigation page, an error page, a list).
+New formats are appended at the end of this file, one per school, named <key>_...; a fixture test cut from a real archived page goes in
+tests/test_profile_evidence.py (or the school's own test file).
+
+formats
+  sfu_stat_profile   SFU Statistics and Actuarial Science, www.sfu.ca/stat-actsci/department/profiles/<id>.html (Adobe CQ / CLF 6-7 template)
+"""
+import html as H
+import re
+import unicodedata
+
+from bs4 import BeautifulSoup
+
+FORMATS = {}
+
+TITLE_WORDS = re.compile(r'\b(?:professor|lecturer|instructor|chair|director|scientist|fellow|emerit\w*)\b', re.I)
+
+
+def squash(s):
+    return ' '.join(H.unescape(s or '').split())
+
+
+def fold(s):
+    return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower())
+
+
+def same_person(found, person, name_listed=''):
+    """True when the name a profile page prints is the roster person: the family-name tokens agree and one given name agrees or is an initial of it.
+    `person` is the roster's given-first name, `name_listed` its 'Last, First' form (either may name the family name)."""
+    def tokens(n):
+        n = squash(n)
+        if ',' in n:
+            last, first = (x.strip() for x in n.split(',', 1))
+        else:
+            words = n.split()
+            first, last = ' '.join(words[:-1]), (words[-1] if words else '')
+        return [fold(w) for w in first.split() if fold(w)], fold(last)
+    a_first, a_last = tokens(found)
+    for ref in (person, name_listed):
+        if not ref:
+            continue
+        b_first, b_last = tokens(ref)
+        if a_last and a_last == b_last and (not a_first or not b_first or a_first[0] == b_first[0]
+                                            or a_first[0][:1] == b_first[0][:1] and (len(a_first[0]) == 1 or len(b_first[0]) == 1)):
+            return True
+    return False
+
+
+def parse(html, fmt):
+    fn = FORMATS[fmt]
+    try:
+        out = fn(html)
+    except Exception:  # noqa: BLE001 (a format that cannot read a page found nothing)
+        return None
+    if not out or not out.get('name_listed') or not out.get('titles'):
+        return None
+    return dict(name_listed=squash(out['name_listed']), titles=[squash(t) for t in out['titles'] if squash(t)])
+
+
+# ---- SFU (append new schools' formats below) -----------------------------------------------------------------------------------------
+
+PERSONAL_RANK = re.compile(r'\b((?:Assistant |Associate |Adjunct |Emeritus |Senior |University |Research )?(?:Professor|Lecturer)(?: Emerit\w+)?)\b'
+                           r'[^.\n|]{0,100}?\b(Statistics(?: and| &) Actuarial Science|Statistics|Actuarial Science)', re.I)
+
+
+def sfu_stat_profile(html):
+    """SFU Statistics and Actuarial Science.
+    1. The department profile (www.sfu.ca/stat-actsci/department/profiles/<id>.html, 2021-): div.faculty-profile-container--position-info holds
+       h1 (name), div.position-info--position (the title) and div.position-info--department. The contact list, the biography and the courses
+       beside it are not read.
+    2. A personal page of the person (www.sfu.ca/people/<id>, www.stat.sfu.ca/~<id>/, 2016-2020 rosters linked these): the page's own <h1> or
+       <title> names the person, and the first sentence of the visible text that pairs a Professor/Lecturer title with the department names the title.
+       Anything less returns None."""
+    soup = BeautifulSoup(html, 'html.parser')
+    box = soup.select_one('div.faculty-profile-container--position-info')
+    if box is not None:
+        name, pos, dept = box.find('h1'), box.select_one('.position-info--position'), box.select_one('.position-info--department')
+        titles = [squash(x.get_text(' ')) for x in (pos, dept) if x is not None]
+        return dict(name_listed=squash(name.get_text(' ')), titles=[t for t in titles if t]) if name is not None and pos is not None else None
+    for tag in soup(['script', 'style', 'template', 'noscript', 'nav', 'footer', 'header']):
+        tag.decompose()
+    h1 = soup.find('h1')
+    name = squash(h1.get_text(' ')) if h1 is not None else ''
+    if not name and soup.title is not None:
+        name = squash(re.split(r'\s[-|\u2013]\s', soup.title.get_text(' '))[0])
+    m = PERSONAL_RANK.search(squash(soup.get_text(' ')))
+    if not name or not m or len(name.split()) > 5:
+        return None
+    return dict(name_listed=name, titles=[squash(m.group(0))[:160]])
+
+
+FORMATS['sfu_stat_profile'] = sfu_stat_profile

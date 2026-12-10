@@ -211,6 +211,7 @@ def check(key):
             out.append(f'{key}: collector.channels names {c!r}, which is not a module of fulltext-push/channels/')
     for department in cfg.get('departments') or []:
         out.extend(f'{key}: {error}' for error in listing_group_errors(department))
+        out.extend(f'{key}: {error}' for error in profile_evidence_errors(department))
     if cfg.get('status') == 'onboarding':
         deps = cfg.get('departments') or []
         if not any(d.get('coverage') == 'full' for d in deps):
@@ -262,6 +263,62 @@ def listing_group_errors(department):
             errors.append(f'{department.get("code")}: invalid listing group {name!r}')
         if isinstance(name, str):
             seen.add(name)
+    return errors
+
+
+PROFILE_HALF = re.compile(r'(\d{4})H([12])$')
+PROFILE_SLUG_FIELDS = {'first', 'last', 'f', 'l'}
+
+
+def profile_evidence_errors(department):
+    """Problems with a department's optional [departments.profile_evidence] table (docs/SCHOOL-PROCESS.md stage 1, ladder step 5;
+    tools/profile_evidence.py). Absent table: no problems."""
+    pe = department.get('profile_evidence')
+    if pe is None:
+        return []
+    code, errors = department.get('code'), []
+    def bad(msg):
+        errors.append(f'{code}: profile_evidence {msg}')
+    if not isinstance(pe, dict):
+        return [f'{code}: profile_evidence must be a table']
+    halves = pe.get('halves')
+    if (not isinstance(halves, list) or not halves or len(set(halves)) != len(halves)
+            or any(not isinstance(h, str) or not PROFILE_HALF.fullmatch(h) for h in halves)):
+        bad('halves must be a non-empty list of distinct "YYYYH1"/"YYYYH2" strings')
+    import profile_formats
+    if pe.get('format') not in profile_formats.FORMATS:
+        bad(f'format {pe.get("format")!r} is not registered in tools/profile_formats.py')
+    fields = pe.get('link_fields', ['profile'])
+    if not isinstance(fields, list) or any(f not in ('profile', 'homepage') for f in fields):
+        bad('link_fields must be a list of "profile" and/or "homepage"')
+    for k in ('link_match',):
+        if pe.get(k) is not None:
+            try:
+                re.compile(pe[k])
+            except (re.error, TypeError):
+                bad(f'{k} does not compile')
+    for k in ('max_people_per_half', 'max_gap_halves'):
+        if pe.get(k) is not None and (type(pe[k]) is not int or pe[k] < 1):
+            bad(f'{k} must be a positive integer')
+    adj = pe.get('adjacent', {})
+    if not isinstance(adj, dict) or any(h not in (halves or []) or not isinstance(v, list) or not v
+                                        or any(not isinstance(x, str) or not PROFILE_HALF.fullmatch(x) for x in v) for h, v in adj.items()):
+        bad('adjacent must map a declared half to a list of half names')
+    pats = pe.get('patterns', [])
+    if not isinstance(pats, list):
+        bad('patterns must be an array of tables')
+        pats = []
+    for pat in pats:
+        url, slug = pat.get('url'), pat.get('slug')
+        if not isinstance(url, str) or '{slug}' not in url or '://' in url:
+            bad('pattern url must hold {slug} and no scheme (www.host/path/{slug}.html)')
+        if not isinstance(slug, str) or not slug or not set(re.findall(r'\{(\w+)\}', slug)) <= PROFILE_SLUG_FIELDS:
+            bad(f'pattern slug must use only {sorted(PROFILE_SLUG_FIELDS)}')
+        for d in (pat.get('from'), pat.get('to')):
+            if d is not None and not (isinstance(d, str) and re.fullmatch(r'\d{8}', d)):
+                bad('pattern from/to must be YYYYMMDD')
+    if not pats and not any(f in ('profile', 'homepage') for f in fields):
+        bad('needs row links (link_fields) or a pattern')
     return errors
 
 

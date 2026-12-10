@@ -1,0 +1,309 @@
+"""Profile evidence (stage-1 ladder step 5): charter validation, URL candidates, robots D-0141, capture judging, rows, coverage, gate."""
+import collections
+import json
+import sqlite3
+import zlib
+
+import pytest
+
+import profile_evidence as PE
+import profile_formats as PF
+import school_config as S
+import stage_gate as G
+
+DEPT = dict(code='STAT', profile_evidence=dict(halves=['2019H1', '2024H1'], format='sfu_stat_profile', link_fields=['profile'],
+                                               link_match=r'sfu\.ca/stat-actsci/'))
+
+
+def row(name, listed, year, half, **kw):
+    return dict(dict(homepage=None), name=name, name_listed=listed, dept='STAT', year=year, half=half, titles=['Faculty'], **kw)
+
+
+ROWS = [row('Derek Bingham', 'Bingham, Derek', 2018, 'H2', homepage='http://www.stat.sfu.ca/%7Edbingham/'),
+        row('Derek Bingham', 'Bingham, Derek', 2023, 'H2', profile='https://www.sfu.ca/stat-actsci/department/profiles/dbingham.html'),
+        row('Derek Bingham', 'Bingham, Derek', 2024, 'H2', profile='https://www.sfu.ca/stat-actsci/department/profiles/dbingham.html'),
+        row('Jean-François Bégin', 'Bégin, Jean-François', 2024, 'H2', profile='https://www.sfu.ca/stat-actsci/department/profiles/jean-francois-begin.html'),
+        row('Rachel Altman', 'Altman, Rachel', 2019, 'H2'),
+        row('Old Timer', 'Timer, Old', 2020, 'H2', source_kind='archived_profile')]
+
+
+def test_charter_validation():
+    assert S.profile_evidence_errors({'code': 'X'}) == []
+    assert S.profile_evidence_errors(DEPT) == []
+    bad = dict(code='X', profile_evidence=dict(halves=['2019H3'], format='nope', link_fields=['email'], link_match='(',
+                                               adjacent={'2020H1': ['2019H2']},
+                                               patterns=[dict(url='https://h/{slug}', slug='{middle}'), dict(url='h/x', slug='{last}', **{'from': '2020'})]))
+    errs = ' | '.join(S.profile_evidence_errors(bad))
+    for part in ('halves must be', 'format', 'link_fields', 'link_match does not compile', 'adjacent must map', 'pattern url', 'pattern slug', 'from/to'):
+        assert part in errs, part
+    assert any('needs row links' in e for e in S.profile_evidence_errors(dict(code='X', profile_evidence=dict(
+        halves=['2019H1'], format='sfu_stat_profile', link_fields=[]))))
+
+
+def test_slug_rules():
+    assert PE.slug_of('{f}{last}', 'Bingham, Derek') == 'dbingham'
+    assert PE.slug_of('{first}-{last}', 'Bégin, Jean-François') == 'jeanfrancois-begin'
+    assert PE.slug_of('{first}.{last}', '', 'Rachel Altman') == 'rachel.altman'
+    assert PE.slug_of('{last}', '') == ''
+
+
+def test_adjacent_halves_nearest_and_override():
+    avail = {'2018H2', '2019H2', '2023H2', '2024H2', '2016H1'}
+    assert PE.adjacent_halves('2019H1', avail) == ['2018H2', '2019H2']
+    assert PE.adjacent_halves('2024H1', avail) == ['2023H2', '2024H2']
+    assert PE.adjacent_halves('2016H2', {'2016H1'}, max_gap=4) == ['2016H1']
+    assert PE.adjacent_halves('2019H1', avail, override=['2019H2', '2030H1']) == ['2019H2']
+    assert PE.adjacent_halves('2022H1', {'2016H1'}, max_gap=2) == []
+
+
+def test_plan_people_uses_row_links_patterns_and_ignores_profile_rows():
+    cfg = PE.settings(dict(DEPT, profile_evidence=dict(
+        DEPT['profile_evidence'], patterns=[dict(url='www.stat.sfu.ca/people/faculty/{slug}.html', slug='{f}{last}', to='20201231')])))
+    plan, adj = PE.plan_people(cfg, 'STAT', ROWS)
+    assert adj == {'2019H1': ['2018H2', '2019H2'], '2024H1': ['2023H2', '2024H2']}
+    assert sorted(plan['2019H1']) == ['Derek Bingham', 'Rachel Altman']          # Old Timer's profile row is no roster
+    # the 2018H2 homepage does not match link_match; the pattern (valid to 2020) supplies the 2019 URL
+    assert plan['2019H1']['Derek Bingham'] == [('www.stat.sfu.ca/people/faculty/dbingham.html', 'pattern')]
+    assert plan['2019H1']['Rachel Altman'] == [('www.stat.sfu.ca/people/faculty/raltman.html', 'pattern')]
+    # 2024: the rows' profile links, deduplicated, and the pattern is out of its window
+    assert plan['2024H1']['Derek Bingham'] == [('https://www.sfu.ca/stat-actsci/department/profiles/dbingham.html', 'row')]
+    assert sorted(plan['2024H1']) == ['Derek Bingham', 'Jean-François Bégin']
+
+
+def test_refusal_names_only_our_crawler():
+    claude = 'User-agent: ClaudeBot\nDisallow: /people/\n'
+    assert PE.refuses(claude, 'https://h.edu/people/x.html')
+    assert not PE.refuses(claude, 'https://h.edu/research/x.html')
+    assert not PE.refuses('User-agent: GPTBot\nDisallow: /\n', 'https://h.edu/people/x.html')       # D-0141: other AI crawlers do not bind
+    assert not PE.refuses('User-agent: *\nDisallow: /\n', 'https://h.edu/people/x.html')           # generic groups as before (D-0106)
+    assert PE.refuses('User-agent: anthropic-ai\nDisallow: /\n', 'https://h.edu/people/x.html')
+    assert not PE.refuses('', 'https://h.edu/')
+
+
+class FakeWB:
+    """Stands in for listings/scripts/wb.py: canned CDX answers, canned bodies, no network."""
+    def __init__(self, cdx_rows, bodies):
+        self.cdx_rows, self.bodies, self.calls = cdx_rows, bodies, []
+
+    def cdx(self, params, con, refresh=False):
+        self.calls.append(('cdx', params['url'], params['from'], params['to']))
+        r = self.cdx_rows.get(params['url'])
+        return None if r is None else r
+
+    def fetch_capture(self, ts, original, page_url, dept, con, refresh=False):
+        self.calls.append(('fetch', original))
+        cap = f'https://web.archive.org/web/{ts}id_/{original}'
+        body = self.bodies[(ts, original)]
+        con.execute('insert or replace into captures(capture_url,page_url,department,wayback_timestamp,final_url,http_status,fetched_at,sha256,nbytes,content_type,raw_zlib) '
+                    'values(?,?,?,?,?,?,?,?,?,?,?)', (cap, page_url, dept, ts, cap, 200, 'now', 'sha-' + ts, len(body), 'text/html', zlib.compress(body.encode())))
+        return cap
+
+    def text(self, b):
+        return b.decode('utf-8', 'replace')
+
+    def body(self, raw):
+        return zlib.decompress(raw)
+
+
+@pytest.fixture
+def con():
+    c = sqlite3.connect(':memory:')
+    c.execute('create table cdx(query text primary key, fetched_at text, status integer, body text)')
+    c.execute('create table captures(capture_url text primary key, page_url text, department text, wayback_timestamp text, final_url text, http_status integer, '
+              'fetched_at text, sha256 text, nbytes integer, content_type text, raw_zlib blob, blocks_json text, text text, note text)')
+    c.execute('create table meta(k text primary key, v text)')
+    PE.ensure_tables(c)
+    return c
+
+
+def test_robots_archived_group_naming_our_crawler_refuses(con, monkeypatch):
+    monkeypatch.setattr(S, 'host_use', lambda key, host: 'wayback-only')           # live robots not read
+    wb = FakeWB({'www.x.edu/robots.txt': [dict(timestamp='20190401000000', original='http://www.x.edu/robots.txt', statuscode='200', digest='d')]},
+                {('20190401000000', 'http://www.x.edu/robots.txt'): 'User-agent: ClaudeBot\nDisallow: /people\n'})
+    ok, why = PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/a.html', 2019)
+    assert not ok and 'archived robots.txt 20190401000000 names our crawler' in why
+    # the decision is cached: no second CDX call
+    n = len(wb.calls)
+    assert PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/a.html', 2019)[0] is False and len(wb.calls) == n
+    # a year with no archived robots.txt, and a host that names only another AI crawler, both pass
+    wb2 = FakeWB({'www.x.edu/robots.txt': []}, {})
+    assert PE.robots_ok(con, None, wb2, 'k', 'www.x.edu/people/a.html', 2024)[0] is True
+    wb3 = FakeWB({'www.y.edu/robots.txt': [dict(timestamp='20190401000000', original='http://www.y.edu/robots.txt', statuscode='200', digest='d')]},
+                 {('20190401000000', 'http://www.y.edu/robots.txt'): 'User-agent: GPTBot\nDisallow: /\n'})
+    assert PE.robots_ok(con, None, wb3, 'k', 'www.y.edu/people/a.html', 2019)[0] is True
+
+
+def test_robots_charter_none_and_live_group(con, monkeypatch):
+    monkeypatch.setattr(S, 'host_use', lambda key, host: 'none' if host == 'n.edu' else 'live')
+    assert PE.robots_ok(con, None, FakeWB({}, {}), 'k', 'https://n.edu/p', 2019) == (False, 'charter host n.edu has use = none')
+    monkeypatch.setattr(PE, 'sc_robots', lambda sc, host: (200, 'User-agent: Claude-User\nDisallow: /p\n'))
+    wb = FakeWB({}, {})
+    ok, why = PE.robots_ok(con, None, wb, 'k', 'https://l.edu/p/x', 2019)
+    assert not ok and 'live robots.txt names our crawler' in why and wb.calls == []   # refused before any Wayback request
+
+
+PAGE = '<html><body><h1>Derek Bingham</h1><p>Professor</p><p>Email: someone@sfu.ca</p><p>Office: K 10551</p></body></html>'
+
+
+def fake_format(html):
+    import re
+    m = re.search(r'<h1>([^<]+)</h1><p>([^<]+)</p>', html)
+    return dict(name_listed=m.group(1), titles=[m.group(2)]) if m else None
+
+
+@pytest.fixture
+def pe_env(con, monkeypatch):
+    import school_web as sw
+    monkeypatch.setitem(PF.FORMATS, 'test_profile', fake_format)
+    monkeypatch.setattr(S, 'host_use', lambda key, host: 'wayback-only')
+    return sw, con
+
+
+def run_url(sw, con, wb, items, url='www.sfu.ca/p/dbingham.html'):
+    PE.seed_plan(con, 'STAT', dict(PE.DEFAULTS), {f'{y}{h}': {'Derek Bingham': [(url, 'row')]} for y, h, _ in items})
+    real = sw.wb
+    sw.wb = wb
+    try:
+        PE.process_url(sw, con, None, 'k', 'STAT', dict(format='test_profile'), url, items, {'Derek Bingham': 'Bingham, Derek'}, lambda *a: None)
+    finally:
+        sw.wb = real
+
+
+def cdx_rows(*stamps):
+    return [dict(timestamp=t, original='https://www.sfu.ca/p/dbingham.html', statuscode='200', digest='d') for t in stamps]
+
+
+def test_process_url_one_cdx_call_covers_all_halves(pe_env):
+    sw, con = pe_env
+    wb = FakeWB({'www.sfu.ca/p/dbingham.html': cdx_rows('20190220000000', '20190228000000', '20240301000000'),
+                 'www.sfu.ca/robots.txt': []},
+                {(t, 'https://www.sfu.ca/p/dbingham.html'): PAGE for t in ('20190228000000', '20240301000000')})
+    run_url(sw, con, wb, [(2019, 'H1', 'Derek Bingham'), (2024, 'H1', 'Derek Bingham')])
+    person_cdx = [c for c in wb.calls if c[0] == 'cdx' and 'robots' not in c[1]]
+    assert person_cdx == [('cdx', 'www.sfu.ca/p/dbingham.html', '20190101', '20240630')]       # ONE call over both halves
+    got = {(y, h): (s, ts) for y, h, s, ts in con.execute('select year, half, status, wayback_timestamp from profile_plan')}
+    assert got == {(2019, 'H1'): ('ok', '20190228000000'), (2024, 'H1'): ('ok', '20240301000000')}   # nearest the half's middle (1 April)
+    assert json.loads(con.execute("select quote from profile_plan where year=2019").fetchone()[0]) == ['Derek Bingham', 'Professor']
+    assert PE.summary(con)[('STAT', '2019H1')] == dict(people=1, found=1, by_status={'ok': 1})
+
+
+def test_process_url_records_why_a_capture_does_not_count(pe_env):
+    sw, con = pe_env
+    stamp = '20190228000000'
+    cases = {'challenge': '<html><title>Just a moment...</title></html>',
+             'unusable': '<html><body><h1>Someone Else</h1><p>Professor</p></body></html>'}
+    for status, page in cases.items():
+        con.execute('delete from profile_plan')
+        wb = FakeWB({'www.sfu.ca/p/dbingham.html': cdx_rows(stamp), 'www.sfu.ca/robots.txt': []}, {(stamp, 'https://www.sfu.ca/p/dbingham.html'): page})
+        run_url(sw, con, wb, [(2019, 'H1', 'Derek Bingham')])
+        assert con.execute('select status from profile_plan').fetchone()[0] == status
+    con.execute('delete from profile_plan')
+    run_url(sw, con, FakeWB({'www.sfu.ca/p/dbingham.html': cdx_rows('20181201000000'), 'www.sfu.ca/robots.txt': []}, {}), [(2019, 'H1', 'Derek Bingham')])
+    assert con.execute('select status, reason from profile_plan').fetchone()[0] == 'nocapture'      # a capture outside the half does not count
+
+
+def test_process_url_cdx_failure_leaves_work_for_the_next_run(pe_env):
+    sw, con = pe_env
+    wb = FakeWB({'www.sfu.ca/robots.txt': []}, {})                      # the person URL's CDX answer is None (failed)
+    run_url(sw, con, wb, [(2019, 'H1', 'Derek Bingham')])
+    assert con.execute('select status from profile_plan').fetchone()[0] == 'todo' and PE.pending(con) == 1
+
+
+def test_robots_refusal_requests_nothing_from_the_host(pe_env):
+    sw, con = pe_env
+    wb = FakeWB({'www.sfu.ca/robots.txt': cdx_rows('20190301000000')}, {('20190301000000', 'https://www.sfu.ca/p/dbingham.html'): 'User-agent: ClaudeBot\nDisallow: /p/\n'})
+    wb.cdx_rows['www.sfu.ca/robots.txt'][0]['original'] = 'https://www.sfu.ca/robots.txt'
+    wb.bodies[('20190301000000', 'https://www.sfu.ca/robots.txt')] = 'User-agent: ClaudeBot\nDisallow: /p/\n'
+    run_url(sw, con, wb, [(2019, 'H1', 'Derek Bingham')])
+    assert con.execute('select status from profile_plan').fetchone()[0] == 'robots_refused'
+    assert not [c for c in wb.calls if c[0] == 'cdx' and 'robots' not in c[1]]      # no person CDX call, no profile fetch
+
+
+def test_seed_plan_caps_and_nourl(con):
+    cfg = dict(PE.DEFAULTS, max_people_per_half=2)
+    PE.seed_plan(con, 'STAT', cfg, {'2019H1': {'A A': [('u1', 'row')], 'B B': [], 'C C': [('u3', 'row')]}})
+    st = dict(con.execute('select person, status from profile_plan'))
+    assert st == {'A A': 'todo', 'B B': 'nourl', 'C C': 'capped'}
+    assert PE.summary(con)[('STAT', '2019H1')]['people'] == 3        # capped people still count in M
+
+
+def test_rows_and_coverage(con):
+    for person, status, ts in (('Derek Bingham', 'ok', '20190228000000'), ('Rachel Altman', 'nocapture', None), ('Gone Person', 'nourl', None)):
+        con.execute('insert into profile_plan(dept,year,half,person,url,origin,status,capture_url,wayback_timestamp,name_found,titles_json,quote,sha256) values(?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                    ('STAT', 2019, 'H1', person, 'u', 'row', status, 'https://web.archive.org/web/20190228000000id_/http://x/', ts, 'Derek Bingham',
+                     json.dumps(['Professor of Statistics']), json.dumps(['Derek Bingham', 'Professor of Statistics']), 'abc'))
+    con.execute("insert into profile_plan(dept,year,half,person,url,origin,status) values('STAT',2024,'H1','Z Z','u','row','nocapture')")
+    cfg = {'departments': [DEPT]}
+    import listing_rows as R
+    rows, cov, counts = PE.rows_and_coverage(cfg, con, {}, {'STAT': __import__('re').compile('statistics', 2)}, R.listing_rank, R.given_first, R.public_quote)
+    assert len(rows) == 1 and counts['profile_rows'] == 1
+    r = rows[0]
+    assert (r['source_kind'], r['observed'], r['year'], r['half'], r['rank'], r['profile']) == ('archived_profile', '20190228000000', 2019, 'H1', 'ladder', 'u')
+    assert r['quote'] == 'Derek Bingham [...] Professor of Statistics' and r['dept_title'] == ['Professor of Statistics']
+    assert cov == [('STAT', 2019, 'profile evidence H1', 'partial: profile evidence (1 of 3 adjacent-roster people found)'),
+                   ('STAT', 2024, 'profile evidence H1', 'nocapture: profile evidence found 0 of 1 adjacent-roster people')]
+    # a school without the table: nothing at all
+    assert PE.rows_and_coverage({'departments': [{'code': 'STAT'}]}, con, {}, {}, None, None, None) == ([], [], collections.Counter())
+
+
+@pytest.fixture
+def tree(tmp_path, monkeypatch):
+    import atlas_paths as P
+    cfg = {'status': 'onboarding', 'window': [2018, 2020], 'hosts': [{'host': 'a'}], 'departments': [dict(code='STAT', coverage='affiliated', listings=[])]}
+    monkeypatch.setattr(P, 'data', lambda name, school=None, **k: tmp_path / (school or '_') / name)
+    monkeypatch.setattr(G.S, 'get', lambda key: cfg)
+    (tmp_path / 'u').mkdir()
+    return lambda cov: (tmp_path / 'u' / 'coverage.json').write_text(json.dumps(cov))
+
+
+def test_gate_counts_profile_evidence_as_covered_partial(tree):
+    tree({'STAT': {'2018': {'STAT faculty H1': 'ok'}, '2019': {'STAT faculty H1': 'nocapture: none', 'STAT faculty H2': 'nocapture: none',
+                                                                'profile evidence H1': 'partial: profile evidence (12 of 59 adjacent-roster people found)'},
+                   '2020': {'STAT faculty H1': 'nocapture: none'}}})
+    bad, counts = G.g1('u')
+    rep = counts['roster_coverage']['STAT']
+    assert rep['partial_or_uncovered'] == ['2020: nocapture: none']          # 2019 is covered-partial, 2020 stays open
+    assert rep['profile_evidence_halves'] == ['2019H1: partial 12 of 59 adjacent-roster people'] and rep['profile_evidence_years'] == [2019]
+    assert counts['profile_evidence_halves'] == ['STAT 2019H1: partial 12 of 59 adjacent-roster people'] and counts['roster_years_open'] == 1
+    assert bad == []
+
+
+def test_gate_is_unchanged_without_profile_evidence(tree):
+    tree({'STAT': {'2018': {'STAT faculty H1': 'ok'}, '2019': {'STAT faculty H1': 'nocapture: none'},
+                   '2020': {'STAT faculty H1': 'nocapture: none', 'profile evidence H1': 'nocapture: profile evidence found 0 of 5 adjacent-roster people'}}})
+    bad, counts = G.g1('u')
+    assert counts['roster_coverage']['STAT']['partial_or_uncovered'][0] == '2019: nocapture: none' and counts['roster_years_open'] == 2
+    assert 'profile_evidence_halves' not in counts and 'profile_evidence_halves' not in counts['roster_coverage']['STAT']
+    assert PE.PARTIAL.fullmatch('partial: profile evidence (1 of 2 adjacent-roster people found)')
+
+
+# ---- the SFU format on a real archived page (www.sfu.ca/stat-actsci/department/profiles/rachelm.html, Wayback 20240228104856; scripts, e-mail and
+# the footer address stripped) ----
+
+def test_sfu_stat_profile_reads_name_and_titles_only():
+    from pathlib import Path
+    html = (Path(__file__).parent / 'fixtures' / 'sfu_stat_profile_20240228.html').read_text()
+    got = PF.parse(html, 'sfu_stat_profile')
+    assert got == dict(name_listed='Rachel Altman', titles=['Associate Professor', 'Statistics & Actuarial Science'])
+    assert '@' not in json.dumps(got)
+    assert PF.same_person(got['name_listed'], 'Rachel Altman', 'Altman, Rachel')
+    assert PF.same_person('Rachel MacKay Altman', 'Rachel Altman')
+    assert not PF.same_person('Derek Bingham', 'Rachel Altman', 'Altman, Rachel')
+    assert PF.parse('<html><body><h1>Faculty profiles</h1><ul><li>Altman</li></ul></body></html>', 'sfu_stat_profile') is None   # the navigation page
+
+
+def test_sfu_stat_profile_personal_page_needs_name_and_department_title():
+    page = ('<html><head><title>Derek Bingham - SFU</title></head><body><h1>Derek Bingham</h1>'
+            '<p>I am a Professor in the Department of Statistics and Actuarial Science at Simon Fraser University.</p></body></html>')
+    got = PF.parse(page, 'sfu_stat_profile')
+    assert got['name_listed'] == 'Derek Bingham' and got['titles'][0].startswith('Professor in the Department of Statistics')
+    assert PF.parse('<html><body><h1>Derek Bingham</h1><p>Research notes on designs.</p></body></html>', 'sfu_stat_profile') is None
+
+
+def test_quote_parts_are_verbatim_and_contact_free():
+    import school_web as sw
+    html = (__import__('pathlib').Path(__file__).parent / 'fixtures' / 'sfu_stat_profile_20240228.html').read_text()
+    flat = PE.flat_text(sw, zlib.compress(html.encode()), 'text/html', 'https://web.archive.org/web/20240228104856id_/x')
+    parts = PE.quote_parts(flat, PF.parse(html, 'sfu_stat_profile'))
+    assert parts == ['Rachel Altman', 'Associate Professor', 'Statistics & Actuarial Science']
+    assert PE.quote_parts('Rachel Altman Associate Professor', dict(name_listed='Rachel Altman', titles=['Full Professor'])) is None

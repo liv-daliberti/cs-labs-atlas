@@ -224,6 +224,20 @@ def census_listing_years(key, code, lo, hi):
                    if code in (x.get('listed_in') or x.get('departments') or []) and lo <= y <= hi})
 
 
+PROFILE_EVIDENCE = re.compile(r'profile evidence (H[12])$')
+PROFILE_PARTIAL = re.compile(r'partial: profile evidence \((\d+) of (\d+) adjacent-roster people found\)')
+
+
+def profile_evidence_in(year_cov):
+    """[(half, found, people)] of the year's 'profile evidence H1/H2' coverage entries that are partial (tools/profile_evidence.py)."""
+    out = []
+    for name, status in (year_cov or {}).items():
+        a, b = PROFILE_EVIDENCE.search(name), PROFILE_PARTIAL.fullmatch(status or '')
+        if a and b:
+            out.append((a.group(1), int(b.group(1)), int(b.group(2))))
+    return sorted(out)
+
+
 def g1(key, coverage=None):
     cov = read(P.data('coverage.json', key), {}) if coverage is None else coverage
     lo, hi = S.get(key).get('window')
@@ -240,9 +254,14 @@ def g1(key, coverage=None):
         if errors:
             bad.extend(errors)
             continue
-        open_years, any_source = [], False
+        open_years, any_source, profile_years, profile_halves = [], False, [], []
         for y in range(max(lo, year or lo), hi + 1):
             v = (cov.get(d['code']) or {}).get(str(y)) or {}
+            # Ladder step 5 (tools/profile_evidence.py): a half-year evidenced only by archived per-person profile pages is covered-partial.
+            # Reported apart as profile_evidence_halves; absent for every school that does not declare profile evidence.
+            pe = profile_evidence_in(v)
+            profile_halves.extend(f'{y}{half}: partial {n} of {m} adjacent-roster people' for half, n, m in pe)
+            n_open = len(open_years)
             groups = [g for g in d.get('listing_groups') or []
                       if g['from'] <= f'{y}1231' and g['to'] >= f'{y}0101']
             if groups:
@@ -255,9 +274,16 @@ def g1(key, coverage=None):
                 any_source |= any(len(absent) < len(group['slots']) for group, (_, absent) in zip(groups, missing))
                 if all(absent for _, absent in missing):
                     open_years.append(f"{y}: " + '; '.join(f'{name} missing ' + ', '.join(absent) for name, absent in missing))
+                if pe and len(open_years) > n_open:
+                    del open_years[n_open:]
+                    profile_years.append(y)
+                    any_source = True
                 continue
             # A search/availability ledger explains missing evidence; it cannot substitute for the roster.
             if any(s == 'ok' for s in v.values()):
+                any_source = True
+            elif pe:
+                profile_years.append(y)   # no complete roster this year, but profile evidence: covered-partial, not open
                 any_source = True
             else:
                 open_years.append(f"{y}: " + ('; '.join(sorted(set(v.values()))) or 'never planned'))
@@ -267,13 +293,16 @@ def g1(key, coverage=None):
             outside = census_listing_years(key, d['code'], lo, hi)
             any_source = bool(outside)
         coverage_report[d['code']] = dict(partial_or_uncovered=open_years, has_roster_source=any_source,
-                                          **({'captured_outside_planner_years': outside} if outside else {}))
+                                          **({'captured_outside_planner_years': outside} if outside else {}),
+                                          **({'profile_evidence_halves': profile_halves, 'profile_evidence_years': profile_years} if profile_halves else {}))
         if not any_source:
             bad.append(f"{d['code']}: no roster source in any window year (a department needs at least one)")
     counts = dict(departments=len(departments), reviewed_gap_years=sum(len(d.get('listing_gaps') or {}) for d in departments))
     # Owner ruling 2026-11-17: roster year coverage is a reported metric, not a gate; only a department with NO roster source at all blocks.
     counts['roster_coverage'] = coverage_report
     counts['roster_years_open'] = sum(len(v['partial_or_uncovered']) for v in coverage_report.values())
+    if any(v.get('profile_evidence_halves') for v in coverage_report.values()):   # only a school with profile evidence gets the key
+        counts['profile_evidence_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('profile_evidence_halves', [])]
     if founded:
         counts.update(unit_founding_years=founded, pre_founding_years_not_applicable=inapplicable)
     return bad, counts
