@@ -43,3 +43,16 @@ def test_registered_formats_and_no_pager():
     for name in ('tudelft_professors_table', 'tudelft_professors_grid', 'tudelft_professors_any'):
         assert name in F.FORMATS
     assert not F.is_paged(EN_2019) and not F.is_paged(GRID_2023)
+
+
+TABLE_2020 = '<h1>\n\t\t\t\t\t\t\t\tProfessors\n\t\t\t\t\t\t\t</h1><table><tr><td colspan="3"><h2 class="afdeling">Intelligent Systems</h2></td></tr><tr> <td><a href="https://www.tudelft.nl/staff/R.C.H.J.vanHam">Prof.dr. R.C.H.J. van Ham</a></td> <td><a href="https://www.tudelft.nl/?id=24104">Pattern Recognition & Bioinformatics</a></td> <td></td> </tr></table><table><tr><td colspan="3"><h2 class="afdeling">Software Technology</h2></td></tr><tr> <td><a href="https://www.tudelft.nl/staff/Arie.vanDeursen">Prof.dr. A. van Deursen</a></td> <td><a href="http://se.ewi.tudelft.nl/">Software Engineering</a></td> <td></td> </tr></table><table><tr><td colspan="3"><h2 class="afdeling">Electrical Sustainable Energy</h2></td></tr><tr> <td><a href="https://www.tudelft.nl/staff/P.Bauer">Prof.dr.ir. P. Bauer</a></td> <td><a href="https://www.tudelft.nl/?id=18164">DC systems, Energy Conversion & Storage</a></td> <td></td> </tr></table>'
+
+
+def test_afdeling_table_era_2019h2_2022_keeps_department_headings():
+    es = F.tudelft_professors_any(TABLE_2020)
+    got = {e['name_listed']: (e['titles'][1], e['titles'][-1]) for e in es}
+    assert got['Prof.dr. A. van Deursen'] == ('Software Engineering', 'Software Technology')
+    assert got['Prof.dr.ir. P. Bauer'][1] == 'Electrical Sustainable Energy'
+    assert any(v[1] == 'Intelligent Systems' for v in got.values())
+    assert all(e['titles'][0] == 'Professors' for e in es)
+    assert all('+31' not in str(e) for e in es)

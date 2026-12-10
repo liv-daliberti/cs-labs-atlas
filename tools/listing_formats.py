@@ -9414,13 +9414,39 @@ def tudelft_professors_grid(h):
     return out
 
 
+def tudelft_professors_afdeling_table(h):
+    """EEMCS professors page, 2019H2-2022 template (TYPO3 8): one `table` per field with an `h2.afdeling` department row, then rows `td` linked name (Prof. ...),
+    `td` chair group (a link, or plain text such as 'Programmes'), `td` phone (never read). The department heading is the page's own line."""
+    soup = BeautifulSoup(h, 'html.parser')
+    h1 = soup.find('h1')
+    top = clean(h1.get_text(' ')) if h1 else ''
+    out, dept = [], None
+    for e in soup.find_all(['h2', 'tr']):
+        if e.name == 'h2':
+            dept = clean(e.get_text(' ')) if 'afdeling' in (e.get('class') or []) else dept
+            continue
+        tds = e.find_all('td', recursive=False)
+        if len(tds) < 2 or not dept:
+            continue
+        name, chair = clean(tds[0].get_text(' ')), clean(tds[1].get_text(' '))
+        if re.match(r'Prof', name) and chair:
+            a = tds[0].find('a', href=True)
+            out.append(_tudelft_entry(name, chair, top, dept, a['href'] if a else None))
+    return out
+
+
 def tudelft_professors_any(h):
-    """Dispatch on the page's template: department headings (`h2.afdeling`) mean the 2021- grid, otherwise the table."""
-    return tudelft_professors_grid(h) if re.search(r'<h2[^>]*class="[^"]*\bafdeling\b', h) else tudelft_professors_table(h)
+    """Dispatch on the page's template: `div.profile` cards = the 2023- grid; `h2.afdeling` rows in tables = the 2019H2-2022 table with departments; otherwise the 2018-2019H1 table."""
+    if re.search(r'<div[^>]*class="[^"]*\bprofile\b', h) and re.search(r'<h2[^>]*class="[^"]*\bafdeling\b', h):
+        return tudelft_professors_grid(h)
+    if re.search(r'<h2[^>]*class="[^"]*\bafdeling\b', h):
+        return tudelft_professors_afdeling_table(h)
+    return tudelft_professors_table(h)
 
 
 FORMATS['tudelft_professors_table'] = (tudelft_professors_table, re.compile(r'(?!)'))
 FORMATS['tudelft_professors_grid'] = (tudelft_professors_grid, re.compile(r'(?!)'))
+FORMATS['tudelft_professors_afdeling_table'] = (tudelft_professors_afdeling_table, re.compile(r'(?!)'))
 FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)'))
 
 
