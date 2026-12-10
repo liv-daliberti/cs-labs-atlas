@@ -71,3 +71,16 @@ def test_parse_with_named_dispatch_format():
     for html in (LEGACY_2016, DIR_2016, PROFILES_2026, ADJUNCT_2026, EMERITI_2026):
         name, rows = F.parse(html, 'gmu_cs_any')
         assert name == 'gmu_cs_any' and rows
+
+
+# Fixture cut from the real capture 20170129075610 of cs.gmu.edu/directory/adjunct-faculty/ (mail links removed).
+ADJUNCT_TABLE_2017 = '<div id="breadcrumb-header"> <h2 class="title"> Adjunct Faculty </h2> </div><div id="page-article"> <p></p> <table class="noborder"> <tbody> <tr> <td>James Baldo</td> <td><a href="mailto:person@gmu.edu">Email </a></td> </tr> <tr> <td>Barry Barlow</td> <td><a href="mailto:person@gmu.edu">Email</a></td> </tr> </tbody> </table> </div>'
+
+
+def test_adjunct_table_2016_2017():
+    rows = F.gmu_cs_adjunct_table(ADJUNCT_TABLE_2017)
+    assert [r['name_listed'] for r in rows] == ['James Baldo', 'Barry Barlow']
+    assert rows[0]['titles'] == ['Adjunct Faculty'] and rows[0]['division'] == 'Adjunct Faculty'
+    assert 'mailto' not in str(rows) and '@' not in str(rows)
+    assert not F.is_paged(ADJUNCT_TABLE_2017)
+    assert F.parse(ADJUNCT_TABLE_2017, 'gmu_cs_adjunct_table')[1] == rows

@@ -8691,3 +8691,25 @@ FORMATS['brown_cs_faculty'] = (brown_cs_faculty, re.compile(r'(?!)'))
 FORMATS['brown_people_faculty'] = (brown_people_faculty, re.compile(r'(?!)'))
 FORMATS['cispa_faculty_section'] = (cispa_faculty_section, re.compile(r'(?!)'))
 FORMATS['polyu_academic_cards'] = (polyu_academic_cards, re.compile(r'(?!)'))
+
+
+def gmu_cs_adjunct_table(h):
+    """GMU CS 2016-2021 /directory/adjunct-faculty/: a page of its own with a plain two-column table (name, 'Email' link; the link is never kept) under the
+    page heading 'Adjunct Faculty'. Later captures of the page that use the /directory/ person cards are read by gmu_cs_directory."""
+    if re.search(r'class="jobtitle"', h):
+        return gmu_cs_directory(h)
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.select_one('#breadcrumb-header h2.title')
+    section = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+    if not re.fullmatch(r'adjunct faculty', section, re.I):
+        return []
+    out = []
+    for tr in soup.select('#page-article table tr'):
+        td = tr.find('td')
+        name = ' '.join(td.get_text(' ', strip=True).split()) if td else ''
+        if name and name.lower() != 'email' and '@' not in name:
+            out.append(dict(name_listed=name, titles=[section], homepage=None, division=section, profile=None))
+    return out
+
+
+FORMATS['gmu_cs_adjunct_table'] = (gmu_cs_adjunct_table, re.compile(r'<h2 class="title">\s*Adjunct Faculty\s*</h2>|class="jobtitle"'))
