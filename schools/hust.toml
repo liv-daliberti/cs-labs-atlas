@@ -132,6 +132,125 @@ title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor
 coverage = "full"
 url = "https://cs.hust.edu.cn/"
 
+  [[departments.listings]]
+  slot = "CS teacher directory 2016-2018 (teacher/index)"
+  kind = "main"
+  url = "cs.hust.edu.cn/teacher/index"
+  from = "20160101"
+  to = "20180630"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory page 1 (szll.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 1 (szll/1.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/1.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 2 (szll/2.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/2.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 3 (szll/3.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/3.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 4 (szll/4.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/4.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 5 (szll/5.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/5.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 6 (szll/6.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/6.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 7 (szll/7.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/7.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll directory file 8 (szll/8.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/8.htm"
+  from = "20170701"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS name index by pinyin (axmpyszmlb)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm"
+  from = "20220701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hust_cs_name_index"
+
+  # The 2016-2018H1 whole-school table (one page, 198 rows) and the 2017H2-2021 Webplus directory (`szll.htm` is page 1; its later pages are the reverse-numbered files
+  # szll/K-1.htm ... szll/1.htm, so the page count K of a capture decides which files exist: 1-8 cover up to nine pages) are each a complete roster only with every page.
+  # From 2022H2 the 教师名录 prints names only (no titles), one page.
+  [[departments.listing_groups]]
+  name = "teacher/index whole-school table 2016-2018H1"
+  from = "20160101"
+  to = "20180630"
+  slots = ["CS teacher directory 2016-2018 (teacher/index)"]
+  [[departments.listing_groups]]
+  name = "szll Webplus directory, every page, 2017H2-2021"
+  from = "20170701"
+  to = "20211231"
+  slots = ["CS szll directory page 1 (szll.htm)", "CS szll directory file 1 (szll/1.htm)", "CS szll directory file 2 (szll/2.htm)", "CS szll directory file 3 (szll/3.htm)", "CS szll directory file 4 (szll/4.htm)", "CS szll directory file 5 (szll/5.htm)", "CS szll directory file 6 (szll/6.htm)", "CS szll directory file 7 (szll/7.htm)", "CS szll directory file 8 (szll/8.htm)"]
+  [[departments.listing_groups]]
+  name = "name index 2022H2-2026 (names only)"
+  from = "20220701"
+  to = "20261231"
+  slots = ["CS name index by pinyin (axmpyszmlb)"]
+
 [[departments]]
 code = "CYBER"
 name = "School of Cyber Science and Engineering (网络空间安全学院)"
@@ -139,6 +258,83 @@ unit = "School of Cyber Science and Engineering, Huazhong University of Science 
 title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
 coverage = "full"
 url = "https://cse.hust.edu.cn/"
+
+  [[departments.listings]]
+  slot = "CYBER professors (szdw/js.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/js.htm"
+  from = "20190101"
+  to = "20230630"
+  prefix = false
+  match = ""
+  format = "hust_cse_team_list"
+  [[departments.listings]]
+  slot = "CYBER associate professors (szdw/fjs.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/fjs.htm"
+  from = "20190101"
+  to = "20230630"
+  prefix = false
+  match = ""
+  format = "hust_cse_team_list"
+  [[departments.listings]]
+  slot = "CYBER lecturers (szdw/js1.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/js1.htm"
+  from = "20190101"
+  to = "20230630"
+  prefix = false
+  match = ""
+  format = "hust_cse_team_list"
+  [[departments.listings]]
+  slot = "CYBER cyberspace security department (szdw/wlkjaqx.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/wlkjaqx.htm"
+  from = "20230701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hust_cse_dept_ranks"
+  [[departments.listings]]
+  slot = "CYBER information security department (szdw/xxaqx.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/xxaqx.htm"
+  from = "20230701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hust_cse_dept_ranks"
+  [[departments.listings]]
+  slot = "CYBER cryptography department (szdw/mmkxyjsx.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/mmkxyjsx.htm"
+  from = "20230701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hust_cse_dept_ranks"
+  [[departments.listings]]
+  slot = "CYBER interdisciplinary platform (szdw/jcxkpt.htm)"
+  kind = "main"
+  url = "cse.hust.edu.cn/szdw/jcxkpt.htm"
+  from = "20230701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hust_cse_dept_ranks"
+
+  # Until 2023H1 the school listed its faculty by rank (js 教授, fjs 副教授, js1 讲师; the 2019-2020 captures hold an empty list, 2023H1 has names). From 2023H2 it lists
+  # four department/platform pages, each with ranked sub-lists; the school's whole-rank pages (js.htm ...) have no archived capture after 2023-03.
+  [[departments.listing_groups]]
+  name = "rank lists 2019-2023H1"
+  from = "20190101"
+  to = "20230630"
+  slots = ["CYBER professors (szdw/js.htm)", "CYBER associate professors (szdw/fjs.htm)", "CYBER lecturers (szdw/js1.htm)"]
+  [[departments.listing_groups]]
+  name = "department lists 2023H2-2026"
+  from = "20230701"
+  to = "20261231"
+  slots = ["CYBER cyberspace security department (szdw/wlkjaqx.htm)", "CYBER information security department (szdw/xxaqx.htm)", "CYBER cryptography department (szdw/mmkxyjsx.htm)", "CYBER interdisciplinary platform (szdw/jcxkpt.htm)"]
 
 # --- units searched for computing-related faculty (stage 2). Only computing labs count. -----------------------------------------------
 [[affiliated_units]]
