@@ -97,6 +97,24 @@ def _rc_item_blocks(content):
     return out
 
 
+def asu_webdir_blocks(data):
+    """ASU web directory API (search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered, the call behind faculty.engineering.asu.edu/directory/*/rank):
+    {meta, results: [record]} with every value wrapped as {"raw": ...}; a name block (display_name) then one block per primary_title (home_rank_description when there is none). Contact fields are never read."""
+    out = []
+    for r in data.get("results") or []:
+        name = " ".join(str(((r.get("display_name") or {}).get("raw")) or "").split())
+        if not name:
+            continue
+        out.append(["b", name])
+        for key in ("primary_title", "home_rank_description"):   # emeriti carry only home_rank_description
+            raw = (r.get(key) or {}).get("raw") or []
+            titles = [" ".join(t.split()) for t in (raw if isinstance(raw, list) else [raw]) if isinstance(t, str) and t.strip()]
+            if titles:
+                out.extend(["b", t] for t in titles)
+                break
+    return out
+
+
 def blocks(body):
     txt = body.decode("utf-8", "replace")
     try:
@@ -108,6 +126,8 @@ def blocks(body):
             return []
     if isinstance(data, dict) and "teacherData" in data:
         return dpi_json_blocks(data)
+    if isinstance(data, dict) and (data.get("meta") or {}).get("engine", {}).get("name") == "meta-web-dir-faculty-staff":
+        return asu_webdir_blocks(data)
     if isinstance(data, dict) and isinstance(data.get("data"), list) and data["data"] and all(isinstance(x, dict) and "exField2" in x for x in data["data"]):
         # Nanjing University WebPlus teacher service (is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome): title = name, exField2 = rank
         out = []

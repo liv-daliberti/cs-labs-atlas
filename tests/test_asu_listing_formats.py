@@ -1,4 +1,4 @@
-"""ASU SCAI/CIDSE listing formats. Fixtures are entries cut from real stored Wayback captures (contact lines, images and research-interest text removed):
+"""ASU SCAI/CIDSE/ECEE listing formats (WEBDIR_API_2026: three records of the live search.asu.edu web-directory API answer, fields trimmed to name, title, class and eid). Fixtures are entries cut from real stored Wayback captures (contact lines, images and research-interest text removed):
 cidse.engineering.asu.edu/facultyandresearch/directory/faculty/ (20160614), .../directory/emeritus/ (20170517), ecee.engineering.asu.edu/directory/ (20160602) and /directory-page/ (20200619), cidse.engineering.asu.edu/faculty/ (20200815),
 scai.engineering.asu.edu/faculty/ (20220519), scai.engineering.asu.edu/faculty/emeritus/ (20220701), faculty.engineering.asu.edu/directory/scai/rank/ (20250526)."""
 import importlib.util
@@ -21,6 +21,8 @@ PORTFOLIO_EMERITUS_2017 = '<div id="content"><h1 class="entry-title">Emeritus</h
 ECEE_PORTFOLIO_2016 = '<div class="et_pb_portfolio_items"><div id="post-5096" class="et_pb_portfolio_item project_category_tenure-and-tenure-track-faculty post-5096 project type-project status-publish has-post-thumbnail hentry project_category-tenure-and-tenure-track-faculty">\n\t\t\t\t\t\t\t\t<a href="http://ecee.engineering.asu.edu/people/james-aberle/">\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t<h2><a href="http://ecee.engineering.asu.edu/people/james-aberle/">James Aberle</a></h2>\n\t\t\t\n\t\t\t            \t<p class="excerpt">Associate Professor<br>\nAntennas and RF systems for wireless communications, modeling of complex electromagnetic phenomena</p>\n                <a href="http://ecee.engineering.asu.edu/people/james-aberle/" class="read_more">View profile</a>\n            </div><!-- .et_pb_portfolio_item --><div id="post-5094" class="et_pb_portfolio_item project_category_lecturers post-5094 project type-project status-publish has-post-thumbnail hentry project_category-lecturers">\n\t\t\t\t\t\t\t\t<a href="http://ecee.engineering.asu.edu/people/glen-abousleman/">\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t<h2><a href="http://ecee.engineering.asu.edu/people/glen-abousleman/">Glen Abousleman</a></h2>\n\t\t\t\n\t\t\t            \t<p class="excerpt">Faculty Associate<br>\n<br />\n<br />\n</p>\n                <a href="http://ecee.engineering.asu.edu/people/glen-abousleman/" class="read_more">View profile</a>\n            </div><!-- .et_pb_portfolio_item --><div id="post-5088" class="et_pb_portfolio_item project_category_staff post-5088 project type-project status-publish has-post-thumbnail hentry project_category-staff">\n\t\t\t\t\t\t\t\t<a href="http://ecee.engineering.asu.edu/people/delilah-alirez/">\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t<h2><a href="http://ecee.engineering.asu.edu/people/delilah-alirez/">Delilah Alirez</a></h2>\n\t\t\t\n\t\t\t            \t<p class="excerpt">Business Operations Specialist<br />\n<br />\n<br />\n</p>\n                <a href="http://ecee.engineering.asu.edu/people/delilah-alirez/" class="read_more">View profile</a>\n            </div><!-- .et_pb_portfolio_item --><div id="post-5025" class="et_pb_portfolio_item project_category_adjunct-faculty post-5025 project type-project status-publish has-post-thumbnail hentry project_category-adjunct-faculty">\n\t\t\t\t\t\t\t\t<a href="http://ecee.engineering.asu.edu/people/alan-chin/">\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t<h2><a href="http://ecee.engineering.asu.edu/people/alan-chin/">Alan Chin</a></h2>\n\t\t\t\n\t\t\t            \t<p class="excerpt">Adjunct Faculty</br>\n</p>\n                <a href="http://ecee.engineering.asu.edu/people/alan-chin/" class="read_more">View profile</a>\n            </div><!-- .et_pb_portfolio_item --></div>'
 
 ECEE_DIVI_2020 = '<article id="post-1" class="et_pb_post clearfix"><div class="et_pb_text_inner"><p><strong><a href="https://isearch.asu.edu/profile/274666">Glen Abousleman</a><br />\n</strong>Faculty Associate</p></div></article><article id="post-1" class="et_pb_post clearfix"><div class="et_pb_text_inner"><p><strong><a href="https://isearch.asu.edu/profile/1078869">Delilah Alirez</a><br /></strong>Business Operations Specialist Senior</p></div></article>'
+
+WEBDIR_API_2026 = '{"meta": {"engine": {"name": "meta-web-dir-faculty-staff", "type": "meta"}, "page": {"current": 1, "total_pages": 1, "total_results": 123, "size": 200}}, "results": [{"display_name": {"raw": "Huan Liu"}, "primary_title": {"raw": ["Regents Professor"]}, "primary_simplified_empl_class": {"raw": ["Faculty"]}, "eid": {"raw": "255975"}}, {"display_name": {"raw": "Andrea Richa"}, "primary_title": {"raw": ["President\'s Professor"]}, "primary_simplified_empl_class": {"raw": ["Faculty"]}, "eid": {"raw": "198256"}}, {"display_name": {"raw": "Hokeun Kim"}, "primary_title": {"raw": ["Assistant Professor"]}, "primary_simplified_empl_class": {"raw": ["Faculty"]}, "eid": {"raw": "4842939"}}]}'
 
 WEBDIR_2025 = '<main><div id="pf-directory" class="pfpeople-web-directory" style="" data-searchType="faculty_rank" data-pagination="20" data-depts="1661" data-alphaFilter="false" data-grid="false"></div></main>'
 
@@ -80,3 +82,25 @@ def test_ecee_divi_2020_directory_page_lists_every_group_with_titles():
     rows = F.asu_scai_any(ECEE_DIVI_2020)
     assert [r['name_listed'] for r in rows] == ['Glen Abousleman', 'Delilah Alirez']
     assert rows[0]['titles'] == ['Faculty Associate'] and rows[1]['titles'][0].startswith('Business Operations Specialist')
+
+
+def test_webdir_api_2026_records_and_quote_blocks():
+    rows = F.asu_webdir_api(WEBDIR_API_2026)
+    assert F.parse(WEBDIR_API_2026)[0] == 'asu_webdir_api'
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
+        ('Huan Liu', ['Regents Professor'], 'Faculty'), ('Andrea Richa', ["President's Professor"], 'Faculty'), ('Hokeun Kim', ['Assistant Professor'], 'Faculty')]
+    assert rows[0]['profile'] == 'https://search.asu.edu/profile/255975'
+    jp_spec = importlib.util.spec_from_file_location('json_people', Path(__file__).resolve().parents[1].joinpath('listings', 'scripts', 'json_people.py'))
+    jp = importlib.util.module_from_spec(jp_spec)
+    jp_spec.loader.exec_module(jp)
+    flat = ' '.join(t for _, t in jp.blocks(WEBDIR_API_2026.encode()))
+    assert all(' '.join(part for part in r['quote_parts'] if part) in flat for r in rows)
+    assert '@' not in str(rows)
+
+
+def test_webdir_api_emeritus_has_only_home_rank_description():
+    import json
+    d = json.loads(WEBDIR_API_2026)
+    rec = dict(d['results'][2], primary_title={'raw': [None]}, home_rank_description={'raw': ['Associate Professor Emeritus']})
+    doc = json.dumps(dict(d, results=[rec]))
+    assert [(r['name_listed'], r['titles']) for r in F.asu_webdir_api(doc)] == [('Hokeun Kim', ['Associate Professor Emeritus'])]

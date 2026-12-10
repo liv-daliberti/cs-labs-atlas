@@ -84,7 +84,7 @@ unit = "Ira A. Fulton Schools of Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
 coverage = "full"
 url = "https://scai.engineering.asu.edu/"
-listing_gaps = {}
+listing_gaps = {2019 = "Searched 2026-12-10 (exact-URL CDX, one shared Wayback slot): no archived 200 capture of any SCAI/CIDSE roster page between 2018-12-14 (cidse /facultyandresearch/directory/*) and 2019-06-14 (first cidse /research-faculty/ capture); the H1 faculty, lecturers and emeritus pages do not exist in the archive, so only 2019H2 (cidse /faculty/ from 2019-08) is covered.", 2024 = "Searched 2026-12-10: scai.engineering.asu.edu /faculty/ is archived to 2024-03-03, /instructional-faculty/ to 2023-12, /faculty/emeritus/ to 2023-12 and /research-faculty/ to 2024-04; the Fulton web-directory pages (faculty.engineering.asu.edu/directory/scai/rank) are archived from 2025-03 and carry no people in the archive (the roster is filled by script). No 2024H2 roster source exists.", 2025 = "Archived faculty.engineering.asu.edu/directory/scai/rank captures (2025-03 on) hold only the script shell (0 people); no archived copy of the search.asu.edu/api/v1/webdir-profiles JSON behind it was found (the query URL is not guessable and prefix CDX on search.asu.edu is not allowed). Only the 2026 half-year observed live is covered.", 2026 = "Only 2026H2 is covered, by the live search.asu.edu web-directory answer saved 2026-12-10; 2026H1 has no archived roster."}
   [[departments.listings]]
   slot = "SCAI faculty"
   kind = "main"
@@ -178,12 +178,12 @@ listing_gaps = {}
   name = "SCAI mid-2019 to mid-2021 (CIDSE Divi pages)"
   from = "20190825"
   to = "20210915"
-  slots = ["SCAI faculty", "SCAI instructional faculty", "SCAI research faculty", "SCAI emeritus"]
+  slots = ["SCAI faculty", "SCAI instructional faculty"]
   [[departments.listing_groups]]
   name = "SCAI 2021-09 to 2024-06 (SCAI Divi pages)"
   from = "20210916"
   to = "20240630"
-  slots = ["SCAI faculty", "SCAI instructional faculty", "SCAI research faculty", "SCAI emeritus"]
+  slots = ["SCAI faculty", "SCAI instructional faculty", "SCAI emeritus"]
 
 # ECEE: separate ECE school of the Fulton Schools (not combined EECS): affiliated.
 [[departments]]
@@ -193,7 +193,7 @@ unit = "Ira A. Fulton Schools of Engineering"
 title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
 coverage = "affiliated"
 url = "https://ecee.engineering.asu.edu/"
-listing_gaps = {}
+listing_gaps = {2018 = "Searched 2026-12-10: ecee.engineering.asu.edu/directory/ has captures 2016-01 to 2017 and again from 2023-02; /directory-page/ starts 2019-08; /faculty-by-research-area/ (2016-2019) lists names by area without titles. No roster page with titles is archived between 2017 and 2019-08, so 2018 and 2019H1 have no source.", 2025 = "Archived faculty.engineering.asu.edu/directory/ecee/rank captures (2024-08 on) hold only the script shell (0 people); the JSON behind it is not archived. 2024H2 and 2025 have no roster source; only the 2026 half-year observed live is covered.", 2026 = "Only 2026H2 is covered, by the live search.asu.edu web-directory answer saved 2026-12-10."}
   [[departments.listings]]
   slot = "ECEE directory"
   kind = "main"
@@ -289,6 +289,12 @@ host = "faculty.engineering.asu.edu"
 use = "live"
 purpose = "Fulton Schools faculty web directory (SCAI and ECEE rosters since 2024; the roster is built in the browser)"
 probe = "https://faculty.engineering.asu.edu/directory/"
+
+[[hosts]]
+host = "search.asu.edu"
+use = "live"
+purpose = "ASU web directory API (search.asu.edu/api/v1/webdir-profiles/...), the JSON the faculty.engineering.asu.edu rank pages load; robots.txt has no group for our crawler and no /api disallow"
+probe = "https://search.asu.edu/robots.txt"
 
 [[hosts]]
 host = "ecee.engineering.asu.edu"

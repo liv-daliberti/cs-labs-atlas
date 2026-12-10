@@ -7617,3 +7617,36 @@ def asu_ecee_portfolio(h):
 
 
 FORMATS['asu_ecee_portfolio'] = (asu_ecee_portfolio, re.compile(r'class="et_pb_portfolio_item project_category'))
+
+
+def asu_webdir_api(h):
+    """ASU web directory API JSON (search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered, the call behind the faculty.engineering.asu.edu rank pages, 2026): one result per person,
+    name in display_name, the title(s) in primary_title (home_rank_description for the emeriti, which have none), the group in primary_simplified_empl_class, the person's directory profile built from eid. Every value is wrapped as {"raw": ...}.
+    E-mail, phone and office fields are never read."""
+    import json as _json
+    try:
+        data = _json.loads(h)
+    except ValueError:
+        return []
+    out, seen = [], set()
+    for r in data.get('results') or [] if isinstance(data, dict) else []:
+        def raw(k):
+            return (r.get(k) or {}).get('raw')
+        name = ' '.join(str(raw('display_name') or '').split())
+        titles = []
+        for key in ('primary_title', 'home_rank_description'):   # emeriti carry only home_rank_description
+            got = raw(key) or []
+            titles = [' '.join(t.split()) for t in (got if isinstance(got, list) else [got]) if isinstance(t, str) and t.strip()]
+            if titles:
+                break
+        eid = raw('eid')
+        classes = raw('primary_simplified_empl_class') or []
+        if not name or not titles or (name, eid) in seen:
+            continue
+        seen.add((name, eid))
+        out.append(dict(name_listed=name, titles=titles, profile=f'https://search.asu.edu/profile/{eid}' if eid else None, homepage=None,
+                        division=classes[0] if isinstance(classes, list) and classes else None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['asu_webdir_api'] = (asu_webdir_api, re.compile(r'"engine"\s*:\s*\{\s*"name"\s*:\s*"meta-web-dir-faculty-staff"'))

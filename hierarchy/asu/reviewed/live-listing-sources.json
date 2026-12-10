@@ -1,0 +1,31 @@
+{
+ "school": "asu",
+ "sources": [
+  {
+   "dept": "SCAI",
+   "slot": "SCAI faculty",
+   "format": "asu_webdir_api",
+   "complete": true,
+   "expected_entries": 123,
+   "pages": [
+    {
+     "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1661,393876&rank_group=1&client=asuis",
+     "sha256": "5b68cc8880a10ce2b8fd4ad9100fb6606ae7b5e64d2efe725949d4f2c11631a1"
+    }
+   ]
+  },
+  {
+   "dept": "ECEE",
+   "slot": "ECEE directory",
+   "format": "asu_webdir_api",
+   "complete": true,
+   "expected_entries": 94,
+   "pages": [
+    {
+     "url": "https://search.asu.edu/api/v1/webdir-profiles/faculty-staff/filtered?sort-by=faculty_rank&page=1&size=200&dept_ids=1663&rank_group=1&client=asuis",
+     "sha256": "4dc42a608ac76e8680c706221ef508be1439f743cb362fcd976fb6454beb1e7d"
+    }
+   ]
+  }
+ ]
+}
