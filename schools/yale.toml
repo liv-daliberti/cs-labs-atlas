@@ -120,7 +120,9 @@ unit = "Faculty of Arts and Sciences, Yale University (School of Engineering and
 title_match = 'computer science|\bprofessor\b'
 coverage = "full"
 url = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
-listing_gaps = { "2018" = "2026-12-10 search: exact-URL CDX of cpsc.yale.edu/people/faculty (also the /people/faculty/<letter> filter pages and the www host) lists 200 captures 2018-01-18 and 2018-02-19, then none until 2019-07-18, so 2018H2 has no roster capture; the 2019-04-03 homepage links /people/faculty only and its other captures are 301/homepage; retained as open, no waiver.", "2019" = "2026-12-10 search: same exact-URL CDX as 2018H2: no 200 capture of the roster between 2018-02-19 and 2019-07-18, so 2019H1 has none; retained as open, no waiver.", "2025" = "2026-12-10 search: cpsc.yale.edu last 200 capture 2025-04-01 (2025H1 covered); the site moved to engineering.yale.edu in April 2025 where the roster is filled in the browser, so the archived pages of 2025H2 list nobody; the only feed capture (load_faculty, 2025-04-13) is 2025H1; 2025H2 retained as open, no waiver.", "2026" = "2026-12-10 search: engineering.yale.edu CS faculty is archived only as an empty shell (2026-07-18 capture), so 2026H1 has no roster; 2026H2 is covered by a rendered live capture of 2026-12-10; 2026H1 retained as open, no waiver." }
+# listing_gaps (2026-12-10, owner: no accepted gaps): none open. 2018H2 and 2019H1 are covered by the Yale College Programs of Study edition 2018-2019 (captures 2018-10-06 and
+  # 2019-03-28, printed "Programs of Study 2018-2019"); 2025H2 and 2026H1 by edition 2025-2026 (captures 2025-08-06 and 2026-03-01, printed "2025-2026"). 2026H2 stays the live render.
+  # The catalog lists the department's faculty by rank, joint (dagger) and secondary (*) appointments marked, lecturers included; see hierarchy/yale/reports/STAGE-1.md for completeness counts.
   # Stage 1 (2026-12-10): one era. cpsc.yale.edu/people/faculty (Drupal 7 table, one page, 20-39 people) has 200 captures 2016-01..2025-04-01.
   # The CS site moved to engineering.yale.edu in April 2025 (cpsc last 200 capture 2025-04-01, engineering CS faculty first 2025-04-11). The engineering page
   # fills its roster in the browser (Vue block POSTs .../faculty/load_faculty/4841), so its archived HTML holds no people: it is NOT a planner slot;
@@ -146,7 +148,7 @@ listing_gaps = { "2018" = "2026-12-10 search: exact-URL CDX of cpsc.yale.edu/peo
   # Gap-closing era (2026-12-10, owner: no accepted gaps; ladder step 3). Yale College Programs of Study (YCPS), Computer Science, "Faculty of the Department
   # of Computer Science" by rank, one printed edition per academic year at the stable URL catalog.yale.edu/ycps/subjects-of-instruction/computer-science/
   # (81 Wayback 200 captures 2016-2026, every half-year). Used ONLY for the half-years that have no department-page roster: edition 2018-2019 for
-  # 2018H2-2019H1 and edition 2025-2026 for 2025H2-2026H1 (the edition printed in the page must be checked per capture, see STAGE-1.md). robots: catalog.yale.edu
+  # 2018H2-2019H1 and edition 2025-2026 for 2025H2-2026H1; the second era ends 2026-03-31 because the 2026-04-04 capture already prints edition 2026-2027, published in spring (the edition printed in the page must be checked per capture, see STAGE-1.md). robots: catalog.yale.edu
   # `User-agent: *` disallows /archive/ (never read live; the archived /archive/ URLs are not used), no group names a Claude/anthropic crawler.
   [[departments.listings]]
   slot = "CS faculty (YCPS catalog)"
@@ -160,7 +162,7 @@ listing_gaps = { "2018" = "2026-12-10 search: exact-URL CDX of cpsc.yale.edu/peo
   kind = "main"
   url = "catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
   from = "20250701"
-  to = "20260630"
+  to = "20260331"
   format = "yale_ycps_faculty"
 
 # Affiliated units: Electrical Engineering is separate from CS (affiliated, never combined EECS). The others are computing-heavy units, each with one reason.
