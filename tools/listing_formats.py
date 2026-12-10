@@ -8207,3 +8207,119 @@ def sfu_ensc_any2(h):
 
 
 FORMATS['sfu_ensc_any2'] = (sfu_ensc_any2, re.compile(r'class="clf-fdi"|<h4><a href="/engineering/faculty-and-staff/faculty/'))
+
+
+_TUDA_TITLE_TOKEN = re.compile(r'^(?:Prof\.?|Professor|Dr\.?|Dr\.-?|Dr\.?-?Ing\.?|-?\s*Ing\.?|Ph\.?|D\.|Ph\.?D\.?|techn\.?|rer\.?|nat\.?|phil\.?|sc\.?|h\.c\.?|mult\.?|E\.h\.?|Hon\.?|i\.R\.?|em\.?|PD|apl\.?|†|-)[,;]?$')
+
+
+def _tuda_split_name(text):
+    """'Family , Prof. Dr.- Ing. Dr. h.c. mult., Dr. E.h., Hon. Prof. mult. José Luis' (TU Darmstadt FB 20 2016-17 list) -> ('José Luis Family', 'Prof. Dr.- Ing. ...').
+    The page prints the family name first, then the title tokens, then the given names; title tokens are the page's own words and go to the title line."""
+    family, _, rest = text.partition(',')
+    given, titles, tail = [], [], False
+    for tok in rest.replace(' ,', ',').split():
+        if tail or tok == '†' or (_TUDA_TITLE_TOKEN.match(tok) and not given):
+            titles.append(tok)
+        elif tok.endswith(','):   # 'Prof. Christian, Ph. D.': a comma after the given names starts trailing degrees
+            given.append(tok.rstrip(','))
+            tail = True
+        else:
+            given.append(tok)
+    return ' '.join(given + [' '.join(family.split())]).strip(), ' '.join(titles)
+
+
+def tudarmstadt_inf_prof_lists(h):
+    """TU Darmstadt Fachbereich Informatik 2016-17 TYPO3 site (www.informatik.tu-darmstadt.de/de/fachbereich/professuren-und-gruppenleitungen/): one
+    div.csc-default per category (h2: Professuren, Honorarprofessoren, Emeriti und Professoren im Ruhestand, ...; kept as `division`), each li an italic
+    'Family, Prof. Dr. Given' line followed by the group (<br>) and notes; everything from the first <br> on (group, institute heads) is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for block in soup.select('div.csc-default'):
+        head = block.select_one('h2')
+        if head is None:
+            continue
+        section = ' '.join(head.get_text(' ', strip=True).split())
+        for li in block.select('li'):
+            parts = []
+            for node in li.descendants:
+                if getattr(node, 'name', None) == 'br':
+                    break
+                if isinstance(node, str):
+                    parts.append(str(node))
+            text = ' '.join(''.join(parts).split())
+            note = re.findall(r'\(([^()]*)\)', text)
+            text = ' '.join(re.sub(r'\([^()]*\)', ' ', text).split())
+            if ',' not in text:
+                continue
+            name, prefix = _tuda_split_name(text)
+            a = li.find('a', href=True)
+            titles = [t for t in (prefix, section) if t]
+            if name:
+                out.append(dict(name_listed=name, titles=titles + [n for n in note], homepage=a['href'].strip() if a else None, division=section, profile=None))
+    return out
+
+
+FORMATS['tudarmstadt_inf_prof_lists'] = (tudarmstadt_inf_prof_lists, re.compile(r'class="csc-default"'))
+
+
+def _tuda_person_row(tr, section):
+    pre = tr.select_one('[itemprop="honorificPrefix"]')
+    nm = tr.select_one('[itemprop="name"]')
+    if nm is None:
+        return None
+    strong = nm.find('strong')
+    prefix = ' '.join(pre.get_text(' ', strip=True).split()) if pre else ''
+    if strong is not None:
+        family, _, extra = ' '.join(strong.get_text(' ', strip=True).split()).partition(',')
+        given = ' '.join(nm.get_text(' ', strip=True).split())[:-len(' '.join(strong.get_text(' ', strip=True).split()))].strip()
+        name = ' '.join((given + ' ' + family.strip()).split())
+    else:
+        name, _, extra = ' '.join(nm.get_text(' ', strip=True).split()).partition(',')
+    dagger = ' †' if '†' in name else ''
+    name = name.replace('†', '')
+    titles = [t for t in (prefix, (extra.strip() + dagger).strip(), section) if t]
+    a = tr.find('a', itemprop='url') or tr.find('a', href=True)
+    return dict(name_listed=name.strip(), titles=titles, homepage=a['href'].strip() if a else None, division=section or None, profile=None)
+
+
+def tudarmstadt_inf_kontaktliste(h):
+    """TU Darmstadt Fachbereich Informatik 2019-2020 Professuren und Gruppenleitungen (fb20/organisation_fb20/professuren_und_gruppenleitungen/): table.kontaktliste
+    with tr.zwischenueberschrift_2 category rows (Professuren, Honorarprofessuren, Emeriti, ...; `division`) and one tr[itemtype=Person] per person: honorificPrefix
+    ('Prof. Dr.'), name ('Christian <strong>Bischof, Ph.D.</strong>'), working area (dropped)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, section = [], ''
+    for tr in soup.select('table.kontaktliste tr'):
+        if 'zwischenueberschrift_2' in (tr.get('class') or []) or 'zwischenueberschrift_3' in (tr.get('class') or []):
+            section = ' '.join(tr.get_text(' ', strip=True).split())
+        elif tr.get('itemtype'):
+            row = _tuda_person_row(tr, section)
+            if row and row['name_listed']:
+                out.append(row)
+    return out
+
+
+FORMATS['tudarmstadt_inf_kontaktliste'] = (tudarmstadt_inf_kontaktliste, re.compile(r'zwischenueberschrift_2'))
+
+
+def tudarmstadt_inf_az_list(h):
+    """TU Darmstadt Fachbereich Informatik 2021-04 to 2026 (fb20/organisation_fb20/professuren_und_gruppenleitungen/ and, from 2025-03, fb20/professuren_und_gruppenleitungen/):
+    one alphabetical table#A-Z (tbody.sublist per initial) of tr#contact_N rows: honorificPrefix, name ('Sebastian Faust, Ph.D.'), working area (dropped). No category rows,
+    so the only title is the printed prefix. The Dekan contact block below the table is not a row of it."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('tr[id^="contact_"]'):
+        row = _tuda_person_row(tr, '')
+        if row and row['name_listed']:
+            out.append(row)
+    return out
+
+
+FORMATS['tudarmstadt_inf_az_list'] = (tudarmstadt_inf_az_list, re.compile(r'<tr id="contact_'))
+
+
+def tudarmstadt_inf_any(h):
+    """TU Darmstadt FB 20 professors page across its three templates (2016-17 TYPO3 lists, 2019-20 kontaktliste table, 2021- A-Z table)."""
+    return tudarmstadt_inf_az_list(h) or tudarmstadt_inf_kontaktliste(h) or tudarmstadt_inf_prof_lists(h)
+
+
+FORMATS['tudarmstadt_inf_any'] = (tudarmstadt_inf_any, re.compile(r'<tr id="contact_|zwischenueberschrift_2|class="csc-default"'))
