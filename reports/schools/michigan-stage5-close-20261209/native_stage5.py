@@ -110,7 +110,7 @@ for folder in {O.out_part(overlay, key, 'reviewed', layout=O.layout_of()), P.dat
 E.sync(key, overlay, stores)
 assert not E.check_view(key, root=overlay, stores_dir=stores), 'Private export must match its store'
 for name, expected in board['private_reviewed_sha256'].items():
-    assert sha(sealer['private_data'](name, key, overlay)) == expected, name
+    assert sha(P.reviewed_path(name, key, code=overlay)) == expected, name
 for label in ('persons', 'pages'):
     ref = cache_receipt['prepared_outputs'][label]
     assert sha(ref['path']) == ref['sha256']
