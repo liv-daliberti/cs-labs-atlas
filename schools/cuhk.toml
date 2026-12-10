@@ -10,9 +10,9 @@ window = [2016, 2026]
 [ids]
 openalex = ["I177725633"]
 openalex_related = []
-openalex_excluded = ["I4210116924"]
+openalex_excluded = []
 ror = "https://ror.org/00t33hh48"
-ids_note = "Local OpenAlex institutions snapshot checked 2026-11-11: I177725633 names The Chinese University of Hong Kong, HK, ROR 00t33hh48. Its lineage includes I4210116924 CUHK Shenzhen, a separately named campus; exclusion from Hong Kong appointment inference was approved by owner 2026-11-11."
+ids_note = "Local OpenAlex institutions snapshot checked 2026-11-11: I177725633 names The Chinese University of Hong Kong, HK, ROR 00t33hh48. Its lineage includes I4210116924 CUHK Shenzhen, a separately named campus; exclusion from Hong Kong appointment inference was approved by owner 2026-11-11. 2026-12-09 (D-0139, applying D-0138): the id left openalex_excluded because CUHK-Shenzhen became an atlas school (cuhksz) and exclusions are subtracted globally (oa_snapshot.targets), which would erase its own sweep. The 11-11 intent is kept by regex (negative lookahead on Shenzhen/SZ), excluded_regex and excluded_hosts (cuhk.edu.cn): Shenzhen bylines never count for CUHK (pihier excluded_school_only). It is not related either: a related id is gated globally by the listing school's regex, which rejects Shenzhen strings."
 [web]
 domains = ["cuhk.edu.hk"]
 email_domains = ["cuhk.edu.hk", "cse.cuhk.edu.hk"]
