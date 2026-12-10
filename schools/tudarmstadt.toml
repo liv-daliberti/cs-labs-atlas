@@ -172,6 +172,16 @@ url = "https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitun
   to = "20261231"
   format = "tudarmstadt_inf_any"
 
+  # The 2016-17 staff directory (/de/fachbereich/personen/) lists every person of the department, without categories; its professor-titled entries give a PARTIAL roster
+  # for 2016H2 (no main-list capture exists for that half-year).
+  [[departments.listings]]
+  slot = "INF staff directory"
+  kind = "main"
+  url = "www.informatik.tu-darmstadt.de/de/fachbereich/personen/"
+  from = "20160101"
+  to = "20171231"
+  format = "tudarmstadt_inf_personen_professors"
+
 [[affiliated_units]]
 code = "ETIT"
 name = "Electrical Engineering and Information Technology (Fachbereich Elektrotechnik und Informationstechnik, FB 18)"
