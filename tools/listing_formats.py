@@ -6516,3 +6516,89 @@ def imperial_computing_any(h):
 
 
 FORMATS['imperial_computing_any'] = (imperial_computing_any, re.compile(r'<h2 class="sr-only">(?:Academic Staff|All Academics)</h2>'))
+
+
+_UCSB_PRONOUN = re.compile(r'^(?:he|she|they|ze|xe)\s*/', re.I)
+_UCSB_PHONE = re.compile(r'^\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}$')
+
+
+def _ucsb_text(el):
+    return ' '.join(el.get_text(' ', strip=True).split())
+
+
+def ucsb_cs_table(h):
+    """UCSB Computer Science Drupal 7 site 2016-2021 (cs.ucsb.edu/people and /people/faculty): table rows, name = the td.views-field-title link (the
+    /people/faculty/<surname> profile), title = the job-title cell (class `field-job-title` or `field-faculty-job-title`; empty on the 2019-12
+    /people/faculty capture, whose rows are then dropped), personal website = the last cell's link. The heading before each table ('Faculty',
+    'Affiliated Faculty', where the title cell holds the home department) is kept as `division`. Phone, e-mail and office cells are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('table tr'):
+        title_cell = tr.select_one('td[class*="job-title"]')
+        name_cell = tr.select_one('td.views-field-title')
+        own_profile = name_cell is not None
+        if name_cell is None and title_cell is not None:
+            name_cell = tr.find('td')   # Affiliated Faculty table: unclassed first cell, a link to the person's own site
+        if name_cell is None or title_cell is None:
+            continue
+        link = name_cell.find('a', href=True)
+        name = _ucsb_text(name_cell)
+        title = _ucsb_text(title_cell)
+        if not name or not title:
+            continue
+        head = tr.find_parent('table').find_previous(['h1', 'h2', 'h3', 'h4'])
+        division = _ucsb_text(head) if head else 'Faculty'
+        if division.lower().startswith('ucsb'):
+            division = 'Faculty'
+        site = tr.select_one('td[class*="website"] a[href]')
+        homepage = site['href'] if site else (link['href'] if link and not own_profile else None)
+        out.append(dict(name_listed=name, titles=[title], homepage=homepage, division=division,
+                        profile=link['href'] if link and own_profile else None))
+    return out
+
+
+FORMATS['ucsb_cs_table'] = (ucsb_cs_table, re.compile(r'views-field-title"[^>]*>\s*<a href="/people/faculty/|views-table cols-5'))
+
+
+def ucsb_cs_cards(h):
+    """UCSB Computer Science Drupal 9/10 site 2021-2026 (cs.ucsb.edu/people/faculty): div.views-row cards, name in h2 (a profile link) or h3, the
+    paragraphs after it: optional pronouns (dropped), rank, phone, office, e-mail link, website link. The view header ('Affiliated Faculty',
+    'Faculty Emeriti'; none for the main block) is kept as `division`. Plain faculty keep the first paragraph as the title; Affiliated Faculty keep every
+    paragraph before the e-mail (the rank and 'Department of ...'), minus the phone number. Phone, office, e-mail and website text never enter titles."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for row in soup.select('div.views-row'):
+        head = row.select_one('h2, h3')
+        if head is None or not _ucsb_text(head):
+            continue
+        link = head.find('a', href=True)
+        view = row.find_parent('div', class_='view-faculty')
+        vh = view.select_one('div.view-header h2') if view else None
+        division = _ucsb_text(vh) if vh else 'Faculty'
+        paras = []
+        for p in head.find_all_next('p'):
+            if p.find('a') or p.find_parent('div', class_='views-row') is not row:
+                break
+            text = _ucsb_text(p)
+            if text and not _UCSB_PRONOUN.match(text) and not _UCSB_PHONE.match(text):
+                paras.append(text)
+        if not paras:
+            continue
+        titles = paras if division == 'Affiliated Faculty' else paras[:1]
+        web = row.find('a', href=lambda x: x and x.startswith('http') and 'mailto' not in x)
+        out.append(dict(name_listed=_ucsb_text(head), titles=titles, homepage=web['href'] if web else None, division=division,
+                        profile=link['href'] if link else None))
+    return out
+
+
+FORMATS['ucsb_cs_cards'] = (ucsb_cs_cards, re.compile(r'class="person-teaser[^"]*faculty-group-type|class="views-row"'))
+
+
+def ucsb_cs_any(h):
+    """Dispatch for the UCSB CS faculty slot: Drupal 7 table (2016-2021) or Drupal 9/10 cards (2021-2026)."""
+    if re.search(r'views-field-title"[^>]*>\s*<a href="/people/faculty/|views-table cols-5', h):
+        return ucsb_cs_table(h)
+    return ucsb_cs_cards(h)
+
+
+FORMATS['ucsb_cs_any'] = (ucsb_cs_any, re.compile(r'views-field-title"[^>]*>\s*<a href="/people/faculty/|views-table cols-5|class="person-teaser[^"]*faculty-group-type|class="views-row"'))
