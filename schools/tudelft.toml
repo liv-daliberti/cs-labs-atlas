@@ -331,6 +331,18 @@ url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/intelligent-syste
   from = "20220101"
   to = "20261231"
   slots = ["INSY Multimedia Computing people", "INSY Pattern Recognition and Bioinformatics people", "INSY Cyber Security people", "INSY Computer Graphics and Visualisation people", "INSY Interactive Intelligence people"]
+  [[departments.listings]]
+  slot = "INSY Computer Graphics people (graphics)"
+  kind = "main"
+  url = "graphics.tudelft.nl/people"
+  from = "20160101"
+  to = "20211231"
+  format = "tudelft_people_lines"
+  [[departments.listing_groups]]
+  name = "section people pages 2016-2018"
+  from = "20160101"
+  to = "20181231"
+  slots = ["INSY Computer Graphics people (graphics)"]
 
 [[affiliated_units]]
 code = "ESE"
@@ -438,3 +450,9 @@ host = "se.ewi.tudelft.nl"
 use = "wayback-only"
 purpose = "TU Delft EEMCS ST section site (se); people pages read from Wayback only (the section sites moved under www.tudelft.nl in 2019-2022)"
 probe = "http://se.ewi.tudelft.nl/people"
+
+[[hosts]]
+host = "graphics.tudelft.nl"
+use = "wayback-only"
+purpose = "TU Delft Computer Graphics and Visualisation group site (INSY section, 2016-2021 people page); Wayback only"
+probe = "http://graphics.tudelft.nl/people"
