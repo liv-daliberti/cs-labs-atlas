@@ -1,0 +1,266 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "bu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Boston University"                 # full official name ("University of Michigan")
+short = "BU"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1117                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I111088046"]             # institution ids whose lineage IS the school (authorships.institutions.lineage); the first is primary
+openalex_related = ["I1286490081"]     # related (not lineage) institutions whose works are swept too; an authorship tagged only with
+                          # one of these counts for the school only when its raw string matches [affiliation].regex
+openalex_excluded = ["I4210120062", "I4210114918", "I4210123017", "I4405280656"]    # same-name institutions that are NOT the school (other campuses), for the record and the tests
+ror = "https://ror.org/05qwgg493"                  # https://ror.org/<id> of the school
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Boston University', lineage I111088046): I111088046 'Boston University', ROR 05qwgg493, US, education, no parent; lineage = itself plus 3 children. The ROR id is the snapshot's; the live ROR API was not queried. Scope D-0135 (refining D-0099/D-0103): the legal university and its domestic campuses (Charles River, Medical Campus); medicine (Chobanian & Avedisian School of Medicine, formerly BU School of Medicine) only through the CS-related rule. Chobanian & Avedisian, Questrom, the College of Engineering and the Faculty of Computing & Data Sciences have no OpenAlex institution of their own: their authorships carry I111088046 or only the raw string.
+Children read before placing: Clinical and Translational Science Institute I4405260963 (parent only BU, BU's own institute: stays in the lineage, nothing to place). Framingham Heart Study I4210123017 (lineage also holds I1299022934, I1299303238, I4210106489: a joint BU / NHLBI study, a joint entity) and Combating Antibiotic-Resistant Bacteria Biopharmaceutical Accelerator (CARB-X) I4405280656 (a funder-type accelerator hosted at BU with outside funders) are excluded as joint entities; their members count only through a BU appointment, and the parent I111088046 is never excluded. children-counts returns 0 works for every child (a property of the snapshot's per-institution works_count, not evidence of no works).
+Excluded, not the domestic university: Boston University Brussels I4210120062 (overseas study centre, own id, outside the lineage); Boston University Academy I4210114918 (a separate secondary school).
+Related, regex-only (D-0135: hospitals related): Boston Medical Center I1286490081 (BU's primary teaching hospital; own OpenAlex institution, not an associated entry of BU). It credits papers of in-scope PIs and never adds a PI. OpenAlex's other associated 'related' entries are not swept and not listed: Lahey Hospital and Medical Center I1289019353, Mount Auburn Hospital I1297058315, Roger Williams Medical Center I1336196053, MetroWest Medical Center I2800296752, Central Maine Medical Center I2801452373 (other health systems), Massachusetts Green High Performance Computing Center I2803022237 (multi-university consortium), Wyss Institute I44142251 (Harvard), Cyprus American Archaeological Research Institute I4210123030, and the Hubbard Brook, Plum Island and Virginia Coast Reserve LTER sites (multi-institution networks).
+Look-alikes that must not match (other lineages): Boston College, University of Massachusetts Boston, Northeastern University (Boston), Boston Children's Hospital, Bournemouth University, Benha University (bu.edu.eg), Bangor University."""             # how the ids and the lineage were verified (API call, date)
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+[web]
+domains = ["bu.edu"]              # web domains of the school (the affiliation regex's domain part comes from these)
+email_domains = ["bu.edu", "cs.bu.edu", "bumc.bu.edu", "bmc.org"]
+wayback_only_suffixes = []  # host suffixes read from Wayback only (a challenge in front of the whole domain); [[hosts]] override
+excluded_hosts = ["bc.edu", "umb.edu", "northeastern.edu", "harvard.edu", "mit.edu", "tufts.edu", "childrenshospital.org", "brandeis.edu", "bournemouth.ac.uk", "bu.edu.eg", "bu.edu.in", "bu.edu.pk", "bu.edu.bd", "bu.edu.cn", "bu.edu.au"]       # hosts under the school's domain that belong to another institution (other campuses)
+
+[affiliation]
+# Python regex, matched case-insensitively against raw affiliation strings and page-1 text. It must name the
+# institution, never a bare town. Add every must_match / must_not_match case you checked; --check runs them.
+regex = '''\bboston\s+univ(?:ersity|\.|(?=\W|$))(?!\s*[-–—,(]*\s*(?:brussels|academy|press\b))(?!\s+(?:of\s+)?(?:massachusetts|northeastern))|(?<![\w.-])(?:[\w-]+\.)*bu\.edu(?![\w-]|\.[a-z])|\bchobanian\s*(?:&|and)\s*avedisian\b|\bboston\s+medical\s+center\b|\bbu\s+(?:school\s+of\s+medicine|medical\s+campus|school\s+of\s+public\s+health|college\s+of\s+engineering|questrom)\b|\bquestrom\s+school\s+of\s+business\b|\bbumc\b|\bfaculty\s+of\s+computing\s*(?:&|and)\s*data\s+sciences\b|\bhariri\s+institute\s+for\s+computing\b|\bcenter\s+for\s+information\s+(?:&|and)\s+systems\s+engineering\b'''
+excluded_regex = '''\bboston\s+univ(?:ersity|\.)?\s*[-–—,(]*\s*(?:brussels|academy|press\b)|\bbu\s+academy\b|\bcarb[\s-]*x\b|\bcombating\s+antibiotic[\s-]*resistant\s+bacteria\s+biopharmaceutical\s+accelerator\b|\bbu(?:\.edu)\.(?:eg|in|pk|bd|cn|au)\b'''       # explicit excluded-campus names, held even if derived metadata supplies the primary ID; independent own primary/dual raw text still qualifies
+loose = '''\bboston\s+univ(?:ersity|\.|(?=\W|$))|\bbu\.edu\b|\bcommonwealth\s+ave(?:nue|\.)?\b.{0,40}\b0221[5-8]\b|\b72\s+cummington\b|\b111\s+cummington\b|\b665\s+commonwealth\b'''                # any mention of the school on a paper's page 1 (pi_hierarchy.SCHOOL_LOOSE); may name the town
+own_units = '''\bhariri\s+institute\s+for\s+computing\b|\bfaculty\s+of\s+computing\s*(?:&|and)\s*data\s+sciences\b|\bchobanian\s*(?:&|and)\s*avedisian\s+school\s+of\s+medicine\b|\bquestrom\s+school\s+of\s+business\b|\bcenter\s+for\s+information\s+(?:&|and)\s+systems\s+engineering\b|\bkilachand\s+honors\s+college\b'''            # R-PAP-09: the school's own unit names that contain an institution word ('... Institute')
+must_match = [
+  "Boston University",
+  "Boston University, Boston, MA 02215, USA",
+  "Boston Univ., Boston, MA",
+  "Department of Computer Science, Boston University",
+  "Boston University College of Engineering",
+  "Faculty of Computing & Data Sciences, Boston University",
+  "Faculty of Computing and Data Sciences",
+  "Hariri Institute for Computing, Boston University",
+  "Chobanian & Avedisian School of Medicine",
+  "Boston University School of Medicine",
+  "BU School of Medicine, Boston, MA",
+  "Boston University School of Public Health",
+  "Questrom School of Business",
+  "Boston Medical Center",
+  "Boston Medical Center, Boston, MA",
+  "Metropolitan College, Boston University",
+  "Boston University Medical Campus, Boston",
+  "Boston University Center for Information and Systems Engineering",
+  "Boston University Kilachand Honors College",
+  "bu.edu",
+  "https://www.bu.edu/cs/people/faculty/",
+  "person@bu.edu",
+  "person@cs.bu.edu",
+  "person@bumc.bu.edu",
+  "https://www.bu.edu/cds-faculty/culture-community/faculty/",
+  "Boston University Framingham Heart Study, Boston, MA",
+  "Dept. of Electrical and Computer Engineering, Boston University, 8 St Mary's St, Boston, MA 02215",
+]
+must_not_match = [
+  "Boston College",
+  "Boston College, Chestnut Hill, MA",
+  "University of Massachusetts Boston",
+  "UMass Boston",
+  "University of Massachusetts, Boston, MA",
+  "Northeastern University, Boston, MA",
+  "Northeastern University, Boston",
+  "Boston Children's Hospital",
+  "Boston Children's Hospital, Harvard Medical School",
+  "Boston University Brussels",
+  "Boston University Academy",
+  "Boston University Press",
+  "CARB-X",
+  "Combating Antibiotic-Resistant Bacteria Biopharmaceutical Accelerator",
+  "Bournemouth University",
+  "Bangor University",
+  "Benha University, Egypt",
+  "person@bu.edu.eg",
+  "https://www.bu.edu.eg/",
+  "person@bu.edu.pk",
+  "Brandeis University, Waltham, MA",
+  "Harvard University, Cambridge, MA",
+  "Massachusetts Institute of Technology, Cambridge, MA",
+  "Tufts University, Medford, MA",
+  "Boston Scientific",
+  "Brigham and Women's Hospital, Boston",
+  "Massachusetts General Hospital, Boston, MA",
+  "Beth Israel Deaconess Medical Center, Boston",
+  "Boston Dynamics",
+  "Wentworth Institute of Technology, Boston",
+  "Bucknell University",
+  "notbu.edu",
+  "https://notbu.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Boston University", "BU School of Medicine", "Boston Univ.", "Chobanian & Avedisian", "Boston Medical Center", "Hariri Institute", "Faculty of Computing & Data Sciences", "Faculty of Computing and Data Sciences"]  # substrings of DBLP person <note type="affiliation"> values that name the school (dump only)
+legacy_sweep = ""         # pre-protocol schools only: the base sweep holding cached DBLP lists (pi_hierarchy.DBLP)
+
+[census]
+computing_departments = ["CS", "CDS", "ECE", "MET"]   # department codes listed_not_in_census.py treats as computing; [] = every listed department
+center_units = ["HIC"]            # affiliated-unit codes that are centers, never a PI's home (the ML Center): the home is the latest other unit with ladder evidence, the center goes to `also`
+profile_id_pattern = '''open\.bu\.edu|\bOpenBU\b|hdl\.handle\.net/2144/'''      # regex with ONE group over a listing row's `profile` URL: rows sharing the id are one person on the site's own identifier (KAIST CS card idx joins Latin and Hangul spellings); display name = latest Latin spelling
+home_units = {}              # canonical home-unit name = regex over the spellings the listings use
+rank_words = {}              # this school's title words per rank, added to tools/listing_rows.py RANKS: {teaching = '\binstructional\s+professor', adjunct = '\badjoint\b'}
+
+[sweep_check]
+exceptions = []           # reviewed exceptions to tools/sweep_check.py: {test, year?, reason, verify? = "papers_normal"}
+
+[cs_related]
+not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty whose unit-listing quote a rule misread (research engineer, staff); decided not_faculty_listed
+share_test_settles = []      # acceptances the owner sent to the OpenAlex computing-share test (pending_openalex people always go to it)
+
+[site]
+depts = { CS = "Computer Science (College of Arts & Sciences)", CDS = "Faculty of Computing & Data Sciences", ECE = "Electrical and Computer Engineering (College of Engineering)", MET = "Computer Science (Metropolitan College)", HIC = "Hariri Institute for Computing" }                # department code = name, as the site builder's SCHOOLS table keys them
+full_codes = ["CS", "CDS"]           # codes covered in full
+
+[periods]
+school_regex = ''         # the school as appointment statements name it (tools/periods_school.py); default [affiliation].regex
+
+[rules]
+foreign_title_exception = false   # R-PAP-15: true where non-English book titles are originals, not translations (EPFL)
+listing_continuity = false        # R-PAP-37: true to bridge the years after a PI's last dated listing (and between listings) when the PI's own bylines name the school every year
+
+# One table per department. coverage: full (every listed faculty member is a census candidate, as for the CS
+# departments) | affiliated (only members whose computing work is the object or method of their research).
+# Listing slots are captured once per year 2016-2026 from Wayback (`id_` URLs); url is the CDX key without scheme.
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Department of Computer Science, College of Arts & Sciences (it stays in CAS; the Faculty of Computing & Data Sciences lists some of its faculty as affiliates)"
+title_match = 'computer\s+science|computing'
+coverage = "full"
+url = "https://www.bu.edu/cs/about/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty (legacy host)"
+  kind = "main"
+  url = "cs.bu.edu/people/faculty/"
+  from = "20160101"
+  to = "20191231"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.bu.edu/cs/about/people/faculty/"
+  from = "20200101"
+  to = "20261231"
+
+[[departments]]
+code = "CDS"
+name = "Faculty of Computing & Data Sciences"
+unit = "Faculty of Computing & Data Sciences (founded 2019; a university-level unit that lists its own faculty, drawn from 23 departments in 11 schools: full because it has its own faculty roster and a computing mission, not a department of CAS)"
+title_match = 'computing\s*(?:&|and)\s*data\s+sciences|\bcds\b|data\s+science'
+coverage = "full"
+url = "https://www.bu.edu/cds-faculty/culture-community/faculty/"
+  [[departments.listings]]
+  slot = "CDS faculty"
+  kind = "main"
+  url = "www.bu.edu/cds-faculty/culture-community/faculty/"
+  from = "20190101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "CDS faculty-staff directory"
+  kind = "main"
+  url = "www.bu.edu/cds-faculty/culture-community/faculty-staff-directory/"
+  from = "20190101"
+  to = "20261231"
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering (College of Engineering)"
+url = "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/"
+listings = ["www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/"]
+
+[[affiliated_units]]
+code = "MET"
+name = "Computer Science (Metropolitan College): affiliated because MET has one school-wide faculty directory (no department listing of its own) and its CS faculty are mostly teaching-track"
+url = "https://www.bu.edu/met/faculty-research/faculty/"
+listings = ["www.bu.edu/met/faculty-research/faculty/"]
+
+[[affiliated_units]]
+code = "HIC"
+name = "Hariri Institute for Computing (a centre with its own affiliate directory; never a PI's home)"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = ["www.bu.edu/hic/people-2/directory/"]
+
+[thesis]
+kind = "dspace"                 # dspace | datacite | proquest-free | none
+base_url = "https://open.bu.edu/"
+endpoints = []            # OAI-PMH / REST endpoints, when robots allows them
+robots = "allowed"               # allowed | disallowed | disallowed-for-ai-agents | unreachable  (from tools/school_hosts.py)
+note = "OpenBU (DSpace) at open.bu.edu: robots.txt allowed in the host gate 2026-12-09 (crawl delay 10 s). No thesis adapter is enabled at stage 0; a student relation is never inferred from authorship alone."
+
+[collector]
+# Stage 8 (fulltext-push/school-collector.slurm, SCHOOL=<key>): which discovery channels the school's collector runs. Empty = the script's default list.
+# The script restarts itself (--signal=B:USR1@900 + loop_job.sh); a school-specific copy must keep both.
+channels = ["pihomes", "oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]             # subset of fulltext-push/channels/ names, e.g. ["oa_arxiv", "openalex", "s2", "labpages"]; add the school repository channel only if one exists
+
+[students]
+directories = []          # program PhD directories that list each student's website (no adviser): tools/labpage_students_school.py directory
+adviser_directories = []  # current-student lists that name each student's adviser themselves (TTIC /students/): URL without scheme, Wayback captures
+defense_lists = []        # proposal/defense lists naming each student's committee chair (Booth /phd/proposals-defenses, /phd/job-market-candidates)
+adviser_alumni = []       # PhD alumni lists with 'Name PhD - YYYY Advisors - A and B' lines (TTIC /student-alumni/)
+rosters = []              # names-only PhD rosters [{url, kind = students | alumni_by_year, paged = false, listed_as_phd = false}] (paged: follow ?page=N / A-Z pages of each capture; listed_as_phd: the page IS the PhD list, no 'Ph.D' mark per entry): a student counts only when the name is also on the byline of a lab paper of the PI (R-STU-02)
+sources = ["OpenBU thesis records with explicit adviser metadata (OpenAlex/CORE or direct reads at the crawl delay)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]              # in the protocol's order of preference: thesis repository, defence / graduation lists, lab pages
+
+[labpages]
+skip_pages = []           # [{url, why}]: lab pages a reviewer judged not to list this lab's members at the school (the extract step does not read them)
+hints = ["https://www.bu.edu/cs/research/", "https://www.bu.edu/eng/research/", "https://www.bu.edu/hic/research/"]                # lab directories and naming patterns ("<x>.engin.umich.edu", "web.eecs.umich.edu/~<uniqname>")
+
+[repository]
+# The school's own repository as the unavailability ledger (stage 8) names and recognises it. Both are required before stage 8; without
+# them fulltext-push/unavailable_ledger.py has no entry for the school (it crashed that way on UChicago, 2026-11-05).
+name = "OpenBU (through OpenAlex and CORE; direct reads at the robots crawl delay)"                 # "Knowledge@UChicago (through OpenAlex and CORE)": say how it is reached ("never asked" where robots disallows AI agents)
+pattern = ''              # regex over a record's host / landing / pdf URL: 'knowledge\\.uchicago\\.edu|Knowledge@UChicago'
+
+[store]
+path = "stores/bu"                 # <STORES>/<key> (atlas_paths.store(key)); the organized root links stores/<key> to it
+
+# Every host the stage tools will fetch from. tools/school_hosts.py <key> fetches each robots.txt (requests, timeout),
+# records status, crawl delay and the decision in hierarchy/<key>/hosts.json, and fails the stage-0 gate on any host
+# whose recorded decision disagrees with what it finds. use = live | wayback-only | none.
+[[hosts]]
+host = "www.bu.edu"
+use = "live"
+purpose = "BU main site: CS (/cs/), CDS (/cds-faculty/), College of Engineering ECE, MET and Hariri (/hic/) listings"
+probe = "https://www.bu.edu/cs/about/people/faculty/"
+
+[[hosts]]
+host = "cs.bu.edu"
+use = "wayback-only"
+purpose = "Legacy CS department host (pre-2020 faculty listing); historical captures only"
+probe = "https://cs.bu.edu/people/faculty/"
+
+[[hosts]]
+host = "open.bu.edu"
+use = "live"
+purpose = "OpenBU (DSpace): theses and dissertations"
+probe = "https://open.bu.edu/"
+
+[[hosts]]
+host = "www.bumc.bu.edu"
+use = "live"
+purpose = "Medical Campus site (Chobanian & Avedisian School of Medicine; CS-related rule only)"
+probe = "https://www.bumc.bu.edu/"
