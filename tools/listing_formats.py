@@ -9558,3 +9558,246 @@ def tudelft_graphics_people(h):
 
 
 FORMATS['tudelft_graphics_people'] = (tudelft_graphics_people, re.compile(r'(?!)'))
+
+
+def _ncsu_text(el):
+    return ' '.join(el.get_text(' ', strip=True).split())
+
+
+def ncsu_ece_people_cards(h):
+    """NC State ECE people directory 2016-2018 (www.ece.ncsu.edu/people/, 'Primary Faculty'): div.peopleCard, name = div.peopleName link ('Adams, Dr. Jacob',
+    the page's own words), title = span.peopleRank. E-mail, office and phone sit in div.peopleInfo and are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.peopleCard'):
+        link = card.select_one('div.peopleName a[href]')
+        rank = card.select_one('span.peopleRank')
+        name = _ncsu_text(link) if link else ''
+        title = _ncsu_text(rank) if rank else ''
+        if not name or not title:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='Primary Faculty', quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_ece_people_cards'] = (ncsu_ece_people_cards, re.compile(r'class="peopleCard"'))
+
+
+def ncsu_ece_faculty_cards(h):
+    """NC State ECE faculty list 2018-2026 (ece.ncsu.edu/faculty/, Divi/WP Views): div.staff-list with p.faculty-list-name (inside the profile link) and
+    p.faculty-list-title. One unpaged page ('Primary Faculty'); the wpv_paged placeholder in its script is not a pager."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.staff-list'):
+        name_el = card.select_one('p.faculty-list-name')
+        title_el = card.select_one('p.faculty-list-title')
+        name = _ncsu_text(name_el) if name_el else ''
+        title = _ncsu_text(title_el) if title_el else ''
+        if not name or not title:
+            continue
+        link = name_el.find_parent('a', href=True)
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'] if link else None, division='Primary Faculty', quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_ece_faculty_cards'] = (ncsu_ece_faculty_cards, re.compile(r'class="faculty-list-name"'))
+
+
+def ncsu_ece_any(h):
+    """Dispatch for the ECE faculty slot: the 2016-2018 peopleCard directory or the 2018-2026 staff-list faculty page."""
+    return ncsu_ece_people_cards(h) if 'class="peopleCard"' in h else ncsu_ece_faculty_cards(h)
+
+
+FORMATS['ncsu_ece_any'] = (ncsu_ece_any, re.compile(r'class="peopleCard"|class="faculty-list-name"'))
+
+
+_NCSU_STAFF_DIVISION = re.compile(r'^(?:staff|graduate (?:students?|teaching assistants?)|ph\.?d\.? students?|postdocs?|visitors?|administration)$', re.I)
+
+
+def ncsu_wp_person_cards(h):
+    """NC State WordPress 'ncstate-theme-v4' people lists (CS /group/faculty/, Statistics and Analytics /group/faculty/, ISE /faculty-and-staff/ and the
+    /people/ archives): div.person-card, name = a.name, title = p.title (the card's own words, ellipsis kept). The nearest preceding group heading
+    (h2.group-title, h3.group-heading, h2.wp-block-heading) is kept as `division`; cards under staff, student, postdoc, visitor or administration headings are
+    dropped. Phone, e-mail (Cloudflare-obfuscated) and focus-area lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.person-card'):
+        name_el = card.select_one('a.name')
+        title_el = card.select_one('p.title')
+        name = _ncsu_text(name_el) if name_el else ''
+        title = _ncsu_text(title_el) if title_el else ''
+        if not name or not title:
+            continue
+        head = card.find_previous(['h2', 'h3'], class_=re.compile(r'group-title|group-heading|wp-block-heading'))
+        division = _ncsu_text(head) if head else None
+        if division and _NCSU_STAFF_DIVISION.match(division):
+            continue
+        row = dict(name_listed=name, titles=[title], homepage=None, profile=name_el.get('href'), division=division, quote_parts=[name, title])
+        same = [i for i, r in enumerate(out) if r['profile'] and r['profile'] == row['profile']]
+        if same:   # CS /group/faculty/ lists everyone under 'Leadership', then again under each sub-group: keep one row, the sub-group's division
+            out[same[0]] = row
+        else:
+            out.append(row)
+    return out
+
+
+FORMATS['ncsu_wp_person_cards'] = (ncsu_wp_person_cards, re.compile(r'class="person-card"'))
+
+
+def ncsu_cs_speakerboxes(h):
+    """NC State CS 'All Faculty' directory, PHP site 2016-2019 (csc.ncsu.edu/directories/faculty.php): div.speakerbox, name = h1.speaker link ('Dr. Stanley
+    Ahalt'), title = the first h2 after it. A box whose first h2 is empty (administration entries) has no title and is dropped. The second h2 (office and phone)
+    and the third (e-mail) are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for box in soup.select('div.speakerbox'):
+        link = box.select_one('.speaker a[href]')
+        heads = box.find_all('h2')
+        name = _ncsu_text(link) if link else ''
+        title = _ncsu_text(heads[0]) if heads else ''
+        if not name or not title or re.search(r'phone:|@', title):
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_cs_speakerboxes'] = (ncsu_cs_speakerboxes, re.compile(r'class="speakerbox"'))
+
+
+def ncsu_cs_people_container(h):
+    """NC State CS 'All Faculty' directory, Bootstrap PHP site 2020-2025 (csc.ncsu.edu/directories/faculty.php): div.person inside div.people_container, name =
+    h5.speaker link, title = the first h6 of the info list (long titles are cut with an ellipsis by the page; kept as printed). Office, phone and e-mail h6
+    lines are never read; a person with no title h6 (the first line is an office or number) is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for box in soup.select('div.people_container div.person'):
+        link = box.select_one('.speaker a[href]')
+        heads = box.select('ul h6')
+        name = _ncsu_text(link) if link else ''
+        title = _ncsu_text(heads[0]) if heads else ''
+        if not name or not title or re.search(r'@|^\d[\d\s.-]*$|\b(?:EB|Venture|Hall|Engineering Building)\b.*\d|^\d{2,4}[A-Z]?\s', title):
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_cs_people_container'] = (ncsu_cs_people_container, re.compile(r'class="people_container"'))
+
+
+def ncsu_cs_any(h):
+    """Dispatch for the NC State CS faculty slot: speakerbox directory (2016-2019), people_container directory (2020-2025), WordPress person cards (2025-2026)."""
+    if 'class="person-card"' in h:
+        return ncsu_wp_person_cards(h)
+    if 'class="people_container"' in h:
+        return ncsu_cs_people_container(h)
+    return ncsu_cs_speakerboxes(h)
+
+
+FORMATS['ncsu_cs_any'] = (ncsu_cs_any, re.compile(r'class="person-card"|class="people_container"|class="speakerbox"'))
+
+
+def ncsu_stat_faculty_table(h):
+    """NC State Statistics faculty directory 2016-2019 (www.stat.ncsu.edu/people/faculty.php, adjunct.php, emeritus.php): table rows, name = span.title in the first
+    cell ('Arellano, Consuelo', the page's own words), title = the second cell (rank). The page shows one alphabetic group (A..F, G..H, I..N, O..S, T..Z; the
+    pager is `faculty.php?page_group=N`, not recognised by is_paged), so each group is its own slot. E-mail, website, office and phone cells are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('table tr'):
+        cells = tr.find_all('td', recursive=False)
+        if len(cells) < 2:
+            continue
+        name_el = cells[0].select_one('span.title') or cells[0]
+        name = _ncsu_text(name_el)
+        title = _ncsu_text(cells[1])
+        if not name or not title:
+            continue
+        site = cells[2].find('a', href=lambda x: x and x.startswith('http') and 'mailto' not in x) if len(cells) > 2 else None
+        out.append(dict(name_listed=name, titles=[title], homepage=site['href'] if site else None, profile=None, division=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_stat_faculty_table'] = (ncsu_stat_faculty_table, re.compile(r'class="controls"[^>]*>\s*<li><span class="title">Statistics (?:Faculty|Adjunct|Emeritus)'))
+
+
+_NCSU_NONFACULTY_TITLE = re.compile(r'\bgraduate\b|\bstudents?\b|\bpost[- ]?doc|\badvisors?:|\bvisitor\b|\bundergraduate\b|\bambassador\b|\bintern\b|\bgrad\b', re.I)
+
+
+def ncsu_wp_directory_entries(h):
+    """NC State 'Hillsborough' WordPress directories: ISE /directory/ 2017-2026 (div.directory-entry, one page with research-area tabs that repeat people; a
+    person is kept once) and Statistics /people/ 2019-2020 (div.directory_entry, everyone on one page), plus the ISE /people/ archive cards (div.person_card).
+    name = p.name (or the card's strong link), title = p.title (the page's own words). Entries whose title names a student, graduate assistant, postdoc,
+    visitor or advisor are dropped unless it also says professor or lecturer ('Graduate Professor') (the pages mix groups); e-mail and phone lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    seen = set()
+    for entry in soup.select('div.directory-entry, div.directory_entry, div.person_card'):
+        name_el = entry.select_one('p.name') or entry.select_one('a > p > strong')
+        title_el = entry.select_one('p.title')
+        name = _ncsu_text(name_el) if name_el else ''
+        title = _ncsu_text(title_el) if title_el else ''
+        if not name or not title or (_NCSU_NONFACULTY_TITLE.search(title) and not re.search(r'professor|lecturer', title, re.I)):
+            continue
+        link = entry.find('a', href=lambda x: x and '/people/' in x)
+        profile = link['href'] if link else None
+        key = profile or name
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=profile, division=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_wp_directory_entries'] = (ncsu_wp_directory_entries, re.compile(r'class="directory[-_]entry|class="person_card'))
+
+
+def ncsu_iaa_staff_table(h):
+    """NC State Institute for Advanced Analytics 'Faculty and Staff' page, hand-built table site (analytics.ncsu.edu/?page_id=3, 2016-): table rows with
+    <dd><strong>Name, Ph.D.</strong><br/>Title</dd>. The name is kept as printed, the title is the text after the line break. The contact-information link and
+    photo are never read; rows whose dd has no title line are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for dd in soup.select('table dl dd'):
+        strong = dd.find('strong')
+        if strong is None:
+            continue
+        name = _ncsu_text(strong)
+        title = ' '.join(' '.join(t for t in dd.stripped_strings if t != strong.get_text(' ', strip=True)).split())
+        if not name or not title:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=None, division=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_iaa_staff_table'] = (ncsu_iaa_staff_table, re.compile(r'<dd>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
+
+
+def ncsu_stat_any(h):
+    """Dispatch for the NC State Statistics faculty slot: the 2016-2019 faculty.php table, the 2019-2020 /people/ directory entries, the 2021-2026 group cards."""
+    if 'class="person-card"' in h:
+        return ncsu_wp_person_cards(h)
+    if re.search(r'class="directory[-_]entry', h):
+        return ncsu_wp_directory_entries(h)
+    return ncsu_stat_faculty_table(h)
+
+
+FORMATS['ncsu_stat_any'] = (ncsu_stat_any, re.compile(r'class="person-card"|class="directory[-_]entry|class="controls"[^>]*>\s*<li><span class="title">Statistics (?:Faculty|Adjunct|Emeritus)'))
+
+
+def ncsu_ise_any(h):
+    """Dispatch for the NC State ISE faculty slot: /directory/ directory entries (2017-2025) or, on the 2026 site, group cards (faculty-and-staff)."""
+    if 'class="person-card"' in h:
+        return ncsu_wp_person_cards(h)
+    return ncsu_wp_directory_entries(h)
+
+
+FORMATS['ncsu_ise_any'] = (ncsu_ise_any, re.compile(r'class="person-card"|class="directory[-_]entry|class="person_card'))
+
+
+def ncsu_iaa_any(h):
+    """Dispatch for the NC State Institute for Advanced Analytics faculty slot: the hand-built staff table (2016-2025) or the 2026 group cards."""
+    if 'class="person-card"' in h:
+        return ncsu_wp_person_cards(h)
+    return ncsu_iaa_staff_table(h)
+
+
+FORMATS['ncsu_iaa_any'] = (ncsu_iaa_any, re.compile(r'class="person-card"|<dd>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
