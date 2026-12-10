@@ -1,0 +1,265 @@
+# schools/brown.toml: Brown University (charter; docs/ADDING-A-SCHOOL.md stage 0, protocol v3). Filled 2026-12-09, D-0135 (refining D-0099/D-0103).
+# Scope: the legal university in Providence (Brown has no domestic branch campuses); the Warren Alpert Medical School counts only through the
+# CS-related rule; the affiliated hospitals are not lineage children, so they are not swept (see ids_note). Computing: Computer Science in full;
+# Applied Mathematics, the Data Science Institute and the Division of Engineering (ECE track) as affiliated units.
+
+key = "brown"
+name = "Brown University"
+short = "Brown"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I27804330"]
+openalex_related = []
+openalex_excluded = ["I4210141202"]
+ror = "https://ror.org/05gq02987"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Brown / Rhode Island / Lifespan / ICERM / Carney and lineage I27804330; no API call, no live ROR query): I27804330 'Brown University', ROR 05gq02987, US, education, no parent; its own lineage is itself. Scope D-0135 (refining D-0099/D-0103): the legal university; medicine only through the CS-related rule; abroad or separately incorporated entities out.
+Lineage child read and excluded: Rhode Island Space Grant Consortium I4210141202 (a NASA Space Grant state consortium of several Rhode Island universities hosted at Brown; lineage I27804330 > NASA I4210124779 > itself; multi-institution, not a computing unit). Its authors count only through a Brown appointment and a paper credits Brown only where the author's own byline names Brown (R-PAP-40). The parent I27804330 is never excluded.
+Associated-only (the snapshot lists them as 'related', not children) and therefore NOT swept and NOT listed: Rhode Island Hospital I2800446032 (also child of Lifespan I4210151747), Miriam Hospital I2800640726, Bradley Hospital I2800634083, Butler Hospital I2802060973, Hasbro Children's Hospital I4210112379, Women & Infants Hospital of Rhode Island I4210133025, Memorial Hospital of Rhode Island I2801290373, Morton Hospital I2799527553, Providence VA Medical Center I2802759389 (federal), John Carter Brown Library I2800776000, Lifespan I4210151747 / Newport Hospital I2799695311 (Brown University Health system). The brief's rule is 'hospitals related only if lineage children, else unswept'; D-0135's general 'hospitals related, regex-only' would list them (as Duke does): owner question 1 in hierarchy/brown/reports/STAGE-0.md. The regex does not name any hospital, so a hospital-only string never counts for Brown; 'Brown University Health' and 'Warren Alpert Medical School' do.
+Internal units without an OpenAlex id of their own: Carney Institute for Brain Science, Data Science Institute, ICERM (NSF institute hosted and run by Brown; staff and its visiting programs' participants from other universities count only through their own bylines) and the Warren Alpert Medical School. They are named in the regex.
+Look-alikes never swept: Brown Institute for Media Innovation I4210111952 (Stanford lineage, I97018004; also Columbia), Brown School at Washington University in St. Louis (an atlas school: regex-only, never listed), John Brown University I175594653, Morris Brown College I16686681, Brown Foundation I4210136062, Brown Mackie College, Rhode Island School of Design I183146814, University of Rhode Island, Rhode Island College I53118340, Providence College I196272386. None of these is in openalex_excluded: no other atlas school's id and no id of Brown's own works is excluded.
+Gates: GRAS 2025 CS&E list. The ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["brown.edu", "brownhealth.org"]
+email_domains = ["brown.edu", "cs.brown.edu", "lifespan.org", "brownhealth.org"]
+wayback_only_suffixes = []
+excluded_hosts = ["wustl.edu", "washu.edu", "brownschool.wustl.edu", "risd.edu", "uri.edu", "providence.edu", "ric.edu", "jbu.edu", "stanford.edu", "columbia.edu", "brownschool.org", "brownmackie.edu"]
+
+[affiliation]
+regex = '''(?<!john\s)\bbrown\s+univ(?:ersity|\.|(?=\W|$))|\b(?:warren\s+)?alpert\s+medical\s+school\b|\bbrown\s+(?:medical\s+school|university\s+health|health\b(?!\s+center)|data\s+science\s+institute)|\bcarney\s+institute\s+for\s+brain\s+science\b|\binstitute\s+for\s+computational\s+and\s+experimental\s+research\s+in\s+mathematics\b|\bICERM\b|(?<![\w.-])(?:[\w-]+\.)*brown\.edu\b(?!\.)|\bbrownhealth\.org\b'''
+excluded_regex = '''\bjohn\s+brown\s+univ\w*|\bbrown\s+institute\s+for\s+media\s+innovation\b|\bbrown\s+school\s+(?:of\s+social\s+work|at\s+washington|,?\s*washington\s+univ\w*)|\bbrown\s+school,\s+washington\s+univ\w*|\brhode\s+island\s+school\s+of\s+design\b|\buniv(?:ersity|\.)?\s+of\s+rhode\s+island\b|\bprovidence\s+college\b|\bbrown\s+mackie\b'''
+loose = '''\bbrown\s+univ(?:ersity|\.|(?=\W|$))|\bbrown\.edu\b|\bprovidence,?\s+(?:ri|rhode\s+island)\b.{0,40}\b0291[0-2]\b|\b02912\b.{0,30}\bprovidence\b'''
+own_units = '''\bwarren\s+alpert\s+medical\s+school\b|\bcarney\s+institute\s+for\s+brain\s+science\b|\bdata\s+science\s+institute\b|\binstitute\s+for\s+computational\s+and\s+experimental\s+research\s+in\s+mathematics\b|\bwatson\s+institute\s+for\s+international\s+and\s+public\s+affairs\b|\bbrown\s+institute\s+for\s+brain\s+science\b|\bcenter\s+for\s+computational\s+molecular\s+biology\b'''
+must_match = [
+  "Brown University",
+  "Brown University, Providence, RI 02912, USA",
+  "Brown Univ., Providence, RI",
+  "Department of Computer Science, Brown University",
+  "Department of Computer Science, Brown University, Providence, Rhode Island",
+  "Division of Applied Mathematics, Brown University",
+  "School of Engineering, Brown University",
+  "Data Science Institute, Brown University",
+  "Carney Institute for Brain Science, Brown University",
+  "Carney Institute for Brain Science",
+  "ICERM, Brown University",
+  "Institute for Computational and Experimental Research in Mathematics, Providence, RI",
+  "Warren Alpert Medical School of Brown University",
+  "Alpert Medical School, Providence, RI",
+  "Brown Medical School",
+  "Brown University Health, Providence, RI",
+  "Brown University Warren Alpert Medical School",
+  "Department of Neuroscience, Brown University",
+  "cs.brown.edu",
+  "person@cs.brown.edu",
+  "person@brown.edu",
+  "https://cs.brown.edu/people/faculty/",
+  "https://vivo.brown.edu/display/example",
+  "brownhealth.org",
+]
+must_not_match = [
+  "John Brown University",
+  "John Brown University, Siloam Springs, AR",
+  "Morris Brown College",
+  "Brown School, Washington University in St. Louis",
+  "Brown School at Washington University in St. Louis",
+  "The Brown School, Washington University",
+  "Washington University in St. Louis, Brown School of Social Work",
+  "Brown Institute for Media Innovation, Stanford University",
+  "Brown Institute for Media Innovation, Columbia Journalism School",
+  "Brown Foundation Institute of Molecular Medicine",
+  "Brown Mackie College",
+  "Rhode Island School of Design",
+  "RISD, Providence, RI",
+  "University of Rhode Island",
+  "University of Rhode Island, Kingston, RI",
+  "uri.edu",
+  "person@uri.edu",
+  "Providence College",
+  "Providence College, Providence, RI",
+  "Rhode Island College",
+  "Rhode Island Hospital",
+  "Rhode Island Hospital, Providence, RI",
+  "Providence VA Medical Center",
+  "The Miriam Hospital",
+  "Butler Hospital, Providence, RI",
+  "Women and Infants Hospital of Rhode Island",
+  "Bradley Hospital",
+  "Lifespan",
+  "J. Brown, Department of Physics, University of Oxford",
+  "Dr. Brown Medical Center",
+  "University of Brown",
+  "Gordon Brown School of Public Policy",
+  "browne.edu.example.org",
+  "risd.edu",
+  "wustl.edu",
+]
+
+[dblp]
+affiliation_strings = ["Brown University", "Brown Univ", "Warren Alpert Medical School", "Alpert Medical School", "Brown University Health", "Carney Institute for Brain Science", "Institute for Computational and Experimental Research in Mathematics"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "APMA", "DSI", "ENGN"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$', "Applied Mathematics" = 'applied mathematics', "Data Science Institute" = 'data science', "Engineering" = 'engineering' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bprofessor of the practice|\bassociate\s+professor of the practice|\bassistant\s+professor of the practice|\bprofessor of (?:computer science|engineering|applied mathematics) \(research\)|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", APMA = "Applied Mathematics", DSI = "Data Science Institute", ENGN = "Division of Engineering (incl. ECE track)" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''(?<!john\s)\bbrown\s+univ(?:ersity|\.|(?=\W|$))'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Brown University"
+title_match = 'computer science'
+coverage = "full"
+url = "https://cs.brown.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.brown.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "APMA"
+name = "Applied Mathematics"
+unit = "Division of Applied Mathematics"
+title_match = 'applied mathematics'
+coverage = "affiliated"
+url = "https://appliedmath.brown.edu/people/faculty"
+  [[departments.listings]]
+  slot = "APMA faculty"
+  kind = "main"
+  url = "appliedmath.brown.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "DSI"
+name = "Data Science Institute"
+unit = "Data Science Institute"
+title_match = 'data science'
+coverage = "affiliated"
+url = "https://dsi.brown.edu/about/people"
+  [[departments.listings]]
+  slot = "DSI people"
+  kind = "main"
+  url = "dsi.brown.edu/about/people"
+  from = "20160101"
+  to = "20261231"
+
+  [[departments.listings]]
+  slot = "DSI people"
+  kind = "main"
+  url = "datascience.brown.edu/people"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ENGN"
+name = "Engineering (incl. Electrical and Computer Engineering track)"
+unit = "School of Engineering"
+title_match = 'engineering'
+coverage = "affiliated"
+url = "https://engineering.brown.edu/people"
+  [[departments.listings]]
+  slot = "Engineering faculty"
+  kind = "main"
+  url = "engineering.brown.edu/people"
+  from = "20160101"
+  to = "20261231"
+
+[thesis]
+kind = "none"
+base_url = "https://repository.library.brown.edu/"
+endpoints = []
+robots = "allowed"
+note = "Brown Digital Repository (repository.library.brown.edu) holds Brown dissertations; robots.txt checked 2026-12-09 allows generic agents with Crawl-delay 30 (no AI-agent group). Stage 0 only: no records read; theses are read through OpenAlex and CORE until a stage-8 adapter is reviewed."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.brown.edu/research/"]
+
+[repository]
+name = "Brown Digital Repository (repository.library.brown.edu; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'repository\.library\.brown\.edu|\bBrown Digital Repository\b'
+
+[store]
+path = "stores/brown"
+
+[[hosts]]
+host = "cs.brown.edu"
+use = "live"
+purpose = "Computer Science faculty directory"
+probe = "https://cs.brown.edu/people/faculty/"
+
+[[hosts]]
+host = "appliedmath.brown.edu"
+use = "live"
+purpose = "Applied Mathematics faculty directory (affiliated)"
+probe = "https://appliedmath.brown.edu/people/faculty"
+
+[[hosts]]
+host = "dsi.brown.edu"
+use = "live"
+purpose = "Data Science Institute people (affiliated); the institute moved here from datascience.brown.edu"
+probe = "https://dsi.brown.edu/about/people"
+
+[[hosts]]
+host = "datascience.brown.edu"
+use = "wayback-only"
+purpose = "former Data Science Institute host (no DNS answer from this host on 2026-12-09; Wayback keys only)"
+
+[[hosts]]
+host = "engineering.brown.edu"
+use = "live"
+purpose = "Division of Engineering faculty (ECE track; affiliated)"
+probe = "https://engineering.brown.edu/people"
+
+[[hosts]]
+host = "vivo.brown.edu"
+use = "live"
+purpose = "Researchers@Brown profiles (discovery source)"
+probe = "https://vivo.brown.edu/"
+
+[[hosts]]
+host = "repository.library.brown.edu"
+use = "live"
+purpose = "Brown Digital Repository, thesis repository (robots-checked; not read at stage 0)"
+probe = "https://repository.library.brown.edu/"
