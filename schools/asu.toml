@@ -1,0 +1,192 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "asu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Arizona State University"                 # full official name ("University of Michigan")
+short = "Arizona State"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1117                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I55732556", "I4405262469", "I4387155030"]
+openalex_related = []
+openalex_excluded = ["I4394709161", "I138006243", "I203172682", "I4405282407"]
+ror = "https://ror.org/03efmqc40"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Arizona, lineage I55732556, children-counts): I55732556 'Arizona State University', ROR 03efmqc40, US, education, homepage asu.edu, GRAS 2025 CS&E rank 151-200 (one ASU entry; no campus is ranked separately). The ROR id is the snapshot's; the live ROR API was not queried (hosts table). Scope D-0135 (refining D-0099/D-0103): the legal university and all its domestic Arizona campuses (Tempe, Polytechnic, Downtown Phoenix, West Valley, Lake Havasu, Skysong) are one OpenAlex id with no separate campus ids; ASU's California and overseas sites and partnerships are out (excluded_regex). The lineage has two children kept and one excluded; children-counts reads 0 works for every id because the shared snapshot extension ext-onboard44-1209 is not merged at charter time: re-read after the merge that none of the excluded ids is carried by ASU's own works.
+Kept (lineage children that are ASU's own units): Center for Digital Antiquity I4405262469 (archive; a centre of ASU's School of Human Evolution and Social Change, homepage shesc.asu.edu; its only parent is ASU) and Central Arizona-Phoenix Long Term Ecological Research I4387155030 (an NSF LTER site hosted by ASU's Global Institute of Sustainability and Innovation, homepage sustainability-innovation.asu.edu; parents are ASU and the LTER Network record I4387156201, a network label, not a second institution that runs it).
+Lineage child excluded (D-0135, read): OpenTopography I4394709161 (facility; a joint SDSC/ASU/EarthScope data facility with three parents: SDSC I181653535, I4387152867 and ASU; joint, not ASU's alone and not computing research of ASU). Re-check after the merge that ASU authors' works do not carry only this id.
+Not excluded, left unswept and unlisted: Arizona's Public Universities I3132585960 (the Arizona Board of Regents; ASU's parent record, government type, also parent of the University of Arizona and Northern Arizona University: never excluded, never swept).
+Excluded as other institutions (for the record and the tests): University of Arizona I138006243 and Northern Arizona University I203172682 (separate state universities), ASU Foundation for A New American University I4405282407 (a separately incorporated fundraising foundation, OpenAlex 'related'). Associated but not placed: Jornada Basin LTER I4387154505 (hosted by New Mexico State), Rocky Mountain Advanced Computing Consortium I4401726913 (multi-institution consortium).
+Related, regex-only: none. No ASU-owned hospital exists in OpenAlex: Mayo Clinic in Arizona I4210125099 and the Banner Health hospitals (Banner Thunderbird, Desert, Estrella etc.) are separate health systems with their own lineage, not ASU children, so they are not listed; Phoenix Children's Hospital I4210124153 likewise. ASU Knowledge Enterprise, Biodesign Institute, Thunderbird School of Global Management and Decision Theater have no separate OpenAlex record (searched)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["asu.edu"]
+email_domains = ["asu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["arizona.edu", "nau.edu", "azregents.edu", "opentopography.org", "asufoundation.org"]
+
+[affiliation]
+regex = '\barizona\s+state\s+(?:university\b|univ\.|univ\b(?!\.))(?!\s+(?:foundation|museum)\b)(?![\s,–-]+(?:california\s+center|los\s+angeles|dubai)\b)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*asu\.edu(?![a-z0-9-])(?!\.[a-z])'
+excluded_regex = '\barizona\s+state\s+university[\s,–-]+(?:california\s+center|los\s+angeles|dubai)\b|\basu\s+(?:california\s+center|los\s+angeles)\b|\barizona\s+state\s+university\s+foundation\b|\bopentopography\b'
+loose = '\barizona\s+state\s+univ(?:ersity|\.)?|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*asu\.edu(?![a-z0-9-])(?!\.[a-z])|\bASU\b'
+own_units = '\b(?:biodesign\s+institute|julie\s+ann\s+wrigley\s+global\s+futures\s+laboratory|decision\s+theater|center\s+for\s+digital\s+antiquity|skysong)\b'
+must_match = ["Arizona State University", "Arizona State University, Tempe, AZ 85287, USA", "School of Computing and Augmented Intelligence, Arizona State University, Tempe, USA", "School of Computing, Informatics, and Decision Systems Engineering, Arizona State University", "School of Electrical, Computer and Energy Engineering, Arizona State University", "Arizona State University Polytechnic Campus, Mesa, Arizona", "Arizona State University, Downtown Phoenix Campus", "Arizona State University West Valley campus, Glendale, AZ", "Arizona State University at Lake Havasu City", "Thunderbird School of Global Management, Arizona State University", "Biodesign Institute, Arizona State University", "Arizona State Univ., Tempe", "ARIZONA STATE UNIVERSITY", "person@asu.edu", "person@asu.edu, Arizona State University", "https://scai.engineering.asu.edu/faculty/", "https://ecee.engineering.asu.edu/people/", "Arizona State University - Skysong, Scottsdale"]
+must_not_match = ["University of Arizona", "The University of Arizona, Tucson", "Northern Arizona University", "Arizona Board of Regents", "Arizona's Public Universities", "Arizona State Museum", "Arizona State Land Department", "Arizona State Library, Archives and Public Records", "Arizona State University Foundation for A New American University", "Arizona State University Foundation", "Arizona State University California Center, Los Angeles", "OpenTopography, San Diego Supercomputer Center", "Mayo Clinic in Arizona, Scottsdale", "Banner Health, Phoenix", "Oregon State University", "Ohio State University", "Washington State University", "Michigan State University", "Arizona Western College", "person@nasu.edu", "person@uasu.edu.au", "person@arizona.edu", "person@nau.edu", "Arizona State Univ. Foundation", "https://www.arizona.edu/", "https://nau.edu/"]
+
+[dblp]
+affiliation_strings = ["Arizona State University"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["SCAI"]
+center_units = []
+home_units = {}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { SCAI = "School of Computing and Augmented Intelligence" }
+full_codes = ["SCAI"]
+
+[periods]
+school_regex = '\barizona\s+state\s+(?:university\b|univ\.|univ\b(?!\.))(?!\s+(?:foundation|museum)\b)(?![\s,–-]+(?:california\s+center|los\s+angeles|dubai)\b)'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Stage 0 charter names units and their home pages only; faculty listing URLs and eras are stage 1 (discovery), not guessed here.
+# SCAI: the School of Computing and Augmented Intelligence, Ira A. Fulton Schools of Engineering; formerly the School of Computing, Informatics, and
+# Decision Systems Engineering (CIDSE), renamed 2022 (the Fulton Schools' computing school): full coverage, so are its earlier names (stage 1 reads the eras).
+[[departments]]
+code = "SCAI"
+name = "School of Computing and Augmented Intelligence (formerly CIDSE)"
+unit = "Ira A. Fulton Schools of Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
+coverage = "full"
+url = "https://scai.engineering.asu.edu/"
+listing_gaps = {}
+
+# ECEE: separate ECE school of the Fulton Schools (not combined EECS): affiliated.
+[[departments]]
+code = "ECEE"
+name = "School of Electrical, Computer and Energy Engineering"
+unit = "Ira A. Fulton Schools of Engineering"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
+coverage = "affiliated"
+url = "https://ecee.engineering.asu.edu/"
+listing_gaps = {}
+
+# Considered and not entered at stage 0 (no separate faculty listing confirmed yet; stage 1 decides): School of Arts, Media and Engineering (ame.asu.edu),
+# Decision Theater (staff/fellows, not a faculty roster), the polytechnic School of Manufacturing Systems and Networks (Fulton Schools, Polytechnic campus).
+[[affiliated_units]]
+code = "AME"
+name = "School of Arts, Media and Engineering (Herberger Institute and Fulton Schools; affiliated only if its own faculty listing exists)"
+url = "https://ame.asu.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "SMSN"
+name = "School of Manufacturing Systems and Networks (Polytechnic campus, Fulton Schools; affiliated only if its own faculty listing exists)"
+url = "https://engineering.asu.edu/"
+listings = []
+
+[thesis]
+kind = "dspace"
+base_url = "https://keep.lib.asu.edu/"
+endpoints = []
+robots = "allowed"
+note = "ASU KEEP repository (keep.lib.asu.edu); robots.txt returned HTTP 200 and probe ok on 2026-12-09 (tools/school_hosts.py). No thesis collection at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository (ASU KEEP, through OpenAlex/CORE where robots disallow)", "defence and graduation lists", "lab pages"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.asu.edu", "<lab>.engineering.asu.edu", "sites.google.com/asu.edu/<lab>", "<name>.github.io"]
+
+[repository]
+name = "ASU KEEP (keep.lib.asu.edu); reached through OpenAlex and CORE, direct access per the host table"
+pattern = 'keep\.lib\.asu\.edu|ASU\s+KEEP|repository\.asu\.edu'
+
+[store]
+path = "stores/asu"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "www.asu.edu"
+use = "live"
+purpose = "University site"
+probe = "https://www.asu.edu/"
+
+[[hosts]]
+host = "scai.engineering.asu.edu"
+use = "live"
+purpose = "School of Computing and Augmented Intelligence faculty"
+probe = "https://scai.engineering.asu.edu/"
+
+[[hosts]]
+host = "ecee.engineering.asu.edu"
+use = "live"
+purpose = "School of Electrical, Computer and Energy Engineering faculty"
+probe = "https://ecee.engineering.asu.edu/"
+
+[[hosts]]
+host = "ame.asu.edu"
+use = "wayback-only"
+purpose = "School of Arts, Media and Engineering. robots.txt unreachable on 2026-12-09 (HTTP 522), so no live fetch: Wayback captures only."
+probe = "https://ame.asu.edu/"
+
+[[hosts]]
+host = "engineering.asu.edu"
+use = "live"
+purpose = "Fulton Schools of Engineering (School of Manufacturing Systems and Networks)"
+probe = "https://engineering.asu.edu/"
+
+[[hosts]]
+host = "keep.lib.asu.edu"
+use = "live"
+purpose = "ASU KEEP repository"
+probe = "https://keep.lib.asu.edu/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
