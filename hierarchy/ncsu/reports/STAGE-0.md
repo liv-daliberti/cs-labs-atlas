@@ -29,4 +29,4 @@ Task NCSU-S0-1209, branch agent/ncsu-onboard. Scope D-0135 (refining D-0099 / D-
 3. UNC/NCSU Joint Department of Biomedical Engineering: id excluded, but raw strings leading with NC State still match the regex. Recommend keep.
 
 ## Gate
-Recorded in the final report.
+`atlas stage-gate ncsu 0`: pass (6 hosts, 213,721 snapshot works; merge job 32802514 COMPLETED).
