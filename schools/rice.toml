@@ -114,15 +114,85 @@ title_match = 'computer science|computing|computer'
 coverage = "full"
 url = "https://csweb.rice.edu/people/faculty"
   [[departments.listings]]
-  slot = "main"
+  slot = "CS faculty"
   kind = "main"
-  url = "csweb.rice.edu/people/faculty"
+  url = "cs.rice.edu/people/faculty"
   from = "20160101"
-  to = "20261231"
+  to = "20171231"
   prefix = false
   match = ""
-  format = ""
+  format = "rice_cs_any"
   title_filter = ''
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.rice.edu/faculty"
+  from = "20180101"
+  to = "20201231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=Faculty&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1&filter%5Bgrp2%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag2%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag2%5D%5Bcondition%5D%5Bvalue%5D=Computer+Science&filter%5Btag2%5D%5Bcondition%5D%5BmemberOf%5D=grp2"
+  from = "20210101"
+  to = "20221231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%E2%80%94profile%5D=title,field_email,field_first_name,field_last_name,field_phone,field_title,field_summary,path,field_image,field_tags&include=field_image,field_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&page%5Blimit%5D=48&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=Faculty&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1&filter%5Bgrp2%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag2%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag2%5D%5Bcondition%5D%5Bvalue%5D=Computer%20Science&filter%5Btag2%5D%5Bcondition%5D%5BmemberOf%5D=grp2"
+  from = "20230101"
+  to = "20231231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS joint"
+  kind = "courtesy"
+  url = "profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=CS+-+Joint&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1"
+  from = "20210101"
+  to = "20221231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS adjunct"
+  kind = "adjunct"
+  url = "profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%C3%A2%E2%82%AC%E2%80%9Dprofile%5D=title%2Cfield_email%2Cfield_first_name%2Cfield_last_name%2Cfield_phone%2Cfield_title%2Cfield_summary%2Cpath%2Cfield_image%2Cfield_tags&include=field_image%2Cfield_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=CS+-+Adjunct&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1"
+  from = "20210101"
+  to = "20221231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS adjunct"
+  kind = "adjunct"
+  url = "profiles.rice.edu/jsonapi/node/profile?fields%5Bnode-%E2%80%94profile%5D=title,field_email,field_first_name,field_last_name,field_phone,field_title,field_summary,path,field_image,field_tags&include=field_image,field_tags&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--people%5D=name&sort=field_last_name&page%5Blimit%5D=48&filter%5Bgrp1%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Btag1%5D%5Bcondition%5D%5Bpath%5D=field_tags.name&filter%5Btag1%5D%5Bcondition%5D%5Bvalue%5D=CS%20-%20Adjunct&filter%5Btag1%5D%5Bcondition%5D%5BmemberOf%5D=grp1"
+  from = "20230101"
+  to = "20231231"
+  prefix = false
+  match = ""
+  format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listing_groups]]
+  name = "CS faculty, joint and adjunct feeds (profiles.rice.edu)"
+  from = "20210101"
+  to = "20221231"
+  slots = ["CS faculty", "CS joint", "CS adjunct"]
+  [[departments.listing_groups]]
+  name = "CS faculty and adjunct feeds (profiles.rice.edu 2023; no CS joint feed archived)"
+  from = "20230101"
+  to = "20231231"
+  slots = ["CS faculty", "CS adjunct"]
 
 [[affiliated_units]]
 code = "ECE"
@@ -218,3 +288,15 @@ host = "repository.rice.edu"
 use = "wayback-only"
 purpose = "Rice Digital Scholarship Archive thesis repository. Stage 0 2026-12-09: an AWS WAF challenge (http 202, x-amzn-waf-action: challenge) fronts the host, so Wayback only; never solved"
 probe = "https://repository.rice.edu/"
+
+[[hosts]]
+host = "cs.rice.edu"
+use = "wayback-only"
+purpose = "Department of Computer Science site 2016-2020 (Ektron CMS 2016-17, Drupal 7 2018-20); now redirects to csweb.rice.edu, so read from Wayback only (stage 1 2026-12-10)"
+probe = ""
+
+[[hosts]]
+host = "profiles.rice.edu"
+use = "wayback-only"
+purpose = "Rice profiles JSON:API (/jsonapi/node/profile) that fills the Drupal 8 CS faculty page from 2020-09; the archived feed is the roster for 2021-2023 (stage 1 2026-12-10)"
+probe = ""
