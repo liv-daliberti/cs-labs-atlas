@@ -38,3 +38,14 @@ def test_ens_2021_list_keeps_rank_not_contact_lines():
     es = F.tudelft_people_lines(ENS_2021)
     assert all('@' not in str(e) and 'Office' not in str(e) for e in es)
     assert es[0]['quote_parts'] == ['Georgios Iosifidis', 'assistant professor']
+
+
+ALG_2017 = '<h3>Faculty</h3><ul><li><a href="witteveen/" title="Opens internal link in current window" class="internal-link"><strong>Cees Witteveen</strong></a>, full professor, chair</li><li><span><a href="tonino/" title="Opens internal link in current window" class="internal-link"><strong>Hans Tonino</strong></a></span><span>, associate professor</span></li><li><a href="weerdt/" title="Opens internal link in current window" class="internal-link"><strong>Mathijs de Weerdt</strong></a>, associate professor</li><li><a href="spaan/" title="Opens internal link in current window" class="internal-link"><strong>Matthijs Spaan</strong></a>, associate professor</li><li><a href="http://homepages.cwi.nl/~bosman/" title="Opens external link in new window" target="_top" class="external-link-new-window"><strong>Peter Bosman</strong></a>, guest lecturer (CWI)</li></ul><h3>Postdocs</h3><ul><li>Germán Morales-España</li></ul><h3>Guests</h3><ul><li>Leon Planken</li><li>Tuomas Välimäki</li></ul></ul>'
+
+
+def test_alg_staff_list_2017_keeps_faculty_titles_only():
+    es = F.tudelft_alg_staff_list(ALG_2017)
+    assert [(e['name_listed'], e['titles'][0]) for e in es] == [
+        ('Cees Witteveen', 'full professor, chair'), ('Hans Tonino', 'associate professor'), ('Mathijs de Weerdt', 'associate professor'),
+        ('Matthijs Spaan', 'associate professor'), ('Peter Bosman', 'guest lecturer (CWI)')]
+    assert es[0]['quote_parts'] == ['Cees Witteveen, full professor, chair']

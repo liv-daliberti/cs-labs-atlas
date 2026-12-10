@@ -9478,3 +9478,26 @@ def tudelft_people_lines(h):
 
 
 FORMATS['tudelft_people_lines'] = (tudelft_people_lines, re.compile(r'(?!)'))
+
+
+def tudelft_alg_staff_list(h):
+    """Algorithmics group site (www.alg.ewi.tudelft.nl/people/staff-members, TYPO3 4.5, 2016-2018): `h3` groups (Faculty, Postdocs, Guests, Support), each a `ul` of
+    `li`: `<strong>` linked name, then ', full professor, chair' / ', associate professor' / ', guest lecturer (CWI)'. Only the li whose text after the name is a
+    professor or lecturer title are kept (the title as printed); postdocs, guests without a title and support staff are not."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.find_all('li'):
+        strong = li.find('strong')
+        if strong is None:
+            continue
+        name = ' '.join(strong.get_text().split())
+        rest = ' '.join(li.get_text().split())
+        title = rest[len(name):].lstrip(' ,') if rest.startswith(name) else ''
+        if not name or not re.search(r'\b(?:professor|lecturer)\b', title, re.I):
+            continue
+        a = strong.find_parent('a') or li.find('a', href=True)
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=a.get('href') if a else None, quote_parts=[rest]))
+    return out
+
+
+FORMATS['tudelft_alg_staff_list'] = (tudelft_alg_staff_list, re.compile(r'(?!)'))
