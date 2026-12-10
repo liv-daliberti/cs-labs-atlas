@@ -1,0 +1,270 @@
+# University of Minnesota Twin Cities charter. Owner scope D-0135 (2026-12-09), refining D-0099/D-0103: the legal university's domestic campuses count unless GRAS ranks them
+# separately. GRAS 2025 CS&E ranks only "University of Minnesota, Twin Cities" (201-300); Duluth, Morris, Crookston and Rochester are NOT ranked separately (docs/cohort
+# gras-2025-cse-roster.tsv and -openalex-map.tsv hold one Minnesota university), so all four are IN as campuses of the one legal university (the coordinator's earlier default
+# had Duluth/Rochester out; flagged as owner question 1). The System parent I2800403580 is never listed or excluded. Computing: Department of Computer Science and Engineering (CS&E,
+# College of Science and Engineering) is full; the Duluth Department of Computer Science is full (same legal university); ECE, ISyE and Statistics are affiliated.
+# Traps: "Minnesota State University" (Mankato/Moorhead), "Saint Mary's University of Minnesota", "Islamic University of Minnesota", University of St. Thomas, St. Cloud State
+# and Mayo Clinic (Rochester, MN) are never UMN; a bare "Minnesota" is never matched.
+key = "umn"
+name = "University of Minnesota Twin Cities"
+short = "Minnesota Twin Cities"
+site_uni = "university-of-minnesota-twin-cities"
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I130238516", "I4210115145", "I4210162301", "I4210159608", "I4210120349"]
+openalex_related = ["I4210135252", "I4210166300", "I4400573273"]
+openalex_excluded = ["I4210109757", "I4387152554", "I4405278384", "I152014189", "I166613482", "I173963315", "I161515732", "I4210147856", "I4405261387"]
+ror = "https://ror.org/017zqws13"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'University of Minnesota' / lineage I130238516): I130238516 'University of Minnesota', ROR 017zqws13, US, education, no parent (its 'associated parent' is the University of Minnesota System I2800403580). The ROR id is the snapshot's; the live ROR API was not queried in this run. Owner scope D-0135.
+Campuses (same legal university; GRAS 2025 CS&E ranks only the Twin Cities, so none is ranked separately; each has its own OpenAlex institution with lineage = itself, associated only to the System parent), listed as in-scope ids: University of Minnesota, Duluth I4210115145 (ROR 01hy4qx27), University of Minnesota Morris I4210162301 (05vzqzh92), University of Minnesota Crookston I4210159608 (04w6xt508), University of Minnesota Rochester I4210120349 (02rh4fw73). University of Minnesota, Waseca I2799834026 (campus closed 1992) is not listed: no work in the window. None of these ids appears in another charter. The University of Minnesota System I2800403580 is NOT listed and NOT excluded (a state-system parent; it holds the primary and the campuses as children, so excluding it would erase them).
+Lineage children of I130238516 (all carry the primary in their lineage, so their works count by lineage and need no listing): Masonic Cancer Center I4390039358, Bell Museum of Natural History I4387152231, Minnesota Geological Survey I4387154767, Minnesota Agricultural Experiment Station I4387155675, Cedar Creek Ecosystem Science Reserve I4387155916, Minneapolis-St. Paul LTER I4387155566, Itasca Biological Station I4405255312, University of Minnesota Libraries Publishing I4400600966: units of the university, kept in scope. Excluded lineage children (multi-institution or national programmes hosted at UMN, D-0099 'joint entities out'): Continental Scientific Drilling Facility I4387152554 (a national NSF facility) and Midwest Climate Adaptation Science Center I4405278384 (a USGS multi-university consortium); also Minnesota Sea Grant I4210109757 (child of the Duluth campus; a state Sea Grant programme). Their authors keep the Minnesota ids only when a work also names the university itself.
+Related, regex-only (OpenAlex 'related'/associated, not lineage): University of Minnesota Medical Center I4210135252 and University of Minnesota Children's Hospital I4210166300 (M Health Fairview; lineage Fairview I1309104334, not UMN), Minnesota Supercomputing Institute I4400573273 (an internal UMN research unit that OpenAlex does not link to I130238516; its own authorships count when the raw string names the university or the institute). Not swept: Hennepin County Medical Center I2802288015, St. Joseph's Hospital I4210103178, Minneapolis VA Health Care System I4210117246, Advocate Illinois Masonic I4210122734, Children's Minnesota I4210132437, Minnesota Veterans Medical Research and Education Foundation I4210143368, Minnesota Lions Eye Bank I4210145543 (independent hospitals or foundations that OpenAlex only associates), M Health Maple Grove Clinics I4210141750. Medicine counts only through the CS-related rule.
+Look-alikes excluded for the record (never UMN; none is in another charter): Minnesota State University Mankato I152014189, Minnesota State University Moorhead I166613482, St. Cloud State University I173963315, University of St. Thomas - Minnesota I161515732, Saint Mary's University of Minnesota I4210147856, Islamic University of Minnesota I4405261387. Mayo Clinic I1330342723 (Rochester MN; GRAS lists its college separately, not in the CS&E top 300) is a separate institution: left unlisted, never swept here, kept out by the regex. Minnesota State Colleges and Universities System I91221267 is a different system."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["umn.edu"]
+email_domains = ["umn.edu", "cs.umn.edu", "cse.umn.edu", "ece.umn.edu", "isye.umn.edu", "d.umn.edu", "morris.umn.edu", "crk.umn.edu", "r.umn.edu", "msi.umn.edu", "stat.umn.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["mnsu.edu", "mnstate.edu", "stcloudstate.edu", "stthomas.edu", "smumn.edu", "metrostate.edu", "mayo.edu", "mayoclinic.org", "mnscu.edu", "minnstate.edu", "wisc.edu", "iastate.edu"]
+
+[affiliation]
+regex = '''(?<![\w'’])(?<!islamic\s)(?<!mary's\s)(?<!mary’s\s)\buniv(?:ersity|\.)?\s+of\s+minnesota\b|(?<![\w.-])(?:[\w-]+\.)*umn\.edu\b|\bminnesota\s+supercomputing\s+institute\b|\bm\s+health\s+fairview\b'''
+excluded_regex = '''\bsaint\s+mary['’]s\s+university\s+of\s+minnesota\b|\bst\.?\s+mary['’]s\s+university\s+of\s+minnesota\b|\bislamic\s+university\s+of\s+minnesota\b|\bminnesota\s+state\s+univ|\bst\.?\s+cloud\s+state\b|\buniversity\s+of\s+st\.?\s+thomas\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+minnesota\b|\bumn\.edu\b|\btwin\s+cities\b.{0,40}\bminnesota\b|\bminneapolis,?\s+(?:mn|minnesota)\b'''
+own_units = '''\bminnesota\s+supercomputing\s+institute\b|\bdigital\s+technology\s+center\b|\binstitute\s+for\s+health\s+informatics\b|\binstitute\s+on\s+the\s+environment\b|\bminnesota\s+population\s+center\b|\bhormel\s+institute\b|\bcenter\s+for\s+magnetic\s+resonance\s+research\b|\bmasonic\s+cancer\s+center\b'''
+must_match = [
+  "University of Minnesota",
+  "University of Minnesota, Twin Cities",
+  "University of Minnesota Twin Cities, Minneapolis, MN 55455, USA",
+  "Department of Computer Science and Engineering, University of Minnesota, Minneapolis, MN",
+  "Univ. of Minnesota",
+  "Univ of Minnesota",
+  "The University of Minnesota",
+  "University of Minnesota - Twin Cities",
+  "University of Minnesota, Duluth",
+  "University of Minnesota Duluth, Department of Computer Science",
+  "University of Minnesota, Morris",
+  "University of Minnesota Crookston",
+  "University of Minnesota Rochester",
+  "University of Minnesota Medical School",
+  "University of Minnesota Medical Center, Minneapolis",
+  "University of Minnesota Masonic Children's Hospital",
+  "M Health Fairview",
+  "Minnesota Supercomputing Institute, University of Minnesota",
+  "Minnesota Supercomputing Institute",
+  "Mayo Clinic and University of Minnesota",
+  "Digital Technology Center, University of Minnesota",
+  "umn.edu",
+  "person@umn.edu",
+  "person@cs.umn.edu",
+  "person@d.umn.edu",
+  "https://cse.umn.edu/cs/faculty-instructor-directory",
+  "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty",
+]
+must_not_match = [
+  "Minnesota State University, Mankato",
+  "Minnesota State University Moorhead",
+  "Southwest Minnesota State University",
+  "Saint Mary's University of Minnesota",
+  "Islamic University of Minnesota",
+  "St. Cloud State University, St. Cloud, MN",
+  "University of St. Thomas, St. Paul, Minnesota",
+  "Mayo Clinic, Rochester, MN",
+  "Mayo Clinic College of Medicine and Science",
+  "Hamline University",
+  "Macalester College",
+  "Concordia University, St. Paul, Minnesota",
+  "University of Wisconsin-Madison",
+  "University of Michigan",
+  "University of Minneapolis",
+  "Minnesota",
+  "Minneapolis, MN",
+  "Twin Cities",
+  "Minnesota Department of Transportation",
+  "Metropolitan State University, St. Paul, MN",
+  "person@mnsu.edu",
+  "person@stthomas.edu",
+  "person@mayo.edu",
+  "https://notumn.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Minnesota", "University of Minnesota, Twin Cities", "University of Minnesota, Minneapolis", "University of Minnesota, Duluth", "University of Minnesota Duluth", "University of Minnesota, Morris", "University of Minnesota Rochester", "University of Minnesota Crookston", "Univ. of Minnesota", "Minnesota Supercomputing Institute"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE", "CSD"]
+center_units = []
+home_units = { "Computer Science and Engineering" = 'computer science and engineering|^computer science|\bcs&e\b|\bcse\b', "Computer Science (Duluth)" = 'computer science.{0,40}duluth|duluth.{0,40}computer science', "Electrical and Computer Engineering" = 'electrical (?:and|&) computer engineering|\bece\b', "Industrial and Systems Engineering" = 'industrial (?:and|&) systems engineering|\bisye\b', "Statistics" = '^statistics|school of statistics', "Minnesota Supercomputing Institute" = 'supercomputing institute|\bmsi\b' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CSE = "Department of Computer Science and Engineering", CSD = "Department of Computer Science (Duluth)" }
+full_codes = ["CSE", "CSD"]
+
+[periods]
+school_regex = '''(?<![\w'’])(?<!islamic\s)(?<!mary's\s)(?<!mary’s\s)\buniv(?:ersity|\.)?\s+of\s+minnesota\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# CSE: Department of Computer Science and Engineering, College of Science and Engineering (Twin Cities). The college site cse.umn.edu hosts it since the 2021 web
+# consolidation; earlier www.cs.umn.edu. Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Science and Engineering, University of Minnesota Twin Cities"
+title_match = 'computer science|\bcs&e\b|\bcse\b'
+coverage = "full"
+url = "https://cse.umn.edu/cs/faculty-instructor-directory"
+  [[departments.listings]]
+  slot = "CS&E faculty (legacy host)"
+  kind = "main"
+  url = "www.cs.umn.edu/people/faculty"
+  from = "20160101"
+  to = "20211231"
+  format = ""
+  [[departments.listings]]
+  slot = "CS&E faculty (college site)"
+  kind = "main"
+  url = "cse.umn.edu/cs/faculty-instructor-directory"
+  from = "20220101"
+  to = "20261231"
+  format = ""
+
+# Duluth campus Department of Computer Science (Swenson College of Science and Engineering): same legal university, not ranked separately by GRAS (D-0135). Listing unverified.
+[[departments]]
+code = "CSD"
+name = "Department of Computer Science (Duluth)"
+unit = "Swenson College of Science and Engineering, University of Minnesota Duluth"
+title_match = 'computer science'
+coverage = "full"
+url = "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+  [[departments.listings]]
+  slot = "Duluth CS faculty (legacy host)"
+  kind = "main"
+  url = "www.d.umn.edu/cs/people/faculty.html"
+  from = "20160101"
+  to = "20221231"
+  format = ""
+  [[departments.listings]]
+  slot = "Duluth CS faculty (SCSE site)"
+  kind = "main"
+  url = "scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+  from = "20230101"
+  to = "20261231"
+  format = ""
+
+# ECE is a separate department (not combined with CS): affiliated, as Michigan / Stanford EE. Listing URLs unverified.
+[[affiliated_units]]
+code = "ECE"
+name = "Department of Electrical and Computer Engineering"
+url = "https://cse.umn.edu/ece"
+listings = ["cse.umn.edu/ece/faculty", "www.ece.umn.edu/people/faculty"]
+
+# Industrial and Systems Engineering: optimisation, operations research and data-driven methods; affiliated.
+[[affiliated_units]]
+code = "ISYE"
+name = "Department of Industrial and Systems Engineering"
+url = "https://cse.umn.edu/isye/faculty"
+listings = ["cse.umn.edu/isye/faculty"]
+
+# Statistics (School of Statistics, College of Liberal Arts): affiliated. Listing unverified.
+[[affiliated_units]]
+code = "STAT"
+name = "School of Statistics"
+url = "https://cla.umn.edu/statistics"
+listings = ["cla.umn.edu/statistics/people"]
+
+[thesis]
+kind = "none"
+base_url = "https://conservancy.umn.edu/"
+endpoints = []
+robots = "allowed"
+note = "University Digital Conservancy (conservancy.umn.edu, DSpace; University of Minnesota Libraries) holds theses and dissertations. robots.txt returned HTTP 200 with a generic User-agent: * group that disallows only /search, admin and submission paths (probed 2026-12-09); no group names ClaudeBot or AI agents, but a plain probe of the home page returned HTTP 403, so the host is Wayback-only. No thesis adapter is enabled at stage 0; direct reads only where robots permits."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["University Digital Conservancy theses with adviser metadata", "CS&E PhD defense lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cse.umn.edu/cs/research", "https://cse.umn.edu/ece/research"]
+
+[repository]
+name = "University Digital Conservancy (conservancy.umn.edu, through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'conservancy\.umn\.edu|hdl\.handle\.net/11299/|doi\.org/10\.13020/'
+
+[store]
+path = "stores/umn"
+
+[[hosts]]
+host = "cse.umn.edu"
+use = "live"
+purpose = "College of Science and Engineering site: CS&E, ECE and ISyE faculty directories"
+probe = "https://cse.umn.edu/cs/faculty-instructor-directory"
+
+[[hosts]]
+host = "www.cs.umn.edu"
+use = "wayback-only"
+purpose = "Legacy CS&E department host (redirects to cse.umn.edu/cs); historical captures"
+probe = "https://www.cs.umn.edu/people/faculty"
+
+[[hosts]]
+host = "www.ece.umn.edu"
+use = "wayback-only"
+purpose = "Legacy ECE department host; historical captures"
+probe = "https://www.ece.umn.edu/people/faculty"
+
+[[hosts]]
+host = "scse.d.umn.edu"
+use = "live"
+purpose = "Swenson College of Science and Engineering (Duluth): Computer Science faculty directory"
+probe = "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+
+[[hosts]]
+host = "www.d.umn.edu"
+use = "wayback-only"
+purpose = "Legacy Duluth campus host; historical captures"
+probe = "https://www.d.umn.edu/cs/"
+
+[[hosts]]
+host = "cla.umn.edu"
+use = "live"
+purpose = "College of Liberal Arts: School of Statistics pages"
+probe = "https://cla.umn.edu/statistics"
+
+[[hosts]]
+host = "msi.umn.edu"
+use = "none"
+purpose = "Minnesota Supercomputing Institute: robots.txt disallows ClaudeBot by name (probed 2026-12-09); not read"
+probe = "https://msi.umn.edu/"
+
+[[hosts]]
+host = "conservancy.umn.edu"
+use = "wayback-only"
+purpose = "University Digital Conservancy: theses and dissertations repository (a plain probe returned HTTP 403 on 2026-12-09, so Wayback only)"
+probe = "https://conservancy.umn.edu/"
