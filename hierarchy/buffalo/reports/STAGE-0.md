@@ -11,8 +11,8 @@ Task BUFFALO-S0-1209, branch agent/buffalo-onboard. Scope D-0135 (refining D-009
 
 ## Ids
 - Primary: I63190737 (first in ids.openalex). Lineage = itself plus three multi-institution NSF project children.
-- Related, regex-only (D-0138 pattern): ACCESS I4387152812, XSEDE I4210158039, CloudBank I4405259881. Not excluded: UIUC retains ACCESS and XSEDE as its own
-  lineage ids and UCSD/UIUC exclude CloudBank, and exclusions are subtracted globally.
+- Unlisted (coordinator ruling): ACCESS I4387152812, XSEDE I4210158039, CloudBank I4405259881. Neither excluded nor related: both lists act globally
+  (exclusions are subtracted from every sweep; keep_work gates a related id by the listing school's regex), and UIUC sweeps ACCESS/XSEDE through its lineage.
 - Excluded: Buffalo State University I115441956 (another SUNY campus, not an atlas school), Calspan-University of Buffalo Research Center I4210156279.
   No other atlas school's id is excluded.
 - SUNY parent I1327163397 and Research Foundation for SUNY I4210111819: unswept, unlisted, never excluded. Stony Brook (an atlas school) is kept out by regex only.
@@ -41,5 +41,5 @@ Merge job 32802514 COMPLETED. `atlas stage-gate buffalo 0`: pass, 0 open items, 
 ## Owner questions (recommendations)
 1. Roswell Park and the Buffalo hospitals are associated, not lineage children: left unswept (brief). D-0099's generic "hospitals related, regex-only" would
    add them as related. Recommend leave unswept (Roswell Park is a separate institution; joint appointments are caught by "University at Buffalo" strings).
-2. ACCESS / XSEDE / CloudBank as related, regex-only (shared with UIUC/UCSD). Recommend keep.
+2. ACCESS / XSEDE / CloudBank: worker proposed related, regex-only; coordinator left them unlisted so UIUC's sweep is untouched (see ids_note).
 3. Affiliated units (BMI, Mathematics, ISE) and their listing URLs are provisional. Recommend confirm at stage 1.
