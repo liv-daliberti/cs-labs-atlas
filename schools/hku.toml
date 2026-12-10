@@ -97,6 +97,27 @@ url = "https://www.cs.hku.hk/people/academic-staff/"
   # 20191017..20261002 (Joomla rebuild). Same host www.cs.hku.hk throughout; stage 0's "host moved to an SCDS host" is not borne out: the CS site stayed on
   # www.cs.hku.hk and the SCDS site (www.cds.hku.hk) only holds a school-wide guide.
 
+[[departments]]
+code = "AIDS"
+name = "AI and Data Science"
+unit = "Department of AI and Data Science, School of Computing and Data Science"
+title_match = 'professor|lecturer|data\s+science|artificial\s+intelligence'
+coverage = "full"
+url = "https://ai.hku.hk/people/academic-staff/"
+  [[departments.listings]]
+  slot = "AIDS academic staff"
+  kind = "main"
+  url = "ai.hku.hk/people/academic-staff/"
+  from = "20250701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "hku_cs_any"
+  title_filter = ''
+  # Owner decision 2026-12-10 (coordinator): the department split out of CS inside the window joins the charter so later CS rosters stay comparable.
+  # The host is ai.hku.hk (Joomla, same card markup as the CS site), NOT csai.cds.hku.hk (a teaching/study-plan site with no roster). First archived roster
+  # capture 20250907 (/index.php/people/academic-staff) / 20251205 (/people/academic-staff/): 2025H2, 2026H1, 2026H2.
+
 [[affiliated_units]]
 code = "EEE"
 name = "Electrical and Electronic Engineering"
@@ -166,6 +187,12 @@ host = "www.cs.hku.hk"
 use = "live"
 purpose = "Official Computer Science academic-staff directory; robots allow all, read 2026-12-09."
 probe = "https://www.cs.hku.hk/people/academic-staff/"
+
+[[hosts]]
+host = "ai.hku.hk"
+use = "live"
+purpose = "Department of AI and Data Science staff list (Joomla); robots.txt (read 2026-12-10) disallows only Joomla system folders and one person's profile path, no AI-crawler group."
+probe = "https://ai.hku.hk/people/academic-staff/"
 
 [[hosts]]
 host = "www.cds.hku.hk"

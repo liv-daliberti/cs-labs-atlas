@@ -16,6 +16,9 @@ F20 = '<div class="body_content">\n<div class="row">\n<div class="col-xs-6 col-s
 F24 = '<div class="row"><div class="col-md-4 col-sm-6 col-xs-12 animated fadeInDown row-eq-height">\n<div class="profile_view">\n<div class="row">\n<div class="left col-8 col-sm-8">\n<h4><a href="/index.php/people/academic-staff/hubert"><strong>Chan, Hubert T.H.</strong></a><br /> </h4>\n&nbsp;\n<h4>Associate Professor<br /> BEng(CompSc) Programme Director<br /> CB-429</h4>\n</div>\n<div class="right col-4 col-sm-4 text-center"><a href="/index.php/people/academic-staff/hubert"></a></div>\n</div>\n</div>\n</div>\n<div class="col-md-4 col-sm-6 col-xs-12 animated fadeInDown row-eq-height">\n<div class="profile_view">\n<div class="row">\n<div class="left col-8 col-sm-8">\n<h4><a data-link-type="article" href="/people/academic-staff/ckcheng" target="_self" title="">Cheng, Reynold C.K.</a><br /> </h4>\n&nbsp;\n<h4>Professor<br /> Associate Dean (Student Enrichment). Faculty of Engineering<br /> Steering Committee of Musketers Foundation Institute of Data Science<br /> Data Science &amp; Engineering Programme Director<br /> CB-303</h4>\n</div>\n<div class="right col-4 col-sm-4 text-center"><a href="/index.php/people/academic-staff/ckcheng"></a></div>\n</div>\n</div>\n</div>\n<div class="col-md-4 col-sm-6 col-xs-12 animated fadeInDown row-eq-height">\n<div class="profile_view">\n<div class="row">\n<div class="left col-8 col-sm-8">\n<h4><a href="/index.php/people/academic-staff/twchim"><strong>Chim, Tat Wing</strong></a><br /> </h4>\n&nbsp;\n<h4>Lecturer<br /> HW-519</h4>\n</div>\n<div class="right col-4 col-sm-4 text-center"><a href="/index.php/people/academic-staff/twchim"></a></div>\n</div>\n</div>\n</div>\n</div>\n<h1>Honorary Professors</h1>\n<p><a href="/index.php/people/academic-staff/allenau">Au, Allen M.H.</a> - Honorary Professor</p>\n<p><a href="/index.php/people/academic-staff/dcheung">Cheung, D.W.L.</a> - Honorary Professor</p>\n<p><a data-link-type="custom" href="https://www.ecom-icom.hku.hk/Instructors/cheung-paul-y-s" rel="noopener" target="_blank" title="">Cheung, Paul</a>&nbsp;- Honorary Professor</p>'
 
 
+AIDS_2025 = '<div class="row"><div class="col-md-4 col-sm-6 col-xs-12 animated fadeInDown row-eq-height">\n<div class="profile_view">\n<div class="row">\n<div class="left col-8 col-sm-8"><!--<h4><a href="https://saasweb.hku.hk/staff/yuancao/"><strong>Cao, Yuan</strong></a><br />-->\n<h4><a href="/people/academic-staff/yuancao"><strong>Cao, Yuan</strong></a><br />\n<span style="line-height: 1.8; color: #666666; letter-spacing: 1px; ">曹原</span></h4>\n&nbsp;\n<h4>Assistant Professor<br />\nRR-118</h4>\n</div>\n<!--<div class="right col-4 col-sm-4 text-center"><a href="https://saasweb.hku.hk/staff/yuancao/"></a></div>-->\n<div class="right col-4 col-sm-4 text-center"><a href="/people/academic-staff/yuancao"></a></div>\n</div>\n</div>\n</div>\n<div class="col-md-4 col-sm-6 col-xs-12 animated fadeInDown row-eq-height">\n<div class="profile_view">\n<div class="row">\n<div class="left col-8 col-sm-8">\n<h4><a data-link-type="article" href="/people/academic-staff/ckcheng" target="_self" title=""><strong>Cheng, Reynold C.K.</strong></a><br />\n<span style="line-height: 1.8; color: #666666; letter-spacing: 1px; ">鄭振剛</span> <!----></h4>\n&nbsp;\n<h4>Professor<br />\nDivision Head (AI &amp; Data Science Division) of CDS<br />\nSteering Committee of Musketers Foundation Institute of Data Science<br />\nCB-303</h4>\n</div>\n<div class="right col-4 col-sm-4 text-center"><a href="/index.php/people/academic-staff/ckcheng"></a></div>\n</div>\n</div>\n</div>\n</div>'
+
+
 def _rows(html):
     return [(r['name_listed'], r['titles']) for r in F.hku_cs_any(html)]
 
@@ -57,3 +60,12 @@ def test_2024_profile_cards_and_honorary_professors():
 def test_every_era_is_detected_by_the_dispatch_format():
     for html in (F16, F18, F20, F24):
         assert F.FORMATS['hku_cs_any'][1].search(html)
+
+
+def test_2025_ai_and_data_science_cards_share_the_cs_card_format():
+    """Department of AI and Data Science (ai.hku.hk/people/academic-staff/, capture 20251205): same Joomla cards, a Chinese-name span after the name."""
+    rows = _rows(AIDS_2025)
+    assert rows[0] == ('Cao, Yuan 曹原', ['Assistant Professor'])
+    assert rows[1][0].startswith('Cheng, Reynold C.K.') and rows[1][1][0] == 'Professor' and len(rows[1][1]) == 3
+    assert 'RR-' not in str(rows) and 'CB-' not in str(rows) and not F.is_paged(AIDS_2025)
+    assert F.FORMATS['hku_cs_any'][1].search(AIDS_2025)
