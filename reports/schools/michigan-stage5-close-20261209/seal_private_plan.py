@@ -85,6 +85,7 @@ def bootstrap():
 
 
 def check_plan(plan):
+    require(plan.get('schema_version') == 2, 'Regenerate the draft with deterministic source reconstruction')
     require(plan['school'] == 'michigan' and plan['all84_source_cases_researched'], 'Wrong school/population')
     require(plan['scientific_operations_sha256'] == scientific_hash(plan), 'Scientific operations changed')
     cases = plan['source_cases']
@@ -116,9 +117,26 @@ def check_plan(plan):
     require(seen == {r['name'] for r in load(plan['intake']['path'])['source_cases']}, 'Intake population changed')
     for item in plan['receipts']:
         check_ref(item)
+    check_ref(plan['baseline_store'])
+    check_ref(plan['a_source'])
+    arguments = copy.deepcopy(plan['draft_arguments'])
+    for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out'):
+        arguments[name] = Path(arguments[name])
+    expected = make_plan(argparse.Namespace(**arguments))
+    for field, value in expected.items():
+        if field in ('receipts', 'independent_source_review'):
+            continue
+        require(plan.get(field) == value, 'Plan differs from deterministic reviewed-source reconstruction: ' + field)
+    require(plan['receipts'][:len(expected['receipts'])] == expected['receipts'], 'Changed scientific source receipt chain')
+    if plan['independent_source_review']['verdict'] == 'pending':
+        require(plan['receipts'] == expected['receipts'], 'Pending plan has unexpected approval receipts')
 
 
-def draft(args):
+def make_plan(args):
+    """Derive every ordered write/preimage from exact payloads and baseline only."""
+    args = copy.copy(args)
+    for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out'):
+        setattr(args, name, Path(getattr(args, name)).resolve())
     _, E = bootstrap()
     from pihier.census import reviewed_dblp_orcids
     from pihier.periods import datebounds
@@ -129,6 +147,8 @@ def draft(args):
     require(all(len(x) == 28 for x in (a, b, c)), 'Exactly 28 cases per source batch required')
     require(len(set(a) | set(b) | set(c)) == 84, 'Batches must be disjoint')
     intake = load(args.intake)
+    require(E.store_path('michigan', args.baseline_stores).resolve() ==
+            Path(intake['store']['baseline_copy']).resolve(), 'Wrong original intake baseline store')
     require(set(a) | set(b) | set(c) == {x['name'] for x in intake['source_cases']}, 'Exact intake population required')
     bindings = {**copy.deepcopy(a), **copy.deepcopy(b)}
     credits, corrections, reasons = {}, [], {}
@@ -204,11 +224,16 @@ def draft(args):
         require(matches[0] == correction['proposed_source_record'], 'Unexpected source scalar mutation')
         operation(correction['layer'], None, record, args.c, correction['why'], rows[0])
     workers = sorted(set(args.source_worker) | {v.get('reviewer') for v in bindings.values() if v.get('reviewer')})
-    result = dict(schema_version=1, school='michigan', all84_source_cases_researched=True,
+    arguments = {name: str(Path(getattr(args, name)).resolve())
+                 for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out')}
+    arguments.update(decided_by=args.decided_by, source_worker=args.source_worker)
+    result = dict(schema_version=2, school='michigan', all84_source_cases_researched=True,
+                  draft_arguments=arguments,
                   decided_by=args.decided_by, source_workers=workers,
                   independent_source_review=dict(verdict='pending', reviewer=None),
                   receipts=[ref(p) for p in (args.a, args.b, args.c, args.a_source, args.intake)],
                   intake=ref(args.intake), baseline_store=ref(E.store_path('michigan', args.baseline_stores)),
+                  a_source=ref(args.a_source),
                   scientific_preimage_sha256=apply['scientific_preimage'](args.baseline_stores),
                   operative_payloads={group: dict(**ref(path), people=list(rows))
                                       for group, path, rows in [('A', args.a, a), ('B', args.b, b), ('C', args.c, c)]},
@@ -217,15 +242,25 @@ def draft(args):
                   new_layers=[dict(name=n, shape='map') for n in ('identity-bindings-school.json', 'pi-publication-lists.json') if n not in baseline],
                   operations=operations)
     result['scientific_operations_sha256'] = scientific_hash(result)
+    return result
+
+
+def draft(args):
+    result = make_plan(args)
     check_plan(result)
     write(args.out, result)
 
 
-def review_packet(path, operative, excluded):
+def review_packet(path, operative, excluded, expected_source=None):
     review = load(path)
-    require(review.get('reviewer') and review['reviewer'] not in excluded, 'Source worker cannot independently review its own packet')
-    require(review.get('verdict') == 'pass' or review.get('status') ==
-            'A28_source_binding_calendar_pre_review_accepted_for_parent_private_native_verification', 'Independent source review is not pass')
+    actors = review.get('source_workers', [])
+    require(isinstance(actors, list) and all(isinstance(x, str) for x in actors), 'Invalid source worker actors')
+    require(review.get('reviewer') and review['reviewer'] not in set(excluded) | set(actors), 'Source worker cannot independently review its own packet')
+    if 'verdict' in review:
+        require(review['verdict'] == 'pass', 'Independent source review is not pass')
+    else:
+        require(review.get('status') == 'A28_source_binding_calendar_pre_review_accepted_for_parent_private_native_verification',
+                'Independent source review is not pass')
     accepted = review.get('accepted_operative', review.get('operative_packet'))
     require(accepted is not None, 'Review must name exact accepted operative payload')
     require(check_ref(accepted).resolve() == Path(operative['path']).resolve() and
@@ -233,7 +268,47 @@ def review_packet(path, operative, excluded):
     cases = review['cases']
     names = list(cases) if isinstance(cases, dict) else [r.get('person', r.get('name')) for r in cases]
     require(len(names) == 28 and set(names) == set(operative['people']), 'Review must cover all exact 28 source people')
+    rows = list(cases.values()) if isinstance(cases, dict) else cases
+    accepted_verdicts = {'pass', 'supported', 'pass_for_private_native_verification',
+                         'operative_explicit_source_bounded_periods_and_yearproofs_supported'}
+    for row in rows:
+        values = [value for key, value in row.items() if 'verdict' in key]
+        require(values and all(isinstance(value, str) and value in accepted_verdicts for value in values),
+                'A source case has a failed, pending or missing verdict')
+    if expected_source is not None:
+        source = review.get('source_packet')
+        require(source is not None and check_ref(source).resolve() == Path(expected_source['path']).resolve()
+                and source['sha256'] == expected_source['sha256'], 'A review does not cover the source used for its individual limit')
     return review['reviewer']
+
+
+def check_approved(plan):
+    """Reopen every exact independent receipt at each downstream use."""
+    check_plan(plan)
+    approval = plan['independent_source_review']
+    require(approval['verdict'] == 'pass', 'Complete independent source review required')
+    refs = approval['receipts']
+    require(set(refs) == {'A', 'B', 'C'}, 'All three pinned independent reviews required')
+    reviewers = {}
+    actors = plan['source_workers'] + [plan['decided_by']]
+    for item in refs.values():
+        actors += load(check_ref(item)).get('source_workers', [])
+    for group in ('A', 'B', 'C'):
+        path = check_ref(refs[group])
+        reviewers[group] = review_packet(path, plan['operative_payloads'][group],
+                                         actors,
+                                         plan['a_source'] if group == 'A' else None)
+    require(approval['reviewers'] == reviewers and approval['reviewer'] == '; '.join(sorted(set(reviewers.values()))),
+            'Approval reviewer mapping differs from the exact signed receipts')
+    initial = 5
+    require(plan['receipts'][initial:] == [refs[group] for group in ('A', 'B', 'C')], 'Approval receipt chain is not exact')
+    check_ref(plan['draft_plan'])
+    require(Path(plan['draft_plan']['path']).resolve() == Path(plan['draft_arguments']['out']).resolve(), 'Changed original draft reference')
+    draft = load(plan['draft_plan']['path'])
+    check_plan(draft)
+    require(draft['independent_source_review']['verdict'] == 'pending', 'Approval must originate in a pending exact draft')
+    require(all(plan.get(key) == value for key, value in draft.items()
+                if key not in ('independent_source_review', 'receipts')), 'Approval changed the scientific draft')
 
 
 def approve(args):
@@ -243,22 +318,24 @@ def approve(args):
     require(plan['independent_source_review']['verdict'] == 'pending', 'Preserve earlier approved plans')
     reviews = dict(item.split('=', 1) for item in args.review)
     require(set(reviews) == {'A', 'B', 'C'} and len(args.review) == 3, 'Exactly one independent receipt for each source batch required')
-    reviewers = {group: review_packet(path, plan['operative_payloads'][group], plan['source_workers'] + [plan['decided_by']])
-                 for group, path in reviews.items()}
+    actors = plan['source_workers'] + [plan['decided_by']]
+    for path in reviews.values():
+        actors += load(path).get('source_workers', [])
+    reviewers = {group: review_packet(reviews[group], plan['operative_payloads'][group], actors,
+                                      plan['a_source'] if group == 'A' else None) for group in ('A', 'B', 'C')}
     plan['draft_plan'] = ref(args.plan)
-    plan['receipts'].extend(ref(path) for path in reviews.values())
+    plan['receipts'].extend(ref(reviews[group]) for group in ('A', 'B', 'C'))
     plan['independent_source_review'] = dict(verdict='pass', reviewer='; '.join(sorted(set(reviewers.values()))),
-                                            reviewers=reviewers, receipts={k: ref(p) for k, p in reviews.items()},
+                                            reviewers=reviewers, receipts={group: ref(reviews[group]) for group in ('A', 'B', 'C')},
                                             scope='Exact A28/B28/C28 source payload pre-review only; no native admission, final seeded audit or canonical promotion approval.')
-    check_plan(plan)
+    check_approved(plan)
     write(args.out, plan)
 
 
 def manifest(args):
     require(sha(args.plan) == args.plan_sha256, 'Reviewed plan changed')
     plan = load(args.plan)
-    check_plan(plan)
-    require(plan['independent_source_review']['verdict'] == 'pass', 'Complete independent source review required')
+    check_approved(plan)
     selected = {}
     for case in plan['source_cases']:
         group = case['batch']
@@ -372,8 +449,7 @@ def board(args):
     P, E = bootstrap()
     require(sha(args.plan) == args.plan_sha256, 'Reviewed plan changed')
     plan = load(args.plan)
-    check_plan(plan)
-    require(plan['independent_source_review']['verdict'] == 'pass', 'Source review still pending')
+    check_approved(plan)
     applied = load(args.applied_receipt)
     require(applied['school'] == 'michigan' and applied['canonical_scientific_writes'] is False, 'Require actual private store application')
     require(applied['plan'] == ref(args.plan), 'Private apply used a different plan')

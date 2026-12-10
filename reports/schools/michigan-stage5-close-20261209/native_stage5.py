@@ -29,6 +29,11 @@ board_path = source / 'reports/schools/michigan-stage5-close-20261209/repair-boa
 board = json.loads(board_path.read_text())
 sealer = runpy.run_path(str(Path(__file__).with_name('seal_private_plan.py')))
 sealer['verify_runtime'](board['runtime_sha256'], source)
+reviewed_plan = json.loads(sealer['check_ref'](board['source_plan']).read_text())
+sealer['check_approved'](reviewed_plan)
+assert board['scientific_operations_sha256'] == reviewed_plan['scientific_operations_sha256']
+assert board['source_cases'] == reviewed_plan['source_cases']
+assert board['independent_source_review'] == reviewed_plan['independent_source_review']
 assert board['school'] == key and board['all84_source_cases_researched']
 assert len(board['source_cases']) == 84 and len({c['person'] for c in board['source_cases']}) == 84
 assert all(c['status'] == 'resolved' for c in board['source_cases'])

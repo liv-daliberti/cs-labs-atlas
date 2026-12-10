@@ -36,6 +36,8 @@ def scientific_preimage(stores):
 def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
     assert sha(plan_path) == expected_sha, 'Plan checksum changed'
     plan = json.loads(Path(plan_path).read_text())
+    sealer = runpy.run_path(str(Path(__file__).with_name('seal_private_plan.py')))
+    sealer['check_approved'](plan)
     assert plan['school'] == 'michigan' and plan['all84_source_cases_researched']
     assert plan['independent_source_review']['verdict'] == 'pass'
     operation_sha = hashlib.sha256(json.dumps(
