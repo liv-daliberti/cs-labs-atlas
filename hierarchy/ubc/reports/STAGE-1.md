@@ -35,7 +35,7 @@ Chain 32809495-32809500 (links 1-4 timed out at 59 min and resumed; link 5 compl
 | 2025 | 155 | 120 | 51 | 53 | 83 | - |
 | 2026 | 160 | 119 | 51 | 44 | 73 | 21 |
 
-6613 rows, 25 entries without a quote (reported by the tool, not examined further). ECE doubles in 2021 because the TablePress page lists adjunct and affiliated members the old view omitted; CS and CMPS include adjunct/affiliated groups.
+6638 rows, 0 entries without a quote (25 before: names printed with a middle initial or run-on credential were quoted without them; fixed in the formats). ECE doubles in 2021 because the TablePress page lists adjunct and affiliated members the old view omitted; CS and CMPS include adjunct/affiliated groups.
 
 ## Open half-years (recorded in the charter `listing_gaps`)
 CS 2016 H2 and 2018 H2; STAT 2018 H2 and 2019 H1; iSchool 2018 H2 (no archived 200 capture of the era URL in the exact-URL index); ECE 2026 H2 (empty or challenged newest capture); CMPS 2016-2018, 2019 H1, 2020 H1 (no source: directory site first archived 2019-07) and 2026 H2 (split). Gate does not fail on these.
