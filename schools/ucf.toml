@@ -1,0 +1,298 @@
+# University of Central Florida (UCF) charter. Owner scope D-0135 (2026-12-09), refining D-0099/D-0103: the legal university's domestic campuses count; hospitals related, regex-only.
+# Computing: Department of Computer Science (College of Engineering and Computer Science) is full; the Department of Electrical and Computer Engineering (ECE), Statistics and Data Science,
+# Industrial Engineering and Management Systems (IEMS), the Institute for Simulation and Training (IST), CREOL, FSEC and the NanoScience Technology Center are affiliated.
+# Center for Research in Computer Vision (CRCV) is a CS-adjacent research centre inside the college: its faculty are CS/ECE faculty, so it is not its own department.
+# Traps: bare "UCF" is also the UCF Consortium (Unified Communication Framework) and other acronyms and is never matched bare; "Central Florida" alone names community colleges,
+# hospitals and regional bodies (College of Central Florida, AdventHealth Central Florida, Central Florida Regional Planning Council); University of Florida, Florida State, USF, FIU,
+# FAU, Florida Tech and Florida Polytechnic are different universities. The State University System of Florida (parent I2801649442) is never excluded; left unswept and unlisted.
+key = "ucf"
+name = "University of Central Florida"
+short = "Central Florida"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I106165777"]
+openalex_related = []
+openalex_excluded = ["I4210117267"]
+ror = "https://ror.org/036nfer12"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot only (bin/atlas run tools/oa_institutions.py lineage I106165777 and search 'Central Florida', 'Florida Space', 'Orlando', 'Solar Energy Center', 'Optics and Photonics', 'Simulation and Training', 'Lake Nona'): I106165777 'University of Central Florida', ROR 036nfer12, US, education, lineage [I106165777]. The ROR id is the snapshot's; the live ROR API was not queried. No OpenAlex API call was made.
+Lineage children read: Florida Space Grant Consortium I4210117267 (type other; its lineage holds UCF I106165777 and I4210124779, which is a Utah charter id; a NASA Space Grant consortium of Florida universities headquartered at UCF, multi-institution, not a computing unit): EXCLUDED under D-0099 'separately incorporated or joint entities out'; its authors keep the UCF id only when a work also names UCF itself.
+Associated, not children and left UNLISTED: State University System of Florida I2801649442 (parent; never excluded, never swept: it is a system umbrella of all twelve Florida public universities), Florida High Tech Corridor Council I4405280983 (related association, a multi-university economic-development council).
+UCF's institutes have no OpenAlex institution of their own in the snapshot (searched CREOL / College of Optics and Photonics, Institute for Simulation and Training, Florida Solar Energy Center, NanoScience Technology Center, Lake Nona): their authorships carry I106165777 or only the raw string; they are in scope (internal units) and named in [affiliation].own_units. UCF Lake Nona / College of Medicine and the HCA partnership hospitals (HCA Florida Healthcare, Orlando Health I147878501, AdventHealth Orlando I2799648416, Orlando VA Medical Center I4210133754) have no association to UCF in the snapshot, so none is listed related; medicine only through the CS-related rule.
+Never UCF: University of Florida, Florida State University, University of South Florida, Florida International University, Florida Atlantic University, Florida Institute of Technology, Florida Polytechnic University, Valencia College, Seminole State College of Florida, College of Central Florida I2799880754, AdventHealth / Orlando Health 'Central Florida' entities, Central Florida Regional Planning Council I4210158509. None is another atlas school's id, so they are kept out by the regex and excluded_regex only."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucf.edu"]
+email_domains = ["ucf.edu", "knights.ucf.edu", "cs.ucf.edu", "eecs.ucf.edu", "ece.ucf.edu", "crcv.ucf.edu", "creol.ucf.edu", "ist.ucf.edu", "fsec.ucf.edu", "stat.ucf.edu", "mail.ucf.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["ufl.edu", "fsu.edu", "usf.edu", "fiu.edu", "fau.edu", "fit.edu", "floridapoly.edu", "valenciacollege.edu", "seminolestate.edu", "cf.edu", "adventhealth.com", "orlandohealth.com"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?central\s+florida\b|(?<![\w.-])(?:[\w-]+\.)*ucf\.edu\b|\bucf\s+(?:college|school|department|dept|health|lake\s+nona|creol|crcv|fsec)\b|\binstitute\s+for\s+simulation\s+(?:and|&)\s+training\b|\bflorida\s+solar\s+energy\s+center\b|\bnanoscience\s+technology\s+center\b|\bcreol\b.{0,40}\bcollege\s+of\s+optics\b|\bcollege\s+of\s+optics\s+(?:and|&)\s+photonics\b|\bcenter\s+for\s+research\s+in\s+computer\s+vision\b'''
+excluded_regex = '''\bcollege\s+of\s+central\s+florida\b|\bcentral\s+florida\s+college\b|\badventhealth\b.{0,30}\bcentral\s+florida\b|\bcentral\s+florida\s+(?:regional|health|pulmonary|eye|neurosurgery|cardiovascular)\b|\bseminole\s+state\s+college\b|\bvalencia\s+college\b|\buniversity\s+of\s+florida\b|\bflorida\s+state\s+university\b|\buniversity\s+of\s+south\s+florida\b|\bflorida\s+international\s+university\b|\bflorida\s+atlantic\s+university\b|\bflorida\s+(?:institute\s+of\s+technology|polytechnic)\b'''
+loose = '''\bcentral\s+florida\b|\bucf\.edu\b|\borlando,?\s+(?:fl|florida)\b.{0,40}\b328\d\d\b|\bucf\b'''
+own_units = '''\binstitute\s+for\s+simulation\s+(?:and|&)\s+training\b|\bflorida\s+solar\s+energy\s+center\b|\bnanoscience\s+technology\s+center\b|\bcollege\s+of\s+optics\s+(?:and|&)\s+photonics\b|\bcenter\s+for\s+research\s+in\s+computer\s+vision\b|\bcollege\s+of\s+engineering\s+(?:and|&)\s+computer\s+science\b.{0,40}\b(?:central\s+florida|ucf)\b'''
+must_match = [
+  "University of Central Florida",
+  "University of Central Florida, Orlando, FL 32816, USA",
+  "Department of Computer Science, University of Central Florida, Orlando, Florida",
+  "Univ. of Central Florida, Orlando",
+  "Univ Central Florida",
+  "Center for Research in Computer Vision, University of Central Florida",
+  "Center for Research in Computer Vision",
+  "CREOL, The College of Optics and Photonics, University of Central Florida",
+  "College of Optics and Photonics",
+  "Institute for Simulation and Training, Orlando, FL",
+  "Florida Solar Energy Center, Cocoa, FL",
+  "NanoScience Technology Center, Orlando",
+  "UCF College of Medicine",
+  "UCF Lake Nona",
+  "ucf.edu",
+  "person@ucf.edu",
+  "person@knights.ucf.edu",
+  "person@crcv.ucf.edu",
+  "https://www.cs.ucf.edu/people/faculty/",
+  "https://www.crcv.ucf.edu/",
+]
+must_not_match = [
+  "College of Central Florida, Ocala, FL",
+  "Central Florida College",
+  "AdventHealth Central Florida Division",
+  "AdventHealth Orlando, Orlando, FL",
+  "Orlando Health, Orlando, FL",
+  "Central Florida Regional Planning Council",
+  "Central Florida Neurosurgery Institute",
+  "Seminole State College of Florida",
+  "Valencia College, Orlando, FL",
+  "University of Florida, Gainesville, FL",
+  "Florida State University, Tallahassee",
+  "University of South Florida, Tampa",
+  "Florida International University, Miami",
+  "Florida Atlantic University, Boca Raton",
+  "Florida Institute of Technology, Melbourne",
+  "Florida Polytechnic University, Lakeland",
+  "State University System of Florida",
+  "Central Florida",
+  "Florida",
+  "UCF",
+  "UCF Consortium",
+  "Unified Communication Framework (UCF)",
+  "UCF Mellanox",
+  "Central Florida Research Park",
+  "person@ufl.edu",
+  "person@fsu.edu",
+  "person@usf.edu",
+  "person@fiu.edu",
+  "https://notucf.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Central Florida", "Univ. of Central Florida", "Center for Research in Computer Vision", "Institute for Simulation and Training", "Florida Solar Energy Center", "College of Optics and Photonics", "UCF"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = []
+home_units = { "Department of Computer Science" = 'computer\s+science|\bcs\b|\beecs\b|electrical\s+engineering\s+and\s+computer\s+science', "Department of Electrical and Computer Engineering" = 'electrical\s+and\s+computer\s+engineering|\bece\b|^electrical\s+engineering', "Department of Statistics and Data Science" = 'statistics', "Institute for Simulation and Training" = 'simulation\s+and\s+training|\bist\b', "Industrial Engineering and Management Systems" = 'industrial\s+engineering', "Center for Research in Computer Vision" = 'computer\s+vision|\bcrcv\b' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Department of Computer Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?central\s+florida\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# CS: the Department of Computer Science of the College of Engineering and Computer Science. Until the EECS era ended (about 2018, to be settled by stage 1 from archived pages) the
+# school was the combined School of Electrical Engineering and Computer Science (EECS): that combined era is FULL, so EECS listings feed this department; after the split ECE is affiliated.
+# Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "College of Engineering and Computer Science (the School of Electrical Engineering and Computer Science, EECS, until the split)"
+title_match = 'computer\s+science|electrical\s+engineering\s+and\s+computer\s+science|\beecs\b'
+coverage = "full"
+url = "https://www.cs.ucf.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "EECS faculty (combined era)"
+  kind = "main"
+  url = "www.eecs.ucf.edu/faculty"
+  from = "20160101"
+  to = "20181231"
+  format = ""
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.cs.ucf.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# ECE: separate department after the split: affiliated (computing as object or method), as Michigan / Stanford EE.
+[[affiliated_units]]
+code = "ECE"
+name = "Department of Electrical and Computer Engineering"
+url = "https://www.ece.ucf.edu/faculty-directory/"
+listings = ["www.ece.ucf.edu/faculty-directory/"]
+
+[[affiliated_units]]
+code = "STAT"
+name = "Department of Statistics and Data Science"
+url = "https://sciences.ucf.edu/sdmss/people/"
+listings = ["sciences.ucf.edu/sdmss/people/"]
+
+[[affiliated_units]]
+code = "IST"
+name = "Institute for Simulation and Training"
+url = "https://www.ist.ucf.edu/"
+listings = ["www.ist.ucf.edu/"]
+
+[[affiliated_units]]
+code = "IEMS"
+name = "Department of Industrial Engineering and Management Systems"
+url = "https://iems.ucf.edu/faculty-honors/"
+listings = ["iems.ucf.edu/faculty-honors/"]
+
+[[affiliated_units]]
+code = "CREOL"
+name = "CREOL, The College of Optics and Photonics"
+url = "https://creol.ucf.edu/people/faculty/"
+listings = ["creol.ucf.edu/people/faculty/"]
+
+[[affiliated_units]]
+code = "NSTC"
+name = "NanoScience Technology Center"
+url = "https://nanoscience.ucf.edu/faculty/"
+listings = ["nanoscience.ucf.edu/faculty/"]
+
+[[affiliated_units]]
+code = "FSEC"
+name = "Florida Solar Energy Center"
+url = "https://energyresearch.ucf.edu/"
+listings = ["energyresearch.ucf.edu/"]
+
+[thesis]
+kind = "none"
+base_url = "https://stars.library.ucf.edu/"
+endpoints = []
+robots = "allowed"
+note = "STARS (Showcase of Text, Archives, Research & Scholarship, stars.library.ucf.edu, bepress Digital Commons run by UCF Libraries) holds UCF theses and dissertations. robots.txt returned HTTP 200 and allows (tools/school_hosts.py 2026-12-09, Crawl-delay 2) (hierarchy/ucf/hosts.json). No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["STARS doctoral dissertations with adviser metadata", "CS PhD defense and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.crcv.ucf.edu/", "https://www.cs.ucf.edu/research/"]
+
+[repository]
+name = "STARS (UCF Libraries, stars.library.ucf.edu), through OpenAlex and CORE; direct reads only where robots permits"
+pattern = 'stars\.library\.ucf\.edu|library\.ucf\.edu'
+
+[store]
+path = "stores/ucf"
+
+[[hosts]]
+host = "www.cs.ucf.edu"
+use = "live"
+purpose = "Department of Computer Science: faculty directory"
+probe = "https://www.cs.ucf.edu/faculty-directory/"
+
+[[hosts]]
+host = "www.eecs.ucf.edu"
+use = "wayback-only"
+purpose = "Legacy School of Electrical Engineering and Computer Science host (live URL now redirects to the college host); historical captures"
+probe = "http://www.eecs.ucf.edu/faculty"
+
+[[hosts]]
+host = "www.cecs.ucf.edu"
+use = "live"
+purpose = "College of Engineering and Computer Science host (target of the old EECS redirect)"
+probe = "https://www.cecs.ucf.edu/"
+
+[[hosts]]
+host = "www.ece.ucf.edu"
+use = "live"
+purpose = "Department of Electrical and Computer Engineering: faculty directory (affiliated)"
+probe = "https://www.ece.ucf.edu/faculty-directory/"
+
+[[hosts]]
+host = "sciences.ucf.edu"
+use = "live"
+purpose = "College of Sciences: Statistics and Data Science people pages (affiliated)"
+probe = "https://sciences.ucf.edu/sdmss/people/"
+
+[[hosts]]
+host = "www.ist.ucf.edu"
+use = "live"
+purpose = "Institute for Simulation and Training"
+probe = "https://www.ist.ucf.edu/"
+
+[[hosts]]
+host = "iems.ucf.edu"
+use = "live"
+purpose = "Industrial Engineering and Management Systems (affiliated)"
+probe = "https://iems.ucf.edu/faculty-honors/"
+
+[[hosts]]
+host = "creol.ucf.edu"
+use = "live"
+purpose = "CREOL, The College of Optics and Photonics (affiliated)"
+probe = "https://creol.ucf.edu/people/faculty/"
+
+[[hosts]]
+host = "nanoscience.ucf.edu"
+use = "live"
+purpose = "NanoScience Technology Center (affiliated)"
+probe = "https://nanoscience.ucf.edu/faculty/"
+
+[[hosts]]
+host = "energyresearch.ucf.edu"
+use = "live"
+purpose = "Florida Solar Energy Center (now under UCF energy research site)"
+probe = "https://energyresearch.ucf.edu/"
+
+[[hosts]]
+host = "www.crcv.ucf.edu"
+use = "live"
+purpose = "Center for Research in Computer Vision"
+probe = "https://www.crcv.ucf.edu/"
+
+[[hosts]]
+host = "stars.library.ucf.edu"
+use = "live"
+purpose = "STARS: UCF theses and dissertations repository"
+probe = "https://stars.library.ucf.edu/"
+
+[[hosts]]
+host = "www.ucf.edu"
+use = "live"
+purpose = "University main site"
+probe = "https://www.ucf.edu/"
