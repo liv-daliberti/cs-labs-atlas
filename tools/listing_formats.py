@@ -9422,3 +9422,33 @@ def tudelft_professors_any(h):
 FORMATS['tudelft_professors_table'] = (tudelft_professors_table, re.compile(r'(?!)'))
 FORMATS['tudelft_professors_grid'] = (tudelft_professors_grid, re.compile(r'(?!)'))
 FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)'))
+
+
+_TUDELFT_RANK = re.compile(r'^(?:\((?:affiliated|adjunct|part-time)\)\s*)?(?:(?:full|associate|assistant|emeritus|visiting|adjunct|honorary|guest|part-time|extraordinary)\s+)*(?:professor|lecturer)\b'
+                           r'|^(?:hoogleraar|universitair\s+(?:hoofd)?docent)\b', re.I)
+_TUDELFT_NAME = re.compile(r"^(?:(?:Prof|Dr|Ir|Drs|Mr|Ing|MSc|PhD)\.?\s*)*[^\W\d_][^\d@:;|/]{1,58}$")
+
+
+def tudelft_people_lines(h):
+    """TU Delft section 'People' pages (tudelft.nl/ewi/.../<section>/people, the groups' own wis/alg/ens/pl.ewi.tudelft.nl/people sites): every section site and era
+    uses its own template, but all print one person as a name line followed at once by a title line ('Full Professor', 'assistant professor (tenure track)',
+    'Professor', '(Affiliated) Full Professor @ CEL'). The format reads the page's text lines and keeps a name line whose next line is a professor or lecturer title.
+    Postdocs, PhD candidates, guests and staff are not kept; office, e-mail and phone lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style', 'noscript', 'nav', 'header', 'footer']):
+        t.decompose()
+    lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
+    lines = [x for x in lines if x]
+    out = []
+    for i in range(1, len(lines)):
+        title = lines[i]
+        if len(title) > 80 or not _TUDELFT_RANK.search(title):
+            continue
+        name = lines[i - 1]
+        if not _TUDELFT_NAME.match(name) or _TUDELFT_RANK.search(name) or len(name.split()) > 6:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['tudelft_people_lines'] = (tudelft_people_lines, re.compile(r'(?!)'))
