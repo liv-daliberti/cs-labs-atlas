@@ -8773,7 +8773,7 @@ def tuwien_inf_professorinnen(h):
         if not sur:
             continue
         title = ' '.join(cells[1].get_text().split())
-        out.append(dict(name_listed=f'{sur}, {given}' if given else sur, titles=[title] if title else [], homepage=None, division=group, profile=None))
+        out.append(dict(name_listed=f'{sur}, {given}' if given else sur, quote_name=f'{sur} {given}'.strip(), titles=[title] if title else [], homepage=None, division=group, profile=None))
     return out
 
 
