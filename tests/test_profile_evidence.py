@@ -437,3 +437,55 @@ def test_gate_counts_edition_dated_halves_as_covered_not_partial(tree):
 def test_sfu_personal_page_web_site_furniture():
     page = '<html><body><h1>Jean-François Bégin’s Web Site</h1><p>Assistant Professor, Statistics and Actuarial Science</p></body></html>'
     assert PF.parse(page, 'sfu_stat_profile')['name_listed'] == 'Jean-François Bégin'
+
+
+# ---- ASU acceptance fixes: academic-year sources, given-first names, PDF text, the DATA_FILES entry ----
+
+def test_dated_academic_year_source_becomes_halves_and_given_first_names():
+    import hashlib
+    import listing_rows as R
+    c = sqlite3.connect(':memory:')
+    c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')
+    raw = b'<html><body><p>Instructional Faculty List 2018-2019</p><p>Ahn, Gail-Joon Professor Sch of Computing</p></body></html>'
+    sha = hashlib.sha256(raw).hexdigest()
+    c.execute('insert into live values(?,?,?,?,?,?,?)', ('https://x.edu/f.html', '2026-12-10T16:11:34', 200, sha, 'text/html', zlib.compress(raw), ''))
+    src = dict(dept='CS', slot='faculty', source_kind='catalog_faculty_list', url='https://x.edu/f.html', sha256=sha, fetched_at='2026-12-10T16:11:34',
+               evidence_date=dict(year=2019, academic_year='2018-2019'), date_text='Instructional Faculty List 2018-2019',
+               entries=[dict(name='Ahn, Gail-Joon', title='Professor', quote='Ahn, Gail-Joon Professor Sch of Computing')])
+    import school_web as sw
+    flat = lambda r, ct, u: ' '.join(' '.join(t for _, t in sw.extract.blocks(sw.body(r), ct, u)).split())  # noqa: E731
+    rows, cov, _ = PE.dated_evidence_rows(dict(sources=[src]), c, {'CS'}, {}, {'CS': __import__('re').compile('.')}, R.listing_rank, R.public_quote, flat, given_first=R.given_first)
+    assert [(r['year'], r['half'], r['name'], r['name_listed']) for r in rows] == [(2018, 'H2', 'Gail-Joon Ahn', 'Ahn, Gail-Joon'), (2019, 'H1', 'Gail-Joon Ahn', 'Ahn, Gail-Joon')]
+    assert [x[1:] for x in cov] == [(2018, 'catalog_faculty_list H2', 'partial: catalog_faculty_list (1 names)'), (2019, 'catalog_faculty_list H1', 'partial: catalog_faculty_list (1 names)')]
+
+
+def test_dated_evidence_manifest_is_a_registered_data_file_and_pdf_needs_pdftotext(tmp_path, monkeypatch):
+    import hashlib
+    import atlas_paths as P
+    import listing_rows as R
+    assert 'dated-evidence.json' in {r[0] for r in P.DATA_FILES}
+    raw = b'%PDF-1.4 fake'
+    sha = hashlib.sha256(raw).hexdigest()
+    db = tmp_path / 'school-captures.sqlite'
+    c = sqlite3.connect(db)
+    c.execute('create table live (url text primary key, fetched_at text, status int, sha256 text, content_type text, raw_zlib blob, text text)')
+    c.execute('insert into live values(?,?,?,?,?,?,?)', ('https://x.edu/a.pdf', 't', 200, sha, 'application/pdf', zlib.compress(raw), ''))
+    c.commit()
+    c.close()
+    man = tmp_path / 'dated-evidence.json'
+    src = dict(dept='CS', slot='s', source_kind='annual_report', url='https://x.edu/a.pdf', sha256=sha, fetched_at='t', evidence_date=dict(year=2020, half='H1'),
+               date_text='2020', entries=[dict(name='A B', quote='A B')])
+    man.write_text(json.dumps(dict(sources=[src])))
+    monkeypatch.setattr(R.P, 'data', lambda name, school=None, **k: man if name == 'dated-evidence.json' else db)
+    monkeypatch.setattr(R.S, 'listing_units', lambda cfg: [{'code': 'CS'}])
+    def fake_run(cmd, **kw):
+        assert cmd[0] == 'pdftotext' and cmd[1] == '-layout' and kw['input'] == raw
+        return __import__('types').SimpleNamespace(stdout=b'Annual report 2020  A B  Professor')
+    monkeypatch.setattr(R.subprocess, 'run', fake_run)
+    rows, cov, _ = R.dated_evidence('k', {'window': [2016, 2026]}, {}, {'CS': __import__('re').compile('.')})
+    assert rows[0]['name'] == 'A B' and cov[0][3] == 'partial: annual_report (1 names)'
+    def missing(cmd, **kw):
+        raise FileNotFoundError('pdftotext')
+    monkeypatch.setattr(R.subprocess, 'run', missing)
+    with pytest.raises(RuntimeError, match='pdftotext'):
+        R.dated_evidence('k', {'window': [2016, 2026]}, {}, {'CS': __import__('re').compile('.')})

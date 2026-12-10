@@ -712,10 +712,16 @@ def dated_evidence(key, cfg, rw, tm):
     if not manifest.exists():
         return [], [], collections.Counter()
     def flat_of(raw, ct, url):
+        if (ct or '').lower().startswith('application/pdf') or wb_body(raw)[:5] == b'%PDF-':   # a PDF catalog or report: pdftotext, never a silent empty page
+            try:
+                out = subprocess.run(['pdftotext', '-layout', '-', '-'], input=wb_body(raw), capture_output=True, check=True).stdout
+            except FileNotFoundError as exc:
+                raise RuntimeError('pdftotext (poppler-utils) is required to read a PDF dated-evidence source') from exc
+            return ' '.join(out.decode('utf8', 'replace').split())
         return ' '.join(' '.join(t for _, t in html_extract.blocks(wb_body(raw), ct, url)).split())
     with sqlite3.connect(f'file:{P.data("school-captures.sqlite", key)}?mode=ro', uri=True) as c:
         return PE.dated_evidence_rows(json.loads(manifest.read_text()), c, {d['code'] for d in S.listing_units(cfg)}, rw, tm, listing_rank, public_quote, flat_of,
-                                      tuple(cfg.get('window') or (2000, 2100)))
+                                      tuple(cfg.get('window') or (2000, 2100)), given_first)
 
 
 def main(key, out_dir=None, live_manifest=None):

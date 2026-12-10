@@ -573,7 +573,7 @@ DATED_KINDS = re.compile(r'[a-z][a-z0-9_]{2,40}$')
 DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
 
 
-def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match, listing_rank, public_quote, flat_of, window=(2000, 2100)):
+def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match, listing_rank, public_quote, flat_of, window=(2000, 2100), given_first=None):
     """([row], [(dept, year, coverage name, status)], Counter) from the reviewed hierarchy/<key>/reviewed/dated-evidence.json.
 
     Evidence that was FETCHED now (school_web.live, table `live`) but PRINTS a past date: a live past unit outline, a live copy of a past catalog edition,
@@ -607,20 +607,27 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         if norm(src['date_text']) not in flat and norm(src['date_text']) not in url:
             raise ValueError(f'dated evidence date_text is not in the page or its URL: {where}')
-        label = half if half else f'AY{ay}'
+        # an academic-year source covers S H2 .. E H1 (2018-2019: 2018H2, 2019H1; the same rule as an edition-dated capture); a half source its own half
+        spans = edition_halves(ay) if ay else [(year, half)]
+        norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         for e in entries:
             name, title, quote = norm(e.get('name')), norm(e.get('title')), norm(e.get('quote'))
             if not name or not quote or quote not in flat or name not in quote or (title and title not in flat):
                 raise ValueError(f'dated evidence entry quote/name/title is not verbatim in the page: {where}: {name!r}')
             titles = [title] if title else []
-            dt = [t for t in titles if title_match[dept].search(t)]
-            observed = f'{year}{"0101" if half != "H2" else "0701"}'
-            extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **({'academic_year': ay} if ay else {}))
-            rows.append(evidence_row(dept, src['slot'], year, half, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, year),
-                                     url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {year} {label}, fetched {saved[0][:10]}', **extra))
-            counts['dated_rows'] += 1
-            groups[(dept, year, f'{kind} {label}')]['names'].add(name)
-        groups[(dept, year, f'{kind} {label}')]['complete'] &= complete
+            for y, h in spans:
+                dt = [t for t in titles if title_match[dept].search(t)]
+                observed = f'{y}{"0101" if h != "H2" else "0701"}' if not ay else f'{spans[0][0]}0701'
+                extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **({'academic_year': ay} if ay else {}))
+                row = evidence_row(dept, src['slot'], y, h, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, y),
+                                   url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
+                if given_first:   # the listing formats' normalisation: 'Last, First' -> 'First Last' (name_listed keeps the printed form)
+                    row['name'] = given_first(name)
+                rows.append(row)
+                counts['dated_rows'] += 1
+                groups[(dept, y, f'{kind} {h}')]['names'].add(row['name'])
+        for y, h in spans:
+            groups[(dept, y, f'{kind} {h}')]['complete'] &= complete
     for (dept, year, name), g in sorted(groups.items()):
         cov.append((dept, year, name, 'ok' if g['complete'] else f"partial: {name.rsplit(' ', 1)[0]} ({len(g['names'])} names)"))
     return rows, cov, counts

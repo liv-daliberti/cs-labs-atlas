@@ -270,6 +270,7 @@ DATA_FILES = [  # (name, kind, path today, path after the move); {school} is the
     # per school: reviewed decisions and researched evidence (the build's inputs)
     ('bulletin-listing-sources.json', 'reviewed', 'hierarchy/{school}/bulletin-listing-sources.json', 'hierarchy/{school}/reviewed/bulletin-listing-sources.json'),
     ('live-listing-sources.json', 'reviewed', 'hierarchy/{school}/live-listing-sources.json', 'hierarchy/{school}/reviewed/live-listing-sources.json'),
+    ('dated-evidence.json', 'reviewed', 'hierarchy/{school}/dated-evidence.json', 'hierarchy/{school}/reviewed/dated-evidence.json'),   # reviewed past-dated live pages (tools/profile_evidence.dated_evidence_rows)
     ('release-corrections.json', 'reviewed', 'hierarchy/{school}/release-corrections.json', 'hierarchy/{school}/reviewed/release-corrections.json'),   # removals of published rows the owner rules explain (tools/pi_release.py compare)
     ('gap-evidence.json', 'reviewed', 'hierarchy/{school}/gap-evidence.json', 'hierarchy/{school}/reviewed/gap-evidence.json'),
     ('few-students-evidence.json', 'reviewed', 'hierarchy/{school}/few-students-evidence.json', 'hierarchy/{school}/reviewed/few-students-evidence.json'),
