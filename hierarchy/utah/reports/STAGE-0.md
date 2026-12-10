@@ -5,7 +5,8 @@ Scope: D-0135 (refining D-0099 / D-0103). Primary OpenAlex id I223532165 (ROR 03
 ## Ids
 - Related, regex-only: University of Utah Hospital I2803026726, University of Utah Health Care I4210148268, Huntsman Cancer Institute I2801159745.
 - Lineage children excluded: Utah Space Grant Consortium I4210086494, NSF CI Compass I4396570572, NSF-Simons AI Institute for Cosmic Origins I4405256350 (multi-institution; their works still carry I223532165).
-- Excluded, never swept: Primary Children's I1324574813, RMACC I4401726913, Utah System of Higher Education I2801365484, Utah State I121980950, Utah Valley I197572798, Southern Utah I110496330, Utah Tech I218822139.
+- Excluded, never swept: Primary Children's I1324574813, RMACC I4401726913, Utah State I121980950, Utah Valley I197572798, Southern Utah I110496330, Utah Tech I218822139.
+- Parent Utah System of Higher Education I2801365484: never swept, not excluded (coordinator fix 2026-12-09; a parent is never excluded).
 - Utah Asia Campus (Incheon): no OpenAlex id of its own in the snapshot; abroad, out. Raw strings are caught by excluded_regex (and the main regex does not match "University of Utah Asia"); host asia.utah.edu excluded.
 
 ## Units
