@@ -7796,3 +7796,36 @@ def uic_cs_profile_teaser(h):
 
 
 FORMATS['uic_cs_profile_teaser'] = (uic_cs_profile_teaser, re.compile(r'<article class="profile-teaser'))
+
+
+def yale_cpsc_table(h):
+    """Yale Computer Science Drupal 7 site 2016-2025-04 (cpsc.yale.edu/people/faculty): one table, `td.views-field-name` per person. The name is the
+    `a.username` link text; the cell text is `Name, degrees ... Joined Yale Faculty YYYY.` then <br>-separated lines: the title line (kept verbatim,
+    one title), the postal address, the e-mail link and the phone (all dropped), then the 'Website' link (kept as the homepage). The whole faculty is on
+    one page (an A-Z summary of /people/faculty/<letter> links is a filter, not a pager). From 2023 the picture is no longer linked; the profile is the name link."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for td in soup.select('td.views-field-name'):
+        a = td.find('a', class_='username')
+        if a is None:
+            continue
+        name = clean(a.get_text(' '))
+        lines, cur = [], []
+        for node in td.children:
+            if getattr(node, 'name', None) == 'br':
+                lines.append(clean(' '.join(cur)))
+                cur = []
+            elif getattr(node, 'name', None) is None:
+                cur.append(str(node))
+            elif node.name != 'a' or 'username' in (node.get('class') or []):
+                cur.append(node.get_text(' '))
+        lines.append(clean(' '.join(cur)))
+        title = lines[1].replace('\xad', '') if len(lines) > 1 else ''
+        if not name or not title:
+            continue
+        site = next((x['href'] for x in td.find_all('a', href=True) if x.get_text(strip=True) == 'Website'), None)
+        out.append(dict(name_listed=name, titles=[title], homepage=site, profile=a['href']))
+    return out
+
+
+FORMATS['yale_cpsc_table'] = (yale_cpsc_table, re.compile(r'class="username"[^>]*>[^<]+</a>'))
