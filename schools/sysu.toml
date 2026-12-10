@@ -1,0 +1,260 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "sysu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Sun Yat-sen University"                 # full official name ("University of Michigan")
+short = "SYSU"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[evidence]
+source = "json"
+
+[ids]
+# D-0135 / D-0099 / D-0103: the legal university and its three domestic campuses (Guangzhou South/North/East, Zhuhai, Shenzhen); hospitals related, regex-only; joint/provincial laboratories and national labs out (unswept, unlisted).
+openalex = ["I157773358"]
+# Related (not lineage), regex-only: authorships tagged only with these count when the raw string names SYSU. Eight SYSU affiliated hospitals (First, Third, Fifth, Sixth, Seventh, Eighth, Sun Yat-sen Memorial, Cancer Center), the Hospital of Stomatology and the Solar Energy Research Institute (SYSU's own facility).
+openalex_related = ["I4210128921", "I4210146956", "I4210113039", "I4210093460", "I4210096354", "I4387154481", "I4210097354", "I4210146711", "I4387155047", "I4210119259"]
+# Excluded: National Sun Yat-sen University (Kaohsiung, Taiwan; a different university) and the Koo Foundation Sun Yat-Sen Cancer Center (Taipei). Neither carries the SYSU primary in its lineage. The Guangdong provincial / Peng Cheng laboratories need no listing: they do not hold SYSU in their lineage and are neither related nor swept.
+openalex_excluded = ["I142974352", "I4210136900", "I4210136793", "I4391012567", "I4210106122", "I4405260597"]
+ror = "https://ror.org/0064kty71"
+ids_note = """Local OpenAlex snapshot institutions table (no API calls, checked 2026-12-09): I157773358 'Sun Yat-sen University', ROR 0064kty71, CN, education, lineage [I157773358]; primary id from scratch/onboard44-1209/primary-ids.json.
+Lineage children read one by one and left in the lineage (swept with the primary, unlisted): Zhongshan Ophthalmic Center I4401726874 (SYSU's eye hospital and institute; lineage [I157773358, I4401726874]), National Supercomputer Center in Guangzhou I4405256355
+(SYSU-run Tianhe-2 centre), and four State Key Laboratories hosted by SYSU (Optoelectronic Materials and Technology I4391767867, Oncology in South China I4391768007, Ophthalmology I4391768270, Pest Control and Resource Utilization I4391768288);
+none is a separate legal entity or another atlas school's. Related ('associated', not lineage): the 8 numbered/named affiliated hospitals, Hospital of Stomatology I4387155047 and Solar Energy Research Institute I4210119259 are listed as related, regex-only.
+Associated institutions deliberately left unlisted and unswept: Guangzhou Women and Children Medical Center I4210105982, Hainan Eye Hospital I4210128272 and Shantou Central Hospital I4210139852 (hospitals with their own identity; their strings rarely name SYSU),
+and the SYSU-CMU International Joint Research Institute I4210129003 (a joint institute whose OpenAlex lineage is its own and whose associated list holds Carnegie Mellon, an atlas school: never excluded, left unswept; its SYSU bylines are admitted by the regex through the primary id).
+Excluded ids: National Sun Yat-sen University I142974352 (ROR 00mjawt10, Kaohsiung, TW) and Koo Foundation Sun Yat-Sen Cancer Center I4210136900 (TW); Peng Cheng Laboratory I4210136793, Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai) I4391012567 and (Guangzhou) I4210106122,
+Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen) I4405260597: separately incorporated joint or provincial laboratories (D-0135), each with its own self-lineage, none in another charter. Pazhou Lab and Guangzhou Laboratory I4405252760 have no
+SYSU lineage and are not listed. Campuses: Guangzhou South, North and East, Zhuhai and Shenzhen are the same legal university and have no separate OpenAlex id; GRAS ranks SYSU as one institution. Look-alikes held by regex or hosts: Zhongshan Hospital (Fudan), Zhongshan city
+institutions, Zhongshan Polytechnic, UESTC Zhongshan Institute, Guangdong University of Technology, SCUT, Jinan University, Guangzhou University, SYSU Nanfang College and Xinhua College (independent colleges). Hospital ids are 'related' only: none holds the primary in its lineage, so related status cannot strip the primary.
+The filtered snapshot predates this charter: the shared extension ext-onboard44-1209 supplies the works. ROR relationships were not independently verified (api.ror.org not called)."""
+
+[web]
+domains = ["sysu.edu.cn"]
+email_domains = ["sysu.edu.cn", "mail.sysu.edu.cn", "mail2.sysu.edu.cn", "mail3.sysu.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["nsysu.edu.tw", "gdut.edu.cn", "scut.edu.cn", "jnu.edu.cn", "gzhu.edu.cn", "fudan.edu.cn", "pcl.ac.cn"]   # National Sun Yat-sen (TW), Guangdong Univ. of Technology, SCUT, Jinan Univ., Guangzhou Univ., Fudan (Zhongshan Hospital), Peng Cheng Laboratory
+profile_pages = ['^faculty\.sysu\.edu\.cn/', '^cse\.sysu\.edu\.cn/content/\d+$']
+
+[affiliation]
+# 'Sun Yat-sen University' (Sun Yat-Sen, Sun Yat sen, Sun Yatsen, Univ.), the old name Zhongshan University, 中山大学, sysu.edu.cn, the Sun Yat-sen Memorial Hospital and Zhongshan Ophthalmic Center (SYSU units whose strings often omit the university).
+# Never National Sun Yat-sen University (Kaohsiung), Zhongshan Hospital (Fudan), Zhongshan city institutions, Guangdong University of Technology, SCUT, Jinan University; SYSU Nanfang / Xinhua Colleges are independent colleges.
+regex = '''(?<!national )(?<!nat\. )(?<!natl\. )\bsun[\s-]*yat[\s-]*sen\s+univ(?:ersity|\.)?(?!\w)(?!\s+(?:nanfang|xinhua)\s+college)|(?<!national )\bzhongshan\s+univ(?:ersity|\.)?(?!\w)|(?<![国國]立)中山大[学學](?!南方学院|新华学院)|\bsun[\s-]*yat[\s-]*sen\s+memorial\s+hospital|\bzhongshan\s+ophthalmic\s+cent(?:er|re)\b|中山眼科中心|孙逸仙纪念医院|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*sysu\.edu\.cn(?![a-z0-9.-])'''
+# Other legal universities and independent colleges named like SYSU (D-0135): held even when metadata supplies the primary id; an independent SYSU string still qualifies.
+excluded_regex = '''\bnat(?:ional|l?\.)\s+sun[\s-]*yat[\s-]*sen\b|\bnsysu\b|\bnational\s+zhongshan\s+univ\w*|[国國]立中山大[学學]|\b(?:nanfang|xinhua)\s+college\s+of\s+sun[\s-]*yat[\s-]*sen\s+univ\w*|\bsun[\s-]*yat[\s-]*sen\s+univ\w*\s+(?:nanfang|xinhua)\s+college\b|中山大学(?:南方|新华)学院|\bkoo\s+foundation\s+sun[\s-]*yat[\s-]*sen\b|\bpeng\s+cheng\s+lab\w*|鹏城实验室'''
+loose = '''\bsysu\b(?!\.)|sun[\s-]*yat[\s-]*sen\s+univ\w*|\bzhongshan\s+univ\w*|中山大[学學]|guangzhou,?\s+(?:510275|510006|510080|510120)|zhuhai,?\s+519082|shenzhen,?\s+518107'''
+own_units = '''\bzhongshan\s+ophthalmic\s+cent(?:er|re)\b|\bsun[\s-]*yat[\s-]*sen\s+memorial\s+hospital'''
+must_match = [
+  "School of Computer Science and Engineering, Sun Yat-sen University, Guangzhou 510006, China",
+  "Sun Yat-Sen University, Guangzhou, China",
+  "Sun Yat sen University, Guangzhou",
+  "Sun Yatsen University, Guangzhou, China",
+  "Sun Yat-sen Univ., Guangzhou, Guangdong",
+  "School of Software Engineering, Sun Yat-sen University, Zhuhai 519082, China",
+  "School of Cyber Science and Technology, Sun Yat-sen University, Shenzhen Campus",
+  "Zhongshan University, Guangzhou, China",
+  "Sun Yat-sen University of Medical Sciences, Guangzhou",
+  "中山大学计算机学院",
+  "中山大学（深圳）",
+  "Sun Yat-sen University Cancer Center, Guangzhou",
+  "The First Affiliated Hospital of Sun Yat-sen University, Guangzhou",
+  "Sun Yat-sen Memorial Hospital, Guangzhou",
+  "Zhongshan Ophthalmic Center, Guangzhou, China",
+  "person@mail.sysu.edu.cn",
+  "person@mail2.sysu.edu.cn",
+  "SYSU-CMU Shunde International Joint Research Institute, Sun Yat-sen University",
+]
+must_not_match = [
+  "National Sun Yat-sen University, Kaohsiung, Taiwan",
+  "National Sun Yat-Sen Univ., Kaohsiung 804, Taiwan",
+  "Nat. Sun Yat-sen Univ., Kaohsiung",
+  "國立中山大學, 高雄",
+  "国立中山大学",
+  "Koo Foundation Sun Yat-Sen Cancer Center, Taipei",
+  "Zhongshan Hospital, Fudan University, Shanghai",
+  "Zhongshan People's Hospital, Zhongshan, Guangdong",
+  "Zhongshan Polytechnic, Zhongshan",
+  "University of Electronic Science and Technology of China, Zhongshan Institute",
+  "Guangdong University of Technology, Guangzhou, China",
+  "South China University of Technology, Guangzhou",
+  "Jinan University, Guangzhou, China",
+  "Guangzhou University, Guangzhou",
+  "Sun Yat-sen University Nanfang College, Guangzhou",
+  "中山大学南方学院",
+  "中山大学新华学院",
+  "Peng Cheng Laboratory, Shenzhen",
+  "Pazhou Laboratory, Guangzhou",
+  "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+  "Guangzhou, China",
+  "person@mail.nsysu.edu.tw",
+  "person@notsysu.edu.cn",
+  "person@sysu.edu.cn.example.org",
+]
+
+[dblp]
+affiliation_strings = ["Sun Yat-sen University", "Sun Yat-Sen University", "Sun Yat sen University", "Sun Yatsen University", "Sun Yat-sen Univ", "Zhongshan University", "中山大学"]
+legacy_sweep = ""
+
+[census]
+# School of Computer Science and Engineering (full) and School of Cyber Science and Technology (full: degree-granting, all computing/security, as HUST/Beihang precedent);
+# School of Software Engineering (Zhuhai), School of Artificial Intelligence, School of Systems Science and Engineering and School of Electronics and Information Technology are affiliated.
+computing_departments = ["CSE", "CYBER"]
+center_units = []
+home_units = {"Computer Science and Engineering" = '^(?:School of )?Computer Science (?:and|&) Engineering$|^计算机学院$', "Cyber Science and Technology" = '^(?:School of )?Cyber Science (?:and|&) Technology$|^网络空间安全学院$', "Software Engineering" = '^(?:School of )?Software Engineering$|^软件工程学院$', "Artificial Intelligence" = '^(?:School of )?Artificial Intelligence$|^人工智能学院$', "Systems Science and Engineering" = '^(?:School of )?Systems Science (?:and|&) Engineering$|^系统科学与工程学院$', "Electronics and Information Technology" = '^(?:School of )?Electronics (?:and|&) Information Technology$|^电子与信息技术学院$'}
+rank_words = {ladder = '教授|(?<![助副理后])研究员', research = '助理研究员|副研究员|博士后', emeritus = '退休|荣休', teaching = '\b讲师\b|\bsenior\s+lecturer\b', adjunct = '\b兼职\b|\b客座\b|\bvisiting\s+professor\b'}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {CSE = "School of Computer Science and Engineering", CYBER = "School of Cyber Science and Technology"}
+full_codes = ["CSE", "CYBER"]
+
+[periods]
+school_regex = '''(?i:(?<!national )sun[\s-]*yat[\s-]*sen\s+univ\w*|(?<!national )zhongshan\s+univ\w*|(?<![国國]立)中山大[学學]|\bsysu\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# --- departments (listing URLs are stage 1 work; the school home pages are the known entry points) -----------------------------------
+[[departments]]
+code = "CSE"
+name = "School of Computer Science and Engineering (计算机学院)"
+unit = "School of Computer Science and Engineering, Sun Yat-sen University"
+title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
+coverage = "full"
+url = "https://cse.sysu.edu.cn/"
+
+[[departments]]
+code = "CYBER"
+name = "School of Cyber Science and Technology (网络空间安全学院, Shenzhen)"
+unit = "School of Cyber Science and Technology, Sun Yat-sen University"
+title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
+coverage = "full"
+url = "https://cst.sysu.edu.cn/"
+
+# --- units searched for computing-related faculty (stage 2). Only computing labs count. -----------------------------------------------
+[[affiliated_units]]
+code = "SSE"
+name = "School of Software Engineering (软件工程学院, Zhuhai)"
+url = "https://sse.sysu.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SAI"
+name = "School of Artificial Intelligence (人工智能学院, Zhuhai)"
+url = "https://sai.sysu.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SYS"
+name = "School of Systems Science and Engineering (系统科学与工程学院)"
+url = "https://ses.sysu.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SEIT"
+name = "School of Electronics and Information Technology (电子与信息技术学院)"
+url = "https://seit.sysu.edu.cn/"
+listings = []
+
+# --- students (later phase) --------------------------------------------------------------------------------------------------------
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "SYSU theses are held by CNKI and the library's Chinese thesis system (paywalled / login); no open DSpace-style repository to crawl. Students phase is later."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (Chinese: 研究生 / 博士生 / 学生成员)", "OpenAlex / S2 thesis metadata", "school PhD graduation lists, if public"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.sysu.edu.cn", "faculty.sysu.edu.cn/<name>", "<name>.github.io", "github.com/<lab>"]
+
+[repository]
+name = "SYSU institutional repository / CNKI: reached through OpenAlex only; not crawled"
+pattern = '''sysu\.edu\.cn/handle|\bcnki\b|SYSU\s+Library'''
+
+[store]
+path = "/n/fs/resemble/homogenizing-science/stores/sysu"
+
+# --- hosts -----------------------------------------------------------------------------------------------------------------------
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "www.sysu.edu.cn"
+use = "live"
+purpose = "University home and directories"
+probe = "https://www.sysu.edu.cn/"
+
+[[hosts]]
+host = "cse.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Computer Science and Engineering faculty lists (robots.txt returns 403 (WAF denial), live not readable, 2026-12-09: Wayback captures only)"
+probe = "https://cse.sysu.edu.cn/"
+
+[[hosts]]
+host = "cst.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Cyber Science and Technology (robots.txt unreachable (timeout) at the probe; hostname is a guess to verify in stage 1, 2026-12-09: Wayback captures only)"
+probe = "https://cst.sysu.edu.cn/"
+
+[[hosts]]
+host = "sse.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Software Engineering (robots.txt returns 403, 2026-12-09: Wayback captures only)"
+probe = "https://sse.sysu.edu.cn/"
+
+[[hosts]]
+host = "sai.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Artificial Intelligence (robots.txt returns 403, 2026-12-09: Wayback captures only)"
+probe = "https://sai.sysu.edu.cn/"
+
+[[hosts]]
+host = "ses.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Systems Science and Engineering (robots.txt unreachable (timeout); hostname is a guess to verify in stage 1, 2026-12-09: Wayback captures only)"
+probe = "https://ses.sysu.edu.cn/"
+
+[[hosts]]
+host = "seit.sysu.edu.cn"
+use = "wayback-only"
+purpose = "School of Electronics and Information Technology (robots.txt returns 403, 2026-12-09: Wayback captures only)"
+probe = "https://seit.sysu.edu.cn/"
+
+[[hosts]]
+host = "faculty.sysu.edu.cn"
+use = "wayback-only"
+purpose = "University faculty personal-page platform (profile cards) (robots.txt unreachable (timeout), 2026-12-09: Wayback captures only)"
+probe = "https://faculty.sysu.edu.cn/"
