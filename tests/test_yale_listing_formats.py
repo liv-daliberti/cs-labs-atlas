@@ -41,3 +41,14 @@ def test_cpsc_2024_unlinked_picture_and_detector():
     assert F.FORMATS['yale_cpsc_table'][1].search(CPSC_2024)
     assert not F.is_paged(CPSC_2024)
     assert F.yale_cpsc_table('<html><p>nothing</p></html>') == []
+
+
+ENG_RENDERED = '<div class="facultyBlock"><div style=""><div class="container mx-auto px-4 pt-8"><div><div class="px-4 lg:px-8 py-6 bg-x-light-gray"><h2>Primary Faculty</h2></div> <div class="px-4 lg:px-8 py-8 lg:py-16 bg-white"><div class="grid grid-cols-2"><a target="_self" href="/academic-study/departments/computer-science/faculty/james-aspnes" class="block faculty-department-item"> <h3 class="mb-0 pb-3">James Aspnes <em class="fa fa-arrow-right text-light-blue"></em></h3> <h4>Harold W. Cheel Professor</h4></a><a target="_self" href="/academic-study/departments/computer-science/faculty/yang-cai" class="block faculty-department-item"> <h3 class="mb-0 pb-3">Yang Cai <em class="fa fa-arrow-right text-light-blue"></em></h3> <h4>Professor</h4></a></div></div></div><div><div class="px-4 lg:px-8 py-6 bg-x-light-gray"><h2>Instructional Faculty</h2></div> <div class="px-4 lg:px-8 py-8 lg:py-16 bg-white"><div class="grid grid-cols-2"><a target="_self" href="/academic-study/departments/computer-science/faculty/timos-antonopoulos" class="block faculty-department-item"> <h3 class="mb-0 pb-3">Timos Antonopoulos <em class="fa fa-arrow-right text-light-blue"></em></h3> <h4>Research Scientist and Lecturer</h4></a></div></div></div><div><div class="px-4 lg:px-8 py-6 bg-x-light-gray"><h2>Emeritus Faculty</h2></div> <div class="px-4 lg:px-8 py-8 lg:py-16 bg-white"><div class="grid grid-cols-2"><a target="_self" href="/academic-study/departments/computer-science/faculty/dana-angluin" class="block faculty-department-item"> <h3 class="mb-0 pb-3">Dana Angluin <em class="fa fa-arrow-right text-light-blue"></em></h3> <h4>Professor Emeritus</h4></a></div></div></div></div></div></div>'
+
+
+def test_engineering_rendered_cards_keep_group_and_short_title():
+    rows = F.yale_engineering_cards(ENG_RENDERED)
+    assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [('James Aspnes', ['Harold W. Cheel Professor'], 'Primary Faculty'), ('Yang Cai', ['Professor'], 'Primary Faculty'), ('Timos Antonopoulos', ['Research Scientist and Lecturer'], 'Instructional Faculty'), ('Dana Angluin', ['Professor Emeritus'], 'Emeritus Faculty')]
+    assert all(r['profile'].startswith('/academic-study/departments/computer-science/faculty/') for r in rows)
+    assert F.FORMATS['yale_engineering_cards'][1].search(ENG_RENDERED)
+    assert F.yale_engineering_cards('<faculty :template="x"></faculty>') == []

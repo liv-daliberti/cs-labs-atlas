@@ -7829,3 +7829,28 @@ def yale_cpsc_table(h):
 
 
 FORMATS['yale_cpsc_table'] = (yale_cpsc_table, re.compile(r'class="username"[^>]*>[^<]+</a>'))
+
+
+def yale_engineering_cards(h):
+    """Yale Engineering CS faculty (engineering.yale.edu/academic-study/departments/computer-science/faculty, 2025-04-): a Vue block fills the page in the
+    browser, so only a RENDERED DOM carries people (the raw HTML holds an empty <faculty> tag). Each group is `<h2>` ('Primary Faculty', 'Secondary Faculty',
+    'Instructional Faculty', 'Emeritus Faculty') followed by `a.faculty-department-item` cards: `h3` name, `h4` short title ('Professor'). The group is kept
+    as `division`; the card link is the profile. Headshot, alt text and srcset are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for block in soup.select('div.facultyBlock'):
+        for h2 in block.find_all('h2'):
+            group = clean(h2.get_text(' '))
+            grid = h2.find_parent('div', class_='bg-x-light-gray')
+            grid = grid.find_next_sibling('div') if grid else None
+            for a in (grid.select('a.faculty-department-item') if grid else []):
+                name = a.find('h3')
+                title = a.find('h4')
+                name = clean(name.get_text(' ')) if name else ''
+                title = clean(title.get_text(' ')) if title else ''
+                if name and title:
+                    out.append(dict(name_listed=name, titles=[title], homepage=None, profile=a.get('href'), division=group))
+    return out
+
+
+FORMATS['yale_engineering_cards'] = (yale_engineering_cards, re.compile(r'class="[^"]*\bfaculty-department-item\b'))
