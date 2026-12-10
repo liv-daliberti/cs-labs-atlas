@@ -80,3 +80,9 @@ def test_every_department_format_is_registered_for_both_eras():
     for code in ('ML', 'CV', 'NLP', 'ROB', 'CS', 'SDS', 'CB'):
         fn, det = F.FORMATS['mbzuai_dir_' + code.lower()]
         assert det.search(F2022) and det.search(F2025) and det.search(F2026)
+
+
+def test_script_entries_carry_a_literal_raw_quote():
+    for html in (F2022, F2025):
+        for e in F.mbzuai_directory_entries(html):
+            assert e['quote_raw'] in html and e['name_listed'] in e['quote_raw'] and all(t in e['quote_raw'] for t in e['titles'])

@@ -7322,8 +7322,11 @@ def mbzuai_directory_entries(h):
             continue
         slugs = [_mbzuai_unq(m) for m in re.finditer(_MBZUAI_STR, dep.group(1))] if dep else []
         title = _mbzuai_unq(pos) if pos else ''
-        out.append(dict(name_listed=_mbzuai_unq(name), titles=[title] if title else [], homepage=None,
-                        division=';'.join(slugs), profile=_mbzuai_unq(bio) if bio else None))
+        e = dict(name_listed=_mbzuai_unq(name), titles=[title] if title else [], homepage=None,
+                 division=';'.join(slugs), profile=_mbzuai_unq(bio) if bio else None)
+        if pos:   # the roster is script text, not page text: the quote is the literal source span from the name to the position
+            e['quote_raw'] = block[min(name.start(), pos.start()):max(name.end(), pos.end())]
+        out.append(e)
     return out
 
 
