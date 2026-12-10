@@ -151,11 +151,29 @@ title_match = 'computer science'
 coverage = "full"
 url = "https://cs.unc.edu/people/faculty/"
   [[departments.listings]]
-  slot = "CS faculty"
+  slot = "CS catalog undergraduate"
   kind = "main"
-  url = "cs.unc.edu/people/faculty/"
+  url = "catalog.unc.edu/undergraduate/departments/computer-science/"
   from = "20160101"
   to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "CS catalog graduate"
+  kind = "main"
+  url = "catalog.unc.edu/graduate/schools-departments/computer-science/"
+  from = "20160101"
+  to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "catalog undergraduate page"
+  from = "20160101"
+  to = "20261231"
+  slots = ["CS catalog undergraduate"]
+  [[departments.listing_groups]]
+  name = "catalog graduate page"
+  from = "20160101"
+  to = "20261231"
+  slots = ["CS catalog graduate"]
 
 [[departments]]
 code = "STOR"
@@ -165,11 +183,29 @@ title_match = 'statistics\s+and\s+operations\s+research'
 coverage = "affiliated"
 url = "https://stat-or.unc.edu/people/faculty/"
   [[departments.listings]]
-  slot = "STOR faculty"
+  slot = "STOR catalog undergraduate"
   kind = "main"
-  url = "stat-or.unc.edu/people/faculty/"
+  url = "catalog.unc.edu/undergraduate/departments/statistics-operations-research/"
   from = "20160101"
   to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "STOR catalog graduate"
+  kind = "main"
+  url = "catalog.unc.edu/graduate/schools-departments/statistics-operations-research/"
+  from = "20160101"
+  to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "catalog undergraduate page"
+  from = "20160101"
+  to = "20261231"
+  slots = ["STOR catalog undergraduate"]
+  [[departments.listing_groups]]
+  name = "catalog graduate page"
+  from = "20160101"
+  to = "20261231"
+  slots = ["STOR catalog graduate"]
 
 [[departments]]
 code = "SILS"
@@ -179,11 +215,43 @@ title_match = 'information\s+and\s+library\s+science|school\s+of\s+information'
 coverage = "affiliated"
 url = "https://sils.unc.edu/people/faculty/"
   [[departments.listings]]
-  slot = "SILS faculty"
+  slot = "SILS catalog undergraduate"
   kind = "main"
-  url = "sils.unc.edu/people/faculty/"
+  url = "catalog.unc.edu/undergraduate/schools-college/information-library-science/"
+  from = "20160101"
+  to = "20260531"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "SILS catalog undergraduate"
+  kind = "main"
+  url = "catalog.unc.edu/undergraduate/schools-college/data-information-sciences/"
+  from = "20260601"
+  to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "SILS catalog graduate"
+  kind = "main"
+  url = "catalog.unc.edu/graduate/schools-departments/information-library-science/"
+  from = "20160101"
+  to = "20260531"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "SILS catalog graduate"
+  kind = "main"
+  url = "catalog.unc.edu/graduate/schools-departments/data-information-sciences/"
+  from = "20260601"
+  to = "20261231"
+  format = "unc_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "catalog undergraduate page"
   from = "20160101"
   to = "20261231"
+  slots = ["SILS catalog undergraduate"]
+  [[departments.listing_groups]]
+  name = "catalog graduate page"
+  from = "20160101"
+  to = "20261231"
+  slots = ["SILS catalog graduate"]
 
 [[departments]]
 code = "SDS"
@@ -193,11 +261,19 @@ title_match = 'data\s+science\s+and\s+society'
 coverage = "affiliated"
 url = "https://sdis.unc.edu/people/"
   [[departments.listings]]
-  slot = "SDS faculty"
+  slot = "SDS catalog undergraduate"
   kind = "main"
-  url = "sdis.unc.edu/people/"
+  url = "catalog.unc.edu/undergraduate/schools-college/data-science-society/"
   from = "20220101"
+  to = "20260531"
+  format = "unc_catalog_faculty"
+  [[departments.listings]]
+  slot = "SDS catalog undergraduate"
+  kind = "main"
+  url = "catalog.unc.edu/undergraduate/schools-college/data-information-sciences/"
+  from = "20260601"
   to = "20261231"
+  format = "unc_catalog_faculty"
 
 [[affiliated_units]]
 code = "RENCI"
@@ -237,7 +313,7 @@ path = "stores/unc"
 [[hosts]]
 host = "cs.unc.edu"
 use = "none"
-purpose = "Computer Science faculty directory (robots disallows AI agents by name: not read)"
+purpose = "Computer Science faculty directory (robots names ClaudeBot and anthropic-ai with Disallow: /; D-0141: not read live or archived, owner 2026-12-10)"
 probe = "https://cs.unc.edu/people/faculty/"
 
 [[hosts]]
@@ -257,6 +333,12 @@ host = "sdis.unc.edu"
 use = "none"
 purpose = "School of Data Science and Society (sds.unc.edu redirects to datascience.unc.edu, then sdis.unc.edu; affiliated)"
 probe = "https://sdis.unc.edu/people/"
+
+[[hosts]]
+host = "catalog.unc.edu"
+use = "wayback-only"
+purpose = "UNC Academic Catalog (CourseLeaf): department faculty lists by rank, one edition per academic year (published June 1). Owner-approved 2026-12-10 as the roster source for CS, STOR, SILS and SDS because the department hosts name our crawler. Live robots: generic group only; /archives/, /courseleaf/ and the other disallowed paths are never read. Wayback captures only."
+probe = "https://catalog.unc.edu/"
 
 [[hosts]]
 host = "renci.org"
