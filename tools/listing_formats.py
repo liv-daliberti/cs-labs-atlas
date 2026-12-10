@@ -9359,3 +9359,66 @@ def ucdavis_cs_any(h):
 
 
 FORMATS['ucdavis_cs_any'] = (ucdavis_cs_any, re.compile(r'<h3[^>]*>\s*Department Faculty\s*</h3>|vm-teaser__position'))
+
+
+def _tudelft_entry(name, chair, heading, dept, link):
+    """One TU Delft professor row. The rank word comes from the page's own heading ('Professors', 'Emeritus Professors', 'Hoogleraren'), the chair group
+    and (2021-) the department heading are the page's own lines. Contact cells (phone, e-mail) are never read; the quote is the verbatim excerpts."""
+    titles = [t for t in (heading, chair, dept) if t]
+    return dict(name_listed=name, titles=titles, homepage=None, profile=link, quote_parts=[p for p in (name, chair, dept, heading) if p])
+
+
+def tudelft_professors_table(h):
+    """EEMCS professors page, TYPO3 6 era (2018-12 .. 2020; en `/en/eemcs/the-faculty/professors`, nl `/ewi/over-de-faculteit/hoogleraren`): one `table.contenttable`
+    per heading (the page's h1, then `h2 Emeritus Professors`); a row is `td` linked name (staff page), `td` chair group (a link to the group's site), `td` phone."""
+    soup = BeautifulSoup(h, 'html.parser')
+    art = soup.find('article') or soup
+    h1 = art.find('h1')
+    top = clean(h1.get_text(' ')) if h1 else ''
+    out = []
+    for table in art.find_all('table', class_='contenttable'):
+        prev = table.find_previous(['h1', 'h2'])
+        heading = clean(prev.get_text(' ')) if prev is not None and prev.name == 'h2' else top
+        for tr in table.find_all('tr'):
+            tds = tr.find_all('td')
+            if len(tds) < 2:
+                continue
+            name, chair = clean(tds[0].get_text(' ')), clean(tds[1].get_text(' '))
+            if not re.match(r'Prof', name) or not chair:
+                continue
+            a = tds[0].find('a', href=True)
+            out.append(_tudelft_entry(name, chair, heading, None, a['href'] if a else None))
+    return out
+
+
+def tudelft_professors_grid(h):
+    """EEMCS professors page, TYPO3 9 era (2021-; en `/en/eemcs/the-faculty/professors`, nl `/ewi/over-de-faculteit/hoogleraren`): `h1.vakgebied` (field) and `h2.afdeling`
+    (department) headings, then one `div.profile` card per professor: `h3` name, `p` chair group (the card's contact list is never read)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    h1 = soup.find('h1')
+    top = clean(h1.get_text(' ')) if h1 else ''
+    out, dept = [], None
+    for e in soup.find_all(['h1', 'h2', 'div']):
+        if e.name == 'h1' and 'vakgebied' in (e.get('class') or []):
+            dept = None
+        elif e.name == 'h2' and 'afdeling' in (e.get('class') or []):
+            dept = clean(e.get_text(' '))
+        elif e.name == 'div' and 'profile' in (e.get('class') or []) and e.find('h3'):
+            name = clean(e.find('h3').get_text(' '))
+            box = e.find('div', class_='box')
+            p = box.find('p') if box else None
+            chair = clean(p.get_text(' ')) if p else ''
+            a = e.find('a', href=True)
+            if name and chair and dept:
+                out.append(_tudelft_entry(name, chair, top, dept, a['href'] if a else None))
+    return out
+
+
+def tudelft_professors_any(h):
+    """Dispatch on the page's template: department headings (`h2.afdeling`) mean the 2021- grid, otherwise the table."""
+    return tudelft_professors_grid(h) if re.search(r'<h2[^>]*class="[^"]*\bafdeling\b', h) else tudelft_professors_table(h)
+
+
+FORMATS['tudelft_professors_table'] = (tudelft_professors_table, re.compile(r'(?!)'))
+FORMATS['tudelft_professors_grid'] = (tudelft_professors_grid, re.compile(r'(?!)'))
+FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)'))
