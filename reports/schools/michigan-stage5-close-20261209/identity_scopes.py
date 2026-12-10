@@ -24,9 +24,11 @@ def inspect(board, baseline, candidate):
     assert len(before) == len(baseline) and len(after) == len(candidate), 'Duplicate PI key'
     approved = board['allowed_identity_scopes']
     assert set(approved) == set(board['allowed_changed_people'])
-    assert len(approved) == 84
+    assert len(approved) == len(board['source_cases']) == 84
     assert approved == {c['person']: c['allowed_identity_scope'] for c in board['source_cases']}
     failures, observations = [], {}
+    for name in sorted(set(approved) - (before.keys() & after.keys())):
+        failures.append(dict(pi=name, reason='Reviewed repair person absent from baseline or candidate'))
     for name in sorted(before.keys() | after.keys()):
         if name not in before or name not in after:
             failures.append(dict(pi=name, reason='PI population changed'))
@@ -34,6 +36,10 @@ def inspect(board, baseline, candidate):
         a, b = before[name], after[name]
         scope = approved.get(name, {})
         changes = {}
+        for kind, source_field, projection_field in (
+                ('dblp', 'dblp', 'dblpPids'), ('orcid', 'orcid', 'orcidIds')):
+            if values(b, kind, (source_field,)) != values(b, kind, (projection_field,)):
+                failures.append(dict(pi=name, kind=kind, reason='Native identifier projection differs from source grants'))
         for kind, fields, grant in (
                 ('dblp', ('dblp', 'dblpPids'), 'global_dblp'),
                 ('orcid', ('orcid', 'orcidIds'), 'explicit_orcid'),
@@ -67,9 +73,10 @@ def inspect(board, baseline, candidate):
         inferred = values(b, 'openalex', ('oaAuthorIds',))
         projected = values(b, 'openalex', ('openalexIds',))
         reviewed = values(b, 'openalex', ('reviewedOpenAlex',))
-        if not projected <= inferred | reviewed:
-            failures.append(dict(pi=name, reason='Exported author identifiers have no native reviewed or inferred provenance',
-                                 identifiers=sorted(projected - inferred - reviewed)))
+        if projected != inferred | reviewed:
+            failures.append(dict(pi=name, reason='Exported author identifiers differ from native reviewed and inferred provenance',
+                                 unexpected=sorted(projected - inferred - reviewed),
+                                 missing=sorted((inferred | reviewed) - projected)))
         if name in approved or any(v['added'] or v['removed'] for v in changes.values()):
             observations[name] = dict(identifier_changes=changes, inferred_author_ids=sorted(inferred),
                                       provider_orcids_withheld=b.get('dblpOrcidsWithheld'))
