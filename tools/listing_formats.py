@@ -8786,7 +8786,7 @@ def tuwien_inf_people_cards(h):
     path is `profile`. The page-wide letter sections (`<h1>B</h1>`) are not groups."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
-    for card in soup.select('div.w18-media-iconperson'):
+    for card in soup.select('div.w18-media-iconperson, div.w18-media-person'):
         link = card.select_one('.card-title a')
         span = link.find('span') if link else None
         name = ' '.join((span or link).get_text().split()) if link else ''
@@ -8805,12 +8805,12 @@ def tuwien_inf_people_cards(h):
     return out
 
 
-FORMATS['tuwien_inf_people_cards'] = (tuwien_inf_people_cards, re.compile(r'w18-media-iconperson'))
+FORMATS['tuwien_inf_people_cards'] = (tuwien_inf_people_cards, re.compile(r'w18-media-(?:icon)?person'))
 
 
 def tuwien_inf_any(h):
     """TU Wien Faculty of Informatics, all eras: the old ProfessorInnen table (2016-2019H1) or the w18 people cards (2019H2-)."""
-    return tuwien_inf_people_cards(h) if 'w18-media-iconperson' in h else tuwien_inf_professorinnen(h)
+    return tuwien_inf_people_cards(h) if re.search(r'w18-media-(?:icon)?person', h) else tuwien_inf_professorinnen(h)
 
 
-FORMATS['tuwien_inf_any'] = (tuwien_inf_any, re.compile(r'w18-media-iconperson|<h1[^>]*>\s*ProfessorInnen\s*</h1>'))
+FORMATS['tuwien_inf_any'] = (tuwien_inf_any, re.compile(r'w18-media-(?:icon)?person|<h1[^>]*>\s*ProfessorInnen\s*</h1>'))
