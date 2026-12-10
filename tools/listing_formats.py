@@ -6808,3 +6808,63 @@ def duke_ece_any(h):
 
 
 FORMATS['duke_ece_any'] = (duke_ece_any, re.compile(r'(?!)'))
+
+
+def bu_profile_list(h):
+    """Boston University WordPress people pages (CS www.bu.edu/cs/people/faculty/ 2016-2025 and /cs/about/people/faculty/ 2025-, CDS www.bu.edu/cds-faculty/culture-community/faculty/):
+    li items of a profile list, name in a.name / .profile-name, title in span.title / p.profile-title (a <br> inside the title separates lines); the
+    profile (or personal-site) link is the item's anchor. `division` is the nearest section heading ('Department Faculty', 'Affiliated Faculty', 'Professors').
+    Photos, education and research lines are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    division = None
+    for el in soup.find_all(['h1', 'h2', 'h3', 'li']):
+        if el.name != 'li':
+            if re.search(r'widget|banner', ' '.join(el.get('class', []))):
+                continue
+            text = ' '.join(el.get_text(' ', strip=True).split())
+            if text:
+                division = text
+            continue
+        name_el = el.select_one('.profile-name') or el.select_one('a.name')
+        if name_el is None:
+            continue
+        title_el = el.select_one('.profile-title') or el.select_one('span.title')
+        titles = []
+        if title_el is not None:
+            for br in title_el.find_all('br'):
+                br.replace_with('\n')
+            titles = [' '.join(t.split()) for t in title_el.get_text().split('\n') if t.strip()]
+        link = el.find('a', href=True)
+        name = ' '.join(name_el.get_text(' ', strip=True).split())
+        if name:
+            out.append(dict(name_listed=name, titles=titles, homepage=None, division=division, profile=link['href'] if link else None))
+    return out
+
+
+FORMATS['bu_profile_list'] = (bu_profile_list, re.compile(r'class="[^"]*\bprofile-(?:list|listing)\b'))
+
+
+def bu_cds_founders(h):
+    """BU CDS 2020 'Founding Members' page (www.bu.edu/cds-faculty/founding-members/): ul.founders, one <li><a> name per founder, NO titles on the page;
+    the page's own heading 'Founding Members' is kept as the title line and the member's own-department link as `profile`."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for a in soup.select('ul.founders li a'):
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        if name:
+            out.append(dict(name_listed=name, titles=['Founding Members'], homepage=None, division='Founding Members', profile=a.get('href', '').strip() or None))
+    return out
+
+
+FORMATS['bu_cds_founders'] = (bu_cds_founders, re.compile(r'<ul class="founders"'))
+
+
+def bu_cds_any(h):
+    """Dispatch for the CDS faculty slot: the 2020 founders list, the profile lists 2021-."""
+    if re.search(r'<ul class="founders"', h):
+        return bu_cds_founders(h)
+    return bu_profile_list(h)
+
+
+FORMATS['bu_cds_any'] = (bu_cds_any, re.compile(r'<ul class="founders"|class="[^"]*\bprofile-(?:list|listing)\b'))
