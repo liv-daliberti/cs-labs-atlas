@@ -1,0 +1,230 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "tudarmstadt"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Technische Universität Darmstadt"                 # full official name ("University of Michigan")
+short = "TU Darmstadt"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I31512782"]
+openalex_related = []
+openalex_excluded = ["I4392021234", "I4401041591", "I4210135606", "I4394709159", "I4210133470", "I3019423309", "I4210093342", "I169556180", "I107257983"]
+ror = "https://ror.org/05n911h24"
+ids_note = """Verified 2026-12-09 against the local OpenAlex snapshot (bin/atlas run tools/oa_institutions.py search Darmstadt, lineage I31512782) and the ROR API (api.ror.org/v2/organizations/05n911h24, active; names TU Darmstadt, Technical University of Darmstadt, Technische Universität Darmstadt; website tu-darmstadt.de). Primary id I31512782 'Technische Universität Darmstadt', education, DE, ROR 05n911h24, no parent (own root). Scope D-0135 (refining D-0099 and D-0103): the legal university in Darmstadt; no medical school exists; separately incorporated or joint entities are out.
+The snapshot lineage lists 3 children (ROR lists the same three as children). Read and placed:
+ - kept as a TU unit: Universitäts- und Landesbibliothek Darmstadt I4405263218 (ULB, the central library of the university, which doubles as the Hessian state library; it carries the parent id in its lineage and adds no PIs; left in the lineage sweep, not excluded).
+ - excluded, joint multi-university Hessian centres: Hessian Center for Artificial Intelligence I4392021234 (hessian.AI, a joint centre of Hessian universities, D-0135 out) and Zentrum verantwortungsbewusste Digitalisierung I4401041591 (ZEVEDI, a Hessian multi-university centre). A TU Darmstadt professor who is a hessian.AI member is still counted through the authorship's own TU Darmstadt string, because the parent id is never excluded.
+Not children, excluded for the record (D-0135: separately incorporated or joint): ATHENE National Research Center for Applied Cybersecurity I4210135606 and its predecessor Center for Advanced Security Research Darmstadt I4394709159 (Fraunhofer-led joint centre), Fraunhofer SIT I4210133470, Fraunhofer IGD I3019423309, Fraunhofer LBF I4210093342 (all three carry the Fraunhofer-Gesellschaft parent I4923324, which is NOT excluded and not in any charter), GSI Helmholtz Centre for Heavy Ion Research I169556180 (parent Helmholtz I1305996414, not excluded), Darmstadt University of Applied Sciences / Hochschule Darmstadt I107257983 (a different university). DFKI Darmstadt has no separate OpenAlex institution of its own here. The parent I31512782 is the primary id and is NOT excluded; no id of any other atlas school is excluded.
+Associated, not swept and not placed (no lineage link, no works to add): TU9 I4387153217 (alliance of technical universities), Responsible Electronics in the Climate Change Era I4405272217, NHR-Verein I4405280554 (a registered association), Ernst-Schröder-Zentrum für Begriffliche Wissensverarbeitung e.V. (ROR related). Also not swept: Klinikum Darmstadt I4210099826 (a municipal hospital, unrelated to the university), Merck KGaA Darmstadt I164928964 and Merck Healthcare I4405266695 (company), Institut Mathildenhöhe I4210117816, Hessisches Landesmuseum I2800051377.
+Look-alike traps: Hochschule Darmstadt / Darmstadt University of Applied Sciences (h_da), Technische Universität Dresden/Berlin/München, Technical University of Denmark, Technische Hochschule Mittelhessen, Fraunhofer institutes 'in Darmstadt' alone, GSI Darmstadt, Merck KGaA Darmstadt, DFKI Darmstadt, bare 'Darmstadt'."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["tu-darmstadt.de"]
+email_domains = ["tu-darmstadt.de", "cs.tu-darmstadt.de", "informatik.tu-darmstadt.de", "etit.tu-darmstadt.de", "stud.tu-darmstadt.de", "mathematik.tu-darmstadt.de"]
+wayback_only_suffixes = []
+excluded_hosts = ["h-da.de", "fbi.h-da.de", "sit.fraunhofer.de", "igd.fraunhofer.de", "lbf.fraunhofer.de", "fraunhofer.de", "athene-center.de", "hessian.ai", "dfki.de", "gsi.de", "merckgroup.com", "thm.de"]
+
+[affiliation]
+regex = '''(?<![\w.-])Technische[nr]?\s+Universit(?:ä|ä|ae|a)t[\s,()-]{0,3}Darmstadt\b|(?<![\w.-])Technische[nr]?\s+Universit(?:ä|ä|ae|a)t\s*\(TU\)[\s,]*Darmstadt\b|(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?Darmstadt\b|(?<![\w.-])TU[\s.-]*Darmstadt\b(?!\.\w)|\bDarmstadt\s+Univ(?:ersity|\.)?\s+of\s+Technology\b|\bDarmstadt\s+Technical\s+Univ(?:ersity|\.)?\b|(?<![\w-])(?:[\w-]+\.)*tu-darmstadt\.de(?!\.?[\w-])'''
+excluded_regex = '''\bHochschule\s+Darmstadt\b|\bDarmstadt\s+Univ(?:ersity|\.)?\s+of\s+Applied\s+Sciences\b|\bUniv(?:ersity|\.)?\s+of\s+Applied\s+Sciences,?\s+Darmstadt\b|\bh[_-]da\b'''
+loose = '''\bTechnisch\w*\s+Universit\w*.{0,20}Darmstadt|\bTechnical\s+Univ\w*\.?.{0,30}Darmstadt|\bTU[\s.-]*Darmstadt|\btu-darmstadt\.de\b|\bDarmstadt\s+(?:Technical\s+Univ\w*|University\s+of\s+Technology)\b'''
+own_units = '''\bCent(?:re|er)\s+for\s+Cognitive\s+Science\b|\bDarmstadt\s+Graduate\s+School\s+of\s+Excellence\b'''
+must_match = [
+  "Technical University of Darmstadt",
+  "Technical University of Darmstadt, Germany",
+  "Technical University Darmstadt, Germany",
+  "Technical University, Darmstadt, Germany",
+  "Technical University of Darmstadt (TU Darmstadt), Darmstadt, Germany",
+  "Technische Universität Darmstadt",
+  "Technische Universitat Darmstadt",
+  "Technische Universitaet Darmstadt",
+  "Technische Universität (TU) Darmstadt",
+  "Technische Universität, Darmstadt, Germany",
+  "Technischen Universität Darmstadt, Fachbereich Informatik",
+  "Department of Computer Science, Technische Universität Darmstadt, Darmstadt, Germany",
+  "Ubiquitous Knowledge Processing Lab, Technical University of Darmstadt",
+  "TU Darmstadt",
+  "TU Darmstadt, Germany",
+  "TU-Darmstadt",
+  "TU Darmstadt, Hessian Center for Artificial Intelligence (hessian.AI)",
+  "Department of Computer Science, TU Darmstadt, Darmstadt, Germany",
+  "Fraunhofer SIT, Technische Universität Darmstadt, Darmstadt, Germany",
+  "Darmstadt University of Technology, Germany",
+  "Darmstadt Technical University, Germany",
+  "Centre for Cognitive Science, TU Darmstadt",
+  "Computer Science (TU Darmstadt, DBLP note)",
+  "person@cs.tu-darmstadt.de",
+  "person@tu-darmstadt.de",
+  "https://www.informatik.tu-darmstadt.de/fb20/",
+  "https://www.etit.tu-darmstadt.de/",
+]
+must_not_match = [
+  "Hochschule Darmstadt",
+  "Hochschule Darmstadt, University of Applied Sciences, Darmstadt, Germany",
+  "Darmstadt University of Applied Sciences, Germany",
+  "University of Applied Sciences Darmstadt",
+  "h_da, Darmstadt University of Applied Sciences",
+  "Fraunhofer Institute for Secure Information Technology SIT, Darmstadt, Germany",
+  "Fraunhofer IGD, Darmstadt, Germany",
+  "Fraunhofer Institute for Structural Durability and System Reliability LBF, Darmstadt",
+  "ATHENE National Research Center for Applied Cybersecurity, Darmstadt, Germany",
+  "Hessian Center for Artificial Intelligence (hessian.AI), Darmstadt, Germany",
+  "DFKI Darmstadt, Germany",
+  "GSI Helmholtzzentrum für Schwerionenforschung, Darmstadt, Germany",
+  "Merck KGaA, Darmstadt, Germany",
+  "Klinikum Darmstadt, Germany",
+  "European Space Operations Centre, Darmstadt, Germany",
+  "Darmstadt, Germany",
+  "Technische Universität Dresden",
+  "Technische Universität München, Germany",
+  "Technische Universität Berlin",
+  "Technical University of Munich",
+  "Technical University of Denmark",
+  "Technische Hochschule Mittelhessen",
+  "TU Delft",
+  "TU Wien",
+  "TU Dresden",
+  "NTU Darmstadt",
+  "person@h-da.de",
+  "person@fbi.h-da.de",
+  "person@sit.fraunhofer.de",
+  "person@dfki.de",
+  "https://h-da.de/",
+  "https://tu-darmstadt.de.example.org/",
+  "https://notetu-darmstadt.de/",
+]
+
+[dblp]
+affiliation_strings = ["Technical University of Darmstadt", "Technical University Darmstadt", "Technical University, Darmstadt", "TU Darmstadt", "TU-Darmstadt", "Technische Universität Darmstadt", "Technische Universitaet Darmstadt", "Darmstadt University of Technology", "Darmstadt, Technische Universität"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["INF", "ETIT", "CCS"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Computer Science" = 'computer science|informatik|\bcs\b|fb\s*20|fachbereich 20', "Electrical Engineering and Information Technology" = 'electrical|elektrotechnik|information technology|informationstechnik|etit|fb\s*18', "Cognitive Science and Mathematics" = 'cognitive science|centre for cognitive|zentrum für kognitionswissenschaft|mathematik|mathematics|fb\s*04' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof|\bretired\s+professor|\bruhestand', teaching = '\bteaching\s+professor|\blecturer\b|\bdozent\b|\blehrbeauftragt', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+scientist|\bprivatdozent|\bpd\b|\bjuniorprofessor|\bjunior\s+professor|\bakademischer\s+(?:rat|direktor)', adjunct = '\badjunct\b|\bhonorary\s+professor|\bhonorarprofessor|\bapl\.?\s*prof|\baußerplanmäßig|\bgastprofessor' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { INF = "Computer Science", ETIT = "Electrical Engineering and Information Technology", CCS = "Centre for Cognitive Science and Mathematics" }
+full_codes = ["INF"]
+
+[periods]
+school_regex = '''(?<![\w.-])Technische[nr]?\s+Universit(?:ä|ä|ae|a)t[\s,()-]{0,3}Darmstadt\b|(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?Darmstadt\b|(?<![\w.-])TU[\s.-]*Darmstadt\b(?!\.\w)|\bDarmstadt\s+Univ(?:ersity|\.)?\s+of\s+Technology\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Provisional listing slots: stage 1 discovery fixes the URL eras (docs/SCHOOL-PROCESS.md, Stage 1). No listing discovery at stage 0 (D-0135).
+[[departments]]
+code = "INF"
+name = "Computer Science"
+unit = "Department of Computer Science (Fachbereich Informatik, FB 20)"
+title_match = 'professor|professur|prof\.|emerit|informatik|computer\s+science'
+coverage = "full"
+url = "https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ETIT"
+name = "Electrical Engineering and Information Technology (Fachbereich Elektrotechnik und Informationstechnik, FB 18)"
+url = "https://www.etit.tu-darmstadt.de/fachbereich/professuren_etit/index.de.jsp"
+listings = ["www.etit.tu-darmstadt.de/fachbereich/professuren_etit/index.de.jsp"]
+
+# FB 04 is Mathematics. The Centre for Cognitive Science (www.tu-darmstadt.de/cogsci) is a university-level centre next to it: affiliated, because cognitive
+# science and mathematical computing overlap computing research only in part (CS-related rule decides each person).
+[[affiliated_units]]
+code = "CCS"
+name = "Mathematics (FB 04) with the Centre for Cognitive Science (computing-related members only)"
+url = "https://www.mathematik.tu-darmstadt.de/research/arbeitsgruppen/index.de.jsp"
+listings = []
+
+
+[thesis]
+kind = "dspace"
+base_url = "https://tuprints.ulb.tu-darmstadt.de/"
+endpoints = []
+robots = "allowed"
+note = "TUprints (ULB Darmstadt, DSpace 7). robots.txt probed 2026-12-09: 200, Crawl-delay 5 under User-agent *, no group names ClaudeBot/anthropic-ai; it disallows /search, /admin, /processes, /submit, /workspaceitems, /profile, /workflowitems, facet queries and heavy discovery browse queries, so only item pages are read, never the search or discovery endpoints, at no faster than one request per 5 s."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository (TUprints, doctoral theses name the Referent/Korreferent)", "lab pages"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.informatik.tu-darmstadt.de", "www.<lab>.tu-darmstadt.de", "www.informatik.tu-darmstadt.de/<lab>/"]
+
+[repository]
+name = "TUprints (tuprints.ulb.tu-darmstadt.de; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'tuprints\.ulb\.tu-darmstadt\.de|doi\.org/10\.26083/tuprints|\bTUprints\b'
+
+[store]
+path = "stores/tudarmstadt"
+
+[[hosts]]
+host = "www.informatik.tu-darmstadt.de"
+use = "live"
+purpose = "Department of Computer Science (FB 20) site"
+probe = "https://www.informatik.tu-darmstadt.de/fb20/index.de.jsp"
+
+[[hosts]]
+host = "www.etit.tu-darmstadt.de"
+use = "live"
+purpose = "Electrical Engineering and Information Technology (FB 18, affiliated)"
+probe = "https://www.etit.tu-darmstadt.de/fachbereich/index.de.jsp"
+
+[[hosts]]
+host = "www.mathematik.tu-darmstadt.de"
+use = "live"
+purpose = "Mathematics (FB 04; affiliated, with the Centre for Cognitive Science)"
+probe = "https://www.mathematik.tu-darmstadt.de/fb/index.de.jsp"
+
+[[hosts]]
+host = "www.tu-darmstadt.de"
+use = "live"
+purpose = "University main site (also hosts the Centre for Cognitive Science under /cogsci; www.cogsci.tu-darmstadt.de redirects there)"
+probe = "https://www.tu-darmstadt.de/"
+
+[[hosts]]
+host = "tuprints.ulb.tu-darmstadt.de"
+use = "live"
+purpose = "TUprints, the thesis repository (DSpace 7, Crawl-delay 5)"
+probe = "https://tuprints.ulb.tu-darmstadt.de/"
+
