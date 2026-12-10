@@ -154,6 +154,79 @@ url = "https://csc.ncsu.edu/people/"
   from = "20250701"
   to = "20261231"
   format = "ncsu_cs_any"
+  # 2017-2018: the "All Faculty" page prints no title (empty first line of every card), so rank comes from the seven per-rank pages of the same site, archived
+  # every half-year 2017-2018 (scholars.php, graduate_faculty.php are not planned: visitors and a status overlay, see STAGE-1.md).
+  [[departments.listings]]
+  slot = "CS Full Professors 2017-18"
+  kind = "main"
+  url = "csc.ncsu.edu/directories/professors.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Associate Professors 2017-18"
+  kind = "main"
+  url = "csc.ncsu.edu/directories/associate.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Assistant Professors 2017-18"
+  kind = "main"
+  url = "csc.ncsu.edu/directories/assistant.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Teaching Professors 2017-18"
+  kind = "main"
+  url = "csc.ncsu.edu/directories/teaching.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Lecturers 2017-18"
+  kind = "lecturer"
+  url = "csc.ncsu.edu/directories/lecturer.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Adjunct Faculty 2017-18"
+  kind = "adjunct"
+  url = "csc.ncsu.edu/directories/adjunct.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Emeritus Faculty 2017-18"
+  kind = "emeritus"
+  url = "csc.ncsu.edu/directories/emeritus.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listings]]
+  slot = "CS Research Faculty 2017-18"
+  kind = "research"
+  url = "csc.ncsu.edu/directories/research_faculty.php"
+  from = "20170101"
+  to = "20181231"
+  format = "ncsu_cs_category_table"
+  [[departments.listing_groups]]
+  name = "CS All Faculty directory 2016"
+  from = "20160101"
+  to = "20161231"
+  slots = ["CS faculty"]
+  [[departments.listing_groups]]
+  name = "CS per-rank directories 2017-2018"
+  from = "20170101"
+  to = "20181231"
+  slots = ["CS Full Professors 2017-18", "CS Associate Professors 2017-18", "CS Assistant Professors 2017-18", "CS Teaching Professors 2017-18", "CS Lecturers 2017-18", "CS Adjunct Faculty 2017-18", "CS Emeritus Faculty 2017-18", "CS Research Faculty 2017-18"]
+  [[departments.listing_groups]]
+  name = "CS All Faculty directory and group page 2019-2026"
+  from = "20190101"
+  to = "20261231"
+  slots = ["CS faculty"]
 
 [[departments]]
 code = "ECE"

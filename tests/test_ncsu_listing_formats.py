@@ -127,3 +127,15 @@ def test_cs_group_cards_2025_keep_division_and_skip_contact():
     assert rows[0]['titles'] == ['Adjunct Assistant Professor'] and rows[1]['name_listed'] == 'Bita Akram'
     assert rows[0]['profile'].startswith('https://csc.ncsu.edu/people/') and not F.is_paged(CS_GROUP_2025)
     assert '@' not in str(rows) and 'tel:' not in str(rows)
+
+
+CS_CATEGORY_2017 = '<div class="top"> <h2>Full Professors</h2> </div> <table class="table table-striped"> <th>Name</th> <th>Position</th> <th>Office</th> <th>Phone</th> <th>Email</th> <tr> <td><a href="/people/tmbarnes">Dr. Tiffany Barnes</a></td> <td>Professor</td> <td>2401 EB 3</td> <td>000-000-0000</td> <td> <a href="mailto:person AT ncsu.edu">tmbarnes AT ncsu.edu</a></td> </tr><tr> <td><a href="/people/bitzer">Dr. Donald Bitzer</a></td> <td>Distinguished University Research Professor</td> <td>3302 EB II</td> <td>000-000-0000</td> <td></td> </tr><tr> <td><a href="/people/jdoyle2">Dr. Jon Doyle</a></td> <td>SAS Distinguished Professor</td> <td>2298 EB II</td> <td>000-000-0000</td> <td> <a href="mailto:person AT ncsu.edu">doyle AT csc.ncsu.edu</a></td> </tr></table>'
+
+
+def test_cs_category_table_2017_gives_rank_the_all_faculty_page_lacks():
+    rows = F.ncsu_cs_any(CS_CATEGORY_2017)
+    assert _names(rows) == ['Dr. Tiffany Barnes', 'Dr. Donald Bitzer', 'Dr. Jon Doyle']
+    assert _titles(rows)[1] == 'Distinguished University Research Professor' and rows[0]['division'] == 'Full Professors'
+    assert '@' not in str(rows) and ' AT ' not in str(rows) and '2401' not in str(rows)
+    # the 2017-2018 'All Faculty' page prints no title, so it yields no rows rather than untitled ones
+    assert F.ncsu_cs_any('<div class="row" id="profile"><div class="person col-lg-5"><div class="info"><h5 class="speaker"><a href="/people/x">Dr. A B</a></h5><ul><h6></h6><h6>1 EB</h6></ul></div></div></div>') == []

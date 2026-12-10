@@ -9688,12 +9688,14 @@ def ncsu_cs_any(h):
     """Dispatch for the NC State CS faculty slot: speakerbox directory (2016-2019), people_container directory (2020-2025), WordPress person cards (2025-2026)."""
     if 'class="person-card"' in h:
         return ncsu_wp_person_cards(h)
+    if '<th>Position</th>' in h and 'table-striped' in h:
+        return ncsu_cs_category_table(h)
     if 'class="people_container"' in h or 'class="person col-' in h:   # 2017-2018: div.row#profile > div.person.col-lg-5, e-mail written 'name AT ncsu.edu'
         return ncsu_cs_people_container(h)
     return ncsu_cs_speakerboxes(h)
 
 
-FORMATS['ncsu_cs_any'] = (ncsu_cs_any, re.compile(r'class="person-card"|class="people_container"|class="person col-|class="speakerbox"'))
+FORMATS['ncsu_cs_any'] = (ncsu_cs_any, re.compile(r'class="person-card"|class="people_container"|class="person col-|class="speakerbox"|<table class="table table-striped">\s*<th>Name</th>\s*<th>Position</th>'))
 
 
 def ncsu_stat_faculty_table(h):
@@ -9801,3 +9803,27 @@ def ncsu_iaa_any(h):
 
 
 FORMATS['ncsu_iaa_any'] = (ncsu_iaa_any, re.compile(r'class="person-card"|<dd>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
+
+
+def ncsu_cs_category_table(h):
+    """NC State CS per-rank directory pages 2017-2018 (csc.ncsu.edu/directories/professors.php, associate.php, assistant.php, teaching.php, lecturer.php, adjunct.php,
+    emeritus.php): table.table-striped with Name | Position | Office | Phone | Email; name = the first cell's link, title = the Position cell (the page's own words).
+    The page's h2 ('Full Professors') is kept as `division`. These pages are the rank source for 2017-2018 because the 'All Faculty' page of those years prints
+    no title. Office, phone and e-mail cells are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.select_one('div.top h2')
+    division = _ncsu_text(head) if head else None
+    out = []
+    for tr in soup.select('table.table-striped tr'):
+        cells = tr.find_all('td', recursive=False)
+        link = cells[0].find('a', href=True) if cells else None
+        if link is None or len(cells) < 2:
+            continue
+        name, title = _ncsu_text(link), _ncsu_text(cells[1])
+        if not name or not title:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division=division, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ncsu_cs_category_table'] = (ncsu_cs_category_table, re.compile(r'<table class="table table-striped">\s*<th>Name</th>\s*<th>Position</th>'))
