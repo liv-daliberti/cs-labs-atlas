@@ -13,16 +13,20 @@ window = [2016, 2026]
 
 [ids]
 openalex = ["I157725225"]
-openalex_related = []
-openalex_excluded = ["I39422238", "I79884896", "I2801919071", "I4210110323", "I4210130227", "I4210125096", "I4396570630", "I4405259881"]
+openalex_related = ["I4396570630"]
+openalex_excluded = ["I79884896", "I2801919071", "I4405259881"]
 ror = "https://ror.org/047426m28"
 ids_note = """Verified 2026-11-23 against the local OpenAlex institutions snapshot with oa_institutions.py search and lineage.
 Primary I157725225, ROR 047426m28. Internal lineage children retained: NCSA I4210135837 and XSEDE I4210158039,
 Illinois Space Grant I4210090450, ACCESS I4387152812, Leggett Institute I4405252470, Lemann Center I4405261000,
-Illinois State Geological Survey I4405262580. Excluded campuses: UIC I39422238, UIS I79884896, UIC Rockford I4210110323,
-Peoria I4210130227; system office I2801919071 and UIC hospital I4210125096 do not establish UIUC affiliation.
-Shared multi-institution lineage children Biohub Chicago I4396570630 and CloudBank I4405259881 are excluded.
-No related-only institution is swept (including Carle, Amita, Advanced Digital Sciences Center, C3.ai DTI and Taylor Geospatial).
+Illinois State Geological Survey I4405262580. Excluded: UIS I79884896, system office I2801919071 (neither establishes UIUC affiliation) and the shared
+lineage child CloudBank I4405259881. UIC I39422238, UIC Rockford I4210110323, Peoria I4210130227 and UI Health I4210125096
+are no longer excluded (owner 2026-12-09, D-0138): UIC is an atlas school and openalex_excluded is subtracted globally
+(oa_snapshot.targets), so excluding them dropped UIC's own sweep. They are not swept for UIUC either: their lineages do not
+hold I157725225, and excluded_regex and excluded_hosts still keep UIC/UIS strings and hosts out.
+Biohub Chicago I4396570630 (a lineage child of UIUC, Northwestern and UChicago) moved from excluded to related, regex-only
+(D-0138): a Biohub authorship counts for UIUC only when its raw string names UIUC, the UChicago precedent.
+No other related-only institution is swept (including Carle, Amita, Advanced Digital Sciences Center, C3.ai DTI and Taylor Geospatial).
 Owner approved 2026-11-23: Urbana-Champaign and internal research centers including NCSA; exclude Chicago/Springfield,
 separately affiliated hospitals, Biohub and joint institutes. Joint appointees need independent UIUC faculty evidence.
 ROR API could not be read through the web tool; the ROR identifier is verified from the snapshot, not a live ROR response."""
