@@ -109,16 +109,110 @@ unit = "School of Computer Science, Faculty of Engineering"
 title_match = 'computer\s+science|information\s+technolog'
 coverage = "full"
 url = "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
+# Stage 1 eras (2026-12-10), each found in archived pages. School of Information Technologies (Faculty of Engineering and IT) until Nov 2018, School of Computer
+# Science from 2018-11-18 on the faculty site (about/school-of-computer-science.html first captured 20181118); sydney.edu.au/engineering/schools/... from Dec 2019.
+# 2016: three category pages (professors, associate professors, lecturers); from late 2016 a CMS A-Z StaffList (list.php, names only); 2018-2022 'School staff' accordion
+# pages; from 2022-09 the 'Academic staff' page is a browser-built widget (div.b-js-staff-listing), so its archived HTML holds no people.
+  [[departments.listings]]
+  slot = "CS 2016 professors"
+  kind = "main"
+  url = "sydney.edu.au/engineering/it/about/people/professors.shtml"
+  from = "20160101"
+  to = "20161031"
+  prefix = false
+  match = ""
+  format = "sydney_it_tables"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 2016 associate professors"
+  kind = "main"
+  url = "sydney.edu.au/engineering/it/about/people/assocprofessors.shtml"
+  from = "20160101"
+  to = "20161031"
+  prefix = false
+  match = ""
+  format = "sydney_it_tables"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 2016 lecturers"
+  kind = "main"
+  url = "sydney.edu.au/engineering/it/about/people/lecturers.shtml"
+  from = "20160101"
+  to = "20161031"
+  prefix = false
+  match = ""
+  format = "sydney_it_tables"
+  title_filter = ''
   [[departments.listings]]
   slot = "main"
   kind = "main"
-  url = "www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
-  from = "20160101"
+  url = "sydney.edu.au/engineering/it/about/people/list.php"
+  from = "20161001"
+  to = "20171231"
+  prefix = false
+  match = ""
+  format = "sydney_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "sydney.edu.au/engineering/about/school-of-information-technologies/school-staff.html"
+  from = "20180101"
+  to = "20181117"
+  prefix = false
+  match = ""
+  format = "sydney_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "sydney.edu.au/engineering/about/school-of-computer-science/school-staff.html"
+  from = "20181118"
+  to = "20191208"
+  prefix = false
+  match = ""
+  format = "sydney_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.sydney.edu.au/engineering/schools/school-of-computer-science/school-staff.html"
+  from = "20191209"
+  to = "20220630"
+  prefix = false
+  match = ""
+  format = "sydney_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.sydney.edu.au/engineering/schools/school-of-computer-science/academic-staff.html"
+  from = "20220701"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "sydney_cs_any"
   title_filter = ''
+  [[departments.listing_groups]]
+  name = "2016 category pages"
+  from = "20160101"
+  to = "20161031"
+  slots = ["CS 2016 professors", "CS 2016 associate professors", "CS 2016 lecturers"]
+  [[departments.listing_groups]]
+  name = "A-Z StaffList late 2016-2017"
+  from = "20161001"
+  to = "20171231"
+  slots = ["main"]
+  [[departments.listing_groups]]
+  name = "School staff accordion 2018-mid 2022"
+  from = "20180101"
+  to = "20220630"
+  slots = ["main"]
+  [[departments.listing_groups]]
+  name = "Academic staff widget 2022H2-2026"
+  from = "20220701"
+  to = "20261231"
+  slots = ["main"]
 
 # Separate ECE (formerly Electrical and Information Engineering): affiliated.
 [[affiliated_units]]
