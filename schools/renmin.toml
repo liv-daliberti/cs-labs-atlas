@@ -1,0 +1,174 @@
+# schools/renmin.toml: Renmin University of China charter (docs/SCHOOL-PROCESS.md, stage 0). Owner scope D-0135 (refining D-0099/D-0103, 2026-12-09).
+# Facts here are decisions about where to look, not evidence (evidence lives in captures and stage outputs).
+
+key = "renmin"
+name = "Renmin University of China"
+short = "Renmin China"
+site_uni = ""
+status = "onboarding"
+order = 1118
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I78988378"]
+openalex_related = []
+openalex_excluded = []
+ror = "https://ror.org/041pakw92"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Renmin --country CN and lineage I78988378): I78988378 'Renmin University of China', ROR 041pakw92, CN, education, no parent; lineage = itself only (no child institutions), so there is no child to read, keep or exclude. The ROR id is the snapshot's; the live ROR API was not queried. Owner scope D-0135: the legal university and its domestic campuses.
+Campuses: the Beijing Zhongguancun campus and the Tongzhou campus, and the Suzhou campus (a domestic campus of the same legal university, so in scope by D-0103; the schools there are RUC schools). OpenAlex holds no separate institution for any campus, so all of them fall under the one id and the one regex.
+Sino-French Institute (中法学院, joint with French partner universities): OpenAlex has no id for it; it is a school of RUC, so its authorships credit I78988378 and match the regex. It teaches no computing. Placed: not excluded (no id exists to exclude, and an RUC-credited byline is RUC); flagged to the owner in reports/STAGE-0.md. Computing people enter only through the CS-related rule.
+No medical school of note and no hospital of the university appears in the snapshot, so there are no related ids. Renmin Hospital of Wuhan University I4210140357 (人民医院, a Wuhan University hospital) is NOT Renmin University and is neither related nor excluded here (it belongs to the Wuhan University lineage); the regex keeps its strings out.
+Excluded by regex (DBLP scan 2026-12-09 found it in two person notes): The High School Affiliated to Renmin University of China (中国人民大学附属中学), a separate secondary school.
+Look-alikes that must not match: People's Public Security University of China (中国人民公安大学), Renmin Hospital of Wuhan University, People's Friendship University of Russia, People's University of Bangladesh (I3131550324), Chinese People's Liberation Army units, Peking University, Beijing Normal University."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ruc.edu.cn"]
+email_domains = ["ruc.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["ppsuc.edu.cn", "ruc.edu.cn.example.org"]
+
+[affiliation]
+regex = '(?<!affiliated to )(?<!high school of )\brenmin\s+university(?:\s+of\s+china)?\b|\bpeople\W?s\s+university\s+of\s+china\b|\bzhongguo\s+renmin\s+daxue\b|中国人民大学(?!附属中学)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*ruc\.edu\.cn(?![a-z0-9.-])'
+excluded_regex = '\bpeople\W?s\s+public\s+security\s+university\b|中国人民公安大学|\brenmin\s+hospital\s+of\s+wuhan\s+university\b|武汉大学人民医院|\bhigh\s+school\s+affiliated\s+to\s+renmin\b|\baffiliated\s+high\s+school\s+of\s+renmin\b|中国人民大学附属中学|人大附中'
+loose = '\brenmin\s+univ(?:ersity|\.)?|\bpeople\W?s\s+univ(?:ersity|\.)?\s+of\s+china\b|中国人民大学|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*ruc\.edu\.cn(?![a-z0-9.-])|\bRUC\b'
+own_units = ''
+must_match = ["Renmin University of China", "Renmin University of China, Beijing 100872, China", "School of Information, Renmin University of China", "Gaoling School of Artificial Intelligence, Renmin University of China", "Department of Computer Science and Technology, Renmin University of China", "School of Statistics, Renmin University of China", "Renmin University of China, Suzhou Campus", "Renmin University of China, Tongzhou, Beijing", "Sino-French Institute, Renmin University of China", "People's University of China", "Renmin University", "Zhongguo Renmin Daxue", "中国人民大学信息学院", "中国人民大学高瓴人工智能学院", "中国人民大学苏州校区", "person@ruc.edu.cn", "person@ruc.edu.cn, Renmin University", "https://info.ruc.edu.cn", "https://ai.ruc.edu.cn/"]
+must_not_match = ["People's Public Security University of China", "Peoples Public Security University of China", "中国人民公安大学", "Renmin Hospital of Wuhan University", "Hubei General Hospital, Renmin Hospital of Wuhan University", "武汉大学人民医院", "People's Friendship University of Russia", "Peoples' Friendship University of Russia", "People's University of Bangladesh", "Chinese People's Liberation Army General Hospital", "中国人民解放军总医院", "Peking University", "Beijing Normal University", "Tsinghua University", "Capital University of Economics and Business", "The High School Affiliated to Renmin University of China", "Affiliated High School of Renmin University of China", "中国人民大学附属中学", "person@ppsuc.edu.cn", "person@bruc.edu.cn", "person@ruc.edu.cn.example.org", "person@notruc.edu.cn"]
+
+[dblp]
+affiliation_strings = ["Renmin University of China"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "AI"]
+center_units = []
+home_units = {}
+rank_words = { emeritus = '离退休|退休|荣休', courtesy = '兼职教授', adjunct = '兼职|客座', visiting = '访问|来访', lecturer = '讲师|助教', research = '^(?!.*教授).*(?:专职科研|博士后|研究员|高级工程师)', ladder = '教授|\b(?:Associate\s+)?Professors\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "School of Information (Computer Science and Technology)", AI = "Gaoling School of Artificial Intelligence" }
+full_codes = ["CS", "AI"]
+
+[periods]
+school_regex = '\brenmin\s+university\b|\bpeople\W?s\s+university\s+of\s+china\b|中国人民大学'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "School of Information (Computer Science and Technology)"
+unit = "Renmin University of China"
+title_match = '(?<!资源管理)信息学院|计算机科学与技术|School of Information(?!\s+Resource)|Computer Science'
+coverage = "full"
+url = "https://info.ruc.edu.cn/"
+listing_gaps = {}
+
+[[departments]]
+code = "AI"
+name = "Gaoling School of Artificial Intelligence"
+unit = "Renmin University of China"
+title_match = '高瓴人工智能学院|Gaoling School of Artificial Intelligence|Artificial Intelligence'
+coverage = "full"
+url = "https://ai.ruc.edu.cn/"
+listing_gaps = {2016 = "the school was founded in 2019 (owner-visible fact, to be confirmed at stage 1): no listing exists before its founding", 2017 = "same as 2016", 2018 = "same as 2016"}
+
+[[affiliated_units]]
+code = "STAT"
+name = "School of Statistics (统计学院)"
+url = "https://stat.ruc.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "MATH"
+name = "School of Mathematics (数学学院)"
+url = "https://math.ruc.edu.cn/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "RUC theses are on campus or CNKI/Wanfang (paywalled): not used. Reached only through OpenAlex and CORE metadata."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (live where robots allows, else Wayback)", "OpenAlex / CORE thesis metadata only (CNKI and Wanfang are paywalled; never used)"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.ruc.edu.cn", "info.ruc.edu.cn/<name>", "<name>.github.io"]
+
+[repository]
+name = "RUC institutional repository (none public); reached through OpenAlex and CORE"
+pattern = '''ruc\.edu\.cn|Renmin University of China Library|cnki\.net'''
+
+[store]
+path = "stores/renmin"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "info.ruc.edu.cn"
+use = "live"
+purpose = "School of Information (Computer Science and Technology) faculty"
+probe = "https://info.ruc.edu.cn/"
+
+[[hosts]]
+host = "ai.ruc.edu.cn"
+use = "live"
+purpose = "Gaoling School of Artificial Intelligence faculty"
+probe = "https://ai.ruc.edu.cn/"
+
+[[hosts]]
+host = "stat.ruc.edu.cn"
+use = "live"
+purpose = "School of Statistics faculty, searched for computing faculty"
+probe = "https://stat.ruc.edu.cn/"
+
+[[hosts]]
+host = "math.ruc.edu.cn"
+use = "wayback-only"
+purpose = "School of Mathematics faculty, searched for computing faculty. robots.txt unreachable from this host on 2026-12-09 (connection failure, no HTTP answer), so no live fetch: Wayback captures only."
+probe = ""
+
+[[hosts]]
+host = "www.ruc.edu.cn"
+use = "live"
+purpose = "University site: faculty profile pages linked from unit lists"
+probe = "https://www.ruc.edu.cn/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
