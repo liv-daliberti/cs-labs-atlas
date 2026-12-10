@@ -141,33 +141,58 @@ unit = "Trinity College of Arts and Sciences"
 title_match = 'computer science'
 coverage = "full"
 url = "https://cs.duke.edu/people/appointed-faculty/primary-faculty"
+  # CS: 2016-2019 the legacy PHP table, 2019-2023-05 the Drupal 8 cards (both at /people/faculty, which lists primary, secondary, adjunct and emeriti
+  # on ONE page: sections are `division`), 2023-06- the Drupal views grid on four separate pages. One dispatch format reads all three markups.
+  [[departments.listings]]
+  slot = "CS primary faculty"
+  kind = "main"
+  url = "cs.duke.edu/people/faculty"
+  from = "20160101"
+  to = "20230607"
+  format = "duke_cs_any"
+
   [[departments.listings]]
   slot = "CS primary faculty"
   kind = "main"
   url = "cs.duke.edu/people/appointed-faculty/primary-faculty"
-  from = "20160101"
+  from = "20230608"
   to = "20261231"
+  format = "duke_cs_any"
 
   [[departments.listings]]
   slot = "CS secondary faculty"
   kind = "courtesy"
   url = "cs.duke.edu/people/appointed-faculty/secondary-faculty"
-  from = "20160101"
+  from = "20230608"
   to = "20261231"
+  format = "duke_cs_any"
 
   [[departments.listings]]
   slot = "CS adjunct and visiting"
   kind = "adjunct"
   url = "cs.duke.edu/people/other-faculty/adjunct-and-visiting-faculty"
-  from = "20160101"
+  from = "20230608"
   to = "20261231"
+  format = "duke_cs_any"
 
   [[departments.listings]]
   slot = "CS emeriti"
   kind = "emeritus"
   url = "cs.duke.edu/people/other-faculty/emeriti"
-  from = "20160101"
+  from = "20230608"
   to = "20261231"
+  format = "duke_cs_any"
+
+  [[departments.listing_groups]]
+  name = "CS combined faculty page 2016-2023-05"
+  from = "20160101"
+  to = "20230607"
+  slots = ["CS primary faculty"]
+  [[departments.listing_groups]]
+  name = "CS four category pages 2023-06-2026"
+  from = "20230608"
+  to = "20261231"
+  slots = ["CS primary faculty", "CS secondary faculty", "CS adjunct and visiting", "CS emeriti"]
 
 [[departments]]
 code = "ECE"
@@ -176,12 +201,22 @@ unit = "Pratt School of Engineering"
 title_match = 'electrical|computer engineering'
 coverage = "affiliated"
 url = "https://ece.duke.edu/people/"
+  # ece.duke.edu/faculty (2016-2024-08) lists every category (primary, secondary, research, adjunct, emeritus) on one page; /people/ replaced it in 2024-08.
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.duke.edu/faculty"
+  from = "20160101"
+  to = "20240823"
+  format = "duke_ece_faculty"
+
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
   url = "ece.duke.edu/people/"
-  from = "20160101"
+  from = "20240824"
   to = "20261231"
+  format = "duke_ece_faculty"
 
 [[departments]]
 code = "STAT"
@@ -190,12 +225,22 @@ unit = "Trinity College of Arts and Sciences"
 title_match = 'statistical science'
 coverage = "affiliated"
 url = "https://stat.duke.edu/people/appointed-faculty/primary-faculty"
+  # 2016-2017-03 stat.duke.edu/people/faculty-pages (Drupal 7 table, every person of the department); 2020-08- the primary-faculty grid.
+  [[departments.listings]]
+  slot = "STAT primary faculty"
+  kind = "main"
+  url = "stat.duke.edu/people/faculty-pages"
+  from = "20160101"
+  to = "20200809"
+  format = "duke_stat_any"
+
   [[departments.listings]]
   slot = "STAT primary faculty"
   kind = "main"
   url = "stat.duke.edu/people/appointed-faculty/primary-faculty"
-  from = "20160101"
+  from = "20200810"
   to = "20261231"
+  format = "duke_stat_any"
 
 [thesis]
 kind = "dspace"
