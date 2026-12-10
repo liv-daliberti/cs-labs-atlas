@@ -9197,3 +9197,83 @@ def unc_catalog_faculty(h):
 
 
 FORMATS['unc_catalog_faculty'] = (unc_catalog_faculty, re.compile(r'id="facultytextcontainer"'))
+
+
+def _renmin_clean(node):
+    return ' '.join(node.get_text(' ', strip=True).split()) if node else ''
+
+
+def _renmin_name_title(text):
+    """'陈红（教授）' -> ('陈红', '教授'); a name without brackets keeps no title."""
+    m = re.match(r'^(.*?)\s*[（(]([^（）()]+)[）)]\s*$', text)
+    return (m.group(1).strip(), m.group(2).strip()) if m else (text.strip(), '')
+
+
+def renmin_info_faculty(h):
+    """Renmin University School of Information 师资队伍 (info.ruc.edu.cn). Three page generations share this format:
+    - PHP site 2016-2018: `div.card` with `div.name a` = '陈红（教授）' (the rank in full-width brackets is the title);
+    - PHP site 2019-2022-H1: `div.research` cards with `div.text1` = '柴云鹏（教授）';
+    - Webplus-style CMS 2022-H2- (jsky/szdw/ajxjgcx/bx/<rank>/index*.htm): `div.research` cards whose `div.text1` is the bare name; the rank is the
+      active tab of the 职称 filter (`check_box2`, a non-'不限' tab), so only rank-filtered pages carry a title.
+    Contact lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    tab = ''
+    box = soup.select_one('.check_box2')
+    if box:
+        for t in box.select('.active, .click'):
+            word = _renmin_clean(t)
+            if word and word != '不限':
+                tab = word
+    out = []
+    for card in soup.select('div.card, div.research'):
+        node = card.select_one('div.name') or card.select_one('div.text1')
+        text = _renmin_clean(node)
+        if not text:
+            continue
+        name, title = _renmin_name_title(text)
+        title = title or tab
+        link = card.select_one('a[href]')
+        out.append(dict(name_listed=name, quote_parts=[text] if text != name or not title else [text, title], titles=[title] if title else [],
+                        profile=link['href'].strip() if link else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['renmin_info_faculty'] = (renmin_info_faculty, re.compile(r'<div class="card">\s*<div class="photo"|<div class\s*=\s*"research">'))
+
+
+def renmin_ai_faculty(h):
+    """Renmin University Gaoling School of Artificial Intelligence 师资队伍. Two page generations share this format:
+    - ai.ruc.edu.cn 2019-2024 (academicfaculty/index.htm, student/tutorGroup/index.htm): `ul.teacher_list li`, name in `h5`, the title in the `h5 span`
+      ('教授（拟聘长聘教授）、人才培养导师组组员'); the biography paragraph is dropped;
+    - gsai.ruc.edu.cn 2021- (addons/teacher/index/{index,tutor,doctor}.html): `div.tutor.media`, name in `h2 a`, the title in `h2 small`.
+    Contact lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.teacher_list li'):
+        h5 = li.select_one('h5')
+        if not h5:
+            continue
+        span = h5.select_one('span')
+        title = _renmin_clean(span)
+        if span:
+            span.extract()
+        name = _renmin_clean(h5)
+        link = li.select_one('a[href]')
+        if name:
+            out.append(dict(name_listed=name, quote_parts=[name, title] if title else [name], titles=[title] if title else [],
+                            profile=link['href'].strip() if link else None, homepage=None, division=None))
+    for box in soup.select('div.tutor'):
+        h2 = box.select_one('h2')
+        if not h2:
+            continue
+        small = h2.select_one('small')
+        title = _renmin_clean(small)
+        a = h2.select_one('a')
+        name = _renmin_clean(a) if a else ''
+        if name:
+            out.append(dict(name_listed=name, quote_parts=[name, title] if title else [name], titles=[title] if title else [],
+                            profile=a['href'].strip(), homepage=None, division=None))
+    return out
+
+
+FORMATS['renmin_ai_faculty'] = (renmin_ai_faculty, re.compile(r'class="teacher_list"|class="tutor media'))
