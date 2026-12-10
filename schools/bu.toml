@@ -153,39 +153,55 @@ name = "Computer Science"
 unit = "Department of Computer Science, College of Arts & Sciences (it stays in CAS; the Faculty of Computing & Data Sciences lists some of its faculty as affiliates)"
 title_match = 'computer\s+science|computing'
 coverage = "full"
-url = "https://www.bu.edu/cs/about/people/faculty/"
+url = "https://www.bu.edu/cs/about/people/faculty/"   # current page; 2016-2025-03 it was www.bu.edu/cs/people/faculty/
+  # Eras checked against exact-URL CDX 2026-12-10: cs.bu.edu/people/faculty/ has no 200 capture and cs.bu.edu/ only redirects to www.bu.edu/cs/ (2016-2026);
+  # the roster was www.bu.edu/cs/people/faculty/ from 2016 (73 captures to 20250209, none in 2023H2) and moved to /cs/about/people/faculty/ in April 2025.
   [[departments.listings]]
-  slot = "CS faculty (legacy host)"
+  slot = "CS faculty"
   kind = "main"
-  url = "cs.bu.edu/people/faculty/"
+  url = "www.bu.edu/cs/people/faculty/"
   from = "20160101"
-  to = "20191231"
+  to = "20250331"
+  format = "bu_profile_list"
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
   url = "www.bu.edu/cs/about/people/faculty/"
-  from = "20200101"
+  from = "20250401"
   to = "20261231"
+  format = "bu_profile_list"
 
 [[departments]]
 code = "CDS"
 name = "Faculty of Computing & Data Sciences"
-unit = "Faculty of Computing & Data Sciences (founded 2019; a university-level unit that lists its own faculty, drawn from 23 departments in 11 schools: full because it has its own faculty roster and a computing mission, not a department of CAS)"
+unit = "Faculty of Computing & Data Sciences (first archived site 2020-04-22, announced as new in 2020; a university-level unit that lists its own faculty, drawn from 23 departments in 11 schools: full because it has its own faculty roster and a computing mission, not a department of CAS)"
 title_match = 'computing\s*(?:&|and)\s*data\s+sciences|\bcds\b|data\s+science'
 coverage = "full"
 url = "https://www.bu.edu/cds-faculty/culture-community/faculty/"
+  # Eras from the archived site: the 2020-05 homepage links /founding-members/ (names only), the 2021-06 homepage /people/faculty/, the 2023-03 page /culture-community/faculty/.
+  # The first archived CDS page is 2020-04-22. The 2025+ faculty-staff-directory (?num=N pager, which listing_formats.is_paged does not read) is not a slot: it lists
+  # staff, students and fellows beside the faculty already on the faculty page.
+  [[departments.listings]]
+  slot = "CDS faculty"
+  kind = "main"
+  url = "www.bu.edu/cds-faculty/founding-members/"
+  from = "20200101"
+  to = "20201231"
+  format = "bu_cds_any"
+  [[departments.listings]]
+  slot = "CDS faculty"
+  kind = "main"
+  url = "www.bu.edu/cds-faculty/people/faculty/"
+  from = "20210101"
+  to = "20221031"
+  format = "bu_cds_any"
   [[departments.listings]]
   slot = "CDS faculty"
   kind = "main"
   url = "www.bu.edu/cds-faculty/culture-community/faculty/"
-  from = "20190101"
+  from = "20221101"
   to = "20261231"
-  [[departments.listings]]
-  slot = "CDS faculty-staff directory"
-  kind = "main"
-  url = "www.bu.edu/cds-faculty/culture-community/faculty-staff-directory/"
-  from = "20190101"
-  to = "20261231"
+  format = "bu_cds_any"
 
 [[affiliated_units]]
 code = "ECE"
