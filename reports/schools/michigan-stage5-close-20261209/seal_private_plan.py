@@ -93,12 +93,25 @@ def check_plan(plan):
     groups = plan['operative_payloads']
     require(set(groups) == {'A', 'B', 'C'}, 'Need all three operative payloads')
     seen = set()
-    for group in groups.values():
+    scopes = {}
+    for label, group in groups.items():
         check_ref(group)
         names = group['people']
         require(len(names) == 28 and len(set(names)) == 28 and not seen.intersection(names), 'Need disjoint 28-person batches')
         seen.update(names)
+        payload = load(group['path'])
+        bindings = payload['bindings'] if label == 'A' else payload if label == 'B' else payload['cases']
+        require(set(bindings) == set(names), 'Operative payload population differs')
+        for person, row in bindings.items():
+            binding = merge(row['identity_bindings_school'], row['census_overrides_school']) if label == 'C' else row
+            scopes[person] = dict(global_dblp=copy.deepcopy(binding.get('dblp') or []),
+                                  explicit_orcid=copy.deepcopy(binding.get('orcid') or []),
+                                  global_openalex=copy.deepcopy(binding.get('openalex') or []),
+                                  provider_orcid_policy=copy.deepcopy(binding['dblp_orcid_review']),
+                                  finite_owned_works=copy.deepcopy(row.get('pi_publication_lists') or []) if label == 'C' else [])
     require(seen == {c['person'] for c in cases}, 'Source population changed')
+    for case in cases:
+        require(case['allowed_identity_scope'] == scopes[case['person']], 'Allowed identifier/finite scope differs from exact operative source')
     check_ref(plan['intake'])
     require(seen == {r['name'] for r in load(plan['intake']['path'])['source_cases']}, 'Intake population changed')
     for item in plan['receipts']:
