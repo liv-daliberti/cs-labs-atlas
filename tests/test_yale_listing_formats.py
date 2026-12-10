@@ -52,3 +52,31 @@ def test_engineering_rendered_cards_keep_group_and_short_title():
     assert all(r['profile'].startswith('/academic-study/departments/computer-science/faculty/') for r in rows)
     assert F.FORMATS['yale_engineering_cards'][1].search(ENG_RENDERED)
     assert F.yale_engineering_cards('<faculty :template="x"></faculty>') == []
+
+
+# Yale College Programs of Study (catalog.yale.edu/ycps/...), faculty block cut from real Wayback captures (2018-06-17 capture = edition 2017-2018, kept whole)
+# and from the 2026-2027 page (first lines of each rank).
+YCPS_2018 = '<h4>FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE</h4>\n<p><strong>Professors  </strong>Dana Angluin, James Aspnes, †Dirk Bergemann, Martin Schultz (<em>Emeritus</em>), Zhong Shao (<em>Chair</em>), Avi Silberschatz</p>\n<p><strong>Associate Professors  </strong>Mahesh Balakrishnan, Minlan Yu</p>\n<p><strong>Assistant Professors  </strong>†Wenjun Hu, Ruzica Piskac</p>\n<p><strong>Senior Lecturer</strong>  Stephen Slade</p>\n<p><strong>Lecturers  </strong>Jason Hirschhorn, †Kyle Jensen, Xiyin Tang</p>\n<p>†A joint appointment with primary affiliation in another department or school.</p>\n\t\t\t</div>\n<div id="coursestextcontainer"><p><strong>CPSC 035b, Music</strong> Scott Petersen</p></div>'
+
+YCPS_2026 = '<div id="facultytextcontainer" class="tab_content"><a name="facultytext"></a><h4>FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE</h4>\n<p><strong>Professors </strong>Dana Angluin (<em>Emeritus</em>), *Dirk Bergemann, †Vladimir Rokhlin</p>\n<p><strong>Senior Research Scientists</strong> Robert Bjornson, Andrew Sherman</p>\n<p><strong>Lecturers </strong>Timothy Barron, Xiuye (Sue) Chen, <span>Ozan Erat, Jay Lim </span></p>\n<p>*A secondary appointment with a primary affiliation in another department or school.</p>\n<p>For a complete list visit the <a href="https://cpsc.yale.edu/">department website</a>.</p></div>'
+
+
+def _ycps(html):
+    return [(r['name_listed'], r['titles'][0], r['division']) for r in F.yale_ycps_faculty(html)]
+
+
+def test_ycps_2018_ranks_qualifiers_and_joint_marks():
+    rows = _ycps(YCPS_2018)
+    assert [r[0] for r in rows] == ['Dana Angluin', 'James Aspnes', 'Dirk Bergemann', 'Martin Schultz', 'Zhong Shao', 'Avi Silberschatz', 'Mahesh Balakrishnan', 'Minlan Yu', 'Wenjun Hu', 'Ruzica Piskac', 'Stephen Slade', 'Jason Hirschhorn', 'Kyle Jensen', 'Xiyin Tang']
+    assert ('Dirk Bergemann', 'Professor', 'joint appointment') in rows and ('Martin Schultz', 'Professor Emeritus', None) in rows
+    assert ('Zhong Shao', 'Professor Chair', None) in rows and ('Stephen Slade', 'Senior Lecturer', None) in rows
+    assert 'Scott Petersen' not in str(rows) and 'joint appointment with' not in str(rows)
+
+
+def test_ycps_2026_secondary_marker_nickname_and_stop():
+    rows = _ycps(YCPS_2026)
+    assert rows == [('Dana Angluin', 'Professor Emeritus', None), ('Dirk Bergemann', 'Professor', 'secondary appointment'), ('Vladimir Rokhlin', 'Professor', 'joint appointment'),
+                    ('Robert Bjornson', 'Senior Research Scientist', None), ('Andrew Sherman', 'Senior Research Scientist', None), ('Timothy Barron', 'Lecturer', None),
+                    ('Xiuye (Sue) Chen', 'Lecturer', None), ('Ozan Erat', 'Lecturer', None), ('Jay Lim', 'Lecturer', None)]
+    assert F.FORMATS['yale_ycps_faculty'][1].search(YCPS_2026) and not F.is_paged(YCPS_2026)
+    assert F.yale_ycps_faculty('<html><p>nothing</p></html>') == []

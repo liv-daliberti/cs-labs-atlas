@@ -8478,3 +8478,62 @@ def uic_catalog_faculty_cs(h):
 
 
 FORMATS['uic_catalog_faculty_cs'] = (uic_catalog_faculty_cs, re.compile(r'<h3>Department of Computer Science</h3>'))
+
+
+def yale_ycps_faculty(h):
+    """Yale College Programs of Study, Computer Science (catalog.yale.edu/ycps/subjects-of-instruction/computer-science/, one edition per academic year;
+    the edition is printed in the page: footer copyright or 'Yale College Programs of Study 2026-2027'). The `FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE`
+    heading is followed by one `<p><strong>Rank </strong>Name, Name (<em>Emeritus</em>), ...</p>` per rank, ending at the first paragraph without a bold rank
+    (the footnote lines). Titles are the printed rank, singularised ('Professors' -> 'Professor'), plus a printed `(Emeritus|Visiting|Chair...)` qualifier.
+    A leading '*' (secondary appointment, primary elsewhere) or dagger (joint appointment) is kept in `division`, not in the name. A parenthesis that is
+    not a role word ('Xiuye (Sue) Chen') stays in the name."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = next((x for x in soup.find_all(['h4', 'h3', 'h2']) if re.search(r'faculty of the department of computer science', x.get_text(' '), re.I)), None)
+    if head is None:
+        return []
+    out = []
+    role = re.compile(r'^(?:emerit\w+|visiting|chair|acting\b.*|adjunct|associate chair|director\b.*)$', re.I)
+    for p in head.find_next_siblings():
+        if p.name != 'p':
+            if p.name in ('h2', 'h3', 'h4', 'div'):
+                break
+            continue
+        strong = p.find('strong')
+        if strong is None:
+            break
+        rank = re.sub(r'\s+', ' ', strong.get_text(' ')).strip()
+        if not rank or not re.match(r'[A-Z]', rank) or rank.startswith('A '):
+            break
+        title = rank if rank.endswith('ss') else re.sub(r's$', '', rank)
+        strong.extract()
+        text = clean(p.get_text(' ')).replace(' )', ')').replace('( ', '(')
+        items, depth, cur = [], 0, ''
+        for ch in text:
+            depth += (ch == '(') - (ch == ')')
+            if ch == ',' and depth == 0:
+                items.append(cur)
+                cur = ''
+            else:
+                cur += ch
+        items.append(cur)
+        for item in items:
+            item = item.strip()
+            mark = ''
+            while item[:1] in ('*', '†', '‡'):
+                mark += item[0]
+                item = item[1:].strip()
+            quals = []
+            for m in list(re.finditer(r'\(([^()]*)\)', item)):
+                if role.match(m.group(1).strip()):
+                    quals.append(m.group(1).strip())
+            for q in quals:
+                item = item.replace('(' + q + ')', '')
+            name = clean(item)
+            if not name or len(name.split()) < 2:
+                continue
+            division = 'secondary appointment' if '*' in mark else ('joint appointment' if '†' in mark else None)
+            out.append(dict(name_listed=name, titles=[' '.join([title] + quals) if quals else title], homepage=None, profile=None, division=division))
+    return out
+
+
+FORMATS['yale_ycps_faculty'] = (yale_ycps_faculty, re.compile(r'FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE', re.I))
