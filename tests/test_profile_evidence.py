@@ -307,3 +307,16 @@ def test_quote_parts_are_verbatim_and_contact_free():
     parts = PE.quote_parts(flat, PF.parse(html, 'sfu_stat_profile'))
     assert parts == ['Rachel Altman', 'Associate Professor', 'Statistics & Actuarial Science']
     assert PE.quote_parts('Rachel Altman Associate Professor', dict(name_listed='Rachel Altman', titles=['Full Professor'])) is None
+
+
+def test_prefix_mode_one_cdx_call_for_a_shared_directory(pe_env):
+    sw, con = pe_env
+    base = 'https://www.sfu.ca/stat-actsci/department/profiles/'
+    urls = [f'{base}p{i}.html' for i in range(5)]
+    assert PE.prefix_groups(urls + ['http://www.stat.sfu.ca/~x/'], 4) == {'www.sfu.ca/stat-actsci/department/profiles/': urls}
+    assert PE.norm_url('http://www.stat.sfu.ca:80/%7Edb/') == 'stat.sfu.ca/~db'
+    listed = [dict(timestamp='20240228000000', original=u, statuscode='200', digest='d') for u in urls[:3]]
+    wb = FakeWB({'www.sfu.ca/stat-actsci/department/profiles/': listed}, {})
+    got = PE.prefix_answers(wb, con, 'www.sfu.ca/stat-actsci/department/profiles/', {u: [(2024, 'H1', 'x')] for u in urls})
+    assert len(wb.calls) == 1 and sorted(got) == sorted(PE.norm_url(u) for u in urls[:3])
+    assert PE.prefix_answers(FakeWB({'d/': None}, {}), con, 'd/', {'u': [(2024, 'H1', 'x')]}) is None     # failure: exact URLs instead

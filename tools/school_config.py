@@ -297,6 +297,8 @@ def profile_evidence_errors(department):
                 re.compile(pe[k])
             except (re.error, TypeError):
                 bad(f'{k} does not compile')
+    if pe.get('prefix') is not None and not isinstance(pe['prefix'], bool):
+        bad('prefix must be true or false')
     for k in ('max_people_per_half', 'max_gap_halves'):
         if pe.get(k) is not None and (type(pe[k]) is not int or pe[k] < 1):
             bad(f'{k} must be a positive integer')

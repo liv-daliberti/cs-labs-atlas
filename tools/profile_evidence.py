@@ -12,6 +12,7 @@ Charter (schools/<key>.toml, one table per department; validated by school_confi
     link_fields = ["profile"]                # (a) the adjacent-roster rows' own links: "profile" (default) and/or "homepage"
     link_match  = '^https?://(www\\.)?sfu\\.ca/stat-actsci/'   # optional: only row links that match
     max_people_per_half = 100                # per-half people cap (default 100); people beyond it are recorded 'capped', still counted in M
+    prefix = true                            # ONE matchType=prefix CDX query per directory shared by >= 4 person URLs (default true; false = exact URLs only)
     max_gap_halves = 4                       # an adjacent roster is the nearest half-year before/after that has rows, at most this far (default 4)
     adjacent = {"2019H1" = ["2018H2", "2019H2"]}   # optional explicit adjacent half-years per open half
     [[departments.profile_evidence.patterns]]      # (b) a URL pattern per person; may be combined with (a)
@@ -360,11 +361,19 @@ def run(key, max_requests=400, budget=3300, only=None, log=print):
             for year, half, person, url in con.execute("select year, half, person, url from profile_plan where dept=? and status='todo' order by person, year, half", (d['code'],)):
                 by_url[url].append((year, half, person))
             names = {p: rs[0].get('name_listed') or p for hn in plan for p, rs in people_of(rows, d['code'], adj[hn]).items()}
+            answers = {}
+            if pe.get('prefix', True):
+                for dir_, urls in prefix_groups(by_url).items():
+                    if used[0] >= max_requests or time.time() > deadline:
+                        break
+                    got = prefix_answers(wb, con, dir_, {u: by_url[u] for u in urls}, log)
+                    if got is not None:
+                        answers.update({u: got.get(norm_url(u), []) for u in urls})
             for url, items in by_url.items():
                 if used[0] >= max_requests or time.time() > deadline:
                     log(f'stopping: requests {used[0]}/{max_requests}, budget left {int(deadline - time.time())}s')
                     return 3
-                process_url(sw, con, sc, key, d['code'], pe, url, items, names, log)
+                process_url(sw, con, sc, key, d['code'], pe, url, items, names, log, answers.get(url))
     finally:
         wb.raw_get = real_get
         log(f'web.archive.org requests this run: {used[0]}')
@@ -373,13 +382,55 @@ def run(key, max_requests=400, budget=3300, only=None, log=print):
     return 3 if pending(con) else 0
 
 
+def norm_url(u):
+    """Comparable form of a page URL: no scheme, no www., no :80/:443, %7E as ~, lower case, no trailing slash."""
+    u = re.sub(r'^https?://', '', (u or '').strip()).replace('%7E', '~').replace('%7e', '~')
+    u = re.sub(r'^www\.', '', u)
+    return re.sub(r':(?:80|443)(?=/|$)', '', u).rstrip('/').lower()
+
+
+def directory(url):
+    u = url.split('://', 1)[-1].split('?', 1)[0]
+    return u.rsplit('/', 1)[0] + '/' if '/' in u else ''
+
+
+PREFIX_LIMIT = 5000
+PREFIX_MIN = 4     # URLs sharing one directory before ONE prefix CDX query replaces their exact queries
+
+
+def prefix_groups(urls, min_urls=PREFIX_MIN):
+    """{directory: [urls]} for directories holding at least `min_urls` of the person URLs (a personal-site root such as host/~user/ never groups)."""
+    by = collections.defaultdict(list)
+    for u in urls:
+        if u and directory(u).count('/') >= 2:
+            by[directory(u)].append(u)
+    return {d: v for d, v in by.items() if len(v) >= min_urls}
+
+
+def prefix_answers(wb, con, directory_, items_by_url, log=print):
+    """ONE matchType=prefix CDX query for a directory over all the halves still open for its URLs (only lists captures, fetches no page).
+    -> {norm url: [cdx rows]} for those URLs, or None when the query failed or hit the limit (the caller then asks exact URLs)."""
+    halves = {(y, h) for v in items_by_url.values() for y, h, _ in v}
+    lo = min(half_bounds(y, h)[0] for y, h in halves)
+    hi = max(half_bounds(y, h)[1] for y, h in halves)
+    rows = wb.cdx({'url': directory_, 'matchType': 'prefix', 'from': lo, 'to': hi, 'output': 'json', 'fl': 'timestamp,original,statuscode,digest',
+                   'filter': 'statuscode:200', 'collapse': 'timestamp:6', 'limit': str(PREFIX_LIMIT)}, con)
+    if rows is None or len(rows) >= PREFIX_LIMIT:
+        log(f'  prefix CDX of {directory_} {"failed" if rows is None else "hit the limit"}: exact-URL queries instead')
+        return None
+    out = collections.defaultdict(list)
+    for r in rows:
+        out[norm_url(r['original'])].append(r)
+    return out
+
+
 def set_status(con, dept, year, half, person, url, status, reason=None, **cols):
     sets = ['status=?', 'reason=?', 'updated_at=?'] + [f'{k}=?' for k in cols]
     con.execute(f'update profile_plan set {", ".join(sets)} where dept=? and year=? and half=? and person=? and url=?',
                 [status, reason, time.strftime('%Y-%m-%dT%H:%M:%S'), *cols.values(), dept, year, half, person, url])
 
 
-def process_url(sw, con, sc, key, dept, pe, url, items, names, log):
+def process_url(sw, con, sc, key, dept, pe, url, items, names, log, rows_known=None):
     """One person URL: robots per half, ONE exact-URL CDX call over the halves still open, then a capture per half."""
     wb = sw.wb
     live = []
@@ -396,8 +447,11 @@ def process_url(sw, con, sc, key, dept, pe, url, items, names, log):
         return
     lo = min(half_bounds(y, h)[0] for y, h, _ in live)
     hi = max(half_bounds(y, h)[1] for y, h, _ in live)
-    rows = wb.cdx({'url': url.split('://', 1)[-1], 'from': lo, 'to': hi, 'output': 'json', 'fl': 'timestamp,original,statuscode,digest',
-                   'filter': 'statuscode:200', 'collapse': 'timestamp:8'}, con)
+    if rows_known is not None:      # the directory's ONE prefix query answered for this URL ([] = no 200 capture in the open halves)
+        rows = rows_known
+    else:
+        rows = wb.cdx({'url': url.split('://', 1)[-1], 'from': lo, 'to': hi, 'output': 'json', 'fl': 'timestamp,original,statuscode,digest',
+                       'filter': 'statuscode:200', 'collapse': 'timestamp:8'}, con)
     if rows is None:
         log(f'  CDX failed for {url}; left for a re-run')
         return
