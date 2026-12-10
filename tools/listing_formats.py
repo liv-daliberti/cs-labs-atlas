@@ -6148,3 +6148,80 @@ def psu_eecs_directory_any(h):
 
 
 FORMATS['psu_eecs_directory_any'] = (psu_eecs_directory_any, re.compile(r'id="individual_text"|results-individual-revised'))
+
+
+def fudan_cs_wp_pinyin(h):
+    """Fudan School of Computer Science WordPress site 2016-2020 (www.cs.fudan.edu.cn/?cat=132 在职教师, `按拼音` view): `dl.ui-tch-dl` holds one `dt` per
+    pinyin initial and a `dd` of `<a>` links, one per teacher (names only, no rank printed). A teacher without a page links `javascript:...`: the name is kept,
+    the profile is not."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for dl in soup.select('dl.ui-tch-dl'):
+        for a in dl.select('dd a'):
+            name = re.sub(r'[\s　]+', '', a.get_text())
+            href = a.get('href') or ''
+            if name:
+                out.append(dict(name_listed=name, quote_name=name, titles=[], profile=None if href.startswith('javascript') else href,
+                                homepage=None, division=None))
+    return out
+
+
+FORMATS['fudan_cs_wp_pinyin'] = (fudan_cs_wp_pinyin, re.compile(r'class="ui-tch-dl"'))
+
+
+def fudan_cs_webplus_pinyin(h):
+    """Fudan School of Computer Science Webplus site 2021-2025 (cs.fudan.edu.cn/24826/list.htm 在职教师 按拼音): `li.wp_sublist` per pinyin initial, one
+    `div.news_title a[title]` per teacher (names only). A teacher without a page links `javascript:...`: name kept, no profile."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for sub in soup.select('li.wp_sublist'):
+        for a in sub.select('div.news_title a'):
+            name = re.sub(r'[\s　]+', '', a.get('title') or a.get_text())
+            href = a.get('href') or ''
+            if name:
+                out.append(dict(name_listed=name, quote_name=name, titles=[], profile=None if href.startswith('javascript') else href,
+                                homepage=None, division=None))
+    return out
+
+
+FORMATS['fudan_cs_webplus_pinyin'] = (fudan_cs_webplus_pinyin, re.compile(r'class="tit">拼音排序</div>'))
+
+
+def fudan_cs_wp_roster_table(h):
+    """Fudan School of Computer Science WordPress site 2016-2019 (www.cs.fudan.edu.cn/?page_id=351 在职教职工名录): one table row per person, cells
+    `姓名/Name` (the Chinese name, linked to the profile when one exists, then '/Pinyin name'), `职称/Title` ('讲师/Lecturer') and an advisor-type cell, which is
+    not a rank and is dropped. Headers and anchor-only rows are skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    tables = [t for t in soup.find_all('table') if '姓名/Name' in t.get_text()[:80]]
+    for tr in (tr for t in tables for tr in t.find_all('tr')):
+        cells = tr.find_all('td')
+        if len(cells) < 2:
+            continue
+        first = ' '.join(cells[0].get_text(' ', strip=True).split())
+        title = ' '.join(cells[1].get_text(' ', strip=True).split())
+        if not first or first.startswith('姓名') or not title:
+            continue
+        name = re.sub(r'[\s　]+', '', first.split('/')[0])
+        link = cells[0].find('a', href=True)
+        profile = link['href'].strip() if link and link['href'].strip().startswith('http') else None
+        if name:
+            out.append(dict(name_listed=name, quote_name=first, titles=[title], profile=profile, homepage=None, division=None,
+                            quote_parts=[first, title]))
+    return out
+
+
+FORMATS['fudan_cs_wp_roster_table'] = (fudan_cs_wp_roster_table, re.compile(r'姓名/Name</td>'))
+
+
+def fudan_cs_any(h):
+    """Dispatch for the Fudan CS slot: 2016-2019 roster table (page_id=351), 2016-2020 pinyin list (?cat=132), 2021-2025 Webplus pinyin list (24826).
+    A page that is none of them (the 2025 JavaScript shells zzjs_39692 and 50021, a redirected homepage) returns []."""
+    if '姓名/Name</td>' in h:
+        return fudan_cs_wp_roster_table(h)
+    if 'class="ui-tch-dl"' in h:
+        return fudan_cs_wp_pinyin(h)
+    return fudan_cs_webplus_pinyin(h)
+
+
+FORMATS['fudan_cs_any'] = (fudan_cs_any, re.compile(r'class="ui-tch-dl"|姓名/Name</td>|class="tit">拼音排序</div>'))
