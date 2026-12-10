@@ -8537,3 +8537,16 @@ def yale_ycps_faculty(h):
 
 
 FORMATS['yale_ycps_faculty'] = (yale_ycps_faculty, re.compile(r'FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE', re.I))
+
+
+_UBC_CS_LANDING_DROP = re.compile(r'staff|postdoc|researchers?$', re.I)
+
+
+def ubc_cs_people_landing(h):
+    """UBC CS 2016 H2 people landing page (cs.ubc.ca/our-department/people, capture 2016-07-30): the same views tables as the faculty page, one table per
+    caption (Faculty, Adjunct Professor & Affiliates, Lecturer, Associate Member, Professor Emeriti, Sessional Lecturer) plus Admin Staff, Tech Staff, Research Staff,
+    Postdoctoral Research Fellow and Researchers tables, which are dropped (the faculty page never lists them)."""
+    return [e for e in ubc_cs_views_table(h) if not _UBC_CS_LANDING_DROP.search(e.get('division') or '')]
+
+
+FORMATS['ubc_cs_people_landing'] = (ubc_cs_people_landing, re.compile(r'(?!)'))

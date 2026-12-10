@@ -126,3 +126,11 @@ def test_names_are_quoted_as_printed_middle_initials_and_credentials():
           ' | Lecturer | Computer Science | </div>')
     e = F.ubc_cmps_directory(cm)[0]
     assert (e['name_listed'], e['quote_parts'][0]) == ('Mostafa Mohamed', 'Mostafa Mohamed, PhD')
+
+
+CS_LANDING_2016H2 = '''<table class="views-table cols-4"> <caption>Faculty</caption> <tbody> <tr class="odd views-row-first"> <td class="views-field views-field-title" > <a href="/people/donald-acton">Donald Acton</a> </td> <td class="views-field views-field-field-person-job-title-value" > Senior Instructor </td> </tr> </tbody> </table> <table class="views-table cols-4"> <caption>Admin Staff</caption> <tbody> <tr class="odd views-row-first"> <td class="views-field views-field-field-person-job-title-value" > Career Planning and Placement Coordinator </td> <td class="views-field views-field-title" > <a href="/people/diane-johnson">Diane Johnson</a> </td> </tr> </tbody> </table>'''
+
+
+def test_ubc_cs_people_landing_drops_staff_tables():
+    rows = F.FORMATS['ubc_cs_people_landing'][0](CS_LANDING_2016H2)
+    assert pairs(rows) == [('Donald Acton', ['Senior Instructor'])]
