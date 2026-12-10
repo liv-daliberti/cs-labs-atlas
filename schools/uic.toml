@@ -1,0 +1,220 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+# UIC charter, stage 0 (D-0135, refining D-0099/D-0103). Scope: the University of Illinois Chicago only. UIUC (I157725225) and UIS (I79884896) are separate
+# schools of the atlas: regex negatives and excluded ids, never swept here. The University of Illinois System (I2801919071) is a parent: never excluded, never swept.
+# College of Medicine (including the Peoria/Rockford/Urbana regional sites) only through the CS-related rule; UI Health / University of Illinois Hospital related, regex-only.
+key = "uic"
+name = "University of Illinois Chicago"
+short = "UIC"
+site_uni = ""
+status = "onboarding"
+order = 1118
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I39422238"]
+openalex_related = ["I4210110323", "I4210130227", "I4210125096", "I83978394"]
+openalex_excluded = ["I157725225", "I79884896", "I2800461586"]
+ror = "https://ror.org/02mpq6x41"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (tools/oa_institutions.py search 'University of Illinois' and lineage I39422238); no API call. Primary I39422238 'University of Illinois Chicago', ROR 02mpq6x41, US, education. Parent University of Illinois System I2801919071 is not excluded and not swept (it also parents UIUC and UIS).
+Lineage children, each read before placement (D-0135): UIC Rockford campus I4210110323 (UIC College of Medicine regional site) and Peoria campus I4210130227 (UIC College of Medicine regional site, OpenAlex name 'Peoria campus of the University of Illinois System') are related, regex-only, so a regional-site author counts only when the raw string names UIC or the University of Illinois College of Medicine (computing faculty then enter through the CS-related rule). John Marshall Law School I83978394 became UIC's law school in 2019 and was an independent school before; related, regex-only, so pre-merger works never count. Illinois Indiana Sea Grant I2800461586 is a multi-institution consortium: excluded.
+Related, regex-only: University of Illinois Hospital & Health Sciences System (UI Health) I4210125096. Not related, never swept: John H. Stroger Jr. Hospital I2799932517, Advocate Lutheran General I2801579017, Advocate Illinois Masonic I4210122734, Advocate Christ I4210148367 and Jesse Brown VA I4210135737 are associated institutions with their own lineages.
+Excluded campuses: UIUC I157725225 and UIS I79884896 (separate atlas schools). Look-alikes by name only, never ids of this school: Illinois Institute of Technology, Loyola University Chicago, University of Chicago, Northwestern, DePaul.
+The live ROR API was not queried; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["uic.edu"]
+email_domains = ["uic.edu", "cs.uic.edu", "ece.uic.edu", "math.uic.edu", "uillinois.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["illinois.edu", "uiuc.edu", "uis.edu", "iit.edu", "luc.edu", "uchicago.edu", "northwestern.edu", "depaul.edu"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+illinois\s*(?:(?:at|in)\s+|[,(\-–—]\s*)?chicago\b|\buniv(?:ersity|\.)?\s+of\s+illinois\s+(?:hospital|health\b|cancer\s+center|college\s+of\s+(?:medicine|nursing|pharmacy|dentistry|applied\s+health|public\s+health))|\buniv(?:ersity|\.)?\s+of\s+illinois\b[^.;]{0,60}\bchicago\b|\bUI\s+health\b|\bUIC\b(?=[\s,;()\-–—]{0,4}(?:chicago|illinois|college|department|dept|school|hospital|cancer|health|computer|electrical|engineering|college|usa|il\b))|(?<=chicago,\s)\bUIC\b|(?<=illinois\s)\bUIC\b|(?<![\w.-])(?:[\w-]+\.)*uic\.edu\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+of\s+illinois\s*(?:(?:at|in)\s+|[,(\-–—]\s*)?(?:urbana|springfield)\b|\bUIUC\b|\bUIS\b|(?<![\w.-])(?:[\w-]+\.)*(?:illinois|uiuc|uis)\.edu\b|\billinois\s+institute\s+of\s+technology\b|\bloyola\s+university\s+chicago\b|\buniv(?:ersity|\.)?\s+of\s+chicago\b|\billinois\s+indiana\s+sea\s+grant\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+illinois\b.{0,30}\bchicago\b|\bUIC\b|\buic\.edu\b|\bUI\s+health\b'''
+own_units = '''\belectronic\s+visualization\s+laboratory\b|\binstitute\s+for\s+environmental\s+science\s+and\s+policy\b|\binstitute\s+for\s+tuberculosis\s+research\b|\bresearch\s+resources\s+center\b'''
+must_match = [
+  "University of Illinois Chicago",
+  "University of Illinois at Chicago",
+  "University of Illinois at Chicago, Chicago, IL 60607, USA",
+  "Univ. of Illinois at Chicago",
+  "University of Illinois, Chicago",
+  "University of Illinois (Chicago)",
+  "UIC, Chicago, IL",
+  "UIC Department of Computer Science",
+  "Department of Computer Science, UIC Chicago",
+  "University of Illinois Hospital, Chicago",
+  "University of Illinois College of Medicine at Peoria",
+  "University of Illinois College of Medicine Rockford",
+  "UI Health, Chicago",
+  "University of Illinois Cancer Center, Chicago, IL, USA",
+  "University of Illinois, Department of Computer Science, Chicago, IL, USA",
+  "person@uic.edu",
+  "person@cs.uic.edu",
+  "https://cs.uic.edu/faculty-staff/faculty/",
+  "Electronic Visualization Laboratory, University of Illinois at Chicago",
+]
+must_not_match = [
+  "University of Illinois at Urbana-Champaign",
+  "University of Illinois Urbana-Champaign",
+  "University of Illinois Springfield",
+  "University of Illinois at Springfield",
+  "University of Illinois",
+  "University of Illinois System",
+  "Illinois Institute of Technology",
+  "Loyola University Chicago",
+  "University of Chicago",
+  "Northwestern University, Chicago",
+  "Northern Illinois University, Department of Computer Science, DeKalb, IL, USA",
+  "University of Illinois at Urbana-Champaign, IL, USA",
+  "DePaul University",
+  "Union Internationale des Chemins de fer (UIC), Paris",
+  "UIUC",
+  "person@illinois.edu",
+  "person@uis.edu",
+  "person@iit.edu",
+  "https://notuic.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Illinois at Chicago", "University of Illinois Chicago", "University of Illinois, Chicago", "University of Illinois College of Medicine", "UI Health"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "MSCS", "IDS", "BHIS"]
+center_units = ["EVL"]
+home_units = { "Computer Science" = 'computer science', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Mathematics, Statistics, and Computer Science" = 'mathematics.*statistics|statistics.*computer science', "Information and Decision Sciences" = 'information.*decision sciences', "Biomedical and Health Information Sciences" = 'biomedical.*health information' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", MSCS = "Mathematics, Statistics, and Computer Science", IDS = "Information and Decision Sciences", BHIS = "Biomedical and Health Information Sciences" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+illinois\s*(?:(?:at|in)\s+|[,(\-–—]\s*)?chicago\b|\bUIC\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "College of Engineering"
+title_match = 'computer science'
+coverage = "full"
+url = "https://cs.uic.edu/faculty-staff/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.uic.edu/faculty-staff/faculty/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://ece.uic.edu/faculty-and-staff/faculty/"
+listings = ["ece.uic.edu/faculty-and-staff/faculty/"]
+
+[[affiliated_units]]
+code = "MSCS"
+name = "Mathematics, Statistics, and Computer Science" # reason: the LAS department that holds the statistics and applied-math faculty whose work is computational (CS itself is separate in Engineering)
+url = "https://mscs.uic.edu/about/faculty/"
+listings = ["mscs.uic.edu/about/faculty/"]
+
+[[affiliated_units]]
+code = "IDS"
+name = "Information and Decision Sciences" # reason: the College of Business department of information systems, analytics and operations research
+url = "https://business.uic.edu/academics-research/dept/department-of-information-and-decision-sciences/information-and-decision-sciences-faculty/"
+listings = ["business.uic.edu/academics-research/dept/department-of-information-and-decision-sciences/information-and-decision-sciences-faculty/"]
+
+[[affiliated_units]]
+code = "BHIS"
+name = "Biomedical and Health Information Sciences" # reason: the health-informatics department (College of Applied Health Sciences) whose research is computational medicine
+url = "https://ahs.uic.edu/academics/biomedical-and-health-information-sciences/"
+listings = ["ahs.uic.edu/academics/biomedical-and-health-information-sciences/"]
+
+[thesis]
+kind = "none"
+base_url = "https://indigo.uic.edu/"
+endpoints = []
+robots = "unreachable"
+note = "UIC theses are deposited in INDIGO (indigo.uic.edu). On 2026-12-09 every request, robots.txt included, answered HTTP 202 with an AWS WAF challenge (x-amzn-waf-action: challenge): the host is wayback-only under the 2026-11-05 owner rule, no live requests and no challenge bypass. No thesis adapter is enabled at stage 0; theses reach the project through OpenAlex and CORE."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["INDIGO thesis repository with explicit adviser metadata", "official dissertation and defense lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.uic.edu/research/", "https://ece.uic.edu/research/"]
+
+[repository]
+name = "INDIGO, the UIC institutional repository (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'indigo\.uic\.edu|\bINDIGO\b'
+
+[store]
+path = "stores/uic"
+
+[[hosts]]
+host = "cs.uic.edu"
+use = "live"
+purpose = "Department of Computer Science faculty directory"
+probe = "https://cs.uic.edu/faculty-staff/faculty/"
+
+[[hosts]]
+host = "ece.uic.edu"
+use = "live"
+purpose = "Electrical and Computer Engineering faculty directory"
+probe = "https://ece.uic.edu/faculty-and-staff/faculty/"
+
+[[hosts]]
+host = "mscs.uic.edu"
+use = "live"
+purpose = "Mathematics, Statistics, and Computer Science faculty directory"
+probe = "https://mscs.uic.edu/about/faculty/"
+
+[[hosts]]
+host = "business.uic.edu"
+use = "live"
+purpose = "Information and Decision Sciences (College of Business)"
+probe = "https://business.uic.edu/academics-research/dept/department-of-information-and-decision-sciences/information-and-decision-sciences-faculty/"
+
+[[hosts]]
+host = "ahs.uic.edu"
+use = "live"
+purpose = "Biomedical and Health Information Sciences (Applied Health Sciences)"
+probe = "https://ahs.uic.edu/academics/biomedical-and-health-information-sciences/"
+
+[[hosts]]
+host = "indigo.uic.edu"
+use = "wayback-only"
+purpose = "INDIGO thesis and dissertation repository (AWS WAF challenge on every request, including robots.txt)"
+probe = "https://indigo.uic.edu/"
