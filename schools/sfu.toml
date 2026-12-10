@@ -167,6 +167,7 @@ unit = "Faculty of Communication, Art and Technology (Surrey campus)"
 title_match = 'interactive\s+arts|\bsiat\b'
 coverage = "affiliated"
 url = "https://www.sfu.ca/siat/people.html"
+listing_gaps = {2016 = "NOT APPLICABLE (slot SIAT teaching faculty only): the teaching-faculty page exists from 2019-01 (CDX 2026-12-10); in 2016-2018 lecturers and research professors share one page, which slot SIAT faculty covers (people/faculty.html, 32-34 people a year)", 2017 = "NOT APPLICABLE: same as 2016", 2018 = "NOT APPLICABLE: same as 2016"}
   [[departments.listings]]
   slot = "SIAT faculty"
   kind = "main"
@@ -196,6 +197,7 @@ unit = "Faculty of Science"
 title_match = 'statistics|actuarial'
 coverage = "affiliated"
 url = "https://www.sfu.ca/stat-actsci/department/faculty.html"
+listing_gaps = {2019 = "UNRESOLVED 2019H1 (searched 2026-12-10). Ladder 1: exact-URL CDX of www.stat.sfu.ca/people/faculty.html and the bare host stat.sfu.ca (http, :80) show captures 2018-04..2018-09 and 2019-08/09 only, none 2019-01..06; people.html, staff.html and grads.html likewise none in 2019H1; the prefix query www.stat.sfu.ca/people lists only awards.html in 2019-01. Ladder 3: the Spring 2019 SFU Calendar (edition printed in the page, captured 2018-11) has a Statistics and Actuarial Science faculty-members entry that links back to www.stat.sfu.ca/people/faculty.html, so it holds no independent list. Steps 2, 4 and 5 not possible: no other dept page in that half-year, the page is static HTML, and per-person profiles would need a profile slot the tools do not have. For orientation only (not accepted): 2018H2 and 2019H2 rosters differ by 2 names of 55/57.", 2024 = "UNRESOLVED 2024H1 (searched 2026-12-10). Ladder 1: faculty-regular.html is archived 2023-12-07 and 2024-07-25 only (CDX of the prefix www.sfu.ca/stat-actsci/department); no other URL form. Ladder 2: limited-term (2024-03), visiting-faculty (2024-05) and adjunct-faculty (2024-06) pages exist in 2024H1 but not the regular-faculty list; department/profiles.html (2024-03, 2024-06) is a navigation page with no entries. Ladder 5: per-person profile pages dated 2024-02..05 exist (profiles/<id>.html) but cannot enter as slot rows; needs a profile-page capture mode (tooling). For orientation only: 2023H2 and 2024H2 rosters differ by 1 name of 27/28."}
   [[departments.listings]]
   slot = "STAT faculty"
   kind = "main"
