@@ -1,0 +1,241 @@
+# The University College London (UCL) charter. Owner scope D-0135 (refining D-0099/D-0103): the legal university and its domestic campuses
+# (Bloomsbury, UCL East in Stratford, the Queen Square, Royal Free and Great Ormond Street sites) with its internal institutes; UCL Qatar and
+# UCL Australia (overseas) are out; the Faculty of Medicine and the biomedical institutes count only through the CS-related rule; NHS trusts and
+# hospitals are related, regex-only; joint, separately incorporated bodies are excluded or left unswept.
+# Computer Science in full; Gatsby Unit, Electronic and Electrical Engineering, Statistical Science and Information Studies affiliated; the UCL Centre for
+# Artificial Intelligence is a centre (its people have homes elsewhere).
+key = "ucl"
+name = "University College London"
+short = "UCL"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I45129253"]
+openalex_related = ["I1289784979", "I4210119772", "I1340918713", "I4210157535", "I2800129641", "I2800349819", "I2801138448", "I169248724", "I2802576581", "I2802751111", "I4210118734", "I4210150574", "I4210151618", "I2802844630", "I4210088407", "I4210138523", "I4210157240"]
+openalex_excluded = ["I4210089544", "I4210149513", "I4392738225"]
+ror = "https://ror.org/02jx3x895"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot only (bin/atlas run tools/oa_institutions.py lineage I45129253, search 'University College London', 'UCL'; no API call): I45129253 'University College London', ROR 02jx3x895, GB, education; its only parent is the federal University of London I124357947 (never excluded, never listed: it is not swept, and UCL works carry I45129253 itself). The live ROR API was not queried; the ROR id is the snapshot record's. Lineage = itself plus 17 children. Owner scope D-0135 (2026-12-09): the legal university and its domestic institutes; medicine only through the CS-related rule; hospitals related, regex-only; separately incorporated, joint and overseas bodies out.
+Lineage children kept in the lineage (each read; all are UCL institutes, centres or UCL-hosted units whose works already carry I45129253; none adds a PI by itself): UCL Queen Square Institute of Neurology I4405260083, Gatsby Computational Neuroscience Unit I4405268824 (UCL unit; computing-related, see the Gatsby affiliated unit), Sainsbury Wellcome Centre I4396570676 (UCL-hosted neuroscience centre), Wellcome Centre for Human Neuroimaging I165524941, UCL School of Pharmacy I4405283614 (the former UCL-merged School of Pharmacy), MRC Clinical Trials Unit at UCL I4210091428, MRC Prion Unit I4210134576, MRC Laboratory for Molecular Cell Biology I4210093127, MRC Unit for Lifelong Health and Ageing at UCL I4210139815 (all four MRC units are hosted and staffed at UCL; their lineage also holds MRC I90344618), Wellcome/EPSRC Centre for Interventional and Surgical Sciences I4210122016 (UCL centre; lineage also holds the funders). Their people count only under the CS-related rule.
+Lineage children shared with other atlas schools, left UNLISTED (D-0135 brief): Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics I4210147017 (NERC centre whose lineage holds Oxford and Cambridge, which the atlas sweeps; listing it here would make oa_snapshot.keep_work gate it globally by UCL's regex; grep of schools/*.toml finds it in no charter).
+Lineage children kept but related, regex-only (joint with another body; they credit papers of in-scope PIs and never add a PI): UCL Biomedical Research Centre I4210138523 (joint with UCLH and NIHR), NIHR Moorfields Biomedical Research Centre I4210088407 (joint with Moorfields and NIHR), Institute of Structural and Molecular Biology I4210157240 (joint with Birkbeck, University of London; Birkbeck is not an atlas school).
+Lineage children excluded (owner question in the stage report): University College London Qatar I4210089544 (overseas branch campus in Doha; D-0099/D-0103), Sierra Leone Urban Research Centre I4210149513 (Freetown centre whose lineage holds the University of Sierra Leone and Njala University; overseas, joint), UCL Hospitals Charitable Foundation I4392738225 (separately incorporated charity). UCL Australia (Adelaide, closed) has no snapshot institution record of its own and is kept out by excluded_regex.
+Related, regex-only (hospitals and trusts where UCL staff hold clinical appointments; they credit papers of in-scope PIs and never add a PI): University College Hospital I1289784979, University College Hospital at Westmoreland Street I4210119772, University College London Hospitals NHS Foundation Trust I1340918713, Eastman Dental Hospital I4210157535, Great Ormond Street Hospital I2800129641 and its NHS Foundation Trust I2800349819, Royal Free Hospital I2801138448 and Royal Free London NHS Foundation Trust I169248724, Whittington Hospital I2802576581, Royal National Orthopaedic Hospital I2802751111 and its NHS Trust I4210118734, Moorfields Eye Hospital I4210150574, National Hospital for Neurology and Neurosurgery I4210151618, Wellcome Trust Centre for the History of Medicine I2802844630 (OpenAlex lists it as related, not a child). Barts Health NHS Trust I225661044 (Queen Mary's trust) is left unswept and unlisted.
+Never swept, never listed: The Francis Crick Institute I2801081054 (joint with Imperial, King's and UCL; Imperial is an atlas school; not in UCL's lineage), The Alan Turing Institute I4210128584 (separate charity; many atlas universities are partners; its authors enter only through a UCL appointment), University of London I124357947 (federal parent), King's College London, Queen Mary University of London, Birkbeck, London School of Economics, City, Imperial College London (atlas school: regex only), University College Dublin, University College Cork, Utrecht University College, Universite catholique de Louvain (UCL, Belgium)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucl.ac.uk"]
+email_domains = ["ucl.ac.uk", "cs.ucl.ac.uk", "gatsby.ucl.ac.uk", "ion.ucl.ac.uk", "ee.ucl.ac.uk", "stats.ucl.ac.uk", "ioe.ac.uk"]
+wayback_only_suffixes = []
+excluded_hosts = ["uclh.nhs.uk", "gosh.nhs.uk", "royalfree.nhs.uk", "moorfields.nhs.uk", "uclouvain.be", "ucl.ac.be", "ucd.ie", "ucc.ie", "kcl.ac.uk", "imperial.ac.uk", "qmul.ac.uk", "lse.ac.uk", "bbk.ac.uk", "city.ac.uk", "turing.ac.uk", "crick.ac.uk", "uclan.ac.uk"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+college\s*,?\s+london\b(?!\s+(?:hospitals?|qatar|australia)\b)|(?<![\w-])UCL\b(?!\.[a-z]|\s+(?:hospitals?|qatar|australia)\b|\)?\s*[,(]?\s*(?:belgi|louvain))|(?<![\w.-])(?:[\w-]+\.)*ucl\.ac\.uk\b(?!\.[a-z])|\bgatsby\s+computational\s+neuroscience\b|\bsainsbury\s+wellcome\s+cent(?:re|er)\b|\bwellcome\s+(?:trust\s+)?cent(?:re|er)\s+for\s+human\s+neuroimaging\b|\bqueen\s+square\s+institute\s+of\s+neurology\b|\binstitute\s+of\s+neurology\b[^.;]{0,40}\blondon\b|\bgreat\s+ormond\s+street\s+institute\s+of\s+child\s+health\b|\binstitute\s+of\s+child\s+health\b[^.;]{0,30}\b(?:london|great\s+ormond)\b|\beastman\s+dental\s+institute\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+college\s*,?\s+london\s+hospitals?\b|\bUCLH\b|\buniv(?:ersity|\.)?\s+college\s*,?\s+london\s+(?:qatar|australia)\b|\bUCL\s+(?:qatar|australia)\b|\bucl\s+hospitals\b|\buniversite\s+catholique\s+de\s+louvain\b|\bcatholic\s+university\s+of\s+louvain\b|\buclouvain\b|\buniversity\s+college\s+(?:dublin|cork|utrecht|roosevelt|lillebaelt|cork)\b|\bucd\b'''
+loose = '''\buniv\w*\s+college\s*,?\s+london\b|\bucl\.ac\.uk\b|\bUCL\b|\bgatsby\s+unit\b|\bqueen\s+square\b'''
+own_units = '''\bgatsby\s+computational\s+neuroscience\s+unit\b|\bsainsbury\s+wellcome\s+cent(?:re|er)\b|\bwellcome\s+(?:trust\s+)?cent(?:re|er)\s+for\s+human\s+neuroimaging\b|\bqueen\s+square\s+institute\s+of\s+neurology\b|\bgreat\s+ormond\s+street\s+institute\s+of\s+child\s+health\b|\beastman\s+dental\s+institute\b|\bcent(?:re|er)\s+for\s+advanced\s+spatial\s+analysis\b|\bmullard\s+space\s+science\s+laboratory\b'''
+must_match = [
+  "University College London",
+  "University College London, London, United Kingdom",
+  "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, UK",
+  "Univ. College London, UK",
+  "University College, London",
+  "UCL",
+  "UCL, London, UK",
+  "UCL Centre for Artificial Intelligence, London",
+  "UCL Great Ormond Street Institute of Child Health",
+  "Gatsby Computational Neuroscience Unit, University College London",
+  "Gatsby Computational Neuroscience Unit",
+  "Sainsbury Wellcome Centre for Neural Circuits and Behaviour",
+  "Wellcome Centre for Human Neuroimaging, London",
+  "Queen Square Institute of Neurology, London",
+  "Institute of Neurology, Queen Square, London",
+  "Institute of Child Health, Great Ormond Street, London",
+  "Mullard Space Science Laboratory, University College London",
+  "University College London Hospitals NHS Foundation Trust and University College London",
+  "person@ucl.ac.uk",
+  "person@cs.ucl.ac.uk",
+  "https://profiles.ucl.ac.uk/12345-person",
+  "https://www.ucl.ac.uk/engineering/computer-science/people",
+  "University College London, UK (DBLP note)",
+]
+must_not_match = [
+  "University College Dublin",
+  "University College Dublin, Ireland",
+  "University College Cork, Ireland",
+  "Utrecht University College, Netherlands",
+  "Roosevelt Academy University College, Middelburg",
+  "University College Hospital, London",
+  "University College London Hospitals NHS Foundation Trust",
+  "University College London Hospitals NHS Foundation Trust, London, UK",
+  "UCLH, London",
+  "University College London Qatar, Doha",
+  "UCL Qatar, Doha, Qatar",
+  "UCL Australia, Adelaide",
+  "Universite catholique de Louvain (UCL), Louvain-la-Neuve, Belgium",
+  "UCL, Belgium",
+  "UCLouvain, Belgium",
+  "University of California, Los Angeles (UCLA)",
+  "UCLA, Los Angeles, CA",
+  "University of Central Lancashire (UCLan), Preston",
+  "King's College London, UK",
+  "Imperial College London, UK",
+  "Queen Mary University of London",
+  "London School of Economics and Political Science",
+  "Birkbeck, University of London",
+  "City, University of London",
+  "University of London, Senate House",
+  "The Alan Turing Institute, London",
+  "The Francis Crick Institute, London",
+  "Institute of Child Health, Kolkata, India",
+  "Institute of Education, Beijing",
+  "person@kcl.ac.uk",
+  "person@imperial.ac.uk",
+  "person@ucd.ie",
+  "person@uclh.nhs.uk",
+  "person@ucl.ac.be",
+  "https://www.ucl.ac.uk.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University College London", "Univ. College London", "University College, London", "UCL, London", "UCL, UK", "UCL Computer Science"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = ["AIC"]
+profile_id_pattern = ''
+home_units = { "Computer Science" = 'computer science|\bcs\b|computing', "Gatsby Computational Neuroscience Unit" = 'gatsby', "Electronic and Electrical Engineering" = 'electronic (?:and|&) electrical|\beee\b', "Statistical Science" = 'statistic', "Information Studies" = 'information studies', "Mathematics" = 'mathematics|\bmaths?\b', "Physics and Astronomy" = 'physics', "Psychology and Language Sciences" = 'psychology|language sciences|linguistics', "Mechanical Engineering" = 'mechanical engineering', "Medical Physics and Biomedical Engineering" = 'medical physics|biomedical engineering', "Geography" = 'geography|spatial analysis', "Institute of Neurology" = 'neurolog' }
+rank_words = { ladder = '\b(?:professor|associate professor|reader|senior lecturer|lecturer|assistant professor)\b', teaching = '\bteaching\s+(?:fellow|lecturer|professor)|\bprofessor\s+of\s+practice|\bprofessional\s+practice\b', research = '\bresearch\s+(?:fellow|associate|scientist|assistant|professor)|\bsenior\s+research\b|\bpostdoc\w*', adjunct = '\bhonorary\b|\bvisiting\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = ''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Department of Computer Science, Faculty of Engineering Sciences"
+title_match = 'computer science|computing|\bcs\b'
+coverage = "full"
+url = "https://www.ucl.ac.uk/engineering/computer-science/people/academic-staff"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.ucl.ac.uk/engineering/computer-science/people/academic-staff"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "GATSBY"
+name = "Gatsby Computational Neuroscience Unit"
+url = "https://www.ucl.ac.uk/life-sciences/gatsby/people"
+listings = ["www.ucl.ac.uk/life-sciences/gatsby/people", "www.gatsby.ucl.ac.uk/people"]
+
+[[affiliated_units]]
+code = "AIC"
+name = "UCL Centre for Artificial Intelligence"
+url = "https://www.ucl.ac.uk/engineering/ai-centre/people"
+listings = []
+
+[[affiliated_units]]
+code = "EEE"
+name = "Electronic and Electrical Engineering"
+url = "https://www.ucl.ac.uk/engineering/electronic-electrical-engineering/people/academic-staff"
+listings = ["www.ucl.ac.uk/engineering/electronic-electrical-engineering/people/academic-staff"]
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistical Science"
+url = "https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people"
+listings = ["www.ucl.ac.uk/mathematical-physical-sciences/statistics/people"]
+
+[[affiliated_units]]
+code = "IS"
+name = "Information Studies"
+url = "https://www.ucl.ac.uk/arts-humanities/information-studies/people"
+listings = ["www.ucl.ac.uk/arts-humanities/information-studies/people"]
+
+[thesis]
+kind = "none"
+base_url = "https://discovery.ucl.ac.uk/"
+endpoints = []
+robots = "disallowed-for-ai-agents"
+note = "UCL Discovery (EPrints) robots.txt, read 2026-12-09, names ClaudeBot (and GPTBot and others) with Disallow: / and sets Crawl-delay 30 for the generic group, so the host is use = none and never asked. Theses reach the atlas through OpenAlex and CORE. Collect explicit thesis supervisor statements only; repository authorship alone is not advising."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["UCL Discovery theses with explicit supervisor metadata (through OpenAlex and CORE)", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.ucl.ac.uk/engineering/computer-science/research", "https://www.ucl.ac.uk/life-sciences/gatsby/research"]
+
+[repository]
+name = "UCL Discovery (through OpenAlex and CORE; never asked directly, its robots.txt disallows ClaudeBot)"
+pattern = 'discovery\.ucl\.ac\.uk|\bUCL Discovery\b'
+
+[store]
+path = "stores/ucl"
+
+[[hosts]]
+host = "www.ucl.ac.uk"
+use = "live"
+purpose = "UCL site: Computer Science, AI Centre, Gatsby, EEE, Statistical Science and Information Studies people pages"
+probe = "https://www.ucl.ac.uk/engineering/computer-science/people"
+
+[[hosts]]
+host = "profiles.ucl.ac.uk"
+use = "live"
+purpose = "UCL Profiles (research information system): academic and research staff by unit"
+probe = "https://profiles.ucl.ac.uk/"
+
+[[hosts]]
+host = "www.cs.ucl.ac.uk"
+use = "wayback-only"
+purpose = "Legacy Computer Science site (people lists, research groups); the host no longer serves (robots unreachable 2026-12-09)"
+probe = "https://www.cs.ucl.ac.uk/"
+
+[[hosts]]
+host = "www.gatsby.ucl.ac.uk"
+use = "wayback-only"
+purpose = "Legacy Gatsby Unit site (people, research); redirects to www.ucl.ac.uk/life-sciences/gatsby since the move"
+probe = "https://www.gatsby.ucl.ac.uk/"
+
+[[hosts]]
+host = "discovery.ucl.ac.uk"
+use = "none"
+purpose = "UCL Discovery (thesis and publication repository); robots disallows ClaudeBot"
+probe = "https://discovery.ucl.ac.uk/"
