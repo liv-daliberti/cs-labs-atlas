@@ -54,3 +54,17 @@ def test_wordpress_math_captcha_stylesheet_is_not_a_challenge():
     spec.loader.exec_module(W)
     assert not W.CHALLENGE.search("<link rel='stylesheet' id='math-captcha-frontend-css' href='/wp-content/plugins/wp-math-captcha/css/frontend.css'>")
     assert W.CHALLENGE.search('<div class="h-captcha" data-sitekey="x"></div>')
+
+
+# Cut from the stored rendered DOM of cs.fudan.edu.cn/zzjs_39692/list.htm (js_render, 20261210T040737).
+RENDERED = '<div class="letter let1 A"><div class="let_Tt"><span>A</span></div><ul class="let_con clearfix"><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/ahr/list.htm" target="_blank" title="敖海荣">敖海荣</a></span></li><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/ahl/list.htm" target="_blank" title="安海龙">安海龙</a></span></li></ul></div><div class="letter let1 B"><div class="let_Tt"><span>B</span></div><ul class="let_con clearfix"><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/bg/list.htm" target="_blank" title="薄格">薄格</a></span></li></ul></div><div class="letter let1 post6"><div class="let_Tt"><span>青年研究员</span></div><ul class="let_con clearfix"><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/xy1/list.htm" target="_blank" title="许扬">许扬</a></span></li><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/dhh/list.htm" target="_blank" title="丁恒辉">丁恒辉</a></span></li><li class="news n1 clearfix"> <span class="news_title"><a href="http://ai.fudan.edu.cn/hc/list.htm" target="_blank" title="黄橙">黄橙</a></span></li></ul></div><div class="letter let1 post8" style="display: none;"><div class="let_Tt"><span>高级讲师</span></div><ul class="let_con clearfix"></ul></div>'
+
+
+def test_rendered_ranked_blocks_take_the_page_rank_as_title():
+    rows = F.fudan_cs_rendered_ranked(RENDERED)
+    by = {r['name_listed']: r for r in rows}
+    assert len(rows) == len(by) >= 3
+    ranked = [r for r in rows if r['titles']]
+    assert ranked and all(r['titles'][0] == '青年研究员' for r in ranked)
+    assert any(not r['titles'] for r in rows)
+    assert F.parse(RENDERED)[0] == 'fudan_cs_rendered_ranked'

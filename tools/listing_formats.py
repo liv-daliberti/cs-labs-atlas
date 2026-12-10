@@ -6225,3 +6225,32 @@ def fudan_cs_any(h):
 
 
 FORMATS['fudan_cs_any'] = (fudan_cs_any, re.compile(r'class="ui-tch-dl"|姓名/Name</td>|class="tit">拼音排序</div>'))
+
+
+def fudan_cs_rendered_ranked(h):
+    """Fudan CS 师资队伍存档 > 在职教师 page (cs.fudan.edu.cn/zzjs_39692/list.htm, JavaScript-rendered DOM, 2025-26): `div.letter` blocks, the pinyin ones headed by a
+    capital letter, the rank ones (`post1`...) headed by the rank in `.let_Tt` (教授, 研究员, 副教授, 讲师 ...); each teacher is `span.news_title a[title]`. A person under a
+    rank block takes that rank as the title (the page's own word); a person only in a pinyin block is kept with no title. Hidden empty rank blocks add nothing."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    blocks = [(b, ' '.join((b.select_one('.let_Tt') or b).get_text(' ', strip=True).split()) if b.select_one('.let_Tt') else '') for b in soup.select('div.letter')]
+    for ranked in (True, False):
+        for block, head in blocks:
+            is_rank = bool(head) and not re.fullmatch(r'[A-Z]', head)
+            if is_rank != ranked:
+                continue
+            for a in block.select('span.news_title a'):
+                name = re.sub(r'[\s　]+', '', a.get('title') or a.get_text())
+                if not name or name in seen:
+                    continue
+                seen.add(name)
+                href = a.get('href') or ''
+                entry = dict(name_listed=name, quote_name=name, titles=[head] if is_rank else [], profile=None if href.startswith('javascript') else href,
+                             homepage=None, division=None)
+                if is_rank:
+                    entry['quote_parts'] = [name, head]
+                out.append(entry)
+    return out
+
+
+FORMATS['fudan_cs_rendered_ranked'] = (fudan_cs_rendered_ranked, re.compile(r'class="let_Tt"'))
