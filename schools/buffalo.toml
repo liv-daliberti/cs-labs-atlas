@@ -1,0 +1,220 @@
+# University at Buffalo charter (stage 0, 2026-12-09). Owner scope D-0135 (refining D-0099 / D-0103): the legal university and its domestic campuses; medicine only
+# through the CS-related rule; hospitals and independent institutes stay out. The SUNY system and every other SUNY campus (Stony Brook is an atlas school) are never
+# excluded by OpenAlex id: they are kept out by the regex and excluded_regex alone. Computing unit: Computer Science and Engineering (CSE, School of Engineering and
+# Applied Sciences), full; Electrical Engineering is a separate department (affiliated). Traps: Buffalo State University (SUNY Buffalo State), Canisius, D'Youville,
+# Roswell Park and the Calspan-UB Research Center ("University of Buffalo") are not the university; a bare "Buffalo" is never enough.
+key = "buffalo"
+name = "University at Buffalo, The State University of New York"
+short = "Buffalo"
+site_uni = ""
+status = "onboarding"
+order = 1118
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I63190737"]
+openalex_related = ["I4387152812", "I4210158039", "I4405259881"]
+openalex_excluded = ["I115441956", "I4210156279"]
+ror = "https://ror.org/01y64my43"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Buffalo' --country US, search 'State University of New York', lineage I63190737): I63190737 'University at Buffalo, State University of New York', ROR 01y64my43, US, education; lineage = itself plus three multi-institution NSF project children. Primary id from scratch/onboard44-1209/primary-ids.json. ROR id is the snapshot's; the live ROR API was not queried in this run. Scope D-0135 / D-0099 / D-0103: the legal university; medicine only through the CS-related rule (Jacobs School of Medicine and Biomedical Sciences is a school of the university, no OpenAlex id of its own); hospitals and independent institutes stay out of the sweep.
+Lineage children read and placed (related, regex-only, per the D-0138 rule for shared multi-institution children): ACCESS (Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support) I4387152812 and XSEDE I4210158039 (NSF cyberinfrastructure programmes whose lineage also runs through the University of Illinois, which keeps them as its own lineage ids) and CloudBank I4405259881 (multi-institution; UCSD and UIUC exclude it). They are NOT in openalex_excluded: UIUC retains ACCESS and XSEDE and exclusions are subtracted globally from every charter's sweep. As related ids, an authorship tagged only with one of them counts for Buffalo only when its raw string matches the regex.
+Parent, never swept and never excluded (CAS lesson): State University of New York I1327163397 (the system; also the lineage parent of other SUNY campuses). Research Foundation for the State University of New York I4210111819 is a system nonprofit: left unswept and unlisted.
+Associated (type 'related', not children), left UNSWEPT per the school brief because they are not lineage children: Roswell Park Comprehensive Cancer Center I1292894508 (a separate state institution; its strings are caught by excluded_regex unless the authorship independently names the university), Hauptman-Woodward Medical Research Institute I1287610024, Kaleida Health I1325611130, Buffalo General Medical Center I4210157091, Women & Children's Hospital of Buffalo I1289499695, Millard Fillmore Suburban Hospital I4210110550, Sisters of Charity Hospital I4210125451, Erie County Medical Center I2800107285, VA Western New York Healthcare System I4210095389, Great Lakes Research Consortium I4392738241. Owner question in reports/STAGE-0.md.
+Excluded (not lineage, never carried by the university's own works; record and tests): Buffalo State University I115441956 (SUNY Buffalo State, another SUNY campus, not an atlas school), Calspan-University of Buffalo Research Center I4210156279 (Calspan-run research centre; its raw string reads 'University of Buffalo'). No other atlas school's id is excluded here. Other SUNY campuses (Stony Brook is an atlas school: kept out by the regex only, never by id; Binghamton, Albany, Oswego, Potsdam) and the look-alikes Canisius University, D'Youville University and Buffalo State must not match."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["buffalo.edu"]
+email_domains = ["buffalo.edu", "cse.buffalo.edu", "eng.buffalo.edu", "acsu.buffalo.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["buffalostate.edu", "canisius.edu", "dyc.edu", "roswellpark.org", "stonybrook.edu", "binghamton.edu", "albany.edu", "suny.edu"]
+
+[affiliation]
+regex = '''(?<!calspan-)(?<!calspan\s)\buniv(?:ersity|\.)?\s+(?:at|of)\s+buffalo\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:\(suny\)\s*)?(?:at|,|-)?\s*buffalo\b(?!\s+state)|(?<![\w.-])(?:[\w-]+\.)*buffalo\.edu\b|\bjacobs\s+school\s+of\s+medicine\s+(?:and|&)\s+biomedical\s+sciences\b'''
+excluded_regex = '''\bcalspan\b|\bbuffalo\s+state\b|\bcanisius\b|\bd'?\s*youville\b|\broswell\s+park\b'''
+loose = '''(?<!calspan-)(?<!calspan\s)\buniv(?:ersity|\.)?\s+(?:at|of)\s+buffalo\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:\(suny\)\s*)?(?:at|,|-)?\s*buffalo\b(?!\s+state)|\b[\w-]*\.?buffalo\.edu\b|\bjacobs\s+school\s+of\s+medicine\b'''
+own_units = '''\bjacobs\s+school\s+of\s+medicine\s+(?:and|&)\s+biomedical\s+sciences\b|\binstitute\s+for\s+artificial\s+intelligence\s+(?:and|&)\s+data\s+science\b|\bcenter\s+for\s+unified\s+biometrics\s+(?:and|&)\s+sensors\b|\bcomputational\s+(?:and|&)\s+data-enabled\s+science\s+(?:and|&)\s+engineering\b|\bresearch\s+institute\s+on\s+addictions\b|\bcenter\s+of\s+excellence\s+in\s+bioinformatics\s+(?:and|&)\s+life\s+sciences\b|\bnew\s+york\s+state\s+center\s+of\s+excellence\s+in\s+bioinformatics\b'''
+must_match = [
+  "University at Buffalo",
+  "University at Buffalo, The State University of New York",
+  "University at Buffalo, SUNY, Buffalo, NY 14260, USA",
+  "Univ. at Buffalo",
+  "University of Buffalo",
+  "State University of New York at Buffalo",
+  "SUNY at Buffalo",
+  "State University of New York (SUNY) at Buffalo",
+  "SUNY Buffalo",
+  "State University of New York, Buffalo, NY",
+  "Department of Computer Science and Engineering, University at Buffalo, Amherst, NY",
+  "Jacobs School of Medicine and Biomedical Sciences, Buffalo, NY",
+  "Computer Science and Engineering, SUNY Buffalo (DBLP note)",
+  "University at Buffalo (SUNY)",
+  "person@buffalo.edu",
+  "person@cse.buffalo.edu",
+  "https://engineering.buffalo.edu/computer-science-engineering/people.html",
+  "https://cse.buffalo.edu/people/faculty.html",
+  "University at Buffalo, Amherst, NY",
+]
+must_not_match = [
+  "Buffalo State University",
+  "SUNY Buffalo State",
+  "SUNY Buffalo State University",
+  "State University of New York College at Buffalo",
+  "Buffalo State College, Buffalo, NY",
+  "Canisius University, Buffalo, NY",
+  "D'Youville University, Buffalo, NY",
+  "Roswell Park Comprehensive Cancer Center, Buffalo, NY",
+  "Calspan-University of Buffalo Research Center",
+  "Stony Brook University",
+  "State University of New York at Stony Brook",
+  "Binghamton University",
+  "University at Albany, State University of New York",
+  "State University of New York at Oswego",
+  "State University of New York",
+  "Buffalo, NY",
+  "Buffalo General Medical Center",
+  "Kaleida Health, Buffalo, NY",
+  "Buffalo Bills Foundation",
+  "person@buffalostate.edu",
+  "https://www.buffalostate.edu/computer-information-systems",
+  "University of Pittsburgh at Buffalo Road",
+]
+
+[dblp]
+affiliation_strings = ["University at Buffalo", "SUNY Buffalo", "State University of New York at Buffalo", "SUNY at Buffalo", "University at Buffalo, SUNY", "University of Buffalo"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Computer Science and Engineering" = 'computer science', "Electrical Engineering" = 'electrical engineering' }
+rank_words = {}
+
+[site]
+depts = { CSE = "Computer Science and Engineering", EE = "Electrical Engineering" }
+full_codes = ["CSE"]
+
+[periods]
+school_regex = '''(?<!calspan-)(?<!calspan\s)\buniv(?:ersity|\.)?\s+(?:at|of)\s+buffalo\b|\b(?:suny|state\s+univ(?:ersity|\.)?\s+of\s+new\s+york)\s*(?:\(suny\)\s*)?(?:at|,|-)?\s*buffalo\b(?!\s+state)|(?<![\w.-])(?:[\w-]+\.)*buffalo\.edu\b|\bjacobs\s+school\s+of\s+medicine\s+(?:and|&)\s+biomedical\s+sciences\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CSE"
+name = "Computer Science and Engineering"
+unit = "Computer Science and Engineering, School of Engineering and Applied Sciences"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "full"
+url = "https://engineering.buffalo.edu/computer-science-engineering/people.html"
+  [[departments.listings]]
+  slot = "CSE people (cse.buffalo.edu, to ~2024)"
+  kind = "main"
+  url = "cse.buffalo.edu/people/faculty.html"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "CSE people (engineering.buffalo.edu)"
+  kind = "main"
+  url = "engineering.buffalo.edu/computer-science-engineering/people.html"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "EE"
+name = "Electrical Engineering"
+unit = "Electrical Engineering, School of Engineering and Applied Sciences"
+title_match = 'professor|lecturer|faculty|research|emerit|adjunct'
+coverage = "affiliated"
+url = "https://engineering.buffalo.edu/electrical-engineering/people.html"
+  [[departments.listings]]
+  slot = "EE people"
+  kind = "main"
+  url = "engineering.buffalo.edu/electrical-engineering/people.html"
+  from = "20160101"
+  to = "20261231"
+
+[[affiliated_units]]
+code = "BMI"
+name = "Biomedical Informatics, Jacobs School of Medicine and Biomedical Sciences"
+url = "https://medicine.buffalo.edu/departments/biomedical-informatics/people.html"
+listings = ["medicine.buffalo.edu/departments/biomedical-informatics/people.html"]
+
+[[affiliated_units]]
+code = "MTH"
+name = "Mathematics"
+url = "https://arts-sciences.buffalo.edu/mathematics/people.html"
+listings = ["arts-sciences.buffalo.edu/mathematics/people.html"]
+
+[[affiliated_units]]
+code = "ISE"
+name = "Industrial and Systems Engineering"
+url = "https://engineering.buffalo.edu/industrial-systems/people.html"
+listings = ["engineering.buffalo.edu/industrial-systems/people.html"]
+
+[thesis]
+kind = "none"
+base_url = "https://ubir.buffalo.edu/"
+endpoints = []
+robots = "allowed"
+note = "UBIR (ubir.buffalo.edu) robots.txt answered HTTP 200 with no AI-agent group on 2026-12-09 (tools/school_hosts.py), but a plain probe request got a bot challenge, so the host is wayback-only under the 2026-11-05 owner rule; no live requests, no thesis adapter at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+sources = ["thesis repository", "defence and graduation lists", "lab pages"]
+
+[labpages]
+skip_pages = []
+hints = ["<x>.cse.buffalo.edu", "cse.buffalo.edu/~<uid>", "www.cse.buffalo.edu/~<uid>"]
+
+[repository]
+name = "UB Institutional Repository (UBIR; through OpenAlex and CORE, direct access unverified)"
+pattern = 'ubir\.buffalo\.edu|\bUBIR\b'
+
+[store]
+path = ""
+
+[[hosts]]
+host = "cse.buffalo.edu"
+use = "live"
+purpose = "Legacy CSE host (people pages 301 to engineering.buffalo.edu, whose Wayback keys stay in the CSE slots); faculty and lab pages under ~user paths still serve live"
+probe = "https://cse.buffalo.edu/~atri/"
+
+[[hosts]]
+host = "engineering.buffalo.edu"
+use = "wayback-only"
+purpose = "CSE, EE and ISE faculty directories (robots.txt answers HTTP 403 (Akamai Access Denied) to this fetcher on 2026-12-09: Wayback only)"
+probe = "https://engineering.buffalo.edu/computer-science-engineering/people.html"
+
+[[hosts]]
+host = "medicine.buffalo.edu"
+use = "wayback-only"
+purpose = "Biomedical Informatics people (affiliated) (robots.txt HTTP 403 (Akamai): Wayback only)"
+probe = "https://medicine.buffalo.edu/departments/biomedical-informatics/people.html"
+
+[[hosts]]
+host = "arts-sciences.buffalo.edu"
+use = "wayback-only"
+purpose = "Mathematics people (affiliated) (robots.txt HTTP 403 (Akamai): Wayback only)"
+probe = "https://arts-sciences.buffalo.edu/mathematics/people.html"
+
+[[hosts]]
+host = "ubir.buffalo.edu"
+use = "wayback-only"
+purpose = "UB Institutional Repository (thesis and paper discovery lead) (bot challenge on the probe (robots 200): Wayback only)"
+probe = "https://ubir.buffalo.edu/"
+
+[[hosts]]
+host = "www.buffalo.edu"
+use = "wayback-only"
+purpose = "University site, directories and news (robots.txt HTTP 403 Akamai Access Denied on 2026-12-09: Wayback only)"
+probe = "https://www.buffalo.edu/"
