@@ -1,0 +1,197 @@
+# POSTECH charter (stage 0, 2026-12-09, D-0135 owner addition; POSTECH is not on the GRAS CS&E roster, docs/cohort/owner-additions.tsv).
+# Scope (D-0099/D-0103): the POSTECH campus I123900574 plus its one OpenAlex lineage child, the Pohang Accelerator Laboratory I4387152139 (POSTECH-run national
+# facility; its lineage holds POSTECH). Joint or separate entities are out: Max-Planck-POSTECH Center I4387153779, Korea Foundation for Max Planck POSTECH
+# I4210148695, RIST I4210093431 (POSCO-funded), Handong Global University I113825674. Facts here are decisions about where to look, not evidence.
+
+key = "postech"
+name = "Pohang University of Science and Technology"
+short = "POSTECH"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I123900574", "I4387152139"]
+openalex_related = []
+openalex_excluded = ["I4210148695", "I4387153779", "I4210093431", "I113825674"]
+ror = "https://ror.org/04xysgw12"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Pohang' / 'POSTECH' and lineage I123900574): I123900574 'Pohang University of Science and Technology', ROR 04xysgw12, KR, education, no parent. Its only associated child is Pohang Accelerator Laboratory I4387152139 (facility, ROR 02gntzb40; lineage I123900574 + Ministry of Science and ICT I4387152098 + Government of the Republic of Korea I2801339556): PAL is run by POSTECH, so it is an internal unit and a second primary-lineage id. The two government parents are never listed, swept or excluded (an excluded parent would strip the primary from PAL authorships).
+Out (separate or joint entities, never other atlas schools: grep of schools/*.toml finds none of these ids, and none carries Max Planck Society I149899117 in its lineage, so the mpg charter is unaffected): Korea Foundation for Max Planck POSTECH I4210148695 (nonprofit; lineage = the two Korean ministries only), Max-Planck-POSTECH Center for Complex Phase Material I4387153779 (facility, no lineage), Research Institute of Industrial Science and Technology (RIST) I4210093431 (POSCO-funded institute, separate), Handong Global University I113825674 (a different Pohang university). All four are in openalex_excluded and (names) in excluded_regex.
+Left unlisted and unexcluded on purpose: Institute for Basic Science I4210104335 (separate national institute whose centres sit at KAIST, UNIST and POSTECH; KAIST is an atlas school, so IBS is kept out by regex only: a POSTECH-hosted IBS centre counts only when the raw string names POSTECH), the Ministry of Science and ICT and the Government of Korea (parents), POSCO/Pohang Iron and Steel I188068037 and Pohang TechnoPark I4210142886 (companies; unrelated), Pohang Medical Center I4405260689 and Pohang SeMyeong Christianity Hospital I4210114560 (not POSTECH hospitals; POSTECH has no medical school). Separate universities with similar names never swept: Pohang University (a small college; the regex needs 'Science'), KAIST/UNIST/GIST/DGIST.
+Local snapshot carries no per-institution work counts, so counts are measured after the shared extension merge. Live ROR API not queried; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["postech.ac.kr"]
+email_domains = ["postech.ac.kr", "csed.postech.ac.kr", "ee.postech.ac.kr", "ai.postech.ac.kr", "cite.postech.ac.kr"]
+wayback_only_suffixes = []
+excluded_hosts = ["kaist.ac.kr", "unist.ac.kr", "gist.ac.kr", "dgist.ac.kr", "snu.ac.kr", "handong.edu", "posco.co.kr", "rist.re.kr", "ibs.re.kr", "mpg.de"]
+
+[affiliation]
+regex = '''\bpohang\s+univ(?:ersity|\.)?(?:\s+of)?\s+sci|\bPOSTECH\b|(?<![\w.-])(?:[\w-]+\.)*postech\.ac\.kr(?![\w-]|\.\w)|포항공과대학교|포항공대'''
+excluded_regex = '''\bmax[\s-]*planck[\s-]*postech\b|\bkorea\s+foundation\s+for\s+max\s+planck\b|\bresearch\s+institute\s+of\s+industrial\s+science\s+(?:and|&)\s+technology\b|\bRIST\b|\bhandong\s+global\b|한동대|\bposco\b'''
+loose = '''\bpohang\s+univ\w*\.?(?:\s+of)?\s+sci|\bPOSTECH\b|포항공과|포항공대|\bpohang\b.{0,40}\b(?:univ|institute)\w*'''
+own_units = '''\bpohang\s+accelerator\s+lab\w*|\bpohang\s+light\s+source\b|\bgraduate\s+school\s+of\s+artificial\s+intelligence\b|\bdepartment\s+of\s+convergence\s+it\s+engineering\b'''
+must_match = [
+  "Pohang University of Science and Technology",
+  "Pohang University of Science and Technology (POSTECH), Pohang 37673, Republic of Korea",
+  "Pohang Univ. of Science and Technology, Pohang, Korea",
+  "Pohang University of Science & Technology",
+  "Pohang Univ. Sci. Technol.",
+  "POSTECH",
+  "POSTECH, Pohang, Korea",
+  "Department of Computer Science and Engineering, POSTECH",
+  "Graduate School of Artificial Intelligence, POSTECH",
+  "Department of Convergence IT Engineering, Pohang University of Science and Technology",
+  "Pohang Accelerator Laboratory, POSTECH",
+  "포항공과대학교",
+  "포항공대 컴퓨터공학과",
+  "person@postech.ac.kr",
+  "https://csed.postech.ac.kr/people/faculty",
+]
+must_not_match = [
+  "Pohang University",
+  "Pohang University, Pohang, Korea",
+  "Handong Global University, Pohang",
+  "한동대학교",
+  "Korea Advanced Institute of Science and Technology",
+  "KAIST",
+  "Ulsan National Institute of Science and Technology",
+  "Gwangju Institute of Science and Technology",
+  "Daegu Gyeongbuk Institute of Science and Technology",
+  "Research Institute of Industrial Science and Technology (RIST), Pohang",
+  "RIST, Pohang",
+  "POSCO, Pohang",
+  "Pohang Iron and Steel Company",
+  "person@kaist.ac.kr",
+  "person@handong.edu",
+  "https://notpostech.ac.kr.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["POSTECH", "Pohang University of Science and Technology", "Pohang University of Science and Technology (POSTECH)", "Pohang University of Science and Technology, Pohang, Korea", "Pohang Univ. of Science and Technology"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE", "GSAI"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Department of Computer Science and Engineering" = "^(?:department of )?computer science (?:and|&) engineering$", "Graduate School of Artificial Intelligence" = "^graduate school of (?:artificial intelligence|ai)$" }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit|명예교수', teaching = '\bteaching\s+professor|\bprofessor of practice|\blecturer\b|\binstructor\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|연구(?:조교수|부교수|교수)', adjunct = '\badjunct\b|\bvisiting\b|겸임|초빙', ladder = '(?:^|[|\s])(?:전임\s*)?(?:부교수|조교수|교수)(?:$|[,\s|])' }
+
+[sweep_check]
+exceptions = []
+
+[identity]
+name_only = "propose"
+common_surnames = ["kim", "lee", "yi", "rhee", "ree", "park", "pak", "bak", "choi", "choe", "jung", "jeong", "chung", "cheong", "kang", "gang", "cho", "jo", "yoon", "yun", "han", "lim", "im", "yim", "shin", "sin", "oh", "o", "jang", "chang", "song", "hwang", "ahn", "an", "seo", "suh", "kwon", "kweon", "yoo", "yu", "you", "ryu", "ryoo", "hong", "ko", "koh", "go", "goh", "jeon", "chun", "moon", "mun", "yang", "bae", "baek", "paek", "nam", "ryu", "ha", "heo", "hur", "min", "woo", "wu"]
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {}
+full_codes = []
+
+[periods]
+school_regex = '''\bpohang\s+univ(?:ersity|\.)?(?:\s+of)?\s+sci|\bPOSTECH\b|(?<![\w.-])(?:[\w-]+\.)*postech\.ac\.kr(?![\w-]|\.\w)|포항공과대학교|포항공대'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Computing departments. Precedent: SNU lists its AI program full, KAIST lists GSAI affiliated; here the graduate school whose subject is AI is full (computing is
+# its object), mixed-engineering units are affiliated. Listing URLs are stage 1 work (not discovered here); the department URLs are the unit home pages as
+# the university's site names them and are probed only by tools/school_hosts.py.
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Information Technology"
+title_match = 'computer science|computer engineering|컴퓨터공학'
+coverage = "full"
+url = "https://csed.postech.ac.kr/"
+
+[[departments]]
+code = "GSAI"
+name = "Graduate School of Artificial Intelligence"
+unit = "Pohang University of Science and Technology"
+title_match = 'artificial intelligence|인공지능'
+coverage = "full"
+url = "https://ai.postech.ac.kr/"
+
+[[affiliated_units]]
+code = "EE"
+name = "Department of Electrical Engineering"
+url = "https://ee.postech.ac.kr/"
+listings = []
+
+[[affiliated_units]]
+code = "CITE"
+name = "Department of Convergence IT Engineering"
+url = "https://cite.postech.ac.kr/"
+listings = []
+
+[[affiliated_units]]
+code = "SEMI"
+name = "Graduate School of Semiconductor Engineering"
+url = "https://www.postech.ac.kr/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "POSTECH theses sit in the university library's repository; stage 0 enables no thesis adapter and records no repository host (not verified). Student relations are never inferred from authorship alone; theses with adviser metadata are read through OpenAlex and CORE until stage 1 checks the library host."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE or a checked host only)", "PhD graduation and defense lists named by the department sites", "lab pages"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.postech.ac.kr", "<lab>.postech.edu"]
+
+[repository]
+name = "POSTECH library repository (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'library\.postech\.ac\.kr|\bPOSTECH\s+(?:library|repository)'
+
+[store]
+path = "stores/postech"
+
+[[hosts]]
+host = "csed.postech.ac.kr"
+use = "wayback-only"
+purpose = "CSE department site (faculty directory) (robots.txt unreachable from this network on 2026-12-09, so Wayback only)"
+probe = "https://csed.postech.ac.kr/"
+
+[[hosts]]
+host = "ai.postech.ac.kr"
+use = "live"
+purpose = "Graduate School of Artificial Intelligence site"
+probe = "https://ai.postech.ac.kr/"
+
+[[hosts]]
+host = "ee.postech.ac.kr"
+use = "live"
+purpose = "Department of Electrical Engineering site (affiliated)"
+probe = "https://ee.postech.ac.kr/"
+
+[[hosts]]
+host = "cite.postech.ac.kr"
+use = "wayback-only"
+purpose = "Department of Convergence IT Engineering site (affiliated) (robots.txt unreachable on 2026-12-09, so Wayback only)"
+probe = "https://cite.postech.ac.kr/"
