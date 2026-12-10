@@ -29,8 +29,19 @@ Date: 2026-12-10. Branch `agent/sydney-s1`. Gate: `atlas stage-gate sydney 0 1` 
 - Ranks: the 2017 list prints no title and the 2018-2022 pages print only "Dr"/"Professor"/"Associate Professor" for lecturers; the stage-2 pass takes ranks from the faculty profile pages (`/engineering/people/*.php`, not barred by robots).
 
 ## Owner questions
-1. 2022H2 to 2026H1 stays open. Recommendation: accept the open years; a later source would be the school's annual reports or the faculty staff directory in Wayback, neither located.
+1. 2018H2, 2020H1 and 2022H2 to 2026H1 are UNRESOLVED after the 2026-12-10 gap-closing pass (below). Recommendation: render the live profiles group only for 2026H2 (done) and ask the owner whether to spend Wayback on unit-of-study/Handbook coordinator pages (partial, lecturers only); no complete source exists in the archive.
 2. The profiles group shows e.g. "Professor Natalia Ababilova" with position "Lecturer (Education Focused)"; honorific and position are both kept as printed. Recommendation: stage 2 ranks from the position, not the honorific.
 
 ## New reviewed files
 hierarchy/sydney/reviewed/live-listing-sources.json. Formats appended to tools/listing_formats.py: sydney_it_tables, sydney_it_staff_list, sydney_cs_school_staff, sydney_profiles_group, sydney_cs_any.
+
+## Gap-closing pass (2026-12-10, branch agent/sydney-s1gap, task SYDNEY-S1GAP-1210)
+Open half-years before: 2018H2, 2020H1, 2022H2-2026H1 (8 half-years incl. 2018H1 partial). After: unchanged, all UNRESOLVED (charter `listing_gaps` rewritten with the log).
+Robots (D-0141): www.sydney.edu.au robots names only FunnelBack and `*`; the one roster-relevant Disallow is `/engineering/about/our-people/academic-staff/staff-profile.html` (never read). profiles.sydney.edu.au disallows only `*/publications$`. No group names a Claude crawler.
+Ladder log:
+1. Other copies: exact-URL CDX (www/bare, http/https, three path generations) of school-staff.html, academic-staff.html, people-list.php; prefix CDX of the two about/school-of-* folders. Nothing new in the open half-years.
+2. Other pages: school landing pages list only the Head of School; people-list.php (2018-05, 2019-04) is faculty-wide names without school; the faculty academic-staff page (2020-04, 2022-2025) is the empty widget.
+3. Publications: university annual reports hold no School roster; no School report located; Handbook/unit pages not reached (Wayback 503/504 on 2026-12-10).
+4. Endpoints: prefix CDX of /AcademicProfiles/interfaces/rest/ (3615 URLs): getMembersByCodeAndJobType archived for 31 other org codes, never 5000053030H0000H2800.
+5. Per-person: getHrPerson JSON (title, school) archived once per person for about 10 School staff in 2019-2025; archived profile pages are JavaScript shells. One capture per person is not a half-year roster; none built.
+Tooling missing: a per-person-URL era format (one slot per person) and a Handbook/unit-coordinator extractor would be needed for any partial roster.
