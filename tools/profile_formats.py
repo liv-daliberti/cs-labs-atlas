@@ -89,6 +89,7 @@ def sfu_stat_profile(html):
     name = squash(h1.get_text(' ')) if h1 is not None else ''
     if not name and soup.title is not None:
         name = squash(re.split(r'\s[-|\u2013]\s', soup.title.get_text(' '))[0])
+    name = re.sub(r"(?i)[\u2019']s\s+(?:home\s*page|web\s*page|website|page)\b.*$|^(?:home\s*page|welcome)\s+(?:of|to)\s+|^dr\.?\s+", '', name).strip()
     m = PERSONAL_RANK.search(squash(soup.get_text(' ')))
     if not name or not m or len(name.split()) > 5:
         return None

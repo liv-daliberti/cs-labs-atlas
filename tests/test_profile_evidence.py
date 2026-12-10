@@ -320,3 +320,8 @@ def test_prefix_mode_one_cdx_call_for_a_shared_directory(pe_env):
     got = PE.prefix_answers(wb, con, 'www.sfu.ca/stat-actsci/department/profiles/', {u: [(2024, 'H1', 'x')] for u in urls})
     assert len(wb.calls) == 1 and sorted(got) == sorted(PE.norm_url(u) for u in urls[:3])
     assert PE.prefix_answers(FakeWB({'d/': None}, {}), con, 'd/', {'u': [(2024, 'H1', 'x')]}) is None     # failure: exact URLs instead
+
+
+def test_sfu_personal_page_name_furniture_is_dropped():
+    page = ('<html><body><h1>Brad McNeney’s Homepage</h1><p>Associate Professor, Department of Statistics and Actuarial Science</p></body></html>')
+    assert PF.parse(page, 'sfu_stat_profile')['name_listed'] == 'Brad McNeney'
