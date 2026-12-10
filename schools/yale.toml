@@ -143,6 +143,26 @@ listing_gaps = { "2018" = "2026-12-10 search: exact-URL CDX of cpsc.yale.edu/peo
   to = "20261231"
   format = "yale_engineering_cards"
 
+  # Gap-closing era (2026-12-10, owner: no accepted gaps; ladder step 3). Yale College Programs of Study (YCPS), Computer Science, "Faculty of the Department
+  # of Computer Science" by rank, one printed edition per academic year at the stable URL catalog.yale.edu/ycps/subjects-of-instruction/computer-science/
+  # (81 Wayback 200 captures 2016-2026, every half-year). Used ONLY for the half-years that have no department-page roster: edition 2018-2019 for
+  # 2018H2-2019H1 and edition 2025-2026 for 2025H2-2026H1 (the edition printed in the page must be checked per capture, see STAGE-1.md). robots: catalog.yale.edu
+  # `User-agent: *` disallows /archive/ (never read live; the archived /archive/ URLs are not used), no group names a Claude/anthropic crawler.
+  [[departments.listings]]
+  slot = "CS faculty (YCPS catalog)"
+  kind = "main"
+  url = "catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
+  from = "20180701"
+  to = "20190630"
+  format = "yale_ycps_faculty"
+  [[departments.listings]]
+  slot = "CS faculty (YCPS catalog)"
+  kind = "main"
+  url = "catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
+  from = "20250701"
+  to = "20260630"
+  format = "yale_ycps_faculty"
+
 # Affiliated units: Electrical Engineering is separate from CS (affiliated, never combined EECS). The others are computing-heavy units, each with one reason.
 # Listing URLs are those known at stage 0 (probed 2026-12-09); stage 1 finds the era URLs.
 [[affiliated_units]]
@@ -209,6 +229,12 @@ host = "engineering.yale.edu"
 use = "live"
 purpose = "School of Engineering and Applied Science: Computer Science, Electrical Engineering and Applied and Computational Mathematics faculty pages (Crawl-delay 10)"
 probe = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
+
+[[hosts]]
+host = "catalog.yale.edu"
+use = "wayback-only"
+purpose = "Yale College Programs of Study (YCPS) catalog, one printed edition per academic year: Computer Science faculty by rank, read from Wayback captures of the current-edition URL only (live robots.txt, 2026-12-10: User-agent * disallows /archive/ and similar, no group names a Claude or anthropic crawler; Wayback is used so that no live page is read)"
+probe = "https://catalog.yale.edu/ycps/subjects-of-instruction/computer-science/"
 
 [[hosts]]
 host = "seas.yale.edu"
