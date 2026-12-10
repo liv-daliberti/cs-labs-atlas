@@ -1,0 +1,255 @@
+# The University of British Columbia charter. Owner scope D-0135 (2026-12-09), refining D-0099 / D-0103: the legal university with both domestic campuses (Vancouver and
+# Okanagan/Kelowna, one legal university; GRAS ranks UBC as one entry); hospitals related, regex-only; separately incorporated or joint entities (TRIUMF, Bamfield, PICS, CPROOF) out.
+# Computing units: Department of Computer Science (Vancouver) in full; ECE, Statistics, the iSchool and Okanagan's CMPS department through the CS-related-faculty rule.
+key = "ubc"
+name = "The University of British Columbia"
+short = "UBC"
+site_uni = "university-of-british-columbia"
+status = "onboarding"
+order = 1117
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I141945490", "I4405260628", "I822440", "I4387154919", "I4210128534", "I4405268566", "I4405274529", "I4405280308", "I4405275641"]
+openalex_related = ["I1287378978", "I2802832906", "I2799475292", "I4210153200", "I4210164805", "I4210133496", "I2801362399", "I2800978909", "I1289530486", "I4210162161", "I141074466", "I4210150180"]
+openalex_excluded = ["I2802902549", "I4210094865", "I4405255738", "I4210135497", "I4405278669", "I1304378839", "I174167972", "I151934421", "I18014758", "I2802850869"]
+ror = "https://ror.org/03rmrcq20"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'British Columbia' / 'Okanagan' and lineage I141945490; no API call, no live ROR query): I141945490 'University of British Columbia', ROR 03rmrcq20, CA, education, lineage [I141945490]. GRAS 2025 CS&E ranks it as one entry (76-100), Okanagan is not ranked separately.
+Lineage children kept (UBC units or the Okanagan campus, read one by one): University of British Columbia, Okanagan Campus I4405260628 (same legal university, ROR 04241wz75, D-0103 domestic campus); Okanagan University College I822440 (predecessor merged into UBC Okanagan in 2005, its lineage names UBC); Pacific Centre for Isotopic and Geochemical Research I4387154919, International Collaboration On Repair Discoveries I4210128534 (ICORD), Centre for Heart Lung Innovation I4405268566, UBC Centre for Health Services and Policy Research I4405274529, Centre for Aging SMART I4405280308, Contraception & Abortion Research Team I4405275641 (UBC research centres).
+Lineage children excluded (per-affiliation exclusion, an author's own UBC affiliation still counts): Bamfield Marine Sciences Centre I2802902549 (consortium of five universities, lineage names UBC, SFU, UVic, Alberta, Calgary), Pacific Institute for Climate Solutions I4210094865 (joint UBC/UVic/SFU/UNBC), Canadian-Pacific Robotic Ocean Observing Facility I4405255738 (UBC/UVic joint), UBC Properties Trust I4210135497 (a land-development company), St. Mark's College I4405278669 (affiliated Catholic college, separately incorporated).
+Related, regex-only (D-0135 hospitals; an authorship tagged only with one counts when its raw string matches the regex and never adds a PI): UBC Hospital I1287378978 (a lineage child in OpenAlex; a Vancouver Coastal Health site, so gated), Vancouver General Hospital I2802832906, Vancouver Hospital and Health Sciences Centre I2799475292, BC Children's Hospital I4210153200, BC Women's Hospital I4210164805, Providence Health Care Research Institute I4210133496, St. Paul's Hospital I2801362399, Kelowna General Hospital I2800978909, BC Cancer Agency I1289530486, Child and Family Research Institute I4210162161, Vancouver Coastal Health I141074466, Vancouver Coastal Health Research Institute I4210150180. Not swept: Royal Columbian, Richmond, Penticton, Royal Inland, Vernon Jubilee, GF Strong, Terry Fox Research Institute, Michael Smith Health Research BC, Genome Sciences Centre, AbCellera, Regent College, Vancouver School of Theology (OpenAlex 'related' associations only).
+Excluded, not lineage: TRIUMF I1304378839 (separately incorporated, owned by a consortium of universities), British Columbia Institute of Technology I174167972, University of Northern British Columbia I151934421, Simon Fraser University I18014758, Pacific Institute for the Mathematical Sciences I2802850869 (multi-university). University of Victoria is a different university and is not listed. children-counts shows 0 works for every id until the shared extension is merged, so it is not evidence yet."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ubc.ca"]
+email_domains = ["ubc.ca", "cs.ubc.ca", "ece.ubc.ca", "stat.ubc.ca", "ok.ubc.ca", "alumni.ubc.ca", "student.ubc.ca", "mail.ubc.ca", "ischool.ubc.ca", "math.ubc.ca"]
+wayback_only_suffixes = []
+excluded_hosts = ["triumf.ca", "bcit.ca", "unbc.ca", "sfu.ca", "uvic.ca", "bamfieldmsc.com", "stmarkscollege.ca", "pims.math.ca", "okanagan.bc.ca"]
+
+[affiliation]
+regex = '''\b(?:the\s+)?univ(?:ersity|\.)?\s+of\s+(?:british\s+columbia|b\.?\s?c\.?)\b|\buniversit[ée]\s+de\s+la\s+colombie[-\s]britannique\b|\bUBC\b(?=[,\s(]+(?:vancouver|okanagan|kelowna|canada|b\.?\s?c\b))|\bUBC\s+(?:vancouver|okanagan|kelowna)\b|\bUBCO\b|(?<![\w.-])(?:[\w-]+\.)*ubc\.ca\b|\binstitute\s+for\s+computing,?\s+information\s+(?:and|&)\s+cognitive\s+systems\b|\bstuart\s+blusson\s+quantum\s+matter\s+institute\b|\bpeter\s+wall\s+institute\s+for\s+advanced\s+studies\b|\binternational\s+collaboration\s+on\s+repair\s+discoveries\b|\bpacific\s+centre\s+for\s+isotopic\s+and\s+geochemical\s+research\b|\bokanagan\s+university\s+college\b'''
+excluded_regex = '''\buniversity\s+of\s+northern\s+british\s+columbia\b|\bbritish\s+columbia\s+institute\s+of\s+technology\b|\bsimon\s+fraser\b|\btriumf\b|\bbamfield\b|\bpacific\s+institute\s+for\s+climate\s+solutions\b|\bst\.?\s+mark\W?s\s+college\b|\bpacific\s+institute\s+for\s+the\s+mathematical\s+sciences\b'''
+loose = '''british\s+columbia|\bubc\b|ubc\.ca|\bvancouver\b|\bkelowna\b|\bokanagan\b|triumf|\bsimon\s+fraser\b'''
+own_units = '''\binstitute\s+for\s+computing,?\s+information\s+(?:and|&)\s+cognitive\s+systems\b|\bstuart\s+blusson\s+quantum\s+matter\s+institute\b|\bpeter\s+wall\s+institute\b|\binstitute\s+for\s+resources,?\s+environment\s+(?:and|&)\s+sustainability\b|\binternational\s+collaboration\s+on\s+repair\s+discoveries\b|\binstitute\s+for\s+applied\s+mathematics\b|\bpacific\s+centre\s+for\s+isotopic\s+and\s+geochemical\s+research\b'''
+must_match = [
+  "University of British Columbia",
+  "University of British Columbia, Vancouver, BC, Canada",
+  "The University of British Columbia, Vancouver, B.C. V6T 1Z4",
+  "Univ. of British Columbia, Canada",
+  "Department of Computer Science, University of British Columbia",
+  "University of British Columbia Okanagan, Kelowna, BC",
+  "University of British Columbia, Okanagan Campus",
+  "UBC Okanagan",
+  "UBC Vancouver",
+  "UBC, Vancouver, Canada",
+  "UBCO",
+  "Department of Electrical and Computer Engineering, UBC, Vancouver, BC",
+  "Institute for Computing, Information and Cognitive Systems, Vancouver",
+  "Stuart Blusson Quantum Matter Institute, Vancouver",
+  "Vancouver General Hospital, University of British Columbia",
+  "BC Children's Hospital Research Institute and University of British Columbia",
+  "Okanagan University College, Kelowna",
+  "Universite de la Colombie-Britannique, Vancouver",
+  "jdoe@cs.ubc.ca",
+  "jdoe@ubc.ca",
+  "https://www.cs.ubc.ca/people/jdoe",
+  "University of British Columbia (DBLP note)",
+]
+must_not_match = [
+  "University of Northern British Columbia, Prince George",
+  "British Columbia Institute of Technology, Burnaby",
+  "Simon Fraser University, Burnaby, BC",
+  "University of Victoria, Victoria, BC",
+  "TRIUMF, Vancouver, BC, Canada",
+  "TRIUMF Canada's Particle Accelerator Centre",
+  "Vancouver General Hospital, Vancouver, BC",
+  "BC Children's Hospital, Vancouver",
+  "Vancouver Coastal Health, Vancouver, BC",
+  "Providence Health Care, Vancouver",
+  "BC Cancer Research Centre, Vancouver",
+  "Okanagan College, Kelowna, BC",
+  "Vancouver Island University, Nanaimo",
+  "Thompson Rivers University, Kamloops",
+  "Columbia University, New York",
+  "University of Columbia",
+  "Vancouver, Washington",
+  "Bamfield Marine Sciences Centre",
+  "Pacific Institute for Climate Solutions",
+  "Pacific Institute for the Mathematical Sciences, Vancouver",
+  "St. Mark's College, Vancouver",
+  "UBC Properties Trust",
+  "person@sfu.ca",
+  "person@triumf.ca",
+  "https://notubc.ca.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of British Columbia", "Univ. of British Columbia", "UBC Okanagan", "UBC Vancouver", "UBC, Vancouver"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT", "ISCHOOL", "CMPS"]
+center_units = []
+home_units = { "Computer Science" = '^(?:department\s+of\s+)?computer\s+science$', "Electrical and Computer Engineering" = 'electrical\s+(?:and|&)\s+computer\s+engineering', "Statistics" = '^(?:department\s+of\s+)?statistics$', "School of Information" = 'school\s+of\s+information|ischool|library,?\s+archival', "Computer Science, Mathematics, Physics and Statistics (Okanagan)" = 'computer\s+science,?\s+mathematics,?\s+physics|\bcmps\b', "Mathematics" = '^(?:department\s+of\s+)?mathematics$' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit', teaching = '\bprofessor\s+of\s+teaching\b|\bassociate\s+professor\s+of\s+teaching\b|\bassistant\s+professor\s+of\s+teaching\b|\bsenior\s+instructor\b|\binstructor\b|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b|\bclinical\s+(?:assistant|associate)?\s*professor\b', visiting = '\bvisiting\b', courtesy = '\bcourtesy\b|\bhonorary\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics", ISCHOOL = "School of Information", CMPS = "Computer Science, Mathematics, Physics and Statistics (Okanagan)" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\b(?:the\s+)?univ(?:ersity|\.)?\s+of\s+british\s+columbia\b|\bubc\.ca\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science (Vancouver)"
+unit = "Faculty of Science"
+title_match = 'computer\s+science'
+coverage = "full"
+url = "https://www.cs.ubc.ca/people/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ubc.ca/people/faculty"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+unit = "Faculty of Applied Science"
+title_match = 'electrical|computer\s+engineering|\bece\b'
+coverage = "affiliated"
+url = "https://ece.ubc.ca/people/faculty/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.ubc.ca/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "STAT"
+name = "Department of Statistics"
+unit = "Faculty of Science"
+title_match = 'statistics|\bstat\b'
+coverage = "affiliated"
+url = "https://stat.ubc.ca/faculty"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "stat.ubc.ca/faculty"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ISCHOOL"
+name = "School of Information (iSchool)"
+unit = "Faculty of Arts"
+title_match = 'school\s+of\s+information|ischool|library,?\s+archival'
+coverage = "affiliated"
+url = "https://ischool.ubc.ca/people/"
+  [[departments.listings]]
+  slot = "iSchool faculty"
+  kind = "main"
+  url = "ischool.ubc.ca/people/"
+  from = "20160101"
+  to = "20261231"
+
+# Okanagan computer science is not a department of its own: it sits in the combined Department of Computer Science, Mathematics, Physics and Statistics (CMPS),
+# Irving K. Barber Faculty of Science, so it is affiliated (computing is the object of only part of the faculty) and reaches stage 2 through the CS-related-faculty rule.
+[[departments]]
+code = "CMPS"
+name = "Computer Science, Mathematics, Physics and Statistics (Okanagan)"
+unit = "Irving K. Barber Faculty of Science"
+title_match = 'computer\s+science|\bcmps\b|mathematics|physics|statistics'
+coverage = "affiliated"
+url = "https://science.ok.ubc.ca/people/"
+  [[departments.listings]]
+  slot = "CMPS people"
+  kind = "main"
+  url = "science.ok.ubc.ca/people/"
+  title_filter = 'computer\s+science|mathematics|physics|statistics'
+  from = "20160101"
+  to = "20261231"
+
+[thesis]
+kind = "none"
+base_url = "https://open.library.ubc.ca/"
+endpoints = []
+robots = "allowed"
+note = "UBC theses live in cIRcle, now UBC Library Open Collections (open.library.ubc.ca). On 2026-12-09 its /robots.txt answered HTTP 200 with an HTML page (no robots rules, no AI-agent group), recorded by tools/school_hosts.py in hosts.json; no thesis adapter is enabled at stage 0. UBC theses are read through OpenAlex and CORE. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["UBC Library Open Collections thesis records with supervisor metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their supervisor"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.ubc.ca/research", "https://www.cs.ubc.ca/research/research-groups"]
+
+[repository]
+name = "UBC Library Open Collections, formerly cIRcle (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'open\.library\.ubc\.ca|circle\.library\.ubc\.ca|\bcircle\b.*\bubc\b|hdl\.handle\.net/2429/'
+
+[store]
+path = "stores/ubc"
+
+[[hosts]]
+host = "www.cs.ubc.ca"
+use = "live"
+purpose = "Department of Computer Science (Vancouver): faculty and research groups"
+probe = "https://www.cs.ubc.ca/"
+
+[[hosts]]
+host = "ece.ubc.ca"
+use = "live"
+purpose = "Electrical and Computer Engineering: faculty listing"
+probe = "https://ece.ubc.ca/"
+
+[[hosts]]
+host = "stat.ubc.ca"
+use = "live"
+purpose = "Department of Statistics: faculty listing"
+probe = "https://stat.ubc.ca/"
+
+[[hosts]]
+host = "ischool.ubc.ca"
+use = "live"
+purpose = "School of Information (iSchool): faculty listing"
+probe = "https://ischool.ubc.ca/"
+
+[[hosts]]
+host = "science.ok.ubc.ca"
+use = "live"
+purpose = "Okanagan Irving K. Barber Faculty of Science: CMPS department people"
+probe = "https://science.ok.ubc.ca/"
+
+[[hosts]]
+host = "open.library.ubc.ca"
+use = "live"
+purpose = "UBC Library Open Collections (cIRcle theses)"
+probe = "https://open.library.ubc.ca/"
