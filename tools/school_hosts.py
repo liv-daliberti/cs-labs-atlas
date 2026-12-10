@@ -62,7 +62,7 @@ def main(key, refresh=False):
             # fetches; a robots group naming an AI crawler still does (decide() refuses those, so they keep their strict verdict)
             robots, d0106 = 'allowed', True
         elif D0106.enabled() and robots == 'allowed' and not D0106.decide(st, body, probe or f'https://{host}/'):
-            robots = 'disallowed-for-ai-agents'   # D-0106 honours the wider AI-crawler list (GPTBot, CCBot, ...), as the labpage Kit does
+            robots = 'disallowed-for-ai-agents'   # D-0106: a group naming our crawler (robots_d0106.BINDING since D-0141) disallows
         pr = 'skipped'
         blocked = c.execute('select why from blocked where host=?', (host,)).fetchone()
         if blocked and host in W._blocked:   # a stored block that school_web.con() re-judged as a per-path Apache denial is no block (cs.toronto.edu, 2026-11-10)

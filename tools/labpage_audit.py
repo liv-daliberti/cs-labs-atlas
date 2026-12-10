@@ -1144,7 +1144,7 @@ class Kit:
         if ROBOTS_D0106.enabled():
             if ok:
                 _, st, body = self._stored_robots(url)
-                ok = ROBOTS_D0106.decide(st, body, url)   # the wider D-0106 list of AI crawlers (GPTBot, CCBot, ...) also refuses
+                ok = ROBOTS_D0106.decide(st, body, url)   # refuses only on a group naming our crawler (robots_d0106.BINDING, D-0141)
             else:
                 ok = self._d0106_allowed(url)
         self.robots_log[urlsplit(url).netloc] = ok

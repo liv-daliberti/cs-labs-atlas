@@ -6,7 +6,8 @@ collector keeps the strict behaviour).
 When ON, `decide(status, body, url)` allows the page unless a robots group that NAMES an AI crawler disallows its path:
   allowed  - a robots.txt that is unreadable, erroring, redirected, any status other than 200/404/410, an HTML page that is not a robots file,
              a generic '*' Disallow, a Disallow in a group naming our own project UA
-  refused  - a group naming one of AI_NAMED (Claude/Anthropic agents and other AI crawlers) with a Disallow that matches the path
+  refused  - a group naming one of BINDING (Claude/Anthropic agents, this project's own UA tokens; D-0141 2026-12-10, before that also the
+             other AI crawlers of OTHER_AI_AGENTS) with a Disallow that matches the path
 Unchanged by D-0106 (and not decided here): Crawl-delay and per-host spacing (an AI-named group's Crawl-delay still binds), charter
 `use = "none"` hosts, bot challenges and logins (a challenge recorded as `blocked` stays blocked), and the permission system.
 
@@ -25,8 +26,13 @@ OTHER_AI_AGENTS = ('GPTBot', 'ChatGPT-User', 'OAI-SearchBot', 'CCBot', 'Google-E
                    'Bytespider', 'cohere-ai', 'cohere-training-data-crawler', 'Meta-ExternalAgent', 'Meta-ExternalFetcher', 'FacebookBot',
                    'Amazonbot', 'Diffbot', 'ImagesiftBot', 'omgili', 'omgilibot', 'YouBot', 'AI2Bot', 'Ai2Bot-Dolma', 'Timpibot', 'Webzio-Extended',
                    'DuckAssistBot', 'MistralAI-User', 'PanguBot')
-AI_NAMED = CLAUDE_AGENTS + OTHER_AI_AGENTS
-_AI_LOWER = frozenset(a.lower() for a in AI_NAMED)
+AI_NAMED = CLAUDE_AGENTS + OTHER_AI_AGENTS   # kept for reference: since D-0141 only the BINDING list below refuses
+# D-0141 (owner 2026-12-10, chat: 'you can go thru AI crawlers as long as the name of our AI crawler isn't used'): a robots group refuses only
+# when it names OUR crawler (Claude/Anthropic agents or this project's own User-Agent tokens). Groups naming only other AI crawlers (GPTBot,
+# CCBot, Google-Extended, Bytespider, ...) no longer bind this project.
+PROJECT_AGENTS = ('HomogenizingScienceResearch', 'faculty-listing-archival-research')
+BINDING = CLAUDE_AGENTS + PROJECT_AGENTS
+_AI_LOWER = frozenset(a.lower() for a in BINDING)
 _LINE = re.compile(r'^\s*(?:user-agent|disallow|allow|sitemap|crawl-delay)\s*:', re.I | re.M)
 
 
@@ -62,7 +68,7 @@ def _match(pattern, path):
 
 
 def ai_named_disallows(body, url):
-    """True when any group that names an AI crawler disallows the URL's path (RFC 9309 longest match; Allow wins a tie)."""
+    """True when any group that names OUR crawler (BINDING, D-0141) disallows the URL's path (RFC 9309 longest match; Allow wins a tie)."""
     parts = urllib.parse.urlsplit(url if '//' in url else '//x' + url)
     path = (parts.path or '/') + ('?' + parts.query if parts.query else '')
     for agents, rules in _groups(body):

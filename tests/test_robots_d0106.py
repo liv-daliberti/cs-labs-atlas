@@ -57,9 +57,10 @@ def test_on_unreadable_robots_is_allowed(on, monkeypatch, status, body):
     assert W.robots_ok(None, URL)[0] is True
 
 
-@pytest.mark.parametrize('body', [GPT, CLAUDE, 'User-agent: anthropic-ai\nDisallow: /\n', 'User-agent: CCBot\nUser-agent: *\nDisallow: /\n',
-                                  'User-agent: Google-Extended\nDisallow: /people\n'])
-def test_on_ai_named_disallow_still_blocks(on, monkeypatch, body):
+@pytest.mark.parametrize('body', [CLAUDE, 'User-agent: anthropic-ai\nDisallow: /\n', 'User-agent: Claude-User\nDisallow: /people\n',
+                                  'User-agent: GPTBot\nUser-agent: ClaudeBot\nDisallow: /\n',
+                                  'User-agent: HomogenizingScienceResearch\nDisallow: /\n'])
+def test_on_our_crawler_named_disallow_still_blocks(on, monkeypatch, body):
     _row(monkeypatch, 200, body)
     assert W.robots_ok(None, URL)[0] is False
     assert W._d0106_urls == {}
@@ -86,7 +87,7 @@ def test_live_stores_the_d0106_note(on, monkeypatch, tmp_path):
 # ---- the shared helper
 def test_decide_core():
     assert D.decide(200, GENERIC, URL) and D.decide(404, '', URL) and D.decide(None, b'', URL)
-    assert not D.decide(200, GPT, URL) and not D.decide(200, CLAUDE, URL)
+    assert D.decide(200, GPT, URL) and not D.decide(200, CLAUDE, URL)   # D-0141: only our crawler's name binds
     assert D.decide(200, CLAUDE, 'https://cs.example.edu/about')   # path outside the AI group's Disallow
 
 
@@ -137,7 +138,7 @@ def test_kit_on_allows_generic_and_503_and_notes(on, monkeypatch, tmp_path):
         assert k.d0106_note(URL) == 'd0106'
 
 
-@pytest.mark.parametrize('body', [GPT, CLAUDE])
+@pytest.mark.parametrize('body', [CLAUDE, 'User-agent: anthropic-ai\nDisallow: /\n'])
 def test_kit_on_ai_named_blocks(on, monkeypatch, tmp_path, body):
     monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
     k = _kit(tmp_path, 200, body)
@@ -159,9 +160,25 @@ def test_archive_gate_on_allows_403_and_generic_and_notes(on, monkeypatch, tmp_p
         assert k.d0106_note(URL) == 'd0106'
 
 
-@pytest.mark.parametrize('body', [GPT, CLAUDE])
+@pytest.mark.parametrize('body', [CLAUDE, 'User-agent: anthropic-ai\nDisallow: /\n'])
 def test_archive_gate_on_ai_named_still_blocks(on, monkeypatch, tmp_path, body):
     monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
     k = _kit(tmp_path, 200, body)
     assert k._archive_original_allowed(URL) is False
     assert k.d0106_note(URL) is None
+
+
+@pytest.mark.parametrize('body', [GPT, 'User-agent: CCBot\nUser-agent: *\nDisallow: /\n', 'User-agent: Google-Extended\nDisallow: /people\n',
+                                  'User-agent: Bytespider\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n'])
+def test_on_other_ai_crawlers_no_longer_bind_d0141(on, monkeypatch, body):
+    """D-0141 (owner 2026-12-10): a group naming only other AI crawlers does not refuse; only our crawler's name does."""
+    _row(monkeypatch, 200, body)
+    assert W.robots_ok(None, URL)[0] is True
+    assert not D.ai_named_disallows(body, URL)
+
+
+def test_kit_and_archive_gate_ignore_other_ai_crawlers_d0141(on, monkeypatch, tmp_path):
+    monkeypatch.delenv('CS_ATLAS_LABPAGE_LIVE_ONLY', raising=False)
+    k = _kit(tmp_path, 200, GPT)
+    assert _gate(k) is True
+    assert k._archive_original_allowed(URL) is True

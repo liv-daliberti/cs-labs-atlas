@@ -34,7 +34,7 @@ def test_switch_off_keeps_the_strict_verdict(monkeypatch, tmp_path):
     assert ok is False and row['robots'] == 'unreachable' and 'robots_note' not in row and probes == []
 
 
-@pytest.mark.parametrize('body', ['User-agent: ClaudeBot\nDisallow: /\n', 'User-agent: GPTBot\nDisallow: /\n'])
+@pytest.mark.parametrize('body', ['User-agent: ClaudeBot\nDisallow: /\n', 'User-agent: anthropic-ai\nDisallow: /\n'])
 def test_ai_named_disallow_still_fails(monkeypatch, tmp_path, body):
     ok, row, probes = run(monkeypatch, tmp_path, (200, body))
     assert ok is False and row['robots'] != 'allowed' and probes == []
@@ -43,3 +43,9 @@ def test_ai_named_disallow_still_fails(monkeypatch, tmp_path, body):
 def test_challenge_probe_still_fails_under_d0106(monkeypatch, tmp_path):
     ok, row, _ = run(monkeypatch, tmp_path, (-1, ''), probe_status=999)
     assert ok is False and row['probe_result'] == 'challenge'
+
+
+def test_other_ai_crawler_group_no_longer_fails_d0141(monkeypatch, tmp_path):
+    """D-0141 (owner 2026-12-10): a group naming only another AI crawler (GPTBot) does not bind this project."""
+    ok, row, _ = run(monkeypatch, tmp_path, (200, 'User-agent: GPTBot\nDisallow: /\n'))
+    assert row['robots'] == 'allowed'
