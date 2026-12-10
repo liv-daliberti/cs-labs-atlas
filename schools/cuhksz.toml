@@ -1,0 +1,156 @@
+key = "cuhksz"
+name = "The Chinese University of Hong Kong, Shenzhen"
+short = "CUHK-Shenzhen"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I4210116924"]
+openalex_related = []
+openalex_excluded = ["I4210099586"]   # Shenzhen Research Institute of Big Data (separately incorporated); in no other charter
+ror = "https://ror.org/02d5ks197"
+ids_note = "2026-12-09, local OpenAlex institutions snapshot (tools/oa_institutions.py): I4210116924 'Chinese University of Hong Kong, Shenzhen', ROR 02d5ks197, type education; lineage [I177725633 CUHK, I180726961 Shenzhen University, itself]. The two parents are NOT excluded: CUHK is atlas school cuhk (cuhk.toml drops I4210116924 from its exclusions on agent/cuhk-sz-fix, D-0139) and Shenzhen University is a lineage parent; both stay unlisted. I4210099586 Shenzhen Research Institute of Big Data (SRIBD, ROR 00z1gwf89) has lineage only itself: a separately incorporated non-profit institute, excluded (in no other charter). The Shenzhen Institute of Artificial Intelligence and Robotics for Society (AIRS) has no OpenAlex institution in the snapshot. CUHK's own 'Shenzhen Research Institute' (a CUHK Hong Kong entity) has no OpenAlex id in the snapshot; the regex keeps its strings out of this school and the CUHK charter's lookahead keeps them out of CUHK."
+
+[web]
+domains = ["cuhk.edu.cn"]
+email_domains = ["cuhk.edu.cn", "link.cuhk.edu.cn"]
+wayback_only_suffixes = ["cuhk.edu.cn"]   # 2026-12-09: every cuhk.edu.cn host fails the kit's Python TLS handshake (SSLV3_ALERT_HANDSHAKE_FAILURE; curl reaches them and robots.txt is 404 = no restriction), so robots cannot be read by tools/school_hosts.py; read through Wayback id_ captures only
+excluded_hosts = ["cuhk.edu.hk"]
+
+[affiliation]
+regex = '\b(?:the\s+)?chinese\s+university\s+of\s+hong\s+kong\s*[,(-]?\s*\(?\s*shenzhen\b(?!\s+research\s+institute\b)|\bCUHK\s*[,(-]?\s*\(?\s*(?:SZ|Shenzhen)\b|\bCUHKSZ\b|\b(?:[a-z0-9-]+\.)*cuhk\.edu\.cn\b|香港中文大[学學]\s*[（(]?\s*深圳'
+excluded_regex = '\b(?:the\s+)?chinese\s+university\s+of\s+hong\s+kong\b(?!\s*[,(-]?\s*\(?\s*shenzhen\b)|\bCUHK\b(?!\s*[,(-]?\s*\(?\s*(?:SZ|Shenzhen)\b|\.edu\.cn)|\b(?:[a-z0-9-]+\.)*cuhk\.edu\.hk\b|\bchinese\s+university\s+of\s+hong\s+kong\s*[,(-]?\s*shenzhen\s+research\s+institute\b'
+loose = '\bchinese\s+university\s+of\s+hong\s+kong\s*[,(-]?\s*\(?\s*shenzhen\b|\bCUHK\s*[,(-]?\s*\(?\s*(?:SZ|Shenzhen)\b|\bCUHKSZ\b|cuhk\.edu\.cn|香港中文大[学學]\s*[（(]?\s*深圳'
+own_units = ''
+must_match = ["The Chinese University of Hong Kong, Shenzhen", "Chinese University of Hong Kong - Shenzhen (CUHK-SZ), School of Data Science, Shenzhen, China", "Chinese University of Hong Kong-Shenzhen (CUHK-SZ), Shenzhen, China", "The Chinese University of Hong Kong (Shenzhen), China", "School of Data Science, The Chinese University of Hong Kong, Shenzhen, Shenzhen, China", "CUHK-Shenzhen", "CUHK (SZ)", "CUHK(SZ)", "CUHK, Shenzhen", "CUHKSZ", "person@cuhk.edu.cn", "person@link.cuhk.edu.cn", "香港中文大学（深圳）", "香港中文大学(深圳)", "Shenzhen Research Institute of Big Data, The Chinese University of Hong Kong, Shenzhen"]
+must_not_match = ["The Chinese University of Hong Kong", "Chinese University of Hong Kong, Hong Kong, China", "Department of Computer Science and Engineering, CUHK", "CUHK", "person@cse.cuhk.edu.hk", "Shenzhen Research Institute, The Chinese University of Hong Kong", "The Chinese University of Hong Kong Shenzhen Research Institute", "香港中文大学", "Shenzhen University", "Southern University of Science and Technology", "Harbin Institute of Technology, Shenzhen", "Tsinghua Shenzhen International Graduate School", "Peking University Shenzhen Graduate School", "The Hong Kong University of Science and Technology (Guangzhou)", "The Hong Kong Polytechnic University", "Shenzhen Research Institute of Big Data", "Shenzhen Institute of Artificial Intelligence and Robotics for Society"]
+
+[dblp]
+affiliation_strings = ["Chinese University of Hong Kong, Shenzhen", "Chinese University of Hong Kong (Shenzhen)", "CUHK-Shenzhen", "CUHK-SZ", "CUHK (SZ)", "CUHKSZ", "Chinese University of Hong Kong-Shenzhen", "Chinese University of Hong Kong - Shenzhen", "cuhk.edu.cn"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["SDS", "SAI"]
+center_units = []
+home_units = {"Data Science" = '^(?:School of )?Data Science$', "Artificial Intelligence" = '^(?:School of )?Artificial Intelligence$', "Science and Engineering" = '^(?:School of )?Science and Engineering$', "Electrical and Computer Engineering" = 'electrical and computer engineering'}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {SDS = "School of Data Science", SAI = "School of Artificial Intelligence", ECE = "Electrical and Computer Engineering"}
+full_codes = ["SDS", "SAI"]
+
+[periods]
+school_regex = '\bchinese\s+university\s+of\s+hong\s+kong\s*[,(-]?\s*\(?\s*shenzhen\b|\bCUHK\s*[,(-]?\s*\(?\s*(?:SZ|Shenzhen)\b|\bCUHKSZ\b|香港中文大[学學]\s*[（(]?\s*深圳'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "SDS"
+name = "School of Data Science"
+unit = "CUHK-Shenzhen"
+title_match = 'Professor|Lecturer|Instructor|Data Science'
+coverage = "full"
+url = "https://sds.cuhk.edu.cn/en/teacher-search"
+note = "2026-12-09: SDS hosts the CS programmes (BEng Computer Science and Engineering, MSc Computer Science, MPhil-PhD in Computer Science) with data science, statistics, operations research and financial engineering; no separate CS department exists. Full as a combined school (fudan SDS precedent); owner question whether statistics/OR faculty should be affiliated instead."
+  [[departments.listings]]
+  slot = "SDS faculty"
+  kind = "main"
+  url = "sds.cuhk.edu.cn/en/teacher-search"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "SAI"
+name = "School of Artificial Intelligence"
+unit = "CUHK-Shenzhen"
+title_match = 'Professor|Lecturer|Instructor|Artificial Intelligence'
+coverage = "full"
+url = "https://sai.cuhk.edu.cn/en/teacher-search"
+note = "2026-12-09: SAI's own introduction page says it was founded on February 13, 2025; before that its faculty sat in SDS and SSE. Listing years before 2025 are expected to be empty; founded_year left unset until an owner-reviewed history capture exists (R-SRC-01)."
+  [[departments.listings]]
+  slot = "SAI faculty"
+  kind = "main"
+  url = "sai.cuhk.edu.cn/en/teacher-search"
+  from = "20250101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering (School of Science and Engineering)"
+url = "https://sse.cuhk.edu.cn/en/teacher-search"
+listings = ["sse.cuhk.edu.cn/en/teacher-search"]
+note = "2026-12-09: SSE offers BEng Electrical and Computer Engineering; the school-wide teacher search also lists mathematics, physics, chemistry and materials faculty, so only computing-related members enter at stage 2."
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "No CUHK-Shenzhen thesis repository endpoint admitted yet; discovery remains open."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["sds.cuhk.edu.cn", "sse.cuhk.edu.cn", "sai.cuhk.edu.cn"]
+
+[repository]
+name = "CUHK-Shenzhen repository (not yet collected)"
+pattern = 'cuhk\.edu\.cn'
+
+[store]
+path = "/n/fs/resemble/homogenizing-science/stores/cuhksz"
+
+[[hosts]]
+host = "www.cuhk.edu.cn"
+use = "wayback-only"
+purpose = "University site (robots.txt 404: no restriction)"
+probe = "https://www.cuhk.edu.cn/en"
+
+[[hosts]]
+host = "sds.cuhk.edu.cn"
+use = "wayback-only"
+purpose = "School of Data Science faculty search"
+probe = "https://sds.cuhk.edu.cn/en/teacher-search"
+
+[[hosts]]
+host = "sse.cuhk.edu.cn"
+use = "wayback-only"
+purpose = "School of Science and Engineering faculty search (ECE)"
+probe = "https://sse.cuhk.edu.cn/en/teacher-search"
+
+[[hosts]]
+host = "sai.cuhk.edu.cn"
+use = "wayback-only"
+purpose = "School of Artificial Intelligence faculty search"
+probe = "https://sai.cuhk.edu.cn/en/teacher-search"
