@@ -1,0 +1,178 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "monash"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Monash University"                 # full official name ("University of Michigan")
+short = "Monash"                # display name ("Michigan")
+site_uni = "monash-university"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I56590836", "I2801239119", "I4405272615", "I4210142652"]
+openalex_related = ["I4210163178", "I2801993434", "I2801350665", "I1342782366", "I2801874743", "I2803050872"]
+openalex_excluded = ["I11662577", "I4405262958", "I2802772015", "I4401200314", "I4210124896", "I4210146297", "I4210155873", "I4392021228"]
+ror = "https://ror.org/02bfwt286"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py lineage I56590836, search Monash); no API calls. I56590836 'Monash University', ROR 02bfwt286, AU, education, no parent. Scope D-0135 / D-0099 / D-0103: Monash University with its domestic Victorian campuses (Clayton, Caulfield, Peninsula, Parkville); overseas campuses and joint entities are out.
+Lineage children read. Kept (own Monash units, listed so a lineage sweep keeps them explicit; the parent I56590836 is never excluded): Australian Regenerative Medicine Institute I2801239119, Monash Biomedicine Discovery Institute Organoid Program I4405272615, National Trauma Research Institute I4210142652 (Alfred/Monash trauma institute; flagged, it adds no PI by itself).
+Excluded children (D-0135: overseas campuses and joint or multi-university entities): Monash University Malaysia I11662577; Monash University, Indonesia I4405262958; IITB-Monash Research Academy I2802772015 (joint with IIT Bombay I162827531; IIT Bombay is not an atlas school and no charter lists or sweeps this id, so exclusion is safe); Monash University European Research Foundation ETS I4401200314 (Prato-linked foundation, Italy); ARC Centres of Excellence I4210124896 (Integrative Brain Function), I4210146297 (Advanced Molecular Imaging), I4210155873 (Plant Success in Nature and Agriculture), multi-university centres; ANZCA Clinical Trials Network I4392021228 (college network, separate body).
+Not in OpenAlex lineage and left unlisted, kept out by regex/excluded_regex: Monash University Prato Centre I2801208038 (Italy, no Monash parent), Southeast University-Monash Joint Graduate School (Suzhou; no OpenAlex id found), Monash Suzhou. Also unlisted: Monash Health I4210121067, Monash Children's Hospital I4210099911, Monash IVF I4210130551, Monash Institute of Medical Research I60733029 and Monash Alfred Psychiatry Research centre I4210093092 (separate health services and not associated children; nothing sweeps them), Burnet Institute I145902186 (independent medical research institute).
+Related, regex-only (D-0135 hospitals): Alfred Health I4210163178, The Alfred I2801993434, Monash Medical Centre I2801350665 (its OpenAlex lineage also holds Monash Health I4210121067, which stays unswept), Box Hill Hospital I1342782366, Frankston Hospital I2801874743, Jessie McPherson Private Hospital I2803050872. They credit in-scope PIs' papers only when the raw string names Monash University. No other atlas charter lists any of these ids (grep schools/*.toml).
+Look-alikes never swept: University of Melbourne, RMIT, Deakin, Swinburne, La Trobe, Monash Health as an employer on its own, General Sir John Monash Foundation I4405269257."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["monash.edu", "monash.edu.au"]
+email_domains = ["monash.edu", "student.monash.edu", "infotech.monash.edu", "eng.monash.edu", "med.monash.edu", "monash.edu.au"]
+wayback_only_suffixes = ["monash.edu"]
+excluded_hosts = ["monash.edu.my", "monash.ac.id", "iitbmonash.org", "monashhealth.org", "alfredhealth.org.au", "unimelb.edu.au", "rmit.edu.au", "deakin.edu.au", "swin.edu.au", "swinburne.edu.au", "latrobe.edu.au"]
+
+[affiliation]
+regex = '''(?<![-–])\b(?:the\s+)?monash\s+(?:university\b|univ\b\.?)(?![\s,(–-]+(?:malaysia|indonesia|prato|suzhou|sunway)\b)(?!\s+press\b)|(?<![\w.-])(?:[\w-]+\.)*monash\.edu(?:\.au)?\b(?!\.)|\b(?:faculty|school|department|dept\.?|centre|center|institute)\b[^.;]{0,60}\bmonash\b(?!\s+(?:health|medical|children|ivf|university\s+(?:malaysia|indonesia|prato)))'''
+excluded_regex = '''\bmonash\s+(?:university\b|univ\b\.?)[\s,(–-]*(?:malaysia|indonesia|prato|suzhou|sunway)\b|\bmonash\s+(?:malaysia|indonesia|suzhou|prato)\b|\bjeffrey\s+cheah\s+school\b|\biitb[\s-]*monash|\bmonash[\s-]*iitb|\bsoutheast\s+university[\s–-]+monash|\bmonash[\s–-]+southeast\s+university'''
+loose = '''\bmonash\b|monash\.edu'''
+own_units = '''\bmonash\s+(?:data\s+futures\s+institute|biomedicine\s+discovery\s+institute|institute\s+of\s+pharmaceutical\s+sciences|suzhou)\b'''
+must_match = [
+  "Monash University, Clayton, VIC, Australia",
+  "Faculty of Information Technology, Monash University, Melbourne",
+  "Department of Data Science and AI, Monash University",
+  "Monash Univ., Australia",
+  "The Monash University, Caulfield Campus",
+  "Monash University, Parkville, Victoria",
+  "Monash University Peninsula Campus, Frankston",
+  "Alfred Hospital and Monash University, Melbourne",
+  "Monash Medical Centre, Monash University, Clayton",
+  "Monash Data Futures Institute, Monash University",
+  "Department of Electrical and Computer Systems Engineering, Monash University",
+  "person@monash.edu",
+  "person@infotech.monash.edu",
+  "Monash University Malaysia and Monash University, Clayton (dual)",
+]
+must_not_match = [
+  "Monash University Malaysia, Bandar Sunway, Selangor",
+  "Monash University, Malaysia",
+  "Monash University Indonesia, Tangerang",
+  "Monash University Prato Centre, Italy",
+  "Monash University, Suzhou, China",
+  "IITB-Monash Research Academy, Mumbai, India",
+  "Southeast University-Monash University Joint Graduate School, Suzhou",
+  "Monash Health, Clayton, Victoria",
+  "Monash Medical Centre, Clayton, Victoria",
+  "Monash Children's Hospital, Clayton",
+  "Alfred Health, Melbourne, Australia",
+  "University of Melbourne, Parkville, VIC",
+  "RMIT University, Melbourne",
+  "Deakin University, Geelong",
+  "Swinburne University of Technology, Hawthorn",
+  "La Trobe University, Bundoora",
+  "person@monash.edu.my",
+  "person@unimelb.edu.au",
+]
+
+[dblp]
+affiliation_strings = ["Monash University", "Monash Univ.", "Monash University, Clayton", "Monash University, Melbourne"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["IT", "ECSE"]
+center_units = []
+home_units = { "Faculty of Information Technology" = 'information\s+technolog|data\s+science|human[-\s]centred\s+computing|software\s+systems|computer\s+science|cybersecurity', "Electrical and Computer Systems Engineering" = 'electrical\s+(?:and|&)\s+computer\s+systems|\becse\b' }
+rank_words = { teaching = '\bteaching[-\s]focused\b|\bteaching\s+associate\b', emeritus = '\bemerit(?:us|a)\b', adjunct = '\b(?:adjunct|honorary)\b', research = '\bresearch\s+(?:fellow|associate)\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research\s+fellow|research\s+associate|adjunct|honorary|visiting|teaching\s+associate|teaching[-\s]focused)\b', ladder = '\b(?:professor|associate\s+professor|senior\s+lecturer|lecturer)\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { IT = "Faculty of Information Technology", ECSE = "Electrical and Computer Systems Engineering" }
+full_codes = ["IT"]
+
+[periods]
+school_regex = '''(?<![-–])\b(?:the\s+)?monash\s+(?:university\b|univ\b\.?)(?![\s,(–-]+(?:malaysia|indonesia|prato|suzhou|sunway)\b)|(?<![\w.-])(?:[\w-]+\.)*monash\.edu(?:\.au)?\b(?!\.)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Faculty of Information Technology: one full unit. Its three departments (Data Science and AI, Human-Centred Computing,
+# Software Systems and Cybersecurity) exist only since the 2019-20 restructure; before that the faculty was a single
+# Clayton/Caulfield School of IT, so the faculty is the stable unit across 2016-2026 (owner question 1).
+[[departments]]
+code = "IT"
+name = "Faculty of Information Technology"
+unit = "Faculty of Information Technology"
+title_match = 'information\s+technolog|computer|software|data\s+science|human[-\s]centred|cybersecurity|\bit\b'
+coverage = "full"
+url = "https://www.monash.edu/it"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.monash.edu/it/about-us/our-people"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+# Separate ECSE (Faculty of Engineering): affiliated, as ECE elsewhere.
+[[affiliated_units]]
+code = "ECSE"
+name = "Department of Electrical and Computer Systems Engineering"
+url = "https://www.monash.edu/engineering/departments/ecse"
+listings = ["www.monash.edu/engineering/departments/ecse"]
+
+[thesis]
+kind = "none"
+base_url = "https://bridges.monash.edu/"
+endpoints = []
+robots = "disallowed"
+note = "Monash Bridges (Figshare-hosted research repository, theses included). robots.txt answered HTTP 202 (not readable, so disallowed) on 2026-12-09; explicit supervisor statements only."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "europepmc", "pmc", "figshare", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository with explicit supervisor metadata", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.monash.edu/it", "https://www.monash.edu/it/research"]
+
+[repository]
+name = "Monash Bridges (through permitted repository metadata, OpenAlex and CORE)"
+pattern = 'bridges\.monash\.edu|doi\.org/10\.26180|Monash Bridges'
+
+[store]
+path = "stores/monash"
+
+[[hosts]]
+host = "www.monash.edu"
+use = "wayback-only"
+purpose = "Faculty and department people pages, research groups. robots.txt answered HTTP 403 on 2026-12-09 (read as disallowed), so no live fetch: Wayback captures only."
+probe = "https://www.monash.edu/it"
+
+[[hosts]]
+host = "bridges.monash.edu"
+use = "none"
+purpose = "Monash Bridges thesis repository; initial probe"
+probe = "https://bridges.monash.edu/"
