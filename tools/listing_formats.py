@@ -7650,3 +7650,94 @@ def asu_webdir_api(h):
 
 
 FORMATS['asu_webdir_api'] = (asu_webdir_api, re.compile(r'"engine"\s*:\s*\{\s*"name"\s*:\s*"meta-web-dir-faculty-staff"'))
+
+
+def sydney_cs_school_staff(h):
+    """University of Sydney School of Computer Science 2019-2022 (www.sydney.edu.au/engineering/schools/school-of-computer-science/school-staff.html):
+    AEM page whose 'Academics' heading holds one accordion item per research group; each item is `<p>Title <a>Name</a></p>` lines. The group is kept as
+    `division`; the 'Key leadership', 'Professional staff' and program-director blocks (the same people again, or administrators) are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for item in soup.select('div.b-accordion__item'):
+        head = item.find_previous('h3')
+        if head is None or clean(str(head)).lower() != 'academics':
+            continue
+        link = item.select_one('a.b-accordion__link')
+        division = clean(str(link)) if link else 'Academics'
+        for p in item.select('div.richTextModule p'):
+            a = p.find('a', href=True)
+            if a is not None:
+                name = clean(str(a))
+                before = clean(str(p).split('<a ', 1)[0])
+            else:   # a person without a profile link: 'Dr John Stavrakakis'
+                m = re.match(r'^((?:(?:Associate|Assistant|Adjunct|Honorary|Conjoint|Senior Lecturer|Senior)\s+)*(?:Professor(?:\s+Emeritus)?|Lecturer|Dr|Mr|Ms|Mrs))\s+(\S.*)$', clean(str(p)))
+                name, before = (m.group(2), m.group(1)) if m else ('', '')
+            if not name or not before:
+                continue
+            out.append(dict(name_listed=name, titles=[before], homepage=None, division=division, profile=a['href'] if a is not None else None))
+    return out
+
+
+FORMATS['sydney_cs_school_staff'] = (sydney_cs_school_staff, re.compile(r'school-of-computer-science/school-staff|b-accordion__item'))
+
+
+def sydney_it_tables(h):
+    """University of Sydney School of Information Technologies 2016 (sydney.edu.au/engineering/it/about/people/{professors,assocprofessors,lecturers,index}.shtml):
+    `table.tabledata_blue`, one row per person, the section in the table's header cell ('Professors', 'Associate Professors', 'Lecturers'; the index page
+    uses a header row per post, 'Head of School'). Each person's first cell opens with an `<a name=...>` anchor, then `Name, Title<br>Chair or post`: the name
+    may or may not be a link, and the lines may or may not sit in a <p>. Everything from the first paragraph boundary on (office, obfuscated e-mail, phone,
+    research interests) is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for table in soup.select('table.tabledata_blue'):
+        th = table.find('th')
+        division = clean(str(th)) if th else 'Staff'
+        for tr in table.find_all('tr'):
+            td = tr.find('td')
+            anchor = td.find('a', attrs={'name': True}) if td else None
+            if anchor is None:
+                continue
+            seg = str(td).split(str(anchor), 1)[1] if str(anchor) in str(td) else ''
+            cut = [m.start() for m in (re.search(r'</p>', seg, re.I), re.search(r'<p[ >]', seg, re.I)) if m]
+            seg = seg[:min(cut)] if cut else seg
+            lines = [clean(x) for x in re.split(r'<br\s*/?>', seg, flags=re.I)]
+            lines = [x for x in lines if x]
+            if not lines or ',' not in lines[0]:
+                continue
+            name, rest = [x.strip() for x in lines[0].split(',', 1)]
+            titles = [x for x in [rest] + lines[1:] if x]
+            link = re.search(r'href="([^"]+)"', seg)
+            if name and titles:
+                out.append(dict(name_listed=name, titles=titles, homepage=None, division=division, profile=link.group(1) if link else None))
+    return out
+
+
+FORMATS['sydney_it_tables'] = (sydney_it_tables, re.compile(r'class="tabledata_blue"'))
+
+
+def sydney_it_staff_list(h):
+    """University of Sydney School of Information Technologies late 2016-2017 (sydney.edu.au/engineering/it/about/people/list.php): the faculty CMS 'StaffList'
+    module, `ul.academic-staff-list`, one `li > h2 letter` block per initial with a link per academic (`Wei BAO`, surname in capitals). The page prints no
+    title, so `titles` is empty; the link is the faculty profile (`profile`)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for a in soup.select('ul.academic-staff-list ul a[href]'):
+        printed = ' '.join(a.get_text(' ', strip=True).split())
+        if printed:
+            out.append(dict(name_listed=printed, quote_name=printed, titles=[], profile=a['href'], homepage=None, division=None))
+    return out
+
+
+FORMATS['sydney_it_staff_list'] = (sydney_it_staff_list, re.compile(r'academic-staff-list'))
+
+
+def sydney_cs_any(h):
+    """Dispatch for the Sydney CS slots: 2016 table pages, late 2016-2017 A-Z staff list, 2019-2022 accordion page."""
+    if 'academic-staff-list' in h:
+        return sydney_it_staff_list(h)
+    if 'class="tabledata_blue"' in h:
+        return sydney_it_tables(h)
+    return sydney_cs_school_staff(h)
+
+
+FORMATS['sydney_cs_any'] = (sydney_cs_any, re.compile(r'academic-staff-list|class="tabledata_blue"|b-accordion__item'))
