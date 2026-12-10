@@ -7154,3 +7154,122 @@ def ubc_cmps_directory(h):
 
 
 FORMATS['ubc_cmps_directory'] = (ubc_cmps_directory, re.compile(r'class="[^"]*element-item[^"]*"[^>]*><(?:div|strong)'))
+
+
+_HKU_ROOM = re.compile(r'^[A-Z]{1,3}\s?-\s?\d+[A-Za-z]?$')
+_HKU_HONOR = re.compile(r'^(?:Professor|Prof\.?|Dr\.?|Mr\.?|Ms\.?|Mrs\.?)\s+')
+
+
+def _hku_lines(node):
+    """The <br>-separated text lines of a node, blanks and non-breaking spaces dropped."""
+    for br in node.find_all('br'):
+        br.replace_with('\n')
+    return [' '.join(x.split()) for x in node.get_text().replace('\xa0', ' ').split('\n') if x.strip()]
+
+_HKU_HON = re.compile(r'^([^,\-]+,\s*[^\-]+?)\s*[-\u2013]\s*((?:Honorary|Visiting|Adjunct|Emeritus|Guest|Part-time)\b.*)$')
+
+
+def _hku_honorary(soup):
+    """The 'Honorary and Visiting Staff' / 'Honorary Scholars' lines ('Mamoulis, N. - Honorary Professor'), in a td (2018-2019) or p (2019H2-); the link, when
+    present, is the profile. Cards and person tables are not touched (they carry a <strong> or a profile_view)."""
+    out = []
+    for el in soup.find_all(['td', 'p']):
+        if el.find(['td', 'p', 'strong']) or el.find_parent('div', class_='profile_view'):
+            continue
+        text = ' '.join(el.get_text(' ').replace('\xa0', ' ').split())
+        m = _HKU_HON.match(text)
+        if m:
+            a = el.find('a', href=True)
+            out.append(dict(name_listed=m.group(1).strip(), titles=[m.group(2).strip()], homepage=None, profile=a['href'] if a else None,
+                            division='Honorary and visiting'))
+    return out
+
+
+def hku_cs_cards(h):
+    """HKU Computer Science Joomla site 2024- (www.cs.hku.hk/people/academic-staff/): div.profile_view, the name in the first h4 (a profile link), the titles
+    as <br>-separated lines of the next h4 (the office code 'CB-429' is dropped)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.profile_view'):
+        heads = card.select('div.left h4') or card.select('h4')
+        if not heads:
+            continue
+        a = heads[0].find('a', href=True)
+        name = ' '.join(heads[0].get_text(' ').split())
+        if not name:
+            continue
+        titles = []
+        for h4 in heads[1:]:
+            titles += [t for t in _hku_lines(h4) if not _HKU_ROOM.match(t)]
+        if not titles:
+            continue
+        out.append(dict(name_listed=name, titles=titles, homepage=None, profile=a['href'] if a else None))
+    return out + _hku_honorary(soup)
+
+
+def hku_cs_tables(h):
+    """HKU Computer Science 2018-2023, one one-row table per person: the old /people/academic.jsp (2018-2019, `Chan, H.T.H.` in <strong>, titles in <em>) and the
+    Joomla list-staff blocks (2019H2-2023, the same cell, profile under /people/academic-staff/). The first line of the cell is the name; the <em> and plain lines
+    after it are the titles; the office code is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for td in soup.select('div.body_content td'):
+        strong = td.find('strong')
+        a = strong.find_parent('a', href=True) if strong else None
+        if strong is None or a is None:
+            continue
+        name = ' '.join(strong.get_text(' ').split())
+        lines = _hku_lines(td)
+        titles = [t for t in lines[1:] if not _HKU_ROOM.match(t) and t != name]
+        titles = [t for t in titles if not t.lower().endswith(('.jpg', '.gif'))]
+        if not name or not titles:
+            continue
+        out.append(dict(name_listed=name, titles=titles, homepage=None, profile=a['href']))
+    return out + _hku_honorary(soup)
+
+
+def hku_cs_groups(h):
+    """HKU Computer Science 2016-2017 (/people/academic.jsp): one table, `td.td_title` rows name the group ('Professors', 'Associate Professors', 'Lecturer',
+    'Honorary Staff'), the person cells are links to profile.jsp?teacher=.. whose text carries the honorific ('Professor D.W.L. Cheung', 'Dr. K.P. Chan'). The group
+    heading is the title (the page's own word); an italic subtitle ('Deputy Head (Academic)') and a trailing ', Honorary Professor' are kept as further titles."""
+    soup = BeautifulSoup(h, 'html.parser')
+    table = soup.select_one('div.body_content table')
+    out = []
+    if table is None:
+        return out
+    group = None
+    for tr in table.find_all('tr'):
+        head = tr.find('td', class_='td_title')
+        if head:
+            group = ' '.join(head.get_text(' ').split())
+            continue
+        for td in tr.find_all('td', recursive=False):
+            a = next((x for x in td.find_all('a', href=True) if 'profile' in x['href'] and x.get_text(strip=True)), None)
+            if a is None or group is None:
+                continue
+            raw = ' '.join(a.get_text(' ').split())
+            name, _, tail = raw.partition(',')
+            name = _HKU_HONOR.sub('', name.strip())
+            titles = [group]
+            if tail.strip():
+                titles.append(tail.strip())
+            em = td.find('em')
+            if em and em.get_text(strip=True):
+                titles.append(' '.join(em.get_text(' ').split()))
+            out.append(dict(name_listed=name, titles=titles, homepage=None, profile=a['href']))
+    return out
+
+
+def hku_cs_any(h):
+    """Dispatch for the HKU CS academic-staff slot: profile_view cards (2024-), per-person tables (2018-2023, old JSP and Joomla), grouped table (2016-2017)."""
+    if 'profile_view' in h:
+        return hku_cs_cards(h)
+    if 'td_title' in h:
+        return hku_cs_groups(h)
+    return hku_cs_tables(h)
+
+
+FORMATS['hku_cs_cards'] = (hku_cs_cards, re.compile(r'class="profile_view"'))
+FORMATS['hku_cs_tables'] = (hku_cs_tables, re.compile(r'<td[^>]*>\s*(?:<p>)?<a href="[^"]*(?:profile\.jsp\?teacher=|people/academic-staff/)[^"]*"><span[^>]*><strong>|<font size="3"><strong>'))
+FORMATS['hku_cs_groups'] = (hku_cs_groups, re.compile(r'class="td_title"'))
+FORMATS['hku_cs_any'] = (hku_cs_any, re.compile(r'class="profile_view"|class="td_title"|<font size="3"><strong>|list-staff'))
