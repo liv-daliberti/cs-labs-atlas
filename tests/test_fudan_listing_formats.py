@@ -17,7 +17,7 @@ TSHELL='v class="col_news_box">\n\t\t\t\t\t<div class="col_news_head">\n\t\t\t\t
 def test_roster_table_2018_names_and_titles():
     rows = F.fudan_cs_wp_roster_table(T351)
     assert [r['name_listed'] for r in rows] == ['曹袖', '曹瑜', '陈辰', '陈工', '陈海洪']
-    assert rows[0]['titles'] == ['高级工程师/Senior Engineer']
+    assert rows[0]['titles'] == ['高级工程师/Senior Engineer'] and rows[0]['quote_name'] == '曹袖 /Xiu Cao'
     assert rows[0]['profile'].endswith('?page_id=1765') and rows[3]['profile'] is None
     assert not F.is_paged(T351)
     assert F.fudan_cs_any(T351) == rows

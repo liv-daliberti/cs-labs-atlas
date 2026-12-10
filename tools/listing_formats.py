@@ -6198,7 +6198,7 @@ def fudan_cs_wp_roster_table(h):
         cells = tr.find_all('td')
         if len(cells) < 2:
             continue
-        first = ' '.join(cells[0].get_text(' ', strip=True).split())
+        first = ' '.join(cells[0].get_text('').split())
         title = ' '.join(cells[1].get_text(' ', strip=True).split())
         if not first or first.startswith('姓名') or not title:
             continue
