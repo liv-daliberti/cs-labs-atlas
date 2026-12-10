@@ -1,0 +1,166 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "cityu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "City University of Hong Kong"                 # full official name ("University of Michigan")
+short = "CityU"                # display name ("Michigan")
+site_uni = "city-university-of-hong-kong"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I168719708"]
+openalex_related = []
+openalex_excluded = ["I4210105229", "I4405263171", "I4210094881"]
+ror = "https://ror.org/03q8dnn23"
+ids_note = "Primary id I168719708 (City University of Hong Kong, HK, ROR 03q8dnn23) read from the local OpenAlex institutions snapshot on 2026-12-09 (no API call). Lineage children read one by one: I4210105229 City University of Hong Kong, Shenzhen Research Institute (CN, education) is the mainland Shenzhen institute, separately constituted: EXCLUDED (D-0135). I4405263171 City University of Hong Kong (Dongguan) (CN, ROR 03hj2gd47) is NOT a lineage child (its lineage is itself) and is the separately constituted Dongguan campus: EXCLUDED (D-0135). I4210094881 Institute of Molecular Functional Materials is a joint institute whose lineage also names HKU, HKUST and CUHK (and I141568987): EXCLUDED as multi-institution (D-0135); only the institute's own id is excluded, never the atlas schools' ids, and its HK-university authors reach each school through that school's own id. I4391768037 State Key Laboratory of Marine Pollution (HK, lineage = CityU only) stays a lineage child: it is hosted by CityU in Hong Kong, so its works are CityU's (flagged for the owner). The parent is never excluded. InnoHK centres run jointly with other institutions (e.g. the Hong Kong Centre for Logistics Robotics I4405261188, not in CityU's lineage) have no CityU lineage; the regex decides. The Jockey Club College of Veterinary Medicine and Life Sciences is a CityU unit (no human hospital) and stays in. No hospitals are related. No related-only expansion; HKU, CUHK, HKUST and PolyU ids are never excluded here. ROR relationships not independently verified."
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["cityu.edu.hk"]
+email_domains = ["cityu.edu.hk", "my.cityu.edu.hk", "cs.cityu.edu.hk", "ee.cityu.edu.hk"]
+wayback_only_suffixes = ["www.cityu.edu.hk"]
+excluded_hosts = ["cityu-dg.edu.cn"]
+
+[affiliation]
+# The legal university in Kowloon Tong, Hong Kong. The Shenzhen Research Institute and the Dongguan campus are out (D-0135), also when named in reverse order ("Shenzhen Research Institute of City University of Hong Kong"). Bare "CityU" counts only with Hong Kong / HK context or a cityu.edu.hk address.
+regex = '(?<!research institute of )(?<!research institute of the )\bcity\s+university\s+of\s+hong\s+kong\b(?![\s,-]*(?:\(\s*)?(?:shenzhen|dongguan|dg\b|sz\b))|\bcityu\b(?![\s,-]*(?:\(\s*)?(?:shenzhen|dongguan|dg\b|sz\b))(?=[^\n]{0,40}?(?:\bhong\s*kong\b|\bhk\b|kowloon))|\bcityu\s*[,(-]?\s*(?:hong\s*kong|hk)\b|\b(?:[a-z0-9-]+\.)*cityu\.edu\.hk\b'
+excluded_regex = '(?:research\s+institute\s+of\s+(?:the\s+)?)?\b(?:city\s+university\s+of\s+hong\s+kong|cityu)\b[\s,-]*(?:\(\s*)?(?:shenzhen|dongguan|dg\b|sz\b)|shenzhen\s+research\s+institute\s+of\s+(?:the\s+)?city\s+university\s+of\s+hong\s+kong'
+loose = 'city\s+university\s+of\s+hong\s+kong|\bcityu\b|cityu\.edu\.hk'
+own_units = ''
+must_match = ["City University of Hong Kong, Kowloon, Hong Kong", "Department of Computer Science, City University of Hong Kong", "City University of Hong Kong, Hong Kong, China", "CityU, Hong Kong", "Department of Electrical Engineering, CityU HK", "CityU of Hong Kong", "Hong Kong Institute of Data Science, CityU, Kowloon Tong, Hong Kong", "person@cityu.edu.hk", "person@cs.cityu.edu.hk", "person@my.cityu.edu.hk", "City University of Hong Kong (CityUHK), School of Creative Media, Kowloon, Hong Kong", "City University of Hong Kong, School of Data Science, College of Computing, Kowloon, Hong Kong", "City University of Hong Kong, USTC Joint Research Institute, Kowloon, Hong Kong"]
+must_not_match = ["City University of New York", "CUNY City College", "City, University of London", "City University London", "City University of Macau", "City University (Seattle)", "City University of Seattle", "CityU Seattle", "CityU Bellevue, Washington", "The University of Hong Kong", "Hong Kong Polytechnic University", "The Chinese University of Hong Kong", "Hong Kong University of Science and Technology", "Hong Kong Baptist University", "Education University of Hong Kong", "Hong Kong Metropolitan University", "City University of Hong Kong Shenzhen Research Institute, Shenzhen, China", "City University of Hong Kong, Shenzhen Research Institute", "City University of Hong Kong (Dongguan), Dongguan, China", "City University of Hong Kong Dongguan", "Shenzhen Research Institute of City University of Hong Kong", "CityU Shenzhen Research Institute", "CityU (Dongguan)", "person@cityu-dg.edu.cn", "person@cityu.edu.mo", "person@cuny.edu", "City University of Hong Kong (Dongguan), Department of Computer Science, Dongguan, China", "USTC-CityU Joint Research Centre, China", "CityU-USTC Advanced Research Institute, Joint Research Lab of Excellence, Suzhou, China", "City University of Hong Kong Shenzhen (CUHK-SZ), Shenzhen, China"]
+
+[dblp]
+affiliation_strings = ["City University of Hong Kong", "CityU", "cityu.edu.hk"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = []
+profile_id_pattern = ''
+home_units = {"Computer Science" = 'computer\s+science', "Electrical Engineering" = 'electrical\s+engineering', "Data Science" = 'data\s+science', "Information Systems" = 'information\s+systems', "Mathematics" = '^(?:department\s+of\s+)?mathematics$' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {CS = "Computer Science", EE = "Electrical Engineering", SDS = "School of Data Science", IS = "Information Systems", MA = "Mathematics"}
+full_codes = ["CS"]
+
+[periods]
+school_regex = '\bcity\s+university\s+of\s+hong\s+kong\b|\bcityu\b'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "College of Computing"
+title_match = 'professor|computer science'
+coverage = "full"
+url = "https://www.cs.cityu.edu.hk/people/academic-staff"
+  [[departments.listings]]
+  slot = "CS academic staff"
+  kind = "main"
+  url = "www.cs.cityu.edu.hk/people/academic-staff"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+# Affiliated units (stage 2 share test). Listing URLs found by one status probe each on 2026-12-09 (status 200; the www.cityu.edu.hk ones are read from Wayback only); earlier eras are stage-1 work.
+[[affiliated_units]]
+code = "EE"
+name = "Department of Electrical Engineering"
+url = "https://www.ee.cityu.edu.hk/people/academic_staff/faculty"
+listings = ["www.ee.cityu.edu.hk/people/academic_staff/faculty"]
+note = "separate EE department (no combined EECS), so affiliated: signal processing, communications, circuits and ML work by the share test. robots: only Sogou disallowed"
+
+[[affiliated_units]]
+code = "SDS"
+name = "School of Data Science"
+url = "https://www.cityu.edu.hk/sds/people/academic-staff"
+listings = ["www.cityu.edu.hk/sds/people/academic-staff"]
+note = "School of Data Science (formed 2019/2020; DBLP notes place it in the College of Computing next to CS): data science, ML and statistics; affiliated (not full) conservatively, owner question whether it is a computing department. Founded year not yet evidenced"
+
+[[affiliated_units]]
+code = "IS"
+name = "Department of Information Systems"
+url = "https://www.cityu.edu.hk/is/people/academic-staff"
+listings = ["www.cityu.edu.hk/is/people/academic-staff"]
+note = "business-school information systems: affiliated, computing is the object of research for part of the staff (share test)"
+
+[[affiliated_units]]
+code = "MA"
+name = "Department of Mathematics"
+url = "https://www.cityu.edu.hk/ma/people/academic-staff"
+listings = ["www.cityu.edu.hk/ma/people/academic-staff"]
+note = "mathematics: affiliated, computational and applied mathematics only by the share test"
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "No thesis repository admitted at stage 0: scholars.cityu.edu.hk answered a plain robots request with HTTP 403 (2026-12-09) and the library's DSpace host did not answer. Discovery remains open for stage 1."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["www.cs.cityu.edu.hk academic-staff profiles link to PI homepages and lab sites"]
+
+[repository]
+name = "CityU Scholars / institutional repository (not collected at stage 0)"
+pattern = 'scholars\.cityu\.edu\.hk|dspace\.cityu\.edu\.hk|CityU Scholars'
+
+[store]
+path = "cityu"
+
+[[hosts]]
+host = "www.cs.cityu.edu.hk"
+use = "live"
+purpose = "Official Department of Computer Science academic staff directory"
+probe = "https://www.cs.cityu.edu.hk/people/academic-staff"
+
+[[hosts]]
+host = "www.ee.cityu.edu.hk"
+use = "live"
+purpose = "Electrical Engineering faculty directory"
+probe = "https://www.ee.cityu.edu.hk/people/academic_staff/faculty"
+
+[[hosts]]
+host = "www.cityu.edu.hk"
+use = "wayback-only"
+purpose = "University site hosting the SDS, Information Systems and Mathematics staff pages; a plain probe was answered with a bot challenge on 2026-12-09, so no live read (robots.txt allows, no AI-agent rule)"
+probe = "https://www.cityu.edu.hk/sds/people/academic-staff"
