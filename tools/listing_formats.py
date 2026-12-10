@@ -7520,17 +7520,23 @@ def asu_cidse_portfolio(h):
     for a in soup.select('header.sort_by_cat a[data-value]'):
         if a['data-value'] != 'all':
             labels[a['data-value']] = ' '.join(a.get_text(' ', strip=True).split())
+    heading = next((' '.join(x.get_text(' ', strip=True).split()) for x in soup.select('h1, h2, h3') if x.get_text(' ', strip=True).strip() == 'Emeritus'), None)
     out, seen = [], set()
     for li in soup.select('li.portfolio_item'):
-        a = li.select_one('.portfolio_title a')
-        if a is None:
+        box = li.select_one('.portfolio_title')
+        if box is None:
             continue
-        name = ' '.join(a.get_text(' ', strip=True).split())
-        titles = [labels[c] for c in (li.get('data-cat') or '').split(',') if c in labels]
-        if not name or not titles or (name, a.get('href')) in seen:
+        a = box.find('a') or li.select_one('a.image_icon_doc')
+        cats = (li.get('data-cat') or '').split(',')
+        name = ' '.join(box.get_text(' ', strip=True).split())
+        titles = [labels[c] for c in cats if c in labels]
+        if not titles and 'emeritus' in cats and heading:
+            titles = [heading]  # the emeriti page prints no per-person rank and no filter header: its own heading 'Emeritus' is the title
+        profile = a.get('href') if a else None
+        if not name or not titles or (name, profile) in seen:
             continue
-        seen.add((name, a.get('href')))
-        out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division='Faculty', quote_parts=[name] + titles))
+        seen.add((name, profile))
+        out.append(dict(name_listed=name, titles=titles, profile=profile, homepage=None, division='Emeritus' if titles == [heading] else 'Faculty', quote_parts=[name] + titles))
     return out
 
 
@@ -7574,12 +7580,40 @@ FORMATS['asu_webdir_shell'] = (asu_webdir_shell, re.compile(r'id="pf-directory"'
 
 
 def asu_scai_any(h):
-    """Dispatch for the School of Computing and Augmented Intelligence (CIDSE until 2021) slots: the 2016-2018 Striking portfolio pages, the 2019-2024 Divi post cards,
-    and the 2025 web-directory shell."""
-    for detector, fn in ((r'class="portfolio_item\b', asu_cidse_portfolio), (r'class="et_pb_post clearfix', asu_scai_divi_posts), (r'id="pf-directory"', asu_webdir_shell)):
+    """Dispatch for every ASU slot (SCAI, formerly CIDSE, and ECEE): the 2016-2018 CIDSE Striking portfolio pages, the 2019-2024 Divi post cards (both schools), the 2016-2017 ECEE Divi
+    portfolio and the 2024- web-directory shell."""
+    for detector, fn in ((r'class="portfolio_item\b', asu_cidse_portfolio), (r'class="et_pb_post clearfix', asu_scai_divi_posts), (r'class="et_pb_portfolio_item project_category', asu_ecee_portfolio),
+                         (r'id="pf-directory"', asu_webdir_shell)):
         if re.search(detector, h):
             return fn(h)
     return []
 
 
-FORMATS['asu_scai_any'] = (asu_scai_any, re.compile(r'class="portfolio_item\b|class="et_pb_post clearfix|id="pf-directory"'))
+FORMATS['asu_scai_any'] = (asu_scai_any, re.compile(r'class="portfolio_item\b|class="et_pb_post clearfix|class="et_pb_portfolio_item project_category|id="pf-directory"'))
+
+
+def asu_ecee_portfolio(h):
+    """ASU ECEE Divi portfolio directory 2016-2017 (ecee.engineering.asu.edu/directory/ 'ECEE Faculty and Staff Directory'): div.et_pb_portfolio_item, the category in its
+    project_category-* classes (tenure-and-tenure-track-faculty, non-tenured-faculty, lecturers, adjunct-faculty; staff items are dropped), name in h2 a, the title as the first
+    line of p.excerpt up to the first <br> (the research-interest line, e-mail and office lines after it are never read; broken '</br>' tags are handled)."""
+    keep = {'tenure-and-tenure-track-faculty': 'Faculty', 'non-tenured-faculty': 'Non-tenured faculty', 'lecturers': 'Lecturers', 'adjunct-faculty': 'Adjunct faculty'}
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for it in soup.select('div.et_pb_portfolio_item'):
+        cats = [c[len('project_category-'):] for c in it.get('class', []) if c.startswith('project_category-')]
+        group = next((keep[c] for c in cats if c in keep), None)
+        a = it.select_one('h2 a')
+        ex = it.select_one('p.excerpt')
+        if group is None or a is None or ex is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        raw = re.split(r'<\s*/?\s*br\s*/?\s*>', ''.join(str(c) for c in ex.contents), maxsplit=1)[0]
+        title = ' '.join(BeautifulSoup(raw, 'html.parser').get_text(' ').split())
+        if not name or not title or '@' in title or (name, a.get('href')) in seen:
+            continue
+        seen.add((name, a.get('href')))
+        out.append(dict(name_listed=name, titles=[title], profile=a.get('href'), homepage=None, division=group, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['asu_ecee_portfolio'] = (asu_ecee_portfolio, re.compile(r'class="et_pb_portfolio_item project_category'))
