@@ -1,0 +1,36 @@
+# University of Sydney (sydney), stage 1: sources and captures
+
+Date: 2026-12-10. Branch `agent/sydney-s1`. Gate: `atlas stage-gate sydney 0 1` pass (stage 1: 1 department, 7 reviewed gap years, `roster_years_open` 4).
+
+## Departments and slots
+- One computing department, CS: School of Information Technologies (Faculty of Engineering and IT) until it was renamed School of Computer Science in November 2018 (the faculty site first has `about/school-of-computer-science.html` on 2018-11-18; this corrects the stage-0 note that put the merger in the 2010s). `title_match` covers both names.
+- Slots (all kind main): `CS 2016 professors`, `CS 2016 associate professors`, `CS 2016 lecturers` (one listing group), `main` (five URL eras below, one group per era span), `live profiles group 2026`.
+
+## URL eras, formats, fixtures (tests/test_sydney_listing_formats.py, cut from stored captures)
+| era | URL | format |
+|---|---|---|
+| 2016 | sydney.edu.au/engineering/it/about/people/{professors,assocprofessors,lecturers}.shtml | `sydney_it_tables` (title lines as printed: "Dr", "Senior Lecturer in ...") |
+| 2016-10 to 2017 | .../it/about/people/list.php (CMS A-Z StaffList, names only) | `sydney_it_staff_list` (no titles on the page) |
+| 2018 H1 | .../about/school-of-information-technologies/school-staff.html (one capture, 2018-05-12) | `sydney_cs_school_staff` |
+| 2018-11 to 2019 | .../about/school-of-computer-science/school-staff.html | same |
+| 2019-12 to 2022-06 | www.sydney.edu.au/engineering/schools/school-of-computer-science/school-staff.html | same (heading is "Academics", in 2022 "Academic Staff") |
+| 2022-07 to 2026 | .../school-of-computer-science/academic-staff.html | JavaScript shell, parse 0 (see gaps) |
+| 2026 live | profiles.sydney.edu.au/groups/177744/experts?perPage=100 | `sydney_profiles_group` |
+`sydney_cs_any` dispatches over all of them. `is_paged` is false everywhere; the live pager is client-side buttons, `perPage=100` returns the whole group server-rendered.
+
+## Captures and rows
+- Chain 32812022-32812027 (link 1 timed out at 59 min and resumed; link 2 finished: 0 unplanned slot-halves), plus 32813429 after the 2022 format fix and `replan.py sydney main`. Ids in scratch/onboard44-s1-1210/sydney-chain.txt.
+- `listing_rows.py sydney`: 610 archived+live rows (72 live), 148 people in CS. Distinct people per year: 2016 70 (category pages 33, list.php 37), 2017 42, 2018 21, 2019 50, 2020 50, 2021 48, 2022 48, 2023-2025 none, 2026 72 (live).
+- Live roster: Research profiles group "School of Computer Science" (72 people incl. research and teaching-only staff, positions as printed). The faculty academic-staff URL 301-redirects there; robots of profiles.sydney.edu.au disallow only `*/publications$`; no group names ClaudeBot or anthropic-ai. Host added to the charter as `live` and to hosts.json (`school_hosts.py`). The manifest `reviewed/live-listing-sources.json` is complete: 72 entries, one page. Note that `listing_rows.py` reads the manifest from the main checkout path until this branch lands, so the 72 live rows appear in main only after landing (verified here with the manifest path patched).
+
+## Open years (charter `listing_gaps`)
+- 2018H2, 2020H1: no archived 200 capture of a roster URL. 2018H1 is a partial roster (professors and associate professors only, 21 people, no lecturers).
+- 2022H2 to 2026H1: the archived academic-staff page is an empty JavaScript widget. The endpoint was read from the archived faculty bundle (frontend-js, 2024-06-05): `/AcademicProfiles/interfaces/rest/getMembersByCodeAndJobType/5000053030H0000H2800/1` on www.sydney.edu.au (also api.profiles.sydney.edu.au); exact-URL CDX finds no 200 capture of either. The profiles.sydney.edu.au group has captures only from 2026-05.
+- Ranks: the 2017 list prints no title and the 2018-2022 pages print only "Dr"/"Professor"/"Associate Professor" for lecturers; the stage-2 pass takes ranks from the faculty profile pages (`/engineering/people/*.php`, not barred by robots).
+
+## Owner questions
+1. 2022H2 to 2026H1 stays open. Recommendation: accept the open years; a later source would be the school's annual reports or the faculty staff directory in Wayback, neither located.
+2. The profiles group shows e.g. "Professor Natalia Ababilova" with position "Lecturer (Education Focused)"; honorific and position are both kept as printed. Recommendation: stage 2 ranks from the position, not the honorific.
+
+## New reviewed files
+hierarchy/sydney/reviewed/live-listing-sources.json. Formats appended to tools/listing_formats.py: sydney_it_tables, sydney_it_staff_list, sydney_cs_school_staff, sydney_profiles_group, sydney_cs_any.
