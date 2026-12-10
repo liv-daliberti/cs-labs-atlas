@@ -1,0 +1,203 @@
+key = "hku"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "The University of Hong Kong"                 # full official name ("University of Michigan")
+short = "HKU"                # display name ("Michigan")
+site_uni = ""
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+
+[ids]
+openalex = ["I889458895"]
+openalex_related = ["I2800810863", "I2799679129", "I2800869586", "I2801285164", "I2801367772", "I2801921532", "I2802459557", "I2802582348", "I2802975775", "I4210094324"]
+openalex_excluded = ["I4210094881", "I4210130449", "I4210141719", "I4210142478"]
+ror = "https://ror.org/02zhqgq86"
+ids_note = "Primary id I889458895 (University of Hong Kong, ROR 02zhqgq86) read from the local OpenAlex institutions snapshot and `oa_institutions.py lineage`, and ROR relationships read at api.ror.org on 2026-12-09; no OpenAlex API call. Scope D-0135 (refining D-0099/D-0103): the legal university in Hong Kong. Excluded: I4210094881 Institute of Molecular Functional Materials and I4210130449 State Key Laboratory of Synthetic Chemistry (lineage children, but ROR/OpenAlex list CUHK, HKUST, CityU, HKBU or SIOC as co-parents: jointly run, not HKU-only); I4210141719 University of Hong Kong - Shenzhen Hospital (separately incorporated, mainland); I4210142478 HKU-Pasteur Research Pole (joint with Institut Pasteur). HKU Shenzhen Institute of Research and Innovation and the Zhejiang institute have no id in the snapshot: kept out by the regex. Related, regex-only (hospitals, ROR 'related'): Queen Mary, Tsan Yuk, Tung Wah, Grantham, Prince Philip Dental, Pamela Youde Nethersole Eastern, Kowloon, Alice Ho Miu Ling Nethersole, Ruttonjee, Duchess of Kent Children's. Hong Kong Sanatorium and Hospital (I4210100061, private) is ROR-related but left unlisted. The parent id is never excluded."
+
+[web]
+domains = ["hku.hk"]
+email_domains = ["hku.hk", "connect.hku.hk", "cs.hku.hk"]
+wayback_only_suffixes = ["ece.hku.hk", "eee.hku.hk", "hub.hku.hk"]
+excluded_hosts = ["hkuspace.hku.hk", "hku-szh.org"]
+
+[affiliation]
+regex = '(?<!chinese\s)(?<!city\s)(?<!education\s)(?<!seng\s)(?<!open\s)\buniversity\s+of\s+hong\s+kong\b(?![\s,(–-]*(?:shenzhen|zhejiang|sz\b|pasteur|space\b|school\s+of\s+professional))|(?<!hkuspace\.)\bhku\b(?![\s,(–-]*(?:shenzhen|sz\b|zhejiang|pasteur|space\b|school\s+of\s+professional))|(?<![\w.-])(?!hkuspace\.)(?:(?!hkuspace\.)[\w-]+\.)*hku\.hk\b'
+excluded_regex = '\b(?:university\s+of\s+hong\s+kong|hku)\b[\s,(–-]*(?:shenzhen|sz\b|zhejiang|pasteur|space\b|school\s+of\s+professional)|\bhkuspace\.hku\.hk\b'
+loose = '(?<!chinese\s)(?<!city\s)(?<!education\s)(?<!seng\s)(?<!open\s)\buniversity\s+of\s+hong\s+kong\b|\bhku\b|\bhku\.hk\b'
+own_units = ''
+must_match = ["The University of Hong Kong", "University of Hong Kong, Pokfulam, Hong Kong", "Department of Computer Science, The University of Hong Kong", "HKU, Department of Computer Science", "Queen Mary Hospital, The University of Hong Kong", "person@cs.hku.hk", "person@connect.hku.hk"]
+must_not_match = ["The Chinese University of Hong Kong", "Chinese University of Hong Kong, Shenzhen", "Hong Kong University of Science and Technology", "HKUST", "City University of Hong Kong", "Hong Kong Polytechnic University", "The Education University of Hong Kong", "Hong Kong Baptist University", "Hang Seng University of Hong Kong", "The Open University of Hong Kong", "HKU SPACE", "HKU SPACE Community College", "The University of Hong Kong School of Professional and Continuing Education", "The University of Hong Kong - Shenzhen Hospital", "HKU-Shenzhen Hospital", "HKU Shenzhen Institute of Research and Innovation", "HKU Zhejiang Institute of Research and Innovation", "HKU-Pasteur Research Pole", "person@hkuspace.hku.hk", "person@cuhk.edu.hk", "person@ust.hk", "Hong Kong Sanatorium and Hospital"]
+
+[dblp]
+affiliation_strings = ["University of Hong Kong", "HKU", "hku.hk"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS"]
+center_units = ["IDS"]
+home_units = {"Computer Science" = 'computer\s+science', "Electrical and Electronic Engineering" = 'electrical\s+(?:and|&)\s+electronic\s+engineering|electrical\s+and\s+computer', "Data and Systems Engineering" = 'data\s+(?:and|&)\s+systems\s+engineering|industrial\s+and\s+manufacturing\s+systems', "Statistics and Actuarial Science" = 'statistics\s+(?:and|&)\s+actuarial', "Mathematics" = '^(?:department\s+of\s+)?mathematics$'}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", EEE = "Electrical and Electronic Engineering" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '(?<!chinese\s)(?<!city\s)(?<!education\s)(?<!seng\s)(?<!open\s)\buniversity\s+of\s+hong\s+kong\b|\bhku\b'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Stage 0 placement of the units D-0135 names (listing slots are stage 1):
+#  CS   Department of Computer Science: full (computing core; sits in the School of Computing and Data Science since 2024).
+#  SCDS School of Computing and Data Science: the parent school (2024), not a department; its staff page is the school-wide guide, so affiliated.
+#  DASE Data and Systems Engineering (Faculty of Engineering): affiliated; data-driven engineering, computing as method, not a CS department.
+#  SAAS Statistics and Actuarial Science (in the School since 2024): affiliated; statistics is computing-adjacent by the share test only.
+#  IDS  Musketeers Foundation Institute of Data Science: affiliated, a center (never a home): a person counts only with a department appointment.
+#  EEE  Electrical and Electronic Engineering: affiliated (separate EE, not combined EECS).
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Department of Computer Science, School of Computing and Data Science"
+title_match = 'professor|computer\s+science'
+coverage = "full"
+url = "https://www.cs.hku.hk/people/academic-staff/"
+  [[departments.listings]]
+  slot = "CS academic staff"
+  kind = "main"
+  url = "www.cs.hku.hk/people/academic-staff/"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "EEE"
+name = "Electrical and Electronic Engineering"
+url = "https://ece.hku.hk/"
+listings = ["www.eee.hku.hk/people/academic-staff", "ece.hku.hk/"]
+note = "Department of Electrical and Electronic Engineering (separate EE: affiliated). The live host answers a plain request with HTTP 403 and www.eee redirects to it, so it is Wayback-only; listing URL eras found at stage 1. Domain hku.hk."
+
+[[affiliated_units]]
+code = "SCDS"
+name = "School of Computing and Data Science"
+url = "https://www.cds.hku.hk/about/academic-staff/"
+listings = ["www.cds.hku.hk/about/academic-staff/"]
+note = "Parent school formed 2024 (CS plus Statistics and Actuarial Science); the school-wide academic-staff page is a guide that places SAAS staff while the SAAS site is separate. Robots allow all (2026-12-09)."
+
+[[affiliated_units]]
+code = "DASE"
+name = "Data and Systems Engineering"
+url = "https://www.dase.hku.hk/people/academic-staff"
+listings = ["www.dase.hku.hk/people/academic-staff"]
+note = "Faculty of Engineering department (formerly Industrial and Manufacturing Systems Engineering); data/systems engineering, computing as method: affiliated, share test. Robots allow all (2026-12-09)."
+
+[[affiliated_units]]
+code = "SAAS"
+name = "Statistics and Actuarial Science"
+url = "https://saasweb.hku.hk/"
+listings = ["saasweb.hku.hk/"]
+note = "Department now inside the School of Computing and Data Science; statistics is computing-related only by the share test: affiliated. Robots allow all (2026-12-09); the staff page URL is a stage 1 finding."
+
+[[affiliated_units]]
+code = "IDS"
+name = "Musketeers Foundation Institute of Data Science"
+url = "https://datascience.hku.hk/people/"
+listings = ["datascience.hku.hk/people/"]
+note = "INSTITUTE, not a department: a person counts only with an HKU appointment in a department; the list mixes members, scholars, staff and students. Robots allow (wp-admin only, 2026-12-09)."
+
+[thesis]
+kind = "none"
+base_url = "https://hub.hku.hk/"
+endpoints = []
+robots = "disallowed-for-ai-agents"
+note = "HKU Scholars Hub (hub.hku.hk, which holds HKU theses) serves a Cloudflare-managed robots.txt that disallows ClaudeBot, anthropic-ai and other AI agents, and answers a plain request with HTTP 403: never asked; no thesis endpoint accepted. None means no configured channel, not absence of theses."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["www.cs.hku.hk academic-staff profiles link to PI homepages and lab sites"]
+
+[repository]
+name = "HKU Scholars Hub (reached through OpenAlex and CORE; never asked directly: robots disallow AI agents)"
+pattern = 'hub\.hku\.hk|HKU Scholars Hub|HKU Theses Online'
+
+[store]
+path = "hku"
+
+[[hosts]]
+host = "www.cs.hku.hk"
+use = "live"
+purpose = "Official Computer Science academic-staff directory; robots allow all, read 2026-12-09."
+probe = "https://www.cs.hku.hk/people/academic-staff/"
+
+[[hosts]]
+host = "www.cds.hku.hk"
+use = "live"
+purpose = "School of Computing and Data Science staff guide; robots allow all, read 2026-12-09."
+probe = "https://www.cds.hku.hk/about/academic-staff/"
+
+[[hosts]]
+host = "www.dase.hku.hk"
+use = "live"
+purpose = "Data and Systems Engineering staff list; robots allow all, read 2026-12-09."
+probe = "https://www.dase.hku.hk/people/academic-staff"
+
+[[hosts]]
+host = "saasweb.hku.hk"
+use = "live"
+purpose = "Statistics and Actuarial Science site; robots allow all, read 2026-12-09."
+probe = "https://saasweb.hku.hk/"
+
+[[hosts]]
+host = "datascience.hku.hk"
+use = "live"
+purpose = "Institute of Data Science people list; robots allow (wp-admin only), read 2026-12-09."
+probe = "https://datascience.hku.hk/people/"
+
+[[hosts]]
+host = "www.hku.hk"
+use = "live"
+purpose = "University main site; robots allow all, read 2026-12-09."
+probe = "https://www.hku.hk/"
+
+[[hosts]]
+host = "ece.hku.hk"
+use = "wayback-only"
+purpose = "Electrical and Electronic Engineering: plain request answers HTTP 403 (challenge), 2026-12-09: no live read."
+probe = "https://ece.hku.hk/"
+
+[[hosts]]
+host = "www.eee.hku.hk"
+use = "wayback-only"
+purpose = "Old EEE host redirects to ece.hku.hk (403): no live read."
+probe = "https://www.eee.hku.hk/"
+
+[[hosts]]
+host = "hub.hku.hk"
+use = "none"
+purpose = "HKU Scholars Hub: robots disallow ClaudeBot, anthropic-ai and other AI agents and a plain request answers HTTP 403: never asked."
+probe = "https://hub.hku.hk/"
