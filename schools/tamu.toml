@@ -142,15 +142,23 @@ url = "https://engineering.tamu.edu/cse/profiles/index.html"
   [[departments.listings]]
   slot = "CSE faculty"
   kind = "main"
+  url = "engineering.tamu.edu/cse/people/faculty"
+  from = "20160101"
+  to = "20181231"
+  format = "tamu_cse_any"
+  # 2016-2018: the department's pages were under engineering.tamu.edu/cse/. Its People link /cse/people answers 302 to /cse/people/faculty in the 2017 and 2018
+  # captures (Location read from the stored 302); /cse/people/faculty has 23 monthly 200 captures, 20160129..20180113 (half-years 2016H1H2 2017H1H2 2018H1).
+  # Each page is one div.record per person (h4 name, h5 title), 49-55 people, no pager.
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
   url = "engineering.tamu.edu/profile-data.json"
   from = "20190101"
   to = "20261231"
-  format = "tamu_cse_profile_feed"
-  # Stage 1 (2026-12-10): engineering.tamu.edu/cse/profiles/index.html is an empty shell in every capture (2019-2026): cfprofiles.js fills it from the
-  # college-wide JSON feed /profile-data.json (tag cse, or csce in a tag set). The feed is archived 2019-03 to 2026-11 (22 captures; half-years 2019H1-2020H2,
-  # 2022H1-2022H2, 2023H1, 2024H1-2026H2; none in 2021 or 2023H2). 2016-2018: the department pages were at engineering.tamu.edu/cse/ with a People link
-  # /cse/people, which answers 302 in every capture of 2017 and 2018 (the 2016 capture is a revisit of a 302); no 200 capture of any faculty list was found
-  # (cse.tamu.edu and www.cse.tamu.edu: no 200 capture; /cse/people/faculty/index.html: none).
+  format = "tamu_cse_any"
+  # 2019-2026: engineering.tamu.edu/cse/profiles/index.html is an empty shell in every capture; cfprofiles.js fills it from the college-wide JSON feed
+  # /profile-data.json (tag cse, or csce in a tag set). The feed is archived 2019-03 to 2026-11 (22 captures; half-years 2019H1-2020H2, 2022H1-2022H2,
+  # 2023H1, 2024H1-2026H2; none in 2021 or 2023H2). cse.tamu.edu and www.cse.tamu.edu have no 200 capture of any page.
 
 [[affiliated_units]]
 code = "ECE"
