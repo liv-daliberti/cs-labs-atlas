@@ -285,6 +285,8 @@ def audit(a, rounds):
                     source_count += 1
                     if eligible := canonical_row(row, connections, cache):
                         rows.append({k: eligible[k] for k in FIELDS})
+                    if source_count % 50 == 0:  # 2026-12-10: a tick killed mid-school kept none of that school's file checks
+                        cache.commit()
                 cache.commit()
     finally:
         for db in connections.values():
