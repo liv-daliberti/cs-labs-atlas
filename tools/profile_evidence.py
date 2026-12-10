@@ -46,9 +46,7 @@ import time
 import unicodedata
 import zlib
 import urllib.parse
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 import atlas_paths as P  # noqa: E402
 import school_config as S  # noqa: E402
 import profile_formats as PF  # noqa: E402
