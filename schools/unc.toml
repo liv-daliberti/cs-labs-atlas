@@ -1,0 +1,271 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "unc"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "The University of North Carolina at Chapel Hill"                 # full official name ("University of Michigan")
+short = "UNC Chapel Hill"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I114027177", "I4210157879"]
+openalex_related = ["I4390039329", "I1333535994", "I4210123841"]
+openalex_excluded = ["I4210131205", "I4210090676", "I4387153507", "I102149020", "I169335092", "I153901656", "I87097829", "I3970613", "I2800023490"]
+ror = "https://ror.org/0130frc33"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search and lineage I114027177; no API call, no live ROR query): I114027177 'University of North Carolina at Chapel Hill', ROR 0130frc33, US, education; its own lineage is itself; its parent in the 'associated' list is the University of North Carolina System I4210158053. Scope D-0135 (refining D-0099/D-0103): UNC = Chapel Hill only; medicine only through the CS-related rule; hospitals and the cancer centre related, regex-only; separately incorporated, joint or multi-university entities out.
+The UNC System I4210158053 is a parent of 17 institutions: it is never excluded, never listed and never swept (CAS lesson); the other UNC System universities are separate schools and are kept out by the regex and excluded_regex only.
+Lineage children read: Carolina Institute for NanoMedicine I4210157879 (a UNC Chapel Hill institute; kept in the lineage list so the sweep takes it). UNC Lineberger Comprehensive Cancer Center I4390039329 is a lineage child in OpenAlex but is a cancer centre of UNC Health, so it is moved to related (regex-only, as D-0135 asks); an authorship tagged only with it counts only when its raw string matches the regex.
+Lineage children read and excluded (a lineage sweep would otherwise take their works): Lampe Joint Department of Biomedical Engineering I4210131205 (UNC-NC State joint department; its works count through a UNC byline only); Triangle Universities Nuclear Laboratory I4210090676 (consortium of Duke, NC State, UNC and NCCU on its own); Triangle Center for Evolutionary Medicine I4387153507 (multi-institution consortium).
+Renaissance Computing Institute RENCI I69048370 is UNC-led but is NOT a UNC lineage child: OpenAlex gives it the lineage [I137902535 NC State, I170897317 Duke, I69048370] and lists it only as 'related' to UNC. Duke's charter and NC State's both exclude I69048370, so it is already subtracted from every sweep at a snapshot refresh and cannot be a UNC related id; it is not excluded here either. Its people reach UNC only through a UNC byline (the regex) or a UNC appointment; renci.org is an affiliated-unit candidate (people page) for stage 2. Conflict flagged: Duke's charter calls RENCI 'UNC-led, multi-university' and excludes it; D-0135 treats it as a UNC unit.
+Related, regex-only (D-0135: UNC Health): University of North Carolina Health Care I1333535994 and University of North Carolina Hospitals I4210123841. They are swept; an authorship tagged only with them counts when its raw string matches the regex and they never add a PI.
+Excluded other UNC System universities (not atlas schools; they are not swept): UNC Charlotte I102149020, UNC Greensboro I169335092, UNC Wilmington I153901656, UNC Asheville I87097829, UNC Pembroke I3970613, UNC School of the Arts I2800023490. NC State I137902535 and Duke I170897317 are atlas schools: their ids are NEVER listed here (oa_snapshot.targets would erase them); the regex keeps them out.
+Left out (not UNC and never swept): Rex Hospital I2801729525 (UNC Health Rex; 'related' in OpenAlex; owner question), Carolinas Medical Center I2802101240 (Atrium), Durham VA Medical Center I4210139568 (federal), Virginia Coast Reserve LTER I4387154482 ('related' only), RTI International (separate nonprofit, not in UNC's lineage).
+Gates: GRAS 2025 CS&E list. The ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["unc.edu"]
+email_domains = ["unc.edu", "cs.unc.edu", "email.unc.edu", "med.unc.edu", "live.unc.edu", "ad.unc.edu", "renci.org", "unchealth.unc.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["uncc.edu", "uncg.edu", "uncw.edu", "unca.edu", "uncp.edu", "uncsa.edu", "ncsu.edu", "duke.edu", "tunl.duke.edu", "rti.org", "northcarolina.edu", "nccu.edu"]
+
+[affiliation]
+regex = '''\buniversity\s+of\s+north\s+carolina\b[^;|]{0,90}?\bchapel\s+hill\b|\bnorth\s+carolina\s+at\s+chapel\s+hill\b|\buniversity\s+of\s+north\s+carolina\s+(?:school\s+of\s+(?:medicine|dentistry|nursing|pharmacy|public\s+health|information|law|education|social\s+work|government)|health\s*care|hospitals?|medical\s+center|lineberger)\b|\bunc[\s\-–—]*(?:chapel\s+hill|ch\b)|\bunc\s+(?:school\s+of\s+(?:medicine|dentistry|nursing|pharmacy|information|data\s+science)|health\b|hospitals?\b|lineberger\b|gillings\b|eshelman\b|department\s+of|dept\b)|\bunc\s+lineberger\b|\bgillings\s+school\s+of\s+global\s+public\s+health\b|\bkenan[\s\-–—]*flagler\s+business\s+school\b|\bcarolina\s+population\s+center\b|\bcarolina\s+institute\s+for\s+nanomedicine\b|\bschool\s+of\s+data\s+science\s+and\s+society\b.{0,60}\b(?:unc|chapel\s+hill)\b|(?<![\w.-])(?:[\w-]+\.)*unc\.edu\b(?!\.)'''
+excluded_regex = '''\buniversity\s+of\s+north\s+carolina\b[\s,.\-–—]*(?:at\s+|in\s+)?(?:charlotte|greensboro|wilmington|asheville|pembroke|fayetteville|school\s+of\s+the\s+arts|system)\b|\bunc[\s\-–—]*(?:charlotte|greensboro|wilmington|asheville|pembroke|uncc|uncg|uncw)\b|\bnorth\s+carolina\s+state\b|\bnc\s+state\b|\bnorth\s+carolina\s+central\b|\bnorth\s+carolina\s+a\s*&\s*t\b|\buniversity\s+of\s+north\s+carolina\s+system\b|\bresearch\s+triangle\s+institute\b|\bRTI\s+international\b'''
+loose = '''\buniversity\s+of\s+north\s+carolina\b.{0,20}\bchapel\s+hill\b|\bunc[\s\-–—]*chapel\s+hill\b|\bunc\.edu\b|\bchapel\s+hill\b.{0,30}\bnc\b.{0,15}\b275\d\d\b'''
+own_units = '''\bgillings\s+school\s+of\s+global\s+public\s+health\b|\bkenan[\s\-–—]*flagler\s+business\s+school\b|\bcarolina\s+population\s+center\b|\bcarolina\s+institute\s+for\s+nanomedicine\b|\blineberger\s+comprehensive\s+cancer\s+center\b|\bfrank\s+porter\s+graham\s+child\s+development\s+institute\b'''
+must_match = [
+  "University of North Carolina at Chapel Hill",
+  "University of North Carolina at Chapel Hill, Chapel Hill, NC 27599, USA",
+  "University of North Carolina, Chapel Hill",
+  "University of North Carolina Chapel Hill",
+  "University of North Carolina, Department of Computer Science, Chapel Hill, NC, USA",
+  "North Carolina at Chapel Hill, NC, USA",
+  "The University of North Carolina at Chapel Hill",
+  "Department of Computer Science, University of North Carolina at Chapel Hill",
+  "UNC Chapel Hill",
+  "UNC-Chapel Hill",
+  "UNC–Chapel Hill",
+  "UNC-CH",
+  "UNC School of Medicine",
+  "University of North Carolina School of Medicine",
+  "University of North Carolina Hospitals",
+  "University of North Carolina Health Care",
+  "UNC Health",
+  "UNC Lineberger Comprehensive Cancer Center",
+  "Gillings School of Global Public Health",
+  "Kenan-Flagler Business School, UNC",
+  "Carolina Population Center",
+  "Renaissance Computing Institute, University of North Carolina at Chapel Hill",
+  "cs.unc.edu",
+  "person@cs.unc.edu",
+  "person@email.unc.edu",
+  "https://cs.unc.edu/people/faculty/",
+  "https://sdis.unc.edu/people/",
+  "Department of Statistics and Operations Research, UNC Chapel Hill",
+]
+must_not_match = [
+  "University of North Carolina at Charlotte",
+  "University of North Carolina, Charlotte",
+  "UNC Charlotte",
+  "UNC-Charlotte",
+  "University of North Carolina at Greensboro",
+  "UNC Greensboro",
+  "University of North Carolina Wilmington",
+  "University of North Carolina at Wilmington",
+  "University of North Carolina at Asheville",
+  "University of North Carolina at Pembroke",
+  "University of North Carolina School of the Arts",
+  "University of North Carolina System",
+  "North Carolina State University",
+  "NC State University, Raleigh",
+  "North Carolina Central University",
+  "North Carolina A&T State University",
+  "University of North Carolina",
+  "University of North Carolina, USA",
+  "University of North Carolina at Greensboro, Department of Computer Science, Greensboro, NC, USA",
+  "North Carolina State University, Department of Radiology and Biomedical Research Imaging Center, Chapel Hill, NC, USA",
+  "Duke University",
+  "Research Triangle Institute",
+  "RTI International, Research Triangle Park, NC",
+  "Renaissance Computing Institute",
+  "Triangle Universities Nuclear Laboratory",
+  "Durham VA Medical Center",
+  "East Carolina University",
+  "University of South Carolina",
+  "Western Carolina University",
+  "uncc.edu",
+  "person@uncc.edu",
+  "person@ncsu.edu",
+  "https://cs.uncg.edu/people/",
+  "https://notunc.edu.example.org/",
+  "Chapel Hill High School",
+  "Chapel Hill, New Zealand",
+]
+
+[dblp]
+affiliation_strings = ["University of North Carolina at Chapel Hill", "University of North Carolina, Chapel Hill", "University of North Carolina Chapel Hill", "UNC Chapel Hill", "UNC-Chapel Hill", "UNC School of Medicine", "Gillings School of Global Public Health", "Kenan-Flagler"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "STOR", "SILS", "SDS"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$', "Statistics and Operations Research" = 'statistics\s+and\s+operations\s+research', "Information and Library Science" = 'information\s+and\s+library\s+science', "Data Science and Society" = 'data\s+science\s+and\s+society' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant\s+|associate\s+)?professor|\bprofessor of the practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", STOR = "Statistics and Operations Research", SILS = "Information and Library Science", SDS = "Data Science and Society" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniversity\s+of\s+north\s+carolina\b[^;|]{0,90}?\bchapel\s+hill\b|\bnorth\s+carolina\s+at\s+chapel\s+hill\b|\bunc[\s\-–—]*chapel\s+hill\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "College of Arts and Sciences"
+title_match = 'computer science'
+coverage = "full"
+url = "https://cs.unc.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.unc.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "STOR"
+name = "Statistics and Operations Research"
+unit = "College of Arts and Sciences"
+title_match = 'statistics\s+and\s+operations\s+research'
+coverage = "affiliated"
+url = "https://stat-or.unc.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "STOR faculty"
+  kind = "main"
+  url = "stat-or.unc.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "SILS"
+name = "Information and Library Science"
+unit = "School of Information and Library Science"
+title_match = 'information\s+and\s+library\s+science|school\s+of\s+information'
+coverage = "affiliated"
+url = "https://sils.unc.edu/people/faculty/"
+  [[departments.listings]]
+  slot = "SILS faculty"
+  kind = "main"
+  url = "sils.unc.edu/people/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "SDS"
+name = "School of Data Science and Society"
+unit = "School of Data Science and Society"
+title_match = 'data\s+science\s+and\s+society'
+coverage = "affiliated"
+url = "https://sdis.unc.edu/people/"
+  [[departments.listings]]
+  slot = "SDS faculty"
+  kind = "main"
+  url = "sdis.unc.edu/people/"
+  from = "20220101"
+  to = "20261231"
+
+[[affiliated_units]]
+code = "RENCI"
+name = "Renaissance Computing Institute (UNC-led; not a UNC lineage child in OpenAlex)"
+url = "https://renci.org/people/"
+listings = ["renci.org/people/"]
+
+[thesis]
+kind = "dspace"
+base_url = "https://cdr.lib.unc.edu"
+endpoints = []
+robots = "allowed"
+note = "Carolina Digital Repository (cdr.lib.unc.edu, Hyrax) holds UNC dissertations; robots value to be set from tools/school_hosts.py. Stage 0 only: no records read; theses are read through OpenAlex and CORE until a stage-8 adapter is reviewed."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.unc.edu/research/"]
+
+[repository]
+name = "Carolina Digital Repository (cdr.lib.unc.edu; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = '''cdr\.lib\.unc\.edu|\bCarolina\s+Digital\s+Repository\b'''
+
+[store]
+path = "stores/unc"
+
+[[hosts]]
+host = "cs.unc.edu"
+use = "none"
+purpose = "Computer Science faculty directory (robots disallows AI agents by name: not read)"
+probe = "https://cs.unc.edu/people/faculty/"
+
+[[hosts]]
+host = "stat-or.unc.edu"
+use = "none"
+purpose = "Statistics and Operations Research faculty directory (affiliated)"
+probe = "https://stat-or.unc.edu/people/faculty/"
+
+[[hosts]]
+host = "sils.unc.edu"
+use = "none"
+purpose = "School of Information and Library Science faculty directory (affiliated)"
+probe = "https://sils.unc.edu/people/faculty/"
+
+[[hosts]]
+host = "sdis.unc.edu"
+use = "none"
+purpose = "School of Data Science and Society (sds.unc.edu redirects to datascience.unc.edu, then sdis.unc.edu; affiliated)"
+probe = "https://sdis.unc.edu/people/"
+
+[[hosts]]
+host = "renci.org"
+use = "none"
+purpose = "RENCI people (affiliated unit candidate)"
+probe = "https://renci.org/people/"
+
+[[hosts]]
+host = "cdr.lib.unc.edu"
+use = "live"
+purpose = "Carolina Digital Repository thesis repository (robots-checked; not read at stage 0)"
+probe = "https://cdr.lib.unc.edu/"
