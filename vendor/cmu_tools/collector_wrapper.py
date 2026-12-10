@@ -228,6 +228,24 @@ PUBLISHER = re.compile(r'(?:^|\.)(?:acm\.org|ieee\.org|sciencedirect\.com|elsevi
                        r'osapublishing\.org|spiedigitallibrary\.org|researchgate\.net|semanticscholar\.org|scitation\.org|igi-global\.com|'
                        r'inderscience\.com|liebertpub\.com|royalsocietypublishing\.org|mdpi\.com|frontiersin\.org|amazonaws\.com|primo\.exlibrisgroup\.com)$')
 CC2 = {'ac', 'co', 'edu', 'gov', 'org', 'com', 'net', 'or', 'ne', 'go'}
+# Owner 2026-12-10 ("turn on 1 and 2"): (1) MDPI's open-access PDFs, which www.mdpi.com serves from its file host mdpi-res.com (493 papers
+# refused); (2) open repositories that redirect to their own file store or to the repository a resolver names (about 500 papers). Pairs of
+# (origin, target) patterns, both full-host regexes. Logins and publishers stay closed (checked before these); robots.txt, pacing and the
+# title check apply on the target as on any host.
+APPROVED_MOVES = [(re.compile(o), re.compile(t)) for o, t in [
+    (r'(?:www\.)?mdpi\.com|doi\.org|dx\.doi\.org', r'mdpi-res\.com'),                               # (1) MDPI file host
+    (r'sonar\.ch', r'(?:www\.|doc\.)?rero\.ch|sussex\.figshare\.com'),                             # SONAR (Swiss repositories) -> RERO DOC
+    (r'resolver\.sub\.uni-goettingen\.de', r'publications\.goettingen-research-online\.de'),        # Goettingen resolver -> its repository
+    (r'urn\.kb\.se', r'[a-z]+\.diva-portal\.org'),                                                 # Swedish URN resolver -> DiVA repositories
+    (r'(?:www\.)?(?:psyarxiv|edarxiv)\.(?:com|org)', r'osf\.io|(?:www\.)?psyarxiv\.(?:com|org)'),     # OSF preprint servers
+    (r'sro\.sussex\.ac\.uk', r'sussex\.figshare\.com'),                                             # Sussex repository -> its figshare
+    (r'(?:www\.)?osti\.gov', r'publications\.anl\.gov|lss\.fnal\.gov'),                              # OSTI -> national laboratory repositories
+    (r'(?:[a-z0-9-]+\.)?repo\.nii\.ac\.jp|hdl\.handle\.net',
+     r'[a-z0-9]+\.compat\.objectstorage\.ap-tokyo-1\.oraclecloud\.com'),                           # JAIRO Cloud repositories -> their file store
+    (r'(?:authors\.library|resolver)\.caltech\.edu', r's3\.us-west-2\.amazonaws\.com'),             # CaltechAUTHORS -> its file store
+    (r'ntrs\.nasa\.gov|hdl\.handle\.net', r'sti-public\.s3\.us-gov-west-1\.amazonaws\.com'),        # NASA NTRS -> its file store
+    (r'ndownloader\.figshare\.com', r's3-[a-z0-9-]+\.amazonaws\.com'),                              # figshare downloads -> figshare's store
+]]
 
 
 def site(h):
@@ -239,6 +257,8 @@ def redirect_ok(origin, target):
     if not target or LOGIN_HOST.search(target) or re.search(r'login|signin|auth', target):
         return False
     if target in MOVES.get(origin, ()):
+        return True
+    if any(o.fullmatch(origin or '') and t.fullmatch(target) for o, t in APPROVED_MOVES):
         return True
     if site(origin) == site(target) and not PUBLISHER.search(target):
         return True

@@ -181,3 +181,17 @@ def test_requeue_works_moves_only_needs_access_review(tmp_path, monkeypatch):
     db = sqlite3.connect(str(tmp_path / 's' / 'catalog.sqlite'))
     assert dict(db.execute('SELECT id, status FROM works').fetchall()) == {'a': 'queued', 'b': 'queued', 'c': 'downloaded'}
     assert json.loads((tmp_path / 's' / 'staged' / 'pubmed-pmc-requeued.jsonl').read_text())['work_id'] == 'a'
+
+
+def test_owner_approved_mdpi_and_repository_redirects_and_nothing_wider():
+    ok = [('www.mdpi.com', 'mdpi-res.com'), ('doi.org', 'mdpi-res.com'), ('sonar.ch', 'www.rero.ch'), ('urn.kb.se', 'kth.diva-portal.org'),
+          ('psyarxiv.com', 'osf.io'), ('resolver.sub.uni-goettingen.de', 'publications.goettingen-research-online.de'),
+          ('www.osti.gov', 'lss.fnal.gov'), ('naist.repo.nii.ac.jp', 'nrjjxl1nnwb4.compat.objectstorage.ap-tokyo-1.oraclecloud.com'),
+          ('authors.library.caltech.edu', 's3.us-west-2.amazonaws.com'), ('ndownloader.figshare.com', 's3-ap-southeast-2.amazonaws.com')]
+    for o, t in ok:
+        assert W.redirect_ok(o, t), (o, t)
+    no = [('hal.science', 'discovery.renater.fr'), ('www.cambridge.org', 's3.eu-west-1.amazonaws.com'), ('cseweb.ucsd.edu', 'jishenzhao.github.io'),
+          ('example.org', 'mdpi-res.com'), ('www.mdpi.com', 'login.mdpi-res.com'), ('evil.com', 's3.us-west-2.amazonaws.com'),
+          ('urn.kb.se', 'kth.diva-portal.org.evil.com'), ('sonar.ch', 'idp.rero.ch')]
+    for o, t in no:
+        assert not W.redirect_ok(o, t), (o, t)
