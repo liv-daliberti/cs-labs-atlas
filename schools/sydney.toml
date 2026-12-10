@@ -208,6 +208,16 @@ url = "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.
   from = "20180101"
   to = "20220630"
   slots = ["main"]
+  [[departments.listings]]
+  slot = "live profiles group 2026"
+  kind = "main"
+  url = "https://profiles.sydney.edu.au/groups/177744/experts?perPage=100"
+  from = "20260101"
+  to = "20261231" # the faculty academic-staff page 301-redirects (2026-12-10) to the Research profiles group; perPage=100 returns all 72 stubs server-rendered. Read live only (reviewed/live-listing-sources.json)
+  prefix = false
+  match = ""
+  format = "sydney_profiles_group"
+  title_filter = ''
   [[departments.listing_groups]]
   name = "Academic staff widget 2022H2-2026"
   from = "20220701"
@@ -269,6 +279,12 @@ host = "www.sydney.edu.au"
 use = "live"
 purpose = "School and unit people pages, research groups; initial probe"
 probe = "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html"
+
+[[hosts]]
+host = "profiles.sydney.edu.au"
+use = "live"
+purpose = "Research profiles (Symplectic) group page of the School of Computer Science, the target of the faculty academic-staff page redirect. robots.txt 2026-12-10: User-agent * disallows only */publications$; no group names ClaudeBot or anthropic-ai."
+probe = "https://profiles.sydney.edu.au/groups/177744/experts"
 
 [[hosts]]
 host = "ses.library.usyd.edu.au"

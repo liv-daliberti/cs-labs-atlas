@@ -63,3 +63,23 @@ def test_2018_accordion_stray_empty_link_and_professional_staff_skipped():
     rows = F.sydney_cs_school_staff(ACC2018)
     assert [(r['name_listed'], r['titles']) for r in rows] == [('Joseph Davis', ['Professor']), ('Alan Fekete', ['Professor']), ('Weidong Cai', ['Associate Professor'])]
     assert rows[0]['division'] == 'In order of seniority'
+
+
+def _stub(href, printed, position):
+    return ('<div class="profileStub-module-scss-module__x__profileStub" data-qa="%s?nsh"><div><a data-qa="profileStubLink" href="%s?nsh">%s</a>'
+            '<ul aria-label="Positions" class="u"><li class="media userStub-module-scss-module__x__position">%s</li>'
+            '<li class="media userStub-module-scss-module__x__department">Faculty of Engineering</li>'
+            '<li class="iconAndContentRow userStub__positionItem"><svg><path d="M1"></path></svg>%s Faculty of Engineering</li></ul></div></div>') % (href, href, printed, position, position)
+
+
+PROFILES2026 = ('<ul class="pageContents"><li>' + _stub('/wei.bao', 'Associate Professor Wei Bao', 'Associate Professor in Networks and Security') + '</li><li>'
+                + _stub('/clement.canonne', 'Dr Clement Canonne', 'Senior Lecturer') + '</li><li>' + _stub('/tony.wirth', 'Professor Tony Wirth', 'Head of School, Computer Science')
+                + '</li></ul>')   # structure of profiles.sydney.edu.au/groups/177744/experts?perPage=100 as fetched 2026-12-10 (72 stubs there)
+
+
+def test_2026_profiles_group_splits_honorific_and_keeps_position():
+    rows = F.sydney_profiles_group(PROFILES2026)
+    assert [r['name_listed'] for r in rows] == ['Wei Bao', 'Clement Canonne', 'Tony Wirth']
+    assert rows[0]['titles'] == ['Associate Professor', 'Associate Professor in Networks and Security'] and rows[0]['quote_name'] == 'Associate Professor Wei Bao'
+    assert rows[1]['titles'] == ['Dr', 'Senior Lecturer'] and rows[2]['titles'][1] == 'Head of School, Computer Science'
+    assert F.sydney_cs_any(PROFILES2026) == rows and not F.is_paged(PROFILES2026)

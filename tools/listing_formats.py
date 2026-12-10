@@ -7733,6 +7733,8 @@ FORMATS['sydney_it_staff_list'] = (sydney_it_staff_list, re.compile(r'academic-s
 
 def sydney_cs_any(h):
     """Dispatch for the Sydney CS slots: 2016 table pages, late 2016-2017 A-Z staff list, 2019-2022 accordion page."""
+    if 'data-qa="profileStubLink"' in h:
+        return sydney_profiles_group(h)
     if 'academic-staff-list' in h:
         return sydney_it_staff_list(h)
     if 'class="tabledata_blue"' in h:
@@ -7740,4 +7742,28 @@ def sydney_cs_any(h):
     return sydney_cs_school_staff(h)
 
 
-FORMATS['sydney_cs_any'] = (sydney_cs_any, re.compile(r'academic-staff-list|class="tabledata_blue"|b-accordion__item'))
+FORMATS['sydney_cs_any'] = (sydney_cs_any, re.compile(r'profileStubLink|academic-staff-list|class="tabledata_blue"|b-accordion__item'))
+
+
+def sydney_profiles_group(h):
+    """University of Sydney 'Research profiles' group experts list (profiles.sydney.edu.au/groups/177744/experts, the School of Computer Science group that the faculty
+    academic-staff page redirects to from 2026): one `div[data-qa^="/"]` stub per person, `a[data-qa=profileStubLink]` the printed name with its honorific ('Associate
+    Professor Wei Bao'), then `ul[aria-label=Positions] li.position` the position. The honorific is split off the name and kept, with the position, as titles. The `perPage=100`
+    form of the URL holds the whole group in one page; the stock pager is client-side buttons, so `is_paged` is false for it."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for st in soup.select('div[data-qa^="/"]'):
+        a = st.select_one('a[data-qa="profileStubLink"]')
+        if a is None:
+            continue
+        printed = ' '.join(a.get_text(' ', strip=True).split())
+        m = re.match(r'^((?:(?:Associate|Assistant|Adjunct|Emeritus|Conjoint|Clinical)\s+)?Professor|Dr|Mr|Ms|Mrs|Miss|Mx)\s+(\S.*)$', printed)
+        honorific, name = (m.group(1), m.group(2)) if m else (None, printed)
+        pos = st.select_one('ul[aria-label="Positions"] li[class*="position"]')
+        position = ' '.join(pos.get_text(' ', strip=True).split()) if pos is not None else ''
+        titles = [t for t in (honorific, position) if t]
+        out.append(dict(name_listed=name, quote_name=printed, titles=titles, profile=a['href'], homepage=None, division=None))
+    return out
+
+
+FORMATS['sydney_profiles_group'] = (sydney_profiles_group, re.compile(r'data-qa="profileStubLink"'))
