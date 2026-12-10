@@ -27,6 +27,8 @@ key = 'michigan'
 task = P.SCRATCH / 'michigan-stage5-close-20261209'
 board_path = source / 'reports/schools/michigan-stage5-close-20261209/repair-board.json'
 board = json.loads(board_path.read_text())
+sealer = runpy.run_path(str(Path(__file__).with_name('seal_private_plan.py')))
+sealer['verify_runtime'](board['runtime_sha256'], source)
 assert board['school'] == key and board['all84_source_cases_researched']
 assert len(board['source_cases']) == 84 and len({c['person'] for c in board['source_cases']}) == 84
 assert all(c['status'] == 'resolved' for c in board['source_cases'])
@@ -111,6 +113,8 @@ for label in ('persons', 'pages'):
     assert overlay.resolve() in destination.resolve().parents and not destination.is_symlink()
     shutil.copy2(ref['path'], destination)
 assert state() == before, 'Canonical inputs changed while freezing'
+consumed_raw_before = sealer['raw_inputs'](overlay, cache_receipt['prepared_outputs'])
+write('consumed-raw-inputs.json', consumed_raw_before)
 env = dict(os.environ, CS_ATLAS_CODE=str(overlay), CS_ATLAS_WORK=str(overlay),
            CS_ATLAS_HIERARCHY=str(overlay / 'hierarchy'), CS_ATLAS_SCHOOLS_TREE=str(overlay / 'school-data'),
            CS_ATLAS_CENSUS=str(overlay / 'census'), CS_ATLAS_LISTINGS=str(overlay / 'listings'),
@@ -130,6 +134,7 @@ write('input-seal.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPS
                             private_store=store_ref, private_cache_receipt=cache, cache_verification=cache_verification,
                             private_reviewed_sha256=board['private_reviewed_sha256'], overlay=str(overlay),
                             canonical_output_preimages=preimages, repair_board_sha256=sha(board_path),
+                            consumed_raw_inputs_sha256=sha(out / 'consumed-raw-inputs.json'),
                             baseline_fact_counts={k: len(v) for k, v in baseline.items()},
                             started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()))
 child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools/pi_hierarchy.py')
@@ -142,6 +147,7 @@ write('preservation.json', dict(all_admitted_facts_preserved=not missing,
                                 before={k: len(v) for k, v in baseline.items()},
                                 after={k: len(v) for k, v in actual.items()}, missing=missing))
 after = state()
+assert sealer['raw_inputs'](overlay, cache_receipt['prepared_outputs']) == consumed_raw_before, 'Consumed private raw inputs changed during native build'
 changed = [p for p in before if before[p] != after[p]]
 assert sha(store_ref['path']) == store_ref['sha256'], 'Private source store changed during build'
 write('output-receipt.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],

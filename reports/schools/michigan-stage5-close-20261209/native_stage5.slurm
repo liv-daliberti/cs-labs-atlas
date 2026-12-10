@@ -5,7 +5,7 @@
 #SBATCH --exclude=node302,node014,node805,node808,node806
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=20G
-#SBATCH --time=00:55:00
+#SBATCH --time=01:30:00
 set -euo pipefail
 . /n/fs/resemble/homogenizing-science/worktrees/michigan-stage5-close-20261209/paths.sh
 export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/michigan-stage5-close-20261209/job-code-${SLURM_JOB_ID}"
