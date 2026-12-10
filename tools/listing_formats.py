@@ -6011,3 +6011,78 @@ def uva_sys_legacy_faculty(h):
 
 
 FORMATS['uva_sys_legacy_faculty'] = (uva_sys_legacy_faculty, re.compile(r'Department of Systems &amp; Information Engineering'))
+
+
+def utah_cs_table(h):
+    """Utah School of Computing 2016-2019 (www.cs.utah.edu/people/faculty/): table#people, one row per person, name in <h8> (a link), the title as the text after it; office/phone/e-mail rows are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('h8'):
+        cell = head.find_parent('td')
+        name = ' '.join(head.get_text(' ', strip=True).split())
+        if cell is None or not name:
+            continue
+        titles = [' '.join(t.split()) for t in cell.stripped_strings][1:2]
+        link = head.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=None, homepage=link['href'] if link else None,
+                        division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['utah_cs_table'] = (utah_cs_table, re.compile(r'<h8>'))
+
+
+def utah_cs_cards(h):
+    """Utah Kahlert School of Computing, WordPress isotope grid (www.cs.utah.edu/people/faculty/): div.tmb cards, name in h2, title in h4.t-entry-meta.
+    Adjunct cards carry the name only (no title line); contact and research-interest paragraphs are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.tmb'):
+        entry = card.select_one('div.t-entry')
+        if entry is None:
+            continue
+        head = entry.find(['h2', 'h3'])
+        name = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+        if not name:
+            continue
+        meta = entry.select_one('h4.t-entry-meta') or entry.find('h4')
+        titles = [' '.join(meta.get_text(' ', strip=True).split())] if meta and meta.get_text(strip=True) else []
+        site = next((a for a in entry.find_all('a', href=True) if a.get_text(strip=True) == 'Website'), None)
+        out.append(dict(name_listed=name, titles=titles, profile=None, homepage=site['href'] if site else None,
+                        division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['utah_cs_cards'] = (utah_cs_cards, re.compile(r'class="t-entry-meta"|class="tmb '))
+
+
+def utah_cs_table2(h):
+    """Utah School of Computing 2020-2023 (same URL, rebuilt table): table#info per person, the name link and the title in two separate colspan rows; Office/Phone/Email rows are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for info in soup.select('table#info'):
+        pieces = []
+        for text in info.stripped_strings:
+            if re.match(r'(?:Office|Phone|Email):?$', text):
+                break
+            pieces.append(' '.join(text.split()))
+        if not pieces:
+            continue
+        name = pieces[0]
+        titles = [t for t in pieces[1:2] if not re.match(r'Google Scholar|Website|CV', t)]
+        link = info.find('a', href=True)
+        out.append(dict(name_listed=name, titles=titles, profile=None, homepage=link['href'] if link else None,
+                        division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['utah_cs_table2'] = (utah_cs_table2, re.compile(r'<table id="info"'))
+
+
+def utah_cs_any(h):
+    if '<h8>' in h:
+        return utah_cs_table(h)
+    return utah_cs_table2(h) if 'id="info"' in h else utah_cs_cards(h)
+
+
+FORMATS['utah_cs_any'] = (utah_cs_any, re.compile(r'(?!)'))
