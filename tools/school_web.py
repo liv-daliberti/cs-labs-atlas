@@ -43,7 +43,7 @@ CHALLENGE = re.compile(r'(?:^|>)\s*bot\s+detection\s*(?:<|$)|traffic check|Pleas
                        # A script can also serve an empty challenge shell; a readable page may embed the same resource.
                        r'<script[^>]+_Incapsula_Resource[^>]*>\s*</script>\s*(?:</head>\s*)?<body[^>]*>\s*</body>|'
                        # Research citations can contain CAPTCHA; require an actual gate/widget context.
-                       r'g-recaptcha|h-captcha|hcaptcha\.com|'
+                       r'g-recaptcha|(?<![\w-])h-captcha|hcaptcha\.com|'
                        # Weebly sets _W.recaptchaUrl on ordinary pages without loading a widget.
                        # An actual API script or widget remains a gate; a configuration URL is not.
                        r'<script\b[^>]*\bsrc\s*=\s*["\']?[^>\s"\']*recaptcha/(?:api|enterprise)|'
