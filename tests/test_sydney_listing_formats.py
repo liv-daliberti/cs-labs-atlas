@@ -46,3 +46,20 @@ def test_2020_accordion_groups_titles_and_unlinked_person():
 
 def test_js_shell_2024_parses_to_nothing():
     assert F.sydney_cs_any(JS_SHELL_2024) == []
+
+
+ACC2018 = (
+    '<h3 class="b-title--first">\n Academics\n</h3><div class="b-accordion__item panel"><h4 class="b-accordion__title">'
+    '<a title="In order of seniority" href="javascript:void(0)" class="b-accordion__link">\n In order of seniority\n </a></h4>'
+    '<div class="content richTextModule"><p>Professor <a href="http://sydney.edu.au/engineering/people/joseph.davis.php">Joseph Davis</a>, Information systems and services</p>\n'
+    '<p><a href="http://sydney.edu.au/engineering/people/joseph.davis.php"></a>Professor <a href="http://sydney.edu.au/engineering/people/alan.fekete.php">Alan Fekete</a>, Enterprise software systems</p>\n'
+    '<p>Associate Professor <a href="http://sydney.edu.au/engineering/people/tom.cai.php">Weidong Cai</a>, Visual media processing and retrieval</p>\n</div></div>'
+    '<h3 class="b-title--first">\n Professional staff\n</h3><div class="b-accordion__item panel"><h4><a class="b-accordion__link">Administration</a></h4>'
+    '<div class="content richTextModule"><p>Ms <a href="x">Someone Else</a>, Enquiries Officer</p></div></div>'
+)
+
+
+def test_2018_accordion_stray_empty_link_and_professional_staff_skipped():
+    rows = F.sydney_cs_school_staff(ACC2018)
+    assert [(r['name_listed'], r['titles']) for r in rows] == [('Joseph Davis', ['Professor']), ('Alan Fekete', ['Professor']), ('Weidong Cai', ['Associate Professor'])]
+    assert rows[0]['division'] == 'In order of seniority'

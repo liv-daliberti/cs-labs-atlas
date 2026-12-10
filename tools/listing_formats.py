@@ -7665,10 +7665,10 @@ def sydney_cs_school_staff(h):
         link = item.select_one('a.b-accordion__link')
         division = clean(str(link)) if link else 'Academics'
         for p in item.select('div.richTextModule p'):
-            a = p.find('a', href=True)
+            a = next((x for x in p.find_all('a', href=True) if clean(str(x))), None)   # 2018 pages hold a stray empty link before some names
             if a is not None:
                 name = clean(str(a))
-                before = clean(str(p).split('<a ', 1)[0])
+                before = clean(str(p).split(str(a), 1)[0])
             else:   # a person without a profile link: 'Dr John Stavrakakis'
                 m = re.match(r'^((?:(?:Associate|Assistant|Adjunct|Honorary|Conjoint|Senior Lecturer|Senior)\s+)*(?:Professor(?:\s+Emeritus)?|Lecturer|Dr|Mr|Ms|Mrs))\s+(\S.*)$', clean(str(p)))
                 name, before = (m.group(2), m.group(1)) if m else ('', '')
