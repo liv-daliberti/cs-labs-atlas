@@ -115,3 +115,14 @@ def test_cmps_directory_2024_wraps_the_text_in_profile_info_and_drops_staff():
     assert rows[0]['division'] == 'Computer Science'
     assert F.parse(CMPS_2024)[0] == 'ubc_cmps_directory'
     assert not F.is_paged(CMPS_2024)
+
+
+def test_names_are_quoted_as_printed_middle_initials_and_credentials():
+    cct = ('<div class="profile-cct-shell"><h2 class="fn n"><a href="/profile/x"><span class="first text-shell"><span class="given-name">Eric</span></span>'
+           '<span class="middle text-shell"><span class="additional-name"> </span><span id="middle">M.</span></span>'
+           '<span class="last text-shell"><span class="family-name">Meyers</span></span></a></h2><div class="position"><span class="role">Associate Professor</span></div></div>')
+    assert F.ubc_ischool_any(cct)[0]['name_listed'] == 'Eric M. Meyers'
+    cm = ('<div class="element-item transition faculty computerscience"><strong><a href="https://cmps.ok.ubc.ca/about/contact/m/"> Mostafa Mohamed<span>, PhD</span></a></strong>'
+          ' | Lecturer | Computer Science | </div>')
+    e = F.ubc_cmps_directory(cm)[0]
+    assert (e['name_listed'], e['quote_parts'][0]) == ('Mostafa Mohamed', 'Mostafa Mohamed, PhD')

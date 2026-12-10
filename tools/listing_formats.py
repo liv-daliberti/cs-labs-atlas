@@ -7081,12 +7081,12 @@ FORMATS['ubc_slais_table'] = (ubc_slais_table, re.compile(r'slais\.ubc\.ca|slais
 
 def ubc_ischool_profile_cct(h):
     """UBC School of Information 2020-2022 (ischool.ubc.ca/people/faculty/): Profile CCT WordPress plugin, one div.profile-cct-shell per person, the name in
-    h2.fn (span.given-name + span.family-name; credentials suffixes are dropped), the rank(s) in span.role under div.position. Page carries every full-time faculty member."""
+    h2.fn (span.given-name + the middle name or initial + span.family-name, as printed; credentials suffixes are dropped), the rank(s) in span.role under div.position. Page carries every full-time faculty member."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for card in soup.select('div.profile-cct-shell'):
-        g, f = card.select_one('h2.fn .given-name'), card.select_one('h2.fn .family-name')
-        name = ' '.join(x for x in (_ubc_t(g) if g else '', _ubc_t(f) if f else '') if x)
+        g, m, f = card.select_one('h2.fn .given-name'), card.select_one('h2.fn .middle'), card.select_one('h2.fn .family-name')
+        name = ' '.join(x for x in (_ubc_t(g) if g else '', _ubc_t(m) if m else '', _ubc_t(f) if f else '') if x)
         titles = [_ubc_t(r) for r in card.select('div.position span.role') if _ubc_t(r)]
         if name and titles:
             out.append(dict(name_listed=name, titles=titles, profile=None, homepage=None, division=None, quote_parts=[name] + titles))
@@ -7138,7 +7138,8 @@ def ubc_cmps_directory(h):
         a = st.find('a') if st else None
         if a is None:
             continue
-        name = _ubc_t(a)
+        printed = ' '.join(a.get_text().split())   # '<name>, PhD' is printed with the credential run on; the quote keeps it, name_listed does not
+        name = printed.split(',')[0].strip()
         text = ''
         for sib in st.next_siblings:
             if getattr(sib, 'name', None) in ('a', 'p', 'div', 'br'):
@@ -7148,7 +7149,7 @@ def ubc_cmps_directory(h):
         titles = [x for x in parts[1:2] if x]
         disc = parts[2] if len(parts) > 2 and parts[2] else None
         if name and titles:
-            out.append(dict(name_listed=name, titles=titles, profile=a.get('href', '').strip() or None, homepage=None, division=disc, quote_parts=[name] + titles + ([disc] if disc else [])))
+            out.append(dict(name_listed=name, quote_name=printed, titles=titles, profile=a.get('href', '').strip() or None, homepage=None, division=disc, quote_parts=[printed] + titles + ([disc] if disc else [])))
     return out
 
 

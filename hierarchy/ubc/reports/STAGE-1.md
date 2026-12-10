@@ -18,7 +18,7 @@ Stage 0 corrections (checked against archived pages): Okanagan CMPS had its own 
 Eleven formats `ubc_*` appended to tools/listing_formats.py; 12 fixture tests in tests/test_ubc_listing_formats.py cut from real captures (contact cells removed). No sampled page is paged. The 2024+ iSchool page carries adjunct, emeriti and visiting cards beside the full-time faculty; the parent div class is kept as `division`.
 
 ## Captures
-Chain 32809495-32809500 (links 1-4 timed out at 59 min and resumed; link 5 completed, `plan_fetch --check`: 0 unplanned slot-halves). Live supplement: hierarchy/ubc/reviewed/live-listing-sources.json (CSOK people, 21 entries, page saved 2026-12-10).
+Chain 32809495-32809500 (links 1-4 timed out at 59 min and resumed; link 5 completed, `plan_fetch --check`: 0 unplanned slot-halves). Live supplement: hierarchy/ubc/reviewed/live-listing-sources.json (CSOK people, 22 entries, page saved 2026-12-10).
 
 ## Rows (distinct people per department-year, listing_rows.py)
 | Year | CS | ECE | STAT | iSchool | CMPS | CSOK |
