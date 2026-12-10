@@ -7273,3 +7273,71 @@ FORMATS['hku_cs_cards'] = (hku_cs_cards, re.compile(r'class="profile_view"'))
 FORMATS['hku_cs_tables'] = (hku_cs_tables, re.compile(r'<td[^>]*>\s*(?:<p>)?<a href="[^"]*(?:profile\.jsp\?teacher=|people/academic-staff/)[^"]*"><span[^>]*><strong>|<font size="3"><strong>'))
 FORMATS['hku_cs_groups'] = (hku_cs_groups, re.compile(r'class="td_title"'))
 FORMATS['hku_cs_any'] = (hku_cs_any, re.compile(r'class="profile_view"|class="td_title"|<font size="3"><strong>|list-staff'))
+
+
+_MBZUAI_DEPT_SLUGS = {   # directory department slug (the "-ar"/"-ar-2" suffixes are the Arabic-site duplicates of the same department) -> charter code
+    'ML': r'machine-learning', 'CV': r'computer-vision', 'NLP': r'natural-language-processing(?:-department)?',
+    'ROB': r'robotics(?:-department)?', 'CS': r'computer-science', 'SDS': r'statistics-and-data-science', 'CB': r'computational-biology',
+}
+_MBZUAI_ENTRY = re.compile(r'sourceData\[\d+\]\s*=\s*\{(.*?)\n\s*\};', re.S)
+_MBZUAI_STR = r'''(?:'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)")'''
+
+
+def _mbzuai_unq(m):
+    s = m.group(1) if m.group(1) is not None else m.group(2)
+    return H.unescape(re.sub(r'\\(.)', r'\1', s)).strip()
+
+
+def _mbzuai_directory_cards(h):
+    """The 2025-12/2026 directory: server-rendered `div[data-faculty-card]` with `data-depts` (comma-joined slugs, which may also hold the
+    pseudo-groups new-joiners and undergraduate-faculty), the name in an h3 split by <br>, the title in p.desc-text and the bio link."""
+    out = []
+    for card in BeautifulSoup(h, 'html.parser').select('div[data-faculty-card]'):
+        h3 = card.find('h3')
+        name = ' '.join(h3.get_text(' ').split()) if h3 else ''
+        if not name:
+            continue
+        pos = card.select_one('p.desc-text')
+        link = card.find('a', href=re.compile(r'/study/faculty/'))
+        title = ' '.join(pos.get_text(' ').split()) if pos else ''
+        out.append(dict(name_listed=name, titles=[title] if title else [], homepage=None,
+                        division=';'.join(x for x in (card.get('data-depts') or '').split(',') if x), profile=link['href'] if link else None))
+    return out
+
+
+def mbzuai_directory_entries(h):
+    """MBZUAI faculty directory (mbzuai.ac.ae/study/faculty-directory/, 2022-08 on): the people are not in the HTML cards but in an inline script,
+    `sourceData[i] = {faculty_name, faculty_position, faculty_bio, faculty_department, ...}` (the page's own client-side list; the archived HTML holds it).
+    faculty_department is one slug string (2022-2024) or a list of slugs (2025-). Returns every entry with `division` = its department slugs joined by ';'
+    (empty for the university leadership and honorary chairs). Image URLs and contact data are not read."""
+    out = []
+    if 'data-faculty-card' in h and 'sourceData[' not in h:
+        return _mbzuai_directory_cards(h)
+    for block in _MBZUAI_ENTRY.findall(h):
+        name = re.search(r'faculty_name:\s*' + _MBZUAI_STR, block)
+        pos = re.search(r'faculty_position:\s*' + _MBZUAI_STR, block)
+        bio = re.search(r'faculty_bio:\s*' + _MBZUAI_STR, block)
+        dep = re.search(r'faculty_department:\s*(\[[^\]]*\]|' + _MBZUAI_STR + ')', block)
+        if not name:
+            continue
+        slugs = [_mbzuai_unq(m) for m in re.finditer(_MBZUAI_STR, dep.group(1))] if dep else []
+        title = _mbzuai_unq(pos) if pos else ''
+        out.append(dict(name_listed=_mbzuai_unq(name), titles=[title] if title else [], homepage=None,
+                        division=';'.join(slugs), profile=_mbzuai_unq(bio) if bio else None))
+    return out
+
+
+def _mbzuai_dept_format(code):
+    rx = re.compile(r'^(?:%s)(?:-ar(?:-\d+)?)?$' % _MBZUAI_DEPT_SLUGS[code])
+
+    def fn(h):
+        return [e for e in mbzuai_directory_entries(h) if any(rx.match(s) for s in e['division'].split(';') if s)]
+    fn.__name__ = 'mbzuai_dir_' + code.lower()
+    fn.__doc__ = f'MBZUAI faculty directory entries whose department slug is {code} (see mbzuai_directory_entries); a person listed in two departments appears in both.'
+    return fn
+
+
+for _code in _MBZUAI_DEPT_SLUGS:
+    _fn = _mbzuai_dept_format(_code)
+    globals()[_fn.__name__] = _fn
+    FORMATS[_fn.__name__] = (_fn, re.compile(r'sourceData\[0\]\s*=\s*\{|data-faculty-card'))
