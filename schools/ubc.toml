@@ -126,9 +126,17 @@ url = "https://www.cs.ubc.ca/people/faculty"
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
-  url = "cs.ubc.ca/people/faculty"
+  url = "cs.ubc.ca/our-department/people/faculty"
   from = "20160101"
+  to = "20191231"
+  format = "ubc_cs_any"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ubc.ca/people/faculty"
+  from = "20200101"
   to = "20261231"
+  format = "ubc_cs_any"
 
 [[departments]]
 code = "ECE"
@@ -140,9 +148,17 @@ url = "https://ece.ubc.ca/people/faculty/"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "ece.ubc.ca/people/faculty/"
+  url = "ece.ubc.ca/faculty"
   from = "20160101"
+  to = "20210630"
+  format = "ubc_ece_any"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.ubc.ca/people/faculty/"
+  from = "20210701"
   to = "20261231"
+  format = "ubc_ece_any"
 
 [[departments]]
 code = "STAT"
@@ -154,9 +170,17 @@ url = "https://stat.ubc.ca/faculty"
   [[departments.listings]]
   slot = "STAT faculty"
   kind = "main"
-  url = "stat.ubc.ca/faculty"
+  url = "stat.ubc.ca/People/"
   from = "20160101"
+  to = "20241231"
+  format = "ubc_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "stat.ubc.ca/faculty"
+  from = "20250101"
   to = "20261231"
+  format = "ubc_stat_any"
 
 [[departments]]
 code = "ISCHOOL"
@@ -168,26 +192,42 @@ url = "https://ischool.ubc.ca/people/"
   [[departments.listings]]
   slot = "iSchool faculty"
   kind = "main"
-  url = "ischool.ubc.ca/people/"
+  url = "slais.ubc.ca/people/faculty/"
   from = "20160101"
+  to = "20200630"
+  format = "ubc_ischool_any"
+  [[departments.listings]]
+  slot = "iSchool faculty"
+  kind = "main"
+  url = "ischool.ubc.ca/people/faculty/"
+  from = "20200701"
+  to = "20221231"
+  format = "ubc_ischool_any"
+  [[departments.listings]]
+  slot = "iSchool faculty"
+  kind = "main"
+  url = "ischool.ubc.ca/people/"
+  from = "20230101"
   to = "20261231"
+  format = "ubc_ischool_any"
 
-# Okanagan computer science is not a department of its own: it sits in the combined Department of Computer Science, Mathematics, Physics and Statistics (CMPS),
-# Irving K. Barber Faculty of Science, so it is affiliated (computing is the object of only part of the faculty) and reaches stage 2 through the CS-related-faculty rule.
+# Okanagan computer science sat in the combined Department of Computer Science, Mathematics, Physics and Statistics (CMPS), Irving K. Barber Faculty of Science, so it is affiliated
+# (computing is the object of only part of the faculty) and reaches stage 2 through the CS-related-faculty rule. Stage 1 (2026-12-10): the department's own site is cmps.ok.ubc.ca
+# (about/contact/, archived 2019-07..2026-05); in 2026 it was split into cs.ok.ubc.ca (Department of Computer Science) and mps.ok.ubc.ca, and cmps.ok.ubc.ca now redirects to mps.ok.ubc.ca.
 [[departments]]
 code = "CMPS"
 name = "Computer Science, Mathematics, Physics and Statistics (Okanagan)"
 unit = "Irving K. Barber Faculty of Science"
 title_match = 'computer\s+science|\bcmps\b|mathematics|physics|statistics'
 coverage = "affiliated"
-url = "https://science.ok.ubc.ca/people/"
+url = "https://cmps.ok.ubc.ca/about/contact/"
   [[departments.listings]]
   slot = "CMPS people"
   kind = "main"
-  url = "science.ok.ubc.ca/people/"
-  title_filter = 'computer\s+science|mathematics|physics|statistics'
-  from = "20160101"
+  url = "cmps.ok.ubc.ca/about/contact/"
+  from = "20190701"
   to = "20261231"
+  format = "ubc_cmps_directory"
 
 [thesis]
 kind = "none"
@@ -253,3 +293,20 @@ host = "open.library.ubc.ca"
 use = "live"
 purpose = "UBC Library Open Collections (cIRcle theses)"
 probe = "https://open.library.ubc.ca/"
+
+[[hosts]]
+host = "cmps.ok.ubc.ca"
+use = "live"
+purpose = "Okanagan Computer Science, Mathematics, Physics and Statistics (CMPS): department contact directory 2019-2026"
+probe = "https://cmps.ok.ubc.ca/about/contact/"
+
+[[hosts]]
+host = "cs.ok.ubc.ca"
+use = "live"
+purpose = "Okanagan Department of Computer Science (own site since 2026): contact and people directory"
+probe = "https://cs.ok.ubc.ca/about/contact/"
+
+[[hosts]]
+host = "slais.ubc.ca"
+use = "wayback-only"
+purpose = "School of Library, Archival and Information Studies (SLAIS, later iSchool): faculty listing 2016-2020, archived only"
