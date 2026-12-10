@@ -1,0 +1,194 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "cispa"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "CISPA Helmholtz Center for Information Security"                 # full official name ("University of Michigan")
+short = "CISPA"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I4210128801"]
+openalex_related = []
+openalex_excluded = []
+ror = "https://ror.org/02njgxr09"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search/lineage). Owner decision D-0135: CISPA is an owner addition (not a university, outside the GRAS CS&E ranking, like mpg and cas) and the school is the WHOLE centre.
+Primary I4210128801 'Helmholtz Center for Information Security' (type facility, ROR 02njgxr09), lineage [I1305996414 (Helmholtz Association of German Research Centres), own id]. It has NO children in the snapshot and no related institution applies (no hospital).
+The parent Helmholtz Association I1305996414 sits in the lineage array of every Helmholtz centre (Helmholtz Munich I3018134672, Helmholtz Institute Jena, ...), so it must NEVER be an id here or in openalex_excluded: as openalex it would pull in every centre, as excluded it would drop CISPA's own works.
+Not listed anywhere: Saarland University (CISPA was a centre of it 2011-2018, so pre-2019 bylines read 'CISPA, Saarland University'; the regex needs the word CISPA, Saarland University alone never matches; it is not in CISPA's OpenAlex lineage and is not an atlas school), and the Max Planck institutes in Saarbruecken (MPI-INF, MPI-SWS: part of the mpg charter; kept out by regex only, never by id; they are not in CISPA's lineage either).
+Years 2011-2018 as a Saarland University centre are in scope by the same regex; whether the owner wants the pre-2019 years counted is flagged in the stage-0 report, not decided. St. Ingbert site: domestic, in."""
+
+[web]
+domains = ["cispa.de", "cispa.saarland", "cispa.com"]
+email_domains = ["cispa.de", "cispa.saarland"]
+wayback_only_suffixes = []
+excluded_hosts = ["uni-saarland.de", "cs.uni-saarland.de", "mpi-inf.mpg.de", "mpi-sws.org", "dfki.de", "helmholtz.de"]
+
+[evidence]
+source = "json"
+
+[affiliation]
+regex = '''\bCISPA\b|\bCenter\s+for\s+IT[\s-]*Security,?\s+Privacy\s+(?:and|&)\s+Accountability\b|\bHelmholtz[\s-]+(?:Center|Centre|Zentrum)\s+(?:for|f(?:ü|u|ue)r)\s+(?:Information\s+Security|Informationssicherheit)|(?<![\w.-])(?:[\w-]+\.)*cispa\.(?:de|saarland)\b(?!\.[a-z])'''
+excluded_regex = '''\bMax[\s-]+Planck[\s-]+Institut\w*\b|\bMPI[\s-]*(?:INF|SWS|SP|IS)\b|\bDFKI\b|\bHelmholtz[\s-]+(?:Munich|M(?:ü|u|ue)nchen|Institute|Institut|AI|Zentrum\s+M(?:ü|u|ue)nchen)\b'''
+loose = '''\bCISPA\b|\bCenter\s+for\s+IT[\s-]*Security,?\s+Privacy\s+(?:and|&)\s+Accountability\b|\bHelmholtz[\s-]+(?:Center|Centre|Zentrum)\s+(?:for|f(?:ü|u|ue)r)\s+Information\w*\s*(?:Security|sicherheit)?'''
+own_units = ''''''
+must_match = [
+  "CISPA Helmholtz Center for Information Security",
+  "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+  "CISPA Helmholtz Center for Information Security, St. Ingbert, Germany",
+  "CISPA - Helmholtz Center for Information Security",
+  "CISPA-Helmholtz-Zentrum für Informationssicherheit",
+  "CISPA Helmholtz-Zentrum für Informationssicherheit, Saarbrücken",
+  "Helmholtz Center for Information Security",
+  "Helmholtz-Zentrum für Informationssicherheit",
+  "CISPA, Saarland University",
+  "CISPA, Saarland University, Saarbrücken, Germany",
+  "CISPA Center for IT-Security, Privacy and Accountability, Saarland University",
+  "Center for IT-Security, Privacy and Accountability (CISPA), Saarland University",
+  "Saarland University and CISPA",
+  "Saarland Informatics Campus, CISPA",
+  "CISPA-Stanford Center for Cybersecurity",
+  "CISPA Helmholtz Center (DBLP note)",
+  "CISPA Helmholtz Center for Information Security; Saarland University (DBLP note)",
+  "CISPA (DBLP note)",
+  "https://cispa.de/en/people/person@example",
+  "https://publications.cispa.de/articles/conference_paper/example",
+  "https://cispa.saarland/",
+]
+must_not_match = [
+  "Saarland University",
+  "Saarland University, Saarbrücken, Germany",
+  "Universität des Saarlandes",
+  "Universität des Saarlandes, Saarbrücken",
+  "Saarland Informatics Campus",
+  "Saarland University, Computer Science",
+  "Max Planck Institute for Informatics",
+  "Max Planck Institute for Informatics, Saarland Informatics Campus, Saarbrücken",
+  "Max Planck Institute for Software Systems, Saarbrücken",
+  "Max-Planck-Institut für Informatik",
+  "MPI-INF",
+  "MPI-SWS",
+  "Max Planck Institute for Security and Privacy, Bochum",
+  "Ruhr University Bochum",
+  "German Research Center for Artificial Intelligence (DFKI), Saarbrücken",
+  "DFKI GmbH",
+  "Helmholtz Association",
+  "Helmholtz Association of German Research Centres",
+  "Helmholtz Munich",
+  "Helmholtz-Zentrum Dresden-Rossendorf",
+  "Helmholtz Centre for Infection Research",
+  "Helmholtz Zentrum München",
+  "Karlsruhe Institute of Technology",
+  "Forschungszentrum Jülich",
+  "German Aerospace Center (DLR)",
+  "Fraunhofer Institute for Secure Information Technology",
+  "Center for Cybersecurity, New York University",
+  "Stanford University",
+  "https://www.uni-saarland.de/",
+  "https://www.mpi-inf.mpg.de/",
+  "https://www.mpi-sws.org/",
+]
+
+[dblp]
+affiliation_strings = ["CISPA", "Center for IT-Security, Privacy and Accountability", "Helmholtz Center for Information Security", "Helmholtz-Zentrum für Informationssicherheit"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CISPA"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "CISPA" = 'cispa|information\s+security|informationssicherheit|it[\s-]*security' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b', research = '\bresearch\s+group\s+leader|\bsenior\s+researcher\b|\bresearch\s+scientist|\bpostdoc', adjunct = '\badjunct\b|\bhonorary\s+professor|\baffiliate', visiting = '\bvisiting\b|\bguest\b', ladder = '\bfaculty\b|\bprofessor\b|\bprof\.|\btenure[\s-]*track|\btenured|\bdirector\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { "CISPA" = "CISPA Helmholtz Center for Information Security" }
+full_codes = ["CISPA"]
+
+[periods]
+school_regex = ''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CISPA"
+name = "CISPA Helmholtz Center for Information Security"
+unit = "CISPA Helmholtz Center for Information Security (Saarbrücken and St. Ingbert); 2011-2018 the Center for IT-Security, Privacy and Accountability of Saarland University"
+title_match = 'faculty|professor|prof\.|tenure|research\s+group\s+leader|senior\s+researcher|director|emerit'
+coverage = "full"
+url = "https://cispa.de/en/about/people"
+# One full unit: CISPA's six research areas (Algorithmic Foundations and Cryptography; Trustworthy Information Processing; Reliable Security Guarantees;
+# Threat Detection and Defenses; Secure Connected and Mobile Systems; Empirical and Behavioral Security) are topics, not separate units, and the
+# people page carries one 'Faculty' section. Stage 1 must find the pre-2019 eras (cispa.saarland, cispa.de /en/people ...) and the listing format.
+  [[departments.listings]]
+  slot = "People"
+  kind = "main"
+  url = "cispa.de/en/about/people"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "allowed"
+note = "CISPA awards no degrees: doctorates of its faculty's students are conferred by Saarland University (CISPA faculty hold Saarland chairs) or another partner university; no CISPA thesis repository. The publications portal publications.cispa.de lists CISPA papers (see [repository])."
+
+[collector]
+channels = []
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["cispa.de/en/people/<first.last>", "<x>.cispa.de", "<name>.cispa.saarland"]
+
+[repository]
+name = "CISPA publications portal (publications.cispa.de), reached through OpenAlex and CORE; never fetched directly in stage 0"
+pattern = 'publications\.cispa\.(?:de|saarland)'
+
+[store]
+path = "stores/cispa"
+
+[[hosts]]
+host = "cispa.de"
+use = "live"
+purpose = "CISPA site: people page with the Faculty section, research groups, locations; robots.txt allows all agents (User-agent: * with empty Disallow)"
+probe = "https://cispa.de/en/about/people"
+
+[[hosts]]
+host = "cispa.saarland"
+use = "wayback-only"
+purpose = "Former CISPA domain: robots.txt and the root answer a permanent redirect (308) to cispa.de, so the gate reads it as unreadable; old pages are read from Wayback only"
+probe = "https://cispa.saarland/"
+
+[[hosts]]
+host = "publications.cispa.de"
+use = "wayback-only"
+purpose = "CISPA publications portal: robots.txt request returned an empty HTTP 202 (looks like a bot challenge); re-check with school_hosts"
+probe = "https://publications.cispa.de/"
