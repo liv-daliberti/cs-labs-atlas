@@ -142,11 +142,15 @@ url = "https://engineering.tamu.edu/cse/profiles/index.html"
   [[departments.listings]]
   slot = "CSE faculty"
   kind = "main"
-  url = "engineering.tamu.edu/cse/profiles/index.html"
-  from = "20160101"
+  url = "engineering.tamu.edu/profile-data.json"
+  from = "20190101"
   to = "20261231"
-  format = ""
-  # Stage 1 owns the listing eras: the 2016-2022 pages lived at cse.tamu.edu (people/faculty); none were captured or read at stage 0.
+  format = "tamu_cse_profile_feed"
+  # Stage 1 (2026-12-10): engineering.tamu.edu/cse/profiles/index.html is an empty shell in every capture (2019-2026): cfprofiles.js fills it from the
+  # college-wide JSON feed /profile-data.json (tag cse, or csce in a tag set). The feed is archived 2019-03 to 2026-11 (22 captures; half-years 2019H1-2020H2,
+  # 2022H1-2022H2, 2023H1, 2024H1-2026H2; none in 2021 or 2023H2). 2016-2018: the department pages were at engineering.tamu.edu/cse/ with a People link
+  # /cse/people, which answers 302 in every capture of 2017 and 2018 (the 2016 capture is a revisit of a 302); no 200 capture of any faculty list was found
+  # (cse.tamu.edu and www.cse.tamu.edu: no 200 capture; /cse/people/faculty/index.html: none).
 
 [[affiliated_units]]
 code = "ECE"
