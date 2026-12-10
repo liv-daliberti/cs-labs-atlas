@@ -113,6 +113,7 @@ unit = "Department of Computer Science, George R. Brown School of Engineering an
 title_match = 'computer science|computing|computer'
 coverage = "full"
 url = "https://csweb.rice.edu/people/faculty"
+listing_gaps = {2018 = "exact-URL CDX 2026-12-10: cs.rice.edu/people/faculty, /people, /faculty, /profiles/faculty, csweb.rice.edu/faculty and www variants have no 200 capture in 2018 (people/faculty 2017H2 then 2020H2; /faculty first 2019-02; csweb.rice.edu/faculty 2017-12 and 2019); the 2018-06 home page links /faculty and /profiles/faculty but neither is archived that year.", 2020 = "2020H1 has no 200 capture of any roster URL (cs.rice.edu/faculty first Drupal capture of the year is 2020-08, in H2); 2020H2 is covered by it.", 2021 = "2021H1: the Drupal 8 page is an empty shell filled from the profiles.rice.edu JSON feed, and the core Faculty+Computer Science feed is archived only from 2021-12 (profiles.rice.edu prefix CDX 2026-12-10; the 2021-06 captures are CS joint/adjunct only). 2021H2 is covered.", 2022 = "2022H2: no archived core feed capture (profiles.rice.edu prefix CDX lists Faculty+Computer Science feeds only 2021-12..2022-03 and 2023-08) and the csweb page is a shell.", 2023 = "2023H1: no archived core feed capture; 2023H2 core and adjunct are covered but no CS joint feed is archived for 2023, so joint faculty are missing that year.", 2024 = "No archived Faculty+Computer Science feed (profiles.rice.edu prefix CDX); csweb.rice.edu/people/faculty and cs.rice.edu/people/faculty captures (2024-06) are shells whose roster is built in the browser.", 2025 = "Same as 2024: only shell captures of the page, no archived feed.", 2026 = "2026H1 has only shell captures (2026-05 cs.rice.edu/people/faculty); 2026H2 is the live rendered page of 2026-12-10 (reviewed live source, 68 entries)."}
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
@@ -172,6 +173,7 @@ url = "https://csweb.rice.edu/people/faculty"
   prefix = false
   match = ""
   format = "rice_cs_any"
+  min_entries = 1
   title_filter = ''
   [[departments.listings]]
   slot = "CS adjunct"
