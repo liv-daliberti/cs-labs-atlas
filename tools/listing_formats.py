@@ -6254,3 +6254,138 @@ def fudan_cs_rendered_ranked(h):
 
 
 FORMATS['fudan_cs_rendered_ranked'] = (fudan_cs_rendered_ranked, re.compile(r'class="let_Tt"'))
+
+
+# ---- George Mason University (gmu) Computer Science ----
+_GMU_SECTION_KEEP = re.compile(r'^(?:faculty|adjunct faculty|affiliated faculty|emeritus faculty)$', re.I)
+
+
+def _gmu_titles(rank, section):
+    """The page's own rank line, plus the section heading when the page files the person outside plain 'Faculty'."""
+    titles = [rank] if rank else []
+    if section and not re.fullmatch(r'faculty', section, re.I) and section.lower() not in rank.lower():
+        titles.append(section)
+    return titles
+
+
+def gmu_cs_legacy_faculty(h):
+    """GMU CS 2016 (cs.gmu.edu/faculty/): table.faculty rows, name in b.factitle, the rank in the first <p> after it; <h1> headings
+    ('Affiliated Faculty', 'Emeritus Faculty') start sections, the first section has no heading. Office, phone, e-mail, bio dropped."""
+    out = []
+    section = 'Faculty'
+    for m in re.finditer(r'<h1>(.*?)</h1>|<b class="factitle">(.*?)</b>\s*<p>([^<\n]*)', h, re.S | re.I):
+        if m.group(1) is not None:
+            section = clean(m.group(1)) or section
+            continue
+        name, rank = clean(m.group(2)), clean(m.group(3))
+        if name and rank and re.search(r'professor|lecturer|instructor|faculty', rank, re.I):
+            out.append(dict(name_listed=name, titles=_gmu_titles(rank, section), homepage=None, division=section, profile=None))
+    return out
+
+
+FORMATS['gmu_cs_legacy_faculty'] = (gmu_cs_legacy_faculty, re.compile(r'class="factitle"'))
+
+
+def gmu_cs_directory(h):
+    """GMU CS 2016-2025 (cs.gmu.edu/directory/): div.person under h3 section headings; name = div.name link (the /directory/detail/ profile),
+    rank = div.jobtitle. One page lists Faculty, Adjunct, Affiliated and Emeritus Faculty (kept, the heading is the division) plus Postdoctoral
+    Scholars and Staff (dropped). The contact block is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for div in soup.select('div.person'):
+        head = div.find_previous('h3')
+        section = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+        if not _GMU_SECTION_KEEP.match(section):
+            continue
+        link = div.select_one('div.name a[href]')
+        title = div.select_one('div.jobtitle')
+        if link is None or title is None:
+            continue
+        name = ' '.join(link.get_text(' ', strip=True).split())
+        rank = ' '.join(title.get_text(' ', strip=True).split())
+        if name and rank:
+            out.append(dict(name_listed=name, titles=_gmu_titles(rank, section), homepage=None, division=section, profile=link['href']))
+    return out
+
+
+FORMATS['gmu_cs_directory'] = (gmu_cs_directory, re.compile(r'class="directory"[^>]*>(?:(?!</html>).)*class="jobtitle"', re.S))
+
+
+def gmu_cs_profiles(h):
+    """GMU CS 2026- (cs.gmu.edu/people/faculty, .../affiliate-faculty): Drupal view, li.profile-item, name = div.view-profile-title link,
+    rank = div.view-profile-positions. Paged ten per page (?page=N, page 0 = the base URL)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('li.profile-item'):
+        link = li.select_one('.view-profile-title a[href]')
+        pos = li.select_one('.view-profile-positions')
+        if link is None or pos is None:
+            continue
+        name = ' '.join(link.get_text(' ', strip=True).split())
+        rank = ' '.join(pos.get_text(' ', strip=True).split())
+        if name and rank:
+            out.append(dict(name_listed=name, titles=[rank], homepage=None, division=None, profile=link['href']))
+    return out
+
+
+FORMATS['gmu_cs_profiles'] = (gmu_cs_profiles, re.compile(r'class="profile-item"'))
+
+
+def gmu_cs_adjunct_blocks(h):
+    """GMU CS 2026 adjunct page (people/faculty/adjunct-faculty): one text block per person, <p><strong>Name</strong><br>Rank, Department<br>Email..;
+    the e-mail and research-interest lines are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for p in soup.select('div.field--name-body p'):
+        strong = p.find('strong', recursive=False)
+        if strong is None or p.find('br') is None:
+            continue
+        name = ' '.join(strong.get_text(' ', strip=True).split())
+        lines = []
+        for node in strong.next_siblings:
+            if getattr(node, 'name', None) == 'br':
+                continue
+            text = ' '.join((node.get_text(' ', strip=True) if hasattr(node, 'get_text') else str(node)).split())
+            if re.match(r'(?:Email|E-mail|Research Interests?)\b', text, re.I):
+                break
+            if text:
+                lines.append(text)
+            if lines:
+                break
+        if name and lines and re.search(r'professor|lecturer|instructor|faculty', lines[0], re.I):
+            out.append(dict(name_listed=name, titles=lines[:1], homepage=None, division='Adjunct Faculty', profile=None))
+    return out
+
+
+FORMATS['gmu_cs_adjunct_blocks'] = (gmu_cs_adjunct_blocks, re.compile(r'Meet Our Adjunct Faculty'))
+
+
+def gmu_cs_emeriti_list(h):
+    """GMU CS 2026 emeriti page (people/faculty/emeriti-faculty): <li>[<a>Name</a>], Rank Emeritus; the name ends at the first comma outside the link."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('div.field--name-body li'):
+        text = ' '.join(li.get_text(' ', strip=True).split())
+        m = re.match(r'^(.+?)\s*,\s+(.*Emerit(?:us|a).*)$', text)
+        if not m:
+            continue
+        link = li.find('a', href=True)
+        name = m.group(1).strip(' ,')
+        out.append(dict(name_listed=name, titles=[m.group(2).strip()], homepage=link['href'] if link else None, division='Emeritus Faculty', profile=None))
+    return out
+
+
+FORMATS['gmu_cs_emeriti_list'] = (gmu_cs_emeriti_list, re.compile(r'Professor emeriti</em> is a special status'))
+
+
+def gmu_cs_any(h):
+    """Dispatch for every GMU CS slot: legacy table (2016), /directory/ (2016-2025), 2026 profile list, adjunct blocks, emeriti list."""
+    for detector, fn in ((r'class="factitle"', gmu_cs_legacy_faculty), (r'class="jobtitle"', gmu_cs_directory),
+                         (r'class="profile-item"', gmu_cs_profiles), (r'Meet Our Adjunct Faculty', gmu_cs_adjunct_blocks),
+                         (r'Professor emeriti</em> is a special status', gmu_cs_emeriti_list)):
+        if re.search(detector, h):
+            return fn(h)
+    return []
+
+
+FORMATS['gmu_cs_any'] = (gmu_cs_any, re.compile(r'class="factitle"|class="jobtitle"|class="profile-item"|Meet Our Adjunct Faculty|Professor emeriti</em> is a special status'))
