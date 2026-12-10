@@ -28,3 +28,18 @@ PIs whose professor-rank span had listing gaps and no reviewed period.
 The derived `deep-gap-evidence.json` and `holds.json` stay untracked in schools/ucla/derived.
 
 **Not done here:** no census or build was re-run. Stage-7 paper windows pick up the new periods at the school's next rebuild.
+
+## Source ladder (D-0143, 2026-12-10)
+Gate 4 before: 3 UNRESOLVED PIs (Hongjing Lu 2018-2019, P. Jeffrey Brantingham 2025, Jeff Burke 2019-2025). After: 0 open (period 7, contiguous 169).
+
+Steps 1, 2 and 4 were not needed beyond what `deep` already tried (16, 16 and 8 per-person URLs); the three gaps are not roster-page gaps of the CS/ECE/STAT/MATH department rosters but listings in a different General Catalog chapter (the PI's other unit), so step 3 (dated registrar catalogs, D-0109 source) closed all of them. The department sites www.cs.ucla.edu etc. stay unused (robots name ClaudeBot). catalog.registrar.ucla.edu robots: `User-agent: *` Allow.
+
+| Department-year | Source (step 3) | PIs closed |
+|---|---|---|
+| Psychology 2018, 2019 | General Catalog 2018-19 (PDF created 2018-07-12) and 2019-20 (2019-08-01), Professors: "Hongjing Lu, PhD" (stored PDFs already in the store) | Hongjing Lu |
+| Anthropology 2025 | General Catalog 2025-26 Anthropology roster, rendered 2026-12-10 (js_render, dom sha 5507aa94...), Professors: "P. Jeffrey Brantingham, PhD" | P. Jeffrey Brantingham |
+| Theater 2019-2025 | Catalog 2019-20, 2020-21, 2021-22 PDFs and rendered 2022-23..2025-26 Theater rosters: "Jeffrey A. Burke, MS, MFA, in Residence" (2019-2023), "Jeffrey A. Burke, MS, MFA" (2024-2025) | Jeff Burke |
+
+An edition counts for the calendar year its academic year starts in (tool convention). Jeff Burke: the in-residence series is the same as his 2018 source (Professor-in-Residence) and the census rank is `research`, not ladder; identity rests on name form, school and rank (no cross-reference printed). New captures (5 rendered pages) are in the ucla capture store, job 32819153.
+
+Still UNRESOLVED: none.
