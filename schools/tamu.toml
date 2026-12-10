@@ -1,0 +1,226 @@
+# Texas A&M University charter. Owner scope D-0135 (2026-12-09), refining D-0099/D-0103: College Station is the school. Texas A&M University at Qatar
+# (I58152225, a lineage child in OpenAlex) is abroad: excluded. Texas A&M University at Galveston (I164185940) is a domestic campus that OpenAlex files
+# as a sibling under the System, with its own ROR and its own domain: excluded by the conservative default and flagged as an owner question. The other
+# Texas A&M University System members (Commerce = East Texas A&M, Corpus Christi, Kingsville, Texarkana, Victoria, San Antonio, Central Texas,
+# International, Prairie View, Tarleton, West Texas) are separate universities: out. TEES (state agency of the System), the Health Science Center,
+# the School of Law and AgriLife are placed in ids_note. Traps: bare "Texas A&M" is ambiguous (System, any member), "West Texas A&M University" and
+# "East Texas A&M University" contain "Texas A&M University", and qatar.tamu.edu sits under the tamu.edu domain.
+key = "tamu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Texas A&M University"                 # full official name ("University of Michigan")
+short = "Texas A&M University"                # display name ("Michigan")
+site_uni = "texas-a-m-university"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1117                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I91045830"]
+openalex_related = ["I4391767840"]
+openalex_excluded = ["I58152225", "I164185940", "I173268674", "I173388201", "I51380931", "I181414168", "I131740757", "I1335518801", "I76756774", "I96749437", "I206651237", "I188674872", "I250520410", "I4405272820"]
+ror = "https://ror.org/01f5ytq51"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Texas A&M' and lineage I91045830, I164185940, I4391767840; no API call, the live ROR API was not queried): I91045830 'Texas A&M University', ROR 01f5ytq51, US, education, lineage [I91045830]; the snapshot's institutions file holds it as the primary id of the shared discovery extension ext-onboard44-1209. Parent: Texas A&M University System I173268674 (never swept, excluded).
+Lineage children (their lineage holds I91045830), each read: Texas A&M University at Qatar I58152225 (ROR 03vb4dm14, QA; a branch campus abroad, D-0135: excluded; the system's Doha campus is the only one OpenAlex files under College Station); Texas A&M University School of Law I4210131387 (Fort Worth, same legal university, no computing: stays in the lineage); Texas A&M Health Science Center I125029298 (medicine: admitted only through the CS-related rule, stays in the lineage); Texas A&M Engineering Experiment Station (TEES) I4391767840 (government type, ROR 03p8qrw52; TEES is a state agency of the Texas A&M University System, not a unit of the university, though its engineering researchers work in College Station and carry both names: placed as RELATED, so it is swept and an authorship tagged only with it counts only when its raw string matches the affiliation regex, never on the id; flagged for the owner).
+Same-name or sibling institutions, none in the lineage, excluded (D-0099/D-0135): Texas A&M University at Galveston I164185940 (ROR 00w0k4e67; domestic campus, separately recorded under the System in OpenAlex with its own domain tamug.edu; whether it is the same legal university and unranked separately is not settled by the snapshot: owner question; conservative = out), Texas A&M University-Victoria I173388201 (now a Houston-area/Victoria member), Texarkana I51380931, Kingsville I181414168, Texas A&M International University I131740757 (Laredo), San Antonio I1335518801, Central Texas I76756774, Corpus Christi I96749437, East Texas A&M University I206651237 (formerly Texas A&M University-Commerce), West Texas A&M University I188674872, Prairie View A&M University I250520410, Texas A&M Transportation Institute I4405272820 (a System agency under TEES-like status, government type, not in the lineage).
+AgriLife (Research, Extension), the Texas A&M Forest Service, AgriLife Extension and the Texas Division of Emergency Management are System agencies: OpenAlex has no institution record for AgriLife or the Forest Service in the snapshot (searches for 'AgriLife' and 'Forest' returned nothing), so they cannot be swept by id; their people count only through the regex when a string names Texas A&M University.
+No teaching hospital belongs to the university: the College of Medicine's clinical partners (Baylor Scott & White Health I4210160418, Houston Methodist I1295876152, Baylor University Medical Center I2802366037, the Central Texas Veterans Health Care System I4210116927, MD Anderson I1343551460, Texas Medical Center I1337852284) are independent systems that OpenAlex lists as 'related' associates of the Health Science Center or the university. They are NOT related ids here (not swept); recorded so the decision is visible. Flag: none needed under the 'hospitals related, regex-only' rule since there is no owned hospital."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["tamu.edu"]
+email_domains = ["tamu.edu", "cse.tamu.edu", "cs.tamu.edu", "ece.tamu.edu", "stat.tamu.edu", "engr.tamu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["qatar.tamu.edu", "tamug.edu", "tamuc.edu", "tamucc.edu", "tamuk.edu", "tamut.edu", "tamiu.edu", "tamusa.edu", "tamuct.edu", "tamuv.edu", "tarleton.edu", "wtamu.edu", "pvamu.edu", "tamus.edu", "tti.tamu.edu"]
+
+[affiliation]
+regex = '''(?<!west\s)(?<!east\s)\btexas\s+a\s*(?:&(?:amp;)?|and|\+)\s*m\s+(?:univ(?:ersity|\.)?(?![a-z])|health\s+science\s+center)(?![\s,(\-–—]*(?:(?:at|in)\s+)?(?:qatar|galveston|commerce|corpus|kingsville|texarkana|victoria|san\s+antonio|central\s+texas|international|system)\b)|(?<!qatar\.)(?<!galveston\.)\btamu\b(?![\s,(\-–—]*(?:qatar|galveston|commerce|cc|corpus|kingsville|texarkana|victoria)\b)|(?<![\w.-])(?:(?!qatar\b)[\w-]+\.)*tamu\.edu\b'''
+excluded_regex = '''(?:\btexas\s+a\s*(?:&(?:amp;)?|and|\+)\s*m\s+(?:univ(?:ersity|\.)?[\s,(\-–—]*(?:(?:at|in)\s+)?)?(?:qatar|galveston|commerce|corpus|kingsville|texarkana|victoria|san\s+antonio|central\s+texas|international|system)\b|\b(?:west|east)\s+texas\s+a\s*(?:&(?:amp;)?|and)\s*m\b|\bprairie\s+view\s+a\s*(?:&(?:amp;)?|and)\s*m\b|\btamu\s*(?:qatar|galveston|commerce|cc|kingsville|texarkana)\b|\btamug\b|\btamuq\b|(?<![\w.-])(?:[\w-]+\.)*(?:qatar\.tamu\.edu|tamug\.edu|tamuc\.edu|tamucc\.edu|tamuk\.edu|tamut\.edu|tamiu\.edu|tamusa\.edu|tamuct\.edu|tamuv\.edu|tarleton\.edu|wtamu\.edu|pvamu\.edu|tamus\.edu)\b)'''
+loose = '''\btexas\s+a\s*(?:&(?:amp;)?|and)\s*m\b.{0,40}\b(?:college\s+station|77843|77840)\b|\bcollege\s+station,?\s+(?:tx|texas)\b.{0,40}\b(?:texas\s+a\s*(?:&|and)\s*m|tamu)\b|\btamu\.edu\b|\btexas\s+a\s*(?:&(?:amp;)?|and)\s*m\s+univ(?:ersity|\.)?\b'''
+own_units = '''\bdepartment\s+of\s+computer\s+science\s+(?:and|&)\s+engineering\b.{0,40}\btexas\s+a\s*(?:&|and)\s*m\b|\btexas\s+a\s*(?:&|and)\s*m\s+engineering\s+experiment\s+station\b|\bmays\s+business\s+school\b|\bharold\s+vance\s+department\s+of\s+petroleum\s+engineering\b|\bdwight\s+look\s+college\s+of\s+engineering\b|\binstitute\s+for\s+data\s+science\b.{0,40}\btexas\s+a\s*(?:&|and)\s*m\b|\bcenter\s+for\s+remote\s+health\s+technologies\b'''
+must_match = [
+  "Texas A&M University",
+  "Texas A&M University, College Station, TX 77843, USA",
+  "Texas A&M University, College Station",
+  "Texas A&amp;M University",
+  "Texas A and M University",
+  "Texas A & M University",
+  "Texas A&M Univ.",
+  "Department of Computer Science and Engineering, Texas A&M University",
+  "Dwight Look College of Engineering, Texas A&M University",
+  "Texas A&M University College of Medicine",
+  "Texas A&M University School of Law",
+  "Texas A&M Health Science Center",
+  "TAMU",
+  "TAMU, College Station",
+  "Department of Electrical and Computer Engineering, Texas A&M University (DBLP note)",
+  "person@tamu.edu",
+  "person@cse.tamu.edu",
+  "https://engineering.tamu.edu/cse/profiles/index.html",
+  "https://artsci.tamu.edu/statistics/contact/profiles/index.html",
+]
+must_not_match = [
+  "Texas A&M University at Qatar",
+  "Texas A&M University - Qatar",
+  "Texas A&M University in Qatar, Doha",
+  "Texas A&M University at Galveston",
+  "Texas A&M University-Galveston",
+  "Texas A&M University-Commerce",
+  "Texas A&M University - Commerce",
+  "Texas A&M University–Corpus Christi",
+  "Texas A&M University Corpus Christi",
+  "Texas A&M University-Kingsville",
+  "Texas A&M University-Texarkana",
+  "Texas A&M University-Central Texas",
+  "Texas A&M University-San Antonio",
+  "Texas A&M University-Victoria",
+  "Texas A&M International University, Laredo",
+  "Texas A&M University System",
+  "Texas A&M University System Health Science Center-Commerce",
+  "Texas A&M",
+  "Texas A&M Engineering Experiment Station",
+  "Texas A&M AgriLife Research",
+  "Texas A&M Transportation Institute",
+  "West Texas A&M University",
+  "East Texas A&M University",
+  "Prairie View A&M University",
+  "TAMU Qatar",
+  "TAMU-CC",
+  "TAMUG, Galveston",
+  "person@qatar.tamu.edu",
+  "person@tamug.edu",
+  "person@tamuc.edu",
+  "person@tamucc.edu",
+  "person@tamuk.edu",
+  "person@pvamu.edu",
+  "https://nottamu.edu.example.org/",
+  "University of Texas at Austin",
+  "Texas Tech University",
+  "Rice University, Houston, TX",
+  "Baylor University, Waco, TX",
+]
+
+[dblp]
+affiliation_strings = ["Texas A&M University", "Texas A&M University, College Station", "Texas A&M University College Station", "Texas A&M Univ.", "TAMU, College Station", "Texas A&M Health Science Center", "Texas A&M University School of Law"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE", "ECE", "ISEN", "STAT"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Computer Science and Engineering" = 'computer science|\bcse\b|computing', "Electrical and Computer Engineering" = 'electrical.*computer engineering|electrical and computer', "Industrial and Systems Engineering" = 'industrial.*systems engineering|industrial and systems', "Statistics" = '^statistics|department of statistics', "Mathematics" = '^mathematics' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CSE = "Computer Science and Engineering", ECE = "Electrical and Computer Engineering", ISEN = "Industrial and Systems Engineering", STAT = "Statistics" }
+full_codes = ["CSE"]
+
+[periods]
+school_regex = '''\btexas\s+a\s*(?:&|and)\s*m\s+univ(?:ersity|\.)?(?![\s,(\-–—]*(?:(?:at|in)\s+)?(?:qatar|galveston|commerce|corpus|kingsville|texarkana|victoria|san\s+antonio|central\s+texas|international|system)\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Engineering, Texas A&M University (listed at the college site under /cse/; the department's own host cse.tamu.edu now redirects there)"
+title_match = 'computer science|\bcse\b|computing'
+coverage = "full"
+url = "https://engineering.tamu.edu/cse/profiles/index.html"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "engineering.tamu.edu/cse/profiles/index.html"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  # Stage 1 owns the listing eras: the 2016-2022 pages lived at cse.tamu.edu (people/faculty); none were captured or read at stage 0.
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://engineering.tamu.edu/electrical/profiles/index.html"
+listings = []
+
+[[affiliated_units]]
+code = "ISEN"
+name = "Industrial and Systems Engineering"
+url = "https://engineering.tamu.edu/industrial/profiles/index.html"
+listings = []
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://artsci.tamu.edu/statistics/contact/profiles/index.html"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = "https://oaktrust.library.tamu.edu/"
+endpoints = []
+robots = "disallowed-for-ai-agents"
+note = "OAKTrust (DSpace) robots.txt names ClaudeBot and other AI agents with Disallow: /; host use = none, never asked. Theses reach the atlas through OpenAlex and CORE only."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["theses with adviser metadata (through OpenAlex and CORE; OAKTrust is never asked)", "department PhD alumni and student lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://engineering.tamu.edu/cse/research/index.html"]
+
+[repository]
+name = "OAKTrust (Texas A&M University Libraries; through OpenAlex and CORE; never asked directly, robots disallows AI agents)"
+pattern = 'oaktrust\.library\.tamu\.edu|hdl\.handle\.net/1969\.1/'
+
+[store]
+path = "stores/tamu"
+
+[[hosts]]
+host = "engineering.tamu.edu"
+use = "live"
+purpose = "College of Engineering site: CSE, ECE and ISEN faculty profiles"
+probe = "https://engineering.tamu.edu/cse/profiles/index.html"
+
+[[hosts]]
+host = "cse.tamu.edu"
+use = "wayback-only"
+purpose = "Legacy CSE host (301 to engineering.tamu.edu/cse); historical captures"
+probe = "https://cse.tamu.edu/"
+
+[[hosts]]
+host = "artsci.tamu.edu"
+use = "live"
+purpose = "College of Arts and Sciences: Statistics faculty profiles"
+probe = "https://artsci.tamu.edu/statistics/contact/profiles/index.html"
+
+[[hosts]]
+host = "stat.tamu.edu"
+use = "wayback-only"
+purpose = "Legacy Statistics host (301 to artsci.tamu.edu/statistics); historical captures"
+probe = "https://stat.tamu.edu/people/"
+
+[[hosts]]
+host = "oaktrust.library.tamu.edu"
+use = "none"
+purpose = "OAKTrust thesis repository: robots names ClaudeBot and AI agents (Disallow), plain fetches get HTTP 403"
+probe = "https://oaktrust.library.tamu.edu/"
