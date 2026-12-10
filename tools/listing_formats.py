@@ -8361,3 +8361,35 @@ def tudarmstadt_inf_personen_professors(h):
 
 
 FORMATS['tudarmstadt_inf_personen_professors'] = (tudarmstadt_inf_personen_professors, re.compile(r'(?!)'))
+
+
+_RICE_GA_DROP = re.compile(r'postdoc|research scientist|programmer|staff|research associate', re.I)
+
+
+def rice_ga_catalog(h):
+    """Rice General Announcements (ga.rice.edu, CourseLeaf; one edition per academic year, the edition printed in the page, e.g. 2017-2018) department page
+    .../engineering/computer-science/: in div#facultytextcontainer each `h2` is a rank heading (Chair, Professors, Lecturers, Professors, Joint Appointments,
+    Adjunct Professors, ...) followed by a `p` whose lines (split at <br>) are the names. Title = the heading; division = Joint / Adjunct / Faculty.
+    Postdoctoral associates and research scientists/programmers are dropped. The quote is the name and the heading it sits under."""
+    soup = BeautifulSoup(h, 'html.parser')
+    box = soup.select_one('#facultytextcontainer')
+    out = []
+    if box is None:
+        return out
+    title = None
+    for el in box.find_all(['h2', 'p']):
+        strong = el.find('strong') if el.name == 'p' else None
+        if el.name == 'h2' or (strong is not None and not el.find('br') and _rice_text(el) == _rice_text(strong)):
+            title = _rice_text(el)      # a rank heading; some editions print one as <p><strong> instead of h2
+            continue
+        if not title or _RICE_GA_DROP.search(title):
+            continue
+        group = 'Joint' if re.search(r'joint', title, re.I) else 'Adjunct' if re.search(r'adjunct', title, re.I) else 'Faculty'
+        for line in el.get_text('\n').split('\n'):
+            name = ' '.join(line.split())
+            if name:
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=group, profile=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['rice_ga_catalog'] = (rice_ga_catalog, re.compile(r'id="facultytextcontainer"'))

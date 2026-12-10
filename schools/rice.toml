@@ -113,7 +113,7 @@ unit = "Department of Computer Science, George R. Brown School of Engineering an
 title_match = 'computer science|computing|computer'
 coverage = "full"
 url = "https://csweb.rice.edu/people/faculty"
-listing_gaps = {2018 = "exact-URL CDX 2026-12-10: cs.rice.edu/people/faculty, /people, /faculty, /profiles/faculty, csweb.rice.edu/faculty and www variants have no 200 capture in 2018 (people/faculty 2017H2 then 2020H2; /faculty first 2019-02; csweb.rice.edu/faculty 2017-12 and 2019); the 2018-06 home page links /faculty and /profiles/faculty but neither is archived that year.", 2020 = "2020H1 has no 200 capture of any roster URL (cs.rice.edu/faculty first Drupal capture of the year is 2020-08, in H2); 2020H2 is covered by it.", 2021 = "2021H1: the Drupal 8 page is an empty shell filled from the profiles.rice.edu JSON feed, and the core Faculty+Computer Science feed is archived only from 2021-12 (profiles.rice.edu prefix CDX 2026-12-10; the 2021-06 captures are CS joint/adjunct only). 2021H2 is covered.", 2022 = "2022H2: no archived core feed capture (profiles.rice.edu prefix CDX lists Faculty+Computer Science feeds only 2021-12..2022-03 and 2023-08) and the csweb page is a shell.", 2023 = "2023H1: no archived core feed capture; 2023H2 core and adjunct are covered but no CS joint feed is archived for 2023, so joint faculty are missing that year.", 2024 = "No archived Faculty+Computer Science feed (profiles.rice.edu prefix CDX); csweb.rice.edu/people/faculty and cs.rice.edu/people/faculty captures (2024-06) are shells whose roster is built in the browser.", 2025 = "Same as 2024: only shell captures of the page, no archived feed.", 2026 = "2026H1 has only shell captures (2026-05 cs.rice.edu/people/faculty); 2026H2 is the live rendered page of 2026-12-10 (reviewed live source, 68 entries)."}
+listing_gaps = {2018 = "PARTIAL (both halves): no capture of the department roster URLs (exact-URL CDX 2026-12-10: cs.rice.edu/people/faculty, /people, /faculty, /profiles/faculty, csweb.rice.edu/faculty and www variants); roster taken from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) captures 20180330 (2017-2018 edition) and 20180928 (2018-2019 edition). Method check: against the department page of the same half-year the catalog holds about 80-90% of the names (40 of 51 in 2017H2) and omits part-time lecturers and some staff-titled scientists.", 2020 = "PARTIAL (H1): no 200 capture of any department roster URL in 2020H1 (cs.rice.edu/faculty first Drupal capture of the year is 2020-08); roster taken from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) capture 20200404 (2019-2020 edition). Catalog holds 35 of 45-54 names of the department page in 2019-2020 (misses lecturers/part-time, a few joint).", 2021 = "PARTIAL (H1): the department page is a browser-built shell and the core profiles.rice.edu feed is archived only from 2021-12; roster taken from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) capture 20210403 (2020-2021 edition). In 2021H2 the catalog holds 26 of the feed's 43 core names: its list was not updated between the 2019-20 and 2023-24 editions (misses new hires and lecturers).", 2022 = "PARTIAL (H2): no archived core feed capture and the csweb page is a shell; roster from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) capture 20221001 (2022-2023 edition); stale catalog list as in 2021 (26 of 43 core names in 2022H1).", 2023 = "PARTIAL (H1 and joint faculty): no archived core feed in 2023H1 (roster from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) capture 20230401, stale list: 27 of 48 core names in 2023H2) and no CS joint feed archived in 2023 (the catalog's Professors, Joint Appointments headings supply the joint faculty in all halves).", 2024 = "PARTIAL (H1): no archived feed and csweb/cs.rice.edu captures are shells; roster from the ga.rice.edu General Announcements CS page (Wayback, edition printed in the page; slot CS catalog) capture 20240330 (2023-2024 edition, stale list as in 2023). 2024H2 onward the catalog list is current (64 names; the 2026H2 catalog capture has 68 = the live rendered page)."}
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
@@ -184,6 +184,16 @@ listing_gaps = {2018 = "exact-URL CDX 2026-12-10: cs.rice.edu/people/faculty, /p
   prefix = false
   match = ""
   format = "rice_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS catalog"
+  kind = "main"
+  url = "ga.rice.edu/programs-study/departments-programs/engineering/computer-science/"
+  from = "20170101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "rice_ga_catalog"
   title_filter = ''
   [[departments.listing_groups]]
   name = "CS faculty, joint and adjunct feeds (profiles.rice.edu)"
@@ -301,4 +311,10 @@ probe = ""
 host = "profiles.rice.edu"
 use = "wayback-only"
 purpose = "Rice profiles JSON:API (/jsonapi/node/profile) that fills the Drupal 8 CS faculty page from 2020-09; the archived feed is the roster for 2021-2023 (stage 1 2026-12-10)"
+probe = ""
+
+[[hosts]]
+host = "ga.rice.edu"
+use = "wayback-only"
+purpose = "Rice General Announcements (CourseLeaf catalog, one edition per academic year; the CS page lists faculty by rank). Live robots.txt is a generic `*` group disallowing /archive/ among others (no AI-crawler group), so past editions are read from Wayback captures only (stage 1 gap pass 2026-12-10)"
 probe = ""

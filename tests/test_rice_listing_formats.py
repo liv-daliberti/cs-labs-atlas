@@ -75,3 +75,28 @@ def test_feed_text_reaches_the_quote_blocks():
     blocks = jp.blocks(FEED_2021.encode())
     assert blocks[0] == ['b', 'Zoran Budimlić'] and ['b', 'Senior Research Scientist'] in blocks
     assert all('@' not in b[1] for b in blocks) and json.loads(FEED_2021)
+
+
+GA_2018 = '<div id="facultytextcontainer" class="tab_content" role="tabpanel">\n\t\t\t\t<a name="facultytext"></a><div class="clearfix">\n<div class="cola">\n<h2>Chair</h2>\n<p>Luay Nakhleh</p>\n<h2>Professors</h2>\n<p>Robert S. Cartwright, Jr.<br/>\nKeith Cooper<br/>\nAlan L. Cox<br/>\nRonald N. Goldman</p>\n<h2>Associate Professors</h2>\n<p>Swarat Chaudhuri</p>\n<h2>Assistant Professors</h2>\n<p>Anshumali Shrivastava</p>\n<h2>Professors in the Practice</h2>\n<p>Scott E. Cutler</p>\n<h2>Lecturers</h2>\n<p>John Greiner<br/>\nMackale Joyner<br/>\nStephen Wong</p>\n<h2>Postdoctoral Research Associates</h2>\n<p>Hassan Abdellatif<br/>\nDinler Antunes<br/>\nTiago Cogumbreiro<br/>\nNeil Dantam</p>\n</div></div></div>'
+GA_2021 = '<div id="facultytextcontainer" class="page_content tab_content" role="tabpanel" aria-labelledby="facultytexttab" >\n\t\t\t\t<a name="facultytext"></a><div class="clearfix">\n<div class="cola">\n<h2>Chair</h2>\n<p>Luay K. Nakhleh</p>\n<h2>Professors</h2>\n<p>Robert S. Cartwright, Jr.<br/>\nKeith D. Cooper<br/>\nAlan L. Cox<br/>\nRonald N. Goldman</p>\n<h2>Associate Professors</h2>\n<p>Swarat Chaudhuri</p>\n<h2>Assistant Professors</h2>\n<p>Ang Chen<br/>\nNathan Dautenhahn<br/>\nAnastasios Kyrillidis<br/>\nKonstantinos Mamouras</p>\n<h2>Research Professor</h2>\n<p>Vivek Sarkar</p>\n<h2>Postdoctoral Research Associates</h2>\n<p>Dinler Antunes<br/>\nDipak Chaudhari<br/>\nDidier Devaurs<br/>\nDror Fried</p>\n</div></div></div>'
+
+
+def test_ga_catalog_editions_2017_18_and_2020_21():
+    """Rice General Announcements CS page (ga.rice.edu), Wayback captures 20180413 (2017-2018 edition) and 20210508 (2020-2021 edition)."""
+    rows = F.rice_ga_catalog(GA_2018)
+    assert rows[0]['name_listed'] == 'Luay Nakhleh' and rows[0]['titles'] == ['Chair']
+    assert any(r['name_listed'] == 'Keith Cooper' and r['titles'] == ['Professors'] and r['division'] == 'Faculty' for r in rows)
+    assert not any('Postdoctoral' in str(r['titles']) for r in rows) and not any(r['name_listed'] == 'Hassan Abdellatif' for r in rows)
+    rows21 = F.rice_ga_catalog(GA_2021)
+    assert rows21 and all(r['quote_parts'] == [r['name_listed'], r['titles'][0]] for r in rows21)
+    assert not F.is_paged(GA_2018) and '@' not in str(rows21)
+
+
+GA_STRONG_HEADING = '<div id="facultytextcontainer"><div class="colb"><h2>Adjunct Associate Professor</h2><p>Ken Chen</p><p><strong style="font-size:1.5em; font-weight:bold">Adjunct Assistant Professors</strong></p><p>Julia Badger<br/>\nErez Lieberman-Aiden</p></div></div>'
+
+
+def test_ga_catalog_strong_heading_is_a_heading_not_a_name():
+    """The 2021-22 to 2023-24 editions print 'Adjunct Assistant Professors' as <p><strong>, not h2 (capture 20211002)."""
+    rows = F.rice_ga_catalog(GA_STRONG_HEADING)
+    assert [r['name_listed'] for r in rows] == ['Ken Chen', 'Julia Badger', 'Erez Lieberman-Aiden']
+    assert rows[1]['titles'] == ['Adjunct Assistant Professors'] and rows[1]['division'] == 'Adjunct'
