@@ -1,0 +1,179 @@
+# The Imperial College London charter. Owner scope D-0135 (refining D-0099/D-0103): the legal university and its domestic campuses
+# (South Kensington, White City, Hammersmith, Silwood Park); Imperial College Business School is internal. The Faculty of Medicine counts only through
+# the CS-related rule; NHS trusts and hospitals are related, regex-only; joint, separately incorporated or overseas bodies are excluded.
+# Department of Computing in full; Electrical and Electronic Engineering and Mathematics affiliated.
+key = "imperial"
+name = "Imperial College London"
+short = "Imperial"
+site_uni = ""
+status = "onboarding"
+order = 1117
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I47508984"]
+openalex_related = ["I153355300", "I2801748203", "I4210106957", "I2802369498", "I2799869770", "I2801629893"]
+openalex_excluded = ["I4405255610", "I4405277948", "I4405278172", "I4405278388", "I4400008925", "I4405263025", "I4210161592", "I4392738229"]
+ror = "https://ror.org/041kmwe10"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot only (bin/atlas run tools/oa_institutions.py lineage I47508984, search 'Imperial College'; no API call): I47508984 'Imperial College London', ROR 041kmwe10, GB, education, no parent; lineage = itself plus 8 children. The live ROR API was not queried; the ROR id is the snapshot record's. Owner scope D-0135 (2026-12-09): the legal university only; medicine only through the CS-related rule; NHS trusts related, regex-only; joint, separately incorporated and overseas bodies excluded.
+Lineage children, each read before placing (all excluded; none is a parent of the university and the snapshot shows 0 works under any of them yet, so nothing carrying the school's own id is lost):
+ - KIOS Research and Innovation Center of Excellence I4405255610: a University of Cyprus centre of excellence that OpenAlex also lists under Imperial (Imperial is a partner); lineage is University of Cyprus + Imperial. Joint: excluded.
+ - Abraham de Moivre I4405277948, Ayrton-Blériot Engineering Laboratory I4405278172, "Antoine Lavoisier" Multiscale Metabolism International Research Laboratory I4405278388: CNRS-Imperial international research laboratories (lineage CNRS + Imperial). Joint with a foreign national body: excluded.
+ - John Adams Institute for Accelerator Science I4400008925: joint Oxford / Royal Holloway / Imperial institute (lineage also holds Oxford and Royal Holloway). Joint: excluded.
+ - MRC Centre of Research Excellence in Restorative Neural Dynamics I4405263025: multi-institution MRC centre (lineage holds Oxford, UCL, GOSH, MRC and others). Joint: excluded.
+ - MRC London Institute of Medical Sciences I4210161592: an MRC institute on the Hammersmith campus, run with Imperial and the NIHR; MRC-owned, not an Imperial department. Excluded conservatively (owner question in the stage report).
+ - MRC Centre for Environment and Health I4392738229: MRC centre run jointly by Imperial and King's College London (lineage also holds MRC). Joint: excluded.
+Related, regex-only (hospitals and trusts where Imperial staff hold clinical appointments; they credit papers of in-scope PIs and never add a PI): Imperial College Healthcare NHS Trust I153355300 (the trust that runs Hammersmith, St Mary's, Charing Cross and the Western Eye), Hammersmith Hospital I2801748203, St Mary's Hospital I4210106957, Charing Cross Hospital I2802369498, Chelsea and Westminster Hospital NHS Foundation Trust I2799869770, West Middlesex University Hospital I2801629893. The other associated hospitals OpenAlex lists (Ealing, Mount Vernon, Northwick Park, Harefield, Hillingdon, St Peter's, St Mark's, Royal Marsden) are left unswept and unlisted, as are The George Institute for Global Health I4210110309 (a separate charity), Imperial College Healthcare Charity I4210117879 (a funder) and Imperial Consultants I4210128688 (a company).
+Look-alikes never swept: Imperial College London Diabetes Centre I4210119984 (Abu Dhabi, an overseas presence), Imperial College of Toronto I4210154034, Imperial College of Business Studies I4210163589 (Pakistan), Imperial Valley College I2802000487, Imperial War Museum, Imperial Oil, Imperial Brands."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["imperial.ac.uk"]
+email_domains = ["imperial.ac.uk", "ic.ac.uk"]
+wayback_only_suffixes = []
+excluded_hosts = ["nhs.uk", "icht.nhs.uk", "imperial.nhs.uk"]
+
+[affiliation]
+regex = '''\bimperial\s+college\b(?!\s+(?:healthcare|of\s+(?:toronto|business\s+studies)|charity|(?:london\s+)?diabetes))|(?<![\w.-])(?:[\w-]+\.)*(?:imperial|ic)\.ac\.uk\b(?!\.[a-z])'''
+excluded_regex = '''\bimperial\s+college\s+healthcare\s+nhs\b|\bimperial\s+college\s+(?:london\s+)?diabetes\s+cent(?:re|er)\b|\bimperial\s+college\s+of\s+(?:toronto|business\s+studies)\b'''
+loose = '''\bimperial\s+college\b|\b(?:imperial|ic)\.ac\.uk\b'''
+own_units = '''\bdata\s+science\s+institute\b|\bi-x\b|\bsilwood\s+park\b|\bgrantham\s+institute\b|\bnational\s+heart\s+and\s+lung\s+institute\b|\bhamlyn\s+centre\b'''
+must_match = [
+  "Imperial College London",
+  "Imperial College London, London, UK",
+  "Department of Computing, Imperial College London, London SW7 2AZ, UK",
+  "Imperial College of Science, Technology and Medicine, London, UK",
+  "Imperial College Business School, Imperial College London",
+  "Imperial College, London, United Kingdom",
+  "Faculty of Medicine, Imperial College London, Hammersmith Hospital, London",
+  "Imperial College Healthcare NHS Trust and Imperial College London",
+  "Data Science Institute, Imperial College London",
+  "person@imperial.ac.uk",
+  "person@ic.ac.uk",
+  "person@doc.ic.ac.uk",
+  "https://www.imperial.ac.uk/people/person/",
+  "Imperial College London, UK (DBLP note)",
+]
+must_not_match = [
+  "Imperial College Healthcare NHS Trust, London",
+  "Imperial College Healthcare NHS Trust, Hammersmith Hospital, London, UK",
+  "Imperial College London Diabetes Centre, Abu Dhabi",
+  "Imperial College of Toronto, Canada",
+  "Imperial College of Business Studies, Pakistan",
+  "Imperial College Healthcare Charity",
+  "Imperial Valley College, California",
+  "Imperial War Museum, London",
+  "Imperial University of Tokyo",
+  "Imperial Oil, Calgary, Canada",
+  "University College London, UK",
+  "King's College London, UK",
+  "Queen Mary University of London, UK",
+  "Royal Holloway, University of London",
+  "University of Cyprus, Nicosia",
+  "person@kcl.ac.uk",
+  "person@ucl.ac.uk",
+]
+
+[dblp]
+affiliation_strings = ["Imperial College London", "Imperial College", "Imperial College of Science, Technology and Medicine"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["COMP"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Computing" = 'computing|computer science', "Electrical and Electronic Engineering" = 'electrical and electronic engineering' }
+rank_words = { ladder = '\b(?:associate professor|assistant professor|senior lecturer|lecturer|reader)\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { COMP = "Computing" }
+full_codes = ["COMP"]
+
+[periods]
+school_regex = ''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "COMP"
+name = "Computing"
+unit = "Department of Computing, Faculty of Engineering"
+title_match = 'computing|computer science|computer'
+coverage = "full"
+url = "https://www.imperial.ac.uk/computing/people/academic-staff/"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.imperial.ac.uk/computing/people/academic-staff/"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "EEE"
+name = "Electrical and Electronic Engineering"
+url = "https://www.imperial.ac.uk/electrical-engineering/about/peoplefinder/"
+listings = ["www.imperial.ac.uk/electrical-engineering/about/peoplefinder/"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics (statistics and machine-learning groups)"
+url = "https://www.imperial.ac.uk/mathematics/about-us/people/academic-and-research-staff/"
+listings = ["www.imperial.ac.uk/mathematics/about-us/people/academic-and-research-staff/"]
+
+[thesis]
+kind = "dspace"
+base_url = "https://spiral.imperial.ac.uk/"
+endpoints = []
+robots = "allowed"
+note = "Spiral (Imperial's DSpace 7 repository). Its robots.txt, read 2026-12-09, disallows only search, admin and browse paths for the generic group; no AI-agent group seen. No endpoint is used yet; theses also reach the atlas through OpenAlex and CORE. Collect explicit thesis supervisor statements only; repository authorship alone is not advising."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository with explicit supervisor metadata", "dated official defence and graduation lists", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.imperial.ac.uk/computing/research/", "https://www.imperial.ac.uk/electrical-engineering/research/"]
+
+[repository]
+name = "Spiral, Imperial College London (through permitted repository metadata, OpenAlex and CORE)"
+pattern = 'spiral\.imperial\.ac\.uk|Spiral'
+
+[store]
+path = "stores/imperial"
+
+[[hosts]]
+host = "www.imperial.ac.uk"
+use = "live"
+purpose = "Department of Computing, Electrical and Electronic Engineering and Mathematics faculty listings; research groups"
+probe = "https://www.imperial.ac.uk/computing/people/academic-staff/"
+
+[[hosts]]
+host = "spiral.imperial.ac.uk"
+use = "live"
+purpose = "Spiral thesis repository (DSpace 7); initial probe"
+probe = "https://spiral.imperial.ac.uk/home"
