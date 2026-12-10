@@ -1,0 +1,242 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "tuwien"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "TU Wien"                 # full official name ("University of Michigan")
+short = "TU Wien"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I145847075"]
+openalex_related = []
+openalex_excluded = ["I4210100980", "I4210105054", "I4210112164"]
+ror = "https://ror.org/04d836q62"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot only (bin/atlas run tools/oa_institutions.py lineage I145847075 and search; no API call, no live ROR call): I145847075 'TU Wien', ROR 04d836q62, AT, education, no parent (its own root). Primary id from scratch/onboard44-1209/primary-ids.json. The ROR relationships were not independently verified.
+Scope (D-0135, refining D-0099/D-0103): the legal university in Vienna; no medical school; joint or separately incorporated entities out. The snapshot lineage lists 2 children plus 1 associated-only record; each was read and placed:
+ - excluded, joint entity: Vienna Center for Quantum Science and Technology I4210100980 (VCQ, education; its lineage array carries TU Wien, the University of Vienna and the Austrian Academy of Sciences I138211613, so it is a joint centre of three institutions).
+ - excluded, joint entity: Christian Doppler Laboratory for Thermoelectricity I4210105054 (facility; lineage carries TU Wien and the University of Vienna; a Christian Doppler Research Association laboratory, a separately funded joint unit).
+ - excluded, separately incorporated: Complexity Science Hub I4210112164 (CSH Vienna, nonprofit; OpenAlex lists it as 'related' to TU Wien, not as a lineage child; a separate association, D-0135).
+The parent I145847075 is the primary id and is NOT excluded. None of the three excluded ids is in another charter's ids or in the campaign's primary-ids.json.
+Not in the lineage and never swept (own OpenAlex lineages, D-0135): University of Vienna I129774422, Medical University of Vienna I76134821, Vienna University of Economics and Business (WU) I102248843, BOKU (own lineage), Institute of Science and Technology Austria I157556583, Austrian Academy of Sciences I138211613 (with its institutes), AIT Austrian Institute of Technology I132118926, SBA Research I4210167190, University of Veterinary Medicine Vienna I150540706, MODUL University Vienna I150545927, Vienna General Hospital I2802328216, and the Christian Doppler Research Association I4210101478. These are kept out by the affiliation regex and excluded_regex, not by openalex_excluded.
+Look-alike traps: 'University of Vienna' / 'Universität Wien' (without Technische), 'Medical University of Vienna', 'WU Vienna', 'FH Technikum Wien', 'TU Graz', 'TU Berlin', 'TU Delft', 'TU Munich', 'Technical University of Denmark', 'Technische Universität Wien' versus 'Wiener Neustadt' (University of Applied Sciences Wiener Neustadt), bare 'Vienna' or 'Wien'."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["tuwien.ac.at", "tuwien.at"]
+email_domains = ["tuwien.ac.at", "tuwien.at", "informatik.tuwien.ac.at", "ec.tuwien.ac.at", "ict.tuwien.ac.at", "student.tuwien.ac.at", "inf.tuwien.ac.at", "ifs.tuwien.ac.at"]
+wayback_only_suffixes = []
+excluded_hosts = ["univie.ac.at", "meduniwien.ac.at", "wu.ac.at", "boku.ac.at", "ist.ac.at", "ista.ac.at", "oeaw.ac.at", "ait.ac.at", "sba-research.org", "csh.ac.at", "fhtw.ac.at", "vcq.quantum.at", "fhwn.ac.at", "tugraz.at", "cdg.ac.at", "vetmeduni.ac.at"]
+
+[affiliation]
+regex = '''(?<![\w.-])Technische[nr]?\s+Universit(?:ä|ä|ae|a)t[\s,()-]{0,3}Wien\b|(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?Vienna\b|(?<![\w.-])Vienna\s+Univ(?:ersity|\.)?\s+of\s+Technology\b|(?<![\w.-])University\s+of\s+Technology,?\s+Vienna\b|(?<![\w.-])(?-i:TU)[\s.-]*(?i:Wien|Vienna)\b|(?<![\w.-])(?:[\w-]+\.)*tuwien\.(?:ac\.)?at\b(?!\.[a-z])'''
+excluded_regex = '''\bMedical\s+University\s+of\s+Vienna\b|\bMedizinische\s+Universit(?:ä|ae|a)t\s+Wien\b|\bMedUni\s+Wien\b|\bWU\s+(?:Vienna|Wien)\b|\bVienna\s+University\s+of\s+Economics\b|\bWirtschaftsuniversit(?:ä|ae|a)t\s+Wien\b|\bFH\s+Technikum\s+Wien\b|\bUAS\s+Technikum\s+Wien\b|\bUniversity\s+of\s+Natural\s+Resources\b|\bBOKU\b|\bIST\s+Austria\b|\bInstitute\s+of\s+Science\s+and\s+Technology\s+Austria\b|\bAustrian\s+Academy\s+of\s+Sciences\b|\bAIT\s+Austrian\b|\bAustrian\s+Institute\s+of\s+Technology\b|\bSBA\s+Research\b|\bComplexity\s+Science\s+Hub\b|\bUniversity\s+of\s+Veterinary\s+Medicine\b|(?<!Technical )\bUniversity\s+of\s+Vienna\b(?!\s+of\s+Technology)|(?<!Technische )(?<!Technischen )(?<!Technischer )\bUniversit(?:ä|ae|a)t\s+Wien\b'''
+loose = '''\bTechnisch\w*\s+Universit\w*.{0,20}Wien\b|\bTechnical\s+Univ\w*\.?.{0,20}Vienna\b|\bVienna\s+Univ\w*\.?\s+of\s+Technology\b|\b(?-i:TU)[\s.-]*(?i:Wien|Vienna)\b|\b(?:tuwien)\.(?:ac\.)?at\b'''
+own_units = '''\bResearch\s+Unit\s+of\s+Computer\s+Science\b|\bInstitute\s+of\s+Logic\s+and\s+Computation\b|\bInstitute\s+of\s+Visual\s+Computing\s+and\s+Human-Centered\s+Technology\b|\bInstitute\s+of\s+Information\s+Systems\s+Engineering\b|\bInstitute\s+of\s+Telecommunications\b|\bAustrian\s+Center\s+for\s+Digital\s+Humanism\b'''
+must_match = [
+  "TU Wien",
+  "TU Wien, Vienna, Austria",
+  "TU Wien, Institute of Logic and Computation, Austria",
+  "TU Vienna",
+  "TU-Wien",
+  "TU Vienna, Austria",
+  "Technische Universität Wien",
+  "Technische Universitaet Wien",
+  "Technische Universität Wien, Vienna, Austria",
+  "Technischen Universität Wien",
+  "Fakultät für Informatik, Technische Universität Wien",
+  "Vienna University of Technology",
+  "Vienna University of Technology, Vienna, Austria",
+  "Vienna Univ. of Technology",
+  "Institute of Computer Languages, Vienna University of Technology (TU Wien)",
+  "Technical University of Vienna",
+  "Technical University Vienna, Austria",
+  "Technical Univ. of Vienna",
+  "University of Technology, Vienna, Austria",
+  "Faculty of Informatics, TU Wien, Austria",
+  "Faculty of Electrical Engineering and Information Technology, TU Wien",
+  "Institute of Telecommunications, TU Wien, Vienna, Austria",
+  "Austrian Center for Digital Humanism, TU Wien",
+  "Complexity Science Hub Vienna and TU Wien",
+  "TU Wien and University of Vienna, Vienna Center for Quantum Science and Technology",
+  "person@tuwien.ac.at",
+  "person@informatik.tuwien.ac.at",
+  "https://informatics.tuwien.ac.at/people/",
+  "https://www.tuwien.at/en/inf",
+  "Computer Science, TU Wien (DBLP note)",
+]
+must_not_match = [
+  "University of Vienna, Vienna, Austria",
+  "Universität Wien, Austria",
+  "Faculty of Computer Science, University of Vienna",
+  "Medical University of Vienna, Austria",
+  "Medizinische Universität Wien",
+  "WU Vienna",
+  "Vienna University of Economics and Business, Austria",
+  "Wirtschaftsuniversität Wien",
+  "FH Technikum Wien, Vienna, Austria",
+  "University of Applied Sciences Technikum Wien",
+  "University of Natural Resources and Life Sciences, Vienna (BOKU)",
+  "Universität für Bodenkultur Wien",
+  "Institute of Science and Technology Austria (IST Austria), Klosterneuburg",
+  "Austrian Academy of Sciences, Vienna, Austria",
+  "AIT Austrian Institute of Technology, Vienna, Austria",
+  "SBA Research, Vienna, Austria",
+  "Complexity Science Hub Vienna, Austria",
+  "University of Veterinary Medicine Vienna",
+  "University of Applied Sciences Wiener Neustadt",
+  "Vienna Center for Quantum Science and Technology, University of Vienna",
+  "Technische Universität Graz",
+  "Graz University of Technology, Austria",
+  "TU Graz",
+  "Technische Universität Berlin",
+  "TU Berlin",
+  "TU Delft",
+  "TU Munich",
+  "Technical University of Munich",
+  "Technical University of Denmark",
+  "Technische Universität Darmstadt",
+  "Vienna, Austria",
+  "Wien, Austria",
+  "person@univie.ac.at",
+  "person@meduniwien.ac.at",
+  "https://www.univie.ac.at/",
+  "https://tuwien.at.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["TU Wien", "TU Vienna", "TU-Wien", "Technische Universität Wien", "Technische Universitaet Wien", "Technische Universitat Wien", "Vienna University of Technology", "Technical University of Vienna", "Technical University Vienna", "University of Technology, Vienna"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["INF", "ECE", "MATH"]
+center_units = []
+home_units = { "Informatics" = 'informatics|informatik|computer\s+science|\binf\b|computer\s+(?:languages|graphics|vision)|logic|software|visual\s+computing|information\s+systems|distributed|embedded|cybersecurity|security', "Electrical Engineering and Information Technology" = 'electrical|elektrotechnik|information\s+technology|informationstechnik|telecommunications|\betit\b|\bece\b|\bee\b|automation|microelectronics|photonics', "Mathematics and Geoinformation" = 'mathematics|mathematik|geoinformation|geodesy|geodäsie|photogrammetry|statistics|\bmath\b|\bmg\b', "Physics" = 'physics|physik|atom', "Mechanical and Industrial Engineering" = 'mechanical|maschinenwesen|industrial|wirtschaftsinformatik|production', "Civil and Environmental Engineering" = 'civil|bau|environmental|umwelt|architecture|architektur', "Technical Chemistry" = 'chemistry|chemie|process\s+engineering' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*o\.?\s*univ', teaching = '\bsenior\s+lecturer\b|\blecturer\b|\bsenior\s+teacher', research = '\bassistant\s+professor\b|\bassociate\s+professor\b|\bsenior\s+scientist\b|\bsenior\s+researcher\b|\bprivatdozent|\bpriv\.?\s*doz|\bassoz\.\s*prof|\bassoc\.\s*prof|\bua\.?\s*prof|\bprojektassistent', adjunct = '\bhonorary\s+professor|\bhonorarprofessor|\bgastprofessor|\bvisiting\s+professor|\bhon\.\s*prof|\bexternal\s+lecturer' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { INF = "Informatics", ECE = "Electrical Engineering and Information Technology", MATH = "Mathematics and Geoinformation" }
+full_codes = ["INF"]
+
+[periods]
+school_regex = '''(?<![\w.-])Technische[nr]?\s+Universit(?:ä|ä|ae|a)t[\s,()-]{0,3}Wien\b|(?<![\w.-])Technical\s+Univ(?:ersity|\.)?[\s,()-]{0,3}(?:of\s+)?Vienna\b|(?<![\w.-])Vienna\s+Univ(?:ersity|\.)?\s+of\s+Technology\b|(?<![\w.-])(?-i:TU)[\s.-]*(?i:Wien|Vienna)\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Faculty of Informatics (Fakultät für Informatik, "Informatics" since the 2000s) is full. Slot URLs are provisional at stage 0 and are fixed by stage 1 discovery.
+[[departments]]
+code = "INF"
+name = "Informatics"
+unit = "Faculty of Informatics, TU Wien (Fakultät für Informatik)"
+title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|informatik|informatics|computer\s+science|institute|institut'
+coverage = "full"
+url = "https://informatics.tuwien.ac.at/people/"
+  [[departments.listings]]
+  slot = "INF people"
+  kind = "main"
+  url = "informatics.tuwien.ac.at/people/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Separate electrical-engineering faculty: affiliated (SCHOOL-PROCESS precedent: separate ECE/EE = affiliated).
+[[departments]]
+code = "ECE"
+name = "Electrical Engineering and Information Technology"
+unit = "Faculty of Electrical Engineering and Information Technology, TU Wien (Fakultät für Elektrotechnik und Informationstechnik, ETIT)"
+title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|elektrotechnik|electrical|information\s+technology|institute|institut'
+coverage = "affiliated"
+url = "https://www.tuwien.at/etit"
+  [[departments.listings]]
+  slot = "ECE people"
+  kind = "main"
+  url = "www.tuwien.at/etit"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Mathematics and Geoinformation: affiliated, because its computing-relevant members (scientific computing, geoinformation, numerical analysis) do computing as method, not as the faculty's object; conservative default, flagged to the owner.
+[[departments]]
+code = "MATH"
+name = "Mathematics and Geoinformation"
+unit = "Faculty of Mathematics and Geoinformation, TU Wien (Fakultät für Mathematik und Geoinformation)"
+title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|mathematik|mathematics|geoinformation|institute|institut'
+coverage = "affiliated"
+url = "https://www.tuwien.at/en/mg"
+  [[departments.listings]]
+  slot = "MATH people"
+  kind = "main"
+  url = "www.tuwien.at/en/mg"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[thesis]
+kind = "dspace"
+base_url = "https://repositum.tuwien.at/"
+endpoints = []
+robots = "allowed"
+note = "reposiTUm (TU Wien University Library repository). robots.txt not yet read at charter time; tools/school_hosts.py records the value below."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["reposiTUm doctoral theses with explicit advisor metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://informatics.tuwien.ac.at/research/"]
+
+[repository]
+name = "reposiTUm (repositum.tuwien.at; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'repositum\.tuwien\.at|\breposiTUm\b|doi\.org/10\.34726/'
+
+[store]
+path = "stores/tuwien"
+
+# Every host the stage tools fetch from. use = live | wayback-only | none.
+
+[[hosts]]
+host = "informatics.tuwien.ac.at"
+use = "live"
+purpose = "Faculty of Informatics site and people lists"
+probe = "https://informatics.tuwien.ac.at/people/"
+
+[[hosts]]
+host = "www.tuwien.at"
+use = "live"
+purpose = "TU Wien main site: faculty pages for ETIT and Mathematics and Geoinformation (etit.tuwien.ac.at and www.tuwien.ac.at only redirect here)"
+probe = "https://www.tuwien.at/en/mg"
+
+[[hosts]]
+host = "repositum.tuwien.at"
+use = "live"
+purpose = "reposiTUm, TU Wien thesis and publication repository"
+probe = "https://repositum.tuwien.at/"
