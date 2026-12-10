@@ -1,0 +1,245 @@
+# Yale University charter (stage 0, 2026-12-09). Owner scope D-0135 (refining D-0099 / D-0103): the legal university in New Haven (including West Campus);
+# Yale School of Medicine only through the CS-related rule; Yale New Haven Hospital / Yale New Haven Health / Yale Cancer Center related, regex-only;
+# Yale-NUS College (Singapore) is abroad and separately constituted, so out; joint, multi-institution or separately incorporated entities out.
+# The CS unit is the Department of Computer Science (full); Electrical Engineering is a separate department (affiliated, not combined EECS).
+# Traps: Yale-NUS, Yale-China, Yale New Haven Hospital alone, Hyster-Yale, Yale Griffin and bare "Yale" strings are not the university.
+key = "yale"
+name = "Yale University"
+short = "Yale"
+site_uni = "yale-university"
+status = "onboarding"
+order = 1118
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I32971472"]
+openalex_related = ["I1323778983", "I4210117499", "I2802730090"]
+openalex_excluded = ["I3089745140", "I4396570641", "I4405262601", "I4210087539"]
+ror = "https://ror.org/03v76x132"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Yale' / 'New Haven' and lineage I32971472): I32971472 'Yale University', ROR 03v76x132, US, education; lineage = itself only (no parent). Primary id from scratch/onboard44-1209/primary-ids.json.
+Lineage children, each read before placing: Yale Peabody Museum I4387153325 (archive; a Yale museum, lineage Yale only; left unlisted and unexcluded, swept as a lineage child, it is part of the university), Tropical Resources Institute I4387152637 (Yale School of the Environment; lineage Yale only; same), Center for Light Energy Activated Redox Processes I4210087539 (CLEAR; a multi-institution centre whose lineage also holds Northwestern, UChicago, Argonne and others: EXCLUDED as a multi-institution entity; Northwestern's charter already excludes the same id, so this changes no sweep), Chan Zuckerberg Biohub New York I4396570641 (separately incorporated institute, lineage also CZI and others: EXCLUDED, as columbia.toml does), Paul Mellon Centre I4405262601 (a London charity, the Paul Mellon Centre for Studies in British Art, Yale-funded but a separate UK entity abroad: EXCLUDED). Works of the excluded ids carry I32971472 in their lineage where the university is an author institution, so no Yale paper is lost.
+Excluded, abroad: Yale-NUS College I3089745140 (Singapore, separately constituted; D-0135). It is not in any other charter's ids. Raw strings are caught by [affiliation].excluded_regex.
+Related, regex-only (D-0135 hospitals rule; associated, not children, so the snapshot filter gates them by the affiliation regex): Yale New Haven Hospital I1323778983, Yale New Haven Health System I4210117499 (its own lineage; parent of Smilow Cancer Hospital I4210165192, not listed: Smilow strings that name Yale are caught by the regex), Yale Cancer Center I2802730090 (a Yale School of Medicine centre; lineage runs to YNHHS and Smilow). An authorship tagged only with one of them counts only when its raw string names Yale University / a Yale school, and they never add a PI by themselves.
+Left unlisted (neither swept nor excluded): Haskins Laboratories I1319306116 (independent nonprofit in New Haven, associated only), Yale Griffin Prevention Research Center I4210155981 (a CDC centre at Griffin Hospital, Derby), Norwalk, Greenwich, Danbury, Bridgeport, Griffin, St Mary's and Gaylord hospitals (YNHHS members or community hospitals), Foundations' Fund for Research in Psychiatry I4405279652, University of New Haven I40253897 (a different university), Hyster-Yale Materials Handling I4210148167 (a company), New Haven Public Schools and other New Haven bodies.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["yale.edu"]
+email_domains = ["yale.edu", "cs.yale.edu", "seas.yale.edu", "stat.yale.edu", "med.yale.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["yale-nus.edu.sg", "nus.edu.sg", "ynhh.org", "ynhhs.org", "yalenewhavenhealth.org", "yalechina.org", "newhaven.edu"]
+
+[affiliation]
+regex = '''(?<![\w-])yale\s+univ(?:ersity|\.)?(?![\w])(?![-\s]*nus)(?!\s+press\b)|\byale\s+(?:school|college)\s+of\s+(?:medicine|engineering|public\s+health|the\s+environment|management|nursing|forestry|architecture|drama|music|art|divinity|law)\b|\byale\s+(?:law\s+school|graduate\s+school|cancer\s+center)\b|\byale\s+(?:peabody\s+museum|west\s+campus|center\s+for\s+genome\s+analysis)\b|(?<![\w.-])(?:[\w-]+\.)*yale\.edu\b'''
+excluded_regex = '''\byale[-\s–]*nus\b|\byale[-\s–]+china\b|\bhyster[-\s–]*yale\b|\byale\s+griffin\b|\buniv(?:ersity|\.)?\s+of\s+new\s+haven\b|\byale\s+university\s+press\b'''
+loose = '''\byale\w*|\bnew\s+haven\b.{0,30}\b(?:ct|conn\w*)\b|(?<![\w.-])(?:[\w-]+\.)*yale\.edu\b|\bsmilow\b'''
+own_units = '''\bwu\s+tsai\s+institute\b|\bcenter\s+for\s+genome\s+analysis\b|\binstitute\s+for\s+foundations\s+of\s+data\s+science\b|\bpeabody\s+museum\b|\bjackson\s+school\s+of\s+global\s+affairs\b'''
+must_match = [
+  "Yale University",
+  "Yale University, New Haven, CT 06520, USA",
+  "Yale Univ., New Haven",
+  "Department of Computer Science, Yale University",
+  "Yale School of Medicine, New Haven, Connecticut",
+  "Yale School of Public Health",
+  "Yale School of Engineering and Applied Science",
+  "Yale School of the Environment",
+  "Yale School of Management",
+  "Yale Cancer Center, Yale University",
+  "Yale West Campus, West Haven, CT",
+  "Wu Tsai Institute, Yale University",
+  "Institute for Foundations of Data Science, Yale University",
+  "Department of Statistics and Data Science, Yale University",
+  "Yale New Haven Hospital and Yale School of Medicine",
+  "person@yale.edu",
+  "person@cs.yale.edu",
+  "https://computerscience.yale.edu/people/faculty",
+  "Computer Science, Yale University (DBLP note)",
+]
+must_not_match = [
+  "Yale-NUS College, Singapore",
+  "Yale NUS College",
+  "Yale-NUS College, National University of Singapore",
+  "Yale-China Association",
+  "Yale New Haven Hospital",
+  "Yale New Haven Health System, New Haven, CT",
+  "Yale Griffin Prevention Research Center, Derby, CT",
+  "Hyster-Yale Materials Handling, Portland, OR",
+  "Yale Security Inc., Monroe, NC",
+  "Yale Road, Vancouver, BC",
+  "University of New Haven, West Haven, CT",
+  "Southern Connecticut State University, New Haven, CT",
+  "Yale University Press",
+  "Haskins Laboratories, New Haven, CT",
+  "Yale, Michigan, USA",
+  "Brown University, Providence, RI",
+  "Harvard University, Cambridge, MA",
+  "Columbia University, New York, NY",
+  "person@yale-nus.edu.sg",
+  "person@nus.edu.sg",
+  "person@newhaven.edu",
+  "https://notyale.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Yale University", "Yale Univ.", "Yale University School of Medicine", "Yale School of Medicine", "Yale School of Public Health", "Yale School of Management", "Yale School of Engineering and Applied Science", "Yale Cancer Center", "Institute for Foundations of Data Science"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "EE", "SDS", "AMTH", "FDS", "BIDS"]
+center_units = ["FDS"]
+home_units = { "Computer Science" = '^(?:department of )?computer science$', "Electrical Engineering" = '^(?:department of )?electrical engineering$|^electrical (?:and|&) computer', "Statistics and Data Science" = 'statistics (?:and|&) data science|^statistics$', "Applied Mathematics" = '^(?:program in )?applied mathematics$', "Institute for Foundations of Data Science" = 'foundations of data science', "Biomedical Informatics and Data Science" = 'biomedical informatics' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", EE = "Electrical Engineering", SDS = "Statistics and Data Science", AMTH = "Applied Mathematics", FDS = "Institute for Foundations of Data Science", BIDS = "Biomedical Informatics and Data Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''(?<![\w-])yale\s+univ(?:ersity|\.)?(?![\w])(?![-\s]*nus)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "Faculty of Arts and Sciences, Yale University (School of Engineering and Applied Science since the site moved to engineering.yale.edu)"
+title_match = 'computer science|\bprofessor\b'
+coverage = "full"
+url = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
+  [[departments.listings]]
+  slot = "CS faculty (current, engineering.yale.edu)"
+  kind = "main"
+  url = "engineering.yale.edu/academic-study/departments/computer-science/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "CS faculty (cpsc, older host)"
+  kind = "main"
+  url = "cpsc.yale.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Affiliated units: Electrical Engineering is separate from CS (affiliated, never combined EECS). The others are computing-heavy units, each with one reason.
+# Listing URLs are those known at stage 0 (probed 2026-12-09); stage 1 finds the era URLs.
+[[affiliated_units]]
+code = "EE"
+name = "Electrical Engineering (separate department; affiliated, not combined EECS)"
+url = "https://engineering.yale.edu/research-and-faculty/faculty-directory"
+listings = ["engineering.yale.edu/research-and-faculty/faculty-directory", "seas.yale.edu/faculty-research/faculty-directory"]
+
+[[affiliated_units]]
+code = "SDS"
+name = "Statistics and Data Science (machine learning and data-science faculty with computational research)"
+url = "https://statistics.yale.edu/people/faculty"
+listings = ["statistics.yale.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "AMTH"
+name = "Applied and Computational Mathematics (formerly the Applied Mathematics Program; numerical analysis, signal processing and data-analysis faculty)"
+url = "https://engineering.yale.edu/academic-study/departments/applied-and-computational-mathematics/faculty"
+listings = ["engineering.yale.edu/academic-study/departments/applied-and-computational-mathematics/faculty", "applied.math.yale.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "FDS"
+name = "Institute for Foundations of Data Science (cross-department centre; members hold appointments elsewhere)"
+url = "https://fds.yale.edu/people/"
+listings = ["fds.yale.edu/people/"]
+
+[[affiliated_units]]
+code = "BIDS"
+name = "Biomedical Informatics and Data Science (Yale School of Medicine section; the CS-related rule applies)"
+url = "https://medicine.yale.edu/biomedical-informatics-data-science/people/"
+listings = ["medicine.yale.edu/biomedical-informatics-data-science/people/"]
+
+[thesis]
+kind = "none"
+base_url = "https://elischolar.library.yale.edu/"
+endpoints = []
+robots = "unreachable"
+note = "Yale dissertations are in EliScholar (elischolar.library.yale.edu, bepress Digital Commons) and ProQuest; stage 0 records the host only (robots value set from tools/school_hosts.py output). No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["Department of Computer Science PhD student and alumni pages", "EliScholar and ProQuest dissertation metadata with explicit adviser fields (OpenAlex/CORE only)", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://computerscience.yale.edu/research", "https://seas.yale.edu/research"]
+
+[repository]
+name = "Yale EliScholar (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'elischolar\.library\.yale\.edu|\bEliScholar\b|digitalcommons\.yale\.edu'
+
+[store]
+path = "stores/yale"
+
+[[hosts]]
+host = "engineering.yale.edu"
+use = "live"
+purpose = "School of Engineering and Applied Science: Computer Science, Electrical Engineering and Applied and Computational Mathematics faculty pages (Crawl-delay 10)"
+probe = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
+
+[[hosts]]
+host = "seas.yale.edu"
+use = "wayback-only"
+purpose = "Older School of Engineering host (301 to engineering.yale.edu); only old Electrical Engineering listing keys are read, from Wayback"
+probe = "https://seas.yale.edu/faculty-research/faculty-directory"
+
+[[hosts]]
+host = "cpsc.yale.edu"
+use = "wayback-only"
+purpose = "Older Computer Science host; its robots.txt redirects to engineering.yale.edu, so only historical captures are read"
+probe = "https://cpsc.yale.edu/people/faculty"
+
+[[hosts]]
+host = "statistics.yale.edu"
+use = "live"
+purpose = "Statistics and Data Science: faculty directory (affiliated unit)"
+probe = "https://statistics.yale.edu/people/faculty"
+
+[[hosts]]
+host = "applied.math.yale.edu"
+use = "wayback-only"
+purpose = "Older Applied Mathematics Program host (301 to engineering.yale.edu, Crawl-delay 10); only old listing keys are read, from Wayback"
+probe = "https://applied.math.yale.edu/people/faculty"
+
+[[hosts]]
+host = "fds.yale.edu"
+use = "live"
+purpose = "Institute for Foundations of Data Science: people (affiliated unit)"
+probe = "https://fds.yale.edu/people/"
+
+[[hosts]]
+host = "medicine.yale.edu"
+use = "live"
+purpose = "School of Medicine: Biomedical Informatics and Data Science people (affiliated unit)"
+probe = "https://medicine.yale.edu/biomedical-informatics-data-science/people/"
+
+[[hosts]]
+host = "elischolar.library.yale.edu"
+use = "live"
+purpose = "EliScholar (dissertation repository)"
+probe = "https://elischolar.library.yale.edu/"
