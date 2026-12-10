@@ -151,14 +151,29 @@ name = "Informatics"
 unit = "Faculty of Informatics, TU Wien (Fakultät für Informatik)"
 title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|informatik|informatics|computer\s+science|institute|institut'
 coverage = "full"
-url = "https://informatics.tuwien.ac.at/people/"
+url = "https://informatics.tuwien.ac.at/people/professors"
+  # Stage 1 (2026-12-10): informatics.tuwien.ac.at/people/ is only the 'Hello!' intro page (stage 0's provisional URL was wrong); the roster is /people/professors.
+  # Eras: the old CMS table www.informatik.tuwien.ac.at/fakultaet/professorinnen (CDX 200s 2016H1-2019H2, last 2019-07-22) and, from the 2019-08-25 relaunch, the
+  # w18 cards at informatics.tuwien.ac.at/people/professors (200s 2019H2-2026H2, none in 2020H1: open, see STAGE-1.md). The new site's /people/all, /scientific-staff
+  # and /people have the same half-years, so they do not fill 2020H1.
   [[departments.listings]]
-  slot = "INF people"
+  slot = "INF professors"
   kind = "main"
-  url = "informatics.tuwien.ac.at/people/"
+  url = "www.informatik.tuwien.ac.at/fakultaet/professorinnen"
   from = "20160101"
+  to = "20190630"
+  prefix = false
+  match = ""
+  format = "tuwien_inf_professorinnen"
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "informatics.tuwien.ac.at/people/professors"
+  from = "20190701"
   to = "20261231"
-  format = ""
+  prefix = false
+  match = ""
+  format = "tuwien_inf_people_cards"
 
 # Separate electrical-engineering faculty: affiliated (SCHOOL-PROCESS precedent: separate ECE/EE = affiliated).
 [[departments]]
@@ -168,13 +183,6 @@ unit = "Faculty of Electrical Engineering and Information Technology, TU Wien (F
 title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|elektrotechnik|electrical|information\s+technology|institute|institut'
 coverage = "affiliated"
 url = "https://www.tuwien.at/etit"
-  [[departments.listings]]
-  slot = "ECE people"
-  kind = "main"
-  url = "www.tuwien.at/etit"
-  from = "20160101"
-  to = "20261231"
-  format = ""
 
 # Mathematics and Geoinformation: affiliated, because its computing-relevant members (scientific computing, geoinformation, numerical analysis) do computing as method, not as the faculty's object; conservative default, flagged to the owner.
 [[departments]]
@@ -184,13 +192,6 @@ unit = "Faculty of Mathematics and Geoinformation, TU Wien (Fakultät für Mathe
 title_match = 'professor|professur|prof\.|univ\.?-?\s*prof|emerit|mathematik|mathematics|geoinformation|institute|institut'
 coverage = "affiliated"
 url = "https://www.tuwien.at/en/mg"
-  [[departments.listings]]
-  slot = "MATH people"
-  kind = "main"
-  url = "www.tuwien.at/en/mg"
-  from = "20160101"
-  to = "20261231"
-  format = ""
 
 [thesis]
 kind = "dspace"
