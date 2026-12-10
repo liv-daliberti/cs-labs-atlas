@@ -7428,3 +7428,81 @@ def hust_cse_dept_ranks(h):
 
 
 FORMATS['hust_cse_dept_ranks'] = (hust_cse_dept_ranks, re.compile(r'class="teacher"'))
+
+
+_UCSC_TITLE = re.compile(r'\b(?:professor|lecturer|dean|chancellor|provost|instructor|researcher|scientist|fellow|chair|director|emerit\w*)\b', re.I)
+_UCSC_CS = re.compile(r'\bComputer Science\b|(?<!Electrical and )\bComputer Engineering\b')
+
+
+def _ucsc_entry(name, profile, titles):
+    name = ' '.join(name.split())
+    titles = [' '.join(t.split()) for t in titles if t and t.strip()]
+    if not name or not titles:
+        return None
+    return dict(name_listed=name, titles=titles, profile=profile, homepage=None, division=None, quote_parts=[name] + titles)
+
+
+def ucsc_baskin_directory(h):
+    """Baskin School of Engineering people directory, Drupal 7 and 8 (soe.ucsc.edu/departments/{computer-science,computer-science-engineering}/people/faculty 2016-2021,
+    engineering.ucsc.edu/departments/computer-science-and-engineering/faculty 2021-2022; soe.ucsc.edu/people/faculty lists every department): `ul#soe-people-directory-list > li`,
+    name in the h3 link (the profile), then one `ul` per kind of fact (e-mail, titles, phone, room, interests). Only list items that read as titles are kept (Professor,
+    Lecturer, Dean, ...); the e-mail, phone, room and interests are dropped; a person listed with no title (staff) has no entry."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul#soe-people-directory-list > li'):
+        h3 = li.find('h3')
+        if h3 is None:
+            continue
+        a = h3.find('a', href=True)
+        titles = []
+        for ul in li.find_all('ul')[1:]:
+            for x in ul.find_all('li'):
+                t = ' '.join(x.get_text(' ', strip=True).split())
+                if _UCSC_TITLE.search(t) and not re.search(r'\d{3}[-\s]\d{3}', t):
+                    titles.append(t)
+        e = _ucsc_entry(h3.get_text(' ', strip=True), a['href'] if a else None, titles)
+        if e:
+            out.append(e)
+    return out
+
+
+def ucsc_baskin_cards(h):
+    """Baskin engineering.ucsc.edu WordPress site, Oct 2022-: after `h2#faculty`, `div.section-item.h-card` cards (the leadership cards above it repeat faculty and staff and
+    are skipped). Name in span.p-name inside the campus-directory link (the profile), the rank in the `Title` row's inline list; e-mail and office rows are dropped.
+    The stored page is cut at 1 MiB in some 2023-2024 captures, so a capture can end mid-alphabet."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.find('h2', id='faculty')
+    if head is None:
+        return []
+    out = []
+    for it in head.find_all_next('div', class_='section-item'):
+        nm = it.select_one('.p-name')
+        if nm is None:
+            continue
+        a = nm.find_parent('a', href=True)
+        titles = []
+        for row in it.select('ul.item-info > li'):
+            lab = row.find('strong')
+            if lab is not None and lab.get_text(strip=True) == 'Title':
+                titles += [' '.join(x.get_text(' ', strip=True).split()) for x in row.select('ul.inline-list li')]
+        e = _ucsc_entry(nm.get_text(' ', strip=True), a['href'] if a else None, titles)
+        if e:
+            out.append(e)
+    return out
+
+
+def ucsc_cse_any(h):
+    """One format for the CSE slot's eras: the Drupal directory 2016-2022, else the WordPress cards 2022-."""
+    return ucsc_baskin_directory(h) or ucsc_baskin_cards(h)
+
+
+FORMATS['ucsc_cse_any'] = (ucsc_cse_any, re.compile(r'id="soe-people-directory-list"|<h2[^>]*id="faculty"'))
+
+
+def ucsc_soe_schoolwide_cse(h):
+    """The school-wide Baskin faculty list (soe.ucsc.edu/people/faculty 2016-2021) reduced to the computing departments by the page's own title words (Computer Science (and
+    Engineering), Computer Engineering; Electrical and Computer Engineering is not CSE)."""
+    return [e for e in ucsc_baskin_directory(h) if any(_UCSC_CS.search(t) for t in e['titles'])]
+
+
+FORMATS['ucsc_soe_schoolwide_cse'] = (ucsc_soe_schoolwide_cse, re.compile(r'id="soe-people-directory-list"'))
