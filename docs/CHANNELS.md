@@ -279,3 +279,18 @@ Wayback attempts and successes, 429 rows and 429 events): `fulltext-push/logs/wa
 - STOP: `scancel -n wayback-rotator`. The holder is re-held (cancelled and resubmitted with `WAYBACK_HOLD=1`) before the job exits, and nothing is resubmitted.
   After a hard kill run `wayback_rotate.py rehold` (it re-holds the recorded holder and any unheld loop).
 - A manual restart of a loop without `WAYBACK_HOLD` re-holds it silently; the rotator then sees no unheld loop and grants the next turn.
+
+## repo_api measured and not built (2026-12-09, branch agent/repo-api-1209)
+
+Question: do the landing pages that ended at "Response has no unambiguous primary PDF link" on uncopied works (61 stores; Zenodo 600, HAL 844,
+OSTI 661, SMU Digital Commons 730) hide an open article PDF behind a documented public interface? Sampled by host, requests >= 3 s apart (Zenodo 10 s, its Crawl-delay):
+
+| host | robots.txt (this client, ClaudeBot, anthropic-ai) | sample | verdict |
+|---|---|---|---|
+| zenodo.org | no AI groups; `Disallow: /api` but `Allow: /api/records/*/files`; Crawl-delay 10 | files list of 55 records: 0 article PDFs (software/data archives, checkpoints, artifacts); 5 x 403 restricted; 1 record with 3 PDFs (a bundle of Elsevier files, no single primary) | no yield, not built |
+| hal.science | `/robots.txt` redirects to an Anubis proof-of-work challenge page (HAL also names ClaudeBot) | 1 request, challenge | bot challenge: never asked again |
+| osti.gov | no AI groups; `/search/`, `/includes` only | API record of 10 (journal articles, links = citation pages only), `/servlets/purl/<id>` of 12 and `/pages/servlets/purl/<id>` of 8: all 404 | no full text exists for these records, no yield |
+| ink.library.smu.edu.sg | no AI groups; `/cgi/*.cgi` and `/do/` disallowed | 14 item and viewcontent URLs: item pages answer an Imperva/Incapsula challenge, viewcontent URLs 302 into `viewcontent.cgi` (disallowed) | bot challenge + robots: never asked again |
+
+The attempts ended as HTML because the records are metadata-only, datasets or software (Zenodo), or behind challenges (HAL, SMU); no channel was written.
+Most affected: Zenodo cambridge 119, cmu 109; SMU ntu 123, cmu 85; OSTI purdue 86, uiuc 79; HAL seu 106.
