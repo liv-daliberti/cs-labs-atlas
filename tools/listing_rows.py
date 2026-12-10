@@ -16,8 +16,9 @@ coverage listings/<key>/coverage.json: department x year -> slots with an ok cap
          half-year without one (nocapture | unusable | out_of_scope)
 usage: listing_rows.py <key>
 """
-import collections, hashlib, json, re, sqlite3, subprocess, sys, tempfile, urllib.parse, zlib
+import collections, hashlib, json, re, sqlite3, subprocess, tempfile, urllib.parse, zlib
 from datetime import datetime
+from pathlib import Path
 from bs4 import BeautifulSoup
 
 import atlas_paths as P  # noqa: E402
@@ -148,14 +149,14 @@ def quote_of(flat, e, raw=None):
     return flat[i:end]
 
 
-def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of):
+def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=None):
     """Import reviewed saved live pages; dates and hashes come from the raw store, never the wall clock.
 
     sources: [{dept, slot, format?, complete, expected_entries, pages: [{url, sha256, fetched_at?}]}].
     A group explicitly reviews all pages of one listing. Incomplete groups supply sourced person rows, but
     never an ok coverage entry. This reads cached bytes only and does not fetch or create archive plan rows.
     """
-    manifest = P.data('live-listing-sources.json', key)
+    manifest = Path(manifest_path) if manifest_path is not None else P.data('live-listing-sources.json', key)
     rows, n, coverage = [], collections.Counter(), []
     if not manifest.exists():
         return rows, n, coverage
@@ -666,7 +667,26 @@ def vt_paired_directory_rows(key):
     return out
 
 
-def main(key):
+def archived_capture_problem(raw, sha, observed, year, half):
+    """An ok plan row cannot replace the original bytes or their observation date."""
+    if not raw or not sha:
+        return 'saved capture body or sha256 missing'
+    try:
+        if hashlib.sha256(zlib.decompress(raw)).hexdigest() != sha:
+            return 'saved capture sha256 mismatch'
+    except zlib.error:
+        return 'saved capture body cannot be decompressed'
+    try:
+        stamp = datetime.strptime(observed, '%Y%m%d%H%M%S')
+    except (ValueError, TypeError):
+        return 'saved capture observation date invalid'
+    if stamp.year != year or ('H1' if stamp.month <= 6 else 'H2') != half:
+        return 'saved capture observation outside planned half-year'
+    return None
+
+
+def main(key, out_dir=None, live_manifest=None):
+    """Replay saved originals; out_dir keeps a review separate from live outputs."""
     cfg = S.get(key)
     rw = (cfg.get('census') or {}).get('rank_words') or {}
     tm = {d['code']: re.compile(d.get('title_match') or r'.', re.I) for d in S.listing_units(cfg)}
@@ -692,10 +712,21 @@ def main(key):
         pages = [r[0] for r in c.execute('select capture_url from plan_pages where slot=? and year=? and half=? order by page', (slot, year, half))] if has_pages else []
         parsed_entries = 0
         for cap in [cap] + pages:
-            raw, sha, txt, ts = c.execute('select raw_zlib, sha256, text, wayback_timestamp from captures where capture_url=?', (cap,)).fetchone()
+            saved = c.execute('select raw_zlib, sha256, text, wayback_timestamp from captures where capture_url=?', (cap,)).fetchone()
+            if saved is None:
+                cov[dept][year][f'{slot} {half}'] = 'unusable: planned capture is not saved'
+                n['captures_missing'] += 1
+                continue
+            raw, sha, txt, ts = saved
+            m = re.search(r'/web/(\d{14})id_/', cap); obs = m.group(1) if m else ts
+            problem = archived_capture_problem(raw, sha, obs, year, half)
+            if problem:
+                cov[dept][year][f'{slot} {half}'] = f'unusable: {problem}'
+                n['captures_invalid'] += 1
+                print(json.dumps(dict(invalid_capture=cap, reason=problem)), flush=True)
+                continue
             h = wb_text(wb_body(raw))  # gunzipped when Wayback served it gzip-encoded
             flat = ' '.join((txt or '').split())
-            m = re.search(r'/web/(\d{14})id_/', cap); obs = m.group(1) if m else ts
             # one slot can have several URL eras with different page formats: the era that holds the capture date names the format; a named
             # format that finds nobody falls back to detection (era boundaries overlap; UChicago friction #13: the last era's format won for the whole slot)
             named = [f for sl, a, b, f in eras if sl == slot and f and a <= obs[:8] <= b]
@@ -707,6 +738,7 @@ def main(key):
             if LF.is_paged(h) and es and not pages:
                 # a paged directory: this capture holds one page of several (UChicago CS 2017: 5 of ~45 people); the next pages may not be archived
                 n['captures_paged'] += 1; print(json.dumps(dict(paged_listing=cap, entries=len(es))), flush=True)
+                cov[dept][year][f'{slot} {half}'] = 'partial: paged listing without saved continuation pages'
             if not es:
                 n['captures_without_entries'] += 1; print(json.dumps(dict(no_entries=cap, fmt=fmt)), flush=True)
             for e in es:
@@ -725,11 +757,11 @@ def main(key):
                                  **({'appointment_note': e['appointment_note']} if e.get('appointment_note') else {}),
                                  **page_links(cap, e), capture_url=cap, sha256=sha, quote=q))
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
-        if parsed_entries == 0:
+        if parsed_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
             cov[dept][year][f'{slot} {half}'] = 'unusable: capture parses zero faculty entries'
     if c:
         c.close()
-    live, live_counts, live_coverage = live_listing_rows(key, cfg, rw, tm, title_filters, kind_of)
+    live, live_counts, live_coverage = live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=live_manifest)
     rows.extend(live)
     n.update(live_counts)
     n['rows'] += len(live)
@@ -744,12 +776,13 @@ def main(key):
     n['rows'] += len(paired_rows)
     for dept, year, slot, status in live_coverage + catalog_coverage:
         cov[dept][year][slot] = status
-    out = P.data('rows.json', key)
+    output = lambda name: Path(out_dir) / name if out_dir is not None else P.data(name, key)
+    out = output('rows.json')
     out.parent.mkdir(parents=True, exist_ok=True)  # listings/<key>/derived does not exist for a new school (UChicago friction #12)
     out.write_text(json.dumps(rows, indent=0, ensure_ascii=False))
-    if side_rows or P.data('rows-coverage-only.json', key).exists():
-        P.data_w('rows-coverage-only.json', key).write_text(json.dumps(side_rows, indent=0, ensure_ascii=False))
-    P.data_w('coverage.json', key).write_text(json.dumps({d: {str(y): v for y, v in sorted(ys.items())} for d, ys in cov.items()}, indent=1))
+    if side_rows or output('rows-coverage-only.json').exists():
+        output('rows-coverage-only.json').write_text(json.dumps(side_rows, indent=0, ensure_ascii=False))
+    output('coverage.json').write_text(json.dumps({d: {str(y): v for y, v in sorted(ys.items())} for d, ys in cov.items()}, indent=1))
     people = collections.defaultdict(set)
     for r in rows:
         people[r['dept']].add(r['name'])
@@ -757,4 +790,10 @@ def main(key):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('key')
+    parser.add_argument('--out', type=Path, help='write trial rows and coverage here; keep the canonical outputs unchanged')
+    parser.add_argument('--live-manifest', type=Path, help='review a specific version of the saved live source manifest')
+    args = parser.parse_args()
+    main(args.key, args.out, args.live_manifest)

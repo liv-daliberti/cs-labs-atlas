@@ -8550,3 +8550,117 @@ def ubc_cs_people_landing(h):
 
 
 FORMATS['ubc_cs_people_landing'] = (ubc_cs_people_landing, re.compile(r'(?!)'))
+
+
+def ncsu_faculty_cards(h):
+    """NC State named cards; students, staff and postdocs never become faculty."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for card in soup.select('.person-card__info-container, .staff-list'):
+        name = card.select_one('a.name[href], .faculty-list-name')
+        title = card.select_one('p.title, .faculty-list-title')
+        if not name or not title:
+            continue
+        shown, role = clean(str(name)), clean(str(title))
+        if not re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$|research scientist', role, re.I):
+            continue
+        link = name if name.name == 'a' else name.find_parent('a', href=True)
+        ident = (shown, role, link.get('href') if link else None)
+        if ident in seen:
+            continue
+        seen.add(ident)
+        out.append(dict(name_listed=shown, titles=[role], homepage=None, division=None,
+                        **({'profile': link['href']} if link else {})))
+    return out
+
+
+def brown_cs_faculty(h):
+    """Brown CS role sections; keep emeritus context and exclude the postdocs."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    # Some originals have malformed nested lists; each printed name still has
+    # its own id-bearing card even after html.parser repairs the outer lists.
+    for name in soup.select('#content .profile-name'):
+        card = name.find_parent('li', id=True)
+        if card is None:
+            continue
+        heading = name.find_previous('h2', class_='role-heading')
+        division = clean(str(heading)) if heading else ''
+        if re.search(r'post\s*doc|student|staff', division, re.I):
+            continue
+        role = card.select_one('.profile-title')
+        if not role:
+            continue
+        shown, title = clean(str(name)), clean(str(role))
+        if not re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$', title, re.I):
+            continue
+        titles = [title]
+        if division.lower() == 'emeritus' and not re.search(r'emerit', title, re.I):
+            titles.append(division)
+        links = card.select('.profile-link a[href]')
+        profile = next((a['href'] for a in links if clean(str(a)) == 'Profile'), None)
+        home = next((a['href'] for a in links if clean(str(a)) == 'Home Page'), None)
+        out.append(dict(name_listed=shown, titles=titles, homepage=home, profile=profile,
+                        division=division, quote_parts=[shown, *titles]))
+    return out
+
+
+def brown_people_faculty(h):
+    """Brown APMA/DSI named people cards with explicitly stated faculty titles."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('.people_item'):
+        name = card.select_one('.people_item_name a[href]')
+        role = card.select_one('.people_item_title')
+        if not name or not role:
+            continue
+        title = clean(str(role))
+        if not re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$', title, re.I):
+            continue
+        out.append(dict(name_listed=clean(str(name)), titles=[title], profile=name['href'], homepage=None, division=None))
+    return out
+
+
+def cispa_faculty_section(h):
+    """The Faculty section only; Faculty is a membership, not a professor rank."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for group in soup.select('.people-headline'):
+        title = group.find(['h2', 'h3', 'h4'])
+        if not title or clean(str(title)) != 'Faculty':
+            continue
+        cards = group.find_next_sibling()
+        if cards is None:
+            continue
+        for card in cards.select('.contact-body'):
+            name = card.select_one('.contact-title')
+            link = card.select_one('a.contact-contact[href]')
+            if name and link:
+                shown = clean(str(name))
+                out.append(dict(name_listed=shown, titles=['Faculty'], profile=link['href'], homepage=None,
+                                division='Faculty', quote_parts=[shown, 'Faculty']))
+    return out
+
+
+def polyu_academic_cards(h):
+    """PolyU named academic cards; degrees and contact details are omitted."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('.ppl-detail-blk__main'):
+        name, role = card.select_one('.ppl-detail-blk__name'), card.select_one('.ppl-detail-blk__title')
+        if not name or not role:
+            continue
+        shown, title = clean(str(name)), clean(str(role))
+        link = name.find_parent('a', href=True)
+        home = next((a['href'] for a in card.select('a[href]') if clean(str(a)) == 'Personal Website'), None)
+        out.append(dict(name_listed=re.sub(r'^(?:Prof\.?|Dr\.?)\s+', '', shown), quote_name=shown,
+                        titles=[title], homepage=home, division=None, **({'profile': link['href']} if link else {})))
+    return out
+
+
+# Explicit formats avoid broad existing detectors stealing unrelated pages.
+FORMATS['ncsu_faculty_cards'] = (ncsu_faculty_cards, re.compile(r'(?!)'))
+FORMATS['brown_cs_faculty'] = (brown_cs_faculty, re.compile(r'(?!)'))
+FORMATS['brown_people_faculty'] = (brown_people_faculty, re.compile(r'(?!)'))
+FORMATS['cispa_faculty_section'] = (cispa_faculty_section, re.compile(r'(?!)'))
+FORMATS['polyu_academic_cards'] = (polyu_academic_cards, re.compile(r'(?!)'))

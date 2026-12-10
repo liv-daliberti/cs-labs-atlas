@@ -23,8 +23,8 @@ domains = ["mit.edu"]
 regex = 'massachusetts\s+institute\s+of\s+technology|\bmit\b|mit\.edu|csail'
 own_units = ''
 loose = '\bmit\b|massachusetts|csail'          # pi_hierarchy.SCHOOL_LOOSE: any mention of the school on page 1
-must_match = []
-must_not_match = []
+must_match = ["Massachusetts Institute of Technology", "MIT", "CSAIL", "csail.mit.edu"]
+must_not_match = ["University of Massachusetts Amherst", "Mitsubishi Electric Research Laboratories", "Smith College"]
 
 [dblp]
 affiliation_strings = []

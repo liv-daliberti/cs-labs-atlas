@@ -43,3 +43,20 @@ def test_batches_are_three_in_order_and_last_school_is_retained(tmp_path, monkey
     Q.main(['--out', str(tmp_path)])
     assert [r['school'] for r in json.loads((tmp_path / 'batch-01.json').read_text())] == ['a', 'b', 'c']
     assert json.loads((tmp_path / 'batch-02.json').read_text()) == [{'school': 'd', 'position': 4}]
+
+
+def test_snapshot_checks_institution_ror_and_real_work_presence(tmp_path, monkeypatch):
+    con = sqlite3.connect(tmp_path / 'snapshot.sqlite')
+    con.execute('create table institutions(id,name,ror,body)')
+    con.execute('create table work_inst(inst)')
+    con.execute('insert into institutions values(?,?,?,?)', ('https://openalex.org/I9', 'University', 'https://ror.org/x', Q.O.pack({})))
+    monkeypatch.setattr(Q.O, 'conn', lambda: (con, '2026-10-14'))
+    monkeypatch.setattr(Q.O, 'exts', lambda: [])
+    monkeypatch.setattr(Q.S, 'inst', lambda key: 'I9')
+    monkeypatch.setattr(Q.S, 'get', lambda key: {'ids': {'ror': 'https://ror.org/x'}})
+    result = Q.snapshot_evidence('u')
+    assert result['charter_ror_matches']
+    assert not result['works_present']
+    con.execute('insert into work_inst values(?)', ('I9',))
+    assert Q.snapshot_evidence('u')['works_present']
+    con.close()

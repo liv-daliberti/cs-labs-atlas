@@ -31,8 +31,8 @@ domains = ["princeton.edu"]
 regex = 'princeton\s+univ|univ\w*\.?\s+(?:of\s+)?princeton|princeton\.edu'
 own_units = ''
 loose = 'princeton'          # pi_hierarchy.SCHOOL_LOOSE: any mention of the school on page 1
-must_match = []
-must_not_match = []
+must_match = ["Princeton University", "Princeton Univ.", "Department of Computer Science, Princeton University", "cs.princeton.edu"]
+must_not_match = ["Princeton Theological Seminary", "Princeton Instruments", "University of Pennsylvania"]
 
 [dblp]
 affiliation_strings = []

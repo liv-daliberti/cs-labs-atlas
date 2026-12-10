@@ -9,4 +9,4 @@ set -euo pipefail
 . "$SLURM_SUBMIT_DIR/paths.sh"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 cd "$CS_ATLAS_CODE"
-"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/stage01_quality.py" --first 100 --out "${STAGE01_OUT:?set STAGE01_OUT}"
+"$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/stage01_quality.py" --first 100 --replay --out "${STAGE01_OUT:?set STAGE01_OUT}"

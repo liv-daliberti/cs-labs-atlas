@@ -6,6 +6,7 @@ saved bytes only and never changes a charter, reviewed decision or raw source.
 """
 import argparse
 import collections
+import contextlib
 import hashlib
 import json
 import sqlite3
@@ -15,6 +16,8 @@ from pathlib import Path
 import atlas_paths as P
 import school_config as S
 import stage_gate as G
+import listing_rows as LR
+import oa_snapshot as O
 
 
 def read(path, default=None):
@@ -39,6 +42,25 @@ def host_findings(cfg, receipt):
         if not row.get('consistent'):
             out.append(dict(host=host, issue='inconsistent_host', problems=row.get('problems', [])))
     return out
+
+
+def snapshot_evidence(key):
+    """Verify local institution/ROR records and actual work presence, without API calls."""
+    db, date = O.conn()
+    iid = S.inst(key)
+    row = db.execute('select name,ror,body from institutions where id in (?,?)', (iid, 'https://openalex.org/' + iid)).fetchone()
+    has_work = False
+    for con, _ in [(db, date)] + O.exts():
+        if con.execute('select 1 from work_inst where inst=? limit 1', (iid,)).fetchone():
+            has_work = True
+            break
+    result = dict(snapshot=date, primary_id=iid, primary_record_found=row is not None, works_present=has_work,
+                  note='Local OpenAlex institution record only; live ROR relationships were not reverified.')
+    if row:
+        body = O.unpack(row[2])
+        result.update(name=row[0], ror=row[1], charter_ror_matches=row[1] == S.get(key)['ids'].get('ror'),
+                      associated_institutions=body.get('associated_institutions', []))
+    return result
 
 
 def inspect_sources(key, rows):
@@ -92,7 +114,7 @@ def inspect_sources(key, rows):
     return dict(distinct_sources=len(by_source), verified_sources=verified, findings=findings)
 
 
-def review(key, position):
+def review(key, position, replay=None):
     cfg = S.get(key)
     bad, coverage = G.g1(key)
     rows = read(P.data('rows.json', key), [])
@@ -100,10 +122,29 @@ def review(key, position):
         rows = rows.get('rows', [])
     host_issues = host_findings(cfg, read(P.data('hosts.json', key), {}))
     affiliation = cfg.get('affiliation', {})
-    return dict(position=position, school=key, charter_errors=S.check(key), host_findings=host_issues,
+    result = dict(position=position, school=key, charter_errors=S.check(key), host_findings=host_issues,
                 affiliation_cases=dict(positive=len(affiliation.get('must_match', [])), negative=len(affiliation.get('must_not_match', []))),
                 stage1_errors=bad, coverage=coverage, roster_rows=len(rows),
                 source_integrity=inspect_sources(key, rows))
+    try:
+        result['snapshot_evidence'] = snapshot_evidence(key)
+    except (OSError, ValueError, sqlite3.Error) as exc:
+        result['snapshot_evidence'] = dict(error=f'{type(exc).__name__}: {exc}')
+    charter = S.DIR / f'{key}.toml'
+    result['charter_sha256'] = hashlib.sha256(charter.read_bytes()).hexdigest()
+    if replay is not None:
+        replay.mkdir(parents=True, exist_ok=True)
+        try:
+            with (replay / 'extraction.log').open('w') as log, contextlib.redirect_stdout(log):
+                manifest = P.reviewed_path('live-listing-sources.json', key, code=Path(__file__).resolve().parents[1])
+                LR.main(key, out_dir=replay, live_manifest=manifest if manifest.exists() else None)
+            new_rows = read(replay / 'rows.json', [])
+            new_bad, new_counts = G.g1(key, coverage=read(replay / 'coverage.json', {}))
+            result['replay'] = dict(rows=len(new_rows), stage1_errors=new_bad, coverage=new_counts,
+                                    source_integrity=inspect_sources(key, new_rows))
+        except (OSError, ValueError, KeyError, TypeError, sqlite3.Error) as exc:
+            result['replay'] = dict(error=f'{type(exc).__name__}: {exc}')
+    return result
 
 
 def main(argv=None):
@@ -111,6 +152,7 @@ def main(argv=None):
     ap.add_argument('--first', type=int, default=100)
     ap.add_argument('--batch-size', type=int, default=3, choices=[3])
     ap.add_argument('--out', type=Path, required=True)
+    ap.add_argument('--replay', action='store_true', help='re-extract saved originals into isolated trial outputs')
     args = ap.parse_args(argv)
     args.out.mkdir(parents=True, exist_ok=True)
     keys = S.keys()[:args.first]
@@ -119,7 +161,7 @@ def main(argv=None):
         batch = []
         for pos, key in enumerate(keys[start:start + args.batch_size], start + 1):
             try:
-                result = review(key, pos)
+                result = review(key, pos, replay=args.out / 'replay' / key) if args.replay else review(key, pos)
             except (OSError, ValueError, KeyError, sqlite3.Error) as exc:
                 result = dict(position=pos, school=key, review_error=f'{type(exc).__name__}: {exc}')
             batch.append(result)

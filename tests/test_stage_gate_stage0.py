@@ -42,3 +42,33 @@ def test_g0_lists_what_is_missing(tmp_path, monkeypatch):
     monkeypatch.setattr(G, 'snapshot_count', lambda k, root=None: 5)
     hosts.write_text(json.dumps(dict(gate=True, hosts=[dict(host='a.edu', consistent=True, problems=[]), dict(host='b.edu', consistent=True, problems=[])])))
     assert G.g0('newu') == ([], dict(hosts=2, snapshot_works=5))
+
+
+def test_g0_rejects_stale_host_permissions_and_skipped_live_probe(tmp_path, monkeypatch):
+    spec = dict(host='u.edu', use='live', probe='https://u.edu/faculty')
+    monkeypatch.setattr(G.S, 'check', lambda k: [])
+    monkeypatch.setattr(G.S, 'get', lambda k: {'hosts': [spec]})
+    monkeypatch.setattr(G.S, 'inst', lambda k: 'I9')
+    monkeypatch.setattr(G, 'snapshot_count', lambda k, root=None: 5)
+    hosts = tmp_path / 'hosts.json'
+    monkeypatch.setattr(G.P, 'data', lambda name, key=None: hosts)
+    saved = dict(host='u.edu', use='none', probe='', probe_result='skipped', consistent=True, problems=[])
+    hosts.write_text(json.dumps(dict(hosts=[saved])))
+    bad, _ = G.g0('newu')
+    assert any('use differs' in b for b in bad)
+    assert any('probe differs' in b for b in bad)
+    assert any('no successful probe' in b for b in bad)
+    saved.update(spec, probe_result='ok')
+    hosts.write_text(json.dumps(dict(hosts=[saved])))
+    assert G.g0('newu')[0] == []
+
+
+def test_g0_keeps_never_contact_hosts_without_a_probe(tmp_path, monkeypatch):
+    spec = dict(host='dblp.org', use='none', probe='')
+    monkeypatch.setattr(G.S, 'check', lambda k: [])
+    monkeypatch.setattr(G.S, 'get', lambda k: {'hosts': [spec]})
+    monkeypatch.setattr(G, 'snapshot_count', lambda k, root=None: 5)
+    hosts = tmp_path / 'hosts.json'
+    monkeypatch.setattr(G.P, 'data', lambda name, key=None: hosts)
+    hosts.write_text(json.dumps(dict(hosts=[dict(spec, probe_result='skipped', consistent=True, problems=[])])))
+    assert G.g0('newu')[0] == []

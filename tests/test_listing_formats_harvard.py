@@ -63,6 +63,7 @@ def test_seas_old_pager_keeps_filter_and_sort():
 
 
 def test_school_wide_seas_title_filter_does_not_change_capture_parsing(tmp_path, monkeypatch):
+    import hashlib
     import importlib.util
     import json
     from pathlib import Path
@@ -80,7 +81,7 @@ def test_school_wide_seas_title_filter_does_not_change_capture_parsing(tmp_path,
     c.execute('create table captures(capture_url, raw_zlib, sha256, text, wayback_timestamp)')
     cap = 'https://web.archive.org/web/20261106120000id_/https://seas.harvard.edu/faculty'
     c.execute('insert into plan values(?,?,?,?,?,?,?)', ('SEAS faculty', 'CS', 2026, 'H2', cap, 'ok', None))
-    c.execute('insert into captures values(?,?,?,?,?)', (cap, zlib.compress(SEAS.encode()), 'fixture-sha', F.clean(SEAS), '20261106120000'))
+    c.execute('insert into captures values(?,?,?,?,?)', (cap, zlib.compress(SEAS.encode()), hashlib.sha256(SEAS.encode()).hexdigest(), F.clean(SEAS), '20261106120000'))
     c.commit()
     c.close()
     monkeypatch.setattr(R.S, 'get', lambda key: cfg)

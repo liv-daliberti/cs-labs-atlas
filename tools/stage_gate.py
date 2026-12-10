@@ -144,6 +144,17 @@ def g0(key, root=None):
         want = {x['host'] for x in S.get(key).get('hosts') or []}
         bad += [f'hosts: {m} is in the charter but not in hosts.json (rerun school_hosts.py)' for m in sorted(want - set(done))]
         bad += [f"hosts: {x['host']}: {', '.join(x['problems'])}" for x in done.values() if not x.get('consistent')]
+        for spec in S.get(key).get('hosts') or []:
+            saved = done.get(spec['host'])
+            if saved is None:
+                continue
+            # A true consistent flag belongs to the charter that was checked.
+            # Changing a host's permitted use or probe requires another check.
+            for field in ('use', 'probe'):
+                if field in spec and (spec.get(field) or '') != (saved.get(field) or ''):
+                    bad.append(f"hosts: {spec['host']}: {field} differs from hosts.json (rerun school_hosts.py)")
+            if spec.get('use') == 'live' and saved.get('probe_result') != 'ok':
+                bad.append(f"hosts: {spec['host']}: live host has no successful probe (rerun school_hosts.py with a probe URL)")
     n = snapshot_count(key, root)
     if not n:
         bad.append('openalex snapshot: no works of ' + S.inst(key) + ' (extend it: atlas submit tools/oa_snapshot.slurm with OA_EXT=' + key + ')')
@@ -213,8 +224,9 @@ def census_listing_years(key, code, lo, hi):
                    if code in (x.get('listed_in') or x.get('departments') or []) and lo <= y <= hi})
 
 
-def g1(key):
-    cov = read(P.data('coverage.json', key), {}); lo, hi = S.get(key).get('window')
+def g1(key, coverage=None):
+    cov = read(P.data('coverage.json', key), {}) if coverage is None else coverage
+    lo, hi = S.get(key).get('window')
     departments = S.get(key).get('departments') or []
     bad = [] if departments else ['no Stage 1 departments in charter: faculty listing coverage is unmeasured']
     founded, inapplicable, coverage_report = {}, [], {}
