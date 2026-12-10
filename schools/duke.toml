@@ -208,7 +208,7 @@ url = "https://ece.duke.edu/people/"
   url = "ece.duke.edu/faculty"
   from = "20160101"
   to = "20240823"
-  format = "duke_ece_faculty"
+  format = "duke_ece_any"
 
   [[departments.listings]]
   slot = "ECE faculty"
@@ -216,7 +216,52 @@ url = "https://ece.duke.edu/people/"
   url = "ece.duke.edu/people/"
   from = "20240824"
   to = "20261231"
-  format = "duke_ece_faculty"
+  format = "duke_ece_any"
+
+  # ece.duke.edu/people/ is a WordPress list of 40 cards a page, five pages, with no ?page=N: each further page is its own slot.
+
+  [[departments.listings]]
+  slot = "ECE faculty, page 2"
+  kind = "main"
+  url = "ece.duke.edu/people/page/2/"
+  from = "20240824"
+  to = "20261231"
+  format = "duke_ece_any"
+
+  [[departments.listings]]
+  slot = "ECE faculty, page 3"
+  kind = "main"
+  url = "ece.duke.edu/people/page/3/"
+  from = "20240824"
+  to = "20261231"
+  format = "duke_ece_any"
+
+  [[departments.listings]]
+  slot = "ECE faculty, page 4"
+  kind = "main"
+  url = "ece.duke.edu/people/page/4/"
+  from = "20240824"
+  to = "20261231"
+  format = "duke_ece_any"
+
+  [[departments.listings]]
+  slot = "ECE faculty, page 5"
+  kind = "main"
+  url = "ece.duke.edu/people/page/5/"
+  from = "20240824"
+  to = "20261231"
+  format = "duke_ece_any"
+
+  [[departments.listing_groups]]
+  name = "ECE faculty pages (Drupal 7, one page) 2016-2024-08"
+  from = "20160101"
+  to = "20240823"
+  slots = ["ECE faculty"]
+  [[departments.listing_groups]]
+  name = "ECE people pages 1-5 (WordPress) 2024-08-2026"
+  from = "20240824"
+  to = "20261231"
+  slots = ["ECE faculty", "ECE faculty, page 2", "ECE faculty, page 3", "ECE faculty, page 4", "ECE faculty, page 5"]
 
 [[departments]]
 code = "STAT"
@@ -225,12 +270,20 @@ unit = "Trinity College of Arts and Sciences"
 title_match = 'statistical science'
 coverage = "affiliated"
 url = "https://stat.duke.edu/people/appointed-faculty/primary-faculty"
-  # 2016-2017-03 stat.duke.edu/people/faculty-pages (Drupal 7 table, every person of the department); 2020-08- the primary-faculty grid.
+  # 2016-2017-01 stat.duke.edu/people/faculty-pages (Drupal 7 table), 2017-2020 stat.duke.edu/people/faculty (Drupal 7 grid; both list every person of the department), 2020-08- the primary-faculty grid.
   [[departments.listings]]
   slot = "STAT primary faculty"
   kind = "main"
   url = "stat.duke.edu/people/faculty-pages"
   from = "20160101"
+  to = "20170115"
+  format = "duke_stat_any"
+
+  [[departments.listings]]
+  slot = "STAT primary faculty"
+  kind = "main"
+  url = "stat.duke.edu/people/faculty"
+  from = "20170116"
   to = "20200809"
   format = "duke_stat_any"
 
