@@ -125,11 +125,23 @@ url = "https://www.imperial.ac.uk/computing/people/academic-staff/"
   format = "imperial_computing_any"
   title_filter = ''
 
+  # 2019-03 and 2019-04 captures of this URL fetch as HTTP 301 although the index lists them 200; the planner tries only two per half-year, so they are left out of the window.
   [[departments.listings]]
   slot = "main"
   kind = "main"
   url = "www.imperial.ac.uk/computing/people/academic-staff/"
   from = "20171201"
+  to = "20190228"
+  prefix = false
+  match = ""
+  format = "imperial_computing_any"
+  title_filter = ''
+
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.imperial.ac.uk/computing/people/academic-staff/"
+  from = "20190501"
   to = "20261231"
   prefix = false
   match = ""
