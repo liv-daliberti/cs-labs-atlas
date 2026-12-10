@@ -3,7 +3,7 @@
 Gate: `stage-gate hku 0 1` pass (0 open, roster_years_open 0).
 
 ## Departments and slots
-CS (Department of Computer Science, School of Computing and Data Science since 2024-07-01): one slot, "CS academic staff". Affiliated units (EEE, SCDS, DASE, SAAS, IDS) have no slots.
+CS (Department of Computer Science, School of Computing and Data Science since 2024-07-01): one slot, "CS academic staff". AIDS (Department of AI and Data Science, formed 2025, same school; added 2026-12-10 on the coordinator's acceptance of owner question 1): one slot, "AIDS academic staff". Affiliated units (EEE, SCDS, DASE, SAAS, IDS) have no slots.
 
 ## URL eras (exact-URL CDX, www.cs.hku.hk throughout)
 | era | URL | captures | format |
@@ -24,13 +24,20 @@ Every capture's parsed count was cross-checked against the page (profile_view ca
 Explained steps: 2018H2 jump = the "Honorary and Visiting Staff" block (about 21 lines) appears in the JSP page from 2018H2 (absent 2016-2018H1, where only 2-4 "Honorary Staff" rows exist). 2023 drop = the visiting/honorary list shrank from about 34 to 11-13 lines (page content, parser agrees with the text). 2018 and later titles for some honorary entries are only "Honorary X Professor".
 
 ## The 2025 split (important)
-The 2025-10-07 capture's intro reads: the School "comprising the Department of Computer Science and Department of Statistics and Actuarial Science and Department of AI and Data Science" (the 2025-03 capture lists only the first two). The CS page falls from 63 to 44 entries between 2025H1 and 2025H2: about 27 people (e.g. Ma Yi, Yu Yizhou, Luo Ping, Kao, Komura, Xu Dong, Gao Shenghua) leave the page; they are in the new department, hosted at csai.cds.hku.hk. So 2025H2-2026 CS rosters are narrower than before, by a reorganisation and not a parse loss. Also, from 2025 the page cross-lists EEE staff marked "(EEE)" and name strings carry Chinese names.
+The 2025-10-07 capture's intro reads: the School "comprising the Department of Computer Science and Department of Statistics and Actuarial Science and Department of AI and Data Science" (the 2025-03 capture lists only the first two). The CS page falls from 63 to 44 entries between 2025H1 and 2025H2: about 27 people (e.g. Ma Yi, Yu Yizhou, Luo Ping, Kao, Komura, Xu Dong, Gao Shenghua) leave the page; they are in the new department, whose roster is at ai.hku.hk (csai.cds.hku.hk is only a teaching site). So 2025H2-2026 CS rosters are narrower than before, by a reorganisation and not a parse loss. Also, from 2025 the page cross-lists EEE staff marked "(EEE)" and name strings carry Chinese names.
+
+## AIDS (Department of AI and Data Science), added 2026-12-10
+- Host ai.hku.hk (Joomla, the same profile_view cards as the CS site). NOT csai.cds.hku.hk, which is a teaching site (study plans, regulations) with no roster and no robots.txt (404). Robots of ai.hku.hk (read 2026-12-10): `User-agent: *` disallows Joomla system folders and one person's profile path only; no AI-crawler group, so D-0141 does not bar it. Charter host row added (use live); `school_hosts.py hku`: 10 hosts, 0 inconsistent.
+- Era: ai.hku.hk/people/academic-staff/ from 20250701 (exact-URL CDX: 6 captures 20251205..20260718; the /index.php/people/academic-staff form has 4, 20250907..20261202; first archived roster capture 2025-09-07). Format hku_cs_any (cards; fixture AIDS_2025 cut from the 20251205 capture, no contact lines).
+- Chain: link 32811762 (afterany, appended to hku-chain.txt) COMPLETED; plan_fetch --check: 0 unplanned slot-halves. Rows: AIDS 2025H2 50, 2026H1 55, 2026H2 57 (61 distinct people). CS 2025H2 44, 2026H1 44, 2026H2 45.
+- The 2025H2 CS drop (63 to 44) is the split: the roughly 27 people who moved appear on the AIDS roster from 2025H2 (and on the CS page up to 2025H1). Pre-2025H2 AIDS years 2016-2024 are recorded in `listing_gaps` (department not yet formed; its people are on the CS roster). Stage 2 should treat CS 2016-2025H1 plus AIDS as the computing-department population for comparability.
+- Chinese name spans follow some names on the cards ("Cao, Yuan 曹原"); name_listed keeps them as listed.
 
 ## Open years
-None (listing_gaps empty). Caveat: from 2025H2 the CS roster is not comparable to earlier years until the new department is placed (owner question 1).
+CS: none. AIDS: 2016-2024 in listing_gaps (department not yet formed). Caveat: from 2025H2 the CS roster is not comparable to earlier years until the new department is placed (resolved: AIDS added as a department).
 
 ## Owner questions
-1. Department of AI and Data Science (csai.cds.hku.hk, formed 2025, took about 27 CS-page people): recommend adding it as a second department with its own slot at stage 1-2 (computing/AI core; same school as CS), with a host row in the charter after reading its robots; the 2025H1 CS page lists these people as CS, so they would be CS before and DAIDS after.
-2. "(EEE)" cross-listed staff on the CS page from 2025: recommend keeping them as listed and letting stage 2 assign home departments.
+1. (ACCEPTED, done) Department of AI and Data Science (host is ai.hku.hk, not csai.cds.hku.hk; formed 2025, took about 27 CS-page people): recommend adding it as a second department with its own slot at stage 1-2 (computing/AI core; same school as CS), with a host row in the charter after reading its robots; the 2025H1 CS page lists these people as CS, so they would be CS before and DAIDS after.
+2. (ACCEPTED) "(EEE)" cross-listed staff on the CS page from 2025: recommend keeping them as listed and letting stage 2 assign home departments.
 
 No new reviewed files.
