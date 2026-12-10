@@ -1,0 +1,124 @@
+key = "smu"
+name = "Singapore Management University"
+short = "SMU"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+[ids]
+openalex = ["I79891267"]
+openalex_related = ["I4405278031"]
+openalex_excluded = []
+ror = "https://ror.org/050qmg959"
+ids_note = "Local OpenAlex institutions snapshot checked 2026-12-09 (no API call): I79891267 names Singapore Management University, SG, education, ROR 050qmg959; its lineage holds no child. SMU Urban Institute I4405278031 (ROR 04q4feg79, facility, own lineage, not under the university in OpenAlex) is an SMU institute: related, regex-only (not in any other charter). Living Analytics Research Centre (joint with CMU) and Alibaba-SMU joint labs have no OpenAlex institution record in the snapshot; their works arrive through the SMU primary id when the byline names SMU, and a CMU-only byline stays CMU's. Nothing is excluded by id: NUS and NTU are atlas schools (kept out by regex only), and SUTD I152815399, SIT I168639165, SUSS I8696757 and A*STAR institutes are never swept (no lineage link), so excluding them by id would be moot. No parent, no system node. Scope per D-0099/D-0103/D-0135: SMU is a single-campus Singapore university."
+[web]
+domains = ["smu.edu.sg"]
+email_domains = ["smu.edu.sg", "scis.smu.edu.sg", "computing.smu.edu.sg", "mysmu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+[affiliation]
+regex = '\bsingapore\s+management\s+univ\w*|\bSMU\s*[,(-]?\s*singapore\b|\b(?:[a-z0-9-]+\.)*smu\.edu\.sg\b|\bmysmu\.edu\b'
+excluded_regex = '\bsouthern\s+methodist\s+univ\w*|\bsaint\s+mary.?s\s+univ\w*|\bst\.?\s+mary.?s\s+univ\w*|\bsungkyunkwan\b'
+loose = 'singapore\s+management\s+univ|\bSMU\b|smu\.edu\.sg'
+own_units = ''
+must_match = ["Singapore Management University", "School of Computing and Information Systems, Singapore Management University, Singapore", "School of Information Systems, Singapore Management University", "SMU, Singapore", "SMU Singapore", "person@smu.edu.sg", "person@scis.smu.edu.sg", "Lee Kong Chian School of Business, Singapore Management University; National University of Singapore"]
+must_not_match = ["SMU", "Southern Methodist University", "Southern Methodist University, Dallas, TX", "SMU, Dallas, Texas, USA", "Saint Mary's University, Halifax, Canada", "Saint Mary's University", "SMU Halifax", "Sungkyunkwan University", "SKKU", "Singapore University of Technology and Design", "Singapore Institute of Technology", "Singapore University of Social Sciences", "National University of Singapore", "Nanyang Technological University", "Agency for Science, Technology and Research (A*STAR), Singapore", "Institute of High Performance Computing, A*STAR", "person@smu.edu"]
+[dblp]
+affiliation_strings = ["Singapore Management University", "SMU, Singapore", "smu.edu.sg"]
+legacy_sweep = ""
+[census]
+computing_departments = ["SCIS"]
+center_units = []
+home_units = {"Computing and Information Systems" = 'School of Computing and Information Systems|School of Information Systems|\bSCIS\b|\bSIS\b', "Economics" = 'School of Economics'}
+rank_words = {}
+[sweep_check]
+exceptions = []
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+[site]
+depts = {SCIS = "School of Computing and Information Systems", ECON = "School of Economics"}
+full_codes = ["SCIS"]
+[periods]
+school_regex = '\bsingapore\s+management\s+univ\w*|\bSMU\b'
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+[[departments]]
+code = "SCIS"
+name = "School of Computing and Information Systems"
+unit = "Singapore Management University"
+title_match = 'Professor|Lecturer|Instructor|Dean|Information Systems|Computing'
+coverage = "full"
+url = "https://computing.smu.edu.sg/people/full-time-faculty"
+  [[departments.listings]]
+  slot = "Full-time faculty"
+  kind = "main"
+  url = "computing.smu.edu.sg/people/full-time-faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "Professor emeritus"
+  kind = "emeritus"
+  url = "computing.smu.edu.sg/people/professor-emeritus"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "Instructors"
+  kind = "lecturer"
+  url = "computing.smu.edu.sg/people/instructors"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+[[affiliated_units]]
+code = "ECON"
+name = "School of Economics"
+url = "https://economics.smu.edu.sg/faculty"
+listings = ["economics.smu.edu.sg/faculty"]
+[thesis]
+kind = "none"
+base_url = "https://ink.library.smu.edu.sg/"
+endpoints = []
+robots = "disallowed"
+note = "Institutional Knowledge at SMU (Digital Commons) holds dissertations and theses. Its robots.txt disallows /do/ (where OAI and downloads live) for User-agent *, not an AI-agent opt-out (D-0106); no endpoint is accepted and none is read. Student-source discovery remains open (stage 1+). None means no configured thesis channel."
+[collector]
+channels = []
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+[labpages]
+skip_pages = []
+hints = ["smu.edu.sg", "computing.smu.edu.sg"]
+[repository]
+name = "Institutional Knowledge at SMU (ink.library.smu.edu.sg; not yet collected)"
+pattern = 'ink\.library\.smu\.edu\.sg|Institutional\s+Knowledge\s+at\s+Singapore\s+Management'
+[store]
+path = "/n/fs/resemble/homogenizing-science/stores/smu"
+[[hosts]]
+host = "computing.smu.edu.sg"
+use = "live"
+purpose = "School of Computing and Information Systems people directories"
+probe = "https://computing.smu.edu.sg/people/full-time-faculty"
+[[hosts]]
+host = "www.smu.edu.sg"
+use = "wayback-only"
+purpose = "University site and faculty directory; live host serves an Incapsula challenge"
+probe = "https://www.smu.edu.sg/directory/faculty"
+[[hosts]]
+host = "economics.smu.edu.sg"
+use = "wayback-only"
+purpose = "School of Economics faculty pages; live host serves an Incapsula challenge"
+probe = "https://economics.smu.edu.sg/faculty"
+[[hosts]]
+host = "ink.library.smu.edu.sg"
+use = "none"
+purpose = "SMU institutional repository; recorded only, nothing fetched (robots disallows /do/ for all agents)"
+probe = ""
