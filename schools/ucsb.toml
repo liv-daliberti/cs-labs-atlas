@@ -1,0 +1,218 @@
+# UC Santa Barbara charter. Scope: owner decisions D-0099/D-0103/D-0135: each UC campus is its own school, so UCSB only; the UC Office of the President / UC System
+# (I2803209242) is a parent: never excluded, never swept, never listed; other UC campuses are not UCSB (regex negatives); UCSB institutes (KITP, NCEAS, ...) are UCSB units unless
+# joint with another institution; national labs are out; medicine only via the CS-related rule (UCSB has no medical school). Computing core: Computer Science (College of Engineering);
+# ECE affiliated; Statistics and Applied Probability (PSTAT), Media Arts and Technology (MAT) and Technology Management (TMP) affiliated, each with its own faculty listing.
+key = "ucsb"
+name = "University of California, Santa Barbara"
+short = "UC Santa Barbara"
+site_uni = ""
+status = "onboarding"
+order = 1117
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I154570441"]
+openalex_related = []
+openalex_excluded = ["I142207940", "I4405277488", "I4388482662", "I4387156131"]
+ror = "https://ror.org/02t274463"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (tools/oa_institutions.py lineage I154570441 and search 'Santa Barbara', 'UC Santa Barbara', 'Kavli'): I154570441 'University of California, Santa Barbara', ROR 02t274463, US, education, parent UC System I2803209242 (the University of California system / UC Office of the President: NOT excluded, not swept, not listed, per D-0135). The primary id is the one in scratch/onboard44-1209/primary-ids.json.
+Lineage children read and kept as UCSB units (single parent UCSB): Kavli Institute for Theoretical Physics I4405259940 (UCSB-hosted institute; its programs draw visitors, but the OpenAlex record has UCSB as its only parent), National Center for Ecological Analysis and Synthesis I4210100421 (UCSB research centre), Santa Barbara Coastal Long Term Ecological Research I4387152819 (UCSB-led LTER site; also under the LTER Network I4387156201, which is a multi-institution network and is not swept), La Kretz Research Center at Sedgwick Reserve I4405260199 (UC Natural Reserve at UCSB), UCSB Microscopy and Microanalysis Facility I4405264958 (core facility).
+Lineage children excluded (D-0135: joint / multi-institution entities, conservative, owner to confirm): California NanoSystems Institute I142207940 (OpenAlex lists UCSB and UCLA as its two parents; UCLA's charter also excludes it, so works tagged only with it are not counted for either campus; a CNSI paper whose raw string names UCSB still matches the regex), French-American Center for Theoretical Science I4405277488 (joint with CNRS), Institute for Collaborative Biotechnologies I4388482662 (UCSB-Caltech-MIT institute funded by the US Army, five-parent lineage), Moorea Coral Reef Long Term Ecological Research I4387156131 (multi-institution LTER site: UCSB with CSUN and others).
+Not swept: Long Term Ecological Research Network I4387156201 (multi-institution network; only 'related' to UCSB). Look-alikes in other lineages and never swept: Santa Barbara City College I126031752, Antioch University Santa Barbara I125059912, Santa Barbara Cottage Hospital I2800672379 (independent hospital, not UCSB), Santa Barbara Museum of Natural History I1309050143, Santa Barbara Botanic Garden I2800703674, Santa Barbara Business College, Santa Barbara and Ventura Colleges of Law, Santa Barbara Foundation, Santa Barbara County Public Health Department. No hospital is related: UCSB has no medical school or teaching hospital.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucsb.edu"]
+email_domains = ["ucsb.edu", "cs.ucsb.edu", "ece.ucsb.edu", "engineering.ucsb.edu", "pstat.ucsb.edu", "mat.ucsb.edu", "tmp.ucsb.edu", "kitp.ucsb.edu", "lifesci.ucsb.edu", "physics.ucsb.edu", "math.ucsb.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["ucsd.edu", "ucla.edu", "uci.edu", "berkeley.edu", "ucdavis.edu", "ucr.edu", "ucsc.edu", "ucmerced.edu", "ucsf.edu", "ucop.edu", "universityofcalifornia.edu", "sbcc.edu", "antioch.edu", "csun.edu", "caltech.edu", "cnrs.fr"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?santa\s+barbara\b|\buc\s*santa\s+barbara\b|\bUCSB\b|(?<![\w.-])(?:[\w-]+\.)*ucsb\.edu\b|\bkavli\s+institute\s+for\s+theoretical\s+physics\b|\bnational\s+center\s+for\s+ecological\s+analysis\s+and\s+synthesis\b'''
+excluded_regex = '''\bsanta\s+barbara\s+city\s+college\b|\bantioch\s+university\s+santa\s+barbara\b|\bsanta\s+barbara\s+cottage\s+hospital\b|\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?(?:los\s+angeles|san\s+diego|berkeley|davis|riverside|irvine|santa\s+cruz|merced|san\s+francisco)\b|\bcalifornia\s+nanosystems\s+institute\b|\bucla[\s–—-]+ucsb\b|\bucsb[\s–—-]+ucla\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+california\b.{0,40}\bsanta\s+barbara\b|\bUC\s*Santa\s+Barbara\b|\bUCSB\b|\bucsb\.edu\b|\bgoleta\b.{0,40}\b(?:ucsb|uc\s+santa\s+barbara)\b'''
+own_units = '''\bkavli\s+institute\s+for\s+theoretical\s+physics\b|\bnational\s+center\s+for\s+ecological\s+analysis\s+and\s+synthesis\b|\bla\s+kretz\s+research\s+center\b|\bsedgwick\s+reserve\b'''
+must_match = [
+  "University of California, Santa Barbara",
+  "University of California Santa Barbara",
+  "University of California, Santa Barbara, CA 93106, USA",
+  "Univ. of California, Santa Barbara",
+  "University of California at Santa Barbara",
+  "University of California (Santa Barbara)",
+  "University of California-Santa Barbara",
+  "UC Santa Barbara",
+  "UCSB",
+  "Department of Computer Science, UCSB, Santa Barbara, CA",
+  "Department of Electrical and Computer Engineering, University of California, Santa Barbara",
+  "Department of Statistics and Applied Probability, UC Santa Barbara",
+  "Media Arts and Technology, UCSB",
+  "Kavli Institute for Theoretical Physics, Santa Barbara",
+  "National Center for Ecological Analysis and Synthesis, Santa Barbara, CA",
+  "person@cs.ucsb.edu",
+  "person@ece.ucsb.edu",
+  "https://cs.ucsb.edu/people/faculty",
+  "Computer Science, University of California, Santa Barbara, USA (DBLP note)",
+]
+must_not_match = [
+  "University of California, Los Angeles",
+  "University of California, San Diego",
+  "University of California, Berkeley",
+  "University of California, Davis",
+  "University of California, Riverside",
+  "University of California, Irvine",
+  "University of California, Santa Cruz",
+  "UC Santa Cruz",
+  "University of California San Francisco",
+  "University of California",
+  "University of California System",
+  "University of California Office of the President",
+  "Santa Barbara City College",
+  "Antioch University Santa Barbara",
+  "Santa Barbara Cottage Hospital, Santa Barbara, CA",
+  "Santa Barbara Museum of Natural History",
+  "Santa Barbara, California",
+  "California NanoSystems Institute, University of California, Los Angeles",
+  "person@ucsd.edu",
+  "person@ucla.edu",
+  "https://notucsb.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of California, Santa Barbara", "University of California Santa Barbara", "University of California at Santa Barbara", "UC Santa Barbara", "UCSB"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "PSTAT", "MAT", "TMP"]
+center_units = []
+home_units = { "Computer Science" = "^computer science$", "Electrical and Computer Engineering" = "electrical and computer engineering|^ece$", "Statistics and Applied Probability" = "statistics and applied probability|^statistics$|^pstat$", "Media Arts and Technology" = "media arts and technology", "Technology Management" = "technology management", "Mathematics" = "^mathematics$", "Physics" = "^physics$", "Mechanical Engineering" = "^mechanical engineering$", "Materials" = "^materials$", "Chemical Engineering" = "^chemical engineering$", "Psychological and Brain Sciences" = "psychological and brain sciences", "Economics" = "^economics$", "Linguistics" = "^linguistics$", "Geography" = "^geography$", "Ecology, Evolution and Marine Biology" = "ecology, evolution", "Earth Science" = "^earth science$", "Bren School of Environmental Science and Management" = "bren school", "Communication" = "^communication$", "Kavli Institute for Theoretical Physics" = "kavli institute for theoretical physics" }
+not_pi = []
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", PSTAT = "Statistics and Applied Probability", MAT = "Media Arts and Technology", TMP = "Technology Management" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?santa\s+barbara\b|\buc\s*santa\s+barbara\b|\bUCSB\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Computing department. Listing URL eras are discovered at stage 1 (exact-URL CDX); the slot below is the current known listing URL, not yet verified by capture.
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Department of Computer Science, College of Engineering"
+title_match = '\bcomputer science\b'
+coverage = "full"
+url = "https://cs.ucsb.edu/people/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ucsb.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Electrical and Computer Engineering: separate department, affiliated (combined EECS would be full).
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://www.ece.ucsb.edu/people/faculty"
+listings = ["www.ece.ucsb.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "PSTAT"
+name = "Statistics and Applied Probability"
+url = "https://www.pstat.ucsb.edu/people/faculty"
+listings = ["pstat.ucsb.edu/people/faculty"]
+
+[[affiliated_units]]
+code = "MAT"
+name = "Media Arts and Technology"
+url = "https://www.mat.ucsb.edu/faculty/"
+listings = ["mat.ucsb.edu/faculty/"]
+
+[[affiliated_units]]
+code = "TMP"
+name = "Technology Management"
+url = "https://tmp.ucsb.edu/faculty"
+listings = ["tmp.ucsb.edu/faculty"]
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/"
+endpoints = []
+robots = "unreachable"
+note = "UCSB ETDs are deposited in eScholarship (UC-wide, escholarship.org/uc/ucsb_etd). Placeholder until school_hosts records the host's robots value; the host is wayback-only under the 2026-11-05 owner rule (no live requests) and no thesis adapter is enabled. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["eScholarship ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "CS and ECE PhD defense announcements naming advisers where a host is usable", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.ucsb.edu/research", "https://ece.ucsb.edu/research"]
+
+[repository]
+name = "eScholarship (UC open-access repository, UCSB ETD collection; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'escholarship\.org|\bescholarship\b|doi\.org/10\.(?:5070|7280)/|ucsb\.edu'
+
+[store]
+path = "stores/ucsb"
+
+[[hosts]]
+host = "cs.ucsb.edu"
+use = "live"
+purpose = "Department of Computer Science (College of Engineering): faculty directory"
+probe = "https://cs.ucsb.edu/people/faculty"
+
+[[hosts]]
+host = "www.ece.ucsb.edu"
+use = "live"
+purpose = "Electrical and Computer Engineering: faculty directory"
+probe = "https://www.ece.ucsb.edu/people/faculty"
+
+[[hosts]]
+host = "www.pstat.ucsb.edu"
+use = "live"
+purpose = "Statistics and Applied Probability: faculty directory"
+probe = "https://www.pstat.ucsb.edu/people/faculty"
+
+[[hosts]]
+host = "www.mat.ucsb.edu"
+use = "live"
+purpose = "Media Arts and Technology: faculty directory"
+probe = "https://www.mat.ucsb.edu/faculty/"
+
+[[hosts]]
+host = "tmp.ucsb.edu"
+use = "live"
+purpose = "Technology Management Program: faculty directory"
+probe = "https://tmp.ucsb.edu/faculty"
+
+[[hosts]]
+host = "escholarship.org"
+use = "wayback-only"
+purpose = "UC open-access repository, theses with adviser metadata"
+probe = "https://escholarship.org/"
