@@ -87,7 +87,7 @@ computing_departments = ["COMP"]
 center_units = []
 profile_id_pattern = ''
 home_units = { "Computing" = 'computing|computer science', "Electrical and Electronic Engineering" = 'electrical and electronic engineering' }
-rank_words = { ladder = '\b(?:associate professor|assistant professor|senior lecturer|lecturer|reader)\b' }
+rank_words = { ladder = '\b(?:professors?|associate professor|assistant professor|senior lecturers?|lecturers?|readers?)\b' }
 
 [sweep_check]
 exceptions = []
@@ -117,12 +117,23 @@ url = "https://www.imperial.ac.uk/computing/people/academic-staff/"
   [[departments.listings]]
   slot = "main"
   kind = "main"
-  url = "www.imperial.ac.uk/computing/people/academic-staff/"
+  url = "www.imperial.ac.uk/computing/people/photos/academic/"
   from = "20160101"
+  to = "20171130"
+  prefix = false
+  match = ""
+  format = "imperial_computing_any"
+  title_filter = ''
+
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "www.imperial.ac.uk/computing/people/academic-staff/"
+  from = "20171201"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "imperial_computing_any"
   title_filter = ''
 
 [[affiliated_units]]
