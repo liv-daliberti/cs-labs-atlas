@@ -1,0 +1,266 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "ncsu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "North Carolina State University"                 # full official name ("University of Michigan")
+short = "NC State"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I137902535"]
+openalex_related = []
+openalex_excluded = ["I4210107920", "I4210131205", "I4210141522", "I4210150080", "I4387153507", "I4387156256", "I4405260993", "I4405280215", "I69048370", "I180297670", "I4210120329", "I4396570550", "I4396570572", "I4210090676"]
+ror = "https://ror.org/04tj63d06"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'North Carolina State' and lineage I137902535; no API call, no live ROR query): I137902535 'North Carolina State University', ROR 04tj63d06, US, education, own lineage is itself. Scope D-0135 (refining D-0099/D-0103): the legal university in Raleigh (Main Campus and Centennial Campus); no medical school (the College of Veterinary Medicine is a college of the university and its teaching hospital, if it gets an id, would be a unit, not a hospital-related id; none exists in the snapshot); separately incorporated, joint or consortium entities out.
+University of North Carolina System I4210158053 is the parent (OpenAlex 'associated' link): never excluded, left unswept and unlisted (D-0135, the CAS lesson); the other UNC System universities (UNC Chapel Hill, UNC Charlotte, UNC Greensboro, UNC Wilmington, East Carolina, Appalachian State, NC A&T, NC Central, Winston-Salem State and others) are separate schools and appear only as regex negatives and excluded hosts.
+Lineage children read (21 ids in lineage; a lineage sweep takes every one of them). Left in scope, as NC State's own units: The Nonwovens Institute I4392738312 (College of Textiles), Center for Marine Sciences and Technology I4403928203 (CMAST, Morehead City, a NC State centre), North Carolina State Climate Office I4402554079 (NC State unit). Excluded as joint, consortium or separately incorporated: North Carolina Sea Grant I4210107920 (UNC System program hosted at NC State); Lampe Joint Department of Biomedical Engineering I4210131205 (joint with UNC Chapel Hill); North Carolina Space Grant Consortium I4210141522 (state consortium); Center for Dielectrics & Piezoelectrics I4210150080 (NSF centre shared with Penn State); Triangle Center for Evolutionary Medicine I4387153507 (multi-institution); Southeast Climate Adaptation Science Center I4387156256 (USGS-funded multi-university centre); North Carolina Institute for Climate Studies I4405260993 (UNC System consortium run with NOAA); PowerAmerica I4405280215 (DOE-funded Manufacturing USA consortium); Renaissance Computing Institute I69048370 (UNC-led, lineage also Duke); RTI International I180297670, RTI Health Solutions I4210120329, RTI Press I4396570550, NSF CI Compass I4396570572 (Research Triangle Institute, independent nonprofit); Triangle Universities Nuclear Laboratory I4210090676 (consortium of Duke, NC State, UNC, NCCU). Their authors count only through an NC State appointment and a paper credits NC State only where the author's own byline names it (R-PAP-40). The parent I137902535 is never excluded.
+Not NC State and not in the lineage (so not swept): SAS Institute I122754148, North Carolina Biotechnology Center I2799790446, North Carolina State Education Assistance Authority I4210154975 (look-alike name). No related ids: NC State has no medical school or hospital system.
+Gates: GRAS 2025 CS&E list. The ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ncsu.edu"]
+email_domains = ["ncsu.edu", "csc.ncsu.edu", "cs.ncsu.edu", "ece.ncsu.edu", "stat.ncsu.edu", "ise.ncsu.edu", "analytics.ncsu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["unc.edu", "uncc.edu", "uncg.edu", "uncw.edu", "uncp.edu", "uncsa.edu", "ecu.edu", "appstate.edu", "wcu.edu", "ncat.edu", "nccu.edu", "wssu.edu", "uncfsu.edu", "duke.edu", "rti.org", "renci.org", "tunl.duke.edu", "sas.com", "ncbiotech.org", "ncseagrant.ncsu.edu", "ncspacegrant.org", "ncics.org", "poweramericainstitute.org", "northcarolina.edu"]
+
+[affiliation]
+regex = '''\bnorth\s+carolina\s+state\s+univ(?:ersity|\.|(?=\W|$))|\bn\.?\s?c\.?\s+state\s+univ(?:ersity|\.|(?=\W|$))|\bnc\s+state\s+(?:college\s+of|college,)|\bnc\s+state\b(?=[\s,]+(?:raleigh|nc\b|n\.c\.|north\s+carolina|usa|dept\b|department|college\s+of|school\s+of))|\bnorth\s+carolina\s+state\b(?=[\s,]+(?:raleigh|nc\b|n\.c\.|usa|dept\b|department))|\bncsu\b(?=[\s,.;:()-]*(?:raleigh|nc\b|n\.c\.|north\s+carolina|usa|dept\b|department|college\s+of|school\s+of))|(?<=\bat\s)\bncsu\b|\b(?:department|dept\.?|college|school|institute)\s+of\s+[\w\s&,-]{3,60}?,\s*ncsu\b|(?<![\w.-])(?:[\w-]+\.)*ncsu\.edu\b'''
+excluded_regex = '''\bresearch\s+triangle\s+institute\b|\bRTI\s+international\b|\btriangle\s+universities\s+nuclear\b|\brenaissance\s+computing\s+institute\b|\blampe\s+joint\s+department\b|\bjoint\s+department\s+of\s+biomedical\s+engineering\b|\bnc\s+biotechnology\s+center\b|\bnorth\s+carolina\s+biotechnology\s+center\b|\bSAS\s+institute\b'''
+loose = '''\bnorth\s+carolina\s+state\s+univ|\bnc\s+state\s+univ|\bncsu\b|\bncsu\.edu\b|\braleigh\b.{0,40}\b(?:nc|north\s+carolina)\b.{0,20}\b276\d\d\b'''
+own_units = '''\bcentennial\s+campus\b|\bnc\s+state\s+(?:institute|center|centre)\b|\bnonwovens\s+institute\b|\bnorth\s+carolina\s+state\s+climate\s+office\b|\bfreedm\s+(?:systems\s+)?center\b|\bfinancial\s+education\s+and\s+research\s+center\b|\bcenter\s+for\s+marine\s+sciences\s+and\s+technology\b'''
+must_match = [
+  "North Carolina State University",
+  "North Carolina State University, Raleigh, NC 27695, USA",
+  "North Carolina State University at Raleigh",
+  "North Carolina State Univ., Raleigh, NC",
+  "Department of Computer Science, North Carolina State University",
+  "Department of Electrical and Computer Engineering, North Carolina State University",
+  "Institute for Advanced Analytics, North Carolina State University",
+  "Edward P. Fitts Department of Industrial and Systems Engineering, NC State University",
+  "NC State University",
+  "NC State University, Raleigh",
+  "NC State, Raleigh, NC",
+  "NC State Department of Statistics",
+  "N.C. State University",
+  "NCSU, Raleigh, NC, USA",
+  "Department of Computer Science, NCSU",
+  "Centennial Campus, North Carolina State University",
+  "UNC-NCSU Joint Department of Biomedical Engineering, North Carolina State University",
+  "cs.ncsu.edu",
+  "csc.ncsu.edu",
+  "person@ncsu.edu",
+  "person@csc.ncsu.edu",
+  "https://csc.ncsu.edu/people/",
+]
+must_not_match = [
+  "University of North Carolina at Chapel Hill",
+  "University of North Carolina",
+  "The University of North Carolina System",
+  "University of North Carolina at Charlotte",
+  "University of North Carolina at Greensboro",
+  "University of North Carolina Wilmington",
+  "North Carolina A&T State University",
+  "North Carolina Agricultural and Technical State University",
+  "North Carolina Central University",
+  "Winston-Salem State University",
+  "Appalachian State University",
+  "East Carolina University",
+  "Fayetteville State University",
+  "Western Carolina University",
+  "Duke University",
+  "Research Triangle Institute",
+  "RTI International, Research Triangle Park, NC",
+  "Triangle Universities Nuclear Laboratory",
+  "Renaissance Computing Institute",
+  "SAS Institute Inc., Cary, NC",
+  "North Carolina Biotechnology Center",
+  "North Carolina State Education Assistance Authority",
+  "North Carolina State Bar",
+  "North Carolina State Highway Patrol",
+  "Ohio State University",
+  "Raleigh Neurology Associates",
+  "unc.edu",
+  "person@unc.edu",
+  "person@ncat.edu",
+  "person@sas.com",
+  "https://www.unc.edu/",
+  "NC State Government, Raleigh",
+  "Washington State University",
+]
+
+[dblp]
+affiliation_strings = ["North Carolina State University", "NC State University", "North Carolina State Univ", "North Carolina State University at Raleigh", "NC State", "NCSU", "N.C. State University"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT", "ISE", "IAA"]
+center_units = []
+home_units = { "Computer Science" = '^computer science$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Statistics" = '^statistics$', "Industrial and Systems Engineering" = 'industrial.*systems engineering', "Advanced Analytics" = 'advanced analytics' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant|associate)?\s*professor|\bprofessor of the practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics", ISE = "Industrial and Systems Engineering", IAA = "Institute for Advanced Analytics" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\bnorth\s+carolina\s+state\s+univ(?:ersity|\.|(?=\W|$))|\bnc\s+state\s+univ(?:ersity|\.|(?=\W|$))'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "College of Engineering"
+title_match = 'computer\s+science'
+coverage = "full"
+url = "https://csc.ncsu.edu/people/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "csc.ncsu.edu/people/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ECE"
+name = "Department of Electrical and Computer Engineering"
+unit = "College of Engineering"
+title_match = 'electrical|computer\s+engineering|\bece\b'
+coverage = "affiliated"
+url = "https://ece.ncsu.edu/faculty/"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.ncsu.edu/faculty/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "STAT"
+name = "Department of Statistics"
+unit = "College of Sciences"
+title_match = 'statistics'
+coverage = "affiliated"
+url = "https://statistics.sciences.ncsu.edu/people/"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "statistics.sciences.ncsu.edu/people/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "ISE"
+name = "Edward P. Fitts Department of Industrial and Systems Engineering"
+unit = "College of Engineering"
+title_match = 'industrial|systems\s+engineering'
+coverage = "affiliated"
+url = "https://ise.ncsu.edu/people/"
+  [[departments.listings]]
+  slot = "ISE faculty"
+  kind = "main"
+  url = "ise.ncsu.edu/people/"
+  from = "20160101"
+  to = "20261231"
+
+[[departments]]
+code = "IAA"
+name = "Institute for Advanced Analytics"
+unit = "Graduate School"
+title_match = 'advanced\s+analytics'
+coverage = "affiliated"
+url = "https://analytics.ncsu.edu/people/"
+  [[departments.listings]]
+  slot = "IAA faculty"
+  kind = "main"
+  url = "analytics.ncsu.edu/people/"
+  from = "20160101"
+  to = "20261231"
+
+[thesis]
+kind = "dspace"
+base_url = "https://repository.lib.ncsu.edu"
+endpoints = []
+robots = "allowed"
+note = "NC State Libraries' Institutional Repository (repository.lib.ncsu.edu) holds NC State ETDs; robots.txt checked 2026-12-09 allows generic agents (Crawl-delay 2, no AI-agent group). Stage 0 only: no records read; theses are read through OpenAlex and CORE until a stage-8 adapter is reviewed."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://csc.ncsu.edu/research/", "https://ece.ncsu.edu/research/"]
+
+[repository]
+name = "NC State University Libraries Repository (repository.lib.ncsu.edu; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'repository\.lib\.ncsu\.edu|\bNC\s+State\s+(?:University\s+)?Libraries\s+Repository\b'
+
+[store]
+path = "stores/ncsu"
+
+[[hosts]]
+host = "csc.ncsu.edu"
+use = "live"
+purpose = "Computer Science faculty directory"
+probe = "https://csc.ncsu.edu/people/"
+
+[[hosts]]
+host = "ece.ncsu.edu"
+use = "live"
+purpose = "ECE faculty directory (affiliated)"
+probe = "https://ece.ncsu.edu/faculty/"
+
+[[hosts]]
+host = "statistics.sciences.ncsu.edu"
+use = "live"
+purpose = "Department of Statistics people (affiliated)"
+probe = "https://statistics.sciences.ncsu.edu/people/"
+
+[[hosts]]
+host = "ise.ncsu.edu"
+use = "live"
+purpose = "ISE faculty directory (affiliated)"
+probe = "https://ise.ncsu.edu/people/"
+
+[[hosts]]
+host = "analytics.ncsu.edu"
+use = "live"
+purpose = "Institute for Advanced Analytics people (affiliated)"
+probe = "https://analytics.ncsu.edu/people/"
+
+[[hosts]]
+host = "repository.lib.ncsu.edu"
+use = "live"
+purpose = "NC State thesis repository (robots-checked; not read at stage 0)"
+probe = "https://repository.lib.ncsu.edu/"
