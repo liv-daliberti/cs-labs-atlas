@@ -79,6 +79,10 @@ def main(key, refresh=False):
         elif probe and robots != 'allowed':
             pr = 'disallowed'
         problems = []
+        if use == 'live' and not probe:
+            problems.append('use = live but no probe URL')
+        if use == 'live' and pr == 'disallowed' and robots == 'allowed':
+            problems.append('live probe was not fetched')
         if use == 'live' and robots != 'allowed':
             problems.append(f'use = live but robots {robots}')
         if use == 'live' and pr == 'challenge':
