@@ -1,0 +1,287 @@
+# MBZUAI charter. Scope D-0135 (refining D-0099/D-0103): the whole university (Masdar City, Abu Dhabi); every department is computing, so each department
+# with a faculty listing is full coverage. Founded 2019 (first faculty about 2020): the 2016-2019 part of the window is empty by construction (nothing to
+# find, not a failure). Its institutes (Institute of Foundation Models, incubators) are units unless jointly run. Separately incorporated or joint entities
+# are out: G42 and Inception Institute of Artificial Intelligence, Khalifa University (with Masdar Institute, merged into it), Technology Innovation Institute.
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "mbzuai"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Mohamed bin Zayed University of Artificial Intelligence"                 # full official name ("University of Michigan")
+short = "MBZUAI"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I4210113480"]             # institution ids whose lineage IS the school (authorships.institutions.lineage); the first is primary
+openalex_related = []     # related (not lineage) institutions whose works are swept too; an authorship tagged only with
+                          # one of these counts for the school only when its raw string matches [affiliation].regex
+openalex_excluded = ["I176601375", "I4400600953", "I4210087059", "I4210116052"]    # same-name institutions that are NOT the school (other campuses), for the record and the tests
+ror = "https://ror.org/0258gkt32"                  # https://ror.org/<id> of the school
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py lineage I4210113480; search 'Mohamed bin Zayed'): I4210113480 'Mohamed bin Zayed University of Artificial Intelligence', ROR 0258gkt32, AE, education. The lineage has no children, so the school is the single id. The ROR id is the snapshot's; the live ROR API was not queried in this run.
+Founded 2019 (graduate research university, first faculty about 2020): the 2016-2019 window is empty by construction, so stage 1 will find no listing before 2020; flagged to the owner as a question, not decided here, and no founded_year evidence is claimed.
+Separate institutions, excluded and never swept: Khalifa University of Science and Technology I176601375; Masdar Institute of Science and Technology I4400600953 (merged into Khalifa); Technology Innovation Institute I4210087059 (Abu Dhabi government research centre); Inception Institute of Artificial Intelligence I4210116052 (G42 entity). Each was read in the snapshot: all four have their own single-id lineage, and none is a parent of I4210113480 or an id its works carry as a parent. G42 itself has no institution record in the snapshot. The Mohamed bin Zayed University for Humanities is a different university (no OpenAlex record found; excluded by regex and host). No hospital class and no related ids.
+Look-alikes that must not match the regex: Mohamed bin Zayed University for Humanities, Khalifa University, Masdar Institute, Mohamed Bin Zayed Species Conservation Fund, Technology Innovation Institute, Inception Institute of Artificial Intelligence, G42."""             # how the ids and the lineage were verified (API call, date)
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+[web]
+domains = ["mbzuai.ac.ae"]              # web domains of the school (the affiliation regex's domain part comes from these)
+email_domains = ["mbzuai.ac.ae"]
+wayback_only_suffixes = ["mbzuai.ac.ae"]  # host suffixes read from Wayback only (a challenge in front of the whole domain); [[hosts]] override
+excluded_hosts = ["mbzuh.ac.ae", "ku.ac.ae", "masdar.ac.ae", "tii.ae", "g42.ai", "inceptioniai.org", "khalifa.ac.ae"]       # hosts under the school's domain that belong to another institution (other campuses)
+
+[affiliation]
+# Python regex, matched case-insensitively against raw affiliation strings and page-1 text. It must name the
+# institution, never a bare town. Add every must_match / must_not_match case you checked; --check runs them.
+regex = '''\bmohamed\s+bin\s+zayed\s+(?:univ(?:ersity|\.)?\s+of\s+(?:artificial\s+intelligence|ai))\b|\bmbzuai\b|(?<![\w.-])(?:[\w-]+\.)*mbzuai\.ac\.ae(?![\w-]|\.\w)'''
+excluded_regex = '''\bmohamed\s+bin\s+zayed\s+university\s+for\s+humanities\b|\bmbzuh\b|\bkhalifa\s+university\b|\bmasdar\s+institute\b|\btechnology\s+innovation\s+institute\b|\binception\s+institute\b|\bspecies\s+conservation\s+fund\b'''       # explicit excluded-campus names, held even if derived metadata supplies the primary ID; independent own primary/dual raw text still qualifies
+loose = '''\bmbzuai\b|\bmohamed\s+bin\s+zayed\s+univ\w*\s+of\s+(?:artificial\s+intelligence|ai)\b|\bmbzuai\.ac\.ae\b'''                # any mention of the school on a paper's page 1 (pi_hierarchy.SCHOOL_LOOSE); may name the town
+own_units = '''\binstitute\s+of\s+foundation\s+models\b|\bmbzuai\s+institute\b'''            # R-PAP-09: the school's own unit names that contain an institution word ('... Institute')
+must_match = [
+  "Mohamed bin Zayed University of Artificial Intelligence",
+  "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE",
+  "Mohamed bin Zayed University of AI",
+  "Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI)",
+  "MBZUAI",
+  "MBZUAI, Masdar City, Abu Dhabi",
+  "Department of Machine Learning, MBZUAI",
+  "Institute of Foundation Models, Mohamed bin Zayed University of Artificial Intelligence",
+  "Department of Computer Vision, MBZUAI, Abu Dhabi (DBLP note)",
+  "Mohamed bin Zayed Univ. of Artificial Intelligence",
+  "person@mbzuai.ac.ae",
+  "person@cs.mbzuai.ac.ae",
+  "https://mbzuai.ac.ae/study/faculty/",
+]
+must_not_match = [
+  "Mohamed bin Zayed University for Humanities",
+  "Mohamed Bin Zayed University for Humanities, Abu Dhabi",
+  "Khalifa University",
+  "Khalifa University of Science and Technology, Abu Dhabi",
+  "Masdar Institute of Science and Technology",
+  "Masdar Institute, Khalifa University",
+  "Technology Innovation Institute, Abu Dhabi",
+  "Inception Institute of Artificial Intelligence, Abu Dhabi",
+  "G42, Abu Dhabi",
+  "Mohamed Bin Zayed Species Conservation Fund",
+  "New York University Abu Dhabi",
+  "United Arab Emirates University",
+  "Abu Dhabi University",
+  "person@ku.ac.ae",
+  "person@tii.ae",
+  "person@mbzuh.ac.ae",
+  "https://notmbzuai.ac.ae.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Mohamed bin Zayed University of Artificial Intelligence", "Mohamed Bin Zayed University of Artificial Intelligence", "MBZUAI", "Mohamed bin Zayed University of AI", "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)", "Mohamed bin Zayed Univ. of Artificial Intelligence", "MBZUAI, Abu Dhabi"]  # substrings of DBLP person <note type="affiliation"> values that name the school (dump only)
+legacy_sweep = ""         # pre-protocol schools only: the base sweep holding cached DBLP lists (pi_hierarchy.DBLP)
+
+[census]
+computing_departments = ["ML", "CV", "NLP", "ROB", "CS", "SDS", "CB"]   # department codes listed_not_in_census.py treats as computing; [] = every listed department
+center_units = []            # affiliated-unit codes that are centers, never a PI's home (the ML Center): the home is the latest other unit with ladder evidence, the center goes to `also`
+profile_id_pattern = ''      # regex with ONE group over a listing row's `profile` URL: rows sharing the id are one person on the site's own identifier (KAIST CS card idx joins Latin and Hangul spellings); display name = latest Latin spelling
+home_units = {}              # canonical home-unit name = regex over the spellings the listings use
+rank_words = {}              # this school's title words per rank, added to tools/listing_rows.py RANKS: {teaching = '\\binstructional\\s+professor', adjunct = '\\badjoint\\b'}
+
+[sweep_check]
+exceptions = []           # reviewed exceptions to tools/sweep_check.py: {test, year?, reason, verify? = "papers_normal"}
+
+[cs_related]
+not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty whose unit-listing quote a rule misread (research engineer, staff); decided not_faculty_listed
+share_test_settles = []      # acceptances the owner sent to the OpenAlex computing-share test (pending_openalex people always go to it)
+
+[site]
+depts = { ML = "Machine Learning", CV = "Computer Vision", NLP = "Natural Language Processing", ROB = "Robotics", CS = "Computer Science", SDS = "Statistics and Data Science", CB = "Computational Biology", IFM = "Institute of Foundation Models" }                # department code = name, as the site builder's SCHOOLS table keys them
+full_codes = ["ML", "CV", "NLP", "ROB", "CS", "SDS", "CB"]           # codes covered in full
+
+[periods]
+school_regex = '''\bmohamed\s+bin\s+zayed\s+(?:univ(?:ersity|\.)?\s+of\s+(?:artificial\s+intelligence|ai))\b|\bmbzuai\b|(?<![\w.-])(?:[\w-]+\.)*mbzuai\.ac\.ae(?![\w-]|\.\w)'''         # the school as appointment statements name it (tools/periods_school.py); default [affiliation].regex
+
+[rules]
+foreign_title_exception = false   # R-PAP-15: true where non-English book titles are originals, not translations (EPFL)
+listing_continuity = false        # R-PAP-37: true to bridge the years after a PI's last dated listing (and between listings) when the PI's own bylines name the school every year
+
+# One table per department. coverage: full (every listed faculty member is a census candidate, as for the CS
+# departments) | affiliated (only members whose computing work is the object or method of their research).
+# Listing slots are captured once per year 2016-2026 from Wayback (`id_` URLs); url is the CDX key without scheme.
+[[departments]]
+code = "ML"
+name = "Machine Learning"
+unit = "Department of Machine Learning, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'machine learning'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/machine-learning/"
+  [[departments.listings]]
+  slot = "ML faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'machine learning'
+
+[[departments]]
+code = "CV"
+name = "Computer Vision"
+unit = "Department of Computer Vision, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'computer vision'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/computer-vision/"
+  [[departments.listings]]
+  slot = "CV faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'computer vision'
+
+[[departments]]
+code = "NLP"
+name = "Natural Language Processing"
+unit = "Department of Natural Language Processing, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'natural language processing'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/natural-language-processing/"
+  [[departments.listings]]
+  slot = "NLP faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'natural language processing'
+
+[[departments]]
+code = "ROB"
+name = "Robotics"
+unit = "Department of Robotics, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'robotics'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/robotics/"
+  [[departments.listings]]
+  slot = "ROB faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'robotics'
+
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "Department of Computer Science, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'computer science'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/computer-science/"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'computer science'
+
+[[departments]]
+code = "SDS"
+name = "Statistics and Data Science"
+unit = "Department of Statistics and Data Science, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'statistics'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/statistics-and-data-science/"
+  [[departments.listings]]
+  slot = "SDS faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'statistics'
+
+[[departments]]
+code = "CB"
+name = "Computational Biology"
+unit = "Department of Computational Biology, Mohamed bin Zayed University of Artificial Intelligence"
+title_match = 'computational biology'
+coverage = "full"
+url = "https://mbzuai.ac.ae/study/departments/computational-biology/"
+  [[departments.listings]]
+  slot = "CB faculty"
+  kind = "main"
+  url = "mbzuai.ac.ae/study/faculty/"
+  from = "20200101"
+  to = "20261231"
+  format = ""
+  title_filter = 'computational biology'
+
+[[affiliated_units]]
+code = "IFM"
+name = "Institute of Foundation Models"
+url = "https://mbzuai.ac.ae/institute-of-foundation-models/"
+listings = []
+
+[thesis]
+kind = "none"                 # dspace | datacite | proquest-free | none
+base_url = "https://mbzuai.ac.ae/"
+endpoints = []            # OAI-PMH / REST endpoints, when robots allows them
+robots = "unreachable"               # allowed | disallowed | disallowed-for-ai-agents | unreachable  (from tools/school_hosts.py)
+note = "MBZUAI has no public thesis repository known at stage 0 (founded 2019). No thesis adapter is enabled; adviser relations are read from PI lab pages, OpenAlex and CORE until a repository is found at stage 1."
+
+[collector]
+# Stage 8 (fulltext-push/school-collector.slurm, SCHOOL=<key>): which discovery channels the school's collector runs. Empty = the script's default list.
+# The script restarts itself (--signal=B:USR1@900 + loop_job.sh); a school-specific copy must keep both.
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]             # subset of fulltext-push/channels/ names, e.g. ["oa_arxiv", "openalex", "s2", "labpages"]; add the school repository channel only if one exists
+
+[students]
+directories = []          # program PhD directories that list each student's website (no adviser): tools/labpage_students_school.py directory
+adviser_directories = []  # current-student lists that name each student's adviser themselves (TTIC /students/): URL without scheme, Wayback captures
+defense_lists = []        # proposal/defense lists naming each student's committee chair (Booth /phd/proposals-defenses, /phd/job-market-candidates)
+adviser_alumni = []       # PhD alumni lists with 'Name PhD - YYYY Advisors - A and B' lines (TTIC /student-alumni/)
+rosters = []              # names-only PhD rosters [{url, kind = students | alumni_by_year, paged = false, listed_as_phd = false}] (paged: follow ?page=N / A-Z pages of each capture; listed_as_phd: the page IS the PhD list, no 'Ph.D' mark per entry): a student counts only when the name is also on the byline of a lab paper of the PI (R-STU-02)
+sources = ["PI-owned lab member and alumni pages", "student-owned pages naming their adviser", "university graduation lists naming advisers, if any"]              # in the protocol's order of preference: thesis repository, defence / graduation lists, lab pages
+
+[labpages]
+skip_pages = []           # [{url, why}]: lab pages a reviewer judged not to list this lab's members at the school (the extract step does not read them)
+hints = ["https://mbzuai.ac.ae/study/faculty/", "https://mbzuai.ac.ae/research/"]                # lab directories and naming patterns ("<x>.engin.umich.edu", "web.eecs.umich.edu/~<uniqname>")
+
+[repository]
+# The school's own repository as the unavailability ledger (stage 8) names and recognises it. Both are required before stage 8; without
+# them fulltext-push/unavailable_ledger.py has no entry for the school (it crashed that way on UChicago, 2026-11-05).
+name = "No school repository known (reached only through OpenAlex and CORE)"                 # "Knowledge@UChicago (through OpenAlex and CORE)": say how it is reached ("never asked" where robots disallows AI agents)
+pattern = 'mbzuai\.ac\.ae|\bMBZUAI\b'              # regex over a record's host / landing / pdf URL: 'knowledge\\.uchicago\\.edu|Knowledge@UChicago'
+
+[store]
+path = "stores/mbzuai"                 # <STORES>/<key> (atlas_paths.store(key)); the organized root links stores/<key> to it
+
+# Every host the stage tools will fetch from. tools/school_hosts.py <key> fetches each robots.txt (requests, timeout),
+# records status, crawl delay and the decision in hierarchy/<key>/hosts.json, and fails the stage-0 gate on any host
+# whose recorded decision disagrees with what it finds. use = live | wayback-only | none.
+[[hosts]]
+host = "mbzuai.ac.ae"
+use = "wayback-only"
+purpose = "MBZUAI main site: faculty directory, department and institute pages (robots.txt answers HTTP 403 to the fetcher on 2026-12-09: unreachable, so wayback-only under the 2026-11-05 owner rule)"
+probe = "https://mbzuai.ac.ae/study/faculty/"
+
+[[hosts]]
+host = "www.mbzuai.ac.ae"
+use = "wayback-only"
+purpose = "MBZUAI main site (www alias) (robots.txt HTTP 403 as for the bare host)"
+probe = "https://www.mbzuai.ac.ae/"
