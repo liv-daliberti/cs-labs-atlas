@@ -1,0 +1,220 @@
+# The Rice University charter. Owner scope D-0135 (refining D-0099/D-0103): the legal university in Houston, Texas. Rice has no medical school.
+# Texas Medical Center institutions (Baylor College of Medicine, UTHealth, MD Anderson, Houston Methodist) are separate and never swept or related
+# unless OpenAlex makes them Rice children; joint or separately incorporated entities are out. Department of Computer Science in full;
+# Electrical and Computer Engineering affiliated; Statistics, CMOR and the Ken Kennedy Institute affiliated (reasons at each unit).
+key = "rice"
+name = "Rice University"
+short = "Rice"
+site_uni = ""
+status = "onboarding"
+order = 1118
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I74775410"]
+openalex_related = []
+openalex_excluded = []
+ror = "https://ror.org/008zs3103"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot only (bin/atlas run tools/oa_institutions.py lineage I74775410, search 'Rice'; no API call): I74775410 'Rice University', ROR 008zs3103, US, education, no parent; lineage = itself plus 3 children. The live ROR API was not queried; the ROR id is the snapshot record's. Owner scope D-0135: the legal university only; no medical school; Texas Medical Center institutions are separate.
+Lineage children, each read before placing:
+ - Kinder Institute for Urban Research I4405254387 (lineage = itself + Rice) and Center for Research Computing I4405279097 (lineage = itself + Rice, ROR 010sw1x33): Rice's own units. Both stay inside the university's lineage and are swept with it; neither is excluded or listed separately.
+ - Center for Theoretical Biological Physics (CTBP) I4210145836: an NSF physics frontiers centre hosted at Rice and run jointly with the University of Houston, Baylor College of Medicine and Northeastern University (lineage holds Northeastern I12912129, Baylor I181547552, Houston I44461941 and Rice). Joint, so out of the Rice scope; but Northeastern's charter already lists it as related (D-0056), so it is NOT put in openalex_excluded (oa_snapshot.targets() would subtract it from Northeastern's sweep). It stays out of Rice by being unlisted and unswept by Rice; a CTBP-only authorship does not count unless its raw string matches the Rice regex. Owner question 1.
+Never excluded: the parent (none) and any id carrying Rice works. Baylor College of Medicine I181547552 and the University of Houston I44461941 are CTBP co-parents only; they are other institutions, left unswept, unlisted and not excluded by id (no ids of other atlas schools or Texas Medical Center bodies are touched).
+Associated, left unswept and unlisted: Sevilleta Long Term Ecological Research I4387155868 and Moorea Coral Reef LTER I4387156131 (national LTER sites that name Rice only as 'related'; parent LTER Network I4387156201), Environmental Data Initiative I4210127059, Gump South Pacific Research Station I4210144402.
+Look-alikes never swept: Rice Institute I4210109302 (a nonprofit record, not the university's current id; Rice University was named The Rice Institute until 1960, so any 2016-2026 string is another body: owner question 2), Rice Memorial Hospital I4210115787, Luther Rice College and Seminary I4210147800, VCU Rice Rivers Center, Rice Creek Field Station, California Rice Research Board, Dale Bumpers National Rice Research Center, RiceTec, The Rice Family Foundation, International Rice Research Institute and the Chinese rice research institutes (rice the crop)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["rice.edu"]
+email_domains = ["rice.edu"]
+wayback_only_suffixes = []
+excluded_hosts = []
+
+[affiliation]
+regex = '''\brice\s+university\b|(?<![\w.-])(?:[\w-]+\.)*rice\.edu\b(?!\.[a-z])'''
+excluded_regex = ''''''
+loose = '''\brice\s+university\b|\brice\.edu\b|\bwilliam\s+marsh\s+rice\b'''
+own_units = '''\bken\s+kennedy\s+institute\b|\bkinder\s+institute\b|\bsmalley-curl\s+institute\b|\bbaker\s+institute\b'''
+must_match = [
+  "Rice University",
+  "Rice University, Houston, TX, USA",
+  "Department of Computer Science, Rice University, Houston, TX 77005, USA",
+  "William Marsh Rice University, Houston, Texas",
+  "Department of Electrical and Computer Engineering, Rice University",
+  "Ken Kennedy Institute, Rice University",
+  "Computational and Applied Mathematics and Operations Research, Rice University",
+  "Baylor College of Medicine and Rice University, Houston, TX",
+  "Kinder Institute for Urban Research, Rice University",
+  "person@rice.edu",
+  "person@cs.rice.edu",
+  "https://csweb.rice.edu/people/faculty",
+  "Rice University, USA (DBLP note)",
+]
+must_not_match = [
+  "International Rice Research Institute, Los Banos, Philippines",
+  "China National Rice Research Institute, Hangzhou",
+  "Rice Research Institute, Chinese Academy of Agricultural Sciences",
+  "Dale Bumpers National Rice Research Center, Stuttgart, Arkansas",
+  "Rice Research Station, Louisiana State University AgCenter",
+  "Rice, J., Department of Statistics, University of California, Berkeley",
+  "John A. Rice, University of California, Berkeley",
+  "Rice Memorial Hospital, Willmar, Minnesota",
+  "Luther Rice College and Seminary, Lithia, Georgia",
+  "Rice Lake, Wisconsin",
+  "Baylor College of Medicine, Houston, TX",
+  "University of Houston, Houston, TX",
+  "The University of Texas Health Science Center at Houston",
+  "The University of Texas MD Anderson Cancer Center, Houston",
+  "Houston Methodist Research Institute, Houston, TX",
+  "Texas Medical Center, Houston, TX",
+  "person@bcm.edu",
+  "person@uh.edu",
+  "person@irri.org",
+  "Brice University",
+]
+
+[dblp]
+affiliation_strings = ["Rice University", "William Marsh Rice University"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["COMP"]
+center_units = ["KKI"]
+profile_id_pattern = ''
+home_units = { "Computer Science" = 'computer science|computing', "Electrical and Computer Engineering" = 'electrical and computer engineering|electrical engineering' }
+rank_words = { ladder = '\b(?:associate professor|assistant professor|professor)\b', teaching = '\bprofessor\s+of\s+the\s+practice\b|\bteaching\s+professor\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { COMP = "Computer Science" }
+full_codes = ["COMP"]
+
+[periods]
+school_regex = ''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "COMP"
+name = "Computer Science"
+unit = "Department of Computer Science, George R. Brown School of Engineering and Computing"
+title_match = 'computer science|computing|computer'
+coverage = "full"
+url = "https://csweb.rice.edu/people/faculty"
+  [[departments.listings]]
+  slot = "main"
+  kind = "main"
+  url = "csweb.rice.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://ece.rice.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://statistics.rice.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "CMOR"
+name = "Computational Applied Mathematics and Operations Research"
+url = "https://cmor.rice.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "KKI"
+name = "Ken Kennedy Institute"
+url = "https://kenkennedy.rice.edu/"
+listings = []
+
+[thesis]
+kind = "dspace"
+base_url = "https://repository.rice.edu/"
+endpoints = []
+robots = "allowed"
+note = "Rice Digital Scholarship Archive (DSpace; hdl 1911). robots.txt answers 200 with a generic group and no AI-agent group (tools/school_hosts.py, 2026-12-09), but a WAF challenge fronts the host, so it is read from Wayback only. No endpoint is used yet; theses also reach the atlas through OpenAlex and CORE. Collect explicit thesis advisor statements only; repository authorship alone is not advising."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "proceedings", "arxiv_title", "dblp_ee", "s2", "core", "core_bulk", "labpages", "pihomes"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["thesis repository with explicit advisor metadata", "dated official defence lists", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://csweb.rice.edu/research"]
+
+[repository]
+name = "Rice Digital Scholarship Archive (through permitted repository metadata, OpenAlex and CORE)"
+pattern = 'repository\.rice\.edu|scholarship\.rice\.edu|hdl\.handle\.net/1911'
+
+[store]
+path = "stores/rice"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-12-09: probe skipped: web.archive.org/web/2020id_/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Princeton charter]"
+probe = ""
+
+[[hosts]]
+host = "csweb.rice.edu"
+use = "live"
+purpose = "Department of Computer Science faculty listing, research groups (cs.rice.edu and www.cs.rice.edu redirect here)"
+probe = "https://csweb.rice.edu/people/faculty"
+
+[[hosts]]
+host = "ece.rice.edu"
+use = "wayback-only"
+purpose = "Electrical and Computer Engineering people (affiliated unit). Stage 0 2026-12-09: robots.txt and the home page do not answer (connection fails, no HTTP status), so no live fetch; read from Wayback only; recheck at stage 1"
+probe = "https://ece.rice.edu/"
+
+[[hosts]]
+host = "statistics.rice.edu"
+use = "live"
+purpose = "Statistics people (affiliated unit)"
+probe = "https://statistics.rice.edu/"
+
+[[hosts]]
+host = "cmor.rice.edu"
+use = "live"
+purpose = "CMOR people (affiliated unit)"
+probe = "https://cmor.rice.edu/"
+
+[[hosts]]
+host = "kenkennedy.rice.edu"
+use = "live"
+purpose = "Ken Kennedy Institute people (affiliated unit)"
+probe = "https://kenkennedy.rice.edu/"
+
+[[hosts]]
+host = "repository.rice.edu"
+use = "wayback-only"
+purpose = "Rice Digital Scholarship Archive thesis repository. Stage 0 2026-12-09: an AWS WAF challenge (http 202, x-amzn-waf-action: challenge) fronts the host, so Wayback only; never solved"
+probe = "https://repository.rice.edu/"
