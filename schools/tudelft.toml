@@ -1,0 +1,238 @@
+# TU Delft charter. Scope D-0135 (refining D-0099/D-0103): the legal university in Delft; no medical school. QuTech (TU Delft + TNO), TNO, Deltares, AMS Institute,
+# 4TU and IHE Delft are joint or separately incorporated entities: out. Computing: EEMCS computer science (Software Technology, Intelligent Systems) full;
+# Electrical Engineering departments and Applied Mathematics affiliated.
+
+key = "tudelft"
+name = "Delft University of Technology"
+short = "TU Delft"
+site_uni = ""
+status = "onboarding"
+order = 1119                 # provisional
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I98358874"]
+openalex_related = []
+openalex_excluded = ["I4210145640"]
+ror = "https://ror.org/02e2c7k09"
+ids_note = """Verified 2026-12-09 against the local OpenAlex snapshot (bin/atlas run tools/oa_institutions.py search Delft, lineage I98358874); no API call. Primary I98358874 'Delft University of Technology', education, NL, ROR 02e2c7k09, no parent (own root). Scope D-0135: the legal university in Delft; no medical school; joint or separately incorporated entities out.
+The snapshot lineage lists 2 children; read and placed:
+ - kept: TU Delft OPEN Publishing I4387153198 (ROR 02hrx0m28, type other; the university's open-access publishing platform, lineage [self, I98358874] only, TU Delft-only; adds no PIs; left in the sweep).
+ - excluded: QuTech I4210145640 (ROR 04wf30j82, facility). Its lineage is [I148297040 TNO, I4210145640, I98358874]: a joint TU Delft + TNO research centre, so out under D-0135. A TU Delft professor in QuTech is still counted through the authorship's own TU Delft string (the regex), because the parent I98358874 is never excluded. TNO I148297040 (Netherlands Organisation for Applied Scientific Research) is not in any charter and not excluded here; it stays unswept.
+Associated, not swept and not placed: 4TU I4388446384 (federation of the four Dutch technical universities; own root; separate), Reinier de Graaf Hospital I4210099110 (municipal hospital in Delft, not a TU Delft hospital; no medical school at TU Delft), Holland Particle Therapy Center I4403386668, Pandemic and Disaster Preparedness Center I4405268770 (TU Delft/Erasmus MC/Leiden collaboration), Soehngen Institute of Anaerobic Microbiology I4405281572. All related in OpenAlex's own graph, none an appointment unit of TU Delft; openalex_related is empty (no TU Delft hospital exists).
+Not in the lineage, not swept: IHE Delft Institute for Water Education I2799973717 (separate UNESCO institute, own lineage; kept out by the regex and excluded_regex only), Deltares and TNO (separate institutes), AMS Institute (TU Delft + Wageningen + MIT foundation), Hogeschool Inholland Delft. No id of any other atlas school is excluded; I98358874 is the primary id and is NOT excluded.
+Look-alike traps: IHE Delft, TNO Delft, Deltares Delft, bare 'Delft, The Netherlands', 'Delft University of Applied Sciences' is not a name in use; TU Eindhoven / TU/e, TU Dresden, TU Darmstadt, TU Berlin."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["tudelft.nl"]
+email_domains = ["tudelft.nl", "student.tudelft.nl"]
+wayback_only_suffixes = []
+excluded_hosts = ["qutech.nl", "tno.nl", "deltares.nl", "un-ihe.org", "ihe-delft.org", "ams-institute.org", "4tu.nl", "wur.nl", "tue.nl", "inholland.nl"]
+
+[affiliation]
+regex = '''\bDelft\s+Univ(?:ersity|\.)?\s+of\s+Tech(?:nology|\.)?|\bTU[\s-]?Delft\b|\bTechnische\s+Universiteit\s+Delft\b|\bTechnical\s+University\s+(?:of\s+)?Delft\b|\bDelft\s+Technical\s+University\b|(?<![\w.-])(?:[\w-]+\.)*tudelft\.nl\b(?!\.[a-z])'''
+excluded_regex = '''\bIHE\s+Delft\b|\bIHE\s+Institute\s+for\s+Water\b|\bInstitute\s+for\s+Water\s+Education\b|\bDeltares\b|\bTNO\b|Netherlands\s+Organi[sz]ation\s+for\s+Applied\s+Scientific|\bAMS\s+Institute\b|\bHogeschool\s+Inholland\b|\bInholland\s+University\b'''
+loose = '''\bDelft\b.{0,40}\bTechnolog|\bTU[\s-]?Delft|\btudelft\.nl\b|\bTechnische\s+Universiteit\s+Delft'''
+own_units = '''\bDelft\s+Institute\s+of\s+Applied\s+Mathematics\b|\bKavli\s+Institute\s+of\s+Nanoscience\b|\bReactor\s+Institute\s+Delft\b'''
+must_match = [
+  "Delft University of Technology",
+  "Delft University of Technology, Delft, The Netherlands",
+  "Delft University of Technology, Mekelweg 4, 2628 CD Delft",
+  "Delft Univ. of Technology",
+  "Delft University of Tech.",
+  "Faculty of Electrical Engineering, Mathematics and Computer Science, Delft University of Technology",
+  "Software Technology, TU Delft",
+  "TU Delft",
+  "TU-Delft",
+  "TUDelft",
+  "TU Delft, Netherlands",
+  "Technische Universiteit Delft",
+  "Technische Universiteit Delft, Delft, Nederland",
+  "Technical University of Delft",
+  "Technical University Delft",
+  "Delft Technical University",
+  "Delft Institute of Applied Mathematics, Delft University of Technology",
+  "QuTech, Delft University of Technology, Delft, The Netherlands",
+  "Kavli Institute of Nanoscience, Delft University of Technology",
+  "Delft University of Technology (TU Delft), Delft, The Netherlands (DBLP note)",
+  "Intelligent Systems, TU Delft (DBLP note)",
+  "person@tudelft.nl",
+  "person@student.tudelft.nl",
+  "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology",
+  "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/software-technology",
+]
+must_not_match = [
+  "IHE Delft Institute for Water Education",
+  "IHE Delft Institute for Water Education, Delft, The Netherlands",
+  "TNO, Delft, The Netherlands",
+  "TNO Delft",
+  "Netherlands Organisation for Applied Scientific Research (TNO), Delft",
+  "Deltares, Delft, The Netherlands",
+  "Deltares",
+  "AMS Institute, Amsterdam",
+  "QuTech",
+  "QuTech, Delft, The Netherlands",
+  "Delft, The Netherlands",
+  "Delft",
+  "Delft Hydraulics",
+  "Hogeschool Inholland, Delft",
+  "Eindhoven University of Technology",
+  "TU Eindhoven",
+  "Technische Universiteit Eindhoven",
+  "University of Twente",
+  "Wageningen University & Research",
+  "Technical University of Denmark",
+  "Technische Universitat Darmstadt",
+  "TU Dresden",
+  "TU Berlin",
+  "4TU Federation",
+  "Reinier de Graaf Hospital, Delft",
+  "person@tno.nl",
+  "person@deltares.nl",
+  "person@un-ihe.org",
+  "person@qutech.nl",
+  "https://nottudelft.nl/",
+]
+
+[dblp]
+affiliation_strings = ["Delft University of Technology", "TU Delft", "TU-Delft", "TUDelft", "Technische Universiteit Delft", "Technical University of Delft", "Technical University Delft", "Delft Technical University", "Delft Univ. of Technology"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["ST", "INSY", "ESE", "ME", "QCE", "DIAM"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Software Technology" = 'software technology|\bST\b|algorithmics|embedded systems|networked systems|programming languages|software engineering|data-intensive|quantum computer science', "Intelligent Systems" = 'intelligent systems|\binsy\b|pattern recognition|distributed systems|interactive intelligence|multimedia computing|web information systems|cyber security|computer graphics|visualization|sequential decision', "Electrical Sustainable Energy" = 'electrical sustainable energy|\bese\b|dc systems', "Microelectronics" = 'microelectronics|\bme\b|circuits and systems|signal processing systems|bioelectronics|electronic instrumentation', "Quantum and Computer Engineering" = 'quantum (?:and|&) computer engineering|\bqce\b|computer engineering|quantum engineering', "Applied Mathematics" = 'applied mathematics|\bdiam\b|numerical analysis|mathematical physics|statistics' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof', teaching = '\bteaching\s+professor|\blecturer\b|\bdocent\b|\bsenior\s+lecturer', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+researcher|\bresearcher\b', adjunct = '\badjunct\b|\bhonorary\s+professor|\bpart[\s-]time\s+professor|\bhoogleraar\s+buitengewoon|\bextraordinary\s+professor' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { ST = "Software Technology", INSY = "Intelligent Systems", ESE = "Electrical Sustainable Energy", ME = "Microelectronics", QCE = "Quantum and Computer Engineering", DIAM = "Applied Mathematics" }
+full_codes = ["ST", "INSY"]
+
+[periods]
+school_regex = '''\bDelft\s+University\s+of\s+Technology\b|\bTU[\s-]?Delft\b|\bTechnische\s+Universiteit\s+Delft\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Computing departments: EEMCS "Computer Science (INSY & ST)". Stage 1 recovers the URL eras (the faculty was 'EWI' under /ewi/ before the 2020s site move, per the must_match URL); no listing was discovered at stage 0.
+# Unit page probed 2026-12-09: .../departments/software-technology (200) and .../departments/intelligent-systems (200). The EEMCS professors page is /en/eemcs/the-faculty/professors (200).
+[[departments]]
+code = "ST"
+name = "Software Technology"
+unit = "Software Technology, Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS), Delft University of Technology"
+title_match = 'professor|hoogleraar|emerit|software technology|\bST\b'
+coverage = "full"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology"
+  [[departments.listings]]
+  slot = "EEMCS professors (ST)"
+  kind = "main"
+  url = "www.tudelft.nl/en/eemcs/the-faculty/professors"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[departments]]
+code = "INSY"
+name = "Intelligent Systems"
+unit = "Intelligent Systems, Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS), Delft University of Technology"
+title_match = 'professor|hoogleraar|emerit|intelligent systems|\binsy\b'
+coverage = "full"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems"
+  [[departments.listings]]
+  slot = "EEMCS professors (INSY)"
+  kind = "main"
+  url = "www.tudelft.nl/en/eemcs/the-faculty/professors"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+[[affiliated_units]]
+code = "ESE"
+name = "Electrical Sustainable Energy (EEMCS; electrical engineering)"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/electrical-sustainable-energy"
+listings = []
+
+[[affiliated_units]]
+code = "ME"
+name = "Microelectronics (EEMCS; electrical engineering)"
+url = "http://microelectronics.tudelft.nl/"
+listings = []
+
+[[affiliated_units]]
+code = "QCE"
+name = "Quantum and Computer Engineering (EEMCS; electrical engineering)"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering"
+listings = []
+
+[[affiliated_units]]
+code = "DIAM"
+name = "Delft Institute of Applied Mathematics (EEMCS)"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/applied-mathematics"
+listings = []
+
+[thesis]
+kind = "dspace"
+base_url = "https://repository.tudelft.nl/"
+endpoints = []
+robots = "allowed"
+note = "TU Delft Repository (repository.tudelft.nl). robots.txt probed 2026-12-09: 200, Crawl-delay 20 under User-agent *, no group names ClaudeBot/anthropic-ai/Claude-Web; it disallows /admin/, /assets/, /islandora/ and /search/, so only record pages are read, at no faster than one request per 20 s. Doctoral theses carry promotor and copromotor; no adapter is enabled at stage 0. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["TU Delft Repository doctoral theses with promotor metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology", "https://www.tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems"]
+
+[repository]
+name = "TU Delft Repository (repository.tudelft.nl; through OpenAlex and CORE, direct reads only where robots permits, 20 s Crawl-delay)"
+pattern = 'repository\.tudelft\.nl|doi\.org/10\.4233/uuid|\buuid:[0-9a-f]{8}-[0-9a-f]{4}'
+
+[store]
+path = "stores/tudelft"
+
+[[hosts]]
+host = "www.tudelft.nl"
+use = "live"
+purpose = "TU Delft central and EEMCS pages: departments, professors, research groups"
+probe = "https://www.tudelft.nl/en/eemcs/the-faculty/departments"
+
+[[hosts]]
+host = "microelectronics.tudelft.nl"
+use = "wayback-only"
+purpose = "Microelectronics department (affiliated electrical engineering); the https server accepted no connection from the project host on the 2026-12-09 probes (30 s and 60 s timeouts; http only answers a 301 to https), so Wayback only"
+probe = "http://microelectronics.tudelft.nl/"
+
+[[hosts]]
+host = "repository.tudelft.nl"
+use = "wayback-only"
+purpose = "TU Delft Repository (doctoral theses; Crawl-delay 20 in a second User-agent * group); robots.txt answers 200 but the home page timed out at 30, 90 and 120 s on 2026-12-09, so Wayback only until a live probe succeeds"
+probe = "https://repository.tudelft.nl/"
+
+[[hosts]]
+host = "research.tudelft.nl"
+use = "wayback-only"
+purpose = "TU Delft research portal (Pure); Cloudflare challenge on the 2026-12-09 probe, so Wayback only"
+probe = "https://research.tudelft.nl/"
