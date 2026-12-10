@@ -115,6 +115,22 @@ def asu_webdir_blocks(data):
     return out
 
 
+def rice_profile_blocks(data):
+    """Rice University profiles.rice.edu JSON:API (node--profile): name = field_first_name + field_last_name, then each field_title entry. Contact fields are never read."""
+    out = []
+    for x in data["data"]:
+        a = x["attributes"]
+        name = " ".join(" ".join(str(a.get(k) or "") for k in ("field_first_name", "field_last_name")).split())
+        if not name:
+            continue
+        out.append(["b", name])
+        for t in a.get("field_title") or []:
+            t = " ".join(str(t).split())
+            if t:
+                out.append(["b", t])
+    return out
+
+
 def blocks(body):
     txt = body.decode("utf-8", "replace")
     try:
@@ -138,6 +154,9 @@ def blocks(body):
                 if rank:
                     out.append(["b", rank])
         return out
+    if isinstance(data, dict) and isinstance(data.get("data"), list) and data["data"] and all(
+            isinstance(x, dict) and x.get("type") == "node--profile" and isinstance(x.get("attributes"), dict) for x in data["data"]):
+        return rice_profile_blocks(data)
     if isinstance(data, dict) and isinstance(data.get("content"), str) and "rc-item" in data["content"]:
         return _rc_item_blocks(data["content"])
     recs = []

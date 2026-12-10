@@ -7854,3 +7854,137 @@ def yale_engineering_cards(h):
 
 
 FORMATS['yale_engineering_cards'] = (yale_engineering_cards, re.compile(r'class="[^"]*\bfaculty-department-item\b'))
+
+
+def _rice_text(node):
+    return ' '.join(node.get_text(' ', strip=True).split()) if node is not None else ''
+
+
+def rice_cs_ektron(h):
+    """Rice CS 2016-2017 (cs.rice.edu/people/faculty, Ektron CMS): one `div.faculty` per person under h2 section headings (Department, Joint and Adjunct
+    Faculty). Name = the strong link in div.name; titles = div.title then div.exttitle (the page's own words). The contact_info block is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for div in soup.select('div.faculty'):
+        link = div.select_one('div.name strong a')
+        name = _rice_text(link)
+        if not name:
+            continue
+        titles = [t for t in (_rice_text(div.select_one('div.title')), _rice_text(div.select_one('div.exttitle'))) if t]
+        head = div.find_previous('h2')
+        out.append(dict(name_listed=name, titles=titles, homepage=link.get('href'), division=_rice_text(head), profile=None))
+    return out
+
+
+FORMATS['rice_cs_ektron'] = (rice_cs_ektron, re.compile(r'lvPeople_lblPeopleTitle|<div class="faculty">\s*<div class="photo">'))
+
+
+def rice_cs_drupal7(h):
+    """Rice CS 2018-2020 (cs.rice.edu/faculty, Drupal 7): under h3 sections, department faculty and part-time lecturers are `div.col-3` cards (h4 link,
+    optional following p with the title; a card without one takes its section heading as the title); joint and adjunct faculty are `li` rows
+    `<a><strong>Name</strong></a>, title`. The 'ACM Fellows' name list repeats people and is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for h3 in soup.select('div.field-item h3'):
+        section = _rice_text(h3)
+        if re.search(r'fellows', section, re.I):
+            continue
+        for sib in h3.find_next_siblings():
+            if sib.name == 'h3':
+                break
+            for card in sib.select('div.col-3') if sib.name == 'div' else []:
+                link = card.select_one('h4 a')
+                name = _rice_text(link)
+                if not name:
+                    continue
+                p = card.find('p')
+                title = _rice_text(p) if p else ''
+                out.append(dict(name_listed=name, titles=[title or section], homepage=None, division=section, profile=link.get('href')))
+            if sib.name == 'ul':
+                for li in sib.find_all('li', recursive=False):
+                    link = li.find('a')
+                    name = _rice_text(link)
+                    if not name:
+                        continue
+                    rest = _rice_text(li)
+                    title = rest[len(name):].lstrip(' ,;').strip() if rest.startswith(name) else ''
+                    out.append(dict(name_listed=name, titles=[title or section], homepage=None, division=section, profile=link.get('href')))
+    return out
+
+
+FORMATS['rice_cs_drupal7'] = (rice_cs_drupal7, re.compile(r'<h3>\s*Department Faculty</h3>'))
+
+
+def rice_cs_profiles(h):
+    """Rice CS 2020-09 on: the department page is an empty shell that scripts fill from profiles.rice.edu's JSON:API (`/jsonapi/node/profile`, filtered by
+    the page's data-tags: 'Faculty, Computer Science', 'CS - Joint', 'CS - Adjunct'). The archived feed is parsed itself. Name = field_first_name + field_last_name,
+    titles = the field_title entries; the group is the entry's own 'CS - Joint' / 'CS - Adjunct' tag, else Faculty. Contact fields are never read."""
+    import json as _json
+    try:
+        data = _json.loads(h)
+    except ValueError:
+        return []
+    if not isinstance(data, dict) or not isinstance(data.get('data'), list):
+        return []
+    tags = {i.get('id'): (i.get('attributes') or {}).get('name') for i in data.get('included') or [] if str(i.get('type', '')).startswith('taxonomy')}
+    out = []
+    for x in data['data']:
+        if x.get('type') != 'node--profile':
+            continue
+        a = x.get('attributes') or {}
+        name = ' '.join(' '.join(str(a.get(k) or '') for k in ('field_first_name', 'field_last_name')).split())
+        if not name:
+            continue
+        titles = [' '.join(str(t).split()) for t in a.get('field_title') or [] if str(t).strip()]
+        mine = {tags.get(r.get('id')) for r in ((x.get('relationships') or {}).get('field_tags') or {}).get('data') or []}
+        group = next((g for g in ('CS - Joint', 'CS - Adjunct') if g in mine), 'Faculty')
+        alias = (a.get('path') or {}).get('alias') if isinstance(a.get('path'), dict) else None
+        out.append(dict(name_listed=name, titles=titles, homepage=None, division=group, profile=alias))
+    return out
+
+
+FORMATS['rice_cs_profiles'] = (rice_cs_profiles, re.compile(r'"type"\s*:\s*"node--profile"'))
+
+
+def rice_cs_any(h):
+    """Rice CS, all eras: Ektron `div.faculty` cards (2016-17), Drupal 7 col-3 cards and li rows (2018-20), the profiles.rice.edu JSON feed (2021-)."""
+    if h.lstrip().startswith(('{', '[')):
+        return rice_cs_profiles(h)
+    if 'lvPeople_lblPeopleTitle' in h:
+        return rice_cs_ektron(h)
+    return rice_cs_drupal7(h)
+
+
+FORMATS['rice_cs_any'] = (rice_cs_any, re.compile(r'"type"\s*:\s*"node--profile"|lvPeople_lblPeopleTitle|<h3>\s*Department Faculty</h3>'))
+
+
+def rice_cs_rendered(h):
+    """Rice CS 2026 (csweb.rice.edu/people/faculty, rendered DOM): `div.js-profiles` blocks keyed by data-tags ('Faculty, Computer Science', 'CS - Joint',
+    'CS - Adjunct', 'CS - Emeritus'), one `div.card--bio` per person; name = div.card__title a, titles = the lines of p.body (split at <br>)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for block in soup.select('div.js-profiles'):
+        tags = block.get('data-tags') or ''
+        group = next((g for g in ('CS - Joint', 'CS - Adjunct', 'CS - Emeritus') if g in tags), 'Faculty')
+        for card in block.select('div.card--bio'):
+            link = card.select_one('div.card__title a.h6')
+            name = _rice_text(link)
+            if not name:
+                continue
+            body = card.select_one('p.body')
+            titles = [' '.join(t.split()) for t in body.get_text('\n').split('\n') if t.strip()] if body else []
+            out.append(dict(name_listed=name, titles=titles, homepage=None, division=group, profile=link.get('href')))
+    return out
+
+
+FORMATS['rice_cs_rendered'] = (rice_cs_rendered, re.compile(r'class="card card--bio"'))
+
+
+_rice_cs_any_static = rice_cs_any
+
+
+def rice_cs_any(h):  # noqa: F811  (extends the dispatch with the rendered 2026 DOM)
+    return rice_cs_rendered(h) if 'card--bio' in h else _rice_cs_any_static(h)
+
+
+FORMATS['rice_cs_any'] = (rice_cs_any, re.compile(r'"type"\s*:\s*"node--profile"|lvPeople_lblPeopleTitle|<h3>\s*Department Faculty</h3>|class="card card--bio"'))
