@@ -316,17 +316,29 @@ def audit(a, rounds):
     return value
 
 
-def submit(script, args, log, *, begin=None, env=None):
+def monitor_slot(environ=os.environ):
+    """The monitor's own Slurm slot. 2026-12-10: its audit grew with the count (4 min at 1.6k papers, 33 min at 7.2k) and a
+    59-minute tick was killed, so a campaign can set RECOVERY_MONITOR_PARTITION / _ACCOUNT / _TIME (more than 60 minutes needs
+    an account's own partition: partition all routes longer jobs away). Unset: the shared 59-minute slot, as before."""
+    part = environ.get("RECOVERY_MONITOR_PARTITION")
+    return (part, environ.get("RECOVERY_MONITOR_ACCOUNT") or None, environ.get("RECOVERY_MONITOR_TIME", "00:59:00")) if part else None
+
+
+def submit(script, args, log, *, begin=None, env=None, slot=None):
+    """`slot`: (partition, account or None, time); default the shared 59-minute slot of partition all."""
+    partition, account, limit = slot or ("all", None, "00:59:00")
     opts = [
         "--parsable",
         "--chdir=" + str(P.CODE),
-        "--partition=all",
+        "--partition=" + partition,
         "--cpus-per-task=2",
         "--mem=16G",
-        "--time=00:59:00",
+        "--time=" + limit,
         "--exclude=node302,node014,node805,node808",
         "--output=" + str(log),
     ]
+    if account:
+        opts.append("--account=" + account)
     if begin:
         opts.append("--begin=" + begin)
     opts += [str(script)] + args
@@ -428,7 +440,7 @@ def tick(a):
         if not names.intersection({"known-fulltext-watch", "known-fulltext-recovery", "known-fulltext-prepare"}):
             current["dispatcher"] = dispatch_round(current, a.limit)
             R.atomic(a.run / "ROUNDS.json", rounds)
-    job = submit(P.FULLTEXT_PUSH / "recover-campaign.slurm", [], a.run / "logs/monitor-%j.out", begin="now+10minutes")
+    job = submit(P.FULLTEXT_PUSH / "recover-campaign.slurm", [], a.run / "logs/monitor-%j.out", begin="now+10minutes", slot=monitor_slot())
     R.atomic(a.run / "MONITOR.json", dict(job=job, checked_at=now(), progress=progress["new_distinct_verified_papers"]))
 
 

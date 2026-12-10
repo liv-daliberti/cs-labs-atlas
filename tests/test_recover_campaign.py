@@ -212,3 +212,19 @@ def test_round_asks_a_publisher_only_for_a_licensed_open_copy():
     assert risk("https://pubs.acs.org/doi/pdf/10.1021/x") and risk("https://academic.oup.com/a.pdf", " ")
     assert not risk("https://pubs.acs.org/doi/pdf/10.1021/x", "cc-by")
     assert not any(risk(u) for u in ("https://aclanthology.org/a.pdf", "https://www.mdpi.com/a/pdf", "https://pmc-oa-opendata.s3.amazonaws.com/a", "https://tik-db.ee.ethz.ch/a.pdf"))
+
+
+def test_monitor_slot_defaults_to_the_shared_slot_and_takes_a_campaign_override():
+    assert C.monitor_slot({}) is None
+    assert C.monitor_slot({"RECOVERY_MONITOR_PARTITION": "mltheory", "RECOVERY_MONITOR_ACCOUNT": "mltheory",
+                           "RECOVERY_MONITOR_TIME": "03:00:00"}) == ("mltheory", "mltheory", "03:00:00")
+
+
+def test_submit_uses_the_slot(monkeypatch):
+    calls = []
+    monkeypatch.setattr(C.subprocess, "run", lambda cmd, **kw: calls.append(cmd))
+    monkeypatch.setattr(C.subprocess, "check_output", lambda cmd, **kw: (calls.append(cmd), "42")[1])
+    assert C.submit("x.slurm", [], "log", slot=("mltheory", "mltheory", "03:00:00")) == "42"
+    assert "--partition=mltheory" in calls[-1] and "--account=mltheory" in calls[-1] and "--time=03:00:00" in calls[-1]
+    C.submit("x.slurm", [], "log")
+    assert "--partition=all" in calls[-1] and "--time=00:59:00" in calls[-1] and not any(o.startswith("--account") for o in calls[-1])
