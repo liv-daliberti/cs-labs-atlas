@@ -74,7 +74,7 @@ def write(name, value):
 
 specs = C.input_specs(key)
 names = ('pis.json', 'students.json', 'lab_papers.jsonl.gz', 'student_papers.jsonl.gz',
-         'report.json', 'census-faculty.json')
+         'report.json', 'census-faculty.json', 'deep-gap-evidence.json')
 for name in names:
     specs[str(P.data(name, key))] = dict(content=True)
 specs[str(E.store_path(key))] = dict(content=True)
