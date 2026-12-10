@@ -7119,3 +7119,36 @@ def ubc_ischool_any(h):
 FORMATS['ubc_ischool_profile_cct'] = (ubc_ischool_profile_cct, re.compile(r'profile-cct-shell'))
 FORMATS['ubc_ischool_profile_cards'] = (ubc_ischool_profile_cards, re.compile(r'class="profile-card"'))
 FORMATS['ubc_ischool_any'] = (ubc_ischool_any, re.compile(r'(?!)'))
+
+
+def ubc_cmps_directory(h):
+    """UBC Okanagan Computer Science, Mathematics, Physics and Statistics (cmps.ok.ubc.ca/about/contact/, 2019-2026): one filterable directory, a div.element-item per person
+    whose class tokens name the group (faculty, affiliatedfaculty, sessionalfaculty, gradstudent, admin, ...) and the disciplines. Text: <strong><a>Name</a></strong> | Rank | Disciplines |
+    then the contact fields (e-mail, phone, office; never read). Faculty-type groups are kept (students, postdocs and staff are dropped); the rank is the title and the printed disciplines are the division."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for el in soup.select('div.element-item'):
+        tokens = el.get('class', [])
+        keep = [t for t in tokens if re.search(r'faculty|emerit|leadership|professor|lecturer|instructor', t, re.I)]
+        if not keep or any(re.search(r'grad|student|postdoc|admin|staff', t, re.I) for t in tokens):
+            continue
+        box = el.select_one('.profile-info') or el
+        st = box.find('strong')
+        a = st.find('a') if st else None
+        if a is None:
+            continue
+        name = _ubc_t(a)
+        text = ''
+        for sib in st.next_siblings:
+            if getattr(sib, 'name', None) in ('a', 'p', 'div', 'br'):
+                break
+            text += sib.get_text(' ') if hasattr(sib, 'get_text') else str(sib)
+        parts = [' '.join(x.split()) for x in text.split('|')]
+        titles = [x for x in parts[1:2] if x]
+        disc = parts[2] if len(parts) > 2 and parts[2] else None
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=a.get('href', '').strip() or None, homepage=None, division=disc, quote_parts=[name] + titles + ([disc] if disc else [])))
+    return out
+
+
+FORMATS['ubc_cmps_directory'] = (ubc_cmps_directory, re.compile(r'class="[^"]*element-item[^"]*"[^>]*><(?:div|strong)'))

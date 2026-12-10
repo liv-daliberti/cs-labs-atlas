@@ -31,6 +31,10 @@ ISCHOOL_2021 = '''<div class="profile-cct-shell"><h2 class="fn n"><a href="http:
 
 ISCHOOL_2023 = '''<div class="profile-card"><a class="profile-link" href="https://ischool.ubc.ca/profile/eric-meyers/"><p class="name">Eric  Meyers</p></a><p class="title">Associate Professor  |  Doctoral Studies Committee Chair</p></div><div class="profile-card"><a class="profile-link" href="https://ischool.ubc.ca/profile/erik-kwakkel/"><p class="name">Erik Kwakkel</p></a><p class="title">Professor  |  Director</p></div>'''
 
+CMPS_2021 = '''<div class="element-item transition faculty datascience mathematics statistics" data-category="transition"><strong><a href=" https://cmps.ok.ubc.ca/about/contact/jeff-andrews/ "> Jeff Andrews</a></strong> | Assistant Professor | Data Science, Mathematics, Statistics | <p class="gradsuper">Graduate student supervisor</p><br/></div><div class="element-item transition gradstudent computerscience" data-category="transition"><strong><a href=" https://cmps.ok.ubc.ca/about/contact/ayazhan-akhmet/ "> Ayazhan Akhmet</a></strong> | MSc Student | Computer Science | <br/></div><div class="element-item transition sessionalfaculty mathematics" data-category="transition"><strong><a href=" https://cmps.ok.ubc.ca/about/contact/jeewon-yoo/ "> Jeewon Yoo</a></strong> | Sessional Instructor | Mathematics | | SCI 393<br/></div>'''
+
+CMPS_2024 = '''<div class="row-fluid element-item transition faculty computerscience" data-category="transition"><div class="span2"><a href="https://cmps.ok.ubc.ca/about/contact/ifeoma-adaji/ "></a></div><div class="span10 profile-info"><strong><a href=" https://cmps.ok.ubc.ca/about/contact/ifeoma-adaji/ "> Ifeoma Adaji</a></strong> | Assistant Professor | Computer Science | <div class="supervisor"><p class="gradsuper gradsuper_label gradsuper_custom_label">Graduate student supervisor</p> <br/></div></div></div><div class="row-fluid element-item transition admin physics" data-category="transition"><div class="span2"><a href="https://cmps.ok.ubc.ca/about/contact/jordan-andrews/ "></a></div><div class="span10 profile-info"><strong><a href=" https://cmps.ok.ubc.ca/about/contact/jordan-andrews/ "> Jordan Andrews</a></strong> | Physics Laboratory Technician | Physics | <div class="supervisor"></div></div></div>'''
+
 
 def pairs(rows):
     return [(r['name_listed'], r['titles']) for r in rows]
@@ -95,3 +99,18 @@ def test_ischool_profile_cards_2023_keep_printed_title_line():
     rows = F.ubc_ischool_any(ISCHOOL_2023)
     assert pairs(rows) == [('Eric Meyers', ['Associate Professor | Doctoral Studies Committee Chair']), ('Erik Kwakkel', ['Professor | Director'])]
     assert not F.is_paged(ISCHOOL_2023)
+
+
+def test_cmps_directory_keeps_faculty_groups_and_prints_disciplines_as_division():
+    rows = F.ubc_cmps_directory(CMPS_2021)
+    assert pairs(rows) == [('Jeff Andrews', ['Assistant Professor']), ('Jeewon Yoo', ['Sessional Instructor'])]
+    assert rows[0]['division'] == 'Data Science, Mathematics, Statistics'
+    assert 'mailto' not in str(rows)
+
+
+def test_cmps_directory_2024_wraps_the_text_in_profile_info_and_drops_staff():
+    rows = F.ubc_cmps_directory(CMPS_2024)
+    assert pairs(rows) == [('Ifeoma Adaji', ['Assistant Professor'])]
+    assert rows[0]['division'] == 'Computer Science'
+    assert F.parse(CMPS_2024)[0] == 'ubc_cmps_directory'
+    assert not F.is_paged(CMPS_2024)
