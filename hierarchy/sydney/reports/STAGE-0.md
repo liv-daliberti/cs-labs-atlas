@@ -15,7 +15,7 @@ Task SYDNEY-S0-1209, branch agent/sydney-onboard. Scope D-0135 (refining D-0099 
 - Associated, not listed (out as separately incorporated): Children's Medical Research Institute, Centenary Institute, Woolcock Institute, Westmead Institute for Medical Research, Sydney College of Divinity, Royal Darwin Hospital.
 
 ## Departments and units
-- School of Computer Science (Faculty of Engineering; earlier School of Information Technologies): full, `title_match` covers both names. Listing URL eras are stage 1 work; the slot holds the current school page.
+- School of Computer Science (Faculty of Engineering; earlier School of Information Technologies, renamed School of Computer Science in November 2018 (stage 1 correction, 2026-12-10)): full, `title_match` covers both names. Listing URL eras are stage 1 work; the slot holds the current school page.
 - Affiliated: School of Electrical and Computer Engineering (formerly Electrical and Information Engineering; separate from CS); Sydney Informatics Hub (research computing and data science service with academic staff); School of Mathematics and Statistics (statistics and applied-maths PIs). Sydney Medical School only via the CS-related rule.
 
 ## Hosts

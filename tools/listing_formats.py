@@ -7660,7 +7660,7 @@ def sydney_cs_school_staff(h):
     out = []
     for item in soup.select('div.b-accordion__item'):
         head = item.find_previous('h3')
-        if head is None or clean(str(head)).lower() != 'academics':
+        if head is None or clean(str(head)).lower() not in ('academics', 'academic staff'):
             continue
         link = item.select_one('a.b-accordion__link')
         division = clean(str(link)) if link else 'Academics'

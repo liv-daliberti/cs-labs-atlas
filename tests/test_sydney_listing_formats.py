@@ -83,3 +83,14 @@ def test_2026_profiles_group_splits_honorific_and_keeps_position():
     assert rows[0]['titles'] == ['Associate Professor', 'Associate Professor in Networks and Security'] and rows[0]['quote_name'] == 'Associate Professor Wei Bao'
     assert rows[1]['titles'] == ['Dr', 'Senior Lecturer'] and rows[2]['titles'][1] == 'Head of School, Computer Science'
     assert F.sydney_cs_any(PROFILES2026) == rows and not F.is_paged(PROFILES2026)
+
+
+ACC2022 = ('<h3 class="b-title--first"> Academic Staff </h3><div class="b-accordion__item panel"><h4><a title="Algorithms and visualisation" class="b-accordion__link"> Algorithms and visualisation </a></h4>'
+           '<div class="content richTextModule"><p> Professor Emeritus <a></a><a href="https://www.sydney.edu.au/engineering/about/our-people/academic-staff/peter-eades.html">Peter Eades</a></p>'
+           '<p> <span style="">Professor </span><a style="background-color: rgb(240,240,240);"></a><a href="https://www.sydney.edu.au/engineering/about/our-people/academic-staff/seokhee-hong.html">Seok-Hee Hong</a></p>'
+           '<p>Dr <a href="https://www.sydney.edu.au/engineering/about/our-people/academic-staff/lijun-chang.html">Lijun Chang<br /> </a></p></div></div>')   # 20220521 capture: heading is "Academic Staff"
+
+
+def test_2022_accordion_heading_academic_staff_and_empty_anchors():
+    rows = F.sydney_cs_school_staff(ACC2022)
+    assert [(r['name_listed'], r['titles']) for r in rows] == [('Peter Eades', ['Professor Emeritus']), ('Seok-Hee Hong', ['Professor']), ('Lijun Chang', ['Dr'])]
