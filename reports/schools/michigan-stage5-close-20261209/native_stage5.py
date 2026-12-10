@@ -110,11 +110,11 @@ for folder in {O.out_part(overlay, key, 'reviewed', layout=O.layout_of()), P.dat
 E.sync(key, overlay, stores)
 assert not E.check_view(key, root=overlay, stores_dir=stores), 'Private export must match its store'
 for name, expected in board['private_reviewed_sha256'].items():
-    assert sha(P.data(name, key, root=overlay)) == expected, name
+    assert sha(sealer['private_data'](name, key, overlay)) == expected, name
 for label in ('persons', 'pages'):
     ref = cache_receipt['prepared_outputs'][label]
     assert sha(ref['path']) == ref['sha256']
-    destination = P.data(Path(ref['path']).name, key, root=overlay)
+    destination = sealer['private_data'](Path(ref['path']).name, key, overlay)
     assert overlay.resolve() in destination.resolve().parents and not destination.is_symlink()
     shutil.copy2(ref['path'], destination)
 assert state() == before, 'Canonical inputs changed while freezing'

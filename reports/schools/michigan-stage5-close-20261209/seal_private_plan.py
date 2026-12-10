@@ -413,6 +413,19 @@ def sqlite_contents(path):
     return digest.hexdigest()
 
 
+def private_data(name, school, overlay):
+    """Route an explicit private root through the overlay's school-data tree."""
+    P, _ = bootstrap()
+    import overlay_root as O
+    layout = O.layout_of()
+    registered = P.data(name, school, root=overlay, layout=layout)
+    if layout == 'school':
+        registered_school = P.school_part(school, 'derived', root=overlay, layout=layout).parent
+        private_school = O.out_part(overlay, school, 'derived', layout=layout).parent
+        return private_school / registered.relative_to(registered_school)
+    return registered
+
+
 def raw_inputs(overlay, cache_outputs=None):
     """Pin the actual routed raw inputs, including copied private SQLite values."""
     P, _ = bootstrap()
@@ -431,7 +444,7 @@ def raw_inputs(overlay, cache_outputs=None):
         if kind != 'raw' or '{school}' not in flat:
             continue
         canonical = P.data(name, 'michigan')
-        consumed = P.data(name, 'michigan', root=overlay)
+        consumed = private_data(name, 'michigan', overlay)
         original, actual = fingerprint(canonical), fingerprint(consumed)
         expected = next((r for r in cache_outputs.values() if Path(r['path']).name == name), None)
         if expected:
