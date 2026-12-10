@@ -313,7 +313,7 @@ path = "stores/ncsu"
 host = "csc.ncsu.edu"
 use = "live"
 purpose = "Computer Science faculty directory"
-probe = "https://csc.ncsu.edu/people/"
+probe = "https://csc.ncsu.edu/group/faculty/"
 
 [[hosts]]
 host = "ece.ncsu.edu"
@@ -331,13 +331,23 @@ probe = "https://statistics.sciences.ncsu.edu/people/"
 host = "ise.ncsu.edu"
 use = "live"
 purpose = "ISE faculty directory (affiliated)"
-probe = "https://ise.ncsu.edu/people/"
+probe = "https://ise.ncsu.edu/faculty-and-staff/"
 
 [[hosts]]
 host = "analytics.ncsu.edu"
 use = "live"
 purpose = "Institute for Advanced Analytics people (affiliated)"
-probe = "https://analytics.ncsu.edu/people/"
+probe = "https://analytics.ncsu.edu/group/faculty/"
+
+[[hosts]]
+host = "www.stat.ncsu.edu"
+use = "wayback-only"
+purpose = "Statistics faculty directory 2016-2019 (retired host; Wayback captures only)"
+
+[[hosts]]
+host = "www.ece.ncsu.edu"
+use = "wayback-only"
+purpose = "ECE people directory 2016-2018 (retired host; Wayback captures only)"
 
 [[hosts]]
 host = "repository.lib.ncsu.edu"

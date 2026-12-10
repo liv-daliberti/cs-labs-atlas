@@ -9670,30 +9670,30 @@ def ncsu_cs_people_container(h):
     lines are never read; a person with no title h6 (the first line is an office or number) is dropped."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
-    for box in soup.select('div.people_container div.person'):
+    for box in soup.select('div.person'):
         link = box.select_one('.speaker a[href]')
         heads = box.select('ul h6')
         name = _ncsu_text(link) if link else ''
         title = _ncsu_text(heads[0]) if heads else ''
-        if not name or not title or re.search(r'@|^\d[\d\s.-]*$|\b(?:EB|Venture|Hall|Engineering Building)\b.*\d|^\d{2,4}[A-Z]?\s', title):
+        if not name or not title or re.search(r'@| AT ncsu|^\d[\d\s.-]*$|\b(?:EB|Venture|Hall|Engineering Building)\b.*\d|^\d{2,4}[A-Z]?\s', title):
             continue
         out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
     return out
 
 
-FORMATS['ncsu_cs_people_container'] = (ncsu_cs_people_container, re.compile(r'class="people_container"'))
+FORMATS['ncsu_cs_people_container'] = (ncsu_cs_people_container, re.compile(r'class="people_container"|class="person col-'))
 
 
 def ncsu_cs_any(h):
     """Dispatch for the NC State CS faculty slot: speakerbox directory (2016-2019), people_container directory (2020-2025), WordPress person cards (2025-2026)."""
     if 'class="person-card"' in h:
         return ncsu_wp_person_cards(h)
-    if 'class="people_container"' in h:
+    if 'class="people_container"' in h or 'class="person col-' in h:   # 2017-2018: div.row#profile > div.person.col-lg-5, e-mail written 'name AT ncsu.edu'
         return ncsu_cs_people_container(h)
     return ncsu_cs_speakerboxes(h)
 
 
-FORMATS['ncsu_cs_any'] = (ncsu_cs_any, re.compile(r'class="person-card"|class="people_container"|class="speakerbox"'))
+FORMATS['ncsu_cs_any'] = (ncsu_cs_any, re.compile(r'class="person-card"|class="people_container"|class="person col-|class="speakerbox"'))
 
 
 def ncsu_stat_faculty_table(h):
