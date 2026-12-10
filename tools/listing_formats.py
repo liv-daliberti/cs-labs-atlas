@@ -6389,3 +6389,36 @@ def gmu_cs_any(h):
 
 
 FORMATS['gmu_cs_any'] = (gmu_cs_any, re.compile(r'class="factitle"|class="jobtitle"|class="profile-item"|Meet Our Adjunct Faculty|Professor emeriti</em> is a special status'))
+
+
+def tamu_cse_profile_feed(h):
+    """Texas A&M Engineering's college-wide profile feed (/profile-data.json, 2019-2026): the CSE directory page is an empty shell that scripts fill from this JSON.
+    CSE entries carry the tag `cse` (or `csce` in a tag set); the group is the entry's own tag (Faculty, Emeritus Faculty, Affiliated Faculty), Staff is dropped.
+    Contact fields (office, phone, e-mail) are never read."""
+    import html as _html
+    import json as _json
+    try:
+        data = _json.loads(h)
+    except ValueError:
+        return []
+    out, seen = [], set()
+    for e in data if isinstance(data, list) else []:
+        tags = set(e.get('tag') or [])
+        for ts in e.get('tagSets') or []:
+            tags.update(ts)
+        if not tags & {'cse', 'csce'} or '_archive' in tags:
+            continue
+        group = next((g for g in ('Faculty', 'Emeritus Faculty', 'Affiliated Faculty') if g in tags), None)
+        name = ' '.join(_html.unescape(e.get('name') or '').split())
+        if not group or not name:
+            continue
+        titles = [' '.join(_html.unescape(t).split()) for t in e.get('titles') or [] if t and t.strip()]
+        link = e.get('link') or None
+        if (name, link) in seen:
+            continue
+        seen.add((name, link))
+        out.append(dict(name_listed=name, titles=titles, profile=link, homepage=None, division=group, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['tamu_cse_profile_feed'] = (tamu_cse_profile_feed, re.compile(r'"sortname"\s*:\s*"'))
