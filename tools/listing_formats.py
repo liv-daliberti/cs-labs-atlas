@@ -7344,3 +7344,87 @@ for _code in _MBZUAI_DEPT_SLUGS:
     _fn = _mbzuai_dept_format(_code)
     globals()[_fn.__name__] = _fn
     FORMATS[_fn.__name__] = (_fn, re.compile(r'sourceData\[0\]\s*=\s*\{|data-faculty-card'))
+
+
+def hust_cs_title_table(h):
+    """HUST School of Computer Science and Technology teacher tables, two eras on one table shape: the 2016-2018 `/teacher/index` page (one whole-school
+    table `table_szdw1`, a letter row between initials) and the 2017-2021 `szdw/szll*.htm` institute lists (`table.table` with `tr.tr-box`). Each person row
+    is a name link, a title cell, a phone cell and an e-mail cell; only the name and the title are kept (the contact cells never are). The letter rows
+    and the header row carry no name link."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('table tr'):
+        cells = tr.find_all('td', recursive=False)
+        if len(cells) < 2:
+            continue
+        a = cells[0].find('a', href=True)
+        if a is None:
+            continue
+        name = printed = ' '.join(a.get_text(' ', strip=True).split())
+        title = ' '.join(cells[1].get_text(' ', strip=True).split())
+        if not name or not printed:
+            continue
+        out.append(dict(name_listed=name, quote_parts=[printed] + ([title] if title else []), titles=[title] if title else [],
+                        profile=a['href'].strip(), homepage=None, division=None))
+    return out
+
+
+FORMATS['hust_cs_title_table'] = (hust_cs_title_table, re.compile(r'table_szdw1|class="tr-box"'))
+
+
+def hust_cs_name_index(h):
+    """HUST School of Computer Science and Technology 教师名录 (szdw/jsml/axmpyszmlb.htm, 2022H2-): one `div.munu_js` block per initial, each person a
+    link to the university faculty platform; the page prints names only, no title, so titles stay empty (the page heading is the division)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for block in soup.select('div.munu_js'):
+        for a in block.select('ul li a[href]'):
+            name = ' '.join(a.get_text(' ', strip=True).split())
+            if name:
+                out.append(dict(name_listed=name, quote_name=name, titles=[], profile=a['href'].strip(), homepage=None, division='教师名录'))
+    return out
+
+
+FORMATS['hust_cs_name_index'] = (hust_cs_name_index, re.compile(r'class="munu_js"'))
+
+
+def hust_cse_team_list(h):
+    """HUST School of Cyber Science and Engineering 师资队伍 (cse.hust.edu.cn/szdw/js.htm, fjs.htm, js1.htm): the page heading `h3.page_tit` (教授, 副教授,
+    讲师; else the active `ul.tab_tit` tab) is the rank, and each `div.team_list li` is a name linking to the university faculty platform. Archived 2019-2020 captures have an empty team list."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.select_one('h3.page_tit') or soup.select_one('ul.tab_tit li.hover a')
+    rank = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+    out = []
+    for a in soup.select('div.team_list ul li a[href]'):
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        if name:
+            out.append(dict(name_listed=name, quote_parts=[name, rank] if rank else [name], titles=[rank] if rank else [],
+                            profile=a['href'].strip(), homepage=None, division=None))
+    return out
+
+
+FORMATS['hust_cse_team_list'] = (hust_cse_team_list, re.compile(r'class="team_list"'))
+
+
+def hust_cse_dept_ranks(h):
+    """HUST School of Cyber Science and Engineering department pages (cse.hust.edu.cn/szdw/wlkjaqx.htm, xxaqx.htm, mmkxyjsx.htm, jcxkpt.htm, jzjs.htm, 2024-):
+    `h3.page_tit` names the department, and each `div.teacher dl` is a rank (`dt h1`, '教授/研究员（姓氏首字母排序）': the sort note in brackets is dropped)
+    over a `dd ul` of name links to the university faculty platform or the school's own profile cards."""
+    soup = BeautifulSoup(h, 'html.parser')
+    dept = soup.select_one('h3.page_tit')
+    division = ' '.join(dept.get_text(' ', strip=True).split()) if dept else None
+    out = []
+    for dl in soup.select('div.teacher dl'):
+        head = dl.select_one('dt')
+        rank = re.sub(r'[（(][^()（）]*[)）]', '', ' '.join(head.get_text(' ', strip=True).split())).strip() if head else ''
+        whole = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+        for a in dl.select('dd ul li a[href]'):
+            name = ' '.join((a.get('title') or a.get_text(' ', strip=True)).split())
+            printed = ' '.join(a.get_text(' ', strip=True).split())
+            if name and printed:
+                out.append(dict(name_listed=printed, quote_parts=[printed, whole] if whole else [printed], titles=[rank] if rank else [],
+                                profile=a['href'].strip(), homepage=None, division=division))
+    return out
+
+
+FORMATS['hust_cse_dept_ranks'] = (hust_cse_dept_ranks, re.compile(r'class="teacher"'))
