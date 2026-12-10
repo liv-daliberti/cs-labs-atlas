@@ -121,14 +121,53 @@ unit = "Baskin School of Engineering"
 title_match = '\bcomputer science\b|\bcomputer engineering\b|\bcse\b'
 coverage = "full"
 url = "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+  # Eras found 2026-12-10 by exact-URL CDX and the 2016 homepage links. The Baskin School's site was soe.ucsc.edu (Drupal 7, then 8) until 2021, then engineering.ucsc.edu
+  # (Drupal 8, WordPress cards from about Oct 2022). Computer Science and Computer Engineering were separate departments through 2017; the first
+  # 'Computer Science and Engineering' pages are 2018-12 (stage 0's "CE/CS merger" date is confirmed only by those captures, not by a dated notice).
   [[departments.listings]]
-  slot = "CSE faculty (Baskin site)"
+  slot = "CSE faculty (Baskin)"
+  kind = "main"
+  url = "soe.ucsc.edu/departments/computer-science/people/faculty"
+  from = "20160101"
+  to = "20181212"
+  format = "ucsc_cse_any"
+  [[departments.listings]]
+  slot = "CSE faculty (Baskin)"
+  kind = "main"
+  url = "soe.ucsc.edu/departments/computer-science-engineering/people/faculty"
+  from = "20181213"
+  to = "20210922"
+  format = "ucsc_cse_any"
+  [[departments.listings]]
+  slot = "CSE faculty (Baskin)"
+  kind = "main"
+  url = "engineering.ucsc.edu/departments/computer-science-and-engineering/faculty"
+  from = "20210923"
+  to = "20221001"
+  format = "ucsc_cse_any"
+  [[departments.listings]]
+  slot = "CSE faculty (Baskin)"
   kind = "main"
   url = "engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
-  from = "20160101"
+  from = "20221002"
   to = "20261231"
-  format = ""
-  # Pre-migration listings lived on the department host (cse.ucsc.edu, soe.ucsc.edu); its robots.txt is unreachable from here, so those eras are Wayback-only slots to be found at stage 1.
+  format = "ucsc_cse_any"
+  # Computer Engineering, the predecessor department whose faculty belong to CSE after the merger.
+  [[departments.listings]]
+  slot = "CE faculty (Baskin, predecessor)"
+  kind = "main"
+  url = "soe.ucsc.edu/departments/computer-engineering/people/faculty"
+  from = "20160101"
+  to = "20181231"
+  format = "ucsc_cse_any"
+  # School-wide faculty list (all departments), reduced to the computing titles: fills half-years the department pages lack.
+  [[departments.listings]]
+  slot = "CSE faculty (school directory)"
+  kind = "main"
+  url = "soe.ucsc.edu/people/faculty"
+  from = "20160101"
+  to = "20210922"
+  format = "ucsc_soe_schoolwide_cse"
 
 # Electrical and Computer Engineering: separate department, affiliated (a combined EECS would be full).
 [[affiliated_units]]
@@ -199,6 +238,12 @@ host = "cse.ucsc.edu"
 use = "wayback-only"
 purpose = "Computer Science and Engineering (Baskin School of Engineering): faculty directory"
 probe = "https://cse.ucsc.edu/people/faculty"
+
+[[hosts]]
+host = "soe.ucsc.edu"
+use = "wayback-only"
+purpose = "Baskin School of Engineering site 2016-2021 (Drupal): CSE, CS and CE faculty directories, school-wide faculty list"
+probe = "https://soe.ucsc.edu/people/faculty"
 
 [[hosts]]
 host = "ece.ucsc.edu"
