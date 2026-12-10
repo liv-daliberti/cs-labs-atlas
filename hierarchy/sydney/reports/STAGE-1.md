@@ -36,7 +36,7 @@ Date: 2026-12-10. Branch `agent/sydney-s1`. Gate: `atlas stage-gate sydney 0 1` 
 hierarchy/sydney/reviewed/live-listing-sources.json. Formats appended to tools/listing_formats.py: sydney_it_tables, sydney_it_staff_list, sydney_cs_school_staff, sydney_profiles_group, sydney_cs_any.
 
 ## Gap-closing pass (2026-12-10, branch agent/sydney-s1gap, task SYDNEY-S1GAP-1210)
-Open half-years before: 2018H2, 2020H1, 2022H2-2026H1 (8 half-years incl. 2018H1 partial). After: unchanged, all UNRESOLVED (charter `listing_gaps` rewritten with the log).
+Open half-years before: 2018H2, 2020H1, 2022H2-2026H1 (2018H1 partial). After the first pass: unchanged (see below). After the continuation (Handbooks, unit outlines, centres): 2020H1 and 2022H2-2026H1 are PARTIAL rosters; 2018H2 stays UNRESOLVED.
 Robots (D-0141): www.sydney.edu.au robots names only FunnelBack and `*`; the one roster-relevant Disallow is `/engineering/about/our-people/academic-staff/staff-profile.html` (never read). profiles.sydney.edu.au disallows only `*/publications$`. No group names a Claude crawler.
 Ladder log:
 1. Other copies: exact-URL CDX (www/bare, http/https, three path generations) of school-staff.html, academic-staff.html, people-list.php; prefix CDX of the two about/school-of-* folders. Nothing new in the open half-years.
@@ -45,3 +45,9 @@ Ladder log:
 4. Endpoints: prefix CDX of /AcademicProfiles/interfaces/rest/ (3615 URLs): getMembersByCodeAndJobType archived for 31 other org codes, never 5000053030H0000H2800.
 5. Per-person: getHrPerson JSON (title, school) archived once per person for about 10 School staff in 2019-2025; archived profile pages are JavaScript shells. One capture per person is not a half-year roster; none built.
 Tooling missing: a per-person-URL era format (one slot per person) and a Handbook/unit-coordinator extractor would be needed for any partial roster.
+
+### Continuation (2026-12-10): ladder step 3, live Handbooks and unit outlines
+- Live Handbook archive: editions live at rp-handbooks.sydney.edu.au/handbooks/archive/<year>/ (robots 404, no rules; www.sydney.edu.au redirects there). Unit descriptions carry credit points, session and assessment, no coordinators. Faculty handbooks therefore give no staff.
+- Live unit outlines, https://www.sydney.edu.au/units/<CODE>/<YEAR>-<SESSION>-<MODE>: field "Coordinator" (and "Lecturer(s)") per session, "Academic unit: Computer Science". Served for 2020-S1 onward; 2019 and 2018 answer 302. 235 unit codes (2019 archive descriptions + 2023 handbook tables) -> 149 unit pages, 1002 Computer Science outlines. Distinct coordinators per half-year: 2020H1 28, 2020H2 34, 2021H1 31, 2021H2 32, 2022H1 32, 2022H2 32, 2023H1 34, 2023H2 37, 2024H1 32, 2024H2 33, 2025H1 36, 2025H2 29, 2026H1 34, 2026H2 35. 23-30 of each also appear in some archived/live School roster. Names only, no emails: hierarchy/sydney/reviewed/unit-coordinator-evidence.json.
+- These are partial rosters of teaching academics (adjacent full rosters: 48-50 archived, 72 live). They are NOT in rows.json: school_web.live and live-listing-sources.json date a page by its fetch date, so a past-session outline cannot be dated to its session year without a tool change (a "dated live edition" receipt with an observation date is needed).
+- Calendar: archive covers 1851-2008, 1999-2017 only in the library; no School roster. Centre pages (CDHPC, UBTECH/Sydney AI Centre, Algorithms): no member lists. 2018H2: nothing found (no outlines, handbooks without staff).
