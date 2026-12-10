@@ -108,7 +108,7 @@ computing_departments = ["ST", "INSY", "ESE", "ME", "QCE", "DIAM"]
 center_units = []
 profile_id_pattern = ''
 home_units = { "Software Technology" = 'software technology|\bST\b|algorithmics|embedded systems|networked systems|programming languages|software engineering|data-intensive|quantum computer science', "Intelligent Systems" = 'intelligent systems|\binsy\b|pattern recognition|distributed systems|interactive intelligence|multimedia computing|web information systems|cyber security|computer graphics|visualization|sequential decision', "Electrical Sustainable Energy" = 'electrical sustainable energy|\bese\b|dc systems', "Microelectronics" = 'microelectronics|\bme\b|circuits and systems|signal processing systems|bioelectronics|electronic instrumentation', "Quantum and Computer Engineering" = 'quantum (?:and|&) computer engineering|\bqce\b|computer engineering|quantum engineering', "Applied Mathematics" = 'applied mathematics|\bdiam\b|numerical analysis|mathematical physics|statistics' }
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof', teaching = '\bteaching\s+professor|\blecturer\b|\bdocent\b|\bsenior\s+lecturer', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+researcher|\bresearcher\b', adjunct = '\badjunct\b|\bhonorary\s+professor|\bpart[\s-]time\s+professor|\bhoogleraar\s+buitengewoon|\bextraordinary\s+professor' }
+rank_words = { ladder = '\bprofessors\b|\bhoogleraren\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit|\bem\.\s*prof', teaching = '\bteaching\s+professor|\blecturer\b|\bdocent\b|\bsenior\s+lecturer', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bsenior\s+researcher|\bresearcher\b', adjunct = '\badjunct\b|\bhonorary\s+professor|\bpart[\s-]time\s+professor|\bhoogleraar\s+buitengewoon|\bextraordinary\s+professor' }
 
 [sweep_check]
 exceptions = []
@@ -134,31 +134,49 @@ listing_continuity = false
 code = "ST"
 name = "Software Technology"
 unit = "Software Technology, Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS), Delft University of Technology"
-title_match = 'professor|hoogleraar|emerit|software technology|\bST\b'
+title_match = 'professor|hoogleraar|hoogleraren|emerit|software technology|\bST\b'
 coverage = "full"
 url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology"
   [[departments.listings]]
-  slot = "EEMCS professors (ST)"
+  slot = "EEMCS professors EN (ST)"
   kind = "main"
   url = "www.tudelft.nl/en/eemcs/the-faculty/professors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "tudelft_professors_any"
+  title_filter = '^(?:Software Engineering|Programming Languages|Embedded Software|Web Information Systems|Network Architectures and Services|Distributed Systems|Algorithmics|Software Technology)'
+  [[departments.listings]]
+  slot = "EEMCS professors NL (ST)"
+  kind = "main"
+  url = "www.tudelft.nl/ewi/over-de-faculteit/hoogleraren"
+  from = "20160101"
+  to = "20261231"
+  format = "tudelft_professors_any"
+  title_filter = '^(?:Software Engineering|Programming Languages|Embedded Software|Web Information Systems|Network Architectures and Services|Distributed Systems|Algorithmics|Software Technology)'
 
 [[departments]]
 code = "INSY"
 name = "Intelligent Systems"
 unit = "Intelligent Systems, Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS), Delft University of Technology"
-title_match = 'professor|hoogleraar|emerit|intelligent systems|\binsy\b'
+title_match = 'professor|hoogleraar|hoogleraren|emerit|intelligent systems|\binsy\b'
 coverage = "full"
 url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems"
   [[departments.listings]]
-  slot = "EEMCS professors (INSY)"
+  slot = "EEMCS professors EN (INSY)"
   kind = "main"
   url = "www.tudelft.nl/en/eemcs/the-faculty/professors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "tudelft_professors_any"
+  title_filter = '^(?:Computer Graphics|Multimedia Computing|Cyber ?security|Interactive Intelligence|Pattern Recognition|Intelligent Systems)'
+  [[departments.listings]]
+  slot = "EEMCS professors NL (INSY)"
+  kind = "main"
+  url = "www.tudelft.nl/ewi/over-de-faculteit/hoogleraren"
+  from = "20160101"
+  to = "20261231"
+  format = "tudelft_professors_any"
+  title_filter = '^(?:Computer Graphics|Multimedia Computing|Cyber ?security|Interactive Intelligence|Pattern Recognition|Intelligent Systems)'
 
 [[affiliated_units]]
 code = "ESE"
