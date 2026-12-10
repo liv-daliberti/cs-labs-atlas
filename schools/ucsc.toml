@@ -1,0 +1,243 @@
+# UC Santa Cruz charter. Scope: owner decisions D-0099/D-0103/D-0135: each UC campus is its own school, so UCSC only; the UC Office of the President / UC System
+# (I2803209242) is a parent: never excluded, never swept, never listed; other UC campuses are not UCSC (regex negatives); UCSC institutes are UCSC units unless joint with another
+# institution; national labs (e.g. NASA Ames partnerships) are out; medicine only via the CS-related rule (UCSC has no medical school). Computing core: Computer Science and Engineering
+# (Baskin School of Engineering); ECE, Computational Media, Statistics, Applied Mathematics and the UCSC Genomics Institute affiliated, one reason each at the unit.
+key = "ucsc"
+name = "University of California, Santa Cruz"
+short = "UC Santa Cruz"
+site_uni = ""
+status = "onboarding"
+order = 1117
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I185103710"]
+openalex_related = []
+openalex_excluded = ["I103922791"]
+ror = "https://ror.org/03s65by71"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (tools/oa_institutions.py lineage I185103710; search 'Santa Cruz', 'Observator', 'Lick', 'Silicon Valley', 'University of California'): I185103710 'University of California, Santa Cruz', ROR 03s65by71, US, education, parent UC System I2803209242 (the University of California system: NOT excluded, not swept, not listed, per D-0135). The primary id is the one in scratch/onboard44-1209/primary-ids.json.
+Lineage child read and excluded (D-0135: joint entity, conservative, owner to confirm): QB3 I103922791 (California Institute for Quantitative Biosciences; OpenAlex lists UCSF, UCSC and UC Berkeley as its three parents, type nonprofit). Works tagged only with it are not counted for UCSC; a QB3 paper whose raw string names UCSC still matches the regex. children-counts (2016-2026): UCSC 35,861 works, 0 without the id; QB3 1,984 works, 1,955 of them without the UCSC id (so QB3-only works are overwhelmingly Berkeley/UCSF). This is the only lineage child.
+Associated, not children, not swept: Northern Gulf of Alaska Long Term Ecological Research I4387155284 and Moorea Coral Reef Long Term Ecological Research I4387156131 (multi-institution LTER sites led elsewhere; relationship 'related' only).
+Lick Observatory and the UC Observatories: 'University of California Observatories' I4405271789 (type facility, ROR 0320z4y16) exists in OpenAlex but its lineage is itself only, with no UCSC parent, so it is not a UCSC lineage child; it is not swept or related here. UC Observatories and Lick Observatory authorships whose raw string names UCSC still match the regex. Owner question recorded in reports/STAGE-0.md. No separate Silicon Valley campus institution exists in OpenAlex ('Silicon Valley University' I4210148712 is a different institution); the UCSC Silicon Valley Campus is covered by the UCSC regex.
+No hospital is related: UCSC has no medical school or teaching hospital. Look-alikes in other lineages and never swept: Universidade de Santa Cruz do Sul, Universidade Estadual de Santa Cruz, Santa Cruz County Office of Education, Universidad Privada de Santa Cruz de la Sierra, Hospital de Santa Cruz.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucsc.edu", "ucolick.org"]
+email_domains = ["ucsc.edu", "soe.ucsc.edu", "cse.ucsc.edu", "ece.ucsc.edu", "ams.ucsc.edu", "stat.ucsc.edu", "genomics.ucsc.edu", "ucolick.org"]
+wayback_only_suffixes = []
+excluded_hosts = ["ucsd.edu", "ucla.edu", "uci.edu", "berkeley.edu", "ucdavis.edu", "ucr.edu", "ucsb.edu", "ucmerced.edu", "ucsf.edu", "ucop.edu", "universityofcalifornia.edu", "qb3.org", "nasa.gov"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?santa\s+cruz\b|\buc\s*santa\s+cruz\b|\bUCSC\b|(?<![\w.-])(?:[\w-]+\.)*(?:ucsc\.edu|ucolick\.org)\b|\bbaskin\s+school\s+of\s+engineering\b|\blick\s+observatory\b|\bucsc\s+genomics\s+institute\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?(?:los\s+angeles|san\s+diego|berkeley|davis|riverside|irvine|santa\s+barbara|merced|san\s+francisco)\b|\bqb3\b|\bcalifornia\s+institute\s+for\s+quantitative\s+bio(?:sciences|medical\s+research)\b|\buniversidade\s+(?:estadual\s+de\s+)?santa\s+cruz\b|\buniversidad\s+\w+\s+(?:privada\s+)?de\s+santa\s+cruz\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+california\b.{0,40}\bsanta\s+cruz\b|\bUC\s*Santa\s+Cruz\b|\bUCSC\b|\bucsc\.edu\b|\bucolick\.org\b'''
+own_units = '''\bbaskin\s+school\s+of\s+engineering\b|\blick\s+observatory\b|\bucsc\s+genomics\s+institute\b|\bsilicon\s+valley\s+campus\b'''
+must_match = [
+  "University of California, Santa Cruz",
+  "University of California Santa Cruz",
+  "University of California, Santa Cruz, CA 95064, USA",
+  "Univ. of California, Santa Cruz",
+  "University of California at Santa Cruz",
+  "University of California (Santa Cruz)",
+  "University of California-Santa Cruz",
+  "UC Santa Cruz",
+  "UCSC",
+  "Department of Computer Science and Engineering, UCSC, Santa Cruz, CA",
+  "Baskin School of Engineering, University of California, Santa Cruz",
+  "Department of Applied Mathematics, UC Santa Cruz",
+  "UC Santa Cruz Genomics Institute, Santa Cruz, CA",
+  "Lick Observatory, University of California, Santa Cruz",
+  "UC Santa Cruz Silicon Valley Campus, Santa Clara",
+  "person@ucsc.edu",
+  "person@soe.ucsc.edu",
+  "https://cse.ucsc.edu/",
+  "Computer Science and Engineering, University of California, Santa Cruz, USA (DBLP note)",
+]
+must_not_match = [
+  "University of California, Los Angeles",
+  "University of California, San Diego",
+  "University of California, Berkeley",
+  "University of California, Davis",
+  "University of California, Riverside",
+  "University of California, Irvine",
+  "University of California, Santa Barbara",
+  "UC Santa Barbara",
+  "University of California San Francisco",
+  "University of California",
+  "University of California System",
+  "University of California Office of the President",
+  "California Institute for Quantitative Biosciences (QB3), University of California, Berkeley",
+  "Universidade Estadual de Santa Cruz, Ilhéus, Brazil",
+  "Universidade de Santa Cruz do Sul",
+  "Universidad Privada de Santa Cruz de la Sierra, Bolivia",
+  "Hospital de Santa Cruz, Carnaxide, Portugal",
+  "Santa Cruz, California",
+  "Santa Cruz County Office of Education",
+  "person@ucsb.edu",
+  "person@ucsd.edu",
+  "https://notucsc.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of California, Santa Cruz", "University of California Santa Cruz", "University of California at Santa Cruz", "UC Santa Cruz", "UCSC"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE", "ECE", "CM", "STAT", "AM", "GI"]
+center_units = ["GI"]
+home_units = { "Computer Science and Engineering" = "computer science(?: and engineering)?$|^cse$", "Electrical and Computer Engineering" = "electrical and computer engineering|^ece$", "Computational Media" = "computational media|game design|^cm$", "Statistics" = "^statistics$|^stat$", "Applied Mathematics" = "applied mathematics", "Biomolecular Engineering" = "biomolecular engineering", "Technology and Information Management" = "technology and information management", "UCSC Genomics Institute" = "genomics institute", "Mathematics" = "^mathematics$", "Physics" = "^physics$", "Astronomy and Astrophysics" = "astronomy and astrophysics", "Computational Biology" = "computational biology", "Psychology" = "^psychology$", "Linguistics" = "^linguistics$" }
+not_pi = []
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CSE = "Computer Science and Engineering", ECE = "Electrical and Computer Engineering", CM = "Computational Media", STAT = "Statistics", AM = "Applied Mathematics", GI = "UCSC Genomics Institute" }
+full_codes = ["CSE"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?santa\s+cruz\b|\buc\s*santa\s+cruz\b|\bUCSC\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Computing department. Listing URL eras are discovered at stage 1 (exact-URL CDX); the slot below is the current known listing URL, not yet verified by capture.
+[[departments]]
+code = "CSE"
+name = "Computer Science and Engineering"
+unit = "Baskin School of Engineering"
+title_match = '\bcomputer science\b|\bcomputer engineering\b|\bcse\b'
+coverage = "full"
+url = "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+  [[departments.listings]]
+  slot = "CSE faculty (Baskin site)"
+  kind = "main"
+  url = "engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  # Pre-migration listings lived on the department host (cse.ucsc.edu, soe.ucsc.edu); its robots.txt is unreachable from here, so those eras are Wayback-only slots to be found at stage 1.
+
+# Electrical and Computer Engineering: separate department, affiliated (a combined EECS would be full).
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://engineering.ucsc.edu/departments/electrical-and-computer-engineering/people/"
+listings = ["engineering.ucsc.edu/departments/electrical-and-computer-engineering/people/"]
+
+# Computational Media (Baskin; formerly Computer Science's games and playable media, includes the Games and Playable Media MS): computing is the object of research.
+[[affiliated_units]]
+code = "CM"
+name = "Computational Media"
+url = "https://engineering.ucsc.edu/departments/computational-media/people/"
+listings = ["engineering.ucsc.edu/departments/computational-media/people/"]
+
+# Statistics (Baskin; statistical methods and machine learning).
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://engineering.ucsc.edu/departments/statistics/people/"
+listings = ["engineering.ucsc.edu/departments/statistics/people/"]
+
+# Applied Mathematics (Baskin; numerical analysis and scientific computing).
+[[affiliated_units]]
+code = "AM"
+name = "Applied Mathematics"
+url = "https://engineering.ucsc.edu/departments/applied-mathematics/people/"
+listings = ["engineering.ucsc.edu/departments/applied-mathematics/people/"]
+
+# UCSC Genomics Institute (includes the former Biomolecular Engineering department's computational genomics; a centre, never a PI's home).
+[[affiliated_units]]
+code = "GI"
+name = "UCSC Genomics Institute"
+url = "https://genomics.ucsc.edu/"
+listings = []  # no people-list page at a stable URL (genomics.ucsc.edu/people/ is 404); people reach stage 2 through DBLP and OpenAlex candidate rules
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/"
+endpoints = []
+robots = "disallowed"
+note = "UCSC ETDs are deposited in eScholarship (UC-wide, escholarship.org/uc/ucsc_etd). school_hosts 2026-12-09: escholarship.org robots disallows (generic group, not an AI-agent opt-out); the host is wayback-only under the 2026-11-05 owner rule (no live requests) and no thesis adapter is enabled. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["eScholarship ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "CSE and ECE PhD defense announcements naming advisers where a host is usable", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cse.ucsc.edu/research", "https://engineering.ucsc.edu/research"]
+
+[repository]
+name = "eScholarship (UC open-access repository, UCSC ETD collection; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'escholarship\.org|\bescholarship\b|doi\.org/10\.(?:5070|7280)/|ucsc\.edu'
+
+[store]
+path = "stores/ucsc"
+
+[[hosts]]
+host = "cse.ucsc.edu"
+use = "wayback-only"
+purpose = "Computer Science and Engineering (Baskin School of Engineering): faculty directory"
+probe = "https://cse.ucsc.edu/people/faculty"
+
+[[hosts]]
+host = "ece.ucsc.edu"
+use = "wayback-only"
+purpose = "Electrical and Computer Engineering: faculty directory"
+probe = "https://ece.ucsc.edu/people/faculty"
+
+[[hosts]]
+host = "games.ucsc.edu"
+use = "live"
+purpose = "Computational Media: people directory"
+probe = "https://games.ucsc.edu/"
+
+[[hosts]]
+host = "stat.ucsc.edu"
+use = "wayback-only"
+purpose = "Statistics: faculty directory"
+probe = "https://stat.ucsc.edu/people/faculty"
+
+[[hosts]]
+host = "ams.ucsc.edu"
+use = "wayback-only"
+purpose = "Applied Mathematics: faculty directory"
+probe = "https://ams.ucsc.edu/people/faculty"
+
+[[hosts]]
+host = "genomics.ucsc.edu"
+use = "live"
+purpose = "UCSC Genomics Institute: people directory"
+probe = "https://genomics.ucsc.edu/"
+
+[[hosts]]
+host = "engineering.ucsc.edu"
+use = "live"
+purpose = "Baskin School of Engineering: department people pages (CSE, ECE, Statistics, Applied Mathematics, Computational Media), research pages"
+probe = "https://engineering.ucsc.edu/departments/computer-science-and-engineering/people/"
+
+[[hosts]]
+host = "escholarship.org"
+use = "wayback-only"
+purpose = "UC open-access repository, theses with adviser metadata"
+probe = "https://escholarship.org/"
