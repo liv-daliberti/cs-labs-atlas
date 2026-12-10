@@ -76,13 +76,26 @@ url = "https://www.cs.hku.hk/people/academic-staff/"
   [[departments.listings]]
   slot = "CS academic staff"
   kind = "main"
-  url = "www.cs.hku.hk/people/academic-staff/"
+  url = "www.cs.hku.hk/people/academic.jsp"
   from = "20160101"
+  to = "20190930"
+  prefix = false
+  match = ""
+  format = "hku_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS academic staff"
+  kind = "main"
+  url = "www.cs.hku.hk/people/academic-staff/"
+  from = "20191001"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "hku_cs_any"
   title_filter = ''
+  # Eras (CDX, 2026-12-10): /people/academic.jsp 38 captures 20160317..20190906 (found from the 2016 homepage's People menu); /people/academic-staff/ 51 captures
+  # 20191017..20261002 (Joomla rebuild). Same host www.cs.hku.hk throughout; stage 0's "host moved to an SCDS host" is not borne out: the CS site stayed on
+  # www.cs.hku.hk and the SCDS site (www.cds.hku.hk) only holds a school-wide guide.
 
 [[affiliated_units]]
 code = "EEE"
