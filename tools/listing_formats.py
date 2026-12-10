@@ -7470,6 +7470,8 @@ def ucsc_baskin_cards(h):
     """Baskin engineering.ucsc.edu WordPress site, Oct 2022-: after `h2#faculty`, `div.section-item.h-card` cards (the leadership cards above it repeat faculty and staff and
     are skipped). Name in span.p-name inside the campus-directory link (the profile), the rank in the `Title` row's inline list; e-mail and office rows are dropped.
     The stored page is cut at 1 MiB in some 2023-2024 captures, so a capture can end mid-alphabet."""
+    if '</html>' not in h.lower():
+        return []   # a body cut at the archive's 1 MiB (2023-2024 captures) is a partial alphabet, not a roster: the planner then tries another capture
     soup = BeautifulSoup(h, 'html.parser')
     head = soup.find('h2', id='faculty')
     if head is None:

@@ -94,7 +94,8 @@ CARDS_2026 = '''<h2 class="wp-block-heading" id="leadership">Department Leadersh
 <div class="section-item h-card wrap"><div class="item-body"><h3 class="item-name"><a class="u-url" href="https://campusdirectory.ucsc.edu/cd_detail?uid=palvaro"><span class="p-name">Peter Alvaro</span></a></h3>
 <ul class="item-info list-renderer"><li><strong>Title</strong><ul class="inline-list"><li>Associate Professor</li></ul></li></ul></div></div>
 <div class="section-item h-card wrap"><div class="item-body"><h3 class="item-name"><span class="p-name">No Title</span></h3>
-<ul class="item-info list-renderer"><li><strong>Campus Email</strong></li></ul></div></div>'''
+<ul class="item-info list-renderer"><li><strong>Campus Email</strong></li></ul></div></div>
+</body></html>'''
 
 
 def test_drupal7_directory_keeps_titles_not_contact():
@@ -121,3 +122,7 @@ def test_wordpress_cards_only_after_faculty_heading():
     e = F.ucsc_cse_any(CARDS_2026)
     assert [(x['name_listed'], x['titles']) for x in e] == [('Martin Abadi', ['Professor Emeritus']), ('Peter Alvaro', ['Associate Professor'])]
     assert 'ucsc_cse_any' in F.FORMATS and 'ucsc_soe_schoolwide_cse' in F.FORMATS
+
+
+def test_cards_cut_before_the_end_of_the_page_are_not_a_roster():
+    assert F.ucsc_cse_any(CARDS_2026.replace('</body></html>', '')) == []
