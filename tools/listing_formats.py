@@ -6086,3 +6086,65 @@ def utah_cs_any(h):
 
 
 FORMATS['utah_cs_any'] = (utah_cs_any, re.compile(r'(?!)'))
+
+
+PSU_KEEP = re.compile(r'professor|lecturer|instructor|department head(?! administrative)|dean|director of the school', re.I)
+
+
+def psu_eecs_directory_2016(h):
+    """Penn State School of EECS directory 2016-17 (www.eecs.psu.edu/departments/faculty-staff-list.aspx, ASP.NET): div#individual_text, name in
+    <h3><a>, p.title, then the unit lines (CSE / EE) kept as `division`; office, e-mail, phone and interests are dropped. The whole alphabet is on one page."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for cell in soup.select('div#individual_text'):
+        a = cell.select_one('h3 a')
+        title = cell.select_one('p.title')
+        if a is None or title is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        t = ' '.join(title.get_text(' ', strip=True).split())
+        if not name or not PSU_KEEP.search(t):
+            continue
+        units = []
+        for p in cell.find_all('p', recursive=False):
+            s = ' '.join(p.get_text(' ', strip=True).split())
+            if p.get('class') or not s or re.match(r'(Office|Email|Phone):', s) or s.startswith('School of'):
+                continue
+            if s in ('Computer Science and Engineering', 'Electrical Engineering'):
+                units.append(s)
+        out.append(dict(name_listed=name, titles=[t], profile=a.get('href'), homepage=None,
+                        division='; '.join(units) or None, quote_parts=[name, t]))
+    return out
+
+
+FORMATS['psu_eecs_directory_2016'] = (psu_eecs_directory_2016, re.compile(r'id="individual_text"'))
+
+
+def psu_eecs_directory_cards(h):
+    """Penn State School of EECS directory 2018-2026: div.results-individual-revised, p.name link, p.title; address, phone and e-mail are dropped.
+    One page lists every faculty and staff member; only rows whose own title names a professorial, teaching or head role are kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.results-individual-revised'):
+        a = card.select_one('p.name a')
+        title = card.select_one('p.title')
+        if a is None or title is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        t = ' '.join(title.get_text(' ', strip=True).split())
+        if not name or not PSU_KEEP.search(t):
+            continue
+        out.append(dict(name_listed=name, titles=[t], profile=a.get('href'), homepage=None,
+                        division=None, quote_parts=[name, t]))
+    return out
+
+
+FORMATS['psu_eecs_directory_cards'] = (psu_eecs_directory_cards, re.compile(r'results-individual-revised'))
+
+
+def psu_eecs_directory_any(h):
+    """Dispatch between the 2016-17 and 2018- templates of the same directory page."""
+    return psu_eecs_directory_2016(h) if 'id="individual_text"' in h else psu_eecs_directory_cards(h)
+
+
+FORMATS['psu_eecs_directory_any'] = (psu_eecs_directory_any, re.compile(r'id="individual_text"|results-individual-revised'))
