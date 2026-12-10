@@ -1,0 +1,239 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "hust"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Huazhong University of Science and Technology"                 # full official name ("University of Michigan")
+short = "HUST"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1117                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+[ids]
+# D-0135 / D-0099 / D-0103: the legal university and its domestic campuses; Tongji Medical College counts only through the CS-related rule; hospitals related, regex-only; joint/national labs and separately incorporated institutes out.
+openalex = ["I47720641"]
+# Related (not lineage), regex-only: authorships tagged only with these count when the raw string names HUST / Tongji Medical College.
+openalex_related = ["I4210129222", "I4210160344", "I4210157617"]   # Wuhan Union Hospital (协和医院), Tongji Hospital (同济医院), HUST Hospital (campus clinic)
+# Excluded: Wuhan National Laboratory for Optoelectronics (national laboratory, related in OpenAlex, not lineage: out by D-0135); Optics Valley Laboratory (Hubei provincial laboratory, a separately incorporated research institute that OpenAlex files as a child); Huazhong Agricultural University (different university).
+openalex_excluded = ["I4210138186", "I4405259042", "I204823248"]
+ror = "https://ror.org/00p991c53"
+ids_note = """Local OpenAlex snapshot institutions table (no API calls, checked 2026-12-09): I47720641 'Huazhong University of Science and Technology', ROR 00p991c53, CN, education, homepage english.hust.edu.cn, lineage [I47720641];
+primary id from scratch/onboard44-1209/primary-ids.json. Lineage children read one by one: six State Key Laboratories (Advanced Electromagnetic Engineering and Technology I4391767976, Laser Technology I4391768264, Coal
+Combustion I4391767933, Digital Manufacturing Equipment and Technology I4391767905, Materials Processing and Die & Mould Technology I4391767882, Plastic Molding Technology I4391767965) are facilities of the university
+(OpenAlex parent = HUST) and stay in the lineage; none is computing. Optics Valley Laboratory I4405259042 (ROR 01mf47c71, ovlab.cn, a Hubei provincial laboratory with its own legal personality, OpenAlex parent = HUST) is a lineage child
+that is excluded as a separately incorporated institute (D-0135); its authors normally also name HUST, which the regex then admits. Wuhan National Laboratory for Optoelectronics I4210138186 (ROR 03c9ncn37, a national laboratory, OpenAlex
+'related', not lineage) is excluded (D-0135, national labs out); same note. Related hospitals (OpenAlex 'related'): Wuhan Union Hospital I4210129222, Tongji Hospital I4210160344, HUST Hospital I4210157617; both big hospitals are the
+Tongji Medical College teaching hospitals. 'Union Hospital' I4210163933 is a generic name not shown to be the Wuhan one and is left out; Liyuan Hospital (黎园医院) has no OpenAlex institution in the snapshot. Domestic campuses: main campus
+(Hongshan, Wuhan) and Tongji Medical College (Hankou) campus, both the same legal university. The Shenzhen and Wuxi research institutes of HUST (深圳华中科技大学研究院, 华中科技大学无锡研究院) have no OpenAlex id in the snapshot and are separately
+incorporated: held by excluded_regex. Different institutions with the same stem or city: Huazhong Agricultural University I204823248 (excluded id), Central China Normal University (formerly Huazhong Normal University), Wuhan University,
+Huazhong Institute of Electro-Optics. The filtered snapshot predates this charter: the shared extension ext-onboard44-1209 supplies the works. ROR relationships were not independently verified (api.ror.org not called)."""
+
+[web]
+domains = ["hust.edu.cn"]
+email_domains = ["hust.edu.cn", "mail.hust.edu.cn", "cs.hust.edu.cn", "student.hust.edu.cn", "tjh.tjmu.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["hzau.edu.cn", "ccnu.edu.cn", "whu.edu.cn"]   # Huazhong Agricultural University, Central China Normal University, Wuhan University
+# a unit's own per-person profile card is never the PI's website
+profile_pages = ['^cs\.hust\.edu\.cn/info/\d+/\d+\.htm$', '^cse\.hust\.edu\.cn/info/\d+/\d+\.htm$', '^faculty\.hust\.edu\.cn/']
+
+[affiliation]
+# 'Huazhong University of Science and Technology' in full or abbreviated (Huazhong Univ. Sci. Technol., Huazhong Univ. of Sci. & Tech.), 华中科技大学, the hust.edu.cn domain, and Tongji Medical College (HUST's medical school; its strings often omit the university).
+# Never Huazhong Agricultural University, Central China Normal (Huazhong Normal) University, Wuhan University, Tongji University (Shanghai) or a bare 'Wuhan'.
+regex = '''\bhuazhong\s+univ(?:ersity|\.)?\s+(?:of\s+)?sci(?:ence|\.)?(?:\s*(?:and|&|\.)?\s*tech(?:nology|nol|\.)?)?|华中科技大学|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*hust\.edu\.cn(?![a-z0-9.-])|\btongji\s+medical\s+college\b|同济医学院'''
+# Separately incorporated institutes named after HUST (D-0135): held even when metadata supplies the primary id; an independent HUST string still qualifies.
+excluded_regex = '''\b(?:shenzhen|wuxi)\s+huazhong\s+univ\w*|\bhuazhong\s+univ[\w\s&.()]*,\s*(?:shenzhen|wuxi)\s+research\s+institute\b|\b(?:shenzhen|wuxi)\s+(?:research\s+)?institute\s+of\s+huazhong\s+univ\w*|\bhuazhong\s+univ\w*\s+of\s+sci\w*\s+(?:and|&)\s+tech\w*\s+(?:shenzhen|wuxi)\s+(?:research\s+)?institute\b|深圳华中科技大学研究院|华中科技大学无锡研究院|\bhuazhong\s+agricultural\s+univ\w*|华中农业大学|\bcentral\s+china\s+normal\s+univ\w*|华中师范大学'''
+loose = '''huazhong\s+univ\w*\s+(?:of\s+)?sci\w*|\bhust\b(?!\.edu)|华中科大|tongji\s+medical|wuhan,?\s+(?:430074|430030|china|hubei)'''
+own_units = '''\btongji\s+medical\s+college\b'''
+must_match = [
+  "School of Computer Science and Technology, Huazhong University of Science and Technology, Wuhan 430074, China",
+  "Huazhong University of Science and Technology, Wuhan, China",
+  "Huazhong Univ. of Sci. & Tech., Wuhan, Hubei",
+  "Huazhong Univ Sci Technol, Wuhan 430074, Peoples R China",
+  "Huazhong University of Science, Wuhan, China",
+  "School of Cyber Science and Engineering, Huazhong University of Science and Technology",
+  "华中科技大学计算机科学与技术学院",
+  "Tongji Medical College, Wuhan, China",
+  "Wuhan National Laboratory for Optoelectronics, Huazhong University of Science and Technology",
+  "person@hust.edu.cn",
+  "person@cs.hust.edu.cn",
+  "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+]
+must_not_match = [
+  "Huazhong Agricultural University, Wuhan, China",
+  "Central China Normal University, Wuhan",
+  "Huazhong Normal University, Wuhan",
+  "Wuhan University, Wuhan, China",
+  "Wuhan University of Technology, Wuhan, China",
+  "Wuhan University of Science and Technology",
+  "China University of Geosciences, Wuhan",
+  "Huazhong Institute of Electro-Optics, Wuhan",
+  "Tongji University, Shanghai, China",
+  "University of Science and Technology of China, Hefei",
+  "Harbin Institute of Technology",
+  "华中农业大学",
+  "person@hzau.edu.cn",
+  "person@whu.edu.cn",
+  "person@not-hust.edu.cn",
+  "Wuhan, China",
+  "Hubei Normal University, Huangshi",
+]
+
+[dblp]
+affiliation_strings = ["Huazhong University of Science and Technology", "Huazhong Univ. of Science and Technology", "Huazhong University of Science & Technology", "Huazhong Univ", "Tongji Medical College", "华中科技大学"]
+legacy_sweep = ""
+
+[census]
+# School of Computer Science and Technology (full) and School of Cyber Science and Engineering (full: a degree-granting school whose faculty all do computing/security); School of Software Engineering, EIC and AIA are affiliated.
+computing_departments = ["CS", "CYBER"]
+center_units = []
+home_units = {"Computer Science and Technology" = '^(?:School of )?Computer Science (?:and|&) Technology$|^计算机科学与技术学院$|^计算机学院$', "Cyber Science and Engineering" = '^(?:School of )?Cyber Science (?:and|&) Engineering$|^网络空间安全学院$', "Software Engineering" = '^(?:School of )?Software Engineering$|^软件学院$', "Electronic Information and Communications" = '^(?:School of )?Electronic Information (?:and|&) Communications$|^电子信息与通信学院$', "Artificial Intelligence and Automation" = '^(?:School of )?Artificial Intelligence (?:and|&) Automation$|^人工智能与自动化学院$'}
+rank_words = {ladder = '教授|(?<![助副理后])研究员', research = '助理研究员|副研究员|博士后', emeritus = '退休|荣休', teaching = '\b讲师\b|\bsenior\s+lecturer\b', adjunct = '\b兼职\b|\b客座\b|\bvisiting\s+professor\b'}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = {CS = "School of Computer Science and Technology", CYBER = "School of Cyber Science and Engineering"}
+full_codes = ["CS", "CYBER"]
+
+[periods]
+school_regex = '''(?i:huazhong\s+univ\w*\s+(?:of\s+)?sci\w*|华中科技大学|\bhust\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# --- departments (listing URLs are stage 1 work; the school root pages are the known entry points) ----------------------------------------
+[[departments]]
+code = "CS"
+name = "School of Computer Science and Technology (计算机科学与技术学院)"
+unit = "School of Computer Science and Technology, Huazhong University of Science and Technology"
+title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
+coverage = "full"
+url = "https://cs.hust.edu.cn/"
+
+[[departments]]
+code = "CYBER"
+name = "School of Cyber Science and Engineering (网络空间安全学院)"
+unit = "School of Cyber Science and Engineering, Huazhong University of Science and Technology"
+title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
+coverage = "full"
+url = "https://cse.hust.edu.cn/"
+
+# --- units searched for computing-related faculty (stage 2). Only computing labs count. -----------------------------------------------
+[[affiliated_units]]
+code = "SSE"
+name = "School of Software Engineering (软件学院)"
+url = "https://sse.hust.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "EIC"
+name = "School of Electronic Information and Communications (电子信息与通信学院)"
+url = "https://eic.hust.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "AIA"
+name = "School of Artificial Intelligence and Automation (人工智能与自动化学院)"
+url = "https://aia.hust.edu.cn/"
+listings = []
+
+# --- students (later phase) --------------------------------------------------------------------------------------------------------
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "HUST theses are held by CNKI and the library's Chinese thesis system (paywalled / login); no open DSpace-style repository to crawl. Students phase is later."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (Chinese: 研究生 / 博士生 / 学生成员)", "OpenAlex / S2 thesis metadata", "school PhD graduation lists, if public"]
+
+[labpages]
+skip_pages = []
+hints = ["cs.hust.edu.cn/info/<id>/<id>.htm", "faculty.hust.edu.cn/<name>", "<name>.github.io", "<lab>.hust.edu.cn", "github.com/<lab>"]
+
+[repository]
+name = "HUST institutional repository / CNKI: reached through OpenAlex only; not crawled"
+pattern = '''hust\.edu\.cn/handle|\bcnki\b|HUST\s+Library'''
+
+[store]
+path = "/n/fs/resemble/homogenizing-science/stores/hust"
+
+# --- hosts -----------------------------------------------------------------------------------------------------------------------
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "www.hust.edu.cn"
+use = "live"
+purpose = "University home and directories"
+probe = "https://www.hust.edu.cn/"
+
+[[hosts]]
+host = "cs.hust.edu.cn"
+use = "live"
+purpose = "School of Computer Science and Technology faculty lists"
+probe = "https://cs.hust.edu.cn/"
+
+[[hosts]]
+host = "cse.hust.edu.cn"
+use = "live"
+purpose = "School of Cyber Science and Engineering"
+probe = "https://cse.hust.edu.cn/"
+
+[[hosts]]
+host = "sse.hust.edu.cn"
+use = "live"
+purpose = "School of Software Engineering"
+probe = "https://sse.hust.edu.cn/"
+
+[[hosts]]
+host = "eic.hust.edu.cn"
+use = "live"
+purpose = "School of Electronic Information and Communications"
+probe = "https://eic.hust.edu.cn/"
+
+[[hosts]]
+host = "aia.hust.edu.cn"
+use = "live"
+purpose = "School of Artificial Intelligence and Automation"
+probe = "https://aia.hust.edu.cn/"
+
+[[hosts]]
+host = "faculty.hust.edu.cn"
+use = "none"
+purpose = "University faculty personal-page platform (robots.txt unreachable at the probe, 2026-12-09: not fetched; profile cards are discovery-only through other sources)"
+probe = "https://faculty.hust.edu.cn/"
