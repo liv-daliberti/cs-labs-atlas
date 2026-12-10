@@ -83,6 +83,56 @@ title_match = '计算机科学技术学院|计算机学院|Computer Science'
 coverage = "full"
 url = "https://cs.fudan.edu.cn/"
 listing_gaps = {}
+  [[departments.listings]]
+  slot = "CS 在职教职工名录 page_id=351 (2016-2019)"
+  kind = "main"
+  url = "http://www.cs.fudan.edu.cn/?page_id=351"
+  from = "20160101"
+  to = "20191231" # exact-URL CDX 2026-12-10: 5 captures 2016-03..2024-08 (2016H1 2018H2 2019H2 usable; 2024 is a redirected homepage); table of name, title, advisor type
+  prefix = false
+  match = ""
+  format = "fudan_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 在职教师 cat=132 pinyin list (2016-2020)"
+  kind = "main"
+  url = "http://www.cs.fudan.edu.cn/?cat=132"
+  from = "20160101"
+  to = "20201231" # exact-URL CDX 2026-12-10: 39 captures 2016-09..2026-08 (2016H2..2020H1 usable pinyin name lists; 2022+ captures redirect to the new site's homepage); names only
+  prefix = false
+  match = ""
+  format = "fudan_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 在职教师 24826 Webplus pinyin list (2021-2025)"
+  kind = "main"
+  url = "https://cs.fudan.edu.cn/24826/list.htm"
+  from = "20210101"
+  to = "20251231" # exact-URL CDX 2026-12-10: 21 captures 2021-12..2025-10; names only; mid-2025 captures are the redesigned page (JavaScript list, parses 0)
+  prefix = false
+  match = ""
+  format = "fudan_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 在职教师 zzjs_39692 (2025-2026)"
+  kind = "main"
+  url = "https://cs.fudan.edu.cn/zzjs_39692/list.htm"
+  from = "20250101"
+  to = "20261231" # exact-URL CDX 2026-12-10: 5 captures 2025-06..2025-11; the roster is built by JavaScript (static page holds only the filter labels): stage 1 phase B renders or leaves open
+  prefix = false
+  match = ""
+  format = "fudan_cs_any"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "CS 教师名录 50021 (2025-2026)"
+  kind = "main"
+  url = "https://cs.fudan.edu.cn/50021/list.htm"
+  from = "20250101"
+  to = "20261231" # exact-URL CDX 2026-12-10: 3 captures 2025-07..2025-10; JavaScript-built like zzjs_39692
+  prefix = false
+  match = ""
+  format = "fudan_cs_any"
+  title_filter = ''
 
 [[affiliated_units]]
 code = "SIST"
