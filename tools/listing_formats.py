@@ -8341,7 +8341,7 @@ def tudarmstadt_inf_personen_professors(h):
         strong = dt.find('strong')
         if strong is None:
             continue
-        printed = ' '.join(dt.get_text(' ', strip=True).split())
+        printed = ' '.join(dt.get_text('').split())   # nodes joined without a space, as the stored page text reads ('Bender, Jan (Prof. Dr.)')
         if 'Prof' not in printed:
             continue
         paren = re.search(r'\(([^()]*Prof[^()]*)\)', printed)

@@ -69,7 +69,7 @@ def test_personen_directory_keeps_only_professors_and_no_contacts():
     rows = F.tudarmstadt_inf_personen_professors(DIR_2016)
     assert _names(rows) == ['Jan Bender', 'Wolfgang Bibel', 'Christian Bischof']   # Bejleri (Dr.) is not a professor
     assert rows[0]['titles'] == ['Prof. Dr. rer. nat.'] and rows[2]['titles'] == ['Prof., Ph.D.']
-    assert rows[0]['quote_parts'] == ['Bender , Jan (Prof. Dr. rer. nat.)']
+    assert rows[0]['quote_parts'] == ['Bender, Jan (Prof. Dr. rer. nat.)']
     assert '@' not in str(rows) and 'Raum' not in str(rows)
     rows17 = F.tudarmstadt_inf_personen_professors(DIR_2017)
     assert _names(rows17) == ['Jürgen Adamy', 'Jan Peters'] and rows17[1]['titles'] == ['Prof.', 'Ph.D.']
