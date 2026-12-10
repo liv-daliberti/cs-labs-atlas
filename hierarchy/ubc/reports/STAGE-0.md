@@ -11,7 +11,8 @@ Task UBC-S0-1209, branch agent/ubc-onboard. Scope D-0135 (refining D-0099 / D-01
 ## OpenAlex placement (lineage children read one by one)
 - In: Okanagan campus I4405260628 (same legal university, D-0103), Okanagan University College I822440 (predecessor merged 2005, lineage names UBC), PCIGR I4387154919, ICORD I4210128534, Centre for Heart Lung Innovation I4405268566, UBC Centre for Health Services and Policy Research I4405274529, Centre for Aging SMART I4405280308, Contraception & Abortion Research Team I4405275641.
 - Excluded lineage children (per-affiliation exclusion keeps an author's own UBC affiliation): Bamfield Marine Sciences Centre I2802902549 (five-university consortium), Pacific Institute for Climate Solutions I4210094865 (joint UBC/UVic/SFU/UNBC), CPROOF I4405255738 (UBC/UVic joint), UBC Properties Trust I4210135497 (land company), St. Mark's College I4405278669 (affiliated college, separately incorporated).
-- Excluded, not lineage: TRIUMF I1304378839, BCIT I174167972, UNBC I151934421, SFU I18014758, PIMS I2802850869.
+- Excluded, not lineage: TRIUMF I1304378839, BCIT I174167972, UNBC I151934421, PIMS I2802850869.
+- Simon Fraser University I18014758 is NOT excluded (coordinator fix 2026-12-10): it is another atlas school, and openalex_excluded is subtracted from every charter's sweep at a snapshot refresh. The regex keeps SFU strings out.
 - Related, regex-only: UBC Hospital (a lineage child in OpenAlex, gated), Vancouver General, Vancouver Hospital and HSC, BC Children's, BC Women's, Providence Health Care Research Institute, St. Paul's, Kelowna General, BC Cancer Agency, Child and Family Research Institute, Vancouver Coastal Health and its research institute.
 - children-counts shows 0 works for every id until the shared extension (merge job 32802514) lands, so it is not evidence yet.
 
