@@ -1,0 +1,256 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "beihang"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Beihang University"                 # full official name ("University of Michigan")
+short = "Beihang"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I82880672"]
+openalex_related = []
+openalex_excluded = ["I4405266553"]
+ror = "https://ror.org/00wk2mp56"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search Beihang --country CN and lineage I82880672): I82880672 'Beihang University', ROR 00wk2mp56, CN, education, no parent; lineage = itself plus 3 children. The ROR id is the snapshot's; the live ROR API was not queried. Official names: Beihang University (Beijing University of Aeronautics and Astronautics, BUAA, 北京航空航天大学, 北航); the university renamed itself in English in 2002 and OpenAlex holds one institution for both names.
+Kept (lineage children that are Beihang's own labs): State Key Laboratory of Software Development Environment I4391767781 and State Key Laboratory of Virtual Reality Technology and Systems I4392738276 (national key laboratories hosted by Beihang, internal units; the first is the computing lab). Only computing-related faculty enter through the CS-related rule.
+Excluded lineage child (D-0135): Tianmushan Laboratory I4405266553 (Zhejiang provincial aeronautics laboratory in Yuhang, Hangzhou, opened 2022; a public institution (shiye danwei) set up by the Hangzhou Beihang International Innovation Institute and entrusted to Beihang to manage, i.e. a separately incorporated entity; OpenAlex lists Beihang as its parent). A person there who also names Beihang in their own byline is admitted only through the regex.
+Hangzhou: the Hangzhou Innovation Institute of Beihang (Binjiang; holds its own public-institution legal-person certificate since 2018, co-founded with the Hangzhou High-tech Zone) and the Hangzhou Beihang International Innovation Institute / International Innovation College (Yuhang; a public institution set up jointly by Beihang and the Hangzhou government) are separately incorporated or joint entities, so out (D-0135); neither has an OpenAlex id of its own in the snapshot. The Sino-French Aeronautical School in Hangzhou is a non-independent Beihang unit (kept; no own id). Beihang's own domestic campuses (Xueyuan Road, Shahe, Hangzhou International Campus teaching units) are the same legal university, in scope under the same name and regex (D-0103). Qingdao Research Institute (qdyjy.buaa.edu.cn), Ningbo Innovation Institute (nit.buaa.edu.cn) and Yunnan Innovation Institute (ynii.buaa.edu.cn) are university-and-local-government co-built institutes: Yunnan's own site says it is a public institution co-run by the Yunnan provincial government and Beihang (registered March 2018), Ningbo's is called a new-type R&D institution co-built with the Ningbo government (legal form stated inconsistently), and no legal-form statement was found for Qingdao. None has an OpenAlex id in the snapshot (search Beihang returns one CN id). Conservative default: out (joint entities), their hosts listed in excluded_hosts; flagged for the owner.
+Related: none. No hospital or medical centre is attached to Beihang in the snapshot (Beihang's Beijing Advanced Innovation Center units and the Hefei/Beijing national laboratories are not OpenAlex children).
+Look-alikes that must not match (other lineages): Beijing Institute of Technology, Nanjing University of Aeronautics and Astronautics (I9842412), Northwestern Polytechnical University, Beijing University of Posts and Telecommunications, Beijing Jiaotong University, Beijing University of Technology, Tsinghua and Peking University (atlas schools, regex only)."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["buaa.edu.cn"]
+email_domains = ["buaa.edu.cn"]
+wayback_only_suffixes = []
+excluded_hosts = ["bit.edu.cn", "nuaa.edu.cn", "nwpu.edu.cn", "bupt.edu.cn", "bjtu.edu.cn", "bjut.edu.cn", "tsinghua.edu.cn", "pku.edu.cn", "tmslab.cn", "h3i.buaa.edu.cn", "ynii.buaa.edu.cn", "qdyjy.buaa.edu.cn", "nit.buaa.edu.cn", "buaa.edu.cn.example.org"]
+
+[affiliation]
+regex = '\bbeihang\b|\bbeijing\s+(?:university|univ\.?)\s+of\s+aeronautics\s+(?:and|&)\s+astronautics\b|(?<![a-z0-9@.-])buaa(?![a-z0-9-]|\.[a-z])|北京航空航天大学|北航(?!杭州)|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*buaa\.edu\.cn(?![a-z0-9.-])'
+excluded_regex = '\btianmushan\s+laborator|天目山实验室|\bhangzhou\s+(?:international\s+)?innovation\s+(?:institute|college)\b|杭州(?:北航)?(?:国际)?创新研究院|杭州国际创新学院|\bningbo\s+innovation\b|\bqingdao\s+research\s+institute\b|\byunnan\s+innovation\b|宁波创新研究院|青岛研究院|云南创新研究院'
+loose = '\bbeihang\b|\bbeijing\s+univ(?:ersity|\.)?\s+of\s+aero\w*|(?<![a-z0-9@.-])buaa(?![a-z0-9-]|\.[a-z])|北京航空航天大学|北航|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)*buaa\.edu\.cn(?![a-z0-9.-])'
+own_units = ''
+must_match = ["Beihang University", "School of Computer Science and Engineering, Beihang University, Beijing 100191, China", "Beijing University of Aeronautics and Astronautics", "Beijing University of Aeronautics & Astronautics (BUAA)", "State Key Laboratory of Software Development Environment, Beihang University", "State Key Laboratory of Virtual Reality Technology and Systems, Beihang University", "School of Software, BUAA, Beijing", "Beihang University, Shahe Campus", "Beihang University Hangzhou International Campus", "北京航空航天大学计算机学院", "北航软件学院", "person@buaa.edu.cn", "https://scse.buaa.edu.cn/"]
+must_not_match = ["Beijing Institute of Technology", "Nanjing University of Aeronautics and Astronautics", "Northwestern Polytechnical University", "Beijing University of Posts and Telecommunications", "Beijing Jiaotong University", "Beijing University of Technology", "Tsinghua University, Beijing", "Peking University", "Beijing Normal University", "Civil Aviation University of China", "Beijing Forestry University", "Tianmushan Laboratory, Hangzhou", "天目山实验室", "杭州创新研究院", "南京航空航天大学", "北京理工大学", "西北工业大学", "北京邮电大学", "北京交通大学", "person@nuaa.edu.cn", "person@bit.edu.cn", "person@not-buaa.edu.cn", "person@fakebuaa.edu.cn", "person@buaa.edu.cn.example.org"]
+
+[dblp]
+affiliation_strings = ["Beihang University", "Beijing University of Aeronautics and Astronautics", "BUAA"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "SE", "AI", "CST"]
+center_units = []
+home_units = {}
+rank_words = { emeritus = '离退休|退休|荣休|返聘', courtesy = '兼职教授', adjunct = '兼职|客座|双聘', visiting = '访问|来访', lecturer = '讲师|助教', research = '^(?!.*教授).*(?:专职科研|博士后|研究员|高级工程师)', ladder = '教授|\\b(?:Associate\\s+)?Professors\\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "School of Computer Science and Engineering", SE = "School of Software", AI = "School of Artificial Intelligence", CST = "School of Cyber Science and Technology" }
+full_codes = ["CS", "SE", "AI", "CST"]
+
+[periods]
+school_regex = '\bbeihang\b|\bbeijing\s+university\s+of\s+aeronautics\s+(?:and|&)\s+astronautics\b|(?<![a-z0-9@.-])buaa(?![a-z0-9-]|\.[a-z])|北京航空航天大学'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "School of Computer Science and Engineering"
+unit = "Beihang University"
+title_match = '计算机学院|Computer Science'
+coverage = "full"
+url = "https://scse.buaa.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "CS faculty (by-rank pages)"
+  kind = "main"
+  url = "scse.buaa.edu.cn/szdw/qtjs.htm"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "SE"
+name = "School of Software"
+unit = "Beihang University"
+title_match = '软件学院|Software'
+coverage = "full"
+url = "https://soft.buaa.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "SE faculty"
+  kind = "main"
+  url = "soft.buaa.edu.cn/tu-list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1124"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "AI"
+name = "School of Artificial Intelligence"
+unit = "Beihang University"
+title_match = '人工智能学院|Artificial Intelligence'
+coverage = "full"
+url = "https://iai.buaa.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "AI faculty"
+  kind = "main"
+  url = "iai.buaa.edu.cn/szdw/qtjs.htm"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "CST"
+name = "School of Cyber Science and Technology"
+unit = "Beihang University"
+title_match = '网络空间安全学院|Cyber Science'
+coverage = "full"
+url = "https://cst.buaa.edu.cn/"
+listing_gaps = {}
+  [[departments.listings]]
+  slot = "CST faculty"
+  kind = "main"
+  url = "cst.buaa.edu.cn/szdw/qtjs1.htm"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "SAEE"
+name = "School of Automation Science and Electrical Engineering"
+url = "https://ev.buaa.edu.cn/"
+listings = []
+
+[[affiliated_units]]
+code = "SEIE"
+name = "School of Electronic Information Engineering"
+url = "https://sei.buaa.edu.cn/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "Beihang theses are held by CNKI and the library's thesis system (paywalled / login): not used. Reached only through OpenAlex and CORE metadata."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab member pages and PI homepages (live where robots allows, else Wayback)", "OpenAlex / CORE thesis metadata only (CNKI and Wanfang are paywalled; never used)"]
+
+[labpages]
+skip_pages = []
+hints = ["<lab>.buaa.edu.cn", "<name>.github.io", "scse.buaa.edu.cn/info/<id>/<id>.htm"]
+
+[repository]
+name = "Beihang institutional repository (none public); reached through OpenAlex and CORE"
+pattern = '''buaa\.edu\.cn|Beihang University Library|cnki\.net'''
+
+[store]
+path = "stores/beihang"
+
+[[hosts]]
+host = "web.archive.org"
+use = "live"
+purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
+probe = ""
+
+[[hosts]]
+host = "scse.buaa.edu.cn"
+use = "live"
+purpose = "School of Computer Science and Engineering faculty"
+probe = "https://scse.buaa.edu.cn/szdw/qtjs.htm"
+
+[[hosts]]
+host = "soft.buaa.edu.cn"
+use = "live"
+purpose = "School of Software faculty"
+probe = "https://soft.buaa.edu.cn/szdw/szgk.htm"
+
+[[hosts]]
+host = "iai.buaa.edu.cn"
+use = "live"
+purpose = "School of Artificial Intelligence faculty"
+probe = "https://iai.buaa.edu.cn/szdw/qtjs.htm"
+
+[[hosts]]
+host = "cst.buaa.edu.cn"
+use = "live"
+purpose = "School of Cyber Science and Technology faculty"
+probe = "https://cst.buaa.edu.cn/szdw/qtjs1.htm"
+
+[[hosts]]
+host = "ev.buaa.edu.cn"
+use = "live"
+purpose = "School of Automation Science and Electrical Engineering (affiliated), searched for computing faculty"
+probe = "https://ev.buaa.edu.cn/"
+
+[[hosts]]
+host = "sei.buaa.edu.cn"
+use = "live"
+purpose = "School of Electronic Information Engineering (affiliated), searched for computing faculty"
+probe = "https://sei.buaa.edu.cn/"
+
+[[hosts]]
+host = "www.buaa.edu.cn"
+use = "live"
+purpose = "University site"
+probe = "https://www.buaa.edu.cn/"
+
+[[hosts]]
+host = "faculty.buaa.edu.cn"
+use = "live"
+purpose = "University faculty-homepage portal linked from unit lists"
+probe = "https://faculty.buaa.edu.cn/"
+
+[[hosts]]
+host = "api.openalex.org"
+use = "live"
+purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+
+[[hosts]]
+host = "api.ror.org"
+use = "none"
+purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
