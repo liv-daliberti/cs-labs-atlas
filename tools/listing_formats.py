@@ -8393,3 +8393,64 @@ def rice_ga_catalog(h):
 
 
 FORMATS['rice_ga_catalog'] = (rice_ga_catalog, re.compile(r'id="facultytextcontainer"'))
+
+
+_CITYU_HONORIFIC = re.compile(r'^(?:Prof|Professor|Dr|Mr|Ms|Mrs|Miss)\.?\s+(\S.*)$')
+
+
+def _cityu_person(printed, titles, profile):
+    m = _CITYU_HONORIFIC.match(printed)
+    return dict(name_listed=m.group(1) if m else printed, quote_name=printed, titles=[t for t in titles if t],
+                profile=profile, homepage=None, division=None)
+
+
+def cityu_cs_old(h):
+    """CityU Department of Computer Science 2016-2022-01 (www.cs.cityu.edu.hk/people/academic_staff.html): one table cell per person inside div.cityu-staff-info,
+    `<h2><a>Prof KWONG, Tak Wu Sam  <Chinese name></a></h2>` (the name as printed, honorific split off), div.cityu-staff-qualification (degrees, dropped), then a
+    second `<h2>` with the position ('Head & Professor'). Email, phone and photo are dropped. Single page, no pager."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for info in soup.select('div.cityu-staff-info'):
+        for td in info.find_all('td'):
+            h2s = td.find_all('h2', recursive=False)
+            if len(h2s) < 2 or h2s[0].find('a') is None:
+                continue
+            a = h2s[0].find('a')
+            printed = ' '.join(a.get_text(' ', strip=True).split())
+            pos = ' '.join(h2s[1].get_text(' ', strip=True).split())
+            out.append(_cityu_person(printed, [pos], a.get('href')))
+    return out
+
+
+FORMATS['cityu_cs_old'] = (cityu_cs_old, re.compile(r'cityu-staff-qualification'))
+
+
+def cityu_cs_cards(h):
+    """CityU Department of Computer Science 2022-02- (www.cs.cityu.edu.hk/people/academic-staff, Drupal): article.person-card, div.name ('Prof JIA, Xiaohua 賈小華'),
+    div.study (degrees, dropped), div.position ('Head & Chair Professor of Computer Science'); the scholars-profile link labelled Profile is kept as `profile`, the mailto
+    link is dropped. Single page (no pager)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('article.person-card'):
+        nm = card.select_one('div.name')
+        if nm is None:
+            continue
+        pos = card.select_one('div.position')
+        prof = None
+        for a in card.select('a[href]'):
+            if a['href'].startswith('http') and 'Profile' in a.get_text(' ', strip=True):
+                prof = a['href']
+        out.append(_cityu_person(' '.join(nm.get_text(' ', strip=True).split()),
+                                 [' '.join(pos.get_text(' ', strip=True).split())] if pos else [], prof))
+    return out
+
+
+FORMATS['cityu_cs_cards'] = (cityu_cs_cards, re.compile(r'article class="person-card'))
+
+
+def cityu_cs_any(h):
+    """Dispatch for the CS slot: old table pages (2016-2022-01) or Drupal person cards (2022-02-)."""
+    return cityu_cs_cards(h) if 'article class="person-card' in h else cityu_cs_old(h)
+
+
+FORMATS['cityu_cs_any'] = (cityu_cs_any, re.compile(r'cityu-staff-qualification|article class="person-card'))
