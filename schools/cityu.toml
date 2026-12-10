@@ -81,12 +81,23 @@ url = "https://www.cs.cityu.edu.hk/people/academic-staff"
   [[departments.listings]]
   slot = "CS academic staff"
   kind = "main"
-  url = "www.cs.cityu.edu.hk/people/academic-staff"
+  url = "www.cs.cityu.edu.hk/people/academic_staff.html"
   from = "20160101"
+  to = "20220131"
+  prefix = false
+  match = ""
+  format = "cityu_cs_any"
+  title_filter = ''
+
+  [[departments.listings]]
+  slot = "CS academic staff"
+  kind = "main"
+  url = "www.cs.cityu.edu.hk/people/academic-staff"
+  from = "20220201"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "cityu_cs_any"
   title_filter = ''
 
 # Affiliated units (stage 2 share test). Listing URLs found by one status probe each on 2026-12-09 (status 200; the www.cityu.edu.hk ones are read from Wayback only); earlier eras are stage-1 work.
