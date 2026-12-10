@@ -44,3 +44,24 @@ def test_feed_2025_csce_tag_set_and_html_entities():
 def test_non_json_page_is_not_this_format():
     assert F.tamu_cse_profile_feed('<html><body>Faculty</body></html>') == []
     assert F.parse('<html><body>Faculty</body></html>')[0] != 'tamu_cse_profile_feed'
+
+
+RECORDS_2016 = '<div class="row"><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n              \n            <h4>\n                <a href="/cse/people/namato" title="Nancy M. Amato">Nancy M. Amato</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Unocal Professor, OSIS Director</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n              \n            <h4>\n                <a href="/cse/people/rbettati" title="Riccardo Bettati">Riccardo Bettati</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Professor</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n              \n            <h4>\n                <a href="/cse/people/jcaverlee" title="James Caverlee">James Caverlee</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Associate Professor</h5>\n                </div>\n              \n          </div></div>'
+
+RECORDS_2017 = '<div class="row"><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/namato" title="Nancy M. Amato">Nancy M. Amato</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Unocal Professor, Regents Professor</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/andersen-flemming" title="Flemming Andersen">Flemming Andersen</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Professor of Practice</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/rbettati" title="Riccardo Bettati">Riccardo Bettati</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Professor</h5>\n                </div>\n              \n          </div></div>'
+
+RECORDS_2018 = '<div class="row"><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/ahmed-tanzir" title="Tanzir Ahmed">Tanzir Ahmed</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Instructional Assistant Professor</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/namato" title="Nancy M. Amato">Nancy M. Amato</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Unocal Professor, Regents Professor</h5>\n                </div>\n              \n          </div><div class=\'record medium-6 columns\'>\n\t\t\t<hr />\n               \n            <h4>\n                <a href="/cse/people/andersen-flemming" title="Flemming Andersen">Flemming Andersen</a>\n            </h4>\n                <div class="add-bottom">\n                    <h5>Professor of Practice</h5>\n                </div>\n              \n          </div></div>'
+
+
+def test_records_2016_2018_names_titles_no_contact():
+    for page in (RECORDS_2016, RECORDS_2017, RECORDS_2018):
+        rows = F.tamu_cse_people_records(page)
+        assert len(rows) == 3 and all(r['division'] == 'Faculty' and r['titles'] for r in rows)
+        assert F.parse(page)[0] == 'tamu_cse_people_records'
+        assert not F.is_paged(page)
+        assert '@' not in str(rows) and 'Phone' not in str(rows) and 'Office' not in str(rows)
+
+
+def test_any_dispatches_both_eras():
+    assert F.tamu_cse_any(RECORDS_2017) == F.tamu_cse_people_records(RECORDS_2017)
+    assert F.tamu_cse_any(FEED_2022) == F.tamu_cse_profile_feed(FEED_2022)

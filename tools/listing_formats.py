@@ -6422,3 +6422,32 @@ def tamu_cse_profile_feed(h):
 
 
 FORMATS['tamu_cse_profile_feed'] = (tamu_cse_profile_feed, re.compile(r'"sortname"\s*:\s*"'))
+
+
+def tamu_cse_people_records(h):
+    """Texas A&M Engineering's old CSE faculty page (engineering.tamu.edu/cse/people/faculty, 2016-2018): one `div.record` per person, name in h4 a, title in h5.
+    Office, phone and e-mail spans are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for rec in soup.select('div.record'):
+        a = rec.select_one('h4 a')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        titles = [' '.join(t.get_text(' ', strip=True).split()) for t in rec.select('h5')]
+        titles = [t for t in titles if t]
+        if not name or not titles:
+            continue
+        out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division='Faculty', quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['tamu_cse_people_records'] = (tamu_cse_people_records, re.compile(r"class=['\"]record\b[^>]*>\s*<hr\s*/?>"))
+
+
+def tamu_cse_any(h):
+    """Dispatch for the one CSE slot: the 2016-2018 records page or the 2019-2026 profile feed."""
+    return tamu_cse_profile_feed(h) if h.lstrip().startswith(('[', '{')) else tamu_cse_people_records(h)
+
+
+FORMATS['tamu_cse_any'] = (tamu_cse_any, re.compile(r'"sortname"\s*:\s*"|class=[\'"]record\b[^>]*>\s*<hr\s*/?>'))
