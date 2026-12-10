@@ -5631,7 +5631,15 @@
     "observed": "2026-08-07",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uci/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2021, 2022, 2023, 2024, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "James Jones": {
   "home_department": "Informatics",
@@ -8022,7 +8030,77 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uci/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_deep_uci_zhongping_chen",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-04",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160331164521id_/http://catalogue.uci.edu:80/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/",
+      "sha256": "d601e5a314701412d8e51176b382b16cb5ac812214824aec092c2c4cc40d3cb0",
+      "quote": "Zhongping Chen [...] Professor [...] Biomedical Engineering [...] Chemical Engineering and Materials Science; Electrical Engineering and Computer Science; Otolaryngology; Surgery",
+      "observed": "2016-03-31",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20190105074430id_/http://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "1883a5ce9d711065ac8e35171cffe97583882a05f158b240a751d0eb137cc945",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2019-01-05",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200103220328id_/http://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "a7a3abd0ba1020434388f9351d595a4401ff440ee4ab1baa79152fbcb9780837",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2020-01-03",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210105083129id_/https://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "64137a1bace5df085805a3e7e61008e7920d16992f9230f1ce2c13867dc04196",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2021-01-05",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220104090202id_/https://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "41c2a33ff9099dd58699e3149c07a736746f3f4d8f3f1bc90fc8840df7bb9de9",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2022-01-04",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230322130010id_/https://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "3595a7adf2e5a5041af3bd5a9ab05472f6ca027f72da03c3a6c257a665e82530",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2023-03-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240211201917id_/https://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "1c05f63c3d66e5254b591a9b7502d69d9c1f582e364c11e828287ad27f91f23c",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2024-02-11",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250104225733id_/https://engineering.uci.edu/users/zhongping-chen",
+      "sha256": "cff78d283e5c83a3da70b999aa5026d667ddca8ba66399489e30bfc104ad04c8",
+      "quote": "Zhongping Chen Professor",
+      "observed": "2025-01-04",
+      "kind": "unit_page_capture"
+     }
+    ],
+    "note": "Bridged: listings plus dated captures for the gap years [2019, 2020, 2021, 2022, 2023, 2024, 2025] (hierarchy/uci/deep-gap-evidence.json). Start is a lower bound; no end is claimed.",
+    "reviewed": "periods_school_deep_20261104"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
  },
  "Franco De Flaviis": {
   "home_department": "Electrical Engineering and Computer Science",
@@ -8559,7 +8637,56 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uci/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_deep_uci_gultekin_gulsen",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-01-05",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160331164521id_/http://catalogue.uci.edu:80/thehenrysamuelischoolofengineering/departmentofelectricalengineeringandcomputerscience/",
+      "sha256": "d601e5a314701412d8e51176b382b16cb5ac812214824aec092c2c4cc40d3cb0",
+      "quote": "Gultekin Gulsen [...] Associate Professor [...] Radiological Sciences [...] Biomedical Engineering; Electrical Engineering and Computer Science; Physics and Astronomy",
+      "observed": "2016-03-31",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20190105130015id_/http://engineering.uci.edu/users/gultekin-gulsen",
+      "sha256": "ccd2e9f46de7a26e5819629e783ff35569be34359f29d157a1eea13d730574fb",
+      "quote": "Gultekin Gulsen Associate Professor",
+      "observed": "2019-01-05",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200103223443id_/http://engineering.uci.edu/users/gultekin-gulsen",
+      "sha256": "2818f10c969320ff2dd2c978709f336cc39ae934b89f05487386308aaa80d819",
+      "quote": "Gultekin Gulsen Associate Professor",
+      "observed": "2020-01-03",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210105174948id_/https://engineering.uci.edu/users/gultekin-gulsen",
+      "sha256": "80c2448768cf958ae4f62cf870b97624e6883131c864cf60b719653e495a9cf7",
+      "quote": "Gultekin Gulsen Associate Professor",
+      "observed": "2021-01-05",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220105052430id_/https://engineering.uci.edu/users/gultekin-gulsen",
+      "sha256": "789b53c0fa0cfde312c99b52dc6c166abeae10723485f8bfa8c74a178e08d66e",
+      "quote": "Gultekin Gulsen Associate Professor",
+      "observed": "2022-01-05",
+      "kind": "unit_page_capture"
+     }
+    ],
+    "note": "Bridged: listings plus dated captures for the gap years [2019, 2020, 2021, 2022] (hierarchy/uci/deep-gap-evidence.json). Start is a lower bound; no end is claimed.",
+    "reviewed": "periods_school_deep_20261104"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
  },
  "Glenn E. Healey": {
   "home_department": "Electrical Engineering and Computer Science",
@@ -9250,7 +9377,13 @@
     "observed": "2026-01-29",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uci/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2017,
+   2019,
+   2020
+  ],
+  "why_unproven": "Second look 2026-11-04: 24 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2019, 2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Zoran Nenadic": {
   "home_department": "Electrical Engineering and Computer Science",
