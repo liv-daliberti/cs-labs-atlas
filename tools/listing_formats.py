@@ -6453,3 +6453,66 @@ def tamu_cse_any(h):
 
 
 FORMATS['tamu_cse_any'] = (tamu_cse_any, re.compile(r'"sortname"\s*:\s*"|class=[\'"]record\b[^>]*>\s*<hr\s*/?>'))
+
+
+def imperial_computing_people_list(h):
+    """Imperial Department of Computing academic-staff list, every era 2017-2026 (www.imperial.ac.uk/computing/people/academic-staff/, Terminalfour):
+    one page of `ul.people.list > li`, each with `span.person-name` (printed with its honorific, which is not part of the name), `span.job-title`
+    and the name link (a personal page). The e-mail, telephone, room and research-interest blocks are dropped. The list is not paged."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.people.list > li'):
+        nm = li.select_one('span.person-name')
+        jt = li.select_one('span.job-title')
+        if nm is None or jt is None:
+            continue
+        printed = ' '.join(nm.get_text(' ', strip=True).split())
+        title = ' '.join(jt.get_text(' ', strip=True).split())
+        name = re.sub(r'^(?:(?:Professor|Prof|Dr|Mr|Mrs|Ms|Miss|Sir|Dame)\b\.?\s+)+', '', printed)
+        if not name or not title:
+            continue
+        a = nm.find_parent('a', href=True)
+        out.append(dict(name_listed=name, titles=[title], profile=None, homepage=a['href'] if a else None,
+                        division=None, quote_parts=[printed, title]))
+    return out
+
+
+FORMATS['imperial_computing_people_list'] = (imperial_computing_people_list, re.compile(r'<ul class="people list'))
+
+
+def imperial_computing_photos_tabs(h):
+    """Imperial Department of Computing 'Academic Staff' photo list, 2016 to Nov 2017 (www.imperial.ac.uk/computing/people/photos/academic/, Terminalfour):
+    tabbed panels (`div.panel-group div.item`), each headed by the rank the page prints (Professors, Readers, Senior Lecturers, Lecturers, Fellows,
+    Emeritus Professors) over a table whose rows are Image | Name (`strong`, honorific kept in the printed form only) | Contact details | Role.
+    The tab heading is the title (the page's own words); contact details are never read; the Role text is a post, not a rank, and is not kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for item in soup.select('div.panel-group div.item'):
+        head = item.select_one('.item-header')
+        title = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
+        if not title:
+            continue
+        for tr in item.select('tbody tr'):
+            cells = tr.find_all('td', recursive=False)
+            strong = cells[1].find('strong') if len(cells) > 1 else None
+            if strong is None:
+                continue
+            printed = ' '.join(strong.get_text(' ', strip=True).split())
+            name = re.sub(r'^(?:(?:Professor|Prof|Dr|Mr|Mrs|Ms|Miss|Sir|Dame)\b\.?\s+)+', '', printed)
+            if not name:
+                continue
+            a = strong.find_parent('a', href=True)
+            out.append(dict(name_listed=name, titles=[title], profile=None, homepage=a['href'] if a else None,
+                            division=None, quote_parts=[printed, title]))
+    return out
+
+
+FORMATS['imperial_computing_photos_tabs'] = (imperial_computing_photos_tabs, re.compile(r'<h2 class="sr-only">Academic Staff</h2>\s*<div class="panel-group"'))
+
+
+def imperial_computing_any(h):
+    """One format for the slot's two eras: the 2016-2017 tabbed photo list, else the 2017-2026 people list."""
+    return imperial_computing_photos_tabs(h) or imperial_computing_people_list(h)
+
+
+FORMATS['imperial_computing_any'] = (imperial_computing_any, re.compile(r'<h2 class="sr-only">(?:Academic Staff|All Academics)</h2>'))
