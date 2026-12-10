@@ -1,0 +1,176 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "polyu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "The Hong Kong Polytechnic University"                 # full official name ("University of Michigan")
+short = "PolyU"                # display name ("Michigan")
+site_uni = "the-hong-kong-polytechnic-university"
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+
+
+[ids]
+openalex = ["I14243506"]
+openalex_related = []
+openalex_excluded = []
+ror = "https://ror.org/0030zas98"
+ids_note = "Primary id I14243506 (Hong Kong Polytechnic University, ROR 0030zas98) read from the local OpenAlex institutions snapshot with `oa_institutions.py lineage` and `search` on 2026-12-09; no OpenAlex API call. The lineage holds only the primary id (no children). Searches for PolyU, Shenzhen Research Institute, Community College and logistics/robotics found no PolyU-owned id other than the primary. Scope D-0135 (refining D-0099/D-0103): the legal university in Hong Kong. PolyU Shenzhen Research Institute (a mainland public institution, separately incorporated, founded 2000) and the PolyU-Shenzhen industrial technology research institute have no snapshot id: out, kept out by excluded_regex. Hong Kong Centre for Logistics Robotics (I4405261188, InnoHK, separately incorporated, not in any other charter) is left unlisted. The parent id is never excluded; no other atlas school's id is listed anywhere here."
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["polyu.edu.hk"]
+email_domains = ["polyu.edu.hk", "connect.polyu.hk", "comp.polyu.edu.hk", "eie.polyu.edu.hk", "eee.polyu.edu.hk"]
+wayback_only_suffixes = []
+excluded_hosts = ["hkcc-polyu.edu.hk", "speed-polyu.edu.hk", "polyu.edu.cn", "polyu.org.cn"]
+
+[affiliation]
+regex = '(?<!institute\sof\s)(?<!institute\sof\sthe\s)(?<!college,\s)(?<!college,\sthe\s)(?<!development,\s)(?<!development,\sthe\s)\bhong\s+kong\s+polytechnic(?:\s+university)?\b(?!\s*(?:\(\s*)?(?:university\s+)?(?:shenzhen|research\s+institute)\b)|(?<!-)\bpolyu\b(?![\s,(–-]*(?:shenzhen|sz\b|research\s+institute|base\b|community\s+college|hong\s+kong\s+community|speed\b))|(?<![\w.-])(?:[\w-]+\.)*polyu\.edu\.hk\b'
+excluded_regex = '\b(?:hong\s+kong\s+polytechnic(?:\s+university)?|polyu)\b[\s,(–-]*(?:shenzhen|sz\b|research\s+institute|base\b)|\bshenzhen\s+research\s+institute\b[^,;]{0,12}\b(?:hong\s+kong\s+polytechnic|polyu)|\bhong\s+kong\s+community\s+college\b|\bschool\s+of\s+professional\s+education\s+and\s+executive\s+development\b|\bpolyu\s+speed\b|\b(?:hkcc|speed)-polyu\.edu\.hk\b'
+loose = 'hong\s+kong\s+polytechnic|\bpolyu\b|polyu\.edu\.hk'
+own_units = ''
+must_match = ["The Hong Kong Polytechnic University", "Department of Computing, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong", "Hong Kong Polytechnic University, Hong Kong, China", "Hong Kong Polytechnic", "Department of Electrical Engineering, Hong Kong Polytechnic, Kowloon", "PolyU, Department of Computing", "Hong Kong Polytechnic University Department of Electrical and Electronic Engineering", "person@polyu.edu.hk", "person@connect.polyu.hk", "Department of Data Science and Artificial Intelligence, The Hong Kong Polytechnic University"]
+must_not_match = ["Hong Kong University of Science and Technology", "City University of Hong Kong", "The University of Hong Kong", "The Chinese University of Hong Kong", "Chinese University of Hong Kong, Shenzhen", "Hong Kong Baptist University", "Lingnan University", "The Education University of Hong Kong", "Hong Kong Metropolitan University", "Technological and Higher Education Institute of Hong Kong", "Vocational Training Council, Hong Kong", "THEi", "Northwestern Polytechnical University", "Polytechnic Institute of New York University", "NYU Tandon School of Engineering", "Politecnico di Milano", "Polytechnic University of Milan", "Polytechnic University of Valencia", "Universitat Politecnica de Catalunya", "Polytechnic University of Catalonia", "Beijing Polytechnic University", "Polytechnic University of the Philippines", "Hong Kong Polytechnic University Shenzhen Research Institute", "PolyU Shenzhen Research Institute", "The Hong Kong Polytechnic University Shenzhen Research Institute, Shenzhen, China", "Shenzhen Research Institute of The Hong Kong Polytechnic University", "PolyU-Shenzhen Technology and Innovation Research Institute", "Hong Kong Community College, The Hong Kong Polytechnic University", "PolyU Hong Kong Community College", "PolyU SPEED", "School of Professional Education and Executive Development, The Hong Kong Polytechnic University", "person@hkcc-polyu.edu.hk", "person@cuhk.edu.hk", "person@ust.hk"]
+
+[dblp]
+affiliation_strings = ["Hong Kong Polytechnic University", "Hong Kong Polytechnic", "PolyU", "polyu.edu.hk"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["COMP", "DSAI"]
+center_units = []
+home_units = {"Computing" = 'department\s+of\s+computing|^computing$', "Data Science and Artificial Intelligence" = 'data\s+science\s+(?:and|&)\s+artificial\s+intelligence|\bdsai\b', "Electrical and Electronic Engineering" = 'electrical\s+(?:and|&)\s+electronic\s+engineering|electronic\s+(?:and|&)\s+information\s+engineering|\beee\b|\beie\b', "Applied Mathematics" = 'applied\s+mathematics'}
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { COMP = "Computing", DSAI = "Data Science and Artificial Intelligence", EEE = "Electrical and Electronic Engineering" }
+full_codes = ["COMP", "DSAI"]
+
+[periods]
+school_regex = 'hong\s+kong\s+polytechnic|\bpolyu\b'
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Stage 0 placement (listing slots beyond the first are stage 1):
+#  COMP Department of Computing: full (computing core; in the Faculty of Computer and Mathematical Sciences since 2025-01, before that Faculty of Engineering).
+#  DSAI Department of Data Science and Artificial Intelligence: FULL. Founded 2024-07-01 (Faculty of Engineering, then FCMS from 2025-01); AI and data science are computing core. Pre-2024 appointments sit in other departments: owner question.
+#  EEE  Electrical and Electronic Engineering (formerly Electronic and Information Engineering, EIE): affiliated (separate EE).
+#  AMA  Applied Mathematics (FCMS): affiliated by the share test only.
+#  ISE, Aeronautical and Aviation Engineering: not listed (no evidence for computing scope at stage 0).
+#  Hong Kong Community College and SPEED (self-financing PolyU-owned units): OUT, regex-only via excluded_regex and excluded_hosts.
+[[departments]]
+code = "COMP"
+name = "Computing"
+unit = "Department of Computing, Faculty of Computer and Mathematical Sciences"
+title_match = 'professor|computing'
+coverage = "full"
+url = "https://www.polyu.edu.hk/comp/people/academic-staff/"
+  [[departments.listings]]
+  slot = "COMP academic and teaching staff"
+  kind = "main"
+  url = "www.polyu.edu.hk/comp/people/academic-staff/"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "DSAI"
+name = "Data Science and Artificial Intelligence"
+unit = "Department of Data Science and Artificial Intelligence, Faculty of Computer and Mathematical Sciences"
+title_match = 'professor|data\s+science'
+coverage = "full"
+url = "https://www.polyu.edu.hk/dsai/people/academic-staff/"
+  [[departments.listings]]
+  slot = "DSAI academic staff"
+  kind = "main"
+  url = "www.polyu.edu.hk/dsai/people/academic-staff/"
+  from = "20240701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[affiliated_units]]
+code = "EEE"
+name = "Electrical and Electronic Engineering"
+url = "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/"
+listings = ["www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/"]
+note = "Faculty of Engineering department (formerly Electronic and Information Engineering, EIE; earlier listing URLs on the eie path are a stage 1 finding). Separate EE, not combined EECS: affiliated. Robots allow (2026-12-09)."
+
+[[affiliated_units]]
+code = "AMA"
+name = "Applied Mathematics"
+url = "https://www.polyu.edu.hk/ama/people/academic-staff/"
+listings = ["www.polyu.edu.hk/ama/people/academic-staff/"]
+note = "Department in the Faculty of Computer and Mathematical Sciences since 2025-01 (before that Faculty of Science); computing-related only by the share test: affiliated. Robots allow (2026-12-09)."
+
+[thesis]
+kind = "none"
+base_url = "https://theses.lib.polyu.edu.hk/"
+endpoints = []
+robots = "allowed"
+note = "PolyU Electronic Theses (DSpace): robots.txt read 2026-12-09 (disallows only /discover and /simple-search, no AI-agent rule). No endpoint admitted at stage 0; discovery is stage 1. None means no configured channel, not absence of theses."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = []
+
+[labpages]
+skip_pages = []
+hints = ["polyu.edu.hk/comp academic-staff profiles link to PI homepages and lab sites"]
+
+[repository]
+name = "PolyU Institutional Research Archive (IRA) and PolyU Electronic Theses"
+pattern = 'ira\.lib\.polyu\.edu\.hk|theses\.lib\.polyu\.edu\.hk|PolyU Institutional Research Archive|PolyU Electronic Theses'
+
+[store]
+path = "polyu"
+
+[[hosts]]
+host = "www.polyu.edu.hk"
+use = "live"
+purpose = "Main site hosting the COMP, DSAI, EEE and AMA staff pages (path per department); robots disallow only search-result paths (2026-12-09)."
+probe = "https://www.polyu.edu.hk/comp/people/academic-staff/"
+
+[[hosts]]
+host = "theses.lib.polyu.edu.hk"
+use = "live"
+purpose = "PolyU Electronic Theses (DSpace); robots disallow only /discover and /simple-search (2026-12-09)."
+probe = "https://theses.lib.polyu.edu.hk/"
+
+[[hosts]]
+host = "ira.lib.polyu.edu.hk"
+use = "live"
+purpose = "PolyU Institutional Research Archive; robots allow (2026-12-09)."
+probe = "https://ira.lib.polyu.edu.hk/"
