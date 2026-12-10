@@ -59,6 +59,33 @@ def test_write_and_read_roundtrip(tmp_path):
     assert PF.read_ids(p) == ['w_a', 'w_b']
 
 
+def catalog(tmp_path):
+    import sqlite3
+    store = tmp_path / 'store'
+    store.mkdir()
+    db = sqlite3.connect(store / 'catalog.sqlite')
+    db.executescript("""create table works(id text primary key, status text);
+        create table candidates(work_id text, url text, metadata_source text);
+        create table attempts(id integer primary key, work_id text, url text, status text);""")
+    db.executemany('insert into works values(?,?)', [('w_new', 'queued'), ('w_tried', 'unavailable'), ('w_done', 'downloaded'), ('w_a', 'queued')])
+    db.executemany('insert into candidates values(?,?,?)', [('w_new', 'u1', '/x/evidence/s2_bulk-20261210-0000.json'),
+        ('w_tried', 'u2', 'm'), ('w_done', 'u3', 'm'), ('w_a', 'u4', 'm')])
+    db.execute("insert into attempts(work_id,url,status) values('w_tried','u2','unavailable')")
+    db.commit()
+    db.close()
+    return store
+
+
+def test_untried_candidates_come_first_and_need_no_release(tmp_path):
+    store = catalog(tmp_path)
+    assert sorted(e[0] for e in PF.untried_entries('s', store)) == ['w_a', 'w_new']   # tried and copied works are out
+    p, n = PF.write('s', release(tmp_path), tmp_path / 'out', store)
+    ids = PF.read_ids(p)
+    assert n == 3 and set(ids[:2]) == {'w_a', 'w_new'} and ids[2] == 'w_b'   # w_a listed once, the release's queued w_b after
+    p, n = PF.write('s', tmp_path / 'no-release', tmp_path / 'out2', store)   # a school the release does not hold
+    assert n == 2
+
+
 def test_loop_puts_priority_groups_first(monkeypatch):
     L = load('lab_first_loop')
     rows = {'k1': dict(work='w1', year=2020), 'k2': dict(work='w2', year=2024), 'k3': dict(work='w3', year=2025)}
