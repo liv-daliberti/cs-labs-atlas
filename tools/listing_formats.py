@@ -7508,3 +7508,78 @@ def ucsc_soe_schoolwide_cse(h):
 
 
 FORMATS['ucsc_soe_schoolwide_cse'] = (ucsc_soe_schoolwide_cse, re.compile(r'id="soe-people-directory-list"'))
+
+
+def asu_cidse_portfolio(h):
+    """ASU CIDSE WordPress 'Striking' portfolio directory 2016-2021 (cidse.engineering.asu.edu/facultyandresearch/directory/{faculty,lecturers-and-research-faculty,emeritus}/,
+    later /faculty/): li.portfolio_item, name in div.portfolio_title (a link, 'Acuna, Ruben'), the research-interest line is dropped. The rank is not printed in the item:
+    it is the item's data-cat token, and the page's own header filter (header.sort_by_cat, a data-value="full-professor" link labelled 'Professor') gives the label.
+    The title is that label; other tokens (research areas, programs) are not titles."""
+    soup = BeautifulSoup(h, 'html.parser')
+    labels = {}
+    for a in soup.select('header.sort_by_cat a[data-value]'):
+        if a['data-value'] != 'all':
+            labels[a['data-value']] = ' '.join(a.get_text(' ', strip=True).split())
+    out, seen = [], set()
+    for li in soup.select('li.portfolio_item'):
+        a = li.select_one('.portfolio_title a')
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        titles = [labels[c] for c in (li.get('data-cat') or '').split(',') if c in labels]
+        if not name or not titles or (name, a.get('href')) in seen:
+            continue
+        seen.add((name, a.get('href')))
+        out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division='Faculty', quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['asu_cidse_portfolio'] = (asu_cidse_portfolio, re.compile(r'class="portfolio_item\b'))
+
+
+def asu_scai_divi_posts(h):
+    """ASU CIDSE/SCAI Divi site 2019-2024 (cidse.engineering.asu.edu/faculty/ 2019-2021, scai.engineering.asu.edu/{faculty,instructional-faculty,research-faculty,academic-professionals,faculty/emeritus}/): one
+    article.et_pb_post per person under a rank heading; the first text block holds the name (an isearch.asu.edu profile link, in <strong> or around it) and, after the <br>,
+    the title line. The research-interest paragraph, e-mail, phone and office block are never read. The first article of a page is the sub-page menu (no profile link) and is skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for art in soup.select('article.et_pb_post'):
+        block = art.select_one('div.et_pb_text_inner')
+        if block is None:
+            continue
+        p = block.find('p')
+        a = p.find('a', href=re.compile(r'isearch\.asu\.edu/profile/')) if p else None
+        if a is None:
+            continue
+        name = ' '.join(a.get_text(' ', strip=True).split())
+        text = [' '.join(t.split()) for t in p.stripped_strings]
+        titles = [t for t in text if t and t != name]
+        if not name or not titles or (name, a.get('href')) in seen:
+            continue
+        seen.add((name, a.get('href')))
+        out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division='Faculty', quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['asu_scai_divi_posts'] = (asu_scai_divi_posts, re.compile(r'class="et_pb_post clearfix'))
+
+
+def asu_webdir_shell(h):
+    """ASU Fulton Schools web directory 2025- (faculty.engineering.asu.edu/directory/scai/rank/): the roster is filled in the browser by the
+    pfpeople web-directory widget (div#pf-directory, data-depts), so the archived page holds no people. Returns no entries; a live render supplies the roster."""
+    return []
+
+
+FORMATS['asu_webdir_shell'] = (asu_webdir_shell, re.compile(r'id="pf-directory"'))
+
+
+def asu_scai_any(h):
+    """Dispatch for the School of Computing and Augmented Intelligence (CIDSE until 2021) slots: the 2016-2018 Striking portfolio pages, the 2019-2024 Divi post cards,
+    and the 2025 web-directory shell."""
+    for detector, fn in ((r'class="portfolio_item\b', asu_cidse_portfolio), (r'class="et_pb_post clearfix', asu_scai_divi_posts), (r'id="pf-directory"', asu_webdir_shell)):
+        if re.search(detector, h):
+            return fn(h)
+    return []
+
+
+FORMATS['asu_scai_any'] = (asu_scai_any, re.compile(r'class="portfolio_item\b|class="et_pb_post clearfix|id="pf-directory"'))
