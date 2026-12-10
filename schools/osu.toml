@@ -1,0 +1,219 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "osu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "The Ohio State University"                 # full official name ("University of Michigan")
+short = "Ohio State"                # display name ("Michigan")
+site_uni = "the-ohio-state-university-columbus"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I52357470", "I2800773976", "I2801551205", "I2801706460", "I4210107394", "I4400009048", "I4405258085"]
+openalex_related = ["I2802841970", "I2799885155", "I4210109577"]
+openalex_excluded = ["I4210094986", "I4405254524"]
+ror = "https://ror.org/00rs6vg23"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Ohio State' and lineage I52357470): I52357470 'The Ohio State University', ROR 00rs6vg23, US, education, parent University System of Ohio. The ROR id is the snapshot's; the live ROR API was not queried. Owner scope D-0135 (refining D-0099/D-0103): the legal university; Columbus plus the regional campuses count as domestic campuses of the same legal university because GRAS does not rank them separately.
+Lineage children read and placed. In scope: Mansfield I2800773976 (ROR 05h8s0v03), Marion I2801551205 (03646q924), Lima I2801706460 (00qa31321), Newark I4210107394 (01r8m0a35): regional campuses of the same legal university. Byrd Polar and Climate Research Center I4400009048 (facility, ROR 030e1gk87) and CHRR (Center for Human Resource Research) I4405258085 (facility, ROR 002weee54): OSU research centres whose only parent is OSU. Wooster / ATI (Agricultural Technical Institute) has no OpenAlex institution of its own: its authors carry I52357470 or the raw string.
+Lineage children excluded (joint entities, D-0099 'separately incorporated or joint entities out'; both are children, never a parent): Center for Muscle Health and Neuromuscular Disorders I4210094986 (a joint centre, lineage Nationwide Children's Hospital I1314135232 + OSU), NSF National eXtreme Ultrafast Science Facility I4405254524 (an NSF-funded national facility, lineage U.S. NSF I1311060795 + OSU; not a computing unit). Their authors keep the OSU id only when a work also names OSU itself.
+Related, regex-only (OpenAlex 'related', OSU-owned): Wexner Medical Center I2802841970 (ROR 00c01js51), Ohio State University Hospital I4210109577 (020yh1f96), the Arthur G. James Cancer Hospital and Solove Research Institute I2799885155 (028t46f04). They credit papers of in-scope PIs and never add a PI; medicine faculty count only through the CS-related rule.
+Left unlisted and unswept: University System of Ohio I2802096936 (a system parent, never excluded: CAS lesson), Nationwide Children's Hospital I1314135232 (independent hospital, not OSU-owned; its works enter only by a raw string naming OSU), Ohio Supercomputer Center I34077533 (a separate state entity, an OARnet/OH-TECH consortium unit; out), Ohio State Office of the Governor I4210111383 (the state governor's office, not OSU).
+Never OSU: Ohio University (Athens), Oklahoma State University, Oregon State University (all 'OSU'), Ohio Northern University, Kent State University, Wright State University, Ohio Wesleyan, Bowling Green State University."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["osu.edu"]
+email_domains = ["osu.edu", "cse.osu.edu", "ece.osu.edu", "stat.osu.edu", "ise.osu.edu", "tdai.osu.edu", "buckeyemail.osu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["ohio.edu", "okstate.edu", "oregonstate.edu", "orst.edu", "onu.edu", "kent.edu", "wright.edu", "bgsu.edu", "owu.edu", "osc.edu"]
+
+[affiliation]
+regex = '''\bohio\s+state\s+univ(?:ersity|\.|(?=\W|$))|\bosu\b(?=[^.]{0,60}\b(?:ohio|columbus)\b)|\b(?:ohio|columbus)\b[^.]{0,60}\bosu\b|(?<![\w.-])(?:[\w-]+\.)*osu\.edu\b|\bwexner\s+medical\s+center\b|\barthur\s+g\.?\s+james\s+cancer\s+hospital\b|\bbyrd\s+polar\b.{0,60}\bohio\s+state\b'''
+excluded_regex = ''''''
+loose = '''\bohio\s+state\b|\bosu\.edu\b|\bcolumbus,?\s+(?:oh|ohio)\b'''
+own_units = '''\bwexner\s+medical\s+center\b|\bbyrd\s+polar\b.{0,60}\bohio\s+state\b|\btranslational\s+data\s+analytics\s+institute\b|\bcenter\s+for\s+human\s+resource\s+research\b'''
+must_match = [
+  "The Ohio State University",
+  "Ohio State University",
+  "The Ohio State University, Columbus, OH 43210, USA",
+  "Department of Computer Science and Engineering, The Ohio State University, Columbus, Ohio",
+  "Ohio State Univ., Columbus, OH",
+  "Ohio State University at Lima",
+  "The Ohio State University at Mansfield",
+  "The Ohio State University at Marion",
+  "The Ohio State University Newark",
+  "The Ohio State University Agricultural Technical Institute, Wooster, OH",
+  "Ohio State University Wexner Medical Center",
+  "The Ohio State University Wexner Medical Center, Columbus, Ohio",
+  "Arthur G. James Cancer Hospital, Columbus, OH",
+  "Ohio State University College of Medicine",
+  "Byrd Polar and Climate Research Center, The Ohio State University",
+  "Center for Human Resource Research, The Ohio State University",
+  "OSU, Columbus, OH",
+  "Ohio State (OSU), Department of Statistics",
+  "osu.edu",
+  "person@osu.edu",
+  "person@cse.osu.edu",
+  "person@buckeyemail.osu.edu",
+  "https://cse.osu.edu/people",
+  "https://ece.osu.edu/people",
+]
+must_not_match = [
+  "Ohio University, Athens, OH",
+  "Ohio University",
+  "Oklahoma State University",
+  "Oklahoma State University (OSU), Stillwater, OK",
+  "Oregon State University",
+  "Oregon State University (OSU), Corvallis, OR",
+  "OSU",
+  "OSU, Corvallis, Oregon",
+  "Ohio Northern University, Ada, OH",
+  "Kent State University, Kent, OH",
+  "Wright State University, Dayton, OH",
+  "Bowling Green State University",
+  "Ohio Wesleyan University",
+  "Ohio State Office of the Governor",
+  "Michigan State University",
+  "Ohio",
+  "Columbus State University, Columbus, GA",
+  "Columbus State Community College",
+  "Ohio Supercomputer Center",
+  "Nationwide Children's Hospital, Columbus, OH",
+  "person@ohio.edu",
+  "person@okstate.edu",
+  "person@oregonstate.edu",
+  "person@kent.edu",
+  "person@wright.edu",
+  "https://www.ohio.edu/engineering",
+  "https://notosu.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Ohio State University", "The Ohio State University", "Ohio State Univ", "Ohio State University, Columbus", "Ohio State University Wexner Medical Center", "OSU, Columbus"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE"]
+center_units = []
+home_units = { "Computer Science and Engineering" = 'computer science|\bcse\b', "Electrical and Computer Engineering" = 'electrical and computer engineering|\bece\b|electrical engineering', "Statistics" = '^statistics', "Integrated Systems Engineering" = 'integrated systems engineering|industrial|\bise\b', "Mathematics" = '^mathematics' }
+rank_words = {}
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CSE = "Department of Computer Science and Engineering" }
+full_codes = ["CSE"]
+
+[periods]
+school_regex = '''\bohio\s+state\s+univ(?:ersity|\.)?|\bohio\s+state\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# CSE (College of Engineering, Columbus): the computing department, full. Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras.
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Engineering, Columbus"
+title_match = 'computer science|\bcse\b'
+coverage = "full"
+url = "https://cse.osu.edu/people"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "cse.osu.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# ECE is a separate department: affiliated (computing as object or method), as UCSD / Utah ECE.
+[[affiliated_units]]
+code = "ECE"
+name = "Department of Electrical and Computer Engineering"
+url = "https://ece.osu.edu/people/faculty"
+listings = ["ece.osu.edu/people/faculty"]
+
+# Statistics: affiliated (statistical learning), as Duke Statistical Science. Integrated Systems Engineering (operations research / industrial
+# engineering; computing is a method only in part), the Translational Data Analytics Institute (a cross-college institute whose faculty are
+# listed in their home departments) and the Ohio Supercomputer Center (a separate state entity) are NOT charter units: owner questions in STAGE-0.md.
+[[affiliated_units]]
+code = "STAT"
+name = "Department of Statistics"
+url = "https://stat.osu.edu/people"
+listings = ["stat.osu.edu/people"]
+
+[thesis]
+kind = "none"
+base_url = "https://etd.ohiolink.edu/"
+endpoints = []
+robots = "disallowed"
+note = "OSU theses and dissertations are deposited in the OhioLINK ETD Center (etd.ohiolink.edu, a state consortium service) and mirrored in the OSU Knowledge Bank (kb.osu.edu, DSpace). robots values recorded by tools/school_hosts.py in hierarchy/osu/hosts.json. No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["OhioLINK ETD / Knowledge Bank doctoral dissertations with adviser metadata", "CSE PhD defense and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cse.osu.edu/research", "https://ece.osu.edu/research"]
+
+[repository]
+name = "OSU Knowledge Bank and OhioLINK ETD Center (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = 'kb\.osu\.edu|etd\.ohiolink\.edu|rave\.ohiolink\.edu|doi\.org/10\.18061/'
+
+[store]
+path = "stores/osu"
+
+[[hosts]]
+host = "cse.osu.edu"
+use = "none"
+purpose = "Department of Computer Science and Engineering: faculty directory and research pages (robots.txt disallows AI agents by name: never read, live or Wayback)"
+probe = "https://cse.osu.edu/people"
+
+[[hosts]]
+host = "ece.osu.edu"
+use = "none"
+purpose = "Department of Electrical and Computer Engineering: faculty directory (robots.txt disallows AI agents by name: never read, live or Wayback)"
+probe = "https://ece.osu.edu/people/faculty"
+
+[[hosts]]
+host = "stat.osu.edu"
+use = "live"
+purpose = "Department of Statistics: faculty directory"
+probe = "https://stat.osu.edu/people"
+
+[[hosts]]
+host = "kb.osu.edu"
+use = "live"
+purpose = "OSU Knowledge Bank (DSpace repository, theses and papers)"
+probe = "https://kb.osu.edu/"
+
+[[hosts]]
+host = "etd.ohiolink.edu"
+use = "none"
+purpose = "OhioLINK ETD Center: OSU electronic theses and dissertations (robots.txt disallows: not read)"
+probe = "https://etd.ohiolink.edu/"
