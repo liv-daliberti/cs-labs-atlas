@@ -6868,3 +6868,254 @@ def bu_cds_any(h):
 
 
 FORMATS['bu_cds_any'] = (bu_cds_any, re.compile(r'<ul class="founders"|class="[^"]*\bprofile-(?:list|listing)\b'))
+
+
+# University of British Columbia (D-0135 onboarding, stage 1, December 2026).
+def _ubc_t(node):
+    return ' '.join(node.get_text(' ', strip=True).split())
+
+
+def _ubc_first_line(td):
+    """The first <br>-separated line of a cell (later lines are dates or notes, never the rank)."""
+    for br in td.find_all('br'):
+        br.replace_with('\n')
+    lines = [' '.join(x.split()) for x in td.get_text().split('\n')]
+    return next((x for x in lines if x), '')
+
+
+def ubc_cs_views_table(h):
+    """UBC Computer Science Drupal 7 site 2016-2019 (cs.ubc.ca/our-department/people/faculty): one table per group (caption), td.views-field-title link name,
+    td.views-field-field-person-job-title-value the rank (first line). E-mail and phone cells are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tbl in soup.select('table.views-table'):
+        cap = tbl.find('caption')
+        group = _ubc_t(cap) if cap else None
+        for tr in tbl.select('tbody tr'):
+            a = tr.select_one('td.views-field-title a')
+            t = tr.select_one('td.views-field-field-person-job-title-value')
+            if a is None or t is None:
+                continue
+            name, title = _ubc_t(a), _ubc_first_line(t)
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], profile=a.get('href'), homepage=None, division=group, quote_parts=[name, title]))
+    return out
+
+
+def ubc_cs_contact_table(h):
+    """UBC Computer Science Drupal 9 site 2020- (cs.ubc.ca/people/faculty): one table per group under an h2 (Faculty, Faculty Emeriti, Lecturer, ...),
+    a.contact-content-name and span.contact-content-job-title; the e-mail/office/phone lines of the cell are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('table tbody tr'):
+        a = tr.select_one('a.contact-content-name')
+        t = tr.select_one('span.contact-content-job-title')
+        if a is None or t is None:
+            continue
+        head = tr.find_previous('h2')
+        name, title = _ubc_t(a), _ubc_t(t)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], profile=a.get('href'), homepage=None, division=_ubc_t(head) if head else None,
+                            quote_parts=[name, title]))
+    return out
+
+
+def ubc_cs_any(h):
+    """The CS slot's eras share one format name: the 2020- Drupal 9 page carries a.contact-content-name, the 2016-2019 page td.views-field-title."""
+    return ubc_cs_contact_table(h) if 'contact-content-name' in h else ubc_cs_views_table(h)
+
+
+FORMATS['ubc_cs_views_table'] = (ubc_cs_views_table, re.compile(r'views-field-field-person-job-title-value'))
+FORMATS['ubc_cs_contact_table'] = (ubc_cs_contact_table, re.compile(r'class="contact-content-name"'))
+FORMATS['ubc_cs_any'] = (ubc_cs_any, re.compile(r'(?!)'))
+
+
+def ubc_ece_views_table(h):
+    """UBC ECE Drupal 6 site 2016-2020 (ece.ubc.ca/faculty): one view table, td.views-field-title holds the profile link, <br>, then the rank; e-mail, phone, room,
+    research areas and interests are other cells and are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for td in soup.select('table.views-table td.views-field-title'):
+        a = td.find('a')
+        if a is None:
+            continue
+        name = _ubc_t(a)
+        a.extract()
+        title = _ubc_first_line(td)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], profile=None, homepage=None, division=None, quote_parts=[name, title]))
+    return out
+
+
+FORMATS['ubc_ece_views_table'] = (ubc_ece_views_table, re.compile(r'views-field-nodereferrer-type'))
+
+
+def ubc_stat_php_table(h):
+    """UBC Statistics 2016-2017 (stat.ubc.ca/People/, hand-built PHP page): <h3> group headings above a table of Name | Position Details | Email | Phone | Office.
+    Student, staff and office groups are dropped; e-mail, phone and office are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    keep = re.compile(r'faculty|professor|instructor|emerit|associate members|lecturer', re.I)
+    out = []
+    for box in soup.select('div.personTable'):
+        head = box.find_previous('h3')
+        group = _ubc_t(head) if head else ''
+        if not keep.search(group) or re.search(r'student|postdoc', group, re.I):
+            continue
+        for tr in box.select('tr'):
+            tds = tr.find_all('td')
+            if len(tds) < 2 or tds[0].find('a') is None:
+                continue
+            name, title = _ubc_t(tds[0]), _ubc_t(tds[1])
+            if re.match(r'(?:graduate|undergrad\w*) advis[eo]r$', name, re.I) or not name or not title:
+                continue
+            out.append(dict(name_listed=name, titles=[title], profile=None, homepage=None, division=group, quote_parts=[name, title]))
+    return out
+
+
+def ubc_stat_directory_table(h):
+    """UBC Statistics Drupal 7 site 2018-2024 (stat.ubc.ca/People/): the people-directory view, one table per group (caption in 2018, the heading above it later), a.username name and
+    td.views-field-field-position the rank. Student and staff tables are dropped; e-mail, phone and office cells are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    keep = re.compile(r'faculty|professor|instructor|emerit|associate members|lecturer', re.I)
+    out = []
+    for tbl in soup.select('table.views-table'):
+        cap = tbl.find('caption') or tbl.find_previous(['h2', 'h3', 'h4'])
+        group = _ubc_t(cap) if cap else ''
+        if not keep.search(group) or re.search(r'student|postdoc', group, re.I):
+            continue
+        for tr in tbl.select('tbody tr'):
+            a = tr.select_one('td.views-field-name a')
+            t = tr.select_one('td.views-field-field-position')
+            if a is None or t is None:
+                continue
+            name, title = _ubc_t(a), _ubc_t(t)
+            if name and title:
+                out.append(dict(name_listed=name, titles=[title], profile=a.get('href'), homepage=None, division=group, quote_parts=[name, title]))
+    return out
+
+
+def ubc_stat_cards(h):
+    """UBC Statistics Drupal 10 site 2025- (stat.ubc.ca/faculty): div.bd-custom-card, h5.card-title link name, div.card-text rank, grouped under h2/h3 headings
+    (Current Faculty, Emeritus Faculty, Associate & Adjunct, In Memoriam). Cards without a printed rank are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.bd-custom-card'):
+        a = card.select_one('.card-title a')
+        t = card.select_one('.card-text')
+        if a is None or t is None:
+            continue
+        head = card.find_previous(['h2', 'h3'])
+        name, title = _ubc_t(a), _ubc_t(t)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], profile=a.get('href'), homepage=None, division=_ubc_t(head) if head else None,
+                            quote_parts=[name, title]))
+    return out
+
+
+def ubc_stat_any(h):
+    """Statistics' slot spans three platforms: 2016-2017 PHP page, 2018-2024 Drupal 7 directory view, 2025- Drupal 10 cards."""
+    if 'bd-custom-card' in h:
+        return ubc_stat_cards(h)
+    return ubc_stat_directory_table(h) if 'views-field-field-position' in h else ubc_stat_php_table(h)
+
+
+FORMATS['ubc_stat_php_table'] = (ubc_stat_php_table, re.compile(r'class="personTable"'))
+FORMATS['ubc_stat_directory_table'] = (ubc_stat_directory_table, re.compile(r'views-field-field-position'))
+FORMATS['ubc_stat_cards'] = (ubc_stat_cards, re.compile(r'bd-custom-card'))
+FORMATS['ubc_stat_any'] = (ubc_stat_any, re.compile(r'(?!)'))
+
+
+def ubc_ece_tablepress(h):
+    """UBC ECE WordPress site 2021- (ece.ubc.ca/people/faculty/): a TablePress table, td.column-2 the profile link (name), td.column-3 the rank; the contact
+    column (e-mail, phone, room) and the interests column are not read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('table tbody tr'):
+        n, t = tr.select_one('td.column-2'), tr.select_one('td.column-3')
+        if n is None or t is None:
+            continue
+        a = n.find('a')
+        name, title = _ubc_t(n), _ubc_t(t)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], profile=a.get('href') if a else None, homepage=None, division=None, quote_parts=[name, title]))
+    return out
+
+
+def ubc_ece_any(h):
+    """ECE's slot spans two platforms: the 2016-2020 Drupal view table and the 2021- WordPress TablePress table."""
+    return ubc_ece_tablepress(h) if 'td class="column-2"' in h else ubc_ece_views_table(h)
+
+
+FORMATS['ubc_ece_tablepress'] = (ubc_ece_tablepress, re.compile(r'td class="column-2"'))
+FORMATS['ubc_ece_any'] = (ubc_ece_any, re.compile(r'(?!)'))
+
+
+_UBC_RANK = re.compile(r'professor|lecturer|instructor|director|dean|emerit|librarian|scholar', re.I)
+
+
+def ubc_slais_table(h):
+    """UBC School of Library, Archival and Information Studies (slais.ubc.ca/people/faculty/) 2016-2020: WordPress page tables, one row per person, the second
+    cell opens with <strong>Name</strong>, then <br>-separated lines (degrees, rank, office, '604-... | e-mail | Website', 'Research Interests'). The rank lines are the
+    ones naming a professorial/teaching post; degree, office, contact and interest lines are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for td in soup.find_all('td'):
+        st = td.find(['strong', 'b'], recursive=False)
+        if st is None or td.find('img') is not None:
+            continue
+        for br in td.find_all('br'):
+            br.replace_with('\n')
+        lines = [' '.join(x.split()) for x in td.get_text().split('\n')]
+        lines = [x for x in lines if x]
+        name = next((' '.join(x.split()) for x in st.get_text().split('\n') if x.strip()), '')
+        if not name or 'Research Interests' in name:
+            continue
+        titles = [x for x in lines[1:] if _UBC_RANK.search(x) and '@' not in x and not re.search(r'\bIBLC\b|\bPh\.?D\b|\bM\.A\b|\bB\.A\b|Research Interests|\d{3}-\d{3}', x)]
+        if titles:
+            out.append(dict(name_listed=name, titles=titles, profile=None, homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['ubc_slais_table'] = (ubc_slais_table, re.compile(r'slais\.ubc\.ca|slais-ischool'))
+
+
+def ubc_ischool_profile_cct(h):
+    """UBC School of Information 2020-2022 (ischool.ubc.ca/people/faculty/): Profile CCT WordPress plugin, one div.profile-cct-shell per person, the name in
+    h2.fn (span.given-name + span.family-name; credentials suffixes are dropped), the rank(s) in span.role under div.position. Page carries every full-time faculty member."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.profile-cct-shell'):
+        g, f = card.select_one('h2.fn .given-name'), card.select_one('h2.fn .family-name')
+        name = ' '.join(x for x in (_ubc_t(g) if g else '', _ubc_t(f) if f else '') if x)
+        titles = [_ubc_t(r) for r in card.select('div.position span.role') if _ubc_t(r)]
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, profile=None, homepage=None, division=None, quote_parts=[name] + titles))
+    return out
+
+
+def ubc_ischool_profile_cards(h):
+    """UBC School of Information 2023- (ischool.ubc.ca/people/): div.profile-card, p.name (inside the profile link) and p.title ('Rank | Role' printed
+    as one line). The default view lists the full-time faculty and visiting academics; every card is kept with its printed title."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.profile-card'):
+        n, t = card.select_one('p.name'), card.select_one('p.title')
+        if n is None or t is None:
+            continue
+        a = card.select_one('a.profile-link')
+        name, title = _ubc_t(n), _ubc_t(t)
+        if name and title:
+            out.append(dict(name_listed=name, titles=[title], profile=a.get('href') if a else None, homepage=None, division=None, quote_parts=[name, title]))
+    return out
+
+
+def ubc_ischool_any(h):
+    """The iSchool slot spans SLAIS tables (2016-2020), the Profile CCT page (2020-2022) and the profile cards (2023-)."""
+    if 'profile-cct-shell' in h:
+        return ubc_ischool_profile_cct(h)
+    return ubc_ischool_profile_cards(h) if 'class="profile-card"' in h else ubc_slais_table(h)
+
+
+FORMATS['ubc_ischool_profile_cct'] = (ubc_ischool_profile_cct, re.compile(r'profile-cct-shell'))
+FORMATS['ubc_ischool_profile_cards'] = (ubc_ischool_profile_cards, re.compile(r'class="profile-card"'))
+FORMATS['ubc_ischool_any'] = (ubc_ischool_any, re.compile(r'(?!)'))
