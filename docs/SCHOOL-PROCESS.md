@@ -308,6 +308,12 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
   `date_text` occurs in the page or its URL and that every quote is verbatim with the name (and title) in it, then emits rows with that `source_kind`, `observed` = the evidence date and `fetched_at`
   apart. Coverage is `<source_kind> H1: partial: <source_kind> (N names)` (`ok` only when every source of the half is `complete` with `expected_entries`). `stage_gate.py <key> 1` counts the
   half-year as covered-partial and lists it in `dated_evidence_halves` (profile evidence stays in `profile_evidence_halves`); schools without the file see no change.
+- **Edition-dated catalog captures (2026-12-10, opt-in slot setting).** A catalog page prints the edition it shows (a footer '(c) 2019-2020', '2017-19'), so a 2019-08 capture of the 2019-20 edition also evidences 2020H1.
+  Set `edition = {regex = '...(start year)...(end year)...', covers = "academic_year"}` on the `[[departments.listings]]` slot (two groups; the end year may have 2 or 4 digits). `listing_rows.py` reads the label from the
+  stored page text; every row of that capture records `edition` and `evidence_basis = "printed_edition"` (observed stays the capture date) and is repeated for each other half-year the edition covers (AY 2019-20: 2019H2 and 2020H1; a
+  two-year edition: four halves) that has no ok capture of its own. Coverage entry `<slot> edition <YYYY-YYYY> H1`: `ok` for a `kind = "main"` slot (a full roster), else `partial: edition_dated (N names)`; the gate lists
+  them in `edition_dated_halves`. No label match = no extension. The planner is unchanged on purpose: `plan_fetch.py --check` keeps asking whether each half-year has a CAPTURE (a plan row of its own), the edition reading
+  lives only in rows and coverage, where the page text is parsed anyway, so a plan row never claims a capture it does not have.
 - **Learned from UChicago (2026-11-02):**
   - **Work in a worktree** (`tools/agent_worktree.sh new <school>`); `bin/atlas` there reads the worktree's own `schools/`. A raw
     `$CS_ATLAS_PY tools/x.py` run needs `export CS_ATLAS_SCHOOL_CONFIGS=$PWD/schools`. Tools write reports and reviewed inputs into the main

@@ -103,6 +103,7 @@ url = ""
   prefix = false          # CDX matchType=prefix (paged listings)
   match = ""              # regex the capture's original URL must match (with prefix)
   format = ""             # tools/listing_formats.py format name; empty = detect
+  # edition = {regex = '(c)\s*(\d{4})-(\d{2,4})', covers = "academic_year"}   # optional: a catalog page that prints its edition also covers the half-years of that edition (docs/SCHOOL-PROCESS.md)
   title_filter = ''       # optional regex: keep only rows with a matching title, after capture/page completeness checks (school-wide directory feeding one department)
 
   # Last resort for a half-year with no archived roster (stage-1 ladder step 5, tools/profile_evidence.py): the archived per-person

@@ -730,6 +730,8 @@ def main(key, out_dir=None, live_manifest=None):
     # census (they would double every Chinese-named person); they go to rows-coverage-only.json instead.
     coverage_only = {s['slot'] for d in S.listing_units(cfg) for s in d.get('listings') or [] if s.get('coverage_only')}
     side_rows = []
+    edition_slots = {s['slot']: re.compile(s['edition']['regex']) for d in S.listing_units(cfg) for s in d.get('listings') or [] if s.get('edition')}   # opt-in: the page prints its edition
+    edition_of = {}
     db = P.data('listings-captures.sqlite', key)
     c = sqlite3.connect(f'file:{db}?mode=ro', uri=True) if db.exists() else None
     has_pages = bool(c and c.execute("select 1 from sqlite_master where name='plan_pages'").fetchone())
@@ -760,6 +762,9 @@ def main(key, out_dir=None, live_manifest=None):
                 continue
             h = wb_text(wb_body(raw))  # gunzipped when Wayback served it gzip-encoded
             flat = ' '.join((txt or '').split())
+            if slot in edition_slots and cap not in edition_of:
+                import profile_evidence as _PE
+                edition_of[cap] = _PE.parse_edition(flat or ' '.join(h.split()), edition_slots[slot])   # None: no label, no extension
             # one slot can have several URL eras with different page formats: the era that holds the capture date names the format; a named
             # format that finds nobody falls back to detection (era boundaries overlap; UChicago friction #13: the last era's format won for the whole slot)
             named = [f for sl, a, b, f in eras if sl == slot and f and a <= obs[:8] <= b]
@@ -798,6 +803,15 @@ def main(key, out_dir=None, live_manifest=None):
             cov[dept][year][f'{slot} {half}'] = 'unusable: no faculty entries have complete source quotes'
     if c:
         c.close()
+    if edition_slots:
+        import profile_evidence as _PE
+        ed_rows, ed_covered = _PE.edition_extension(rows, edition_slots, edition_of, lambda dept, slot, y, h: cov[dept][y].get(f'{slot} {h}') == 'ok')
+        names = collections.Counter((r['dept'], r['year'], r['half'], r['slot']) for r in ed_rows)
+        for dept, y, name, status in _PE.edition_coverage(ed_covered, names):
+            cov[dept][y][name] = status
+        rows.extend(ed_rows)
+        n['edition_extended_rows'] += len(ed_rows)
+        n['rows'] += len(ed_rows)
     live, live_counts, live_coverage = live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=live_manifest)
     rows.extend(live)
     n.update(live_counts)

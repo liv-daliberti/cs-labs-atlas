@@ -518,6 +518,57 @@ def rows_and_coverage(cfg, listing_db, rank_words, title_match, listing_rank, gi
     return rows, cov, counts
 
 
+# ---------------------------------------------------------------- edition-dated captures
+
+EDITION_COVERS = ('academic_year',)
+
+
+def parse_edition(flat, rx):
+    """'YYYY-YYYY' of the edition a catalog page prints, read by the charter regex (two groups: start year, end year of 2 or 4 digits;
+    '2019-2020', '2019-20', '2017-19'), or None (no match, or a label that is not a 1-3 year span: no extension)."""
+    m = rx.search(flat or '')
+    if not m or len(m.groups()) < 2:
+        return None
+    a, b = m.group(1), m.group(2)
+    if not (a and b and a.isdigit() and b.isdigit() and len(a) == 4 and len(b) in (2, 4)):
+        return None
+    start = int(a)
+    end = int(b) if len(b) == 4 else start - start % 100 + int(b) + (100 if int(b) < start % 100 else 0)
+    return f'{start}-{end}' if 2000 <= start <= 2100 and 1 <= end - start <= 3 else None
+
+
+def edition_halves(label):
+    """The half-years an academic-year edition 'S-E' covers: S H2 through E H1 (2019-2020: 2019H2, 2020H1; 2017-2019: four halves)."""
+    s, e = (int(x) for x in label.split('-'))
+    return [(y, h) for y in range(s, e + 1) for h in ('H1', 'H2') if half_index(s, 'H2') <= half_index(y, h) <= half_index(e, 'H1')]
+
+
+def edition_extension(rows, slots, edition_of, own_ok):
+    """(new rows, [(dept, year, half, slot, label, kind)]): for every roster row whose capture printed an edition (edition_of[capture_url] = 'YYYY-YYYY'),
+    the same row for each OTHER half-year the edition covers that has no ok capture of its own (own_ok(dept, slot, year, half)). observed stays the
+    capture date; every row of the capture (own half included) records `edition` and evidence_basis = 'printed_edition'. Slots without an
+    `edition` setting, and captures with no label, are untouched."""
+    new, covered = [], []
+    for r in rows:
+        label = edition_of.get(r.get('capture_url')) if r.get('slot') in slots else None
+        if not label:
+            continue
+        r['edition'], r['evidence_basis'] = label, 'printed_edition'
+        for y, h in edition_halves(label):
+            if (y, h) != (r['year'], r['half']) and not own_ok(r['dept'], r['slot'], y, h):
+                new.append(dict(r, year=y, half=h, edition_extended_from=f"{r['year']}{r['half']}"))
+                covered.append((r['dept'], y, h, r['slot'], label, r['kind']))
+    return new, sorted(set(covered))
+
+
+def edition_coverage(covered, names):
+    """[(dept, year, coverage name, status)]: 'ok' for a main (full roster) slot, else 'partial: edition_dated (N names)'. `names` = {(dept, year, half, slot): count}."""
+    out = []
+    for dept, y, h, slot, label, kind in covered:
+        out.append((dept, y, f'{slot} edition {label} {h}', 'ok' if kind == 'main' else f"partial: edition_dated ({names.get((dept, y, h, slot), 0)} names)"))
+    return out
+
+
 # ---------------------------------------------------------------- reviewed dated evidence (ladder steps 3 and 5 share one row path)
 
 DATED_KINDS = re.compile(r'[a-z][a-z0-9_]{2,40}$')

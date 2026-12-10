@@ -382,3 +382,53 @@ def test_gate_counts_dated_evidence_as_covered_partial_and_reports_it_apart(tree
     rep = counts['roster_coverage']['STAT']
     assert rep['partial_or_uncovered'] == ['2020: nocapture: none'] and rep['dated_evidence_halves'] == ['2019 H1: partial unit_outline_coordinator (30 names)']
     assert counts['dated_evidence_halves'] == ['STAT 2019 H1: partial unit_outline_coordinator (30 names)'] and 'profile_evidence_halves' not in counts
+
+
+# ---- edition-dated captures (catalog pages that print their edition); snippets are real stored text of catalog.unc.edu 2019 and catalog.uic.edu 2016 captures ----
+
+UNC_FOOTER = 'Feedback? Contact the catalog office © 2019-2020 Copyright Back to Top Print Options'
+UIC_FOOTER = 'Questions about this site? Contact the Webmaster. © 2015-2017 The Board of Trustees of the University of Illinois. Download PDF of the 2015-2017 Undergraduate Catalog'
+ED_RX = __import__('re').compile(r'©\s*(\d{4})\s*[-–]\s*(\d{2,4})')
+
+
+def test_edition_label_and_halves():
+    assert PE.parse_edition(UNC_FOOTER, ED_RX) == '2019-2020' and PE.edition_halves('2019-2020') == [(2019, 'H2'), (2020, 'H1')]
+    assert PE.parse_edition(UIC_FOOTER, ED_RX) == '2015-2017'
+    assert PE.edition_halves('2015-2017') == [(2015, 'H2'), (2016, 'H1'), (2016, 'H2'), (2017, 'H1')]          # a two-year edition: four halves
+    assert PE.parse_edition('© 2017-19 published and archived Summer 2017', ED_RX) == '2017-2019'
+    assert PE.parse_edition('© 2099-2020', ED_RX) is None and PE.parse_edition('no label here', ED_RX) is None   # no match: no extension
+    assert PE.parse_edition('© 2019-2030', ED_RX) is None                                                      # not a 1-3 year span
+
+
+def test_edition_extension_covers_the_halves_without_a_capture_of_their_own():
+    cap = 'https://web.archive.org/web/20190815000000id_/https://catalog.unc.edu/cs/'
+    rows = [dict(name='A B', dept='CS', slot='Catalog', kind='main', year=2019, half='H2', observed='20190815000000', capture_url=cap),
+            dict(name='C D', dept='CS', slot='Catalog', kind='main', year=2019, half='H2', observed='20190815000000', capture_url=cap),
+            dict(name='E F', dept='CS', slot='Other', kind='main', year=2019, half='H2', observed='20190815000000', capture_url='x')]
+    new, covered = PE.edition_extension(rows, {'Catalog': None}, {cap: '2019-2020'}, lambda dept, slot, y, h: (y, h) == (2019, 'H2'))
+    assert [(r['name'], r['year'], r['half'], r['observed'], r['edition_extended_from']) for r in new] == [('A B', 2020, 'H1', '20190815000000', '2019H2'), ('C D', 2020, 'H1', '20190815000000', '2019H2')]
+    assert all(r['edition'] == '2019-2020' and r['evidence_basis'] == 'printed_edition' for r in rows[:2]) and 'edition' not in rows[2]    # other slots untouched
+    assert covered == [('CS', 2020, 'H1', 'Catalog', '2019-2020', 'main')]
+    assert PE.edition_coverage(covered, {}) == [('CS', 2020, 'Catalog edition 2019-2020 H1', 'ok')]
+    # an own capture of that half wins; a non-roster slot is partial
+    assert PE.edition_extension(rows, {'Catalog': None}, {cap: '2019-2020'}, lambda *a: True)[0] == []
+    assert PE.edition_coverage([('CS', 2020, 'H1', 'Emeriti', '2019-2020', 'emeritus')], {('CS', 2020, 'H1', 'Emeriti'): 4}) == [
+        ('CS', 2020, 'Emeriti edition 2019-2020 H1', 'partial: edition_dated (4 names)')]
+    assert PE.edition_extension(rows, {'Catalog': None}, {cap: None}, lambda *a: False)[0] == []             # no label: capture date only
+
+
+def test_charter_edition_validation():
+    ok = dict(slot='Catalog', url='u', edition=dict(regex=r'©\s*(\d{4})-(\d{4})', covers='academic_year'))
+    assert S.edition_errors('CS', ok) == [] and S.edition_errors('CS', {'slot': 's'}) == []
+    for bad in (dict(regex='(\\d{4})', covers='academic_year'), dict(regex='(', covers='academic_year'), dict(regex='(a)(b)', covers='calendar')):
+        assert S.edition_errors('CS', dict(ok, edition=bad))
+
+
+def test_gate_counts_edition_dated_halves_as_covered_not_partial(tree):
+    tree({'STAT': {'2018': {'STAT faculty H1': 'ok'}, '2019': {'STAT faculty H1': 'nocapture: none', 'STAT faculty H2': 'ok'},
+                   '2020': {'STAT faculty H1': 'nocapture: none', 'STAT faculty edition 2019-2020 H1': 'ok'}}})
+    bad, counts = G.g1('u')
+    rep = counts['roster_coverage']['STAT']
+    assert rep['partial_or_uncovered'] == [] and counts['roster_years_open'] == 0 and bad == []
+    assert rep['edition_dated_halves'] == ['2020H1: edition 2019-2020 (STAT faculty)'] and counts['edition_dated_halves'] == ['STAT 2020H1: edition 2019-2020 (STAT faculty)']
+    assert 'profile_evidence_halves' not in counts and 'dated_evidence_halves' not in counts

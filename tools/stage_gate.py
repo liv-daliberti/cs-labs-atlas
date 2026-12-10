@@ -225,6 +225,7 @@ def census_listing_years(key, code, lo, hi):
 
 
 PROFILE_EVIDENCE = re.compile(r'profile evidence (H[12])$')
+EDITION_OK = re.compile(r'(.+) edition (\d{4}-\d{4}) (H[12])')
 DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
 PROFILE_PARTIAL = re.compile(r'partial: profile evidence \((\d+) of (\d+) adjacent-roster people found\)')
 
@@ -265,7 +266,7 @@ def g1(key, coverage=None):
         if errors:
             bad.extend(errors)
             continue
-        open_years, any_source, profile_years, profile_halves, dated_halves = [], False, [], [], []
+        open_years, any_source, profile_years, profile_halves, dated_halves, edition_halves = [], False, [], [], [], []
         for y in range(max(lo, year or lo), hi + 1):
             v = (cov.get(d['code']) or {}).get(str(y)) or {}
             # Ladder step 5 (tools/profile_evidence.py): a half-year evidenced only by archived per-person profile pages is covered-partial.
@@ -276,13 +277,15 @@ def g1(key, coverage=None):
             dated_halves.extend(f'{y} {label}: partial {kind} ({n} names)' for label, kind, n in de)
             pe = pe or de
             n_open = len(open_years)
+            edition_halves.extend(f'{y}{m.group(3)}: edition {m.group(2)} ({m.group(1)})' for name, st in sorted(v.items())
+                                  for m in [EDITION_OK.fullmatch(name)] if m and st == 'ok')
             groups = [g for g in d.get('listing_groups') or []
                       if g['from'] <= f'{y}1231' and g['to'] >= f'{y}0101']
             if groups:
                 missing = []
                 for group in groups:
                     absent = [slot for slot in group['slots'] if not any(
-                        status == 'ok' and re.fullmatch(re.escape(slot) + r'(?: live)? H[12]', name)
+                        status == 'ok' and re.fullmatch(re.escape(slot) + r'(?: live| edition \d{4}-\d{4})? H[12]', name)
                         for name, status in v.items())]
                     missing.append((group['name'], absent))
                 any_source |= any(len(absent) < len(group['slots']) for group, (_, absent) in zip(groups, missing))
@@ -310,6 +313,7 @@ def g1(key, coverage=None):
                                           **({'captured_outside_planner_years': outside} if outside else {}),
                                           **({'profile_evidence_halves': profile_halves} if profile_halves else {}),
                                           **({'dated_evidence_halves': dated_halves} if dated_halves else {}),
+                                          **({'edition_dated_halves': edition_halves} if edition_halves else {}),
                                           **({'profile_evidence_years': profile_years} if profile_years else {}))
         if not any_source:
             bad.append(f"{d['code']}: no roster source in any window year (a department needs at least one)")
@@ -317,6 +321,8 @@ def g1(key, coverage=None):
     # Owner ruling 2026-11-17: roster year coverage is a reported metric, not a gate; only a department with NO roster source at all blocks.
     counts['roster_coverage'] = coverage_report
     counts['roster_years_open'] = sum(len(v['partial_or_uncovered']) for v in coverage_report.values())
+    if any(v.get('edition_dated_halves') for v in coverage_report.values()):
+        counts['edition_dated_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('edition_dated_halves', [])]
     if any(v.get('dated_evidence_halves') for v in coverage_report.values()):
         counts['dated_evidence_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('dated_evidence_halves', [])]
     if any(v.get('profile_evidence_halves') for v in coverage_report.values()):   # only a school with profile evidence gets the key

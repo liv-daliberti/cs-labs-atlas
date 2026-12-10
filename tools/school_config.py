@@ -222,6 +222,7 @@ def check(key):
             for s in d.get('listings') or []:
                 if not s.get('slot') or not s.get('url'):
                     out.append(f'{key}: department {d.get("code")} has a listing slot without slot/url')
+                out.extend(f'{key}: {e}' for e in edition_errors(d.get('code'), s))
         if not cfg.get('hosts'):
             out.append(f'{key}: no [[hosts]] (stage 0 checks every host against robots.txt)')
         dept_of = {}
@@ -322,6 +323,18 @@ def profile_evidence_errors(department):
     if not pats and not any(f in ('profile', 'homepage') for f in fields):
         bad('needs row links (link_fields) or a pattern')
     return errors
+
+
+def edition_errors(code, slot):
+    """Problems with a slot's optional `edition = {regex, covers}` (a catalog page that prints its edition; tools/profile_evidence.parse_edition)."""
+    ed = slot.get('edition')
+    if ed is None:
+        return []
+    try:
+        ok = isinstance(ed, dict) and ed.get('covers') == 'academic_year' and re.compile(ed['regex']).groups >= 2
+    except (KeyError, re.error, TypeError):
+        ok = False
+    return [] if ok else [f'{code} slot {slot.get("slot")!r}: edition must be {{regex = "...(start year)...(end year)...", covers = "academic_year"}} with two groups']
 
 
 def listing_units(cfg):
