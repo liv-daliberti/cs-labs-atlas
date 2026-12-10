@@ -146,13 +146,31 @@ unit = "Department of Computer Science (Fachbereich Informatik, FB 20)"
 title_match = 'professor|professur|prof\.|emerit|informatik|computer\s+science'
 coverage = "full"
 url = "https://www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp"
+  # URL eras (stage 1, 2026-12-10): the TYPO3 site /de/fachbereich/ (archived 2016-02..2017-07), then the fb20/organisation_fb20/ JSP site (first archived 2019-05; its 2018-06
+  # homepage already links it), then fb20/professuren_und_gruppenleitungen/ from 2025-03-24. One format dispatches the three templates.
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.informatik.tu-darmstadt.de/de/fachbereich/professuren-und-gruppenleitungen/"
+  from = "20160101"
+  to = "20171231"
+  format = "tudarmstadt_inf_any"
+
+  [[departments.listings]]
+  slot = "INF professors"
+  kind = "main"
+  url = "www.informatik.tu-darmstadt.de/fb20/organisation_fb20/professuren_und_gruppenleitungen/index.de.jsp"
+  from = "20180101"
+  to = "20250323"
+  format = "tudarmstadt_inf_any"
+
   [[departments.listings]]
   slot = "INF professors"
   kind = "main"
   url = "www.informatik.tu-darmstadt.de/fb20/professuren_und_gruppenleitungen/index.de.jsp"
-  from = "20160101"
+  from = "20250324"
   to = "20261231"
-  format = ""
+  format = "tudarmstadt_inf_any"
 
 [[affiliated_units]]
 code = "ETIT"
