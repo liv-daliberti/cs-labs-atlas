@@ -1,0 +1,264 @@
+# George Mason University charter. Owner scope D-0135 (2026-12-09), refining D-0099/D-0103: the legal university and its domestic Virginia campuses
+# (Fairfax, Arlington, SciTech/Manassas, Front Royal) count; George Mason University Korea (Songdo, "Mason Korea") is abroad and out; hospitals related,
+# regex-only (GMU owns none); separately incorporated or joint entities out. Computing: Department of Computer Science (College of Engineering and
+# Computing, formerly the Volgenau School of Engineering) in full; ECE, Information Sciences and Technology, Cyber Security Engineering, Statistics and
+# Computational and Data Sciences affiliated. Traps: "George Washington University" (Washington DC), "Mason" alone (Virginia Mason, Mason Korea, other
+# Masons), and "George Mason University Korea". Facts here are decisions about where to look, not evidence.
+key = "gmu"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "George Mason University"                 # full official name ("University of Michigan")
+short = "George Mason"                # display name ("Michigan")
+site_uni = "george-mason-university"             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1117                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+
+[ids]
+openalex = ["I162714631", "I4401041601", "I4401200287"]
+openalex_related = []
+openalex_excluded = []
+ror = "https://ror.org/02jqj7156"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'George Mason' and lineage I162714631): I162714631 'George Mason University', ROR 02jqj7156, US, education, no parent. The ROR id is the snapshot's; the live ROR API was not queried (stage-0 rule for this campaign).
+Lineage children, read and placed (both stay in lineage; neither is a computing unit, and OpenAlex carries them under the GMU lineage, so excluding them would drop works that name only them): Virginia Serious Game Institute I4401041601 (facility; a GMU institute at the Prince William/SciTech campus, serious games and simulation), Roy Rosenzweig Center for History and New Media I4401200287 (a GMU history-and-digital-humanities centre, Fairfax). Both are units of the legal university, not separately incorporated; D-0135 admits them as GMU units.
+Associated, not a child, not swept: Statistical Assessment Service I2801110650 (STATS, nonprofit, ROR 03n3k9q60; a separately incorporated nonprofit that began at the Center for Media and Public Affairs and is now independent: excluded by D-0135, and it is not an id GMU works carry as the school; it is not listed in openalex_excluded because no GMU lineage carries it).
+No hospital is related: GMU has no hospital or medical school (its College of Public Health and School of Nursing use outside clinical sites). Inova Health System I116530498 and its hospitals (Fairfax, Loudoun, Alexandria, Children's) are a separate health system with teaching ties, not GMU entities: not related, not swept.
+George Mason University Korea (Songdo, Incheon, 'Mason Korea') has no OpenAlex institution of its own in the snapshot (search 'George Mason' returns one id); it is out by D-0135 (abroad) and held out by [affiliation].excluded_regex and the hosts mason.ac.kr. Look-alikes that must not match: George Washington University, Virginia Mason Medical Center, Mason alone, Southern Methodist/Mason-Dixon names."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["gmu.edu"]
+email_domains = ["gmu.edu", "masonlive.gmu.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["mason.ac.kr", "gwu.edu", "gwmail.gwu.edu", "gmuf.org", "virginiamason.org", "inova.org"]
+
+[affiliation]
+regex = '''\bgeorge\s+mason\s+(?:university|univ\b\.?)(?![\s,(\-–—]*(?:korea|songdo|incheon)\b)|\bgeorge\s+mason\s+u\.(?!\s*(?:s\.?\s*)?korea)|\bvolgenau\s+school\s+of\s+(?:information\s+technology\s+and\s+)?engineering\b|(?<![\w.-])(?:[\w-]+\.)*gmu\.edu\b|\bkrasnow\s+institute\s+for\s+advanced\s+study\b|\bvirginia\s+serious\s+game\s+institute\b|\broy\s+rosenzweig\s+center\s+for\s+history\s+and\s+new\s+media\b'''
+excluded_regex = '''\bgeorge\s+mason\s+univ(?:ersity|\.)?[\s,(\-–—]*(?:korea|songdo|incheon)\b|\bmason\s+korea\b|\bgmu\s+korea\b|(?<![\w.-])(?:[\w-]+\.)*mason\.ac\.kr\b'''
+loose = '''\bgeorge\s+mason\s+univ(?:ersity|\.)?\b|\bgeorge\s+mason\b.{0,60}\b(?:fairfax|arlington|manassas|front\s+royal|virginia)\b|\bgmu\.edu\b|\bfairfax,?\s+(?:va|virginia)\b.{0,30}\b22030\b|\b22030\b.{0,30}\bfairfax\b|\bvolgenau\b|\bcollege\s+of\s+engineering\s+and\s+computing\b.{0,60}\bmason\b'''
+own_units = '''\bvolgenau\s+school\s+of\s+(?:information\s+technology\s+and\s+)?engineering\b|\bcollege\s+of\s+engineering\s+and\s+computing\b|\bkrasnow\s+institute\s+for\s+advanced\s+study\b|\bvirginia\s+serious\s+game\s+institute\b|\broy\s+rosenzweig\s+center\b|\binstitute\s+for\s+biohealth\s+innovation\b|\bc4i\s+(?:&|and)\s+cyber\s+center\b|\bcenter\s+for\s+secure\s+information\s+systems\b|\bcenter\s+for\s+spatial\s+information\s+science\s+and\s+systems\b'''
+must_match = [
+  "George Mason University",
+  "George Mason University, Fairfax, VA 22030, USA",
+  "George Mason Univ., Fairfax, Virginia",
+  "George Mason University, Arlington, VA",
+  "George Mason University, Science and Technology Campus, Manassas, VA",
+  "George Mason University, Front Royal, VA",
+  "Department of Computer Science, George Mason University (DBLP note)",
+  "College of Engineering and Computing, George Mason University",
+  "Volgenau School of Engineering, George Mason University",
+  "Volgenau School of Information Technology and Engineering",
+  "Krasnow Institute for Advanced Study, George Mason University",
+  "Virginia Serious Game Institute",
+  "Roy Rosenzweig Center for History and New Media",
+  "George Mason University, Fairfax VA, USA (DBLP note)",
+  "George Mason University, Department of Information Sciences and Technology, Fairfax, VA, USA (DBLP note)",
+  "Department of Electrical and Computer Engineering, George Mason University, Fairfax, VA, USA (DBLP note)",
+  "person@gmu.edu",
+  "person@masonlive.gmu.edu",
+  "https://cs.gmu.edu/people/faculty",
+]
+must_not_match = [
+  "George Mason University Korea",
+  "George Mason University, Korea",
+  "George Mason University Korea, Songdo, Incheon",
+  "Mason Korea",
+  "GMU Korea",
+  "George Washington University",
+  "George Washington University, Washington, DC",
+  "The George Washington University",
+  "Mason",
+  "Mason, OH",
+  "Virginia Mason Medical Center, Seattle",
+  "Virginia Mason Franciscan Health",
+  "Mason Research Institute",
+  "Virginia Tech, Blacksburg, VA",
+  "University of Virginia",
+  "Inova Fairfax Hospital",
+  "George Mason Elementary School",
+  "person@mason.ac.kr",
+  "person@gwu.edu",
+  "https://notgmu.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["George Mason University", "George Mason Univ.", "Volgenau School of Engineering", "Volgenau School of Information Technology and Engineering"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "IST", "CYSE", "STAT", "CDS"]
+center_units = []
+home_units = { "Computer Science" = 'computer science', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Information Sciences and Technology" = 'information sciences?\s+(?:and|&)\s+technology|information technology', "Cyber Security Engineering" = 'cyber\s*security\s+engineering|cyber security', "Statistics" = '^statistics|statistical', "Computational and Data Sciences" = 'computational\s+(?:and|&)\s+data\s+sciences?|computational sciences|computational social science' }
+rank_words = { courtesy = '\badjunct\b|\bcourtesy\b|\bsecondary\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b', teaching = '\b(?:associate\s+|assistant\s+)?professor of practice\b|\bteaching professor\b|\bsenior lecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bresearch\s+scientist\b|\bresearch faculty\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|practice|adjunct|visiting|affiliated|affiliate|courtesy)\b', ladder = '\b(?:assistant\s+|associate\s+|asst\s+|assoc\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", IST = "Information Sciences and Technology", CYSE = "Cyber Security Engineering", STAT = "Statistics", CDS = "Computational and Data Sciences" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\bgeorge\s+mason\s+(?:university|univ\b\.?)(?![\s,(\-–—]*(?:korea|songdo|incheon)\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+[[departments]]
+code = "CS"
+name = "Department of Computer Science"
+unit = "College of Engineering and Computing (until 2022 the Volgenau School of Engineering), George Mason University, Fairfax"
+title_match = 'computer science'
+coverage = "full"
+url = "https://cs.gmu.edu/people/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.gmu.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "CS emeriti"
+  kind = "emeritus"
+  url = "cs.gmu.edu/people/faculty/emeriti-faculty"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "CS adjunct"
+  kind = "adjunct"
+  url = "cs.gmu.edu/people/faculty/adjunct-faculty"
+  from = "20160101"
+  to = "20261231"
+  [[departments.listings]]
+  slot = "CS affiliate"
+  kind = "courtesy"
+  url = "cs.gmu.edu/people/faculty/affiliate-faculty"
+  from = "20160101"
+  to = "20261231"
+
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://ece.gmu.edu/people"
+listings = ["ece.gmu.edu/people"]
+# affiliated: a separate electrical-engineering department in the same college (not a combined EECS); only members whose computing work is the object or method count.
+
+[[affiliated_units]]
+code = "IST"
+name = "Information Sciences and Technology"
+url = "https://ist.gmu.edu/people"
+listings = ["ist.gmu.edu/people"]
+# affiliated: information systems and technology department in the college; broad (information systems, analytics), so only computing-centred members count.
+
+[[affiliated_units]]
+code = "CYSE"
+name = "Cyber Security Engineering"
+url = "https://cybersecurity.gmu.edu/people"
+listings = ["cybersecurity.gmu.edu/people"]
+# affiliated: engineering department whose core is security; conservative until stage 2 shows its members' computing share.
+
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://statistics.gmu.edu/people"
+listings = ["statistics.gmu.edu/people"]
+# affiliated: College of Science department; statistics is a method, not computing as such.
+
+[[affiliated_units]]
+code = "CDS"
+name = "Computational and Data Sciences"
+url = "https://science.gmu.edu/"
+listings = []
+# affiliated (listing URL not yet found: cds.gmu.edu redirects to a 404 under cos.gmu.edu/cds/ (cos.gmu.edu redirects to science.gmu.edu), stage 1 to locate it): College of Science department (computational science applied to physical and social domains); computing is the method.
+
+[thesis]
+kind = "none"
+base_url = "https://mars.gmu.edu/"
+endpoints = []
+robots = "unreachable"
+note = "MARS (Mason Archival Repository Service, DSpace; handle prefix 1920). robots.txt returned HTTP 403 on 2026-12-09: the host is wayback-only, no live requests; no thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["MARS doctoral dissertations with adviser metadata", "CS PhD defense lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.gmu.edu/research/", "https://cec.gmu.edu/research/"]
+
+[repository]
+name = "MARS, Mason Archival Repository Service (through OpenAlex and CORE; direct reads only where robots permits)"
+pattern = '''mars\.gmu\.edu|hdl\.handle\.net/1920/|doi\.org/10\.13021/'''
+
+[store]
+path = "stores/gmu"
+
+[[hosts]]
+host = "cs.gmu.edu"
+use = "live"
+purpose = "Department of Computer Science: faculty directory and research pages"
+probe = "https://cs.gmu.edu/people/faculty"
+
+[[hosts]]
+host = "www.gmu.edu"
+use = "live"
+purpose = "University site (discovery source)"
+probe = "https://www.gmu.edu/"
+
+[[hosts]]
+host = "cec.gmu.edu"
+use = "live"
+purpose = "College of Engineering and Computing (parent of CS, ECE, IST, CYSE)"
+probe = "https://cec.gmu.edu/"
+
+[[hosts]]
+host = "ece.gmu.edu"
+use = "live"
+purpose = "Electrical and Computer Engineering department (affiliated)"
+probe = "https://ece.gmu.edu/people"
+
+[[hosts]]
+host = "ist.gmu.edu"
+use = "live"
+purpose = "Information Sciences and Technology department (affiliated)"
+probe = "https://ist.gmu.edu/people"
+
+[[hosts]]
+host = "cybersecurity.gmu.edu"
+use = "live"
+purpose = "Cyber Security Engineering department (affiliated; cyse.gmu.edu redirects here)"
+probe = "https://cybersecurity.gmu.edu/people"
+
+[[hosts]]
+host = "statistics.gmu.edu"
+use = "live"
+purpose = "Statistics department (affiliated)"
+probe = "https://statistics.gmu.edu/people"
+
+[[hosts]]
+host = "science.gmu.edu"
+use = "live"
+purpose = "College of Science (cos.gmu.edu redirects here; Statistics and Computational and Data Sciences pages)"
+probe = "https://science.gmu.edu/"
+
+[[hosts]]
+host = "mars.gmu.edu"
+use = "wayback-only"
+purpose = "MARS thesis repository (DSpace); robots.txt returns HTTP 403 to this fetcher, so Wayback only"
+probe = "https://mars.gmu.edu/"
