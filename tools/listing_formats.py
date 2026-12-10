@@ -8746,3 +8746,71 @@ def fudan_cs_wp3_teacherhome(h):
 
 
 FORMATS['fudan_cs_wp3_teacherhome'] = (fudan_cs_wp3_teacherhome, re.compile(r'^\s*\{"total":\d+,"data":\['))
+
+
+def tuwien_inf_professorinnen(h):
+    """TU Wien Faculty of Informatics, old CMS 2016-2019H1 (www.informatik.tuwien.ac.at/fakultaet/professorinnen): `<td>Surname <span class="uikit-state-weak">Given</span></td>`,
+    the title ('Ao.Univ.-Prof. Dr.', 'Priv.Doz. Dr.', ...) in the second cell's span. The name is returned as 'Surname, Given' (the page prints surname first). The `Kontakt`
+    link to the address book is not kept. Letter headings (`B…`) are not groups; `Honorarprofessuren` and `PrivatdozentInnen` are kept as `division`, the rest is 'ProfessorInnen'."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.select_one('article') or soup.body or soup
+    out = []
+    group = 'ProfessorInnen'
+    for node in root.find_all(['h2', 'tr']):
+        if node.name == 'h2':
+            text = ' '.join(node.get_text().split())
+            if not re.fullmatch(r'\S{1,2}\s*(?:…|\.{3})', text):
+                group = text
+            continue
+        cells = node.find_all('td')
+        if len(cells) < 2:
+            continue
+        given_tag = cells[0].find('span')
+        given = ' '.join(given_tag.get_text().split()) if given_tag else ''
+        if given_tag:
+            given_tag.extract()
+        sur = ' '.join(cells[0].get_text().split())
+        if not sur:
+            continue
+        title = ' '.join(cells[1].get_text().split())
+        out.append(dict(name_listed=f'{sur}, {given}' if given else sur, titles=[title] if title else [], homepage=None, division=group, profile=None))
+    return out
+
+
+FORMATS['tuwien_inf_professorinnen'] = (tuwien_inf_professorinnen, re.compile(r'<h1[^>]*>\s*ProfessorInnen\s*</h1>'))
+
+
+def tuwien_inf_people_cards(h):
+    """TU Wien Faculty of Informatics, new site 2019H2- (informatics.tuwien.ac.at/people/professors): one `div.w18-media-iconperson` per person, the name in `h5.card-title a`
+    (its first span), the title as the first line of `p.card-subtitle` ('Full Professor') and the research unit in `span.text-muted` (kept as `division`); the profile
+    path is `profile`. The page-wide letter sections (`<h1>B</h1>`) are not groups."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.w18-media-iconperson'):
+        link = card.select_one('.card-title a')
+        span = link.find('span') if link else None
+        name = ' '.join((span or link).get_text().split()) if link else ''
+        if not name:
+            continue
+        sub = card.select_one('p.card-subtitle')
+        unit = ''
+        title = ''
+        if sub:
+            muted = sub.select_one('.text-muted')
+            if muted:
+                unit = ' '.join(muted.get_text().split())
+                muted.extract()
+            title = ' '.join(sub.get_text().split())
+        out.append(dict(name_listed=name, titles=[title] if title else [], homepage=None, division=unit or None, profile=link.get('href')))
+    return out
+
+
+FORMATS['tuwien_inf_people_cards'] = (tuwien_inf_people_cards, re.compile(r'w18-media-iconperson'))
+
+
+def tuwien_inf_any(h):
+    """TU Wien Faculty of Informatics, all eras: the old ProfessorInnen table (2016-2019H1) or the w18 people cards (2019H2-)."""
+    return tuwien_inf_people_cards(h) if 'w18-media-iconperson' in h else tuwien_inf_professorinnen(h)
+
+
+FORMATS['tuwien_inf_any'] = (tuwien_inf_any, re.compile(r'w18-media-iconperson|<h1[^>]*>\s*ProfessorInnen\s*</h1>'))
