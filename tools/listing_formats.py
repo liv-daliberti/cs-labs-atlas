@@ -9056,3 +9056,102 @@ def postech_cse_directory_index(text, year):
 
 
 FORMATS['postech_ai_faculty'] = (postech_ai_faculty, re.compile(r'(?!)'))
+
+
+# --- UNC Chapel Hill: the Academic Catalog (catalog.unc.edu, CourseLeaf), D-owner 2026-12-10 ---------------------------------------------------------------------------
+# Each department page keeps its faculty under `<div id="facultytextcontainer">`: one `<h2>` per rank as printed (Professors, Associate Professors, Teaching Assistant
+# Professors, Professors Emeriti ...) followed by `<p>` blocks. Three body shapes: a comma-separated name list ending in a period (CS, SDS, the 2024 SILS undergraduate
+# page); one `<strong>` name per `<br>` line, with a trailing distinction after the comma (SILS: `Gary Marchionini, Cary C. Boshamer Distinguished Professor`); and
+# graduate STOR/CS lines `Name (section number), research areas`. Research areas, section numbers and affiliations are dropped; rank headings stay as printed.
+_UNCCAT_HEAD = re.compile(r'professor|lecturer|instructor|emerit|librarian|scholar|fellow|practice|faculty', re.I)
+_UNCCAT_DISTINCTION = re.compile(r'\b(?:distinguished\s+professor|term\s+professor|professor|dean|chair|director|head)\b', re.I)
+_UNCCAT_NOTE = re.compile(r'\b(?:beginning|arriving|joining|starting|effective)\b', re.I)
+
+
+def _unccat_split_commas(s):
+    out, depth, cur = [], 0, ''
+    for ch in s:
+        depth += (ch == '(') - (ch == ')')
+        if ch == ',' and depth <= 0:
+            out.append(cur); cur = ''
+        else:
+            cur += ch
+    return out + [cur]
+
+
+def _unccat_person(piece):
+    """(name, extra titles, appointment note) for one printed item, or None when it does not read as a person's name."""
+    piece = ' '.join(piece.split()).strip(' ,;')
+    if not piece:
+        return None
+    extras, note = [], None
+    for par in re.findall(r'\(([^)]*)\)', piece):
+        if re.fullmatch(r'\d+', par.strip()):
+            continue
+        if _UNCCAT_NOTE.search(par):
+            note = par.strip()
+        elif _UNCCAT_DISTINCTION.search(par):
+            extras.append(par.strip())
+    sec = re.search(r'\(\d+\)', piece)
+    if sec:
+        name, after = piece[:sec.start()], piece[sec.end():]
+        first = after.split(',')[0].strip()
+        if first and _UNCCAT_DISTINCTION.search(first) and len(first.split()) <= 8:
+            extras.append(first)
+    else:
+        name = piece
+        # cut at the first comma outside parentheses; what follows may be a printed distinction (Dean, a named chair)
+        parts = _unccat_split_commas(name)
+        name = parts[0]
+        if len(parts) > 1:
+            first = parts[1].strip(' .')
+            if first and _UNCCAT_DISTINCTION.search(first) and len(first.split()) <= 8:
+                extras.append(first)
+    # a nickname in parentheses ('Christopher (Cal) Lee') is part of the printed name; any other parenthesis is dropped
+    name = re.sub(r'\(([^)]*)\)', lambda m: m.group(0) if re.fullmatch(r"[A-Za-z.'\-]+", m.group(1).strip()) and not _UNCCAT_DISTINCTION.search(m.group(1)) and not _UNCCAT_NOTE.search(m.group(1)) else ' ', name)
+    name = ' '.join(name.split()).strip(' ,;')
+    if name.endswith('.') and not re.search(r'(?:\bJr|\bSr|\b[A-Z])\.$', name):
+        name = name[:-1]
+    toks = name.split()
+    if not (2 <= len(toks) <= 6) or re.search(r'\d', name) or not name[0].isupper() or _UNCCAT_DISTINCTION.fullmatch(name):
+        return None
+    return name, extras, note
+
+
+def unc_catalog_faculty(h):
+    """catalog.unc.edu department page (undergraduate `/undergraduate/departments/<slug>/`, `/undergraduate/schools-college/<slug>/`; graduate `/graduate/schools-departments/<slug>/`),
+    2016-2026: the names under each rank heading of `#facultytextcontainer`; the title is the heading as printed (plus a printed distinction such as a named professorship)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    box = soup.find(id='facultytextcontainer')
+    if box is None:
+        return []
+    out, seen, head = [], set(), None
+    for el in box.find_all(['h2', 'h3', 'p', 'ul'], recursive=True):
+        if el.name in ('h2', 'h3'):
+            t = ' '.join(el.get_text(' ', strip=True).split())
+            head = t if _UNCCAT_HEAD.search(t) else None
+            continue
+        if head is None or (el.name == 'p' and el.find_parent('ul')):
+            continue
+        line_mode = bool(el.find(['br', 'strong'])) or el.name == 'ul'
+        if el.name == 'ul':
+            pieces = [li.get_text(' ', strip=True) for li in el.find_all('li')]
+        else:
+            for br in el.find_all('br'):
+                br.replace_with('\n')
+            txt = el.get_text('', strip=False)
+            pieces = [ln for ln in txt.split('\n')] if line_mode else _unccat_split_commas(txt)
+        for piece in pieces:
+            r = _unccat_person(piece)
+            if r is None or (r[0], head) in seen:
+                continue
+            seen.add((r[0], head))
+            name, extras, note = r
+            e = dict(name_listed=name, titles=[head] + extras, profile=None, homepage=None, division=None, quote_parts=[name, head] + extras)
+            if note:
+                e['appointment_note'] = note
+            out.append(e)
+    return out
+
+
+FORMATS['unc_catalog_faculty'] = (unc_catalog_faculty, re.compile(r'id="facultytextcontainer"'))
