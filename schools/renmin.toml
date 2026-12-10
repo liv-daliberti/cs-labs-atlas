@@ -76,6 +76,74 @@ title_match = '(?<!资源管理)信息学院|计算机科学与技术|School of 
 coverage = "full"
 url = "https://info.ruc.edu.cn/"
 listing_gaps = {}
+  [[departments.listings]]
+  slot = "CS faculty PHP page 1 (academic_faculty.php)"
+  kind = "main"
+  url = "info.ruc.edu.cn/academic_faculty.php"
+  from = "20160101"
+  to = "20220630"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS faculty PHP page 2 (teacher_type=3&page=2)"
+  kind = "main"
+  url = "info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2"
+  from = "20160101"
+  to = "20220630"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS faculty PHP page 3 (teacher_type=3&page=3)"
+  kind = "main"
+  url = "info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3"
+  from = "20160101"
+  to = "20220630"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS faculty PHP page 4 (teacher_type=3&page=4)"
+  kind = "main"
+  url = "info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=4"
+  from = "20160101"
+  to = "20220630"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS faculty CMS all-rank cards (ajxjgcx/bx/bx1)"
+  kind = "main"
+  url = "info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm"
+  from = "20220701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS master supervisors by specialty (adszycx/sssds)"
+  kind = "main"
+  url = "info.ruc.edu.cn/jsky/szdw/adszycx/sssds/index.htm"
+  from = "20220701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listings]]
+  slot = "CS doctoral supervisors by specialty (adszycx/bssds)"
+  kind = "main"
+  url = "info.ruc.edu.cn/jsky/szdw/adszycx/bssds/index.htm"
+  from = "20220701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "renmin_info_faculty"
+  [[departments.listing_groups]]
+  name = "PHP professor pages, every page, 2016-2022H1"
+  from = "20160101"
+  to = "20220630"
+  slots = ["CS faculty PHP page 1 (academic_faculty.php)", "CS faculty PHP page 2 (teacher_type=3&page=2)", "CS faculty PHP page 3 (teacher_type=3&page=3)", "CS faculty PHP page 4 (teacher_type=3&page=4)"]
 
 [[departments]]
 code = "AI"
@@ -85,6 +153,43 @@ title_match = '高瓴人工智能学院|Gaoling School of Artificial Intelligenc
 coverage = "full"
 url = "https://ai.ruc.edu.cn/"
 listing_gaps = {2016 = "the school was founded in 2019 (owner-visible fact, to be confirmed at stage 1): no listing exists before its founding", 2017 = "same as 2016", 2018 = "same as 2016"}
+
+  [[departments.listings]]
+  slot = "AI faculty page (ai.ruc.edu.cn academicfaculty)"
+  kind = "main"
+  url = "ai.ruc.edu.cn/academicfaculty/index.htm"
+  from = "20190101"
+  to = "20230630"
+  prefix = false
+  match = ""
+  format = "renmin_ai_faculty"
+  [[departments.listings]]
+  slot = "AI tutor group (ai.ruc.edu.cn student/tutorGroup)"
+  kind = "main"
+  url = "ai.ruc.edu.cn/student/tutorGroup/index.htm"
+  from = "20190101"
+  to = "20241231"
+  prefix = false
+  match = ""
+  format = "renmin_ai_faculty"
+  [[departments.listings]]
+  slot = "AI tutor group (gsai tutor.html)"
+  kind = "main"
+  url = "gsai.ruc.edu.cn/addons/teacher/index/tutor.html"
+  from = "20210701"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "renmin_ai_faculty"
+  [[departments.listings]]
+  slot = "AI teachers (gsai index.html)"
+  kind = "main"
+  url = "gsai.ruc.edu.cn/addons/teacher/index/index.html"
+  from = "20240101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "renmin_ai_faculty"
 
 [[affiliated_units]]
 code = "STAT"
@@ -144,6 +249,12 @@ host = "ai.ruc.edu.cn"
 use = "live"
 purpose = "Gaoling School of Artificial Intelligence faculty"
 probe = "https://ai.ruc.edu.cn/"
+
+[[hosts]]
+host = "gsai.ruc.edu.cn"
+use = "wayback-only"
+purpose = "Gaoling School of AI faculty site (ai.ruc.edu.cn links its 师资队伍 here from 2021). Does not resolve from this host on 2026-12-10 (DNS failure, no robots answer), so no live fetch: Wayback captures only."
+probe = ""
 
 [[hosts]]
 host = "stat.ruc.edu.cn"
