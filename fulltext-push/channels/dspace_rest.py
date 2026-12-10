@@ -48,6 +48,7 @@ HDL = re.compile(r'^https?://(?:hdl|dx)\.handle\.net/(?:handle/)?(\d+(?:\.\d+)*/
 REPO = re.compile(r'^https?://([^/\s]+)/(?:xmlui/|dspace/|jspui/)?handle/(\d+(?:\.\d+)*/[^\s?#;]+)', re.I)
 BAD_NAME = re.compile(r'licen[cs]e|cover|supplement|appendix|slides?|poster|readme|\.pdf\.txt$', re.I)
 DELAY = 3.0
+MAX_CONN_ERRORS = 3  # connection errors (timeouts, resets) on one host before it is stopped for the school
 
 
 def refs(known):
@@ -98,13 +99,21 @@ class Host:
     """Per-host state: robots verdict, DSpace-7 verdict, stop flag, pacing."""
 
     def __init__(self, name, ctx):
-        self.name, self.ctx, self.state, self.last = name, ctx, None, 0.0
+        self.name, self.ctx, self.state, self.last, self.errors = name, ctx, None, 0.0, 0
 
     def get(self, url, **kw):
         import time
+        import requests
         time.sleep(max(0, DELAY - (time.monotonic() - self.last)))
         try:
             r = self.ctx.session().get(url, timeout=(15, 45), **kw)
+        except requests.RequestException as e:
+            # 2026-12-10: a dropped connection used to escape discover() and fail the whole school (ETH's 35-minute pass was lost);
+            # now it is this paper's error (retried on a later pass), and the third one stops the host for the rest of the school
+            self.errors += 1
+            if self.errors >= MAX_CONN_ERRORS:
+                self.state = 'stopped'
+            raise Stop(f'connection error {type(e).__name__}') from None
         finally:
             self.last = time.monotonic()
         if NEVER_HOST.search(urlsplit(r.url).hostname or ''):

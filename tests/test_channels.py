@@ -406,3 +406,36 @@ def test_dspace_rest_discover_end_to_end_with_a_fake_session():
     assert [r.status for r in res] == ['found', 'none']
     assert res[0].urls[0]['url'] == 'https://scholarspace.example.edu/server/api/core/bitstreams/u1/content'
     assert Ctx.n['dspace_rest_hosts_ok'] == 1 and Ctx.n['dspace_rest_hosts_not7'] == 1
+
+
+def test_dspace_rest_connection_errors_are_paper_errors_and_repeated_ones_stop_the_host(monkeypatch):
+    import requests
+    from channels import dspace_rest as DR
+    ps, known = papers(known=defaultdict(set, {'w1': {'https://repo.example.edu/handle/1/1'}, 'w2': {'https://repo.example.edu/handle/1/2'},
+                                               'w3': {'https://repo.example.edu/handle/1/3'}}))
+    class R:
+        def __init__(s, code=200, js=None, text='', ct='application/json'):
+            s.status_code, s._js, s.text, s.headers, s.url, s.content = code, js, text, {'content-type': ct}, 'https://repo.example.edu/', b'x'
+        def json(s):
+            return s._js
+    class S:
+        headers = {'User-Agent': 'test'}
+        calls = []
+        def get(s, url, **kw):
+            s.calls.append(url)
+            if url.endswith('/robots.txt'):
+                return R(text='', ct='text/plain')
+            if url.endswith('/server/api'):
+                return R(js=dict(dspaceVersion='DSpace 7.6'))
+            raise requests.exceptions.ConnectionError('Remote end closed connection without response')
+    class Ctx:
+        n = __import__('collections').Counter()
+        s = S()
+        def session(self): return self.s
+        def result(self, p, status, urls=(), query=None, detail=None): return CH.Result(p.key, p.work_id, status, urls, query, detail)
+    monkeypatch.setattr(DR, 'DELAY', 0)
+    monkeypatch.setattr(DR, 'MAX_CONN_ERRORS', 2)
+    res = list(DR.discover('cmu', ps[:3], Ctx()))  # no exception escapes: every paper gets a result
+    assert [r.status for r in res] == ['error', 'error', 'error']
+    assert 'connection error' in res[0].detail
+    assert sum('pid/find' in u for u in S.calls) == 2  # the second error stopped the host: the third paper asks nothing
