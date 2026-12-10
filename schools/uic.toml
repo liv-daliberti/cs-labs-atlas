@@ -22,12 +22,12 @@ window = [2016, 2026]
 [ids]
 openalex = ["I39422238"]
 openalex_related = ["I4210110323", "I4210130227", "I4210125096", "I83978394"]
-openalex_excluded = ["I157725225", "I79884896", "I2800461586"]
+openalex_excluded = ["I79884896", "I2800461586"]
 ror = "https://ror.org/02mpq6x41"
 ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (tools/oa_institutions.py search 'University of Illinois' and lineage I39422238); no API call. Primary I39422238 'University of Illinois Chicago', ROR 02mpq6x41, US, education. Parent University of Illinois System I2801919071 is not excluded and not swept (it also parents UIUC and UIS).
 Lineage children, each read before placement (D-0135): UIC Rockford campus I4210110323 (UIC College of Medicine regional site) and Peoria campus I4210130227 (UIC College of Medicine regional site, OpenAlex name 'Peoria campus of the University of Illinois System') are related, regex-only, so a regional-site author counts only when the raw string names UIC or the University of Illinois College of Medicine (computing faculty then enter through the CS-related rule). John Marshall Law School I83978394 became UIC's law school in 2019 and was an independent school before; related, regex-only, so pre-merger works never count. Illinois Indiana Sea Grant I2800461586 is a multi-institution consortium: excluded.
 Related, regex-only: University of Illinois Hospital & Health Sciences System (UI Health) I4210125096. Not related, never swept: John H. Stroger Jr. Hospital I2799932517, Advocate Lutheran General I2801579017, Advocate Illinois Masonic I4210122734, Advocate Christ I4210148367 and Jesse Brown VA I4210135737 are associated institutions with their own lineages.
-Excluded campuses: UIUC I157725225 and UIS I79884896 (separate atlas schools). Look-alikes by name only, never ids of this school: Illinois Institute of Technology, Loyola University Chicago, University of Chicago, Northwestern, DePaul.
+Excluded campus: UIS I79884896 (separate university). UIUC I157725225 is an atlas school: never excluded here, because openalex_excluded is subtracted globally from every charter's sweep (oa_snapshot.targets); the regex and excluded_regex keep UIUC strings out. Look-alikes by name only, never ids of this school: Illinois Institute of Technology, Loyola University Chicago, University of Chicago, Northwestern, DePaul.
 The live ROR API was not queried; the ROR id is the snapshot's."""
 
 [evidence]

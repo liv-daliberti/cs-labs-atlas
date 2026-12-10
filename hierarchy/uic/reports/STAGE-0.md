@@ -11,7 +11,8 @@ Task UIC-S0-1209, branch agent/uic-onboard. Scope D-0135 (refining D-0099 / D-01
 ## OpenAlex placement (lineage children read one by one)
 - Primary: I39422238. Parent University of Illinois System I2801919071: not excluded, not swept, not listed.
 - Related, regex-only: Rockford campus I4210110323 and Peoria campus I4210130227 (UIC College of Medicine regional sites; computing faculty only through the CS-related rule), University of Illinois Hospital & Health Sciences System I4210125096 (UI Health), John Marshall Law School I83978394 (UIC's law school only since 2019, so pre-merger works must not count).
-- Excluded: UIUC I157725225 and UIS I79884896 (separate atlas schools), Illinois Indiana Sea Grant I2800461586 (multi-institution consortium).
+- Excluded: UIS I79884896 (separate university), Illinois Indiana Sea Grant I2800461586 (multi-institution consortium).
+- UIUC I157725225 is NOT excluded (coordinator fix 2026-12-10): it is another atlas school, and openalex_excluded is subtracted from every charter's sweep at a snapshot refresh. The regex and excluded_regex keep UIUC strings out.
 - Not related, unlisted: Stroger Hospital, three Advocate hospitals, Jesse Brown VA (associated institutions with their own lineages).
 
 ## Departments
