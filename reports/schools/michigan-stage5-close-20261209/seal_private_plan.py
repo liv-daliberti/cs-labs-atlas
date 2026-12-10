@@ -397,6 +397,8 @@ def board(args):
     pins = runtime_pins()
     verify_runtime(pins, SOURCE)
     board = dict(school='michigan', all84_source_cases_researched=True, source_cases=plan['source_cases'],
+                 allowed_changed_people=[c['person'] for c in plan['source_cases']],
+                 allowed_identity_scopes={c['person']: c['allowed_identity_scope'] for c in plan['source_cases']},
                  source_workers=plan['source_workers'], independent_source_review=plan['independent_source_review'],
                  source_plan=ref(args.plan), scientific_operations_sha256=plan['scientific_operations_sha256'],
                  receipts=plan['receipts'] + [ref(args.plan), ref(args.applied_receipt), ref(args.cache_receipt)],
