@@ -8328,3 +8328,36 @@ def tudarmstadt_inf_any(h):
 
 
 FORMATS['tudarmstadt_inf_any'] = (tudarmstadt_inf_any, re.compile(r'<tr id="contact_|zwischenueberschrift_2|class="csc-default"'))
+
+
+def tudarmstadt_inf_personen_professors(h):
+    """TU Darmstadt Fachbereich Informatik 2016-17 staff directory (www.informatik.tu-darmstadt.de/de/fachbereich/personen/): an A-Z list of EVERY person of the
+    department (professors, staff, doctoral students; one entry per group, so a person can repeat). Only entries whose printed title names a professorship are kept
+    (a dt reading 'Family, Given (Prof. Dr. rer. nat.)' in 2016, 'Family, Prof. Dr.-Ing. Given' in 2017). The directory has no categories, so a year read from
+    it is a PARTIAL roster (professors, with no Emeriti/Honorar split). Rooms, e-mail, telephone, fax and the group are dropped; each person is returned once."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for dt in soup.select('dt'):
+        strong = dt.find('strong')
+        if strong is None:
+            continue
+        printed = ' '.join(dt.get_text(' ', strip=True).split())
+        if 'Prof' not in printed:
+            continue
+        paren = re.search(r'\(([^()]*Prof[^()]*)\)', printed)
+        if paren:
+            family = ' '.join(strong.get_text(' ', strip=True).split()).rstrip(',').strip()
+            given = ' '.join(printed[printed.index(',') + 1:paren.start()].split())
+            name, segs = (given + ' ' + family).strip(), [paren.group(1).strip()]
+        else:
+            name, segs = _tuda_split_name(printed)
+        if not name or name in seen or not segs:
+            continue
+        seen.add(name)
+        a = dt.find('a', href=True)
+        out.append(dict(name_listed=name, titles=segs, homepage=a['href'].strip() if a else None, division=None, profile=None,
+                        quote_name=printed, quote_parts=[printed]))
+    return out
+
+
+FORMATS['tudarmstadt_inf_personen_professors'] = (tudarmstadt_inf_personen_professors, re.compile(r'(?!)'))

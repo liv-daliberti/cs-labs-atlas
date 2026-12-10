@@ -58,3 +58,19 @@ def test_any_dispatches_each_template():
     for html, fn in ((LISTS_2017, F.tudarmstadt_inf_prof_lists), (TABLE_2019, F.tudarmstadt_inf_kontaktliste), (AZ_2025, F.tudarmstadt_inf_az_list)):
         assert _names(F.tudarmstadt_inf_any(html)) == _names(fn(html))
         assert F.parse(html, 'tudarmstadt_inf_any')[0] == 'tudarmstadt_inf_any'
+
+
+DIR_2016 = '<DL><DT><STRONG>Bejleri</STRONG>, Andi (Dr.)</DT><DD><A HREF="http://www.example.org/">group</A></DD><DT><STRONG>Bender</STRONG>, Jan (Prof. Dr. rer. nat.)</DT><DD><A HREF="http://www.example.org/">group</A></DD><DT><STRONG>Bibel</STRONG>, Wolfgang (Prof. Dr. rer. nat.)</DT><DD><A HREF="http://www.example.org/">group</A></DD><DT><STRONG>Bischof</STRONG>, Christian (Prof., Ph.D.)</DT><DD><A HREF="http://www.example.org/">group</A></DD></DL>'
+
+DIR_2017 = '<dl><dt> <strong> Abera, </strong> Tigist, M. Sc. <br /> </dt><dt> <strong> Adamy, </strong> Prof. Dr.-Ing. Jürgen <br /> </dt><dt> <strong> <a target="_blank" href="http://www.ias.informatik.tu-darmstadt.de/Member/JanPeters">Peters,</a> </strong> Prof. Jan, Ph.D. <br /> </dt></dl>'
+
+
+def test_personen_directory_keeps_only_professors_and_no_contacts():
+    rows = F.tudarmstadt_inf_personen_professors(DIR_2016)
+    assert _names(rows) == ['Jan Bender', 'Wolfgang Bibel', 'Christian Bischof']   # Bejleri (Dr.) is not a professor
+    assert rows[0]['titles'] == ['Prof. Dr. rer. nat.'] and rows[2]['titles'] == ['Prof., Ph.D.']
+    assert rows[0]['quote_parts'] == ['Bender , Jan (Prof. Dr. rer. nat.)']
+    assert '@' not in str(rows) and 'Raum' not in str(rows)
+    rows17 = F.tudarmstadt_inf_personen_professors(DIR_2017)
+    assert _names(rows17) == ['Jürgen Adamy', 'Jan Peters'] and rows17[1]['titles'] == ['Prof.', 'Ph.D.']
+    assert not F.is_paged(DIR_2016) and not F.is_paged(DIR_2017)
