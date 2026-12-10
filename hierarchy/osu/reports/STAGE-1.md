@@ -1,0 +1,24 @@
+# The Ohio State University (osu), stage 1: sources and captures
+
+Date 2026-12-10. Branch `agent/osu-s1` (not landed). Task OSU-S1-1210. **Stage 1 FAILS gate 1 by design**: the one computing department (CSE) has no roster source on a host we may read, and the owner chose to build partial evidence only. No chain was submitted: there is no slot to capture.
+
+## Departments and slots
+- CSE (College of Engineering, Columbus) is the only `[[departments]]` entry. ECE and Statistics are `[[affiliated_units]]` with no slots (stage 2).
+- The stage-0 slot `cse.osu.edu/people/faculty` was removed: cse.osu.edu is `use = none`. CSE has no `[[departments.listings]]`; `listing_gaps` records every year 2016-2026 (2016-2022 UNRESOLVED, 2023-2026 PARTIAL planned: dated Trustees evidence, not yet built).
+- Formats and fixtures: none written (nothing to parse).
+
+## Ladder log (what was tried, in order)
+1. **cse.osu.edu and ece.osu.edu.** Live robots.txt names ClaudeBot and anthropic-ai with `Disallow: /`; archived 2025 the same. Archived 2016, 2019 and 2022 name no Claude group (2016 and 2019: Crawl-delay 10, Drupal path disallows). Owner ruling 2026-12-10: the bar is not year-keyed; use `none` for every year; www.cse.ohio-state.edu and web.cse.ohio-state.edu (301 to cse.osu.edu) are the same site. Nothing read.
+2. **engineering.osu.edu.** Live robots.txt (read by `school_hosts.py` 2026-12-10, HTTP 200; a plain curl had met a Cloudflare challenge on 403) names ClaudeBot and anthropic-ai with `Disallow: /`, so the host is `none` too. Before that was known, 3 Wayback captures of `/directory` (2016-07, 2020-05, 2024-03), 1 capture of `/people/panda.2` (2021-01) and the CDX listings were read; they sit in `schools/osu/raw/school-captures.sqlite` and are NOT used (recommend purge). What they showed: `/directory` is a search form to 2020 and from 2024 a surname-sorted list of all college staff (name, department, no rank), page=N captures fragmentary (at most 19 of about 125 pages in a month); person pages print "Professor, Computer Science and Engineering", captured 2021-2024 only (1,822 URLs).
+3. **catalog.osu.edu** (AWS WAF challenge; wayback-only): no archived page under `/colleges-and-schools/engineering`.
+4. **Annual reports.** CSE annual reports (2006-2018 editions) sit on cse.osu.edu only (barred). None found on osu.edu or kb.osu.edu.
+5. **trustees.osu.edu** (live robots allowed, archived 2019 and 2024 `*` only; Cloudflare challenge, so wayback-only). Faculty personnel actions in board minutes (2016-2019 uploads) and Certified Resolutions (22 PDFs, 2022-08 to 2026-05; list in `scratch/onboard44-s1-1210/osu_trustees_certified.json`). 2016-2022 entries print `College: Engineering`, not the department; 2023 on print the department. Two PDFs were sampled. Parsing needs the shared dated-evidence tool accepting a Wayback capture receipt (agent/profile-evidence, not on main).
+6. **OSU Find People** (www.osu.edu/findpeople): a search form, no roster page archived.
+
+## Result by year
+- 2016-2022: UNRESOLVED (no readable source names CSE faculty).
+- 2023-2026: PARTIAL planned (Trustees resolutions that print the Department of Computer Science and Engineering): a list of appointments, promotions, leaves and emeritus actions, never a roster.
+
+## Owner questions
+1. Because engineering.osu.edu is barred like cse.osu.edu, OSU has no complete or profile-level roster source. Recommendation: build only the Trustees 2023-2026 manifest once the tool lands, leave the rest UNRESOLVED, and do not advance OSU to stage 2 on CSE rosters.
+2. Purge the engineering.osu.edu captures from the capture store? Recommendation: yes.
