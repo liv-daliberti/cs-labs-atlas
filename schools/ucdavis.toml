@@ -1,0 +1,248 @@
+# UC Davis charter. Scope: owner decisions D-0099/D-0103/D-0135: each UC campus is its own school, so UC Davis only; the UC Office of the President / UC System
+# (I2803209242) is a parent: never excluded, never swept, never listed; other UC campuses are not UC Davis (regex negatives, never ids); UC Davis units (CNPRC, Bodega Marine Laboratory,
+# Tahoe Environmental Research Center, NeuroMab) are internal; Lawrence Livermore National Laboratory (a UC-managed national lab, not a UC Davis lineage child) is out; UC Davis Health (Sacramento) is
+# medicine: counts only via the CS-related rule, hospitals related, regex-only. Computing core: Computer Science (College of Engineering); ECE, Statistics, Mathematics and the DataLab affiliated, one reason each at the unit.
+key = "ucdavis"
+name = "University of California, Davis"
+short = "UC Davis"
+site_uni = ""
+status = "onboarding"
+order = 1119
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I84218800"]
+openalex_related = ["I4210160856", "I4210160527", "I4210163129", "I2800030765"]
+openalex_excluded = []
+ror = "https://ror.org/05rrcem69"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (tools/oa_institutions.py lineage I84218800; search 'Davis', 'Bodega', 'Primate', 'Livermore', 'Tahoe', 'NeuroMab', 'Sacramento'): I84218800 'University of California, Davis', ROR 05rrcem69, US, education, parent UC System I2803209242 (the University of California system: NOT excluded, not swept, not listed, per D-0135). The primary id is the one in scratch/onboard44-1209/primary-ids.json.
+Lineage children, read and kept (internal UC Davis units): Tahoe Environmental Research Center I4387155247 (UC Davis research centre at Incline Village; its lineage is only itself plus UC Davis) and NeuroMab I4210092208 (the UC Davis/NIH monoclonal antibody facility; its OpenAlex lineage also lists HHS I1299022934, NIH I1299303238 and NINDS I4210110767 as parents, which are other charters' ids and are never touched here). Nothing in the UC Davis lineage is excluded.
+Related, regex-only (hospitals and medicine, D-0099; UC Davis Health Sacramento): UC Davis Health I4210160856, UC Davis Medical Center I4210160527, UC Davis Children's Hospital I4210163129 (children of Health, not of the university), and the UC Davis Veterinary Medical Teaching Hospital I2800030765 (associated, relationship related). An authorship tagged only with one of these counts only when its raw string matches the regex. UC Davis Comprehensive Cancer Center I4390039352 (lineage Health + itself) is not listed: its works carry Health's id.
+Not in OpenAlex as separate institutions: California National Primate Research Center and Bodega Marine Laboratory (both UC Davis units; their authorships are caught by the regex' own-unit names). Out: Lawrence Livermore National Laboratory I1282311441 (national lab; UC is a managing partner, lineage Lawrence Livermore National Security I4210138311 only; not a UC Davis child, never swept, authorships naming UC Davis still match the regex). Look-alikes never swept: Sutter Davis Hospital I4210130225, Davis College (Ohio, New York), Davis & Elkins College, Davis Applied Technology College, Tucker-Davis Technologies, Lady Davis Institute, Sacramento VA Medical Center, Sacramento State.
+Live ROR API not queried in this run; the ROR id is the snapshot's."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["ucdavis.edu"]
+email_domains = ["ucdavis.edu", "cs.ucdavis.edu", "ece.ucdavis.edu", "math.ucdavis.edu", "stat.ucdavis.edu", "engineering.ucdavis.edu", "ucdmc.ucdavis.edu"]
+wayback_only_suffixes = []
+excluded_hosts = ["ucsd.edu", "ucla.edu", "uci.edu", "berkeley.edu", "ucsc.edu", "ucr.edu", "ucsb.edu", "ucmerced.edu", "ucsf.edu", "ucop.edu", "universityofcalifornia.edu", "llnl.gov", "csus.edu", "sutterhealth.org"]
+
+[affiliation]
+regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—/]\s*|at\s+)?davis\b|\buc\s*davis\b|(?<![\w.-])(?:[\w-]+\.)*ucdavis\.edu\b|\bcalifornia\s+national\s+primate\s+research\s+center\b|\bbodega\s+marine\s+lab(?:oratory)?\b|\btahoe\s+environmental\s+research\s+center\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—]\s*|at\s+)?(?:los\s+angeles|san\s+diego|berkeley|riverside|irvine|santa\s+barbara|santa\s+cruz|merced|san\s+francisco)\b|\bsutter\s+davis\b|\blawrence\s+livermore\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+california\b.{0,40}\bdavis\b|\bUC\s*Davis\b|\bucdavis\.edu\b'''
+own_units = '''\bcalifornia\s+national\s+primate\s+research\s+center\b|\bbodega\s+marine\s+lab(?:oratory)?\b|\btahoe\s+environmental\s+research\s+center\b|\bneuromab\b|\bcollege\s+of\s+engineering,\s+uc\s+davis\b'''
+must_match = [
+  "University of California, Davis",
+  "University of California Davis",
+  "University of California, Davis, CA 95616, USA",
+  "Univ. of California, Davis",
+  "University of California at Davis",
+  "University of California (Davis)",
+  "University of California-Davis",
+  "University of California/Davis",
+  "UC Davis",
+  "UCDavis",
+  "Department of Computer Science, UC Davis, Davis, CA",
+  "Department of Electrical and Computer Engineering, University of California, Davis",
+  "UC Davis Health, Sacramento, CA",
+  "UC Davis Medical Center, Sacramento",
+  "UC Davis Children's Hospital",
+  "California National Primate Research Center, University of California, Davis",
+  "California National Primate Research Center",
+  "Bodega Marine Laboratory, Bodega Bay, CA",
+  "Tahoe Environmental Research Center, Incline Village, NV",
+  "person@ucdavis.edu",
+  "person@cs.ucdavis.edu",
+  "https://www.cs.ucdavis.edu/",
+  "Computer Science, University of California, Davis, USA (DBLP note)",
+]
+must_not_match = [
+  "University of California, Los Angeles",
+  "University of California, San Diego",
+  "University of California, Berkeley",
+  "University of California, Riverside",
+  "University of California, Irvine",
+  "University of California, Santa Barbara",
+  "University of California, Santa Cruz",
+  "University of California, Merced",
+  "University of California San Francisco",
+  "University of California",
+  "University of California System",
+  "University of California Office of the President",
+  "University of California, Berkeley, Davis Hall",
+  "Davis Hall, University of California, Berkeley, CA",
+  "Lawrence Livermore National Laboratory, Livermore, CA",
+  "Lawrence Livermore National Laboratory, University of California",
+  "Sutter Davis Hospital, Davis, CA",
+  "Davis, CA",
+  "Davis College, Johnson City, NY",
+  "Davis & Elkins College, Elkins, WV",
+  "Tucker-Davis Technologies, Alachua, FL",
+  "Lady Davis Institute for Medical Research, Montreal",
+  "Sacramento VA Medical Center, Mather, CA",
+  "California State University, Sacramento",
+  "Davis Medical Center",
+  "Jefferson Davis Community College",
+  "Marvin Davis, Department of Physics, Princeton University",
+  "person@ucsb.edu",
+  "person@berkeley.edu",
+  "https://notucdavis.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of California, Davis", "University of California Davis", "University of California at Davis", "UC Davis", "UCDavis"]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CS", "ECE", "STAT", "MATH", "DATALAB"]
+center_units = ["DATALAB"]
+home_units = { "Computer Science" = "computer science$|^cs$|^cse$", "Electrical and Computer Engineering" = "electrical and computer engineering|^ece$", "Statistics" = "^statistics$|^stat$", "Mathematics" = "^mathematics$|^math$", "DataLab" = "datalab|data science and analytics", "Biomedical Engineering" = "biomedical engineering", "Mechanical and Aerospace Engineering" = "mechanical and aerospace engineering", "Civil and Environmental Engineering" = "civil and environmental engineering", "Physics and Astronomy" = "physics and astronomy|^physics$", "Linguistics" = "^linguistics$", "Psychology" = "^psychology$", "Biomedical Informatics" = "biomedical informatics|public health sciences", "Genome Center" = "genome center", "Evolution and Ecology" = "evolution and ecology" }
+not_pi = []
+rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b|\bjoint\s+appointment\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching|\bprofessor of clinical|\bassistant\s+professor\s+of\s+teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b|\badjunct\s+professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "Computer Science", ECE = "Electrical and Computer Engineering", STAT = "Statistics", MATH = "Mathematics", DATALAB = "DataLab" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—/]\s*|at\s+)?davis\b|\buc\s*davis\b'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Computing department. Listing URL eras are discovered at stage 1 (exact-URL CDX); the slot below is the current known listing URL, not yet verified by capture.
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "College of Engineering"
+title_match = '\bcomputer science\b|\bcs\b'
+coverage = "full"
+url = "https://www.cs.ucdavis.edu/people/faculty"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ucdavis.edu/people/faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  # Older eras (cs.ucdavis.edu/people/faculty/, /faculty/) are found at stage 1 by exact-URL CDX.
+
+# Electrical and Computer Engineering: separate department (not a combined EECS), affiliated.
+[[affiliated_units]]
+code = "ECE"
+name = "Electrical and Computer Engineering"
+url = "https://ece.ucdavis.edu/people/faculty"
+listings = ["ece.ucdavis.edu/people/faculty"]
+
+# Statistics (College of Letters and Science; statistical methods and machine learning).
+[[affiliated_units]]
+code = "STAT"
+name = "Statistics"
+url = "https://statistics.ucdavis.edu/people/faculty"
+listings = ["statistics.ucdavis.edu/people/faculty"]
+
+# Mathematics (computational and applied mathematics, discrete mathematics, optimization).
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://www.math.ucdavis.edu/people/faculty"
+listings = ["math.ucdavis.edu/people/faculty"]
+
+# DataLab (Data Science and Analytics core facility; a centre, never a PI's home).
+[[affiliated_units]]
+code = "DATALAB"
+name = "DataLab"
+url = "https://datalab.ucdavis.edu/"
+listings = []  # no stable people-list page known at stage 0; people reach stage 2 through DBLP and OpenAlex candidate rules
+
+[thesis]
+kind = "none"
+base_url = "https://escholarship.org/"
+endpoints = []
+robots = "disallowed"
+note = "UC Davis ETDs are deposited in eScholarship (UC-wide, escholarship.org/uc/ucdavis_etd). school_hosts 2026-12-09: escholarship.org robots disallows (generic group, not an AI-agent opt-out); the host is wayback-only under the 2026-11-05 owner rule (no live requests) and no thesis adapter is enabled. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["eScholarship ETD records with explicit adviser metadata (Wayback or OpenAlex/CORE only)", "CS and ECE PhD defense announcements naming advisers where a host is usable", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.cs.ucdavis.edu/research", "https://engineering.ucdavis.edu/research"]
+
+[repository]
+name = "eScholarship (UC open-access repository, UC Davis ETD collection; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'escholarship\.org|\bescholarship\b|doi\.org/10\.(?:5070|7280)/|ucdavis\.edu'
+
+[store]
+path = "stores/ucdavis"
+
+[[hosts]]
+host = "cs.ucdavis.edu"
+use = "wayback-only"
+purpose = "Computer Science: faculty directory"
+probe = "https://cs.ucdavis.edu/people/faculty"
+
+[[hosts]]
+host = "ece.ucdavis.edu"
+use = "wayback-only"
+purpose = "Electrical and Computer Engineering: faculty directory"
+probe = "https://ece.ucdavis.edu/people/faculty"
+
+[[hosts]]
+host = "statistics.ucdavis.edu"
+use = "wayback-only"
+purpose = "Statistics: faculty directory"
+probe = "https://statistics.ucdavis.edu/people/faculty"
+
+[[hosts]]
+host = "math.ucdavis.edu"
+use = "live"
+purpose = "Mathematics: faculty directory"
+probe = "https://www.math.ucdavis.edu/people/faculty"
+
+[[hosts]]
+host = "datalab.ucdavis.edu"
+use = "live"
+purpose = "DataLab: about and people"
+probe = "https://datalab.ucdavis.edu/"
+
+[[hosts]]
+host = "engineering.ucdavis.edu"
+use = "wayback-only"
+purpose = "College of Engineering: research pages"
+probe = "https://engineering.ucdavis.edu/"
+
+[[hosts]]
+host = "health.ucdavis.edu"
+use = "live"
+purpose = "UC Davis Health: news and research pages"
+probe = "https://health.ucdavis.edu/welcome/"
+
+[[hosts]]
+host = "escholarship.org"
+use = "wayback-only"
+purpose = "UC open-access repository, theses with adviser metadata"
+probe = "https://escholarship.org/"
+
