@@ -8175,3 +8175,35 @@ def sfu_cs_any(h):
 
 
 FORMATS['sfu_cs_any'] = (sfu_cs_any, re.compile(r'class="clf-fdi"|Profile\s*(?:&amp;|&)\s*Contact Information'))
+
+
+def sfu_ensc_people_text(h):
+    """SFU Engineering Science 2016-2024-10 (www.sfu.ca/engineering/faculty-and-staff/faculty.html): one `div.text` per person with <h4><a>Name</a></h4> and a
+    <p><b>Title</b> line (research area, e-mail and phone follow and are never read). `division` is the nearest preceding <h2>/<h3>, else 'Faculty'."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for box in soup.select('div.text'):
+        h4 = box.find('h4', recursive=False)
+        a = h4.find('a', href=True) if h4 else None
+        b = box.select_one('p > b')
+        if a is None or '/engineering/faculty-and-staff/faculty/' not in a['href']:
+            continue
+        name = _sfu_clean(''.join(x.get_text() for x in h4.find_all('a', href=True)))  # a name is sometimes split over two links ('P' + 'ierre Lane')
+        titles = [_sfu_clean(b.get_text(' ', strip=True))] if b and _sfu_clean(b.get_text(' ', strip=True)) else []
+        division = next((t for t in (_sfu_clean(x.get_text(' ', strip=True)) for x in box.find_all_previous(['h2', 'h3'])) if t), 'Faculty')
+        if not name or (name, a['href']) in seen:
+            continue
+        seen.add((name, a['href']))
+        out.append(dict(name_listed=name, titles=titles, profile=a['href'], homepage=None, division=division, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['sfu_ensc_people_text'] = (sfu_ensc_people_text, re.compile(r'<h4><a href="/engineering/faculty-and-staff/faculty/'))
+
+
+def sfu_ensc_any2(h):
+    """Dispatch for the ENSC slot: the 2016-2024-10 people-text page or, from 2024-11, the CLF directory."""
+    return sfu_clf_directory(h) if 'clf-fdi' in h else sfu_ensc_people_text(h)
+
+
+FORMATS['sfu_ensc_any2'] = (sfu_ensc_any2, re.compile(r'class="clf-fdi"|<h4><a href="/engineering/faculty-and-staff/faculty/'))

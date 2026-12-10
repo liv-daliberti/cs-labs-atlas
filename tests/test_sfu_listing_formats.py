@@ -129,3 +129,16 @@ def test_cs2025_clf_with_dispatch():
     assert [r['division'] for r in rows] == ['School of Computing Science'] * 2 + ['Emeriti & Retired Faculty']
     assert len(F.sfu_cs_any(CS2016)) == 3
     assert not F.is_paged(CS2025)
+
+ENSC2016B = '<html><body><h3>Faculty</h3><div class="text"><h4><a href="/engineering/faculty-and-staff/faculty/ivan_bajic.html">Ivan Bajic</a><br/>\n</h4>\n<p><b>Associate Professor</b><br/>\nArea: Signal Processing<br/></p>\n</div><h3>Faculty</h3><div class="text"><h4><a href="/engineering/faculty-and-staff/faculty/faisal_beg.html">Faisal Beg</a><br/>\n</h4>\n<p><b>Professor</b><br/>\nArea: Biomedical Engineering<br/></p>\n</div></body></html>'
+
+ENSC2023 = '<html><body><h3>Research Faculty</h3><div class="text"><h4><a href="/engineering/faculty-and-staff/faculty/andrew_rawicz.html">Andrew Rawicz</a><br/>\n</h4>\n<p><b>Professor<br/>\n</b>Area: Biomedical Engineering<br/></p>\n</div><h3>Teaching Faculty</h3><div class="text"><h4><a href="/engineering/faculty-and-staff/faculty/craig_scratchley.html">Craig Scratchley</a><br/>\n</h4>\n<p><b>Senior Lecturer<br/>\n</b>Area: Computer Engineering<br/></p>\n</div><h3>Practitioner Faculty</h3><div class="text"><h4><a href="/engineering/faculty-and-staff/faculty/pierre_lane.html">P</a><a href="/engineering/faculty-and-staff/faculty/pierre_lane.html">ierre Lane</a><br/>\n</h4>\n<p><b>Associate Professor of Professional Practice<br/>\n</b>Area: Biomedical Engineering<br/>\n\xa0\xa0</p>\n</div></body></html>'
+
+
+def test_ensc_people_text_2016_and_split_name_2023():
+    assert [r['name_listed'] for r in F.sfu_ensc_any2(ENSC2016B)] == ['Ivan Bajic', 'Faisal Beg']
+    rows = F.sfu_ensc_any2(ENSC2023)
+    assert [r['name_listed'] for r in rows] == ['Andrew Rawicz', 'Craig Scratchley', 'Pierre Lane']
+    assert [r['titles'] for r in rows] == [['Professor'], ['Senior Lecturer'], ['Associate Professor of Professional Practice']]
+    assert [r['division'] for r in rows] == ['Research Faculty', 'Teaching Faculty', 'Practitioner Faculty']
+    assert not F.is_paged(ENSC2023)
