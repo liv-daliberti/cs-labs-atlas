@@ -37,7 +37,6 @@ groups; the channel re-probes every host at run time and skips what is not DSpac
 Relation to hdl_requeue.py (2026-11-17): that tool requeues attempts that failed on the REDIRECT/robots rules so the collector retries them;
 it never reads a repository's REST API. This channel targets the later failure (page reached, JavaScript app, no PDF link).
 """
-import json
 import re
 from urllib.parse import quote, urlsplit
 
