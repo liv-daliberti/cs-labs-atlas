@@ -7767,3 +7767,32 @@ def sydney_profiles_group(h):
 
 
 FORMATS['sydney_profiles_group'] = (sydney_profiles_group, re.compile(r'data-qa="profileStubLink"'))
+
+
+def uic_cs_profile_teaser(h):
+    """UIC Computer Science WordPress directory 2019- (cs.uic.edu/faculty-staff/faculty/): one article.profile-teaser per person, one page, no pager.
+    span._name link prints 'Last, First' (kept as quote_name; name_listed is 'First Last'), span._academic-title the title, div._department the unit.
+    The phone/e-mail block (div._contact) is never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for art in soup.select('article.profile-teaser'):
+        a = art.select_one('span._name a')
+        t = art.select_one('span._academic-title')
+        if a is None or t is None:
+            continue
+        printed = ' '.join(a.get_text(' ', strip=True).split())
+        title = ' '.join(t.get_text(' ', strip=True).split())
+        if ',' in printed:
+            last, first = [x.strip() for x in printed.split(',', 1)]
+            name = f'{first} {last}'.strip()
+        else:
+            name = printed
+        d = art.select_one('div._department')
+        dept = ' '.join(d.get_text(' ', strip=True).split()) if d else None
+        if name and title:
+            out.append(dict(name_listed=name, quote_name=printed, titles=[title], profile=(a.get('href') or '').strip() or None, homepage=None, division=dept,
+                            quote_parts=[printed, title] + ([dept] if dept else [])))
+    return out
+
+
+FORMATS['uic_cs_profile_teaser'] = (uic_cs_profile_teaser, re.compile(r'<article class="profile-teaser'))
