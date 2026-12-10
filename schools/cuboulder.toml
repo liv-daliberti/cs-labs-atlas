@@ -1,0 +1,229 @@
+# University of Colorado Boulder charter. Owner scope D-0099 / D-0103 / D-0135 (2026-12-09): the Boulder campus only. CU Denver I921990950, the Anschutz Medical Campus
+# (CU Anschutz, University of Colorado Hospital, Children's Hospital Colorado, Cancer Center), UCCS (Colorado Springs) and the University of Colorado System parent
+# I2802236040 are other campuses or the parent: never swept, never excluded by id (the System parent is left unlisted). JILA and CIRES (joint with NIST / NOAA),
+# NSIDC, NCAR/UCAR, NREL and NIST Boulder are joint or separate entities or national labs: out. Look-alikes: Colorado State University, Colorado School of Mines,
+# University of Northern Colorado, "Boulder" companies. Trap: a bare "University of Colorado" is any CU campus, so the regex needs Boulder (or the colorado.edu domain).
+key = "cuboulder"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "University of Colorado Boulder"                 # full official name ("University of Michigan")
+short = "Colorado Boulder"
+site_uni = "university-of-colorado-at-boulder"
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1118
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I188538660"]
+openalex_related = []
+                          # one of these counts for the school only when its raw string matches [affiliation].regex
+openalex_excluded = ["I137473845", "I161675122", "I4390039322", "I4210104538", "I4401200346", "I4387155619", "I4387154106"]
+ror = "https://ror.org/02ttsq026"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Colorado' / lineage I188538660): I188538660 'University of Colorado Boulder', ROR 02ttsq026, US, education; its own lineage is just itself; parent (associated) = University of Colorado System I2802236040 (never swept, never excluded, unlisted). The ROR id is the snapshot's; the live ROR API was not queried.
+Lineage children kept (internal institutes, in scope D-0099): Laboratory for Atmospheric and Space Physics (LASP) I4210114008 and Institute of Arctic and Alpine Research (INSTAAR) I182286215 (lineage = CU Boulder only; INSTAAR is not an atlas id and appears in swept lineage as a child).
+Lineage children read and excluded (D-0135: joint, multi-institution or separately incorporated; none is a computing unit; none is another atlas school's id): JILA I137473845 (joint with NIST; lineage also NIST and Commerce), CIRES I161675122 (joint with NOAA OAR), National Snow and Ice Data Center I4390039322 (CIRES/NOAA), Colorado Space Grant Consortium I4210104538 (NASA consortium), North Central Climate Adaptation Science Center I4401200346 (USGS/Interior CASC network), Niwot Ridge LTER I4387155619 and McMurdo Dry Valleys LTER I4387154106 (LTER Network sites; the network I4387156201 is in asu/ucsb lineages and is not excluded here). Their authors keep the Boulder id only when a work also names CU Boulder itself.
+Shared NSF programme children left unlisted (coordinator ruling 2026-12-09): XSEDE I4210158039, ACCESS I4387152812 and CloudBank I4405259881 have lineages holding UIUC, CMU, Buffalo and CU Boulder; UIUC sweeps XSEDE/ACCESS through its own lineage, and oa_snapshot.keep_work gates a related id globally by the listing school's regex, so they are neither related nor excluded here.
+Other campuses and the Anschutz hospitals, never swept (D-0099 / D-0103): University of Colorado Denver I921990950 (Denver and the Anschutz Medical Campus), University of Colorado Colorado Springs (UCCS; separate GRAS institution), University of Colorado Hospital I1288162130, Children's Hospital Colorado I4210096275, University of Colorado Cancer Center I4210134151, University of Colorado Health I4210087413 (Anschutz-side, not Boulder: left unlisted rather than related, because Boulder has no medical school; flagged in STAGE-0.md). Other associated non-CU entities left unlisted: Space Science Institute I1298453700 (independent Boulder nonprofit), National Jewish Health I3019586173, Fitzsimons Army Medical Center I1325670255, National Center for Women and Information Technology I4405282260 (an independent nonprofit housed at CU Boulder), NSF NCAR I107766831 (UCAR, separate entity), NREL and NIST Boulder (national labs).
+Look-alikes that must not match: Colorado State University (and CSU Pueblo / Global), Colorado School of Mines, University of Northern Colorado, Colorado College, University of Denver, Metropolitan State, "Boulder" companies and labs (Ball Aerospace, NCAR, NIST Boulder Labs, NOAA Boulder, NREL)."""
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+[web]
+domains = ["colorado.edu"]
+email_domains = ["colorado.edu", "cs.colorado.edu"]
+wayback_only_suffixes = []  # host suffixes read from Wayback only (a challenge in front of the whole domain); [[hosts]] override
+excluded_hosts = ["ucdenver.edu", "cuanschutz.edu", "uccs.edu", "cu.edu", "colostate.edu", "mines.edu", "unco.edu", "ucar.edu", "ncar.edu", "nrel.gov", "nist.gov", "noaa.gov", "nsidc.org", "spacescience.org"]
+
+[affiliation]
+# Python regex, matched case-insensitively against raw affiliation strings and page-1 text. It must name the
+# institution, never a bare town. Add every must_match / must_not_match case you checked; --check runs them.
+regex = '''\buniv(?:ersity|\.)?\s+of\s+colorado[\s,(\-–—]*(?:at\s+)?boulder\b|\bu\.?\s*of\s+colorado[\s,(\-–—]*(?:at\s+)?boulder\b|\bcolorado\s*[-–]\s*boulder\b|\bcu[\s-]+boulder\b|\buc?\s*boulder\b|(?<![\w.-])(?:[\w-]+\.)*colorado\.edu\b|\blaboratory\s+for\s+atmospheric\s+and\s+space\s+physics\b|\binstitute\s+of\s+arctic\s+and\s+alpine\s+research\b|\bcolorado\s+boulder\b'''
+excluded_regex = '''\buniv(?:ersity|\.)?\s+of\s+colorado[\s,(\-–—]*(?:at\s+)?(?:denver|colorado\s+springs|anschutz|health|system|hospital|cancer|aurora)\b|\bu\.?\s*of\s+colorado[\s,(\-–—]*(?:at\s+)?(?:denver|colorado\s+springs|anschutz)\b|\bcu\s*(?:denver|anschutz|springs|system)\b|\buccs\b|\buc\s+denver\b|\bcolorado\s+state\b|\bcolorado\s+school\s+of\s+mines\b|\bnorthern\s+colorado\b|\bcolorado\s+college\b|\bcolorado\s+christian\b|\bcolorado\s+mesa\b|\bmetropolitan\s+state\b|(?<![\w.-])(?:[\w-]+\.)*(?:ucdenver|cuanschutz|uccs|cu|colostate|mines|unco|ucar|ncar|nrel|nist|noaa)\.(?:edu|gov|org)\b'''
+loose = '''\buniv(?:ersity|\.)?\s+of\s+colorado\b.{0,40}\bboulder\b|\bcu[\s-]+boulder\b|\bcolorado\.edu\b|\bboulder,?\s+(?:co|colorado)\b.{0,40}\b80309\b|\b80309\b.{0,30}\bboulder\b|\bcolorado\s+boulder\b'''
+own_units = '''\blaboratory\s+for\s+atmospheric\s+and\s+space\s+physics\b|\binstitute\s+of\s+arctic\s+and\s+alpine\s+research\b|\batlas\s+institute\b|\binstitute\s+of\s+cognitive\s+science\b|\bcenter\s+for\s+lifelong\s+learning\s+and\s+design\b|\binstitute\s+for\s+behavioral\s+genetics\b|\bbioFrontiers\s+institute\b|\bcolorado\s+center\s+for\s+astrodynamics\s+research\b'''
+must_match = [
+  "University of Colorado Boulder",
+  "University of Colorado, Boulder, CO 80309, USA",
+  "University of Colorado at Boulder",
+  "Univ. of Colorado Boulder",
+  "University of Colorado - Boulder",
+  "University of Colorado (Boulder)",
+  "U. of Colorado, Boulder",
+  "Colorado-Boulder",
+  "CU Boulder",
+  "CU-Boulder",
+  "UC Boulder",
+  "Colorado Boulder",
+  "Department of Computer Science, College of Engineering and Applied Science, University of Colorado Boulder",
+  "ATLAS Institute, University of Colorado Boulder",
+  "Department of Computer Science, University of Colorado at Boulder (DBLP note)",
+  "Laboratory for Atmospheric and Space Physics, Boulder",
+  "Institute of Arctic and Alpine Research, Boulder, CO",
+  "person@colorado.edu",
+  "person@cs.colorado.edu",
+  "https://www.colorado.edu/cs/faculty-staff-directory",
+]
+must_not_match = [
+  "University of Colorado Denver",
+  "University of Colorado Anschutz Medical Campus",
+  "University of Colorado, Colorado Springs",
+  "University of Colorado Colorado Springs",
+  "University of Colorado System",
+  "University of Colorado",
+  "University of Colorado Hospital, Aurora, CO",
+  "CU Denver",
+  "CU Anschutz",
+  "UCCS",
+  "Colorado State University",
+  "Colorado State University, Fort Collins, CO",
+  "Colorado School of Mines, Golden, CO",
+  "University of Northern Colorado",
+  "Colorado College, Colorado Springs",
+  "University of Denver",
+  "National Center for Atmospheric Research, Boulder, CO",
+  "NIST Boulder, Colorado",
+  "National Renewable Energy Laboratory, Golden, CO",
+  "NOAA Boulder",
+  "Space Science Institute, Boulder, CO",
+  "Ball Aerospace, Boulder, CO",
+  "Boulder, Colorado",
+  "Boulder Labs",
+  "person@ucdenver.edu",
+  "person@cuanschutz.edu",
+  "person@colostate.edu",
+  "person@mines.edu",
+  "person@nist.gov",
+  "person@ucar.edu",
+  "https://notcolorado.edu.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["University of Colorado Boulder", "University of Colorado, Boulder", "University of Colorado at Boulder", "University of Colorado Boulder, CO", "University of Colorado, Boulder, CO", "CU Boulder", "ATLAS Institute, University of Colorado Boulder"]
+legacy_sweep = ""         # pre-protocol schools only: the base sweep holding cached DBLP lists (pi_hierarchy.DBLP)
+
+[census]
+computing_departments = ["CS", "ECEE", "ATLAS", "ICS", "AMATH"]
+center_units = []            # affiliated-unit codes that are centers, never a PI's home (the ML Center): the home is the latest other unit with ladder evidence, the center goes to `also`
+profile_id_pattern = ''      # regex with ONE group over a listing row's `profile` URL: rows sharing the id are one person on the site's own identifier (KAIST CS card idx joins Latin and Hangul spellings); display name = latest Latin spelling
+home_units = { "Computer Science" = 'computer science', "Electrical, Computer and Energy Engineering" = 'electrical.*computer|\becee\b', "ATLAS Institute" = '\batlas\b', "Information Science" = 'information science', "Applied Mathematics" = 'applied math' }
+rank_words = {}              # this school's title words per rank, added to tools/listing_rows.py RANKS: {teaching = '\\binstructional\\s+professor', adjunct = '\\badjoint\\b'}
+
+[sweep_check]
+exceptions = []           # reviewed exceptions to tools/sweep_check.py: {test, year?, reason, verify? = "papers_normal"}
+
+[cs_related]
+not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty whose unit-listing quote a rule misread (research engineer, staff); decided not_faculty_listed
+share_test_settles = []      # acceptances the owner sent to the OpenAlex computing-share test (pending_openalex people always go to it)
+
+[site]
+depts = { CS = "Computer Science", ECEE = "Electrical, Computer and Energy Engineering", ATLAS = "ATLAS Institute", ICS = "Information Science", AMATH = "Applied Mathematics" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\buniv(?:ersity|\.)?\s+of\s+colorado[\s,(\-–—]*(?:at\s+)?boulder\b|\bcu[\s-]+boulder\b|\bcolorado\s+boulder\b'''
+
+[rules]
+foreign_title_exception = false   # R-PAP-15: true where non-English book titles are originals, not translations (EPFL)
+listing_continuity = false        # R-PAP-37: true to bridge the years after a PI's last dated listing (and between listings) when the PI's own bylines name the school every year
+
+# One table per department. coverage: full (every listed faculty member is a census candidate) | affiliated (only members whose computing work is the object or method of their research).
+[[departments]]
+code = "CS"
+name = "Computer Science"
+unit = "College of Engineering and Applied Science, University of Colorado Boulder"
+title_match = 'computer science|computing'
+coverage = "full"
+url = "https://www.colorado.edu/cs/faculty-staff-directory"
+  [[departments.listings]]
+  slot = "CS faculty and staff directory"
+  kind = "main"
+  url = "www.colorado.edu/cs/faculty-staff-directory"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+  [[departments.listings]]
+  slot = "CS emeritus faculty"
+  kind = "emeritus"
+  url = "www.colorado.edu/cs/our-people/emeritus-faculty"
+  from = "20160101"
+  to = "20261231"
+  format = ""
+
+# Separate ECEE, ATLAS, Information Science and Applied Mathematics are affiliated units (stage 2 looks for computing-related faculty; listings are found at stage 1).
+[[affiliated_units]]
+code = "ECEE"
+name = "Electrical, Computer and Energy Engineering"
+url = "https://www.colorado.edu/ecee/people"
+listings = []
+
+[[affiliated_units]]
+code = "ATLAS"
+name = "ATLAS Institute"
+url = "https://www.colorado.edu/atlas/people"
+listings = []
+
+[[affiliated_units]]
+code = "ICS"
+name = "Information Science"
+url = "https://www.colorado.edu/ics/people/ics-faculty"
+listings = []
+
+[[affiliated_units]]
+code = "AMATH"
+name = "Applied Mathematics"
+url = "https://www.colorado.edu/amath/"
+listings = []
+
+[thesis]
+kind = "none"
+base_url = "https://scholar.colorado.edu/"
+endpoints = []
+robots = "unreachable"
+note = "CU Scholar (bepress); robots.txt returned HTTP 403 to this project's fetcher on 2026-12-09: the host is wayback-only under the 2026-11-05 owner rule, no live requests. No thesis adapter is enabled at stage 0."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["CU Scholar theses with adviser metadata (Wayback or OpenAlex/CORE only)", "CS PhD defense announcements naming advisers", "PI-owned lab member and alumni pages"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.colorado.edu/cs/research", "https://www.colorado.edu/atlas/research"]
+
+[repository]
+name = "CU Scholar (University of Colorado Boulder repository; through OpenAlex and CORE, never read directly while robots returns 403)"
+pattern = 'scholar\.colorado\.edu|\bCU Scholar\b'
+
+[store]
+path = "stores/cuboulder"
+
+[[hosts]]
+host = "www.colorado.edu"
+use = "live"
+purpose = "Computer Science, ECEE, ATLAS, Information Science, Applied Mathematics sites (faculty directories)"
+probe = "https://www.colorado.edu/cs/faculty-staff-directory"
+
+[[hosts]]
+host = "scholar.colorado.edu"
+use = "wayback-only"
+purpose = "CU Scholar repository, theses with adviser metadata"
+probe = "https://scholar.colorado.edu/"
+
+[[hosts]]
+host = "lasp.colorado.edu"
+use = "live"
+purpose = "Laboratory for Atmospheric and Space Physics: people directory (discovery source)"
+probe = "https://lasp.colorado.edu/"
