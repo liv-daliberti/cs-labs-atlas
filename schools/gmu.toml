@@ -120,30 +120,52 @@ unit = "College of Engineering and Computing (until 2022 the Volgenau School of 
 title_match = 'computer science'
 coverage = "full"
 url = "https://cs.gmu.edu/people/faculty"
+  # Eras (Wayback exact-URL CDX, 2026-12-10): cs.gmu.edu/faculty/ (static tables, captures 20160117-20160901; the 2016 /nav.html links it);
+  # cs.gmu.edu/directory/ (one page for Faculty, Adjunct, Affiliated and Emeritus Faculty; captures 20161002-20250821, found as
+  # /directory/ in the 2020 and 2024 homepage links); the Drupal site cs.gmu.edu/people/faculty and its emeriti/adjunct/affiliate pages
+  # (captures from 20260124). The /directory/ and /faculty/ eras carry all four groups under the "CS faculty" slot (division = the page's heading).
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.gmu.edu/faculty/"
+  from = "20160101"
+  to = "20160930"
+  format = "gmu_cs_any"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.gmu.edu/directory/"
+  from = "20161001"
+  to = "20251231"
+  format = "gmu_cs_any"
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
   url = "cs.gmu.edu/people/faculty"
-  from = "20160101"
+  from = "20260101"
   to = "20261231"
+  format = "gmu_cs_any"
   [[departments.listings]]
   slot = "CS emeriti"
   kind = "emeritus"
   url = "cs.gmu.edu/people/faculty/emeriti-faculty"
-  from = "20160101"
+  from = "20260101"
   to = "20261231"
+  format = "gmu_cs_any"
   [[departments.listings]]
   slot = "CS adjunct"
   kind = "adjunct"
   url = "cs.gmu.edu/people/faculty/adjunct-faculty"
-  from = "20160101"
+  from = "20260101"
   to = "20261231"
+  format = "gmu_cs_any"
   [[departments.listings]]
   slot = "CS affiliate"
   kind = "courtesy"
   url = "cs.gmu.edu/people/faculty/affiliate-faculty"
-  from = "20160101"
+  from = "20260101"
   to = "20261231"
+  format = "gmu_cs_any"
 
 [[affiliated_units]]
 code = "ECE"
