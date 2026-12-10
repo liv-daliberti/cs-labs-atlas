@@ -8213,25 +8213,30 @@ _TUDA_TITLE_TOKEN = re.compile(r'^(?:Prof\.?|Professor|Dr\.?|Dr\.-?|Dr\.?-?Ing\.
 
 
 def _tuda_split_name(text):
-    """'Family , Prof. Dr.- Ing. Dr. h.c. mult., Dr. E.h., Hon. Prof. mult. José Luis' (TU Darmstadt FB 20 2016-17 list) -> ('José Luis Family', 'Prof. Dr.- Ing. ...').
-    The page prints the family name first, then the title tokens, then the given names; title tokens are the page's own words and go to the title line."""
+    """'Family , Prof. Dr.- Ing. Dr. h.c. mult., Dr. E.h., Hon. Prof. mult. José Luis' (TU Darmstadt FB 20 2016-17 list) -> ('José Luis Family', [leading titles, trailing degrees]).
+    The page prints the family name first, then the title tokens, then the given names, then any trailing degrees ('Prof. Jan , Ph. D.'); each title segment is a
+    verbatim run of the page."""
     family, _, rest = text.partition(',')
-    given, titles, tail = [], [], False
+    given, lead, trail, tail = [], [], [], False
     for tok in rest.replace(' ,', ',').split():
-        if tail or tok == '†' or (_TUDA_TITLE_TOKEN.match(tok) and not given):
-            titles.append(tok)
-        elif tok.endswith(','):   # 'Prof. Christian, Ph. D.': a comma after the given names starts trailing degrees
+        if tail or tok == '†':
+            trail.append(tok)
+        elif _TUDA_TITLE_TOKEN.match(tok) and not given:
+            lead.append(tok)
+        elif tok.endswith(','):   # a comma after the given names starts trailing degrees
             given.append(tok.rstrip(','))
             tail = True
         else:
             given.append(tok)
-    return ' '.join(given + [' '.join(family.split())]).strip(), ' '.join(titles)
+    segs = [' '.join(x) for x in (lead, trail) if x]
+    return ' '.join(given + [' '.join(family.split())]).strip(), segs
 
 
 def tudarmstadt_inf_prof_lists(h):
     """TU Darmstadt Fachbereich Informatik 2016-17 TYPO3 site (www.informatik.tu-darmstadt.de/de/fachbereich/professuren-und-gruppenleitungen/): one
     div.csc-default per category (h2: Professuren, Honorarprofessoren, Emeriti und Professoren im Ruhestand, ...; kept as `division`), each li an italic
-    'Family, Prof. Dr. Given' line followed by the group (<br>) and notes; everything from the first <br> on (group, institute heads) is dropped."""
+    'Family, Prof. Dr. Given' line followed by the group (<br>) and notes; everything from the first <br> on (group, institute heads) is dropped. The quote is the
+    printed line plus the category heading."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for block in soup.select('div.csc-default'):
@@ -8246,16 +8251,16 @@ def tudarmstadt_inf_prof_lists(h):
                     break
                 if isinstance(node, str):
                     parts.append(str(node))
-            text = ' '.join(''.join(parts).split())
-            note = re.findall(r'\(([^()]*)\)', text)
-            text = ' '.join(re.sub(r'\([^()]*\)', ' ', text).split())
+            printed = ' '.join(''.join(parts).split())
+            note = re.findall(r'\(([^()]*)\)', printed)
+            text = ' '.join(re.sub(r'\([^()]*\)', ' ', printed).split())
             if ',' not in text:
                 continue
-            name, prefix = _tuda_split_name(text)
+            name, segs = _tuda_split_name(text)
             a = li.find('a', href=True)
-            titles = [t for t in (prefix, section) if t]
             if name:
-                out.append(dict(name_listed=name, titles=titles + [n for n in note], homepage=a['href'].strip() if a else None, division=section, profile=None))
+                out.append(dict(name_listed=name, titles=segs + [section] + note, homepage=a['href'].strip() if a else None, division=section, profile=None,
+                                quote_name=printed, quote_parts=[printed, section]))
     return out
 
 

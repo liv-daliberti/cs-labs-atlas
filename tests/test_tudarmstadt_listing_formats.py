@@ -23,7 +23,7 @@ def test_lists_2017_names_titles_sections():
     rows = F.tudarmstadt_inf_prof_lists(LISTS_2017)
     assert len(rows) == 9
     assert _names(rows)[:3] == ['Carsten Binnig', 'Christian Bischof', 'Johannes Buchmann']
-    assert rows[1]['titles'] == ['Prof. Ph. D.', 'Professuren']
+    assert rows[1]['titles'] == ['Prof.', 'Ph. D.', 'Professuren']
     assert rows[0]['division'] == 'Professuren'
     assert [r['division'] for r in rows[3:8]] == ['Emeriti und Professoren im Ruhestand'] * 5
     enc = [r for r in rows if r['name_listed'] == 'José Luis Encarnação']
