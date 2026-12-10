@@ -137,13 +137,23 @@ unit = "College of Engineering"
 title_match = 'computer\s+science'
 coverage = "full"
 url = "https://csc.ncsu.edu/people/"
+  # Stage-0's csc.ncsu.edu/people/ is a single-profile script ("Person not found" in every archived capture 2016-2024), not a roster. The roster is the PHP
+  # "All Faculty" directory (csc.ncsu.edu/directories/faculty.php, archived 2016-2025H1; its nav links /directories/faculty.php since the 2016 capture) until
+  # the WordPress site (ncstate-theme-v4) with the group page /group/faculty/ (2025H2-).
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
-  url = "csc.ncsu.edu/people/"
+  url = "csc.ncsu.edu/directories/faculty.php"
   from = "20160101"
+  to = "20250630"
+  format = "ncsu_cs_any"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "csc.ncsu.edu/group/faculty/"
+  from = "20250701"
   to = "20261231"
-  format = "ncsu_faculty_cards"
+  format = "ncsu_cs_any"
 
 [[departments]]
 code = "ECE"
@@ -155,10 +165,17 @@ url = "https://ece.ncsu.edu/faculty/"
   [[departments.listings]]
   slot = "ECE faculty"
   kind = "main"
-  url = "ece.ncsu.edu/faculty/"
+  url = "www.ece.ncsu.edu/people/"
   from = "20160101"
+  to = "20180630"
+  format = "ncsu_ece_any"
+  [[departments.listings]]
+  slot = "ECE faculty"
+  kind = "main"
+  url = "ece.ncsu.edu/faculty/"
+  from = "20180701"
   to = "20261231"
-  format = "ncsu_faculty_cards"
+  format = "ncsu_ece_any"
 
 [[departments]]
 code = "STAT"
@@ -167,13 +184,67 @@ unit = "College of Sciences"
 title_match = 'statistics'
 coverage = "affiliated"
 url = "https://statistics.sciences.ncsu.edu/people/"
+  # www.stat.ncsu.edu/people/faculty.php shows one alphabetic group per page (A..F, G..H, I..N, O..S, T..Z; pager `?page_group=N`, not recognised by
+  # is_paged), so the five groups are five slots in one listing_group. statistics.sciences.ncsu.edu replaced it in 2019H2.
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "www.stat.ncsu.edu/people/faculty.php"
+  from = "20160101"
+  to = "20190630"
+  format = "ncsu_stat_any"
   [[departments.listings]]
   slot = "STAT faculty"
   kind = "main"
   url = "statistics.sciences.ncsu.edu/people/"
-  from = "20160101"
+  from = "20190701"
+  to = "20201231"
+  format = "ncsu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "statistics.sciences.ncsu.edu/group/faculty/"
+  from = "20210101"
   to = "20261231"
-  format = "ncsu_faculty_cards"
+  format = "ncsu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty G-H"
+  kind = "main"
+  url = "www.stat.ncsu.edu/people/faculty.php?page_group=2"
+  from = "20160101"
+  to = "20190630"
+  format = "ncsu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty I-N"
+  kind = "main"
+  url = "www.stat.ncsu.edu/people/faculty.php?page_group=3"
+  from = "20160101"
+  to = "20190630"
+  format = "ncsu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty O-S"
+  kind = "main"
+  url = "www.stat.ncsu.edu/people/faculty.php?page_group=4"
+  from = "20160101"
+  to = "20190630"
+  format = "ncsu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty T-Z"
+  kind = "main"
+  url = "www.stat.ncsu.edu/people/faculty.php?page_group=5"
+  from = "20160101"
+  to = "20190630"
+  format = "ncsu_stat_any"
+  [[departments.listing_groups]]
+  name = "faculty.php alphabetic groups 2016-2019H1"
+  from = "20160101"
+  to = "20190630"
+  slots = ["STAT faculty", "STAT faculty G-H", "STAT faculty I-N", "STAT faculty O-S", "STAT faculty T-Z"]
+  [[departments.listing_groups]]
+  name = "statistics.sciences.ncsu.edu 2019H2-2026"
+  from = "20190701"
+  to = "20261231"
+  slots = ["STAT faculty"]
 
 [[departments]]
 code = "ISE"
@@ -182,13 +253,16 @@ unit = "College of Engineering"
 title_match = 'industrial|systems\s+engineering'
 coverage = "affiliated"
 url = "https://ise.ncsu.edu/people/"
+listing_gaps = {2016 = "no roster capture: /directory/ is first archived 2017-01-04 (exact-URL CDX 2026-12-10); the only 2016 capture of the site people list is ise.ncsu.edu/people/ 2016H2, page 1 of an alphabetical archive of all people (students, staff, faculty; 20 per page on /people/page/N/, not archived before 2017), which is partial"}
+  # ise.ncsu.edu/people/ is an alphabetical archive of ALL people (students, staff, faculty), 20 per page on `/people/page/N/` (not recognised by
+  # page_links); the single-page "Faculty and Staff Directory" /directory/ (archived 2017-2026) is the roster.
   [[departments.listings]]
   slot = "ISE faculty"
   kind = "main"
-  url = "ise.ncsu.edu/people/"
-  from = "20160101"
+  url = "ise.ncsu.edu/directory/"
+  from = "20170101"
   to = "20261231"
-  format = "ncsu_faculty_cards"
+  format = "ncsu_ise_any"
 
 [[departments]]
 code = "IAA"
@@ -197,13 +271,14 @@ unit = "Graduate School"
 title_match = 'advanced\s+analytics'
 coverage = "affiliated"
 url = "https://analytics.ncsu.edu/people/"
+  # analytics.ncsu.edu/people/ and /group/faculty/ have no archived 200 capture; the 2016-2025 page is the hand-built "Faculty and Staff" table at ?page_id=3.
   [[departments.listings]]
   slot = "IAA faculty"
   kind = "main"
-  url = "analytics.ncsu.edu/people/"
+  url = "analytics.ncsu.edu/?page_id=3"
   from = "20160101"
   to = "20261231"
-  format = "ncsu_faculty_cards"
+  format = "ncsu_iaa_any"
 
 [thesis]
 kind = "dspace"
