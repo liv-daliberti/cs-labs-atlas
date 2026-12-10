@@ -349,3 +349,60 @@ def test_sonar_asks_only_ids_named_by_known_urls_and_takes_unrestricted_pdfs():
                                      dict(key='fulltext-pdf.jpg'), dict(key='embargoed.pdf', restriction=dict(restricted=True))]))
     assert SO.open_pdf_keys(rec) == ['fulltext.pdf']
     assert SO.open_pdf_keys(dict(metadata=dict(_files=[]))) == []
+
+
+def test_dspace_rest_names_only_known_handles_and_never_asks_the_barred_repositories():
+    from channels import dspace_rest as DR
+    ps, _ = papers(known=defaultdict(set, {'w1': {'https://hdl.handle.net/10125/106710', 'https://www.zora.uzh.ch/handle/20.500.14742/223045',
+                                                 'https://hdl.handle.net/20.500.11850/12345', 'https://hdl.handle.net/2027.42/99',
+                                                 'https://hdl.handle.net/1721.1/5', 'https://hdl.handle.net/20.500.14299/240536',
+                                                 'https://deepblue.lib.umich.edu/handle/2027.42/1', 'https://infoscience.epfl.ch/handle/x/1'}}))
+    assert DR.refs(ps[0].known) == [(None, '10125/106710'), ('www.zora.uzh.ch', '20.500.14742/223045')]
+    assert DR.APPLIES('cmu', ps[0]) and not DR.APPLIES('cmu', ps[1])
+    assert DR.is_dspace7(dict(dspaceVersion='DSpace 7.6.1')) and DR.is_dspace7(dict(dspaceVersion='DSpace 9.4'))
+    assert not DR.is_dspace7(dict(dspaceVersion='DSpace 6.3')) and not DR.is_dspace7({})
+    bs = lambda *fs: dict(bitstreams=dict(_embedded=dict(bitstreams=[dict(uuid=u, name=n, sizeBytes=s) for u, n, s in fs])))
+    bundles = dict(_embedded=dict(bundles=[dict(name='LICENSE', _embedded=bs(('l', 'a.pdf', 9999))),
+                                           dict(name='ORIGINAL', _embedded=bs(('a', 'paper.pdf', 100), ('b', 'paper-final.pdf', 900),
+                                                                              ('c', 'license.pdf', 5000), ('d', 'data.zip', 9000)))]))
+    assert DR.pick_pdf(bundles) == ('b', 'paper-final.pdf', 900)
+    assert DR.pick_pdf(dict(_embedded=dict(bundles=[]))) is None
+
+
+def test_dspace_rest_discover_end_to_end_with_a_fake_session():
+    from channels import dspace_rest as DR
+    ps, known = papers(known=defaultdict(set, {'w1': {'https://hdl.handle.net/10125/1'}, 'w2': {'https://iris.example.it/handle/11/2'}}))
+    ROBOTS = 'User-agent: *\nDisallow: /search\n'
+    bundles = {'_embedded': {'bundles': [{'name': 'ORIGINAL', '_embedded': {'bitstreams': {'_embedded': {'bitstreams': [
+        {'uuid': 'u1', 'name': 'x.pdf', 'sizeBytes': 5}]}}}}]}}
+    class R:
+        def __init__(s, code=200, js=None, text='', ct='application/json'):
+            s.status_code, s._js, s.text, s.headers, s.url, s.content = code, js, text, {'content-type': ct}, 'https://x/', b'x'
+        def json(s):
+            return s._js
+    class S:
+        headers = {'User-Agent': 'test'}
+        calls = []
+        def get(s, url, **kw):
+            s.calls.append(url)
+            if 'hdl.handle.net/api' in url:
+                return R(js=dict(values=[dict(type='URL', data=dict(value='https://scholarspace.example.edu/handle/10125/1'))]))
+            if url.endswith('/robots.txt'):
+                return R(text=ROBOTS, ct='text/plain')
+            if url.endswith('/server/api'):
+                return R(js=dict(dspaceVersion='DSpace 7.6')) if 'scholarspace' in url else R(404, text='nope', ct='text/html')
+            if 'pid/find' in url:
+                return R(js=dict(type='item', uuid='it1'))
+            if 'authorizations' in url:
+                return R(js=dict(_embedded=dict(authorizations=[dict(id='a')])))
+            return R(js=bundles)
+    class Ctx:
+        n = __import__('collections').Counter()
+        s = S()
+        def session(self): return self.s
+        def result(self, p, status, urls=(), query=None, detail=None): return CH.Result(p.key, p.work_id, status, urls, query, detail)
+    DR.DELAY = 0
+    res = list(DR.discover('cmu', [ps[0], ps[1]], Ctx()))
+    assert [r.status for r in res] == ['found', 'none']
+    assert res[0].urls[0]['url'] == 'https://scholarspace.example.edu/server/api/core/bitstreams/u1/content'
+    assert Ctx.n['dspace_rest_hosts_ok'] == 1 and Ctx.n['dspace_rest_hosts_not7'] == 1
