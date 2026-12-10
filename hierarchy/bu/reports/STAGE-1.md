@@ -22,14 +22,27 @@ Jobs 32810452-32810457 (bu-chain.txt). Link 1 timed out at 59 min and resumed; l
 Distinct people per year, CS: 2016 40, 2017 54, 2018 51, 2019 59, 2020 65, 2021 72, 2022 73, 2023 72, 2024 88, 2025 87, 2026 90 (all groups, incl. Affiliated Faculty, Lecturers, Adjunct, Emeritus from 2025).
 CDS: 2020 30 (founding members, names only), 2021 41, 2022 46, 2023 47, 2024 60, 2025 66, 2026 69.
 
-## Open years (listing_gaps in the charter; no waivers)
-- CS 2023H2: no archived 200 capture of the roster URL (with or without slash).
-- CDS 2016-2019: unit not yet in existence / no archived site before 2020-04-22.
-- CDS 2020H2, 2022H1, 2023H2: no roster capture in those half-years.
-Gate reports roster_years_open 4 (CDS 2016-2019); CS none.
+## Open years: gap-closing pass 2026-12-10 (owner: no accepted gaps; branch agent/bu-s1gap, task BU-S1GAP-1210)
+Before: CS 2023H2; CDS 2016-2019, 2020H2, 2022H1, 2023H2 (gate: reviewed_gap_years 8, roster_years_open 4). After: nothing could be closed from the sources the ladder allows; the charter's `listing_gaps` now record each half-year as NOT APPLICABLE (CDS 2016-2019, with citations) or UNRESOLVED (CS 2023H2, CDS 2020H2, 2022H1, 2023H2) with the ladder log. Gate counts are unchanged (8 entries; the gate does not read the not-applicable wording, so roster_years_open stays 4 for CDS 2016-2019).
+
+CDS 2016-2019, not applicable (founding evidence): BU Today 2019-06-25 "BU Establishing New Data Sciences Faculty Unit" (www.bu.edu/articles/2019/data-science-faculty; also www.bu.edu/cs/2019/06/25/...): President and Provost would propose the Faculty of Computing & Data Sciences to the Trustees; a Task Force to Envision Data Sciences recommended it. BU Today 2019-09-30 (www.bu.edu/articles/2019/data-sciences-center-approval/): the Trustees approved it on 2019-09-20, to be led by a new associate provost. Provost's office 2020-01-31: advisory committees appointed to help form it (www.bu.edu/provost/2020/01/31/...). First archived site 2020-04-22. No predecessor with its own faculty was found: the Hariri Institute is a separate centre (stays HIC), and the 2019 articles do not name it a predecessor. 2019 is the approval year (no members, no site), so it is also not applicable; recommend the owner confirm that reading.
+
+Source ladder log, per half-year (Wayback exact-URL CDX, any status, 2020-2024; the CDX key ignores scheme and www, so http/https/www/bare variants are one query):
+- CS 2023H2. Step 1: /cs/people/faculty (with/without slash) 2023-03-07 then 2024-01-03; /cs/people-2/faculty/ one 2023-03-07 revisit record; cs.bu.edu only redirects. Step 2: /cs/people/faculty-leadership/ 2023-11-29 (200, fetched) lists 9 leadership names (Matta, Ene, Papadakis-Kanaris, Sullivan, Erdos, Whiting, Drori, Gaboardi, Betke), all 9 also on the 2023H1 roster (72) and 2024H1 roster (84): a 9-person partial, not a roster (not written into the rows); /cs/people/department-staff/ is staff. Step 3: see Bulletin below. Step 4: no JSON. Step 5: needed (per-person www.bu.edu/cs/profiles/<slug>/ dated 2023H2).
+- CDS 2020H2. /founding-members/ 200 on 2020-05-26/28 and 2020-06-20 only (404 by 2024); /people/ 2020-05-28, 2020-06-20 then 2021-02; /people/faculty/ first 2021-02-01; /cds-faculty/faculty/ and /cds/faculty/ never captured. 2020H2 pages: homepage 2020-07-22, news posts, PhD page, faculty positions, newsletter; none lists faculty. Step 5 needed (cds-faculty/profile/<slug>/).
+- CDS 2022H1. /people/faculty/ 2021-02..2021-11-29, nothing until 2024 301s; /culture-community/faculty/ from 2022-11-28; hubs /people/ (2022-06-30) and /culture-community/ (from 2022-09-27) list no faculty. Step 5 needed.
+- CDS 2023H2. /culture-community/faculty/ 2023-03-23 and 2024-01-19, none between; /faculty/core/ none; the /culture-community/ hub of 2023-09-28 (fetched) has no profile list. Step 5 needed.
+- Step 4 (JSON): exact/prefix CDX of /cds-faculty/wp-json/wp/v2/profile 2020-07..2024-01 returns 0 captures; only the wp-json root (2020-11-01) is archived. The CDS directory is server-rendered WordPress, not script-filled.
+- Bulletin (step 3). The BU Bulletin is www.bu.edu/academics/bulletin/ (bulletin.bu.edu does not exist); archive index www.bu.edu/academics/bulletin/archive/ lists editions per academic year (CAS 2010/11-2025/26, CDS 2021/22-2025/26) at www.bu.edu/academics/archive/YYYY-YYYY/{cas,cds}/, so the edition year is in the URL (no dating tool needed). But the current CAS Computer Science program page has headings Computer Science / Related Programs / Related Bulletin Pages / Beyond the Bulletin only: no faculty by rank, no edition text, and the bulletin's faculty URLs are policy pages. The live www.bu.edu/robots.txt has `User-agent: *` `Disallow: /academics/archive/`, so the archive paths were not read live and Wayback copies were not pursued (the current structure carries no faculty lists).
+
+Robots (D-0141), www.bu.edu live 2026-12-10: the file has a group naming ClaudeBot (with GPTBot, CCBot, Bytespider, Applebot, Amazonbot and others), added 2026-06-11, whose rules are `Disallow: /*/calendar/`, `/*/events/`, `/phpbin/calendar/` and `Crawl-delay: 15`. It names our crawler but its disallows match none of the roster, profile or hub paths used here; Crawl-delay 15 binds (the kit throttles per host). No other new host. bulletin.bu.edu: no DNS. Wayback was used only for pages 2020-2024 of www.bu.edu; the archived www.bu.edu/robots.txt of 2023-08-28 (Wayback 20230828202314) names no Claude or anthropic crawler (D-0141); the ClaudeBot group is a 2026 addition.
+
+## Tooling needs
+1. Per-person profile evidence (step 5) for CS 2023H2 and CDS 2020H2, 2022H1, 2023H2 (BU profiles live at www.bu.edu/cs/profiles/<slug>/ and www.bu.edu/cds-faculty/profile/<slug>/).
+2. The gate does not understand "not applicable" for pre-founding years (roster_years_open stays 4 for CDS).
 
 ## Gate
-`bin/atlas stage-gate bu 0 1`: stage 0 pass, stage 1 pass (2 departments, 8 reviewed gap years).
+`bin/atlas stage-gate bu 0 1`: stage 0 pass, stage 1 pass (2 departments, 8 reviewed gap years; re-run 2026-12-10 after the gap pass, no overlay tree needed because no reviewed file changed).
 
 ## New reviewed files
 None; no live supplement or rendered roster.
