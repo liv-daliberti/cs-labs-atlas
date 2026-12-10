@@ -120,20 +120,17 @@ unit = "Faculty of Arts and Sciences, Yale University (School of Engineering and
 title_match = 'computer science|\bprofessor\b'
 coverage = "full"
 url = "https://engineering.yale.edu/academic-study/departments/computer-science/faculty"
+  # Stage 1 (2026-12-10): one era. cpsc.yale.edu/people/faculty (Drupal 7 table, one page, 20-39 people) has 200 captures 2016-01..2025-04-01.
+  # The CS site moved to engineering.yale.edu in April 2025 (cpsc last 200 capture 2025-04-01, engineering CS faculty first 2025-04-11). The engineering page
+  # fills its roster in the browser (Vue block POSTs .../faculty/load_faculty/4841), so its archived HTML holds no people: it is NOT a planner slot;
+  # 2025H2-2026 enter as a rendered live roster (reviewed/live-listing-sources.json, Phase B).
   [[departments.listings]]
-  slot = "CS faculty (current, engineering.yale.edu)"
-  kind = "main"
-  url = "engineering.yale.edu/academic-study/departments/computer-science/faculty"
-  from = "20160101"
-  to = "20261231"
-  format = ""
-  [[departments.listings]]
-  slot = "CS faculty (cpsc, older host)"
+  slot = "CS faculty (cpsc.yale.edu)"
   kind = "main"
   url = "cpsc.yale.edu/people/faculty"
   from = "20160101"
-  to = "20261231"
-  format = ""
+  to = "20250630"
+  format = "yale_cpsc_table"
 
 # Affiliated units: Electrical Engineering is separate from CS (affiliated, never combined EECS). The others are computing-heavy units, each with one reason.
 # Listing URLs are those known at stage 0 (probed 2026-12-09); stage 1 finds the era URLs.
