@@ -8167,3 +8167,11 @@ def sfu_siat_any(h):
 
 
 FORMATS['sfu_siat_any'] = (sfu_siat_any, re.compile(r'class="custom isotope"|profile-item-info-name|/siat/people/[a-z-]+/[a-z-]+\.html">[^<]+</a></h3>'))
+
+
+def sfu_cs_any(h):
+    """Dispatch for the one CS slot: the 2016-2024 `div.text` h4 page or, from the 2024-12 move to /fas/computing/, the CLF directory."""
+    return sfu_clf_directory(h) if 'clf-fdi' in h else sfu_cs_text_h4(h)
+
+
+FORMATS['sfu_cs_any'] = (sfu_cs_any, re.compile(r'class="clf-fdi"|Profile\s*(?:&amp;|&)\s*Contact Information'))

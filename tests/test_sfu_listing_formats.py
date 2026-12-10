@@ -1,5 +1,5 @@
 """Simon Fraser University listing formats. Fixtures are entries cut from real stored Wayback captures: CS www.sfu.ca/computing/people/faculty.html (20160605, 20200503,
-20240523), ENSC www.ensc.sfu.ca/people/faculty/ (20160627) and www.sfu.ca/fas/schools/engineering-science/faculty/ (20241101), STAT www.stat.sfu.ca/people/faculty.html
+20240523) and www.sfu.ca/fas/computing/people/faculty.html (20250624), ENSC www.ensc.sfu.ca/people/faculty/ (20160627) and www.sfu.ca/fas/schools/engineering-science/faculty/ (20241101), STAT www.stat.sfu.ca/people/faculty.html
 (20160522, 20200812) and www.sfu.ca/stat-actsci/department/faculty/faculty-regular.html (20240725), SIAT www.sfu.ca/siat/people/faculty.html (20160531) and
 research-faculty.html (20200511, 20240416). Contact lines are stripped; e-mail addresses are replaced by person@sfu.ca."""
 import importlib.util
@@ -118,3 +118,14 @@ def test_clf_ignores_commented_old_items():
 def test_not_paged():
     for k in ('CS2016', 'CS2024', 'SIAT2024', 'STAT2024', 'ENSC2024'):
         assert not F.is_paged(globals()[k])
+
+CS2025 = '<html><body><h2>School of Computing Science</h2><div class="clf-fdi">\n<div class="clf-fdi__image">\n<a href="/fas/computing/people/faculty/faculty-members/yagiz-aksoy.html"><img onerror="this.onerror=null;this.src=\'/etc/designs/clf/clientlibs/faculty-profile/silhouette.png\';" src="/content/sfu/fas/computing/people/faculty/faculty-members/yagiz-aksoy.img.-370524598.png"/></a>\n</div>\n<div class="clf-fdi__profile">\n<a class="faculty-name" href="/fas/computing/people/faculty/faculty-members/yagiz-aksoy.html">Aksoy, Yagiz</a>\n<span class="position">Assistant Professor</span>\n\n\n<a arial-label="office" class="faculty-profile-icon office" href="https://roomfinder.sfu.ca/apps/sfuroomfinder_web/?q=TASC1%209019" target="_blank" title="office"><span>TASC1 9019</span></a>\n</div>\n</div><div class="clf-fdi">\n<div class="clf-fdi__image">\n<a href="/fas/computing/people/faculty/faculty-members/alaa-alameldeen.html"><img onerror="this.onerror=null;this.src=\'/etc/designs/clf/clientlibs/faculty-profile/silhouette.png\';" src="/content/sfu/fas/computing/people/faculty/faculty-members/alaa-alameldeen.img.547765910.png"/></a>\n</div>\n<div class="clf-fdi__profile">\n<a class="faculty-name" href="/fas/computing/people/faculty/faculty-members/alaa-alameldeen.html">Alameldeen, Alaa</a>\n<span class="position">Associate Professor</span>\n\n\n<a arial-label="office" class="faculty-profile-icon office" href="https://roomfinder.sfu.ca/apps/sfuroomfinder_web/?q=TASC1%209011" target="_blank" title="office"><span>TASC1 9011</span></a>\n</div>\n</div><h2><a id="emeriti"></a>Emeriti &amp; Retired Faculty</h2><div class="clf-fdi">\n<div class="clf-fdi__image">\n<a href="/fas/computing/people/faculty/emeriti-faculty-members/stella.html"><img onerror="this.onerror=null;this.src=\'/etc/designs/clf/clientlibs/faculty-profile/silhouette.png\';" src="/content/sfu/fas/computing/people/faculty/emeriti-faculty-members/stella.img.-1749080009.png"/></a>\n</div>\n<div class="clf-fdi__profile">\n<a class="faculty-name" href="/fas/computing/people/faculty/emeriti-faculty-members/stella.html">Atkins, Stella</a>\n<span class="position">Professor Emeritus</span>\n\n\n<a arial-label="office" class="faculty-profile-icon office" href="" target="_blank" title="office"><span></span></a>\n</div>\n</div></body></html>'
+
+
+def test_cs2025_clf_with_dispatch():
+    rows = F.sfu_cs_any(CS2025)
+    assert [r['name_listed'] for r in rows] == ['Aksoy, Yagiz', 'Alameldeen, Alaa', 'Atkins, Stella']
+    assert [r['titles'] for r in rows] == [['Assistant Professor'], ['Associate Professor'], ['Professor Emeritus']]
+    assert [r['division'] for r in rows] == ['School of Computing Science'] * 2 + ['Emeriti & Retired Faculty']
+    assert len(F.sfu_cs_any(CS2016)) == 3
+    assert not F.is_paged(CS2025)
