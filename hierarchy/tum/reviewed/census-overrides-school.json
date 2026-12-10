@@ -1343,7 +1343,49 @@
     "quote": "Prof. Dr.-Ing. Rolf Witzmann Professur Elektrische Energieversorgungsnetze Professor im Ruhestand seit 01.10.2023 School TUM School of Engineering and Design"
    }
   ],
-  "why_home_department": "homes audit r3 class rework (claude-cohort-stage3-1204): TUM professor profile names his school (retired 2023)"
+  "why_home_department": "homes audit r3 class rework (claude-cohort-stage3-1204): TUM professor profile names his school (retired 2023)",
+  "periods": [
+   {
+    "id": "override_period_gaps_tum_rolf_witzmann",
+    "start": "2023",
+    "end": null,
+    "asof": "2026-12-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.professoren.tum.de/witzmann-rolf",
+      "sha256": "80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04",
+      "quote": "Prof. Dr.-Ing. Rolf Witzmann Professur Elektrische Energieversorgungsnetze Professor im Ruhestand seit 01.10.2023",
+      "observed": "2023",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20240525182022id_/https://www.professoren.tum.de/witzmann-rolf",
+      "sha256": "c97b0147a3276940625b0625cdb43843e80eec254b851c597049449e994309b7",
+      "quote": "Rolf Witzmann Professur Elektrische Energieversorgungsnetze Professor",
+      "observed": "2024-05-25",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20250418172024id_/https://www.professoren.tum.de/witzmann-rolf",
+      "sha256": "d963b6163ed728745f682c665a55100df7b4002db8f43ff8d524af12a2d40a07",
+      "quote": "Rolf Witzmann Professur Elektrische Energieversorgungsnetze Professor",
+      "observed": "2025-04-18",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://www.professoren.tum.de/witzmann-rolf",
+      "sha256": "80b72178e4781012d1b8605a81301158246de915c45dd266e6fd41b0561d8f04",
+      "quote": "Rolf Witzmann Professur Elektrische Energieversorgungsnetze Professor",
+      "observed": "2026-12-03T18:15:56",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2023-2026: listings, and for the gap years [2024, 2025] dated Wayback captures naming the PI with a professor title (hierarchy/tum/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Phaedon-Stelios Koutsourelakis": {
   "home_department": "Engineering and Design",
@@ -2171,5 +2213,21 @@
     }
    ]
   }
+ },
+ "Peter Hubwieser": {
+  "unproven_years": [
+   2019,
+   2020,
+   2021
+  ],
+  "why_unproven": "Second look 2026-11-04: 18 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2019, 2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Ernst Mayr": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020
+  ],
+  "why_unproven": "Second look 2026-11-04: 19 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }
