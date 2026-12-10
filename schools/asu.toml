@@ -85,6 +85,105 @@ title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
 coverage = "full"
 url = "https://scai.engineering.asu.edu/"
 listing_gaps = {}
+  [[departments.listings]]
+  slot = "SCAI faculty"
+  kind = "main"
+  url = "cidse.engineering.asu.edu/facultyandresearch/directory/faculty/"
+  from = "20160101"
+  to = "20190824"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI faculty"
+  kind = "main"
+  url = "cidse.engineering.asu.edu/faculty/"
+  from = "20190825"
+  to = "20210915"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI faculty"
+  kind = "main"
+  url = "scai.engineering.asu.edu/faculty/"
+  from = "20210916"
+  to = "20240630"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI faculty"
+  kind = "main"
+  url = "faculty.engineering.asu.edu/directory/scai/rank/"
+  from = "20240701"
+  to = "20261231"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI lecturers and research faculty"
+  kind = "lecturer"
+  url = "cidse.engineering.asu.edu/facultyandresearch/directory/lecturers-and-research-faculty/"
+  from = "20160101"
+  to = "20190824"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI instructional faculty"
+  kind = "lecturer"
+  url = "cidse.engineering.asu.edu/faculty/instructional-faculty/"
+  from = "20190825"
+  to = "20210915"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI instructional faculty"
+  kind = "lecturer"
+  url = "scai.engineering.asu.edu/instructional-faculty/"
+  from = "20210916"
+  to = "20240630"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI research faculty"
+  kind = "research"
+  url = "cidse.engineering.asu.edu/research-faculty/"
+  from = "20190101"
+  to = "20210915"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI research faculty"
+  kind = "research"
+  url = "scai.engineering.asu.edu/research-faculty/"
+  from = "20210916"
+  to = "20240630"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI emeritus"
+  kind = "emeritus"
+  url = "cidse.engineering.asu.edu/facultyandresearch/directory/emeritus/"
+  from = "20160101"
+  to = "20190824"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI emeritus"
+  kind = "emeritus"
+  url = "cidse.engineering.asu.edu/emeritus/"
+  from = "20190825"
+  to = "20210915"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "SCAI emeritus"
+  kind = "emeritus"
+  url = "scai.engineering.asu.edu/faculty/emeritus/"
+  from = "20210916"
+  to = "20261231"
+  format = "asu_scai_any"
+  [[departments.listing_groups]]
+  name = "SCAI 2016 to mid-2019 (portfolio directory pages)"
+  from = "20160101"
+  to = "20190824"
+  slots = ["SCAI faculty", "SCAI lecturers and research faculty", "SCAI emeritus"]
+  [[departments.listing_groups]]
+  name = "SCAI mid-2019 to mid-2021 (CIDSE Divi pages)"
+  from = "20190825"
+  to = "20210915"
+  slots = ["SCAI faculty", "SCAI instructional faculty", "SCAI research faculty", "SCAI emeritus"]
+  [[departments.listing_groups]]
+  name = "SCAI 2021-09 to 2024-06 (SCAI Divi pages)"
+  from = "20210916"
+  to = "20240630"
+  slots = ["SCAI faculty", "SCAI instructional faculty", "SCAI research faculty", "SCAI emeritus"]
 
 # ECEE: separate ECE school of the Fulton Schools (not combined EECS): affiliated.
 [[departments]]
@@ -95,6 +194,34 @@ title_match = 'professor|lecturer|faculty|research|emerit|adjunct|instructor'
 coverage = "affiliated"
 url = "https://ecee.engineering.asu.edu/"
 listing_gaps = {}
+  [[departments.listings]]
+  slot = "ECEE directory"
+  kind = "main"
+  url = "ecee.engineering.asu.edu/directory/"
+  from = "20160101"
+  to = "20190819"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "ECEE directory"
+  kind = "main"
+  url = "ecee.engineering.asu.edu/directory-page/"
+  from = "20190820"
+  to = "20230208"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "ECEE directory"
+  kind = "main"
+  url = "ecee.engineering.asu.edu/directory/"
+  from = "20230209"
+  to = "20240803"
+  format = "asu_scai_any"
+  [[departments.listings]]
+  slot = "ECEE directory"
+  kind = "main"
+  url = "faculty.engineering.asu.edu/directory/ecee/rank/"
+  from = "20240804"
+  to = "20261231"
+  format = "asu_scai_any"
 
 # Considered and not entered at stage 0 (no separate faculty listing confirmed yet; stage 1 decides): School of Arts, Media and Engineering (ame.asu.edu),
 # Decision Theater (staff/fellows, not a faculty roster), the polytechnic School of Manufacturing Systems and Networks (Fulton Schools, Polytechnic campus).
@@ -156,6 +283,12 @@ host = "scai.engineering.asu.edu"
 use = "live"
 purpose = "School of Computing and Augmented Intelligence faculty"
 probe = "https://scai.engineering.asu.edu/"
+
+[[hosts]]
+host = "faculty.engineering.asu.edu"
+use = "live"
+purpose = "Fulton Schools faculty web directory (SCAI and ECEE rosters since 2024; the roster is built in the browser)"
+probe = "https://faculty.engineering.asu.edu/directory/"
 
 [[hosts]]
 host = "ecee.engineering.asu.edu"
