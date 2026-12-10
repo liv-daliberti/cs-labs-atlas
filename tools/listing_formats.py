@@ -7988,3 +7988,182 @@ def rice_cs_any(h):  # noqa: F811  (extends the dispatch with the rendered 2026 
 
 
 FORMATS['rice_cs_any'] = (rice_cs_any, re.compile(r'"type"\s*:\s*"node--profile"|lvPeople_lblPeopleTitle|<h3>\s*Department Faculty</h3>|class="card card--bio"'))
+
+
+# --- Simon Fraser University (sfu) ---------------------------------------------------------------------------------------------------------------------------
+def _sfu_clean(t):
+    return ' '.join((t or '').replace('\xa0', ' ').split())
+
+
+def sfu_cs_text_h4(h):
+    """SFU School of Computing Science 2016-2026 (www.sfu.ca/computing/people/faculty.html, from late 2024 www.sfu.ca/fas/computing/people/faculty.html): one
+    `div.text` per person whose first <h4> reads 'Name, Title' (any further <h4> is a role line, e.g. 'Associate Director ...'); the 'Profile & Contact Information'
+    link is the profile and 'Home Page' the homepage. Area, e-mail and phone lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for box in soup.select('div.text'):
+        h4s = box.find_all('h4')
+        link = box.find('a', string=re.compile(r'Profile'))
+        if not h4s or link is None:
+            continue
+        first = _sfu_clean(h4s[0].get_text(' ', strip=True))
+        name, sep, title = first.partition(',')
+        name, title = name.strip(), title.strip()
+        if not name:
+            continue
+        titles = ([title] if title else []) + [t for t in (_sfu_clean(x.get_text(' ', strip=True)) for x in h4s[1:]) if t]
+        home = box.find('a', string=re.compile(r'Home\s*Page'))
+        key = (name, link.get('href'))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(dict(name_listed=name, titles=titles, profile=link.get('href'), homepage=home.get('href') if home else None, division='Faculty',
+                        quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['sfu_cs_text_h4'] = (sfu_cs_text_h4, re.compile(r'Profile\s*(?:&amp;|&)\s*Contact Information'))
+
+
+def sfu_clf_directory(h):
+    """SFU Faculty of Applied Sciences / Science CLF directory (ENSC www.sfu.ca/fas/schools/engineering-science/faculty.html and STAT www.sfu.ca/stat-actsci/department/
+    faculty/*.html, 2021-): div.clf-fdi, a.faculty-name ('Altman, Rachel', kept as printed) and span.position. The same markup is repeated inside an HTML comment
+    ('old clf faculty directory item') which is ignored; phone, e-mail and office links are never read. `division` is the nearest preceding heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for item in soup.select('div.clf-fdi'):
+        a = item.select_one('a.faculty-name')
+        if a is None:
+            continue
+        name = _sfu_clean(a.get_text(' ', strip=True))
+        pos = item.select_one('span.position')
+        titles = [_sfu_clean(pos.get_text(' ', strip=True))] if pos and _sfu_clean(pos.get_text(' ', strip=True)) else []
+        head = item.find_previous(['h2', 'h3'])
+        division = _sfu_clean(head.get_text(' ', strip=True)) if head else 'Faculty'
+        key = (name, a.get('href'))
+        if not name or key in seen:
+            continue
+        seen.add(key)
+        out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=division, quote_parts=[name] + titles))
+    return out
+
+
+FORMATS['sfu_clf_directory'] = (sfu_clf_directory, re.compile(r'class="clf-fdi"'))
+
+
+def sfu_ensc_old_rows(h):
+    """SFU Engineering Science legacy site 2016-2021 (www.ensc.sfu.ca/people/faculty/): table rows with a thumbnail (images/faculty/thumb) and a cell whose first
+    link is the person ('John C. Dill'); the rows are grouped under full-width heading cells ('Faculty', 'Professor Emeritus', 'Visiting, Associate, and Adjunct
+    Professors'), kept as the title and division. Research-area text is never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, group, seen = [], 'Faculty', set()
+    for tr in soup.find_all('tr'):
+        tds = tr.find_all('td', recursive=False)
+        if len(tds) == 1 and tds[0].get('colspan') == '2':
+            t = _sfu_clean(tds[0].get_text(' ', strip=True))
+            if t and not t.startswith('Site by'):
+                group = t
+            continue
+        if len(tds) != 2 or not tds[0].find('img', src=re.compile(r'faculty/thumb')):
+            continue
+        a = next((x for x in tds[1].find_all('a') if _sfu_clean(x.get_text(' ', strip=True))), None)
+        if a is None:
+            continue
+        name = _sfu_clean(a.get_text(' ', strip=True))
+        if name in seen:
+            continue
+        seen.add(name)
+        out.append(dict(name_listed=name, titles=[group], profile=a.get('href'), homepage=None, division=group, quote_parts=[name, group]))
+    return out
+
+
+FORMATS['sfu_ensc_old_rows'] = (sfu_ensc_old_rows, re.compile(r'images/faculty/thumb/'))
+
+
+def sfu_ensc_any(h):
+    """Dispatch for the one ENSC slot: the legacy 2016-2021 table or the 2024- CLF directory."""
+    return sfu_clf_directory(h) if 'clf-fdi' in h else sfu_ensc_old_rows(h)
+
+
+FORMATS['sfu_ensc_any'] = (sfu_ensc_any, re.compile(r'class="clf-fdi"|images/faculty/thumb/'))
+
+
+def sfu_stat_tables(h):
+    """SFU Statistics and Actuarial Science legacy site 2016-2021 (www.stat.sfu.ca/people/faculty.html): tables headed by a <th> ('Faculty', 'Limited Term',
+    'Emeritus Faculty', 'Associate Faculty', 'Visiting Professor'); the name is in the first cell ('Altman, Rachel'), the table's own heading is the title and
+    division. The research-area, e-mail, phone and office columns are never read; filler rows (non-breaking spaces) are skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for table in soup.find_all('table'):
+        th = table.find('th')
+        if th is None:
+            continue
+        group = _sfu_clean(th.get_text(' ', strip=True))
+        if group in ('', 'NAME', 'Name'):
+            prev = table.find_previous(['h3', 'h4'])
+            group = _sfu_clean(prev.get_text(' ', strip=True)) if prev else 'Faculty'
+        for tr in table.find_all('tr'):
+            td = tr.find('td')
+            if td is None:
+                continue
+            a = td.find('a', href=True)
+            name = _sfu_clean(td.find('a').get_text(' ', strip=True) if td.find('a') and _sfu_clean(td.find('a').get_text(' ', strip=True)) else td.get_text(' ', strip=True))
+            if not name or ',' not in name or (name, group) in seen:
+                continue
+            seen.add((name, group))
+            out.append(dict(name_listed=name, titles=[group], profile=None, homepage=a.get('href') if a else None, division=group, quote_parts=[name, group]))
+    return out
+
+
+FORMATS['sfu_stat_tables'] = (sfu_stat_tables, re.compile(r'<th[^>]*>\s*(?:<h3>)?\s*(?:Faculty|NAME)'))
+
+
+def sfu_stat_any(h):
+    """Dispatch for the one STAT slot: the 2016-2021 tables or the 2021- CLF directory."""
+    return sfu_clf_directory(h) if 'clf-fdi' in h else sfu_stat_tables(h)
+
+
+FORMATS['sfu_stat_any'] = (sfu_stat_any, re.compile(r'class="clf-fdi"|<th[^>]*>\s*(?:<h3>)?\s*(?:Faculty|NAME)'))
+
+
+def sfu_siat_any(h):
+    """SFU School of Interactive Arts and Technology faculty pages, three markups: 2016-2018 (people/faculty.html) `ul.isotope` items with a .profile paragraph
+    (strong name, then the title as the first text line after <br>); 2019-2021 `div.profile-item` (h2.profile-item-info-name, h3.profile-item-info-position);
+    2021- a `div.text` holding <h3><a>Name</a></h3> and one or more <h5> titles. E-mail, phone and office lines are never read. `division` is the page's <h1>."""
+    soup = BeautifulSoup(h, 'html.parser')
+    h1 = soup.find('h1')
+    division = _sfu_clean(h1.get_text(' ', strip=True)) if h1 else 'Faculty'
+    out, seen = [], set()
+
+    def add(name, titles, profile):
+        name = _sfu_clean(name)
+        if name and (name, profile) not in seen:
+            seen.add((name, profile))
+            out.append(dict(name_listed=name, titles=titles, profile=profile, homepage=None, division=division, quote_parts=[name] + titles))
+
+    for li in soup.select('ul.isotope li'):
+        strong = li.select_one('div.profile strong')
+        p = li.select_one('div.profile p')
+        if strong is None or p is None:
+            continue
+        lines = [_sfu_clean(x) for x in p.get_text('\n').split('\n')]
+        lines = [x for x in lines if x and not re.match(r'(Email|Phone|Office)\b', x)]
+        title = [x for x in lines if x != _sfu_clean(strong.get_text(' ', strip=True))][:1]
+        a = strong.find_parent('a')
+        add(strong.get_text(' ', strip=True), title, a.get('href') if a else None)
+    for item in soup.select('div.profile-item'):
+        nm = item.select_one('.profile-item-info-name')
+        pos = item.select_one('.profile-item-info-position')
+        a = item.select_one('a.profile-item-link')
+        if nm is not None:
+            add(nm.get_text(' ', strip=True), [_sfu_clean(pos.get_text(' ', strip=True))] if pos and _sfu_clean(pos.get_text(' ', strip=True)) else [], a.get('href') if a else None)
+    for box in soup.select('div.text'):
+        h3 = box.find('h3', recursive=False) or (box.find('div', recursive=False) and box.find('div', recursive=False).find('h3', recursive=False))
+        if h3 is None or h3.find('a') is None or '/siat/people/' not in (h3.find('a').get('href') or ''):
+            continue
+        titles = [t for t in (_sfu_clean(x.get_text(' ', strip=True)) for x in h3.find_next_siblings('h5')) if t]
+        add(h3.get_text(' ', strip=True), titles, h3.find('a').get('href'))
+    return out
+
+
+FORMATS['sfu_siat_any'] = (sfu_siat_any, re.compile(r'class="custom isotope"|profile-item-info-name|/siat/people/[a-z-]+/[a-z-]+\.html">[^<]+</a></h3>'))
