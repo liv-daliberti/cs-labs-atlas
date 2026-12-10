@@ -137,29 +137,24 @@ school_regex = '''\bpennsylvania\s+state\s+univ(?:ersity|\.)?(?![\s,(\-–—]*(
 foreign_title_exception = false
 listing_continuity = false
 
-# EECS: formed 2023 by merging the Department of Computer Science and Engineering (CSE) and the School of Electrical Engineering and Computer Science's EE half; combined = full.
-# Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+# EECS: stage 1 found that the School of Electrical Engineering and Computer Science existed in all of 2016-2026 (the "formed 2023" note of stage 0 was wrong): ONE directory page,
+# www.eecs.psu.edu/departments/faculty-staff-list.aspx, lists the whole school (CSE and EE faculty plus staff, all letters on one page) with 95 CDX captures in every year
+# (2016H1 .. 2026H2; 2020H1 and 2019H1 gaps only). The Department of CSE's own host www.cse.psu.edu has no 200 capture for /people/faculty/, /people/ or / (exact-URL CDX, 2026-12-10).
+# Two templates: 2016-17 (div#individual_text, upper-case names, CSE/EE unit lines) and 2018- (div.results-individual-revised); format psu_eecs_directory_any handles both.
 [[departments]]
 code = "EECS"
 name = "School of Electrical Engineering and Computer Science"
-unit = "College of Engineering, University Park (formed 2023 from the Department of Computer Science and Engineering and the School of Electrical Engineering and Computer Science)"
+unit = "College of Engineering, University Park (School of EECS, with the Computer Science and Engineering and Electrical Engineering programs)"
 title_match = 'computer science|electrical engineering|\beecs\b|\bcse\b'
 coverage = "full"
 url = "https://www.eecs.psu.edu/departments/faculty-staff-list.aspx"
   [[departments.listings]]
-  slot = "CSE faculty (to 2023)"
-  kind = "main"
-  url = "www.cse.psu.edu/people/faculty/"
-  from = "20160101"
-  to = "20231231"
-  format = ""
-  [[departments.listings]]
-  slot = "EECS faculty (from 2023)"
+  slot = "EECS faculty and staff directory"
   kind = "main"
   url = "www.eecs.psu.edu/departments/faculty-staff-list.aspx"
-  from = "20230101"
+  from = "20160101"
   to = "20261231"
-  format = ""
+  format = "psu_eecs_directory_any"
 
 # Pre-2023 Electrical Engineering was a separate school: affiliated (computing as object or method), as Michigan / Stanford EE.
 [[affiliated_units]]
