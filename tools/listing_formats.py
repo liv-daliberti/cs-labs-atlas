@@ -6687,6 +6687,14 @@ def duke_ece_faculty(h):
     out = []
     for row in soup.select('div.views-row'):
         link = row.select_one('h3 a')
+        if not link and row.select_one('.views-field-title a'):
+            # Drupal 7 views rows of early 2016 (no section headings): .views-field-title name, .views-field-field-faculty-title-value title
+            link = row.select_one('.views-field-title a')
+            nm = ' '.join(link.get_text(' ', strip=True).split())
+            tt = row.select_one('.views-field-field-faculty-title-value')
+            out.append(dict(name_listed=nm, titles=[' '.join(tt.get_text(' ', strip=True).split())] if tt and tt.get_text(strip=True) else [],
+                            homepage=None, division=None, profile=link.get('href')))
+            continue
         if not link or not row.select_one('a.faculty-photo'):
             continue
         name = ' '.join(link.get_text(' ', strip=True).split())
@@ -6702,7 +6710,7 @@ FORMATS['duke_ece_faculty'] = (duke_ece_faculty, re.compile(r'class="faculty-pho
 
 def duke_stat_people(h):
     """Duke Statistical Science Drupal sites 2020- (stat.duke.edu/people/appointed-faculty/primary-faculty): the 2020-2022 grid is li.grid with views-field blocks
-    (h4 link name, h6.field-content titles); the later grid is the same article markup as the CS views era (`duke_cs_views`). The page h1, when present, is the `division`."""
+    (h4 or div.h4 link name, h6.field-content or div.field-content.h6 titles); the later grid is the same article markup as the CS views era (`duke_cs_views`). The page h1, when present, is the `division`."""
     if 'view-id-members' in h and 'li class="grid list-group-item"><div class="grid__content"><div class="views-field views-field-nothing"' in h:
         return duke_cs_views(h)
     soup = BeautifulSoup(h, 'html.parser')
@@ -6710,11 +6718,11 @@ def duke_stat_people(h):
     division = ' '.join(h1.get_text(' ', strip=True).split()) if h1 else None
     out = []
     for cell in soup.select('li.grid div.grid__content'):
-        link = cell.select_one('.views-field-field-profile-url-1 h4 a') or cell.select_one('h4 a')
+        link = cell.select_one('.views-field-field-profile-url-1 a') or cell.select_one('h4 a')
         if not link:
             continue
         name = ' '.join(link.get_text(' ', strip=True).split())
-        titles = [' '.join(t.get_text(' ', strip=True).split()) for t in cell.select('h6.field-content')]
+        titles = [' '.join(t.get_text(' ', strip=True).split()) for t in cell.select('.field-content.h6, h6.field-content')]
         site = cell.select_one('.views-field-field-websites a[href]')
         out.append(dict(name_listed=name, titles=[t for t in titles if t], homepage=site['href'] if site else None,
                         division=division, profile=link.get('href')))
@@ -6745,9 +6753,58 @@ def duke_stat_table(h):
 FORMATS['duke_stat_table'] = (duke_stat_table, re.compile(r'views-field-field-url'))
 
 
+def duke_stat_grid7(h):
+    """Duke Statistical Science Drupal 7 grid 2017-2020 (stat.duke.edu/people/faculty): li.views-row div.grid-item, h4.name link, each non-empty h5 a title line;
+    the nearest preceding h3 (Regular Faculty, Secondary Appointments, Adjunct Faculty, Emeritus Faculty, Visiting Faculty, Postdoctoral Associates) is the `division`.
+    The e-mail block is dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for item in soup.select('div.grid-item'):
+        link = item.select_one('h4.name a')
+        if not link:
+            continue
+        head = item.find_previous('h3')
+        titles = [' '.join(t.get_text(' ', strip=True).split()) for t in item.find_all('h5')]
+        out.append(dict(name_listed=' '.join(link.get_text(' ', strip=True).split()), titles=[t for t in titles if t], homepage=None,
+                        division=' '.join(head.get_text(' ', strip=True).split()) if head else None, profile=link.get('href')))
+    return out
+
+
+FORMATS['duke_stat_grid7'] = (duke_stat_grid7, re.compile(r'class="grid-item"'))
+
+
 def duke_stat_any(h):
-    """Duke Statistical Science dispatch across the Drupal 7 table (2016-2017) and the people grids (2020-)."""
+    """Duke Statistical Science dispatch across the Drupal 7 table (2016-2017), the Drupal 7 grid (2017-2020) and the people grids (2020-)."""
+    if 'class="grid-item"' in h:
+        return duke_stat_grid7(h)
     return duke_stat_table(h) if 'views-field-field-url"' in h and 'li class="grid' not in h else duke_stat_people(h)
 
 
 FORMATS['duke_stat_any'] = (duke_stat_any, re.compile(r'(?!)'))
+
+
+def duke_ece_wp_cards(h):
+    """Duke ECE WordPress site 2024-08- (ece.duke.edu/people/, /people/page/N/): article.faculty-overview, h3 link name, the title in the first <p> of
+    div.faculty-overview__info; the e-mail link is dropped. 40 cards a page, five pages (page N is its own charter slot: the pager has no ?page=N)."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for art in soup.select('article.faculty-overview'):
+        link = art.select_one('.faculty-overview__info h3 a')
+        info = art.select_one('.faculty-overview__info')
+        if not link or info is None:
+            continue
+        titles = [' '.join(p.get_text(' ', strip=True).split()) for p in info.find_all('p')]
+        out.append(dict(name_listed=' '.join(link.get_text(' ', strip=True).split()), titles=[t for t in titles if t], homepage=None,
+                        division=None, profile=link.get('href')))
+    return out
+
+
+FORMATS['duke_ece_wp_cards'] = (duke_ece_wp_cards, re.compile(r'class="faculty-overview"'))
+
+
+def duke_ece_any(h):
+    """Duke ECE dispatch: the Drupal 7 views pages (2016-2024-08) and the WordPress cards (2024-08-)."""
+    return duke_ece_wp_cards(h) if 'class="faculty-overview"' in h else duke_ece_faculty(h)
+
+
+FORMATS['duke_ece_any'] = (duke_ece_any, re.compile(r'(?!)'))
