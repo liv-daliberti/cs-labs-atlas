@@ -304,7 +304,7 @@ atlas stage-gate <key> [n ...]                 # only the gates (0-10), from the
 - **Reviewed dated evidence (2026-12-10, ladder steps 3 and 5 share one row path).** A page FETCHED now that PRINTS a past date (a live past unit outline, a live copy of a past
   catalog edition, a PDF annual report) cannot go through `live-listing-sources.json` (which dates a page by its fetch date). List it in the reviewed
   `hierarchy/<key>/reviewed/dated-evidence.json`: `sources` of `{dept, slot, source_kind, url, sha256, fetched_at, evidence_date: {year, half | academic_year},
-  date_text, entries: [{name, title?, quote}], complete?, expected_entries?}`. `listing_rows.py` checks the receipt against the stored `live` page (sha256, fetched_at, bytes), that
+  date_text, entries: [{name, title?, quote}], complete?, expected_entries?}`. A Wayback-only source (live host behind a challenge) names `capture_url` + `wayback_timestamp` + `sha256` instead of `url`/`fetched_at` and is receipted against the stored `captures` row; PDFs are read with `pdftotext -layout`. `listing_rows.py` checks the receipt against the stored page (sha256, fetched_at, bytes), that
   `date_text` occurs in the page or its URL and that every quote is verbatim with the name (and title) in it, then emits rows with that `source_kind`, `observed` = the evidence date and `fetched_at`
   apart. Coverage is `<source_kind> H1: partial: <source_kind> (N names)` (`ok` only when every source of the half is `complete` with `expected_entries`). `stage_gate.py <key> 1` counts the
   half-year as covered-partial and lists it in `dated_evidence_halves` (profile evidence stays in `profile_evidence_halves`); schools without the file see no change.

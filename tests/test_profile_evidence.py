@@ -489,3 +489,32 @@ def test_dated_evidence_manifest_is_a_registered_data_file_and_pdf_needs_pdftote
     monkeypatch.setattr(R.subprocess, 'run', missing)
     with pytest.raises(RuntimeError, match='pdftotext'):
         R.dated_evidence('k', {'window': [2016, 2026]}, {}, {'CS': __import__('re').compile('.')})
+
+
+def test_dated_evidence_capture_backed_pdf_source():
+    """A Wayback-only source (OSU Trustees PDF, live host behind a challenge): receipt = sha256 + wayback_timestamp of the stored capture; the date is the printed one."""
+    import shutil
+    from pathlib import Path
+    import listing_rows as R
+    import school_web as sw
+    db = Path('/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite')
+    if not db.exists() or not shutil.which('pdftotext'):
+        pytest.skip('needs the OSU stage-1 capture store and pdftotext')
+    c = sqlite3.connect(f'file:{db}?mode=ro', uri=True)
+    row = c.execute("select capture_url, sha256, fetched_at from captures where wayback_timestamp='20220826164916' and content_type like '%pdf%'").fetchone()
+    if not row:
+        pytest.skip('capture not stored')
+    import subprocess
+
+    def flat(raw, ct, url):
+        return ' '.join(subprocess.run(['pdftotext', '-layout', '-', '-'], input=sw.body(raw), capture_output=True, check=True).stdout.decode('utf8', 'replace').split())
+    src = dict(dept='CS', slot='trustees', source_kind='trustees_resolutions', capture_url=row[0], wayback_timestamp='20220826164916', sha256=row[1],
+               evidence_date=dict(year=2022, half='H2'), date_text='held August 18, 2022',
+               entries=[dict(name='ERIC M. ANDERMAN', title='Professor (Interim Dean and Director)', quote='Name: ERIC M. ANDERMAN Title: Professor (Interim Dean and Director)')])
+    args = (c, {'CS'}, {}, {'CS': __import__('re').compile('.')}, R.listing_rank, R.public_quote, flat)
+    rows, cov, _ = PE.dated_evidence_rows(dict(sources=[src]), *args)
+    assert (rows[0]['year'], rows[0]['half'], rows[0]['wayback_timestamp'], rows[0]['source_kind'], rows[0]['capture_url']) == (2022, 'H2', '20220826164916', 'trustees_resolutions', row[0])
+    assert cov[0][3] == 'partial: trustees_resolutions (1 names)'
+    for change, msg in ((dict(sha256='0' * 64), 'receipt'), (dict(wayback_timestamp='20220826164917'), 'receipt'), (dict(date_text='held August 19, 2022'), 'date_text')):
+        with pytest.raises(ValueError, match=msg):
+            PE.dated_evidence_rows(dict(sources=[dict(src, **change)]), *args)

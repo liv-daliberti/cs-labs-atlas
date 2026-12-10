@@ -586,7 +586,7 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
     rows, cov, counts = [], [], collections.Counter()
     groups = collections.defaultdict(lambda: dict(names=set(), complete=True))
     for src in manifest.get('sources') or []:
-        where = f"{src.get('dept')}/{src.get('source_kind')}/{src.get('url')}"
+        where = f"{src.get('dept')}/{src.get('source_kind')}/{src.get('url') or src.get('capture_url')}"
         dept, kind, url, ev = src.get('dept'), src.get('source_kind'), src.get('url'), src.get('evidence_date') or {}
         if dept not in dept_codes or not isinstance(kind, str) or not DATED_KINDS.match(kind) or not isinstance(src.get('slot'), str):
             raise ValueError(f'dated evidence source needs a known dept, a slot and a source_kind: {where}')
@@ -598,9 +598,20 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
             raise ValueError(f'dated evidence needs entries and the date_text that proves the date: {where}')
         if complete and (type(expected) is not int or expected != len(entries)):
             raise ValueError(f'complete dated evidence needs expected_entries equal to the entries: {where}')
-        saved = live_con.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
-        if not saved or saved[1] != 200 or not saved[3] or saved[2] != src.get('sha256') or saved[0] != src.get('fetched_at'):
-            raise ValueError(f'dated evidence receipt (sha256, fetched_at) does not match the stored live page: {where}')
+        cap_url = src.get('capture_url')
+        if cap_url:    # a Wayback-only source (live host behind a challenge): receipt = the stored capture's sha256 and wayback_timestamp
+            row = live_con.execute('select fetched_at,http_status,sha256,raw_zlib,content_type,wayback_timestamp,page_url from captures where capture_url=?', (cap_url,)).fetchone()
+            if not row or row[1] != 200 or not row[3] or row[2] != src.get('sha256') or row[5] != src.get('wayback_timestamp') or not src.get('wayback_timestamp'):
+                raise ValueError(f'dated evidence receipt (sha256, wayback_timestamp) does not match the stored capture: {where}')
+            if src.get('fetched_at') not in (None, row[0]):
+                raise ValueError(f'dated evidence fetched_at does not match the stored capture: {where}')
+            saved, url = row[:5], cap_url
+            cap_extra = dict(wayback_timestamp=row[5])
+        else:
+            cap_extra = {}
+            saved = live_con.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?', (url,)).fetchone()
+            if not saved or saved[1] != 200 or not saved[3] or saved[2] != src.get('sha256') or saved[0] != src.get('fetched_at'):
+                raise ValueError(f'dated evidence receipt (sha256, fetched_at) does not match the stored live page: {where}')
         if hashlib.sha256(zlib.decompress(saved[3])).hexdigest() != saved[2]:
             raise ValueError(f'dated evidence stored bytes do not hash to the receipt: {where}')
         flat = flat_of(saved[3], saved[4], url)
@@ -618,7 +629,7 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
             for y, h in spans:
                 dt = [t for t in titles if title_match[dept].search(t)]
                 observed = f'{y}{"0101" if h != "H2" else "0701"}' if not ay else f'{spans[0][0]}0701'
-                extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **({'academic_year': ay} if ay else {}))
+                extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **cap_extra, **({'academic_year': ay} if ay else {}))
                 row = evidence_row(dept, src['slot'], y, h, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, y),
                                    url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
                 if given_first:   # the listing formats' normalisation: 'Last, First' -> 'First Last' (name_listed keeps the printed form)
