@@ -1,0 +1,278 @@
+# schools/<key>.toml: one school's charter (docs/ADDING-A-SCHOOL.md, stage 0). Copy this file to schools/<key>.toml,
+# fill every field, run `python tools/school_config.py --check <key>` and `python tools/school_hosts.py <key>`, then
+# commit it. Every stage tool reads the school from here; nothing else needs a school list (see the protocol's
+# "files that must learn a new school" for the few that still do).
+#
+# Facts in this file are decisions about where to look, not evidence: evidence (url + sha256 + verbatim quote) lives in
+# the captures and the stage outputs. Say how each identifier was verified in the *_note fields.
+
+key = "korea"                  # lower-case, [a-z0-9]+; the folder name everywhere (hierarchy/<key>, stores/<key>, schools/<key>)
+name = "Korea University"                 # full official name ("University of Michigan")
+short = "Korea"                # display name ("Michigan")
+site_uni = ""             # the 300-university atlas id (SITE_DATA/universities/<site_uni>.json.gz), if any
+status = "onboarding"     # onboarding | released. Only released schools are in atlas_paths.SCHOOL_IDS (the build,
+                          # the release, the tree); flip it at stage 10, never earlier
+order = 1119                 # display and build order (released schools are listed in this order)
+stage = 0                 # the last stage whose gate passed (hierarchy/<key>/STAGE-<n>.md)
+started = "2026-12-09"              # YYYY-MM-DD the onboarding started
+window = [2016, 2026]     # the study window (owner rule; do not change per school)
+
+[ids]
+openalex = ["I197347611"]
+openalex_related = ["I2799980853", "I4405260934", "I4405258752", "I4405261856"]
+openalex_excluded = []
+ror = "https://ror.org/047dqcg40"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py lineage I197347611, search 'Korea University' --country KR); no API calls. I197347611 'Korea University', ROR 047dqcg40, KR, education, no parent. Scope D-0135 / D-0099 / D-0103: the legal university, Anam (Seoul) and Sejong campuses; the Sejong campus has no OpenAlex id and is not ranked separately in GRAS 2025 CS&E (docs/cohort/gras-2025-cse-roster.tsv has 'Korea University' 151-200 and a separate 'Sejong University' 101-150, which is a different university, Sejong University I28777354), so Korea University Sejong is IN (its domain is sejong.korea.ac.kr, under korea.ac.kr).
+Lineage children read: Korea University Medical Center I2799980853 and its Anam I4405260934, Guro I4405258752 and Ansan I4405261856 hospitals (healthcare, lineage holds the parent I197347611). D-0135: hospitals related, regex-only; none is excluded, because an excluded child would strip the parent from authorships that cite it. All four are listed in openalex_related; 'Korea University Anam Hospital' etc. match the regex so a PI's hospital-credited paper counts and a hospital never adds a PI. The College of Medicine has no OpenAlex id of its own: medicine faculty count only under the CS-related rule.
+Separate institutions with similar names, never swept (no lineage link; the regex lookahead rejects 'Korea University of ...'): Korea University of Technology and Education I35886859 (KOREATECH), Korea University of Science and Technology I88761825 (UST), Korea University of International Studies I4210151992; also Korea National University of Transportation/Arts, Korea Maritime & Ocean University, Korea Aerospace University, Korea Polytechnic University, KAIST (an atlas school), KIST. Another atlas school's ids are never excluded (D-0138); these are kept out by the regex and excluded_regex only.
+Live ROR API not queried; the ROR id is the snapshot's."""
+
+[evidence]
+# Where this school's reviewed decisions are written (docs/EVIDENCE-STORE.md). "json" (default): the reviewed JSON files in
+# hierarchy/<key>/reviewed/ are the source. "store": <stores>/<key>/evidence.sqlite is; the JSON files are an export
+# (evidence_store.py sync) and a direct edit to them is refused by the pre-commit hook, `evidence_store.py check` and atlas doctor.
+source = "json"
+# unmanaged = []     # file-name patterns kept out of a store-sourced school's store and guard (tool-regenerated audit samples)
+# shared = "json"   # "store" (needs source = "store"): the school's rows in the shared reviewed files (hierarchy/reviewed/*.json) are sourced from its store as well
+
+[web]
+domains = ["korea.ac.kr", "korea.edu"]
+email_domains = ["korea.ac.kr", "korea.edu", "cs.korea.ac.kr", "cs.korea.edu", "kumc.or.kr"]
+wayback_only_suffixes = []
+excluded_hosts = ["koreatech.ac.kr", "ust.ac.kr", "kaist.ac.kr", "kist.re.kr", "kmou.ac.kr", "kau.ac.kr", "snu.ac.kr", "yonsei.ac.kr", "sejong.ac.kr", "skku.edu"]
+
+[affiliation]
+regex = '''(?<![\w.-])(?<!\bsouth\s)(?<!\bnorth\s)korea\s+univ(?:ersity|\.)?(?=\W|$)(?!\.?\s+of\s)|(?<![\w.-])(?:[\w-]+\.)*korea\.(?:ac\.kr|edu)(?![\w-]|\.\w)|고려대학교(?!\s*(?:사이버|세종대))|고려대(?![가-힣])'''
+excluded_regex = '''\bkorea\s+univ\w*\.?\s+of\s+\w|\bkoreatech\b|\bkorea\s+national\s+univ|\bkorea\s+maritime|\bkorea\s+aerospace|\bkorea\s+polytechnic|\bkorea\s+advanced\s+institute|\bkorea\s+institute\s+of\s+science|고려사이버대'''
+loose = '''\bkorea\s+univ|\bku\b.{0,40}\bkorea\b|korea\.(?:ac\.kr|edu)\b|고려대'''
+own_units = '''\bku-?kist\b|\bgraduate\s+school\s+of\s+information\s+security\b|\bschool\s+of\s+cybersecurity\b|\bcollege\s+of\s+informatics\b|\bgraduate\s+school\s+of\s+computer\s+(?:and|&)\s+information\s+technology\b|\bgraduate\s+school\s+of\s+artificial\s+intelligence\b|\bcollege\s+of\s+medicine\b'''
+must_match = [
+  "Korea University",
+  "Korea University, Seoul, South Korea",
+  "Korea University, Seoul, Korea",
+  "Korea Univ., Seoul",
+  "Korea Univ",
+  "Korea University, School of Electrical Engineering, Seoul, Korea",
+  "Department of Computer Science and Engineering, Korea University, Seoul 02841, Republic of Korea",
+  "School of Cybersecurity, Korea University",
+  "Graduate School of Information Security, Korea University",
+  "Department of Artificial Intelligence, Korea University",
+  "Korea University Sejong Campus, Sejong, Korea",
+  "Korea University Anam Hospital",
+  "Korea University Guro Hospital, Seoul",
+  "Korea University College of Medicine",
+  "KU-KIST Graduate School of Converging Science and Technology, Korea University",
+  "고려대학교",
+  "고려대학교 컴퓨터학과",
+  "고려대",
+  "person@korea.ac.kr",
+  "person@cs.korea.ac.kr",
+  "person@korea.edu",
+  "https://cs.korea.edu/en_cs/",
+  "Seoul National University and Korea University",
+]
+must_not_match = [
+  "Korea University of Technology and Education",
+  "Korea University of Technology & Education, Cheonan",
+  "Korea Univ. of Technology and Education",
+  "KOREATECH",
+  "Korea University of Science and Technology",
+  "Korea University of Science and Technology (UST), Daejeon",
+  "Korea Univ. of Science & Technology",
+  "Korea University of International Studies",
+  "Korea National University of Transportation",
+  "Korea National University of Arts",
+  "Korea Maritime & Ocean University",
+  "Korea Maritime and Ocean University, Busan",
+  "Korea Aerospace University",
+  "Korea Polytechnic University",
+  "Korea Advanced Institute of Science and Technology",
+  "Korea Advanced Institute of Science and Technology, Daejeon, South Korea",
+  "Korea Institute of Science and Technology",
+  "Seoul National University, Korea",
+  "Yonsei University, Seoul, South Korea",
+  "Sungkyunkwan University, Suwon, Republic of Korea",
+  "Pohang University of Science and Technology, South Korea",
+  "Sejong University, Seoul, South Korea",
+  "Seoul National University, Seoul, Korea University of Foo",
+  "고려사이버대학교",
+  "person@koreatech.ac.kr",
+  "person@ust.ac.kr",
+  "person@kaist.ac.kr",
+  "person@kist.re.kr",
+  "https://notkorea.ac.kr.example.org/",
+  "North Korea University of Science",
+  "University of Danang - Vietnam-Korea University of Information and Communication Technology, Da Nang, Vietnam",
+  "South Korea University of Education, Attock, Pakistan",
+  "Korea University of Technology and Education (Koreatech University), Department of Computer Science and Engineering, Cheonan, Korea",
+]
+
+[dblp]
+affiliation_strings = ["Korea University", "Korea University, Seoul, Korea", "Korea University, Department of Computer Science and Engineering", "Korea Univ."]
+legacy_sweep = ""
+
+[census]
+computing_departments = ["CSE", "AI", "DS", "SEC"]
+center_units = []
+profile_id_pattern = ''
+home_units = { "Department of Computer Science and Engineering" = 'computer science (?:and|&) engineering|컴퓨터학과|컴퓨터공학', "Department of Artificial Intelligence" = 'artificial intelligence|인공지능', "Department of Data Science" = 'data science|데이터사이언스', "School of Cybersecurity" = 'cyber\s*security|information security|정보보호', "School of Electrical Engineering" = 'electrical engineering|전기전자' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|명예교수', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|연구교수', adjunct = '\badjunct\b|\bvisiting\b|겸임|초빙' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CSE = "Computer Science and Engineering", AI = "Artificial Intelligence", DS = "Data Science", SEC = "Cybersecurity" }
+full_codes = ["CSE", "AI", "DS", "SEC"]
+
+[periods]
+school_regex = '''(?<![\w.-])(?<!\bsouth\s)(?<!\bnorth\s)korea\s+univ(?:ersity|\.)?(?=\W|$)(?!\.?\s+of\s)|(?<![\w.-])(?:[\w-]+\.)*korea\.(?:ac\.kr|edu)(?![\w-]|\.\w)|고려대학교(?!\s*(?:사이버|세종대))|고려대(?![가-힣])'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# College of Informatics full-time faculty page serves CSE, AI and DS (stage 1 decides the per-department split and the pre-2020 hosts).
+[[departments]]
+code = "CSE"
+name = "Department of Computer Science and Engineering"
+unit = "College of Informatics"
+title_match = 'computer science|computer engineering|컴퓨터학과|컴퓨터공학'
+coverage = "full"
+url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+  [[departments.listings]]
+  slot = "CSE faculty"
+  kind = "main"
+  url = "info.korea.edu/en_info/about/fulltime_computer.do"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "AI"
+name = "Department of Artificial Intelligence"
+unit = "College of Informatics"
+title_match = 'artificial intelligence|인공지능'
+coverage = "full"
+url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+  [[departments.listings]]
+  slot = "AI faculty"
+  kind = "main"
+  url = "info.korea.edu/en_info/about/fulltime_computer.do"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+[[departments]]
+code = "DS"
+name = "Department of Data Science"
+unit = "College of Informatics"
+title_match = 'data science|데이터사이언스'
+coverage = "full"
+url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+  [[departments.listings]]
+  slot = "DS faculty"
+  kind = "main"
+  url = "info.korea.edu/en_info/about/fulltime_computer.do"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+# School of Cybersecurity (Graduate School of Information Security until its renaming): information security is a computing field, full.
+[[departments]]
+code = "SEC"
+name = "School of Cybersecurity"
+unit = "Korea University"
+title_match = 'cyber\s*security|information security|정보보호'
+coverage = "full"
+url = "https://gss.korea.edu/sis_en/faculty/overview.do"
+  [[departments.listings]]
+  slot = "Cybersecurity faculty"
+  kind = "main"
+  url = "gss.korea.edu/sis_en/faculty/overview.do"
+  from = "20160101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = ""
+  title_filter = ''
+
+# Separate electrical engineering: affiliated.
+[[affiliated_units]]
+code = "EE"
+name = "School of Electrical Engineering"
+url = "https://ee.korea.ac.kr/"
+listings = ["ee.korea.ac.kr"]
+
+[thesis]
+kind = "none"
+base_url = ""
+endpoints = []
+robots = "unreachable"
+note = "Korea University theses are deposited in the university library's dissertation service (not probed at stage 0). No thesis adapter; student relations come from lab pages, OpenAlex and CORE. A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["lab pages", "thesis records with explicit adviser metadata (OpenAlex/CORE)"]
+
+[labpages]
+skip_pages = []
+hints = ["https://cs.korea.edu/en_cs/research/lab_intro.do", "https://info.korea.edu/en_info/research/labintro_cs.do", "https://info.korea.edu/en_info/research/labintro_ai.do"]
+
+[repository]
+name = "Korea University library repository (through OpenAlex and CORE; none read directly)"
+pattern = 'kupid\.korea\.ac\.kr|library\.korea\.ac\.kr|\bKU\s+repository\b'
+
+[store]
+path = "stores/korea"
+
+[[hosts]]
+host = "www.korea.ac.kr"
+use = "live"
+purpose = "university home"
+probe = "https://www.korea.ac.kr/"
+
+[[hosts]]
+host = "info.korea.edu"
+use = "live"
+purpose = "College of Informatics faculty pages"
+probe = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+
+[[hosts]]
+host = "cs.korea.edu"
+use = "live"
+purpose = "CSE department site"
+probe = "https://cs.korea.edu/en_cs/research/business.do"
+
+[[hosts]]
+host = "gss.korea.edu"
+use = "live"
+purpose = "School of Cybersecurity site"
+probe = "https://gss.korea.edu/sis_en/faculty/overview.do"
+
+[[hosts]]
+host = "ee.korea.ac.kr"
+use = "live"
+purpose = "School of Electrical Engineering"
+probe = "https://ee.korea.ac.kr/"
+
