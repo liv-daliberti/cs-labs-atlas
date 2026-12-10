@@ -119,13 +119,22 @@ unit = "Department of Computer Science, College of Engineering"
 title_match = '\bcomputer science\b'
 coverage = "full"
 url = "https://cs.ucsb.edu/people/faculty"
+  # Era 1 (Drupal 7): /people lists Faculty and Affiliated Faculty tables with ranks, archived 2016-2021H1 (the /people/faculty capture of 2019-12 has empty
+  # title cells and 2020H1 has no capture of either URL). Era 2 (Drupal 9/10): /people/faculty cards with Faculty, Affiliated Faculty and Faculty Emeriti views.
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ucsb.edu/people"
+  from = "20160101"
+  to = "20210630"
+  format = "ucsb_cs_any"
   [[departments.listings]]
   slot = "CS faculty"
   kind = "main"
   url = "cs.ucsb.edu/people/faculty"
-  from = "20160101"
+  from = "20210701"
   to = "20261231"
-  format = ""
+  format = "ucsb_cs_any"
 
 # Electrical and Computer Engineering: separate department, affiliated (combined EECS would be full).
 [[affiliated_units]]
