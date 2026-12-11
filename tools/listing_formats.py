@@ -10518,3 +10518,83 @@ def ucl_cs_any(h):
 
 
 FORMATS['ucl_cs_any'] = (ucl_cs_any, re.compile(r'name="academicstaff"|<th scope="col">Name</th>\s*<th scope="col">Role</th>'))
+
+
+def ucf_cs_old_cards(h):
+    """UCF Department of Computer Science, www.cs.ucf.edu/people/index.php ('All Faculty', 2016 to 2019): one `div.faculty` card per person, the name
+    in `span.facultynames` and the title in `span.nobold`. The card's e-mail and office lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.faculty'):
+        name = card.select_one('span.facultynames')
+        title = card.select_one('span.nobold')
+        if not name or not title:
+            continue
+        shown, job = clean(str(name)), clean(str(title))
+        if shown and job:
+            out.append(dict(name_listed=shown, titles=[job], homepage=None, division=None, quote_parts=[shown, job]))
+    return out
+
+
+FORMATS['ucf_cs_old_cards'] = (ucf_cs_old_cards, re.compile(r'(?!)'))
+
+
+def ucf_cs_wp_people(h):
+    """UCF Department of Computer Science, www.cs.ucf.edu/people/all-faculty/ and /people/faculty/ (WordPress UCF theme, 2019 to 2025):
+    `li.ucf-post-list-item` with `strong.person-name` and `div.person-job-title`; the person page link is `a.person-link`."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('li.ucf-post-list-item'):
+        name = li.select_one('.person-name')
+        title = li.select_one('.person-job-title')
+        if not name or not title:
+            continue
+        shown, job = clean(str(name)), clean(str(title))
+        link = li.select_one('a.person-link')
+        if shown and job:
+            out.append(dict(name_listed=shown, titles=[job], homepage=None, division=None, quote_parts=[shown, job],
+                            **({'profile': link['href']} if link and link.get('href') else {})))
+    return out
+
+
+FORMATS['ucf_cs_wp_people'] = (ucf_cs_wp_people, re.compile(r'(?!)'))
+
+
+def ucf_cs_filter_gallery(h):
+    """UCF Department of Computer Science, www.cs.ucf.edu/faculty-directory/ (Elementor filterable gallery, 2025 on): one
+    `div.eael-filterable-gallery-item-wrap` per person, class `eael-cf-<group>` (faculty, affiliated, emeritus) for the section, the name in
+    `h2.fg-item-title` and the title as the first line of `div.fg-item-content p`. The e-mail line is never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for item in soup.select('div.eael-filterable-gallery-item-wrap'):
+        name = item.select_one('.fg-item-title')
+        para = item.select_one('.fg-item-content p')
+        if not name or not para:
+            continue
+        for a in para.find_all('a'):
+            a.decompose()
+        shown = clean(str(name))
+        lines = [clean(x) for x in re.split(r'<br\s*/?>', para.decode_contents())]
+        job = next((x for x in lines if x), '')
+        group = next((c[len('eael-cf-'):].strip('-') for c in item.get('class', []) if c.startswith('eael-cf-')), None)
+        link = item.select_one('.fg-item-title')
+        link = link.find_parent('a') if link else None
+        if shown and job:
+            out.append(dict(name_listed=shown, titles=[job], homepage=None, division=group, quote_parts=[shown, job],
+                            **({'profile': link['href']} if link and link.get('href') else {})))
+    return out
+
+
+FORMATS['ucf_cs_filter_gallery'] = (ucf_cs_filter_gallery, re.compile(r'(?!)'))
+
+
+def ucf_cs_any(h):
+    """UCF Department of Computer Science faculty page, every era: the 2016-2019 cards, the 2019-2025 WordPress list or the 2025 on gallery."""
+    if 'eael-filterable-gallery-item-wrap' in h:
+        return ucf_cs_filter_gallery(h)
+    if 'ucf-post-list-item' in h:
+        return ucf_cs_wp_people(h)
+    return ucf_cs_old_cards(h)
+
+
+FORMATS['ucf_cs_any'] = (ucf_cs_any, re.compile(r'(?!)'))
