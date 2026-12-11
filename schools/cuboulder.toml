@@ -141,20 +141,81 @@ unit = "College of Engineering and Applied Science, University of Colorado Bould
 title_match = 'computer science|computing'
 coverage = "full"
 url = "https://www.colorado.edu/cs/faculty-staff-directory"
+  listing_gaps = { "2018" = "UNRESOLVED (2026-12-10 ladder log, Phase A): no 200 capture of any roster page in 2018 or 2019H1. Step 1: exact-URL CDX of www.colorado.edu/cs/faculty (captures 20170318-20170915, 20190722-; none 2018, none 2019H1), /cs/our-people (ends 20170916), /cs/people, /cs/faculty/emeritus, /cs/people/faculty, /cs/emeritus; prefix CDX 2018-2019 of /cs/faculty*, /cs/our-people*, /cs/people*, /cs/users/* all return nothing before 20190722. Step 2: prefix CDX 2018-2019 of /cs/research* (first capture 20181127 complex-systems, the area pages from 201908), /cs/about* (from 201907), /engineering/faculty* (listing of faculty jobs only); the 2018 and 2019H1 homepages (20190506) link only /cs/faculty. The department legacy site www.cs.colorado.edu is one FROZEN copy: /people/, /people/faculty/bytitle.html (19 captures 201603-201909), /people/faculty/byname.html, /site/people/ and /department/directory/ each have ONE CDX digest for the whole period and bytitle lacks the 2014-2019 hires (Frongillo, Hammer, Alistar, Monteleoni ...), so it is 2016 evidence only and is not used. Step 3: catalog.colorado.edu CS pages are archived from 20190820 (2019-20 edition), none earlier; www.colorado.edu/catalog/2017-18/ has no capture. Step 5 (planned for Phase B): archived profile pages /cs/<first>-<last> and www.cs.colorado.edu/people/<name>.html dated in 2018 for people listed in 2017 and 2019.", "2019" = "2019H1 UNRESOLVED, same search as 2018 (first /cs/faculty capture 20190722 is 2019H2). 2019H2 is covered by /cs/faculty 20190722-20191119.", "2025" = "2025H1 and 2025H2 UNRESOLVED for the main directory (Phase A): the page became a browser-built Drupal 10 list before 20250117; its captures (www.colorado.edu/cs/faculty-staff-directory 20250117-20261203) are JS shells, and the archived /cs/jsonapi/node/ucb_person pages in 2025 (20250720) are the research-area filtered queries only (filter_2=327), not the whole list. Step 3 (Phase B): catalog.colorado.edu CS department pages carry a faculty list per edition (captures 20240104, 20241212, 20250323-20250601, 20250821).", "2026" = "2026H1 UNRESOLVED for the main directory (no whole-list feed capture before 20260713); 2026H2 is the four archived feed pages of 20260713 and 20261007. Phase B: live supplement and the catalog edition (captures 20260104-20260810).", "2020" = "Emeritus faculty 2017-03 to 2020-09 UNRESOLVED: /cs/our-people/emeritus-faculty is first captured 20201026 and /cs/faculty has no emeritus group; the 2016-2017 /cs/our-people table lists Faculty Emeriti, 2017H2 and later do not.", "2021" = "Emeritus 2021H1 UNRESOLVED: /cs/our-people/emeritus-faculty has captures 20201026 (2020H2) then 20210916 (2021H2); the main directory 2021H1 is covered.", "2024" = "Emeritus 2024H1 and 2025-2026 (browser-built, no archived emeritus query) not covered by the emeritus page captures." }
+  # Eras (Wayback exact-URL CDX and archived page reads, 2026-12-10). The CS site is the Web Express Drupal site www.colorado.edu/cs: Drupal 7 until 2024-08 (the
+  # people-list tables of /cs/our-people (captures 20160308-20170916), /cs/faculty (20170318-20201205 as a table; after that URL became the news page) and
+  # /cs/faculty-staff-directory (20201221-20240804)), then Drupal 10 from before 20250117: the directory fills in the browser from /cs/jsonapi/node/ucb_person
+  # (50 per page), archived only as the four pages of the full job-type query (20260713 and 20261007). The department's own legacy site www.cs.colorado.edu/people/
+  # is one frozen copy for 2016-2019 (every capture of /people/, /people/faculty/bytitle.html, /site/people/, /department/directory/ has ONE digest; it lacks the 2017-19 hires),
+  # so it is not a roster source. 2018 and 2019H1: no capture of any roster page (see listing_gaps).
+  [[departments.listings]]
+  slot = "CS faculty and staff directory"
+  kind = "main"
+  url = "www.colorado.edu/cs/our-people"
+  from = "20160101"
+  to = "20170228"
+  format = "cuboulder_cs_people_table"
+  [[departments.listings]]
+  slot = "CS faculty and staff directory"
+  kind = "main"
+  url = "www.colorado.edu/cs/faculty"
+  from = "20170301"
+  to = "20201220"
+  format = "cuboulder_cs_people_table"
   [[departments.listings]]
   slot = "CS faculty and staff directory"
   kind = "main"
   url = "www.colorado.edu/cs/faculty-staff-directory"
-  from = "20160101"
+  from = "20201221"
+  to = "20241231"
+  format = "cuboulder_cs_people_table"
+  [[departments.listings]]
+  slot = "CS directory feed page 1"
+  kind = "main"
+  url = "www.colorado.edu/cs/jsonapi/node/ucb_person?include[node--ucb_person]=uid,body,field_ucb_person_first_name,field_ucb_person_last_name,field_ucb_person_job_type,field_ucb_person_department,field_ucb_person_email,field_ucb_person_phone,field_ucb_person_title,field_ucb_person_photo&include=field_ucb_person_photo.field_media_image&fields[file--file]=uri,url&filter[published][group][conjunction]=AND&filter[publish-check][condition][path]=status&filter[publish-check][condition][value]=1&filter[publish-check][condition][memberOf]=published&filter[include-group][group][conjunction]=AND&filter[include-group][group][memberOf]=published&filter[job_type-include][group][conjunction]=OR&filter[filter-job_type-2][condition][path]=field_ucb_person_job_type.meta.drupal_internal__target_id&filter[filter-job_type-2][condition][value]=2&filter[filter-job_type-2][condition][memberOf]=job_type-include&filter[filter-job_type-351][condition][path]=field_ucb_person_job_type.meta.drupal_internal__target_id&filter[filter-job_type-351][condition][value]=351&filter[filter-job_type-351][condition][memberOf]=job_type-include&filter[filter-job_type-230][condition][path]=field_ucb_person_job_type.meta.drupal_internal__target_id&filter[filter-job_type-230][condition][value]=230&filter[filter-job_type-230][condition][memberOf]=job_type-include&filter[filter-job_type-58][condition][path]=field_ucb_person_job_type.meta.drupal_internal__target_id&filter[filter-job_type-58][condition][value]=58&filter[filter-job_type-58][condition][memberOf]=job_type-include&filter[job_type-include][group][memberOf]=include-group&sort=field_ucb_person_last_name"
+  from = "20250101"
   to = "20261231"
-  format = ""
+  format = "cuboulder_cs_jsonapi"
+  [[departments.listings]]
+  slot = "CS directory feed page 2"
+  kind = "main"
+  url = "www.colorado.edu/cs/jsonapi/node/ucb_person?include=field_ucb_person_photo.field_media_image&fields%5Bfile--file%5D=uri%2Curl&filter%5Bpublished%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Bpublish-check%5D%5Bcondition%5D%5Bpath%5D=status&filter%5Bpublish-check%5D%5Bcondition%5D%5Bvalue%5D=1&filter%5Bpublish-check%5D%5Bcondition%5D%5BmemberOf%5D=published&filter%5Binclude-group%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Binclude-group%5D%5Bgroup%5D%5BmemberOf%5D=published&filter%5Bjob_type-include%5D%5Bgroup%5D%5Bconjunction%5D=OR&filter%5Bjob_type-include%5D%5Bgroup%5D%5BmemberOf%5D=include-group&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bvalue%5D=2&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bvalue%5D=351&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bvalue%5D=230&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bvalue%5D=58&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&sort=field_ucb_person_last_name&page%5Boffset%5D=50&page%5Blimit%5D=50"
+  from = "20250101"
+  to = "20261231"
+  format = "cuboulder_cs_jsonapi"
+  [[departments.listings]]
+  slot = "CS directory feed page 3"
+  kind = "main"
+  url = "www.colorado.edu/cs/jsonapi/node/ucb_person?include=field_ucb_person_photo.field_media_image&fields%5Bfile--file%5D=uri%2Curl&filter%5Bpublished%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Bpublish-check%5D%5Bcondition%5D%5Bpath%5D=status&filter%5Bpublish-check%5D%5Bcondition%5D%5Bvalue%5D=1&filter%5Bpublish-check%5D%5Bcondition%5D%5BmemberOf%5D=published&filter%5Binclude-group%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Binclude-group%5D%5Bgroup%5D%5BmemberOf%5D=published&filter%5Bjob_type-include%5D%5Bgroup%5D%5Bconjunction%5D=OR&filter%5Bjob_type-include%5D%5Bgroup%5D%5BmemberOf%5D=include-group&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bvalue%5D=2&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bvalue%5D=351&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bvalue%5D=230&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bvalue%5D=58&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&sort=field_ucb_person_last_name&page%5Boffset%5D=100&page%5Blimit%5D=50"
+  from = "20250101"
+  to = "20261231"
+  format = "cuboulder_cs_jsonapi"
+  [[departments.listings]]
+  slot = "CS directory feed page 4"
+  kind = "main"
+  url = "www.colorado.edu/cs/jsonapi/node/ucb_person?include=field_ucb_person_photo.field_media_image&fields%5Bfile--file%5D=uri%2Curl&filter%5Bpublished%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Bpublish-check%5D%5Bcondition%5D%5Bpath%5D=status&filter%5Bpublish-check%5D%5Bcondition%5D%5Bvalue%5D=1&filter%5Bpublish-check%5D%5Bcondition%5D%5BmemberOf%5D=published&filter%5Binclude-group%5D%5Bgroup%5D%5Bconjunction%5D=AND&filter%5Binclude-group%5D%5Bgroup%5D%5BmemberOf%5D=published&filter%5Bjob_type-include%5D%5Bgroup%5D%5Bconjunction%5D=OR&filter%5Bjob_type-include%5D%5Bgroup%5D%5BmemberOf%5D=include-group&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5Bvalue%5D=2&filter%5Bfilter-job_type-2%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5Bvalue%5D=351&filter%5Bfilter-job_type-351%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5Bvalue%5D=230&filter%5Bfilter-job_type-230%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bpath%5D=field_ucb_person_job_type.meta.drupal_internal__target_id&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5Bvalue%5D=58&filter%5Bfilter-job_type-58%5D%5Bcondition%5D%5BmemberOf%5D=job_type-include&sort=field_ucb_person_last_name&page%5Boffset%5D=150&page%5Blimit%5D=50"
+  from = "20250101"
+  to = "20261231"
+  format = "cuboulder_cs_jsonapi"
+  # Emeritus faculty: /cs/our-people/emeritus-faculty (Drupal 7 people table 20201026-20240804; from 2025 a browser-built feed, no archived copy of its emeritus query).
+  # 2016-2017: the Faculty Emeriti sit inside the /cs/our-people table above; 2017-03 to 2020-09: no emeritus page capture exists (see listing_gaps).
   [[departments.listings]]
   slot = "CS emeritus faculty"
   kind = "emeritus"
   url = "www.colorado.edu/cs/our-people/emeritus-faculty"
+  from = "20201001"
+  to = "20241231"
+  format = "cuboulder_cs_people_table"
+  [[departments.listing_groups]]
+  name = "Drupal 7 people tables 2016-2024"
   from = "20160101"
+  to = "20241231"
+  slots = ["CS faculty and staff directory", "CS emeritus faculty"]
+  [[departments.listing_groups]]
+  name = "Drupal 10 directory feed 2025-2026 (four 50-person pages)"
+  from = "20250101"
   to = "20261231"
-  format = ""
+  slots = ["CS directory feed page 1", "CS directory feed page 2", "CS directory feed page 3", "CS directory feed page 4"]
 
 # Separate ECEE, ATLAS, Information Science and Applied Mathematics are affiliated units (stage 2 looks for computing-related faculty; listings are found at stage 1).
 [[affiliated_units]]
