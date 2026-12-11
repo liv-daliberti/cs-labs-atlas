@@ -10363,7 +10363,8 @@ def umn_scse_fac_staff_d7(h):
     """UMN Duluth Swenson College site (scse.d.umn.edu, 2017H2-2021H1 Drupal 7 'Faculty & Staff Directory' of the Computer Science
     Department): `views-row` cards with the name in `h4.fac_staff_list__name` and the printed title in
     `.views-field-field-professional-title`. The name is printed with an honorific ('Dr.', none for some staff) and sometimes a degree
-    ('Ph.D.', 'Ed.D'); both are dropped from name_listed and kept in quote_name. Office, email and phone lines are never kept."""
+    ('Ph.D.', 'Ed.D'); both are dropped from name_listed and kept in quote_name. Office, email and phone lines are never kept.
+    2017H2 prints two cards with no title: they are names-only entries (titles=[]), so that half-year is PARTIAL for ranks."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for nm in soup.select('h4.fac_staff_list__name'):
@@ -10371,13 +10372,13 @@ def umn_scse_fac_staff_d7(h):
         role = card.select_one('.views-field-field-professional-title')
         shown = clean(str(nm))
         title = clean(str(role)) if role else ''
-        if not shown or not title:
-            continue
+        if not shown:
+            continue   # a card with a name but no printed title is kept as a names-only entry (titles=[]), never skipped
         name = re.sub(r'^(?:Dr|Mr|Ms|Mrs|Prof)\.?\s+', '', shown)
         name = re.sub(r'[,\s]+(?:Ph\.?\s?D\.?|Ed\.?\s?D\.?|M\.?\s?S\.?)\s*$', '', name).strip()
         link = nm.find('a', href=True)
-        out.append(dict(name_listed=name, quote_name=shown, titles=[title], profile=link['href'] if link else None, homepage=None,
-                        division=None, quote_parts=[shown, title]))
+        out.append(dict(name_listed=name, quote_name=shown, titles=[title] if title else [], profile=link['href'] if link else None,
+                        homepage=None, division=None, quote_parts=[shown, title] if title else [shown]))
     return out
 
 

@@ -90,9 +90,10 @@ def test_duluth_legacy_h4_titles_and_honorifics():
     assert F.parse(DULUTH_2016)[0] == 'umn_duluth_cs_legacy'
 
 
-def test_scse_d7_degree_suffix_dropped_and_titleless_skipped():
+def test_scse_d7_degree_suffix_dropped_and_titleless_kept_names_only():
     rows = F.umn_scse_any(SCSE_D7)
-    assert _names(rows) == ['Pete Willemsen', 'James Allert']
+    assert _names(rows) == ['Pete Willemsen', 'James Allert', 'Eleazar Leal']
+    assert rows[2]['titles'] == [] and rows[2]['quote_parts'] == ['Eleazar Leal']
     assert rows[0]['quote_name'] == 'Dr. Pete Willemsen Ph.D.' and rows[0]['titles'] == ['Professor & Department Head']
     assert F.parse(SCSE_D7)[0] == 'umn_scse_fac_staff_d7'
 
