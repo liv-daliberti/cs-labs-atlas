@@ -9827,3 +9827,36 @@ def ncsu_cs_category_table(h):
 
 
 FORMATS['ncsu_cs_category_table'] = (ncsu_cs_category_table, re.compile(r'<table class="table table-striped">\s*<th>Name</th>\s*<th>Position</th>'))
+
+
+def ncsu_catalog_faculty(h):
+    """NC State Graduate Catalog department page (catalog.ncsu.edu/graduate/<college>/<program>/, CourseLeaf, Faculty tab): div.sc_faculty with h3 rank groups
+    (Department Head, Professors, ...) and li = span.facName plus an optional span.facTitle. Ladder step 3 (dated publication): the capture date is the edition date.
+    title = the facTitle when printed, otherwise the group heading (the page's own words); the group heading is kept as `division`. A person listed under several
+    groups is kept once, under the first group with a title of its own, else the first group."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], {}
+    box = soup.select_one('div.sc_faculty')
+    if box is None:
+        return out
+    for head in box.find_all('h3'):
+        group = _ncsu_text(head)
+        ul = head.find_next_sibling('ul')
+        for li in ul.find_all('li', recursive=False) if ul else []:
+            name_el = li.select_one('span.facName')
+            if name_el is None:
+                continue
+            name = _ncsu_text(name_el)
+            t = li.select_one('span.facTitle')
+            title = _ncsu_text(t) if t else group
+            row = dict(name_listed=name, titles=[title], homepage=None, profile=None, division=group, quote_parts=[name, title])
+            if name in seen:
+                if t and out[seen[name]]['titles'][0] == out[seen[name]]['division']:
+                    out[seen[name]] = row
+                continue
+            seen[name] = len(out)
+            out.append(row)
+    return out
+
+
+FORMATS['ncsu_catalog_faculty'] = (ncsu_catalog_faculty, re.compile(r'<div class="sc_faculty">'))

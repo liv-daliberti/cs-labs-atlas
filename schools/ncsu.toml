@@ -228,8 +228,27 @@ url = "https://csc.ncsu.edu/people/"
   to = "20181231"
   slots = ["CS Full Professors 2017-18", "CS Associate Professors 2017-18", "CS Assistant Professors 2017-18", "CS Teaching Professors 2017-18", "CS Lecturers 2017-18", "CS Adjunct Faculty 2017-18", "CS Emeritus Faculty 2017-18", "CS Research Faculty 2017-18"]
   [[departments.listing_groups]]
-  name = "CS All Faculty directory and group page 2019-2026"
+  name = "CS All Faculty directory and group page 2019-2025"
   from = "20190101"
+  to = "20251231"
+  slots = ["CS faculty"]
+  # Ladder step 3 (dated publication): no archived roster capture exists in 2026H1 (csc.ncsu.edu/group/faculty/ is archived 2025H2 and 2026H2 only), so that half
+  # takes the Graduate Catalog department page captured 2026-03-14 (edition 2025-26).
+  [[departments.listings]]
+  slot = "CS graduate catalog"
+  kind = "main"
+  url = "catalog.ncsu.edu/graduate/engineering/computer-science/"
+  from = "20260101"
+  to = "20260630"
+  format = "ncsu_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "CS graduate catalog edition 2026H1"
+  from = "20260101"
+  to = "20260630"
+  slots = ["CS graduate catalog"]
+  [[departments.listing_groups]]
+  name = "CS group page 2026H2"
+  from = "20260701"
   to = "20261231"
   slots = ["CS faculty"]
 
@@ -319,8 +338,26 @@ url = "https://statistics.sciences.ncsu.edu/people/"
   to = "20190630"
   slots = ["STAT faculty", "STAT faculty G-H", "STAT faculty I-N", "STAT faculty O-S", "STAT faculty T-Z"]
   [[departments.listing_groups]]
-  name = "statistics.sciences.ncsu.edu 2019H2-2026"
+  name = "statistics.sciences.ncsu.edu 2019H2-2025H1"
   from = "20190701"
+  to = "20250630"
+  slots = ["STAT faculty"]
+  # STAT 2025H2: /group/faculty/ has no 2025H2 capture; the Graduate Catalog department page does (ladder step 3).
+  [[departments.listings]]
+  slot = "STAT graduate catalog"
+  kind = "main"
+  url = "catalog.ncsu.edu/graduate/sciences/statistics/"
+  from = "20250701"
+  to = "20251231"
+  format = "ncsu_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "STAT graduate catalog edition 2025H2"
+  from = "20250701"
+  to = "20251231"
+  slots = ["STAT graduate catalog"]
+  [[departments.listing_groups]]
+  name = "statistics.sciences.ncsu.edu 2026"
+  from = "20260101"
   to = "20261231"
   slots = ["STAT faculty"]
 
@@ -341,6 +378,36 @@ listing_gaps = {2016 = "no roster capture: /directory/ is first archived 2017-01
   from = "20170101"
   to = "20261231"
   format = "ncsu_ise_any"
+  [[departments.listings]]
+  slot = "ISE faculty"
+  kind = "main"
+  url = "ise.ncsu.edu/faculty-and-staff/"
+  from = "20260701"
+  to = "20261231"
+  format = "ncsu_ise_any"
+  # 2025H2 and 2026H1: /directory/ has no capture (the site moved to /faculty-and-staff/, first archived 2026-08-08); ladder step 3 takes the Graduate Catalog page.
+  [[departments.listings]]
+  slot = "ISE graduate catalog"
+  kind = "main"
+  url = "catalog.ncsu.edu/graduate/engineering/industrial-engineering/"
+  from = "20250701"
+  to = "20260630"
+  format = "ncsu_catalog_faculty"
+  [[departments.listing_groups]]
+  name = "ISE directory 2017-2025H1"
+  from = "20170101"
+  to = "20250630"
+  slots = ["ISE faculty"]
+  [[departments.listing_groups]]
+  name = "ISE graduate catalog editions 2025H2-2026H1"
+  from = "20250701"
+  to = "20260630"
+  slots = ["ISE graduate catalog"]
+  [[departments.listing_groups]]
+  name = "ISE faculty-and-staff 2026H2"
+  from = "20260701"
+  to = "20261231"
+  slots = ["ISE faculty"]
 
 [[departments]]
 code = "IAA"
@@ -426,6 +493,11 @@ purpose = "Statistics faculty directory 2016-2019 (retired host; Wayback capture
 host = "www.ece.ncsu.edu"
 use = "wayback-only"
 purpose = "ECE people directory 2016-2018 (retired host; Wayback captures only)"
+
+[[hosts]]
+host = "catalog.ncsu.edu"
+use = "wayback-only"
+purpose = "NC State Graduate Catalog department pages as dated editions (ladder step 3); live robots disallows only /archives/ for *, never read live here"
 
 [[hosts]]
 host = "repository.lib.ncsu.edu"
