@@ -8895,3 +8895,30 @@ def tamu_catalog_faculty(h):
 
 
 FORMATS['tamu_catalog_faculty'] = (tamu_catalog_faculty, re.compile(r'(?!)'))   # selected by the charter's format name: uci_catalogue_faculty owns the same id="facultycontainer" marker
+
+
+def ucsb_coe_directory(h):
+    """UCSB College of Engineering directory (engineering.ucsb.edu/people/directory, Drupal 7, one alphabetical table of faculty and staff, no pager): the Computer
+    Science department's people are the rows whose title cell names 'Computer Science' (including joint 'Mechanical Engineering and Computer Science' titles and
+    emeriti). Name = the td.views-field-title link (the /people/<name> profile), title = the printed title cell (rank, chair or vice-chair lines, then the department).
+    The office and 'Phone and Email' cells are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for tr in soup.select('div.view-people-directory-page table tr'):
+        name_cell = tr.select_one('td.views-field-title')
+        title_cell = tr.select_one('td[class*="people-title-dept"]')
+        if name_cell is None or title_cell is None:
+            continue
+        title = _ucsb_text(title_cell).replace('​', '')
+        title = ' '.join(title.split())
+        if not re.search(r'\bComputer Science\b', title):
+            continue
+        link = name_cell.find('a', href=True)
+        name = _ucsb_text(name_cell)
+        if not name:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href'] if link else None))
+    return out
+
+
+FORMATS['ucsb_coe_directory'] = (ucsb_coe_directory, re.compile(r'view-people-directory-page'))

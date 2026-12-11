@@ -60,3 +60,25 @@ def test_cards_2024_pronouns_and_office_never_titles():
 
 def test_empty_title_rows_are_dropped():
     assert F.ucsb_cs_table(FACULTY_2016.replace('Professor', '')) == []
+
+
+# College of Engineering directory (ladder 2, 2020H1 gap): rows cut from the real stored Wayback capture of engineering.ucsb.edu/people/directory (20200408072627);
+# the office and phone/e-mail cells are removed. Two non-CS rows (Chemical Engineering, a staff title) are kept to prove they are dropped.
+COE_DIRECTORY_2020 = '<div class="view view-people-directory-page view-id-people_directory_page"><div class="view-content"><table class="views-table cols-2"><thead><tr><th class="views-field views-field-title" scope="col"> Name </th><th class="views-field views-field-field-people-title-dept" scope="col"> Title </th></tr></thead><tbody><tr class="odd views-row-first">\n<td class="views-field views-field-title">\n<a href="/people/mahdi-abu-omar">Mahdi Abu-Omar</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>Melichamp Cluster Chair<br/>\nProfessor, Chemical Engineering</p>\n</td>\n\n\n</tr><tr class="even">\n<td class="views-field views-field-title">\n<a href="/people/michelle-adderley">Michelle Adderley</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>User Support Manager</p>\n</td>\n\n\n</tr><tr class="odd">\n<td class="views-field views-field-title">\n<a href="/people/divyakant-agrawal">Divyakant Agrawal</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>Distinguished Professor<br/>\nComputer Science</p>\n</td>\n\n\n</tr><tr class="even">\n<td class="views-field views-field-title">\n<a href="/people/kevin-almeroth">Kevin Almeroth</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>Professor<br/>\n\u200bComputer Science</p>\n</td>\n\n\n</tr><tr class="even">\n<td class="views-field views-field-title">\n<a href="/people/peter-cappello">Peter Cappello</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>Professor Emeritus<br/>\n\u200bComputer Science</p>\n<p>\xa0</p>\n</td>\n\n\n</tr><tr class="odd">\n<td class="views-field views-field-title">\n<a href="/people/linda-petzold">Linda Petzold</a> </td>\n<td class="views-field views-field-field-people-title-dept">\n<p>Mehrabian Distinguished Professor<br/>\nMechanical Engineering and Computer Science</p>\n</td>\n\n\n</tr></tbody></table></div></div>'
+
+
+def test_coe_directory_keeps_only_computer_science_rows():
+    fmt, rows = F.parse(COE_DIRECTORY_2020, 'ucsb_coe_directory')
+    assert fmt == 'ucsb_coe_directory'
+    assert [r['name_listed'] for r in rows] == ['Divyakant Agrawal', 'Kevin Almeroth', 'Peter Cappello', 'Linda Petzold']
+    assert rows[0]['titles'] == ['Distinguished Professor Computer Science']
+    assert rows[2]['titles'] == ['Professor Emeritus Computer Science']
+    assert rows[3]['titles'] == ['Mehrabian Distinguished Professor Mechanical Engineering and Computer Science']
+    assert rows[0]['profile'] == '/people/divyakant-agrawal'
+    assert F.parse(COE_DIRECTORY_2020)[0] == 'ucsb_coe_directory'
+    assert not F.is_paged(COE_DIRECTORY_2020)
+    assert '@' not in str(rows) and 'mailto' not in COE_DIRECTORY_2020
+
+
+def test_coe_directory_other_page():
+    assert F.ucsb_coe_directory('<html><body>Directory</body></html>') == []
