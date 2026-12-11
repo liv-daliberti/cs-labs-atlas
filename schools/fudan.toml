@@ -189,7 +189,7 @@ path = "stores/fudan"
 
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
 probe = "https://web.archive.org/web/20211208193053id_/https://cs.fudan.edu.cn/24826/list.htm"
 
@@ -231,6 +231,7 @@ probe = "https://shmc.fudan.edu.cn/"
 
 [[hosts]]
 host = "api.openalex.org"
+probe = "https://api.openalex.org/"
 use = "live"
 purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
 probe = "https://api.openalex.org/"

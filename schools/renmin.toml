@@ -129,7 +129,7 @@ path = "stores/renmin"
 
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
 probe = ""
 
@@ -165,6 +165,7 @@ probe = "https://www.ruc.edu.cn/"
 
 [[hosts]]
 host = "api.openalex.org"
+probe = "https://api.openalex.org/institutions/I78988378"
 use = "live"
 purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
 

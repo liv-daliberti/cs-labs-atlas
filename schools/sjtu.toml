@@ -299,6 +299,7 @@ purpose = "Lab hunt 2026-11-21 (owner D-0032/D-0034): faculty listing and profil
 
 [[hosts]]
 host = "shixuansun.github.io"
+probe = "https://shixuansun.github.io/"
 use = "live"
 purpose = "Registered lab site of 孙世轩 (github.io: robots.txt 404 = no rules, allowed). Coordinator request 2026-11-12: acquisition opened for this one host; robots first, honest UA and >= 3.2 s per host unchanged."
 
@@ -380,7 +381,7 @@ purpose = "Acquisition disabled: no API, direct DBLP HTTP, ORCID lookup or archi
 
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
 probe = ""
 

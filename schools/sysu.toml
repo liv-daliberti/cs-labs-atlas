@@ -207,7 +207,7 @@ path = "/n/fs/resemble/homogenizing-science/stores/sysu"
 # --- hosts -----------------------------------------------------------------------------------------------------------------------
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
 probe = ""
 
