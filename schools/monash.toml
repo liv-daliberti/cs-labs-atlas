@@ -119,17 +119,36 @@ title_match = 'information\s+technolog|computer|software|data\s+science|human[-\
 coverage = "full"
 url = "https://www.monash.edu/it"
   [[departments.listings]]
-  slot = "main"
+  slot = "Find a researcher 2016-2019"
   kind = "main"
-  url = "www.monash.edu/it/about-us/our-people"
+  url = "www.monash.edu/it/our-research/find-a-researcher"
   from = "20160101"
+  to = "20191231"
+  prefix = false
+  match = ""
+  format = "monash_find_researcher"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "Find a researcher 2020-2026"
+  kind = "main"
+  url = "www.monash.edu/it/research/find-a-researcher"
+  from = "20200101"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "monash_find_researcher"
+  title_filter = ''
+  [[departments.listings]]
+  slot = "A-Z research staff"
+  kind = "main"
+  url = "www.monash.edu/it/our-research/A-Z-research-staff"
+  from = "20160101"
+  to = "20191231"
+  prefix = false
+  match = ""
+  format = "monash_az_staff"
   title_filter = ''
 
-# Separate ECSE (Faculty of Engineering): affiliated, as ECE elsewhere.
 [[affiliated_units]]
 code = "ECSE"
 name = "Department of Electrical and Computer Systems Engineering"
