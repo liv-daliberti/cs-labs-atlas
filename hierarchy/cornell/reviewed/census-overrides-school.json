@@ -3104,11 +3104,6 @@
   }
  },
  "John M. Abowd": {
-  "unproven_years": [
-   2023,
-   2024
-  ],
-  "why_unproven": "Source ladder 2026-12-11 (D-0143): steps 1-2 worked on 23 stored captures (Information Science and Statistics faculty rosters 2023-2024, 11 gap-capture pages): none names him in 2023 or 2024; step 3/4: no dated catalog or JSON stored; the stat.cornell.edu directory captures of 2025-08 and 2026-01 name him only as Professor Emeritus, with no dated retirement statement, so D-0148 cannot end the period. Still UNRESOLVED.",
   "home_department": "Economics",
   "home_department_evidence": [
    {
@@ -3123,19 +3118,37 @@
   ],
   "why_home_department": "2026-12-01 homes rework after the failed independent audit (claude-cornell-1201): Title names Economics first (emeritus); Information Science was a graduate-field listing.",
   "gap_ladder": {
-   "2023": [
-    "step 1: infosci.cornell.edu/people/faculty (6 captures) and stat.cornell.edu/people/faculty (5 captures) of 2023 stored: no Abowd entry",
-    "step 2: stat.cornell.edu/directory 2025-08-29 / 2026-01-25: 'Professor Emeritus of Economics, Statistics and Data Science', undated retirement",
-    "step 3: no dated catalog or annual report stored",
-    "step 4: none"
-   ],
-   "2024": [
-    "step 1: infosci.cornell.edu/people/faculty (6 captures) and stat.cornell.edu/people/faculty (5 captures) of 2024 stored: no Abowd entry",
-    "step 2: stat.cornell.edu/directory 2025-08-29 / 2026-01-25: 'Professor Emeritus of Economics, Statistics and Data Science', undated retirement",
-    "step 3: no dated catalog or annual report stored",
-    "step 4: none"
-   ]
-  }
+   "2023": "D-0148: own CV page (blogs.cornell.edu/abowd/bio) states 'Edmund Ezra Day Professor Emeritus of Economics, Statistics and Data Science, July 1, 2021 -': retired from the faculty, period ends 2021; 2023 is post-retirement, not a gap",
+   "2024": "D-0148: same retirement statement (emeritus since July 1, 2021); 2024 is post-retirement, not a gap"
+  },
+  "periods": [
+   {
+    "id": "override_period_retire_cornell_john_m_abowd",
+    "start": "2016",
+    "end": "2021",
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "endDatePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://blogs.cornell.edu/abowd/bio/",
+      "sha256": "f87612d5ed2c5b875f406be6abd69a4e93a4c7910f27014995cc6f4cb4d380e1",
+      "quote": "Edmund Ezra Day Professor Emeritus of Economics , Statistics and Data Science , July 1, 2021 —",
+      "observed": "2026-12-11",
+      "kind": "profile_capture"
+     },
+     {
+      "url": "https://blogs.cornell.edu/abowd/bio/",
+      "sha256": "f87612d5ed2c5b875f406be6abd69a4e93a4c7910f27014995cc6f4cb4d380e1",
+      "quote": "Edmund Ezra Day Professor, Department of Economics , Cornell University, July 2011 – June 2021",
+      "observed": "2026-12-11",
+      "kind": "profile_capture"
+     }
+    ],
+    "note": "Abowd's own dated CV: Day Professor of Economics July 2011 - June 2021, Professor Emeritus from July 1, 2021. Retirement closes the period (D-0148); the 2022 infosci listing (Professor) is a stale listing and the 2025-2026 listings are emeritus listings, so 2023-2024 are not gaps of an active appointment.",
+    "reviewed": "s4_retire_20261211"
+   }
+  ]
  },
  "Martin T. Wells": {
   "periods": [
@@ -3189,10 +3202,6 @@
   "why_periods": "Gap years closed by dated captures in the second look (tools/periods_school.py deep)."
  },
  "Richard H. Rand": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Source ladder 2026-12-11 (D-0143): the Mathematics roster of 2025-01-05 (stored) no longer lists him; the only later source is the Duffield MAE directory capture of 2026-01-22, 'Professor Emeritus', undated retirement; no dated catalog, report or JSON stored. Still UNRESOLVED.",
   "home_department": "Mechanical and Aerospace Engineering",
   "home_department_evidence": [
    {
@@ -3206,13 +3215,29 @@
   ],
   "why_home_department": "2026-12-01 homes rework after the failed independent audit (claude-cornell-1201): Current Duffield directory lists him as Emeritus in Sibley MAE; Mathematics listing is joint.",
   "gap_ladder": {
-   "2025": [
-    "step 1: math.cornell.edu/faculty 2025-01-05 and 2025 copies stored: no Rand entry",
-    "step 2: duffield.cornell.edu/mae/faculty-staff 2026-01-22: Professor Emeritus, no date",
-    "step 3: no dated catalog stored",
-    "step 4: none"
-   ]
-  }
+   "2025": "D-0148: Duffield Engineering news item dated Dec 09, 2024 calls him 'professor emeritus (MAE)': retired by December 2024, so 2025 is post-retirement, not a gap; last active listing is Mathematics 2024-02-27"
+  },
+  "periods": [
+   {
+    "id": "override_period_retire_cornell_richard_h_rand",
+    "start": "2018",
+    "end": "2024",
+    "asof": "2024-12-09",
+    "datePrecision": "year",
+    "endDatePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.duffield.cornell.edu/rand-receives-hartog-award/",
+      "sha256": "151c9e8bf4d063e1f6ddc6af39b80ab5eb8b495f121743bfdf5d137639976804",
+      "quote": "Rand receives Hartog Award Dec 09, 2024 Duffield Engineering Richard Rand, professor emeritus (MAE), has been awarded the 2025 ASME J.P. Den Hartog Award",
+      "observed": "2024-12-09",
+      "kind": "profile_capture"
+     }
+    ],
+    "note": "Cornell Engineering's own dated news item of 9 December 2024 names him professor emeritus (MAE); the Mathematics roster of 2025-01-05 no longer lists him. Retirement by end of 2024 closes the period (D-0148); 2025 is post-retirement. The exact retirement date is not stated, so the end is the last year he was listed as an active professor.",
+    "reviewed": "s4_retire_20261211"
+   }
+  ]
  },
  "Robert Connelly": {
   "periods": [

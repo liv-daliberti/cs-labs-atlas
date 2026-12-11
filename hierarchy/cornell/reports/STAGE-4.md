@@ -15,3 +15,9 @@ Why the first pass missed the rosters: the gap check keyed on per-person pages; 
 - John M. Abowd 2023, 2024: Information Science and Statistics rosters of those years (11 captures) do not list him; 2025-2026 directory says Professor Emeritus with no retirement date (D-0148 needs a dated statement). Steps 3-4 found nothing stored.
 - Richard H. Rand 2025: Mathematics roster 2025-01 no longer lists him; Duffield MAE 2026-01 says Professor Emeritus, undated.
 Not tried: a dated Cornell retirement notice or faculty-senate memorial for either; the Wayback slot answered one fetch per ~3 minutes.
+
+## Source ladder, leftovers round (D-0143/D-0148, 2026-12-11, task CORNELL-S4L3-1211)
+Gate 4 before: 2 UNRESOLVED PIs (3 PI-years). After: 0. No gap was accepted; both were closed by dated retirement statements (D-0148).
+- **John M. Abowd 2023-2024.** His own dated CV page (blogs.cornell.edu/abowd/bio/, fetched live 2026-12-11 through the kit; host added to the charter as `live`, robots allows `*`) states "Edmund Ezra Day Professor Emeritus of Economics, Statistics and Data Science, July 1, 2021 -" and "Edmund Ezra Day Professor, Department of Economics, Cornell University, July 2011 - June 2021". Period 2016-2021 ends at retirement; the 2022 infosci listing is stale and the 2025-2026 listings are emeritus listings.
+- **Richard H. Rand 2025.** Duffield Engineering news item "Rand receives Hartog Award", dated Dec 09, 2024: "Richard Rand, professor emeritus (MAE)". Period 2018-2024 ends at the last active listing; the exact retirement date is not printed, so the end is the last listed year. 2025 is post-retirement.
+- Rules: nothing broken in this school.
