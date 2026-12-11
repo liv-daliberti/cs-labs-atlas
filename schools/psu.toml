@@ -115,6 +115,7 @@ legacy_sweep = ""
 
 [census]
 computing_departments = ["EECS", "IST"]
+unit_wayback_years = [2016, 2019, 2022]
 center_units = []
 home_units = { "School of Electrical Engineering and Computer Science" = 'electrical engineering and computer science|computer science and engineering|\beecs\b|\bcse\b', "Electrical Engineering" = '^electrical engineering', "College of Information Sciences and Technology" = 'information sciences|\bist\b', "Applied Research Laboratory" = 'applied research lab', "Statistics" = '^statistics', "Mathematics" = '^mathematics' }
 rank_words = {}
@@ -233,6 +234,30 @@ name = "Supply Chain and Information Systems (Smeal College of Business)"
 url = "https://www.smeal.psu.edu/scis/people/faculty"
 listings = ["www.smeal.psu.edu/scis/people/faculty"]
 
+[[affiliated_units]]
+code = "GV"
+name = "Penn State Great Valley, Engineering Division (information science, software and data analytics)"
+url = "https://greatvalley.psu.edu/directory/engineering"
+listings = ["greatvalley.psu.edu/directory/engineering"]
+
+[[affiliated_units]]
+code = "SEDI"
+name = "School of Engineering Design and Innovation (College of Engineering)"
+url = "https://www.sedi.psu.edu/department/faculty-list.aspx"
+listings = ["www.sedi.psu.edu/department/faculty-list.aspx", "www.sedi.psu.edu/department/faculty-staff-list.aspx"]
+
+[[affiliated_units]]
+code = "HBG"
+name = "Penn State Harrisburg, School of Science, Engineering and Technology (computer science and mathematics)"
+url = "https://harrisburg.psu.edu/directory/school-science-engineering-and-technology/computer-science-mathematics"
+listings = ["harrisburg.psu.edu/directory/school-science-engineering-and-technology/computer-science-mathematics", "harrisburg.psu.edu/sset-directory", "harrisburg.psu.edu/science-engineering-technology/computer-science-ms/contacts-faculty"]
+
+[[affiliated_units]]
+code = "BMB"
+name = "Department of Biochemistry and Molecular Biology (Eberly College of Science): Galaxy platform PI, profile page"
+url = "https://science.psu.edu/bmb/people/aun1"
+listings = ["science.psu.edu/bmb/people/aun1"]
+
 [thesis]
 kind = "none"
 base_url = "https://etda.libraries.psu.edu/"
@@ -339,3 +364,21 @@ host = "www.smeal.psu.edu"
 use = "wayback-only"
 purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
 probe = "https://www.smeal.psu.edu/scis/people/faculty"
+
+[[hosts]]
+host = "greatvalley.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 rework); historical captures"
+probe = "https://greatvalley.psu.edu/directory/engineering"
+
+[[hosts]]
+host = "www.sedi.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 rework); historical captures"
+probe = "https://www.sedi.psu.edu/department/faculty-list.aspx"
+
+[[hosts]]
+host = "harrisburg.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 rework); historical captures"
+probe = "https://harrisburg.psu.edu/sset-directory"
