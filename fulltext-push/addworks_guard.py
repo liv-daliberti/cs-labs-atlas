@@ -1,4 +1,4 @@
-"""Safety wrapper around add_works.py for a bulk catalog add (2026-11-10): `before <school>` takes a locked catalog backup (nothing pruned: keep=99), records its sha256, the
+"""Safety wrapper around add_works.py for a bulk catalog add (2026-11-10): `before <school>` takes a locked catalog backup (owner 2026-12-11: stores keep their newest two backups, and none under six hours old is pruned, so this one survives until `after`), records its sha256, the
 works count and the set of work ids; `after <school>` checks that every earlier work id is still there (no removals) and reports how many were added. add_works only
 INSERT OR IGNOREs queued works and nodes, so an existing row cannot change; the id check is the proof. State: <GUARD_DIR>/<school>.before.json (+ ids .gz).
 usage: addworks_guard.py before|after <school> ...     env GUARD_DIR (default scratch/downloads-1110/addworks under the project root)
@@ -39,7 +39,7 @@ def work_ids(path):
 
 def before(school):
     store = F.FT / school
-    bk = F.backup_catalog(store, 'before-addworks-1110', keep=99)
+    bk = F.backup_catalog(store, 'before-addworks-1110')
     ids = work_ids(bk)
     g = guard_dir()
     with gzip.open(g / f'{school}.ids.gz', 'wt') as f:

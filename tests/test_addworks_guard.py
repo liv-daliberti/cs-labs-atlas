@@ -19,7 +19,7 @@ def guard(tmp_path, monkeypatch):
     monkeypatch.setattr(G.F, 'FT', tmp_path)
     (tmp_path / 'x').mkdir(exist_ok=True)
     monkeypatch.setenv('GUARD_DIR', str(tmp_path / 'g'))
-    monkeypatch.setattr(G.F, 'backup_catalog', lambda s, r, keep=3: _backup(s))
+    monkeypatch.setattr(G.F, 'backup_catalog', lambda s, r: _backup(s))
     return G, tmp_path
 
 

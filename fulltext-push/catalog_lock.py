@@ -54,11 +54,32 @@ def catalog_lock_for(db, timeout=1800):
     return catalog_lock(store_of(db), timeout)
 
 
-def backup_catalog(store, reason, keep=3):
+# Owner 2026-12-11: every store keeps only its newest two catalog backups (a full catalog copy per bulk write filled ~29 GB on 12-10).
+# A backup younger than FRESH_SECONDS is never pruned: a tool may still be checking its own backup (addworks_guard re-hashes it after the write).
+KEEP_NEWEST = 2
+FRESH_SECONDS = 6 * 3600
+
+
+def prune_backups(bdir, keep=KEEP_NEWEST, fresh=FRESH_SECONDS, now=None):
+    """Delete catalog.*.sqlite in bdir beyond the newest `keep` (by mtime), sparing any younger than `fresh` seconds. Returns the deleted paths."""
+    import time
+    now = time.time() if now is None else now
+    files = sorted(Path(bdir).glob('catalog.*.sqlite'), key=lambda p: (p.stat().st_mtime, p.name), reverse=True)
+    gone = []
+    for p in files[keep:]:
+        try:
+            if now - p.stat().st_mtime >= fresh:
+                p.unlink(); gone.append(p)
+        except FileNotFoundError:  # a concurrent writer pruned it first
+            pass
+    return gone
+
+
+def backup_catalog(store, reason):
     """A consistent snapshot of <store>/catalog.sqlite before a bulk write (2026-10-31; docs/STORES.md): sqlite's online
     backup API, taken while holding the catalog write lock, into <store>/backups/catalog.<reason>-<UTC date>.sqlite
-    (written to a .part file and renamed, so a half-copy never looks like a backup). Then only the newest `keep`
-    catalog.*.sqlite files stay. Call it before the tool's own locked writes (the lock is not re-entrant). Returns the path."""
+    (written to a .part file and renamed, so a half-copy never looks like a backup). Then prune_backups: the newest two
+    catalog.*.sqlite files stay, plus any under six hours old. Call it before the tool's own locked writes (the lock is not re-entrant). Returns the path."""
     import sqlite3
     from datetime import datetime, timezone
     store = Path(store)
@@ -77,7 +98,5 @@ def backup_catalog(store, reason, keep=3):
         finally:
             dst.close(); src.close()
         os.replace(part, dest)
-    old = sorted(bdir.glob('catalog.*.sqlite'), key=lambda p: (p.stat().st_mtime, p.name), reverse=True)[keep:]
-    for p in old:
-        p.unlink()
+    prune_backups(bdir)
     return dest

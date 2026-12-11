@@ -33,7 +33,7 @@ def test_write_batches_takes_the_lock(tmp_path):
     assert (tmp_path / CL.NAME).exists()
 
 
-def test_backup_catalog_snapshots_under_the_lock_and_keeps_three(tmp_path):
+def test_backup_catalog_snapshots_under_the_lock_and_keeps_two(tmp_path):
     db = sqlite3.connect(str(tmp_path / 'catalog.sqlite'))
     db.execute('CREATE TABLE t (x INTEGER)'); db.executemany('INSERT INTO t VALUES (?)', [(i,) for i in range(100)]); db.commit(); db.close()
     import os
@@ -42,7 +42,7 @@ def test_backup_catalog_snapshots_under_the_lock_and_keeps_three(tmp_path):
         p = CL.backup_catalog(tmp_path, f'r{i}')
         os.utime(p, (1000 + i, 1000 + i)); made.append(p)
     left = sorted(q.name for q in (tmp_path / 'backups').glob('catalog.*'))
-    assert left == sorted(p.name for p in made[2:])  # the newest three
+    assert left == sorted(p.name for p in made[3:])  # owner 2026-12-11: the newest two
     snap = sqlite3.connect(str(made[-1]))
     assert snap.execute('SELECT COUNT(*) FROM t').fetchone()[0] == 100
     assert not list((tmp_path / 'backups').glob('*.part'))
@@ -62,3 +62,18 @@ def test_backup_catalog_snapshots_under_the_lock_and_keeps_three(tmp_path):
             CL.backup_catalog(tmp_path, 'blocked')
     finally:
         catalog_lock.catalog_lock = orig; held[1].set(); t.join()
+
+
+def test_prune_backups_keeps_the_newest_two_and_spares_any_under_six_hours(tmp_path):
+    import os
+    bdir = tmp_path / 'backups'; bdir.mkdir()
+    now = 1_000_000
+    ages = {'a': 100, 'b': 200, 'c': 300, 'd': 6 * 3600 - 1, 'e': 6 * 3600, 'f': 10 * 3600}
+    for name, age in ages.items():
+        f = bdir / f'catalog.{name}.sqlite'; f.write_bytes(b'x'); os.utime(f, (now - age, now - age))
+    (bdir / 'catalog.z.sqlite.part').write_bytes(b'x'); (bdir / 'catalog-backup-x-1.sqlite').write_bytes(b'x')
+    gone = CL.prune_backups(bdir, now=now)
+    assert sorted(p.name for p in gone) == ['catalog.e.sqlite', 'catalog.f.sqlite']
+    assert sorted(q.name for q in bdir.iterdir()) == ['catalog-backup-x-1.sqlite', 'catalog.a.sqlite', 'catalog.b.sqlite', 'catalog.c.sqlite',
+                                                     'catalog.d.sqlite', 'catalog.z.sqlite.part']
+    assert CL.KEEP_NEWEST == 2 and CL.FRESH_SECONDS == 6 * 3600

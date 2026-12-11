@@ -12,7 +12,7 @@ One store per school, `stores/<school>/` (paths from `paths.sh` / `tools/atlas_p
 | `quarantine/robots-ai/` | copies taken from paths robots.txt disallows for an Anthropic crawler, moved out of `objects/` (`fulltext-push/quarantine_robots_ai.py`), with `manifest.jsonl` (work, both paths, sha256, URLs, rule) | kept; `restore` reverses a move |
 | `quarantine/identity-rejected/` | files the download-time identity rule rejected (`collector_wrapper.py`), with `manifest.jsonl` | the newest 500 files; older files are deleted (they are not papers), their manifest lines stay |
 | `staged/requeued-attempts.jsonl`, `staged/reverted-downloads.jsonl`, `staged/restored-downloads.jsonl` | every attempt row a tool deleted, every download a tool reverted or restored | kept (append-only logs; they make each step reversible) |
-| `backups/catalog.<reason>-<date>.sqlite` | catalog snapshots taken before a bulk change | the newest 3 per store |
+| `backups/catalog.<reason>-<date>.sqlite` | catalog snapshots taken before a bulk change | the newest 2 per store, plus any under six hours old (owner 2026-12-11) |
 | `loop-state.json`, `loop.log` | the download loop's state and log | `loop.log` may be rotated by size |
 
 ## Required layout
@@ -45,7 +45,7 @@ run it before anything else (2026-10-31: a store created without `sources/` fail
 
 - **The catalogs are the record.** Any bulk catalog write (more than 1,000 rows, or any `apply` step) takes a locked
   snapshot first: `catalog_lock.backup_catalog(store, '<reason>')` (also `ftp_common.backup_catalog`), sqlite's online
-  backup taken while holding the catalog write lock, into `backups/catalog.<reason>-<date>.sqlite`. It keeps the newest 3
+  backup taken while holding the catalog write lock, into `backups/catalog.<reason>-<date>.sqlite`. It keeps the newest 2 (plus any under six hours old)
   `catalog.*.sqlite` per store. The apply paths of `identity_review`, `quarantine_robots_ai`, `review_access`,
   `requeue_causes`, `revert_downloads` and `repath_evidence` call it before their first write; a new bulk writer must too.
   A log of every changed row in `staged/*.jsonl` does not replace it (2026-10-31: a 600k-row repath ran without one). Each is a few hundred MB to

@@ -31,7 +31,7 @@ def main(ch, wrong_path):
             continue
         for w in [x for x in wrong if x['school'] == s]:
             log.write(json.dumps(dict(school=s, revert=RD.revert(s, w['work'], w['url'], w['reason']))) + '\n')
-        F.backup_catalog(store, f'before-bulk-oa-rollback-{ch}', keep=10)
+        F.backup_catalog(store, f'before-bulk-oa-rollback-{ch}')
         db = sqlite3.connect(str(store / 'catalog.sqlite'), timeout=120)
         like = f'%/{ch}-20261104%'
         keep = {u for (u,) in db.execute("SELECT download_url FROM works WHERE status IN ('downloaded','fulltext_xml') AND download_url IS NOT NULL")}

@@ -21,7 +21,7 @@ for s in ${SCHOOLS:-princeton cmu epfl mit berkeley stanford michigan uchicago g
       $CS_ATLAS_PY -I -c "
 import sys; sys.path.insert(0, '$CS_ATLAS_FULLTEXT_PUSH')
 import ftp_common as F
-print('backup', F.backup_catalog(F.FT / '$s', 'before-bulk-oa-$ch', keep=8))" || { echo "backup failed for $s $ch: skipped" >&2; continue; }
+print('backup', F.backup_catalog(F.FT / '$s', 'before-bulk-oa-$ch'))" || { echo "backup failed for $s $ch: skipped" >&2; continue; }
     fi
     (
       flock 9
