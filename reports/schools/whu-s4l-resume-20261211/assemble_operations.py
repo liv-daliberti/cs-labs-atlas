@@ -21,8 +21,14 @@ def main(args):
     target = P.reviewed_path('census-overrides-school.json', 'whu', code=source)
     baseline = json.loads(target.read_text())
     population = json.loads(Path(__file__).with_name('population.json').read_text())
-    needed = {name: set(baseline[name]['unproven_years']) for name in population['people']}
-    assert len(needed) == 109
+    assert len(population['people']) == 109
+    needed = {}
+    for name in population['people']:
+        proven = {int(year) for evidence in baseline[name].get('gap_year_evidence', [])
+                  for year in evidence.get('proves_years', [])}
+        missing = set(baseline[name]['unproven_years']) - proven
+        if missing:
+            needed[name] = missing
     after = copy.deepcopy(baseline)
     reviews, sources, pending = [], [], []
     for path in args.review:

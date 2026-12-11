@@ -31,9 +31,13 @@ def main(args):
     repair_people = set(population['people'])
     assert population['school'] == 'whu' and len(repair_people) == len(population['people']) == 109
     assert repair_people <= native_people
-    needed = {name: set(value.get('unproven_years') or []) for name, value in overrides.items()
-              if name in repair_people and value.get('unproven_years')}
-    assert set(needed) == repair_people
+    searched = {name: set(value.get('unproven_years') or []) for name, value in overrides.items()
+                if name in repair_people and value.get('unproven_years')}
+    assert set(searched) == repair_people
+    previously_proven = {name: {int(year) for evidence in overrides[name].get('gap_year_evidence', [])
+                               for year in evidence.get('proves_years', [])} for name in searched}
+    needed = {name: years - previously_proven[name] for name, years in searched.items()
+              if years - previously_proven[name]}
     manifest_path = args.manifest or Path(__file__).with_name('known-captures.json')
     if args.manifest:
         assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == args.manifest_sha256
