@@ -10429,3 +10429,59 @@ def umn_cse_any(h):
 
 
 FORMATS['umn_cse_any'] = (umn_cse_any, re.compile(r'person-entry-container|class="people-listing\b'))
+
+
+def ucl_cs_legacy_staff(h):
+    """UCL Computer Science legacy site 2016-2025 (www.cs.ucl.ac.uk/people/): the 'Academic Staff' list after `<a name="academicstaff">` is a <ul> of
+    <li><a href="<profile>"><strong>Name,</strong></a> Room ..., Phone ...</li> (TYPO3 tabs 2016-2019, a static page from 2020). Only that list is kept (the
+    support, research and honorary lists are other anchors); the room and phone text is never read. title = the list's own heading 'Academic Staff'."""
+    i = h.find('name="academicstaff"')
+    if i < 0:
+        return []
+    j = h.find('</ul>', i)
+    seg = h[i:j if j > 0 else len(h)]
+    out, seen = [], set()
+    for m in re.finditer(r'<li>\s*<a href="([^"]+)"[^>]*>\s*<strong>([^<]+)</strong>', seg):
+        name = clean(m.group(2)).rstrip(',').strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        out.append(dict(name_listed=name, titles=['Academic Staff'], homepage=None, profile=m.group(1), division='Academic Staff', quote_parts=[name, 'Academic Staff']))
+    return out
+
+
+FORMATS['ucl_cs_legacy_staff'] = (ucl_cs_legacy_staff, re.compile(r'name="academicstaff"'))
+
+
+def ucl_cs_drupal_tables(h):
+    """UCL Computer Science on the central Drupal site 2020-2025 (www.ucl.ac.uk/computer-science/people/computer-science-academic-staff): one <table> per initial
+    letter, rows of Name | Role | Email cells. The name cell may link to the UCL IRIS/Profiles page (kept as `profile`) and carries an honorific that is dropped
+    ('Professor Daniel Alexander', 'Dr Earl Barr', 'Prof ...'); title = the Role cell as printed; the Email cell is never read."""
+    if not re.search(r'<th scope="col">Name</th>\s*<th scope="col">Role</th>', h):
+        return []
+    soup = BeautifulSoup(h, 'html.parser')
+    out, seen = [], set()
+    for tr in soup.find_all('tr'):
+        tds = tr.find_all('td', recursive=False)
+        if len(tds) < 2:
+            continue
+        name = clean(str(tds[0]))
+        name = re.sub(r'^(?:Emeritus\s+)?(?:Professor|Prof\.?|Doctor|Dr\.?|Mr\.?|Mrs\.?|Ms\.?|Miss)\s+', '', name).strip()
+        role = clean(str(tds[1]))
+        if not name or name.lower() == 'name' or name in seen:
+            continue
+        seen.add(name)
+        a = tds[0].find('a', href=True)
+        out.append(dict(name_listed=name, titles=[role] if role else [], homepage=None, profile=a['href'] if a else None, division=None, quote_parts=[name, role]))
+    return out
+
+
+FORMATS['ucl_cs_drupal_tables'] = (ucl_cs_drupal_tables, re.compile(r'<th scope="col">Name</th>\s*<th scope="col">Role</th>'))
+
+
+def ucl_cs_any(h):
+    """UCL Computer Science dispatch: the legacy www.cs.ucl.ac.uk/people/ list (ucl_cs_legacy_staff) or the central-site Role tables (ucl_cs_drupal_tables)."""
+    return ucl_cs_drupal_tables(h) if re.search(r'<th scope="col">Name</th>\s*<th scope="col">Role</th>', h) else ucl_cs_legacy_staff(h)
+
+
+FORMATS['ucl_cs_any'] = (ucl_cs_any, re.compile(r'name="academicstaff"|<th scope="col">Name</th>\s*<th scope="col">Role</th>'))
