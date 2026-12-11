@@ -129,6 +129,29 @@ def passed_audit():
                 verdicts=[dict(name=name, verdict='pass') for name in ['PI A', 'PI B']])
 
 
+def test_full_audit_documents_cross_process_without_single_argument_size_limit(delivery):
+    document = dict(websites=dict(notes='Literal retained source evidence. ' * 14000,
+                                 verdict='pass', population={'具名教授': 'exact fingerprint'}))
+    assert len(json.dumps(document).encode()) > 128 * 1024
+    result = delivery.json_child('import json,sys; print(json.dumps(json.load(sys.stdin)))',
+                                 document, dict(os.environ))
+    assert json.loads(result) == document
+
+
+def test_checkpoint_uses_exact_retained_native_runtime_and_rejects_mutation(delivery, tmp_path):
+    candidate = tmp_path / 'native-123'
+    candidate.mkdir()
+    producer = tmp_path / 'job-code-123'
+    producer.mkdir()
+    pinned = producer / 'scientific_runtime.py'
+    pinned.write_text('original scientific producer')
+    board = dict(runtime_sha256={'scientific_runtime.py': delivery.sha(pinned)})
+    assert delivery.checkpoint_source(candidate, board) == producer
+    pinned.write_text('changed producer after native seal')
+    with pytest.raises(ValueError, match='Native runtime differs'):
+        delivery.checkpoint_source(candidate, board)
+
+
 def test_install_materializes_after_reviewed_sync_without_changing_scientific_provenance(delivery, tmp_path):
     source, destination = tmp_path / 'source.json', tmp_path / 'destination.json'
     source.write_text('{"builtAt":"2020-01-01","producer":"original-scientific-build"}')

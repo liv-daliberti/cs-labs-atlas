@@ -78,6 +78,21 @@ def audit_document(cls, doc, population):
     assert all(v['verdict'] == 'pass' for v in verdicts), cls
 
 
+def json_child(code, document, env):
+    """Stream complete audit documents without the operating system argv limit."""
+    return subprocess.check_output([sys.executable, '-I', '-c', code],
+        input=json.dumps(document, ensure_ascii=False), env=env, text=True)
+
+
+def checkpoint_source(candidate, board):
+    """Reverify the native checkpoint against its retained exact producer."""
+    source = candidate.parent / ('job-code-' + candidate.name.removeprefix('native-'))
+    assert source.is_dir() and not source.is_symlink(), 'Missing retained native producer'
+    sealer = runpy.run_path(str(HERE / 'seal_private_plan.py'))
+    sealer['verify_runtime'](board['runtime_sha256'], source)
+    return source
+
+
 def private_populations(overlay, review):
     """Recompute stock populations and seeded samples without opening audit tables."""
     env = dict(os.environ, CS_ATLAS_CODE=str(overlay), CS_ATLAS_WORK=str(overlay),
@@ -91,7 +106,7 @@ import os,runpy,json,sys
 from pathlib import Path
 runpy.run_path(str(Path(os.environ['CS_ATLAS_TOOLS'])/'school_web.py'),run_name='trusted_school_web_bootstrap')
 import stage_audit as SA,excluded_audit as EA,stage_gate as G
-docs=json.loads(sys.argv[1]);result={}
+docs=json.load(sys.stdin);result={}
 original_read=EA._read
 audit_path=EA.audit_path('michigan')
 def prospective_read(path,*args,**kwargs):
@@ -112,8 +127,7 @@ print(json.dumps(result,ensure_ascii=False))
     docs = {cls: read(checked(item)) for cls, item in review['audit_docs'].items()}
     seeds = read(checked(review['receipts']['audit_seed_plan']))
     assert seeds['candidate'] == review['candidate'] and seeds['native_producer_commit'] == review['native_producer_commit']
-    result = subprocess.check_output([sys.executable, '-I', '-c', code, json.dumps(docs)],
-                                     env=env, text=True)
+    result = json_child(code, docs, env)
     result = json.loads(result)
     assert all(g['gate'] == 'pass' and g.get('open', 0) == 0 and not g.get('items')
                and not g.get('waived_items') for g in result['gates'].values()), ('Prospective gates fail', result['gates'])
@@ -262,8 +276,9 @@ def preflight(candidate, review_path, review_sha, view):
         assert checkpoint_ref == ref(candidate / 'website-metadata-checkpoint.json')
         assert review['native_refs']['website_metadata_checkpoint'] == checkpoint_ref
         checkpoint = read(checked(checkpoint_ref))
-        helper = runpy.run_path(str(HERE / 'website_checkpoint.py'))
-        verified = helper['verify'](checkpoint['approval'], board, read(candidate / 'consumed-raw-inputs.json'), SOURCE)
+        producer_source = checkpoint_source(candidate, board)
+        helper = runpy.run_path(str(producer_source / 'reports/schools/michigan-stage5-close-20261209/website_checkpoint.py'))
+        verified = helper['verify'](checkpoint['approval'], board, read(candidate / 'consumed-raw-inputs.json'), producer_source)
         assert checkpoint == verified, 'Metadata checkpoint verification changed'
         assert {n: item['fingerprint'] for n, item in manifest.items()} == checkpoint['scientific_output_fingerprints']
     runtime_differences = delivery_runtime(board['runtime_sha256'], seal['code_commit'], review, SOURCE, view)
