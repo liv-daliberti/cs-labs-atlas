@@ -156,7 +156,7 @@ def test_owned_per_work_identity_basis_needs_evidence_not_a_label():
 def test_interpolated_department_year_is_unresolved(monkeypatch):
     """D-0146 (owner 2026-12-11): a year counted only through a D-0080 department-year interpolation is a gap, in the census
     sources (unit_history_school) or in an override period's evidence (periods_school gaps); a real source that year closes it."""
-    monkeypatch.setattr(SG, 'proven_years', lambda key, name: set())
+    monkeypatch.setattr(SG, 'proven_years', lambda key, name, o=None: set())
     monkeypatch.setattr(SG, '_statement_years', lambda key: {})
     src = lambda y, kind: dict(observed=f'{y}0601', kind=kind)
     x = pi('A', years=(2019, 2020, 2021), sources=[src(2019, 'unit_listing'), src(2020, 'interpolated_department_gap'), src(2021, 'unit_listing')])

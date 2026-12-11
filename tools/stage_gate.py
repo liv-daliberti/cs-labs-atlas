@@ -19,6 +19,8 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
               UNRESOLVED, not settled: gate 4 lists it until the source ladder closes it with a reviewed period or proven years
               (owner 2026-12-10, D-0143). It still counts as settled for downloads (R-PAP-28 bridges the papers).
               A year counted only through a D-0080 department-year interpolation is UNRESOLVED the same way (owner 2026-12-11, D-0146).
+              A dated source proves its own year while other gap years stay open: gap-year-evidence.json captures and reviewed
+              census-overrides `gap_year_evidence` items (url, sha256, quote, observed, proves_years) count per year (D-0149).
   2 also      the bulk-pull sanity check passes (tools/sweep_check.py -> hierarchy/<key>/sweep-check.json)
   5 identity  every PI has an anchor: a DBLP id, an ORCID or a reviewed OpenAlex id (census, additions, census-overrides), or a reviewed
               `no_identity` + `why_no_identity` in the overrides (the person is a PI, no papers are attributed); and the anchors yield
@@ -513,11 +515,29 @@ def span_gaps(x):
     return [y for y in pi_years(x) if y not in have]
 
 
-def proven_years(key, name):
-    """Gap years of a PI that a dated capture of the deep second look (periods_school.py deep) proves with a ladder-title quote."""
+GAP_EVIDENCE_FIELDS = ('url', 'sha256', 'quote', 'proves_years')
+
+
+def proven_years(key, name, o=None):
+    """Gap years of a PI that dated evidence proves with a ladder-title quote, each year on its own, also while other gap years of the PI
+    stay open: the deep second look (derived deep-gap-evidence.json), the gaps step's per-year captures (reviewed gap-year-evidence.json,
+    kept for PIs whose gaps did not all close), a reviewed census-overrides `gap_year_evidence` item with url, sha256, quote and
+    proves_years (the source ladder's partial closures, D-0149), and an ETH Board entry dated in the year. `o` is the PI's
+    census-overrides entry (read when not given)."""
+    out = set()
     d = read(P.data('deep-gap-evidence.json', key), {}) or {}
+    out |= {int(y) for y in ((d.get(name) or {}).get('evidence') or {}) if str(y).isdigit()}
+    d = read(P.data('gap-year-evidence.json', key), {}) or {}   # only real dated captures: its interpolated items (D-0080) prove nothing (D-0146)
+    out |= {int(y) for y, e in ((d.get(name) or {}).get('evidence') or {}).items()
+            if str(y).isdigit() and isinstance(e, dict) and e.get('sha256') and e.get('quote')
+            and not str(e.get('kind') or '').startswith('interpolated')}
+    if o is None:
+        o = CO.section(key).get(name) or {}
+    for e in o.get('gap_year_evidence') or []:
+        if isinstance(e, dict) and all(e.get(f) for f in GAP_EVIDENCE_FIELDS):
+            out |= {int(y) for y in e['proves_years'] if str(y).isdigit()}
     import periods_school   # an ETH Board entry dated in the year also proves it (schools without official-lists.json: no change)
-    return {int(y) for y in ((d.get(name) or {}).get('evidence') or {})} | periods_school.board_proven_years(key, name)
+    return out | periods_school.board_proven_years(key, name)
 
 
 INTERP = 'interpolated_department_gap'   # D-0080's department-year bridge; superseded by D-0146 (owner 2026-12-11: "no bridging")
@@ -563,7 +583,7 @@ def interpolated_only_years(key, x, o):
         for e in ev:
             ys = [int(y) for y in (e.get('proves_years') or []) if str(y).isdigit()] or [y for y in [_yr(e.get('observed'))] if y]
             (interp if e.get('kind') == INTERP else real).update(ys)
-    return sorted(interp - real - proven_years(key, x['name']))
+    return sorted(interp - real - proven_years(key, x['name'], o))
 
 
 def period_basis(key, x, have, ov):
@@ -578,7 +598,8 @@ def period_basis(key, x, have, ov):
     if x['name'] in have:
         return 'period'
     ys = sorted(set(x.get('years_listed') or []))
-    gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]   # years a dated capture proves count as listed
+    proven = proven_years(key, x['name'], o)
+    gaps = [y for y in span_gaps(x) if y not in proven]   # years a dated capture proves count as listed
     if ys and gaps and o.get('unproven_years') and o.get('why_unproven') and set(gaps) <= set(o['unproven_years']):
         return 'gap_unresolved'   # searched, no dated evidence yet: those years prove nothing (R-PAP-01); gate 4 lists it (D-0143)
     if ys and not gaps:
@@ -611,7 +632,8 @@ def g4(key):
                 bad.append(f"{x['name']}: UNRESOLVED department-year gap {iy} (D-0080 interpolation, no source names the PI; D-0146): "
                            f"work the source ladder (other copies, other department pages, dated catalogs, archived JSON, profiles)")
                 continue
-            gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]
+            proven = proven_years(key, x['name'], ov.get(x['name']) or {})
+            gaps = [y for y in span_gaps(x) if y not in proven]
             bad.append(f"{x['name']}: UNRESOLVED gap years {gaps} (searched, not closed): work the source ladder "
                        f"(other copies, other department pages, dated catalogs, archived JSON, profiles)")
             continue

@@ -56,7 +56,7 @@ def test_fetch_needed_skips_excluded_settled_and_honours_an_explicit_list(tmp_pa
     monkeypatch.setattr(G, 'pis_of', lambda key: [{'name': n} for n in ('Excl', 'Settled', 'Open1', 'Open2', 'Bridged')])
     monkeypatch.setattr(G, 'period_basis', lambda key, x, have, ov: 'contiguous_listings' if x['name'] == 'Settled' else None)
     monkeypatch.setattr(G, 'span_gaps', lambda x: [2017] if x['name'] == 'Bridged' else [2018])
-    monkeypatch.setattr(G, 'proven_years', lambda key, name: set())
+    monkeypatch.setattr(G, 'proven_years', lambda key, name, o=None: set())
     monkeypatch.setattr(PS, 'department_gap_years', lambda key: {})
     monkeypatch.setattr(PS, 'rows_of', lambda key: [])
     monkeypatch.setattr(PS, 'interpolated_years', lambda key, name, al, miss, gt=None, rows=None, left=None: {y: 'INFK' for y in miss} if name == 'Bridged' else {})
