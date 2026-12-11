@@ -766,6 +766,20 @@ def dated_evidence(key, cfg, rw, tm):
 PAGED_PARTIAL = 'partial: paged listing without saved continuation pages'
 
 
+def archived_source_text(raw, content_type=None, url=None):
+    """Rebuild readable quote text from verified bytes, never a cached extraction."""
+    payload = wb_body(raw)
+    try:
+        html = payload.decode('utf-8')
+    except UnicodeDecodeError:
+        html = html_extract.decode(payload, content_type)
+    # The parser and text extractor must see the same decoded characters. A
+    # stale charset header must not reinterpret this already-decoded UTF-8.
+    mime = (content_type or 'text/html').split(';', 1)[0] + '; charset=utf-8'
+    flat = ' '.join(' '.join(t for _, t in html_extract.blocks(html.encode('utf-8'), mime, url)).split())
+    return html, flat
+
+
 def roster_page_url(url):
     """Compare saved roster URLs, retaining filters and non-default page numbers."""
     url = re.sub(r'^https?://web\.archive\.org/web/\d+(?:id_)?/', '', url)
@@ -849,6 +863,8 @@ def main(key, out_dir=None, live_manifest=None):
     db = P.data('listings-captures.sqlite', key)
     c = sqlite3.connect(f'file:{db}?mode=ro', uri=True) if db.exists() else None
     has_pages = bool(c and c.execute("select 1 from sqlite_master where name='plan_pages'").fetchone())
+    content_type_column = ('content_type' if c and any(r[1] == 'content_type' for r in c.execute('pragma table_info(captures)'))
+                           else 'NULL')
     rows, n = [], collections.Counter()
     cov = collections.defaultdict(lambda: collections.defaultdict(dict))
     proofs = collections.defaultdict(list)
@@ -864,12 +880,12 @@ def main(key, out_dir=None, live_manifest=None):
         pages = [r[0] for r in c.execute('select capture_url from plan_pages where slot=? and year=? and half=? order by page', (slot, year, half))] if has_pages else []
         parsed_entries, quoted_entries = 0, 0
         for cap in [cap] + pages:
-            saved = c.execute('select raw_zlib, sha256, text, wayback_timestamp from captures where capture_url=?', (cap,)).fetchone()
+            saved = c.execute(f'select raw_zlib, sha256, text, wayback_timestamp, {content_type_column} from captures where capture_url=?', (cap,)).fetchone()
             if saved is None:
                 cov[dept][year][f'{slot} {half}'] = 'unusable: planned capture is not saved'
                 n['captures_missing'] += 1
                 continue
-            raw, sha, txt, ts = saved
+            raw, sha, txt, ts, content_type = saved
             m = re.search(r'/web/(\d{14})id_/', cap); obs = m.group(1) if m else ts
             problem = archived_capture_problem(raw, sha, obs, year, half)
             if problem:
@@ -877,8 +893,9 @@ def main(key, out_dir=None, live_manifest=None):
                 n['captures_invalid'] += 1
                 print(json.dumps(dict(invalid_capture=cap, reason=problem)), flush=True)
                 continue
-            h = wb_text(wb_body(raw))  # gunzipped when Wayback served it gzip-encoded
-            flat = ' '.join((txt or '').split())
+            h, flat = archived_source_text(raw, content_type, cap)
+            if flat != ' '.join((txt or '').split()):
+                n['captures_text_rebuilt'] += 1
             if slot in edition_slots and cap not in edition_of:
                 import profile_evidence as _PE
                 edition_of[cap] = _PE.parse_edition(flat or ' '.join(h.split()), edition_slots[slot])   # None: no label, no extension
