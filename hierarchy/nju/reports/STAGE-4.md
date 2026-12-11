@@ -110,3 +110,11 @@ My dry run of the builder's name binding failed identically on the unmodified fi
 | software.nju.edu.cn `/xygk/ysjl/index.html` (院史交流?) | 2022-04-15 and 2026-01-11 only. |
 | software.nju.edu.cn `/zt/index.html`, `/dongshao/index.html` | 2024 onward only (rest of the slug batch not completed: Wayback CDX answered about 5 minutes per query). |
 Still UNRESOLVED: the same 19 PIs and years as round 1; each `gap_ladder` year carries a "round 2" line.
+
+**王帅 split: reverted before landing (coordinator, 2026-12-11).** The split above (`census-name-aliases.json` `split: true`, CS `王帅 [c2640a51572]`
+2016–2017 and IS `王帅 [is-ws]` 2026) builds in a temp copy, and there gate 4 drops to 19. But gate 3 fails: the website register and
+homes audit keys change, the IS person is a new ladder PI with no stage-3 records, and `home_departments_school.py` unions both
+aliases to the IS home. Separately, `census_build nju` fails on main with the current tools: after 4d5688013 `listing_rows` drops the
+50 SE Joomla rows, so 75 reviewed source_identity_groups observations read as stale. It builds only with ce09da197-era tools.
+The alias, override and person-website-review changes are reverted. 王帅 stays UNRESOLVED (2018–2025), with the two-person evidence
+kept in `why_unproven`. Next step: task NJU-CENSUS-DRIFT-1211 (fix the drift, then split with fresh homes/websites audits).
