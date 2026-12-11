@@ -5,7 +5,7 @@
    "slot": "CS faculty",
    "format": "ncsu_faculty_cards",
    "complete": true,
-   "expected_entries": 98,
+   "expected_entries": 99,
    "pages": [
     {
      "url": "https://csc.ncsu.edu/group/faculty/",
@@ -33,7 +33,7 @@
    "slot": "STAT faculty",
    "format": "ncsu_faculty_cards",
    "complete": true,
-   "expected_entries": 30,
+   "expected_entries": 38,
    "pages": [
     {
      "url": "https://statistics.sciences.ncsu.edu/group/faculty/",
@@ -47,7 +47,7 @@
    "slot": "ISE faculty",
    "format": "ncsu_faculty_cards",
    "complete": true,
-   "expected_entries": 51,
+   "expected_entries": 55,
    "pages": [
     {
      "url": "https://ise.ncsu.edu/faculty-and-staff/",
@@ -61,7 +61,7 @@
    "slot": "IAA faculty",
    "format": "ncsu_faculty_cards",
    "complete": true,
-   "expected_entries": 6,
+   "expected_entries": 7,
    "pages": [
     {
      "url": "https://analytics.ncsu.edu/group/faculty/",
@@ -72,5 +72,8 @@
   }
  ],
  "reviewed_by": "codex-stage01-20261210",
- "note": "Saved official faculty-card sections reviewed in first100 batches. Counts refer to parsed faculty titles; staff, students, postdocs and contact details omitted. Coverage only for actual observation half-year; historical years remain open."
+ "note": "Saved official faculty sections and research group leaders reviewed in first100 batches. Academic rank is never inferred from faculty membership alone. Staff, students, postdocs and contact details omitted. Only actual observation half-years count; historical years remain open.",
+ "reconciliation_note": "Preserves the existing same-hash IAA source receipt; its unregistered ncsu_iaa_any format is replaced by the registered faculty-card parser. All seven faculty members, including the source-stated executive director, remain.",
+ "prior_manifest_sha256": "a0ab7851d3bb45284a7c7c6332bc471b31818821079fc006985ee58c93197c00",
+ "prior_manifest_preserved_at": "/n/fs/resemble/homogenizing-science/reports/schools/first100-stage01-quality-20261210/ncsu-existing-live-manifest.json"
 }

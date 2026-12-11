@@ -8562,14 +8562,22 @@ def ncsu_faculty_cards(h):
         if not name or not title:
             continue
         shown, role = clean(str(name)), clean(str(title))
-        if not re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$|research scientist', role, re.I):
+        if re.search(r'student|postdoc|business manager|administrative assistant', role, re.I):
+            continue
+        heading = card.find_previous(['h2', 'h3'])
+        context = clean(str(heading)) if heading else ''
+        faculty_context = bool(re.search(r'\bfaculty\b', context, re.I) and not re.search(r'staff|student|postdoc', context, re.I))
+        ranked = bool(re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$|research scientist', role, re.I))
+        if not ranked and not faculty_context:
             continue
         link = name if name.name == 'a' else name.find_parent('a', href=True)
         ident = (shown, role, link.get('href') if link else None)
         if ident in seen:
             continue
         seen.add(ident)
-        out.append(dict(name_listed=shown, titles=[role], homepage=None, division=None,
+        titles = [role] if ranked else [role, context]
+        out.append(dict(name_listed=shown, titles=titles, homepage=None, division=context or None,
+                        **({'quote_parts': [shown, *titles]} if not ranked else {}),
                         **({'profile': link['href']} if link else {})))
     return out
 
@@ -8615,19 +8623,29 @@ def brown_people_faculty(h):
         if not name or not role:
             continue
         title = clean(str(role))
-        if not re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$', title, re.I):
+        if re.search(r'student|postdoc|business manager|administrative assistant', title, re.I):
             continue
-        out.append(dict(name_listed=clean(str(name)), titles=[title], profile=name['href'], homepage=None, division=None))
+        heading = card.find_previous('h2')
+        context = clean(str(heading)) if heading else ''
+        faculty_context = bool(re.search(r'faculty|professors', context, re.I) and not re.search(r'staff|student|postdoc', context, re.I))
+        ranked = bool(re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$', title, re.I))
+        if not ranked and not faculty_context:
+            continue
+        shown = clean(str(name))
+        titles = [title] if ranked else [title, context]
+        out.append(dict(name_listed=shown, titles=titles, profile=name['href'], homepage=None, division=context or None,
+                        **({'quote_parts': [shown, *titles]} if not ranked else {})))
     return out
 
 
 def cispa_faculty_section(h):
-    """The Faculty section only; Faculty is a membership, not a professor rank."""
+    """Faculty and research group leaders; neither section invents a professor rank."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for group in soup.select('.people-headline'):
         title = group.find(['h2', 'h3', 'h4'])
-        if not title or clean(str(title)) != 'Faculty':
+        section = clean(str(title)) if title else ''
+        if section not in {'Faculty', 'Senior Researcher & Research Group Leader'}:
             continue
         cards = group.find_next_sibling()
         if cards is None:
@@ -8637,8 +8655,8 @@ def cispa_faculty_section(h):
             link = card.select_one('a.contact-contact[href]')
             if name and link:
                 shown = clean(str(name))
-                out.append(dict(name_listed=shown, titles=['Faculty'], profile=link['href'], homepage=None,
-                                division='Faculty', quote_parts=[shown, 'Faculty']))
+                out.append(dict(name_listed=shown, titles=[section], profile=link['href'], homepage=None,
+                                division=section, quote_parts=[shown, section]))
     return out
 
 

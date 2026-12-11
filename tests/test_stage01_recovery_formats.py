@@ -30,6 +30,21 @@ def test_brown_people_does_not_turn_students_and_staff_into_faculty():
     assert len(rows) == 1
 
 
+def test_named_faculty_director_retains_membership_without_inventing_professor():
+    card = '<h2>Faculty</h2><div class="person-card__info-container"><a class="name" href="/a">Bill Rand</a><p class="title">Goodnight Executive Director</p></div>'
+    row = F.ncsu_faculty_cards(card)[0]
+    assert row['titles'] == ['Goodnight Executive Director', 'Faculty']
+    assert rank_of(row['titles']) == 'other'
+    assert quote_of('Faculty Bill Rand Goodnight Executive Director', row)
+
+
+def test_brown_research_faculty_keeps_source_stated_membership():
+    html = '<h2>Research Faculty</h2><li class="people_item"><h3 class="people_item_name"><a href="/a">Ada Able</a></h3><div class="people_item_title">Research Associate</div></li>'
+    row = F.brown_people_faculty(html)[0]
+    assert row['titles'] == ['Research Associate', 'Research Faculty']
+    assert rank_of(row['titles']) == 'research'
+
+
 def test_cispa_only_faculty_section_and_no_invented_professor_rank():
     card = '<div class="contact-body"><a class="contact-contact" href="/a"><h3 class="contact-title">Ada Able</h3></a></div>'
     html = '<div class="people-headline"><h3>Faculty</h3></div><div>' + card + '</div><div class="people-headline"><h3>Postdoc</h3></div><div>' + card.replace('Ada Able', 'Stu Dent') + '</div>'
@@ -38,6 +53,10 @@ def test_cispa_only_faculty_section_and_no_invented_professor_rank():
     assert rows[0]['titles'] == ['Faculty']
     assert rank_of(rows[0]['titles']) == 'other'
     assert quote_of('Faculty Ada Able Postdoc Stu Dent', rows[0]) == 'Ada Able [...] Faculty'
+    leader = '<div class="people-headline"><h3>Senior Researcher &amp; Research Group Leader</h3></div><div>' + card.replace('Ada Able', 'Research Leader') + '</div>'
+    rows = F.cispa_faculty_section(html + leader)
+    assert len(rows) == 2
+    assert rows[-1]['titles'] == ['Senior Researcher & Research Group Leader']
 
 
 def test_polyu_preserves_source_name_and_role_without_degrees_or_contacts():
