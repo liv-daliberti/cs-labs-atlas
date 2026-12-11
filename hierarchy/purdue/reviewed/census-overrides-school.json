@@ -776,12 +776,6 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/purdue/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2017,
-   2018,
-   2019
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2020] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2017, 2018, 2019], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
    {
@@ -795,7 +789,55 @@
   "also_home_departments": [],
   "why_home_department": "The original bytes and literal named appointment quote of this alternate source were independently read. Retain the reporting home and all secondary affiliations; the unavailable old citation remains in the preparation receipt.",
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_borja_peleato",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-02-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170309041301id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "1e5eb32cec4eb3e5e1ca3dd5e0a58e27ccc6717e4bbea402ec5220da188bc249",
+      "quote": "Borja Peleato-Inarrea Assistant Professor",
+      "observed": "2017-03-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180202094558id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "3c4c7ffd84e45d7a85a63d3f95ae1b491f599e2e748d4909e4692b9273b06642",
+      "quote": "Borja Peleato-Inarrea Assistant Professor of ECE",
+      "observed": "2018-02-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190202122210id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "ac129dca1259aedf3bc7cb0d88dffcb833b6ee8982daeb88f1062b791478a530",
+      "quote": "Borja Peleato-Inarrea Assistant Professor of ECE",
+      "observed": "2019-02-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "2017, 2018 and 2019 bridged from the ECE faculty list (engineering.purdue.edu/ECE/People/Faculty): captures of 2017-03-09, 2018-02-02 and 2019-02-02 name Borja Peleato-Inarrea (the census alias of Borja Peleato) as Assistant Professor. The 2017 and 2018 captures were fetched through the kit during this ladder (the stage-1 listing read of them missed the hyphenated surname); the 2019 capture was already stored.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 1: ECE faculty list capture 20170309 (fetched via kit; the same page that lists the neighbouring years)",
+   "2018": "step 1: ECE faculty list capture 20180202",
+   "2019": "step 1: ECE faculty list capture 20190202 (stored, unread for him)"
+  }
  },
  "Timothy N. Cason": {
   "openalex": [
@@ -1045,10 +1087,6 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/purdue/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2024
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2024], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Biomedical Engineering",
   "home_department_evidence": [
    {
@@ -1068,7 +1106,33 @@
    "Industrial Engineering"
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_nan_kong",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-04-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240423081635id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "957921f0947d91fa8ef1920e7ba68248d6a3617194c6018dfb3bff79f8f0a808",
+      "quote": "Nan Kong Interim Head, Weldon School of Biomedical Engineering",
+      "observed": "2024-04-23",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "2024 bridged from the BME people page (engineering.purdue.edu/BME/People) captured 2024-04-23, which names Nan Kong as Interim Head, Weldon School of Biomedical Engineering (the neighbouring 2023 and 2025 captures name him Professor of Biomedical Engineering). The 2024 entry carries the department-head title, not the word Professor (owner decision: accept a head-of-department listing as the ladder appointment).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2024": "step 2: BME people capture 20240423 (fetched via kit); the IE people capture 20240423 does not list him; head-of-department title, no rank word"
+  }
  },
  "Philip E. Paré": {
   "openalex": [
@@ -2847,14 +2911,6 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/purdue/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2019,
-   2020,
-   2021,
-   2022,
-   2023
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2024, 2025, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2019, 2020, 2021, 2022, 2023], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Industrial Engineering",
   "home_department_evidence": [
    {
@@ -2873,6 +2929,76 @@
    "url": "https://web.archive.org/web/20160526002502id_/https://engineering.purdue.edu/IE/People",
    "sha256": "5186d54380e3b991873bfa5c0b5de345961eed0cd9e4620d4fa1380069042d42",
    "quote": "Yuehwern Yih Professor"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_yuehwern_yih",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-02-01",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190202143744id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "e4163aab3630fad650ed66ae7cf5a1c19cbafae1d550abe6394d35cd5624c8c9",
+      "quote": "Yuehwern Yih Academic Director of LASER PULSE Consortium … Professor of Industrial Engineering",
+      "observed": "2019-02-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200811225447id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "6a36742796c05c7137ce04c953b64036843b52f8201641eb1e2ff270d31e0881",
+      "quote": "Yuehwern Yih Academic Director of LASER PULSE Consortium … Professor of Industrial Engineering",
+      "observed": "2020-08-11",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210122002637id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "6f4755b8eee3d33f31569889d3dcad6b15344ae7dae63f70995853faefb54b8b",
+      "quote": "Yuehwern Yih Academic Director of LASER PULSE Consortium … Professor of Industrial Engineering",
+      "observed": "2021-01-22",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220128004611id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "83d207c86b134aea5c2de6ec14e56972253ee21f529b02f15e1229c69574d376",
+      "quote": "Yuehwern Yih Academic Director of LASER PULSE Consortium … Professor of Industrial Engineering",
+      "observed": "2022-01-28",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230201155946id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "dbb10c9f722af4c8572254a4883d1033dc06ff810c20218c9f2aa94ea75c02cd",
+      "quote": "Yuehwern Yih Academic Director of LASER PULSE Consortium … Professor of Industrial Engineering",
+      "observed": "2023-02-01",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "2019-2023 bridged from the IE people page (engineering.purdue.edu/IE/people): one capture in each year (2019-02-02, 2020-08-11, 2021-01-22, 2022-01-28, 2023-02-01) names Yuehwern Yih, Professor of Industrial Engineering. The stage-1 listing read missed these years; the captures were fetched through the kit.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2019": "step 1: IE people capture 20190202 (fetched via kit)",
+   "2020": "step 1: IE people capture 20200811 (fetched via kit)",
+   "2021": "step 1: IE people capture 20210122 (fetched via kit)",
+   "2022": "step 1: IE people capture 20220128 (fetched via kit)",
+   "2023": "step 1: IE people capture 20230201 (fetched via kit)"
   }
  },
  "Xiumin Diao": {
@@ -3789,12 +3915,6 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/purdue/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2023, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Biomedical Engineering",
   "home_department_evidence": [
    {
@@ -3859,7 +3979,55 @@
     "unit": "Psychological Sciences",
     "role": "named_regular_professorship_2019"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_eugenio_culurciello",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-23",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230127015548id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "c46548d95a369167aae9b521814fd9e3c73da8baec7b9d23d0cc8277d90ce941",
+      "quote": "Eugenio Culurciello Associate Head for Translation and Commercialization",
+      "observed": "2023-01-27",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240423081635id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "957921f0947d91fa8ef1920e7ba68248d6a3617194c6018dfb3bff79f8f0a808",
+      "quote": "Eugenio Culurciello Associate Head for Translation and Commercialization",
+      "observed": "2024-04-23",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250123143352id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "9267a57e575f984cbc63c76ba60635fdd4690839902aea6a5bf81717dcfe8689",
+      "quote": "Eugenio Culurciello Associate Head for Translation and Commercialization",
+      "observed": "2025-01-23",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "2023, 2024 and 2025 bridged from the BME people page (engineering.purdue.edu/BME/People), captures of 2023-01-27, 2024-04-23 and 2025-01-23, each listing Eugenio Culurciello in the Weldon School as Associate Head for Translation and Commercialization. The entries carry the department role, not a rank word (the 2022 list says Associate Professor and the 2026 list says Professor of Biomedical Engineering); owner decision: accept the dated department listing of an Associate Head as the faculty appointment.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2023": "step 2: BME people capture 20230127 (fetched via kit)",
+   "2024": "step 2: BME people capture 20240423",
+   "2025": "step 2: BME people capture 20250123"
+  }
  },
  "Michael C. Loui": {
   "openalex": [
@@ -5020,20 +5188,44 @@
   "why_no_identity": "2026-11-18: searched the DBLP dump (full-name persons, ORCID, urls, affiliation notes), the school's OpenAlex author statistics (school-affiliated authors, computing-share test) and the PI's captured pages for DBLP/ORCID links; no record is attributable to this person. Independent reviewer: OpenAlex candidate is Yuqi Zhu in nanomaterials, a namesake; DBLP candidates have no data."
  },
  "Kazem Taram": {
-  "unproven_years": [
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_kazem_taram",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-01-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250111165425id_/https://www.cs.purdue.edu/people/faculty/index.html",
+      "sha256": "8d1872de4f5c4015076049db2d454b6cce657a738ce1fb7d46a06b1a7ef76aa6",
+      "quote": "Mohammadkazem Taram Assistant Professor West Lafayette Info",
+      "observed": "2025-01-11",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250125065549id_/https://cs.purdue.edu/people/faculty/mtaram.html",
+      "sha256": "89dd3ed9f9d6db86877bcf79cc27f59ccf67a6d92d64653dcc722271c91560c9",
+      "quote": "Mohammadkazem Taram Assistant Professor of Computer Science",
+      "observed": "2025-01-25",
+      "kind": "profile_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "2025 bridged from the department faculty list: the CS faculty index captured 2025-01-11 names Mohammadkazem Taram (the census alias of Kazem Taram) as Assistant Professor, West Lafayette; his own faculty page (cs.purdue.edu/people/faculty/mtaram.html, captured 2025-01-25) says the same.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2022, 2023, 2024, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2025": "step 1: other copy of the CS faculty index, www.cs.purdue.edu/people/faculty/index.html capture 20250111 (stored in school-captures.sqlite, never read as a listing: the name is the long form Mohammadkazem Taram); own page mtaram.html 20250125 confirms"
+  }
  },
  "Dimitrios Peroulis": {
-  "unproven_years": [
-   2019,
-   2020,
-   2021,
-   2022,
-   2023
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2024] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2019, 2020, 2021, 2022, 2023], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
    {
@@ -5052,23 +5244,118 @@
    "url": "https://web.archive.org/web/20161221205411id_/https://engineering.purdue.edu/ECE/People/Faculty",
    "sha256": "d67be913015d87f52c63870f3cd65ae40b9d8cb591b7a1ab66cc3a1366bac599",
    "quote": "Dimitrios Peroulis Professor"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_dimitrios_peroulis",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-01-22",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190202122210id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "ac129dca1259aedf3bc7cb0d88dffcb833b6ee8982daeb88f1062b791478a530",
+      "quote": "Dimitrios Peroulis Reilly Prof of ECE, CoE Assoc. Dean for External Affairs",
+      "observed": "2019-02-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200921030818id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "2959cc025c6d4ba10c2899fb5e381c5e0ad2bd387642b13d1d822d5ca81bcce1",
+      "quote": "Dimitrios Peroulis Michael and Katherine Birck Head of Electrical and Computer Engineering Reilly Professor of Electrical and Computer Engineering",
+      "observed": "2020-09-21",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210213213257id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "601bb519a7f86f0e3e3cb4174685259bb9c77e640c3d26a26eb753a930a70de9",
+      "quote": "Dimitrios Peroulis Michael and Katherine Birck Head of Electrical and Computer Engineering Reilly Professor of Electrical and Computer Engineering",
+      "observed": "2021-02-13",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220107225230id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "aad5f8907fb062c6b5299f9c29713e41317658167dba8cf14053e3e9058c963a",
+      "quote": "Dimitrios Peroulis Michael and Katherine Birck Head of Electrical and Computer Engineering Reilly Professor of Electrical and Computer Engineering",
+      "observed": "2022-01-07",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230122173713id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "475173f4294bca3e01031959d52c570920bbac6fc5a8d0299d84835693aaea6f",
+      "quote": "Dimitrios Peroulis Michael and Katherine Birck Head of Electrical and Computer Engineering Reilly Professor of Electrical and Computer Engineering",
+      "observed": "2023-01-22",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "2019-2023 bridged from the ECE faculty list (engineering.purdue.edu/ECE/People/Faculty), one stored capture in each year; each names him with the Reilly Professor of Electrical and Computer Engineering title (head of ECE 2020-2022; Senior Vice President for Purdue University Online from the 2023-08 capture).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2019": "step 1: ECE faculty list capture 20190202",
+   "2020": "step 1: ECE faculty list capture 20200921",
+   "2021": "step 1: ECE faculty list capture 20210213",
+   "2022": "step 1: ECE faculty list capture 20220107",
+   "2023": "step 1: ECE faculty list capture 20230122"
   }
  },
  "Hyowon Lee": {
-  "unproven_years": [
-   2017,
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_hyowon_lee",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-02-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170502084939id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "18d321d5c1de74d82d432f505c18d3e4b1d0851e578a0f2c8c09a072e3bf2986",
+      "quote": "Hyowon (Hugh) Lee Assistant Professor of Biomedical Engineering",
+      "observed": "2017-05-02",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180202070645id_/https://engineering.purdue.edu/BME/People",
+      "sha256": "79354d5d1d27c1229762a18ae8eb33f5cb5e953075a0c75e672cf8ac7aa368b2",
+      "quote": "Hyowon (Hugh) Lee Assistant Professor of Biomedical Engineering",
+      "observed": "2018-02-02",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2017 and 2018 bridged from the BME people page (engineering.purdue.edu/BME/People), stored captures of 2017-05-02 and 2018-02-02 naming Hyowon (Hugh) Lee Assistant Professor of Biomedical Engineering.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2019] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2017, 2018], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2017": "step 1: BME People capture 20170502",
+   "2018": "step 1: BME People capture 20180202"
+  }
  },
  "Jason B. Reed": {
-  "unproven_years": [
-   2021,
-   2022,
-   2023,
-   2024
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2020, 2025, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2021, 2022, 2023, 2024], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Libraries and School of Information Studies",
   "home_department_evidence": [
    {
@@ -5124,14 +5411,68 @@
      }
     ]
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_jason_b_reed",
+    "start": "2017",
+    "end": null,
+    "asof": "2024-01-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210107061953id_/https://www.lib.purdue.edu/directory",
+      "sha256": "72ec41ee106ee158f2fbfe46faee6262a6229ff714e5cd551c7e06fc8653351e",
+      "quote": "Reed, Jason B … Assistant Professor",
+      "observed": "2021-01-07",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220114011608id_/https://www.lib.purdue.edu/directory",
+      "sha256": "cb0bae02b0e3a6e18cf1fc4ff9be401b70e15be1bbfeb7a4fe154374a974ce90",
+      "quote": "Reed, Jason B … Assistant Professor",
+      "observed": "2022-01-14",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230101204413id_/https://www.lib.purdue.edu/directory",
+      "sha256": "7b288c8137dcd6ea576989f2b093ac60cb3d721685198befa66955c291c7717d",
+      "quote": "Reed, Jason B … Associate Professor",
+      "observed": "2023-01-01",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240131213639id_/https://www.lib.purdue.edu/directory",
+      "sha256": "3fc8138f404046217d78274eeff4ab2655a971ee58853178cd2f602ab0d8203b",
+      "quote": "Reed, Jason B … Associate Professor",
+      "observed": "2024-01-31",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "2021-2024 bridged from the Purdue Libraries staff directory (www.lib.purdue.edu/directory), stored captures in each year: Assistant Professor in 2021 and 2022, Associate Professor in 2023 and 2024.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2021": "step 2: Libraries directory capture 20210107",
+   "2022": "step 2: Libraries directory capture 20220114",
+   "2023": "step 2: Libraries directory capture 20230101",
+   "2024": "step 2: Libraries directory capture 20240131"
+  }
  },
  "Matthew W. Ohland": {
-  "unproven_years": [
-   2024,
-   2025
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Engineering Education",
   "home_department_evidence": [
    {
@@ -5150,13 +5491,46 @@
    "url": "https://web.archive.org/web/20170502101724id_/https://engineering.purdue.edu/ENE/People",
    "sha256": "13b9f39c1aaba586779992d9f5e7bb20de9745578aa82372931e2588cbf106d5",
    "quote": "Matthew Ohland Professor"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_matthew_w_ohland",
+    "start": "2017",
+    "end": null,
+    "asof": "2025-02-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240226173246id_/https://engineering.purdue.edu/ENE/People/Faculty",
+      "sha256": "65d3495f354da7673413dae5843d35b471881a649371a35ff4a9ba18cbe43c05",
+      "quote": "Matthew Ohland Associate Head of Engineering Education; Dale and Suzi Gallagher Professor of Engineering Education Rese",
+      "observed": "2024-02-26",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250217144104id_/https://engineering.purdue.edu/ENE/People/profile?resource_id=22358",
+      "sha256": "4724d858329b307411bb7f8b7f8c8734464aa21d24b00d6bbb6fde60b7ec6e53",
+      "quote": "Matthew Ohland Associate Head of Engineering Education; Dale and Suzi Gallagher Professor of Engineering Education Mail",
+      "observed": "2025-02-17",
+      "kind": "profile_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "2024 and 2025 bridged from School of Engineering Education pages: the faculty list capture of 2024-02-26 and his own profile capture of 2025-02-17 name Matthew Ohland, Associate Head of Engineering Education and Dale and Suzi Gallagher Professor of Engineering Education.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2024": "step 2: ENE faculty list capture 20240226",
+   "2025": "step 2: ENE own profile page capture 20250217"
   }
  },
  "Robert W. Proctor": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2019, 2020, 2021, 2022, 2023] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2017], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Psychological Sciences",
   "home_department_evidence": [
@@ -5187,13 +5561,35 @@
     "unit": "Industrial Engineering",
     "role": "courtesy"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_robert_w_proctor",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-05-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170502110204id_/https://engineering.purdue.edu/IE/people",
+      "sha256": "ed80b9b814a185389d3475190a4f1b2fd9370137de71dea5d1e3eefa9115fe4c",
+      "quote": "Robert Proctor Courtesy Faculty",
+      "observed": "2017-05-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "2017 bridged from the IE people page (engineering.purdue.edu/IE/people) captured 2017-05-02, which lists Robert Proctor as Courtesy Faculty of Industrial Engineering; the page does not repeat his Distinguished Professor title (the 2016 and 2018 lists do), so the year is proven as the courtesy IE appointment, not by a professor quote.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 1: IE people capture 20170502 fetched via kit; names him Courtesy Faculty (title wording differs from neighbouring years)"
+  }
  },
  "Vijay Raghunathan": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2026] from the stored official documents named in the charter [period_proofs] and the listings; no stored dated document names this person for [2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
    {
@@ -5212,6 +5608,32 @@
    "url": "https://web.archive.org/web/20161221205411id_/https://engineering.purdue.edu/ECE/People/Faculty",
    "sha256": "d67be913015d87f52c63870f3cd65ae40b9d8cb591b7a1ab66cc3a1366bac599",
    "quote": "Vijay Raghunathan Associate Professor"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_purdue_vijay_raghunathan",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-03-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250320012549id_/https://engineering.purdue.edu/ECE/People/Faculty",
+      "sha256": "df6a85521214f2d8524b0da599b1f4836c39123c44a58c73fee47f51c4277861",
+      "quote": "Vijay Raghunathan Vice President for Global Partnerships and Programs, Director of Semiconductor Education, Professor of Electrical and Computer Engineering",
+      "observed": "2025-03-20",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "2025 bridged from the ECE faculty list (engineering.purdue.edu/ECE/People/Faculty) captured 2025-03-20, which names Vijay Raghunathan, Vice President for Global Partnerships and Programs, Director of Semiconductor Education, Professor of Electrical and Computer Engineering. Found through the 2025 CDX of the list URL and fetched via the kit.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2025": "step 1: ECE faculty list capture 20250320 (fetched via kit; CDX lists 7 captures in 2025)"
   }
  },
  "Gavriil Tsechpenakis": {
