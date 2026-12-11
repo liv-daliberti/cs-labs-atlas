@@ -532,7 +532,45 @@
     "observed": "2021-10-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/jhu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_gregory_s_chirikjian",
+    "start": "2016",
+    "end": "2019",
+    "asof": "2018-04-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170213182155id_/http://lcsr.jhu.edu:80/people/faculty/",
+      "sha256": "339b6980e90ffda16881df53812a1751a4d4492bd0346bc9b9740f366c7dd5ec",
+      "quote": "Gregory S. Chirikjian, Ph.D. Professor Department of Mechanical Engineering",
+      "observed": "2017-02-13",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180403203209id_/https://engineering.jhu.edu/faculty/",
+      "sha256": "d68c19b0d0071f129136585e2d6e76a94a61e94eb217d004b957969612f63a68",
+      "quote": "Chirikjian, Gregory S. PROFESSOR",
+      "observed": "2018-04-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2017 bridged from the LCSR faculty page (lcsr.jhu.edu/people/faculty/, capture 2017-02-13: Gregory S. Chirikjian, Ph.D., Professor, Department of Mechanical Engineering); 2018 from the Whiting School Faculty & Research Directory (engineering.jhu.edu/faculty/, capture 2018-04-03: Chirikjian, Gregory S. PROFESSOR). Both pages were already in or fetched into the capture store; no LCSR capture exists for 2018. End is the last listed year (2019); no later source here.",
+    "reviewed": "s4_ladder_20261210",
+    "endDatePrecision": "year"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 2: LCSR faculty page capture 20170213 (stored, unread for him)",
+   "2018": "step 2/3: Whiting School faculty directory capture 20180403 (fetched via kit); lcsr.jhu.edu/people has no 2018 capture in CDX"
+  }
  },
  "Nicholas J. Durr": {
   "openalex": [
@@ -649,7 +687,55 @@
     "reviewed_on": "2026-11-24",
     "year_basis": "Exact original official unit profile capture in this year; no interpolation."
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_jeremy_d_brown",
+    "start": "2016",
+    "end": null,
+    "asof": "2020-02-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170213182155id_/http://lcsr.jhu.edu:80/people/faculty/",
+      "sha256": "339b6980e90ffda16881df53812a1751a4d4492bd0346bc9b9740f366c7dd5ec",
+      "quote": "Jeremy D. Brown, Ph.D. Assistant Professor Department of Mechanical Engineering",
+      "observed": "2017-02-13",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180403203209id_/https://engineering.jhu.edu/faculty/",
+      "sha256": "d68c19b0d0071f129136585e2d6e76a94a61e94eb217d004b957969612f63a68",
+      "quote": "Brown, Jeremy John C. Malone Assistant Professor",
+      "observed": "2018-04-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200218231208id_/https://lcsr.jhu.edu/people/faculty/",
+      "sha256": "3d3c5026db4d9aa6673a36d5731de011d10b06793754266740cecc7c876abd29",
+      "quote": "Jeremy D. Brown, Ph.D. Assistant Professor Department of Mechanical Engineering",
+      "observed": "2020-02-18",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "2017 and 2020 bridged from the LCSR faculty page (lcsr.jhu.edu/people/faculty/, captures 2017-02-13 and 2020-02-18: Jeremy D. Brown, Ph.D., Assistant Professor, Department of Mechanical Engineering); 2018 from the Whiting School Faculty & Research Directory (capture 2018-04-03: Brown, Jeremy, John C. Malone Assistant Professor).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 2: LCSR faculty page capture 20170213",
+   "2018": "step 3: Whiting School faculty directory capture 20180403 (no LCSR capture in 2018)",
+   "2020": "step 2: LCSR faculty page capture 20200218"
+  }
  },
  "Andreas G. Andreou": {
   "openalex": [
@@ -736,7 +822,77 @@
     "observed": "2024-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/jhu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_paul_smolensky",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-02-29",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170106190002id_/http://cogsci.jhu.edu:80/people",
+      "sha256": "02aaa4d6976308c19bef509541aeed38cb79387d2225aaf5da7ac3d4503a341e",
+      "quote": "Paul Smolensky Krieger-Eisenhower Professor",
+      "observed": "2017-01-06",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200929063713id_/https://cogsci.jhu.edu/people/",
+      "sha256": "12660b7a03ee85d40f3b85cdc95bb1147cf0c8124e1a1bc0d193a8155840f92e",
+      "quote": "Paul Smolensky Krieger-Eisenhower Professor",
+      "observed": "2020-09-29",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210120125917id_/https://cogsci.jhu.edu/people/",
+      "sha256": "03359cf88d744ba1794c863b7ecc16be414d078fe7a5cbe28d819695a4ecca43",
+      "quote": "Paul Smolensky Krieger-Eisenhower Professor",
+      "observed": "2021-01-20",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230401192555id_/https://cogsci.jhu.edu/people/",
+      "sha256": "f88fc401c384a7b559f7f356f110f50e45f124a1e899a15aeb42cbb099a8edd4",
+      "quote": "Paul Smolensky (he/him) Krieger-Eisenhower Professor",
+      "observed": "2023-04-01",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240229231211id_/https://cogsci.jhu.edu/people/",
+      "sha256": "fc7e749999aba520e9ea424d869120ca53d9e0567b2f8c5775b9c30c2bb9fcf2",
+      "quote": "Paul Smolensky (he/him) Krieger-Eisenhower Professor",
+      "observed": "2024-02-29",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "2017, 2020, 2021, 2023 and 2024 bridged from the Department of Cognitive Science people page (cogsci.jhu.edu/people/), a stored capture in each year naming Paul Smolensky, Krieger-Eisenhower Professor. The pages were stored but never read as listings.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 2: Cognitive Science people page capture 20170106",
+   "2020": "step 2: capture 20200929",
+   "2021": "step 2: capture 20210120",
+   "2023": "step 2: capture 20230401",
+   "2024": "step 2: capture 20240229"
+  }
  },
  "Tal Linzen": {
   "openalex": [
@@ -831,7 +987,55 @@
     "reviewed_on": "2026-11-24",
     "year_basis": "Exact original official unit profile capture in this year; no interpolation."
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_chen_li",
+    "start": "2016",
+    "end": null,
+    "asof": "2020-02-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170213182155id_/http://lcsr.jhu.edu:80/people/faculty/",
+      "sha256": "339b6980e90ffda16881df53812a1751a4d4492bd0346bc9b9740f366c7dd5ec",
+      "quote": "Chen Li, Ph.D. Assistant Professor Department of Mechanical Engineering",
+      "observed": "2017-02-13",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180403203209id_/https://engineering.jhu.edu/faculty/",
+      "sha256": "d68c19b0d0071f129136585e2d6e76a94a61e94eb217d004b957969612f63a68",
+      "quote": "Li, Chen Assistant Professor",
+      "observed": "2018-04-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200218231208id_/https://lcsr.jhu.edu/people/faculty/",
+      "sha256": "3d3c5026db4d9aa6673a36d5731de011d10b06793754266740cecc7c876abd29",
+      "quote": "Chen Li, Ph.D. Assistant Professor Department of Mechanical Engineering",
+      "observed": "2020-02-18",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "2017 and 2020 bridged from the LCSR faculty page (captures 2017-02-13 and 2020-02-18: Chen Li, Ph.D., Assistant Professor, Department of Mechanical Engineering); 2018 from the Whiting School Faculty & Research Directory (capture 2018-04-03: Li, Chen Assistant Professor).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "step 2: LCSR faculty page capture 20170213",
+   "2018": "step 3: Whiting School faculty directory capture 20180403",
+   "2020": "step 2: LCSR faculty page capture 20200218"
+  }
  },
  "Hynek Hermansky": {
   "openalex": [
@@ -1979,7 +2183,20 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/jhu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018
+  ],
+  "why_unproven": "Source ladder worked 2026-12-11, 2018 stays UNRESOLVED: no LCSR faculty-page capture exists in 2018 (CDX prefix lcsr.jhu.edu/people 2018 returned none); the Whiting School faculty directory of 2018-04-03 (stored via the kit) does not list him; the CS faculty list of 2018-08-29 does not list him and the 2018 CDX of www.cs.jhu.edu/faculty (14 captures) has no page of his; no 2018 capture of his Johns Hopkins Medicine profile exists in the CDX. The neighbouring years are proven by LCSR faculty-page captures of 2017-02-13 and 2019-07-17 (Professor).",
+  "gap_ladder": {
+   "2018": [
+    "step 1: LCSR faculty page has no 2018 capture; other LCSR copies (2017-09-19 and 2019-03 era) are other years",
+    "step 2: Whiting School faculty directory capture 20180403 (fetched): not listed; CS faculty page 20180829 (stored): not listed (joint faculty are on a separate page)",
+    "step 3: no 2018 catalog or bulletin edition found: e-catalogue.jhu.edu prefix queries (engineering and arts-sciences full-time-faculty) returned no captures",
+    "step 4: no archived JSON found",
+    "step 5: CDX prefix www.cs.jhu.edu/faculty 2018 returned 14 captures (list page, feed, 7 person pages), none his; exact CDX for hopkinsmedicine.org/profiles/details/mehran-armand 2018 returned none"
+   ]
+  }
  },
  "Greg M. Osgood": {
   "openalex": [
@@ -2523,12 +2740,54 @@
    }
   ],
   "why_dblp": "2026-11-24 independent identity review: The complete dump contains one exact Reno Kriz person, with no disambiguation marker. Its source bibliography has at least three window records with already identified JHU PIs, satisfying the documented name-only school-signal rule. Source records include direct collaborations with Benjamin Van Durme, Rama Chellappa and Sanjeev Khudanpur. The official named researcher card independently links his HLTCOE profile, whose robots endpoint refused access. No unchecked OpenAlex author ID is promoted to an anchor.",
-  "unproven_years": [
-   2023,
-   2024,
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_reno_kriz",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-03-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230208173219id_/https://www.cs.jhu.edu/people/cs-affiliates/",
+      "sha256": "f90cbafb432d23bb1ebd735bb7c985f66d03122cb18f9c80ec1c135539fb3550",
+      "quote": "Reno Kriz, , Research Scientist; natural language processing. Primary appointment in HLTCOE",
+      "observed": "2023-02-08",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240304015137id_/https://www.cs.jhu.edu/people/cs-affiliates/research-scientists-and-postdoctoral-fellows/",
+      "sha256": "47dcb274c9bf9a5cfcfd1e85eab92487f852fe40f6d855500f34c20a538717e2",
+      "quote": "Reno Kriz — Research Scientist, HLTCOE",
+      "observed": "2024-03-04",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250325054250id_/https://www.cs.jhu.edu/people/cs-affiliates/research-scientists-and-postdoctoral-fellows/",
+      "sha256": "d76613974b06f94b369361e1dbcc4e0924103a08afec9ae03bcffce35a80ff08",
+      "quote": "Reno Kriz — Research Scientist, HLTCOE",
+      "observed": "2025-03-25",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "2023, 2024 and 2025 bridged from the CS department's official affiliate pages: the Joint, Affiliate, and Research Faculty page (capture 2023-02-08: 'Reno Kriz, Research Scientist; natural language processing. Primary appointment in HLTCOE') and the research-scientists page (captures 2024-03-04 and 2025-03-25: 'Reno Kriz - Research Scientist, HLTCOE'). The census holds him as a Research Scientist, so the title is the research-staff class, not a professor rank.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Saved official CS affiliate observations prove Research Scientist appointments in 2022 and 2026 separately. Neither observation proves 2023, 2024, or 2025. A paper or elapsed calendar year does not prove appointment. Full-name and accepted census-alias searches of the saved corpus, including four PDF bodies, did not find a dated appointment declaration for 2023, 2024, 2025."
+  "gap_ladder": {
+   "2023": "step 2: CS affiliates page cs.jhu.edu/people/cs-affiliates/ capture 20230208 (CDX prefix query found the URL family; fetched via kit)",
+   "2024": "step 2: CS research-scientists page capture 20240304",
+   "2025": "step 2: CS research-scientists page capture 20250325"
+  }
  },
  "Daniel Povey": {
   "home_department": "Center for Language and Speech Processing",
@@ -2563,11 +2822,44 @@
    }
   ],
   "why_dblp": "2026-11-24 independent identity review: The one full-name-compatible DBLP person record lists Daniel Povey and Dan Povey, explicitly identifies former JHU affiliation, and links ORCID 0000-0002-0611-3634. The former label is preserved; it does not authorize papers after the source-proven JHU appointment window.",
-  "unproven_years": [
-   2017,
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_daniel_povey",
+    "start": "2016",
+    "end": "2019",
+    "asof": "2018-04-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170206123648id_/http://engineering.jhu.edu:80/faculty/",
+      "sha256": "2e28f11d59fe21a00a20b624941addb223cd3634b47d8a3738487b70d6d5ae2a",
+      "quote": "Povey, Daniel Associate Research Scient",
+      "observed": "2017-02-06",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180403203209id_/https://engineering.jhu.edu/faculty/",
+      "sha256": "d68c19b0d0071f129136585e2d6e76a94a61e94eb217d004b957969612f63a68",
+      "quote": "Povey, Daniel Associate Research Scient",
+      "observed": "2018-04-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2017 and 2018 bridged from the Whiting School Faculty & Research Directory (engineering.jhu.edu/faculty/), captures 2017-02-06 and 2018-04-03, which list Povey, Daniel with the title 'Associate Research Scient[ist]' (the directory truncates it). The census rows for 2016 and 2019 carry Assistant Research Professor, so the directory's research-staff title differs in wording from the CLSP one (owner decision: accept a dated official directory listing of the research appointment). End is the last listed year (2019).",
+    "reviewed": "s4_ladder_20261210",
+    "endDatePrecision": "year"
+   }
   ],
-  "why_unproven": "Saved official CS affiliate observations prove Assistant Research Professor appointments in 2016 and 2019 separately. Neither observation proves 2017 or 2018. A paper or elapsed calendar year does not prove appointment. Full-name and accepted census-alias searches of the saved corpus, including four PDF bodies, did not find a dated appointment declaration for 2017, 2018."
+  "gap_ladder": {
+   "2017": "step 3: Whiting School faculty directory capture 20170206 (fetched via kit); CLSP faculty page has no 2017 capture (CDX prefix www.clsp.jhu.edu/faculty 2017-2018 returned one unrelated 2017 page)",
+   "2018": "step 3: Whiting School faculty directory capture 20180403 (fetched via kit); no CLSP faculty capture in 2018"
+  }
  },
  "Nicholas Andrews": {
   "home_department": "Human Language Technology Center of Excellence",
@@ -6873,10 +7165,6 @@
   "why_periods": "OwnpublishedCV explicitly givesJHUFacultyMember2010-open; currentofficialprofile corroboratesjoined2010andcurrentProfessorwithCS/CogScisecondaries. Preserve facultyinterval2010–present boundedto2026; do notbackdateProfessor rankorCSsecondaryappointment itselfto2010. SourceCVhasnointernalupdateddate: observed2026-11-24isacquisitiondate only. SihaoPhDadvising2017–2021isexplicitlyJHUwiththisPI."
  },
  "Aleksander Popel": {
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "The saved 2017 and 2019 BME faculty listings name Aleksander S. Popel as Professor, and his accepted alias/identity links that name to Aleksander Popel. Neither observation proves 2018. The 2023 gap is separately resolved by the original 2023-12-09 BME page-two listing. Full-name and accepted census-alias searches of the saved corpus, including four PDF bodies, did not find a dated appointment declaration for 2018.",
   "year_proofs": [
    {
     "url": "https://web.archive.org/web/20231209092256id_/https://www.bme.jhu.edu/people/faculty/?pg=2",
@@ -6885,13 +7173,45 @@
     "observed": "2023-12-09",
     "kind": "unit_page_capture"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_aleksander_popel",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-05-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180518165942id_/https://www.bme.jhu.edu/faculty_staff/aleksander-s-popel-phd/",
+      "sha256": "380d7b4f9da1b9cd3d15bc61d519ce4f382ac0cf65af1dac041aa44e540a58ef",
+      "quote": "Aleksander S. Popel, PhD Professor",
+      "observed": "2018-05-18",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180403203209id_/https://engineering.jhu.edu/faculty/",
+      "sha256": "d68c19b0d0071f129136585e2d6e76a94a61e94eb217d004b957969612f63a68",
+      "quote": "Popel, Aleksander Professor",
+      "observed": "2018-04-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "2018 bridged from his own BME profile page (bme.jhu.edu/faculty_staff/aleksander-s-popel-phd/, capture 2018-05-18: Aleksander S. Popel, PhD, Professor, Department of Biomedical Engineering) and from the Whiting School directory capture of 2018-04-03 (Popel, Aleksander Professor).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2018": "step 5/3: own BME profile capture 20180518 (URL era faculty_staff/, found through the CDX of the 2018 BME era) and Whiting School directory 20180403"
+  }
  },
  "Wojciech Zbijewski": {
-  "unproven_years": [
-   2023
-  ],
-  "why_unproven": "The saved 2022 BME page-three listing names him Assistant Professor and the 2024 page-three listing names him Associate Professor. Neither observation proves 2023. His 2016/2017 listing rank is Instructor/lecturer; G4 pi_years starts with the first ladder listing in 2019, so 2018 is not a required G4 gap. Full-name and accepted census-alias searches of the saved corpus, including four PDF bodies, did not find a dated appointment declaration for 2023.",
   "dblp": [
    "https://dblp.org/pid/120/4764"
   ],
@@ -6947,7 +7267,33 @@
   "reviewed_by": "codex-jhu-identity-review-1124",
   "reviewed_on": "2026-11-24",
   "basis": "school_coauthors",
-  "aliases": []
+  "aliases": [],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_wojciech_zbijewski",
+    "start": "2019",
+    "end": null,
+    "asof": "2023-02-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230211171744id_/https://www.hopkinsmedicine.org/profiles/details/wojciech-zbijewski/",
+      "sha256": "9e05150572138e0a95e1fddb1bb747b2cc98021f37b504c15a0ebade15be3f7b",
+      "quote": "Titles Assistant Professor of Biomedical Engineering Departments / Divisions Biomedical Engineering",
+      "observed": "2023-02-11",
+      "kind": "profile_capture",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "2023 bridged from his Johns Hopkins Medicine profile (hopkinsmedicine.org/profiles/details/wojciech-zbijewski, capture 2023-02-11): Titles 'Assistant Professor of Biomedical Engineering', Departments / Divisions 'Biomedical Engineering'. The 2023 BME faculty directory page 3 (where he would be listed) is not archived and his 2023 BME own page carries no rank; the 2022 and 2024 BME lists say Assistant and Associate Professor.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2023": "step 5: Johns Hopkins Medicine profile capture 20230211 (CDX of the profile URL, fetched via kit); step 1/2 failed: BME faculty page 3 of 2023 not archived, own BME page 20230321 has no title, engineering.jhu.edu directory 2023 is browser-built (no names)"
+  }
  },
  "Nitish Thakor": {
   "year_proofs": [
@@ -7137,7 +7483,64 @@
     "reviewed_on": "2026-11-24",
     "year_basis": "Exact original official unit profile capture in this year; no interpolation."
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_jhu_noah_cowan",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-06-26",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210121024805id_/https://engineering.jhu.edu/ece/faculty/",
+      "sha256": "05b0ef76205fef67abe92de1f59c8ef6fdd8819e0d46989fb8ee345ced5302a4",
+      "quote": "Noah J. Cowan Professor Primary Appointment: Mechanical Engineering",
+      "observed": "2021-01-21",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210128160142id_/https://engineering.jhu.edu/ece/faculty/cowan-noah/",
+      "sha256": "f538b81b64246e994087ad3f6360395dd167a8a7f539d3b526827d1dfed746ac",
+      "quote": "Noah J. Cowan Professor Primary Appointment: Mechanical Engineering",
+      "observed": "2021-01-28",
+      "kind": "profile_capture",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220119010000id_/https://lcsr.jhu.edu/people/faculty/",
+      "sha256": "87239b0face86880ffa5f4d28724fa7edb4194199474bfd8906a7c761751741f",
+      "quote": "Noah Cowan, Ph.D. Professor Department of Mechanical Engineering",
+      "observed": "2022-01-19",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220626013734id_/https://lcsr.jhu.edu/people/faculty/",
+      "sha256": "21be3c7752117c6af43735d04a6f4528d4b64b5eb09234a915bbaa0e9579052c",
+      "quote": "Noah Cowan, Ph.D. Professor Department of Mechanical Engineering",
+      "observed": "2022-06-26",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "2021 bridged from the ECE faculty list (engineering.jhu.edu/ece/faculty/, capture 2021-01-21: Noah J. Cowan, Professor, primary appointment Mechanical Engineering) and his ECE page of 2021-01-28; 2022 bridged from the LCSR faculty page (lcsr.jhu.edu/people/faculty/, captures 2022-01-19 and 2022-06-26: Noah Cowan, Professor, Department of Mechanical Engineering). Both are official JHU unit pages already stored but never read as listings for these years.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2021": "step 1/2: ECE faculty list capture 20210121 and own ECE page cowan-noah 20210128; LCSR list 20210118 also names him Professor",
+   "2022": "step 2: LCSR faculty page captures 20220119 and 20220626 (the ECE list has no 2022 capture naming him)"
+  }
  },
  "Jon Donnelly": {
   "dblp": [
