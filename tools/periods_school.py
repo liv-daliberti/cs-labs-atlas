@@ -205,13 +205,11 @@ def fetch_needed(key, only=None):
     ov = CO.section(key)
     have = {p['name'] for p in per} | {k for k, v in ov.items() if isinstance(v, dict) and v.get('periods')}
     skip = excluded_names(key)
-    gap_table, rows = department_gap_years(key), rows_of(key)   # D-0080: a PI whose every gap year is a department-wide capture gap is bridged by `gaps`, so it needs no fetch
+    # D-0080 skipped a PI whose every gap year was a department-wide capture gap (`gaps` bridged it). Superseded by D-0146
+    # (owner 2026-12-11, "no bridging"): such a PI is fetched and searched like any other.
     need = set()
     for x in G.pis_of(key):
         if x['name'] in skip or G.period_basis(key, x, have, ov) is not None:
-            continue
-        miss = [y for y in G.span_gaps(x) if y not in G.proven_years(key, x['name'])]
-        if miss and not [y for y in miss if y not in interpolated_years(key, x['name'], x.get('aliases') or [], miss, gap_table, rows)]:
             continue
         need.add(x['name'])
     return need & set(only) if only else need
@@ -406,7 +404,9 @@ def gaps(key, write=True, max_pis=None):
         prev = out.get(t['name'])
         if prev and prev.get('gap_years') == miss and prev.get('listing_years') == ys:
             continue   # searched before: saved result stands (delete the entry to search again)
-        interp = interpolated_years(key, t['name'], x0.get('aliases') or [], miss, dgaps, drows, board_left.get(t['name']))   # D-0080: department-wide capture gaps
+        # D-0080 bridged department-wide capture gaps here (interpolated_years). Superseded by D-0146 (owner 2026-12-11, "no bridging"):
+        # those years are searched like any other gap year below; department-gap-years.json stays as the search log.
+        interp = {}
         if max_pis is not None and done_now >= max_pis:
             break
         x = pi_row(cen, add, t['name'])

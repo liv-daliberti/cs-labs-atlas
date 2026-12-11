@@ -18,6 +18,7 @@ wired into pi_hierarchy.py / chain_audit.py. Prints one JSON line per stage and 
   4 also      a span gap that census-overrides names in unproven_years with why_unproven (searched, no dated evidence) is
               UNRESOLVED, not settled: gate 4 lists it until the source ladder closes it with a reviewed period or proven years
               (owner 2026-12-10, D-0143). It still counts as settled for downloads (R-PAP-28 bridges the papers).
+              A year counted only through a D-0080 department-year interpolation is UNRESOLVED the same way (owner 2026-12-11, D-0146).
   2 also      the bulk-pull sanity check passes (tools/sweep_check.py -> hierarchy/<key>/sweep-check.json)
   5 identity  every PI has an anchor: a DBLP id, an ORCID or a reviewed OpenAlex id (census, additions, census-overrides), or a reviewed
               `no_identity` + `why_no_identity` in the overrides (the person is a PI, no papers are attributed); and the anchors yield
@@ -501,15 +502,64 @@ def proven_years(key, name):
     return {int(y) for y in ((d.get(name) or {}).get('evidence') or {})} | periods_school.board_proven_years(key, name)
 
 
+INTERP = 'interpolated_department_gap'   # D-0080's department-year bridge; superseded by D-0146 (owner 2026-12-11: "no bridging")
+_STATEMENT_YEARS = {}
+
+
+def _yr(v):
+    s = str(v or '')[:4]
+    return int(s) if s.isdigit() else None
+
+
+def _statement_years(key):
+    """{name: years} the school's appointment-statement periods (faculty-periods.json) cover, first year to end (or 2026)."""
+    if key not in _STATEMENT_YEARS:
+        out = {}
+        for p in read(P.data('faculty-periods.json', key), []) or []:
+            a, b = _yr(p.get('facultyStart')), _yr(p.get('facultyEnd')) or 2026
+            if a:
+                out.setdefault(p.get('name'), set()).update(range(a, b + 1))
+        _STATEMENT_YEARS[key] = out
+    return _STATEMENT_YEARS[key]
+
+
+def interpolated_only_years(key, x, o):
+    """Years a PI is counted for only through a D-0080 department-year interpolation: no archived department listing named
+    anyone that year, so the year was bridged without a source naming the PI. Since D-0146 (owner 2026-12-11) such a year is
+    UNRESOLVED, like any other gap, until a source closes it. It is read from the census row's `sources` (unit_history_school
+    writes interpolated sources, NTU) and from census-overrides `periods` evidence (periods_school gaps, ETH/NJU/Northeastern).
+    A listing, a dated capture, a deep-proven year, an appointment-statement period, or an override period that rests on no
+    interpolation covers the year."""
+    interp, real = set(), set(_statement_years(key).get(x['name'], ()))
+    for s in x.get('sources') or []:
+        y = _yr(s.get('observed'))
+        if y:
+            (interp if str(s.get('kind') or '').startswith('interpolated') else real).add(y)
+    for p in o.get('periods') or []:
+        ev = [e for e in (p.get('evidence') or []) if isinstance(e, dict)]
+        if not any(e.get('kind') == INTERP for e in ev):
+            a, b = _yr(p.get('start')), _yr(p.get('end')) or 2026
+            if a:
+                real.update(range(a, b + 1))
+            continue
+        for e in ev:
+            ys = [int(y) for y in (e.get('proves_years') or []) if str(y).isdigit()] or [y for y in [_yr(e.get('observed'))] if y]
+            (interp if e.get('kind') == INTERP else real).update(ys)
+    return sorted(interp - real - proven_years(key, x['name']))
+
+
 def period_basis(key, x, have, ov):
     """How a PI's appointment window is settled (stage 4's per-PI rule), or None: 'period' (a reviewed period), 'gap_unresolved',
     'contiguous_listings' (a same-year listing proves each year from the first to the last listed year).
     'gap_unresolved' (unproven_years + why_unproven cover every gap) is truthy, so downloads_ready still bridges the papers (R-PAP-28),
-    but gate 4 holds it open: gaps are never accepted, the source ladder closes them (owner 2026-12-10, D-0143)."""
+    but gate 4 holds it open: gaps are never accepted, the source ladder closes them (owner 2026-12-10, D-0143). A year counted
+    only through a D-0080 department-year interpolation is a gap too (interpolated_only_years, D-0146)."""
+    o = ov.get(x['name']) or {}
+    if interpolated_only_years(key, x, o):
+        return 'gap_unresolved'   # a D-0080 interpolated department-year is not a source naming the PI (D-0146)
     if x['name'] in have:
         return 'period'
     ys = sorted(set(x.get('years_listed') or []))
-    o = ov.get(x['name']) or {}
     gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]   # years a dated capture proves count as listed
     if ys and gaps and o.get('unproven_years') and o.get('why_unproven') and set(gaps) <= set(o['unproven_years']):
         return 'gap_unresolved'   # searched, no dated evidence yet: those years prove nothing (R-PAP-01); gate 4 lists it (D-0143)
@@ -538,6 +588,11 @@ def g4(key):
         b = period_basis(key, x, have, ov)
         if b == 'gap_unresolved':   # never accepted (owner 2026-12-10, D-0143)
             n[b] += 1
+            iy = interpolated_only_years(key, x, ov.get(x['name']) or {})
+            if iy:
+                bad.append(f"{x['name']}: UNRESOLVED department-year gap {iy} (D-0080 interpolation, no source names the PI; D-0146): "
+                           f"work the source ladder (other copies, other department pages, dated catalogs, archived JSON, profiles)")
+                continue
             gaps = [y for y in span_gaps(x) if y not in proven_years(key, x['name'])]
             bad.append(f"{x['name']}: UNRESOLVED gap years {gaps} (searched, not closed): work the source ladder "
                        f"(other copies, other department pages, dated catalogs, archived JSON, profiles)")

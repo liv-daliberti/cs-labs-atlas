@@ -151,3 +151,23 @@ def test_owned_per_work_identity_basis_needs_evidence_not_a_label():
     assert SG.identity_basis(pi('A'), dict(source_owned_publication_review=dict(rev, reviewed_by=None)), [work]) is None
     assert SG.identity_basis(pi('A'), dict(source_owned_publication_review=dict(rev, evidence=[dict(url='u', sha256='x', quote='q')])), [work]) is None
     assert SG.identity_basis(pi('A'), dict(source_owned_publication_review=rev), [dict(work, quote='')]) is None
+
+
+def test_interpolated_department_year_is_unresolved(monkeypatch):
+    """D-0146 (owner 2026-12-11): a year counted only through a D-0080 department-year interpolation is a gap, in the census
+    sources (unit_history_school) or in an override period's evidence (periods_school gaps); a real source that year closes it."""
+    monkeypatch.setattr(SG, 'proven_years', lambda key, name: set())
+    monkeypatch.setattr(SG, '_statement_years', lambda key: {})
+    src = lambda y, kind: dict(observed=f'{y}0601', kind=kind)
+    x = pi('A', years=(2019, 2020, 2021), sources=[src(2019, 'unit_listing'), src(2020, 'interpolated_department_gap'), src(2021, 'unit_listing')])
+    assert SG.interpolated_only_years('x', x, {}) == [2020]
+    assert SG.period_basis('x', x, set(), {}) == 'gap_unresolved'   # truthy: downloads still bridge it, gate 4 lists it
+    y = pi('A', years=(2019, 2020, 2021), sources=[src(2019, 'unit_listing'), src(2020, 'interpolated_department_gap'), src(2020, 'unit_listing'), src(2021, 'unit_listing')])
+    assert SG.period_basis('x', y, set(), {}) == 'contiguous_listings'
+    ev = lambda y, kind: dict(observed=f'{y}-07-01', kind=kind)
+    ov = {'B': dict(periods=[dict(start='2016', end=None, evidence=[ev(2016, 'dept_listing'), ev(2017, 'interpolated_department_gap'), ev(2018, 'dept_listing')])])}
+    z = pi('B', years=(2016, 2018))
+    assert SG.interpolated_only_years('x', z, ov['B']) == [2017]
+    assert SG.period_basis('x', z, {'B'}, ov) == 'gap_unresolved'
+    ov['B']['periods'][0]['evidence'].append(dict(observed='2017-03-01', kind='official_catalog', proves_years=[2017]))
+    assert SG.period_basis('x', z, {'B'}, ov) == 'period'
