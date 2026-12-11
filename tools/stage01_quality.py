@@ -108,6 +108,11 @@ def inspect_sources(key, rows):
                 observed = str(row.get('observed') or '')
                 if observed[:4].isdigit() and int(observed[:4]) != row.get('year'):
                     findings.append(dict(issue='row_year_differs_from_observation', url=url, year=row.get('year'), observed=observed))
+                if row.get('name_listed'):
+                    quote = row.get('quote') or ''
+                    shown = row.get('quote_name') or row['name_listed']
+                    if shown not in quote or any(t not in quote for t in row.get('titles', [])):
+                        findings.append(dict(issue='row_quote_missing_name_or_title', url=url, sha256=sha, name=row['name_listed']))
     finally:
         for con, _ in dbs:
             con.close()

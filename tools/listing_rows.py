@@ -146,7 +146,14 @@ def quote_of(flat, e, raw=None):
         j = flat.find(t, end)
         if j >= 0 and j - end < 400:
             end = j + len(t)
-    return flat[i:end]
+    quote = flat[i:end]
+    if all(t in quote for t in e['titles']):
+        return quote
+    # Banded lists print the role before the names; navigation can also repeat
+    # a name far before its card. Keep each claimed title in the evidence, using
+    # explicit omissions rather than silently returning a name-only quote.
+    parts = [shown] + list(dict.fromkeys(t for t in e['titles'] if t))
+    return ' [...] '.join(parts) if all(part in flat for part in parts) else None
 
 
 def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=None):
@@ -230,7 +237,8 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                                            titles=titles, dept_title=dt, rank=listing_rank(titles, dt, kind_of[slot], rw, entry.get('appointment_note'), year), division=entry.get('division'),
                                            **({'appointment_note': entry['appointment_note']} if entry.get('appointment_note') else {}),
                                            homepage=links.pop('homepage', None), **links, capture_url=url, sha256=sha, quote=quote,
-                                           source_kind='live_rendered' if page.get('rendered_at') else 'live', fetched_at=fetched))
+                                           source_kind='live_rendered' if page.get('rendered_at') else 'live', fetched_at=fetched,
+                                           **({'quote_name': entry['quote_name']} if entry.get('quote_name') else {})))
             if len(buckets) != 1:
                 raise ValueError(f'live listing pages must belong to one observed half-year: {slot}')
             if expected is not None and len(group_rows) != expected:
@@ -755,7 +763,8 @@ def main(key, out_dir=None, live_manifest=None):
                 (side_rows if slot in coverage_only else rows).append(dict(name=given_first(e['name_listed']), name_listed=e['name_listed'], dept=dept, slot=slot, kind=kind_of.get(slot), year=int(obs[:4]),
                                  half=half, observed=obs, titles=e['titles'], dept_title=dt, rank=listing_rank(e['titles'], dt, kind_of.get(slot), rw, e.get('appointment_note'), int(obs[:4])), division=e.get('division'),
                                  **({'appointment_note': e['appointment_note']} if e.get('appointment_note') else {}),
-                                 **page_links(cap, e), capture_url=cap, sha256=sha, quote=q))
+                                 **page_links(cap, e), capture_url=cap, sha256=sha, quote=q,
+                                 **({'quote_name': e['quote_name']} if e.get('quote_name') else {})))
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
         if parsed_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
             cov[dept][year][f'{slot} {half}'] = 'unusable: capture parses zero faculty entries'

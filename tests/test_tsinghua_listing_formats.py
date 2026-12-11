@@ -471,6 +471,6 @@ def test_insc_inline_titles_reset_band_and_include_plain_text_emeritus():
         ('崔勇', ['计算机系教授']), ('李崇荣', ['荣休教师'])]
     from tools.listing_rows import quote_of
     assert rows[0]['quote_name'] == '曹 家浩'
-    assert quote_of('助理研究员： 曹 家浩 高等研究院：王小云', rows[0]) == '曹 家浩'
+    assert quote_of('助理研究员： 曹 家浩 高等研究院：王小云', rows[0]) == '曹 家浩 [...] 助理研究员'
 
 
