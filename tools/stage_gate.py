@@ -321,6 +321,9 @@ def g1(key, coverage=None):
     # Owner ruling 2026-11-17: roster year coverage is a reported metric, not a gate; only a department with NO roster source at all blocks.
     counts['roster_coverage'] = coverage_report
     counts['roster_years_open'] = sum(len(v['partial_or_uncovered']) for v in coverage_report.values())
+    # department-years covered ONLY by partial evidence (archived profiles or dated pages) left roster_years_open: count them so a summary reads
+    # open N / partial M and a partial year can never pass for a complete one
+    counts['roster_years_partial'] = sum(len(v.get('profile_evidence_years', [])) for v in coverage_report.values())
     if any(v.get('edition_dated_halves') for v in coverage_report.values()):
         counts['edition_dated_halves'] = [f'{code} {h}' for code, v in coverage_report.items() for h in v.get('edition_dated_halves', [])]
     if any(v.get('dated_evidence_halves') for v in coverage_report.values()):

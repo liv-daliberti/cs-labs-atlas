@@ -86,8 +86,10 @@ class FakeWB:
         self.cdx_rows, self.bodies, self.calls = cdx_rows, bodies, []
 
     def cdx(self, params, con, refresh=False):
-        self.calls.append(('cdx', params['url'], params['from'], params['to']))
+        self.calls.append(('cdx', params['url'], params.get('from'), params.get('to')))
         r = self.cdx_rows.get(params['url'])
+        if r is not None and params.get('from'):
+            r = [x for x in r if params['from'] <= x['timestamp'][:8] + '' <= params['to'] or params['from'][:4] == x['timestamp'][:4]]
         return None if r is None else r
 
     def fetch_capture(self, ts, original, page_url, dept, con, refresh=False):
@@ -126,11 +128,32 @@ def test_robots_archived_group_naming_our_crawler_refuses(con, monkeypatch):
     n = len(wb.calls)
     assert PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/a.html', 2019)[0] is False and len(wb.calls) == n
     # a year with no archived robots.txt, and a host that names only another AI crawler, both pass
-    wb2 = FakeWB({'www.x.edu/robots.txt': []}, {})
-    assert PE.robots_ok(con, None, wb2, 'k', 'www.x.edu/people/a.html', 2024)[0] is True
+    assert PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/a.html', 2024)[0] is False   # host-level: the refusal bars every year
+    wb2 = FakeWB({'www.w.edu/robots.txt': []}, {})
+    assert PE.robots_ok(con, None, wb2, 'k', 'www.w.edu/people/a.html', 2024)[0] is True
     wb3 = FakeWB({'www.y.edu/robots.txt': [dict(timestamp='20190401000000', original='http://www.y.edu/robots.txt', statuscode='200', digest='d')]},
                  {('20190401000000', 'http://www.y.edu/robots.txt'): 'User-agent: GPTBot\nDisallow: /\n'})
     assert PE.robots_ok(con, None, wb3, 'k', 'www.y.edu/people/a.html', 2019)[0] is True
+
+
+def test_robots_are_host_level_a_later_group_bars_every_year(con, monkeypatch):
+    """2019 archived robots allow, 2025 archived robots name ClaudeBot: the 2019 page is refused (owner rule 2026-11-05, D-0141)."""
+    monkeypatch.setattr(S, 'host_use', lambda key, host: 'wayback-only')
+    rows = [dict(timestamp='20190401000000', original='http://www.x.edu/robots.txt', statuscode='200', digest='a'),
+            dict(timestamp='20250401000000', original='http://www.x.edu/robots.txt', statuscode='200', digest='b')]
+    wb = FakeWB({'www.x.edu/robots.txt': rows},
+                {('20190401000000', 'http://www.x.edu/robots.txt'): 'User-agent: *\nAllow: /\n',
+                 ('20250401000000', 'http://www.x.edu/robots.txt'): 'User-agent: ClaudeBot\nDisallow: /people\n'})
+    ok, why = PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/a.html', 2019)
+    assert not ok and 'host barred for every year' in why and '20250401000000' in why
+    # cached: another year of the same host is barred without any new request
+    n = len(wb.calls)
+    assert PE.robots_ok(con, None, wb, 'k', 'www.x.edu/people/b.html', 2024)[0] is False and len(wb.calls) == n
+    # a cached 'allowed' is re-checked against a refusal that is recorded later
+    con.execute('delete from profile_robots')
+    assert PE.robots_ok(con, None, FakeWB({'www.z.edu/robots.txt': []}, {}), 'k', 'www.z.edu/p/a', 2019)[0] is True
+    con.execute("insert into profile_robots values('www.z.edu',2024,'archived',200,1,'archived robots.txt X names our crawler with a matching Disallow',null,'t')")
+    assert PE.robots_ok(con, None, FakeWB({}, {}), 'k', 'www.z.edu/p/a', 2019)[0] is False
 
 
 def test_robots_charter_none_and_live_group(con, monkeypatch):
@@ -265,6 +288,7 @@ def test_gate_counts_profile_evidence_as_covered_partial(tree):
     assert rep['partial_or_uncovered'] == ['2020: nocapture: none']          # 2019 is covered-partial, 2020 stays open
     assert rep['profile_evidence_halves'] == ['2019H1: partial 12 of 59 adjacent-roster people'] and rep['profile_evidence_years'] == [2019]
     assert counts['profile_evidence_halves'] == ['STAT 2019H1: partial 12 of 59 adjacent-roster people'] and counts['roster_years_open'] == 1
+    assert counts['roster_years_partial'] == 1   # the headline: open 1 / partial 1, never 'complete'
     assert bad == []
 
 
@@ -273,6 +297,7 @@ def test_gate_is_unchanged_without_profile_evidence(tree):
                    '2020': {'STAT faculty H1': 'nocapture: none', 'profile evidence H1': 'nocapture: profile evidence found 0 of 5 adjacent-roster people'}}})
     bad, counts = G.g1('u')
     assert counts['roster_coverage']['STAT']['partial_or_uncovered'][0] == '2019: nocapture: none' and counts['roster_years_open'] == 2
+    assert counts['roster_years_partial'] == 0
     assert 'profile_evidence_halves' not in counts and 'profile_evidence_halves' not in counts['roster_coverage']['STAT']
     assert PE.PARTIAL.fullmatch('partial: profile evidence (1 of 2 adjacent-roster people found)')
 
@@ -382,6 +407,7 @@ def test_gate_counts_dated_evidence_as_covered_partial_and_reports_it_apart(tree
     rep = counts['roster_coverage']['STAT']
     assert rep['partial_or_uncovered'] == ['2020: nocapture: none'] and rep['dated_evidence_halves'] == ['2019 H1: partial unit_outline_coordinator (30 names)']
     assert counts['dated_evidence_halves'] == ['STAT 2019 H1: partial unit_outline_coordinator (30 names)'] and 'profile_evidence_halves' not in counts
+    assert counts['roster_years_open'] == 1 and counts['roster_years_partial'] == 1   # dated partial years count in the headline too
 
 
 # ---- edition-dated captures (catalog pages that print their edition); snippets are real stored text of catalog.unc.edu 2019 and catalog.uic.edu 2016 captures ----

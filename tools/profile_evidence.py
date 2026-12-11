@@ -26,8 +26,8 @@ Capture (`profile_evidence.py <key> [--max-requests N] [--budget SECONDS]`, a re
   * per person and URL ONE exact-URL CDX call covering all of the department's open halves that need it; a 200 capture inside each half-year
     (nearest its middle) is fetched with listings/scripts/wb.py (the shared web.archive.org slot, 429 cooldown, id_ captures); a capture that reads
     as a bot challenge, a redirect away, a capture outside the half or a page that does not name the person is recorded and never counts
-  * robots (D-0141): a host whose robots.txt, live (school_web.robots_row) or archived in that year, has a group naming OUR crawler with a matching
-    Disallow is refused, and so is a charter [[hosts]] entry with use = "none"; nothing is requested from it
+  * robots (D-0141, host-level per owner rule 2026-11-05): a host whose robots.txt, live (read for every host), latest archived, or archived in ANY checked year, has a group naming OUR crawler with a matching
+    Disallow is refused for ALL years, and so is a charter [[hosts]] entry with use = "none"; nothing is requested from it
   * budgets: --max-requests (default 400 web.archive.org requests per run), max_people_per_half
   * storage: listings/<key>/captures.sqlite (the listings container), NEW tables profile_plan and profile_robots; existing tables keep their meaning
     (page captures go to `captures` as every other capture does, robots files too, CDX answers to `cdx`)
@@ -220,53 +220,67 @@ def refuses(body, url):
     return bool(body) and D0106.readable(200, body) and D0106.ai_named_disallows(body, url)
 
 
+def _archived_robots(con, wb, host, path, rows, pick, label):
+    """(refused, reason, cap, status, fail) of the archived robots.txt capture picked from the CDX `rows` (None rows: failed)."""
+    if rows is None:
+        return False, 'archived robots CDX failed (retry next run)', None, 0, True
+    if not rows:
+        return False, f'no archived robots.txt {label}', None, 0, False
+    r = pick(rows)
+    cap = wb.fetch_capture(r['timestamp'], r['original'], f'{host}/robots.txt', 'robots', con)
+    st, raw = con.execute('select http_status, raw_zlib from captures where capture_url=?', (cap,)).fetchone()
+    if st in (-1, 429) or (st or 0) >= 500:
+        return False, 'archived robots fetch failed (retry next run)', None, 0, True
+    body = wb.text(wb.body(raw)) if raw else ''
+    if refuses(body, f'https://{host}{path}'):
+        return True, f'archived robots.txt {r["timestamp"]} names our crawler with a matching Disallow', cap, st, False
+    return False, f'archived robots.txt {r["timestamp"]} read, no group of ours disallows', cap, st, False
+
+
 def robots_ok(con, sc, wb, key, url, year):
-    """(allowed, reason) for a profile URL in a half of `year`: charter use = none, the live robots.txt and the archived robots.txt of that
-    year (exact-URL CDX of host/robots.txt, the capture nearest the middle of the year). Decisions are cached in profile_robots."""
+    """(allowed, reason) for a profile URL in a half of `year`. Robots are HOST-level (owner rule 2026-11-05, D-0141): a host whose robots
+    names our crawler with a matching Disallow is unusable in every year, so a refusal from the live robots.txt (read for every host,
+    wayback-only included; unreachable is recorded, not fatal), from the LATEST archived robots.txt (scope latest, year -1), or from the
+    archived robots.txt of ANY year checked so far bars the host for all years. A cached refusal is consulted before any cached 'allowed'.
+    Charter use = none is refused first. Decisions are cached in profile_robots."""
     parts = urllib.parse.urlsplit(url if '//' in url else '//' + url)
     host, path = (parts.hostname or '').lower(), (parts.path or '/') + ('?' + parts.query if parts.query else '')
-    use = S.host_use(key, host)
-    if use == 'none':
+    if S.host_use(key, host) == 'none':
         return False, f'charter host {host} has use = none'
-    for scope, yr in (('live', 0), ('archived', year)):
-        row = con.execute('select refused, reason from profile_robots where host=? and year=? and scope=?', (host, yr, scope)).fetchone()
-        if row is None:
-            refused, reason, cap, status = False, 'no rules read', None, 0
-            if scope == 'live':
-                if use == 'wayback-only':
-                    reason = 'wayback-only host: live robots not read'
-                else:
-                    status, body = sc_robots(sc, host)
-                    if status == 200 and refuses(body, f'https://{host}{path}'):
-                        refused, reason = True, 'live robots.txt names our crawler with a matching Disallow'
-                    else:
-                        reason = f'live robots status {status}, no group of ours disallows'
+
+    def barred():
+        row = con.execute('select reason from profile_robots where host=? and refused=1 order by year limit 1', (host,)).fetchone()
+        return (False, f'host barred for every year: {row[0]}') if row else None
+
+    if (b := barred()):
+        return b
+    for scope, yr in (('live', 0), ('latest', -1), ('archived', year)):
+        if con.execute('select 1 from profile_robots where host=? and year=? and scope=?', (host, yr, scope)).fetchone():
+            continue
+        refused, cap, status = False, None, 0
+        if scope == 'live':
+            status, body = sc_robots(sc, host)
+            if status == 200 and refuses(body, f'https://{host}{path}'):
+                refused, reason = True, 'live robots.txt names our crawler with a matching Disallow'
             else:
-                rows = wb.cdx({'url': f'{host}/robots.txt', 'from': f'{year}0101', 'to': f'{year}1231', 'output': 'json',
-                               'fl': 'timestamp,original,statuscode,digest', 'filter': 'statuscode:200', 'collapse': 'timestamp:6'}, con)
-                if rows is None:
-                    return False, 'archived robots CDX failed (retry next run)'
-                if rows:
-                    mid = half_bounds(year, 'H2')[2]
-                    r = min(rows, key=lambda r: abs(int(r['timestamp'][:8]) - int(mid)))
-                    cap = wb.fetch_capture(r['timestamp'], r['original'], f'{host}/robots.txt', 'robots', con)
-                    st, raw = con.execute('select http_status, raw_zlib from captures where capture_url=?', (cap,)).fetchone()
-                    if st in (-1, 429) or (st or 0) >= 500:
-                        return False, 'archived robots fetch failed (retry next run)'
-                    status = st
-                    body = wb.text(wb.body(raw)) if raw else ''
-                    if refuses(body, f'https://{host}{path}'):
-                        refused, reason = True, f'archived robots.txt {r["timestamp"]} names our crawler with a matching Disallow'
-                    else:
-                        reason = f'archived robots.txt {r["timestamp"]} read, no group of ours disallows'
-                else:
-                    reason = f'no archived robots.txt in {year}'
-            con.execute('insert or replace into profile_robots values(?,?,?,?,?,?,?,?)',
-                        (host, yr, scope, status, int(refused), reason, cap, time.strftime('%Y-%m-%dT%H:%M:%S')))
-            con.commit()
-            row = (int(refused), reason)
-        if row[0]:
-            return False, row[1]
+                reason = f'live robots status {status}, no group of ours disallows'
+        else:
+            q = {'url': f'{host}/robots.txt', 'output': 'json', 'fl': 'timestamp,original,statuscode,digest', 'filter': 'statuscode:200', 'collapse': 'timestamp:6'}
+            if scope == 'archived':
+                q.update({'from': f'{year}0101', 'to': f'{year}1231'})
+                mid = half_bounds(year, 'H2')[2]
+                pick, label = (lambda rs: min(rs, key=lambda r: abs(int(r['timestamp'][:8]) - int(mid)))), f'in {year}'
+            else:
+                pick, label = (lambda rs: max(rs, key=lambda r: r['timestamp'])), 'for the host'
+            rows = wb.cdx(q, con)
+            refused, reason, cap, status, fail = _archived_robots(con, wb, host, path, rows, pick, label)
+            if fail:
+                return False, reason
+        con.execute('insert or replace into profile_robots values(?,?,?,?,?,?,?,?)',
+                    (host, yr, scope, status, int(refused), reason, cap, time.strftime('%Y-%m-%dT%H:%M:%S')))
+        con.commit()
+        if refused:
+            return False, reason if scope == 'live' or yr == year else f'host barred for every year: {reason}'
     return True, ''
 
 
