@@ -33,3 +33,19 @@ Both pages were stored by the kit on 2026-12-11 and name the school but, for 彭
 Tried and not usable: 刘家瑛's own page (`39.96.165.147/people/liujiaying_profile.html`, "Associate Professor ... 08/2012 - 07/2025") is stored only in the labpage store and the host is an IP with a self-signed certificate (robots fetch fails), so the kit refuses it; 胡玮's page has only "04/24/2017: Join Peking University as Assistant Professor" (no span, not usable); `wict.pku.edu.cn/{liujiaying,muyadong}/` are 404; web searches for the other homepages found nothing.
 Graduate supervisor lists and the CS school's 2018 list: no 2018 capture of a list naming WICT PIs in the stores.
 Wayback CDX prefix queries for www.icst.pku.edu.cn/team/ and /xztd/ in 2018 were sent through the kit but the archive answered only 503 back-offs; stopped, nothing fetched. Still to try: those two queries (per-person pages content_NNN.htm may have 2018 captures).
+
+## Source ladder round 3: dated news items (D-0143, D-0151, 2026-12-11)
+
+Gate 4 open: 12 before, 7 after (all WICT, year 2018).
+
+The live WICT news channel (wict.pku.edu.cn/xwgg/xwdt/2018/, index plus four more pages, 97 item pages; robots 404 = no rules; fetched through the kit's live())
+prints each item's date in its meta tag. Closed by a 2018 item naming the PI with a professor title (kind `news_item`, reviewed periods):
+- 肖建国: 2018-06-01 (ISO/IEC IRG meeting) "计算机所肖建国教授".
+- 郭宗明: 2018-06-01 same item "郭宗明研究员介绍了计算机所..." (also 2018 items calling him 所长/教授).
+- 赵东岩: 2018-06-19 "赵东岩研究员团队" (national knowledge-service pilot).
+- 万小军: 2018-09-17 "研究所研究员万小军团队牵头" (a 2018 item).
+- 刘家瑛: 2018-01-25 (MOOC award item) "刘家瑛，博士，副教授".
+
+Still UNRESOLVED (2018): 陈晓鸥 周秉锋 穆亚东 高良才 孙薇薇 张行功 胡玮. Their 2018 items (conference reports, EMNLP/ACM MM/SIGGRAPH Asia) say only "老师" with no title,
+which does not prove a rank. 2018 notices (tzgg, 4 items): none. The WICT team detail pages are script shells (no profile text). 穆亚东 appears in no 2018 WICT item.
+Not tried: 2018 graduate supervisor notices on cs.pku.edu.cn / grs (Wayback, slow); web searches for the other homepages found nothing in round 2.
