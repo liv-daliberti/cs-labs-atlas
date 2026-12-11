@@ -89,7 +89,9 @@ def test_sds_undergraduate_and_quote_parts_are_verbatim():
 
 
 def test_format_is_registered_and_detected_and_not_paged():
-    assert F.parse(CS_2020)[0] == 'unc_catalog_faculty'
+    # the charter pins format = unc_catalog_faculty: rice_ga_catalog (main) also matches CourseLeaf's facultytextcontainer and is registered first
+    assert 'unc_catalog_faculty' in F.FORMATS
+    assert F.parse(CS_2020, 'unc_catalog_faculty')[0] == 'unc_catalog_faculty'
     assert not F.is_paged(CS_2020)
     assert F.unc_catalog_faculty('<div id="facultytextcontainer"> </div>') == []
     assert F.unc_catalog_faculty('<html></html>') == []
