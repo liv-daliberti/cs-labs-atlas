@@ -3779,6 +3779,17 @@ def _eth_norm(s):
     return ' '.join(s.replace('\xa0', ' ').replace('\u200b', '').split())
 
 
+def _eth_role_text(node, remove_name=False):
+    own = BeautifulSoup(str(node), 'html.parser')
+    for anchor in own.find_all('a'):
+        anchor.decompose()
+    if remove_name:
+        label = own.find('b')
+        if label is not None:
+            label.decompose()
+    return _eth_norm(own.get_text(' ', strip=True)).strip(' ,')
+
+
 def eth_infk_h4(h):
     """D-INFK 2016-2021: <h4>Name</h4> then <p>Title</p> (the person-detail link sits in the next paragraph)."""
     soup = BeautifulSoup(h, 'html.parser')
@@ -3786,7 +3797,7 @@ def eth_infk_h4(h):
     for h4 in soup.find_all('h4'):
         name = _eth_norm(h4.get_text(' ', strip=True))
         p = h4.find_next_sibling('p')
-        title = _eth_norm(re.sub(r'(?:More details|Website|E-mail)', ' ', p.get_text(' ', strip=True))) if p else ''
+        title = _eth_norm(re.sub(r'(?:More details|Website|E-mail)', ' ', _eth_role_text(p))) if p else ''
         if not name or not title or len(name) > 60 or re.search(r'\bprofessor\b|\bprof\b', title, re.I) is None:
             continue
         mine = []   # the anchors of this entry only: the siblings up to the next heading
@@ -3796,7 +3807,11 @@ def eth_infk_h4(h):
             mine += sib.find_all('a', href=True)
         link = next((a for a in mine if re.search(r'person-detail', a['href'])), None)
         site = next((a for a in mine if re.search(r'/personal/|/~', a['href'])), None)
-        out.append(dict(name_listed=name, titles=[title], homepage=site['href'] if site else None, division=None, profile=link['href'] if link else None))
+        row = dict(name_listed=name, titles=[title], homepage=site['href'] if site else None, division=None, profile=link['href'] if link else None)
+        printed = ' '.join(h4.get_text(' ', strip=True).split())
+        if printed != name:
+            row['quote_name'] = printed
+        out.append(row)
     return out
 
 
@@ -3811,18 +3826,9 @@ def eth_infk_bold(h):
         if not b or not link:
             continue
         name = _eth_norm(b.get_text(' ', strip=True))
-        def role_text(node, remove_name=False):
-            own = BeautifulSoup(str(node), 'html.parser')
-            for anchor in own.find_all('a'):
-                anchor.decompose()
-            if remove_name:
-                label = own.find('b')
-                if label is not None:
-                    label.decompose()
-            return _eth_norm(own.get_text(' ', strip=True)).strip(' ,')
         # More-details icons and recruiting links are actions, not appointments.
         # Remove the actual name node instead of slicing a normalized spelling.
-        title = role_text(p, remove_name=True) or role_text(nxt)
+        title = _eth_role_text(p, remove_name=True) or _eth_role_text(nxt)
         if name and len(name) < 60 and re.search(r'\bprofessor\b', title, re.I):
             printed = ' '.join(b.get_text(' ', strip=True).replace('\xa0', ' ').split())   # the page's own spelling, zero-width spaces included (El-\u200bAssady)
             href = link['href']
