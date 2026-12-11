@@ -71,6 +71,85 @@ def authorship_projection(author):
                 raw_affiliations=author.get('raw_affiliation_strings') or [])
 
 
+def recovered_dblp_route(row, person, ctx, common, papers, appointment_check, cache):
+    """Check native DBLP/page-one recoveries without inventing OpenAlex authors.
+
+    The accepted recovery is a sealed native input. Its exact owned publication,
+    full native projection and original extracted page-one observation must all
+    agree. PDF hashes are retained provenance, not a new PDF-byte verification.
+    """
+    from pihier.names import given, toks
+    from pi_fulltext_affiliation import tie
+
+    failures, source_records = [], []
+    page = (row.get('authorship') or {}).get('page1') or {}
+    key = re.sub(r'^https?://dblp[.]org/rec/', '', str(row.get('oa') or ''))
+    eligible = (row.get('identity') == 'dblp_person_page'
+                and str(row.get('source') or '').startswith('dblp_recover:page1_')
+                and row.get('oa') == 'https://dblp.org/rec/' + key
+                and page.get('dblp_key') == key)
+    sources = [x for x in papers.recovered_source(ctx, 'dblp')
+               if x.get('pi') == row.get('pi') and x.get('dblp_key') == key] if eligible else []
+    if len(sources) != 1:
+        failures.append('DBLP recovery must select one exact retained PI/key source')
+    else:
+        source = sources[0]
+        evidence = source.get('evidence') or {}
+        trial = common.Ctx(ctx.school, here=ctx.here)
+        trial.pis, trial.pid0 = [person], {person['pi']: person}
+        trial.cwork, trial.dblp_persons = ctx.cwork, ctx.dblp_persons
+        binding = papers.recovered_publication_binding(trial, person, source, evidence, 'dblp')
+        if not binding['compatible'] or len(binding['compatible']) != len(binding['publications']):
+            failures.append('Owned DBLP publication identity/title/DOI/byline is absent or conflicting')
+        replayed = []
+        papers.recovered_rows(trial, replayed, set())
+        selected = [x for x in replayed if x['oa'] == row['oa']]
+        fields = ('pi', 'work', 'oa', 'doi', 'title', 'year', 'date', 'type', 'venue',
+                  'landing', 'byline', 'byline_school', 'authorship', 'identity', 'appointment', 'source')
+        if len(selected) != 1 or any(selected[0].get(k) != row.get(k) for k in fields):
+            failures.append('Stock recovered-paper replay differs from the complete native claim')
+        observations = []
+        if Path(cache).is_file():
+            with sqlite3.connect(Path(cache).resolve().as_uri() + '?mode=ro', uri=True) as connection:
+                observations = connection.execute(
+                    'select url,status,pdf_sha256,page1,accepted,evidence,at from tries where pi=? and dblp_key=?',
+                    (row['pi'], key)).fetchall()
+        exact = [r for r in observations if r[0] == evidence.get('url') and r[1] == 'ok'
+                 and r[2] == evidence.get('pdf_sha256') and r[4] == 1
+                 and json.loads(r[5]) == evidence and r[6] == evidence.get('fetched_at') and r[3]]
+        text_sha, tie_result = None, None
+        if len(exact) != 1:
+            failures.append('Exact accepted original extracted page-one observation is unavailable')
+        else:
+            text = zlib.decompress(exact[0][3]).decode()
+            text_sha = digest(text.encode())
+            names = [(given(t[0]), t[-1]) for name in person.get('names') or [person['pi']]
+                     if len(t := toks(name)) > 1]
+            how, quotes = tie(re.sub(r'\s+', ' ', text), names, re.compile(common.AFF[ctx.school], re.I))
+            tie_result = dict(how=how, quotes=quotes)
+            if not how or how != evidence.get('how') or quotes != evidence.get('quotes'):
+                failures.append('Stock page-one replay does not reproduce the individual school tie')
+        source_records.append(dict(kind='retained_dblp_recovery', source=source,
+                                   source_record_sha256=digest(encoded(source).encode()),
+                                   owned_publications=binding['compatible'],
+                                   native_recovery_fields_equal=not failures,
+                                   page_one_cache=str(cache), page_one_text_sha256=text_sha,
+                                   source_pdf_sha256=evidence.get('pdf_sha256'), page_one_tie=tie_result,
+                                   pdf_bytes_rehashed=False))
+    if not appointment_check['pass']:
+        failures.extend('stock appointment: ' + f for f in appointment_check['failures'])
+    valid = not failures
+    return dict(source_records=source_records, raw_source_versions=[],
+                supported_identity_groups=int(valid), matched_raw_authorship_positions=[],
+                supported_positions=[], exact_native_projection_positions=[],
+                individual_school_affiliated=valid,
+                date_check=dict(checked=bool(source_records), replayed_date=row.get('date'),
+                                replayed_year=row.get('year'), **{'pass': valid}),
+                appointment_check=appointment_check, failures=failures,
+                raw_authorship_checked=valid, raw_authorship_position_not_applicable=True,
+                sweep_hit_suppresses_pi_works=False)
+
+
 def reconcile_source_witnesses(row, originals, evaluate):
     """Reconcile a complete native claim, retaining every alternative original.
 
@@ -502,6 +581,7 @@ def main():
             raise ValueError('Native output path/hash mismatch: ' + logical)
     controls = {}
     for rel in ('pihier/common.py', 'pihier/census.py', 'pihier/identity.py', 'pihier/periods.py', 'pihier/papers.py',
+                'pihier/names.py', 'pihier/recovered_dates.py', 'pi_fulltext_affiliation.py',
                 'pihier/publication_dates.py', 'pihier/publisher_issue_dates.py', 'school_config.py', 'source_role_corrections.py'):
         h = sha(tools / rel)
         original = subprocess.run(['git', '-C', str(repository), 'show', seal['code_commit'] + ':tools/' + rel],
@@ -595,6 +675,12 @@ def main():
             dblp_receipts.append(dict(path=str(path.resolve()), sha256=sha(path)))
     ctx = common.Ctx('michigan', here=overlay)
     ctx.pis, ctx.pid0, ctx.dblp_persons = [pis[n] for n in PEOPLE], pis, {'persons': dblp}
+    ctx.cwork = common.collection_work_matcher(common.read(P.data('collection.json.gz', 'michigan'))['works'])
+    recovery = P.data('dblp-recovered.jsonl.gz', 'michigan')
+    recovery_key = str(P.data('dblp-recovered.jsonl.gz', 'michigan', root=P.ROOT))
+    recovery_sha = sha(recovery) if recovery.is_file() else None
+    if recovery_sha != (seal['canonical_inputs'].get(recovery_key) or {}).get('sha256'):
+        raise ValueError('Retained DBLP recoveries differ from the native input seal')
     papers.venue_tables(ctx)
     aff = re.compile(common.AFF['michigan'], re.I)
     # census.load gives the builder the complete institution URL, not its bare
@@ -639,7 +725,13 @@ def main():
                 return dict(school_via=own, date_check=date_check, appointment_check=app,
                             school_route_failure=school_failure, metadata_failures=metadata_failures)
 
-            reconciled = reconcile_source_witnesses(r, originals.get(r.get('oa'), []), evaluate_source)
+            if r.get('identity') == 'dblp_person_page' and str(r.get('oa') or '').startswith('https://dblp.org/rec/'):
+                app_check = appointment(r, pis[n], True, proofs, periods, certificates)
+                reconciled = recovered_dblp_route(
+                    r, pis[n], ctx, common, papers, app_check,
+                    P.data('dblp-recover.sqlite', 'michigan', root=P.ROOT))
+            else:
+                reconciled = reconcile_source_witnesses(r, originals.get(r.get('oa'), []), evaluate_source)
             failures.extend(reconciled['failures'])
             exact_positions = reconciled['exact_native_projection_positions']
             checks.append(dict(claim={k: r.get(k) for k in ATOM}, claim_sha256=digest(atom(r).encode()),
@@ -663,6 +755,8 @@ def main():
                         checkrows=checks, held_leads=[x for x in checks if x['failures']])
     if C.fingerprint(source, content=False) != before:
         raise ValueError('Original sweep changed during mechanical scan')
+    if recovery_sha != (sha(recovery) if recovery.is_file() else None):
+        raise ValueError('Retained DBLP recoveries changed during mechanical replay')
     for logical, entry in manifest.items():
         if C.fingerprint(entry['path']) != entry['fingerprint']:
             raise ValueError('Native output changed during check: ' + logical)
@@ -683,6 +777,8 @@ def main():
                    raw_sweep=dict(path=str(source), input_seal_fingerprint=before, source_unchanged=True,
                                   pages_scanned=len(page_receipts), records_scanned=count, page_receipts=page_receipts),
                    dblp_inputs=dblp_receipts, per_person=cases, mechanical_only=True,
+                   dblp_recovery_input=dict(path=str(recovery), sha256=recovery_sha,
+                                            native_input_seal_path=recovery_key),
                    identity_source_people=list(identity_people),
                    additional_new_claim_people=sorted(set(PEOPLE) - set(identity_people)),
                    limits='Exact original metadata, affiliation projections, cited-source hashes and stock date/appointment rules only. No independent human per-paper accuracy or global identity acceptance is asserted. Non-direct affiliation routes remain explicitly labeled; this does not reapprove their scientific basis. Editions are identifiers associated with the admitted lead; only the actual new lead claim carries an appointment assertion.',
