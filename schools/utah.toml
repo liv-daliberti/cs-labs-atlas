@@ -90,6 +90,7 @@ computing_departments = ["CS", "ECE", "SCI", "MATH", "BMI", "ME"]
 center_units = ["SCI"]
 home_units = { "Kahlert School of Computing" = 'kahlert|school of computing|^computer science$|^computing$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Scientific Computing and Imaging Institute" = 'scientific computing', "Mathematics" = '^mathematics', "Biomedical Informatics" = '^biomedical informatics$', "Mechanical Engineering" = '^mechanical engineering$' }
 rank_words = {}
+unit_wayback_years = [2016, 2019, 2022]   # owner D-0147 (applies D-0066): affiliated units sampled; live page covers 2026; unsampled years are listing gaps
 
 [sweep_check]
 exceptions = []
@@ -136,19 +137,19 @@ listings = ["www.ece.utah.edu/faculty/"]
 code = "SCI"
 name = "Scientific Computing and Imaging Institute"
 url = "https://sci.utah.edu/people/"
-listings = ["sci.utah.edu/people/"]
+listings = ["www.sci.utah.edu/people.html", "sci.utah.edu/people/"]
 
 [[affiliated_units]]
 code = "MATH"
 name = "Mathematics"
 url = "https://www.math.utah.edu/people/"
-listings = ["www.math.utah.edu/people/"]
+listings = ["www.math.utah.edu/people/faculty.html", "www.math.utah.edu/people/"]
 
 [[affiliated_units]]
 code = "BMI"
 name = "Biomedical Informatics"
 url = "https://medicine.utah.edu/dbmi/people"
-listings = ["medicine.utah.edu/dbmi/people"]
+listings = ["medicine.utah.edu/dbmi/people/faculty/", "medicine.utah.edu/dbmi/people/faculty", "medicine.utah.edu/dbmi/people"]
 
 [[affiliated_units]]
 code = "ME"
