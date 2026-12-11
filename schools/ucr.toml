@@ -234,3 +234,21 @@ host = "profiles.ucr.edu"
 use = "live"
 purpose = "Verified official roster or directory origin"
 probe = "https://profiles.ucr.edu/app/embed?groupId=1787&profilePictureMode=always&viewProfileButtonMode=always&showAlphaLinks=true&showFilter=true&showTitle=false&affiliationFilter=All&viewProfilesMode=cards&enableViewModeButton=false&disableSocialLinks=false&excludeStudentEmployees=false&excludeSecondaryDepartmentEmployees=false&customCssUrl=https%3A%2F%2Fcnas.ucr.edu%2Fthemes%2Fcustom%2Fucr_cnas_1%2Fcss%2Fcnas-profiles.css"
+
+[[hosts]]
+host = "registrar.ucr.edu"
+use = "live"
+probe = "https://registrar.ucr.edu/resources/archives"
+purpose = "Official registrar archive index for dated general catalogs"
+
+[[hosts]]
+host = "documents.ucr.edu"
+use = "live"
+probe = "https://documents.ucr.edu/registrar/UCR_Catalog_2019-2020.pdf"
+purpose = "Official archived general catalogs with complete department faculty sections"
+
+[[hosts]]
+host = "students673.ucr.edu"
+use = "live"
+probe = "https://students673.ucr.edu/docsserver/registrar/UCR_Catalog_1819_web.pdf"
+purpose = "Official registrar historical catalog PDFs"
