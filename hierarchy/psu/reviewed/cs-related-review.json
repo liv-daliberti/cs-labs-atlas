@@ -23,12 +23,12 @@
   "STAT"
  ],
  "counts": {
-  "pending_source_coverage": 269,
-  "accepted": 172,
+  "pending_source_coverage": 268,
+  "accepted": 173,
   "research_or_other_rank": 5,
   "pending_identity_collision": 6,
   "faculty_not_computing": 5,
-  "too_few_school_works": 3
+  "too_few_school_works": 4
  },
  "decisions": [
   {
@@ -2376,24 +2376,24 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5100751121",
-       "why": "namesake: ORCID 0000-0002-4780-1708, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 6
-      },
-      {
-       "author": "https://openalex.org/A5112530402",
-       "why": "namesake: ORCID 0009-0000-7167-5644, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 3
-      },
-      {
        "author": "https://openalex.org/A5100451306",
        "why": "namesake: ORCID 0000-0003-0992-5854, not the busiest ORCID 0000-0002-6515-1390",
        "n": 3
       },
       {
+       "author": "https://openalex.org/A5100751121",
+       "why": "namesake: ORCID 0000-0002-4780-1708, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 6
+      },
+      {
        "author": "https://openalex.org/A5101980525",
        "why": "namesake: ORCID 0000-0002-1361-4293, not the busiest ORCID 0000-0002-6515-1390",
        "n": 5
+      },
+      {
+       "author": "https://openalex.org/A5112530402",
+       "why": "namesake: ORCID 0009-0000-7167-5644, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 3
       }
      ],
      "authors": [
@@ -16135,8 +16135,8 @@
    "name": "Nan Zhang",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IST listing, professor rank) with 44 DBLP records 2016-2026; share test cannot measure (4 of 4 school works DBLP-indexed (share 1.00; 1 OpenAlex author ids))",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/z/NanZhang4"
@@ -16152,10 +16152,84 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "The Pennsylvania State University, University Park, PA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [
+      "https://openalex.org/A5100331301"
+     ],
+     "school_works": 4,
+     "dblp_indexed": 4,
+     "share": 1.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5100569653",
+       "why": "namesake: ORCID 0000-0001-5560-7545, not the busiest ORCID 0000-0002-8309-4262",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5100331301",
+       "basis": "full name: Nan Zhang",
+       "works": 4,
+       "dblp_indexed": 4,
+       "years": [
+        2024,
+        2025
+       ],
+       "names": [
+        "Nan Zhang",
+        "Zhang, Nan"
+       ],
+       "orcids": [
+        "0000-0002-8309-4262"
+       ],
+       "venues": [
+        "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "Qeios",
+        "Annual Meeting of the Association for Computational Linguistics (ACL)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4400023672",
+         "year": 2024,
+         "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4404782918",
+         "year": 2024,
+         "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+         "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+        }
+       ],
+       "other_examples": []
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://faculty.ist.psu.edu/nan/",
+     "sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d",
+     "observed": "20261211",
+     "quote": "Nan Zhang Professor of Information Sciences & Technology, Penn State University Contact & Basic Info Sel",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -16184,23 +16258,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Nathalia Moraes do Nascimento",
@@ -23510,13 +23568,13 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5031601145",
-       "why": "namesake: ORCID 0000-0001-6622-0661, not the busiest ORCID 0000-0002-4163-6641",
+       "author": "https://openalex.org/A5102018134",
+       "why": "namesake: ORCID 0000-0003-3400-6075, not the busiest ORCID 0000-0002-4163-6641",
        "n": 5
       },
       {
-       "author": "https://openalex.org/A5102018134",
-       "why": "namesake: ORCID 0000-0003-3400-6075, not the busiest ORCID 0000-0002-4163-6641",
+       "author": "https://openalex.org/A5031601145",
+       "why": "namesake: ORCID 0000-0001-6622-0661, not the busiest ORCID 0000-0002-4163-6641",
        "n": 5
       }
      ],
@@ -24402,6 +24460,16 @@
      "namesake_orcids": false,
      "excluded": [
       {
+       "author": "https://openalex.org/A5100368876",
+       "why": "namesake: ORCID 0000-0002-6647-0713, not the busiest ORCID 0000-0003-0940-6595",
+       "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5100651136",
+       "why": "namesake: ORCID 0000-0002-1017-742X, not the busiest ORCID 0000-0003-0940-6595",
+       "n": 3
+      },
+      {
        "author": "https://openalex.org/A5100368865",
        "why": "namesake: ORCID 0000-0002-5201-3802, not the busiest ORCID 0000-0003-0940-6595",
        "n": 4
@@ -24410,16 +24478,6 @@
        "author": "https://openalex.org/A5100368805",
        "why": "namesake: ORCID 0000-0001-5097-2113, not the busiest ORCID 0000-0003-0940-6595",
        "n": 7
-      },
-      {
-       "author": "https://openalex.org/A5100651136",
-       "why": "namesake: ORCID 0000-0002-1017-742X, not the busiest ORCID 0000-0003-0940-6595",
-       "n": 3
-      },
-      {
-       "author": "https://openalex.org/A5100368876",
-       "why": "namesake: ORCID 0000-0002-6647-0713, not the busiest ORCID 0000-0003-0940-6595",
-       "n": 3
       }
      ],
      "authors": [
@@ -33696,39 +33754,6 @@
        ]
       },
       {
-       "author": "https://openalex.org/A5139822030",
-       "basis": "full name: Chen, Jinghui",
-       "works": 4,
-       "dblp_indexed": 4,
-       "years": [
-        2026,
-        2026
-       ],
-       "names": [
-        "Chen, Jinghui",
-        "Jinghui Chen"
-       ],
-       "orcids": [],
-       "venues": [
-        "Annual Meeting of the Association for Computational Linguistics (ACL)"
-       ],
-       "dblp_examples": [
-        {
-         "oa": "https://openalex.org/W7163388717",
-         "year": 2026,
-         "title": "Can Factual Opinions Be Edited (Manipulated) in Large Language Models?",
-         "venue": null
-        },
-        {
-         "oa": "https://openalex.org/W7163597753",
-         "year": 2026,
-         "title": "Can Factual Opinions Be Edited (Manipulated) in Large Language Models?",
-         "venue": null
-        }
-       ],
-       "other_examples": []
-      },
-      {
        "author": "https://openalex.org/A5109728165",
        "basis": "full name: Jinghui Chen",
        "works": 4,
@@ -33759,6 +33784,39 @@
          "year": 2024,
          "title": "Stealthy and Persistent Unalignment on Large Language Models via Backdoor Injections",
          "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)"
+        }
+       ],
+       "other_examples": []
+      },
+      {
+       "author": "https://openalex.org/A5139822030",
+       "basis": "full name: Chen, Jinghui",
+       "works": 4,
+       "dblp_indexed": 4,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Chen, Jinghui",
+        "Jinghui Chen"
+       ],
+       "orcids": [],
+       "venues": [
+        "Annual Meeting of the Association for Computational Linguistics (ACL)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7163388717",
+         "year": 2026,
+         "title": "Can Factual Opinions Be Edited (Manipulated) in Large Language Models?",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7163597753",
+         "year": 2026,
+         "title": "Can Factual Opinions Be Edited (Manipulated) in Large Language Models?",
+         "venue": null
         }
        ],
        "other_examples": []
@@ -48038,6 +48096,117 @@
     "unit": "IME",
     "source_url": "https://web.archive.org/web/20160106081845id_/http://www.ime.psu.edu/department/faculty-list.aspx",
     "source_sha256": "afa81057c188f57adea6560113476e02dcd88f39b0ed5bf465696698c653b2ff"
+   }
+  },
+  {
+   "name": "Nan Zhang",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "too_few_school_works",
+   "reason": "faculty (IST); fewer than 8 school works and no pass, no decided DBLP record: 4 of 4 school works DBLP-indexed (share 1.00; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [
+      "https://openalex.org/A5100331301"
+     ],
+     "school_works": 4,
+     "dblp_indexed": 4,
+     "share": 1.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5100569653",
+       "why": "namesake: ORCID 0000-0001-5560-7545, not the busiest ORCID 0000-0002-8309-4262",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5100331301",
+       "basis": "full name: Nan Zhang",
+       "works": 4,
+       "dblp_indexed": 4,
+       "years": [
+        2024,
+        2025
+       ],
+       "names": [
+        "Nan Zhang",
+        "Zhang, Nan"
+       ],
+       "orcids": [
+        "0000-0002-8309-4262"
+       ],
+       "venues": [
+        "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "Qeios",
+        "Annual Meeting of the Association for Computational Linguistics (ACL)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4400023672",
+         "year": 2024,
+         "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4404782918",
+         "year": 2024,
+         "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+         "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+        }
+       ],
+       "other_examples": []
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://faculty.ist.psu.edu/nan/",
+     "sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d",
+     "observed": "20261211",
+     "quote": "Nan Zhang Professor of Information Sciences & Technology, Penn State University Contact & Basic Info Sel",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:2ae58d762ba5636316fd92278f756ffee5e00f2730143e8203754f9b50cd5b4e",
+   "source_record": {
+    "name": "Nan Zhang",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "IST",
+    "source_url": "https://faculty.ist.psu.edu/nan/",
+    "source_sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d"
    }
   }
  ]
