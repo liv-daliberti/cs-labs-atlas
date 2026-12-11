@@ -51,19 +51,20 @@ DENIED = '<?xml version="1.0" encoding="UTF-8"?><Error><Code>AccessDenied</Code>
 @pytest.fixture
 def cdn_ruling(monkeypatch):
     monkeypatch.setattr(W, '_robots_no_rules_rulings', lambda: {
-        'bpb-us-w2.wpmucdn.com': {'allowed_path_regex': r'/wordpress\.ucsc\.edu/dist/e/242/files/.+\.pdf', 'robots': {'statuses': [403]}},
+        'bpb-us-w2.wpmucdn.com': {'allowed_path_regex': r'/wordpress\.ucsc\.edu/dist/e/242/files/.+\.pdf', 'robots': {'statuses': [301, 403]}},
     })
 
 
 def test_ruled_refusal_status_opens_only_the_registrar_pdfs(cdn_ruling):
     assert W.robots_decision(403, DENIED, CDN_PDF)[:2] == (True, True)
+    assert W.robots_decision(301, DENIED, CDN_PDF)[:2] == (True, True)
     for url in [CDN_PDF.replace('/242/', '/243/'), CDN_PDF[:-4] + '.html', CDN_PDF + '?v=1',
                 'https://bpb-us-w2.wpmucdn.com/x/wordpress.ucsc.edu/dist/e/242/files/a.pdf']:
         assert W.robots_decision(403, DENIED, url)[:2] == (False, False)
     assert W.robots_ruled_hosts() == frozenset()
 
 
-@pytest.mark.parametrize('status', [-1, 401, 405, 429, 500, 503])
+@pytest.mark.parametrize('status', [-1, 302, 401, 405, 429, 500, 503])
 def test_ruled_status_does_not_extend_to_other_failures(cdn_ruling, status):
     assert W.robots_decision(status, '', CDN_PDF)[:2] == (False, False)
 
