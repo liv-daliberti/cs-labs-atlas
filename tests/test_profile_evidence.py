@@ -497,7 +497,8 @@ def test_dated_evidence_capture_backed_pdf_source():
     from pathlib import Path
     import listing_rows as R
     import school_web as sw
-    db = Path('/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite')
+    import atlas_paths as P
+    db = P.data('school-captures.sqlite', 'osu')
     if not db.exists() or not shutil.which('pdftotext'):
         pytest.skip('needs the OSU stage-1 capture store and pdftotext')
     c = sqlite3.connect(f'file:{db}?mode=ro', uri=True)

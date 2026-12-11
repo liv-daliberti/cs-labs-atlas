@@ -20,7 +20,7 @@ decision; it has not been run.
 hierarchy/
   <school>/
     raw/        openalex-sweep.sqlite, pi-works.sqlite, *-captures.sqlite, dblp_pubs.json.gz, school-captures.sqlite
-    reviewed/   gap-evidence.json, few-students-evidence.json, relation-evidence.json, labpage-additions.json, ...,
+    reviewed/   gap-evidence.json, dated-evidence.json, few-students-evidence.json, relation-evidence.json, labpage-additions.json, ...,
                 census-additions.json, faculty-periods.json   (from census/ and periods/)
     derived/    pis.json, students.json, lab_papers.jsonl.gz, student_papers.jsonl.gz, report.json, copies.json,
                 unavailable*.json*, link-diagnosis.json, sweep-check.json, census-faculty*.json, collection.json.gz
@@ -128,6 +128,7 @@ Tracked: tracked files / files on disk today, across the schools. Size: the larg
 | `listings-captures.sqlite` | raw | `listings/{school}/captures.sqlite` | `listings/{school}/raw/captures.sqlite` | 0/6 | >=100MB |
 | `release-corrections.json` | reviewed | `hierarchy/{school}/release-corrections.json` | `hierarchy/{school}/reviewed/release-corrections.json` | 5/5 | <10MB |
 | `gap-evidence.json` | reviewed | `hierarchy/{school}/gap-evidence.json` | `hierarchy/{school}/reviewed/gap-evidence.json` | 5/5 | <100MB |
+| `dated-evidence.json` | reviewed | `hierarchy/{school}/dated-evidence.json` | `hierarchy/{school}/reviewed/dated-evidence.json` | 5/5 | <100MB |
 | `few-students-evidence.json` | reviewed | `hierarchy/{school}/few-students-evidence.json` | `hierarchy/{school}/reviewed/few-students-evidence.json` | 6/6 | <100MB |
 | `undated-capture-evidence.json` | reviewed | `hierarchy/{school}/undated-capture-evidence.json` | `hierarchy/{school}/reviewed/undated-capture-evidence.json` | 1/9 | <100MB |
 | `surname-adviser-evidence.json` | reviewed | `hierarchy/{school}/surname-adviser-evidence.json` | `hierarchy/{school}/reviewed/surname-adviser-evidence.json` | 1/9 | <100MB |
