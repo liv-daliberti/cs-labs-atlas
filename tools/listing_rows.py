@@ -337,7 +337,26 @@ def washu_catalog_listing_coverage(key):
     Academic editions establish a roster for their start year. They do not
     establish an individual person's appointment dates or identity.
     """
-    return [(dept, year, slot, status) for dept, year, slot, status, _ in _washu_bulletin_sections(key)]
+    return ([(dept, year, slot, status) for dept, year, slot, status, _ in _washu_bulletin_sections(key)]
+            + [(s['dept'], s['year'], f"official engineering Bulletin {s['academic_edition']}", 'ok')
+               for s in _washu_reviewed_sources(key)])
+
+
+_WASHU_REVIEWED = {}
+
+
+def _washu_reviewed_sources(key):
+    if key != 'washu':
+        return []
+    import washu_bulletin_listings as WB
+    manifest = P.reviewed_path('bulletin-listing-sources.json', key, code=Path(__file__).resolve().parents[1])
+    db = P.data('school-captures.sqlite', key)
+    paths = [db, Path(str(db) + '-wal')]
+    stamp = (str(manifest), hashlib.sha256(manifest.read_bytes()).hexdigest(),
+             tuple((str(p), p.stat().st_mtime_ns if p.exists() else None) for p in paths))
+    if stamp not in _WASHU_REVIEWED:
+        _WASHU_REVIEWED[stamp] = WB.verified_sources(key, manifest=manifest, cache=db)
+    return _WASHU_REVIEWED[stamp]
 
 
 # Rank headings of the McKelvey graduate Bulletin faculty sections (2016-17 .. 2019-20), longest first. A heading is
@@ -507,12 +526,32 @@ def washu_bulletin_person_rows(key):
             quote = text[e['start']:e['end']].strip()
             assert quote in text and quote.startswith(e['name'])
             titles = ([e['heading']] if e['heading'] else []) + e['titles']
+            if e['heading'] and e['heading'] not in quote:
+                quote = e['heading'] + ' [...] ' + quote
             tail = (e['profile'] or '').rsplit('/', 1)[-1].split('.aspx')[0]
             name = WASHU_BULLETIN_PROFILE_NAMES.get(tail, e['name'])
             out.append(dict(name=name, name_listed=e['name'], dept=dept, slot=slot, kind='main', year=year, half='academic_year',
                             observed=record['printed_date'], titles=titles, dept_title=titles, rank=e['rank'], division=None, homepage=None,
                             **({'profile': e['profile']} if e['profile'] else {}), capture_url=record['source_url'], sha256=record['sha256'],
                             quote=quote, source_kind='official_graduate_bulletin', identity_status='full_name_as_printed_unmerged'))
+    if key == 'washu':
+        import washu_bulletin_listings as WB
+        for src in _washu_reviewed_sources(key):
+            for e in src['entries']:
+                titles = [e['section'], *e['titles']]
+                rank = WB.heading_rank(e['section'])[0]
+                if rank == 'chair':
+                    rank = listing_rank(titles, titles, 'main')
+                out.append(dict(name=e['name'], name_listed=e['name'], dept=src['dept'],
+                                slot=f"official engineering Bulletin {src['academic_edition']}", kind='main',
+                                year=src['year'], half='academic_year', observed=str(src['year']),
+                                academic_edition=src['academic_edition'], printed_date=src['printed_date'],
+                                fetched_at=src['fetched_at'], evidence_basis='printed_academic_edition',
+                                titles=titles, dept_title=titles, rank=rank, division=None, homepage=None,
+                                **({'profile': e['profile']} if e['profile'] else {}),
+                                capture_url=src['url'], sha256=src['sha256'],
+                                quote=e['section'] + ' [...] ' + e['quote'],
+                                source_kind='official_graduate_bulletin', identity_status='full_name_as_printed_unmerged'))
     return out
 
 
