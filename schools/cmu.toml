@@ -538,7 +538,7 @@ enrich_base = "https://api.figshare.com/v2"
 # Hosts the cmu tools contact (stage 0, 2026-11-10). Derived from evidence: the raw capture stores (hierarchy/cmu/raw/*captures*.sqlite) and the full-text download ledger (stores/cmu/fulltext_assets.csv). The long tail of faculty personal sites is read per capture under school_web robots checks and is not enumerated here.
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only"
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-11-10: probe skipped: https://web.archive.org/web/2020id_/https://www.cmu.edu/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Michigan and Harvard charters]"
 probe = ""
 
@@ -546,7 +546,7 @@ probe = ""
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex API (snapshot first; the shared 10k/day key; 61 captures in the raw stores)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I74973139"
 
 [[hosts]]
 host = "dblp.org"
@@ -564,37 +564,37 @@ probe = ""
 host = "storage.googleapis.com"
 use = "live"
 purpose = "Third-party source: 16574 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1812/1812.02560v1.pdf"
 
 [[hosts]]
 host = "aclanthology.org"
 use = "live"
 purpose = "Third-party source: 4988 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://aclanthology.org/2025.nllp-1.19.pdf"
 
 [[hosts]]
 host = "api.figshare.com"
 use = "live"
 purpose = "Third-party source: 4343 captures in the raw stores (4343 live, 0 via Wayback; 4340 HTTP 200) (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://api.figshare.com/v2/articles?page_size=1"
 
 [[hosts]]
 host = "papers.nips.cc"
 use = "live"
 purpose = "Third-party source: 2026 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://papers.nips.cc/paper_files/paper/2024/file/29571f8fda54fe93631c41aad4215abc-Paper-Conference.pdf"
 
 [[hosts]]
 host = "pmc-oa-opendata.s3.amazonaws.com"
 use = "live"
 purpose = "Third-party source: 1977 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://pmc-oa-opendata.s3.amazonaws.com/PMC7234567.1/PMC7234567.1.xml"
 
 [[hosts]]
 host = "openaccess.thecvf.com"
 use = "live"
 purpose = "Third-party source: 1912 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w54/Jena_MA3_Model_Agnostic_Adversarial_Augmentation_for_Few_Shot_Learning_CVPRW_2020_paper.pdf"
 
 [[hosts]]
 host = "s3-eu-west-1.amazonaws.com"
@@ -606,7 +606,7 @@ probe = ""
 host = "proceedings.mlr.press"
 use = "live"
 purpose = "Third-party source: 1847 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.mlr.press/v73/zhang17a/zhang17a.pdf"
 
 [[hosts]]
 host = "reports-archive.adm.cs.cmu.edu"
@@ -624,29 +624,29 @@ probe = "https://www.cs.cmu.edu/"
 host = "raw.githubusercontent.com"
 use = "live"
 purpose = "Third-party source: 1148 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://raw.githubusercontent.com/mlresearch/v291/main/assets/haghtalab25a/haghtalab25a.pdf"
 
 [[hosts]]
 host = "proceedings.iclr.cc"
 use = "live"
 purpose = "Third-party source: 1090 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.iclr.cc/paper_files/paper/2024/file/8b4add8b0aa8749d80a34ca5d941c355-Paper-Conference.pdf"
 
 [[hosts]]
 host = "drops.dagstuhl.de"
 use = "live"
 purpose = "Third-party source: 659 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/1995/DagSemRep.106/DagSemRep.106.pdf"
 
 [[hosts]]
 host = "ojs.aaai.org"
 use = "live"
 purpose = "Third-party source: 549 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://ojs.aaai.org/index.php/AAAI/article/download/41420/45381"
 
 [[hosts]]
 host = "www.ri.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed bot challenge; live use remains blocked
 purpose = "School site: 516 captures in the raw stores (501 live, 15 via Wayback; 453 HTTP 200); 2 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
 probe = "https://www.ri.cmu.edu/"
 
@@ -654,7 +654,7 @@ probe = "https://www.ri.cmu.edu/"
 host = "www.usenix.org"
 use = "live"
 purpose = "Third-party source: 467 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://www.usenix.org/"
 
 [[hosts]]
 host = "www.csd.cs.cmu.edu"
@@ -666,7 +666,7 @@ probe = "https://www.csd.cs.cmu.edu/"
 host = "proceedings.neurips.cc"
 use = "live"
 purpose = "Third-party source: 422 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.neurips.cc/paper_files/paper/2016/file/6709e8d64a5f47269ed5cea9f625f7ab-Paper.pdf"
 
 [[hosts]]
 host = "www.cmu.edu"
@@ -684,7 +684,7 @@ probe = "https://lti.cmu.edu/"
 host = "www.isca-archive.org"
 use = "live"
 purpose = "Third-party source: 382 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://www.isca-archive.org/interspeech_2017/rallabandi17_interspeech.pdf"
 
 [[hosts]]
 host = "csd.cmu.edu"
@@ -694,15 +694,15 @@ probe = "https://csd.cmu.edu/"
 
 [[hosts]]
 host = "www.ijcai.org"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "Third-party source: 349 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://www.ijcai.org/proceedings/2019/0926.pdf"
 
 [[hosts]]
 host = "www.ecva.net"
 use = "live"
 purpose = "Third-party source: 337 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://www.ecva.net/papers/eccv_2018/papers_ECCV/papers/Xiaodan_Liang_CIRL_Controllable_Imitative_ECCV_2018_paper.pdf"
 
 [[hosts]]
 host = "ml.cmu.edu"
@@ -726,7 +726,7 @@ probe = "https://www.andrew.cmu.edu/"
 host = "users.ece.cmu.edu"
 use = "live"
 purpose = "School site: 119 captures in the raw stores (119 live, 0 via Wayback; 97 HTTP 200); 45 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://users.ece.cmu.edu/ only redirects (http 302); robots allowed]"
-probe = ""
+probe = "https://users.ece.cmu.edu/~negi/"
 
 [[hosts]]
 host = "www.ece.cmu.edu"
@@ -774,7 +774,7 @@ probe = "https://www.ml.cmu.edu/"
 host = "www.stat.cmu.edu"
 use = "live"
 purpose = "School site: 60 captures in the raw stores (59 live, 1 via Wayback; 54 HTTP 200); 6 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.stat.cmu.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://www.stat.cmu.edu/~kass/papers/IndirectEvidence.pdf"
 
 [[hosts]]
 host = "www.lti.cs.cmu.edu"
@@ -804,7 +804,7 @@ probe = "https://scholars.cmu.edu/"
 host = "ece.cmu.edu"
 use = "live"
 purpose = "School site: 46 captures in the raw stores (40 live, 6 via Wayback; 46 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://ece.cmu.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://ece.cmu.edu/directory/bios/shen-john.html"
 
 [[hosts]]
 host = "www.cnbc.cmu.edu"
@@ -832,9 +832,9 @@ probe = "https://www.cbd.cmu.edu/"
 
 [[hosts]]
 host = "ri.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 31 captures in the raw stores (21 live, 10 via Wayback; 22 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://ri.cmu.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://ri.cmu.edu/"
 
 [[hosts]]
 host = "cbd.cmu.edu"
@@ -862,9 +862,9 @@ probe = "https://imaging.cs.cmu.edu/"
 
 [[hosts]]
 host = "www.chem.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 23 captures in the raw stores (23 live, 0 via Wayback; 23 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.chem.cmu.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://www.chem.cmu.edu/"
 
 [[hosts]]
 host = "cups.cs.cmu.edu"
@@ -874,15 +874,15 @@ probe = "https://cups.cs.cmu.edu/"
 
 [[hosts]]
 host = "isri.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 21 captures in the raw stores (17 live, 4 via Wayback; 16 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://isri.cmu.edu/ only redirects (http 302); robots allowed]"
-probe = ""
+probe = "https://isri.cmu.edu/"
 
 [[hosts]]
 host = "www.casos.cs.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 20 captures in the raw stores (20 live, 0 via Wayback; 8 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.casos.cs.cmu.edu/ only redirects (http 302); robots allowed]"
-probe = ""
+probe = "https://www.casos.cs.cmu.edu/"
 
 [[hosts]]
 host = "murphylab.web.cmu.edu"
@@ -946,9 +946,9 @@ probe = "https://se-phd.s3d.cmu.edu/"
 
 [[hosts]]
 host = "www-2.cs.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 15 captures in the raw stores (15 live, 0 via Wayback; 11 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www-2.cs.cmu.edu/ only redirects (http 302); robots allowed]"
-probe = ""
+probe = "https://www-2.cs.cmu.edu/"
 
 [[hosts]]
 host = "articulab.hcii.cs.cmu.edu"
@@ -958,10 +958,9 @@ probe = "https://articulab.hcii.cs.cmu.edu/"
 
 [[hosts]]
 host = "cs.cmu.edu"
-use = "live"
+use = "wayback-only" # Observed redirect to the current canonical host; historical alias is archive-only
 purpose = "School site: 15 captures in the raw stores (15 live, 0 via Wayback; 15 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://cs.cmu.edu/ only redirects (http 302); robots allowed]"
-probe = ""
-
+probe = "https://cs.cmu.edu/"
 [collector]
 # 2026-11-10 (owner): discovery channels re-enabled for every loop. wayback_acm stays OFF (and WAYBACK_HOLD=1 in the loop scripts) while Wayback listing captures run; CORE is allowed everywhere (DECISIONS 2026-11-15): core and core_bulk added to the list 2026-11-16.
 # Re-enable wayback_acm later: append "wayback_acm" here and set WAYBACK_HOLD=0 for the loops. OpenAlex spend is capped by OA_RESERVE=4000 (docs/CHANNELS.md).
@@ -974,3 +973,15 @@ source = "store"   # since 2026-11-17 (R3b method, after Michigan and Princeton)
 shared = "store"
 # files a tool regenerates are audit samples or tool captures, not decisions: they stay outside the store and the guard (student_recall.py: the 30-PI recall check and its dated copies)
 unmanaged = ["student-recall-check*.json", "relation-evidence.json", "listings-input.json"]   # listings-input: the dated-listing toolkit input (Q-0366, 2026-11-29)
+
+[[hosts]]
+host = "files.usenix.org"
+use = "live"
+purpose = "Public paper delivery host explicitly named by the saved USENIX redirect"
+probe = "https://files.usenix.org/s3fs-public/cdn/hotstorage16_deslauriers.pdf"
+
+[[hosts]]
+host = "ijcai.org"
+use = "live"
+purpose = "Canonical proceedings host explicitly named by the www.ijcai.org redirect"
+probe = "https://ijcai.org/proceedings/2019/0926.pdf"

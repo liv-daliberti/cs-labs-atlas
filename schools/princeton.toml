@@ -72,7 +72,7 @@ reason = "no OAI-PMH endpoint: /oai/request and /jspui/oai/request answer 404 (c
 # Hosts the princeton tools contact (stage 0, 2026-11-10). Derived from evidence: the raw capture stores (hierarchy/princeton/raw/*captures*.sqlite) and the full-text download ledger (stores/princeton/fulltext_assets.csv). The long tail of faculty personal sites is read per capture under school_web robots checks and is not enumerated here.
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only"
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-11-10: probe skipped: https://web.archive.org/web/2020id_/https://www.princeton.edu/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Michigan and Harvard charters]"
 probe = ""
 
@@ -80,7 +80,7 @@ probe = ""
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex API (snapshot first; the shared 10k/day key; 42 captures in the raw stores)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I20089843"
 
 [[hosts]]
 host = "dblp.org"
@@ -98,37 +98,37 @@ probe = ""
 host = "arxiv.org"
 use = "live"
 purpose = "Third-party source: 8872 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://arxiv.org/pdf/1908.10232"
 
 [[hosts]]
 host = "storage.googleapis.com"
 use = "live"
 purpose = "Third-party source: 8013 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1812/1812.04114v1.pdf"
 
 [[hosts]]
 host = "pmc-oa-opendata.s3.amazonaws.com"
 use = "live"
 purpose = "Third-party source: 7469 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://pmc-oa-opendata.s3.amazonaws.com/PMC13483925.1/PMC13483925.1.xml?md5=ee272e3328c70ab5295c51507bc37b4e"
 
 [[hosts]]
 host = "oar.princeton.edu"
 use = "live"
 purpose = "School site: 2476 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://oar.princeton.edu/bitstream/88435/pr14448/1/nihms808213.pdf"
 
 [[hosts]]
 host = "www.osti.gov"
-use = "live"
-purpose = "Third-party source: 973 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+use = "wayback-only"
+purpose = "Third-party source: 973 full-text assets in the download ledger (derived 2026-11-10 from evidence) [2026-12-10: paper probe redirects to error429; after cooldown the public landing probe times out. No successful current live endpoint is verified; preserve stored assets and archive evidence.]"
+probe = "https://www.osti.gov/servlets/purl/1421605"
 
 [[hosts]]
 host = "watermark02.silverchair.com"
 use = "live"
 purpose = "Third-party source: 912 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://watermark02.silverchair.com/"
 
 [[hosts]]
 host = "dataspace.princeton.edu"
@@ -138,9 +138,9 @@ probe = "https://dataspace.princeton.edu/"
 
 [[hosts]]
 host = "www.nber.org"
-use = "live"
-purpose = "Third-party source: 626 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+use = "wayback-only"
+purpose = "Third-party source: 626 full-text assets in the download ledger (derived 2026-11-10 from evidence) [2026-12-10: paper and public landing probes both redirect to maintenance. Preserve stored assets and archive evidence; live use awaits a successful recheck.]"
+probe = "https://www.nber.org/system/files/working_papers/w26864/w26864.pdf"
 
 [[hosts]]
 host = "www.cs.princeton.edu"
@@ -152,13 +152,13 @@ probe = "https://www.cs.princeton.edu/"
 host = "cocosci.princeton.edu"
 use = "live"
 purpose = "School site: 462 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://cocosci.princeton.edu/papers/Zhao2024a.pdf"
 
 [[hosts]]
 host = "www.cambridge.org"
 use = "live"
 purpose = "Third-party source: 448 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DDEBA86D2674980410DF552314AA0C7E/S0020818325100830a.pdf/div-class-title-joseph-s-nye-jr-complex-interdependence-soft-power-and-effective-policy-action-div.pdf"
 
 [[hosts]]
 host = "hal.science"
@@ -194,7 +194,7 @@ probe = "https://www.math.princeton.edu/"
 host = "web.math.princeton.edu"
 use = "live"
 purpose = "School site: 28 captures in the raw stores (28 live, 0 via Wayback; 28 HTTP 200); 12 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://web.math.princeton.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://web.math.princeton.edu/~mchudnov/wl.pdf"
 
 [[hosts]]
 host = "orfe.princeton.edu"
