@@ -1,5 +1,5 @@
 """Monash Faculty of IT listing formats. Fixtures are cards and rows cut from real stored Wayback captures (images removed): www.monash.edu/it/our-research/find-a-researcher 20161209,
-/it/research/find-a-researcher 20200406 and 20220509, /it/our-research/A-Z-research-staff 20170428 and 20190415."""
+/it/research/find-a-researcher 20200406 and 20220509, /it/our-research/A-Z-research-staff 20170428 and 20190415, research.monash.edu/en/organisations/faculty-of-information-technology/persons 20210419 (e-mail items and photos removed)."""
 import importlib.util
 from pathlib import Path
 
@@ -49,3 +49,20 @@ def test_az_staff_2019_table_cells():
     got = F.monash_az_staff(AZ_2019)
     assert [g['name_listed'] for g in got][:2] == ['David Albrecht', 'Aldeida Aleti']
     assert got[0]['profile'] == 'https://research.monash.edu/en/persons/david-albrecht'
+
+
+PURE_2021 = '<ul class="grid-results"><li class="grid-result-item grid-result-item-0"> <div class="result-container"> <div class="rendering rendering_person rendering_short rendering_person_short"><h3 class="title"><a rel="Person" href="https://research.monash.edu/en/persons/aldeida-aleti" class="link person"><span>Aldeida Aleti</span></a></h3><ul class="relations organisations"><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/department-of-software-systems-cybersecurity" class="link organisation"><span>Department of Software Systems &amp; Cybersecurity</span></a><span class="minor dimmed"> - Senior Lecturer</span></li><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/monash-data-futures-institute" class="link organisation"><span>Monash Data Futures Institute</span></a></li></ul></div></div></li><li class="grid-result-item grid-result-item-5"> <div class="result-container"> <div class="rendering rendering_person rendering_short rendering_person_short"><h3 class="title"><a rel="Person" href="https://research.monash.edu/en/persons/rafael-baiao-dowsley" class="link person"><span>Rafael Baiao Dowsley</span></a></h3><ul class="relations organisations"><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/department-of-software-systems-cybersecurity" class="link organisation"><span>Department of Software Systems &amp; Cybersecurity</span></a><span class="minor dimmed"> - Lecturer</span></li></ul></div></div></li></ul><nav class="pages" aria-label="Pagination"><ul><li><span class=\'currentStep\' aria-current=\'true\' aria-label=\'Current page, page1\'>1</span></li><li><a href="/en/organisations/faculty-of-information-technology/persons/?page=1" class="step" aria-label="Goto page2">2</a></li><li><a href="/en/organisations/faculty-of-information-technology/persons/?page=2" class="step" aria-label="Goto page3">3</a></li><li><a href="/en/organisations/faculty-of-information-technology/persons/?page=3" class="step" aria-label="Goto page4">4</a></li><li class=\'next\'><a href="/en/organisations/faculty-of-information-technology/persons/?page=1" class="nextLink" aria-label="Next page, page2">Next &rsaquo;</a></li></ul></nav>'
+
+
+def test_pure_persons_2021():
+    got = F.monash_pure_persons(PURE_2021)
+    assert len(got) == 2 and got[0]['name_listed'] == 'Aldeida Aleti'
+    assert got[0]['titles'] == ['Senior Lecturer'] and got[0]['division'] == 'Department of Software Systems & Cybersecurity'
+    assert got[0]['profile'] == 'https://research.monash.edu/en/persons/aldeida-aleti'
+    assert F.parse(PURE_2021)[0] == 'monash_pure_persons'
+
+
+def test_pure_persons_is_paged_with_page_links():
+    assert F.is_paged(PURE_2021)
+    links = F.page_links(PURE_2021, 'https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/')
+    assert sorted(links) == [1, 2, 3]

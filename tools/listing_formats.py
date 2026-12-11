@@ -10748,8 +10748,36 @@ def monash_az_staff(h):
 FORMATS['monash_az_staff'] = (monash_az_staff, re.compile(r'<h1>A-Z research staff</h1>'))
 
 
+def monash_pure_persons(h):
+    """Monash research portal (research.monash.edu/en/organisations/faculty-of-information-technology/persons/, Pure; 50 per page, '1 - 50 out of N', ?page=K for the
+    rest): li.grid-result-item, h3.title link = name, ul.relations.organisations li = unit link plus span.minor.dimmed ' - Senior Lecturer' (the page's own title, one per
+    unit line). All printed unit titles are kept; the first unit is `division`. E-mail items, photos and metrics are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('li.grid-result-item'):
+        a = li.select_one('h3.title a')
+        if a is None:
+            continue
+        name = clean(str(a))
+        titles, division = [], None
+        for org in li.select('ul.relations.organisations li'):
+            ol = org.find('a')
+            if ol is not None and division is None:
+                division = clean(str(ol))
+            t = org.select_one('span.minor')
+            t = re.sub(r'^[\s\-\u2013]+', '', clean(str(t))) if t else ''
+            if t and t not in titles:
+                titles.append(t)
+        if name:
+            out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=division))
+    return out
+
+
+FORMATS['monash_pure_persons'] = (monash_pure_persons, re.compile(r'class="grid-result-item grid-result-item-\d+"'))
+
+
 _monash_is_paged_base = is_paged
 
 
 def is_paged(html):   # noqa: F811  Monash 'Find a researcher' loads its pages by script (div.pagination data-pagination ...start_rank=49), which the base test does not read
-    return _monash_is_paged_base(html) or bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html))
+    return _monash_is_paged_base(html) or bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html)) or bool(re.search(r'<nav class="pages" aria-label="Pagination">.*?\?page=\d+', html, re.S))

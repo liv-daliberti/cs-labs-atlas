@@ -149,6 +149,17 @@ url = "https://www.monash.edu/it"
   format = "monash_az_staff"
   title_filter = ''
 
+  [[departments.listings]]
+  slot = "Research portal persons"
+  kind = "main"
+  url = "research.monash.edu/en/organisations/faculty-of-information-technology/persons"
+  from = "20190101"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "monash_pure_persons"
+  title_filter = ''
+
 [[affiliated_units]]
 code = "ECSE"
 name = "Department of Electrical and Computer Systems Engineering"
@@ -189,6 +200,12 @@ host = "www.monash.edu"
 use = "wayback-only"
 purpose = "Faculty and department people pages, research groups. robots.txt answered HTTP 403 on 2026-12-09 (read as disallowed), so no live fetch: Wayback captures only."
 probe = "https://www.monash.edu/it"
+
+[[hosts]]
+host = "research.monash.edu"
+use = "wayback-only"
+purpose = "Monash research portal (Pure): the Faculty of IT organisation's persons list with unit titles. Covered by wayback_only_suffixes monash.edu; archived robots.txt read for 2019-2026 (only generic groups; stage 1 notes)."
+probe = ""
 
 [[hosts]]
 host = "bridges.monash.edu"
