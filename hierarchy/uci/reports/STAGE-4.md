@@ -42,3 +42,16 @@ Task UCI-S4L-1210. Gate 4 before: 2 UNRESOLVED (Ito, Molloi). After: 1 UNRESOLVE
 - Step 4: no browser-built list. Her `gap_ladder` records this.
 
 **Gate 4 now:** 237 contiguous, 3 reviewed periods, 1 gap_unresolved.
+
+## Source ladder round 2 (D-0143/D-0148, 2026-12-11)
+
+Task UCI-S4L2-1211. Gate 4 before: 1 UNRESOLVED (Ito). After: 1 UNRESOLVED (Ito). Nothing closed.
+
+**Mizuko Ito (Informatics, Professor in Residence) 2021-2025: still UNRESOLVED.**
+- Connected Learning Lab (connectedlearning.uci.edu, robots allow): Wayback `/cll-team/` 2022-07-04 (sha256 64a5e09a...), `/faculty/` 2022-07-03 (f5f3c57b...), `/people/` 2021-04-16 (ff429960...) and 2021-10-27 (b961df09...). They list her as "Mimi Ito Director" / "Director, Connected Learning Lab" and under "Faculty Governance Team"; none prints a professor title or her department, so they prove no professorship. CDX lists 26 `/cll-team/` captures 2022-2025 and 11 `/faculty/` captures 2022-2025; the other captures were not fetched because the fetched ones show the same lab-director wording and the 2022-07 team page is the earliest.
+- Anthropology (joint appointment): `www.anthropology.uci.edu/people/` captures 2021-06-12 (6672f2ba...), 2023-07-26 (17a93552...) and 2024-10-05 (a889e985...) do not name her; the 2025-01-14 capture was queued but not read before this report. The 2021-2022 school-of-Education and Anthropology person URLs `education.uci.edu/person/mizuko-ito` and `anthropology.uci.edu/people/mizuko-ito/` have no CDX captures.
+- UCI Faculty Profile System: no CDX captures of `faculty.uci.edu/profile/?facultyId=6508` (four URL variants) in 2021-2025. The stored live capture (fetched 2026-12-06, sha256 10b22bb2...) reads "Mizuko Ito Professor in Residence ... Department of Informatics": current, not dated in a gap year.
+- Catalogue Informatics/ICS page: no new captures (already exhausted in round 1; `/previouseditions/` is barred).
+- Own homepage itofisher.com: robots bar this project (ours and AI groups both false), not used. UCI News: no URL with evidence of naming her professor in 2021-2025; not queried.
+- Left or retired? No. The 2026-12-06 profile shows her still Professor in Residence, so D-0148 does not apply and her period is not ended.
+- Not reachable: itofisher.com (robots); Wayback CDX answered in 4-5 minutes per query this run.
