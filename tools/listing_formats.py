@@ -9871,3 +9871,69 @@ def ncsu_catalog_faculty(h):
 
 
 FORMATS['ncsu_catalog_faculty'] = (ncsu_catalog_faculty, re.compile(r'<div class="sc_faculty">'))
+
+def cuboulder_cs_people_table(h):
+    """CU Boulder CS, Drupal 7 'Web Express' site 2016-2020. Two page layouts, one format. (a) /cs/our-people (2016-2017): ONE views table of every group; the first and
+    last name sit in field-first-name / field-last-name inside the profile link, the job title in field-job-title. (b) /cs/faculty (2017-2020): one table per group
+    under h2.people-list-group-title (Faculty, Affiliated Faculty, Adjunct ..., Researcher), name in td.person-table-name strong a, titles in div.person-job-titles
+    ('&bull;'-separated). The group heading is kept as `division`. Office, e-mail and phone cells are never returned."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for td in soup.select('td.person-table-name'):
+        link = td.select_one('strong a[href]')
+        name = clean(str(link)) if link else ''
+        if not name:
+            continue
+        job = td.select_one('div.person-job-titles')
+        titles = [t for t in (clean(x) for x in (re.split(r'\u2022|&bull;', job.decode_contents()) if job else [])) if t]
+        section = ''
+        table = td.find_parent('table')
+        head = table.find_previous('h2', class_='people-list-group-title') if table else None
+        if head:
+            section = clean(str(head))
+        out.append(dict(name_listed=name, titles=titles, profile=link['href'], homepage=None, division=section or None))
+    if out:
+        return out
+    for td in soup.select('td.views-field-name'):
+        first, last = td.select_one('.field-name-field-first-name .field-item'), td.select_one('.field-name-field-last-name .field-item')
+        link = td.find('a', href=True)
+        name = clean(f"{first.get_text(' ') if first else ''} {last.get_text(' ') if last else ''}")
+        if not name:
+            continue
+        job = td.select_one('.field-name-field-job-title .field-item')
+        title = clean(str(job)) if job else ''
+        out.append(dict(name_listed=name, titles=[title] if title else [], profile=link['href'] if link else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['cuboulder_cs_people_table'] = (cuboulder_cs_people_table, re.compile(r'(?!)'))
+
+
+CUBOULDER_JOB_TYPES = {2: 'Faculty', 351: 'Staff', 335: 'Post-Baccalaureate Faculty & Staff', 230: 'Adjunct & Adjoint Faculty', 58: 'Affiliated Faculty',
+                       493: 'Emeritus Faculty', 455: 'Graduate Student'}  # the site's own taxonomy_term/ucb_person_job_type names (the archived 20261007 term feed)
+
+
+def cuboulder_cs_jsonapi(h):
+    """CU Boulder CS, Drupal 10 site 2025-: the directory fills in the browser from /cs/jsonapi/node/ucb_person (50 per page, `links.next`). Archived pages of that
+    feed are read directly: name from field_ucb_person_first_name + last_name, titles from field_ucb_person_title, the job-type group (Faculty, Staff, ...) as
+    `division`, the path alias as `profile`. E-mail, phone, address and body fields are never returned."""
+    try:
+        data = json.loads(h)['data']
+    except (ValueError, KeyError, TypeError):
+        return []
+    out = []
+    for node in data:
+        a = node.get('attributes', {})
+        name = ' '.join(f"{a.get('field_ucb_person_first_name') or ''} {a.get('field_ucb_person_last_name') or ''}".split()) or ' '.join((a.get('title') or '').split())
+        if not name:
+            continue
+        titles = [' '.join(t.split()) for t in (a.get('field_ucb_person_title') or []) if t and t.strip()]
+        types = [CUBOULDER_JOB_TYPES.get((j.get('meta') or {}).get('drupal_internal__target_id')) for j in
+                 ((node.get('relationships') or {}).get('field_ucb_person_job_type') or {}).get('data') or []]
+        types = [t for t in types if t]
+        alias = (a.get('path') or {}).get('alias')
+        out.append(dict(name_listed=name, titles=titles, profile=alias, homepage=None, division=types[0] if types else None))
+    return out
+
+
+FORMATS['cuboulder_cs_jsonapi'] = (cuboulder_cs_jsonapi, re.compile(r'(?!)'))
