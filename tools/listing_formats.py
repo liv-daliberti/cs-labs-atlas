@@ -6935,7 +6935,8 @@ def bu_cds_founders(h):
     for a in soup.select('ul.founders li a'):
         name = ' '.join(a.get_text(' ', strip=True).split())
         if name:
-            out.append(dict(name_listed=name, titles=['Founding Members'], homepage=None, division='Founding Members', profile=a.get('href', '').strip() or None))
+            out.append(dict(name_listed=name, titles=['Founding Members'], homepage=None, division='Founding Members', profile=a.get('href', '').strip() or None,
+                            quote_parts=[name, 'Founding Members']))   # the heading precedes the list: two verbatim excerpts, not 'name then title'
     return out
 
 

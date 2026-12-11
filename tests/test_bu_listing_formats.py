@@ -76,6 +76,7 @@ def test_cds_founders_names_only():
     rows = F.bu_cds_founders(CDS_2020)
     assert _names(rows) == ['Yves Atchad\u00e9', 'Margrit Betke', 'John Byers']
     assert all(r['titles'] == ['Founding Members'] for r in rows)
+    assert rows[0]["quote_parts"] == ["Yves Atchad\u00e9", "Founding Members"]
     assert F.bu_cds_any(CDS_2020) == rows
     assert not F.is_paged(CDS_2020)
 

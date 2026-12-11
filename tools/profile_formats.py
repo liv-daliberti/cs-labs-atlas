@@ -10,6 +10,7 @@ tests/test_profile_evidence.py (or the school's own test file).
 
 formats
   sfu_stat_profile   SFU Statistics and Actuarial Science, www.sfu.ca/stat-actsci/department/profiles/<id>.html (Adobe CQ / CLF 6-7 template)
+  bu_profile_single  BU WordPress profile (www.bu.edu/cs/profiles/<slug>/, /cds-faculty/profile/<slug>/): h1.page-title + h2.profile-single-title
 """
 import html as H
 import re
@@ -112,3 +113,28 @@ def cuboulder_cs_profile(html):
 
 
 FORMATS['cuboulder_cs_profile'] = cuboulder_cs_profile
+
+
+# ---- BU (append new schools' formats below) ------------------------------------------------------------------------------------------
+
+def bu_profile_single(html):
+    """BU WordPress profile page (www.bu.edu/cs/profiles/<slug>/, www.bu.edu/cds-faculty/profile/<slug>/): <h1 class="page-title"> is the person, the
+    <h2 class="profile-single-title"> (CS site: class "profile-title"; or the `Title` item of ul.profile-details-list) the title line. The details list's Office, Email and Website items
+    and the biography are never read."""
+    soup = BeautifulSoup(html, 'html.parser')
+    art = soup
+    h1 = art.find('h1', class_='page-title') or art.find('h1')
+    if h1 is None:
+        return None
+    title = art.find('h2', class_=re.compile(r'^profile(?:-single)?-title$'))
+    titles = [squash(title.get_text(' '))] if title is not None else []
+    if not titles:
+        item = art.select_one('li.profile-details-title')
+        if item is not None:
+            for lab in item.select('.label'):
+                lab.extract()
+            titles = [squash(item.get_text(' '))]
+    return dict(name_listed=squash(h1.get_text(' ')), titles=[t for t in titles if t])
+
+
+FORMATS['bu_profile_single'] = bu_profile_single
