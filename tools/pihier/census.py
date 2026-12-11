@@ -370,7 +370,7 @@ def pi_records(ctx):
         if ids is None:
             ids = [i for i in [x.get('collection_person_id')] + list(x.get('collection_person_candidates') or []) if i and i in Pid][:1]
         names = ([shown] if shown else []) + [x['name']] + list(x.get('aliases') or []) + [Pid[i]['name'] for i in ids]
-        listings = pi_listings(x, yearly, n)
+        listings = pi_listings(x, yearly, n, o)
         mine = pi_mine(periods, ids, x['name'])
         if o.get('listings_only_within_reviewed_period'):   # reviewed per-PI override: listing years outside the reviewed period prove nothing
             _p = [dict(start=q.get('facultyStart'), end=q.get('facultyEnd')) for q in mine] + [dict(start=q.get('start'), end=q.get('end')) for q in o.get('periods') or []]
@@ -378,6 +378,8 @@ def pi_records(ctx):
             n['listing_years_dropped_by_review'] += len(_dropped)
         after_move = listings_after_move(listings, mine, o.get('periods'))  # stale listings after an evidenced move
         n['listing_years_after_move'] += len(after_move)
+        if o.get('pi_basis'):
+            x['pi_basis'] = o['pi_basis']
         lab = choose_lab(x, units, Pid, ids, names)
         if shown and lab.get('name') == f"{x['name']} group":
             lab['name'] = f'{shown} group'

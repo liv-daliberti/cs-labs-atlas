@@ -268,6 +268,14 @@ def make_plan(args):
         matches[0].update(correction['set_fields'])
         require(matches[0] == correction['proposed_source_record'], 'Unexpected source scalar mutation')
         operation(correction['layer'], None, record, args.c, correction['why'], rows[0])
+    role_helper = runpy.run_path(str(HERE / 'role_repairs.py'))
+    role_ops, role_refs, role_cases = role_helper['reviewed_repairs'](
+        getattr(args, 'role_repairs', None), getattr(args, 'role_repairs_review', None),
+        args.baseline_stores, [args.decided_by, *args.source_worker], E.find)
+    existing = {(op['layer'], op.get('before_id')) for op in operations if op.get('before_id') is not None}
+    require(not any((op['layer'], op['before_id']) in existing for op in role_ops),
+            'Source-role correction overlaps another exact source repair')
+    operations.extend(role_ops)
     workers = sorted(set(args.source_worker) | {v.get('reviewer') for v in bindings.values() if v.get('reviewer')})
     arguments = {name: str(Path(getattr(args, name)).resolve())
                  for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out')}
@@ -275,6 +283,9 @@ def make_plan(args):
     if holds:
         arguments.update(candidate_holds=str(Path(args.candidate_holds).resolve()),
                          candidate_holds_review=str(Path(args.candidate_holds_review).resolve()))
+    if role_ops:
+        arguments.update(role_repairs=str(Path(args.role_repairs).resolve()),
+                         role_repairs_review=str(Path(args.role_repairs_review).resolve()))
     result = dict(schema_version=2, school='michigan', all84_source_cases_researched=True,
                   draft_arguments=arguments,
                   decided_by=args.decided_by, source_workers=workers,
@@ -293,6 +304,10 @@ def make_plan(args):
         result['receipts'].extend(hold_refs)
         result['supplemental_candidate_holds'] = dict(proposal=hold_refs[0], independent_review=hold_refs[1],
                                                       people=[c['person'] for c in holds])
+    if role_ops:
+        result['receipts'].extend(role_refs)
+        result['supplemental_role_repairs'] = dict(proposal=role_refs[0], independent_review=role_refs[1],
+                                                  cases=role_cases)
     result['scientific_operations_sha256'] = scientific_hash(result)
     return result
 
@@ -352,7 +367,7 @@ def check_approved(plan):
                                          plan['a_source'] if group == 'A' else None)
     require(approval['reviewers'] == reviewers and approval['reviewer'] == '; '.join(sorted(set(reviewers.values()))),
             'Approval reviewer mapping differs from the exact signed receipts')
-    initial = 5 + (2 if plan.get('supplemental_candidate_holds') else 0)
+    initial = 5 + (2 if plan.get('supplemental_candidate_holds') else 0) + (2 if plan.get('supplemental_role_repairs') else 0)
     require(plan['receipts'][initial:] == [refs[group] for group in ('A', 'B', 'C')], 'Approval receipt chain is not exact')
     check_ref(plan['draft_plan'])
     require(Path(plan['draft_plan']['path']).resolve() == Path(plan['draft_arguments']['out']).resolve(), 'Changed original draft reference')
@@ -549,6 +564,8 @@ def board(args):
                  final_seeded_audit_signed=False, canonical_promotion_approved=False)
     if plan.get('supplemental_candidate_holds'):
         board['supplemental_candidate_holds'] = plan['supplemental_candidate_holds']
+    if plan.get('supplemental_role_repairs'):
+        board['supplemental_role_repairs'] = plan['supplemental_role_repairs']
     write(args.out, board)
 
 
@@ -562,6 +579,8 @@ def main():
     d.add_argument('--source-worker', action='append', default=[])
     d.add_argument('--candidate-holds', type=Path)
     d.add_argument('--candidate-holds-review', type=Path)
+    d.add_argument('--role-repairs', type=Path)
+    d.add_argument('--role-repairs-review', type=Path)
     for name in ('approve', 'manifest', 'board'):
         command = commands.add_parser(name)
         command.add_argument('--plan', type=Path, required=True)

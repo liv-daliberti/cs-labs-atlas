@@ -160,10 +160,13 @@ def not_faculty_row(text):
     return bool(INCOMING.search(t)) or (bool(NOT_FACULTY.search(t)) and not re.search(r'professor|lecturer|faculty', t, re.I))
 
 
-def pi_listings(x, yearly, n):
+def pi_listings(x, yearly, n, source_role_override=None):
     """A PI's dated listings, {year: listing}: the census row's own sources (a dated capture whose quote names the
     family name and is a faculty row) and the verified yearly department listings (listings/<school>/listings.json) of
     the PI's census rows; the first listing of a year is kept."""
+    import source_role_corrections as SRC
+    role_observations = SRC.reviewed_observations(source_role_override or {})
+    rejected_roles = SRC.rejected_observations(source_role_override or {})
     listings = {}
     # A reviewed bilingual faculty record can have a Chinese canonical name and
     # an English source quote. Require the whole spelled-out alias, never just
@@ -173,6 +176,10 @@ def pi_listings(x, yearly, n):
     literal_aliases = [literal_cjk_name(a) for a in [x['name']] + list(x.get('aliases') or [])]
     literal_aliases = [a for a in literal_aliases if a and len(a) >= 2]
     for s in x.get('sources') or []:
+        s = SRC.qualified(s, role_observations)
+        if s.get('appointment_role_proven') is False or SRC.rejected(s, rejected_roles):
+            n['listing_sources_rejected_by_role_review'] += 1
+            continue
         y = source_year(s); sur = nosuffix(toks(x['name']))[-1] if toks(x['name']) else ''  # R-PAP-08: 'Lionel P. Robert Jr.' is listed as 'Lionel Robert'
         quote = ' '.join(toks(s.get('quote')))
         full_alias = any(' ' + ' '.join(a) + ' ' in ' ' + quote + ' ' for a in aliases)
@@ -184,6 +191,10 @@ def pi_listings(x, yearly, n):
                                         **{k: s[k] for k in ('rank', 'emeritus', 'visiting') if k in s}))
     for nm_ in [x['name']] + list(x.get('mergedCensusRows') or []):
         for r in yearly.get(nm_, []):
+            r = SRC.qualified(r, role_observations)
+            if r.get('appointment_role_proven') is False or SRC.rejected(r, rejected_roles):
+                n['listing_rows_rejected_by_role_review'] += 1
+                continue
             if not_faculty_row(r.get('rank_as_listed') or r.get('quote')):
                 n['listing_rows_not_faculty'] += 1; continue
             listings.setdefault(int(r['year']), dict(url=r['capture_url'], sha256=r['sha256'], quote=r['quote'], kind='dept_listing:' + (r.get('department') or ''),

@@ -68,7 +68,7 @@ def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
     assert not set(existing_layers).intersection(x['name'] for x in new_layers)
     seen = set()
     for op in plan['operations']:
-        location = (op['layer'], op.get('entry_key'), op.get('before_id'))
+        location = (op['layer'], op.get('entry_key'), op.get('sub_key'), op.get('before_id'))
         assert location not in seen, 'Duplicate operation'
         seen.add(location)
         if op.get('before_id') is not None:
@@ -83,6 +83,7 @@ def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
         ident = E.record('michigan', op['layer'], op['record'], source=op['source'],
                          decided_by=plan['decided_by'], reviewed_by=plan['independent_source_review']['reviewer'],
                          supersede=op.get('before_id'), entry_key=op.get('entry_key'),
+                         sub_key=op.get('sub_key'), container=op.get('container'), shared=op.get('shared', False),
                          stores_dir=stores, note=op['note'])
         applied.append(dict(layer=op['layer'], entry_key=op.get('entry_key'),
                             superseded_id=op.get('before_id'), evidence_id=ident))

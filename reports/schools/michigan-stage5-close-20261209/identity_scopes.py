@@ -26,12 +26,27 @@ def inspect(board, baseline, candidate):
     assert set(approved) == set(board['allowed_changed_people'])
     assert len(approved) == len(board['source_cases']) == 84
     assert approved == {c['person']: c['allowed_identity_scope'] for c in board['source_cases']}
+    roles = board.get('supplemental_role_repairs') or {}
+    withheld = {c['person'] for c in roles.get('cases', [])
+                if c['native_disposition'] == 'withhold_unproven_pi_basis'}
+    assert not withheld.intersection(approved), 'An identity repair cannot silently become an eligibility exclusion'
+    assert not withheld or (roles.get('proposal') and roles.get('independent_review')), 'Missing exact independent role review'
     failures, observations = [], {}
+    for name in sorted(withheld - (before.keys() - after.keys())):
+        failures.append(dict(pi=name, reason='Approved source-role withholding was not reflected in the candidate population'))
     for name in sorted(set(approved) - (before.keys() & after.keys())):
         failures.append(dict(pi=name, reason='Reviewed repair person absent from baseline or candidate'))
     for name in sorted(before.keys() | after.keys()):
         if name not in before or name not in after:
-            failures.append(dict(pi=name, reason='PI population changed'))
+            counts = before.get(name, {}).get('counts') or {}
+            if (name in withheld and name in before and name not in after and counts
+                    and all(counts.get(k) == 0 for k in ('labPapers', 'students', 'members', 'studentPaperLinks'))):
+                observations[name] = dict(source_role_withholding=True, prior_counts=counts,
+                                          independent_role_review=roles['independent_review'],
+                                          prior_native_identifiers={k: list(before[name].get(k) or [])
+                                              for k in ('dblp', 'orcid', 'reviewedOpenAlex')})
+            else:
+                failures.append(dict(pi=name, reason='PI population changed without an exact zero-fact role correction'))
             continue
         a, b = before[name], after[name]
         scope = approved.get(name, {})

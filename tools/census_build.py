@@ -558,6 +558,11 @@ def main(key):
             if rom_rec and rom_rec['status'] == 'page_stated':
                 g['names'] = [n for n in g['names'] if n != rom_rec['name_latin']] + [rom_rec['name_latin']]
                 name = rom_rec['name_latin']
+        import source_role_corrections as SRC
+        role_observations = SRC.reviewed_observations(corrections.get(name) or {})
+        rejected_roles = SRC.rejected_observations(corrections.get(name) or {})
+        rs = [SRC.qualified(r, role_observations) for r in rs]
+        role_rows = [r for r in rs if not SRC.rejected(r, rejected_roles)]
         ranks_by_year = collections.defaultdict(set)
         for r in rs:
             ranks_by_year[r['year']].add(r['rank'])
@@ -567,18 +572,19 @@ def main(key):
         sources = []
         seen = set()
         for r in rs:
-            k = (r['dept'], r['year'], r['half'])
+            k = (r['dept'], r['year'], r['half'], SRC.rejected(r, rejected_roles)) if rejected_roles else (r['dept'], r['year'], r['half'])
             if k in seen:
                 continue
             seen.add(k)
             sources.append(dict(url=r['capture_url'], sha256=r['sha256'], quote=r['quote'], kind=f"dept_listing:{r['dept']}", observed=r['observed'],
-                                rank_as_listed='; '.join(r['dept_title'] or r['titles']), rank=r['rank'], slot=r['slot']))
+                                rank_as_listed='; '.join(r['dept_title'] or r['titles']), rank=r['rank'], slot=r['slot'],
+                                **({'appointment_role_proven': False} if SRC.rejected(r, rejected_roles) else {})))
         # PI basis
         basis, why_not = None, None
-        lad = [r for r in rs if r['rank'] == 'ladder']
+        lad = [r for r in role_rows if r['rank'] == 'ladder']
         lad_full = [r for r in lad if coverage.get(r['dept']) == 'full']
         lad_aff = [r for r in lad if coverage.get(r['dept']) == 'affiliated']
-        court = [r for r in rs if r['rank'] == 'courtesy' and coverage.get(r['dept']) == 'full']
+        court = [r for r in role_rows if r['rank'] == 'courtesy' and coverage.get(r['dept']) == 'full']
         dec = review.get(name) or next((review[a] for a in g['names'] if a in review), None)
         if lad_full:
             r = lad_full[0]
@@ -606,6 +612,8 @@ def main(key):
             e = basis_ev[name]; basis = {k: e[k] for k in ('kind', 'url', 'sha256', 'quote', 'observed', 'role', 'home_unit') if k in e}
             if e.get('kind') == 'independent_project_pi':
                 basis.update({k: e[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')})
+        if (corrections.get(name) or {}).get('pi_basis'):
+            basis = dict(corrections[name]['pi_basis'])
         if basis is None and why_not is None:
             why_not = f"rank {best[max(best)]} without reviewed advising or own-group evidence"
         if name in not_pi or any(a_ in not_pi for a_ in g['names']):
@@ -626,7 +634,9 @@ def main(key):
                            profile_url=profile_url, dblp=[d_['pid']] if (d_ := dblp_ids.get(name) or {}).get('pid') else [],
                            dblp_basis=d_.get('basis'), dblp_evidence={k: d_[k] for k in ('url', 'dump', 'sha256', 'quote') if k in d_} or None,
                            orcid=list(d_.get('orcid') or []), rank=best[max(best)], title_as_listed='; '.join(latest['titles']),
-                           departments=depts, listed_in=depts, years_listed=sorted(best), ranks_by_year={str(y): sorted(v, key=ORDER.index) for y, v in sorted(ranks_by_year.items())},
+                           departments=depts, listed_in=depts,
+                           years_listed=sorted({r['year'] for r in role_rows}) if rejected_roles and is_pi else sorted(best),
+                           ranks_by_year={str(y): sorted(v, key=ORDER.index) for y, v in sorted(ranks_by_year.items())},
                            romanization_missing=bool(pid_rx and HAN_RUN.search(name)) or None, romanization_source=(rom_rec or {}).get('evidence') if rom_rec and rom_rec['status'] == 'page_stated' else None,
                            sources=sources, is_pi=is_pi, pi_basis=basis, not_pi_reason=None if is_pi else why_not,
                            lab_units=[], collectives=[], emeritus_since=min((y for y, b in best.items() if b == 'emeritus'), default=None),
@@ -636,11 +646,14 @@ def main(key):
         people.append(dict(id=cid, name=name, roles=['faculty'], contexts=[], profileUrl=profile_url))
         by_dy = {}
         for r in rs:
-            by_dy.setdefault((r['dept'], r['year']), r)
+            k = (r['dept'], r['year'])
+            if k not in by_dy or (SRC.rejected(by_dy[k], rejected_roles) and not SRC.rejected(r, rejected_roles)):
+                by_dy[k] = r
         for (d, y), r in sorted(by_dy.items()):
             listing_rows.append(dict(pi=name, school=key, department=d, year=y, capture_url=r['capture_url'], sha256=r['sha256'], quote=r['quote'],
                                      rank_as_listed='; '.join(r['dept_title'] or r['titles']), rank=r['rank'], emeritus=r['rank'] == 'emeritus',
-                                     visiting=r['rank'] == 'visiting', observed=r['observed'], slot=r['slot']))
+                                     visiting=r['rank'] == 'visiting', observed=r['observed'], slot=r['slot'],
+                                     **({'appointment_role_proven': False} if SRC.rejected(r, rejected_roles) else {})))
     for x in read(P.data('census-additions.json', key), []):  # accepted CS-related faculty of other units: a person record each
         if x.get('collection_person_id') and all(p_['id'] != x['collection_person_id'] for p_ in people):
             people.append(dict(id=x['collection_person_id'], name=x['name'], roles=['faculty'], contexts=[], profileUrl=x.get('profile_url')))
