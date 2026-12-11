@@ -11,6 +11,7 @@ import json
 import os
 from pathlib import Path
 import runpy
+import sqlite3
 
 runpy.run_path(str(Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py'), run_name='trusted_school_web_bootstrap')
 import evidence_store as E
@@ -31,6 +32,54 @@ def scientific_preimage(stores):
                 columns = [r[1] for r in db.execute('PRAGMA table_info(' + name + ')')]
                 state[name] = dict(columns=columns, rows=db.execute('SELECT * FROM ' + name + ' ORDER BY ' + order).fetchall())
     return hashlib.sha256(json.dumps(state, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+
+
+def replay_operations(plan, stores, view, journal_path):
+    """Retain every attempted and completed API write, including partial failures."""
+    applied = []
+    with Path(journal_path).open('x') as journal:
+        def emit(event, **fields):
+            journal.write(json.dumps(dict(event=event, **fields), ensure_ascii=False) + '\n')
+            journal.flush()
+            os.fsync(journal.fileno())
+
+        emit('begin', scientific_operations_sha256=plan['scientific_operations_sha256'])
+        try:
+            for layer in plan['new_layers']:
+                emit('layer_intent', layer=layer)
+                E.add_layer('michigan', layer['name'], shape=layer['shape'], stores_dir=stores, root=view)
+                emit('layer_applied', layer=layer['name'])
+            for index, op in enumerate(plan['operations']):
+                emit('operation_intent', index=index, layer=op['layer'], before_id=op.get('before_id'))
+                ident = E.record('michigan', op['layer'], op['record'], source=op['source'],
+                    decided_by=plan['decided_by'], reviewed_by=plan['independent_source_review']['reviewer'],
+                    supersede=op.get('before_id'), entry_key=op.get('entry_key'),
+                    sub_key=op.get('sub_key'), container=op.get('container'), shared=op.get('shared', False),
+                    stores_dir=stores, note=op['note'])
+                result = dict(layer=op['layer'], entry_key=op.get('entry_key'),
+                              superseded_id=op.get('before_id'), evidence_id=ident)
+                applied.append(result)
+                emit('operation_applied', index=index, **result)
+            emit('view_sync_intent')
+            E.sync('michigan', view, stores)
+            if E.shared_of('michigan') == 'store':
+                E.sync_shared('michigan', view, stores)
+            assert not E.check_view('michigan', root=view, stores_dir=stores)
+            emit('replay_complete', completed_operations=len(applied))
+        except BaseException as error:
+            emit('failed', error_type=type(error).__name__, completed_operations=applied)
+            raise
+    return applied
+
+
+def backup_store(target, backup_path):
+    """Make an exclusive SQLite backup; never replace or import the source store."""
+    with backup_path.open('xb'):
+        pass
+    with closing(sqlite3.connect(target.as_uri() + '?mode=ro', uri=True)) as src, closing(sqlite3.connect(backup_path)) as dst:
+        src.backup(dst)
+        assert dst.execute('PRAGMA integrity_check').fetchall() == [('ok',)]
+    return dict(path=str(backup_path.resolve()), sha256=sha(backup_path))
 
 
 def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
@@ -58,6 +107,8 @@ def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
         assert review['scientific_operations_sha256'] == operation_sha
     assert scientific_preimage(stores) == plan['scientific_preimage_sha256']
     assert not Path(receipt_path).exists(), 'Retain application receipts'
+    journal_path = Path(receipt_path).with_suffix('.journal.jsonl')
+    assert not journal_path.exists(), 'Retain the prior replay journal; inspect any partial application before retrying'
     if E.shared_of('michigan') == 'store':
         shared = E.shared_texts('michigan', view, stores)
         assert all(cur is not None and cur == new for cur, new in shared.values()), (
@@ -76,25 +127,21 @@ def apply(plan_path, expected_sha, stores, view, receipt_path, canonical=False):
             assert len(rows) == 1 and rows[0][5] == op['before_record'], location
         elif op['layer'] in existing_layers:
             assert not E.find('michigan', op['layer'], key=op['entry_key'], stores_dir=stores), location
-    for layer in new_layers:
-        E.add_layer('michigan', layer['name'], shape=layer['shape'], stores_dir=stores, root=view)
-    applied = []
-    for op in plan['operations']:
-        ident = E.record('michigan', op['layer'], op['record'], source=op['source'],
-                         decided_by=plan['decided_by'], reviewed_by=plan['independent_source_review']['reviewer'],
-                         supersede=op.get('before_id'), entry_key=op.get('entry_key'),
-                         sub_key=op.get('sub_key'), container=op.get('container'), shared=op.get('shared', False),
-                         stores_dir=stores, note=op['note'])
-        applied.append(dict(layer=op['layer'], entry_key=op.get('entry_key'),
-                            superseded_id=op.get('before_id'), evidence_id=ident))
-    E.sync('michigan', view, stores)
-    assert not E.check_view('michigan', root=view, stores_dir=stores)
+    backup = None
+    if canonical:
+        backup_path = Path(receipt_path).with_suffix('.store-before.sqlite')
+        backup = backup_store(target, backup_path)
+    applied = replay_operations(plan, stores, view, journal_path)
     result = dict(school='michigan', plan=dict(path=str(Path(plan_path).resolve()), sha256=expected_sha),
                   canonical_scientific_writes=canonical, target=str(target), operations=applied,
                   source_history_after_sha256=scientific_preimage(stores),
+                  replay_journal=dict(path=str(journal_path.resolve()), sha256=sha(journal_path)),
+                  canonical_store_backup=backup,
                   reviewed_sha256={n: hashlib.sha256(t.encode()).hexdigest() for n, t in E.rendered('michigan', stores).items()})
     with Path(receipt_path).open('x') as stream:
         stream.write(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+        stream.flush()
+        os.fsync(stream.fileno())
     return result
 
 
