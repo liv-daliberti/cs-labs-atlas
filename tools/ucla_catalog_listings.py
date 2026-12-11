@@ -73,10 +73,10 @@ def roster(body, lenient=False):
             continue
         m = ENTRY.match(ln)
         if m and (cur is None or cur['open'] <= 0):
-            name = m.group('name').strip()
+            printed_name = name = m.group('name').strip()
             if ' ' not in name:
                 name = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', name)   # a PDF text run that lost its spaces ('LievenVandenberghe')
-            cur = dict(name=name, deg=m.group('deg'), heading=heading, lines=[ln], open=ln.count('(') - ln.count(')'))
+            cur = dict(name=name, quote_name=printed_name, deg=m.group('deg'), heading=heading, lines=[ln], open=ln.count('(') - ln.count(')'))
             entries.append(cur)
         elif cur is not None and (cur['open'] > 0 or ln[0].islower() or ln.startswith('(')):
             cur['lines'].append(ln)
@@ -93,7 +93,7 @@ def roster(body, lenient=False):
         if quote not in section:
             continue
         note = re.sub(r'^' + DEGREE + r'\b[,\s]*', '', e['deg'])
-        res.append(dict(name=e['name'], degree=e['deg'].split(',')[0] if e['deg'] else '', heading=e['heading'], title=heading_title(e['heading'] or ''),
+        res.append(dict(name=e['name'], quote_name=e.get('quote_name', e['name']), degree=e['deg'].split(',')[0] if e['deg'] else '', heading=e['heading'], title=heading_title(e['heading'] or ''),
                         note=' '.join(note.split()), quote=quote))
     return section, res, unread
 
@@ -296,12 +296,13 @@ def person_rows(key, rank_of):
     rows = []
     for dept, year, slot, _, rec, entries in verified_sections(key):
         for e in entries:
-            titles = [e['title']] + ([e['note']] if e['note'] else [])
+            titles = [e['heading']] + ([e['note']] if e['note'] else [])
+            rank_titles = [e['title']] + ([e['note']] if e['note'] else [])
             html = rec.get('kind') == 'catalog_html'
-            rows.append(dict(name=e['name'], name_listed=e['name'], dept=dept, slot=slot, kind='main', year=year, half='academic_year',
+            rows.append(dict(name=e['name'], name_listed=e['name'], quote_name=e.get('quote_name', e['name']), dept=dept, slot=slot, kind='main', year=year, half='academic_year',
                              observed=f'{year} academic year' if html else rec['pdf_created'],
-                             titles=titles, dept_title=titles, rank=rank_of(titles), division=None, homepage=None, capture_url=rec['url'] if html else rec['target_url'],
-                             sha256=rec['dom_sha256'] if html else rec['sha256'], quote=e['quote'], source_kind='official_general_catalog', identity_status='full_name_as_printed_unmerged'))
+                             titles=titles, dept_title=titles, rank=rank_of(rank_titles), division=None, homepage=None, capture_url=rec['url'] if html else rec['target_url'],
+                             sha256=rec['dom_sha256'] if html else rec['sha256'], quote=e['heading'] + ' [...] ' + e['quote'], source_kind='official_general_catalog', identity_status='full_name_as_printed_unmerged'))
     return rows
 
 

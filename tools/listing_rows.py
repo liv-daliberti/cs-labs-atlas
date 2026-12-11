@@ -700,11 +700,12 @@ def vt_paired_directory_rows(key):
         catalog = sources[year]
         assert r['catalog_source_url'] == catalog['source_url'] and r['catalog_source_sha256'] == catalog['raw_sha256']
         assert r['catalog_line'] in catalog['role_lines'] and r['role'] in ('Professors', 'Associate Professors', 'Assistant Professors')
+        assert r['printed'] in r['catalog_line']
         person = r['same_year_full_name_entries'][0]
         url, sha, paragraphs = pages[year]
         assert person['url'] == url and person['raw_sha256'] == sha and person['quote'] in paragraphs
         name = person['name']
-        out.append(dict(name=name, name_listed=name, dept='CS', slot='official catalog + faculty directory',
+        out.append(dict(name=name, name_listed=name, quote_name=r['printed'], dept='CS', slot='official catalog + faculty directory',
                         kind='main', year=year, half='academic_year', observed=str(year),
                         titles=[r['role']], dept_title=[r['role']], rank='ladder', division=None,
                         homepage=None, capture_url=catalog['source_url'], sha256=catalog['raw_sha256'],
