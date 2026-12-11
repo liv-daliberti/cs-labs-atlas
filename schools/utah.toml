@@ -116,7 +116,7 @@ unit = "John and Marcia Price College of Engineering (formerly the School of Com
 title_match = 'computer science|computing|\bprofessor\b'
 coverage = "full"
 url = "https://www.cs.utah.edu/people/faculty/"
-listing_gaps = {2016 = "exact-URL CDX 2026-12-10 of www.cs.utah.edu/people/faculty/ has no 200 capture before 20161222, so 2016H1 has none; 2016H2 is a full roster (69 people).", 2020 = "exact-URL CDX 2026-12-10 has no 200 capture between 20191121 and 20200807, so 2020H1 has none; 2020H2 is a full roster (77 people). The www-less and http variants were not searched."}
+listing_gaps = {2016 = "2016H1 PARTIAL (2026-12-10 ladder): www.cs.utah.edu/people/faculty/ (and every cs.utah.edu/people URL: prefix CDX with collapse=urlkey, 0 captures in 2016-01..06, so no www/http/index variant exists) has no 200 capture before 20161222. Dated evidence, step 3: the School of Computing Graduate Handbook 2015-2016 (printed edition, PDF at graphics.cs.utah.edu/program/gradhandbook_2015-16.pdf, fetched 2026-12-10, sha256 ce0706e2...) lists its 37 regular faculty by name and rank; reviewed/dated-evidence.json, 37 names. Regular faculty only (the same handbook counts 4 research, 5 clinical and 19 adjunct faculty beside them, not listed), against 69 people on the 2016H2 page. Partial, not complete.", 2020 = "2020H1 PARTIAL (2026-12-10 ladder): no 200 capture of cs.utah.edu/people/* between 20191121 and 20200807 (prefix CDX, collapse=urlkey: 0 in 2020-01..06; the only capture is a 301 of 20200113). Dated evidence, step 3: the School of Computing Graduate Handbook 2019-2020 (graphics.cs.utah.edu/program/gradhandbook_2019-20.pdf, fetched 2026-12-10, sha256 f311e46d...) names the track faculty of the seven computing tracks (39 SoC names after dropping ECE/Math/ME-marked people and two variant spellings); that edition removed the full faculty section. Partial, not complete (2020H2 page: 77 people)."}
   [[departments.listings]]
   slot = "CS faculty (current, Kahlert School of Computing)"
   kind = "main"
@@ -226,3 +226,9 @@ host = "collections.lib.utah.edu"
 use = "wayback-only"
 purpose = "Marriott Library Digital Library (ETDs): plain request answered HTTP 418"
 probe = "https://collections.lib.utah.edu/"
+
+[[hosts]]
+host = "graphics.cs.utah.edu"
+use = "live"
+purpose = "Utah Graphics Lab host that serves the School of Computing graduate handbook PDFs of past years (/program/gradhandbook_YYYY-YY.pdf, one printed edition per academic year, with the administration, track directors and faculty); read as dated evidence only (live robots.txt 2026-12-10: none, the path answers an HTML 404)"
+probe = "https://graphics.cs.utah.edu/program/gradhandbook_2019-20.pdf"
