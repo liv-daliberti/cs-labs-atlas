@@ -1322,18 +1322,33 @@
   }
  },
  "Wu Liu": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2025]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
   "gap_ladder": {
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2025": "closed by https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_wu_liu",
+    "start": "2024",
+    "end": null,
+    "asof": "2025-04-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "2f5214af333569265197971788725704c82bb54814cbedcc301d0f5e1c8d28a6",
+      "quote": "林宪正 特任研究员，信息安全学科 通信网络与安全 刘武 特任教授，国家高层次青年人才计划入选者 多媒体内容分析与处理，多模态内容生成 凌震华 语音信号处理、自然语言处理等",
+      "observed": "2025-04-18",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap year 2025 is proven by the dated EEIS 教授名单 (professor list) capture of 2025-04-18 naming 刘武 with the title 特任教授; the EEIS professor channel (教授、特任教授、研究员、特任研究员等系列) is the slot the 2024 and 2026 listings use.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Xiang-Yang Li": {
   "periods": [
@@ -1461,123 +1476,164 @@
   }
  },
  "Xiaodong Xu": {
-  "unproven_years": [
-   2019,
-   2020,
-   2021,
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 许小东; 3 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2019, 2020, 2021, 2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20220703105813id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "dd81f51ed345a53d7324dd53b35adb621cc64adc8624c5ff25d7ef533f4f2d17",
-    "quote": "宋彦 田新梅 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
-    "observed": "2022-07-03",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2022
-    ],
-    "section": "副高"
-   },
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": "宋彦 田新梅 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "副高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": "帅建梅 宋彦 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "副高"
-   }
-  ],
   "gap_ladder": {
    "2022": "closed by https://web.archive.org/web/20220703105813id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2019": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2020": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2019": "closed by https://web.archive.org/web/20191215124917id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+   "2020": "closed by https://web.archive.org/web/20200925125805id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+   "2021": "closed by https://web.archive.org/web/20211024023750id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+   "2025": "closed by https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_xiaodong_xu",
+    "start": "2018",
+    "end": null,
+    "asof": "2025-09-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191215124917id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "185a639afc8188c6cb77e8eb6fd3df6f3808025abc274e59673a4f382aa11622",
+      "quote": "多媒体信息检索与信息处理 许小东 通信信号处理、无线通信 薛开平",
+      "observed": "2019-12-15",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20200925125805id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "621a7668405d28c658a94e620e7852641d30dd0e24522c66358da0308ea205fe",
+      "quote": "多媒体信息检索与信息处理 许小东 通信信号处理、无线通信 薛开平",
+      "observed": "2020-09-25",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20211024023750id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "5095c17861492449ae73fc44d0494d433157a4e50654de231386cfa479922175",
+      "quote": "田新梅 多媒体信息检索与信息处理 许小东 通信信号处理、无线通信 薛开平 信息安全学科",
+      "observed": "2021-10-24",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20220703105813id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "dd81f51ed345a53d7324dd53b35adb621cc64adc8624c5ff25d7ef533f4f2d17",
+      "quote": "宋彦 田新梅 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
+      "observed": "2022-07-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ],
+      "section": "副高"
+     },
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": "宋彦 田新梅 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "副高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": "帅建梅 宋彦 王雷 王子磊 许小东 尹东 尹华锐 张荣 张四海",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "副高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "b8f5a342c9ebd48438c37d53ca217cd4b998abc290cfd135ba78a579283e8ba9",
+      "quote": "生物医学工程、超声成像及工业无损检测 许小东 通信信号处理、无线通信 徐",
+      "observed": "2025-09-03",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "副教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap years 2019, 2020, 2021 and 2025 are proven by dated EEIS 副教授名单 (associate-professor list) captures of 2019-12-15, 2020-09-25, 2021-10-24 and 2025-09-03 naming 许小东 (通信信号处理、无线通信); each capture proves only its own year.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yan Song": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 宋彦; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": " 杜俊 郭武 李俊 帅建梅 宋彦 田新梅 王雷 王子磊 许小",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "副高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": " 杜俊 郭武 李俊 帅建梅 宋彦 王雷 王子磊 许小东 尹东",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "副高"
-   }
-  ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2025": "closed by https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_yan_song",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-09-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": " 杜俊 郭武 李俊 帅建梅 宋彦 田新梅 王雷 王子磊 许小",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "副高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": " 杜俊 郭武 李俊 帅建梅 宋彦 王雷 王子磊 许小东 尹东",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "副高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "b8f5a342c9ebd48438c37d53ca217cd4b998abc290cfd135ba78a579283e8ba9",
+      "quote": "通信信号处理 宋 彦 多媒体信息处理、语音信号处理 陶进绪",
+      "observed": "2025-09-03",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "副教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap year 2025 is proven by the dated EEIS 副教授名单 capture of 2025-09-03 naming 宋 彦 (多媒体信息处理、语音信号处理), the same EEIS associate-professor slot and research line as the 2021 list.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yong Liao": {
   "unproven_years": [
    2022
   ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 廖勇; 3 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2022]. These years remain unproven, not proven absent.",
+  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 廖勇; 3 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2022]. These years remain unproven, not proven absent. Round 2: unchanged; only an external-supervisor heading names him in 2022.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20230922230058id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
@@ -2058,44 +2114,57 @@
   }
  },
  "Jie Wang": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 王杰; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": "娟 樊逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "正高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": "娟 樊逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "正高"
-   }
-  ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2025": "closed by https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_jie_wang",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-04-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": "娟 樊逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": "娟 樊逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "2f5214af333569265197971788725704c82bb54814cbedcc301d0f5e1c8d28a6",
+      "quote": "刚 微波近场探测成像技术、移动通信电路与天线 王 杰 特任教授，国家“优秀青年基金”获得者 机器学习、图像处理 王培康",
+      "observed": "2025-04-18",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap year 2025 is proven by the dated EEIS 教授名单 capture of 2025-04-18 naming 王 杰 (特任教授, 机器学习、图像处理), the same EEIS professor channel and the same research line as the 2022 listing.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Li-Rong Dai": {
   "periods": [
@@ -2121,32 +2190,57 @@
   "why_periods": "Explicit employment/appointment history in the captured official faculty profile. The start describes the school appointment; no award, degree or postdoctoral date is substituted."
  },
  "Xi Jin": {
-  "unproven_years": [
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2023, 2024, 2025]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
   "gap_ladder": {
-   "2023": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2024": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2023": "closed by https://web.archive.org/web/20230526115926id_/http://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+   "2024": "closed by https://web.archive.org/web/20240722054008id_/http://phys.ustc.edu.cn/17659/list.htm",
+   "2025": "closed by https://web.archive.org/web/20250426120230id_/https://sme.ustc.edu.cn/zdjswxnw_31000/list.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_xi_jin",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-04-26",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230526115926id_/http://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+      "sha256": "d23f1fb2da6c7b9b927fba1d21318cb542c1a7a67c1335f74d7a6383ecf48a20",
+      "quote": "生物医学信号检测与处理、智能交互、神经康复工程、移动健康 了解详情 金西 副教授 主要研究方向：",
+      "observed": "2023-05-26",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ],
+      "section": "副教授/副研究员 (SME 在职教师)"
+     },
+     {
+      "url": "https://web.archive.org/web/20240722054008id_/http://phys.ustc.edu.cn/17659/list.htm",
+      "sha256": "d4b02ca4f7eab2f0951371144104d5a5d592d027bfd13058ffa7345a1849b31c",
+      "quote": "副高级职称 副教授 姓名 ... 何海燕 金西 廖源",
+      "observed": "2024-07-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "副高级职称 副教授 (Physics)"
+     },
+     {
+      "url": "https://web.archive.org/web/20250426120230id_/https://sme.ustc.edu.cn/zdjswxnw_31000/list.htm",
+      "sha256": "a135ee3b78a10adcd2e32dd6ffb98f81d2d5b12afbc005a0300664e1e4895cd9",
+      "quote": "生物医学信号检测与处理、智能交互、神经康复工程、移动健康 了解详情 金西 副教授 主要研究方向：",
+      "observed": "2025-04-26",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "副教授/副研究员 (SME 在职教师)"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): 2023 and 2025 are proven by dated School of Microelectronics 副教授 list (zdjswxnw_31000) captures naming 金西 副教授, and 2024 by the dated Physics 副高级职称 副教授 list capture of 2024-07-22 (same Physics 副教授 slot as the 2022 listing); each capture proves only its own year.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yong Wang": {
   "periods": [
@@ -2202,58 +2296,81 @@
   }
  },
  "Bin Li": {
-  "unproven_years": [
-   2019,
-   2021,
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 李斌; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2019, 2021, 2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": "任希锋 卫国 张勇东 陈勋 李斌 孙晓艳 副高 全职 吴文涛",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "正高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": "任希锋 卫国 张勇东 陈勋 李斌 刘淇 欧阳毅 李诚 徐童 ",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "正高"
-   }
-  ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2019": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2019": "closed by https://web.archive.org/web/20191215124848id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+   "2021": "closed by https://web.archive.org/web/20211024020801id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+   "2025": "closed by https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_bin_li",
+    "start": "2018",
+    "end": null,
+    "asof": "2025-04-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20191215124848id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "c662e34a60ffd712008fe6397b1306bb0afc3cf1c18e547fd775e4bdafc7d668",
+      "quote": "特任教授 无线光通信 李 斌 计算智能与模式识别 李厚强 国家“杰出青年基金”获得者，教育部“长江学者”特聘教授",
+      "observed": "2019-12-15",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ],
+      "section": "教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20211024020801id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "0f8682428b63384778e6f4129255ba63dca50be291c6b929e48bf7c444257dea",
+      "quote": "国家“优秀青年基金”获得者，信息安全学科 应用密码学、信息系统安全 李 斌 计算智能与模式识别 李厚强 国家“杰出青年基金”获得者",
+      "observed": "2021-10-24",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": "任希锋 卫国 张勇东 陈勋 李斌 孙晓艳 副高 全职 吴文涛",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": "任希锋 卫国 张勇东 陈勋 李斌 刘淇 欧阳毅 李诚 徐童 ",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "2f5214af333569265197971788725704c82bb54814cbedcc301d0f5e1c8d28a6",
+      "quote": "国家“优秀青年基金”获得者，信息安全学科 应用密码学、信息系统安全 李 斌 计算智能与模式识别 刘发林 电磁场数值方法、微波毫米波理论与技术",
+      "observed": "2025-04-18",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap years 2019, 2021 and 2025 are proven by dated EEIS 教授名单 (professor list) captures of 2019-12-15, 2021-10-24 and 2025-04-18 naming 李 斌 (计算智能与模式识别); each capture proves only its own year.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jun Du": {
   "periods": [
@@ -2534,7 +2651,7 @@
    2022,
    2023
   ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2021, 2022, 2023]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
+  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2021, 2022, 2023]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years. Round 2: CS list headings 2021-2023 are 特任副研究员 (research track); own faculty page shows only 副研究员 and no dated span; not counted.",
   "gap_ladder": {
    "2021": [
     "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
@@ -2557,70 +2674,93 @@
   }
  },
  "Kaiping Xue": {
-  "unproven_years": [
-   2017,
-   2019,
-   2021
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 薛开平; 3 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2017, 2019, 2021]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": "正高 全职 俞能海 张卫明 陈彦 左晓栋 薛开平 廖胜凯 孙启彬 林璟锵 毛",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "正高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": "正高 全职 俞能海 张卫明 陈彦 刘志 廖勇 金意儿 左晓栋 薛开平 廖胜凯 孙启彬 林璟锵 毛",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "正高"
-   },
-   {
-    "url": "https://web.archive.org/web/20250328150248id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "b481be510c02c2edc07f0d7ae23408d5b40c4aea356b0dd8739cec6a939375a1",
-    "quote": "正高 全职 俞能海 张卫明 陈彦 刘志 廖勇 金意儿 薛开平 廖胜凯 林璟锵 毛震东 胡",
-    "observed": "2025-03-28",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2025
-    ],
-    "section": "正高"
-   }
-  ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2025": "closed by https://web.archive.org/web/20250328150248id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2017": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2019": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2017": "closed by https://web.archive.org/web/20170814034959id_/http://eeis.ustc.edu.cn:80/2010/0602/c2699a19629/page.htm",
+   "2019": "closed by https://web.archive.org/web/20191215124917id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+   "2021": "closed by https://web.archive.org/web/20211024023750id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_kaiping_xue",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-03-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170814034959id_/http://eeis.ustc.edu.cn:80/2010/0602/c2699a19629/page.htm",
+      "sha256": "5a3fb3e9c45fdec85ca9c03ee5b73bb03ae1964597a186c31fbf0d739880c33b",
+      "quote": "通信信号处理、无线通信 薛开平 信息安全学科 信息安全、信息网络技术",
+      "observed": "2017-08-14",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2017
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20191215124917id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "185a639afc8188c6cb77e8eb6fd3df6f3808025abc274e59673a4f382aa11622",
+      "quote": "通信信号处理、无线通信 薛开平 信息安全学科 信息安全、信息网络技术",
+      "observed": "2019-12-15",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20211024023750id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+      "sha256": "5095c17861492449ae73fc44d0494d433157a4e50654de231386cfa479922175",
+      "quote": "许小东 通信信号处理、无线通信 薛开平 信息安全学科 信息安全、信息网络技术 杨",
+      "observed": "2021-10-24",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "副教授名单"
+     },
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": "正高 全职 俞能海 张卫明 陈彦 左晓栋 薛开平 廖胜凯 孙启彬 林璟锵 毛",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": "正高 全职 俞能海 张卫明 陈彦 刘志 廖勇 金意儿 左晓栋 薛开平 廖胜凯 孙启彬 林璟锵 毛",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250328150248id_/http://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "b481be510c02c2edc07f0d7ae23408d5b40c4aea356b0dd8739cec6a939375a1",
+      "quote": "正高 全职 俞能海 张卫明 陈彦 刘志 廖勇 金意儿 薛开平 廖胜凯 林璟锵 毛震东 胡",
+      "observed": "2025-03-28",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ],
+      "section": "正高"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap years 2017, 2019 and 2021 are proven by dated EEIS 副教授名单 (associate-professor list) captures of 2017-08-14, 2019-12-15 and 2021-10-24 naming 薛开平 (信息安全学科); each capture proves only its own year.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jie Zhang": {
   "periods": [
@@ -2658,7 +2798,7 @@
    2021,
    2025
   ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 陈勋; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2021, 2025]. These years remain unproven, not proven absent.",
+  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 陈勋; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2021, 2025]. These years remain unproven, not proven absent. Round 2: 陈勋 absent from the EEIS 教授名单 captures of 2021-10-24 and 2025-04-18; his channel pages (2648 list2-4) for 2021 and 2025 were not fetched.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
@@ -2781,7 +2921,7 @@
    2024,
    2025
   ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 李智军; 1 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2024, 2025]. These years remain unproven, not proven absent.",
+  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 李智军; 1 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2024, 2025]. These years remain unproven, not proven absent. Round 2: no Automation roster fetched for 2024-2025 beyond round 1; not named.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20230606215524id_/https://auto.ustc.edu.cn/25976/list.htm",
@@ -2985,10 +3125,9 @@
   "unproven_years": [
    2019,
    2020,
-   2021,
-   2025
+   2021
   ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 秦晓卫; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2019, 2020, 2021, 2025]. These years remain unproven, not proven absent.",
+  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 秦晓卫; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2019, 2020, 2021, 2025]. These years remain unproven, not proven absent. Round 2: 2025 proven (EEIS 副教授名单 2025-09-03); 2019-2021 absent from the EEIS 副教授名单 captures 2019-12-15 and 2021-10-24 and the 2020-09-25 list; 秦晓卫 not named in those years.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20230922230058id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
@@ -3011,6 +3150,17 @@
      2024
     ],
     "section": "副高"
+   },
+   {
+    "url": "https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm",
+    "sha256": "b8f5a342c9ebd48438c37d53ca217cd4b998abc290cfd135ba78a579283e8ba9",
+    "quote": "生物特征识别、视觉信息处理等 秦晓卫 博士 通信信号处理",
+    "observed": "2025-09-03",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2025
+    ],
+    "section": "副教授名单"
    }
   ],
   "gap_ladder": {
@@ -3034,12 +3184,7 @@
     "step 3: no dated catalogue or supervisor list stored",
     "step 4: no archived JSON found"
    ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
+   "2025": "closed by https://web.archive.org/web/20250903114436id_/https://eeis.ustc.edu.cn/2010/0602/c2699a19629/page.htm"
   }
  },
  "Yongkun Li": {
@@ -3072,100 +3217,98 @@
   }
  },
  "Zhen-Hua Ling": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2025]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
   "gap_ladder": {
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2025": "closed by https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_zhen_hua_ling",
+    "start": "2024",
+    "end": null,
+    "asof": "2025-04-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "2f5214af333569265197971788725704c82bb54814cbedcc301d0f5e1c8d28a6",
+      "quote": "特任教授，国家高层次青年人才计划入选者 多媒体内容分析与处理，多模态内容生成 凌震华 语音信号处理、自然语言处理等 罗杰波 IEEE",
+      "observed": "2025-04-18",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap year 2025 is proven by the dated EEIS 教授名单 (professor list) capture of 2025-04-18 naming 凌震华, the same professor channel as the 2024 and 2026 listings.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Bin Liu": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019,
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 刘斌; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2017, 2018, 2019, 2022, 2023, 2024, 2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20200925120535id_/https://eeis.ustc.edu.cn/2615/list.htm",
-    "sha256": "845a6287f837216a2252aebacd9f0fc815a2f5d562f5484972c15935d1fda7cf",
-    "quote": " 军 2018-09-29 刘 斌 2016-04-22 卢 ",
-    "observed": "2020-09-25",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2020
-    ],
-    "section": "副教授"
-   },
-   {
-    "url": "https://web.archive.org/web/20210508162356id_/http://eeis.ustc.edu.cn/2615/list.htm",
-    "sha256": "0fbd9ddaed00c184ae8214be8cffe75db5ff9626bc506b28d5f8e9dfc4da7301",
-    "quote": "副教授 陈 力 陈 畅 陈晓辉 陈雪锦 杜 俊 郭 武 郭圆月 高 谦 凌震华 刘 东 刘 军 刘 斌 每页 12 记录 总共 4",
-    "observed": "2021-05-08",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2021
-    ],
-    "section": "副教授"
-   }
-  ],
   "gap_ladder": {
    "2020": "closed by https://web.archive.org/web/20200925120535id_/https://eeis.ustc.edu.cn/2615/list.htm",
    "2021": "closed by https://web.archive.org/web/20210508162356id_/http://eeis.ustc.edu.cn/2615/list.htm",
-   "2017": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2018": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2019": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2022": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2023": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2024": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2017": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2018": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2019": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2022": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2023": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2024": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+   "2025": "closed by https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_bin_liu",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-11-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://eeis.ustc.edu.cn/2016/0422/c2615a19449/page.htm",
+      "sha256": "91bbe48bd6fe334ce3f87acb5f39ff61cea01a3f1fd4fdbecfbd6cbdbc89a8d0",
+      "quote": "2009.8~ 至今 中国科技大学信息科学技术学院 副教授",
+      "observed": "2026-11-17",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2017,
+       2018,
+       2019,
+       2022,
+       2023,
+       2024,
+       2025
+      ],
+      "section": "career table"
+     },
+     {
+      "url": "https://web.archive.org/web/20200925120535id_/https://eeis.ustc.edu.cn/2615/list.htm",
+      "sha256": "845a6287f837216a2252aebacd9f0fc815a2f5d562f5484972c15935d1fda7cf",
+      "quote": " 军 2018-09-29 刘 斌 2016-04-22 卢 ",
+      "observed": "2020-09-25",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ],
+      "section": "副教授"
+     },
+     {
+      "url": "https://web.archive.org/web/20210508162356id_/http://eeis.ustc.edu.cn/2615/list.htm",
+      "sha256": "0fbd9ddaed00c184ae8214be8cffe75db5ff9626bc506b28d5f8e9dfc4da7301",
+      "quote": "副教授 陈 力 陈 畅 陈晓辉 陈雪锦 杜 俊 郭 武 郭圆月 高 谦 凌震华 刘 东 刘 军 刘 斌 每页 12 记录 总共 4",
+      "observed": "2021-05-08",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "副教授"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143, D-0151): the EEIS own page (the 2016 EEIS 副教授 profile that the census binds to this PI at person level: Syracuse PhD, 信息安全/多媒体) gives the dated career-table row \"2009.8~ 至今 ... 信息科学技术学院 副教授\", an explicit to-date span with rank, which covers every gap year 2017-2019 and 2022-2025; 2020 and 2021 stay proven by the EEIS 副教授 list captures. The Cyber School 刘斌 listing was not used.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Linli Xu": {
   "periods": [
@@ -3245,46 +3388,81 @@
   }
  },
  "Xiao-Ming Fu": {
-  "unproven_years": [
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2021, 2022, 2023, 2024, 2025]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
   "gap_ladder": {
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2022": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2023": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2024": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ],
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2021": "closed by https://web.archive.org/web/20210420095317id_/https://math.ustc.edu.cn/szdw/list.htm",
+   "2022": "closed by https://web.archive.org/web/20220703080714id_/https://math.ustc.edu.cn/szdw/list.htm",
+   "2023": "closed by https://web.archive.org/web/20230605060938id_/https://math.ustc.edu.cn/szdw/list.htm",
+   "2024": "closed by https://web.archive.org/web/20240709173021id_/https://math.ustc.edu.cn/szdw/list.htm",
+   "2025": "closed by https://web.archive.org/web/20250621005403id_/http://math.ustc.edu.cn/szdw/list.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_xiao_ming_fu",
+    "start": "2020",
+    "end": null,
+    "asof": "2025-06-21",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210420095317id_/https://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "c68f71db080dad80973d37ff747c896c3673eb6b7604c4e1d04b70983c8c2004",
+      "quote": "段雅丽 科学计算 傅孝明 计算几何 郭经纬 调和分析",
+      "observed": "2021-04-20",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "副教授"
+     },
+     {
+      "url": "https://web.archive.org/web/20220703080714id_/https://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "aa58512ee780660cbc031e655b168cc6452098eff96f7a5265547e6aa95f3ee4",
+      "quote": "段雅丽 科学计算 傅孝明 计算几何 郭经纬 调和分析",
+      "observed": "2022-07-03",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ],
+      "section": "副教授"
+     },
+     {
+      "url": "https://web.archive.org/web/20230605060938id_/https://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "97c1efe1f4a875ba6fe96fec32ce5fe76c9de26638d34a338de7af612e0bef05",
+      "quote": "段雅丽 科学计算 傅孝明 计算几何 郭经纬 调和分析",
+      "observed": "2023-06-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ],
+      "section": "副教授"
+     },
+     {
+      "url": "https://web.archive.org/web/20240709173021id_/https://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "d64330f376ea5e3713772886a8ced2cd50efe0f15341363e6eee63df83fb6783",
+      "quote": "段雅丽 科学计算 傅孝明 计算几何 郭经纬 调和分析",
+      "observed": "2024-07-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2024
+      ],
+      "section": "副教授"
+     },
+     {
+      "url": "https://web.archive.org/web/20250621005403id_/http://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "cbe10387ca16928b776266ec4d5d8dc556f10887200aa09698a27bfbe8e3405d",
+      "quote": "段雅丽 科学计算 傅孝明 计算几何 郭经纬 调和分析",
+      "observed": "2025-06-21",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "副教授"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): every former gap year [2021-2025] is proven by a dated School of Mathematical Sciences faculty-list capture (stored from the CDX-known captures) naming 傅孝明 under the 副教授 heading; each capture proves only its own calendar year.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Xiaoping Chen": {
   "periods": [
@@ -3639,58 +3817,86 @@
   "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2021, 2022, 2023, 2024]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed."
  },
  "Xin Li": {
-  "unproven_years": [
-   2021
-  ],
-  "why_unproven": "Reviewed 2026-12-03: retained official faculty/profile sources and archived faculty-title captures, with exact per-PI source URLs/hashes in appointment-review-20261203.json. Neither a supported retrospective faculty-role period nor a same-year dated faculty proof was established in that retained-source review for [2021]. These years remain unproven, not proven absent. Live current titles do not establish historical continuity; R-PAP-28 can bridge papers only with its separate school-affiliation and departure checks. No exhaustive live/Wayback search is claimed. Source ladder (D-0143, 2026-12-11): stored and fetched dated department rosters searched; none names the PI in these years.",
   "gap_ladder": {
-   "2021": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2021": "closed by https://web.archive.org/web/20210420095317id_/https://math.ustc.edu.cn/szdw/list.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_xin_li",
+    "start": "2020",
+    "end": null,
+    "asof": "2021-04-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20210420095317id_/https://math.ustc.edu.cn/szdw/list.htm",
+      "sha256": "c68f71db080dad80973d37ff747c896c3673eb6b7604c4e1d04b70983c8c2004",
+      "quote": "勇 微分方程 李 新 计算几何 马 杰",
+      "observed": "2021-04-20",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ],
+      "section": "教授"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the former gap year 2021 is proven by the dated School of Mathematical Sciences faculty-list capture of 2021-04-20 naming 李 新 under the 教授 heading, the same list and heading as the 2020 and 2022 listings.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Feng Wu": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): stored and newly fetched dated department rosters (CS rank sidebars, EEIS, Automation, Mathematics, Cyber School lists) were searched for 吴枫; 2 gap year(s) are proven in gap_year_evidence, and no dated source names the PI with a ladder title in [2025]. These years remain unproven, not proven absent.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
-    "quote": "逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文逸 陈",
-    "observed": "2023-03-22",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2023
-    ],
-    "section": "正高"
-   },
-   {
-    "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-    "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
-    "quote": "逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文逸 陈",
-    "observed": "2024-01-05",
-    "kind": "department_page_same_year",
-    "proves_years": [
-     2024
-    ],
-    "section": "正高"
-   }
-  ],
   "gap_ladder": {
    "2023": "closed by https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
    "2024": "closed by https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
-   "2025": [
-    "step 1: no other 200 copy of the unit roster for that year in the store or CDX cache",
-    "step 2: other unit rosters (CS sidebar/cards, EEIS, AUTO, Math, SME, Cyber School list) searched; name absent or only non-faculty heading",
-    "step 3: no dated catalogue or supervisor list stored",
-    "step 4: no archived JSON found"
-   ]
-  }
+   "2025": "closed by https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_ustc_feng_wu",
+    "start": "2022",
+    "end": null,
+    "asof": "2025-04-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230322103436id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "59ba16701c3484b696a36eccc87b9d654f74d0e9b31f68a61d117b1fe07ce909",
+      "quote": "逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文逸 陈",
+      "observed": "2023-03-22",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20240105004352id_/https://cybersec.ustc.edu.cn/szdw_23805/list.htm",
+      "sha256": "92267beef3ab219f56d46342342b4c7e8610a2d9408586466d417f9f7bdae9cc",
+      "quote": "逢佳 陈志波 李厚强 王杰 吴枫 熊志伟 徐正元 张文逸 陈",
+      "observed": "2024-01-05",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ],
+      "section": "正高"
+     },
+     {
+      "url": "https://web.archive.org/web/20250418133355id_/http://eeis.ustc.edu.cn/2010/0602/c2699a19634/page.htm",
+      "sha256": "2f5214af333569265197971788725704c82bb54814cbedcc301d0f5e1c8d28a6",
+      "quote": "国 个人通信与移动通信 吴 枫 IEEE Fellow，国家“杰出青年基金”获得者 多媒体信息检索、视觉信息处理、模式识别",
+      "observed": "2025-04-18",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ],
+      "section": "教授名单"
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143): the gap year 2025 is proven by the dated EEIS 教授名单 capture of 2025-04-18 naming 吴 枫 (IEEE Fellow), the same EEIS professor channel as the 2022 and 2026 listings.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Shangfei Wang": {
   "periods": [

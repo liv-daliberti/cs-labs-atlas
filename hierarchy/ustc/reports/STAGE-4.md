@@ -27,3 +27,20 @@ Gate 4 before: 45 UNRESOLVED PIs (193 PI-years). After (gate with the D-0149 par
 **Closed (period added):** Wenbo Zhou, Yan Chen, Fuyou Miao, Hao Zhou, Jian Yang, Tong Xu, Xiang-Yang Li, Guiquan Liu, Junmin Wu, Kai Xing, Yong Wang, Jun Yu, Ligang Liu, Renjie Chen, Weihai Li, Qingchen Liu, Jiansong Deng, Wei Gong, Yongkun Li, Linli Xu, Xiaoping Chen, Falai Chen, Zilei Wang, Shangfei Wang, Zheng-Jun Zha, Kejiang Chen, Mengping Zhang, Wenjun Lv.
 
 **Still UNRESOLVED (years open):** Wu Liu 2025; Xiaodong Xu 2019-2021, 2025; Yan Song 2025; Yong Liao 2022 (external-supervisor heading only); Jie Wang 2025; Xi Jin 2023-2025; Bin Li 2019, 2021, 2025; Yubo Yan 2021-2023 (research-track heading); Kaiping Xue 2017, 2019, 2021; Xun Chen 2021, 2025; Zhijun Li 2024-2025; Xiaowei Qin 2019-2021, 2025; Zhen-Hua Ling 2025; Bin Liu 2017-2019, 2022-2025 (the Cyber-School 刘斌 is not bound to the EEIS PI: common name); Xiao-Ming Fu 2021-2025; Xin Li 2021; Feng Wu 2025. Each has `gap_ladder` entries; typical missing sources are EEIS/Automation rosters for 2019-2021 and 2025 (about 60 CDX-known captures were not fetched: the shared Wayback slot took about 5 minutes per request).
+
+
+## Source ladder round 2 (D-0143, D-0149, D-0151; 2026-12-11)
+
+Gate 4 before round 2: 17 UNRESOLVED PIs. After: 5. Twelve PIs closed (reviewed `override_period_ladder_ustc_*` periods) on stored-then-fetched dated captures; no PI was left half-written.
+
+**New captures (fetched one at a time through the kit, then cited from raw/school-captures.sqlite).**
+- EEIS 教授名单 article (`/2010/0602/c2699a19634/page.htm`, one page listing every professor): 2019-12-15, 2021-10-24, 2025-04-18. CDX knows 2017, 2019-12, 2020-09/10, 2021-10, 2022-01, 2024-08/12, 2025-04/09 captures.
+- EEIS 副教授名单 article (`/2010/0602/c2699a19629/page.htm`): 2017-08-14, 2019-12-15, 2020-09-25, 2021-10-24, 2025-09-03. These single-page articles replace the paginated 2648/2615 channel lists, whose later pages were never captured.
+- SME 副教授 list `zdjswxnw_31000/list.htm` 2023-05-26 and 2025-04-26; Physics 副高级职称 `17659/list.htm` 2024-07-22.
+- Stored but not read in round 1: Mathematics `szdw/list.htm` 2021-2025.
+
+**Closed.** Xiao-Ming Fu 2021-2025 and Xin Li 2021 (Mathematics list, 副教授 / 教授 headings); Wu Liu 2025 (特任教授) and Zhen-Hua Ling 2025, Jie Wang 2025, Feng Wu 2025 (EEIS 教授名单 2025-04-18); Bin Li 2019/2021/2025 (EEIS 教授名单); Xiaodong Xu 2019/2020/2021/2025, Kaiping Xue 2017/2019/2021 and Yan Song 2025 (EEIS 副教授名单); Xi Jin 2023-2025 (SME 副教授 list 2023, 2025; Physics 副教授 list 2024); Bin Liu 2017-2019 and 2022-2025 (own EEIS page, kind `profile_career_span`: "2009.8~ 至今 ... 信息科学技术学院 副教授", plus the EEIS lists already cited for 2020-2021; the Cyber School 刘斌 was not used).
+
+**Still UNRESOLVED.** Yubo Yan 2021-2023 (CS list heading is 特任副研究员; own page gives no span); Xiaowei Qin 2019-2021 (absent from the EEIS 副教授名单 2019/2020/2021; 2025 proven in `gap_year_evidence`); Xun Chen 2021, 2025 (absent from the 教授名单 captures; the channel page for his slot was not captured); Zhijun Li 2024-2025 (no Automation roster names him); Yong Liao 2022 (external-supervisor heading only).
+
+**Notes.** The Bin Liu span reads "2009.8~ 至今", an explicit to-date row with a rank, taken as D-0151 `profile_career_span`. Math captures for 2021-2025 had been stored in round 1 but not applied.
