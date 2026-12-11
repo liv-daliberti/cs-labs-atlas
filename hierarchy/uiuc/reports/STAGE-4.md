@@ -22,3 +22,10 @@ Gate 4 before: 9 UNRESOLVED PIs, 62 PI-years. After: **5 PIs, 30 PI-years** (4 P
 - Aditya G Parameswaran 2019-2025: no Gray Book row after 2018. The affiliate list captured 2025-04-01 names him "Adjunct Assistant Professor" (courtesy title); this is recorded in his `gap_ladder` and not as a period, because gate 4 treats any period as closing the whole PI (a one-year period dropped him from the list while 2019-2024 stay open). 2019-2024 have no source; his 2021-05-17 cs.illinois.edu profile capture holds no profile text.
 
 **Not reachable / needs the owner:** the Board of Trustees meeting minutes (emeritus appointments with effective dates) would date the Agha, Padua and DeJong retirements; the kit has no listing of those PDFs and the host is not in the charter's `[[hosts]]`.
+
+## Source ladder, leftovers round (D-0143/D-0148, 2026-12-11, task UIUC-S4L3-1211)
+Gate 4 before: 5 UNRESOLVED PIs (Agha, Padua, DeJong, Fletcher, Parameswaran). After: 5 (no change). No gap was accepted.
+- news.illinois.edu "faculty members, academic professionals retire" lists (host fetched live through the kit; robots allows `*`; not added to the charter because nothing was cited) exist only for 2011-2015 and name none of the five.
+- Siebel School profiles, the Emeritus Faculty list and Agha's festschrift pages say "Emeritus" with no date.
+- Fletcher and Parameswaran: Berkeley's own bio of Fletcher confirms the move without a year; Berkeley new-faculty news (2024-08, 2025-08, 2026-01) and the EECS new-faculty list do not name either.
+- **Owner decision:** the Board of Trustees "Emeriti" agenda items (trustees.uillinois.edu, effective dates per person) are the dated source for Agha, Padua and DeJong, but `uillinois.edu` is in the charter's `excluded_hosts` and the agendas are .doc/.docx files the kit cannot read. Recommendation: allow trustees.uillinois.edu as a wayback/live source for retirement dates only (robots allows `*`) and add a .docx text reader to the kit.
