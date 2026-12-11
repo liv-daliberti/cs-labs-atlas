@@ -272,10 +272,6 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Todd Dupont": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 12 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01).",
   "home_department": "Computer Science",
   "home_department_evidence": [
    {
@@ -326,19 +322,63 @@
     }
    ],
    "extract_sha256": "048bf451d0fbbaaaf2cebf25cf90236859d4b0213cc5f50109eec3478e745d4b"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_todd_dupont",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-01-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170120155124id_/http://math.uchicago.edu:80/people/faculty/",
+      "sha256": "07cb71a55c1aaa7df0bbf57b3ab412d4ae588f6d99f78c6e7ebe755fef626300",
+      "quote": "Professors ... Todd Dupont Numerical Analysis",
+      "observed": "2017-01-20",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by the Department of Mathematics faculty page captured 2017-01-20, which lists him under Professors (his 2016 and 2018 CS listings give the joint title Professor, Department of Computer Science and Mathematics). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "the Department of Mathematics faculty page captured 2017-01-20, which lists him under Professors (his 2016 and 2018 CS listings give the joint title Professor, Department of Computer Science and Mathematics)"
   }
  },
  "Aaron Elmore": {
-  "unproven_years": [
-   2017
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_aaron_elmore",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-05-04",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170504025321id_/http://people.cs.uchicago.edu:80/~aelmore/",
+      "sha256": "0e0c7c27487478383c2edc6d75e92580d8c93532fe0b35f1896db013eb6852d6",
+      "quote": "Aaron J. Elmore is an Assistant Professor in the Department of Computer Science",
+      "observed": "2017-05-04",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by his own page on the university host people.cs.uchicago.edu, captured 2017-05-04 (D-0148 own pages count). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 10 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01)."
+  "gap_ladder": {
+   "2017": "his own page on the university host people.cs.uchicago.edu, captured 2017-05-04 (D-0148 own pages count)"
+  }
  },
  "Ian Foster": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 11 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01).",
   "joint_appointments": [
    {
     "institution": "I1282105669",
@@ -348,19 +388,51 @@
     "observed": "20160406050620",
     "why": "2026-11-03 (owner D3): documented joint appointment with Argonne National Laboratory in the department listing"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_ian_foster",
+    "start": "2016",
+    "end": null,
+    "asof": "2017",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170603120836id_/http://www.ianfoster.org/wordpress/about",
+      "sha256": "464274f5eec20ce6142ae82a5942a9ed6c5908f6761179e60319642dea29a45a",
+      "quote": "I am a Distinguished Fellow at Argonne National Laboratory and a Professor at the University of Chicago ... I am affiliated, in particular, with the Computation Institute, Department of Computer Science, and Mathematics and Computer Science Division ... © 2017 Ian Foster",
+      "observed": "2017-06-03",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ],
+      "note": "Wayback memento-datetime 2017-06-03 12:08:36 (requested 20170601000000; stored capture note)."
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by his own site page ianfoster.org/wordpress/about/ (Wayback capture requested for 2017-06-01; the page footer prints \"© 2017\"): \"a Professor at the University of Chicago ... affiliated with ... Department of Computer Science\" (D-0148 own pages count; exact capture day not recorded). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "his own site page ianfoster.org/wordpress/about/ (Wayback capture requested for 2017-06-01; the page footer prints \"© 2017\"): \"a Professor at the University of Chicago ... affiliated with ... Department of Computer Science\" (D-0148 own pages count; exact capture day not recorded)"
+  }
  },
  "Michael Franklin": {
   "unproven_years": [
    2017
   ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 14 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01)."
+  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. The only 2017 Franklin page found belongs to a different person.",
+  "gap_ladder": {
+   "2017": [
+    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
+    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
+    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
+    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
+    "step 5 (per-person): people.cs.uchicago.edu/~dmfranklin is Diana Franklin (checked 2017-07-10: \"Prof. Diana Franklin\"), not him; his 2018-01-29 directory profile is 2018"
+   ]
+  }
  },
  "John Goldsmith": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 11 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01).",
   "home_department": "Computer Science",
   "home_department_evidence": [
    {
@@ -378,7 +450,33 @@
   "primary_unresolved": [
    "Computer Science",
    "Linguistics"
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_john_goldsmith",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-06-12",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170612004316id_/http://people.cs.uchicago.edu:80/~jagoldsm/",
+      "sha256": "fe82d810ad4bb27240263cbd2da8bb1de5dd78cbb8831ed24dc3d1ac0301c006",
+      "quote": "John A. Goldsmith Edward Carson Waller Distinguished Service Professor of Linguistics and Computer Science",
+      "observed": "2017-06-12",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by his own page on people.cs.uchicago.edu, captured 2017-06-12, titled Distinguished Service Professor of Linguistics and Computer Science (D-0148 own pages count). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "his own page on people.cs.uchicago.edu, captured 2017-06-12, titled Distinguished Service Professor of Linguistics and Computer Science (D-0148 own pages count)"
+  }
  },
  "Henry Hoffmann": {
   "unproven_years": [
@@ -466,30 +564,83 @@
   ]
  },
  "Ketan Mulmuley": {
-  "unproven_years": [
-   2017
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_ketan_mulmuley",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-08-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170825063344id_/https://www.cs.uchicago.edu/directory/ketan-mulmuley",
+      "sha256": "3eebc9f12b79aa908a67c024e52bc249dfac0855051b5b269ad7224e2e00a610",
+      "quote": "Ketan Mulmuley ... Professor, Department of Computer Science",
+      "observed": "2017-08-25",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by his department directory profile cs.uchicago.edu/directory/ketan-mulmuley, captured 2017-08-25. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 10 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01)."
+  "gap_ladder": {
+   "2017": "his department directory profile cs.uchicago.edu/directory/ketan-mulmuley, captured 2017-08-25"
+  }
  },
  "John H. Reppy": {
   "unproven_years": [
    2017
   ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 10 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01)."
+  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. Frameset page shows no title.",
+  "gap_ladder": {
+   "2017": [
+    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
+    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
+    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
+    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
+    "step 5 (per-person): people.cs.uchicago.edu/~jhr 2017 captures are a frameset (\"This page uses frames\", 4 captures stored) with no title text; the frame source people.cs.uchicago.edu/~jhr/home.html was requested for 2017-07 and Wayback answered 302 (no capture)"
+   ]
+  }
  },
  "Anne Rogers": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 11 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01).",
   "no_identity": true,
-  "why_no_identity": "2026-11-03: no ORCID found. Her CV (Wayback capture 2024-04-27 of people.cs.uchicago.edu/~amr/cv.pdf) lists publications only up to 2007, none in 2016-2026; 7 DBLP candidates of the name, none names the school (dblp-ids.json); no OpenAlex author id of the name in the school sweep. No papers are attributed."
+  "why_no_identity": "2026-11-03: no ORCID found. Her CV (Wayback capture 2024-04-27 of people.cs.uchicago.edu/~amr/cv.pdf) lists publications only up to 2007, none in 2016-2026; 7 DBLP candidates of the name, none names the school (dblp-ids.json); no OpenAlex author id of the name in the school sweep. No papers are attributed.",
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_anne_rogers",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-08-08",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170808092122id_/http://people.cs.uchicago.edu:80/~amr/",
+      "sha256": "f456f143ca3650ff207587b974d08e21fca584b69fd8a30007076fd8bca85a38",
+      "quote": "Anne Rogers Associate Professor Department of Computer Science The University of Chicago",
+      "observed": "2017-08-08",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143): listed 2016 and 2018; the only gap year 2017 is bridged by her own page on the university host, captured 2017-08-08 (D-0148 own pages count). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ],
+  "gap_ladder": {
+   "2017": "her own page on the university host, captured 2017-08-08 (D-0148 own pages count)"
+  }
  },
  "Rick Stevens": {
   "unproven_years": [
    2017
   ],
-  "why_unproven": "Searched 2026-11-03 (tools/periods_school.py gaps): 9 dated Wayback captures of the person's pages and the department listings were tried; none is dated 2017 and names the person with a professor title; the only 2017 capture of the CS directory is page 1 of a paged list (5 of about 45 people) and later pages are archived only from 2019. Papers of those years stay outside the appointment (R-PAP-01).",
+  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. No 2017 page of his found.",
   "joint_appointments": [
    {
     "institution": "I1282105669",
@@ -499,7 +650,16 @@
     "observed": "20160406050620",
     "why": "2026-11-03 (owner D3): documented joint appointment with Argonne National Laboratory in the department listing"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2017": [
+    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
+    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
+    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
+    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
+    "step 5 (per-person): no 2017 capture of a Stevens page on the university host found in the CDX answers stored for the school"
+   ]
+  }
  },
  "James A. Evans": {
   "unproven_years": [],

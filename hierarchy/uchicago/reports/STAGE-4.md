@@ -14,3 +14,21 @@ Date: 2026-11-03. Gate (`atlas stage-gate uchicago 4`): **pass** (124 PIs: 102 c
 ## Owner decision (2026-11-03): the 2017 gap
 No hand work. The 11 CS PIs keep `unproven_years` for 2017. The accuracy pass's rule R-PAP-28 (branch `agent/missing-papers`: bridge two open captures when the PI has school-affiliated works in every
 year between) lands after the release and covers this case; **re-check the gate and these entries after it lands.** Stage 4 re-evaluated for the 139-PI census: gate pass (118 contiguous, 10 reviewed periods, 11 unproven gaps; Weinberger left the list).
+
+## Source ladder (D-0143, 2026-12-11)
+Gate 4 before: 9 UNRESOLVED PIs, 9 PI-years (all CS, all 2017). After: **3 PIs, 3 PI-years**. Nothing is marked accepted.
+
+**Department-year CS 2017.** The CS directory table has one 2017 capture (2017-08-29), page 1 of 8 (5 of 39 faculty); the paged `people/` directory (2017-11-05) is page 1 of 261. Prefix CDX for `cs.uchicago.edu/directories` (2017-18) returns only that capture; `cs.uchicago.edu/people` (2017-18) returns 15 URLs, all 2018 but `/people/`. So no 2017 department roster exists in the archive; the year closes per person from dated pages on the university's own hosts (D-0148 "own pages count").
+
+**Closed (6), each with a stored capture (sha256 in school-captures.sqlite):**
+- Ketan Mulmuley: department profile `cs.uchicago.edu/directory/ketan-mulmuley`, 2017-08-25, "Professor, Department of Computer Science".
+- Aaron Elmore: own page on `people.cs.uchicago.edu`, 2017-05-04, "Assistant Professor in the Department of Computer Science".
+- Anne Rogers: own page, 2017-08-08, "Associate Professor, Department of Computer Science".
+- John Goldsmith: own page, 2017-06-12, "Edward Carson Waller Distinguished Service Professor of Linguistics and Computer Science".
+- Ian Foster: own site `ianfoster.org/wordpress/about/`, "a Professor at the University of Chicago ... affiliated with ... Department of Computer Science"; the capture was requested for 2017-06-01 and the page footer prints "(c) 2017", the Wayback capture 2017-06-03 (memento-datetime; the request used 20170601000000).
+- Todd Dupont: Department of Mathematics faculty page, 2017-01-20, listed under "Professors" (his 2016 and 2018 CS listings give the joint title Professor, Departments of Computer Science and Mathematics). His own 2017 CS-host page names no title, so the Mathematics page is the evidence; the owner may prefer a CS-only source.
+
+**Still UNRESOLVED (3), 2017:** Michael Franklin, John H. Reppy, Rick Stevens.
+- Franklin: `~dmfranklin` is Diana Franklin, a different person; his own directory profile is first captured 2018-01-29. Reppy: `~jhr` 2017 captures are a frameset with no text. Stevens: no 2017 page of his on the university host in the stored CDX answers.
+- Catalog step: the College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha256 ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles, so it proves no appointment. No archived Graduate Announcements faculty list was found.
+- Step 4 (archived JSON): the Drupal 7 site had no JSON endpoint.
