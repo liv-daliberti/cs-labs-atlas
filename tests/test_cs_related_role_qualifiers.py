@@ -33,6 +33,8 @@ def test_a_later_paper_or_next_person_does_not_change_this_role():
 
 
 @pytest.mark.parametrize('role', ['Professor Emeritus',
+    'Professor (Emeritus)', 'Professor of Robotics, Emeritus',
+    'Assistant Professor of Robotics/PostDoctoral/Presidential Fellow',
     'Assistant Professor/PostDoctoral/Presidential Fellow',
     'Assistant Professor / Post Doctoral / Presidential Fellow'])
 def test_non_ladder_qualifier_remains_in_literal_source_quote(role):
@@ -44,3 +46,48 @@ def test_non_ladder_qualifier_remains_in_literal_source_quote(role):
 
 def test_unknown_observation_does_not_prove_a_dated_future_role():
     assert evidence('Ankit Goyal Assistant Professor (Fall 2027)', observed='') == []
+
+
+@pytest.mark.parametrize('text,observed', [
+    ('Ankit Goyal Assistant Professor (beginning 9/2/23), Electrical Engineering and Computer Science', '20220930'),
+    ('Ankit Goyal Associate Professor (beginning 9/2/23), Electrical Engineering and Computer Science', '20230215'),
+    ('Ankit Goyal Assistant Professor, Electrical Engineering and Computer Science (starting Fall 23)', '20230215'),
+    ('Ankit Goyal Assistant Professor, EECS – Electrical and Computer Engineering Coming Fall 2026 Email:', '20260402'),
+])
+def test_explicit_start_plan_on_own_title_is_not_an_observed_appointment(text, observed):
+    assert evidence(text, observed) == []
+
+
+def test_another_persons_coming_appointment_does_not_reject_current_faculty():
+    row, = evidence('Ankit Goyal Assistant Professor Bob Jones Coming Fall 2027')
+    assert row['ladder']
+
+
+@pytest.mark.parametrize('note', ['Fall 2026', 'beginning 9/2/26', '2026-09-02'])
+def test_same_year_start_after_source_observation_cannot_prove_an_appointment(note):
+    assert evidence(f'Ankit Goyal Assistant Professor ({note})', observed='20260402') == []
+
+
+@pytest.mark.parametrize('note', ['starting Fall 2025', 'beginning 9/2/25', 'effective August 2025'])
+def test_an_explicit_past_start_does_not_erase_a_later_current_role(note):
+    text = f'Ankit Goyal Assistant Professor ({note})'
+    row, = evidence(text)
+    assert row['ladder'] and row['quote'] == text
+
+
+def test_effective_month_already_past_in_same_year_is_preserved():
+    text = 'Ankit Goyal Assistant Professor (effective August 2026)'
+    row, = evidence(text)
+    assert row['ladder'] and row['quote'] == text
+
+
+def test_a_secondary_research_appointment_does_not_revoke_the_primary_ladder_role():
+    text = ('Libby Hemphill Associate Professor of Information, School of Information '
+            'and Research Associate Professor, ICPSR')
+    row, = C.faculty_evidence([('SI', 'source', 'sha', '20261029', text)], ['Libby Hemphill'])
+    assert row['ladder'] and row['quote'] == text
+
+
+def test_greedy_unit_text_cannot_attach_the_next_persons_future_start():
+    row, = evidence('Ankit Goyal Assistant Professor of Robotics Bob Jones Research Associate Professor (Fall 2027)')
+    assert row['ladder']
