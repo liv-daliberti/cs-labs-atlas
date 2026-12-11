@@ -11,6 +11,7 @@ import hashlib
 import json
 import re
 import sqlite3
+import subprocess
 import zlib
 from pathlib import Path
 
@@ -88,6 +89,46 @@ def verified_academic_rows(key):
         return set()
 
 
+def literal_source_quotes(original, content_type, url, quotes):
+    """Check excerpts against text rebuilt from this verified original.
+
+    This checks literal support, not whether a role belongs to a named person.
+    Raw source-code excerpts remain valid (some reviewed directories embed their
+    roster data in scripts). No cached extraction or newly fetched page is used.
+    """
+    normalize = lambda text: ' '.join(text.split())
+    if original.startswith(b'%PDF-'):
+        texts = [normalize(subprocess.run(['pdftotext', mode, '-', '-'], input=original,
+                                         capture_output=True, check=True).stdout.decode('utf8', 'replace'))
+                 for mode in ('-layout', '-raw')]
+    else:
+        html, flat = LR.archived_source_text(zlib.compress(original), content_type, url)
+        texts = [flat, normalize(html)]
+
+    def matches(quote):
+        parts = [normalize(p) for p in re.split(r'\s*\[\s*(?:\.\.\.|…)\s*\]\s*', quote)]
+        return bool(parts) and all(parts) and any(all(p in text for p in parts) for text in texts)
+
+    texts += [LR.public_quote(t) for t in texts]
+    unmatched = {q for q in quotes if not matches(q)}
+    if unmatched and original.startswith(b'%PDF-'):
+        import pymupdf
+        with pymupdf.open(stream=original, filetype='pdf') as doc:
+            texts.append(normalize('\n'.join(page.get_text() for page in doc)))
+        texts.append(LR.public_quote(texts[-1]))
+        unmatched = {q for q in unmatched if not matches(q)}
+        if unmatched:
+            import toronto_calendar_listings as T
+            if hashlib.sha256(original).hexdigest() == T.CID_SOURCE_SHA:
+                # Only this reviewed original has a known broken Unicode map.
+                # Its parser validates every excerpt within the faculty section.
+                entries = T.parse_pdf(original, 2019)['entries']
+                reviewed = {normalize(e['quote']) for e in entries}
+                reviewed |= {LR.public_quote(q) for q in reviewed}
+                unmatched = {q for q in unmatched if normalize(q) not in reviewed}
+    return set(quotes) - unmatched
+
+
 def inspect_sources(key, rows):
     """Hash each distinct cited original once, preserving unresolved legacy paths."""
     by_source = collections.defaultdict(list)
@@ -111,7 +152,7 @@ def inspect_sources(key, rows):
             if not url or not sha:
                 findings.append(dict(issue='row_missing_source_receipt', rows=len(people), url=url))
                 continue
-            found = False
+            found, original, content_type = False, None, None
             for con, tables in dbs:
                 for table, urlfield, statusfield in [('captures', 'capture_url', 'http_status'), ('live', 'url', 'status'),
                                                    ('js_render', 'url', 'status')]:
@@ -127,7 +168,8 @@ def inspect_sources(key, rows):
                                  next((f for f in ('raw_zlib', 'body_zlib', 'content') if f in columns), None))
                     if not {urlfield, statusfield, shafield, bodyfield} <= columns:
                         continue
-                    raw = con.execute(f'select {statusfield},{shafield},{bodyfield} from {table} where {urlfield}=? and {shafield}=?', (url, sha)).fetchone()
+                    ct = 'content_type' if 'content_type' in columns else 'NULL'
+                    raw = con.execute(f'select {statusfield},{shafield},{bodyfield},{ct} from {table} where {urlfield}=? and {shafield}=?', (url, sha)).fetchone()
                     if raw is None:
                         continue
                     found = True
@@ -138,13 +180,19 @@ def inspect_sources(key, rows):
                         # compressed it. In either case the original must hash
                         # to this exact cited receipt, never just exist.
                         valid = bodyfield == 'content' and hashlib.sha256(raw[2]).hexdigest() == sha
+                        if valid:
+                            original = raw[2]
                         if not valid:
                             try:
-                                valid = hashlib.sha256(zlib.decompress(raw[2])).hexdigest() == sha
+                                decoded = zlib.decompress(raw[2])
+                                valid = hashlib.sha256(decoded).hexdigest() == sha
+                                if valid:
+                                    original = decoded
                             except zlib.error:
                                 pass
                     if valid:
                         verified += 1
+                        content_type = raw[3]
                     else:
                         findings.append(dict(issue='capture_bytes_or_status_invalid', url=url, sha256=sha, rows=len(people)))
                     break
@@ -153,6 +201,14 @@ def inspect_sources(key, rows):
             if not found:
                 findings.append(dict(issue='receipt_not_in_current_capture_stores', url=url, sha256=sha, rows=len(people),
                                      action='Locate the retained legacy, catalog or rendered source; do not infer it is invalid.'))
+            quotes = {r['quote'] for r in people if r.get('name_listed') and r.get('quote')}
+            literal = None
+            if original is not None and quotes:
+                try:
+                    literal = literal_source_quotes(original, content_type, url, quotes)
+                except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+                    findings.append(dict(issue='source_quote_text_unreadable', url=url, sha256=sha, rows=len(people),
+                                         error=f'{type(exc).__name__}: {exc}'))
             for row in people:
                 observed = str(row.get('observed') or '')
                 if observed[:4].isdigit() and int(observed[:4]) != row.get('year'):
@@ -165,6 +221,8 @@ def inspect_sources(key, rows):
                     shown = row.get('quote_name') or row['name_listed']
                     if shown not in quote or any(t not in quote for t in row.get('titles', [])):
                         findings.append(dict(issue='row_quote_missing_name_or_title', url=url, sha256=sha, name=row['name_listed']))
+                    if quote and literal is not None and quote not in literal:
+                        findings.append(dict(issue='row_quote_not_literal_in_original', url=url, sha256=sha, name=row['name_listed']))
     finally:
         for con, _ in dbs:
             con.close()
