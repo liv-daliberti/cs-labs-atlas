@@ -10784,4 +10784,8 @@ _monash_is_paged_base = is_paged
 
 
 def is_paged(html):   # noqa: F811  Monash 'Find a researcher' loads its pages by script (div.pagination data-pagination ...start_rank=49), which the base test does not read
-    return _monash_is_paged_base(html) or bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html)) or bool(re.search(r'<nav class="pages" aria-label="Pagination">.*?\?page=\d+', html, re.S))
+    if _monash_is_paged_base(html):
+        return True
+    if 'monash.edu' not in html:   # coordinator 12-11: the extra markers are Monash-only; other schools keep the base test unchanged
+        return False
+    return bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html)) or bool(re.search(r'<nav class="pages" aria-label="Pagination">.*?\?page=\d+', html, re.S))
