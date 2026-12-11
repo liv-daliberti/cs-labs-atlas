@@ -75,7 +75,7 @@ unit = "Renmin University of China"
 title_match = '(?<!资源管理)信息学院|计算机科学与技术|School of Information(?!\s+Resource)|Computer Science'
 coverage = "full"
 url = "https://info.ruc.edu.cn/"
-listing_gaps = {}
+listing_gaps = {2016 = "2016H1: only academic_faculty.php page 1 (8 of ~24 professors); pages 2-3 first archived 2016-10. All PHP years list professors only (教授): the other ranks load by AJAX and teacher_type=1/2 pages have no archived capture (exact-URL CDX 2026-12-10). 2017-2018 list 25 professors on 4 pages but page 4 is not archived before 2020-11, so those years are short by one page.", 2019 = "2019H1: pages 2-3 have no archived capture (page 1 only, 8 of 22 professors). Professors only, as above.", 2021 = "2021H1: no academic_faculty.php or page 2-3 capture (only page 4, 1 person); 2021H2 and 2022H1 hold page 1 only (8 of 24 professors): pages 2-3 are not archived after 2020-11-29. Professors only.", 2022 = "2022H2-2025H1: no roster capture. The PHP site ended 2022-05; jsky/szdw/ and ajxjgcx/ are 148-170 byte JavaScript redirect stubs in every capture and the rank pages (bx/js, fjs, js1) and per-department pages have no 200 capture (CDX 2026-12-10); adszycx supervisor pages are specialty-filtered cards without titles (not slotted). English faculty.php is built by a POST api (api/faculty.php), which the archive does not hold. Ladder step 5 (profile pages) not run: shared tool pending.", 2023 = "see 2022 (no roster capture 2022H2-2025H1)", 2024 = "see 2022 (no roster capture 2022H2-2025H1)", 2025 = "2025H1: no roster capture (bx1 first archived 2025-10-26, one page of the unfiltered cards without titles; 2025H2 and 2026H1 are that page only, 20 of ~88 people). 2026H2 is covered by the live rank pages."}
   [[departments.listings]]
   slot = "CS faculty PHP page 1 (academic_faculty.php)"
   kind = "main"
@@ -135,7 +135,7 @@ unit = "Renmin University of China"
 title_match = '高瓴人工智能学院|Gaoling School of Artificial Intelligence|Artificial Intelligence'
 coverage = "full"
 url = "https://ai.ruc.edu.cn/"
-listing_gaps = {2016 = "the school was founded in 2019 (owner-visible fact, to be confirmed at stage 1): no listing exists before its founding", 2017 = "same as 2016", 2018 = "same as 2016"}
+listing_gaps = {2016 = "the school was founded in 2019 (first ai.ruc.edu.cn capture 2019-05-23; first roster capture 2019-10-22): no listing exists before its founding", 2017 = "same as 2016", 2018 = "same as 2016", 2019 = "2019H1: ai.ruc.edu.cn has only a homepage capture (2019-05-23) and no roster page before 2019-10-22; founding month not confirmed.", 2021 = "2021H1: no capture of academicfaculty, tutorGroup or gsai tutor.html (first gsai capture 2021-08-01); 2021H2-2023H1 hold only the doctoral supervisor group (16-20 people), the full teacher list index.html starts 2024.", 2022 = "2022H1: the only academicfaculty capture (2022-01-20) is a redirect stub to gsai.ruc.edu.cn, whose root has no 200 capture; tutorGroup and tutor.html have no 2022H1 capture. Supervisor group only from 2022H2.", 2023 = "2023H2: no capture of any AI listing between tutor.html 2023-05 and 2024-H1. Supervisor group only through 2023H1.", 2026 = "2026H2: gsai.ruc.edu.cn does not resolve from this host (wayback-only) and its last captures are 2026-04/06; ai.ruc.edu.cn only links to it."}
 
   [[departments.listings]]
   slot = "AI faculty page (ai.ruc.edu.cn academicfaculty)"
