@@ -22,8 +22,17 @@ def main(args):
     overrides_path = P.reviewed_path('census-overrides-school.json', 'whu', code=source)
     overrides_raw = overrides_path.read_bytes()
     overrides = json.loads(overrides_raw)
+    pis_path = P.data('pis.json', 'whu')
+    pis_raw = pis_path.read_bytes()
+    native_people = {row['pi'] for row in json.loads(pis_raw)}
+    population_path = Path(__file__).with_name('population.json')
+    population = json.loads(population_path.read_text())
+    repair_people = set(population['people'])
+    assert population['school'] == 'whu' and len(repair_people) == len(population['people']) == 109
+    assert repair_people <= native_people
     needed = {name: set(value.get('unproven_years') or []) for name, value in overrides.items()
-              if value.get('unproven_years')}
+              if name in repair_people and value.get('unproven_years')}
+    assert set(needed) == repair_people
     manifest = json.loads(Path(__file__).with_name('known-captures.json').read_text())
     selected = {(r['timestamp'], r['original']) for r in manifest}
     args.out.mkdir(parents=True)
@@ -74,6 +83,8 @@ def main(args):
         person['proposed_proven_years'] = sorted(proposed)
         person['remaining_unproven_years'] = sorted(needed[name] - proposed)
     result = dict(school='whu', baseline_reviewed=dict(path=str(overrides_path), sha256=hashlib.sha256(overrides_raw).hexdigest()),
+                  baseline_pis=dict(path=str(pis_path), sha256=hashlib.sha256(pis_raw).hexdigest()),
+                  repair_population=dict(path=str(population_path), sha256=hashlib.sha256(population_path.read_bytes()).hexdigest()),
                   source_database=str(args.database.resolve()), selected_captures=len(selected),
                   observed_captures=len(known), not_yet_captured=sorted(selected - known), source_documents=docs,
                   proposals=proposals, proposed_proven_pi_years=sum(len(x['proposed_proven_years']) for x in proposals.values()),
