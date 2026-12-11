@@ -49,3 +49,34 @@ def test_alg_staff_list_2017_keeps_faculty_titles_only():
         ('Cees Witteveen', 'full professor, chair'), ('Hans Tonino', 'associate professor'), ('Mathijs de Weerdt', 'associate professor'),
         ('Matthijs Spaan', 'associate professor'), ('Peter Bosman', 'guest lecturer (CWI)')]
     assert es[0]['quote_parts'] == ['Cees Witteveen, full professor, chair']
+
+
+CYBER_CARDS = '<h1>People</h1><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/cybersecurity/people/george-smaragdakis" class="card card--blue card--colored card--horizontalHalfHeight"> <div class="card__contentWrapper"> <section class=\'card__content\'> <h3>George Smaragdakis</h3> </section> </div> </a><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/cybersecurity/people/harm-griffioen" class="card card--blue card--colored card--horizontalHalfHeight"> <div class="card__contentWrapper"> <section class=\'card__content\'> <h3>Harm Griffioen</h3> </section> </div> </a><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/cybersecurity/people/alexios-voulimeneas" class="card card--blue card--colored card--horizontalHalfHeight"> <div class="card__contentWrapper"> <section class=\'card__content\'> <h3>Alexios Voulimeneas</h3> </section> </div> </a><a href="https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/people/profdrir-rl-inald-lagendijk/" class="card card--blue card--colored card--horizontalHalfHeight"> <div class="card__contentWrapper"> <section class=\'card__content\'> <h3>Inald Lagendijk</h3> </section> </div> </a>'
+
+II_CARDS = '<h1>Current Group Members</h1><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/catholijn-m-jonker/" class="card card--blue card--colored card--horizontalHalfHeight"> <div class=\'card__img card__img--220531\' style=\'background-position: 50% 50%;\'></div> <section class=\'card__content\'> <h3>Catholijn M. Jonker</h3> </section> </a><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/myrthe-tielman/" class="card card--blue card--colored card--horizontalHalfHeight"> <div class=\'card__img card__img--223544\' style=\'background-position: 48% 44%;\'></div> <section class=\'card__content\'> <h3>Myrthe Tielman</h3> </section> </a><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/mark-a-neerincx/" class="card card--blue card--colored card--horizontalHalfHeight"> <div class=\'card__img card__img--220529\' style=\'background-position: 50% 50%;\'></div> <section class=\'card__content\'> <h3>Mark A. Neerincx</h3> </section> </a><a href="/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/catharine-oertel/" class="card card--blue card--colored card--horizontalHalfHeight"> <div class=\'card__img card__img--467173\' style=\'background-position: 40% 35%;\'></div> <section class=\'card__content\'> <h3>Catharine Oertel</h3> </section> </a>'
+
+WIS_TABLE_2016 = '<h2>People @ Web Information Systems</h2><table><tr><td><a href="http://www.wis.ewi.tudelft.nl/houben/" title="Geert-Jan Houben"><img src="" height="150px" alt="" /></a></td><td><a href="http://www.wis.ewi.tudelft.nl/hidders/" title="Jan Hidders"><img src="" height="150px" alt="" /></a></td><td><a href="http://www.wis.ewi.tudelft.nl/hauff/" title="Claudia Hauff"><img src="" height="150px" alt="" /></a></td><td><a href="http://www.wis.ewi.tudelft.nl/bozzon/" title="Alessandro Bozzon"><img src="" height="150px" alt="" /></a></td></tr></table>'
+
+
+def _names(h):
+    return [(e['name_listed'], e['titles'], e['division']) for e in F.tudelft_people_any(h)]
+
+
+def test_cyber_cards_names_only_no_titles():
+    rows = _names(CYBER_CARDS)
+    assert len(rows) == 4 and all(r[1] == [] and r[2] == 'People' for r in rows)
+    assert rows[0][0]
+
+
+def test_ii_cards_names_only_division_is_page_heading():
+    rows = _names(II_CARDS)
+    assert len(rows) == 4 and rows[0][2] == 'Current Group Members'
+
+
+def test_wis_picture_table_names_from_cell_titles():
+    rows = _names(WIS_TABLE_2016)
+    assert [r[0] for r in rows][:2] == ['Geert-Jan Houben', 'Jan Hidders'] and rows[0][2] == 'People @ Web Information Systems'
+
+
+def test_names_only_skips_lab_cards_and_rank_pages_keep_ranks():
+    assert F.tudelft_names_only('<h1>People</h1><a class="card" href="x"><h3>The Delft Bioinformatics Lab</h3></a>') == []

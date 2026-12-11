@@ -9501,3 +9501,32 @@ def tudelft_alg_staff_list(h):
 
 
 FORMATS['tudelft_alg_staff_list'] = (tudelft_alg_staff_list, re.compile(r'(?!)'))
+
+
+def tudelft_names_only(h):
+    """TU Delft section People pages that print names with no title (Cyber Security and Interactive Intelligence card grids 2019-2023, the Web Information Systems
+    picture table 2016-2020): `a.card` links with an `h3` name, or a table cell `a[title]` around a portrait. Staff, PhD students and support all appear without rank,
+    so every row has no title (rank 'other'): the page is roster evidence for who belonged to the section, not for the ladder. The page's own `h1`/first `h2` is the division."""
+    soup = BeautifulSoup(h, 'html.parser')
+    head = soup.find('h1') or soup.find('h2')
+    division = clean(head.get_text(' ')) if head else None
+    out, seen = [], set()
+    for a in soup.find_all('a', href=True):
+        name = None
+        if 'card' in (a.get('class') or []) and a.find('h3'):
+            name = clean(a.find('h3').get_text(' '))
+        elif a.find('img') and a.get('title') and a.find_parent('td'):
+            name = clean(a['title'])
+        if name and len(name.split()) <= 6 and not re.search(r'\d|\b(?:Lab|Laboratory|Group|Institute|Team)\b', name) and (name, a['href']) not in seen:
+            seen.add((name, a['href']))
+            out.append(dict(name_listed=name, titles=[], homepage=None, profile=a['href'], division=division))
+    return out
+
+
+def tudelft_people_any(h):
+    """Section People pages: rank text when the page prints it, otherwise the names-only form."""
+    return tudelft_people_lines(h) or tudelft_names_only(h)
+
+
+FORMATS['tudelft_names_only'] = (tudelft_names_only, re.compile(r'(?!)'))
+FORMATS['tudelft_people_any'] = (tudelft_people_any, re.compile(r'(?!)'))
