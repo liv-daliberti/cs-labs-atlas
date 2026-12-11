@@ -3,7 +3,7 @@
 listing_rows.py writes one row per (person, listing capture). A department that is read from two catalog pages that list the same faculty (UNC: the undergraduate and the
 graduate department page) therefore has two rows per person and half-year. This keeps one: the key is (dept, year, half, surname, first initial, rank), so a page that
 spells 'Stanley Ahalt' where the other prints 'Stan Ahalt' collapses, while a person printed under two different ranks keeps both rows. The first row in slot order stays;
-`also_slots` lists the other slots that printed the person. Writes rows.json in place and the before/after counts to rows-dedupe.json next to it; run it after listing_rows.py.
+`also_slots` lists the other slots that printed the person. Rewrites rows.json in place and prints the before/after counts; run it after every listing_rows.py (a rerun of listing_rows.py restores the duplicates).
 
 usage: listing_rows_dedupe.py <key>
 """
@@ -40,7 +40,6 @@ def main(key):
     per = lambda rs: dict(sorted(collections.Counter(r['dept'] for r in rs).items()))  # noqa: E731
     stats = dict(rows_before=len(rows), rows_after=len(out), per_dept_before=per(rows), per_dept_after=per(out))
     path.write_text(json.dumps(out, indent=0, ensure_ascii=False))
-    P.data_w('rows-dedupe.json', key).write_text(json.dumps(stats, indent=1))
     print(json.dumps(stats))
 
 
