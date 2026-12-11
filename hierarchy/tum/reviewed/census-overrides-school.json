@@ -2215,12 +2215,65 @@
   }
  },
  "Peter Hubwieser": {
-  "unproven_years": [
-   2019,
-   2020,
-   2021
+  "periods": [
+   {
+    "id": "override_period_ladder_tum_peter_hubwieser",
+    "start": "2016",
+    "end": null,
+    "asof": "2021-09-21",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180729015114id_/http://www.professoren.tum.de:80/en/hubwieser-peter/",
+      "sha256": "90744bf9cfd385db9bae80876bc26ff10a29489d62163d8f7631bd38364dd501",
+      "quote": "Peter Hubwieser Associate Professor",
+      "observed": "2018-07-29",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190129051017id_/http://www.professoren.tum.de:80/en/hubwieser-peter/",
+      "sha256": "b431d82b4dec47babcf52d555f4dd28e7ae5fac9bb3dc232b6aab12904e74825",
+      "quote": "Prof. Dr. Peter Hubwieser Professorship Didactics in Computer Science Department TUM School of Education Informatics",
+      "observed": "2019-01-29",
+      "kind": "profile_capture",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200114064730id_/http://www.professoren.tum.de:80/en/hubwieser-peter/",
+      "sha256": "e23df82a09bc430df4789311580c518f7a33968284f5000ea7d0b915a452c4aa",
+      "quote": "Prof. Dr. Peter Hubwieser Professorship Didactics in Computer Science Department TUM School of Education TUM Department of Informatics",
+      "observed": "2020-01-14",
+      "kind": "profile_capture",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210921023706id_/https://www.professoren.tum.de/en/hubwieser-peter",
+      "sha256": "fd55259cd18e02ea2ded0fa81595d4840a00585fb5b34312228cbe85410888c8",
+      "quote": "Prof. Dr. Peter Hubwieser Professorship Didactics in Computer Science Professor emeritus since April 1, 2021 Department TUM School of Education TUM Department of Informatics",
+      "observed": "2021-09-21",
+      "kind": "profile_capture",
+      "proves_years": [
+       2021
+      ]
+     }
+    ],
+    "note": "Bridged 2018-2021 from the TUM professor profile (professoren.tum.de/en/hubwieser-peter), which names him Professor, Didactics in Computer Science, TUM School of Education / Department of Informatics, in dated captures of 2018-07-29, 2019-01-29 and 2020-01-14. The 2021 capture (2021-09-21) says 'Professor emeritus since April 1, 2021', so the professorship ran through 31 March 2021: 2021 is counted as an active year on that dated end, not on the word emeritus. Start is the first listing year in the census (2016); end is left open as in the brief, but the profile dates the retirement to 2021-04-01 (owner question).",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 18 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2019, 2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "closed by deep: professoren.tum.de profile capture 2018-07-29",
+   "2019": "step 2: professoren.tum.de profile capture 2019-01-29 (also 2019-09-22) names him Prof. Dr., Didactics in Computer Science, Informatics",
+   "2020": "step 2: professoren.tum.de profile capture 2020-01-14 names him Prof. Dr., Didactics in Computer Science, TUM Department of Informatics",
+   "2021": "step 2: professoren.tum.de profile capture 2021-09-21 dates retirement: 'Professor emeritus since April 1, 2021' (active Jan-Mar 2021)"
+  }
  },
  "Ernst Mayr": {
   "unproven_years": [
@@ -2228,6 +2281,26 @@
    2019,
    2020
   ],
-  "why_unproven": "Second look 2026-11-04: 19 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder worked 2026-12-10 (D-0143). Step 1: 25 captures of the INF professor list (en/the-department/people-services/professors/) in 2018-2021: he is not on it; the older emeriti URL has 0 captures in 2018-2022. Step 2: professoren.tum.de/en/mayr-ernst has 13 captures in 2018-2022 (the de slug has 0); the 2018-08-04 capture says 'Professor emeritus since 30.09.2015' and the 2019-08-07 capture 'Professor emeritus since October 1, 2015'. So the dated TUM profile shows no active professorship in 2018-2020. Step 3: no dated catalog/annual report tried reached him as active (the in.tum.de list is the faculty's own roster). Step 4: no archived JSON endpoint exists for these pages. These years cannot be proven active; the evidence points to retirement in 2015 (owner question). Gate 4 keeps this UNRESOLVED.",
+  "gap_ladder": {
+   "2018": [
+    "step 1: in.tum.de en professors list, 25 captures 2018-2021, he is not listed (emeritus)",
+    "step 2: professoren.tum.de/en/mayr-ernst captures 2018-08-04 and 2019-08-07: 'Professor emeritus since 30.09.2015' / 'October 1, 2015'; de slug 0 captures",
+    "step 3: no dated catalog or annual report fetched; emeritus statements do not prove an active year",
+    "step 4: no archived JSON found"
+   ],
+   "2019": [
+    "step 1: in.tum.de en professors list, 25 captures 2018-2021, he is not listed (emeritus)",
+    "step 2: professoren.tum.de/en/mayr-ernst captures 2018-08-04 and 2019-08-07: 'Professor emeritus since 30.09.2015' / 'October 1, 2015'; de slug 0 captures",
+    "step 3: no dated catalog or annual report fetched; emeritus statements do not prove an active year",
+    "step 4: no archived JSON found"
+   ],
+   "2020": [
+    "step 1: in.tum.de en professors list, 25 captures 2018-2021, he is not listed (emeritus)",
+    "step 2: professoren.tum.de/en/mayr-ernst captures 2018-08-04 and 2019-08-07: 'Professor emeritus since 30.09.2015' / 'October 1, 2015'; de slug 0 captures",
+    "step 3: no dated catalog or annual report fetched; emeritus statements do not prove an active year",
+    "step 4: no archived JSON found"
+   ]
+  }
  }
 }

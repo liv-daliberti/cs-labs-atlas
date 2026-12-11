@@ -28,3 +28,20 @@ listing, and this run did not revisit that.
 The derived `deep-gap-evidence.json` and `holds.json` stay untracked in schools/tum/derived.
 
 **Not done here:** no census or build was re-run. Stage-7 paper windows pick up the new periods at the school's next rebuild.
+
+## Source ladder (D-0143, 2026-12-10)
+
+Gate 4 before: 2 UNRESOLVED PIs (Peter Hubwieser 2019-2021, Ernst Mayr 2018-2020). After: **1 UNRESOLVED** (counts: 159 contiguous, 8 period, 1 gap_unresolved).
+
+**INF department-years 2018-2021 (both PIs).**
+- Step 1: the INF professor list `www.in.tum.de/en/the-department/people-services/professors/` has 25 captures in 2018-2021 (2018-01-15 to 2021-01-22).
+  Neither PI is on it; it links a "Retired Professors" sub-page and an affiliate-membership page. The old emeriti URL (`.../professorinnen-professoren/emeritiehemalige.html`) has 0 captures in 2018-2022.
+- Step 2: TUM's central professor profiles `www.professoren.tum.de/en/<name>/` (reached from the profile URLs; the de slug for Mayr has 0 captures) are dated per capture.
+
+**Closed: Peter Hubwieser (2018-2021).** Profile `professoren.tum.de/en/hubwieser-peter`: "Prof. Dr. Peter Hubwieser Professorship Didactics in Computer Science ... Department TUM School of Education / TUM Department of Informatics"
+in captures of 2018-07-29, 2019-01-29 (also 2019-09-22) and 2020-01-14. The 2021-09-21 capture adds "Professor emeritus since April 1, 2021", so the chair ran to 31 March 2021; 2021 counts on that dated end.
+Reviewed period `override_period_ladder_tum_peter_hubwieser` (start 2016, end open).
+
+**Still UNRESOLVED: Ernst Mayr (2018, 2019, 2020).** His TUM profile (13 captures 2018-2022) says "Professor emeritus since 30.09.2015" (2018-08-04) and "October 1, 2015" (2019-08-07).
+That is a dated statement that he had no active professorship in the gap years. Steps 3 (catalogs/annual reports) and 4 (JSON) were not productive: emeritus entries cannot prove an active year.
+His 2016 "ladder" reading comes from the 2016 INF professor list; the owner may decide to treat him as retired from 2015.
