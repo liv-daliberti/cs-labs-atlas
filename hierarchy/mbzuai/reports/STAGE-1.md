@@ -46,3 +46,31 @@ Slugs: `computer-science-ar-2`, `computer-vision-ar` (Arabic-site duplicates) ar
 
 ## Owner questions
 None new (earlier recommendations accepted 2026-12-10).
+
+## Gap pass 2026-12-10 (owner: close year gaps, no accepted gaps)
+Branch agent/mbzuai-s1gap. Overlay tree scratch/onboard44-s1-1210/mbzuaigap_tree (shared data untouched). Chain 32821879, 32821880, 32821881 (replan of the four small-department halves).
+
+### 1. Years before a unit existed: founding proposals (NOT owner-reviewed; founded_year deliberately not set in the charter)
+Machine-readable: scratch/onboard44-s1-1210/mbzuaigap_founding_proposal.json (receipts are capture_url + wayback_timestamp + sha256 of the stored Wayback body).
+| unit | proposed | evidence (official, dated on the page) |
+|---|---|---|
+| ML, CV | 2020 (alternative 2021) | first faculty list on /study archived 2020-05-29 (11 people); the 2019-12-17 capture of the same page lists programmes and no faculty; first cohort enrolled in the ML and CV programmes 2021-01-12 (news, first 200 capture 2026-02-02); ML department chair label first on the page 2021-03-05, CV label 2021-09-24 |
+| NLP | 2022 (2022-03-08) | news "NLP dream team on the agenda": Baldwin acting chair of "its new NLP Department" (the 2019-12 and 2020-05 /study pages list NLP programmes "Starting 2021") |
+| ROB, CS | 2023 (2023-08-03), alternative 2024 | news release "has established two new departments ... robotics and computer science"; says they will host NEW faculty; first people listed ROB 2024H1, CS 2024H2 |
+| SDS | 2024 (2024-04-02) | provost news: "establishment of three new academic departments namely robotics, computer science, and statistics and data science" and "leading the development of a new department in statistics and data science"; first people listed 2025H1 |
+| CB | 2024 | no announcement archived; the 2024-08-29 directory capture lists Computational Biology as a department filter, the 2024-03-16 capture does not |
+2016-2018 (before the 2019 announcement and the 2020 licence) are not applicable for every unit. Gate caveat: `stage_gate.unit_founding_year` reads only the `live` table (HTTP 200 HTML, url + sha256, quote containing the year). mbzuai.ac.ae is Wayback-only, so none of these receipts can pass it; ML, CV and CB quotes carry no printed year (the year is the capture date).
+
+### 2. Real gaps (the unit existed)
+- 2020H1-2022H1 (ML, CV; NLP 2022H1): `/study` "Faculty Profiles" showcase, partial. New reviewed `hierarchy/mbzuai/reviewed/dated-evidence.json` (Wayback receipts, verbatim quotes; format of the unlanded agent/profile-evidence branch, verified there: 79 dated rows, `dated_evidence_halves` listed, gate pass; inert on current main). Counts (people of the page's 11-32 listed): ML 1, 2, 3, 5, 11 and CV 7, 7, 8, 10, 14 for 2020H1, 2020H2, 2021H1, 2021H2, 2022H1; NLP 2 in 2022H1. 2020-2021H1 people are attributed to a department by their 2022 labels (source_kind study_showcase_later_dept); labels on the page itself from 2021-03-05 (ML) and 2021-09-24 (CV).
+- 2022H2 NLP (4 people), ROB 2024H1 (2), CB 2024H2 (1), SDS 2025H1 (3): were "unusable" under the 5-entry shell guard; slots now carry `min_entries = 1` and the halves are rosters (replanned, chain above).
+- 2023H2 (ML, CV, NLP, ROB, CS): UNRESOLVED. The directory has no 200 capture 2023-06-07..2024-02-11; no variant URL; /research/department pages only 2023-06-06 and 2024-03-19; the 2023-09-25 /study capture is a programme page. Ladder log is in each unit's listing_gaps.
+- 2024 CS H1 (department established 2023-08-03, first people 2024H2) and SDS 2024 (first people 2025H1): UNRESOLVED, or not applicable if the owner dates those units from their first listed people.
+- 2026H2: directory moved to /academics/faculty-directory (Nuxt app, 141 people, 12 per page, client-side pager). Captures 2026-10-04, 2026-11-05, 2026-12-09 hold page 1 only. Page 1 of 2026-11-05 is in dated-evidence.json: ROB 2, CS 1, SDS 3, NLP 1, CB 1, CV 1, ML 0 (ML 2026H2 UNRESOLVED). Live reading barred: mbzuai.ac.ae/robots.txt answers HTTP 403 with a Cloudflare challenge page to the project UA (2026-12-10), so no live-listing-sources manifest.
+- Not reachable: the division faculty pages (/research/divisions/*/faculty, not archived); per-person profile pages (tool not on main).
+
+### 3. Robots verdicts (D-0141)
+Live: mbzuai.ac.ae robots.txt = HTTP 403 challenge (unreachable): Wayback-only. Archived robots.txt read for 2019-12-24, 2021-03-12, 2022-08-03 (User-agent * disallows only /application/* and /tools), 2024-12-21 and 2026-05-01 (Yoast block: /wp-admin/ etc.). None names ClaudeBot, anthropic-ai, Claude-Web or any AI crawler. No new host was used (all pages are on mbzuai.ac.ae, already a charter host).
+
+### 4. Gate
+`stage-gate mbzuai 0 1`: pass on main tools (reviewed_gap_years 65). On agent/profile-evidence tools the dated halves are counted partial.
