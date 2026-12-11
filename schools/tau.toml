@@ -35,7 +35,7 @@ legacy_sweep = ""
 computing_departments = ["CS"]
 center_units = []
 profile_id_pattern = ''
-rank_words = { ladder = '\bProf\.' }
+rank_words = { emeritus = "אמריטוס|בדימוס", lecturer = "מורה בכיר(?:ה)?", ladder = "\\bProf\\.|פרופ['׳’]" }
 home_units = { "School of Computer Science and AI" = 'computer science', "School of Electrical Engineering" = 'electrical (?:and computer )?engineering', "School of Mathematical Sciences" = 'mathematical sciences', "Industrial Engineering" = 'industrial engineering', "Coller School of Management" = 'coller school of management', "Diagnostic Imaging" = 'diagnostic imaging', "Digital Sciences for High-Tech" = 'digital sciences for high-tech', "Linguistics" = 'linguistics', "Physical Therapy" = 'physical therapy', "School of Biochemistry, Neurobiology & Biophysics" = 'biochemistry, neurobiology & biophysics', "School of Biomedical Engineering" = 'biomedical engineering', "School of Economics" = 'economics', "School of Education" = 'education', "School of Mechanical Engineering" = 'mechanical engineering', "The Shmunis School of Biomedicine and Cancer Research" = 'shmunis school of biomedicine and cancer research' }
 [site]
 depts = { CS = "School of Computer Science and AI", EE = "School of Electrical Engineering", MATH = "School of Mathematical Sciences" }
@@ -161,3 +161,9 @@ probe = "https://en-med.tau.ac.il/"
 "Shmuel Avidan" = "R-HIER-05: the person's own institutional faculty profile explicitly describes computing as the research object or method: He has published extensively in the fields of object tracking in video and 3D object modeling from images. He is interested in everything that involves pixels. [https://en-engineering.tau.ac.il/profile/avidan; sha256 e76ca946ffce453852c52d4ffd19f78380f6bfe678bc65fe4222832e88b8f6bc]. Current professor rank, exact existing source-person co-reference and provider ownership are separately retained in reviewed evidence."
 "George Weiss" = "R-HIER-05: the owned research statement describes technical control methods and discretization of control systems, supported by the named doctoral control-research program. Literal research statement: Research interests: Distributed parameter systems, passive and conservative systems, robust and optimal control, repetitive control, discretization of control systems, functional analysis, control of power converters, distributed power generation, power filtering, signals, sampling, periodic systems, prediction. [http://www.eng.tau.ac.il/~gweiss/; sha256 8e0777f7bd9fb0cd95e181b9e2fb0704e7cd6ab41e8526102a8ce41d1f27b36e]. Current faculty rank and independent-PI basis, and exact provider ownership, remain separately verified; no grant dates become faculty dates."
 "Goren Gordon" = "R-HIER-05: the owned individual profile describes developing curious algorithms and implementing mathematical curiosity models in robots. Literal primary statement: פיתוח אלגוריתמים סקרניים, יישומם ברובוטים סקרניים, כלי הערכת סקרנות מבוססי מודל. [https://www.tau.ac.il/profile/gorengor; sha256 18cb9a9f310b73b0b1c56f991d5061f74452c32f6ac8c77e776fdc4e6edc9399]. Current faculty rank and independent-PI basis, and exact provider ownership, remain separately verified; no grant dates become faculty dates."
+
+[[hosts]]
+host = "engineering.tau.ac.il"
+use = "live"
+purpose = "Official dated engineering handbooks; EE faculty listings in the printed academic editions"
+probe = "https://engineering.tau.ac.il/yedion/2016-17/18"
