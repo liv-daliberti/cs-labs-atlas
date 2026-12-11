@@ -74,3 +74,20 @@ def test_personen_directory_keeps_only_professors_and_no_contacts():
     rows17 = F.tudarmstadt_inf_personen_professors(DIR_2017)
     assert _names(rows17) == ['Jürgen Adamy', 'Jan Peters'] and rows17[1]['titles'] == ['Prof.', 'Ph.D.']
     assert not F.is_paged(DIR_2016) and not F.is_paged(DIR_2017)
+
+
+def test_table_quotes_bind_each_names_own_prefix_and_keep_degree_and_dagger_literal():
+    import zlib
+    import listing_rows as R
+    html = ('<table class="kontaktliste"><tr class="zwischenueberschrift_2"><td>Professuren</td></tr>'
+            '<tr itemtype="http://schema.org/Person"><td><span itemprop="honorificPrefix">Prof.</span> '
+            '<span itemprop="name">Christian <strong>Bischof, Ph.D.</strong></span></td></tr>'
+            '<tr itemtype="http://schema.org/Person"><td><span itemprop="honorificPrefix">Prof. Dr.</span> '
+            '<span itemprop="name">Ada <strong>Example †, Ph.D.</strong></span></td></tr></table>')
+    first, second = F.tudarmstadt_inf_kontaktliste(html)
+    _, flat = R.archived_source_text(zlib.compress(html.encode()), 'text/html')
+    assert first['name_listed'] == 'Christian Bischof'
+    assert R.quote_of(flat, first) == 'Christian Bischof, Ph.D. [...] Prof. [...] Professuren'
+    assert second['name_listed'] == 'Ada Example'
+    assert second['titles'] == ['Prof. Dr.', 'Ph.D.', '†', 'Professuren']
+    assert R.quote_of(flat, second) == 'Ada Example †, Ph.D. [...] Prof. Dr. [...] Professuren'

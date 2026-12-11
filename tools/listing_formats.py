@@ -8305,6 +8305,7 @@ def _tuda_person_row(tr, section):
     nm = tr.select_one('[itemprop="name"]')
     if nm is None:
         return None
+    printed_name = ' '.join(nm.get_text(' ', strip=True).split())
     strong = nm.find('strong')
     prefix = ' '.join(pre.get_text(' ', strip=True).split()) if pre else ''
     if strong is not None:
@@ -8315,9 +8316,11 @@ def _tuda_person_row(tr, section):
         name, _, extra = ' '.join(nm.get_text(' ', strip=True).split()).partition(',')
     dagger = ' †' if '†' in name else ''
     name = name.replace('†', '')
-    titles = [t for t in (prefix, (extra.strip() + dagger).strip(), section) if t]
+    titles = [t for t in (prefix, extra.strip(), dagger.strip(), section) if t]
     a = tr.find('a', itemprop='url') or tr.find('a', href=True)
-    return dict(name_listed=name.strip(), titles=titles, homepage=a['href'].strip() if a else None, division=section or None, profile=None)
+    return dict(name_listed=name.strip(), quote_name=printed_name, titles=titles,
+                homepage=a['href'].strip() if a else None, division=section or None, profile=None,
+                quote_parts=[printed_name] + ([prefix] if prefix else []) + ([section] if section else []))
 
 
 def tudarmstadt_inf_kontaktliste(h):
