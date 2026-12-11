@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import runpy
 import sqlite3
+import urllib.parse
 
 runpy.run_path(str(Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py'), run_name='trusted_school_web_bootstrap')
 import atlas_paths as P
@@ -48,7 +49,16 @@ receipts = []
 new_captures = 0
 stop_reason = 'manifest exhausted'
 for row in rows:
-    assert row['original'].startswith(('http://cs.whu.edu.cn/', 'http://cs.whu.edu.cn:80/', 'https://cs.whu.edu.cn/'))
+    parsed = urllib.parse.urlsplit(row['original'])
+    assert parsed.scheme in ('http', 'https')
+    if parsed.hostname == 'jszy.whu.edu.cn':
+        query = {key.lower(): value for key, value in urllib.parse.parse_qs(parsed.query).items()}
+        assert parsed.path == '/xyjslb.jsp' and query.get('id') in (['2012'], ['2076'])
+        # 2076 is the one actually discovered 2021 pointer. Its historical unit
+        # must be read from the original; neither this ID nor today's 2012 CS
+        # mapping supplies any faculty-year credit.
+    else:
+        assert parsed.hostname == 'cs.whu.edu.cn'
     assert row['timestamp'][:4] in ('2019', '2021', '2022')
     assert len(row['timestamp']) == 14 and row['timestamp'].isdigit()
     assert row.get('cdx_query'), 'Only exact retained CDX-discovered URLs may be fetched'
