@@ -37,6 +37,7 @@ def test_vt_retains_plain_adjunct_names_and_stops_at_unrelated_heading():
     assert [r['name_listed'] for r in rows] == ['Alex Smith', 'Robin Doe']
     assert rows[0]['homepage'] is None and rows[0]['titles'] == ['Adjunct faculty']
     assert rows[1]['homepage'] == '/robin'
+    assert quote_of('Adjunct faculty Alex Smith Robin Doe Emeritus faculty Lee Example', rows[1]) == 'Robin Doe [...] Adjunct faculty'
     assert [r['name_listed'] for r in parse(html, 'vt_emeritus')[1]] == ['Lee Example']
 
 

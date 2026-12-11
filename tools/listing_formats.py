@@ -1498,7 +1498,8 @@ def vt_directory(h, section):
                 link = re.search(r'<a\b[^>]*href=[\'\"]([^\'\"]+)', item, re.I)
                 if name:
                     out.append(dict(name_listed=name, titles=[heading],
-                                    homepage=H.unescape(link.group(1)).strip() if link else None, division=None))
+                                    homepage=H.unescape(link.group(1)).strip() if link else None, division=None,
+                                    quote_parts=[name, heading]))
             continue
         for card, role in re.findall(r'<span\b[^>]*class=[\'\"][^\'\"]*\bvt-list-title\b[^\'\"]*[\'\"][^>]*>(.*?)</span>\s*<p\b[^>]*class=[\'\"][^\'\"]*\bvt-list-description\b[^\'\"]*[\'\"][^>]*>(.*?)</p>', parts[i + 1], re.S | re.I):
             link = re.search(r'<a\b[^>]*href=[\'\"]([^\'\"]+)[\'\"][^>]*>(.*?)</a>', card, re.S | re.I)
@@ -3789,7 +3790,10 @@ def eth_itet_h2(h):
         wrap = h2.find_parent(class_='text-image') or h2.parent
         link = wrap.find('a', href=re.compile(r'person-detail'))
         lab = next((a for a in wrap.find_all('a', href=re.compile(r'^https?://')) if not re.search(r'person-detail|\.pdf|[Ff]actsheet|mailto', a['href'] + a.get_text()) and 'ethz.ch/content/dam' not in a['href']), None)
-        out.append(dict(name_listed=raw[m.end():].strip(), titles=[m.group(0).strip()], homepage=lab['href'] if lab else None, division=None, profile=link['href'] if link else None))
+        printed = ' '.join(h2.get_text(' ', strip=True).split())
+        out.append(dict(name_listed=raw[m.end():].strip(), quote_name=printed, quote_parts=[printed],
+                        titles=[m.group(0).strip()], homepage=lab['href'] if lab else None,
+                        division=None, profile=link['href'] if link else None))
     return out
 
 
@@ -4012,6 +4016,7 @@ def nju_webplus_lists(h):
             continue
         titles = [heading or category] + [t for t in tags if t != (heading or category)]
         out.append(dict(name_listed=name, quote_name=' '.join(printed.split()), titles=[t for t in titles if t],
+                        quote_parts=[' '.join(printed.split()), *([heading or category] if heading or category else [])],
                         profile=a['href'].strip(), homepage=None, division=None))
     return out
 

@@ -18,6 +18,7 @@ def test_english_roster_category_article_is_not_a_person():
         ('Jingcheng Liu', ['Associate Professors']),
     ]
     assert rows[0]['profile'] == '/cs_en/person/page.htm'
+    assert LR.quote_of('Associate Professors Jingcheng Liu associate professors', rows[0]) == 'Jingcheng Liu [...] Associate Professors'
 
 
 @pytest.mark.parametrize(('title', 'rank'), [

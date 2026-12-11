@@ -18,10 +18,12 @@ def test_infk_new_bold_era_and_emeriti():
 
 
 def test_itet_prof_heading_needs_charter_rank_word():
+    from listing_rows import quote_of
     html = '<div class="text-image"><h2><b>Prof. Luca Benini</b></h2><p><a href="/the-department/people-a-z/person-detail.luca-benini.html">Contact details</a></p></div><h2>Footer</h2>'
     rows = parse(html, 'eth_itet_h2')[1]
     assert rows[0]['name_listed'] == 'Luca Benini' and rows[0]['titles'] == ['Prof.']
     assert rank_of(rows[0]['titles'], {'ladder': r'\bprof\b'}) == 'ladder'
+    assert quote_of('Prof. Luca Benini Contact details', rows[0]) == 'Prof. Luca Benini'
 
 
 def test_itet_any_reads_h2_blocks_and_comma_table_rows():
