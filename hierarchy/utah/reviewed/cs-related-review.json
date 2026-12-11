@@ -17,8 +17,8 @@
   "SCI"
  ],
  "counts": {
-  "accepted": 46,
-  "pending_source_coverage": 128,
+  "accepted": 51,
+  "pending_source_coverage": 123,
   "census_alias": 3,
   "research_or_other_rank": 3,
   "faculty_not_computing": 1
@@ -1825,8 +1825,8 @@
    "name": "Chun Yuan",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (RAD listing, professor rank) with 30 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/00/4572-1"
@@ -1842,10 +1842,97 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Utah, Department of Radiology and Imaging Sciences, Salt Lake City, UT, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5008769328"
+     ],
+     "school_works": 27,
+     "dblp_indexed": 1,
+     "share": 0.037,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5101456902",
+       "why": "namesake: ORCID 0000-0002-3590-6676, not the busiest ORCID 0000-0002-6154-5106",
+       "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5102739362",
+       "why": "namesake: ORCID 0009-0009-1134-0442, not the busiest ORCID 0000-0002-6154-5106",
+       "n": 6
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5008769328",
+       "basis": "full name: Chun Yuan",
+       "works": 27,
+       "dblp_indexed": 1,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Chun Yuan",
+        "C. Yuan"
+       ],
+       "orcids": [
+        "0000-0002-6154-5106"
+       ],
+       "venues": [
+        "American Journal of Neuroradiology",
+        "Stroke",
+        "Journal of Magnetic Resonance Imaging"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4412852476",
+         "year": 2025,
+         "title": "RemInD: Remembering Anatomical Variations for Interpretable Domain Adaptive Medical Image Segmentation",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2415891810",
+         "year": 2016,
+         "title": "Added Value of Vessel Wall Magnetic Resonance Imaging in the Differentiation of Moyamoya Vasculopathies in a Non-Asian Cohort",
+         "venue": "Stroke"
+        },
+        {
+         "oa": "https://openalex.org/W2763964027",
+         "year": 2017,
+         "title": "Added Value of Vessel Wall Magnetic Resonance Imaging for Differentiation of Nonocclusive Intracranial Vasculopathies",
+         "venue": "Stroke"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "RAD",
+     "url": "https://www.bme.utah.edu/profile/?unid=u6004102",
+     "sha256": "c05db476afe52d4d0c386609b77f9d88c5f5ec95f1015a59d0018711eadcf8fb",
+     "observed": "20261211",
+     "quote": "He currently serves as a Professor and Vice Chair for Research in the Department of Radiology and Imaging Sciences",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -1867,17 +1954,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Cláudio T. Silva",
@@ -2409,8 +2486,8 @@
    "name": "Frédéric Noo",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (RAD listing, professor rank) with 7 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/61/468"
@@ -2423,10 +2500,93 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": null
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5014058139"
+     ],
+     "school_works": 57,
+     "dblp_indexed": 6,
+     "share": 0.105,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5014058139",
+       "basis": "full name: Frédéric Noo",
+       "works": 57,
+       "dblp_indexed": 6,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Frédéric Noo",
+        "Frederic Noo",
+        "F Noo"
+       ],
+       "orcids": [
+        "0000-0002-5417-3439"
+       ],
+       "venues": [
+        "Medical Physics",
+        "SPIE Medical Imaging: Physics of Medical Imaging",
+        "Physics in Medicine and Biology"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2304288345",
+         "year": 2016,
+         "title": "Importance of the grayscale in early assessment of image quality gains with iterative CT reconstruction",
+         "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE"
+        },
+        {
+         "oa": "https://openalex.org/W2306226374",
+         "year": 2016,
+         "title": "Assessing nodule detection on lung cancer screening CT: the effects of tube current modulation and model observer selection on detectability maps",
+         "venue": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2280092112",
+         "year": 2016,
+         "title": "Technical Note: FreeCT_wFBP: A robust, efficient, open‐source implementation of weighted filtered backprojection for helical, fan‐beam CT",
+         "venue": "Medical Physics"
+        },
+        {
+         "oa": "https://openalex.org/W2296980851",
+         "year": 2016,
+         "title": "Extended ellipse-line-ellipse trajectory for long-object cone-beam imaging with a mounted C-arm system",
+         "venue": "Physics in Medicine and Biology"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "RAD",
+     "url": "https://medicine.utah.edu/faculty/frederic-noo",
+     "sha256": "700514a6988b53d39af6248aab894bb879a8461e4c716a62bae2174f0cec2052",
+     "observed": "20261211",
+     "quote": "Professor, Tenured",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -2445,17 +2605,7 @@
     "matched_by": [
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Gang Liu",
@@ -6003,8 +6153,8 @@
     "Thomas E. Cheatham III"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (PHARM listing, professor rank) with 17 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/55/2015"
@@ -6017,10 +6167,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": null
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5020579549"
+     ],
+     "school_works": 59,
+     "dblp_indexed": 15,
+     "share": 0.254,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5020579549",
+       "basis": "full name: Thomas E. Cheatham",
+       "works": 59,
+       "dblp_indexed": 15,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Thomas E. Cheatham",
+        "Thomas Cheatham",
+        "Thomas E. Cheatham III"
+       ],
+       "orcids": [
+        "0000-0003-0298-3904"
+       ],
+       "venues": [
+        "Journal of Chemical Theory and Computation",
+        "The Journal of Physical Chemistry B",
+        "Journal of Chemical Information and Modeling"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2416132530",
+         "year": 2016,
+         "title": "Using Wavelet Analysis To Assist in Identification of Significant Events in Molecular Dynamics Simulations",
+         "venue": "Journal of Chemical Information and Modeling"
+        },
+        {
+         "oa": "https://openalex.org/W2570791220",
+         "year": 2017,
+         "title": "Influence of BII Backbone Substates on DNA Twist: A Unified View and Comparison of Simulation and Experiment for All 136 Distinct Tetranucleotide Sequ",
+         "venue": "Journal of Chemical Information and Modeling"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2336007834",
+         "year": 2016,
+         "title": "Abstract A34: EWS/FLI regulates transcriptional activation in Ewing sarcoma via length dependent GGAA microsatellites",
+         "venue": "Cancer Research"
+        },
+        {
+         "oa": "https://openalex.org/W2346187388",
+         "year": 2016,
+         "title": "Transitions of Double-Stranded DNA Between the A- and B-Forms",
+         "venue": "The Journal of Physical Chemistry B"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "PHARM",
+     "url": "https://pharmacy.utah.edu/staff/thomas-e-cheatham",
+     "sha256": "09f34289a4aad0bb5041e3ab4bb6c3037354bc80e506183f202245313da35153",
+     "observed": "20261211",
+     "quote": "Professor - Medicinal Chemistry",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -6041,17 +6273,7 @@
     "matched_by": [
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Tian Zhang",
@@ -6539,8 +6761,8 @@
    "name": "Xianfeng Terry Yang",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CEE listing, professor rank) with 33 DBLP records 2016-2026; share test cannot measure (0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids))",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/258/0454"
@@ -6556,10 +6778,48 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "University of Utah, Salt Lake City, UT, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [],
+     "school_works": 0,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5003080721",
+       "why": "works end 2023, before the first listing (2026)",
+       "n": 46,
+       "raw": [
+        "Xianfeng Yang",
+        "Xianfeng Terry Yang"
+       ]
+      }
+     ],
+     "authors": [],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CEE",
+     "url": "https://profiles.faculty.utah.edu/u6013973",
+     "sha256": "18a5b020c71d5b061f47dd4503b2caa5f69f63c6c86db788e14703dbdd36d2b4",
+     "observed": "20261211",
+     "quote": "Assistant Professor University of Utah, Civil & Environmental Engineering21 Aug 2017 - 31 Jul 2022",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -6583,17 +6843,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Xiang Feng",
@@ -9329,16 +9579,180 @@
     "Li, Chenglu"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDPS listing, professor rank); computing-share test passes: 38 of 62 school works DBLP-indexed (share 0.61; 3 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5000207892",
+      "https://openalex.org/A5107749940",
+      "https://openalex.org/A5147053765"
+     ],
+     "school_works": 62,
+     "dblp_indexed": 38,
+     "share": 0.613,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5000207892",
+       "basis": "candidate author id",
+       "works": 53,
+       "dblp_indexed": 35,
+       "years": [
+        2023,
+        2026
+       ],
+       "names": [
+        "Chenglu Li",
+        "Li, Chenglu"
+       ],
+       "orcids": [
+        "0000-0002-1782-0457"
+       ],
+       "venues": [
+        "British Journal of Educational Technology",
+        "ACM Conference on Learning @ Scale (L@S)",
+        "Journal of Learning Analytics"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4387427595",
+         "year": 2023,
+         "title": "Retrieval-augmented Generation to Improve Math Question-Answering: Trade-offs Between Groundedness and Human Preference",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W4392197913",
+         "year": 2024,
+         "title": "Investigating the relationship between math literacy and linguistic synchrony in online mathematical discussions through large‐scale data analytics",
+         "venue": "British Journal of Educational Technology"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4387908957",
+         "year": 2023,
+         "title": "Applying Learning Analytics Approaches to Detect and Track Students' Cognitive States During Virtual Problem-Solving Activities",
+         "venue": "Advances in educational technologies and instructional design book series"
+        },
+        {
+         "oa": "https://openalex.org/W4399488517",
+         "year": 2024,
+         "title": "ISEA: Instructor-in-the-loop Student Engagement Analytics via FAccT AI",
+         "venue": "Proceedings."
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5107749940",
+       "basis": "full name: Chenglu Li",
+       "works": 6,
+       "dblp_indexed": 3,
+       "years": [
+        2025,
+        2026
+       ],
+       "names": [
+        "Chenglu Li"
+       ],
+       "orcids": [
+        "0000-0002-1782-0457"
+       ],
+       "venues": [
+        "International Journal of Human-Computer Interaction",
+        "IEEE International Conference on Big Data (BigData)",
+        "The Internet and Higher Education"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7134163636",
+         "year": 2025,
+         "title": "Tackling Low-Resource K-12 Hand-Drawn Mathematics VQA: Unified Regularization with Compute-Aware Expert Token Architecture",
+         "venue": "IEEE International Conference on Big Data (BigData)"
+        },
+        {
+         "oa": "https://openalex.org/W7124691768",
+         "year": 2026,
+         "title": "Fair AI in educational predictions: A multi-group fairness approach using reinforcement learning",
+         "venue": "The Internet and Higher Education"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7117890766",
+         "year": 2025,
+         "title": "GAI4DE: Harnessing the Design Process to Integrate GAI into Design Studios",
+         "venue": "International Journal of Human-Computer Interaction"
+        },
+        {
+         "oa": "https://openalex.org/W7168297982",
+         "year": 2026,
+         "title": "Balancing AI responsibility with privacy, safety, and utility: Unlearning in large language models for mathematics education",
+         "venue": "Computers and Education Artificial Intelligence"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5147053765",
+       "basis": "full name: Chenglu Li",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Chenglu Li"
+       ],
+       "orcids": [],
+       "venues": [
+        "IEEE International Conference on Healthcare Informatics (ICHI)"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7202252794",
+         "year": 2026,
+         "title": "FreqSAD-Seg: Frequency-Aware Semantic Alignment Distillation for Text-Free Medical Image Segmentation",
+         "venue": "IEEE International Conference on Healthcare Informatics (ICHI)"
+        },
+        {
+         "oa": "https://openalex.org/W7202262660",
+         "year": 2026,
+         "title": "GCFSeg: Text-Guided Pulmonary Infection Segmentation for Clinical Decision Support via Adaptive Frequency-Domain Feature Decoupling",
+         "venue": "IEEE International Conference on Healthcare Informatics (ICHI)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDPS",
+     "url": "https://profiles.faculty.utah.edu/u6053305",
+     "sha256": "c3b9b753f4b2c500c84ac89c333a15b53636c8de52ef8af72321f5065b767543",
+     "observed": "20261211",
+     "quote": "Assistant Professor Educational Psychology15 Aug 2023 - present",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -9363,17 +9777,7 @@
      2023,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Brian Zenger",
