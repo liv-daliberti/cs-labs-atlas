@@ -14,7 +14,7 @@ def test_legacy_academic_staff_page_preserves_literal_role_and_names():
         dict(name_listed='Anderson, Ross', titles=['Prof'], quote_name='Anderson, Prof Ross',
              homepage='/~rja14/', division='Academic staff'),
         dict(name_listed='Beresford, Alastair', titles=['Academic staff'], quote_name='Beresford, Dr Alastair',
-             homepage='/~arb33/', division='Academic staff'),
+             homepage='/~arb33/', division='Academic staff', quote_parts=['Beresford, Dr Alastair', 'Academic staff']),
     ]
     assert F.cambridge_academic_staff(html.replace('Academic staff</title>', 'People</title>')) == []
 
@@ -30,7 +30,7 @@ def test_historical_titles_do_not_lose_source_quotes():
     rows = F.cambridge_academic_staff(html)
     flat = 'Computer Laboratory: Academic staff Anderson, Prof Ross Beresford, Dr Alastair'
     assert [quote_of(flat, row) for row in rows] == [
-        'Anderson, Prof Ross', 'Beresford, Dr Alastair',
+        'Anderson, Prof Ross', 'Beresford, Dr Alastair [...] Academic staff',
     ]
 
 

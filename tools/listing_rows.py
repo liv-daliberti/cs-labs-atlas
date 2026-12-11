@@ -138,22 +138,23 @@ def quote_of(flat, e, raw=None):
         return quote if (quote and quote in flat and e['name_listed'] in quote
                          and all(t in quote for t in e['titles'])) else None
     shown = e.get('quote_name') or e['name_listed']  # a format whose page prints the name in another order than name_listed (CMU CSD 2016-2018: 'Acar Umut' in two cells) names the printed form
-    i = flat.find(shown)
-    if i < 0:
+    if not shown:
         return None
-    end = i + len(shown)
-    for t in e['titles']:
-        j = flat.find(t, end)
-        if j >= 0 and j - end < 400:
-            end = j + len(t)
-    quote = flat[i:end]
-    if all(t in quote for t in e['titles']):
-        return quote
-    # Banded lists print the role before the names; navigation can also repeat
-    # a name far before its card. Keep each claimed title in the evidence, using
-    # explicit omissions rather than silently returning a name-only quote.
-    parts = [shown] + list(dict.fromkeys(t for t in e['titles'] if t))
-    return ' [...] '.join(parts) if all(part in flat for part in parts) else None
+    start = 0
+    while (i := flat.find(shown, start)) >= 0:
+        end = i + len(shown)
+        for t in e['titles']:
+            j = flat.find(t, end)
+            if j >= 0 and j - end < 400:
+                end = j + len(t)
+        quote = flat[i:end]
+        if all(t in quote for t in e['titles']):
+            return quote
+        start = i + len(shown)
+    # A formatter can supply quote_parts only after binding a preceding role
+    # heading or a distant card title to this person. Unrelated page-wide words
+    # cannot turn a name-only excerpt into evidence of an academic title.
+    return None
 
 
 def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=None):
@@ -718,7 +719,7 @@ def main(key, out_dir=None, live_manifest=None):
             continue
         # a paged directory (R3, Georgia Tech friction 10) is one listing: the plan row's capture is page 0, plan_pages holds the other pages' captures
         pages = [r[0] for r in c.execute('select capture_url from plan_pages where slot=? and year=? and half=? order by page', (slot, year, half))] if has_pages else []
-        parsed_entries = 0
+        parsed_entries, quoted_entries = 0, 0
         for cap in [cap] + pages:
             saved = c.execute('select raw_zlib, sha256, text, wayback_timestamp from captures where capture_url=?', (cap,)).fetchone()
             if saved is None:
@@ -750,15 +751,16 @@ def main(key, out_dir=None, live_manifest=None):
             if not es:
                 n['captures_without_entries'] += 1; print(json.dumps(dict(no_entries=cap, fmt=fmt)), flush=True)
             for e in es:
+                q = quote_of(flat, e, h)
+                if not q:
+                    n['entries_without_quote'] += 1; continue
+                quoted_entries += 1
                 # A school-wide listing can supply one department's rows without
                 # making every other discipline ladder faculty in that department.
                 # Filter here, after capture usability and all-page completeness.
                 if slot in title_filters and not any(title_filters[slot].search(t) for t in e['titles']):
                     n['entries_outside_title_filter'] += 1
                     continue
-                q = quote_of(flat, e, h)
-                if not q:
-                    n['entries_without_quote'] += 1; continue
                 dt = [t for t in e['titles'] if tm.get(dept, re.compile('.')).search(t)]
                 (side_rows if slot in coverage_only else rows).append(dict(name=given_first(e['name_listed']), name_listed=e['name_listed'], dept=dept, slot=slot, kind=kind_of.get(slot), year=int(obs[:4]),
                                  half=half, observed=obs, titles=e['titles'], dept_title=dt, rank=listing_rank(e['titles'], dt, kind_of.get(slot), rw, e.get('appointment_note'), int(obs[:4])), division=e.get('division'),
@@ -768,6 +770,8 @@ def main(key, out_dir=None, live_manifest=None):
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
         if parsed_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
             cov[dept][year][f'{slot} {half}'] = 'unusable: capture parses zero faculty entries'
+        elif quoted_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
+            cov[dept][year][f'{slot} {half}'] = 'unusable: no faculty entries have complete source quotes'
     if c:
         c.close()
     live, live_counts, live_coverage = live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=live_manifest)

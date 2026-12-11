@@ -53,6 +53,11 @@ def test_a_saved_first_page_is_partial_and_corrupt_bytes_supply_no_rows(tmp_path
     assert len(json.loads((trial / 'rows.json').read_text())) == 1
     assert json.loads((trial / 'rows.json').read_text())[0]['quote_name'] == shown
     assert json.loads((trial / 'coverage.json').read_text())['CS']['2026']['Faculty H2'].startswith('partial:')
+    monkeypatch.setattr(R.LF, 'is_paged', lambda html: False)
+    monkeypatch.setattr(R.LF, 'parse', lambda *args: ('fixture', [dict(name_listed=name, quote_name=shown, titles=['Unprinted rank'])]))
+    R.main('u', out_dir=trial)
+    assert json.loads((trial / 'rows.json').read_text()) == []
+    assert 'complete source quotes' in json.loads((trial / 'coverage.json').read_text())['CS']['2026']['Faculty H2']
     with sqlite3.connect(db) as con:
         con.execute('update captures set raw_zlib=?', (zlib.compress(b'changed'),))
     R.main('u', out_dir=trial)
@@ -61,7 +66,7 @@ def test_a_saved_first_page_is_partial_and_corrupt_bytes_supply_no_rows(tmp_path
 
 
 def test_quote_retains_a_preceding_role_without_including_contact_details():
-    entry = dict(name_listed='曹家浩', quote_name='曹 家浩', titles=['助理研究员'])
+    entry = dict(name_listed='曹家浩', quote_name='曹 家浩', titles=['助理研究员'], quote_parts=['曹 家浩', '助理研究员'])
     assert quote_of('助理研究员： contact@example.edu 曹 家浩', entry) == '曹 家浩 [...] 助理研究员'
 
 
@@ -72,4 +77,9 @@ def test_quote_cannot_support_a_title_absent_from_the_source():
 def test_navigation_copy_of_a_name_does_not_silently_drop_the_title():
     flat = 'Ada Able ' + 'navigation ' * 100 + 'Ada Able Associate Professor'
     quote = quote_of(flat, dict(name_listed='Ada Able', titles=['Associate Professor']))
-    assert quote == 'Ada Able [...] Associate Professor'
+    assert quote == 'Ada Able Associate Professor'
+
+
+def test_quote_does_not_borrow_a_distant_other_persons_title():
+    flat = 'Ada Able Staff ' + 'navigation ' * 100 + 'Bob Baker Professor'
+    assert quote_of(flat, dict(name_listed='Ada Able', titles=['Professor'])) is None

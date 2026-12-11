@@ -1408,6 +1408,8 @@ def cambridge_academic_staff(h):
                      homepage=link['href'] if link else None, division='Academic staff')
         if printed != person:
             entry['quote_name'] = printed
+        if not rank:
+            entry['quote_parts'] = [printed, 'Academic staff']
         out.append(entry)
     return out
 
@@ -2183,11 +2185,12 @@ def tsinghua_insc_bands(h):
             shown = clean(a.get_text(' ', strip=True))
             name = shown.replace(' ', '')
             if name:
-                out.append(dict(name_listed=name, quote_name=shown, titles=[band], profile=a['href'], homepage=None, division=None)); seen.add(name)
+                out.append(dict(name_listed=name, quote_name=shown, titles=[band], profile=a['href'], homepage=None, division=None,
+                                quote_parts=[shown, band])); seen.add(name)
         rest = clean(' '.join(t for t in p.find_all(string=True) if t.find_parent('a') is None and t.find_parent('strong') is None).replace('\xa0', ' '))
         for tok in rest.split():
             if tok not in seen and re.fullmatch(r'[\u4e00-\u9fff]{2,4}', tok):
-                out.append(dict(name_listed=tok, titles=[band], profile=None, homepage=None, division=None))
+                out.append(dict(name_listed=tok, titles=[band], profile=None, homepage=None, division=None, quote_parts=[tok, band]))
     return out
 
 
@@ -8634,7 +8637,7 @@ def brown_people_faculty(h):
         shown = clean(str(name))
         titles = [title] if ranked else [title, context]
         out.append(dict(name_listed=shown, titles=titles, profile=name['href'], homepage=None, division=context or None,
-                        **({'quote_parts': [shown, *titles]} if not ranked else {})))
+                        quote_parts=[shown, *titles]))
     return out
 
 
