@@ -167,7 +167,7 @@ url = "https://www.colorado.edu/cs/faculty-staff-directory"
   kind = "main"
   url = "www.colorado.edu/cs/faculty-staff-directory"
   from = "20201221"
-  to = "20241231"
+  to = "20240831"
   format = "cuboulder_cs_people_table"
   [[departments.listings]]
   slot = "CS emeritus faculty"
@@ -191,11 +191,17 @@ url = "https://www.colorado.edu/cs/faculty-staff-directory"
   format = "cuboulder_cs_profile"
   link_fields = ["profile"]
   link_match = '^(?:https?://www\.colorado\.edu)?/cs/[a-z][a-z-]+$'
-  max_people_per_half = 100
+  max_people_per_half = 40
+  prefix = false
 
   [[departments.listing_groups]]
-  name = "Drupal 7 people tables 2016-2024"
+  name = "Drupal 7 people tables 2016-2020-09 (one table of all groups; emeritus only inside the 2016-17 table)"
   from = "20160101"
+  to = "20200930"
+  slots = ["CS faculty and staff directory"]
+  [[departments.listing_groups]]
+  name = "Drupal 7 people tables 2020-10 to 2024 (directory plus emeritus page)"
+  from = "20201001"
   to = "20241231"
   slots = ["CS faculty and staff directory", "CS emeritus faculty"]
 
@@ -255,8 +261,8 @@ path = "stores/cuboulder"
 
 [[hosts]]
 host = "www.colorado.edu"
-use = "live"
-purpose = "Computer Science, ECEE, ATLAS, Information Science, Applied Mathematics sites (faculty directories)"
+use = "wayback-only"
+purpose = "2026-12-11 js_render_capture recorded a challenge; the match is the search form's recaptcha api.js, logged as a tool issue; no further live reads needed. Computer Science, ECEE, ATLAS, Information Science, Applied Mathematics sites (faculty directories). Computer Science, ECEE, ATLAS, Information Science, Applied Mathematics sites (faculty directories)"
 probe = "https://www.colorado.edu/cs/faculty-staff-directory"
 
 [[hosts]]
