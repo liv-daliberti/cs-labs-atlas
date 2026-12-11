@@ -212,3 +212,15 @@ host = "sci.rutgers.edu"
 use = "live"
 purpose = "Verified official roster or directory origin"
 probe = "https://sci.rutgers.edu/staff-directory"
+
+[[hosts]]
+host = "www.rutgers.edu"
+use = "live"
+probe = "https://www.rutgers.edu/academics/catalogs-archive-rutgers-new-brunswick"
+purpose = "Official archive index for dated catalogs"
+
+[[hosts]]
+host = "catalogs.rutgers.edu"
+use = "live"
+probe = "https://catalogs.rutgers.edu/generated/nb-ug_1517/index.html"
+purpose = "Official dated faculty catalogs; original receipts and incomplete encoding cases retained"
