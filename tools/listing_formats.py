@@ -10192,7 +10192,12 @@ def korea_professor_page_proof(h):
     labels = {e['division'] for e in entries}
     if len(labels) != 1 or current < 1:
         raise ValueError('Korea faculty page lacks one source-bound category')
-    return dict(page=current, total=max(numbers), category=labels.pop(), entries=len(entries))
+    category = labels.pop()
+    dept = {'Dept of Computer science and Engineering': 'CSE', 'Dept of Artificial Intelligence': 'AI',
+            'Full-time Professors': 'SEC', 'Adjunct Professors': 'SEC', 'Visiting Professors': 'SEC'}.get(category)
+    if dept is None:
+        raise ValueError('Korea faculty category does not identify a reviewed department')
+    return dict(page=current, total=max(numbers), category=category, entries=len(entries), dept=dept)
 
 
 def korea_professor_pages_complete(proofs, categories, dept):

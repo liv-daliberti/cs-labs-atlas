@@ -222,7 +222,12 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 if fmt == 'smu_rendered_faculty' and 'smu-faculty-cards' in html:
                     smu_pages.append(LF.smu_rendered_page_proof(html))
                 if fmt == 'korea_professor_cards':
-                    korea_pages.append(LF.korea_professor_page_proof(html))
+                    proof = LF.korea_professor_page_proof(html)
+                    if proof['dept'] != dept:
+                        raise ValueError(f'Korea faculty page belongs to {proof["dept"]}, not {dept}')
+                    korea_pages.append(proof)
+                if fmt == 'korea_data_science_head' and dept != 'DS':
+                    raise ValueError('Korea Data Science head evidence belongs only to DS')
                 flat = ' '.join(' '.join(t for _, t in html_extract.blocks(data, ct, url)).split())
                 n[f'live_captures_{fmt}'] += 1
                 for entry in entries:

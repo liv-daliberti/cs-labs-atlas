@@ -120,6 +120,12 @@ def test_korea_import_rejects_a_first_page_even_if_reviewed_count_matches(tmp_pa
         import_live(tmp_path, monkeypatch, source, [korea(category, total=2)])
 
 
+def test_partial_korea_source_cannot_assign_cs_members_to_ai(tmp_path, monkeypatch):
+    source = dict(dept='AI', slot='Faculty', format='korea_professor_cards', complete=False, expected_entries=1)
+    with pytest.raises(ValueError, match='belongs to CSE, not AI'):
+        import_live(tmp_path, monkeypatch, source, [korea('Dept of Computer science and Engineering')])
+
+
 def test_data_science_head_preserves_printed_name_and_cannot_prove_full_roster(tmp_path, monkeypatch):
     html = '<div class="major-intro"><p class="prof-tit">Head of the Data Science<br>Prof. yondohn Chung</p></div>'
     row, = F.korea_data_science_head(html)
