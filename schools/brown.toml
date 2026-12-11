@@ -260,3 +260,14 @@ host = "repository.library.brown.edu"
 use = "live"
 purpose = "Brown Digital Repository, thesis repository (robots-checked; not read at stage 0)"
 probe = "https://repository.library.brown.edu/"
+
+[repository]
+name = "Brown Digital Repository (repository.library.brown.edu; Islandora/Fedora; through OpenAlex and CORE until a stage-8 adapter)"
+pattern = '''repository\.library\.brown\.edu|Brown\s+Digital\s+Repository|bdr\.brown\.edu|doi\.org/10\.7301/'''
+
+[thesis]
+kind = "none"
+base_url = "https://repository.library.brown.edu/"
+endpoints = []
+robots = "allowed"
+note = "Brown Digital Repository holds Brown theses and dissertations. robots.txt read 2026-12-10 by tools/school_hosts.py: allowed, Crawl-delay 30, no group names our crawler. It is not a DSpace or DataCite endpoint, so no thesis adapter is enabled at stage 1; theses are read through OpenAlex and CORE until a stage-8 adapter is written."
