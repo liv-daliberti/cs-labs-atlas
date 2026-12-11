@@ -33,6 +33,11 @@ def main(args):
     # parameters, which exact rank-specific CDX queries may not discover.
     url = 'http://cs.whu.edu.cn/teacher.aspx'
     primary_parent = None
+    exact = False
+    if args.kind == 'database_course_team':
+        url = 'https://db.whu.edu.cn/e8_af_be_e7_a8_8b_e7_bb_84_e6_88_90_e5_91_98.html'
+        exact = True
+        primary_parent = dict(url=url, provenance='Exact official database-course team URL independently inspected by root; current page names 曾慧/李文海/王黎维 as associate professors. A lead only, with no historical calendar credit.')
     if args.kind == 'faculty_portal':
         parent_db = P.data('school-captures.sqlite', 'whu', root=P.SCRATCH / 'top25-labs-20261107', layout='split')
         parent_sha = '7f774d70914b97444b625626ae4eebb1a1c7384446b5e744ae90395d50fe3fa4'
@@ -52,15 +57,15 @@ def main(args):
         primary_parent = dict(url=parent_url, source_db=str(parent_db), sha256=parent_sha,
                               fetched_at=fetched_at, subject_title=title, source_file=str(parent_file))
         url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, '', ''))
-    print('BOUNDED_PREFIX_CDX', url, '2021', flush=True)
-    rows = W.cdx_rows(db, url, exact=False, frm='2021', to='2021')
+    print('BOUNDED_CDX', url, '2021', 'exact=' + str(exact), flush=True)
+    rows = W.cdx_rows(db, url, exact=exact, frm='2021', to='2021')
     relevant = rows
     if args.kind == 'faculty_portal':
         relevant = [row for row in rows if urllib.parse.parse_qs(
             urllib.parse.urlsplit(row['original']).query).get('id') == ['2012']]
     result = dict(school='whu', source_checkpoint=str(source), source_sha256=args.source_sha256,
                   snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], private_database=str(private),
-                  query=dict(url=url, exact=False, frm='2021', to='2021'),
+                  query=dict(url=url, exact=exact, frm='2021', to='2021'),
                   source_kind=args.kind, primary_parent=primary_parent,
                   rows=rows, count=len(rows), relevant_rows=relevant, relevant_count=len(relevant),
                   response_may_be_truncated=len(rows) >= 30000,
@@ -74,5 +79,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-database', type=Path, required=True)
     parser.add_argument('--source-sha256', required=True)
-    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal'], default='legacy_roster')
+    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team'], default='legacy_roster')
     main(parser.parse_args())
