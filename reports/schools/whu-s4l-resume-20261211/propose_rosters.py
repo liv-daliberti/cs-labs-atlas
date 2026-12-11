@@ -104,7 +104,7 @@ def main(args):
                   baseline_unresolved_people=len(needed),
                   proposed_fully_closed_people=sum(not x['remaining_unproven_years'] for x in proposals.values()),
                   independent_review='pending', canonical_writes=False,
-                  limitations='Same-year literal professor rows only; no interval, identity, rank change or paper-admission override is granted.')
+                  limitations='Same-year literal professor/associate-professor rows only; lecturer rows grant nothing. No interval, identity, rank change or paper-admission override is granted.')
     (args.out / 'source-proposal.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({k: v for k, v in result.items() if k not in ('source_documents', 'proposals')}, ensure_ascii=False))
 
