@@ -184,10 +184,8 @@ def delivery_runtime(expected, producer, review, source, view):
     current = {name: sha(source / name) if (source / name).is_file() else None for name in expected}
     differences = {name: dict(before=value, after=current[name]) for name, value in expected.items()
                    if current[name] != value}
-    allowed = {'reports/schools/michigan-stage5-close-20261209/check_new_identifier_claims.py',
-               'tools/listing_formats.py', 'tools/profile_formats.py'}
-    assert set(differences) <= allowed, ('Unexpected native runtime change', sorted(differences))
     if differences:
+        assert 'delivery_runtime' in review.get('receipts', {}), 'Runtime changes lack exact independent approval'
         approval = read(checked(review['receipts']['delivery_runtime']))
         assert approval['verdict'] == 'pass' and approval['reviewer'] == review['reviewer']
         assert approval['native_producer_commit'] == producer

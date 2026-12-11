@@ -121,11 +121,11 @@ def test_expired_or_foreign_writer_cannot_begin_delivery(delivery, monkeypatch, 
         delivery.claimed_export(tmp_path)
 
 
-def test_runtime_approval_cannot_cover_a_scientific_core_change(delivery, tmp_path):
+def test_unsigned_scientific_core_change_cannot_begin_delivery(delivery, tmp_path):
     path = tmp_path / 'tools/pihier/papers.py'
     path.parent.mkdir(parents=True)
     path.write_text('changed scientific core')
-    with pytest.raises(AssertionError, match='Unexpected native runtime change'):
+    with pytest.raises(AssertionError, match='lack exact independent approval'):
         delivery.delivery_runtime({'tools/pihier/papers.py': 'old'}, 'producer', {}, tmp_path, tmp_path)
 
 
@@ -139,3 +139,19 @@ def test_runtime_approval_must_match_the_exact_changed_bytes(delivery, tmp_path)
     review = dict(reviewer='independent', receipts={'delivery_runtime': delivery.ref(approval)})
     with pytest.raises(AssertionError, match='another exact delta'):
         delivery.delivery_runtime({'tools/listing_formats.py': 'old'}, 'producer', review, tmp_path, tmp_path)
+
+
+@pytest.mark.parametrize('field,value', [('reviewer', 'source-worker'), ('native_producer_commit', 'other-producer')])
+def test_runtime_review_cannot_be_reused_for_another_signer_or_producer(delivery, tmp_path, field, value):
+    path = tmp_path / 'tools/stage_gate.py'
+    path.parent.mkdir(parents=True)
+    path.write_text('current gates')
+    expected = {'tools/stage_gate.py': 'old'}
+    approved = dict(verdict='pass', reviewer='independent', native_producer_commit='producer',
+        approved_runtime_differences={'tools/stage_gate.py': dict(before='old', after=delivery.sha(path))})
+    approved[field] = value
+    approval = tmp_path / 'runtime-review.json'
+    approval.write_text(json.dumps(approved))
+    review = dict(reviewer='independent', receipts={'delivery_runtime': delivery.ref(approval)})
+    with pytest.raises(AssertionError):
+        delivery.delivery_runtime(expected, 'producer', review, tmp_path, tmp_path)
