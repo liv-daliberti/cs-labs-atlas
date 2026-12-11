@@ -8814,3 +8814,54 @@ def tuwien_inf_any(h):
 
 
 FORMATS['tuwien_inf_any'] = (tuwien_inf_any, re.compile(r'w18-media-(?:icon)?person|<h1[^>]*>\s*ProfessorInnen\s*</h1>'))
+
+
+_TUWIEN_RANK = re.compile(r'\bProf\b|Professor|Priv\.?\s*-?\s*Doz|Dozent', re.I)
+_TUWIEN_GONE = re.compile(r'\bi\.\s?R\.|retired|emerit|pensioniert|\bem\.|\bformer\b|\bguest\b|gastprof|gast-prof', re.I)
+
+
+def tuwien_wp_team(h):
+    """TU Wien institute team pages on the TYPO3 'wp' template (www.tuwien.at/<fac>/<inst>/team, 2026). The layouts differ per institute but share a person
+    header: an h2/h3 with class `wpTissPersonNameHeader` (title in `span.wpTitle` and name in `span.wpName` or `strong`, or both printed in the header text) or
+    `wpContentElementTeaserHeader` (name only; the title is the next plain `p`). Only faculty ranks are kept (a title or role naming Prof., Professor,
+    Privatdozent); assistants, senior scientists, staff and students are dropped, and so are retired (i.R., retired), former and guest professors (also by section heading). A person listed twice on one
+    page (head and professor section) is kept once. Contact lines are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    root = soup.find('main') or soup
+    out, seen, section = [], set(), ''
+    for el in root.find_all(['h2', 'h3', 'h4']):
+        cls = ' '.join(el.get('class') or [])
+        is_person = 'wpTissPersonNameHeader' in cls or 'wpContentElementTeaserHeader' in cls or el.select_one('span.wpName')
+        if not is_person:
+            if el.name == 'h2':
+                section = ' '.join(el.get_text().split())
+            continue
+        nm = el.select_one('span.wpName') or el.find('strong')
+        ti = el.select_one('span.wpTitle')
+        full = ' '.join(el.get_text().split())
+        name = ' '.join(nm.get_text().split()) if nm else full
+        title = ' '.join(ti.get_text().split()) if ti else ''
+        if nm and not ti and full != name:
+            title = full.replace(name, '').strip()
+        retired = _TUWIEN_GONE.search(name)
+        name = re.sub(r'^Prof\.?\s*(?:\([^)]*\)\s*)?', '', name).strip() or name
+        if not title:
+            p = el.find_next('p')
+            while p is not None and ('wpCopyright' in (p.get('class') or []) or not p.get_text().strip()):
+                p = p.find_next('p')
+            t = ' '.join(p.get_text().split()) if p is not None else ''
+            if t and not re.search(r'Publications|opens an external|Send email|Call ', t) and len(t) < 160:
+                title = t
+        probe = title if title else name
+        if not _TUWIEN_RANK.search(probe) or _TUWIEN_GONE.search(probe + ' ' + section) or retired:
+            continue
+        if name in seen:
+            continue
+        seen.add(name)
+        a = el.find('a')
+        out.append(dict(name_listed=name, titles=[title] if title else [], homepage=None, division=section or None,
+                        profile=a.get('href') if a and a.get('href') and not a.get('href').startswith(('mailto:', 'tel:')) else None))
+    return out
+
+
+FORMATS['tuwien_wp_team'] = (tuwien_wp_team, re.compile(r'wpTissPersonNameHeader|wpContentElementTeaserHeader'))
