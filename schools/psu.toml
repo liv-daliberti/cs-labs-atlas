@@ -184,19 +184,54 @@ url = "https://www.eecs.psu.edu/departments/faculty-staff-list.aspx"
   to = "20200630"
   format = "psu_eecs_directory_any"
 
-# Pre-2023 Electrical Engineering was a separate school: affiliated (computing as object or method), as Michigan / Stanford EE.
-[[affiliated_units]]
-code = "EE"
-name = "School of Electrical Engineering and Computer Science (electrical engineering faculty, to 2023)"
-url = "https://www.ee.psu.edu/people/faculty"
-listings = ["www.ee.psu.edu/people/faculty"]
+# Electrical Engineering: NOT a separate unit. The School of EECS directory above lists the CSE and EE faculty together in every year 2016-2026 (division line), so EE faculty are in
+# the census through the EECS listing; www.ee.psu.edu/people/faculty has no archived 200 capture at all (exact-URL CDX 2026-12-11), so the former EE unit gave nothing.
 
 # IST: an information school (HCI, cybersecurity, social/organisational informatics next to data science and ML): affiliated, as UMSI and Illinois iSchool.
+# Eras (exact-URL CDX 2026-12-11): ist.psu.edu/directory/faculty 2016-2018 (12 captures, no 2018H1), ist.psu.edu/directory 2019-2025H1 (61), ist.psu.edu/about/directory/faculty 2025-2026 (6).
+# The old ist.psu.edu/about/directory listing has only script-shell captures (2025, 2026).
 [[affiliated_units]]
 code = "IST"
 name = "College of Information Sciences and Technology"
-url = "https://ist.psu.edu/about/directory"
-listings = ["ist.psu.edu/about/directory"]
+url = "https://ist.psu.edu/about/directory/faculty"
+listings = ["ist.psu.edu/directory/faculty", "ist.psu.edu/directory", "ist.psu.edu/about/directory/faculty"]
+
+# Units that the DBLP-affiliation and OpenAlex candidates name (stage 2, 2026-12-11). Eras from exact-URL CDX (discover_listings.py).
+[[affiliated_units]]
+code = "STAT"
+name = "Department of Statistics (Eberly College of Science)"
+url = "https://science.psu.edu/people?department=17&person_type=47"
+listings = ["stat.psu.edu/people/faculty", "science.psu.edu/people?department=17&person_type=47"]
+
+[[affiliated_units]]
+code = "MATH"
+name = "Department of Mathematics (Eberly College of Science)"
+url = "https://math.psu.edu/people"
+listings = ["math.psu.edu/people"]
+
+[[affiliated_units]]
+code = "GEOG"
+name = "Department of Geography (College of Earth and Mineral Sciences)"
+url = "https://www.geog.psu.edu/about/who-we-are/directory"
+listings = ["www.geog.psu.edu/people/faculty", "www.geog.psu.edu/about/who-we-are/directory", "www.geog.psu.edu/research/about-our-faculty/find-faculty-member"]
+
+[[affiliated_units]]
+code = "ME"
+name = "Department of Mechanical Engineering (College of Engineering)"
+url = "https://www.me.psu.edu/department/faculty-list.aspx"
+listings = ["www.me.psu.edu/department/faculty-list.aspx"]
+
+[[affiliated_units]]
+code = "IME"
+name = "Harold and Inge Marcus Department of Industrial and Manufacturing Engineering"
+url = "https://www.ime.psu.edu/department/faculty-list.aspx"
+listings = ["www.ime.psu.edu/department/faculty-list.aspx"]
+
+[[affiliated_units]]
+code = "SCIS"
+name = "Supply Chain and Information Systems (Smeal College of Business)"
+url = "https://www.smeal.psu.edu/scis/people/faculty"
+listings = ["www.smeal.psu.edu/scis/people/faculty"]
 
 [thesis]
 kind = "none"
@@ -262,3 +297,45 @@ host = "etda.libraries.psu.edu"
 use = "live"
 purpose = "ETDA: Penn State electronic theses and dissertations"
 probe = "https://etda.libraries.psu.edu/"
+
+[[hosts]]
+host = "stat.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://stat.psu.edu/people/faculty"
+
+[[hosts]]
+host = "science.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://science.psu.edu/people?department=17&person_type=47"
+
+[[hosts]]
+host = "math.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://math.psu.edu/people"
+
+[[hosts]]
+host = "www.geog.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://www.geog.psu.edu/about/who-we-are/directory"
+
+[[hosts]]
+host = "www.me.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://www.me.psu.edu/department/faculty-list.aspx"
+
+[[hosts]]
+host = "www.ime.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://www.ime.psu.edu/department/faculty-list.aspx"
+
+[[hosts]]
+host = "www.smeal.psu.edu"
+use = "wayback-only"
+purpose = "Affiliated unit faculty listing (stage 2 candidate unit); historical captures"
+probe = "https://www.smeal.psu.edu/scis/people/faculty"
