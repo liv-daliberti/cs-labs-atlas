@@ -4637,10 +4637,9 @@
   "unproven_years": [
    2020,
    2022,
-   2023,
-   2024
+   2023
   ],
-  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2024 has a dated source (kept in unproven_years only because the gate reads proof from deep-gap-evidence, and a partial period would hide the open years): the the SEIEE English School of Software faculty page capture of 2024-12-06 (see gap_ladder). 2020, 2022 and 2023 stay open: CDX for english.seiee.sjtu.edu.cn/english/info/13107.htm (23 captures) and the list page english/list/2129-1-5.htm (12 captures) has none in 2020 or 2022-2023, and the stored CS Chinese roster captures of 2022 and 2023 do not name him. Per-person profile era searched by deep earlier. Not accepted.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143, D-0149): 2024 is proven by the SEIEE English School of Software faculty page capture of 2024-12-06 (gap_year_evidence). 2020, 2022 and 2023 stay open: CDX of english.seiee.sjtu.edu.cn/english/info/13107.htm (23 captures) and list 2129-1-5.htm (12 captures) has none in 2020 or 2022-2023; stored CS Chinese roster captures of 2020, 2022 and 2023 do not name him (the CS roster lists no School of Software staff); his own CS page (cs.sjtu.edu.cn/jiaoshiml/wangdong.html, 2025) gives only '王东 副教授 ... 交叉前沿研究所' with no career span (D-0151); cs.sjtu.edu.cn/PeopleDetail.aspx?id=313 (11 captures 2019-2024) is a different person (Xinbing Wang). Not accepted.",
   "unproven_years_source_review": {
    "reviewed_by": "codex-sjtu-stage9-1124",
    "reviewed_on": "2026-11-24",
@@ -4923,9 +4922,7 @@
   "gap_ladder": {
    "2024": "CLOSED step 2: https://web.archive.org/web/20241206071413id_/https://english.seiee.sjtu.edu.cn/english/info/13107.htm sha256 c83ece75ec1cf026aa2ace6d1b3a82bbb72e3049bced4802f5c29c2464c24dcf quote '王东 WANG Dong M Associate Professor 物联网 Internet of Things' (School of Software list, observed 2024-12-06). Not written as a period because 2020, 2022, 2023 remain open.",
    "2020": [
-    "step 1: CDX of the SEIEE info page 13107 and list page 2129-1-5: no 2020 capture (last 2019-12-31, next 2021-09-25)",
-    "step 2: CS Chinese list captures 2020-02-17 do not name him (CS roster lists no School of Software staff)",
-    "step 3-4: no dated catalog or JSON found"
+    "leftovers round: CDX cs.sjtu.edu.cn/PeopleDetail.aspx?id=313 returned 11 captures; fetched 2024-07-14 capture is another person's page (Xinbing Wang), not a lead"
    ],
    "2022": [
     "step 1: SEIEE page 13107 has no 2022 capture (2021-09-25 then 2024-12-06)",
@@ -4937,7 +4934,19 @@
     "step 2: CS Chinese Faculty.aspx 2023 captures do not name him",
     "step 3-4: none found"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20241206071413id_/https://english.seiee.sjtu.edu.cn/english/info/13107.htm",
+    "sha256": "c83ece75ec1cf026aa2ace6d1b3a82bbb72e3049bced4802f5c29c2464c24dcf",
+    "quote": "王东 WANG Dong M Associate Professor 物联网 Internet of Things",
+    "observed": "2024-12-06",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2024
+    ]
+   }
+  ]
  },
  "王浩洋": {
   "no_identity": true,
