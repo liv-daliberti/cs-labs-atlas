@@ -10073,13 +10073,20 @@ def brown_engn_old_table(h):
     A bare 'Professor' title is joined with the section heading so the rank stays the page's own words."""
     soup = BeautifulSoup(h, 'html.parser')
     body = soup.select_one('#body-content') or soup
+    def cell_text(cell):
+        # Inline markup can split a name or precede punctuation. Only an
+        # explicit line break supplies a separator in the printed cell.
+        for br in cell.find_all('br'):
+            br.replace_with(' ')
+        return ' '.join(cell.get_text('').split())
+
     out = []
     for tr in body.select('tr'):
         tds = tr.find_all('td')
         if len(tds) < 2:
             continue
-        name = ' '.join(tds[0].get_text(' ', strip=True).split())
-        title = ' '.join(tds[1].get_text(' ', strip=True).split())
+        name = cell_text(tds[0])
+        title = cell_text(tds[1])
         if not name or not title or '@' in name:
             continue
         heading = tr.find_previous('h2')
