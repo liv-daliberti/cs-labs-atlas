@@ -511,7 +511,7 @@ def ustc_cs_cards(h):
         name = ' '.join(link.get_text(' ', strip=True).split())
         if name:
             out.append(dict(name_listed=name, titles=[title], homepage=None, division=None,
-                            profile=link['href']))
+                            profile=link['href'], quote_parts=[name, title]))
     return out
 
 
@@ -788,7 +788,8 @@ def seu_department_faculty(h):
             # The source certifies a teacher in one of the three academic
             # departments, but does not print a professor/lecturer rank.
             out.append(dict(name_listed=name, titles=['教师'], homepage=None,
-                            division=division if division in academic else None, profile=profile))
+                            division=division if division in academic else None, profile=profile,
+                            quote_parts=[name, '教师按系别'] + ([division] if division in academic else [])))
     return out
 
 
