@@ -349,6 +349,12 @@ def robots_decision(status, body, url='/', host=None):
     if status not in (200, 404, 410) or (is_html and not html_robots_is_no_rules(body)):
         return False, False, 2.0
     rp = urllib.robotparser.RobotFileParser(); rp.parse([] if is_html else (body or '').splitlines() if status == 200 else [])
+    # RobotFileParser chooses the first matching rule. RFC 9309 section 2.2.2
+    # requires the most specific match, preferring Allow at equal specificity.
+    # Order each group's literal prefix rules before using its existing URL
+    # normalization/agent selection; the separate wildcard guard still applies.
+    for entry in [*rp.entries, *([rp.default_entry] if rp.default_entry else [])]:
+        entry.rulelines.sort(key=lambda r: (len(r.path.encode('utf-8')), r.allowance), reverse=True)
     ours = rp.can_fetch(UA, url) and not (status == 200 and not is_html and wildcard_disallowed(body, url, [UA]))
     ai = all(rp.can_fetch(a, url) for a in AI_AGENTS) and not (status == 200 and not is_html and any(wildcard_disallowed(body, url, [a]) for a in AI_AGENTS))
     # a Crawl-delay in a group that names one of Claude's agents (UChicago Linguistics: 'ClaudeBot ... Crawl-delay: 10') binds this project too
