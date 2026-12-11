@@ -264,6 +264,10 @@ def catalog_listing_coverage(key):
     These catalogs print initials in some years. They establish source coverage here; person identity and
     appointment periods remain separate review decisions in later stages.
     """
+    if key == 'toronto':
+        import toronto_calendar_listings as TC
+        return [('CS', r['year'], f"official Arts and Science calendar {r['year']}", 'ok')
+                for r in TC.verified_sources()]
     if key == 'postech':
         return [('CSE', r['year'], f"official faculty directory {r['year']}", 'ok')
                 for r in _postech_directory_sources()]
@@ -637,6 +641,19 @@ def catalog_person_rows(key):
     The undergraduate editions mostly print initials; they remain source coverage and review leads, not
     guessed person records. The graduate rows retain the academic year without inventing a capture day.
     """
+    if key == 'toronto':
+        import toronto_calendar_listings as TC
+        rw = (S.get(key).get('census') or {}).get('rank_words') or {}
+        return [dict(name=e['name_listed'], name_listed=e['name_listed'], dept='CS',
+                     slot=f"official Arts and Science calendar {r['year']}", kind='main',
+                     year=r['year'], half='calendar_year', observed=str(r['year']),
+                     titles=[e['title']], dept_title=[e['title']],
+                     rank=listing_rank([e['title']], [e['title']], 'main', rw), division=None, homepage=None,
+                     capture_url=r['url'], sha256=r['sha256'], fetched_at=r['fetched_at'],
+                     quote=e['quote'], printed_entry=e['printed_entry'], printed_date_quote=r['date_quote'],
+                     source_kind='official_arts_science_calendar', evidence_basis='printed_calendar_faculty_list',
+                     identity_status='initial_as_printed_unmerged', text_encoding=r['text_encoding'])
+                for r in TC.verified_sources() for e in r['entries']]
     if key == 'postech':
         rows = []
         for source in _postech_directory_sources():
