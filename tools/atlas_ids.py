@@ -31,6 +31,7 @@ A missing registry is seeded from releases/latest/hierarchy/ids/registry.sqlite.
 usage: atlas_ids.py [--registry PATH] [--dir HIERARCHY] [--no-sweep] [school ...]   (default: every released school)
 """
 import argparse, collections, csv, gzip, hashlib, io, json, os, re, runpy, shutil, sqlite3, sys, tempfile, unicodedata, zlib
+from contextlib import closing
 from datetime import datetime, timezone
 from pathlib import Path
 from html.parser import HTMLParser
@@ -1448,11 +1449,10 @@ def main(argv=None):
         else:
             open_registry(reg).close()  # seed from the latest release (or empty) at the real path, then copy it
             shutil.copy2(reg, local)
-        db = open_registry(local, seed=False)
-        res = run(a.schools or list(P.SCHOOL_IDS), a.dir, db, use_sweep=not a.no_sweep,
-                  skip_coadvising_holds=a.skip_coadvising_holds or os.environ.get('ATLAS_IDS_SKIP_COADVISING_HOLDS') == '1',
-                  published=None if a.no_published_hints else (P.RELEASES / 'latest' / P.REL_HIERARCHY if (P.RELEASES / 'latest').exists() else None))
-        db.close()
+        with closing(open_registry(local, seed=False)) as db:
+            res = run(a.schools or list(P.SCHOOL_IDS), a.dir, db, use_sweep=not a.no_sweep,
+                      skip_coadvising_holds=a.skip_coadvising_holds or os.environ.get('ATLAS_IDS_SKIP_COADVISING_HOLDS') == '1',
+                      published=None if a.no_published_hints else (P.RELEASES / 'latest' / P.REL_HIERARCHY if (P.RELEASES / 'latest').exists() else None))
         tmp = reg.with_name(f'.{reg.name}.{os.getpid()}.tmp')
         shutil.copy2(local, tmp); tmp.chmod(0o644)
         os.replace(tmp, reg)
