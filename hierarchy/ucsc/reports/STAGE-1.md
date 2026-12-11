@@ -1,6 +1,6 @@
 # UC Santa Cruz (ucsc): stage 1 report, 2026-12-10 (task UCSC-S1-1210)
 
-Gate: `atlas stage-gate ucsc 0 1` passes (stage 1: 1 department, 4 reviewed gap years, `roster_years_open` 0).
+Gate: `atlas stage-gate ucsc 0 1` passes (stage 1: 1 department, 4 reviewed gap years, `roster_years_open` 0); gap closing below.
 
 ## Departments and slots
 One department, CSE (full). Stage 0's roster URL (engineering.ucsc.edu people page) is right only from 2021-09; before that the Baskin School site was soe.ucsc.edu, and until 2017 Computer Science and Computer Engineering were separate departments. The engineering `/people/` page was a leadership hub with no roster until about 2022-10; the roster then lived at `/faculty`.
@@ -20,13 +20,13 @@ Jobs 32811182-32811187 (first chain; link 1 timed out and resumed, link 2 comple
 | year | H1 | H2 | distinct |
 |---|---|---|---|
 | 2016 | school list 67 | CS 37, CE 34, school 67 | 74 |
-| 2017 | open | CS 36, CE 34, school 62 | 71 |
-| 2018 | open | CSE 59, school 60 | 63 |
+| 2017 | partial (catalog 54) | CS 36, CE 34, school 62 | 71 |
+| 2018 | unresolved | CSE 59, school 60 | 63 |
 | 2019 | 59 | 56 | 65 |
-| 2020 | open | 60 | 64 |
+| 2020 | unresolved | 60 | 64 |
 | 2021 | 62 | 65 | 71 |
 | 2022 | 64 | 65 | 66 |
-| 2023 | open | 70 | 70 |
+| 2023 | partial (46, truncated) | 70 | 70 |
 | 2024 | 73 | 76 | 114 |
 | 2025 | 80 | 82 | 85 |
 | 2026 | 81 | 79 | 84 |
@@ -42,8 +42,31 @@ The stored bodies are exactly 1,048,576 bytes with no closing `</html>` for 2023
 ## Pre-2021H1 coverage: school-wide list against department pages
 Overlapping half-years (2016H2, 2017H2, 2018H2, 2019H1, 2019H2, 2020H2, 2021H1) agree within 1-9 names: the department pages list 1-9 people the title-filtered school list lacks (Computer Engineering faculty only on the CE page in 2016-17; Guthaus, Kolaitis; Wiberg, Munday), and the school list has 0-4 the department pages lack (Westphal, Ardestani, Ferguson, Yanik, Chan: ECE/Technology-management titles that mention computer engineering). The school list is therefore a good fill-in, not a replacement; stage 2 must read titles, not slot membership.
 
-## Open half-years (listing_gaps in the charter)
-2017H1, 2018H1, 2020H1: no 200 capture of any CS/CE/CSE faculty URL in the half-year. 2023H1: only capture truncated. 2016H1 is covered only by the school-wide list (partial source). Roster years open: 0 (each year has a roster in at least one half).
+## Gap closing (owner 2026-12-10: no accepted gaps), task UCSC-S1GAP-1210, branch agent/ucsc-s1gap
+Open before: 2017H1, 2018H1, 2020H1 (no capture of any CS/CE/CSE/school faculty URL) and 2023H1 (only capture truncated). 2016H1 is covered by the school-wide list.
+After: 2017H1 and 2023H1 PARTIAL, 2018H1 and 2020H1 UNRESOLVED (edition-dating pending). `stage-gate ucsc 0 1` passes (roster_years_open 0, reviewed_gap_years 4).
+
+| Half | Status | Evidence | Names |
+|---|---|---|---|
+| 2017H1 | PARTIAL | registrar 2016-17 General Catalog, Teaching Staff page, Wayback capture 2017-05-06 (inside the half) | 54 CS/CE of about 70 (41 on the 2017H2 roster of 71) |
+| 2018H1 | UNRESOLVED, edition-dating pending | 2017-18 General Catalog Teaching Staff page, archived only from 2018-12-13; staged as an academic_year source | 54 (same names as 2016-17) |
+| 2020H1 | UNRESOLVED, edition-dating pending | 2019-20 edition exists only as a PDF: Wayback copy cut at 1 MiB, live copy on a CDN host whose robots answers AccessDenied | 0 |
+| 2023H1 | PARTIAL, truncated | the archive-cut 2023-03-25 capture of the engineering people page (slot "CSE faculty (Baskin, truncated archive copy)", format `ucsc_baskin_cards_truncated`) plus the 2022-23 catalog faculty list | 46 of about 70 (all 46 recur in 2023H2's 70); catalog 63 |
+
+2023H1 mechanism: the main slot's format still rejects a cut body (so 2023H2 and 2024H2 come from complete captures only). A second slot with its own format, restricted to 2023H1, reads the whole cards before the cut and drops the last, possibly split, card. Rows: 1,670 to 1,716 (+46). The slot name carries the "truncated" flag; no shared tool was edited. Fixture: `tests/test_ucsc_listing_formats.py` (6 tests). Chain: job 32819521 (plan + captures, complete, unplanned 0); `ucsc-gap-chain.txt`.
+
+Ladder log (2026-12-10):
+- Step 1. Exact-URL CDX (scheme, www and slash fold into one key) of every CS, CE, CSE and school faculty/people URL and variant: nothing new in the open halves. Captures read: soe.ucsc.edu/people 2020-04-15 (a hub that shows an error list instead of people) and the CS people landing 2017-06-18 (chair, directors, staff). Computer Science and Computer Engineering were separate departments until the first CSE pages (2018-12-13); the CE page's last landing capture is 2018-06.
+- Step 2. No archived faculty-by-research-area page on soe.ucsc.edu (0 captures of /people/faculty-research-areas, /research/faculty-research-areas); cse.ucsc.edu people URLs: 0 captures.
+- Step 3. The registrar's HTML General Catalog (registrar.ucsc.edu/catalog, one Teaching and Administrative Staff page per edition, every entry "Name, College (year of arrival)" then "Title, Department") is the dated source. Editions 2016-17 and 2017-18 were read; the 2018-19 edition is still shown on 2019-12-12 (programs-courses/faculty/cmps.html), so no HTML 2019-20 edition exists. catalog.ucsc.edu has a faculty list from 2020-21 (CSE 55) and 2022-23 (CSE 63, "verified as of June 24, 2022", read live), none for 2019-20; its Wayback captures start 2020-09. The registrar's live PDFs of past editions (registrar.ucsc.edu/files/2025/08/YYYY-YY-General-Catalog.pdf) redirect to bpb-us-w2.wpmucdn.com, whose /robots.txt answers AccessDenied: the kit refuses it and it was not read (a robots ruling by the coordinator would open 2017-18 and 2019-20 PDFs).
+- Step 4. Not applicable (no JSON behind these lists).
+- Step 5. Needed for 2018H1 and 2020H1 if the edition-dating feature does not land: archived soe.ucsc.edu/people/<id> profile pages for people listed in the adjacent halves.
+
+Dated-evidence manifest `hierarchy/ucsc/reviewed/dated-evidence.json` (reviewed file, exists only on this branch; entry quotes verbatim in the stored page, names without contact data): 3 sources, CSE, one per edition (2016-17 capture-backed for 2017H1, 54 entries; 2017-18 capture-backed academic_year 2017-2018, 54; 2022-23 live copy academic_year 2022-2023, 63). It counts in the gate only with the dated-evidence tooling of agent/profile-evidence (the ASU note on `DATA_FILES` and PDF text applies; these sources are HTML). `.gitignore` allows the file. Names are printed "First Last" for the HTML editions and "Last First" for the 2022-23 table (the quote must contain the name verbatim); stage 2 must flip the latter.
+
+Robots (D-0141): registrar.ucsc.edu live robots.txt: one `*` group (/wp-admin/, Crawl-delay 30) plus named non-AI bots, no group naming our crawler; archived robots.txt 2017-05-04, 2018-05-02 and 2019-11-14 (kit): one `*` group (cgi-bin, css, php-bin, private, test, weblog; Crawl-delay 5), none names us. catalog.ucsc.edu live: `*` disallows /sitecore/ only. Hosts added to the charter as `live` (registrar.ucsc.edu, catalog.ucsc.edu), `school_hosts.py ucsc` run (11 hosts, 0 inconsistent). bpb-us-w2.wpmucdn.com: not added, robots unreadable.
+
+Overlay: `listing_rows` and the gate were run with `CS_ATLAS_SCHOOLS_TREE=scratch/onboard44-s1-1210/ucscgap-schools-tree` (derived and listings copied, `reviewed` pointing at this worktree), so nothing derived was written to the shared schools/ucsc tree. The chain wrote plan rows and captures to the shared captures databases (normal chain output). After landing, re-run `listing_rows.py ucsc` and the gate on main.
 
 ## Owner questions
 1. Computer Engineering 2016-2018 slot: accepted. 2. UC Observatories and QB3 remain as in STAGE-0. 3. The CS/CE merger date (first CSE pages 2018-12) rests on captures only.
