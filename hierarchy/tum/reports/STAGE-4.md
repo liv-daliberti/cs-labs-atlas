@@ -45,3 +45,15 @@ Reviewed period `override_period_ladder_tum_peter_hubwieser` (start 2016, end op
 **Still UNRESOLVED: Ernst Mayr (2018, 2019, 2020).** His TUM profile (13 captures 2018-2022) says "Professor emeritus since 30.09.2015" (2018-08-04) and "October 1, 2015" (2019-08-07).
 That is a dated statement that he had no active professorship in the gap years. Steps 3 (catalogs/annual reports) and 4 (JSON) were not productive: emeritus entries cannot prove an active year.
 His 2016 "ladder" reading comes from the 2016 INF professor list; the owner may decide to treat him as retired from 2015.
+
+## Retirement closes the period (D-0148, 2026-12-11)
+The owner delegated the open TUM questions to the coordinator. Ruling D-0148: a dated retirement statement on TUM's own page
+ends the period at that year, and later listings or profile pages do not prove an active year.
+- **Ernst Mayr:** a reviewed period of 1993–2015. Source: his TUM profile (Wayback 2016-08-04) says "Mayr has held the Chair of
+  Efficient Algorithms at TUM since 1993" and "Professor emeritus since 30.09.2015". His 2016+ listings are emeritus listings, so
+  2018–2020 are not gaps. `unproven_years` was removed.
+- **Peter Hubwieser:** the period ends in 2021 ("Professor emeritus since April 1, 2021", capture 2021-09-21).
+- **Rolf Witzmann:** the period ends in 2023 ("Professor im Ruhestand seit 01.10.2023"). The 2024, 2025 and 2026 profile captures
+  were dropped as evidence because they show a retired professor.
+
+**Gate 4: PASS** (159 contiguous listings, 9 period, 0 open).
