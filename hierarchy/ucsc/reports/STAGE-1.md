@@ -50,7 +50,7 @@ After: 2017H1 and 2023H1 PARTIAL, 2018H1 and 2020H1 UNRESOLVED (edition-dating p
 |---|---|---|---|
 | 2017H1 | PARTIAL | registrar 2016-17 General Catalog, Teaching Staff page, Wayback capture 2017-05-06 (inside the half) | 54 CS/CE of about 70 (41 on the 2017H2 roster of 71) |
 | 2018H1 | PARTIAL (2026-12-11, see PDF round) | 2017-18 General Catalog Teaching Staff page, archived only from 2018-12-13; staged as an academic_year source | 54 (same names as 2016-17) |
-| 2020H1 | UNRESOLVED (the 2019-20 PDF prints no faculty list) | 2019-20 edition exists only as a PDF: Wayback copy cut at 1 MiB, live copy on a CDN host whose robots answers AccessDenied | 0 |
+| 2020H1 | PARTIAL, 1 of 68 (profile evidence; the 2019-20 PDF prints no faculty list) | 2019-20 edition exists only as a PDF: Wayback copy cut at 1 MiB, live copy on a CDN host whose robots answers AccessDenied | 0 |
 | 2023H1 | PARTIAL, truncated | the archive-cut 2023-03-25 capture of the engineering people page (slot "CSE faculty (Baskin, truncated archive copy)", format `ucsc_baskin_cards_truncated`) plus the 2022-23 catalog faculty list | 46 of about 70 (all 46 recur in 2023H2's 70); catalog 63 |
 
 2023H1 mechanism: the main slot's format still rejects a cut body (so 2023H2 and 2024H2 come from complete captures only). A second slot with its own format, restricted to 2023H1, reads the whole cards before the cut and drops the last, possibly split, card. Rows: 1,670 to 1,716 (+46). The slot name carries the "truncated" flag; no shared tool was edited. Fixture: `tests/test_ucsc_listing_formats.py` (6 tests). Chain: job 32819521 (plan + captures, complete, unplanned 0); `ucsc-gap-chain.txt`.
@@ -83,5 +83,9 @@ Manifest: two new sources, `catalog_pdf_teaching_staff`, url = the CDN URL, sha2
 Overlay run (`listing_rows --out` scratch, `gate1_on_coverage.py`): 2,236 rows, 520 dated rows, 293 distinct CSE names; gate 1 bad_items [], roster_years_open 0, roster_years_partial 0, dated_evidence_halves 9 (2016H2, 2017H1, 2017H2, 2018H1, 2022H2, 2023H1). Host `bpb-us-w2.wpmucdn.com` added to the charter (use live, probe = the 2017-18 PDF URL).
 2020H1 ladder: steps 1-4 done (no capture, no other page, the PDF edition has no list, no feed); step 5 (profile evidence, Jan-Jun 2020 `soe.ucsc.edu/people/<id>` pages) is the only route left and has not been run.
 
-## Owner questions
+## Step 5 for 2020H1: archived profile pages (2026-12-11, worktree ucsc-s1gap3)
+Charter `[departments.profile_evidence]`: halves 2020H1, adjacent 2019H2 and 2020H2 (68 people), links = the rows' `profile` field (`www.soe.ucsc.edu/people/<id>`), format `ucsc_soe_profile` (h1 name + `#edit-title` item; e-mail, office, research and student blocks never read; fixture from the 2019-01-05 capture of /people/palvaro in `tests/test_ucsc_profile_format.py`). Slurm job 32836366 (59 min limit, 4G, 1 CPU, max 120 requests) completed in 25 min: exit 0, 6 Wayback requests, plan `nocapture` 67, `ok` 1. The one capture: Ethan L. Miller, 2020-03-10 (www.soe.ucsc.edu/people/elm, titles Professor and two chairs/directorships). The others have no 200 capture in Jan-Jun 2020 (Wayback crawled these pages in 2019-12 and again in 2020-08).
+Robots (D-0141): live `www.soe.ucsc.edu/robots.txt` answers 301, none of our groups; archived robots 2020-10-13 and the latest (2021-06-09): one `*` group, no group of ours (earlier years 2016-2021 read on 2026-12-10, above).
+Overlay result: rows 2,237 (one profile row), coverage `profile evidence H1: partial (1 of 68 adjacent-roster people found)`, gate 1 bad_items [], roster_years_open 0. **2020H1 is covered-partial on paper only: 1 of about 68. No further route is known; it needs an owner decision (below).**
+
 1. Computer Engineering 2016-2018 slot: accepted. 2. UC Observatories and QB3 remain as in STAGE-0. 3. The CS/CE merger date (first CSE pages 2018-12) rests on captures only.

@@ -202,3 +202,22 @@ def umn_personal_profile(html):
 
 
 FORMATS['umn_personal_profile'] = umn_personal_profile
+
+
+# ---- UCSC (append new schools' formats below) -----------------------------------------------------------------------------------------
+
+def ucsc_soe_profile(html):
+    """UCSC Baskin School profile (www.soe.ucsc.edu/people/<id>, Drupal 7, 2016-2021): the page's <h1> is the person, the `Title` form item
+    (div#edit-title) the title line ('Assistant Professor, Computer Science and Engineering'). The e-mail, office, phone, research, publication
+    and student blocks are never read."""
+    soup = BeautifulSoup(html, 'html.parser')
+    h1 = soup.find('h1')
+    box = soup.find(id='edit-title')
+    if h1 is None or box is None:
+        return None
+    name = squash(h1.get_text(' '))
+    titles = [squash(li.get_text(' ')) for li in box.find_all('li')]
+    return dict(name_listed=name, titles=[t for t in titles if t]) if name and any(titles) else None
+
+
+FORMATS['ucsc_soe_profile'] = ucsc_soe_profile
