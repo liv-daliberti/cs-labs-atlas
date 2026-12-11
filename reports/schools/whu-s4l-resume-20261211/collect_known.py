@@ -16,6 +16,9 @@ root = P.SCRATCH / 'whu-s4l-resume-20261211'
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--resume-database', type=Path)
 parser.add_argument('--resume-sha256')
+parser.add_argument('--manifest', type=Path)
+parser.add_argument('--manifest-sha256')
+parser.add_argument('--max-new-captures', type=int, default=20)
 args = parser.parse_args()
 out = root / ('capture-' + os.environ['SLURM_JOB_ID'])
 out.mkdir()
@@ -31,28 +34,45 @@ W.db_path = lambda key: private
 db = W.con('whu')
 charter = SC.get('whu')
 assert any(h['host'] == 'cs.whu.edu.cn' and h['use'] == 'wayback-only' for h in charter['hosts'])
-manifest = Path(__file__).with_name('known-captures.json')
+manifest = args.manifest or Path(__file__).with_name('known-captures.json')
+if args.manifest:
+    assert manifest.resolve().is_relative_to(root.resolve())
+    assert hashlib.sha256(manifest.read_bytes()).hexdigest() == args.manifest_sha256
 rows = json.loads(manifest.read_text())
-assert len(rows) == 20
+assert 0 < len(rows) <= 200 and args.max_new_captures > 0
+assert len({(r['timestamp'], r['original']) for r in rows}) == len(rows)
 priority = ['20210128080133', '20191211051622', '20220308171643', '20220706223104',
             '20220108012246', '20210419082345', '20190515080533']
 rows = sorted(rows, key=lambda r: (priority.index(r['timestamp']) if r['timestamp'] in priority else len(priority), r['timestamp']))
 receipts = []
+new_captures = 0
+stop_reason = 'manifest exhausted'
 for row in rows:
     assert row['original'].startswith(('http://cs.whu.edu.cn/', 'http://cs.whu.edu.cn:80/', 'https://cs.whu.edu.cn/'))
     assert row['timestamp'][:4] in ('2019', '2021', '2022')
+    assert len(row['timestamp']) == 14 and row['timestamp'].isdigit()
+    assert row.get('cdx_query'), 'Only exact retained CDX-discovered URLs may be fetched'
+    exact_url = 'https://web.archive.org/web/' + row['timestamp'] + 'id_/' + row['original']
+    cached = db.execute('select 1 from captures where capture_url=?', (exact_url,)).fetchone() is not None
+    if not cached and new_captures >= args.max_new_captures:
+        stop_reason = 'bounded new-capture checkpoint reached before another request'
+        print('BOUNDED_CAPTURE_CHECKPOINT', new_captures, flush=True)
+        break
     print('EXACT_CAPTURE', row['timestamp'], row['original'], flush=True)
     cap, status, sha, blocks = W.capture(db, row['timestamp'], row['original'], row['original'], 'CS')
+    new_captures += not cached
     receipts.append(dict(**row, capture_url=cap, http_status=status, sha256=sha, blocks=len(blocks)))
     (out / 'capture-receipts.json').write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + '\n')
     print('CAPTURE_RESULT', status, sha, len(blocks), flush=True)
     if status in (401, 403, 429, 999):
+        stop_reason = 'access refusal'
         print('STOP_ACCESS_REFUSAL', status, flush=True)
         break
 result = dict(school='whu', snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
               manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest(),
               private_database=str(private), captures=receipts,
               checkpoint_source=str(original.resolve()),
+              new_captures=new_captures, stop_reason=stop_reason,
               canonical_writes=False, scientific_acceptance=False)
 (out / 'receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 print('PRIVATE_CAPTURE_FINISHED', out, flush=True)
