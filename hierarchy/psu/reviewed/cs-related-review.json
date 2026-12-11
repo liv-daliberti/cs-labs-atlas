@@ -23,12 +23,12 @@
   "STAT"
  ],
  "counts": {
-  "pending_source_coverage": 276,
-  "accepted": 161,
+  "pending_source_coverage": 269,
+  "accepted": 172,
   "research_or_other_rank": 5,
   "pending_identity_collision": 6,
-  "faculty_not_computing": 3,
-  "too_few_school_works": 2
+  "faculty_not_computing": 5,
+  "too_few_school_works": 3
  },
  "decisions": [
   {
@@ -2376,16 +2376,6 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5100451306",
-       "why": "namesake: ORCID 0000-0003-0992-5854, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 3
-      },
-      {
-       "author": "https://openalex.org/A5101980525",
-       "why": "namesake: ORCID 0000-0002-1361-4293, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 5
-      },
-      {
        "author": "https://openalex.org/A5100751121",
        "why": "namesake: ORCID 0000-0002-4780-1708, not the busiest ORCID 0000-0002-6515-1390",
        "n": 6
@@ -2394,6 +2384,16 @@
        "author": "https://openalex.org/A5112530402",
        "why": "namesake: ORCID 0009-0000-7167-5644, not the busiest ORCID 0000-0002-6515-1390",
        "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5100451306",
+       "why": "namesake: ORCID 0000-0003-0992-5854, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5101980525",
+       "why": "namesake: ORCID 0000-0002-1361-4293, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 5
       }
      ],
      "authors": [
@@ -7258,8 +7258,8 @@
     "Gül E. Okudan Kremer"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IME listing, professor rank) with 21 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/118/8903"
@@ -7275,10 +7275,87 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Iowa State University, Ames, IA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5009644347"
+     ],
+     "school_works": 28,
+     "dblp_indexed": 1,
+     "share": 0.036,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5009644347",
+       "basis": "full name: Gül Okudan-Kremer",
+       "works": 28,
+       "dblp_indexed": 1,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Gül Okudan-Kremer",
+        "Gul Okudan Kremer",
+        "Gül E. Okudan Kremer"
+       ],
+       "orcids": [
+        "0000-0001-8070-825X"
+       ],
+       "venues": [
+        "ASEE Annual Conference & Exposition",
+        "The International Journal of Advanced Manufacturing Technology",
+        "ASCE Construction Research Congress (CRC)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2558862016",
+         "year": 2016,
+         "title": "Measuring global awareness interest development of engineering and information technology students",
+         "venue": "2022 IEEE Frontiers in Education Conference (FIE)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2228374642",
+         "year": 2016,
+         "title": "A systematic literature review of modular product design (MPD) from the perspective of sustainability",
+         "venue": "The International Journal of Advanced Manufacturing Technology"
+        },
+        {
+         "oa": "https://openalex.org/W2403800029",
+         "year": 2016,
+         "title": "Value and Trust Performance Metrics in Home Energy Audits",
+         "venue": "ASCE Construction Research Congress (CRC)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IME",
+     "url": "https://web.archive.org/web/20160106081845id_/http://www.ime.psu.edu/department/faculty-list.aspx",
+     "sha256": "afa81057c188f57adea6560113476e02dcd88f39b0ed5bf465696698c653b2ff",
+     "observed": "20160106081845",
+     "quote": "GUL KREMER PROFESSOR School of Engineering Design, Technology and Professional Programs Industrial and Manufacturing Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -7310,23 +7387,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Haibo Zhang",
@@ -8366,11 +8427,6 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5106482292",
-       "why": "namesake: ORCID 0000-0002-6264-742X, not the busiest ORCID 0000-0001-5997-6823",
-       "n": 3
-      },
-      {
        "author": "https://openalex.org/A5108053323",
        "why": "namesake: ORCID 0000-0001-6331-6801, not the busiest ORCID 0000-0001-5997-6823",
        "n": 18
@@ -8379,6 +8435,11 @@
        "author": "https://openalex.org/A5063381554",
        "why": "namesake: ORCID 0000-0002-2628-4676, not the busiest ORCID 0000-0001-5997-6823",
        "n": 4
+      },
+      {
+       "author": "https://openalex.org/A5106482292",
+       "why": "namesake: ORCID 0000-0002-6264-742X, not the busiest ORCID 0000-0001-5997-6823",
+       "n": 3
       }
      ],
      "authors": [
@@ -14452,8 +14513,8 @@
    "name": "Madhu C. Reddy",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IST listing, professor rank) with 51 DBLP records 2016-2026; share test cannot measure (0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids))",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/02/693"
@@ -14466,10 +14527,38 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": null
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [],
+     "school_works": 0,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20181110162120id_/https://faculty.ist.psu.edu/reddy/",
+     "sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56",
+     "observed": "20181110162120",
+     "quote": "I am an Associate Professor in the College of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -14494,23 +14583,7 @@
     "matched_by": [
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Mark Gahegan",
@@ -15640,8 +15713,8 @@
     "Michael Bartolacci"
    ],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (BRK listing, professor rank) with 28 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/33/1534"
@@ -15656,10 +15729,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Penn State University Berks, Reading, PA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5025253057"
+     ],
+     "school_works": 42,
+     "dblp_indexed": 21,
+     "share": 0.5,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5025253057",
+       "basis": "full name: Michael R. Bartolacci",
+       "works": 42,
+       "dblp_indexed": 21,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Michael R. Bartolacci",
+        "Michael Bartolacci",
+        "Michael R.  Bartolacci"
+       ],
+       "orcids": [
+        "0000-0002-0817-4270"
+       ],
+       "venues": [
+        "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+        "IGI Global eBooks",
+        "International Journal of Disaster Response and Emergency Management"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2520986311",
+         "year": 2016,
+         "title": "ASP, The Art and Science of Practice: Increasing Productivity and Minimizing Errors in Operations Research Spreadsheet Models",
+         "venue": "INFORMS Journal on Applied Analytics"
+        },
+        {
+         "oa": "https://openalex.org/W2557503334",
+         "year": 2016,
+         "title": "Knowledge Management and Entrepreneurship",
+         "venue": "International Journal of Knowledge Management"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2261917471",
+         "year": 2016,
+         "title": "A multi information dissemination model considering the interference of derivative information",
+         "venue": "Physica A Statistical Mechanics and its Applications"
+        },
+        {
+         "oa": "https://openalex.org/W2501353179",
+         "year": 2016,
+         "title": "Using a Virtual Computing Laboratory to Foster Collaborative Learning for Information Security and Information Technology Education",
+         "venue": "Journal of Cybersecurity Education Research and Practice"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "BRK",
+     "url": "https://berks.psu.edu/person/bartolacci-michael-r",
+     "sha256": "cc5160047dbd7384a1b9d5e7577dd34a93fb7eca99ff1c61e43bd63b426a7450",
+     "observed": "20261211",
+     "quote": "Michael R. Bartolacci Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -15689,23 +15844,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Min Li",
@@ -24263,14 +24402,14 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5100368876",
-       "why": "namesake: ORCID 0000-0002-6647-0713, not the busiest ORCID 0000-0003-0940-6595",
-       "n": 3
-      },
-      {
        "author": "https://openalex.org/A5100368865",
        "why": "namesake: ORCID 0000-0002-5201-3802, not the busiest ORCID 0000-0003-0940-6595",
        "n": 4
+      },
+      {
+       "author": "https://openalex.org/A5100368805",
+       "why": "namesake: ORCID 0000-0001-5097-2113, not the busiest ORCID 0000-0003-0940-6595",
+       "n": 7
       },
       {
        "author": "https://openalex.org/A5100651136",
@@ -24278,9 +24417,9 @@
        "n": 3
       },
       {
-       "author": "https://openalex.org/A5100368805",
-       "why": "namesake: ORCID 0000-0001-5097-2113, not the busiest ORCID 0000-0003-0940-6595",
-       "n": 7
+       "author": "https://openalex.org/A5100368876",
+       "why": "namesake: ORCID 0000-0002-6647-0713, not the busiest ORCID 0000-0003-0940-6595",
+       "n": 3
       }
      ],
      "authors": [
@@ -28073,8 +28212,8 @@
    "name": "Yuqing Hu",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AE listing, professor rank) with 23 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/200/0049-2"
@@ -28089,10 +28228,137 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Pennsylvania State University, Department of Architectural Engineering, PA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5112965022",
+      "https://openalex.org/A5148467318"
+     ],
+     "school_works": 65,
+     "dblp_indexed": 9,
+     "share": 0.138,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5101232426",
+       "why": "namesake: ORCID 0009-0006-7717-0333, not the busiest ORCID 0009-0003-3725-2121",
+       "n": 4
+      },
+      {
+       "author": "https://openalex.org/A5101711449",
+       "why": "namesake: ORCID 0000-0003-1964-0043, not the busiest ORCID 0009-0003-3725-2121",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5112965022",
+       "basis": "full name: Yuqing Hu",
+       "works": 60,
+       "dblp_indexed": 9,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Yuqing Hu",
+        "Hu, Yuqing"
+       ],
+       "orcids": [
+        "0009-0003-3725-2121"
+       ],
+       "venues": [
+        "ASCE International Conference on Computing in Civil Engineering (i3CE)",
+        "ASCE Construction Research Congress (CRC)",
+        "Automation in Construction"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3143880263",
+         "year": 2020,
+         "title": "Toward Intelligent Workplace: Prediction-Enabled Proactive Planning for Human-Robot Coexistence on Unstructured Construction Sites",
+         "venue": "Winter Simulation Conference"
+        },
+        {
+         "oa": "https://openalex.org/W3162866728",
+         "year": 2021,
+         "title": "A BIM-Based Coordination Support System for Emergency Response",
+         "venue": "IEEE Access"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3016978839",
+         "year": 2020,
+         "title": "Automatic clash correction sequence optimization using a clash dependency network",
+         "venue": "Automation in Construction"
+        },
+        {
+         "oa": "https://openalex.org/W3164007057",
+         "year": 2021,
+         "title": "Times Series Forecasting for Urban Building Energy Consumption Based on Graph Convolutional Network",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5148467318",
+       "basis": "full name: Yuqing Hu",
+       "works": 5,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Yuqing Hu"
+       ],
+       "orcids": [],
+       "venues": [
+        "ASCE Construction Research Congress (CRC)",
+        "Annual Conference of the International Group for Lean Construction"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7203700977",
+         "year": 2026,
+         "title": "AI-impacted construction people readiness via skill valuation and talent trajectories",
+         "venue": "Annual Conference of the International Group for Lean Construction"
+        },
+        {
+         "oa": "https://openalex.org/W7204449595",
+         "year": 2026,
+         "title": "Graph-Driven Analysis of Construction Process for Digitalization and Robot Integration",
+         "venue": "ASCE Construction Research Congress (CRC)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    },
+    "share_flag": "the computing-share test fails; the DBLP decision stands (owner to decide)"
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AE",
+     "url": "https://www.ae.psu.edu/department/directory-detail-g.aspx?q=yfh5204",
+     "sha256": "280c7ed43e1719a5a8da3ecb866a782923ef5a963dbefd635034ba618b87569c",
+     "observed": "20261211",
+     "quote": "Yuqing Hu Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -28119,23 +28385,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Yusen Zhang",
@@ -34289,16 +34539,131 @@
     "Shorrer, Ran"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ECON listing, professor rank); computing-share test passes: 22 of 38 school works DBLP-indexed (share 0.58; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5053708318"
+     ],
+     "school_works": 38,
+     "dblp_indexed": 22,
+     "share": 0.579,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5053708318",
+       "basis": "candidate author id",
+       "works": 38,
+       "dblp_indexed": 22,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Ran I. Shorrer",
+        "Ran Shorrer",
+        "Shorrer, Ran I."
+       ],
+       "orcids": [
+        "0000-0001-5565-6283"
+       ],
+       "venues": [
+        "ACM Conference on Economics and Computation (EC)",
+        "American Economic Review",
+        "Games and Economic Behavior"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2417812391",
+         "year": 2016,
+         "title": "'Strategic' Behavior in a Strategy-Proof Environment",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2615803552",
+         "year": 2017,
+         "title": "Redesigning the Israeli Psychology Master's Match",
+         "venue": "American Economic Review"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2615364211",
+         "year": 2017,
+         "title": "The Mechanism Is Truthful, Why Aren't You?",
+         "venue": "American Economic Review"
+        },
+        {
+         "oa": "https://openalex.org/W2738445573",
+         "year": 2017,
+         "title": "Obvious Mistakes in a Strategically Simple College Admissions Environment",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20180305194318id_/http://econ.la.psu.edu:80/people/rzs5627",
+     "sha256": "0bbf18ae21f7fd81c608492658dc262403f977456578b3174a92ddce260ae903",
+     "observed": "20180305194318",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20190112024540id_/http://econ.la.psu.edu:80/people/rzs5627",
+     "sha256": "aaf8deb38a45abed1d34c57b7a692f402ebbb4d0d596883ae6c97edeeb982256",
+     "observed": "20190112024540",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20210919145429id_/https://econ.la.psu.edu/people/rzs5627",
+     "sha256": "7528609d1c49015d4338cd84a3da226af4ffc13ec758dacdd2a858ad9456875a",
+     "observed": "20210919145429",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20260115025705id_/https://econ.la.psu.edu/people/rzs5627/",
+     "sha256": "cf46af36ab6742d5da62780d66485efea6c60fa6f5cd29a35a11715952339c56",
+     "observed": "20260115025705",
+     "quote": "Ran Shorrer Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -34331,23 +34696,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "John Gershenson",
@@ -37704,16 +38053,133 @@
     "Bruce A Desmarais"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (POLS listing, professor rank); computing-share test passes: 13 of 59 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5090090567"
+     ],
+     "school_works": 59,
+     "dblp_indexed": 13,
+     "share": 0.22,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5090090567",
+       "basis": "candidate author id",
+       "works": 59,
+       "dblp_indexed": 13,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Bruce A. Desmarais",
+        "Bruce Desmarais",
+        "Desmarais, Bruce A."
+       ],
+       "orcids": [
+        "0000-0002-3031-8883"
+       ],
+       "venues": [
+        "Cambridge University Press eBooks",
+        "Social Networks",
+        "Political Analysis"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2236489895",
+         "year": 2016,
+         "title": "Stochastic Weighted Graphs: Flexible Model Specification and Simulation",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2951164327",
+         "year": 2016,
+         "title": "Stochastic weighted graphs: Flexible model specification and simulation",
+         "venue": "Social Networks"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2186747824",
+         "year": 2016,
+         "title": "Science Use in Regulatory Impact Analysis: The Effects of Political Attention and Controversy",
+         "venue": "Review of Policy Research"
+        },
+        {
+         "oa": "https://openalex.org/W2345886040",
+         "year": 2016,
+         "title": "Transparency by Conformity: A Field Experiment Evaluating Openness in Local Governments",
+         "venue": "Public Administration Review"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20180206035428id_/http://polisci.la.psu.edu:80/people/bbd5087",
+     "sha256": "d1da8f26d48facc2be8705e919e7d02934beb7e13205d13c63a831ad49b8abb2",
+     "observed": "20180206035428",
+     "quote": "Bruce Desmarais Info Bruce Desmarais Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20190108074159id_/http://polisci.la.psu.edu:80/people/bbd5087",
+     "sha256": "38c732583729752254dbf810ca584412eab20f88599d81ba481c16459957d057",
+     "observed": "20190108074159",
+     "quote": "Bruce Desmarais Bruce Desmarais William and Monica DeGrandis-McCourtney Early Career Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20200926112348id_/https://polisci.la.psu.edu/people/bbd5087",
+     "sha256": "219150ea6ecfed9b47d3ec304c4e06913fec07db666ca272a89844ec9655736f",
+     "observed": "20200926112348",
+     "quote": "Bruce Desmarais ADVISING Bruce Desmarais Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20260316174510id_/https://polisci.la.psu.edu/people/bbd5087/",
+     "sha256": "47beb8e877726f4a0513daaf7dca14ac6dcf9b4b8a914438ad826d9cd9b2bd4a",
+     "observed": "20260316174510",
+     "quote": "Bruce Desmarais People Faculty Staff Graduate Students Affiliated Faculty Bruce Desmarais Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -37746,23 +38212,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Anton Nekrutenko",
@@ -40085,16 +40535,97 @@
     "Chanmin Kim"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDU listing, professor rank); computing-share test passes: 10 of 46 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5038285252"
+     ],
+     "school_works": 46,
+     "dblp_indexed": 10,
+     "share": 0.217,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5038285252",
+       "basis": "candidate author id",
+       "works": 46,
+       "dblp_indexed": 10,
+       "years": [
+        2019,
+        2026
+       ],
+       "names": [
+        "ChanMin Kim",
+        "Chanmin Kim"
+       ],
+       "orcids": [
+        "0000-0001-9383-8846"
+       ],
+       "venues": [
+        "Proceedings.",
+        "Educational Technology Research and Development",
+        "Communications in computer and information science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2947420152",
+         "year": 2019,
+         "title": "Robotics and Coding in Primary Grades",
+         "venue": "Communications in computer and information science"
+        },
+        {
+         "oa": "https://openalex.org/W3136949803",
+         "year": 2021,
+         "title": "Using Process and Motivation Data to Predict the Quality With Which Preservice Teachers Debugged Higher and Lower Complexity Programs",
+         "venue": "IEEE Transactions on Education"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2990993786",
+         "year": 2019,
+         "title": "Coding in scientific modeling lessons (CS-ModeL)",
+         "venue": "Educational Technology Research and Development"
+        },
+        {
+         "oa": "https://openalex.org/W2997021121",
+         "year": 2020,
+         "title": "Pre-Service Teacher’s Use of Block-Based Programming and Computational Thinking to Teach Elementary Mathematics",
+         "venue": "Digital Experiences in Mathematics Education"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDU",
+     "url": "https://ed.psu.edu/directory/dr-chanmin-kim",
+     "sha256": "92547854e46c59bb71a1521422e3121077eded8fbba85c6646f75c04b1f69088",
+     "observed": "20261211",
+     "quote": "ChanMin Kim Professor of Education ",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -40125,23 +40656,7 @@
      2019,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Satadru Dey",
@@ -46639,6 +47154,890 @@
     "unit": "ABG",
     "source_url": "https://web.archive.org/web/20161013233437id_/http://abington.psu.edu/node/4275",
     "source_sha256": "cde4aefbc55dd1132e20805baebddbbbf7b1964d4afd92dc07baa87c6bbfbca1"
+   }
+  },
+  {
+   "name": "Yuqing Hu",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (AE); computing-share test fails: 9 of 65 school works DBLP-indexed (share 0.14; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5112965022",
+      "https://openalex.org/A5148467318"
+     ],
+     "school_works": 65,
+     "dblp_indexed": 9,
+     "share": 0.138,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5101232426",
+       "why": "namesake: ORCID 0009-0006-7717-0333, not the busiest ORCID 0009-0003-3725-2121",
+       "n": 4
+      },
+      {
+       "author": "https://openalex.org/A5101711449",
+       "why": "namesake: ORCID 0000-0003-1964-0043, not the busiest ORCID 0009-0003-3725-2121",
+       "n": 3
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5112965022",
+       "basis": "full name: Yuqing Hu",
+       "works": 60,
+       "dblp_indexed": 9,
+       "years": [
+        2020,
+        2026
+       ],
+       "names": [
+        "Yuqing Hu",
+        "Hu, Yuqing"
+       ],
+       "orcids": [
+        "0009-0003-3725-2121"
+       ],
+       "venues": [
+        "ASCE International Conference on Computing in Civil Engineering (i3CE)",
+        "ASCE Construction Research Congress (CRC)",
+        "Automation in Construction"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3143880263",
+         "year": 2020,
+         "title": "Toward Intelligent Workplace: Prediction-Enabled Proactive Planning for Human-Robot Coexistence on Unstructured Construction Sites",
+         "venue": "Winter Simulation Conference"
+        },
+        {
+         "oa": "https://openalex.org/W3162866728",
+         "year": 2021,
+         "title": "A BIM-Based Coordination Support System for Emergency Response",
+         "venue": "IEEE Access"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3016978839",
+         "year": 2020,
+         "title": "Automatic clash correction sequence optimization using a clash dependency network",
+         "venue": "Automation in Construction"
+        },
+        {
+         "oa": "https://openalex.org/W3164007057",
+         "year": 2021,
+         "title": "Times Series Forecasting for Urban Building Energy Consumption Based on Graph Convolutional Network",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5148467318",
+       "basis": "full name: Yuqing Hu",
+       "works": 5,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Yuqing Hu"
+       ],
+       "orcids": [],
+       "venues": [
+        "ASCE Construction Research Congress (CRC)",
+        "Annual Conference of the International Group for Lean Construction"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7203700977",
+         "year": 2026,
+         "title": "AI-impacted construction people readiness via skill valuation and talent trajectories",
+         "venue": "Annual Conference of the International Group for Lean Construction"
+        },
+        {
+         "oa": "https://openalex.org/W7204449595",
+         "year": 2026,
+         "title": "Graph-Driven Analysis of Construction Process for Digitalization and Robot Integration",
+         "venue": "ASCE Construction Research Congress (CRC)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AE",
+     "url": "https://www.ae.psu.edu/department/directory-detail-g.aspx?q=yfh5204",
+     "sha256": "280c7ed43e1719a5a8da3ecb866a782923ef5a963dbefd635034ba618b87569c",
+     "observed": "20261211",
+     "quote": "Yuqing Hu Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:22578b034ad70a337604d11bf79d38e7db1f3cf4d7df6fdc111b1e728142e4c1",
+   "source_record": {
+    "name": "Yuqing Hu",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AE",
+    "source_url": "https://www.ae.psu.edu/department/directory-detail-g.aspx?q=yfh5204",
+    "source_sha256": "280c7ed43e1719a5a8da3ecb866a782923ef5a963dbefd635034ba618b87569c"
+   }
+  },
+  {
+   "name": "ChanMin Kim",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (EDU listing, professor rank); computing-share test passes: 10 of 46 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5038285252"
+     ],
+     "school_works": 46,
+     "dblp_indexed": 10,
+     "share": 0.217,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5038285252",
+       "basis": "full name: ChanMin Kim",
+       "works": 46,
+       "dblp_indexed": 10,
+       "years": [
+        2019,
+        2026
+       ],
+       "names": [
+        "ChanMin Kim",
+        "Chanmin Kim"
+       ],
+       "orcids": [
+        "0000-0001-9383-8846"
+       ],
+       "venues": [
+        "Proceedings.",
+        "Educational Technology Research and Development",
+        "Communications in computer and information science"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2947420152",
+         "year": 2019,
+         "title": "Robotics and Coding in Primary Grades",
+         "venue": "Communications in computer and information science"
+        },
+        {
+         "oa": "https://openalex.org/W3136949803",
+         "year": 2021,
+         "title": "Using Process and Motivation Data to Predict the Quality With Which Preservice Teachers Debugged Higher and Lower Complexity Programs",
+         "venue": "IEEE Transactions on Education"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2990993786",
+         "year": 2019,
+         "title": "Coding in scientific modeling lessons (CS-ModeL)",
+         "venue": "Educational Technology Research and Development"
+        },
+        {
+         "oa": "https://openalex.org/W2997021121",
+         "year": 2020,
+         "title": "Pre-Service Teacher’s Use of Block-Based Programming and Computational Thinking to Teach Elementary Mathematics",
+         "venue": "Digital Experiences in Mathematics Education"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "EDU",
+     "url": "https://ed.psu.edu/directory/dr-chanmin-kim",
+     "sha256": "92547854e46c59bb71a1521422e3121077eded8fbba85c6646f75c04b1f69088",
+     "observed": "20261211",
+     "quote": "ChanMin Kim Professor of Education ",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:c7c5e268e840a2514bbd4104d90e6f6eb320763eb0d1058f9a69819ca0b76e65",
+   "source_record": {
+    "name": "ChanMin Kim",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "EDU",
+    "source_url": "https://ed.psu.edu/directory/dr-chanmin-kim",
+    "source_sha256": "92547854e46c59bb71a1521422e3121077eded8fbba85c6646f75c04b1f69088"
+   }
+  },
+  {
+   "name": "Michael R. Bartolacci",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (BRK listing, professor rank); computing-share test passes: 21 of 42 school works DBLP-indexed (share 0.50; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5025253057"
+     ],
+     "school_works": 42,
+     "dblp_indexed": 21,
+     "share": 0.5,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5025253057",
+       "basis": "full name: Michael R. Bartolacci",
+       "works": 42,
+       "dblp_indexed": 21,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Michael R. Bartolacci",
+        "Michael Bartolacci",
+        "Michael R.  Bartolacci"
+       ],
+       "orcids": [
+        "0000-0002-0817-4270"
+       ],
+       "venues": [
+        "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+        "IGI Global eBooks",
+        "International Journal of Disaster Response and Emergency Management"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2520986311",
+         "year": 2016,
+         "title": "ASP, The Art and Science of Practice: Increasing Productivity and Minimizing Errors in Operations Research Spreadsheet Models",
+         "venue": "INFORMS Journal on Applied Analytics"
+        },
+        {
+         "oa": "https://openalex.org/W2557503334",
+         "year": 2016,
+         "title": "Knowledge Management and Entrepreneurship",
+         "venue": "International Journal of Knowledge Management"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2261917471",
+         "year": 2016,
+         "title": "A multi information dissemination model considering the interference of derivative information",
+         "venue": "Physica A Statistical Mechanics and its Applications"
+        },
+        {
+         "oa": "https://openalex.org/W2501353179",
+         "year": 2016,
+         "title": "Using a Virtual Computing Laboratory to Foster Collaborative Learning for Information Security and Information Technology Education",
+         "venue": "Journal of Cybersecurity Education Research and Practice"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "BRK",
+     "url": "https://berks.psu.edu/person/bartolacci-michael-r",
+     "sha256": "cc5160047dbd7384a1b9d5e7577dd34a93fb7eca99ff1c61e43bd63b426a7450",
+     "observed": "20261211",
+     "quote": "Michael R. Bartolacci Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:8493a5d92eb7c3ed48880056aa526a8762d6e76607b04c77fa5c92ad0dde80f2",
+   "source_record": {
+    "name": "Michael R. Bartolacci",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "BRK",
+    "source_url": "https://berks.psu.edu/person/bartolacci-michael-r",
+    "source_sha256": "cc5160047dbd7384a1b9d5e7577dd34a93fb7eca99ff1c61e43bd63b426a7450"
+   }
+  },
+  {
+   "name": "Ran I. Shorrer",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (ECON listing, professor rank); computing-share test passes: 22 of 38 school works DBLP-indexed (share 0.58; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5053708318"
+     ],
+     "school_works": 38,
+     "dblp_indexed": 22,
+     "share": 0.579,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5053708318",
+       "basis": "full name: Ran I. Shorrer",
+       "works": 38,
+       "dblp_indexed": 22,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Ran I. Shorrer",
+        "Ran Shorrer",
+        "Shorrer, Ran I."
+       ],
+       "orcids": [
+        "0000-0001-5565-6283"
+       ],
+       "venues": [
+        "ACM Conference on Economics and Computation (EC)",
+        "American Economic Review",
+        "Games and Economic Behavior"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2417812391",
+         "year": 2016,
+         "title": "'Strategic' Behavior in a Strategy-Proof Environment",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2615803552",
+         "year": 2017,
+         "title": "Redesigning the Israeli Psychology Master's Match",
+         "venue": "American Economic Review"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2615364211",
+         "year": 2017,
+         "title": "The Mechanism Is Truthful, Why Aren't You?",
+         "venue": "American Economic Review"
+        },
+        {
+         "oa": "https://openalex.org/W2738445573",
+         "year": 2017,
+         "title": "Obvious Mistakes in a Strategically Simple College Admissions Environment",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20180305194318id_/http://econ.la.psu.edu:80/people/rzs5627",
+     "sha256": "0bbf18ae21f7fd81c608492658dc262403f977456578b3174a92ddce260ae903",
+     "observed": "20180305194318",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20190112024540id_/http://econ.la.psu.edu:80/people/rzs5627",
+     "sha256": "aaf8deb38a45abed1d34c57b7a692f402ebbb4d0d596883ae6c97edeeb982256",
+     "observed": "20190112024540",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20210919145429id_/https://econ.la.psu.edu/people/rzs5627",
+     "sha256": "7528609d1c49015d4338cd84a3da226af4ffc13ec758dacdd2a858ad9456875a",
+     "observed": "20210919145429",
+     "quote": "Ran Shorrer Assistant Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "ECON",
+     "url": "https://web.archive.org/web/20260115025705id_/https://econ.la.psu.edu/people/rzs5627/",
+     "sha256": "cf46af36ab6742d5da62780d66485efea6c60fa6f5cd29a35a11715952339c56",
+     "observed": "20260115025705",
+     "quote": "Ran Shorrer Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:4ffe2fe4da826be10a8c0cf9bd527e519bdd5e34bf881a9feb09367e3fb02951",
+   "source_record": {
+    "name": "Ran I. Shorrer",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ECON",
+    "source_url": "https://web.archive.org/web/20180305194318id_/http://econ.la.psu.edu:80/people/rzs5627",
+    "source_sha256": "0bbf18ae21f7fd81c608492658dc262403f977456578b3174a92ddce260ae903"
+   }
+  },
+  {
+   "name": "Bruce A. Desmarais",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (POLS listing, professor rank); computing-share test passes: 13 of 59 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5090090567"
+     ],
+     "school_works": 59,
+     "dblp_indexed": 13,
+     "share": 0.22,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5090090567",
+       "basis": "full name: Bruce A. Desmarais",
+       "works": 59,
+       "dblp_indexed": 13,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Bruce A. Desmarais",
+        "Bruce Desmarais",
+        "Desmarais, Bruce A."
+       ],
+       "orcids": [
+        "0000-0002-3031-8883"
+       ],
+       "venues": [
+        "Cambridge University Press eBooks",
+        "Social Networks",
+        "Political Analysis"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2236489895",
+         "year": 2016,
+         "title": "Stochastic Weighted Graphs: Flexible Model Specification and Simulation",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W2951164327",
+         "year": 2016,
+         "title": "Stochastic weighted graphs: Flexible model specification and simulation",
+         "venue": "Social Networks"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2186747824",
+         "year": 2016,
+         "title": "Science Use in Regulatory Impact Analysis: The Effects of Political Attention and Controversy",
+         "venue": "Review of Policy Research"
+        },
+        {
+         "oa": "https://openalex.org/W2345886040",
+         "year": 2016,
+         "title": "Transparency by Conformity: A Field Experiment Evaluating Openness in Local Governments",
+         "venue": "Public Administration Review"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20180206035428id_/http://polisci.la.psu.edu:80/people/bbd5087",
+     "sha256": "d1da8f26d48facc2be8705e919e7d02934beb7e13205d13c63a831ad49b8abb2",
+     "observed": "20180206035428",
+     "quote": "Bruce Desmarais Info Bruce Desmarais Associate Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20190108074159id_/http://polisci.la.psu.edu:80/people/bbd5087",
+     "sha256": "38c732583729752254dbf810ca584412eab20f88599d81ba481c16459957d057",
+     "observed": "20190108074159",
+     "quote": "Bruce Desmarais Bruce Desmarais William and Monica DeGrandis-McCourtney Early Career Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20200926112348id_/https://polisci.la.psu.edu/people/bbd5087",
+     "sha256": "219150ea6ecfed9b47d3ec304c4e06913fec07db666ca272a89844ec9655736f",
+     "observed": "20200926112348",
+     "quote": "Bruce Desmarais ADVISING Bruce Desmarais Professor",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "POLS",
+     "url": "https://web.archive.org/web/20260316174510id_/https://polisci.la.psu.edu/people/bbd5087/",
+     "sha256": "47beb8e877726f4a0513daaf7dca14ac6dcf9b4b8a914438ad826d9cd9b2bd4a",
+     "observed": "20260316174510",
+     "quote": "Bruce Desmarais People Faculty Staff Graduate Students Affiliated Faculty Bruce Desmarais Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:c719edcd1a4beeaeaeeeb4fc6b15aab598003197497a70af0c26bea98553e04e",
+   "source_record": {
+    "name": "Bruce A. Desmarais",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "POLS",
+    "source_url": "https://web.archive.org/web/20180206035428id_/http://polisci.la.psu.edu:80/people/bbd5087",
+    "source_sha256": "d1da8f26d48facc2be8705e919e7d02934beb7e13205d13c63a831ad49b8abb2"
+   }
+  },
+  {
+   "name": "Madhu C. Reddy",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "too_few_school_works",
+   "reason": "faculty (IST); fewer than 8 school works and no pass, no decided DBLP record: 0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [],
+     "school_works": 0,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20181110162120id_/https://faculty.ist.psu.edu/reddy/",
+     "sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56",
+     "observed": "20181110162120",
+     "quote": "I am an Associate Professor in the College of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2018
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:7867bb3d85dbe32383b470aa6bf991c05a53209762a78ccf5dfcdf21e27d2c31",
+   "source_record": {
+    "name": "Madhu C. Reddy",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "IST",
+    "source_url": "https://web.archive.org/web/20181110162120id_/https://faculty.ist.psu.edu/reddy/",
+    "source_sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56"
+   }
+  },
+  {
+   "name": "Gül E. Kremer",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (IME); computing-share test fails: 1 of 28 school works DBLP-indexed (share 0.04; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5009644347"
+     ],
+     "school_works": 28,
+     "dblp_indexed": 1,
+     "share": 0.036,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5009644347",
+       "basis": "full name: Gül E. Okudan Kremer",
+       "works": 28,
+       "dblp_indexed": 1,
+       "years": [
+        2016,
+        2025
+       ],
+       "names": [
+        "Gül Okudan-Kremer",
+        "Gul Okudan Kremer",
+        "Gül E. Okudan Kremer"
+       ],
+       "orcids": [
+        "0000-0001-8070-825X"
+       ],
+       "venues": [
+        "ASEE Annual Conference & Exposition",
+        "The International Journal of Advanced Manufacturing Technology",
+        "ASCE Construction Research Congress (CRC)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2558862016",
+         "year": 2016,
+         "title": "Measuring global awareness interest development of engineering and information technology students",
+         "venue": "2022 IEEE Frontiers in Education Conference (FIE)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2228374642",
+         "year": 2016,
+         "title": "A systematic literature review of modular product design (MPD) from the perspective of sustainability",
+         "venue": "The International Journal of Advanced Manufacturing Technology"
+        },
+        {
+         "oa": "https://openalex.org/W2403800029",
+         "year": 2016,
+         "title": "Value and Trust Performance Metrics in Home Energy Audits",
+         "venue": "ASCE Construction Research Congress (CRC)"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "IME",
+     "url": "https://web.archive.org/web/20160106081845id_/http://www.ime.psu.edu/department/faculty-list.aspx",
+     "sha256": "afa81057c188f57adea6560113476e02dcd88f39b0ed5bf465696698c653b2ff",
+     "observed": "20160106081845",
+     "quote": "GUL KREMER PROFESSOR School of Engineering Design, Technology and Professional Programs Industrial and Manufacturing Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:ba1ffae0a6f5be266beb987cfac91f0edb1c282b92f2d45d5786732022cda9d0",
+   "source_record": {
+    "name": "Gül E. Kremer",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "IME",
+    "source_url": "https://web.archive.org/web/20160106081845id_/http://www.ime.psu.edu/department/faculty-list.aspx",
+    "source_sha256": "afa81057c188f57adea6560113476e02dcd88f39b0ed5bf465696698c653b2ff"
    }
   }
  ]
