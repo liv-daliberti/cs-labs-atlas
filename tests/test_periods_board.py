@@ -60,7 +60,7 @@ def test_fetch_needed_skips_excluded_settled_and_honours_an_explicit_list(tmp_pa
     monkeypatch.setattr(PS, 'department_gap_years', lambda key: {})
     monkeypatch.setattr(PS, 'rows_of', lambda key: [])
     monkeypatch.setattr(PS, 'interpolated_years', lambda key, name, al, miss, gt=None, rows=None, left=None: {y: 'INFK' for y in miss} if name == 'Bridged' else {})
-    assert PS.fetch_needed('ethz') == {'Open1', 'Open2'}   # excluded, settled and D-0080-bridged PIs are skipped
+    assert PS.fetch_needed('ethz') == {'Open1', 'Open2', 'Bridged'}   # excluded and settled PIs are skipped; a D-0080 department-year no longer bridges (D-0146)
     assert PS.fetch_needed('ethz', only=['Open2', 'Excl']) == {'Open2'}
 
 
