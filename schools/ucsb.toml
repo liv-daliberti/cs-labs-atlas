@@ -119,7 +119,7 @@ unit = "Department of Computer Science, College of Engineering"
 title_match = '\bcomputer science\b'
 coverage = "full"
 url = "https://cs.ucsb.edu/people/faculty"
-listing_gaps = {2020 = "2020 H1 only: exact-URL CDX of cs.ucsb.edu/people and cs.ucsb.edu/people/faculty (with and without www and trailing slash) holds no archived 200 capture between 2019-12 and 2020-08 (/people has 2019H2 then 2020H2; /people/faculty has 2019H2 then 2021H2); the 2020H2 roster is complete. The homepage cs.ucsb.edu/ has 2020 captures but lists no faculty."}
+# listing_gaps: none open (2026-12-10, owner: no accepted gaps). 2020H1 has no capture of cs.ucsb.edu/people or /people/faculty; it is read from the College of Engineering directory archived 2020-04-08 (slot below, STAGE-1.md).
   # Era 1 (Drupal 7): /people lists Faculty and Affiliated Faculty tables with ranks, archived 2016-2021H1 (the /people/faculty capture of 2019-12 has empty
   # title cells and 2020H1 has no capture of either URL). Era 2 (Drupal 9/10): /people/faculty cards with Faculty, Affiliated Faculty and Faculty Emeriti views.
   [[departments.listings]]
@@ -136,6 +136,16 @@ listing_gaps = {2020 = "2020 H1 only: exact-URL CDX of cs.ucsb.edu/people and cs
   from = "20210701"
   to = "20261231"
   format = "ucsb_cs_any"
+  # Gap-closing era (2026-12-10, ladder step 2). The College of Engineering directory, engineering.ucsb.edu/people/directory, is one alphabetical table of the college's
+  # faculty and staff (257 rows, no pager) with a title cell that names the department ('Professor Computer Science'); its only 2020H1 capture is 2020-04-08. Rows whose
+  # title cell names Computer Science are the department's people (46: ladder faculty, emeriti, lecturers). Wayback-only host (see the host entry).
+  [[departments.listings]]
+  slot = "CS faculty (College of Engineering directory)"
+  kind = "main"
+  url = "engineering.ucsb.edu/people/directory"
+  from = "20200101"
+  to = "20200630"
+  format = "ucsb_coe_directory"
 
 # Electrical and Computer Engineering: separate department, affiliated (combined EECS would be full).
 [[affiliated_units]]
@@ -226,3 +236,9 @@ host = "escholarship.org"
 use = "wayback-only"
 purpose = "UC open-access repository, theses with adviser metadata"
 probe = "https://escholarship.org/"
+
+[[hosts]]
+host = "engineering.ucsb.edu"
+use = "wayback-only"
+purpose = "UC Santa Barbara College of Engineering site: the people directory (one table of faculty and staff with department titles), read from Wayback captures only (live robots.txt 2026-12-10: User-agent * with Crawl-delay 10, no group names a Claude or anthropic crawler)"
+probe = "https://engineering.ucsb.edu/people/directory"
