@@ -14,7 +14,7 @@ Copy recounts use the exact current paper inventory and native quality/identity 
 
 The Live column retains the independently observed provisional website baseline in `website-publication.json`. It is not a fresh deployment check or research-release approval. Scientific scores and website publication remain separate observations.
 
-`refresh_all.py` refreshes all configured schools with three worker processes and per-school checkpoints. Run it on a compute node using the configured interpreter, `PYTHONPATH`, school-config root and a pinned code snapshot, then run `render.py` with the same `ATLAS_PROGRESS_OUT_DIR`. `--resume` reuses only checkpoints from the same revision whose recorded native/source inputs still agree. `first100-cohort.json` fixes the comparison cohort. `onboarding-snapshot.json` now records every additional school outside the original 40, preserving the original cohort's reviewed notes.
+`atlas submit reports/schools/easy-wins-20261126/refresh.slurm` runs the all-school recipe on a compute node, pinned to the submitted revision. `refresh_all.py` uses three worker processes and per-school checkpoints, then `render.py` regenerates the table and CSV. `--resume` reuses only checkpoints from the same revision whose recorded native/source inputs still agree. `first100-cohort.json` fixes the comparison cohort. `onboarding-snapshot.json` now records every additional school outside the original 40, preserving the original cohort's reviewed notes.
 
 ## Historical completed November 26 batch
 
