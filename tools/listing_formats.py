@@ -8991,3 +8991,68 @@ def smu_rendered_faculty(h):
 
 
 FORMATS['smu_rendered_faculty'] = (smu_rendered_faculty, re.compile(r'(?!)'))
+
+
+
+def postech_ai_faculty(h):
+    """The active faculty category and its actual list cards; omit the modal example."""
+    soup = BeautifulSoup(h, 'html.parser')
+    active = soup.select('.tabmenu li.active a')
+    if len(active) != 1:
+        return []
+    role = clean(active[0].get_text(' ', strip=True))
+    if role not in {'전임교수', '겸임교수', '참여교수', '산학협력·연구·겸직·방문·특임교수'}:
+        return []
+    rows = []
+    for name in soup.select('.list-txt > strong.name'):
+        shown = clean(name.get_text(' ', strip=True))
+        home = name.select_one('img.homepage_class[href]')
+        if shown:
+            rows.append(dict(name_listed=shown, titles=[role], homepage=home.get('href') if home else None,
+                             profile=None, quote_parts=[shown, role]))
+    return rows
+
+
+def postech_cse_directory_index(text, year):
+    """Complete CSE entries of the printed faculty index, never research mentions.
+
+    The 2023/24 editions have bilingual department blocks; the 2025 edition
+    has one Korean alphabetic faculty index with an explicit unit on each line.
+    English spellings and Korean-only names remain as printed, without merging.
+    """
+    if not re.search(rf'{year}\s+(?:POSTECH\s+)?FACULTY\s+DIRECTORY\s*AND\s+RESEARCH\s+PROFILES', text, re.I):
+        raise ValueError('POSTECH directory does not print its reviewed edition year')
+    out = []
+    if year in (2023, 2024):
+        role = re.search(r'CRITERIA\s+학과별 교수', text)
+        if role is None:
+            raise ValueError('POSTECH department faculty index heading is absent')
+        section = re.search(r'컴퓨터공학과\nComputer Science & Engineering\n(.*?)화학공학과\nChemical Engineering', text[role.end():], re.S)
+        if section is None:
+            raise ValueError('POSTECH CSE index department boundaries are absent')
+        for line in section.group(1).splitlines():
+            if not line.strip():
+                continue
+            m = re.fullmatch(r'(\d+) ([가-힣 ]+) ([A-Za-z][A-Za-z ,.’\'-]+)', line.strip())
+            if m is None:
+                raise ValueError('Unreviewed line in the complete POSTECH CSE department index')
+            page, korean, english = m.groups()
+            out.append(dict(name_listed=english, korean_name=korean.replace(' ', ''), printed_page=int(page),
+                            titles=['학과별 교수'], quote='학과별 교수 [...] 컴퓨터공학과 [...] ' + line.strip()))
+    elif year == 2025:
+        marker = 'CRITERIA 성(姓),성명 가나다 순'
+        if marker not in text or 'Contact Points' not in text.partition(marker)[2]:
+            raise ValueError('POSTECH Korean faculty index boundaries are absent')
+        index = text.partition(marker)[2].split('Contact Points')[0]
+        for m in re.finditer(r'^(\d+) ([가-힣 ]+) 컴퓨터공학과$', index, re.M):
+            page, shown = m.groups()
+            out.append(dict(name_listed=shown.replace(' ', ''), quote_name=shown, korean_name=shown.replace(' ', ''),
+                            printed_page=int(page), titles=[], quote=m.group(0)))
+    else:
+        raise ValueError('Unreviewed POSTECH annual directory layout')
+    if not out or len({r['korean_name'] for r in out}) != len(out):
+        raise ValueError('POSTECH CSE faculty index is empty or repeats an identity')
+    return out
+
+
+FORMATS['postech_ai_faculty'] = (postech_ai_faculty, re.compile(r'(?!)'))

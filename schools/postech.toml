@@ -125,6 +125,50 @@ title_match = 'artificial intelligence|인공지능'
 coverage = "full"
 url = "https://ai.postech.ac.kr/"
 
+# Directory URLs first verified on 2026-12-11. Earlier GSAI roster years remain open.
+
+  [[departments.listings]]
+  slot = "AI full-time professors"
+  kind = "main"
+  url = "ai.postech.ac.kr/sub020101"
+  from = "20261211"
+  to = "20261231"
+  format = "postech_ai_faculty"
+  min_entries = 1
+
+  [[departments.listings]]
+  slot = "AI concurrent professors"
+  kind = "main"
+  url = "ai.postech.ac.kr/sub020102"
+  from = "20261211"
+  to = "20261231"
+  format = "postech_ai_faculty"
+  min_entries = 1
+
+  [[departments.listings]]
+  slot = "AI participating professors"
+  kind = "main"
+  url = "ai.postech.ac.kr/sub030104"
+  from = "20261211"
+  to = "20261231"
+  format = "postech_ai_faculty"
+  min_entries = 1
+
+  [[departments.listings]]
+  slot = "AI special appointment professors"
+  kind = "main"
+  url = "ai.postech.ac.kr/sub020103"
+  from = "20261211"
+  to = "20261231"
+  format = "postech_ai_faculty"
+  min_entries = 1
+
+  [[departments.listing_groups]]
+  name = "GSAI all four printed faculty categories"
+  from = "20261211"
+  to = "20261231"
+  slots = ["AI full-time professors", "AI concurrent professors", "AI participating professors", "AI special appointment professors"]
+
 [[affiliated_units]]
 code = "EE"
 name = "Department of Electrical Engineering"
@@ -195,3 +239,15 @@ host = "cite.postech.ac.kr"
 use = "wayback-only"
 purpose = "Department of Convergence IT Engineering site (affiliated) (robots.txt unreachable on 2026-12-09, so Wayback only)"
 probe = "https://cite.postech.ac.kr/"
+
+[[hosts]]
+host = "www.postech.ac.kr"
+use = "live"
+purpose = "Official annual university faculty directories with dated department rosters"
+probe = "https://www.postech.ac.kr/_res/postech/eng/etc/2024%20Faculty%20Directory%20and%20Research%20Profiles.pdf"
+
+[[hosts]]
+host = "home.postech.ac.kr"
+use = "live"
+purpose = "Official 2023 annual university faculty directory and research profiles"
+probe = "https://home.postech.ac.kr/_res/postech/kor/etc/research_team2023.pdf"

@@ -264,6 +264,9 @@ def catalog_listing_coverage(key):
     These catalogs print initials in some years. They establish source coverage here; person identity and
     appointment periods remain separate review decisions in later stages.
     """
+    if key == 'postech':
+        return [('CSE', r['year'], f"official faculty directory {r['year']}", 'ok')
+                for r in _postech_directory_sources()]
     manifest = P.data('catalog-listing-sources.json', key)
     if not manifest.exists():
         return []
@@ -634,6 +637,21 @@ def catalog_person_rows(key):
     The undergraduate editions mostly print initials; they remain source coverage and review leads, not
     guessed person records. The graduate rows retain the academic year without inventing a capture day.
     """
+    if key == 'postech':
+        rows = []
+        for source in _postech_directory_sources():
+            for entry in source['entries']:
+                rows.append(dict(name=given_first(entry['name_listed']), name_listed=entry['name_listed'],
+                                 **({'quote_name': entry['quote_name']} if entry.get('quote_name') else {}),
+                                 korean_name=entry['korean_name'], dept='CSE', slot=f"official faculty directory {source['year']}",
+                                 kind='main', year=source['year'], half='calendar_year', observed=str(source['year']),
+                                 titles=entry['titles'], dept_title=entry['titles'], rank='other', division='컴퓨터공학과', homepage=None,
+                                 capture_url=source['url'], sha256=source['sha256'], quote=entry['quote'],
+                                 printed_page=entry['printed_page'], fetched_at=source['fetched_at'],
+                                 **({'printed_date': source['printed_date']} if source.get('printed_date') else {}),
+                                 source_kind='official_annual_faculty_directory', evidence_basis='printed_directory_year',
+                                 identity_status='name_as_printed_unmerged'))
+        return rows
     manifest = P.data('catalog-listing-sources.json', key)
     if not manifest.exists():
         return []
@@ -673,6 +691,58 @@ def catalog_person_rows(key):
                                 quote=line, source_kind='official_graduate_catalog',
                                 identity_status='full_name_as_printed_unmerged' if len(name.split()[0].strip('.')) > 1 else 'initial_as_printed_unmerged'))
     return out
+
+
+_POSTECH_DIRECTORIES = {}
+
+
+def _postech_directory_sources():
+    """Verify complete annual CSE indexes against the exact retained university PDFs."""
+    manifest = P.reviewed_path('bulletin-listing-sources.json', 'postech', code=Path(__file__).resolve().parents[1])
+    if not manifest.exists():
+        return []
+    db = P.data('school-captures.sqlite', 'postech')
+    stamp = (str(manifest), hashlib.sha256(manifest.read_bytes()).hexdigest(),
+             tuple((str(p), p.stat().st_mtime_ns if p.exists() else None) for p in [db, Path(str(db) + '-wal')]))
+    if stamp in _POSTECH_DIRECTORIES:
+        return _POSTECH_DIRECTORIES[stamp]
+    doc = json.loads(manifest.read_text())
+    if doc.get('school') != 'postech':
+        raise ValueError('POSTECH directory manifest names a different school')
+    sources, years = [], set()
+    with sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True) as con:
+        for record in doc['sources']:
+            year, url = record['year'], record['url']
+            if (year in years or record.get('dept') != 'CSE'
+                    or record.get('source_type') != 'official_annual_faculty_directory'
+                    or type(record.get('expected_entries')) is not int or record['expected_entries'] < 1):
+                raise ValueError('POSTECH directory repeats a year or names an unreviewed department')
+            years.add(year)
+            saved = con.execute('select status,sha256,raw_zlib,content_type,fetched_at from live where url=?', (url,)).fetchone()
+            if (not saved or saved[0] != 200 or saved[1] != record['sha256'] or saved[4] != record['fetched_at']
+                    or 'application/pdf' not in (saved[3] or '').lower()):
+                raise ValueError(f'POSTECH directory source metadata mismatch: {year}')
+            raw = zlib.decompress(saved[2])
+            if not raw.startswith(b'%PDF-') or hashlib.sha256(raw).hexdigest() != record['sha256']:
+                raise ValueError(f'POSTECH directory original bytes mismatch: {year}')
+            with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+                f.write(raw)
+                f.flush()
+                text = subprocess.run(['pdftotext', '-raw', f.name, '-'], capture_output=True, check=True, text=True).stdout
+            entries = LF.postech_cse_directory_index(text, year)
+            digest = hashlib.sha256(json.dumps(entries, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+            flat = ' '.join(text.split())
+            if len(entries) != record['expected_entries'] or digest != record['entries_sha256']:
+                raise ValueError(f'POSTECH directory complete entry review mismatch: {year}')
+            for entry in entries:
+                if any(part not in flat for part in entry['quote'].split(' [...] ')):
+                    raise ValueError(f'POSTECH directory entry quote absent from original: {year}')
+            if record.get('printed_date') and (str(record['printed_date'])[:4] != str(year)
+                                              or record['printed_date_quote'] not in flat):
+                raise ValueError(f'POSTECH printed directory date quote mismatch: {year}')
+            sources.append(dict(record, entries=entries))
+    _POSTECH_DIRECTORIES[stamp] = sources
+    return sources
 
 
 def vt_paired_directory_rows(key):
