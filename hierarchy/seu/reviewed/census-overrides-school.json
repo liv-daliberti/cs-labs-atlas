@@ -3,7 +3,7 @@
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -42,13 +42,12 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/chenyang/main.htm (fetched) shows 陈阳 at HIT/SEU computing school; pinyin matches DBLP name 'Yang Chen 0008' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "单冯": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -66,13 +65,35 @@
     ],
     "aliases": [
       "Feng Shan"
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_shan_feng",
+        "start": "2016",
+        "end": null,
+        "asof": "2020-09-30",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20200930090206id_/https://cse.seu.edu.cn/2019/0105/c23024a257491/page.htm",
+            "sha256": "18d3afc6f6b4ad90b943a6c7e7dca4c7f90a8c7f2c3bfed164f973002b9e79d2",
+            "quote": "东南大学计算机科学与工程学院副教授，硕士生导师",
+            "observed": "2020-09-30",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): 2020 proven by his own profile page on the CS department host, captured 2020-09-30 (副教授; states promotion in April 2020).",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2/5: own profile page on cse.seu.edu.cn (c23024a257491) captured 2020-09-30 names him 副教授 of the CS school"
+    }
   },
   "东方": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -104,7 +125,33 @@
     "aliases": [
       "Fang Dong"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_dong_fang",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/fdong/main.htm",
+            "sha256": "b3f69574fbec74b46cf0f070623691e88a081cfd0b7cd7f50a8b248b8d94b700",
+            "quote": "2020.4-至今 东南大学计算机科学与工程学院 教授、博导 2、2014.4-2020.3 东南大学计算机科学与工程学院 副教授",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): his own CS page states associate professor 2014.4-2020.3 and professor from 2020.4, both at the CS school.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile \"2014.4-2020.3 副教授; 2020.4-至今 教授\""
+    }
   },
   "董恺": {
     "no_identity": false,
@@ -134,7 +181,7 @@
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "aliases": [
       "Kai Dong"
     ],
@@ -145,13 +192,16 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/dk/main.htm (fetched) shows 董恺 at HIT/SEU computing school; pinyin matches DBLP name 'Kai Dong 0001' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "方效林": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -183,13 +233,12 @@
     "aliases": [
       "Xiaolin Fang"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "傅忱忱": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -234,13 +283,39 @@
         "observed": "2026-05-24",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_fu_chenchen",
+        "start": "2019",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/chenchen_fu/main.htm",
+            "sha256": "3cc65153236e16d812b01d846aa2819a505994d8472df35975f27a2db3d7186d",
+            "quote": "2019 年 -2024年 ， 东南大学，计算机科学与工程学院，副教授、博导",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): his own CS page states associate professor at the CS school 2019-2024, covering 2020.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile \"2019年-2024年 东南大学计算机科学与工程学院 副教授\""
+    }
   },
   "高志强": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -258,13 +333,12 @@
     ],
     "aliases": [
       "Zhiqiang Gao"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "耿新": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -303,13 +377,39 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, Key Lab of Computer Network and Information Integration, Nanjing, China' (https://dblp.org/pid/61/6904-1); dblp-note-only",
       "pack": "identity-audit-pack-B.json"
+    },
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_geng_xin",
+        "start": "2016",
+        "end": null,
+        "asof": "2020-08-12",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20200812125729id_/https://cse.seu.edu.cn/22535/list.htm",
+            "sha256": "3079368967d405140b23b8b0aaabfea8e8a7ad3a1f77243dea866d1648fd2f7b",
+            "quote": "耿新教授入选2020年度国际工程与技术学会（IETI） 杰出会士（Distinguished Fellow） 2020-01-09",
+            "observed": "2020-08-12",
+            "kind": "department_page_same_year",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): 2020 proven by the CS department news list captured 2020-08-12, which carries a 2020-01-09 item calling him 教授 of the school (a news item, weaker than a roster; flagged for owner review).",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2: CS department news list (22535) captured 2020-08-12, item dated 2020-01-09 \"耿新教授入选...\"; news mention with title, no roster exists"
     }
   },
   "姜龙玉": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -341,13 +441,16 @@
     "aliases": [
       "Longyu Jiang"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "金嘉晖": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -386,13 +489,16 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/jjin/main.htm (fetched) shows 金嘉晖 at HIT/SEU computing school; pinyin matches DBLP name 'Jiahui Jin 0001' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "孔佑勇": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -431,13 +537,12 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/kongyouyong/main.htm (fetched) shows 孔佑勇 at HIT/SEU computing school; pinyin matches DBLP name 'Youyong Kong' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "李必信": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -469,13 +574,39 @@
     "aliases": [
       "Bixin Li"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_li_bixin",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/bxli/main.htm",
+            "sha256": "3af15758a5a9f7675ed6d34c897e924d4e87a78d48d97edc2d7c108bbb40de38",
+            "quote": "2004年2月至今东南大学计算机科学与工程学院二级教授",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): his own CS page states a continuous appointment from February 2004 to the present, covering 2020.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile states \"2004年2月至今 ... 二级教授\" (continuous appointment covering 2020)"
+    }
   },
   "凌振": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -514,13 +645,12 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, School of Computer Science and Engineering, Nanjing, China' (https://dblp.org/pid/79/7563-1); independent hint: https://cse.seu.edu.cn/2019/0105/c23024a257511/page.htm (SEU official faculty page)",
       "pack": "identity-audit-pack-B.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "刘波": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -559,13 +689,39 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/bliu/main.htm (fetched) shows 刘波 at HIT/SEU computing school; pinyin matches DBLP name 'Bo Liu 0004' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_liu_bo",
+        "start": "2016",
+        "end": null,
+        "asof": "2020-08-12",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20200812130027id_/https://cse.seu.edu.cn/2019/0102/c23024a257041/page.htm",
+            "sha256": "2470595d2e67f7cd30326755768557708dba18e2161a59628a1a8387985f0561",
+            "quote": "东南大学副教授，博士生导师，IEEE 会员",
+            "observed": "2020-08-12",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): the only gap year 2020 is proven by his own profile page on the CS department host, captured 2020-08-12, naming him associate professor.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2/5: own profile page on cse.seu.edu.cn (c23024a257041) captured 2020-08-12 names him 副教授 (D-0148 own pages count)"
     }
   },
   "刘志昊": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -606,13 +762,16 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, School of Computer Science and Engineering, Nanjing, China' (https://dblp.org/pid/89/7722-1); dblp-note-only",
       "pack": "identity-audit-pack-B.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "倪庆剑": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -630,13 +789,16 @@
     ],
     "aliases": [
       "Qingjian Ni"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "倪巍伟": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -675,21 +837,23 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/wni/main.htm (fetched) shows 倪巍伟 at HIT/SEU computing school; pinyin matches DBLP name 'Weiwei Ni' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "戚晓芳": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
-    "reviewed_on": "2026-11-18"
+    "reviewed_on": "2026-11-18",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "漆桂林": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -734,13 +898,39 @@
         "observed": "2026-01-01",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_qi_guilin",
+        "start": "2016",
+        "end": null,
+        "asof": "2020-12-05",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20201205021430id_/https://cse.seu.edu.cn/2019/0103/c23024a257135/page.htm",
+            "sha256": "0909f5c667ecfb038ff25d3949e5257c6960bf6333b04c486edcae12f24fa790",
+            "quote": "漆桂林，东南大学教授，博士生导师",
+            "observed": "2020-12-05",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): 2020 proven by his own profile page on the CS department host, captured 2020-12-05, naming him professor.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2/5: own profile page on cse.seu.edu.cn (c23024a257135) captured 2020-12-05 names him 教授"
+    }
   },
   "沈典": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -792,13 +982,16 @@
         "observed": "2026-01-01",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "舒华忠": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -837,13 +1030,16 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/shu/main.htm (fetched) shows 舒华忠 at HIT/SEU computing school; pinyin matches DBLP name 'Huazhong Shu' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "宋爱波": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -861,13 +1057,16 @@
     ],
     "aliases": [
       "Aibo Song"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "汪鹏": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -906,13 +1105,12 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/pwang/main.htm (fetched) shows 汪鹏 at HIT/SEU computing school; pinyin matches DBLP name 'Peng Wang 0004' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "汪芸": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -944,13 +1142,39 @@
     "aliases": [
       "Yun Wang"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_wang_yun",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/yunwang/main.htm",
+            "sha256": "cb927d9e097e54a9119cca6da846ba6b2053e8009dd903f0ddde53637a7d11ef",
+            "quote": "1997年4月加入东南大学工作至今",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): her own CS page states employment at Southeast University from April 1997 to the present (the page does not give a rank per year).",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile \"1997年4月加入东南大学工作至今\" (employment statement; rank per year not stated)"
+    }
   },
   "王贝伦": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -968,13 +1192,16 @@
     ],
     "aliases": [
       "Beilun Wang"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "王璐璐": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1013,13 +1240,16 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, School of Computer Science and Engineering, Nanjing, China' (https://dblp.org/pid/28/1751-1); dblp-note-only",
       "pack": "identity-audit-pack-B.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "王万元": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -1037,13 +1267,16 @@
     ],
     "aliases": [
       "Wanyuan Wang"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "吴巍炜": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1082,13 +1315,16 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, School of Computer Science and Engineering, Nanjing, China' (https://dblp.org/pid/10/2312-1); dblp-note-only",
       "pack": "identity-audit-pack-B.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "吴文甲": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1133,13 +1369,12 @@
         "observed": "2026-02-16",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "伍家松": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1191,13 +1426,39 @@
         "observed": "2026-01-01",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_wu_jiasong",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/jswu/main.htm",
+            "sha256": "28231e28383f11da9207c11e10c23f1739f9df4ada3eb9e34d6d8d75e6a47418",
+            "quote": "2020/05- 至今， 东南大学， 计算机科学与工程学院影像科学与技术系，副教授 2012/03-2020/04 ，东南大学，计算机科学与工程学院影像科学与技术系，讲师",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): his own CS page states lecturer 2012/03-2020/04 and associate professor from 2020/05 in the CS school.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile \"2012/03-2020/04 讲师; 2020/05-至今 副教授\""
+    }
   },
   "熊润群": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1236,13 +1497,16 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/rxiong/main.htm (fetched) shows 熊润群 at HIT/SEU computing school; pinyin matches DBLP name 'Runqun Xiong' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "薛晖": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1281,15 +1545,21 @@
       "verdict": "pass",
       "why": "DBLP note: 'Southeast University, Nanjing, China' (https://dblp.org/pid/27/3541-2); independent hint: http://palm.seu.edu.cn/hxue/index.htm (SEU PALM lab page)",
       "pack": "identity-audit-pack-B.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "杨淳沨": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
-    "reviewed_on": "2026-11-18"
+    "reviewed_on": "2026-11-18",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "杨冠羽": {
     "no_identity": false,
@@ -1319,7 +1589,7 @@
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "aliases": [
       "Guanyu Yang"
     ],
@@ -1330,13 +1600,16 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/gyyang/main.htm (fetched) shows 杨冠羽 at HIT/SEU computing school; pinyin matches DBLP name 'Guanyu Yang 0001' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "杨明": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1375,13 +1648,12 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/yangming2002/main.htm (fetched) shows 杨明 at HIT/SEU computing school; pinyin matches DBLP name 'Ming Yang 0001' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "杨鹏": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1420,13 +1692,35 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/pengyang/main.htm (fetched) shows 杨鹏 at HIT/SEU computing school; pinyin matches DBLP name 'Peng Yang 0014' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_yang_peng",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/pengyang/main.htm",
+            "sha256": "76b84ef6b1a2abc932675b5f6503e40e688e842b2949aeda0e24f98f5f528518",
+            "quote": "2006/04 - 至 今，东南大学计算机学院，历任讲师、副教授、教授",
+            "observed": "2026-12-01",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): his own CS page states employment at the CS school from 2006/04 to the present (lecturer, associate professor, professor in turn; rank in 2020 not dated).",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 5: own CS profile \"2006/04-至今 东南大学计算机学院 历任讲师、副教授、教授\" (rank in 2020 not stated)"
     }
   },
   "杨绍富": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1458,13 +1752,39 @@
     "aliases": [
       "Shaofu Yang"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_yang_shaofu",
+        "start": "2017",
+        "end": null,
+        "asof": "2020-12-09",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20201209212424id_/https://cse.seu.edu.cn/2019/0105/c23024a257561/page.htm",
+            "sha256": "21718581d6a6b9423103edb9347b6d1895a749e62eaac85ca1c92775bc1d2276",
+            "quote": "杨绍富，副教授，硕士生导师，计算机科学与工程学院副院长",
+            "observed": "2020-12-09",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): 2020 proven by his own profile page on the CS department host, captured 2020-12-09, naming him associate professor and vice dean.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2/5: own profile page on cse.seu.edu.cn (c23024a257561) captured 2020-12-09"
+    }
   },
   "姚莉": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1503,21 +1823,27 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/yaoli/main.htm (fetched) shows 姚莉 at HIT/SEU computing school; pinyin matches DBLP name 'Li Yao 0003' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
     }
   },
   "张柏礼": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
-    "reviewed_on": "2026-11-18"
+    "reviewed_on": "2026-11-18",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "张竞慧": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1549,13 +1875,16 @@
     "aliases": [
       "Jinghui Zhang"
     ],
-    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check"
+    "alias_evidence": "the Latin name form of the identity-bound DBLP person (identity_resolution evidence); lets the builder keep the DBLP id past its Han-vs-Latin name-conflict check",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "张敏灵": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "openalex": [
@@ -1573,13 +1902,12 @@
     ],
     "aliases": [
       "Min-Ling Zhang"
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "张宇": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1618,13 +1946,39 @@
       "verdict": "pass",
       "why": "https://cs.seu.edu.cn/zhang_yu/main.htm (fetched) shows 张宇 at HIT/SEU computing school; pinyin matches DBLP name 'Yu Zhang 0004' and DBLP/CSRankings affiliation; field consistent.",
       "pack": "identity-audit-pack-C.json"
+    },
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_zhang_yu",
+        "start": "2017",
+        "end": null,
+        "asof": "2020-10-27",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://web.archive.org/web/20201027152630id_/https://cse.seu.edu.cn/2019/0105/c23024a257571/page.htm",
+            "sha256": "9a8138d15fb701d77fa28a2922316d9b78206da36a84812d7636c3b349dc3a0e",
+            "quote": "I am now an Associate Professor in",
+            "observed": "2020-10-27",
+            "kind": "profile_capture",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder (D-0143): 2020 proven by his own profile page on the CS department host, captured 2020-10-27.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ],
+    "gap_ladder": {
+      "2020": "step 2/5: own profile page on cse.seu.edu.cn (c23024a257571) captured 2020-10-27 names him Associate Professor"
     }
   },
   "周德宇": {
     "unproven_years": [
       2020
     ],
-    "why_unproven": "Years 2020-2020 have no stored department listing: the stage-1 capture plan (listings/seu/raw/captures.sqlite plan) records the slots tried, each with its Wayback and live attempts, and no accepted capture covers them. They prove nothing for or against an appointment (R-PAP-01); no papers are placed in them.",
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1669,7 +2023,10 @@
         "observed": "2026-05-13",
         "source": "OpenAlex sweep 2026-10-29 (hierarchy/seu/openalex-sweep.sqlite)"
       }
-    ]
+    ],
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
+    }
   },
   "陈浩": {
     "no_identity": false,
@@ -4086,6 +4443,9 @@
           "sha256": "f5614de741d7fb00c3bc3770d966b10d4e2b54fa6ddff3d85e546cd98fb8d6d0"
         }
       ]
+    },
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster or own page captured; Wayback 2020 CDX of cse.seu.edu.cn lists only news pages, 8 teacher pages (c23024) and error /people pages; interpolation kept as history"
     }
   },
   "蒋嶷川": {
@@ -4182,7 +4542,10 @@
         "reviewed": "periods_school_gaps_20261030"
       }
     ],
-    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+    "gap_ladder": {
+      "2020": "steps 1-4: no 2020 roster or own page captured; Wayback 2020 CDX of cse.seu.edu.cn lists only news pages, 8 teacher pages (c23024) and error /people pages; interpolation kept as history"
+    }
   },
   "卢剑权": {
     "openalex": [
@@ -5269,13 +5632,56 @@
     "unproven_years": [
       2019,
       2020,
-      2021,
-      2022,
-      2023,
-      2024,
-      2025
+      2023
     ],
-    "why_unproven": "Stored CS teacher-by-department originals explicitly name 曹玖新 in2016,2017,and2018; the independently rehashed migrated CYBER/cjx1 profile explicitly names him as professor when captured2026-12-08. Those are four discrete supported faculty observations. The bounded saved search checked all28successful2019–2025capture rows(22unique original hashes) across both listing and school capture stores, including local decoding of six HTTP-gzip payloads: none names him. Reviewed faculty-periods and saved gap-year/deep-gap records provide no dated faculty observation or stated continuous appointment for him in2019–2025. The2026profile positively preserves2019national/network-security excellent-teacher honors and a2022SEUtopgraduate-adviser award; these are retained as retrospective teacher/advisory corroboration, not silently promoted to a dated SEUfaculty appointment interval or ladder rank. The2019awards do not state an institution-specific faculty observation; the2022award states an adviser distinction. Project years and publication affiliations also remain positive scholarly context without supplying the missing faculty chronology. Accordingly2019–2025remain unsupported in this bounded faculty-calendar record, not years of absence fromSEU. No move, departure, rank change, identity filter, paper suppression, or continuous period is inferred; literal2016–2018/2026observations and every admitted work remain."
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): own Cyber-school profile captures prove [2021, 2022, 2024, 2025] (gap_year_evidence); [2019, 2020, 2023] still have no dated source. step 1: the _s303/<id>/list.psp and /<id>/list.htm profile URL eras and the 2019-2023 cyber.seu.edu.cn CDX (2074 URLs) give one capture per URL era; step 2: Cyber faculty list pages 2019-2023 were not found as rosters; step 3: no dated catalog or report found; step 4: none.",
+    "gap_year_evidence": [
+      {
+        "url": "https://web.archive.org/web/20211019150820id_/https://cyber.seu.edu.cn/_s303/cjx/list.psp",
+        "sha256": "ebce51097b143d642c0d364471f08f9d6ac46479a54e91bca00ce482ee730fe6",
+        "quote": "姓名：曹玖新 职称：教授",
+        "observed": "2021-10-19",
+        "kind": "profile_capture",
+        "proves_years": [
+          2021
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20220709123143id_/https://cyber.seu.edu.cn/_s303/cjx1/list.psp",
+        "sha256": "df64fcfde210d57716579059e1b305f6c41f1e508908bfda5e0516910289c5d1",
+        "quote": "姓名：曹玖新 职称：教授",
+        "observed": "2022-07-09",
+        "kind": "profile_capture",
+        "proves_years": [
+          2022
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20240417214553id_/https://cyber.seu.edu.cn/cjx1/list.htm",
+        "sha256": "ad2ae3eb1ec99b2a2285e05f907173cea02d351a6a98a99cdc0f9eb32dc70472",
+        "quote": "姓名：曹玖新 职称：教授",
+        "observed": "2024-04-17",
+        "kind": "profile_capture",
+        "proves_years": [
+          2024
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20250115231728id_/https://cyber.seu.edu.cn/cjx1/list.htm",
+        "sha256": "ad00c957e315f5875e66e3970e7fbf4537ee6c46de8ca7d33ad0ef5908e00c7b",
+        "quote": "姓名：曹玖新 职称：教授",
+        "observed": "2025-01-15",
+        "kind": "profile_capture",
+        "proves_years": [
+          2025
+        ]
+      }
+    ],
+    "gap_ladder": {
+      "2019": "steps 1-4: no capture of his profile before 2021-10-19 (CDX of _s303/cjx, cjx1, cjx1/list.htm)",
+      "2020": "see 2019",
+      "2023": "steps 1-4: CDX of _s303/cjx1/list.psp and cjx1/list.htm shows no 2023 capture"
+    }
   },
   "陶军": {
     "source_owned_publication_review": {
@@ -5345,11 +5751,38 @@
       2020,
       2021,
       2022,
-      2023,
-      2024,
-      2025
+      2023
     ],
-    "why_unproven": "Stored CS teacher-by-department originals explicitly name 陶军 in2016,2017,and2018; the migrated CYBER/tj1 original captured2026-12-08 explicitly states current SEUdistinguished professor/doctoral adviser. No unambiguous faculty start or continuous SEUcareer line covers2019–2025 in that source. Its2005doctorate,2009–2012NanjingUniversity postdoc,2011–2012Victoria visiting-professor role,and2014–2015Ministry role are preserved with their actual institution/year meanings and do not fill the later SEUfaculty span. The complete bounded local read of28successful2019–2025school/listing capture rows(22unique hashes), with HTTP-gzip decoding where present, found no named dated observation for him; the reviewed faculty-periods and saved gap/deep-gap inventories likewise have no subject proof. Current2026owned papers and source projects do not by themselves date a2019–2025faculty appointment. These exact seven years remain unsupported faculty-calendar years, not a claim that he was absent or lacked research. The existing2016–2018/2026teacher observations, roles, calendars and admitted works remain literal; no continuous period, departure, filtering hold, or paper suppression is added."
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): own Cyber-school profile captures prove [2024, 2025] (gap_year_evidence); [2019, 2020, 2021, 2022, 2023] still have no dated source. step 1: the _s303/<id>/list.psp and /<id>/list.htm profile URL eras and the 2019-2023 cyber.seu.edu.cn CDX (2074 URLs) give one capture per URL era; step 2: Cyber faculty list pages 2019-2023 were not found as rosters; step 3: no dated catalog or report found; step 4: none.",
+    "gap_year_evidence": [
+      {
+        "url": "https://web.archive.org/web/20240506215836id_/https://cyber.seu.edu.cn/tj1/list.htm",
+        "sha256": "46504e0bccfc4b781a291bf1c25a8e9ded14a519ab8b75208139ed415d422f1b",
+        "quote": "姓名：陶军 职称：教授",
+        "observed": "2024-05-06",
+        "kind": "profile_capture",
+        "proves_years": [
+          2024
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20250422024838id_/https://cyber.seu.edu.cn/tj1/list.htm",
+        "sha256": "6cf33fb5748ac4ed2f4d35d6cf160ec09fb0f809fc0aa87dc881fb3f440abc95",
+        "quote": "姓名：陶军 职称：教授",
+        "observed": "2025-04-22",
+        "kind": "profile_capture",
+        "proves_years": [
+          2025
+        ]
+      }
+    ],
+    "gap_ladder": {
+      "2019": "steps 1-4: no dated capture of his profile (CDX of _s303/tj, tj1, tj1/list.htm); 2019 capture of _s303/tj is an error page",
+      "2020": "steps 1-4: no dated capture of his profile (CDX of _s303/tj, tj1, tj1/list.htm); 2019 capture of _s303/tj is an error page",
+      "2021": "steps 1-4: no dated capture of his profile (CDX of _s303/tj, tj1, tj1/list.htm); 2019 capture of _s303/tj is an error page",
+      "2022": "steps 1-4: no dated capture of his profile (CDX of _s303/tj, tj1, tj1/list.htm); 2019 capture of _s303/tj is an error page",
+      "2023": "steps 1-4: no dated capture of his profile (CDX of _s303/tj, tj1, tj1/list.htm); 2019 capture of _s303/tj is an error page"
+    }
   },
   "胡轶宁": {
     "source_owned_publication_review": {
@@ -5416,14 +5849,49 @@
     ],
     "unproven_years": [
       2019,
-      2020,
       2021,
       2022,
-      2023,
-      2024,
-      2025
+      2023
     ],
-    "why_unproven": "Stored2016–2018CSteacher originals explicitly name 胡轶宁 in the image-science-and-technology faculty group, and the actual CYBER/hyn1 original captured2026-12-08 explicitly identifies him as associate professor. The current profile retains2003/2008SEUdegrees and undated network/information-center administrative roles but gives no faculty-entry or continuous appointment dates spanning2019–2025. Its2022ChinaElectricPower innovation award is a research award, not a dated faculty appointment statement; earlier2016–2018award dates likewise remain awards. All28saved successful2019–2025capture rows(22unique hashes) in the two local school/listing stores were rehashed/read, with six HTTP-gzip payloads decoded locally; none names him. No subject-specific faculty period, dated gap-year proof, deep-gap proof, or saved historical personal-route capture was found in the bounded registered inventory. The2019–2025faculty-calendar interval therefore stays explicitly unsupported. This does not assert absence fromSEU or no publications and does not infer a department move or departure; retain all actual2016–2018/2026observations, roles, source positives and admitted works without inventing a continuous period."
+    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): own Cyber-school profile captures prove [2020, 2024, 2025] (gap_year_evidence); [2019, 2021, 2022, 2023] still have no dated source. step 1: the _s303/<id>/list.psp and /<id>/list.htm profile URL eras and the 2019-2023 cyber.seu.edu.cn CDX (2074 URLs) give one capture per URL era; step 2: Cyber faculty list pages 2019-2023 were not found as rosters; step 3: no dated catalog or report found; step 4: none.",
+    "gap_year_evidence": [
+      {
+        "url": "https://web.archive.org/web/20201210172043id_/https://cyber.seu.edu.cn/_s303/hyn1/list.psp",
+        "sha256": "c48a13ffccc8e5cfeca2a9ca12e9a3d8128c59289d304c6db83e87a545ee3c02",
+        "quote": "姓名：胡轶宁 职称：副教授",
+        "observed": "2020-12-10",
+        "kind": "profile_capture",
+        "proves_years": [
+          2020
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20240806103350id_/https://cyber.seu.edu.cn/hyn1/list.htm",
+        "sha256": "75c4f63da4738d75e1dd5078706d19ddad946876324e29c74d3de45b85b0145c",
+        "quote": "姓名：胡轶宁 职称：副教授",
+        "observed": "2024-08-06",
+        "kind": "profile_capture",
+        "proves_years": [
+          2024
+        ]
+      },
+      {
+        "url": "https://web.archive.org/web/20250320110013id_/https://cyber.seu.edu.cn/hyn1/list.htm",
+        "sha256": "a11bc87928b173801671d951439ad8e25ebd180f89eac3640679a24dc7fd8f65",
+        "quote": "姓名：胡轶宁 职称：副教授",
+        "observed": "2025-03-20",
+        "kind": "profile_capture",
+        "proves_years": [
+          2025
+        ]
+      }
+    ],
+    "gap_ladder": {
+      "2019": "steps 1-4: no dated capture of his profile (CDX of _s303/hyn, hyn1, hyn1/list.htm); 2019 capture of _s303/hyn is an empty list shell",
+      "2021": "steps 1-4: no dated capture of his profile (CDX of _s303/hyn, hyn1, hyn1/list.htm); 2019 capture of _s303/hyn is an empty list shell",
+      "2022": "steps 1-4: no dated capture of his profile (CDX of _s303/hyn, hyn1, hyn1/list.htm); 2019 capture of _s303/hyn is an empty list shell",
+      "2023": "steps 1-4: no dated capture of his profile (CDX of _s303/hyn, hyn1, hyn1/list.htm); 2019 capture of _s303/hyn is an empty list shell"
+    }
   },
   "申冠雄": {
     "source_owned_publication_review": {
