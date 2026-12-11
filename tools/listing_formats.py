@@ -8765,11 +8765,15 @@ def tuwien_inf_professorinnen(h):
         cells = node.find_all('td')
         if len(cells) < 2:
             continue
-        given_tag = cells[0].find('span')
-        given = ' '.join(given_tag.get_text().split()) if given_tag else ''
-        if given_tag:
-            given_tag.extract()
-        sur = ' '.join(cells[0].get_text().split())
+        sur_tag, given_tag = cells[0].select_one('span.nachname'), cells[0].select_one('span.vorname')
+        if sur_tag and given_tag:   # address-book style cell (Truong Hong-Linh): both names sit in their own spans
+            sur, given = ' '.join(sur_tag.get_text().split()), ' '.join(given_tag.get_text().split())
+        else:
+            given_tag = cells[0].find('span')
+            given = ' '.join(given_tag.get_text().split()) if given_tag else ''
+            if given_tag:
+                given_tag.extract()
+            sur = ' '.join(cells[0].get_text().split())
         if not sur:
             continue
         title = ' '.join(cells[1].get_text().split())

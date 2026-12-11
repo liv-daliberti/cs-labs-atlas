@@ -59,3 +59,13 @@ def test_cards_2019_older_w18_class():
     assert len(rows) == 3
     assert all(r['titles'] and r['division'] and r['profile'].startswith('/people/') for r in rows)
     assert F.parse(CARDS_2019)[0] == 'tuwien_inf_any' or F.parse(CARDS_2019)[0] == 'tuwien_inf_people_cards'
+
+
+def test_old_table_nachname_vorname_spans():
+    """2016-2019H1 cell of the one row that prints its names in address-book spans (cut from the 20170601 capture, row copied verbatim)."""
+    h = ('<h1 class="entry-title instapaper_title">ProfessorInnen</h1>\n<h2>T</h2>\n<table>\n<tr>\n<td><span class="name-dreizeilig-adressbuch"><span class="nachname">Truong </span></span>'
+         '<span class="uikit-state-weak"><span class="name-dreizeilig-adressbuch"><span class="vorname">Hong-Linh</span></span></span>\n</td>\n'
+         '<td><span class="uikit-state-weak">Priv.Doz. Dr.</span></td>\n</tr>\n<tr><td>Zseby <span class="uikit-state-weak">Tanja</span></td><td><span class="uikit-state-weak">Ao.Univ.-Prof. Dr.</span></td></tr>\n</table>')
+    rows = F.tuwien_inf_professorinnen(h)
+    assert [r['name_listed'] for r in rows] == ['Truong, Hong-Linh', 'Zseby, Tanja']
+    assert rows[0]['quote_name'] == 'Truong Hong-Linh' and rows[0]['titles'] == ['Priv.Doz. Dr.']
