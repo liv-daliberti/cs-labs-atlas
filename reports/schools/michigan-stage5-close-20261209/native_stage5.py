@@ -164,7 +164,10 @@ if args.website_checkpoint_approval:
         if target.is_symlink():
             target.unlink()
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(item['path'], target)
+        # These bytes are verified materialized outputs of this checkpoint.
+        # Keep original builtAt/provenance in their contents; use the actual
+        # copy time so file-age checks measure this materialization correctly.
+        shutil.copyfile(item['path'], target)
         assert C.fingerprint(target) == item['fingerprint']
     write('website-metadata-checkpoint.json', checkpoint)
     print('MICHIGAN_WEBSITE_METADATA_CHECKPOINT_REUSED', checkpoint['original_scientific_producer_commit'], flush=True)
