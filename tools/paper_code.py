@@ -191,20 +191,34 @@ def validate_review(review, paper):
     return dict(review, evidence=sources, recorded_at=now()), blobs
 
 
-def record(school, review):
-    papers, _ = inventory(school)
-    if papers is None or review.get('paper') not in papers:
-        raise ValueError('review paper is outside the current native inventory')
-    payload, blobs = validate_review(review, papers[review['paper']])
+def record_many(school, entries):
+    """Validate one bounded batch against one current inventory; append atomically."""
+    entries = list(entries)
+    if not entries:
+        return []
+    papers, source = inventory(school)
+    payloads, all_blobs = [], {}
+    for review in entries:
+        if papers is None or review.get('paper') not in papers:
+            raise ValueError('review paper is outside the current native inventory')
+        payload, blobs = validate_review(review, papers[review['paper']])
+        payloads.append(payload)
+        all_blobs.update(blobs)
+    if signature(P.data('lab_papers.jsonl.gz', school)) != [source['mtime_ns'], source['bytes']]:
+        raise ValueError('paper inventory changed during batch validation; retry')
     path = db_path(school)
     path.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(path, timeout=30) as db:
         db.execute('create table if not exists sources (sha256 text primary key, raw blob not null)')
         db.execute('create table if not exists reviews (id integer primary key, paper text not null, fingerprint text not null, payload text not null)')
-        db.executemany('insert or ignore into sources values (?, ?)', blobs.items())
-        db.execute('insert into reviews(paper, fingerprint, payload) values (?, ?, ?)',
-                   (review['paper'], review['fingerprint'], json.dumps(payload, ensure_ascii=False)))
-    return payload
+        db.executemany('insert or ignore into sources values (?, ?)', all_blobs.items())
+        db.executemany('insert into reviews(paper, fingerprint, payload) values (?, ?, ?)',
+                       [(p['paper'], p['fingerprint'], json.dumps(p, ensure_ascii=False)) for p in payloads])
+    return payloads
+
+
+def record(school, review):
+    return record_many(school, [review])[0]
 
 
 def counts(items):

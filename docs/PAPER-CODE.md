@@ -124,3 +124,60 @@ until `status SCHOOL --write` runs again. Code observations have their own
 timestamps in `snapshot-ranked.json`; they never replace older student, copy
 or gate measurement times. Refresh the code reports after a native rebuild or
 review batch, then run the existing `render.py` with `PYTHONPATH="$PWD/tools"`.
+
+
+## Full-catalogue first pass
+
+`tools/paper_code_collect.py inventory` freezes the campaign school list and
+counts every current unique paper and PI lab. Schools without a usable native
+package remain explicitly awaiting an inventory. No school or lab is selected
+by its likelihood of publishing code.
+
+The restartable `scan` workers create a queue entry for every admitted paper,
+resolve stored copies by accepted work/OpenAlex/DOI identities, check asset
+quality, and extract repository leads from local PDF/XML text. Bibliography
+links and framework dependencies are candidates only. A completed local scan
+is not a completed Stage 11 search and never produces `not_found` or
+`not_applicable`. Papers without usable local text stay in the web-research
+queue.
+
+`verify` workers inspect repository destinations with the existing school host
+holds, robots rules, captured HTTP responses and shared-origin pacing. An
+automatic positive needs a code statement in the identified paper, its exact
+title or DOI in the repository README introduction, and actual source entries
+in the repository navigation. Otherwise the candidate remains unresolved or
+blocked. Evidence is written to the canonical store before the queue item is
+completed, so interrupted workers can be restarted safely. Changed paper
+fingerprints reopen their scan. Confirmed outcomes resolve every lab that
+contains the paper.
+
+```sh
+PYTHONPATH=tools "$CS_ATLAS_PY" tools/paper_code_collect.py inventory
+PYTHONPATH=tools "$CS_ATLAS_PY" tools/paper_code_collect.py scan --school epfl --limit 50
+PYTHONPATH=tools "$CS_ATLAS_PY" tools/paper_code_collect.py verify --school epfl --limit 25
+PYTHONPATH=tools "$CS_ATLAS_PY" tools/paper_code_collect.py status --school epfl
+PYTHONPATH=tools "$CS_ATLAS_PY" tools/paper_code_collect.py queue --school epfl --limit 50
+```
+
+The inventory is `scratch/paper-code-all-20261210/inventory.json`; each school's
+routed work directory contains `paper-code-collection/queue.sqlite`, retained
+source bytes, and `progress.json`. Canonical code-found counts remain in the
+school reports and existing all-school table. The queue exposes paper, GitHub
+and wider-web research URLs for every unresolved paper; the automated first
+pass does not substitute for those remaining research routes.
+
+Submit `tools/paper-code-collect.slurm` from a committed worktree using
+`atlas submit --from-worktree`. Set `ATLAS_CODE_ACTION=inventory` first. Use the
+inventory's school count for the scan array bound, with at most four concurrent
+scans. Submit the same array with `ATLAS_CODE_ACTION=verify`, at most two
+concurrent workers, and `--dependency=aftercorr:SCAN_JOB_ID`. The array includes
+all configured universities, including explicit waits for missing inventories.
+Jobs use pinned code snapshots, explicit CPU/memory/time limits, and durable
+per-school queues. Re-running the same action resumes remaining work.
+
+A final non-array `ATLAS_CODE_ACTION=report` job, dependent on completion of the
+verification array, refreshes the canonical school code reports and table.
+It acquires the integration lock and renders into scratch first. It updates
+only code observations after checking that all other measurements are identical
+and the current progress inputs have not changed. A busy integration lock
+leaves an explicit deferred table refresh; collection results remain saved.
