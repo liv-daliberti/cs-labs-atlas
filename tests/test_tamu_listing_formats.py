@@ -72,3 +72,25 @@ def test_feed_entities_kept_in_quote_and_decoded_in_name():
     rows = F.tamu_cse_profile_feed(feed)
     assert rows[0]['name_listed'] == 'Zoran Budimlić'
     assert rows[0]['quote_parts'] == ['Zoran Budimli&#263;', 'Professor, Eric D. Rubin &#146;06']
+
+
+# Graduate catalog Faculty tab (ladder 3, 2021 gap): entries cut from the real stored Wayback captures of
+# catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/ (20210413140005 edition 2020-2021, 20211221215227 edition 2021-2022).
+CAT_2021H1 = '<div id="facultycontainer" role="tabpanel" aria-labelledby="facultyinventorytab" class="page_content  tab_content ">\n<div class="keeptogether"><p>Ahmed, Sarker T, Instructional Assistant Professor<br />Computer Science &amp; Engineering<br />PHD, Texas A&amp;M University, 2016<br/>\n</p></div><div class="keeptogether"><p>Akleman, Ergun, Professor<br />Computer Science &amp; Engineering<br />PHD, Georgia Institute of Technology, 1992<br/>\n</p></div><div class="keeptogether"><p>Amato, Nancy M, Professor<br />Computer Science &amp; Engineering<br />PHD, University of Illinois, 1995<br/>\n</p></div><div class="keeptogether"><p>Bettati, Riccardo, Professor<br />Computer Science &amp; Engineering<br />PHD, University of Illinois, 1994<br/>\n</p></div>\n</div>'
+CAT_2021H2 = '<div id="facultycontainer" role="tabpanel" aria-labelledby="facultyinventorytab" class="page_content  tab_content ">\n<div class="keeptogether"><p>Ahmed, Sarker T, Instructional Assistant Professor<br />Computer Science &amp; Engineering<br />PHD, Texas A&amp;M University, 2016<br/>\n</p></div><div class="keeptogether"><p>Akleman, Ergun, Professor<br />Computer Science &amp; Engineering<br />PHD, Georgia Institute of Technology, 1992<br/>\n</p></div><div class="keeptogether"><p>Bettati, Riccardo, Professor<br />Computer Science &amp; Engineering<br />PHD, University of Illinois, 1994<br/>\n</p></div><div class="keeptogether"><p>Carlisle, Martin, Professor of the Practice<br />Computer Science &amp; Engineering<br />PHD, Princeton University, 1993<br/>\n</p></div>\n</div>'
+
+
+def test_catalog_faculty_2021_editions():
+    for cap, n in ((CAT_2021H1, 4), (CAT_2021H2, 4)):
+        fmt, rows = F.parse(cap, 'tamu_catalog_faculty')
+        assert fmt == 'tamu_catalog_faculty' and len(rows) == n
+        assert not F.is_paged(cap)
+        assert all(r['name_listed'].count(',') >= 1 and r['titles'][0].endswith('Computer Science & Engineering') for r in rows)
+        assert all(r['quote_parts'][0].startswith(r['name_listed'] + ', ') for r in rows)
+        assert '@' not in str(rows)
+    assert F.tamu_catalog_faculty(CAT_2021H1)[0]['name_listed'] == 'Ahmed, Sarker T'
+    assert F.tamu_catalog_faculty(CAT_2021H1)[0]['titles'] == ['Instructional Assistant Professor, Computer Science & Engineering']
+
+
+def test_catalog_faculty_not_a_catalog_page():
+    assert F.tamu_catalog_faculty('<html><body>Faculty</body></html>') == []

@@ -8869,3 +8869,29 @@ def tuwien_wp_team(h):
 
 
 FORMATS['tuwien_wp_team'] = (tuwien_wp_team, re.compile(r'wpTissPersonNameHeader|wpContentElementTeaserHeader'))
+
+
+def tamu_catalog_faculty(h):
+    """Texas A&M graduate catalog, Department of Computer Science and Engineering (catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/,
+    one printed edition per academic year, the edition printed in the page title block as 'Texas A&M ... 2020-2021'). The Faculty tab (div#facultycontainer) holds one
+    `<div class="keeptogether"><p>Last, First M, Rank<br>Department<br>Degree, University, Year</p></div>` per member. The printed rank and department line are the
+    titles ('Rank, Department'); the degree line is not kept. No contact lines exist on the page."""
+    soup = BeautifulSoup(h, 'html.parser')
+    box = soup.find(id='facultycontainer')
+    if box is None:
+        return []
+    out = []
+    for p in box.find_all('p'):
+        lines = [clean(x) for x in p.get_text('\n').split('\n')]
+        lines = [x for x in lines if x]
+        if len(lines) < 2 or ',' not in lines[0]:
+            continue
+        first, dept = lines[0], lines[1]
+        name, _, rank = first.rpartition(', ')
+        if not name or not rank or ',' not in name and len(name.split()) < 2:
+            continue
+        out.append(dict(name_listed=name, titles=[f'{rank}, {dept}'], homepage=None, profile=None, division=None, quote_parts=[first, dept]))
+    return out
+
+
+FORMATS['tamu_catalog_faculty'] = (tamu_catalog_faculty, re.compile(r'(?!)'))   # selected by the charter's format name: uci_catalogue_faculty owns the same id="facultycontainer" marker
