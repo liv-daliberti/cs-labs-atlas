@@ -20,3 +20,25 @@ Jeongseok Ha 2022-2025, Song Min Kim 2022-2025, Kyung Ryul Park 2025 (stored STP
 ### Notes
 - The gsis list also names a different 정재웅 (computer architecture, 겸직교수 전산학부); not used.
 - Remaining ideas: `professor-s1/N/` pages of 2022 and 2023 (CDX lists /2/ 2022-05-23, 2023-11-29, /3/ 2022-05-25 and others), ㅇ/ㄱ lists page 2 are not archived; professor_s2 pages of 2020-2021 for Myung, Moon, Park, Rhee.
+
+## Source ladder round 2 (D-0143, D-0149, D-0151, 2026-12-11)
+
+Gate 4 on this branch: 16 open PIs before, 10 after (6 closed). Every sha256 cited was re-checked against `schools/kaist/raw/school-captures.sqlite` (table captures). New captures were fetched through the kit, one request at a time (about 6 minutes each).
+
+Found: the EE site gave each professor an own page `ee.kaist.ac.kr/professor/<id>/` (Korean) and `/en/professor/<id>/` in 2022; the ids were read from the stored list captures' links. The page sits under the department's 홈 > 구성원 > 교수 breadcrumb (English: People & Life > Faculty), so it counts as a dated own page (round-1 ruling for 정재웅). EE school news items carry a printed date and a professor title (D-0151).
+
+### Closed (period entries `override_period_ladder_kaist_*`, start 2019 = first listing year, no end)
+- Changick Kim: own pages 12156 (2022-09-27, 2023-12-11) plus round-1 list items 2024, 2025.
+- Hoon Kim: own page 12356 (2022-10-04); EE news "supervised by Professor Hoon Kim", dated 2023.01.04 (2023).
+- Song Min Kim: own page 16205 (2022-05-25); EE news dated 2023.08.09, 2024.06.14 and 2025.05.09, each naming Professor Song Min Kim.
+- Chang D. Yoo: 2024 by EE news "EE Professor Yoo Chang-Dong's Lab Wins 1st Place ..." dated 2024.10.30 (other years from round 1).
+- Hye Won Chung: 2024 by own page `/en/professor/chung-hye-won/` (2024-10-12).
+- Jeongseok Ha: 2022 own page 12299 (2022-09-27); 2023 and 2024 by the Korean list filtered by initial ㅎ ("하정석 직위 교수", 2023-12-09 and 2024-09-19); 2025 own page 12299 (2025-05-13).
+
+### Partly proved
+- June-Koo Kevin Rhee: 2022-2025 proved (own page 12256 captures 2022-06-25, 2023-09-21, 2024-06-21; 2025 list from round 1). 2020, 2021 open.
+
+### Still open (UNRESOLVED), with what failed
+- Hyun Myung, Jaekyun Moon, Seong-Ook Park, Rhee, 2020-2021: stored professor_s2 pages of 2020-2021 are pages 1-4 and 9; pages 5-8 (where they sat in 2019) have no archived 200 capture (CDX exact queries for 2020 and 2021 are empty); the `professor?page=` lists of 2021 are pages 1-4 and 15; the per-person page URL era (`/professor/<id>/`) starts in 2022 (CDX for the Moon page id 12180 in 2020-2021 is empty). EE news in the host CDX list holds no 2020-2021 item naming them.
+- BioEng group for 2021 (Chul Kim, Kwang-Hyun Cho, Dongsup Kim, Doheon Lee, 이상완): no archived 2021 capture of the BioEng faculty lists (round 1 CDX); not retried.
+- Kyung Ryul Park 2025: no STP faculty capture in 2025 (host CDX of stp.kaist.ac.kr lists FacultyFull_time_Professor only on 2024-07-15, and /view/id/11 has no 2025-2026 capture). His lab homepage `di-lab.kaist.ac.kr` was captured on 2025-07-03 but names no rank for him (only a "Professor" contact label), so it proves nothing.

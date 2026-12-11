@@ -12121,13 +12121,65 @@
  },
  "Jeongseok Ha": {
   "orcid": "0000-0003-1262-151X",
-  "unproven_years": [
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Searched, not closed (claude-s3-kaist-1202, 2026-12-02): periods_school.py gaps looked for dated Wayback captures of 5 URL(s) (https://ee.kaist.ac.kr/professor_s2?page=2, https://ee.kaist.ac.kr/professor_s2?page=1, https://ee.kaist.ac.kr/professor?page=2, https://ee.kaist.ac.kr/en/professor-s1/) naming the PI with a ladder title in [2022, 2023, 2024, 2025]; none does. The unit's paginated faculty listing has no archived capture naming the PI in those years (listing years [2019, 2020, 2021, 2026]), so the years prove nothing (R-PAP-01). The wider second look (deep) costs about an hour per PI at the shared Wayback rate (one request per 6 s for every job), so it was not run for the rest; R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "closed: own EE profile page under People & Life > Faculty > Professor (2022-09-27 capture)",
+   "2023": "closed: EE Korean list filtered by initial ㅎ (2023-12-09 capture)",
+   "2024": "closed: EE Korean list filtered by initial ㅎ (2024-09-19 capture)",
+   "2025": "closed: own EE profile page, People & Life > Faculty (2025-05-13 capture)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_jeongseok_ha",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220927181431id_/https://ee.kaist.ac.kr/en/professor/12299/",
+      "sha256": "2c9fe127e2a8734a29d2f57460e03e89b154ffdcfda5cf4f9ec5aa5f32a8fe58",
+      "quote": "Professor Home > People & Life > Faculty Ha, Jeongseok Ha, Jeongseok Research Group Communication",
+      "observed": "2022-09-27",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20231209122621id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%8E",
+      "sha256": "7058951acbae3e26762fcbc46cbbbb88221ca953da6d2d12b57a7495f5e5a825",
+      "quote": "하정석 직위 교수",
+      "observed": "2023-12-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240919214615id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%8E",
+      "sha256": "d99946cfa4a8316b0a083c0a2fa9bc2c3153f510eb2e5666ad9ab6698dc90b94",
+      "quote": "하정석 직위 교수",
+      "observed": "2024-09-19",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250513071451id_/https://ee.kaist.ac.kr/en/professor/12299/",
+      "sha256": "bfb504aaac641b7b1bac85f1c271f06f41b908a0a9d3f32f3564cd2cbd4bf72a",
+      "quote": "Home People & Life Faculty Ha, Jeongseok Ha, Jeongseok Research Group Communication",
+      "observed": "2025-05-13",
+      "kind": "profile_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jinwoo Shin": {
   "orcid": "0000-0003-4313-4669"
@@ -12195,69 +12247,87 @@
  },
  "Chang D. Yoo": {
   "orcid": "0000-0002-0756-7179",
-  "unproven_years": [
-   2024
-  ],
-  "why_unproven": "Source ladder (D-0143/D-0149, claude-kaist-s4l-1211, 2026-12-11): unproven_years keeps the full gap list so the gate stays on it until the D-0149 subtraction lands; years [2020, 2021, 2022, 2023, 2025] are proved by dated stored captures (gap_year_evidence). Years [2024] stay open: the unit listing captures of those years hold only the first page of the paginated list (CDX for the later pages is empty), and the other stored department lists, per-person pages and the PI-level scans name no ladder title in those years.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20200814075040id_/https://gsis.kaist.ac.kr/people/faculty",
-    "sha256": "29a772872cfb33f9ced44e8c487b2f7a09a0b0d877054c2d944e68c7a2a75841",
-    "quote": "유창동 교수 전기및전자공학부",
-    "observed": "2020-08-14",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20210117183954id_/https://gsis.kaist.ac.kr/people/faculty",
-    "sha256": "c085819d19d67a306ce446f17f1598d08cd58624d37d6c88dc6dfe8bf0501bc3",
-    "quote": "유창동 교수 전기및전자공학부",
-    "observed": "2021-01-17",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2021
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20220525154430id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
-    "sha256": "7e679aff4be007577b24d6b8384794bda2335f65870fa20e8fce9a43bb8f7862",
-    "quote": "유창동 직위 교수",
-    "observed": "2022-05-25",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2022
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20230607145748id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
-    "sha256": "bdaaee5916f778094cb8028ba0adb44b388a863062f849279938b4d546969cec",
-    "quote": "유창동 직위 교수",
-    "observed": "2023-06-07",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2023
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20251205054231id_/https://ee.kaist.ac.kr/professor-s1/?page=2",
-    "sha256": "8d0a5ca3544753db0548efc0be944f8d0ab3e716e6b9d8d01d41cd98c97c2482",
-    "quote": "유창동 직위 교수 (디비젼 체어)",
-    "observed": "2025-12-05",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2025
-    ]
-   }
-  ],
   "gap_ladder": {
    "2020": "closed: department_roster_other_copy https://web.archive.org/web/20200814075040id_/https://gsis.kaist.ac.kr/people/faculty",
    "2021": "closed: department_roster_other_copy https://web.archive.org/web/20210117183954id_/https://gsis.kaist.ac.kr/people/faculty",
    "2022": "closed: department_roster_other_copy https://web.archive.org/web/20220525154430id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
    "2023": "closed: department_roster_other_copy https://web.archive.org/web/20230607145748id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
-   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205054231id_/https://ee.kaist.ac.kr/professor-s1/?page=2"
-  }
+   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205054231id_/https://ee.kaist.ac.kr/professor-s1/?page=2",
+   "2024": "closed: EE school news item dated 2024.10.30 (D-0151)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_chang_d_yoo",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200814075040id_/https://gsis.kaist.ac.kr/people/faculty",
+      "sha256": "29a772872cfb33f9ced44e8c487b2f7a09a0b0d877054c2d944e68c7a2a75841",
+      "quote": "유창동 교수 전기및전자공학부",
+      "observed": "2020-08-14",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210117183954id_/https://gsis.kaist.ac.kr/people/faculty",
+      "sha256": "c085819d19d67a306ce446f17f1598d08cd58624d37d6c88dc6dfe8bf0501bc3",
+      "quote": "유창동 교수 전기및전자공학부",
+      "observed": "2021-01-17",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220525154430id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
+      "sha256": "7e679aff4be007577b24d6b8384794bda2335f65870fa20e8fce9a43bb8f7862",
+      "quote": "유창동 직위 교수",
+      "observed": "2022-05-25",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230607145748id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%87",
+      "sha256": "bdaaee5916f778094cb8028ba0adb44b388a863062f849279938b4d546969cec",
+      "quote": "유창동 직위 교수",
+      "observed": "2023-06-07",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20251205054231id_/https://ee.kaist.ac.kr/professor-s1/?page=2",
+      "sha256": "8d0a5ca3544753db0548efc0be944f8d0ab3e716e6b9d8d01d41cd98c97c2482",
+      "quote": "유창동 직위 교수 (디비젼 체어)",
+      "observed": "2025-12-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20241110180056id_/https://ee.kaist.ac.kr/en/research-achieve/ee-professor-yoo-chang-dongs-lab-wins-1st-place-in-the-2024-snubh-aki-datathon/",
+      "sha256": "d892da3e78b3a24bbbdbb1f4d77a2e7ca436d06210fb09e3f00c8c3b487c07db",
+      "quote": "EE Professor Yoo Chang-Dong’s Lab Wins 1st Place in the 2024 SNUBH AKI Datathon 2024.10.30",
+      "observed": "2024-10-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Ganguk Hwang": {
   "orcid": "0000-0001-7727-9028"
@@ -12472,37 +12542,65 @@
   }
  },
  "Changick Kim": {
-  "unproven_years": [
-   2022,
-   2023
-  ],
-  "why_unproven": "Source ladder (D-0143/D-0149, claude-kaist-s4l-1211, 2026-12-11): unproven_years keeps the full gap list so the gate stays on it until the D-0149 subtraction lands; years [2024, 2025] are proved by dated stored captures (gap_year_evidence). Years [2022, 2023] stay open: the unit listing captures of those years hold only the first page of the paginated list (CDX for the later pages is empty), and the other stored department lists, per-person pages and the PI-level scans name no ladder title in those years.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
-    "sha256": "94f3ced806c30192a09545a0b118fb6f6ad9af17cd1b3e7fb818a9aa04e17e4f",
-    "quote": "김창익 직위 교수",
-    "observed": "2024-02-29",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2024
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
-    "sha256": "286c70e7d73f44ac8ca072d39dc63e2305f5df4a6822b286cdd6ccbbce5bfb7c",
-    "quote": "김창익 직위 교수",
-    "observed": "2025-05-13",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2025
-    ]
-   }
-  ],
   "gap_ladder": {
    "2024": "closed: department_roster_other_copy https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
-   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/"
-  }
+   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
+   "2022": "closed: own EE profile page under 구성원 > 교수 (2022-09-27 capture)",
+   "2023": "closed: own EE profile page under 구성원 > 교수 (2023-12-11 capture)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_changick_kim",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
+      "sha256": "94f3ced806c30192a09545a0b118fb6f6ad9af17cd1b3e7fb818a9aa04e17e4f",
+      "quote": "김창익 직위 교수",
+      "observed": "2024-02-29",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
+      "sha256": "286c70e7d73f44ac8ca072d39dc63e2305f5df4a6822b286cdd6ccbbce5bfb7c",
+      "quote": "김창익 직위 교수",
+      "observed": "2025-05-13",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220927141333id_/https://ee.kaist.ac.kr/professor/12156/",
+      "sha256": "c33fdbf1dabfa56085c842b2016cab30d86c480692fcfa097d3727b6a3d1cd84",
+      "quote": "홈 > 구성원 > 교수 김창익 Kim, Changick 연구디비젼 Signal",
+      "observed": "2022-09-27",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20231211122017id_/https://ee.kaist.ac.kr/professor/12156/",
+      "sha256": "5ad0e1db909320379b81db3b98915e558b45097c08776fe1c295d4809be56278",
+      "quote": "홈 > 구성원 > 교수 김창익 Kim, Changick 연구디비젼 Signal",
+      "observed": "2023-12-11",
+      "kind": "profile_capture",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Joonhyuk Kang": {
   "periods": [
@@ -12810,37 +12908,65 @@
   }
  },
  "Hoon Kim": {
-  "unproven_years": [
-   2022,
-   2023
-  ],
-  "why_unproven": "Source ladder (D-0143/D-0149, claude-kaist-s4l-1211, 2026-12-11): unproven_years keeps the full gap list so the gate stays on it until the D-0149 subtraction lands; years [2024, 2025] are proved by dated stored captures (gap_year_evidence). Years [2022, 2023] stay open: the unit listing captures of those years hold only the first page of the paginated list (CDX for the later pages is empty), and the other stored department lists, per-person pages and the PI-level scans name no ladder title in those years.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
-    "sha256": "94f3ced806c30192a09545a0b118fb6f6ad9af17cd1b3e7fb818a9aa04e17e4f",
-    "quote": "김훈 직위 교수 (부학부장, KAIST ICT 석좌교수)",
-    "observed": "2024-02-29",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2024
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
-    "sha256": "286c70e7d73f44ac8ca072d39dc63e2305f5df4a6822b286cdd6ccbbce5bfb7c",
-    "quote": "김훈 직위 교수 (KAIST ICT 석좌교수)",
-    "observed": "2025-05-13",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2025
-    ]
-   }
-  ],
   "gap_ladder": {
    "2024": "closed: department_roster_other_copy https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
-   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/"
-  }
+   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
+   "2022": "closed: own EE profile page under 구성원 > 교수 (2022-10-04 capture)",
+   "2023": "closed: EE school news item dated 2023.01.04 naming Professor Hoon Kim (D-0151)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_hoon_kim",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20240229155504id_/https://ee.kaist.ac.kr/professor-s1/4/",
+      "sha256": "94f3ced806c30192a09545a0b118fb6f6ad9af17cd1b3e7fb818a9aa04e17e4f",
+      "quote": "김훈 직위 교수 (부학부장, KAIST ICT 석좌교수)",
+      "observed": "2024-02-29",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250513060755id_/https://ee.kaist.ac.kr/professor-s1/",
+      "sha256": "286c70e7d73f44ac8ca072d39dc63e2305f5df4a6822b286cdd6ccbbce5bfb7c",
+      "quote": "김훈 직위 교수 (KAIST ICT 석좌교수)",
+      "observed": "2025-05-13",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20221004112815id_/https://ee.kaist.ac.kr/professor/12356/",
+      "sha256": "28bb5fd7ce4dcb2ea8e59589dac66574033aab53b8b8b8dfe2f51e657786dade",
+      "quote": "홈 > 구성원 > 교수 김훈 Kim, Hoon 연구디비젼 Wave",
+      "observed": "2022-10-04",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230127004721id_/https://ee.kaist.ac.kr/en/research-achieve/kaist-ee-graduate-student-gyuwan-kim-supervised-by-professor-hoon-kim-wins-2022-talent-award-of-korea/",
+      "sha256": "31d66d572baea52750e9e5a56de80435315ca0217bf2b4062a68dd2bbaebcc72",
+      "quote": "KAIST EE Graduate Student Gyuwan Kim (supervised by Professor Hoon Kim) wins 2022 Talent Award of Korea 2023.01.04",
+      "observed": "2023-01-04",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Chul Kim": {
   "unproven_years": [
@@ -12982,12 +13108,9 @@
  "June-Koo Kevin Rhee": {
   "unproven_years": [
    2020,
-   2021,
-   2022,
-   2023,
-   2024
+   2021
   ],
-  "why_unproven": "Source ladder (D-0143/D-0149, claude-kaist-s4l-1211, 2026-12-11): unproven_years keeps the full gap list so the gate stays on it until the D-0149 subtraction lands; years [2025] are proved by dated stored captures (gap_year_evidence). Years [2020, 2021, 2022, 2023, 2024] stay open: the unit listing captures of those years hold only the first page of the paginated list (CDX for the later pages is empty), and the other stored department lists, per-person pages and the PI-level scans name no ladder title in those years.",
+  "why_unproven": "Source ladder round 2 (claude-kaist-s4l-1211, 2026-12-11): 2022-2025 proved in gap_year_evidence (own EE profile 12256 captures 2022-06-25, 2023-09-21, 2024-06-21; 2025 list). 2020 and 2021 stay open: stored professor_s2 pages of 2020-2021 are pages 1-4 and 9 only (pages 5-8, where the PI sat in 2019, are not archived), professor?page lists of 2021 cover pages 1-4 and 15, and the profile URL era 12256 starts 2022.",
   "gap_year_evidence": [
    {
     "url": "https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3",
@@ -12998,10 +13121,43 @@
     "proves_years": [
      2025
     ]
+   },
+   {
+    "url": "https://web.archive.org/web/20220625043853id_/https://ee.kaist.ac.kr/professor/12256/",
+    "sha256": "f64b4dd202de1cd760a50aa292799db14ed97c2470f6586c117b113ee36b73ab",
+    "quote": "홈 > 구성원 > 교수 이준구 Rhee, June-Koo Kevin 연구디비젼 Wave",
+    "observed": "2022-06-25",
+    "kind": "profile_capture",
+    "proves_years": [
+     2022
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230921230944id_/https://ee.kaist.ac.kr/professor/12256/",
+    "sha256": "b5efbc2abdff6e4f426bf2c91a330e740a6514bedd05ef243818515ff27e49d4",
+    "quote": "홈 > 구성원 > 교수 이준구 Rhee, June-Koo Kevin 연구디비젼 Wave",
+    "observed": "2023-09-21",
+    "kind": "profile_capture",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240621213746id_/https://ee.kaist.ac.kr/professor/12256/",
+    "sha256": "04b85d3da1c32aa5779b8de5290c6603d926c835323a97f14919b03f416aba6e",
+    "quote": "홈 > 구성원 > 교수 이준구 Rhee, June-Koo Kevin 연구디비젼 Wave",
+    "observed": "2024-06-21",
+    "kind": "profile_capture",
+    "proves_years": [
+     2024
+    ]
    }
   ],
   "gap_ladder": {
-   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3"
+   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3",
+   "2022": "closed: own EE profile page under 구성원 > 교수 (20220625 capture)",
+   "2023": "closed: own EE profile page under 구성원 > 교수 (20230921 capture)",
+   "2024": "closed: own EE profile page under 구성원 > 교수 (20240621 capture)"
   }
  },
  "Kwang-Hyun Cho": {
@@ -13026,13 +13182,65 @@
   }
  },
  "Song Min Kim": {
-  "unproven_years": [
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Searched, not closed (claude-s3-kaist-1202, 2026-12-02): periods_school.py gaps looked for dated Wayback captures of 2 URL(s) (https://ee.kaist.ac.kr/professor_s2?page=4, https://ee.kaist.ac.kr/en/professor-s1/?page=2) naming the PI with a ladder title in [2022, 2023, 2024, 2025]; none does. The unit's paginated faculty listing has no archived capture naming the PI in those years (listing years [2019, 2020, 2021, 2026]), so the years prove nothing (R-PAP-01). The wider second look (deep) costs about an hour per PI at the shared Wayback rate (one request per 6 s for every job), so it was not run for the rest; R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "closed: own EE profile page under 구성원 > 교수 (2022-05-25 capture)",
+   "2023": "closed: EE school news item dated 2023.08.09 (D-0151)",
+   "2024": "closed: EE school news item dated 2024.06.14 (D-0151)",
+   "2025": "closed: EE school news item dated 2025.05.09 (D-0151)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_song_min_kim",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220525165349id_/https://ee.kaist.ac.kr/professor/16205/",
+      "sha256": "d9d74a0817a3142a3509927f13e97b4581b700efa540593e32d80c11e33ec882",
+      "quote": "홈 > 구성원 > 교수 김성민 Kim, Song Min 연구디비젼 Computer",
+      "observed": "2022-05-25",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20231207092334id_/https://ee.kaist.ac.kr/en/research-achieve/professor-kim-song-mins-research-team-develops-next-generation-xr-ultra-precision-positioning-technology/",
+      "sha256": "c7e36aca5e2c83b8479f62d3eb63b23ec731e8bbbf8bd67983344201d48f2aec",
+      "quote": "Professor Kim Song Min’s research team develops next-generation XR ultra-precision positioning technology 2023.08.09",
+      "observed": "2023-08-09",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240908152518id_/https://ee.kaist.ac.kr/en/research-achieve/professor-song-min-kims-research-team-wins-best-paper-award-at-acm-mobisys-2024-an-international-mobile-computing-conference/",
+      "sha256": "c81e3b7b03f708e60a7f7f7741a520b4a7e30a3eec9762fc0b894c180d59f3fd",
+      "quote": "Professor Song Min Kim’s Research Team Wins Best Paper Award at ACM MobiSys 2024, an International Mobile Computing Conference 2024.06.14",
+      "observed": "2024-06-14",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250513140536id_/https://ee.kaist.ac.kr/en/research-achieve/ee-professors-myoungsoo-jung-john-kim-song-min-kim-minsoo-rhu-awarded-national-rd-grant-for-the-large-scale-silicon-project-under-the-k-cloud-technology-development-program/",
+      "sha256": "360e844f276466ef68410cd2e0501594d66836ca13e1ae2fa93f07ce30e60add",
+      "quote": "Professors Myoungsoo Jung, John Kim, Song Min Kim, Minsoo Rhu, have recently been awarded 40 billion KRW",
+      "observed": "2025-05-09",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Dongsup Kim": {
   "unproven_years": [
@@ -13199,47 +13407,65 @@
   }
  },
  "Hye Won Chung": {
-  "unproven_years": [
-   2024
-  ],
-  "why_unproven": "Source ladder (D-0143/D-0149, claude-kaist-s4l-1211, 2026-12-11): unproven_years keeps the full gap list so the gate stays on it until the D-0149 subtraction lands; years [2022, 2023, 2025] are proved by dated stored captures (gap_year_evidence). Years [2024] stay open: the unit listing captures of those years hold only the first page of the paginated list (CDX for the later pages is empty), and the other stored department lists, per-person pages and the PI-level scans name no ladder title in those years.",
-  "gap_year_evidence": [
-   {
-    "url": "https://web.archive.org/web/20220525160847id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
-    "sha256": "bab3c7b36d5e43638f51dc1091b204e996e26331e590ca2a4b5c082cd5900702",
-    "quote": "정혜원 직위 조교수",
-    "observed": "2022-05-25",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2022
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20230603174257id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
-    "sha256": "026176d3264ed39c0f785959f95b4cc4f51b56d9481b40246adf64ffa4bfc9c2",
-    "quote": "정혜원 직위 부교수",
-    "observed": "2023-06-03",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2023
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3",
-    "sha256": "9d139bdbc949d48a49d3c121e5c87452e2faffee5ca52e2fbb8bde8fde7132c7",
-    "quote": "정혜원 직위 부교수",
-    "observed": "2025-12-05",
-    "kind": "department_roster_other_copy",
-    "proves_years": [
-     2025
-    ]
-   }
-  ],
   "gap_ladder": {
    "2022": "closed: department_roster_other_copy https://web.archive.org/web/20220525160847id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
    "2023": "closed: department_roster_other_copy https://web.archive.org/web/20230603174257id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
-   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3"
-  }
+   "2025": "closed: department_roster_other_copy https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3",
+   "2024": "closed: own EE profile page under People & Life > Faculty > Professor (2024-10-12 capture)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_kaist_hye_won_chung",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220525160847id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
+      "sha256": "bab3c7b36d5e43638f51dc1091b204e996e26331e590ca2a4b5c082cd5900702",
+      "quote": "정혜원 직위 조교수",
+      "observed": "2022-05-25",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230603174257id_/https://ee.kaist.ac.kr/professor-s1/?index=%E3%85%88",
+      "sha256": "026176d3264ed39c0f785959f95b4cc4f51b56d9481b40246adf64ffa4bfc9c2",
+      "quote": "정혜원 직위 부교수",
+      "observed": "2023-06-03",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20251205052723id_/https://ee.kaist.ac.kr/professor-s1/?page=3",
+      "sha256": "9d139bdbc949d48a49d3c121e5c87452e2faffee5ca52e2fbb8bde8fde7132c7",
+      "quote": "정혜원 직위 부교수",
+      "observed": "2025-12-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2025
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20241012144327id_/https://ee.kaist.ac.kr/en/professor/chung-hye-won/",
+      "sha256": "d85bb5c3389dca3371b185a4d7f952c43da5759d5898f47734dab49714df986b",
+      "quote": "Professor Home > People & Life > Faculty Chung, Hye Won Chung, Hye Won Research Group Communication",
+      "observed": "2024-10-12",
+      "kind": "profile_capture",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143/D-0149/D-0151, 2026-12-11): every gap year is proved by a dated stored capture (own EE profile pages, EE roster copies, dated EE school news); start is the first listing year in the census; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jaekyun Moon": {
   "unproven_years": [
