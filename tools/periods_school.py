@@ -716,7 +716,7 @@ def deep(key, write=True):
         names = [name] + list(x.get('aliases') or [])
         tk = [w for w in re.sub(r'[^a-z ]', ' ', re.sub(r'\s*\([^)]*\)', '', name).lower().replace(' jr', '')).split() if len(w) > 1]
         urls = list(t['urls']) + list(supplied.get(name) or [])
-        for h in home_hosts(key, homes.get(name)) + ['www.cc.gatech.edu']:
+        for h in home_hosts(key, homes.get(name)) + (['www.cc.gatech.edu'] if key == 'gatech' else []):   # Georgia Tech's CoC profile host; elsewhere it only spent Wayback queries (2026-12-11)
             for pat in DEEP_PATTERNS:
                 if len(tk) >= 2:
                     urls.append(pat.format(h=h, all='-'.join(tk), first=tk[0], last=tk[-1]))
