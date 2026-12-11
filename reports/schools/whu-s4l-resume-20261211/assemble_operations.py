@@ -50,6 +50,9 @@ def main(args):
             assert packet['baseline_reviewed']['sha256'] == digest(target)
             approved = receipt.get('documents', [receipt['document']] if 'document' in receipt else [])
             allowed_sha = {doc['sha256'] for doc in approved}
+            finite_facts = {(fact['person'], fact['year'], fact['source_sha256'])
+                            for fact in receipt.get('approved_new_finite_years', [])}
+            allowed_sha.update(sha for _, _, sha in finite_facts)
             assert allowed_sha, 'A roster receipt must explicitly name its reviewed originals'
             for doc in packet['source_documents']:
                 if doc.get('usable') and doc['sha256'] in allowed_sha:
@@ -57,7 +60,12 @@ def main(args):
             for name, person in packet['proposals'].items():
                 for evidence in person['evidence']:
                     if evidence['sha256'] in allowed_sha:
-                        pending.append((name, evidence, reviewer))
+                        candidate = copy.deepcopy(evidence)
+                        if finite_facts:
+                            candidate['proves_years'] = [year for year in candidate['proves_years']
+                                                        if (name, year, candidate['sha256']) in finite_facts]
+                        if candidate['proves_years']:
+                            pending.append((name, candidate, reviewer))
     covered = {name: set() for name in needed}
     for name, original, reviewer in pending:
         assert name in needed
