@@ -215,6 +215,13 @@ def make_plan(args):
         if not binding.get('dblp') and not binding.get('orcid'):
             require(G.per_work_evidence(binding, credits.get(person)), 'Missing finite identity proof: ' + person)
         bindings[person] = binding
+    operation_source = args.out
+    if getattr(args, 'website_repairs', None):
+        website_proposal = load(args.website_repairs)
+        prior_source_plan = load(check_ref(website_proposal['prior_approved_plan']))
+        operation_source = check_ref(prior_source_plan['draft_plan'])
+        require(operation_source == Path(prior_source_plan['draft_arguments']['out']).resolve(),
+                'Prior operation provenance does not name its exact accepted draft')
     operations = []
 
     def operation(layer, person, record, source, note, row=None):
@@ -224,7 +231,7 @@ def make_plan(args):
             row = rows[0] if rows else None
         operations.append(dict(layer=layer, entry_key=person, record=record,
                                before_id=row[0] if row else None, before_record=row[5] if row else None,
-                               source=str(source), note=note))
+                               source=str(operation_source if source == args.out else source), note=note))
 
     for person, binding in bindings.items():
         operation('identity-bindings-school.json', person, binding, args.out,
