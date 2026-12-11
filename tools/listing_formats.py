@@ -3811,8 +3811,18 @@ def eth_infk_bold(h):
         if not b or not link:
             continue
         name = _eth_norm(b.get_text(' ', strip=True))
-        rest = _eth_norm(p.get_text(' ', strip=True))[len(name):].strip(' ,')
-        title = rest or _eth_norm(re.sub(r'More details', ' ', nxt.get_text(' ', strip=True)))
+        def role_text(node, remove_name=False):
+            own = BeautifulSoup(str(node), 'html.parser')
+            for anchor in own.find_all('a'):
+                anchor.decompose()
+            if remove_name:
+                label = own.find('b')
+                if label is not None:
+                    label.decompose()
+            return _eth_norm(own.get_text(' ', strip=True)).strip(' ,')
+        # More-details icons and recruiting links are actions, not appointments.
+        # Remove the actual name node instead of slicing a normalized spelling.
+        title = role_text(p, remove_name=True) or role_text(nxt)
         if name and len(name) < 60 and re.search(r'\bprofessor\b', title, re.I):
             printed = ' '.join(b.get_text(' ', strip=True).replace('\xa0', ' ').split())   # the page's own spelling, zero-width spaces included (El-\u200bAssady)
             href = link['href']
