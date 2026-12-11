@@ -42,3 +42,23 @@ Name variants accepted on a same-degree, same-unit basis (recorded in the PI's e
 
 ### Gate mechanics
 `stage_gate.period_basis` needs `unproven_years` to be a superset of the remaining gaps and only reads closed years from the derived deep-gap-evidence file, so a partial closure cannot lower the gate list. `unproven_years` therefore still lists every original gap year; `unproven_years_open` lists the years truly open. A reader of the gate output must subtract `ladder_year_proofs`.
+
+## Source ladder round 2 (D-0143, D-0151, 2026-12-11)
+
+Worker claude-utaustin-s4l2-1211, task UTAUSTIN-S4L2-1211, built on round 1 (agent/utaustin-s4l). Gate 4 open: 17 before, 13 after (4 PIs fully closed, a reviewed `override_period_ladder_utaustin_*` period each; the earlier catalog proofs stay in the period's evidence). Sources fetched live through the kit on 2026-12-11.
+
+### Closed (own CVs and pages with dated spans and rank, D-0151)
+| PI | years | source | quote |
+|---|---|---|---|
+| Junyi Jessy Li | 2019, 2021-2025 | own CV jessyli.com/files/jessyli-cv.pdf | "Assistant Professor, Department of Linguistics 2017 – 2023"; "Associate Professor, Department of Linguistics 2023 – present" |
+| Gina M. Masullo | 2017, 2019, 2020, 2021, 2023 | own CVs dated September 2020 (journalism.utexas.edu) and September 2023 (moody.utexas.edu) | "2014 – 2020 Assistant Professor, School of Journalism and Media"; "2020 – Present Associate Professor, School of Journalism and Media" |
+| Jacek Gwizdka | 2021, 2023 | own page jacekg.ischool.utexas.edu | "2019 – current: Associate Professor, Department of Information (iSchool)" |
+| K. Suzanne Barber | 2017, 2019, 2021, 2023, 2025 | her CV on a UT utdirect download page (written in 2025 or later: it lists a March 2025 committee) | "AT&T Endowed Professor, Electrical and Computer Engineering Department September 2002 - present" |
+
+### Still UNRESOLVED (years unchanged from round 1)
+- Tompaidis: the only reachable CV (faculty.mccombs.utexas.edu cv_web.pdf) was generated in September 2014; the 2020 vita host (agder.mccombs) is robots-disallowed.
+- Watkins: the only CV found is old ("2009- Associate Professor"); no later dated source.
+- Min Liu: her CV (apps.jsg.utexas.edu, "Full Professor ... 2006 to present") is on a host whose robots.txt disallows it, so not fetched.
+- Tamir: "From January 2020 to August 2026, I was an assistant professor" sits on wncg.org and users.ece.utexas.edu, both blocked hosts in this store (challenge / 403), never worked around.
+- Reddi: his Harvard CV prints "2018/– Adjunct Associate Professor, The University of Texas at Austin" with no end year (D-0146: not a span) and an adjunct title; 2019-2020 stay open.
+- Chiou, Huang, Baldick, Zheng Wang, Bo Zhao, Atlas Wang (2025), Jingyi Chen, Xue-Xin Wei: no dated source found beyond round 1; the ECE and AE profile pages are undated.
