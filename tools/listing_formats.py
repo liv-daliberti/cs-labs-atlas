@@ -3116,7 +3116,8 @@ def is_paged(html):
     sitebuilder = 'class="p_pages"' in html and bool(re.search(r'class="p_no"><a href="[^"]+/\d+\.htm"', html))   # Webplus p_pages pager (PKU CS)
     onethink = bool(re.search(r'class="onethink pagination[^"]*"[^>]*>(?:(?!</div>).)*?<a class="num" href="index\d+\.htm"', html, re.S))   # PKU WICT cards (indexN.htm)
     smu = smu_rendered_page_proof(html) if 'smu-faculty-pagination' in html else None
-    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1) or bool(smu and smu[1] > 1)
+    korea = 'pro_list' in html and bool(re.search(r'article\.offset=[1-9]\d*', html))
+    return query_pager or korea or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1) or bool(smu and smu[1] > 1)
 
 
 def page_links(html, base_url):
@@ -3126,6 +3127,22 @@ def page_links(html, base_url):
     import urllib.parse
     base_url = re.sub(r'^(https?://[^/]+?):(?:80|443)(?=/|$)', r'\1', base_url)   # Wayback keeps ':80' in the original of old captures; its CDX does not match it
     base = urllib.parse.urlsplit(base_url)
+    if 'pro_list' in html and 'article.offset=' in html:
+        pages = {}
+        for link in BeautifulSoup(html, 'html.parser').select('.paging a[href]'):
+            url = urllib.parse.urljoin(base_url, link['href'])
+            parsed = urllib.parse.urlsplit(url)
+            params = dict(urllib.parse.parse_qsl(parsed.query))
+            if parsed.netloc != base.netloc or parsed.path != base.path or not {'article.offset', 'articleLimit'} <= params.keys():
+                continue
+            offset, limit = int(params['article.offset']), int(params['articleLimit'])
+            if limit > 0 and offset > 0 and offset % limit == 0:
+                pages[offset // limit] = url
+        if pages:
+            template = pages[max(pages)]
+            limit = int(dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(template).query))['articleLimit'])
+            return {n: re.sub(r'(?<=article.offset=)\d+', str(n * limit), template) for n in range(1, max(pages) + 1)}
+        return {}
     # CAS TRS pager: page 1 is the directory, page N+1 is index_N.html (CASIA researcher lists)
     cas_total = _cas_pager_total(html)
     if cas_total:
@@ -10084,3 +10101,133 @@ def brown_engn_any(h):
 FORMATS['brown_dsi_old_list'] = (brown_dsi_old_list, re.compile(r'(?!)'))
 FORMATS['brown_dsi_any'] = (brown_dsi_any, re.compile(r'(?!)'))
 FORMATS['brown_engn_any'] = (brown_engn_any, re.compile(r'(?!)'))
+
+
+def beihang_faculty_embedded(h):
+    """The complete client-side `ret` array of Beihang's 全体教师 pages.
+
+    Quote only each object's printed name and explicit zc field. Article dates,
+    biographies and contact fields establish no roster date or appointment.
+    """
+    import json
+    if not re.search(r'id=["\']showdatainfo["\']', h):
+        return []
+    starts = list(re.finditer(r'\bvar\s+ret\s*=\s*(\[)', h))
+    if len(starts) != 1:
+        return []
+    decoder = json.JSONDecoder()
+    pos = starts[0].end(1)
+    out = []
+    while True:
+        pos = re.match(r'\s*', h[pos:]).end() + pos
+        if h[pos:pos + 1] == ']':
+            return out
+        item, end = decoder.raw_decode(h, pos)
+        raw = h[pos:end]
+        if not isinstance(item, dict) or item.get('treename') != '全体教师':
+            raise ValueError('Beihang faculty array contains an unreviewed record type')
+        name = item.get('showTitle')
+        title = (item.get('fields') or {}).get('zc') or ''
+        if not isinstance(name, str) or not name.strip() or not isinstance(title, str):
+            raise ValueError('Beihang faculty array has no literal name or role field')
+        name_field = re.search(r'"showTitle"\s*:\s*"(?:\\.|[^"\\])*"', raw)
+        role_field = re.search(r'"zc"\s*:\s*"(?:\\.|[^"\\])*"', raw) if title else None
+        fields = [name_field] + ([role_field] if title else [])
+        if any(field is None for field in fields):
+            raise ValueError('Beihang faculty fields cannot be quoted from their own record')
+        quote = raw[min(field.start() for field in fields):max(field.end() for field in fields)]
+        if '@' in quote or re.search(r'"(?:yx|bgdd|showAbstract)"\s*:', quote):
+            raise ValueError('Beihang faculty quote would retain contact or biography fields')
+        out.append(dict(name_listed=name.strip(), titles=[title] if title else [], profile=item.get('url'),
+                        homepage=None, division=None, quote_raw=quote))
+        pos = re.match(r'\s*', h[end:]).end() + end
+        if h[pos:pos + 1] == ',':
+            pos += 1
+        elif h[pos:pos + 1] != ']':
+            raise ValueError('Beihang faculty array is truncated')
+
+
+def korea_professor_cards(h):
+    """Korea's department/category professor lists; individual ranks are absent.
+
+    Keep the page's own heading in each quote, without guessing a personal rank
+    or assigning a department from another page's navigation menu.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    heading = soup.select_one('h3.content-h3-small')
+    if heading is None:
+        heading = next((x for x in soup.find_all('h3') if x.get_text(' ', strip=True) in
+                        {'Full-time Professors', 'Adjunct Professors', 'Visiting Professors', 'Professor Emeriti'}), None)
+    if heading is None:
+        return []
+    label = ' '.join(heading.get_text(' ', strip=True).split())
+    out = []
+    for dt in soup.select('div.pro_list > div > a > dl > dt'):
+        name = ' '.join(dt.get_text(' ', strip=True).split())
+        link = dt.find_parent('a')
+        href = link.get('href') if link else None
+        if name:
+            out.append(dict(name_listed=name, titles=[], quote_parts=[name, label], division=label,
+                            profile=href if href and not href.startswith('#') else None, homepage=None))
+    return out
+
+
+def korea_professor_page_proof(h):
+    """The actual selected page and advertised last page of one category."""
+    import urllib.parse
+    soup = BeautifulSoup(h, 'html.parser')
+    selected = soup.select('.paging a.selected')
+    if len(selected) != 1 or not selected[0].get_text(strip=True).isdigit():
+        raise ValueError('Korea faculty pager has no unique printed current page')
+    current = int(selected[0].get_text(strip=True))
+    numbers = {int(a.get_text(strip=True)) for a in soup.select('.paging a') if a.get_text(strip=True).isdigit()}
+    for a in soup.select('.paging a[href]'):
+        params = dict(urllib.parse.parse_qsl(a['href'].split('?', 1)[-1]))
+        if 'article.offset' in params and 'articleLimit' in params:
+            offset, limit = int(params['article.offset']), int(params['articleLimit'])
+            if limit <= 0 or offset < 0 or offset % limit:
+                raise ValueError('Korea faculty pager has an invalid offset')
+            numbers.add(offset // limit + 1)
+    entries = korea_professor_cards(h)
+    labels = {e['division'] for e in entries}
+    if len(labels) != 1 or current < 1:
+        raise ValueError('Korea faculty page lacks one source-bound category')
+    return dict(page=current, total=max(numbers), category=labels.pop(), entries=len(entries))
+
+
+def korea_professor_pages_complete(proofs, categories, dept):
+    """Every advertised page must occur exactly once within each category."""
+    expected = set(categories or [])
+    required = {'CSE': {'Dept of Computer science and Engineering'}, 'AI': {'Dept of Artificial Intelligence'},
+                'SEC': {'Full-time Professors', 'Adjunct Professors', 'Visiting Professors'}}
+    if expected != required.get(dept) or {p['category'] for p in proofs} != expected:
+        return False
+    for category in expected:
+        pages = [p for p in proofs if p['category'] == category]
+        totals = {p['total'] for p in pages}
+        if len(totals) != 1:
+            return False
+        total = totals.pop()
+        if len(pages) != total or {p['page'] for p in pages} != set(range(1, total + 1)):
+            return False
+    return True
+
+
+def korea_data_science_head(h):
+    """One explicit head statement; partial evidence, never a full DS roster."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for node in soup.select('.major-intro p.prof-tit'):
+        text = ' '.join(node.get_text(' ', strip=True).split())
+        match = re.fullmatch(r'Head of the Data Science Prof\. (.+)', text)
+        if match:
+            out.append(dict(name_listed=match[1], titles=['Prof.'], quote_parts=[text],
+                            profile=None, homepage=None, division='Head of the Data Science'))
+    return out
+
+
+FORMATS.update({
+    'beihang_faculty_embedded': (beihang_faculty_embedded, re.compile(r'(?!)')),
+    'korea_professor_cards': (korea_professor_cards, re.compile(r'(?!)')),
+    'korea_data_science_head': (korea_data_science_head, re.compile(r'(?!)')),
+})

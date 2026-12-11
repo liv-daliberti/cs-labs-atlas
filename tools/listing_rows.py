@@ -187,7 +187,7 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 query = urllib.parse.urlencode(sorted(urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)))
                 return parsed._replace(query=query, fragment='').geturl()
             reviewed_urls = {normalized(p['url']) for p in source['pages']}
-            group_rows, buckets, smu_pages = [], set(), []
+            group_rows, buckets, smu_pages, korea_pages = [], set(), [], []
             for page in source['pages']:
                 url = page['url']
                 if page.get('rendered_at'):
@@ -221,13 +221,15 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 fmt, entries = LF.parse(html, source.get('format'))
                 if fmt == 'smu_rendered_faculty' and 'smu-faculty-cards' in html:
                     smu_pages.append(LF.smu_rendered_page_proof(html))
+                if fmt == 'korea_professor_cards':
+                    korea_pages.append(LF.korea_professor_page_proof(html))
                 flat = ' '.join(' '.join(t for _, t in html_extract.blocks(data, ct, url)).split())
                 n[f'live_captures_{fmt}'] += 1
                 for entry in entries:
                     if slot in title_filters and not any(title_filters[slot].search(t) for t in entry['titles']):
                         n['entries_outside_title_filter'] += 1
                         continue
-                    quote = quote_of(flat, entry)
+                    quote = quote_of(flat, entry, html)
                     if not quote:
                         n['entries_without_quote'] += 1
                         continue
@@ -249,6 +251,14 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 if (len(smu_pages) != len(source['pages']) or len(identities) != len(group_rows)
                         or not LF.smu_roster_pages_complete(smu_pages, len(group_rows))):
                     raise ValueError(f'complete SMU listing must retain every distinct printed page and result: {slot}')
+            if complete and source.get('format') == 'korea_professor_cards':
+                identities = {(r['name_listed'], r.get('profile'), r.get('division')) for r in group_rows}
+                if (len(korea_pages) != len(source['pages']) or len(identities) != len(group_rows)
+                        or sum(p['entries'] for p in korea_pages) != len(group_rows)
+                        or not LF.korea_professor_pages_complete(korea_pages, source.get('roster_categories'), dept)):
+                    raise ValueError(f'complete Korea listing must retain every distinct printed category and page: {slot}')
+            if complete and source.get('format') == 'korea_data_science_head':
+                raise ValueError('A Korea Data Science head statement is partial, not a full faculty roster')
             if expected is not None and len(group_rows) != expected:
                 raise ValueError(f'live listing entry count mismatch for {slot}: reviewed {expected}, parsed {len(group_rows)}')
             year, half = next(iter(buckets))

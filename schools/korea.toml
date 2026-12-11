@@ -155,22 +155,37 @@ url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
   format = ""
   title_filter = ''
 
+
+  [[departments.listings]]
+  slot = "CSE current faculty directory"
+  kind = "main"
+  url = "info.korea.edu/en_info/about/fulltime_computer.do"
+  from = "20261209"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "korea_professor_cards"
+  title_filter = ''
+
 [[departments]]
 code = "AI"
 name = "Department of Artificial Intelligence"
 unit = "College of Informatics"
 title_match = 'artificial intelligence|인공지능'
 coverage = "full"
-url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+url = "https://info.korea.edu/en_info/about/fulltime_ai.do"
+
+# Historical AI faculty sources remain unverified; this is the retained current directory.
+
   [[departments.listings]]
-  slot = "AI faculty"
+  slot = "AI current faculty directory"
   kind = "main"
-  url = "info.korea.edu/en_info/about/fulltime_computer.do"
-  from = "20160101"
+  url = "info.korea.edu/en_info/about/fulltime_ai.do"
+  from = "20261211"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "korea_professor_cards"
   title_filter = ''
 
 [[departments]]
@@ -179,16 +194,19 @@ name = "Department of Data Science"
 unit = "College of Informatics"
 title_match = 'data science|데이터사이언스'
 coverage = "full"
-url = "https://info.korea.edu/en_info/about/fulltime_computer.do"
+url = "https://info.korea.edu/en_info/under/data_intro.do"
+
+# This source names only the current head; historical and full DS rosters remain open.
+
   [[departments.listings]]
-  slot = "DS faculty"
+  slot = "DS explicit department head (partial 2026)"
   kind = "main"
-  url = "info.korea.edu/en_info/about/fulltime_computer.do"
-  from = "20160101"
+  url = "info.korea.edu/en_info/under/data_intro.do"
+  from = "20261211"
   to = "20261231"
   prefix = false
   match = ""
-  format = ""
+  format = "korea_data_science_head"
   title_filter = ''
 
 # School of Cybersecurity (Graduate School of Information Security until its renaming): information security is a computing field, full.
@@ -208,6 +226,17 @@ url = "https://gss.korea.edu/sis_en/faculty/overview.do"
   prefix = false
   match = ""
   format = ""
+  title_filter = ''
+
+  [[departments.listings]]
+  slot = "Cybersecurity current faculty categories"
+  kind = "main"
+  url = "gss.korea.edu/sis_en/faculty/fulltime.do"
+  from = "20261211"
+  to = "20261231"
+  prefix = false
+  match = ""
+  format = "korea_professor_cards"
   title_filter = ''
 
 # Separate electrical engineering: affiliated.
