@@ -1,6 +1,8 @@
 import pytest
 from listing_formats import parse
 from listing_rows import rank_of
+from listing_rows import quote_of
+from bs4 import BeautifulSoup
 
 
 def table(section, body):
@@ -38,3 +40,26 @@ def test_toronto_missing_contact_closing_tag_does_not_merge_people():
     rows = parse(html, 'toronto_research')[1]
     assert [r['name_listed'] for r in rows] == ['Alex Smith', 'Robin Doe']
     assert rows[0]['titles'] == ['Assistant Professor']
+
+
+def test_historical_tables_preserve_printed_category_and_shared_heading_quotes():
+    html = '''<h2>Faculty</h2><p>FACULTY</p><p>Office legend</p>
+    <table><tr><th>NAME</th><th>PHONE</th><th>EMAIL</th><th>OFFICE</th></tr>
+    <tr><td>Able, Ada</td><td>123</td><td>private@example.edu</td><td>Office</td></tr></table>
+    <p>Top of page</p><p>CROSS-APPOINTED FACULTY</p>
+    <table><tr><th>NAME</th><th>DEPARTMENT</th></tr><tr><td>Baker, Bob</td><td>Engineering</td></tr></table>
+    <p>STATUS-ONLY AND ADJUNCT FACULTY</p>
+    <table><tr><th>NAME</th><th>AFFILIATION</th></tr><tr><td>Cooper, Chris</td><td>Other institution</td></tr></table>'''
+    _, rows = parse(html, 'toronto_legacy_faculty')
+    assert [r['titles'] for r in rows] == [['FACULTY'], ['CROSS-APPOINTED FACULTY'], ['STATUS-ONLY AND ADJUNCT FACULTY']]
+    flat = ' '.join(BeautifulSoup(html, 'html.parser').get_text(' ', strip=True).split())
+    assert all(quote_of(flat, r) for r in rows)
+    assert quote_of(flat, rows[0]) == 'Able, Ada [...] FACULTY'
+    assert 'private@example.edu' not in quote_of(flat, rows[0])
+    assert rank_of(rows[0]['titles']) == 'other'  # this source prints no individual professorial rank
+
+
+def test_contact_table_without_its_own_category_heading_is_not_a_faculty_roster():
+    html = '''<h2>Staff</h2><table><tr><th>NAME</th><th>PHONE</th><th>EMAIL</th><th>OFFICE</th></tr>
+    <tr><td>Able, Ada</td><td>123</td><td>contact</td><td>Office</td></tr></table>'''
+    assert parse(html, 'toronto_legacy_faculty')[1] == []

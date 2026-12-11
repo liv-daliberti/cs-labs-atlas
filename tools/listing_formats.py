@@ -1572,6 +1572,16 @@ def toronto_legacy_faculty(h):
         section = sections.get(header)
         if not section:
             continue
+        printed = None
+        for previous in table.previous_siblings:
+            if getattr(previous, 'name', None) == 'table':
+                break
+            label = clean(previous.get_text(' ', strip=True) if hasattr(previous, 'get_text') else str(previous))
+            if label.rstrip(':').casefold() == section.casefold():
+                printed = label
+                break
+        if not printed:
+            continue  # the column layout alone cannot establish a faculty category
         for row in rows[1:]:
             cells = row.find_all(['td', 'th'], recursive=False)
             if not cells:
@@ -1580,7 +1590,7 @@ def toronto_legacy_faculty(h):
             if not name or name.upper() == 'NAME':
                 continue
             link = cells[0].find('a', href=True)
-            out.append(dict(name_listed=name, titles=[section],
+            out.append(dict(name_listed=name, titles=[printed], quote_parts=[name, printed],
                             profile=urljoin('http://web.cs.toronto.edu/', link['href']) if link else None,
                             homepage=None, division=None))
     return out
