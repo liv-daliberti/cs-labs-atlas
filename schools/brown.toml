@@ -144,7 +144,7 @@ url = "https://cs.brown.edu/people/faculty/"
   url = "cs.brown.edu/people/faculty/"
   from = "20160101"
   to = "20261231"
-  format = "brown_cs_faculty"
+  format = "brown_cs_faculty_any"
 
 [[departments]]
 code = "APMA"
@@ -156,10 +156,18 @@ url = "https://appliedmath.brown.edu/people/faculty"
   [[departments.listings]]
   slot = "APMA faculty"
   kind = "main"
-  url = "appliedmath.brown.edu/people/faculty"
+  url = "www.brown.edu/academics/applied-mathematics/people/faculty"
   from = "20160101"
+  to = "20210421"
+  format = "brown_apma_any"
+
+  [[departments.listings]]
+  slot = "APMA faculty"
+  kind = "main"
+  url = "appliedmath.brown.edu/people/faculty"
+  from = "20210422"
   to = "20261231"
-  format = "brown_people_faculty"
+  format = "brown_apma_any"
 
 [[departments]]
 code = "DSI"
@@ -171,18 +179,18 @@ url = "https://dsi.brown.edu/about/people"
   [[departments.listings]]
   slot = "DSI people"
   kind = "main"
-  url = "dsi.brown.edu/about/people"
+  url = "www.brown.edu/initiatives/data-science/people/affiliated-faculty"
   from = "20160101"
-  to = "20261231"
-  format = "brown_people_faculty"
+  to = "20230530"
+  format = "brown_dsi_any"
 
   [[departments.listings]]
   slot = "DSI people"
   kind = "main"
-  url = "datascience.brown.edu/people"
-  from = "20160101"
+  url = "dsi.brown.edu/about/people"
+  from = "20230531"
   to = "20261231"
-  format = "brown_people_faculty"
+  format = "brown_dsi_any"
 
 [[departments]]
 code = "ENGN"
@@ -194,39 +202,23 @@ url = "https://engineering.brown.edu/people"
   [[departments.listings]]
   slot = "Engineering faculty"
   kind = "main"
-  url = "engineering.brown.edu/people"
+  url = "www.brown.edu/academics/engineering/people/faculty"
   from = "20160101"
+  to = "20201021"
+  format = "brown_engn_any"
+
+  [[departments.listings]]
+  slot = "Engineering faculty"
+  kind = "main"
+  url = "engineering.brown.edu/people/faculty"
+  from = "20201022"
   to = "20261231"
-  format = "brown_people_faculty"
+  format = "brown_engn_any"
 
-[thesis]
-kind = "none"
-base_url = "https://repository.library.brown.edu/"
-endpoints = []
-robots = "allowed"
-note = "Brown Digital Repository (repository.library.brown.edu) holds Brown dissertations; robots.txt checked 2026-12-09 allows generic agents with Crawl-delay 30 (no AI-agent group). Stage 0 only: no records read; theses are read through OpenAlex and CORE until a stage-8 adapter is reviewed."
-
-[collector]
-channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
-
-[students]
-directories = []
-adviser_directories = []
-defense_lists = []
-adviser_alumni = []
-rosters = []
-sources = ["thesis records with explicit adviser metadata (OpenAlex/CORE only)", "PhD defense announcements and alumni lists naming advisers", "PI-owned lab member and alumni pages", "student-owned pages naming their adviser"]
-
-[labpages]
-skip_pages = []
-hints = ["https://cs.brown.edu/research/"]
-
-[repository]
-name = "Brown Digital Repository (repository.library.brown.edu; through OpenAlex and CORE, direct reads only where robots permits)"
-pattern = 'repository\.library\.brown\.edu|\bBrown Digital Repository\b'
-
-[store]
-path = "stores/brown"
+[[hosts]]
+host = "www.brown.edu"
+use = "wayback-only"
+purpose = "old university-hosted department sites (Applied Mathematics, Engineering, Data Science Initiative), 2016-2021; archived copies only"
 
 [[hosts]]
 host = "cs.brown.edu"
