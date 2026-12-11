@@ -26,3 +26,17 @@ Gate 4 before: 38 open. Worked: the stored own-profile captures of all 36 open P
 **Not closed (no dated rank span covering 2020):** most profiles state a rank without dates or have an empty 工作经历 section. 金嘉晖 ("2016年4月加入, 2019年晋升副教授") and 周德宇 ("2010年 副教授; 2016年 教授") give start years with no stated end, so D-0146 bars them. 杨鹏 ("2006/04-至今 历任讲师、副教授、教授") lists ranks without years. 汪芸 ("1997年4月加入至今") has no rank. 薛晖's PALM page and 张敏灵's homepage state the rank without dates. 曹玖新, 陶军 and 胡轶宁 keep their round-1 partial evidence.
 
 Gate 4 after: 37 open.
+
+## Source ladder round 3 (D-0151 news items, 2026-12-11)
+
+Gate 4 before: 37 open. After: 7 open (4 PIs with only 2020 left, 3 Cyber PIs with other years).
+
+**Source.** Live fetches through the kit (robots of cs.seu.edu.cn: 404, no rules) of the school's list pages (/news, 22535-22539, 22645, 22646, 22677) and the 96 item pages dated 2020. One item names 34 open PIs: the notice "2020-2021 学年 计算机大类本科生导师双选结果公示" (printed date 2020-12-11, https://cs.seu.edu.cn/2020/1211/c22646a356012/page.htm), a table of 导师姓名, 职称, 所属学院 (计软智 or 网安). The other 2020 items name no open PI with a title.
+
+**Closed 2020 (30 PIs; kind `news_item`, quote "<name> <title> 计软智"):** 陈阳, 董恺, 方效林, 高志强, 姜龙玉, 金嘉晖, 孔佑勇, 凌振, 刘志昊, 倪庆剑, 倪巍伟, 戚晓芳, 舒华忠, 宋爱波, 汪鹏, 汪芸, 王贝伦, 王璐璐, 吴文甲, 熊润群, 薛晖, 杨冠羽, 杨明, 杨鹏, 姚莉, 张竞慧, 张敏灵, 周德宇 (new reviewed periods); 王红兵, 李小平 (item appended to the existing period; the interpolated item stays as history).
+
+**Partial (D-0149):** 曹玖新 (教授 网安), 陶军 (教授 网安), 胡轶宁 (副教授 网安): 2020 added to `gap_year_evidence`. Still open: 曹玖新 2019, 2023; 陶军 2019, 2021-2023; 胡轶宁 2019, 2021-2023. The 2019-11-15 tutor-registration notice lists them without titles, so it proves nothing (no professor title).
+
+**Still UNRESOLVED (2020):** 沈典, 王万元, 杨淳沨 (the same notice lists them as 讲师, not a professor title; owner decision whether a named 计软智 teacher counts), 张柏礼 (named in no 2020 item).
+
+**Not used:** the list pages stop at about 2021-08/10 (page 11 of each category redirects to .psp, which the kit does not follow); the 2020 items older than that exist only in the categories scanned above.
