@@ -9937,3 +9937,26 @@ def cuboulder_cs_jsonapi(h):
 
 
 FORMATS['cuboulder_cs_jsonapi'] = (cuboulder_cs_jsonapi, re.compile(r'(?!)'))
+
+
+def cuboulder_catalog_faculty(h):
+    """CU Boulder catalog (catalog.colorado.edu, CourseLeaf) department page 2019-: the 'Faculty' tab, div.sc_faculty > p.keeptogether: 'Surname, Given' (a link to the
+    campus experts page, or plain text), <br/>, then 'Title; degree, institution'. The name is turned given-first, the shown form kept as `quote_name`; the title is the text before
+    the first ';' (degrees dropped); the experts link is the `profile`."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for p in soup.select('div.sc_faculty p.keeptogether'):
+        br = p.find('br')
+        shown = clean(''.join(str(x) for x in list(br.previous_siblings)[::-1])) if br else ''
+        if not shown or ',' not in shown:
+            continue
+        rest = clean(''.join(str(x) for x in br.next_siblings))
+        title = rest.split(';')[0].strip()
+        last, given = [x.strip() for x in shown.split(',', 1)]
+        link = p.find('a', href=True)
+        out.append(dict(name_listed=f'{given} {last}'.strip(), quote_name=shown, titles=[title] if title else [], homepage=None, division=None,
+                        **({'profile': link['href']} if link else {})))
+    return out
+
+
+FORMATS['cuboulder_catalog_faculty'] = (cuboulder_catalog_faculty, re.compile(r'(?!)'))

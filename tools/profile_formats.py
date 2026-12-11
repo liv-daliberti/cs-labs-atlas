@@ -97,3 +97,18 @@ def sfu_stat_profile(html):
 
 
 FORMATS['sfu_stat_profile'] = sfu_stat_profile
+
+
+# ---- CU Boulder (Web Express Drupal 7, www.colorado.edu/cs/<first>-<last>) -----------------------------------------------------------
+
+def cuboulder_cs_profile(html):
+    """CU Boulder CS person page (Drupal 7 Web Express): the page's h1.page-title is the name and div.person-job-titles the title line ('Department Chair &bull; Professor').
+    The office, e-mail, phone and biography beside it are not read."""
+    soup = BeautifulSoup(html, 'html.parser')
+    h1, job = soup.select_one('h1.page-title'), soup.select_one('div.person-job-titles')
+    if h1 is None or job is None:
+        return None
+    return dict(name_listed=squash(h1.get_text(' ')), titles=[t for t in (squash(x) for x in job.get_text('•').split('•')) if t])
+
+
+FORMATS['cuboulder_cs_profile'] = cuboulder_cs_profile
