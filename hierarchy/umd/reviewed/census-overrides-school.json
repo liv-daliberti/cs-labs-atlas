@@ -414,10 +414,32 @@
   "also_home_departments": [
    "College of Information Studies"
   ],
-  "unproven_years": [
-   2017
+  "periods": [
+   {
+    "id": "override_period_ladder_umd_catherine-plaisant",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-02-02",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170202035455id_/http://www.umiacs.umd.edu:80/people/faculty",
+      "sha256": "d4941af8014603cd043142ec67411060ed4eaab89b8f142fff67e343b00fa879",
+      "quote": "Catherine Plaisant Senior Research Scientist Human-Computer Interaction",
+      "observed": "2017-02-02",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143), gap years 2017: UMIACS faculty list of February 2017 names her Senior Research Scientist, the same research title the 2016 and 2018 UMIACS lists carry.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.umiacs.umd.edu:80/people/faculty; https://hcil.umd.edu/wp-content/uploads/2020/02/resume-1.pdf; hcil.umd.edu/catherine-plaisant/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2017": "closed: department_page_same_year 2017-02-02 (stored capture, sha256 in evidence)"
+  }
  },
  "Cornelia Fermüller": {
   "home_department": "University of Maryland Institute for Advanced Computer Studies",
@@ -622,7 +644,19 @@
    2017,
    2019
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017, 2019] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_v...; https://www.rhsmith.umd.edu/directory?page=18; https://www.rhsmith.umd.edu/directory?page=17; https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=16; https://www.rhsmith.umd.edu/directory?page=16; www.rhsmith.umd.edu/directory/bo-zhou. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "why_unproven": "Ladder worked 2026-12-11 (steps 1-4): stored Smith directory captures for 2017 and 2019 hold page 1 only; the DOIT department page has Wayback captures in both years but its fetch did not complete. Still UNRESOLVED.",
+  "gap_ladder": {
+   "2017": [
+    "step 1: stored 2017 captures of the Smith directory are page 1 only (20170120, 'directory?tid=All...' variants); no capture of ?page=16/17/18 or type=6431 variants in 2017",
+    "step 2: DOIT department page /faculty-research/academic-departments/decision-operations-information-technologies has CDX captures 20170208, 20170316, 20170814; capture fetch not completed (shared Wayback slot), so not yet read",
+    "step 3: no UMD catalog lists Smith faculty by name; step 4: no JSON endpoint"
+   ],
+   "2019": [
+    "step 1: stored 2019 captures are page 1 (128 KB, alphabetical A-names) only; Zhou falls on the last page",
+    "step 2: same DOIT department page has CDX captures 20190824, 20190919, 20191113, 20191212; capture fetch not completed, so not yet read",
+    "step 3/4: none found"
+   ]
+  }
  },
  "Eric Pacuit": {
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
@@ -838,21 +872,115 @@
   ]
  },
  "Michael C. Fu": {
-  "unproven_years": [
-   2017
+  "periods": [
+   {
+    "id": "override_period_ladder_umd_michael-c-fu",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-08-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170815042630id_/https://www.rhsmith.umd.edu/directory/michael-fu",
+      "sha256": "8126b062e94e1e1c55de6264b865a2bb1619bb62b03fcba5c339683b0fc7710f",
+      "quote": "Michael Fu Smith Chair of Management Science | Chair, Decision, Operations and Information Technologies Department: Decision, Operations & Information Technologies",
+      "observed": "2017-08-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143), gap years 2017: His own Smith School directory page, captured 2017-08-15 (same URL the earlier search listed but did not find a capture of), names his chair and department chairmanship. The title is a named chair, not the word Professor.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2017] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu:80/faculty; http://www.rhsmith.umd.edu:80/directory?tid=All&title=&filter=&sort_bef_combine=field_directory_last_name_v...; www.rhsmith.umd.edu/directory/michael-fu. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2017": "closed: unit_page_capture 2017-08-15 (stored capture, sha256 in evidence)"
+  }
  },
  "Min Wu": {
-  "unproven_years": [
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_umd_min-wu",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-01-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190112053037id_/http://www.umiacs.umd.edu:80/people/faculty",
+      "sha256": "7ab2eccdf0e3ffab04b21fd0d9a5303caf78db30fe07c566ac31bd40d71f82da",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2019-01-12",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200223132337id_/http://www.umiacs.umd.edu:80/people/faculty",
+      "sha256": "c012b14034eb19d67fee690c0cebac4f3bb5904032fedcae536bb5523c4a1abe",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2020-02-23",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210102155441id_/https://www.umiacs.umd.edu/people/faculty",
+      "sha256": "0df6996744a80aa1ba8ca89b6f17d92a7b1adce26325bd4cd7ed4a84cf0d8146",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2021-01-02",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220102010721id_/https://www.umiacs.umd.edu/people/faculty",
+      "sha256": "3e527fdee18afb6cdffd3eacc309043dd766ab396611c2d2f33d350b98bcf23f",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2022-01-02",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230103045603id_/https://www.umiacs.umd.edu/people/faculty",
+      "sha256": "1eb6282de8786213794b69a5579d594860e51ba2c0edb1a1911584135157f716",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2023-01-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240103135528id_/https://www.umiacs.umd.edu/people/faculty",
+      "sha256": "fda7796cbc2386f5c16833a91b11b994a86b10c18b06b2916511815fa8cfa3ba",
+      "quote": "Min Wu Professor Digital Forensics",
+      "observed": "2024-01-03",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143), gap years 2019, 2020, 2021, 2022, 2023, 2024: UMIACS faculty list (affiliated unit in the charter) names her Professor in each gap year; the ECE list that carried her 2016-2018 is no longer the source after 2018.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2019, 2020, 2021, 2022, 2023, 2024] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu/faculty/; http://www.ece.umd.edu/faculty; http://www.ece.umd.edu:80/faculty; https://www.umiacs.umd.edu/people/faculty; https://www.umiacs.umd.edu/our-experts/faculty. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2019": "closed: department_page_same_year 2019-01-12 (stored capture, sha256 in evidence)",
+   "2020": "closed: department_page_same_year 2020-02-23 (stored capture, sha256 in evidence)",
+   "2021": "closed: department_page_same_year 2021-01-02 (stored capture, sha256 in evidence)",
+   "2022": "closed: department_page_same_year 2022-01-02 (stored capture, sha256 in evidence)",
+   "2023": "closed: department_page_same_year 2023-01-03 (stored capture, sha256 in evidence)",
+   "2024": "closed: department_page_same_year 2024-01-03 (stored capture, sha256 in evidence)"
+  }
  },
  "Peng Huang": {
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
@@ -895,7 +1023,14 @@
   "unproven_years": [
    2025
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2025] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.ece.umd.edu/faculty/; http://www.ece.umd.edu/faculty; http://www.ece.umd.edu:80/faculty; https://isr.umd.edu/clark/facultydir. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "why_unproven": "Ladder worked 2026-12-11 (steps 1-4): the five stored 2025 ISR/ECE directory captures omit him between a 2024 and a 2026 listing; the 2025 profile capture was not retrievable (Wayback slot not served). Still UNRESOLVED.",
+  "gap_ladder": {
+   "2025": [
+    "step 1: all five stored 2025 captures of isr.umd.edu/clark/facultydir and ece.umd.edu/clark/facultydir (20250113, 20250117, 20250315, 20250410, 20250514) do not name him, while the 2024 and 2026 captures do",
+    "step 2: per-person profile /clark/faculty/445/Prakash-Narayan (id read from the 2019-2024 lists) not in the store; Wayback CDX query queued 2026-12-11 but not served",
+    "step 3: no dated catalog tried (UMD graduate catalog lists no faculty); step 4: no JSON endpoint"
+   ]
+  }
  },
  "Wen Wang": {
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
@@ -979,10 +1114,42 @@
   ]
  },
  "Jessica Clark": {
-  "unproven_years": [
-   2022,
-   2023
+  "periods": [
+   {
+    "id": "override_period_ladder_umd_jessica-clark",
+    "start": "2018",
+    "end": null,
+    "asof": "2023-02-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220122020311id_/https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=2",
+      "sha256": "91c0fb0beb1fef6a6f5ea6574da0b036d780358cf3db8f1d52a1d1800f697957",
+      "quote": "Jessica M. Clark Assistant Professor of Information Systems Decision, Operations and Information Technologies",
+      "observed": "2022-01-22",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230209021224id_/https://www.rhsmith.umd.edu/directory?department=All&type=6431&lname=&page=2",
+      "sha256": "d4b313d6f55d773926b29ea7b9436dd2839ba44238e1d436f91c23858c363a64",
+      "quote": "Jessica M. Clark Assistant Professor of Information Systems Decision, Operations and Information Technologies",
+      "observed": "2023-02-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Stage-4 ladder (D-0143), gap years 2022, 2023: Other URL variant of the Smith School directory (department=All&type=6431&lname=&page=2), a different query string from the ?page=2 URLs the earlier search tried.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/umd/reviewed/gap-year-evidence.json): for each of [2022, 2023] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: https://www.rhsmith.umd.edu/directory?page=3; https://www.rhsmith.umd.edu/directory?page=2; www.rhsmith.umd.edu/directory/jessica-clark. Dated captures naming the PI with a ladder title exist for ['2023'] only (recorded in the evidence file), which does not bridge the span. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2022": "closed: department_roster_other_copy 2022-01-22 (stored capture, sha256 in evidence)",
+   "2023": "closed: department_roster_other_copy 2023-02-09 (stored capture, sha256 in evidence)"
+  }
  }
 }
