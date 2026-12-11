@@ -100,3 +100,42 @@ def test_pending_approval_cannot_reach_the_evidence_store(delivery, monkeypatch,
                                    all_valid_prior_facts_preserved=False)))
     with pytest.raises(AssertionError, match=message):
         delivery.preflight(tmp_path / 'candidate', path, delivery.sha(path), delivery.SOURCE)
+
+
+def test_handoff_cannot_export_through_the_former_writers_branch(delivery, monkeypatch, tmp_path):
+    monkeypatch.setenv('ATLAS_SESSION', 'new-writer')
+    claim = dict(id='MICHIGAN-STAGE5-CLOSE-1209', session='new-writer', branch='agent/new-writer')
+    monkeypatch.setattr(delivery.Q, 'load', lambda: [claim])
+    monkeypatch.setattr(delivery.Q, 'live', lambda _: True)
+    monkeypatch.setattr(delivery.subprocess, 'check_output', lambda *a, **k: 'agent/former-writer\n')
+    with pytest.raises(AssertionError, match='claimed Michigan branch'):
+        delivery.claimed_export(tmp_path)
+
+
+def test_expired_or_foreign_writer_cannot_begin_delivery(delivery, monkeypatch, tmp_path):
+    monkeypatch.setenv('ATLAS_SESSION', 'new-writer')
+    claim = dict(id='MICHIGAN-STAGE5-CLOSE-1209', session='other-writer', branch='agent/other')
+    monkeypatch.setattr(delivery.Q, 'load', lambda: [claim])
+    monkeypatch.setattr(delivery.Q, 'live', lambda _: True)
+    with pytest.raises(AssertionError, match='Another session owns'):
+        delivery.claimed_export(tmp_path)
+
+
+def test_runtime_approval_cannot_cover_a_scientific_core_change(delivery, tmp_path):
+    path = tmp_path / 'tools/pihier/papers.py'
+    path.parent.mkdir(parents=True)
+    path.write_text('changed scientific core')
+    with pytest.raises(AssertionError, match='Unexpected native runtime change'):
+        delivery.delivery_runtime({'tools/pihier/papers.py': 'old'}, 'producer', {}, tmp_path, tmp_path)
+
+
+def test_runtime_approval_must_match_the_exact_changed_bytes(delivery, tmp_path):
+    path = tmp_path / 'tools/listing_formats.py'
+    path.parent.mkdir(parents=True)
+    path.write_text('new formatter')
+    approval = tmp_path / 'runtime-review.json'
+    approval.write_text(json.dumps(dict(verdict='pass', reviewer='independent',
+        native_producer_commit='producer', approved_runtime_differences={})))
+    review = dict(reviewer='independent', receipts={'delivery_runtime': delivery.ref(approval)})
+    with pytest.raises(AssertionError, match='another exact delta'):
+        delivery.delivery_runtime({'tools/listing_formats.py': 'old'}, 'producer', review, tmp_path, tmp_path)

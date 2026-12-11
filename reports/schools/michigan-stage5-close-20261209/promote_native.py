@@ -26,6 +26,7 @@ import evidence_store as E
 import school_closeout as C
 import stage_audit as SA
 import stage_gate as G
+import work_queue as Q
 
 HERE = Path(__file__).resolve().parent
 KEY = 'michigan'
@@ -167,6 +168,36 @@ def stage_rows(rows, out, suffix):
         assert C.fingerprint(temporary) == row['after']
 
 
+def claimed_export(view):
+    """A handoff follows the live writer claim, preserving its exact branch."""
+    session = os.environ.get('ATLAS_SESSION')
+    assert session, 'A delivery session is required'
+    task = Q.find(Q.load(), 'MICHIGAN-STAGE5-CLOSE-1209')
+    assert Q.live(task) and task['session'] == session, 'Another session owns the Michigan writer claim'
+    branch = subprocess.check_output(['git', '-C', str(view), 'branch', '--show-current'], text=True).strip()
+    assert branch and branch == task['branch'], 'Export worktree differs from the claimed Michigan branch'
+    return dict(session=session, branch=branch, task=task['id'])
+
+
+def delivery_runtime(expected, producer, review, source, view):
+    """Runtime changes need exact independent acceptance; science stays pinned."""
+    current = {name: sha(source / name) if (source / name).is_file() else None for name in expected}
+    differences = {name: dict(before=value, after=current[name]) for name, value in expected.items()
+                   if current[name] != value}
+    allowed = {'reports/schools/michigan-stage5-close-20261209/check_new_identifier_claims.py',
+               'tools/listing_formats.py', 'tools/profile_formats.py'}
+    assert set(differences) <= allowed, ('Unexpected native runtime change', sorted(differences))
+    if differences:
+        approval = read(checked(review['receipts']['delivery_runtime']))
+        assert approval['verdict'] == 'pass' and approval['reviewer'] == review['reviewer']
+        assert approval['native_producer_commit'] == producer
+        assert approval['approved_runtime_differences'] == differences, 'Runtime review covers another exact delta'
+    sealer = runpy.run_path(str(HERE / 'seal_private_plan.py'))
+    sealer['verify_runtime'](current, source)
+    sealer['verify_runtime'](current, view)
+    return differences
+
+
 def preflight(candidate, review_path, review_sha, view):
     assert P.overlay_main() is None, 'Use canonical data routes'
     assert not os.environ.get('CS_ATLAS_EVIDENCE_DIR'), 'Do not redirect the canonical evidence store'
@@ -214,8 +245,7 @@ def preflight(candidate, review_path, review_sha, view):
     assert readiness['accepted_proposal'] == plan['supplemental_role_repairs']['proposal']
     sealer = runpy.run_path(str(HERE / 'seal_private_plan.py'))
     sealer['check_approved'](plan)
-    sealer['verify_runtime'](board['runtime_sha256'], SOURCE)
-    sealer['verify_runtime'](board['runtime_sha256'], view)
+    runtime_differences = delivery_runtime(board['runtime_sha256'], seal['code_commit'], review, SOURCE, view)
     driver = runpy.run_path(str(HERE / 'apply_store_plan.py'))
     assert driver['scientific_preimage'](None) == plan['scientific_preimage_sha256']
     assert sha(checked(board['private_store'])) == board['private_store']['sha256']
@@ -277,11 +307,12 @@ def preflight(candidate, review_path, review_sha, view):
     view_helper = view / 'reports/schools/michigan-stage5-close-20261209/promote_native.py'
     assert sha(view_helper) == sha(__file__), 'Worktree delivery helper differs from its submitted snapshot'
     return dict(candidate=str(candidate), source_plan=ref(plan_path), final_review=ref(review_path),
-                helper=ref(view_helper), view=str(view), rows=unique_rows(rows),
+                helper=ref(view_helper), view=str(view), runtime_differences=runtime_differences, rows=unique_rows(rows),
                 excluded_rows=excluded_rows), plan, docs
 
 
 def transfer_audits(docs, prior_rows, view, review_ref, emit):
+    writer = os.environ['ATLAS_SESSION']
     if 'excluded' in docs:
         doc = docs['excluded']
         layer = 'excluded-unresolved-audit.json'
@@ -290,11 +321,11 @@ def transfer_audits(docs, prior_rows, view, review_ref, emit):
                 continue
             emit('audit_metadata_intent', key=key)
             E.set_meta(KEY, layer, key, value, source=review_ref,
-                       decided_by='codex-michigan-stage5-20261209', reviewed_by=doc['reviewer'])
+                       decided_by=writer, reviewed_by=doc['reviewer'])
         for old, verdict in zip(prior_rows, doc['verdicts'], strict=True):
             emit('audit_verdict_intent', evidence_id=old[0])
             E.record(KEY, layer, verdict, source=review_ref,
-                     decided_by='codex-michigan-stage5-20261209', reviewed_by=doc['reviewer'],
+                     decided_by=writer, reviewed_by=doc['reviewer'],
                      supersede=old[0], container=old[1], entry_key=old[3], sub_key=old[4])
         assert json.loads(E.rendered(KEY)[layer]) == doc
     for cls in CLASSES:
@@ -321,8 +352,7 @@ def promote(candidate, review_path, review_sha, view, out, apply=False):
     candidate, view, out = candidate.resolve(), view.resolve(), out.resolve()
     task = (P.SCRATCH / 'michigan-stage5-close-20261209').resolve()
     assert task in out.parents and view != P.CODE.resolve()
-    branch = subprocess.check_output(['git', '-C', str(view), 'branch', '--show-current'], text=True).strip()
-    assert branch == 'agent/michigan-stage5-close-20261209', 'Export only into the claimed Michigan worktree'
+    claimed_export(view)
     checks, base_plan, docs = preflight(candidate, review_path, review_sha, view)
     if not apply:
         out.mkdir()
