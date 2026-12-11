@@ -9960,3 +9960,127 @@ def cuboulder_catalog_faculty(h):
 
 
 FORMATS['cuboulder_catalog_faculty'] = (cuboulder_catalog_faculty, re.compile(r'(?!)'))
+
+
+def brown_cs_profile_list(h):
+    """Brown CS /people/faculty/ before the id-bearing cards (2016 to about 2022): one `ul.profile-list` per h2 section ('Regular Faculty', 'Adjunct
+    Faculty', 'Post Docs', 'Visiting Faculty'; later 'Primary', 'Affiliated On Campus', 'Affiliated Off Campus', 'Post Doc'). The name is
+    `li.profile-name` and the title `li.profile-title`, siblings in a nested list. Post docs, students and staff are dropped; a title without a
+    professorial word is kept only inside a faculty section, with the section heading as a second title line. Research areas, offices and
+    contact lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for name in soup.select('#content li.profile-name'):
+        role = name.find_next_sibling('li', class_='profile-title')
+        heading = name.find_previous('h2')
+        division = clean(str(heading)) if heading else ''
+        if role is None or re.search(r'post\s*-?\s*docs?|student|staff|information for', division, re.I):
+            continue
+        shown, title = clean(str(name)), clean(str(role))
+        ranked = bool(re.search(r'professor|lecturer|^(?:emeritus\s+)?faculty$', title, re.I))
+        if not ranked and not re.search(r'faculty', division, re.I):
+            continue
+        titles = [title] if ranked else [title, division]
+        links = [a for a in name.find_next_siblings('li', class_='profile-link')[:1] for a in a.select('a[href]')]
+        profile = next((a['href'] for a in links if clean(str(a)) == 'Profile'), None)
+        home = next((a['href'] for a in links if clean(str(a)) == 'Home Page'), None)
+        out.append(dict(name_listed=shown, titles=titles, homepage=home, profile=profile, division=division,
+                        quote_parts=[shown, *titles]))
+    return out
+
+
+def brown_cs_faculty_any(h):
+    """Brown CS faculty page, every era: the id-bearing role-heading cards (`brown_cs_faculty`) or the older nested profile list."""
+    return brown_cs_faculty(h) if re.search(r'<li id="[^"]+"><img', h) else brown_cs_profile_list(h)
+
+
+FORMATS['brown_cs_profile_list'] = (brown_cs_profile_list, re.compile(r'(?!)'))
+FORMATS['brown_cs_faculty_any'] = (brown_cs_faculty_any, re.compile(r'(?!)'))
+
+
+def brown_apma_old_table(h):
+    """Brown Applied Mathematics on www.brown.edu/academics/applied-mathematics/people/faculty (2016 to 2021): a Drupal page with one table row per
+    person, the second cell holding name, title, room, telephone and address on separate lines. Only the name and the title line are kept; the
+    room, telephone and address lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#body-content') or soup
+    out = []
+    for tr in body.select('tr'):
+        tds = tr.find_all('td')
+        if len(tds) < 2:
+            continue
+        lines = [' '.join(t.split()) for t in tds[-1].get_text('|', strip=True).split('|') if t.strip()]
+        if len(lines) < 2:
+            continue
+        link = next((a for a in tds[-1].find_all('a', href=True) if not re.match(r'(?i)mailto|/cdn-cgi', a['href'].strip())), None)
+        out.append(dict(name_listed=lines[0], titles=[lines[1]], homepage=None, division=None, quote_parts=[lines[0], lines[1]],
+                        **({'profile': link['href']} if link else {})))
+    return out
+
+
+def brown_apma_any(h):
+    """Brown Applied Mathematics faculty page, every era: the old table (2016-2021) or the appliedmath.brown.edu people cards (2021-)."""
+    return brown_people_faculty(h) if re.search(r'people_item', h) else brown_apma_old_table(h)
+
+
+FORMATS['brown_apma_old_table'] = (brown_apma_old_table, re.compile(r'(?!)'))
+FORMATS['brown_apma_any'] = (brown_apma_any, re.compile(r'(?!)'))
+
+
+def brown_engn_old_table(h):
+    """Brown School/Division of Engineering on www.brown.edu/academics/engineering/people/faculty (2016 to 2020): one table per rank heading ('Professors',
+    'Professors (Research)', 'Professors of the Practice', 'Joint/Affiliated Faculty', 'Lecturers', 'Adjunct Faculty', 'Emeriti Faculty', 'Visiting Faculty'),
+    a row per person with the name in the first cell and the title in the second. Office, telephone, lab, e-mail and assistant cells are never kept.
+    A bare 'Professor' title is joined with the section heading so the rank stays the page's own words."""
+    soup = BeautifulSoup(h, 'html.parser')
+    body = soup.select_one('#body-content') or soup
+    out = []
+    for tr in body.select('tr'):
+        tds = tr.find_all('td')
+        if len(tds) < 2:
+            continue
+        name = ' '.join(tds[0].get_text(' ', strip=True).split())
+        title = ' '.join(tds[1].get_text(' ', strip=True).split())
+        if not name or not title or '@' in name:
+            continue
+        heading = tr.find_previous('h2')
+        division = ' '.join(heading.get_text(' ', strip=True).split()) if heading else None
+        link = tds[0].find('a', href=True)
+        titles = [title] if re.search(r'professor|lecturer', title, re.I) else [title, division] if division else [title]
+        out.append(dict(name_listed=name, titles=titles, homepage=None, division=division, quote_parts=[name, *titles],
+                        **({'profile': link['href']} if link else {})))
+    return out
+
+
+FORMATS['brown_engn_old_table'] = (brown_engn_old_table, re.compile(r'(?!)'))
+
+
+def brown_dsi_old_list(h):
+    """Brown Data Science Initiative on www.brown.edu/initiatives/data-science/people/affiliated-faculty (2019 to 2023): `ul.people-list`, one
+    `li.person` per name (`h3.field-content`) and position (`p.person-position`). The e-mail paragraph is never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for li in soup.select('ul.people-list li.person'):
+        name, pos = li.select_one('h3'), li.select_one('.person-position')
+        if not name or not pos:
+            continue
+        shown, title = clean(str(name)), clean(str(pos))
+        link = name.find('a', href=True)
+        out.append(dict(name_listed=shown, titles=[title], homepage=None, division='Affiliated Faculty', quote_parts=[shown, title],
+                        **({'profile': link['href']} if link else {})))
+    return out
+
+
+def brown_dsi_any(h):
+    """Brown DSI people page, every era: the 2019-2023 affiliated-faculty list or the dsi.brown.edu people cards."""
+    return brown_people_faculty(h) if re.search(r'people_item', h) else brown_dsi_old_list(h)
+
+
+def brown_engn_any(h):
+    """Brown Engineering faculty page, every era: the 2016-2020 rank tables or the engineering.brown.edu people cards."""
+    return brown_people_faculty(h) if re.search(r'people_item', h) else brown_engn_old_table(h)
+
+
+FORMATS['brown_dsi_old_list'] = (brown_dsi_old_list, re.compile(r'(?!)'))
+FORMATS['brown_dsi_any'] = (brown_dsi_any, re.compile(r'(?!)'))
+FORMATS['brown_engn_any'] = (brown_engn_any, re.compile(r'(?!)'))
