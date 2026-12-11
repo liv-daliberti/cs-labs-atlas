@@ -1265,7 +1265,8 @@ def uw_allen_directory(h):
         office = re.search(r"<div class=['\"]directory-office['\"]>(.*?)</div>", card, re.S)
         if office and re.search(r'\b(?:arriving|incoming|will join|starting|joining)\b', clean(office.group(1)), re.I):
             titles.append(clean(office.group(1)))
-        out.append(dict(name_listed=name, titles=titles, homepage=H.unescape(m.group(1)), division=None))
+        out.append(dict(name_listed=name, titles=titles, homepage=H.unescape(m.group(1)), division=None,
+                        quote_parts=[name, *titles]))
     return out
 
 
