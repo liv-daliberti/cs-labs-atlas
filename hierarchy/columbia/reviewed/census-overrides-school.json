@@ -436,16 +436,119 @@
     "reviewed_on": "2026-12-07"
    }
   ],
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_sunil_k_agrawal",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Sunil K. Agrawal Professor of Mechanical Engineering and of Rehabilitation and Regenerative Medicine",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20260107171713id_/https://datascience.columbia.edu/people/",
+      "sha256": "5b9c4d88d8c93ac4668167a89683c322679533fd551c61602fdd675a29d880a4",
+      "quote": "Sunil Agrawal Columbia Engineering Professor of Mechanical Engineering and of Rehabilitation and Regenerative Medicine Manan Ahme",
+      "observed": "2026-01-07",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Sunil Agrawal Professor of Mechanical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Sunil K. Agrawal Professor of Mechanical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Sunil K. Agrawal Professor of Mechanical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Nima Mesgarani": {
   "openalex": [
@@ -463,16 +566,112 @@
     "reviewed_on": "2026-12-07"
    }
   ],
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_nima_mesgarani",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Nima Mesgarani Associate Professor of Electrical Engineering B.Sc., Sharif University of Technology (Iran) 1999; M.Sc., Maryland, 2005; Ph.D., 2008",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Nima Mesgarani Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Nima Mesgarani Associate Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Matthias Preindl": {
   "openalex": [
@@ -490,16 +689,112 @@
     "reviewed_on": "2026-12-07"
    }
   ],
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_matthias_preindl",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Matthias Preindl Assistant Professor of Electrical Engineering B.Sc., University of Padua (Italy), 2008; M.Sc., ETH Zurich (Switzerland), 2010;",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Matthias Preindl Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Matthias Preindl Assistant Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Matthias Preindl Assistant Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Matthias Preindl Assistant Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Matthias Preindl Assistant Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Matthias Preindl Associate Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Matthias Preindl Associate Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Matthias Preindl Associate Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Xun Yu Zhou": {
   "openalex": [
@@ -520,16 +815,112 @@
   "aliases": [
    "Xunyu Zhou"
   ],
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_xun_yu_zhou",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial Engineering and Operations Research",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Xunyu Zhou Liu Family Professor of Industrial",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Marcel Nutz": {
   "openalex": [
@@ -1221,10 +1612,67 @@
    }
   ],
   "why_home_department": "Listed as Professor on the IEOR faculty page (ieor.columbia.edu e-mail); the Engineering bulletin titles them Professor of IEOR and of Applied Physics and Applied Mathematics.",
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_daniel_bienstock",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Daniel Bienstock Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Daniel Bienstock Professor of Industrial Engineering and Operations Research and of Applied Physics and Applied Mathematics",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Daniel Bienstock Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Daniel Bienstock Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Daniel Bienstock Liu Family Professor of Industrial Engineering and Operations Research and Professor of Applied Physics and Applied Mathematics",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Daniel Bienstock Liu Family Professor of Industrial",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Donald Goldfarb": {
   "home_department": "Industrial Engineering and Operations Research",
@@ -1236,10 +1684,60 @@
    }
   ],
   "why_home_department": "Listed as a named Professor on the IEOR faculty page (ieor.columbia.edu e-mail).",
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_donald_goldfarb",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor of Industrial Engineering and",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor of Industrial Engineering and Operations Research",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Dimitris Anastassiou": {
   "home_department": "Electrical Engineering",
@@ -1251,12 +1749,75 @@
    }
   ],
   "why_home_department": "The DSI listing gives his Columbia Engineering title first: Charles Batchelor Professor of Electrical Engineering (second title in Systems Biology at the medical school).",
-  "unproven_years": [
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_dimitris_anastassiou",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Dimitris Anastassiou Charles Batchelor Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Dimitris Anastassiou Charles Batchelor Professor of Electrical Engineering and Professor of",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20260107171713id_/https://datascience.columbia.edu/people/",
+      "sha256": "5b9c4d88d8c93ac4668167a89683c322679533fd551c61602fdd675a29d880a4",
+      "quote": "Dimitris Anastassiou Columbia Engineering Charles Batchelor Professor of Electrical Engineering Vagelos College of Physicians and Surgeons Professor of Sy",
+      "observed": "2026-01-07",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Dimitris Anastassiou Charles Batchelor Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Dimitris Anastassiou Charles Batchelor Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Dimitris Anastassiou Charles Batchelor Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Suzanne Bakken": {
   "home_department": "School of Nursing",
@@ -1317,16 +1878,112 @@
    }
   ],
   "why_home_department": "The bulletin names the Electrical Engineering chair first and the Biomedical Engineering professorship second (claude-cohort-stage3-1204, 2026-12-08).",
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_kenneth_l_shepard",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical Engineering and Professor of Biomedical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical Engineering and Professor of Biomedical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Kenneth L. Shepard Lau Family Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Shalmali Joshi": {
   "home_department": "Biomedical Informatics",
@@ -1744,219 +2401,1994 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Andrew W. Smyth": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_andrew_w_smyth",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Andrew W. Smyth Robert A.W. and Christine S. Carleton Professor of Civil Engineering and",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Andrew W. Smyth Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Andrew W. Smyth Robert A.W. and Christine S. Carleton Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Andrew W. Smyth Robert A.W. and Christine S. Carleton Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Aurel A. Lazar": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_aurel_a_lazar",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Aurel A. Lazar Professor of Electrical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Christine P. Hendon": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_christine_p_hendon",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Christine P. Hendon Assistant Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Christine P. Hendon Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Christine P. Hendon Associate Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Elisa E. Konofagou": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_elisa_e_konofagou",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Elisa E. Konofagou Professor of Biomedical Engineering and of Radiology (Health Sciences)",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor of Radiology (Health Sciences)",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor of Radiology (Health Sciences)",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor of Radiology (Health Sciences)",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor of Radiology (Health Sciences)",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Elisa E. Konofagou Robert and Margaret Hariri Professor of Biomedical Engineering and Professor",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Garud Iyengar": {
-  "unproven_years": [
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_garud_iyengar",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Garud Iyengar Department Chair and Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Garud N. Iyengar Professor of Industrial Engineering and",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Garud Iyengar Department Chair and Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Garud Iyengar Department Chair and Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Garud N. Iyengar Tang Family Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Garud N. Iyengar Tang Family Professor of Industrial",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Garud N. Iyengar Tang Family Professor of Industrial",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Garud N. Iyengar Tang Family Professor of Industrial",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Haim Waisman": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_haim_waisman",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Haim Waisman Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Haim Waisman Associate Professor of Civil Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Haim Waisman Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Haim Waisman Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Harish Krishnaswamy": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_harish_krishnaswamy",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical Engineering B.Tech., Indian Institute of Technology (India), 2001; M.S., Southern California, 2003; Ph.D., 2009",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Harish Krishnaswamy Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Harish Krishnaswamy Associate Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Harish Krishnaswamy Professor of Electrical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Harish Krishnaswamy Professor of Electrical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Henry Hess": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_henry_hess",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Henry S. Hess Associate Professor of Biomedical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Henry S. Hess Professor of Biomedical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Jay Sethuraman": {
-  "unproven_years": [
-   2020,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_jay_sethuraman",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Jay Sethuraman Department Vice Chair, Director of the PHD Program and Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Jay Sethuraman Professor of Industrial Engineering and",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Jay Sethuraman Department Vice Chair, Director of the PHD Program and Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Jay Sethuraman Department Vice Chair, Director of the PHD Program and Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Jay Sethuraman Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Jay Sethuraman Professor of Industrial Engineering and Operations Research",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Jay Sethuraman Professor of Industrial Engineering and Operations Research",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2020', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "John W. Paisley": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_john_w_paisley",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "John Paisley Assistant Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "John Paisley Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "John Paisley Assistant Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "John Paisley Associate Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "John Paisley Associate Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "John Paisley Associate Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)"
+  }
  },
  "Karl Sigman": {
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_karl_sigman",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Karl Sigman Director of the BS Program and Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Karl Sigman Professor of Industrial Engineering and",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Karl Sigman Director of the BS Program and Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Karl Sigman Director of the BS Program and Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Karl Sigman Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Karl Sigman Professor of Industrial Engineering and Operations Research",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Vijay Modi": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_vijay_modi",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Vijay Modi Professor of Mechanical Engineering B.Tech., Indian Institute of Technology (India), 1978; Ph.D., Cornell, 1984",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Vijay Modi Professor of Mechanical Engineering and of Earth and Environmental Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Vijay Modi Professor of Mechanical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Vineet Goyal": {
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_vineet_goyal",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Vineet Goyal Associate Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Vineet Goyal Associate Professor of Industrial Engineering and Operations Research B.Tech., Indian Institute of Technology (India), 2003; M.S., Carnegie Mellon, 2005; Ph.D., 2008",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Vineet Goyal Associate Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Vineet Goyal Associate Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Vineet Goyal Associate Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Vineet Goyal Associate Professor of Industrial",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Xiaodong Wang": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_xiaodong_wang",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Xiaodong Wang Professor of Electrical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Mingoo Seok": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_mingoo_seok",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Mingoo Seok Assistant Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Mingoo Seok Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Mingoo Seok Associate Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Keren Bergman": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_keren_bergman",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Keren Bergman Charles Batchelor Professor of Electrical",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Xuan Di": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_xuan_di",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Xuan Sharon Di Associate Professor of Civil Engineering and Engineering Mechanics",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Xuan Sharon Di Assistant Professor of Civil Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Xuan Sharon Di Associate Professor of Civil Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Xuan Sharon Di Associate Professor of Civil Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Paul Sajda": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_paul_sajda",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Paul Sajda Professor of Biomedical Engineering and of Electrical Engineering and of Radiology (Health Sciences)",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Paul Sajda Vikram S. Pandit Professor of Biomedical Engineering; Professor of Radiology (Physics) and Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Paul Sajda Professor of Biomedical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Paul Sajda Professor of Biomedical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Paul Sajda Professor of Biomedical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Paul Sajda Professor of Biomedical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Paul Sajda Professor of Biomedical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Paul Sajda Vikram S. Pandit Professor of Biomedical Engineering; Professor",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Paul Sajda Vikram S. Pandit Professor of Biomedical Engineering; Professor",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Yuri Faenza": {
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_yuri_faenza",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Yuri Faenza Assistant Professor of Industrial Engineering and Operations Research",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Yuri Faenza Assistant Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Yuri Faenza Assistant Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Yuri Faenza Associate Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Yuri Faenza Associate Professor of Industrial",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Agostino Capponi": {
-  "unproven_years": [
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_agostino_capponi",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Agostino Capponi Assistant Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Agostino Capponi Assistant Professor of Industrial Engineering and Operations Research",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20170511002603id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "0d979aee6a5851b609a861393c0b996201f93f2845ab56032d8d1c6be99dc0bf",
+      "quote": "Agostino Capponi Assistant Professor",
+      "observed": "2017-05-11",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180101092220id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "45178f79e6c4309cdadbcc128ec7ee72fa575645309a65a2a6d29d34be9906c1",
+      "quote": "Agostino Capponi Assistant Professor",
+      "observed": "2018-01-01",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Agostino Capponi Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Agostino Capponi Professor of Industrial Engineering and Operations Research",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  },
  "Yannis Tsividis": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_columbia_yannis_tsividis",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf",
+      "sha256": "f49d0d2cf0cbbaa9081705ed1e242e8569de079bc75cb0d4c74d5378556ffd07",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2018",
+      "kind": "official_catalog",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf",
+      "sha256": "12b1bba24e9f0e798a52a747af05a39991e5b1ae997a4e3d088c028a3f72e508",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2019",
+      "kind": "official_catalog",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf",
+      "sha256": "5b0e8c26b330eaebda15b6288c5d30e0d9f6f3223e1ce7f3d99c15ad301f282d",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2020",
+      "kind": "official_catalog",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf",
+      "sha256": "4042a57692866bfd91594812c95f32ad159226ed9b61d95442b3cecd4df65cea",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2021",
+      "kind": "official_catalog",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf",
+      "sha256": "6e18ce0cbd2ad0678c625ca672894617bc6ea3dbc02ac7c381a6ae4ac1127975",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2022",
+      "kind": "official_catalog",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf",
+      "sha256": "62dfaa7be0fd31620c37eddc12954a8625a7914c03294820e46f5a477ab6b690",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2023",
+      "kind": "official_catalog",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf",
+      "sha256": "002b2739c64947b956aeb996f440ab078070cedc4f2736172b6e27b5d566887e",
+      "quote": "Yannis P. Tsividis Edwin Howard Armstrong Professor of Electrical Engineering",
+      "observed": "2024",
+      "kind": "official_catalog",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 step 3: dated Columbia Engineering Bulletin editions 2018-19 through 2024-25 (Wayback captures of the bulletin PDFs) name the PI with a professor title in every gap year ['2018', '2019', '2020', '2021', '2022', '2023', '2024']; neighbouring years are listings. Start is the first listing year in the window; no end is claimed. An edition 20XX-YY is counted as XX.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "step 3: Columbia Engineering Bulletin 2018-19 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Bulletin_2018_2019_revised_2019.pdf), counted as 2018 (edition opens autumn 2018)",
+   "2019": "step 3: Columbia Engineering Bulletin 2019-20 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2019-2020_Final_Version.pdf), counted as 2019 (edition opens autumn 2019)",
+   "2020": "step 3: Columbia Engineering Bulletin 2020-21 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/SEAS_Engineering_Bulletin_2020_v6.pdf), counted as 2020 (edition opens autumn 2020)",
+   "2021": "step 3: Columbia Engineering Bulletin 2021-22 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2021_final.pdf), counted as 2021 (edition opens autumn 2021)",
+   "2022": "step 3: Columbia Engineering Bulletin 2022-23 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2022-2023.pdf), counted as 2022 (edition opens autumn 2022)",
+   "2023": "step 3: Columbia Engineering Bulletin 2023-24 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2023-2024.pdf), counted as 2023 (edition opens autumn 2023)",
+   "2024": "step 3: Columbia Engineering Bulletin 2024-25 edition (https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2024-2025.pdf), counted as 2024 (edition opens autumn 2024)"
+  }
  }
 }
