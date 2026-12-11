@@ -23,8 +23,8 @@ def test_cornell_cis_directory_flat_and_nested_cards():
     fmt, rows = F.parse(flat + nested)
     assert fmt == 'cornell_cis_directory'
     assert [(r['name_listed'], r['titles']) for r in rows] == [
-        ('Jayadev Acharya', ['Assistant Professor; Electrical and Computer Engineering, CS Field Member']),
-        ('Mohamed Abdelfattah', ['Assistant Professor; Electrical and Computer Engineering, Cornell Tech, CS Field Member'])]
+        ('Jayadev Acharya', ['Assistant Professor', 'Electrical and Computer Engineering, CS Field Member']),
+        ('Mohamed Abdelfattah', ['Assistant Professor', 'Electrical and Computer Engineering, Cornell Tech, CS Field Member'])]
 
 
 def test_cornell_cis_index_cards_keep_titles_department_and_profile_type():
@@ -36,4 +36,5 @@ def test_cornell_cis_index_cards_keep_titles_department_and_profile_type():
       <div class="card-content-group-subgroup"><div class="label">Profile Type</div><div class="item-content">Faculty (Emeritus)</div></div></div></div></div></div>'''
     fmt, rows = F.parse(html)
     assert fmt == 'cornell_cis_index_cards'
-    assert rows == [dict(name_listed='John Hopcroft', titles=['Professor Emeritus', 'Computer Science', 'Faculty (Emeritus)'], homepage=None, division=None, profile=None)]
+    assert rows == [dict(name_listed='John Hopcroft', titles=['Professor Emeritus', 'Computer Science', 'Faculty (Emeritus)'], homepage=None, division=None, profile=None,
+                         quote_parts=['John Hopcroft', 'Professor Emeritus', 'Computer Science', 'Faculty (Emeritus)'])]

@@ -968,6 +968,12 @@ def main(key, out_dir=None, live_manifest=None):
     has_plan = bool(c and c.execute("select 1 from sqlite_master where name='plan'").fetchone())
     plan = c.execute('select slot, dept, year, half, capture_url, status, reason from plan order by slot, year, half') if has_plan else []
     for slot, dept, year, half, cap, status, reason in plan:
+        # A retained collection plan does not authorize another department.
+        # Old university-wide discovery plans must not produce census rows or
+        # source coverage outside the current charter's listing units.
+        if dept not in tm:
+            n['unchartered_plan_rows'] += 1
+            continue
         cov[dept][year][f'{slot} {half}'] = status if status == 'ok' else f'{status}: {reason}'
         if status != 'ok':
             continue

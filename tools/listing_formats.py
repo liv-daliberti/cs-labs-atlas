@@ -3019,7 +3019,8 @@ def cornell_cs_legacy(h):
                     break
                 lines.append(t)
         if name and lines:
-            out.append(dict(name_listed=name, titles=lines, homepage=link['href'] if link else None, division=None, profile=None))
+            out.append(dict(name_listed=name, titles=lines, homepage=link['href'] if link else None, division=None, profile=None,
+                            quote_parts=[name, *lines]))
     return out
 
 
@@ -3035,17 +3036,25 @@ def cornell_cis_directory(h):
             continue
         name = ' '.join(name_el.get_text(' ', strip=True).split())
         link = name_el.find('a', href=True)
-        rank = box.select_one('strong.inline-field')
+        def owned(node):
+            # Newer cards put fields in an extra person-listing wrapper without
+            # a name. Stop at the nearest wrapper that owns a direct name.
+            return next((p for p in node.parents if p.name == 'div' and 'person-listing' in (p.get('class') or [])
+                         and p.find('h6', recursive=False) is not None), None) is box
+
+        rank = next((p for p in box.select('strong.inline-field') if owned(p)), None)
         parts = []
         for sp in box.select('span.inline-field'):
+            if not owned(sp):
+                continue
             t = ' '.join(sp.get_text(' ', strip=True).split()).lstrip('; ').strip()
             if t and not re.match(r'(?:ph\.?d|m\.?s|b\.?s|sc\.?d|d\.?phil)\b', t, re.I):
                 parts.append(t)
         title = ' '.join(rank.get_text(' ', strip=True).split()) if rank else ''
-        if parts:
-            title = (title + '; ' if title else '') + '; '.join(parts)
-        if name and title:
-            out.append(dict(name_listed=name, titles=[title], homepage=link['href'] if link else None, division=None, profile=None))
+        titles = ([title] if title else []) + parts
+        if name and titles:
+            out.append(dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=None, profile=None,
+                            quote_parts=[name, *titles]))
     return out
 
 
@@ -3067,7 +3076,9 @@ def cornell_cis_index_cards(h):
                 titles.append(' '.join(val.get_text(' ', strip=True).split()))
         a = card.select_one('div.name a[href]') or card.select_one('a[href^="/people/"]')
         if name and titles:
-            out.append(dict(name_listed=name, titles=[t for t in titles if t], homepage=None, division=None, profile=a['href'] if a else None))
+            titles = [t for t in titles if t]
+            out.append(dict(name_listed=name, titles=titles, homepage=None, division=None, profile=a['href'] if a else None,
+                            quote_parts=[name, *titles]))
     return out
 
 
@@ -4868,15 +4879,22 @@ FORMATS['columbia_cs_any'] = (columbia_cs_any, re.compile(r'class="listPersons"|
 def edinburgh_inf_people_list(h):
     """School of Informatics academic-staff list on the University site, 2016-2024-11 (www.ed.ac.uk/informatics/people/academic): a names-only
     <div class="inf-people"> list of links to the person's inf.ed.ac.uk staff page. The page prints no title, so the entry carries only the
-    literal category 'Academic' (never a guessed rank). The category menu above the list, e-mail and phones are not read.
+    literal preceding academic heading when present (never a guessed rank).
+    The category menu above the list, e-mail and phones are not read.
     """
     out = []
-    for box in re.findall(r'<div[^>]*class="inf-people"[^>]*>(.*?)</div>', h, re.S):
-        for li in re.findall(r'<li\b[^>]*>(.*?)</li>', box, re.S):
-            a = re.search(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', li, re.S)
-            nm = clean(a.group(2)) if a else ''
+    soup = BeautifulSoup(h, 'html.parser')
+    for box in soup.select('div.inf-people'):
+        heading = box.find_previous(['h1', 'h2'])
+        category = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+        if not re.fullmatch(r'Academic(?: Staff)?', category, re.I):
+            category = ''
+        for li in box.select('li'):
+            a = li.find('a', href=True)
+            nm = ' '.join(a.get_text(' ', strip=True).split()) if a else ''
             if nm:
-                out.append(dict(name_listed=nm, titles=['Academic'], homepage=H.unescape(a.group(1)), division='Academic'))
+                out.append(dict(name_listed=nm, titles=[category] if category else [], homepage=a['href'], division=category or None,
+                                quote_parts=[nm] + ([category] if category else [])))
     return out
 
 
