@@ -80,3 +80,33 @@ No department-level source exists for 2017, 2021 or 2023 in Wayback. What closed
 - **王帅** (2018-2025): probably two people. The CS 王帅 (computer architecture, NJU BSc 2003, NJIT PhD 2010, CS associate professor 2016-2017) and
   the IS 王帅 (准聘副教授, intelligent audio, BSc 2014 Northwestern Polytechnical, PhD SJTU 2020, formerly Tencent and CUHK-Shenzhen; live profile
   fetched 2026-12-11) share a name only. Splitting the census entry would remove the gap; no source shows one career.
+
+## Source ladder round 2 (D-0143, D-0148; 2026-12-11)
+
+Task NJU-S4L2-1211. Gate 4 before: 20 open (19 UNRESOLVED PIs with a department-year gap, plus 王帅). After, on this branch's files with the stale
+derived census: 20 open, because 王帅 now reads "no period, listing years [2016, 2017, 2026]" until `census_build.py nju` is re-run on main (see below).
+No SE PI was closed.
+
+### 王帅 (D-0148 split)
+The census mechanism for same-name different people exists: reviewed `census-name-aliases.json` `source_names` with `identity_basis.split: true` and a
+profile-qualified canonical name `<name> [<profile tail>]` (SEU uses it for four 王帅/徐宁/祁磊 pairs; `census_build.reviewed_source_names` binds exact
+listing rows and the builder fails closed on a duplicate display name). NJU's joined entry came from D-0127 (same Chinese name within NJU is one person
+when no list prints it twice), which assumed no homonyms. The two 王帅 never share a list copy, but the sources show different careers (CS: computer
+architecture, NJU BSc 2003, NJIT PhD 2010, 2016-2017 CS listings; IS: 准聘副教授, intelligent audio, NPU BSc 2014, SJTU PhD 2020, IS live list 2026).
+Applied in the reviewed files:
+- `census-name-aliases.json`: the one `王帅` source_names entry became `王帅 [c2640a51572]` (the three CS captures) and `王帅 [is-ws]` (the IS generalQuery row, sha256 aa1ff4e9...).
+- `census-overrides-school.json`: the `王帅` entry (unproven_years 2018-2025 and its gap_ladder) is removed; after the split neither person has a gap.
+- `person-website-review.json`: the cs.nju.edu.cn/swang/ review is re-keyed to `王帅 [c2640a51572]`.
+Not done (generated, not hand-edited): `census-faculty.json`, `lab-websites.json` pi_keys, `audit-*.json` hashes. They need `census_build.py nju` and the downstream stage tools on main.
+My dry run of the builder's name binding failed identically on the unmodified file in this worktree (heading mismatch), so the split is not machine-verified.
+
+### Department-level dated sources for SE 2017, 2021, 2023
+| source | result |
+|---|---|
+| grawww.nju.edu.cn 导师名单 (`/1046/list.htm`, linked from the 2017-07-10 homepage, sha256 91fd4a84...) | captured 2017-02-07, 2021-05-12 (2023-06-10 also in the CDX, not fetched after the first two were empty); the list body is `<!-- No Data -->`. Names live in the login-gated 研究生导师申报系统. Unusable. |
+| grawww.nju.edu.cn home | CDX has 2017-07 and 2021 captures, none in 2022-2023; no supervisor lists linked other than the empty one. |
+| yzb.nju.edu.cn | CDX only from 2024-11. |
+| 招生专业目录, 学位中心, 教育部 lists | no URL with evidence found (two web searches returned no NJU list); not queried. |
+| software.nju.edu.cn `/xygk/ysjl/index.html` (院史交流?) | 2022-04-15 and 2026-01-11 only. |
+| software.nju.edu.cn `/zt/index.html`, `/dongshao/index.html` | 2024 onward only (rest of the slug batch not completed: Wayback CDX answered about 5 minutes per query). |
+Still UNRESOLVED: the same 19 PIs and years as round 1; each `gap_ladder` year carries a "round 2" line.

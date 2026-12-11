@@ -30799,18 +30799,17 @@
    ]
   },
   {
-   "canonical_name": "王帅",
+   "canonical_name": "王帅 [c2640a51572]",
    "identity_status": "resolved",
    "identity_basis": {
-    "rule": "D-0127 (owner, 2026-12-08): the same Chinese name within Nanjing University is one person when no saved list copy prints the name twice under different profiles.",
+    "rule": "Two different people print as 王帅 in Nanjing University lists (D-0148, 2026-12-11); the D-0127 same-name join is split by source profile (<name> [<profile tail>]), as SEU does. This one is the Department of Computer Science and Technology faculty member (computer architecture; BSc Nanjing University 2003, PhD New Jersey Institute of Technology 2010; page cs.nju.edu.cn c2640a51572, capture 2016-08-01).",
     "profiles": [
      "http://cs.nju.edu.cn/c9/74/c2640a51572/page.htm",
      "http://cs.nju.edu.cn:80/c9/74/c2640a51572/page.htm"
     ],
-    "split": false,
+    "split": true,
     "joined_from": [
-     "王帅 [NJU source 15b017961fed]",
-     "王帅 [NJU source d025f4bc3966]"
+     "王帅 [NJU source 15b017961fed]"
     ],
     "note": "Listing-name continuity only: not a DBLP, OpenAlex, ORCID or paper identity, and not an appointment interval."
    },
@@ -30838,7 +30837,24 @@
      "name_listed": "王帅",
      "profile": "http://cs.nju.edu.cn:80/c9/74/c2640a51572/page.htm",
      "quote": "王帅 (博士)"
-    },
+    }
+   ]
+  },
+  {
+   "canonical_name": "王帅 [is-ws]",
+   "identity_status": "resolved",
+   "identity_basis": {
+    "rule": "Two different people print as 王帅 in Nanjing University lists (D-0148, 2026-12-11); the D-0127 same-name join is split by source profile (<name> [<profile tail>]), as SEU does. This one is the Intelligent Science and Technology (IS) 准聘副教授 (intelligent audio signal processing; BSc Northwestern Polytechnical University 2014, PhD Shanghai Jiao Tong University 2020); the generalQuery row has no link, the profile is https://is.nju.edu.cn/ws/main.htm (live fetch 2026-12-11, sha256 bebcd6a933e88f64da90d648c98b039f772ed21a97f606b772035c208dce759b).",
+    "profiles": [
+     "https://is.nju.edu.cn/ws/main.htm"
+    ],
+    "split": true,
+    "joined_from": [
+     "王帅 [NJU source d025f4bc3966]"
+    ],
+    "note": "Listing-name continuity only: not a DBLP, OpenAlex, ORCID or paper identity, and not an appointment interval."
+   },
+   "evidence": [
     {
      "url": "https://is.nju.edu.cn/_wp3services/generalQuery?queryObj=teacherHome&siteId=786&pageIndex=1&rows=100&orders=%5B%7B%22field%22%3A%22siteSort%22%2C%22type%22%3A%22asc%22%7D%5D&returnInfos=%5B%7B%22field%22%3A%22exField2%22%2C%22name%22%3A%22exField2%22%7D%2C%7B%22field%22%3A%22title%22%2C%22name%22%3A%22title%22%7D%5D&conditions=%5B%7B%22field%22%3A%22published%22%2C%22value%22%3A%221%22%2C%22judge%22%3A%22%3D%22%7D%5D&articleType=1&level=1",
      "sha256": "aa1ff4e9ebeab14a5f13f21f725617395d34686aee52bbf0a8caa2de40c6948e",
