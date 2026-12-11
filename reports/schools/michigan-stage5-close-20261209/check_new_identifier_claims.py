@@ -185,7 +185,7 @@ def original_paths(value, out):
 
 
 def sealed_source_documents(candidate, seal):
-    """Follow only exact JSON provenance references rooted in the sealed board.
+    """Follow exact JSON provenance and explicitly sealed original byte leaves.
 
     Scientific exports keep url/SHA/quote but may omit local original paths.
     The already approved source plan and signed source receipts retain those
@@ -220,7 +220,20 @@ def sealed_source_documents(candidate, seal):
         # The roots and every transitive edge must declare an exact digest.
         refs = list(references(reference))
         if not refs:
-            raise ValueError('Sealed provenance reference lacks an absolute JSON path and SHA')
+            name, expected = reference.get('path'), reference.get('sha256')
+            if (not isinstance(name, str) or not Path(name).is_absolute() or Path(name).suffix == '.json'
+                    or not isinstance(expected, str) or not re.fullmatch('[0-9a-f]{64}', expected)):
+                raise ValueError('Sealed provenance reference lacks an absolute path and SHA')
+            if name in seen:
+                if seen[name] != expected:
+                    raise ValueError('Conflicting sealed source document hashes: ' + name)
+                continue
+            path = Path(name)
+            if not path.is_file() or sha(path) != expected:
+                raise ValueError('Sealed original missing or changed: ' + name)
+            seen[name] = expected
+            documents.append((reference, dict(sha256=expected, original_source_file=name)))
+            continue
         for ref in refs:
             name, expected = ref['path'], ref['sha256']
             if name in seen:

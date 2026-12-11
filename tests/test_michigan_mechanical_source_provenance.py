@@ -46,6 +46,36 @@ def test_signed_transitive_receipt_recovers_exact_declared_original(packet):
     assert proofs[packet[3]] == [dict(path=str(packet[2]), sha256=packet[3], kind='declared_original_file')]
 
 
+def seal_original_leaf(packet):
+    board_path = packet[0] / 'repair-board.json'
+    board = json.loads(board_path.read_text())
+    board['receipts'].append(dict(path=str(packet[2]), sha256=packet[3]))
+    packet[1]['repair_board_sha256'] = write(board_path, board)['sha256']
+
+
+def test_explicit_sealed_original_is_verified_without_parsing_it_as_json(packet):
+    seal_original_leaf(packet)
+    docs, proofs = load(packet)
+    assert len(docs) == 4
+    assert proofs[packet[3]] == [dict(path=str(packet[2]), sha256=packet[3], kind='declared_original_file')]
+
+
+def test_changed_explicit_sealed_original_is_rejected(packet):
+    seal_original_leaf(packet)
+    packet[2].write_bytes(b'Changed after the source was sealed')
+    with pytest.raises(ValueError, match='Sealed original missing or changed'):
+        load(packet)
+
+
+def test_original_leaf_requires_its_explicit_absolute_path_and_digest(packet):
+    board_path = packet[0] / 'repair-board.json'
+    board = json.loads(board_path.read_text())
+    board['receipts'].append(dict(path=packet[2].name, sha256=packet[3]))
+    packet[1]['repair_board_sha256'] = write(board_path, board)['sha256']
+    with pytest.raises(ValueError, match='absolute path and SHA'):
+        load(packet)
+
+
 def test_changed_sealed_board_is_rejected(packet):
     (packet[0] / 'repair-board.json').write_text('{}')
     with pytest.raises(ValueError, match='native input seal'):
