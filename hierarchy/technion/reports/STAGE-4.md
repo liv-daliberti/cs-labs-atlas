@@ -74,3 +74,35 @@ Moses 2019-20.
 Gilboa) is enough department evidence; not counted here. (3) The Hebrew faculty book (ydi'on) was not searched for lack of a known URL.
 Rules: no rule was broken; fetches went only through the kit. Two earlier fetch scripts in the shared scratchpad were wiped by a
 host restart; captures were already stored and are reproduced from the store.
+
+## Source ladder round 2 (D-0143, D-0149, D-0151, 2026-12-11)
+
+Task TECHNION-S4L2-1211, built on round 1 (branch agent/technion-s4l, not yet on main). The round-1 claim holder had finished, so the claim was
+taken normally. **Gate 4 (worktree files): 19 open before, 15 after** (counts: period 16, gap_unresolved 11, contiguous listings 128; no new kind of
+error). The open list is below.
+
+**New source that worked: dated Technion news items.** The ECE people page has no capture 2018-2020, but two stored live feeds are dated:
+- Technion English blog, `www.technion.ac.il/wp-json/wp/v2/posts?lang=en` (robots: allow all). Posts keep their original dates (2018-2021).
+  Searched by full name, by surname, and by sweeps for "Viterbi", "Electrical Engineering", "Professor", "Technion" (15 to 147 posts a year).
+- ECE news feed, `ece.technion.ac.il/wp-json/wp/v2/news` (robots bars only /staff-members; not used). 30 items in 2018-2020 (earliest 2019-01), 13 in 2021.
+- Hebrew blog posts (same host, no lang parameter) for the Hebrew spellings of the open names.
+The responses are stored in `school-captures.sqlite` (table `live`); each item cites the query URL, its sha256 and the verbatim quote, kind `news_item`.
+
+**Closed in full (4 PIs).**
+- Tomer Michaeli (2020: "Asst. Prof. Tomer Michaeli of the Viterbi Faculty of Electrical Engineering", 2020-06-23) and Yoav Schechner (2020:
+  "Professor Yoav Schechner from the Viterbi Faculty of Electrical Engineering", 2020-10-11): reviewed ladder periods from 2016 with all four years' evidence.
+- Rami Atar (2018: "supervised by Prof. Rami Atar", 2018-05-28) and Ronen Talmon (2018: Hebrew news item 2018-10-11, "Prof. Ronen Talmon"): evidence appended
+  to the existing periods.
+
+**Closed in part (D-0149 `gap_year_evidence`).** Gilboa 2019 (news 2019-09-10, Viterbi EE) plus 2020 and 2021 (own page, "Associate Professor", no department;
+D-0151 department-less rule: ECE listed him in 2016-17 and from 2022); Tamar 2019 and 2020 (own page, "assistant professor at Technion"; ECE in 2017 and from 2022);
+Silberstein 2018 (news 2018-08-15); Soudry 2020 ("Assistant Professor of Electrical Engineering", 2020-10-11); Cassuto 2020 (ECE news, "Prof. Yuval Cassuto in the Viterbi Department of Electrical Engineering");
+Levron 2019 (ECE news 2019-02-05, "supervised by Prof. Yoash Levron"; a later item of 2019-10 calls him "Dr.").
+
+**Still open (15 PIs), years left:** Moses 2018; Cassuto 2018; Cohen 2018; Crammer 2018-2020; Bobrowski 2018-2020; Levron 2020; Silberstein 2019; Soudry 2018-2019;
+Tamar 2018; Gilboa 2018; Levin 2018-2021; Orda 2020; Steinberg 2019-2021; Tal 2018-2021; Zelnik-Manor 2019-2021. Each `gap_ladder` year carries the round-2 search log.
+
+**Tried and failed (do not repeat).** `ece.technion.ac.il` has no capture before 2021-09. Its pages search for annual / report / yearbook finds no annual report or yearbook.
+The ECE `media` REST route does not exist (404). The Technion main site blog has Hebrew posts whose `posts` dates before 2019 can be 1900; the English feed dates are sound.
+`webee.technion.ac.il` prefix CDX for 2018-2020 (course and syllabus pages) returned 503 repeatedly and was stopped. No Technion or ECE annual-report PDF URL was found.
+Hebrew searches for Levin, Tal, Steinberg, Zelnik-Manor, Crammer, Bobrowski, Cassuto, Moses, Levron, Orda found no professor-titled item in 2018-2021.
