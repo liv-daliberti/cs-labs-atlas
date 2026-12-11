@@ -109,7 +109,15 @@ K_NOT_LADDER = re.compile(r'^(?:명예|겸임|겸직|초빙|방문|연구|대우
 FUTURE_APPOINTMENT = re.compile(r'\b(?:will\s+join|joining\s+(?:in\s+)?(?:(?:spring|summer|fall|autumn|winter)(?:\s+semester)?|(?:early\s+|late\s+)?20\d{2}|january|february|march|april|may|june|july|august|september|october|november|december))\b|(?:부임|임용|임명|합류)\s*예정', re.I)
 HANGUL_LETTER = re.compile(r'[\uac00-\ud7af]')
 PROF_T = re.compile(r'\b(?:(?:Assistant|Associate|Full|Collegiate|University|Distinguished|Arthur F\. Thurnau)\s+)?Professor\b(?:\s+of\s+[A-Z][\w&,\- ]{2,80})?', re.I)
-NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross[- ]appointed|visiting|research\s+(?:assistant\s+|associate\s+)?professor|clinical|courtesy|professor\s+of\s+(?:the\s+)?practice|lecturer|postdoc', re.I)
+NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross[- ]appointed|visiting|research\s+(?:assistant\s+|associate\s+)?professor|clinical|courtesy|professor\s+of\s+(?:the\s+)?practice|lecturer|post[ -]*doc', re.I)
+ROLE_START_YEAR = re.compile(
+    r'\s*\(\s*(?:(?:starting|beginning|from|effective)\s+)?'
+    r'(?:(?:spring|summer|fall|autumn|winter|january|february|march|april|may|june|'
+    r'july|august|september|october|november|december)\s+)?(20\d{2})\s*\)', re.I)
+ROLE_SUFFIX = re.compile(
+    r'[\s,]*(?:Emerit\w+|Adjunct|Affiliate\b|\(?Status[- ]only\)?|'
+    r'\(cross-appointed\)|Teaching[- ]Stream|CLTA|'
+    r'/\s*Post[ -]*Doctoral(?:\s*/\s*Presidential\s+Fellow)?)', re.I)
 
 
 def read(p, default=None):
@@ -741,6 +749,10 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                 suffix = re.match(r'\s*\([^)]*\)', seg[pt.end():])
                 if FUTURE_APPOINTMENT.search(seg[:pt.start()] + (suffix.group() if suffix else '')):
                     continue   # a planned appointment is not an observed faculty appointment
+                start_year = ROLE_START_YEAR.fullmatch(suffix.group()) if suffix else None
+                observed_year = re.match(r'(20\d{2})', str(obs))
+                if start_year and (not observed_year or int(start_year[1]) > int(observed_year[1])):
+                    continue   # '(Fall 2027)' on a 2026 source is not a 2026 appointment
                 if korean_title:   # a directly adjacent Korean title, including a bilingual card
                     rank_suffix = suffix.group() if suffix and re.search(r'명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력', suffix.group()) else ''
                     q = flat[m.start():m.end() + off + pt.end() + len(rank_suffix)]
@@ -764,13 +776,16 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                 nm = re.match(r'\s+([A-Z][\w’\'-]+)\s+[A-Z][\w’\'-]+', after_title)
                 if not single_person and pt.group(0).lower() == 'professor' and nm and nm.group(1).lower() not in ROLE_WORDS:
                     continue
-                q = flat[m.start():m.end() + off + pt.end()]
                 # the rank is read up to the title's own 'Professor': the 'of <unit>' tail can run on into a second
                 # appointment ('Associate Professor of Information, School of Information and Research Associate
                 # Professor, ICPSR', learned 2026-10-30, Libby Hemphill)
                 core = seg[:pt.start() + re.search(r'Professor', seg[pt.start():], re.I).end()]
-                _m = re.match(r'[\s,]*(?:Emerit\w+|Adjunct|Affiliate\b|\(?Status[- ]only\)?|\(cross-appointed\)|Teaching[- ]Stream|CLTA)', seg[len(core):], re.I)
+                _m = ROLE_SUFFIX.match(seg[len(core):])
                 core += _m.group(0) if _m else ''  # 'Professor Emeritus' is emeritus, not ladder (Toronto 2026-11-10)
+                quote_end = max(pt.end(), len(core))
+                if start_year:
+                    quote_end = max(quote_end, pt.end() + len(suffix.group()))
+                q = flat[m.start():m.end() + off + quote_end]
                 hit = dict(unit=unit, url=url, sha256=sha, observed=obs, quote=q,
                            ladder=not NOT_LADDER.search(core) and not (teaching and teaching.search(core)))
                 break
