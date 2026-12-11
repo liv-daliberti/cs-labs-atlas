@@ -8972,8 +8972,13 @@ def tuwien_wp_team(h):
             continue
         seen.add(name)
         a = el.find('a')
-        out.append(dict(name_listed=name, titles=[title] if title else [], homepage=None, division=section or None,
-                        profile=a.get('href') if a and a.get('href') and not a.get('href').startswith(('mailto:', 'tel:')) else None))
+        entry = dict(name_listed=name, titles=[title] if title else [], homepage=None, division=section or None,
+                     profile=a.get('href') if a and a.get('href') and not a.get('href').startswith(('mailto:', 'tel:')) else None)
+        # TISS headers can print the role before the name. These two explicit
+        # spans bind it to this person without searching a neighbouring card.
+        if ti is not None and nm is not None and name in full and title in full:
+            entry['quote_parts'] = [name, title]
+        out.append(entry)
     return out
 
 
