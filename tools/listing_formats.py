@@ -9563,6 +9563,16 @@ FORMATS['tudelft_graphics_people'] = (tudelft_graphics_people, re.compile(r'(?!)
 def _ncsu_text(el):
     return ' '.join(el.get_text(' ', strip=True).split())
 
+def _ncsu_person_name(printed):
+    """The name as printed on an NC State listing, minus a leading 'Dr.' and a trailing ', Ph.D.' (the remainder stays a verbatim substring of the page text, so
+    the row's quote still proves it). A 'Last, First' form ('Adams, Dr. Jacob'; 'Arellano, Consuelo') is kept as printed: reordering it would break the quote."""
+    n = ' '.join(printed.split())
+    n = re.sub(r',?\s*Ph\.?D\.?$', '', n)
+    if ',' in n:
+        return n
+    return re.sub(r'^Dr\.?\s+', '', n).strip()
+
+
 
 def ncsu_ece_people_cards(h):
     """NC State ECE people directory 2016-2018 (www.ece.ncsu.edu/people/, 'Primary Faculty'): div.peopleCard, name = div.peopleName link ('Adams, Dr. Jacob',
@@ -9576,7 +9586,7 @@ def ncsu_ece_people_cards(h):
         title = _ncsu_text(rank) if rank else ''
         if not name or not title:
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='Primary Faculty', quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=link['href'], division='Primary Faculty', quote_parts=[name, title]))
     return out
 
 
@@ -9596,7 +9606,7 @@ def ncsu_ece_faculty_cards(h):
         if not name or not title:
             continue
         link = name_el.find_parent('a', href=True)
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'] if link else None, division='Primary Faculty', quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=link['href'] if link else None, division='Primary Faculty', quote_parts=[name, title]))
     return out
 
 
@@ -9632,7 +9642,7 @@ def ncsu_wp_person_cards(h):
         division = _ncsu_text(head) if head else None
         if division and _NCSU_STAFF_DIVISION.match(division):
             continue
-        row = dict(name_listed=name, titles=[title], homepage=None, profile=name_el.get('href'), division=division, quote_parts=[name, title])
+        row = dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=name_el.get('href'), division=division, quote_parts=[name, title])
         same = [i for i, r in enumerate(out) if r['profile'] and r['profile'] == row['profile']]
         if same:   # CS /group/faculty/ lists everyone under 'Leadership', then again under each sub-group: keep one row, the sub-group's division
             out[same[0]] = row
@@ -9657,7 +9667,7 @@ def ncsu_cs_speakerboxes(h):
         title = _ncsu_text(heads[0]) if heads else ''
         if not name or not title or re.search(r'phone:|@', title):
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
     return out
 
 
@@ -9677,7 +9687,7 @@ def ncsu_cs_people_container(h):
         title = _ncsu_text(heads[0]) if heads else ''
         if not name or not title or re.search(r'@| AT ncsu|^\d[\d\s.-]*$|\b(?:EB|Venture|Hall|Engineering Building)\b.*\d|^\d{2,4}[A-Z]?\s', title):
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=link['href'], division='All Faculty', quote_parts=[name, title]))
     return out
 
 
@@ -9714,7 +9724,7 @@ def ncsu_stat_faculty_table(h):
         if not name or not title:
             continue
         site = cells[2].find('a', href=lambda x: x and x.startswith('http') and 'mailto' not in x) if len(cells) > 2 else None
-        out.append(dict(name_listed=name, titles=[title], homepage=site['href'] if site else None, profile=None, division=None, quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=site['href'] if site else None, profile=None, division=None, quote_parts=[name, title]))
     return out
 
 
@@ -9745,7 +9755,7 @@ def ncsu_wp_directory_entries(h):
         if key in seen:
             continue
         seen.add(key)
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=profile, division=None, quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=profile, division=None, quote_parts=[name, title]))
     return out
 
 
@@ -9767,7 +9777,7 @@ def ncsu_iaa_staff_table(h):
         title = ' '.join(' '.join(t for t in dd.stripped_strings if t != strong.get_text(' ', strip=True) and t != 'Email').split())
         if not name or not title:
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=None, division=None, quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=None, division=None, quote_parts=[name, title]))
     return out
 
 
@@ -9823,7 +9833,7 @@ def ncsu_cs_category_table(h):
         name, title = _ncsu_text(link), _ncsu_text(cells[1])
         if not name or not title:
             continue
-        out.append(dict(name_listed=name, titles=[title], homepage=None, profile=link['href'], division=division, quote_parts=[name, title]))
+        out.append(dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=link['href'], division=division, quote_parts=[name, title]))
     return out
 
 
@@ -9850,7 +9860,7 @@ def ncsu_catalog_faculty(h):
             name = _ncsu_text(name_el)
             t = li.select_one('span.facTitle')
             title = _ncsu_text(t) if t else group
-            row = dict(name_listed=name, titles=[title], homepage=None, profile=None, division=group, quote_parts=[name, title])
+            row = dict(name_listed=_ncsu_person_name(name), titles=[title], homepage=None, profile=None, division=group, quote_parts=[name, title])
             if name in seen:
                 if t and out[seen[name]]['titles'][0] == out[seen[name]]['division']:
                     out[seen[name]] = row

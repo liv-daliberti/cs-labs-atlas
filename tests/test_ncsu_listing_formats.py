@@ -50,9 +50,9 @@ def _titles(rows):
 
 def test_cs_speakerboxes_2016_drops_untitled_admin_entry():
     rows = F.ncsu_cs_any(CS_2016)
-    assert _names(rows)[:2] == ['Dr. Stanley Ahalt', 'Dr. Annie I. Anton']
+    assert _names(rows)[:2] == ['Stanley Ahalt', 'Annie I. Anton']
     assert _titles(rows)[:3] == ['Adjunct Professor', 'Adjunct Professor', 'Associate Professor']
-    assert 'Dr. Barbara Jasmine Adams' not in _names(rows)   # empty first h2: no title
+    assert 'Barbara Jasmine Adams' not in _names(rows)   # empty first h2: no title
     assert rows[0]['profile'] == '/people/scahalt' and not F.is_paged(CS_2016)
     assert '@' not in str(rows) and 'phone' not in str(rows) and '000-000' not in str(rows)
 
@@ -60,7 +60,7 @@ def test_cs_speakerboxes_2016_drops_untitled_admin_entry():
 def test_cs_people_container_2020_and_2024_keep_ellipsis_titles():
     for html in (CS_2020, CS_2024):
         rows = F.ncsu_cs_any(html)
-        assert rows[0]['name_listed'].startswith('Dr. ') and rows[0]['titles'] == ['Director of Advising (Undergradua...']
+        assert rows[0]['name_listed'].startswith(('Barbara', 'B. Jasmine')) and rows[0]['titles'] == ['Director of Advising (Undergradua...']
         assert F.ncsu_cs_people_container(html) == rows and not F.is_paged(html)
         assert '@' not in str(rows) and 'EB II' not in str(rows)
 
@@ -113,11 +113,11 @@ def test_ise_directory_entries_2018_2020():
 
 def test_iaa_staff_table_2016_and_2022_joins_two_line_titles():
     rows = F.ncsu_iaa_any(IAA_2016)
-    assert rows[0]['name_listed'] == 'Michael Rappa, Ph.D.'
+    assert rows[0]['name_listed'] == 'Michael Rappa'
     assert rows[0]['titles'] == ['Goodnight Director and Distinguished University Professor']
     assert _names(rows)[1] == 'Kathy Green' and _titles(rows)[1] == 'Associate Director and Head of Admissions'
     rows22 = F.ncsu_iaa_any(IAA_2022)
-    assert rows22[0]['name_listed'] == 'Michael Rappa, Ph.D.' and rows22[1]['titles'][0].startswith('Graduate Teaching Assistant')
+    assert rows22[0]['name_listed'] == 'Michael Rappa' and rows22[1]['titles'][0].startswith('Graduate Teaching Assistant')
     assert 'moreinfo' not in str(rows) and '@' not in str(rows22)
 
 
@@ -134,7 +134,7 @@ CS_CATEGORY_2017 = '<div class="top"> <h2>Full Professors</h2> </div> <table cla
 
 def test_cs_category_table_2017_gives_rank_the_all_faculty_page_lacks():
     rows = F.ncsu_cs_any(CS_CATEGORY_2017)
-    assert _names(rows) == ['Dr. Tiffany Barnes', 'Dr. Donald Bitzer', 'Dr. Jon Doyle']
+    assert _names(rows) == ['Tiffany Barnes', 'Donald Bitzer', 'Jon Doyle']
     assert _titles(rows)[1] == 'Distinguished University Research Professor' and rows[0]['division'] == 'Full Professors'
     assert '@' not in str(rows) and ' AT ' not in str(rows) and '2401' not in str(rows)
     # the 2017-2018 'All Faculty' page prints no title, so it yields no rows rather than untitled ones
@@ -159,4 +159,4 @@ IAA_2025 = '<table><tbody><tr><td><img/></td><td style="padding-left: 24px;"><st
 
 def test_iaa_plain_cell_table_2025_drops_email_link_text():
     rows = F.ncsu_iaa_any(IAA_2025)
-    assert _names(rows) == ['Dr. Bill Rand', 'Dr. Christopher Healey'] and _titles(rows) == ['Goodnight Executive Director', 'Goodnight Distinguished Professor']
+    assert _names(rows) == ['Bill Rand', 'Christopher Healey'] and _titles(rows) == ['Goodnight Executive Director', 'Goodnight Distinguished Professor']
