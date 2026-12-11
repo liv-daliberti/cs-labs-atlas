@@ -1,0 +1,2254 @@
+{
+  "at_utc": "2026-12-11T14:46:58.785735+00:00",
+  "task": "TABLE-ALL100-REFRESH-1211",
+  "measurement_job": 32831087,
+  "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+  "render_code": "bf62239342f9debe4bc07d16c6046b056c2a2344",
+  "tracked_schools": 105,
+  "measured_native_packages": 61,
+  "unknown_native_denominators": 44,
+  "stage01_summary": {
+    "first100": {
+      "schools": 100,
+      "stage0_pass": 99,
+      "stage1_pass": 94,
+      "stage0_failing": [
+        "cuboulder"
+      ],
+      "stage1_failing": [
+        "buffalo",
+        "beihang",
+        "cuhksz",
+        "korea",
+        "monash",
+        "sysu"
+      ],
+      "historical_complete": 40,
+      "incomplete_department_years": 875
+    },
+    "all_configured": {
+      "schools": 105,
+      "stage0_pass": 104,
+      "stage1_pass": 97,
+      "stage0_failing": [
+        "cuboulder"
+      ],
+      "stage1_failing": [
+        "buffalo",
+        "beihang",
+        "cuhksz",
+        "korea",
+        "monash",
+        "sysu",
+        "ucf",
+        "ucl"
+      ],
+      "historical_complete": 42,
+      "incomplete_department_years": 917
+    }
+  },
+  "source_hashes_rechecked_after_all_measurements": true,
+  "source_checks": [
+    {
+      "school": "asu",
+      "checked_at_utc": "2026-12-11T14:42:52.958535+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "bf13bebfb5f11948a2da6c6e466db1a5756db8969538f9768808b2b7ce16fc1a",
+        "coverage.json": "9cd654d03dc93c1d2da005557f67ba9a89abda797e6ae605f4842be90fe29cae",
+        "hosts.json": "253083261b0a9f6a7a7ad7347682b365b7390ac1829626a9b7ed806215237762",
+        "charter": "72e1f89b3b22241a81d8516e6a8a2fcf0d147d1b4975471cb1db7a49e39a680a"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/asu/store/catalog.sqlite",
+        "sha256": "2d1b7bd14cf931aec5d669bf5c49e11300c17c304486096c8b1531a22fefeeed",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:54.113362+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "beihang",
+      "checked_at_utc": "2026-12-11T14:43:07.586407+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "e091e0b41313c0b5932ca2fd5b1ff44907e4be8b951cbe0b8626e07fea9f5af3",
+        "charter": "383de72172e71a44b3c579d9bedf4adb31afa57a5908ee120986d3024abb1eb8"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/beihang/store/catalog.sqlite",
+        "sha256": "7b6839303065f8f62d3364e2853c44e94d184adc364107811ed50cd722ebd49b",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:09.345560+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "berkeley",
+      "checked_at_utc": "2026-12-11T14:36:43.633051+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5334fcd033b44eb66a765aab3579eedc08223a0ad16654bc69b2f4e5cf683857",
+        "coverage.json": "f39d4aa721ad48ed32b1f2919b8c6b7995cc6cc99b49257e68d1fc0e4f1e6978",
+        "hosts.json": "c5bd0c35df0e4f16c7366e425cc4a76dc56e14722ccaedf50bde199006ea476b",
+        "pis.json": "540dc8e7af965211cba6fce8d75db6dfdccb1b9718bf2167fcce3f8c364fd2a5",
+        "students.json": "31c1c65eba2ea98319c7380d84cee9f7713f70398a8495b73ff2758dbbe3d57a",
+        "report.json": "3f1b7f3d1e020195e99726447f5ad19ec2f9616087618a1210cadd5547e513eb",
+        "lab_papers.jsonl.gz": "608dc9f38529f6a9dfb62d23e92f1e8c99d98f76709a5795ac85a679fc39afff",
+        "census-faculty.json": "579a967a2a3d6220c14d5d7ebf3315add1a58cd3848eb93d0651d90d6a5bd8b6",
+        "charter": "0308f450e4c2c8ff229d517d047fb412a14de704c763d80cfb9aaa2c2686827c"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/berkeley/store/catalog.sqlite",
+        "sha256": "eb568ee2f2157ae0a06aec8cb5501e2fccc3777d70bafe1cfc0924b4efefd661",
+        "bytes": 149872640,
+        "observed_at_utc": "2026-12-11T14:37:02.219007+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "brown",
+      "checked_at_utc": "2026-12-11T14:43:08.817445+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "e6812e99f75c8b80d073131f435d549f4660dde2ec46a9a1ab0c0c1e245aa71c",
+        "coverage.json": "cb8f75ba4357620e7f886321661573f301eb39e3544d9c15412f38a168abdcf8",
+        "hosts.json": "d658e97afeb5b1cd29d884d72294f9c365d464cdde4dd693113122f1d5749b67",
+        "charter": "1471b523b76dc27fca56cb63ce92668834acb88f44b8a0e6219122c085483247"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/brown/store/catalog.sqlite",
+        "sha256": "ab0f4efe1f81c2493a88e93ddd0a6667184fb92be7e8f46b7f5ee1c797f8cf39",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:10.517564+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "bu",
+      "checked_at_utc": "2026-12-11T14:42:54.136015+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "d1589e73598aaa9ca0e2325d0d119af889a0de467d4dc951e72d8c25279f30cb",
+        "coverage.json": "4f9b33e833a362da449395ea23eb63578fd57551153b03c795854467814bc0de",
+        "hosts.json": "f20d3fcf54904aaddd58ca946d288aa55c6e5b9d4d06a1b1593319c5aa9fdcfe",
+        "charter": "8076151a22699386dddab503d1ad76c14c096f0aa1b317347c62cef1e989c68d"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/bu/store/catalog.sqlite",
+        "sha256": "bd1dc2619cd342b6db2524c47e2b13b39bf34ab0e2069b862c0d631991a6cd78",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:55.973039+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "buffalo",
+      "checked_at_utc": "2026-12-11T14:42:59.621665+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "b5d41adcb72deb1050c71e6ed64e293ff64561b7515c576d9481e9c8781abde2",
+        "charter": "e10f84a3dcf5268902be4ee3256cf82bb0f76525d2155122033ef1775dec7814"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/buffalo/store/catalog.sqlite",
+        "sha256": "2720789a58667d05c2163c2b74eb49ab40187715581053b0da1c5315bce455a9",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:01.252381+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cambridge",
+      "checked_at_utc": "2026-12-11T14:38:09.617425+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "1a054d666daf945e8b8a6a08754bfe67fede4ea39f47a8c1543e96183633cef3",
+        "coverage.json": "4cd69f1a2d4e59cba64b262c8ed9d4a07dc59502e3e5841dbd8a6282be37ebd1",
+        "hosts.json": "64202ccb082a553b215fb87c2a1cdac849045ef934ed46ce03bccd9e3bec406f",
+        "pis.json": "a6b97599a646201e28724320f56b0b3001d295e2d74fe3858d77e4faf12596a3",
+        "students.json": "e98fa68a8f5e0cb36309df21effda51b6a0d711186421a3786428c452ec9af0f",
+        "report.json": "ff1a901cc5841955de7f04564cc5d007d44a2ccc3bb61d3a7daa6514f4b5dd70",
+        "lab_papers.jsonl.gz": "13dbf633313de561633db2402d223628e77a8fa735669a51222f9b93ea93a8d0",
+        "census-faculty.json": "f794533fe315b303433cafd0e9021f8471ac90e300ba283def682c4afbe44ca9",
+        "charter": "fa3db4c9ddf2121753861197701b9977b11ed52850aa0d91bea2f1f4254febdb"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cambridge/store/catalog.sqlite",
+        "sha256": "b371f85419b1853e5508f55fb34a19432d488352874276ad2072241c5dd0b5b4",
+        "bytes": 24600576,
+        "observed_at_utc": "2026-12-11T14:38:15.987596+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cas",
+      "checked_at_utc": "2026-12-11T14:41:43.940445+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "28f0fc3afaec97f724ea937dd2520c7585353c45a66d0ed5015b09925dad1179",
+        "coverage.json": "510e6efaa011d892335a847ab422fc25fb544b508e4fab3820b0f1400b2e3863",
+        "hosts.json": "e09dfb6a7579406da98c7e4460a2aa821d6a46b51fd70284521b4be689eb7b54",
+        "pis.json": "409d99d1a0fe028a15d20e2a1ad8a7e6963438d026b780d0f4c8968ca4a5f28a",
+        "students.json": "cf9328b70ae5c11baee9e6a6692a704240a18ab2e2c21d5f987c9f12f602453a",
+        "report.json": "b7e94ce8a3194f49f43c13f01ebd096b0f6035b2e0e833c10fe5a0db9e234f64",
+        "lab_papers.jsonl.gz": "45d75182abc4b03b769eafb4c8b39fe5c41e53c1eba9e0d35191d2d419137814",
+        "census-faculty.json": "1ea2ecc30c032eed6580bef55e2e8f3eb16115599d19cbcaab499c3c3d7d44e0",
+        "charter": "7b7948155950729701d1568022ba4eaec1c72af8feadba65a6a5ddad2685682d"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cas/store/catalog.sqlite",
+        "sha256": "b488bcc07135deb9e40eb24959af44957ee66735396da84e9fdde41e60328527",
+        "bytes": 135168,
+        "observed_at_utc": "2026-12-11T14:42:00.136686+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cispa",
+      "checked_at_utc": "2026-12-11T14:43:09.192145+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "692f7837a2c454a0d2147851d0133bf9b5d8f8fb87f3fa423d5ed893aa70cfd5",
+        "coverage.json": "dd7c9eb42c3c027d3e83c389ddcb3f8e1d1c11ec378cfb05fca39338fe2eff72",
+        "hosts.json": "b7ebf5e291835b0fedef2701fbff1670f5c0788dc4c5fd1c83b14b53ca90d9d2",
+        "charter": "2c03a1b0ddf7725fabc552f3fb74e9066f747415fb49652e7e7e7503670b8ab6"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cispa/store/catalog.sqlite",
+        "sha256": "87ca3d4d7700b6fcf8402d4d52a49f7ff125210087603c1774bc30792ccf5a9b",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:10.503134+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cityu",
+      "checked_at_utc": "2026-12-11T14:42:59.866443+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "84178249c19cf60a0d577e7a87bee90af60286059b718cc56a64b61ce50f63a2",
+        "coverage.json": "352c3a73255710619c8e9e83ee1f4df980a3d44c0a09cc9459286707e6115852",
+        "hosts.json": "61e300f314a014884901bf7189ff9224e696d487aa05f8ad21f7a2ad439d9fd5",
+        "charter": "5bba1a02254a3dfee12157a0ab5aec45cf65b0aa55247538d1c9c48ace386307"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cityu/store/catalog.sqlite",
+        "sha256": "83e9baaa0cc2e8599e8a85fad54c611dc0ca3ac12dd49130c22e95d9d3fef070",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:01.732159+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cmu",
+      "checked_at_utc": "2026-12-11T14:35:51.662962+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "6233c4f2f7e003e9e83bf40f077e53fc4ef8735c9dfe988850d7f0fd694e51bf",
+        "coverage.json": "50460719c0b63b7bd7fc687e4d34ace1eb2182b492efb28bab3c06711f5ce54f",
+        "hosts.json": "0edf85fda53b47bcc05292356136f37d11aced61b42f67164a559c2757d21b32",
+        "pis.json": "26314452fb51c472250c68b72c584ae5e3c4817fe1ec91b82b39ee5f5d9aea40",
+        "students.json": "8015b94215e10019bfcd305a76051138574335c62e713cfef45e711a72b5aa2b",
+        "report.json": "8bb0615b310fe5473a0ffe3f6b83210f66a6c3341b7f65a58b5000423b241111",
+        "lab_papers.jsonl.gz": "25a3c54efa857d3851c9c4a61d6d5f9e6a3ebd22d5ad5ff4ace237fa01dc256b",
+        "census-faculty.json": "99261721695e638adc808feacee1af600b680830ab6a7122538820ac06a5688b",
+        "charter": "6fd9852f93824b5d74a7a219d3389267dba0a9e73a05803498d292e48cf4610e"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cmu/store/catalog.sqlite",
+        "sha256": "0b84384cf8e50ab1e23b0affd4eae7b16497deee380c7009abb9b4b2b5621bd8",
+        "bytes": 318124032,
+        "observed_at_utc": "2026-12-11T14:36:41.842069+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "columbia",
+      "checked_at_utc": "2026-12-11T14:42:00.670576+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a03786910ff9acb8fba1ea0174b72a5eea2be1d96cb086022c26749d5a33fba3",
+        "coverage.json": "804a2aebbedeb2ad50d830b4a6794b2a0038f1ec3ae10b0b7057c698c668527e",
+        "hosts.json": "7a2b359e2b445166423fe99d8e2ab59aa23f7bd7bf10239f5a6d2d3f3ed1c0eb",
+        "pis.json": "7d3668adbd2d1a8d9d209f0174093030a3b924d13deae966036761fb11a2368a",
+        "students.json": "115bdabd3951db741df539764a3fb00d77c376e4e3655f0e40b7e24bda7c9c48",
+        "report.json": "4d5de19e3633ae30b70c8c887cdc6b5a39d028747bbb010647687776493f68a0",
+        "lab_papers.jsonl.gz": "ccc5070222f012406b490c95fac5be58a26719df2925430477492014707220f2",
+        "census-faculty.json": "467f9e55968c03a113625e10880017b0956c311a0b0af57fe88f128010174d68",
+        "charter": "fbba6fd76712b62fcebb93cf50248329efce569f8e6831e872d5628c70318303"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/columbia/store/catalog.sqlite",
+        "sha256": "46d1fae0e0979e1a327b8ea394bce53898de248e869588e1f6ac8fd8f02f28fb",
+        "bytes": 15486976,
+        "observed_at_utc": "2026-12-11T14:42:06.811401+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cornell",
+      "checked_at_utc": "2026-12-11T14:40:43.219763+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "263994ae37a551d14310367f95d2e1791a4981a1a0d6c068ed0a0baaf3c6a284",
+        "coverage.json": "603b2655efaee99a6d4bd97fe2a8a0628f4e2fb3b90f02973a77cf2330a35e0e",
+        "hosts.json": "646e2f4351b333247681acc27554ffe798ece31e2c7ef0309aa6e0b3cff140ca",
+        "pis.json": "641fb3ceaf59157c627fb258c84cdfdf4e995a4f8042a6be47ffc1f251a202c1",
+        "students.json": "0252e3d515e2d368fbb6300131242e943da11fbc675d73f13eb341efb8528811",
+        "report.json": "89119eb35cb4e4a3f2c5767620d14cbd00e41747defaa1a803ccf6c2b4112dd6",
+        "lab_papers.jsonl.gz": "95b001a8465b8060cb7a6a44abf782831f1d9e428967fc7a320519eadfa89315",
+        "census-faculty.json": "58ade262404db386f7930062e78d72c22b41b28a3af415bb606b3d5f71c5eca3",
+        "charter": "2684458fac9f3810710fcc67da4cae7c6b8eddf682073582bfd9d2827793da3f"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cornell/store/catalog.sqlite",
+        "sha256": "b7f87dcf7f75fc58b32066b6c75dd7895b6d10e939045cb6758f74e1af53eb83",
+        "bytes": 31129600,
+        "observed_at_utc": "2026-12-11T14:40:50.807514+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cuboulder",
+      "checked_at_utc": "2026-12-11T14:43:01.226754+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "c9a7ac9d34c0191ded2ed5082a6b83a6a3ae45729abe30465c8a9cdacc8f5214",
+        "coverage.json": "cc2f43b6e721976a318805546a698dc4f2a9ea19fede21f1d9300c523b809de0",
+        "hosts.json": "d56b8b1eb442f9e03b2f4964268d4b3fac0f1cf6a10e581ec67e46b4d10bca1b",
+        "charter": "7f1a74d194f65ca80fb0bac7065a97defbb90bddfb1e0c80487ab6b28a136c5e"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cuboulder/store/catalog.sqlite",
+        "sha256": "45c213bd7626eac4f75fd1a85eb3a00cd14ee37996fa6ec2589ad177e536876b",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:02.566629+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cuhk",
+      "checked_at_utc": "2026-12-11T14:40:56.187213+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "45f81c335bec3b4da4c409103006e0c63ff902bd5511c296e9dba96b7dd0f216",
+        "pis.json": "496e018bfc223ed12c3e87c2708bc1b13942d0e275fa4f3eb8f78add1d7ce728",
+        "students.json": "455cce6f9736750d8aa986854b078788edc636cfaa2cceacdc78126097afaf66",
+        "report.json": "9c2d995180ed8fd2bf54249cb1a0c23d4351b5961597d7dc57144741728768d8",
+        "lab_papers.jsonl.gz": "12c17a0413783c0120ba8d5cb12eaa252094df777f46c668ddc0783615354bf2",
+        "census-faculty.json": "95482c718ac15d51e1981654adc2dda98f9b4de1e2630b2c4beb730cb602d9d0",
+        "charter": "921d4cfc93f5dcbcdcb86c43da34ccb1502c1665184b1f71a3d3a2900f719e77"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cuhk/store/catalog.sqlite",
+        "sha256": "dbb6ff030c66f156a5d7fe3546c65c3f3ac5de8d764278d00f75d9a3060b651f",
+        "bytes": 28176384,
+        "observed_at_utc": "2026-12-11T14:41:01.315161+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "cuhksz",
+      "checked_at_utc": "2026-12-11T14:43:09.352589+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "621e52017d98c42d3586b68b112faca50d08614bd6b462417866bea8ffffd267",
+        "charter": "febc308aba8c0ea1ab1884beb852811231579f3fa783c22689115e597bad16c5"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/cuhksz/store/catalog.sqlite",
+        "sha256": "20e5943b3f5f42c8930f1f2da5fdb00f30488df586b437063838c97815df5149",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:10.576980+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "duke",
+      "checked_at_utc": "2026-12-11T14:42:50.070422+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "9314f671f51c4553d8c583fc8b85a3985e32584ac5ad569930eaa8767efd98e1",
+        "coverage.json": "8dd99d10a62f66e0de61651de0a0587e4accc32c253f8a15ffcc9fbb63080732",
+        "hosts.json": "110274a74c96bf9df22ca2f62034a0a3e9e82d7c68bbc62e3c8327ccf0892644",
+        "charter": "74298a7bf230a65513f99eb13fcfb661134a88b724f9b7a457580e2ddc1cf971"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/duke/store/catalog.sqlite",
+        "sha256": "eea7893ff0025561ecedac56f333774a0fd7fc6c5bf967b9b1bead0432669efb",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:52.501067+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "edinburgh",
+      "checked_at_utc": "2026-12-11T14:42:20.360733+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "ae42c4fb08766064e14e8b449242b9168153c9af68b0d1e6a8667c7719fca26e",
+        "coverage.json": "bd8e22aaee917ef51354977d6b6f552737957f55d5c595e4f7f9bd659263e2a7",
+        "hosts.json": "b23b4b44036b25fdb6a520d913413af197a680f72fdb74b1a2f445e18c087a77",
+        "pis.json": "ee3fddef412b942aa21fa2c88534437422aa5905b1eca6cb4750f79f2d3d12d8",
+        "students.json": "800a53f5e097d46a53741feadf9171f224045b3981174af56f1de38c498dab49",
+        "report.json": "7d37c965f1e876159e4aa76359079828f03eae3d4c44fa1595c9120ff1c878d4",
+        "lab_papers.jsonl.gz": "39b80a099fbd469f000ae7d5078438a798c219791db9bb17eaa7c7f49f2b64e9",
+        "census-faculty.json": "3b51e90f9312e9175f956f2061e409b75835d127155919db51f4aab40765aba7",
+        "charter": "a090beab2aa9a7183377ec750b483ff4b9a734c3fd7802e05ca02bf02dadd5fd"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/edinburgh/store/catalog.sqlite",
+        "sha256": "b10f1856ddab9419b67fcb9aa52a67b2bf34fed6e1be2823130bb15df2574cf5",
+        "bytes": 26116096,
+        "observed_at_utc": "2026-12-11T14:42:27.981319+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "epfl",
+      "checked_at_utc": "2026-12-11T14:35:51.665453+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "7c3c40e445636c78eee35bf20f716082969477151cb901ae4b4838a6e072ef13",
+        "coverage.json": "305b9d14fbfa1145c0a0189904a24f09f52b51bdee869dec84b446e8d78f5bfa",
+        "hosts.json": "5e4ec34ab05ce4bef8d20f0ef2178d7921f7d56de9cff927d18c59a87d87911c",
+        "pis.json": "8799729c72414c004cc8a06e74f265a7d8f5c3bc70e76d322b5e97b9fdb13394",
+        "students.json": "4d59ff429186352224ff7454e8c94398502a827088000687d2e340b463916971",
+        "report.json": "13fe705010133adcdef84649c394f6407dac3f63e4fbb41ad4e90999f5054a72",
+        "lab_papers.jsonl.gz": "f46de548943542427d9c5a90889fb2d9a4d839c1808a45d52d05779d2e5850a7",
+        "census-faculty.json": "182ea25bc13eac938e89a4f780f91966d6365233f016f492be4ac83bb4783922",
+        "charter": "02bf45bb0d8a5e60219ec1f4f4a5e98be3099b73a598b5dd5130dc5b864ed971"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/epfl/store/catalog.sqlite",
+        "sha256": "89d24e5a0c662b9bbb407876a5083720e93dbc66b53346eb93f8aa53123de29b",
+        "bytes": 156688384,
+        "observed_at_utc": "2026-12-11T14:36:17.556389+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ethz",
+      "checked_at_utc": "2026-12-11T14:40:56.403837+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "03e66027e3b1bbb81c2faf88f9a09958491e984717992fe6cab72b7a1c601f34",
+        "coverage.json": "06631644252f561dccf6289890870bc3255a5f45ef0cd219b4d0fd7f0a307afd",
+        "hosts.json": "9695550bc8818db617a21e860a9c0930e93d28a395e50ec869a358fb4072a2a9",
+        "pis.json": "9577f904df16fd9e7aade4906bb02fa9398e7c3ab317d01600b42f806ef347b6",
+        "students.json": "cbebb8533c623b1d5bb6c4ff16325d36d4ff2155bbb96dfeb94ec00a662686a8",
+        "report.json": "a66000d279e7b3a07df9ab5be2947d15a9da4b27bb77054f21bdb05665459983",
+        "lab_papers.jsonl.gz": "94d4f8f926b8ebec0259da5bd7a91d605689053d223ffb68d0b680b3d9fedbc7",
+        "census-faculty.json": "76f0403a2af8c1a2b5fd3a75393910f1d19d6ce18a6dc40c05d8c2e415218c22",
+        "charter": "3de1bed8b7e68bc31abcad980029d2b2e4fb6dfb169bcad8d57b41ce29b668a2"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ethz/store/catalog.sqlite",
+        "sha256": "75a67825dc80a915be246604cd2d361cc6d8298295381e0b55b311cf8c72177c",
+        "bytes": 74698752,
+        "observed_at_utc": "2026-12-11T14:41:07.627750+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "fudan",
+      "checked_at_utc": "2026-12-11T14:42:51.052125+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "88756e06b17d66f16e678c4a0858d28ae3651853847bb378c346c41eb85e3c19",
+        "coverage.json": "1f42b310ee4ce981e2fd84100581a7b52752186d14dee7ad09291ae5b0a11da4",
+        "hosts.json": "d46526aab272e27a1943edfc1a8088f9bc75dd9f4c29454966db048303269054",
+        "charter": "d61edbd26b475d99225c6198bd948ef8b6645fa948a5fba0204161e985ed9cf4"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/fudan/store/catalog.sqlite",
+        "sha256": "083ceb0a58dc99f423820e7660affeddd0cbbd26bff9fac852226bf700ae7baf",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:52.943552+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "gatech",
+      "checked_at_utc": "2026-12-11T14:37:38.975286+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a5b6c5273357a1fa788c09de889abb61081fbec410d6916d971f47132c9d87f8",
+        "coverage.json": "26dab8d77b8fcb84f06e70a2cf53c66b264571f3195d46565024bac391bcd652",
+        "hosts.json": "c53377d6d0a01d03954f456f349fd01937aaa16b667b32b35ee228a526cb80ff",
+        "pis.json": "77bc17679dbbbbf7cdb9485f9f9736c2f25730b600c56d087c4a07b323c20e90",
+        "students.json": "19874d50c282ebcb0c41909de93154a2e51ea1ab4c3c9b05e449b5c21e8792cd",
+        "report.json": "e0bd83ba80e062a16f696ca4f989fe8e3a28ded4b1abc0b408a4b9126ba76e05",
+        "lab_papers.jsonl.gz": "0c54e80e98b0f22a7406448c77bdc4c9ff097a263159978c520a4aec7c4803d7",
+        "census-faculty.json": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+        "charter": "88f0ecea100d526a8e3f4d9ab841e2d193fb45e830008b20a910b335165c2c4e"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/gatech/store/catalog.sqlite",
+        "sha256": "cdca2525e58af98646b7d3948ad0b39e1d8106c3fd0f8dc7a795e20ef0f41cce",
+        "bytes": 87629824,
+        "observed_at_utc": "2026-12-11T14:38:10.328604+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "gmu",
+      "checked_at_utc": "2026-12-11T14:42:54.724953+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "ebdd3ba2a687e785e29ea084ff1ab3b1e3f36b40765a88cae17cd1cf4eff327d",
+        "coverage.json": "2aa5b8c316e583ab128f2a7dedc9d7d5d6fdc49b7f5d5229950639889ecdb50f",
+        "hosts.json": "d9acc37894af811ff705c314c629575cc54ee1c7c0c7ed9946568bb3798addf1",
+        "charter": "f2276f6e9fd5257e83a1e163574927260fd027b4cddfa7e129c9fc01e5ada278"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/gmu/store/catalog.sqlite",
+        "sha256": "7af0ec15c13e44c73055f57b577980793a90449d1102ce693d7d165b00eb61cb",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:56.204924+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "harvard",
+      "checked_at_utc": "2026-12-11T14:37:40.989188+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "69eca62d32032ed96a9c146f741980f01bdcf5cf52c001804a766029e0ccf8ee",
+        "coverage.json": "936f7d0a39acdd7226bbfc650a9fa0cb5c4eef23cb27030978a961b140cdbee0",
+        "hosts.json": "56c8af5fbff8442390eb9f89d2ce285f90bba3e863ce84c4520f9eba904fd8ff",
+        "pis.json": "191a4b95baf6b180c76686fdd1531e244d6615f7bd8b11f83c32becfc36ad17a",
+        "students.json": "4e05a4d097b5684832417639ed3252d34499cc8bb048692b60b6649acbaa268c",
+        "report.json": "81e27b2e1a9f9c5689ce08d6bedfbe794590b451d43ef46ee4fe218b2c79f979",
+        "lab_papers.jsonl.gz": "44b55296b672bd9b3571669f10bcf35dae16efa0d75bb313b8863d4da8aa81c8",
+        "census-faculty.json": "3402ddc70e02829541ecd067664db6bf687158cc2e314ba81d6a2186b7dcd705",
+        "charter": "6dd7da27df7c89ba191627f22ad8ee839b3484e9df92924dc74f661a3ebc66f0"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/harvard/store/catalog.sqlite",
+        "sha256": "d5ac42f8d3eeeb4126758f14f0ba7eae3746ad0c43d7de73110e98c71d53882d",
+        "bytes": 42950656,
+        "observed_at_utc": "2026-12-11T14:37:53.851890+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "hit",
+      "checked_at_utc": "2026-12-11T14:38:50.262561+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "b89e10523e1d0e5f9ea9a3d9ef60d090821f697a4a0f37dd8e0a19ce411796a4",
+        "coverage.json": "3f1504dfcf237d37bfca220f0e6b6639c2e0145a3fb4e026399e2e7ad396a906",
+        "hosts.json": "62e959b1d5fa29c909d4da807ef6d5606a37e671e6bb561331064ce8d6556c76",
+        "pis.json": "c2952a2128330225080b77b9ab692734f92dce184aa7e79ae89121349936cf99",
+        "students.json": "074d7f772b071e67ecdf949611158b1d7ce8c0b3a1b38969d460735dbf512ae6",
+        "report.json": "3a51487012856aeed8d0f172bfb8eb170c1e8dd9c339e1bc2e5d66c587fac5d6",
+        "lab_papers.jsonl.gz": "686d06cd56583b3afdad0165f19ad29da584f14112392cbf83caffeaa43d1877",
+        "census-faculty.json": "f15ffb7795f2c2ec3eaab905f4ae8e6bd273826ba9b354f9dfc205414ea76823",
+        "charter": "23628537a472be9429ca65c5c30fbbf8ab6dd39e5a68f1a2aeb4e90ffdf0ee87"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/hit/store/catalog.sqlite",
+        "sha256": "ffe0e1a91de9bc5a51cd1bd2adb81a90cf91d7927723286db2a45fa7040a7ca3",
+        "bytes": 33865728,
+        "observed_at_utc": "2026-12-11T14:40:58.126595+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "hku",
+      "checked_at_utc": "2026-12-11T14:43:01.261748+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "6be63514192344c662539e3b61f5e86566e961c0f49f741d27e766d776267d3e",
+        "coverage.json": "a5aa50c97815c9c7079f37504b46e9283f5c11e2ddc38be12a869ebde229d9d0",
+        "hosts.json": "b25501403e40274ef447d0ca4174b92eca03281faa1cb91a0fa63a000f7bdc29",
+        "charter": "6072eb1d8691ebd3130438dbf5aa538418971d44ca1e9f031fa416890f99007f"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/hku/store/catalog.sqlite",
+        "sha256": "a0ca1b09e5022d7d137e6cc5b0638facdec250b9e50c4adf0dc5447a4ba231c2",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:02.785044+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "hkust",
+      "checked_at_utc": "2026-12-11T14:38:38.460510+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "821bee22f875d0e1c4b11a689d5fcb83199da7a73af123e156f7adbfb68a384a",
+        "coverage.json": "1832de47c65102dd93227d9ef0cc734992bd138b5c1f3aa187a3cd729a60e658",
+        "hosts.json": "79a61f1ad09b4929284bbb382b31ed5d19bd04ea0de06cfa6fd8441671c51b83",
+        "pis.json": "80356ec46030a40366513a588216b97bdb79da44f736aa5722cf37114e7f27e5",
+        "students.json": "6ac104bd487338ffbf483ce0d34b40a5609dcf4ee3c2bd733cb4dbe745b5343f",
+        "report.json": "f97f28021d14403e9dd08f7ed15c7e9cc77a33d289fc85edf581863b2944c6c2",
+        "lab_papers.jsonl.gz": "5a93d5ba31f0db838f63b851e2457ae5e64afbac8a6891487ff130f63bc8e31e",
+        "census-faculty.json": "2ba7d9d739dc97889fe9da2535547fd7e80619e3d68715dc8ff790399961f509",
+        "charter": "a058be1d4f43fb4889fe475df0d5ab0c5d8569704efb4c6ec234afee2a25a7e5"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/hkust/store/catalog.sqlite",
+        "sha256": "eb6a2187edf06c98eac2384d60f5ffade3ffe254ec65b26ab6d8dd28c2d3807a",
+        "bytes": 35622912,
+        "observed_at_utc": "2026-12-11T14:38:51.012360+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "hust",
+      "checked_at_utc": "2026-12-11T14:42:55.274780+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "cbcddb2ca3e36b406aa1c49b108ba7aba2aad252e4f0f4086b0ba54ac2492297",
+        "coverage.json": "7dd658de4a59fb52a337ecea205e22a97a01e7e1577b776294d36b0378c86a90",
+        "hosts.json": "379a879ea8727275839cb24e8bc57ee201abb1bd6f18279552dcbd03e94f6051",
+        "charter": "091edd6fd4052217f0ee3fd76784bea54b9c6293705638c80a6929c140304c51"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/hust/store/catalog.sqlite",
+        "sha256": "84a38db345420725a5bd2ae4d4c51e117e51a8d0aa6d676e5abf762e5587a6e6",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:57.009393+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "imperial",
+      "checked_at_utc": "2026-12-11T14:42:55.985669+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "120d38a7a0610600d8b4719c2f4921fda4e387f64dcbb405d59f4d566e305bf3",
+        "coverage.json": "baac6a82cbcee7874a3b7877c0d22939fcc31f6bad31cbde7a2cec61fb2e9c15",
+        "hosts.json": "4f05d207a6bac7a29b39c0503d8b25d7f180aeabda0668331fb3e729eb7b983e",
+        "charter": "0bc5421d71bef93abff1f908445baec58a944dee9274d681dbec189e75113c8c"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/imperial/store/catalog.sqlite",
+        "sha256": "3263409bd27d867170e068c6239d4fc305d6ac9d0015830e3e88c6a46bb9677a",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:58.081921+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "jhu",
+      "checked_at_utc": "2026-12-11T14:37:56.307203+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5a6c88e97915cbb34085f1bf98efa9ca4dd5b4d87f7db68df40bbda336b35c6a",
+        "coverage.json": "dcb35c9aece3bca24754a3ab8e6a0676bb3bcb27c1acacd11978d0d9efe3f717",
+        "hosts.json": "a6e7fb191c4ccaf6a543bc0c49049b08d64ea85d2f4985c7081034eee0b82eba",
+        "pis.json": "b121c0df9a15a7d9ef70fc0848f7f75eb3bd629eb3806dd3bc00811d63e681d1",
+        "students.json": "00dba651ac92b1874c5803c9295a6bb61d513753e326f3503eb88bd77faa2a95",
+        "report.json": "cf5cce4e214a43415810760fc7236a20338ffdda583127f7418089b229a02ba8",
+        "lab_papers.jsonl.gz": "083a0e667073b766066e32082b4b852ef7d53bbdee678ea6dd356ec04e40e2bf",
+        "census-faculty.json": "7dc11aff9615c5c26eb6bd47660ce6b75cce8c7e071a31907dea6d0a59597ead",
+        "charter": "fffbbb8d9ed8a0d35178c716cb870c6d28d6b0a59706bf2fed60676db58cb339"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/jhu/store/catalog.sqlite",
+        "sha256": "ed0fa29e97411bbd4f3cbcdb6bd7cd62adc2aa6788159f1658236f582e651be3",
+        "bytes": 39931904,
+        "observed_at_utc": "2026-12-11T14:38:03.554701+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "kaist",
+      "checked_at_utc": "2026-12-11T14:41:25.143653+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "7effcd083fd969cb89b2cf2536ceabad90fe34880a547cc7944ded79f7415c3a",
+        "coverage.json": "30051cb15261c227a7e87d25440f51355f553fe91f641f83f219662df120e11e",
+        "hosts.json": "a449da9a259fc4c53623f5fede99ecf123b3681f2491106444201ba3120421ee",
+        "pis.json": "290e7fddc4c81ce3d21942c652877d946209b4dcbdcfa6c8d9a715a763a9b611",
+        "students.json": "f0ca31c079589a61492fdd0210658c309c6e108d4ed7c5567f8329899139d072",
+        "report.json": "d3754be2525b9148eaf03d560d0bf209ce635fb71aa3995ccc52ebd765637dff",
+        "lab_papers.jsonl.gz": "cddc7989d770829012ea50fb6e459324e576e2e4ac3910f451bbd7f0c095fa7c",
+        "census-faculty.json": "74a87d32bab8733efab017b44f1395a0586a791d401b4d157d705da6c0ba30d0",
+        "charter": "d5c1d0f3d8e55fda645752b1bc101e66baf372cfb078405efa6328e8d8ae4cbc"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/kaist/store/catalog.sqlite",
+        "sha256": "1a4caddf521c7aa25d1ec8bce5a5ca01f91a56b6b62f53c501afc1afd9cec454",
+        "bytes": 10792960,
+        "observed_at_utc": "2026-12-11T14:41:33.889478+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "korea",
+      "checked_at_utc": "2026-12-11T14:43:10.510516+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "15c5bcf6f2a77fe17f0845bd82f735044181422d61b9e47672649faee008b6c3",
+        "charter": "a36da4420ee809060d3ac2c5fe3efde80160897453bc9808fa999218d80b736c"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/korea/store/catalog.sqlite",
+        "sha256": "e0967ee2122eb5eb027a555f434d0726276debff540660c56c5c0b0c8dc856c7",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:11.780224+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "mbzuai",
+      "checked_at_utc": "2026-12-11T14:43:01.742661+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "c1159aac45870926eef5f6dd24ed5e6dffd306648e300554b5fdb39b1481a0a0",
+        "coverage.json": "3af1246c2d199550eaa14778746bed8c406402d278a6262b2ac41ef139bef542",
+        "hosts.json": "bf5363930186c655cb859e2d394ada7f5ec4058a3701bd9d12776f42062ae21b",
+        "charter": "da0c4eb626fc61137c21dd8e4743b282e90239922240ab219ca420491ccb579c"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/mbzuai/store/catalog.sqlite",
+        "sha256": "23f944d130a20e762977d17aaff7bb420a8a97066c635ca4ab04b8f296bcf6bc",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:03.022259+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "michigan",
+      "checked_at_utc": "2026-12-11T14:43:16.875054+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "0dbec4d3b04414db9baee910e7c3a8ff31c0446aa5ee808a7695b497b33b62ac",
+        "coverage.json": "c2eb339a0b6cf24ca595a5e0d4100ed604f52174abcd9885dae3f4446b605529",
+        "hosts.json": "f4df95f8a86ee0d4277035d77d1c87f59b7b39dc5c4570711a227b95afefe662",
+        "pis.json": "883ab46fb176d661f8e041cd995da1e58746d161473f7a1e57799023c7707945",
+        "students.json": "81c73ab29265f52702011be5662b5ae26d75e70a2e601cd10c1cc00cb307c7c1",
+        "report.json": "07c2c050923093ab383c383d4cd2af2a2a668304bcf19d94daa64841230ab5cc",
+        "lab_papers.jsonl.gz": "98a4926f2e18fecae0ff3d57ee5b68c7e36a537283b60bf40a7a6103ae2926ab",
+        "census-faculty.json": "55f7af21deeac7a7097020287812bd4faf9343b90d12e40d3967fbcdece71d5a",
+        "charter": "4eb9ce5cc7a8465cd215653ef6b7c7b5ca44fa3726badec66bce2c563d50d781"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/michigan/store/catalog.sqlite",
+        "sha256": "06ba1087c4b7c22456901d174dd59c015b5253bfbd87e03403d82176bc7f2340",
+        "bytes": 54894592,
+        "observed_at_utc": "2026-12-11T14:43:46.559704+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "mit",
+      "checked_at_utc": "2026-12-11T14:36:26.201610+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a0492bd6af4d8df10e9188b763a43bcfb04df31b07cc3224ac924ee46d8f6ee3",
+        "coverage.json": "3155e3ba9d77fda9a1fb210714cd1b7caeeeb5bd9634e69a0f9be3332e3b2575",
+        "hosts.json": "2b94840c71cb9f747e3d03cf6424cca707456a0d2e9c0d9ccb46551c3ed76911",
+        "pis.json": "6831bbfe181ae583de25572790b40ebab38485619a4864f450e83019b77d3a14",
+        "students.json": "d1a091d8e8746ef9621c3cc8858676395aebd6428263a00105badac9bc6d01a6",
+        "report.json": "3a9963ef53d12ce6dfd70f7275ebbb01d70af29033ff93b216f2386bc1f58dee",
+        "lab_papers.jsonl.gz": "831f88393022bf0b5243a9f89e8cd1572b238c269f4cff057cc47fa9649482f2",
+        "census-faculty.json": "19848146ae2a40bc54e5ec6f7841843216f126be4f6ec71506f2dd9ae249d99a",
+        "charter": "472282952d9447c0b0554556aa97facdd8fec6860ab99e414bb7b252494755eb"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/mit/store/catalog.sqlite",
+        "sha256": "8aa4593e0b3f1927334861324beaeccbd170373439b6e3bb1d834f3354b8494f",
+        "bytes": 169201664,
+        "observed_at_utc": "2026-12-11T14:37:08.392337+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "monash",
+      "checked_at_utc": "2026-12-11T14:43:10.583687+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "50867baa80df72167c522df5c969443ab0e9348d244a8e778985f090ae75ca36",
+        "charter": "b21e6b3b3d266da31b120571b55144ec5544115c7d14185935c774ed35267681"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/monash/store/catalog.sqlite",
+        "sha256": "3a56351a4ed23bbd4c9d276106cdcdb4d223034a8534f12a77b0366d6a1ca7a5",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:11.851181+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "mpg",
+      "checked_at_utc": "2026-12-11T14:41:44.285325+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "32b815105a646d451bdef58aa6cdfc9de255e9d41dcc538cdf1c70cc545b5b24",
+        "coverage.json": "1ffdae1d6717f731e68d07d792b89e1d38e4c2632e5e447f815d81bc03602c79",
+        "hosts.json": "9b2595558b90aae83f64245bcc3cb4ab7d33418f4f8c3217c4073027bfc1c4e4",
+        "pis.json": "06f4e6f58532ab02aa350b9f02e110d70b220b87f286693b72bf6e6bb077d999",
+        "students.json": "f87b4ebb0baeb434f226ae9b5fa3633d1e2125f1ed3a70013ac7aded7ec51c10",
+        "report.json": "caa0ff0dcb24ad08712fd26f37f17ed74112f7c866dc3b50beadadedbf9f3034",
+        "lab_papers.jsonl.gz": "1dfa6b3aa680c263640543bf742eff53f4cb3d7edcaaea266974f40e4df25812",
+        "census-faculty.json": "c5ec89e26204608a4ed898741cd59586043b77d508b6ea4ff60dd6de3ba90116",
+        "charter": "c256c5fbf98c675b740fc3ba3cd7384fceca6105a7c41efef6ec36fa4b5eb026"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/mpg/store/catalog.sqlite",
+        "sha256": "630bd351b8a7c2ec249672e20540de8a5c6fa18df7ce5922a41d46b182e434fd",
+        "bytes": 17448960,
+        "observed_at_utc": "2026-12-11T14:41:48.760407+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ncsu",
+      "checked_at_utc": "2026-12-11T14:43:02.724616+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "b8fbd6b95b3aa7fc7544980788ddf886a15578dba879e9cae495a194a5e90905",
+        "coverage.json": "fc555dd12455f79a466c3c985e7be47d1d660bf1e5db7261103a46874cf1cb97",
+        "hosts.json": "cdc872d671c3b728f4a7c082ace5396f3cc4e8975f1bc8cc3ccef183817c9ab3",
+        "charter": "a23db48ec3cd187912482c978b488b06e468af26ebfba9fa43c81f2d2af197fb"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ncsu/store/catalog.sqlite",
+        "sha256": "3b41cf00843d29ec64580ffb98441dd06a0cab8e26e5202343fbb4872dea2581",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:04.037179+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "nju",
+      "checked_at_utc": "2026-12-11T14:41:51.390328+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "664d9b9ce48b714349fccbca59c645d0bb6577cdfbd8bb0f42d3c046bf9eb0b0",
+        "coverage.json": "9f835fedb07401466d9beab33b269cb6d3cdc43f88ca31e3a72d4e81fd99ed25",
+        "hosts.json": "3d7a7bb923ef5f96833cc5615ae3d90e9e42535a44f95d33a96ceedb6de4f976",
+        "pis.json": "9aea8f4375c1cd76594b40c1dd674af1bda6fb01bc10b179d58fa41279c72ada",
+        "students.json": "4c2483e1d6e2aaaa9f5ee26081ebeba3bbe3078a6c3fb875c7d9a6d713607750",
+        "report.json": "491b92253c36531e74331ddd87c9790c127b9414a6f2576e9d542574c1d82be6",
+        "lab_papers.jsonl.gz": "5d3d4ba3fb9e2db3b433af0fbed7a377922d0de051f1381e20b9da49320e63c4",
+        "census-faculty.json": "e0eb664bc4e368ea86e9b9bfac7362643026a4143d56fa9eb80c2bab80001fe8",
+        "charter": "670038d7431dc3575af39cae70e40e619d8274e7466bfa385ebdffc14f629057"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/nju/store/catalog.sqlite",
+        "sha256": "cf6790df71784fa597ae414cd6bcb1c1f73544ee690a7cc09798dea4aa2c20ce",
+        "bytes": 17309696,
+        "observed_at_utc": "2026-12-11T14:42:02.909824+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "northeastern",
+      "checked_at_utc": "2026-12-11T14:41:35.822932+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "b5b4ebb2b00f588b3067d23ee29ec32b0f18423a81cbd609c5cf11e32b2d1256",
+        "coverage.json": "098991de3726ce1d8ce0263ee63a914f550e164c3a3cc63a9b20c3b7046e9836",
+        "hosts.json": "618b7c838e820bd141d3e70bc19528e5d4be7b0527feb8e841b5913881a7338f",
+        "pis.json": "2fb0df5987007307f927be2aad32cb7eefe484f03d265f1ca929334e7ce5fe0b",
+        "students.json": "a17608469c7ecab6e05401ccddd13d5d04697a72f03ee6d93682383cdb205936",
+        "report.json": "ab48ce990c82c1de7630a9e0b6a374122cd3505325ebc3271e7d1814fe4a7101",
+        "lab_papers.jsonl.gz": "1e04c34ee22af74c68096e1e9cdffdc903f11618e8cf9cdebfdabfe2a4d0c05d",
+        "census-faculty.json": "4cca82137b73a4305a632d61ebdcf583dc7e03eb1ece70e843ce1a693554bad7",
+        "charter": "a22971e3616a11e7e8db38904008a3c65d779510b2a746bf2c1570ef5b0183bb"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/northeastern/store/catalog.sqlite",
+        "sha256": "83992e9c3b678c427552b9281998371d23dc8835be68b4eff48e0564d436e469",
+        "bytes": 21381120,
+        "observed_at_utc": "2026-12-11T14:41:40.962016+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "northwestern",
+      "checked_at_utc": "2026-12-11T14:42:37.957897+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "63c7dc2b54417c827dc1399317c20effc682a1606a39663e17d8207d1cfe70bd",
+        "coverage.json": "3a0052a3398cba6478946dc5e8d7c62dcf6270abd58e2ae9e218d2e22bfe71f4",
+        "hosts.json": "c6be2ca98026e95d2acf5df9e451f5994e4d7040f33820f01bcfd13d6355d9ee",
+        "pis.json": "331a0e35540010547daddee51ff8c98c482d762a35f8033ed0343d73d820197a",
+        "students.json": "32013cd3865745b32b565ee8d806864384c5ebe2abc894b7da5a734aa99975e2",
+        "report.json": "cb1be5984e269e138d971b595869819055c8f079914e22a52915a5ca5cd10809",
+        "lab_papers.jsonl.gz": "b4bfb7aae2777540356207e1c09067081c6d34ff3d253feeb025fc29f845cd58",
+        "census-faculty.json": "2a8a876b56b030543fbe9ddbf43624fdeb9cf53c3eade2074f4767b4d770474e",
+        "charter": "1ec4a21431cf0d06a58e0f438391d95d81fd26ff55f22cda05a6664cf2c991bd"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/northwestern/store/catalog.sqlite",
+        "sha256": "5a9e3a30ab9c137e07590fd74760656412bff47d8ef48c2bb195d780772b1951",
+        "bytes": 18321408,
+        "observed_at_utc": "2026-12-11T14:42:44.165026+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ntu",
+      "checked_at_utc": "2026-12-11T14:39:29.611478+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "8603b08da2b36112ba00057d062e9d0591e3e0ae0f3ccf3c0fb3242278514f99",
+        "coverage.json": "0517d2ce1e5962e0220c542ff879238d5ba2928e747f1fb59fea7154722a5f4c",
+        "hosts.json": "1c48a558a0fef1a0c7a8b0b382346cc7db11af9a0c756ae96a29e893747334aa",
+        "pis.json": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4",
+        "students.json": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+        "report.json": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072",
+        "lab_papers.jsonl.gz": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8",
+        "census-faculty.json": "2e00d02b93f0d8d2ba03057a47fae16f9304e159505ed040bff21fc051fc481b",
+        "charter": "862ff65aef232e98e7ad351624a96f83c528cb903ebbc41f368f40b297d61eaa"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ntu/store/catalog.sqlite",
+        "sha256": "82578f908703b61d5c096a9876809675f711bc6b39fe67d5f0061d69aac0c6c4",
+        "bytes": 102899712,
+        "observed_at_utc": "2026-12-11T14:40:08.749298+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "nus",
+      "checked_at_utc": "2026-12-11T14:41:02.688837+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5456beb242420b6decb8fa202b587661a47e526aebcbc98ead3b56fdb2968841",
+        "coverage.json": "377ca6774b358be6a57c755908c0950633585a371eab654202363deb75f7e15b",
+        "hosts.json": "aa06726145c820743d7cac52e84c08a442112ab6300655b25580917f1d7cbd6b",
+        "pis.json": "60404133035b92f12bfa472af197ffe7444f252319313087586c5e3bf9c6ac1e",
+        "students.json": "6c751f2207b1ab137abd186b967e1258a07f92a63dac09d87b31045289cde2c5",
+        "report.json": "d7fc198639e9c980113270cd29e5d6ac81a0340feae565e1f4fe22df2a7db0ff",
+        "lab_papers.jsonl.gz": "e4527eaef300340268cd919b4106af88a25f22777ae43829ca29a957a1aabd2d",
+        "census-faculty.json": "84be164ec4d7644f2a6cf25fa8fbca548d42f8af54c881b3698700534ba496be",
+        "charter": "77594d669719d504143dc0dfbc5d9fffbd71c65190e91cd5d05c00f38958273e"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/nus/store/catalog.sqlite",
+        "sha256": "7db21431b674a7c1ebc5e6cb01be99e4c72a9d59e97edc44a73447dc7dc50441",
+        "bytes": 25305088,
+        "observed_at_utc": "2026-12-11T14:41:07.718696+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "nyu",
+      "checked_at_utc": "2026-12-11T14:40:31.500481+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "e7fb8eebbf370906f9c45467566bc31dabaf0d819b02b3ccaea2070865ed1bd5",
+        "coverage.json": "0b647fcb9a05fadca7100d00c890e682a9f0348ff492c6538bf762d6efe49949",
+        "hosts.json": "16c3a5c42ef3cfcc788fb665817e9384b567c950aad752138504a375e3e9f812",
+        "pis.json": "79b967348332b7d21bae7f82f33152a35f203528f7d28935059d363df40183be",
+        "students.json": "bff6383df67c306ef170c138afc3862ae5939f2c81381006630f9920bcd4c37c",
+        "report.json": "1b9a30bb32ecf1ae8cf2a81ae45971941efdf8069c3b8fb83f5600567dd7d7fa",
+        "lab_papers.jsonl.gz": "85a0d5343f87713a18a8402c272499fea88dbb0fee45a007d365e7dbbbd52355",
+        "census-faculty.json": "18abe3c068a0b243fac440481bb1140f9a308b9898c280bf0c16a32bfd301981",
+        "charter": "52b99c3279830babf782c10756fcb7a5fd2ba10613f5a12c3cf8665f5eeee789"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/nyu/store/catalog.sqlite",
+        "sha256": "1f418e784ec6a400780f411255db1a8fbb4418bde398d3446063560cb5ccea3d",
+        "bytes": 29810688,
+        "observed_at_utc": "2026-12-11T14:40:38.469046+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "osu",
+      "checked_at_utc": "2026-12-11T14:43:02.795755+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "13cf6fea435a272cff27559998eb6855ed35c9fd9b2cadd6e150c29feffc8bee",
+        "coverage.json": "420e240219265275324aac4e0ce9b85001d48bad43b50817f83acaefd76162c2",
+        "hosts.json": "ce24d1aea417a9742318a2733fb1c32adf28b0f26104967ec24b86fa5bb6cfea",
+        "charter": "2eec51323ef8a396ab3417541a1973972cc99844b83e86d1d448f75f676fcb04"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/osu/store/catalog.sqlite",
+        "sha256": "b70d288f6428be2e206c33a813313381faa0284da7c11163f7bc131cd4312227",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:03.971880+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "oxford",
+      "checked_at_utc": "2026-12-11T14:38:08.758952+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "572538449824e71fb24f0d879589ce25c8a5af35d0165f806b72286a076c10ad",
+        "coverage.json": "265cd545e9affee099da25396562a14b41a508e5b11563bd0f6bde15be4c8181",
+        "hosts.json": "088c722bfa275fdd77a006c4728e692b35927cc6751d3d8eca91018e94191dc4",
+        "pis.json": "cf92ae6aa99d612d933c2ce13b64d8f4cb95ad3bb6daa3038a28f966072e9e74",
+        "students.json": "0fb169e9301e193ae25bc322bb495e6876a6f131b014558bea6b3f559f029e2e",
+        "report.json": "6bd9d5e6ef3507ff6602de1a0cbfb378f386a54d1348bcacb1430ccefc2da8a9",
+        "lab_papers.jsonl.gz": "2a9e6714d5fae16160266357b07be923fdf1824879e62af90c3ce3bce4e8e8fc",
+        "census-faculty.json": "6c663c4b7417d71b9a9606f1a142e9c5003c7ff6befcc501921e2b98b8cac2a5",
+        "charter": "c95abaabb10e48d22a9852f287b6292d290a52762c69977132f725884d2c2cdc"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/oxford/store/catalog.sqlite",
+        "sha256": "9a83325da533e1dda47e5abaeb8c55ca33562facf3085989f0f286f4afa9b753",
+        "bytes": 41320448,
+        "observed_at_utc": "2026-12-11T14:38:19.979008+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "pku",
+      "checked_at_utc": "2026-12-11T14:38:39.332517+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "0fa4c1ebdf7ecf9f0df06690420fc7ef632a99741f0f3868d06a1f27d207682e",
+        "coverage.json": "60e33a6e6172e49aa22ee83e934ee088ae71b117b3ef6e001b0566d6ebbca67c",
+        "hosts.json": "fadbe69e752c0e542ecbd1bdc131790099e2d4bab7f078b017e38cf2bb051d49",
+        "pis.json": "3a145fd8a3731caac3dd4836ae0742287f352c4a30c6d3fcdf5366af64ae3c1d",
+        "students.json": "d49fc27c8e831551a806f4c4731064e79405c74852c444313c31ba39a94e4f02",
+        "report.json": "ddb235e7e2aa2c10b4661fd591ead5f486100a45a9994630d147da94ef10fa17",
+        "lab_papers.jsonl.gz": "9ab72e9f0513cf76a127dd485e23d23bebd906670e6bdb9d203a502c231564d3",
+        "census-faculty.json": "f0716a76358507e3222173093466633973781ddc2c3f29a29a547fdbe70ff662",
+        "charter": "87f622752c4ce7f09dfc4863e8517e7b5a6b57966277cf82f4855e780d74e052"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/pku/store/catalog.sqlite",
+        "sha256": "456e69a7979322a253992ad9be6087379e3e46eb160143eec9a87b66ae931888",
+        "bytes": 17256448,
+        "observed_at_utc": "2026-12-11T14:38:47.288737+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "polyu",
+      "checked_at_utc": "2026-12-11T14:43:10.588095+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "57c863f52dccfb1530f4f5f69945408a5154d18e0b99045829a15130f29a943f",
+        "coverage.json": "147a8d1026163d483f094bd2bf3dcd47ba7cc8bf44c331251760576c69067b13",
+        "hosts.json": "10d994386048918f1a854191d4cd0bd1e8f7c37cf1b89a2a4df022e0a8e73823",
+        "charter": "7e5631228745520e7db46a2c7b2a736557312287de8467a9dbf21e8afb3cf469"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/polyu/store/catalog.sqlite",
+        "sha256": "536094a22ed0320f99d1837c65b1324efb5ffba8d436782fbece247da61ab302",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:11.845497+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "postech",
+      "checked_at_utc": "2026-12-11T14:43:11.788655+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "d65b4f8718429c0954dc33f3398b182d71721837b4cbb748f5658f16e1fca18a",
+        "coverage.json": "08d1f2412f0f41b6a0d165455c2e496e7f32a3b8b065b011ec383afb16a02b26",
+        "hosts.json": "0b013970f04f1b98fc033b25512a51ae6d188f5595685712ae6e48c356673827",
+        "charter": "1d225e6141618b27b690618e2817e0f4bd731ccc60dfa74d429c027bce1e4213"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/postech/store/catalog.sqlite",
+        "sha256": "c0d7d5b888bd2c2c97a0d9814a78ca4a541925db971d55556b1ccc79fdb6c6e5",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:13.016456+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "princeton",
+      "checked_at_utc": "2026-12-11T14:35:51.636811+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "70f344c905d26c76e77e2ed57f087488f004aca9b9082f48d34a1e89e67f731e",
+        "coverage.json": "603b2655efaee99a6d4bd97fe2a8a0628f4e2fb3b90f02973a77cf2330a35e0e",
+        "hosts.json": "7deffaced0a23342562fdd2eb5706a50293821711f440babec88f640603630e2",
+        "pis.json": "6981789f0888bbec7ff62c27f56e0c0a40b1aa65138b21ea606bf38c52fa731a",
+        "students.json": "9af2cfc132165c5eaf775e743a95c1560e1f880d6fa7e474238b7c31b892f07b",
+        "report.json": "b0145d97a75b5ede3f59959c74934258e8d070d64c09724a21bac06aab249a65",
+        "lab_papers.jsonl.gz": "7ee3bdf59d23ba090c014e2dcf1bc2579234f8e1c9272c3b213a6585e1ee6bb1",
+        "census-faculty.json": "5bf880cf2f5ec11ce4fefa9c3785ffa193e40501d6f33ee30895304acf5a4e37",
+        "charter": "3a40ed1ed1345966131a56581a452fa940e2d4ea27eb8facce8aeb4c2a7c9451"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/princeton/store/catalog.sqlite",
+        "sha256": "c00c9fce6890c0736e95625bb632604ea03e2bfd1013f08d1454c282b0fb467f",
+        "bytes": 2164224000,
+        "observed_at_utc": "2026-12-11T14:36:36.912888+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "psu",
+      "checked_at_utc": "2026-12-11T14:42:52.520937+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "db1bfe7d7630ad96fd90c2806682cd315c21c1cf7a9e0b9b3140d7abf436881b",
+        "coverage.json": "eaba7be82ff91fbf558de735bbf1078ed0675d8e10be1d4987f3454cc63589a6",
+        "hosts.json": "71d9923353a665147d4ff7241d1c3c9cb1346fceaf793cd37846b26fb7c6ee72",
+        "census-faculty.json": "a32b1c13d3ad789380cf32d61bb03f0aeccdbea10a3088dbf44d38ec63ba4fcc",
+        "charter": "7605c48be042b911890dd08f687ad707939892a02958a1ac08986e2cc39801b5"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/psu/store/catalog.sqlite",
+        "sha256": "261b55cc49a061e679c1928c3c2152a8b6981b1f90140e43992cbf6660acf7ea",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:55.255650+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "purdue",
+      "checked_at_utc": "2026-12-11T14:38:56.432234+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "7e8aba709f3533d64c4087f05888f17954802d25b8bd92a5d92913e847eebc9d",
+        "coverage.json": "598bb00e5e7c28256614c00c777ff3884270dabab802e8e7686c44e94bc11003",
+        "hosts.json": "844572dec6fa959e908cccf16beca497f987e6353e26e9ee8824c00cc3500a9f",
+        "pis.json": "9e7d5b42e4018b1380bfc46ec825858ad1a9337b8045e2e51405abd0f4b024bc",
+        "students.json": "38359505fb906a2ea2eb0474e0999deab88e7821cf200b31df8c0d6dea923cd9",
+        "report.json": "bcbef9ec440a5fb9db1ba3a884cf5ed3b61a5007b37bd534b8ffe90937aa7529",
+        "lab_papers.jsonl.gz": "b76251bc0f7472f313408feff25fd5d171ca1543775f5e30f08be6ab8f0fab4d",
+        "census-faculty.json": "34c62c91795152294e95c2f8f240b32102441c6d21bc8542888c43dade4b1938",
+        "charter": "4450fe81a64d65504f67fd04ed9ba23ce097d8a86f455c4e230cd244a437638f"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/purdue/store/catalog.sqlite",
+        "sha256": "e928de08676a436f7201b7639261bedf7e674c169c8c0a61737508366d1a8d39",
+        "bytes": 52891648,
+        "observed_at_utc": "2026-12-11T14:39:09.029294+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "renmin",
+      "checked_at_utc": "2026-12-11T14:43:03.032828+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "23fdf45354e3e5b36eb3227e4de902584dcce5c5bff32d91f3b6cff0705f9da2",
+        "coverage.json": "2d62ce45528c9a20ac8b29dd74ea547e70dfe1c664e6d2f4d674d51778636a9d",
+        "hosts.json": "450fe6f084d53bf0701ece8ced2e909e325527c8f8487190bd58dcbe9186c848",
+        "charter": "7d3c10e70b33fd6d4c9d5fe2990d74d8b127c2e0d0268b6596f68991426f1cda"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/renmin/store/catalog.sqlite",
+        "sha256": "c09d4790f13422e988cab50c943ccacff65c361d8d92afe237d84fac9e589066",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:04.419359+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "rice",
+      "checked_at_utc": "2026-12-11T14:43:03.981442+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "6c2b68a275994c5a3f287eb6e7f6151a1f87a101e210d2f50ba281c9df61ee58",
+        "coverage.json": "5efa51b4107e39d542c8fe452be3cd17109494d0a42368f3141cfe95d2690d88",
+        "hosts.json": "ae8aed1b0ed6f63ad03d623b299e387cd16748aea86d8b601fb369699e6f5a92",
+        "charter": "760b51acf055d0951692e734f443ea5bcb1f903f7ab5fbf472c5bab88ca2a146"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/rice/store/catalog.sqlite",
+        "sha256": "7363850f980ac5c8d94a49babb1558e05da62a75a6110535fd75386e4dde42f5",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:05.286986+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "rutgers",
+      "checked_at_utc": "2026-12-11T14:42:47.002894+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a8b1ba7a133d2b48f6c4e1dfadd11ebab69016d40ecf1b60cad89a9936f8ce53",
+        "coverage.json": "f10750d5221466aeca5a417e62c0203b99a3a7966a6b6ac894f62e27bb8020c8",
+        "hosts.json": "629e02600d8f2ba6549783f7226e8a73a4ca8e5ae83bb66f47ba4df450e831ad",
+        "pis.json": "0466e0430dd16c952d1b252dfee934fd1777fe4b6536792ae957c09472348e8f",
+        "students.json": "c599f0089d42779002d7cab0baff5c172019b6e0f233be9007553d96abe70ac7",
+        "report.json": "85f58371806541101cf17a50e107e9282d5e713d8c212aa8f2cf93607f39e399",
+        "lab_papers.jsonl.gz": "b50ba7313fc6fa499da8203d575fdc1c7c6e6ea687f8b28bac95e4b205d29571",
+        "census-faculty.json": "47586748345d9845409027067c6785c6b3f25f826725edaa99be2c38e71b0897",
+        "charter": "a038a3286360a4dbc2b84c5a81673535c156cd81a7f79ba37bd5311cc38528ba"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/rutgers/store/catalog.sqlite",
+        "sha256": "abd7cccd3dad13ef1f3ed505e8fcf49c876eee7a4a9793e115e9d336ee2b9e10",
+        "bytes": 10067968,
+        "observed_at_utc": "2026-12-11T14:42:51.521106+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "seu",
+      "checked_at_utc": "2026-12-11T14:39:51.137245+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "d7a898734b54c8cc338746b2b03e7e3fec2e02812222074c59f9d787d259e495",
+        "coverage.json": "6ca7ffa006b83706f7c0aef405470f3854d1d7e4792b0c42def50ae26a14f7f7",
+        "hosts.json": "ace5c20972b466a93a9f250c0cb0bf9eeffaf6b27f56ecebc17510365d8ac7c9",
+        "pis.json": "71f0c7167856cf283818394523d3e28d8499d20b62f0aa4408c5b7b07a82ad1d",
+        "students.json": "23a877f65584a5d0d276aedb307a1f241f6bfa12104a569839054c4b3e20c91f",
+        "report.json": "970f1ed99480bebd2cc5017b688af43ddc501523b50cda155065eb7897f88d53",
+        "lab_papers.jsonl.gz": "7a8511f8d33d0015703d6626df1654ce952ef00ff6b92902b52bb4a0c25d3d8e",
+        "census-faculty.json": "91d54ba290b5171de6afa389040962312c22d617c7976c0531cee23b3f18155d",
+        "charter": "97d8828e4864277a1ff7fc9b6ba80cb5efdedfe1141c89b752a7923cbcf9f5a0"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/seu/store/catalog.sqlite",
+        "sha256": "62eb7bcec020ba961dacd5aa35bc350d251dd3655c4d0158e9b439cb3cc560b5",
+        "bytes": 16879616,
+        "observed_at_utc": "2026-12-11T14:39:59.202074+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "sfu",
+      "checked_at_utc": "2026-12-11T14:42:56.471465+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "617c41e1d91de814ff8c53fbc900c50f390526a8aa29fe60dce304d0b1e67115",
+        "coverage.json": "eceda662f1a37717e5776aa7b0e92d554fe1b8e0da7449e7faa2002a6c371b85",
+        "hosts.json": "8c11d94f0ee429bf76530702ccdb6f3b79dc7f2fffbbac25e150070cebc259e0",
+        "charter": "4f9b09db1604fcc03337b577095892fd5d9c99938416822bb9f9beba143d92d6"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/sfu/store/catalog.sqlite",
+        "sha256": "6a18af255da62aa29e20232ded39cb4ede84a6244febeaa06c48d49f29a23571",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:57.795823+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "sjtu",
+      "checked_at_utc": "2026-12-11T14:41:04.792532+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5a7e2201ce8c01d35347a2469fe9b8fb00ed839a3b9ffb88df88f6b2572b44ee",
+        "coverage.json": "c5a9f0e5caf1bcb0827b7bbd9224edc4037fcfb6219cbd0534b711f1c0565dd6",
+        "hosts.json": "2ecebf9313c5753e10993dc3b8d19c920733aa27ad91d9ee6b3f1ba4e50ef9f7",
+        "pis.json": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+        "students.json": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+        "report.json": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72",
+        "lab_papers.jsonl.gz": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+        "census-faculty.json": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+        "charter": "05aee96a71ac306e8f57da8e6639d10581d06234ebdf4aa61ec410c0177986a9"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/sjtu/store/catalog.sqlite",
+        "sha256": "c57c1c92ad7bff57d9f0938d4bb99fea27ae8554a816b150ca6afc472661b6ce",
+        "bytes": 49577984,
+        "observed_at_utc": "2026-12-11T14:41:36.630966+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "smu",
+      "checked_at_utc": "2026-12-11T14:43:11.855925+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "4b97a359cc9c4a6b3f93c757c80390089dd5436c3bfd03501e923856b31bba4d",
+        "coverage.json": "b34920664793e7ff2f0451fdd5ba368a9d985e2c94415f8ace86cc86e33ed953",
+        "hosts.json": "08b8abecd5bffbd66abc8613b09c8862b3ab9dbc2ac06eef8c5cf687af74652f",
+        "charter": "14ff5b9c6098402bbf217e685d4a04d53b1bcc5e974fb111c9e4652f8e305e56"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/smu/store/catalog.sqlite",
+        "sha256": "0de6ec515087f69b8be725e57183630fa54216d7e861b9a849f41ec0fbc783e6",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:13.035095+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "snu",
+      "checked_at_utc": "2026-12-11T14:41:46.006669+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "199cfbe0f832b0e1d272298bbfb02a4a53e2f5b08b15c5b98102961860b2f440",
+        "coverage.json": "0a57d4d0e7862838e9470c9ffb28a7411e3b969020ee95ee6fb71a76903cd88c",
+        "hosts.json": "42a2390725cf657f56bfe9dd58a8d40c790dbb6e424d9b2d5fe32b5f8ff04ab9",
+        "pis.json": "e65e3460836cc94faa6b84a535c6cdcc7179443f278ea0ef258a3ed20a0f4927",
+        "students.json": "0f149afedb56ebef406dc8dffde3616be5ecde738135aca8d21dd242cf75d896",
+        "report.json": "e2e859bbffe17540bdd878c8681b27584ca49f6077882d14b2ee075cc4c81195",
+        "lab_papers.jsonl.gz": "0650a1454ce6806d23e296ba5e7f6a25b87fbfde5c70213fd4b9da64c984c9d5",
+        "census-faculty.json": "952301d0e5158abd613e0dd029494ec6d6f54420e086bf8c0d9ec3bf8a19262a",
+        "charter": "c3bb0a175446e8405f93461faa293390b5e55fecf73aad80fe8700fd98dfa373"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/snu/store/catalog.sqlite",
+        "sha256": "7dbee35a51543c20fbdd1585dd76267d4a75c8359ae190bc7615276903b9e15d",
+        "bytes": 8568832,
+        "observed_at_utc": "2026-12-11T14:41:56.931937+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "stanford",
+      "checked_at_utc": "2026-12-11T14:37:04.770678+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "118cf5cf744ec670f8238f93cb701d746db54e435d79f3685a73dcac38d932f9",
+        "coverage.json": "489b427dddbfba306fdffde6705dadce9aafc948d603a6d3913ba51d162ded79",
+        "hosts.json": "297579c7c5bcfc49a878d5923f09a4b4cf9d54b6490dfe05eb9fb9b984dff3c2",
+        "pis.json": "606bcb9c1871af987aab7bc73b1b08c80664c471d02f32c504cf1c7e3e9c9710",
+        "students.json": "b2c8ff4a156850781e11462dafa140ec7fef0671eb2f0125acfe73e1a5fb8d04",
+        "report.json": "6df3f5189b12bd9e64891002fb9000ac57204f35aa52865f55dc00ef3aea7efd",
+        "lab_papers.jsonl.gz": "588632f7029ed699200419b63710d93fc8676502090af7a738a3b3122968071e",
+        "census-faculty.json": "f1f074d30f06a4dd9263d94fbc0f21d3612af9bd59e8968fe5e014b8f5c26677",
+        "charter": "003ef7b93af2e206f548b513f525a2d36afebb961b987a02ec88105c4044b8fc"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/stanford/store/catalog.sqlite",
+        "sha256": "ccde9f933d202727c4365642b2b58983645abeff6c7139f860a7079e28b0aba2",
+        "bytes": 98435072,
+        "observed_at_utc": "2026-12-11T14:37:26.101571+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "stonybrook",
+      "checked_at_utc": "2026-12-11T14:42:32.116437+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "317f51fad8644b2032337ff664273d720da25c4254d1c3e418703e1f20164411",
+        "coverage.json": "7de8ecad11f53e4f5e0ee51cf5a1d4ea1dc105db4c05cca9eef1d7f321aa756a",
+        "hosts.json": "8b711f9e35a4a639fbb79079290d6a66e070e9c8c440f54b155e40b4c81c93d1",
+        "pis.json": "94028cd1a6a78fae57381a8262b976ff4cb63dda1b96a06c273e88b24d614fe5",
+        "students.json": "3375b5a6bb0d28aa08dad08aa4e922ad592b55ce52dc649dde874a7594ea5236",
+        "report.json": "0fc93bb4679221b14b0b76a10457ccc7bc4b2d2e2e239bfb2ec278edc609ec75",
+        "lab_papers.jsonl.gz": "27213c964fd484ff94d0bf3725e3ac36271a7d7365d3fffe245e34eea89c10fe",
+        "census-faculty.json": "c700611d34fe3461717b442023eccaec28dcbc56eec2c258d12b35d9a72ad4a0",
+        "charter": "6751f927cd9c53f043a554dbf38c8942ad32abbdf98bf9d5cdda7e38e03e067f"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/stonybrook/store/catalog.sqlite",
+        "sha256": "05d440d97c08428d2e27913b0f121c1eca60940842b4df791716af35c703b232",
+        "bytes": 8183808,
+        "observed_at_utc": "2026-12-11T14:42:36.807853+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "sydney",
+      "checked_at_utc": "2026-12-11T14:43:04.123702+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "df767dab8a23bf903cb62610996ff2d4ca2aa4b720e1481bba484a07dc96ae8a",
+        "coverage.json": "78c518c3fa1df2bfd05684d81122f5e67e8ec2a9d865d937b9846b31954a310a",
+        "hosts.json": "a809e6b0f3a803af02b04f0be2b1351a154c1ef0e6b0377f8c88a99c465ddf38",
+        "charter": "1cfacea2792cc139a7528bc2f7f5bf1c49cc8cb813f4c673828087d07d573721"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/sydney/store/catalog.sqlite",
+        "sha256": "7956ff61e956f212b25c7d267856e0698bccb0dc5404a8c7b641f8fe8f469938",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:06.688593+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "sysu",
+      "checked_at_utc": "2026-12-11T14:43:11.858812+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "19073afc2d6f704352e90ddd77891852bd06f0ebacacdacd6e6a950912dd3f91",
+        "charter": "8bedab1486f38eb50e940db78df7ec0263ec408fe950f8f2a8f05e597a5df617"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/sysu/store/catalog.sqlite",
+        "sha256": "c64674e7d1750461009e0b461d81a9024a09ee2fd521d9438cb0e76f9ce33650",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:13.389972+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tamu",
+      "checked_at_utc": "2026-12-11T14:42:57.473606+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "1970f5d114021bc343907bd87a5e89df06e7ee67d9d5114e6eccde815e0737c9",
+        "coverage.json": "c5f079371242bedeccc6697e5d20e8ef5bb611f976ef6694a789a1f2799692e0",
+        "hosts.json": "609f0d4f5f804d164cf754a6e8deb0d31b398c30e7fac5b13da1f6457b602837",
+        "charter": "0e775142c6955cccdf648a6d7ada369dc2bbf4b8dd1180d20408232633f43362"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tamu/store/catalog.sqlite",
+        "sha256": "d5a6ca69ec922ba221fe090ecc7d83b32e85a096f2bb8458572b098f68ba20a0",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:59.531625+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tau",
+      "checked_at_utc": "2026-12-11T14:42:31.653471+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a4ec9a95ed1a5bb6ebd107355b459f5317c7feac11b955c3e56077efcde5217b",
+        "coverage.json": "0a1a701974d927c298bb674d9150d5fa08e3aa0c969e29c3cb322c43aa2df386",
+        "hosts.json": "ac791b1b5bc5abd39662a094d3b323ae8a4b75c2f8d3446ae9a226d07842f933",
+        "pis.json": "5379d4cecd7c99a8883621fd430a48085e095e0bdc2625baa01352babad4598c",
+        "students.json": "c4ca05a4867c067f7ef91e7f916bb1310ac9f0ee9f9cba9f282f89017fc318cd",
+        "report.json": "bdac344f3c9d60c1907d544542e592aee98c76f7b7462b31785d4c4fe6531a3b",
+        "lab_papers.jsonl.gz": "bb36d42407863811c4d9ba63e9d851bd98c8a914c143bb3b083e300113720fc4",
+        "census-faculty.json": "a9bfba4b17e7b8b677d3a48fa1df67af044ec4cdeefa7d3862311b078f164585",
+        "charter": "0a354abaf58491ac882e79f674d3bdedbcf0bb38edc2ec2d99bf45f5c34679e1"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tau/store/catalog.sqlite",
+        "sha256": "380f24616f5b7815b7e223f3fac9b41141ccc782df32839ef4be7ca47e5ec6a3",
+        "bytes": 11296768,
+        "observed_at_utc": "2026-12-11T14:42:35.850481+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "technion",
+      "checked_at_utc": "2026-12-11T14:42:20.777406+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "79f762171ed83a4f4948e8531092d1b5dcbe6f3d72435642d3c750c536059e7a",
+        "coverage.json": "b850522c24cb79d2565a977af3f9d395558eed25ad485992c7437de1128857c1",
+        "hosts.json": "6fefd30cf797053644c7f04c01280d493bc47e27f97546e9fbf8a5b1501afb79",
+        "pis.json": "9515ea046df49698bad81f14024e7527d3736b863fc0b0c227a8efbe0bb587d1",
+        "students.json": "54bfbe1e1a44e0dda6a7445cd309dd6d36e26b51b3ff08da0230f664cc058bb4",
+        "report.json": "f3f015ecee0cafba425efb7e63f022af2407e12dd9b8d89185563c32e73f50e9",
+        "lab_papers.jsonl.gz": "4c29b8c03ff2eb82f4d7243b29e3b9b512d0d89897d477f3df9f827cd57cc275",
+        "census-faculty.json": "b6873b7c0934c1624bd07d97726026c6f7c7a903fc0ca26f542217a1703663cc",
+        "charter": "8acd2921c90d23c5b142fcedef1a300101fd1214b8e44720c7a7afc1537b9027"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/technion/store/catalog.sqlite",
+        "sha256": "36a9aa8fd64cc4baa6c13ac293125857ee5a8b97315953c99c650e9b172b901d",
+        "bytes": 12476416,
+        "observed_at_utc": "2026-12-11T14:42:24.580632+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "toronto",
+      "checked_at_utc": "2026-12-11T14:38:19.383456+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a39b3e5176028a591d4477969e47405ad3c958c09f61154a92407808cd32a9ff",
+        "coverage.json": "7d5075e1a44d594a59fcda9e2c10271ed3ed7c171e235aade8b840a5fefa5cde",
+        "hosts.json": "a4f74618acd734e6d318cb896b2f8491ba96f6b6aa0b2a4194e5e1b357db9fb1",
+        "pis.json": "36518b818d72f044e3bd8f5d7348db7f3e3ded38716d6be54587650ac1a06bb3",
+        "students.json": "323ccdb5e6df92df4ecdcc9750876f4ec566c4b467e5eed5babfefa38e62188c",
+        "report.json": "e6c149bda8fa8022d8bfb28ee913fa26a14a383668720805e92b59fe04b3326d",
+        "lab_papers.jsonl.gz": "dbf89a819d9cf74b26708c17b3744437df55c998eedd8e0b65ff396460532a5f",
+        "census-faculty.json": "e128cfef81058a2172f12ae92e5872c3090fda9708c9b888d434a0fb758fb838",
+        "charter": "e0b474b4dd0b45dd66c2fa1a705a5249048864ae257338f796a44a0553ceb7b3"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/toronto/store/catalog.sqlite",
+        "sha256": "5471bddca73d4515cb8d14b34fbd6930f8bef9d14117d20103953ab747566804",
+        "bytes": 37445632,
+        "observed_at_utc": "2026-12-11T14:38:33.182185+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tsinghua",
+      "checked_at_utc": "2026-12-11T14:38:58.204403+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "cfc4e6d4dff551c916a27ce8bd0cc0932131f17fea60e719d4ff043ec4382bb9",
+        "coverage.json": "6787580bced63ebdd7edcdca46cc24dc7d5ceb2d51a257f5f0b0a940732b6a8b",
+        "hosts.json": "50d3ae336510448e994b7e5ff69a303326d6cbdf01a14246f7755a984f00ad76",
+        "pis.json": "0c4af94c8da4cd5cffbbda5c5831239eae1b5341cc6c19336e1bb56f07d0c5b8",
+        "students.json": "ae25c859940caa9814a8c3b124f593e3e508ca5f6c49f313248172bbedb3ba4e",
+        "report.json": "2b46ead4fb34606e164b266fd59466aeac32b0d3f707dabab328ac3b64c715e2",
+        "lab_papers.jsonl.gz": "e1ce716b47371cc958883e48a568f9391730e4953edb95084edc5c73fe1cdf3f",
+        "census-faculty.json": "d0810e00f8cc8276b34f0f2e8f8479330745f087f85f99f9a057f173a7aeb46d",
+        "charter": "5abf7c606da63321490e748a15edd80b641b88daee0683b9cb205cfc6d806058"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tsinghua/store/catalog.sqlite",
+        "sha256": "2ca0e248c262e2457651545a9cc8a1ef20621b8aaa5246393bff6a9d1d4fd080",
+        "bytes": 72056832,
+        "observed_at_utc": "2026-12-11T14:39:26.625696+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tudarmstadt",
+      "checked_at_utc": "2026-12-11T14:43:04.543586+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "4dcf522029b526d55f16d7c514fa3fba506fc446801db4c9e3987e93414ea31b",
+        "coverage.json": "a0c0f3d1b5bdc9fcc01593195443c81f001a6ae8135147c4a4e688a8337250e6",
+        "hosts.json": "069030c1d0781110ee6ad3c50b060a9b60181b3141b62dadd61e0fd1f661a2e9",
+        "charter": "f2f280e5464371632ed0c12c0ade42a2fb8cbc8fccb7345c0b6ad23e17e4d7df"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tudarmstadt/store/catalog.sqlite",
+        "sha256": "b85119d876826955f753fefacacd3c297461c75e5b03695bbc2940a7d6da1466",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:05.784500+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tudelft",
+      "checked_at_utc": "2026-12-11T14:43:13.025426+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5bf39199c9d8f10c066517dd4f77f0c19212cb9d93e9f8aadfad1de2120f9f79",
+        "coverage.json": "6626f188ac340d58d9bd61f09d99718d8a2c7ac7fe4ede5e63c54a6f2b1dce5a",
+        "hosts.json": "611ebb82cfe0d5b3b373710425c1aee8d4111fe22cfcc94b99458e6212942870",
+        "charter": "9a7dddc859c4b724d76a477fea23567d7fe7b1eb26cc562e948c60dc7015a53e"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tudelft/store/catalog.sqlite",
+        "sha256": "abb43830fdb48bea4bb5c2018d0f61db4f50fd17e41b45f1c322f24265b908ec",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:14.272444+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tum",
+      "checked_at_utc": "2026-12-11T14:42:06.993435+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5eba6c392167cd9fda0d77df81bf3ff9e8dd7eae0477e901a510af96daa56cfe",
+        "coverage.json": "ce5d1473976ea975d03b50d0e722781316864e7d9410f80627d95bdb5e67766d",
+        "hosts.json": "bb0c3f0e75db07f8ab1e10310c80fb4ac5718230cf90b93a1f008f8eed2b032b",
+        "pis.json": "4f09331dde1df1c42c420ce50761b8b084d2bf6007a05443859099369f99d464",
+        "students.json": "71d4c8799a1e80ffb07d43d894dc0b43b81fb4de1ee0589aada6c52eeed5a0f0",
+        "report.json": "98af53202a8d1b9e076c889bb89af9d7fc86d084f251657924ee285252182120",
+        "lab_papers.jsonl.gz": "c43709c12dc6dea83ce5c3ed673bc9dcf2fed165c39497b5f9898d589af41eaa",
+        "census-faculty.json": "6fe94fdb083420e2cc26df8c4b795c9c154081eb73b6fdaf46835831d87afc1d",
+        "charter": "ce54808be67e1802ceca767817582b3ba58d11237ee56440a1b24a1ef02ee0c1"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tum/store/catalog.sqlite",
+        "sha256": "7f5f0b5abead6cb3a38e7f04c043aa47d2a2e4fd380a8be75a2ad1cc8d6c1da6",
+        "bytes": 44318720,
+        "observed_at_utc": "2026-12-11T14:42:13.877045+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "tuwien",
+      "checked_at_utc": "2026-12-11T14:43:05.298668+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "328a223e5b27d7816ffdd802a3119cfbc8de94dcd14980425c3d6a1e205a8f20",
+        "coverage.json": "4eefd90aeb31bb55d7eafbd905d44c39df02605342a80487b26b23adf878b61b",
+        "hosts.json": "6427da45c4126bea91fab83a45ca5168ea8785f02b1f141d9831d7d50a5bacad",
+        "charter": "579a7425d2e88d4a4eec71e01d84b3d808b7586e609edf3e433bf5d4cffe12ca"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/tuwien/store/catalog.sqlite",
+        "sha256": "671c9aa0911fcc1fdb4ffbfb00844710aa18c12525fe0e617d29f2ea578e6bd7",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:06.803473+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ubc",
+      "checked_at_utc": "2026-12-11T14:42:57.811655+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "9d50dd790a3cc00a52d099406d76fed2500b53dacfef718b13ddce691f18aba6",
+        "coverage.json": "7e3c164f14390bf81a8f82bfb021af050e05163f364555b6f75ebb0398d950c4",
+        "hosts.json": "c1492b16cb29c4d89be351976624a744b540f3c66635fe0a726ec5a92b7fbe82",
+        "charter": "d9915464f98c719a0b72b9ce86d7753196ff6ef5afda6b56a033e299b05adcb7"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ubc/store/catalog.sqlite",
+        "sha256": "8bf4ad27de8e6a598abd042f8906fa07566297414b6ba23411dfbd4be454d935",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:59.601714+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucdavis",
+      "checked_at_utc": "2026-12-11T14:43:13.044448+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "2ab7289dd8bad5938fe0b4b084aeb74acc18caf7f3f01211f35dfdbd52eb8026",
+        "coverage.json": "9c171ffa19a703002581f6667fcf577164d9d29c60ea72f874324caf64a29942",
+        "hosts.json": "c6c6aeabe16b4df5f30add499f1d416c213a399a3f185e1a5c62417248c695fd",
+        "charter": "04aabc063d28afefa914edf47c51e2bdca607e7965e9ad7a7bf754ee8d1f2956"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucdavis/store/catalog.sqlite",
+        "sha256": "c2a3d5f066c66d5b23443cd1be001c56cf5e684617dc7eb12d60bbc54339bf15",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:14.395834+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucf",
+      "checked_at_utc": "2026-12-11T14:43:13.397041+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "98f5d31f0b347fa341179650e2f04070741e0afe3235e1901c455bcb9b7a3f90",
+        "charter": "e4d239dbe7ebece370762196c5076eaa3dd413bcbfd7d914d45690e130ac8c6b"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucf/store/catalog.sqlite",
+        "sha256": "240de96cfc7cbf237c078dc8b00e704b6c51e208ad99fe8a18602c8e9bab016d",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:14.847251+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uchicago",
+      "checked_at_utc": "2026-12-11T14:37:28.373278+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "0dd556195a27ee5c04b46d6ba1a8a22f152eb3d1ab37fa467d1be82098664499",
+        "coverage.json": "54eea11482835bf707cd9e8c5ac7374fa8ec8c93f54db9ca35c1e6938dc17025",
+        "hosts.json": "1a5e33b4dd20fdf196c208b014c5baefca18890609aca0af7b51c1ced150128c",
+        "pis.json": "1cd4330832c7d80a7c0ae3b618f49cee0d08dc6ff90254b446f5c5c4c3897f3b",
+        "students.json": "b11174e71d8321fd456c58de81192eed4cefa99e4574ba9684cc481d5603b310",
+        "report.json": "b2a5b9774515c86f986de3fb717649df39777d9c7e510b793b47538bfae3b59b",
+        "lab_papers.jsonl.gz": "d2711ec0031abed7337e6683de447d9c08b532f7e202f02be6e55de4f968fcfa",
+        "census-faculty.json": "269277f03aa9b6fb07b1b64c4c1ab375bc86b6d989d74702022b7c66744e40a3",
+        "charter": "58a9cd91626af20ca36374319bf4cbbe1352e43b346404956c6b03bc6bdee5e7"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uchicago/store/catalog.sqlite",
+        "sha256": "72bd98c5cf8c9de7910cca72ab0fa84768f0df6fa2484b12c38272b633d7a238",
+        "bytes": 22167552,
+        "observed_at_utc": "2026-12-11T14:37:37.283646+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uci",
+      "checked_at_utc": "2026-12-11T14:42:37.931067+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "63fd0c9d698d12df5f910079f2c90537fbf5792bf61a030fc3ade3713163a4a8",
+        "coverage.json": "d79ac47c00194a6ac520843391c8e1947c9d9206a86926bc44e7473e7d807387",
+        "hosts.json": "bcf7f31e974a0b72cfa1177d4725396c3ef7a364059fb87e20ebdd377238d550",
+        "pis.json": "338298f3cfa0e0845ab2836f5490619643d8a41ca526cf139a5fb042f2fc6f01",
+        "students.json": "8f319ffe5126a2b191944b96ead864db58116e05711fc5909581d3bf312b317c",
+        "report.json": "c5cb412075b87d6748a2b273817af539b9922be21b0f6bb5227a66d9bb12e09a",
+        "lab_papers.jsonl.gz": "f70c98c6c6097b8bd6ec44176876a74e7edf966a093596aaf89e6b27ff5ad819",
+        "census-faculty.json": "61949ea359d94cb34dcc45b28dc19c689d407f880864d7989160bc3977aee391",
+        "charter": "f392a41503d9780da78448e134ad85223de76c7060f700f710ec90a1ee19a35b"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uci/store/catalog.sqlite",
+        "sha256": "faa2ae288fda10071f9c060d246159bfcb7855c449a6e8cf8ec53280e6cd64cc",
+        "bytes": 32878592,
+        "observed_at_utc": "2026-12-11T14:42:46.339739+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucl",
+      "checked_at_utc": "2026-12-11T14:43:14.587426+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "hosts.json": "ce005830184962c16db744313fa73e937b4051149d995a370d1e1197c0ca3c1f",
+        "charter": "e29c66b3cb73ca3a6d25c2534ee042cf6b591200fed971429a39a5de6fd306c3"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucl/store/catalog.sqlite",
+        "sha256": "19da3986b01f981fd8b399265e880bd3f7f85d0bc09ca4029568cf5703289308",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:16.504432+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucla",
+      "checked_at_utc": "2026-12-11T14:42:08.685882+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "acb439de9637b5afc00c4a81d0414249faa2d9c2250b0b6e6062ca88ccd7a88a",
+        "coverage.json": "28448ead3093fd5191b4755acbb5d29a7b78bbd5cde4bc3eff82fd65e2ad72ce",
+        "hosts.json": "0cf6b2c939b03b262d0e5a345eb8a9345780df8d599d54891d483ae5f47dec54",
+        "pis.json": "6c28796ad7f571bcef9fe4703acf818c5333b76bbce129dc4be92bad84b82a35",
+        "students.json": "b34699d7022f573a77d1b1fa940f5851f381d864a27b4b8b4dcffac9fff95837",
+        "report.json": "a58f2fea270915d1183d484fd290b58836d7bb6011010c3825ad7310a432044f",
+        "lab_papers.jsonl.gz": "a5def829a465ffcd85fe4cf61a3599fbd152aff89444c2b1528bd2a044c051b6",
+        "census-faculty.json": "f7875bb56c24cef8c485dda883ea8ceffcb504c0d427d784aaa61c8d077175c8",
+        "charter": "e6fcb697782b61a4205639a00391427d49adf86b007feeb4ac832d7361717fdd"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucla/store/catalog.sqlite",
+        "sha256": "f748892ae3650af192233d696b562941c3b6fc654fb62ec3b58a7bf69985c169",
+        "bytes": 30277632,
+        "observed_at_utc": "2026-12-11T14:42:15.585553+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucr",
+      "checked_at_utc": "2026-12-11T14:42:37.815828+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "c22451e878cccafeb1789f9b0f0f4117574a41d1ab104df6c0ac35ccea2d5db0",
+        "coverage.json": "9a4b5216ab3ea1238d0e4649017d496b22177b4c3262f9c6b37c4ea08260300c",
+        "hosts.json": "a367933dd7c6fdf8809ce6d68dd11a8c8719bb212bcbfb15ad88b7133ecb4a8b",
+        "pis.json": "56f818c586532abdaa3abf946c87ff3729206a5439c6510d65ce5e47a91782f8",
+        "students.json": "35d8f1212c9320529dac5f94447aa56ee605915773637b6319742641f344587d",
+        "report.json": "96828a36944d5f5e6c32c22051f9b0eaf61a8e774d4e6cb1b5a06f258eb9a227",
+        "lab_papers.jsonl.gz": "94d4701e95b4eebb9826111d7d74c17d32b8fa3316d039acffab8af64bfd9505",
+        "census-faculty.json": "8bd478de21b1f314980b95caad40f9632db3563a77c54b3599e78b4c71772bad",
+        "charter": "516e6ed69bd69ccd23e54c915d8bd71a847555b9426535e222974df66261c681"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucr/store/catalog.sqlite",
+        "sha256": "e001f7f7fc45c3153772ee82f7acf3c4c6f5661b76847064904d82cd846ece47",
+        "bytes": 12382208,
+        "observed_at_utc": "2026-12-11T14:42:43.903779+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucsb",
+      "checked_at_utc": "2026-12-11T14:42:58.093281+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "8305c51c74a7bcc946a17549af772af2d87704156731e8c10176b6a40c95b2ae",
+        "coverage.json": "bdd5d8a2ad476d3f6726afd1019fb87e18a7dd0716669c0f6df64b02a72dc4e2",
+        "hosts.json": "6bd5925cacecef04f1117261613b1ce4b88967258b093b71f6931b62f68b6068",
+        "charter": "e043fb90fb52500b2c4d2411af0898049d3e998304a941addd170b28abcde9b8"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucsb/store/catalog.sqlite",
+        "sha256": "a86ea15b1f29eac41d32e584df48b7f2fb37786ddd004aac99d55609958d885b",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:59.855247+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucsc",
+      "checked_at_utc": "2026-12-11T14:42:59.544324+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "2e24b612ad801b3abf13050544689efaba55f9d1dfa3bfbc50977b4ee220f315",
+        "coverage.json": "0b81de2c1eab7ba979be108f656186785331c19fe1167c02e226d882f67edefe",
+        "hosts.json": "e4a78aac7603da10bc0253cc9f2e4a97448657a3e874eaf1f099b0040ddf71cc",
+        "charter": "8f77f2fd4402e0b8dbe5dc9aee8190927c6fbe92bc124ba331673622faaf7638"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucsc/store/catalog.sqlite",
+        "sha256": "6aafaade021eacca80fa2f132dd23052fb47e4c131c7a14d209953e77497d561",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:01.213472+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ucsd",
+      "checked_at_utc": "2026-12-11T14:40:23.295496+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "08c566a4ffff577a9faafe590d3e152f0a5c346e87f3c1202a9c41fc9465d763",
+        "coverage.json": "57a0a244bb4aac14b3da7d3125e2059534dd082f89e4c34bb1c112c5b5cc8fed",
+        "hosts.json": "3f8d43c26c77e83dfe8ebdb1e02708d495d188658419d88eaca13c12fa295285",
+        "pis.json": "d5d1c76ab80c23119de828705a0592e6475ac6a4ce8438014e93276ca981dc48",
+        "students.json": "07c7b9bcfdf498f95bfa9dd3921514fb7be3479103008f3370580b937514bfc0",
+        "report.json": "2ebd59cce6a1d108b3865439e9e8d6b319e8c4376725286cb901c3d2a07a06a0",
+        "lab_papers.jsonl.gz": "8d594e0d067a5dbbb0c4b923a865b614a21fce4d665fc70e7e865be779ffa15c",
+        "census-faculty.json": "f57770c054f2489fdd3c830a5cf1f70fee5832cbc4fe28204c1888ad2e9e2b3a",
+        "charter": "74a81dbc12a3cdd8c55ae0ea1dfe006fa73be48e5181f9bbeb16536d6d9b5497"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ucsd/store/catalog.sqlite",
+        "sha256": "782fe051bb791043242fe6608c6e4c95960fd6c34fb9c7127e8bf75b1ad0f85d",
+        "bytes": 64106496,
+        "observed_at_utc": "2026-12-11T14:40:34.169240+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uestc",
+      "checked_at_utc": "2026-12-11T14:41:11.710342+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "afa441b18b652251bc82c1c1de0d7eeb76203cb1928bfc072a3f3544143c328b",
+        "coverage.json": "425c787476e8c4162f7de1182e564cf5bb2b5cbbf99a70477c1ef7f01d05c6e4",
+        "hosts.json": "622461a0ae700f9ce5362dba024aaa647b5a05c3d245e824fa2dc619a8e1703a",
+        "pis.json": "be6a745c277d634e54e36758772234966e65a54a0bfda218dd241664d961bad5",
+        "students.json": "7eb107b922112e5ae3df07fd53e5e4efb4aba9286a1514f4ceb1348d3e0d4224",
+        "report.json": "213cfd59bea235faa9ae14f5ca94950d117011fefa70c4cb1766eb599a1e7d07",
+        "lab_papers.jsonl.gz": "188706d81307e84fba9d8c2288bfc3e59424b8624c342d709f714268b597cd81",
+        "census-faculty.json": "f194f4e48df1364fa275e6dcadc30cd96c57ff207d3d7b276e269c45ff303fca",
+        "charter": "fda0906f6153f9bdaa8721c14a86abc5c054c145a5892d5a252c03b877412304"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uestc/store/catalog.sqlite",
+        "sha256": "eff2225a62d6c9ff77e6ff64e28cb7228f2136de091f2e70a3d3c12ced385aed",
+        "bytes": 35262464,
+        "observed_at_utc": "2026-12-11T14:41:20.169887+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uic",
+      "checked_at_utc": "2026-12-11T14:43:05.926117+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "16b864d3269910d7df2e957c314fc26d1d1649063ed6f132571070e1dd727a77",
+        "coverage.json": "4a582f3b73bc7a7ee5033f2269e10152bb44ae80eee257054ecef6a320f29aa8",
+        "hosts.json": "ed14f10e34cd26b61d0632b446c024a6ec4d679e473162dfc9d85cae93a6faf6",
+        "charter": "66913ab19394c442352885d954d1f3f129dba3101b716db5fe7f9cd80ca52d25"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uic/store/catalog.sqlite",
+        "sha256": "cfa36d8131f72465cb1d9f0d6125849b8ae4dc1806ef584ba27e535ad27e59b5",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:07.496751+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uiuc",
+      "checked_at_utc": "2026-12-11T14:40:02.101959+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "2b49e226e073dd19f4ec1ac0f57ab7c7a2a166cb7322595195d2572b66af93b2",
+        "coverage.json": "54bd05ce5ebf1bf54d070e487bcc5f6b710a9e0d515113fb1af85662e784ccc5",
+        "hosts.json": "50ff76ef7b0b6097d8def683cd66d616ff159bf9f107b070cae4aef7a1f69760",
+        "pis.json": "c6a26bfbf2238a6484a1ca5f387478d0114a4d5b5fc962b97622ccad3e010193",
+        "students.json": "9c695280a0ce8950c4289bc2857c1ecdd25a25fdb1f5873268270060c1a88ae6",
+        "report.json": "786c7d461d6a2db08afce4e6542342a7f2b7554311fcd8a3f736b403ce4268f8",
+        "lab_papers.jsonl.gz": "dc1e808527657bbdab18b90bcd2d2b236c0b6313e3e51631a82f71e3960eb58f",
+        "census-faculty.json": "bcc48306374785b9ef25b52947e6000c18f43c0e0431e08138dcdddf542f0313",
+        "charter": "4999b399cc22487705b035c760cd51b7a43f3c242113bc69d88c0ebbe3026ae3"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uiuc/store/catalog.sqlite",
+        "sha256": "e0c1452423313ed8c12bb05d710ca3761443f9b3191a7ec7bb6b56233692b07e",
+        "bytes": 67366912,
+        "observed_at_utc": "2026-12-11T14:40:18.340874+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "umass",
+      "checked_at_utc": "2026-12-11T14:42:26.687397+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "41731bc22ae2c4046bca09fd59ec31fec79571334e5b30b47c2cd43342db40a9",
+        "coverage.json": "a49825902856f13e232d5561224da9684d903e4ef289b4f8649be13ed2027702",
+        "hosts.json": "55fceb5fb5aaa0b98261ad2767663be14534be21d4d8d00480e20290bcdc70d3",
+        "pis.json": "5d1b18b23491dec56e6542bfd8cb9573496f30444335e9f9a341f48fdafa0ec1",
+        "students.json": "e1272cc3c71f750337e6e49a60fa14dab22ca489bf58b3071fc138aa032e64cb",
+        "report.json": "ba378bc5157f052aed841d9a01e9a9f7f71ab5c0572caa7d289bd914c6d495f0",
+        "lab_papers.jsonl.gz": "c3fa98ef58bb7beaf45c7531396bea06880183f795beaad53c6a134de71a41df",
+        "census-faculty.json": "8cde59d3be73a5af60baf0e514a6d1f9bafb4a1bf23276b8b7bca8b5cc53f3cf",
+        "charter": "560dd352be38a8418090d19021580bc907d2a9dcdc2bd109ac811e1c984b517a"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/umass/store/catalog.sqlite",
+        "sha256": "ed4775af82a743f1a35a248dc3a3463d3ac5cf153aaf78892a4010b6f877304a",
+        "bytes": 5427200,
+        "observed_at_utc": "2026-12-11T14:42:31.220473+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "umd",
+      "checked_at_utc": "2026-12-11T14:40:42.641324+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "4105ad7fa68779f3f3ef80897d7c0bea89c28c04dcccd61cb13252955ef43273",
+        "coverage.json": "a76a84c5d9a54717ebf4499fa5c8e06813b08b334a5f9a9e79dcb5f477444837",
+        "hosts.json": "7ca97bcbf9b7b1310c678d572ec2179d882ecc32fad87f66094398f94492aa99",
+        "pis.json": "fa7779a80a59cd202ad388b821e83e849373d61df22e76ad7c3cdef62a8f8cec",
+        "students.json": "37414a63e183d5471bdfeb33416f7ab5fcb364749172e3bede923dae8a02eb71",
+        "report.json": "5f12f7f1441cf94ad8c2076af258408d9e5e3dea581c9aad54a29d9240d8b931",
+        "lab_papers.jsonl.gz": "d8a31539bb01e7ada05e80ed15ca4b97a6156a7f8176f011e572bc772f537a95",
+        "census-faculty.json": "ed6e566f1a46a2914d03515af1b2ce122fdd4b984206ad26e8eaa6f6c149a30f",
+        "charter": "0e58a51de8fbec428be53b40ecd3c87fbfa68a11c8512a0d403812974e79ab8b"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/umd/store/catalog.sqlite",
+        "sha256": "58dedded669de172b147b548d4d7ff2387ee7a8247ad9bc8486e538c120767fb",
+        "bytes": 27041792,
+        "observed_at_utc": "2026-12-11T14:40:51.431724+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "umn",
+      "checked_at_utc": "2026-12-11T14:43:14.708266+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5f19d7823ee14b7f9f453288b58e08ba181a5c9bdf44f4839c35aaadd40d02e5",
+        "coverage.json": "a5aaa3d8c47d6b2df400fb74f1c21ddeee05e2afffa4f2c9670138602540de0f",
+        "hosts.json": "623dd8330b25db8f4710b8f28120c71c51f3d5c6e860c18ac979bdc64bb3e5bc",
+        "charter": "2c1ce5a63716b8b3d6ebf7ee4fc2148307fc628a3d8003440e221f3ad810bf11"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/umn/store/catalog.sqlite",
+        "sha256": "09102b5d02ee26df5e1e595e09e789dd26548223704c097a01edd40e196bf033",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:16.325311+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "unc",
+      "checked_at_utc": "2026-12-11T14:43:06.698310+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "74882bc87bd0562d7c94b9846c76090f4e225c92b601e3137499f1ed9020af1e",
+        "coverage.json": "744f82b31f149ae49f64656592768d0b48cb41c87a968ac39d1196bbae40d877",
+        "hosts.json": "837a6f6103b7b94aa6a54cc6b016bec58dee84c1a5770f7092f5ffa9a8594108",
+        "charter": "e1b30c4733c83977a43297e01b232f361aaa76d9d15a3efd3acd3c7f2ff457d4"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/unc/store/catalog.sqlite",
+        "sha256": "8c15b4ade3a0e4ff4787759868e6af996a709b446b39f86855d490dbff1b9d2c",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:09.071359+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "upenn",
+      "checked_at_utc": "2026-12-11T14:42:09.543042+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a5966a6c6ebf3a927b34aaa5fd35e0d9d9d44670753c02e9679a766693a432c9",
+        "coverage.json": "ae32f3537972e417dc27d02cda55a1cf7b20f07d8c76ef4d9b74dba1ffefba5c",
+        "hosts.json": "8d8dd3e082c91760ece54a5bb2eaf186d15491c78e8b2adcd50880dad5216156",
+        "pis.json": "442f388ff0c4946af1edcd3b7800f0e6a8aa996f85ea0eab92c65f740d5800ab",
+        "students.json": "8e1c7654bcf21c236edf238b0fa58945e9f877cbe8bd0442523ced91c68940da",
+        "report.json": "b155d06af08085b6c18e660e084bd72e14706bfb398fd07cc752cf6de909f8bb",
+        "lab_papers.jsonl.gz": "669b7d1c4746a4628428838270faa55e7097d36143be0390931fea51beefb02b",
+        "census-faculty.json": "29d22cdbb27653333909dae81b7386bc69a7786fbdc3236c8ba0e3a3c0d0d5a4",
+        "charter": "66743bead44c496961da84d3783730982f0b33fc655e6e50215bd230788d947a"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/upenn/store/catalog.sqlite",
+        "sha256": "0c0ffec1d7302768fe98d98f8a2f0291bbc92cf62f2ed9548831f4fa93c45523",
+        "bytes": 23085056,
+        "observed_at_utc": "2026-12-11T14:42:16.833530+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "usc",
+      "checked_at_utc": "2026-12-11T14:42:30.353352+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "d3b9b36621abc03886e80fe9c1999b72b96d7160ab10ed97bf5c5530bddf9137",
+        "coverage.json": "32cccec6a60d2c68bf0432ab6f85fb3a94f74f9de49648ce6ddcb84966f60ea1",
+        "hosts.json": "6f6f2c370531ca781669e9f78be3bf1422dbcf5a187003698822be9cd262f2f8",
+        "pis.json": "1db9e2b98e4dcb2ada0998191b67e97f3770d79f1c2495b556424ba551de8853",
+        "students.json": "426a3a31756df340026e4b08eece027228042d05da58c34145d0270cf3492a3d",
+        "report.json": "49ada9ed6527f4acf21db68d687ca1d68e9851823a7c38df72f067e145c769d0",
+        "lab_papers.jsonl.gz": "e2a232a45a79220f3a37ed5e5454e5d377cee7860d13cf54dd2b0ef0b8f8348a",
+        "census-faculty.json": "7e49d651cbc22b42c54d7bfb8dcb9306c132403ead771afc741d8cb8ed2a3274",
+        "charter": "3e8c3d7b492b5f439c5146fae9fa8b168a134a4199186117e0cd2f2bb77a138b"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/usc/store/catalog.sqlite",
+        "sha256": "5624929cfa7c29f12351a42ef5158a86686c74f331a885a9de5f0d604fe6b5f5",
+        "bytes": 12169216,
+        "observed_at_utc": "2026-12-11T14:42:35.931907+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "ustc",
+      "checked_at_utc": "2026-12-11T14:39:37.247788+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "05f2d7dae91187a4db8d29e242131f4a0a7141ab1ab2f7313d559e067be27365",
+        "coverage.json": "8128e6038827f3359f8e983eddc26dd2b3446eec0e4d62363a188bb5f3b8cfcd",
+        "hosts.json": "4c37f743ef39def251abfb5b796f883d46bef939a4a11645064626e7937da4f2",
+        "pis.json": "9befcfb6cd4777fdbd7189a598e3c38b285fcfd32f0541146638ce16bf485ec8",
+        "students.json": "1d02a2e9ddbacf53b6ebc48386be4aea6b0da63cca6b02e42b82e7cdfc36f8d5",
+        "report.json": "185a18e15906be8b8748a8a5d727cc0d675a1f2d0141127c54b6f6965767e9f2",
+        "lab_papers.jsonl.gz": "4699afc47ad3007d4a9608fed9535899d25e36b84cf66c7a2f4b23abcc853b9a",
+        "census-faculty.json": "1e769cb7aaa636103faa259ad4feb1d09ef4989ff1959505f8a906d99de847ba",
+        "charter": "64fd0660d497ee4520e821ddc6f102503ce6026870a620830ac7f47f7ebf2538"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/ustc/store/catalog.sqlite",
+        "sha256": "87fa1077b52c62137e0502ff451330d0d984bf497e632852fc989e79ed4d4f24",
+        "bytes": 31911936,
+        "observed_at_utc": "2026-12-11T14:39:45.664027+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "utah",
+      "checked_at_utc": "2026-12-11T14:42:52.728830+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "450206aaa425dbc7dbf550983e7ac2e3095e5cb302cc5e8f501b1d2b3d6c407f",
+        "coverage.json": "7073f7f9d38cc2e21b924db5c195d121002389259d0424365a8a9ca063aeae05",
+        "hosts.json": "9f76222b157e92b793aed0d5289c39cbc6c1baa70d71691da0d03a6a86da8323",
+        "census-faculty.json": "a476b89a4392cac3991f1866d8e985aafe089d5671841bdc55d36a38a1ab4c13",
+        "charter": "755c422322811733dd136d1efb9429a425b982b53930c3358a14136856405fa7"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/utah/store/catalog.sqlite",
+        "sha256": "c3f64cc58bd45012b716a2afa2262b8b70b32bf5ecacc1e9a6e8ac8c56d16502",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:42:54.711128+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "utaustin",
+      "checked_at_utc": "2026-12-11T14:38:48.557661+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "ca42b3fbaef47fff7068d9356c791ee7b5671baff4282aa9aca64e625ce2627a",
+        "coverage.json": "03a3a71b571c9599e1a07d6446003819ad47d90fe4ed682d146fd65580445df2",
+        "hosts.json": "c790ae2a7515cc1cf490a8556fa4179b7d4690b7e1db485b87d0e99d05da1fea",
+        "pis.json": "b7e32544897273f1fbce274172ea4ce933387289a6249ede0e20776ec5f9eb49",
+        "students.json": "65e77072164d706bafca0412c3dd4cff919fe5f2516e9a6f743bbd46e892c89b",
+        "report.json": "222e50743ebf1efda1a42b677528c31e2bcd9a33ff51c07d5dc217328ae1e7c8",
+        "lab_papers.jsonl.gz": "32347b5433131240bc1d76fdd5c85515f740afadd07d7d39c01e9daf418d2c68",
+        "census-faculty.json": "9e925b3af9bcb449c9f98465386b0589cb69b3f89a78f21f82c0b98fbd42aeb9",
+        "charter": "b4227a52e23c444ccf8a7d6be24785bc59ba996e935c1f695295ef33b426a13d"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/utaustin/store/catalog.sqlite",
+        "sha256": "33e874b40d81d36d7465a2d65c86ae878902430541c9fa0bd1460e550d4f3551",
+        "bytes": 29306880,
+        "observed_at_utc": "2026-12-11T14:38:54.489383+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uva",
+      "checked_at_utc": "2026-12-11T14:42:45.778651+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "f442f0ec6fe7588576413f32a65445e07cff0b035ccbdc30a09f9a7a792158e8",
+        "coverage.json": "b1bb3195766ad6c24a8982dc7395b1a4361947a022b847a4e2ec703774f79582",
+        "hosts.json": "2a6d1c9ce7268b8d7761647ccde8a5d09753d9434dad399c50a3cdcdcc88b82b",
+        "pis.json": "9af09efcd260a2b959b26fa583f1435a0a911c3dd105c7c26062c4e40230c418",
+        "students.json": "7d72ecd876e164bd7d2fe3cc33a379f2b62bde22d3c13ad6a960ae692517cf70",
+        "report.json": "f5cbb22d837ceba701ab15aa3c03ca6c442f50ab99547b0761d9faa3cb9180b6",
+        "lab_papers.jsonl.gz": "f86219a3140bb56304b344c974d10500b05abe4921ac040ee97870129cf1c807",
+        "census-faculty.json": "3063c8788d5c6ab761a0de7db645388f921c959cf09b22654dedb9cea3398735",
+        "charter": "accd5aa99edfcb42a3f058f01e05f6d4b64d467e49d10ffc899c6275221738d1"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uva/store/catalog.sqlite",
+        "sha256": "bbaf395c0c260d53b1b39a781a7bdbb68b42090779c1b526ab8ffd2509d76b6c",
+        "bytes": 4640768,
+        "observed_at_utc": "2026-12-11T14:42:50.378120+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uwashington",
+      "checked_at_utc": "2026-12-11T14:38:22.558118+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "9e024fc7b3261fdade3374d60b8e484f1846fc5a3f080f710f3ac0400efcd60e",
+        "coverage.json": "8aeba266c624d69870e4632b10ab99c530a1c826d309ded323fb4e0f14152300",
+        "hosts.json": "f878f81c56b27dc4b50391aaf1d0242d8002deb146efeb90c0846ea7a06fd8b7",
+        "pis.json": "d8cb25b470308cf5181ea74cda73f3a3e4f0eb4ac63914cf6eec6a7793695892",
+        "students.json": "0e9e903cf023afe939fea231a1d3fa4e4c64123d8d3a3c184b39f8c3e7539dd5",
+        "report.json": "37ba71558a1b88f9414067fd8ea6e6968b9f926af21fc993b54a5be2c3ba7002",
+        "lab_papers.jsonl.gz": "c1e9831affc28c42e3d0d615e5bf8dc6091cf999d784dff12a4b32f7b349c69e",
+        "census-faculty.json": "fcc1a37ba4bed0b5e34107ef45df25c6816f82fc6f1de134e4267cdd5467d356",
+        "charter": "58ddc1d366c2f71a9d2b6da814228daec5b65bbd9ff0b176bbc1180612a55fce"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uwashington/store/catalog.sqlite",
+        "sha256": "11e62edc3ce4aff71984a3ac927c41e166ef08ef4cfbeb95d5b9911f57ef4767",
+        "bytes": 41975808,
+        "observed_at_utc": "2026-12-11T14:38:33.243373+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uwaterloo",
+      "checked_at_utc": "2026-12-11T14:42:20.180163+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "972e059a6bda88c34ce12f51c2d17d4b1a7258518256021e472f5a1eb3715d45",
+        "coverage.json": "99f9104d68720cb00778a058515bcc33634044e5672eb68996f1d2824ad6b5e3",
+        "hosts.json": "39467c8954adbc304904c0935ec947aa83bd8b566906e0f76c429e4ededc8e8f",
+        "pis.json": "c7965b403c700b78888d4161619be1e84bcadda3e6d85a18655fde4590a7fabb",
+        "students.json": "c8fe5d66fa54619ce160144602bbaed596e03d0fa1afc997feaf5e26d15f5bd9",
+        "report.json": "e684e6deb2c1b4882bfddf1368fc3dd090ba7681cd709229c968363ec2f5f1f4",
+        "lab_papers.jsonl.gz": "36e04c7d8ac8544021f753e67e2a01f93517af30618252d6053f23df22c4ae54",
+        "census-faculty.json": "04c52eea59de965d19c61464386c59093a7e12b25a6e41e1a231ea05790c9145",
+        "charter": "87451bdf448fb067bd6e55e5e5e9a9b7fb9d46795c9c966f2dd902b982ee62cf"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uwaterloo/store/catalog.sqlite",
+        "sha256": "376f0bbd3d14351a4abc71293aaa60ebe22c475a8974bc6211b30acabba3edbc",
+        "bytes": 9068544,
+        "observed_at_utc": "2026-12-11T14:42:28.514705+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "uwmadison",
+      "checked_at_utc": "2026-12-11T14:41:57.971514+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "5aaa0c95488081ac225d529d746ad38e2a536d4a262231173034b55a804c5351",
+        "coverage.json": "ae9a74817b32b00d365d0847e5177c7c6305563ed980cb3bff0efd1b1a4c0c54",
+        "hosts.json": "ec2b65d58e038ab5dfaab544e36f0efbbfa08d9eeb981b7fd6ecf9511cddb69d",
+        "pis.json": "c17324aff1e2307bc766481a357602db471f9b7a1c9006fb98880da33cf0d41b",
+        "students.json": "8c4d91a06b214c342b0a8234f8afa05e8248196a450c491c4f762c4d817241c2",
+        "report.json": "f4be29a361ac046bc6f0583e142cbd17524721a1fd7e1d57c0b2165e3a09fece",
+        "lab_papers.jsonl.gz": "d21119f7388f7e5cbc038e7865419db45220fd572f0eea9a2b1ec6ba8e897517",
+        "census-faculty.json": "53c45a881a219dd806a1b0ccdc258be7cf82156c6c1035a746aa0f51bf19abd2",
+        "charter": "c5fdba9f0357d53464cea061eabc122e8fa1d99ebd92a13df33856ddf9744412"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/uwmadison/store/catalog.sqlite",
+        "sha256": "882c6bbf5b501a53052b67a18213b232a261b7520c4ca0a6b4051b8a6efc57f7",
+        "bytes": 34979840,
+        "observed_at_utc": "2026-12-11T14:42:05.208296+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "vt",
+      "checked_at_utc": "2026-12-11T14:39:18.311621+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "2a53c212a9ff64078f164debda3651d5e8cfe0f2f52d978232ca321c244a408f",
+        "coverage.json": "c8255c0123edbb87bc0b8908a199dfa9dd1afda194967b63527267bdbef46e37",
+        "hosts.json": "e5a0bde8bd69ddbbe386dd306dd97e215204b5ff8fe5b4c4da6aa319e1f0648c",
+        "pis.json": "01d2b5c921a6d38a7cf1cdbc950b566ddffc4c8b7d16fb9fabc164972037ec73",
+        "students.json": "4a4b17d9bc9e2147cf006fb36456b54bab1be6076936e46fab958033d445df1b",
+        "report.json": "9eb5daa25f61a665303a3d301f5ec3d27f980e69962bda850b152d6f6b44bc3a",
+        "lab_papers.jsonl.gz": "4776d2addf96aba2de77ad279545a624fe16d1fe67ab360f5adb86eff98090d4",
+        "census-faculty.json": "3b41877bdd4596e916f9bba93db4f5cd05e2b002c5e2f8b56b0e21a4e2cf94be",
+        "charter": "180a8dbe31e69f93e160989eb72d5bc2469f74ae0335e5be895be83e32e0f2a6"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/vt/store/catalog.sqlite",
+        "sha256": "1f879da3f67e0087a1587a9757183006f6aa998ba4c560e43e80b3dd8402ae00",
+        "bytes": 17629184,
+        "observed_at_utc": "2026-12-11T14:39:27.614223+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "washu",
+      "checked_at_utc": "2026-12-11T14:38:01.871563+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "6b679bbeebfa1007455a0336846384d4b01307dae4c225bc89ce69b12d535357",
+        "coverage.json": "e0622072c990d0992d8418161db24f2c2cd8184d8c9e1583628fdec5d201f389",
+        "hosts.json": "f15428135e103bb69b0f892b415ac68b91137888a948735c5069964894a14d58",
+        "pis.json": "ecda24432273d2e7528588faaa327fcff4929b8278a718d8f4b283afa126ce38",
+        "students.json": "8735e97ed5b0f39ce2ce9287815d684530a858db4b2a396dd89171a85e06838c",
+        "report.json": "b7ca3b44c7bbfb4f257f411e27eacb5ca99eb7ea7a1b0c10930258e5f4708ffc",
+        "lab_papers.jsonl.gz": "12be6422e305a845d87d44c99ce0a951805f2739cfd7fecc3c747aa524908adf",
+        "census-faculty.json": "a45d56325c90f8c81195ffa50a69271a2e300ae590be34c657a8bf4a6fd44404",
+        "charter": "8d6d267b54f276edc28beef2bfd4f16a86c6ca53d3badde92dcb80ded7db75e2"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/washu/store/catalog.sqlite",
+        "sha256": "59858b8dcb52b7bd0962ea8e63602ea77f7ea9f5d72ef092101c38768274cc5c",
+        "bytes": 10973184,
+        "observed_at_utc": "2026-12-11T14:38:07.314737+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "whu",
+      "checked_at_utc": "2026-12-11T14:38:25.712784+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "56bcbe23902ad9e4f5fa85fe6eb5b92fc1553507d603c180ff7939a2646287e9",
+        "coverage.json": "db300bf5676b4bf96991bb6c9b23b40e0902253f648cf40564dbc1ba21e1e555",
+        "hosts.json": "ab158a42f9df7c4c9ece64956f0245bbd15b1fb3065284ad81b067d2a23ebb24",
+        "pis.json": "4174ec791c643cbcb27d7f4d950768ef1a15cf00421d3345c0d194323e891adb",
+        "students.json": "0f3b4602643b69a378a43e0321cc42e98323e9c03f970d77ac914aabfd406b62",
+        "report.json": "698cc2887cdb7771a8bf9c1b0cf691c0aed71ee56c33e5a28b6314f3f73e9feb",
+        "lab_papers.jsonl.gz": "a51197a24e720dad88257fd09e61b1e65f1babb6df3f07e8d2958a9c3fd44cd0",
+        "census-faculty.json": "a8343261d08e3173ea981a5520df5b09f63e41c9f92031f5f31ffa5818ac8d3d",
+        "charter": "ee6fb0c905a84bcb81ed74fcfcc7ed5c8d4b87de9b0e10da9106405740c5f9c8"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/whu/store/catalog.sqlite",
+        "sha256": "11af553e2d92c92a41b8756e2b5809f9eb9693b70de15c3064a63572fec1e659",
+        "bytes": 14307328,
+        "observed_at_utc": "2026-12-11T14:38:46.029272+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "yale",
+      "checked_at_utc": "2026-12-11T14:43:06.816114+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "a8b4c986a4837917781148922f841cb1791da71d74f37a57e63dd2d208492cf1",
+        "coverage.json": "9d4a2f83fbde31c05cc14f1c391f70ac3cd755464e718930b5c45bac550cb40a",
+        "hosts.json": "99ddac55fe9846ea3c5fcd43147b38b9bda610eae6fda8ef8a54c8a022b9c598",
+        "charter": "a8b1664e2bfc53c967c3e1ffdb693212b249544f3a4ecc807193a8f99476f2dd"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/yale/store/catalog.sqlite",
+        "sha256": "1d02365c1e7c355db155615663e75ecb03c875657ff60daa347e85ddae8a8e6a",
+        "bytes": 94208,
+        "observed_at_utc": "2026-12-11T14:43:08.807518+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    },
+    {
+      "school": "zju",
+      "checked_at_utc": "2026-12-11T14:41:15.715606+00:00",
+      "measurement_code": "0d1ff4dc4db3e4a4769c7a2a5bc2addded08cade",
+      "source_sha256": {
+        "rows.json": "897a73704c3a9e7afc7f1e6ea27ae1b5201b1116642588ff9975eca876756832",
+        "coverage.json": "d742c506997a0980b2530832fdf5296e01dcad078b22aa530e5936a26e821e84",
+        "hosts.json": "c85ff1531332049fcd235c56e609b09f7f242ec65ee9478ee71d42b80f1302f5",
+        "pis.json": "cb09a789394fdb95b144bb79de9e96804ac09e6c00749ff7a0a8a8e9dbad72ce",
+        "students.json": "647552ea016171e45610ca2ee4f1c6f2528f3ea2090d9d0c4696b85edfdfe390",
+        "report.json": "f0e66fdcb8f4be288f36b9ba46798afe3f361e6df92b2731a7e2554f3656520d",
+        "lab_papers.jsonl.gz": "1b87f52fae1e2d81ac211aadb25e5375bdb95429026e2c1f8a2e5534fafb1ade",
+        "census-faculty.json": "b4596f598a4190a076fa9708058e8898e5cff30eca9ae306fa125a107a9bf9b8",
+        "charter": "e3cdf4864530d89339d300cbe50e86cc62675e1b7a6baa230e3b85341979bfe2"
+      },
+      "catalog_snapshot": {
+        "source": "/n/fs/resemble/homogenizing-science/schools/zju/store/catalog.sqlite",
+        "sha256": "7f1c92ea2f411d8624e6d20b314ce5d579f5565904f9dac93a9cdc88d5210941",
+        "bytes": 26607616,
+        "observed_at_utc": "2026-12-11T14:41:41.886425+00:00",
+        "method": "Consistent read-only SQLite backup; original asset paths retained."
+      }
+    }
+  ],
+  "artifacts": {
+    "table.md": "e320e38de7cbec77cf3847e4c242211bc8a93ddb1a12c720dd83656570b26f42",
+    "table.csv": "a5799f47ba1d7f173cb859f3a17f9ee1f17d10a1f1d35c36c280123a44fc6cac",
+    "table.txt": "2338460e820dae232aa36ad6a5458398b5901f0728ff53310bedab8d824ab7d7",
+    "snapshot.json": "b941c60cb169ec421d74cc96d6e50756b0b066a067bdaf794889076e514399c8",
+    "snapshot-ranked.json": "b4699877ea8ae26c7765ff1699afa66d8b93bbfc24c231512b18ae6b02ec09dd",
+    "onboarding-snapshot.json": "2292a8561846d6d263c3660136d21f837915b3637ef68839591af8d7401e3549",
+    "validation.json": "7703cb23fcc21e610c5919db5a1774c78838f55e9589f67b12337a06a31bc6bc"
+  },
+  "validation": {
+    "csv_and_snapshot_consistent": true,
+    "native_inputs_stable": true,
+    "exact_copy_denominators": true,
+    "gate_evaluation_errors": []
+  },
+  "source_policy": "Canonical inputs and catalogs read-only. Counter and quality-cache writes isolated in report output. No faculty admissions, native builds or releases.",
+  "interpretation": "Stage 1 source presence and historical roster-year completeness are separate. Scientific coverage is unknown without an admitted native package. Live and code-discovery observations retain independent baselines.",
+  "changes_from_0929_checkpoint": {
+    "stage1_pass": "93 -> 94",
+    "incomplete_department_years": "869 -> 875",
+    "note": "Renmin now reports 11 incomplete department-years rather than 5; no gaps waived. Michigan host receipt changed during the run and its final remeasurement passes."
+  }
+}

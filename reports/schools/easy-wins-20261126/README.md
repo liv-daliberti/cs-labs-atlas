@@ -2,6 +2,8 @@
 
 [All-school table](table.md) · [CSV](table.csv) · [Machine-readable snapshot](snapshot-ranked.json) · [Validation](validation.json)
 
+**Original first 100: stage 0 99/100; stage 1 94/100; full historical roster coverage 40/100, with 875 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 104 and 97 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261211.json) binds the measurements, source hashes and generated artifacts.
+
 The table now covers every configured school, with a separate, fixed original-100 subtotal for the overnight stage 0/1 work. Each school shows stage 0 and stage 1 explicitly, alongside **open / partial historical roster years**. Stage 1 tests whether each department has a roster source; a passing gate does not mean its historical roster coverage is complete. Open and partial department-years receive no historical-completeness credit.
 
 Available native packages are recounted using the established PI, student-role, paper and home/website definitions. All stages 0–9 are evaluated for nonempty native packages; schools awaiting a native package retain unknown scientific denominators, receive provisional credit only for evaluated gates, and list later stages as not run. Existing source co-reference warnings remain in force. This report does not admit faculty, rebuild scientific packages, or publish a release.
