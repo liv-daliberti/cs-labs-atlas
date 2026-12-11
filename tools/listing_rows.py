@@ -948,6 +948,25 @@ def reconcile_archived_pagers(cfg, cov, proofs):
                     break
 
 
+def check_retained_source_identities(key, proposed):
+    """A normal rebuild must not silently erase retained source assertions."""
+    path = P.data('rows.json', key)
+    if not path.exists():
+        return
+    prior = json.loads(path.read_text())
+    if isinstance(prior, dict):
+        prior = prior.get('rows')
+    if not isinstance(prior, list) or any(not isinstance(row, dict) for row in prior):
+        raise ValueError(f'{key}: existing roster needs review before canonical outputs can be replaced')
+    fields = ('dept', 'year', 'half', 'capture_url', 'name_listed')
+    def identities(rows):
+        return {tuple(row.get(k) for k in fields) for row in rows}
+    missing = identities(prior) - identities(proposed)
+    if missing:
+        raise ValueError(f'{key}: rebuild would discard {len(missing)} retained source identities; '
+                         'review isolated out_dir outputs before promotion')
+
+
 def main(key, out_dir=None, live_manifest=None):
     """Replay saved originals; out_dir keeps a review separate from live outputs."""
     cfg = S.get(key)
@@ -1087,6 +1106,8 @@ def main(key, out_dir=None, live_manifest=None):
     n['rows'] += len(profile_rows) + len(dated_rows)
     for dept, year, slot, status in live_coverage + catalog_coverage + profile_cov + dated_cov:
         cov[dept][year][slot] = status
+    if out_dir is None:
+        check_retained_source_identities(key, rows)
     output = lambda name: Path(out_dir) / name if out_dir is not None else P.data(name, key)
     out = output('rows.json')
     out.parent.mkdir(parents=True, exist_ok=True)  # listings/<key>/derived does not exist for a new school (UChicago friction #12)
