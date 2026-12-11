@@ -3,7 +3,12 @@ import argparse
 import copy
 import hashlib
 import json
+import os
 from pathlib import Path
+import runpy
+
+runpy.run_path(str(Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py'), run_name='trusted_school_web_bootstrap')
+import atlas_paths as P
 
 
 def digest(path):
@@ -13,7 +18,7 @@ def digest(path):
 def main(args):
     assert not args.out.exists(), 'Keep every previous operation proposal'
     source = Path(__file__).resolve().parents[3]
-    target = source / 'hierarchy/whu/reviewed/census-overrides-school.json'
+    target = P.reviewed_path('census-overrides-school.json', 'whu', code=source)
     baseline = json.loads(target.read_text())
     population = json.loads(Path(__file__).with_name('population.json').read_text())
     needed = {name: set(baseline[name]['unproven_years']) for name in population['people']}
@@ -37,12 +42,16 @@ def main(args):
                 pending.append((case['person'], evidence, reviewer))
         else:
             assert packet['baseline_reviewed']['sha256'] == digest(target)
+            approved = receipt.get('documents', [receipt['document']] if 'document' in receipt else [])
+            allowed_sha = {doc['sha256'] for doc in approved}
+            assert allowed_sha, 'A roster receipt must explicitly name its reviewed originals'
             for doc in packet['source_documents']:
-                if doc.get('usable'):
+                if doc.get('usable') and doc['sha256'] in allowed_sha:
                     sources.append({k: doc[k] for k in ['url', 'sha256', 'timestamp', 'final_url', 'response_headers']})
             for name, person in packet['proposals'].items():
                 for evidence in person['evidence']:
-                    pending.append((name, evidence, reviewer))
+                    if evidence['sha256'] in allowed_sha:
+                        pending.append((name, evidence, reviewer))
     covered = {name: set() for name in needed}
     for name, original, reviewer in pending:
         assert name in needed
