@@ -4,6 +4,7 @@ Requires completed source research and independent pre-review. This command
 neither draws an audit nor installs its outputs or changes the canonical store.
 Literal differences remain findings until separately reconciled and reviewed.
 """
+import argparse
 import datetime as dt
 import hashlib
 import json
@@ -24,6 +25,11 @@ import school_closeout as C
 facts = runpy.run_path(str(source / 'reports/schools/seu-stage5-close-20261208/positive_facts.py'))['facts']
 cache_verify = runpy.run_path(str(Path(__file__).with_name('cache_preservation.py')))['verify_receipt']
 key = 'michigan'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--website-checkpoint-approval', type=Path)
+parser.add_argument('--website-checkpoint-approval-sha256')
+args = parser.parse_args()
+assert bool(args.website_checkpoint_approval) == bool(args.website_checkpoint_approval_sha256)
 task = P.SCRATCH / 'michigan-stage5-close-20261209'
 board_path = source / 'reports/schools/michigan-stage5-close-20261209/repair-board.json'
 board = json.loads(board_path.read_text())
@@ -139,8 +145,32 @@ def child(code, *args):
 
 
 child("from pathlib import Path;import atlas_paths as P,sys;r=Path(sys.argv[1]).resolve();assert all(r in P.data(n,'michigan').resolve().parents for n in ('pis.json','students.json','lab_papers.jsonl.gz','census-faculty.json','identity-bindings-school.json'));print('PRIVATE_MICHIGAN_ROUTES_VERIFIED')", overlay)
-for tool in ('census_build.py', 'home_departments_school.py'):
-    child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools' / tool)
+checkpoint = None
+if args.website_checkpoint_approval:
+    checkpoint_helper = runpy.run_path(str(Path(__file__).with_name('website_checkpoint.py')))
+    approval = dict(path=str(args.website_checkpoint_approval.resolve()), sha256=args.website_checkpoint_approval_sha256)
+    checkpoint = checkpoint_helper['verify'](approval, board, consumed_raw_before, source)
+    base = Path(checkpoint['base_candidate'])
+    assert json.loads((base / 'admitted-positive-facts.json').read_text()) == {k: sorted(v) for k, v in baseline.items()}
+    prior_outputs = json.loads((base / 'native-output-manifest.json').read_text())
+    assert set(prior_outputs) == set(output_names)
+    for name, item in prior_outputs.items():
+        target = (sealer['private_data'](name, key, overlay) if name != 'report.md'
+                  else sealer['private_data']('pis.json', key, overlay).parent / name)
+        assert overlay.resolve() in target.absolute().parents
+        if item['fingerprint'] is None:
+            assert not target.exists(), 'Checkpoint cannot delete a scientific output'
+            continue
+        if target.is_symlink():
+            target.unlink()
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(item['path'], target)
+        assert C.fingerprint(target) == item['fingerprint']
+    write('website-metadata-checkpoint.json', checkpoint)
+    print('MICHIGAN_WEBSITE_METADATA_CHECKPOINT_REUSED', checkpoint['original_scientific_producer_commit'], flush=True)
+else:
+    for tool in ('census_build.py', 'home_departments_school.py'):
+        child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools' / tool)
 write('input-seal.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before,
                             private_store=store_ref, private_cache_receipt=cache, cache_verification=cache_verification,
                             private_reviewed_sha256=board['private_reviewed_sha256'], overlay=str(overlay),
@@ -148,8 +178,11 @@ write('input-seal.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPS
                             canonical_output_preimages=preimages, repair_board_sha256=sha(board_path),
                             consumed_raw_inputs_sha256=sha(out / 'consumed-raw-inputs.json'),
                             baseline_fact_counts={k: len(v) for k, v in baseline.items()},
-                            started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat()))
-child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools/pi_hierarchy.py')
+                            started_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                            **({'website_metadata_checkpoint': dict(path=str(out / 'website-metadata-checkpoint.json'),
+                                                                    sha256=sha(out / 'website-metadata-checkpoint.json'))} if checkpoint else {})))
+if checkpoint is None:
+    child("import runpy,sys;sys.argv=[sys.argv[1],'michigan'];runpy.run_path(sys.argv[0],run_name='__main__')", source / 'tools/pi_hierarchy.py')
 child("import json,sys;from pathlib import Path;import atlas_paths as P,school_closeout as C;names=json.loads(sys.argv[2]);paths={n:P.school_part('michigan','derived')/n if n=='report.md' else P.data(n,'michigan')for n in names};out={n:dict(path=str(p),fingerprint=C.fingerprint(p))for n,p in paths.items()};Path(sys.argv[1]).write_text(json.dumps(out,indent=2)+'\\n')", out / 'native-output-manifest.json', json.dumps(output_names))
 child("import json,sys;from pathlib import Path;import stage_gate as G;g={str(i):G.evaluate('michigan',str(i))for i in range(6)};Path(sys.argv[1]).write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\\n');print('GATES',{i:(v['gate'],len(v.get('unwaived_items',v.get('items',[]))))for i,v in g.items()})", out / 'gates.json')
 folder = O.out_part(overlay, key, 'derived', layout=O.layout_of())

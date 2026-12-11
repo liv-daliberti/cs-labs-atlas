@@ -13,4 +13,4 @@ mkdir "$TMPDIR"
 export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/michigan-stage5-close-20261209/job-code-${SLURM_JOB_ID}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 # Mechanical claim verification reopens producer paths; retain this exact snapshot.
-"$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/../reports/schools/michigan-stage5-close-20261209/native_stage5.py"
+"$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/../reports/schools/michigan-stage5-close-20261209/native_stage5.py" "$@"

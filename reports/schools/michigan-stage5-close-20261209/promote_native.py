@@ -243,6 +243,15 @@ def preflight(candidate, review_path, review_sha, view):
     assert readiness['accepted_proposal'] == plan['supplemental_role_repairs']['proposal']
     sealer = runpy.run_path(str(HERE / 'seal_private_plan.py'))
     sealer['check_approved'](plan)
+    if 'website_metadata_checkpoint' in seal:
+        checkpoint_ref = seal['website_metadata_checkpoint']
+        assert checkpoint_ref == ref(candidate / 'website-metadata-checkpoint.json')
+        assert review['native_refs']['website_metadata_checkpoint'] == checkpoint_ref
+        checkpoint = read(checked(checkpoint_ref))
+        helper = runpy.run_path(str(HERE / 'website_checkpoint.py'))
+        verified = helper['verify'](checkpoint['approval'], board, read(candidate / 'consumed-raw-inputs.json'), SOURCE)
+        assert checkpoint == verified, 'Metadata checkpoint verification changed'
+        assert {n: item['fingerprint'] for n, item in manifest.items()} == checkpoint['scientific_output_fingerprints']
     runtime_differences = delivery_runtime(board['runtime_sha256'], seal['code_commit'], review, SOURCE, view)
     driver = runpy.run_path(str(HERE / 'apply_store_plan.py'))
     assert driver['scientific_preimage'](None) == plan['scientific_preimage_sha256']

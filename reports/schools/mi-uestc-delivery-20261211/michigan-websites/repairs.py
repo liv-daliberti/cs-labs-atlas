@@ -15,7 +15,7 @@ FIELDS = {'kind', 'reason_code', 'reason', 'classification_source_review'}
 SELECTION_FIELDS = FIELDS | {'url', 'sha256', 'found_via', 'official_link_status', 'official_link_evidence',
                             'verified', 'verified_by', 'verification_reason', 'prior_website_selection',
                             'people_page', 'pubs_page', 'listed_on', 'evidence', 'verification_quote',
-                            'students_page_status', 'papers_page_status', 'audited_at', 'checked_at', 'upstream_audit_reason'}
+                            'students_page_status', 'papers_page_status', 'audited_at', 'checked_at', 'upstream_audit_reason', 'checks'}
 
 
 def require(condition, message):
@@ -132,6 +132,10 @@ def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find,
                     and evidence[0].get('source_sha256') == official['sha256']
                     and evidence[0].get('source_original') == official['original']
                     and evidence[0].get('url') == new.get('url'), 'Replacement site lacks its exact school listing link')
+            from lab_websites import official_check
+            require(new.get('checks') == list(old.get('checks') or []) + evidence
+                    and official_check(evidence[0], new['url']),
+                    'Replacement discovery checks must append only the exact verified official link')
             source = BeautifulSoup(Path(official['original']).read_bytes(), 'html.parser')
             require(any(a.get_text(' ', strip=True) == evidence[0].get('anchor')
                         and a['href'] == evidence[0].get('href')
