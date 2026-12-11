@@ -3216,9 +3216,9 @@
     "reports/schools/michigan-stage5-close-20261209/lookup_corpus.py": "890243bb39704263918cbfc489e9b16d59d11e27b8106650a7326be961f5800a",
     "reports/schools/michigan-stage5-close-20261209/materialize_dblp.py": "f1d685bfbfa91fa61e67ba64ea105d8f5af4f2e41c6694b856e0cfe7d8920913",
     "reports/schools/michigan-stage5-close-20261209/materialize_dblp.slurm": "3e6ccbd15e4bc1655780763bd97dd8d6bdcd686781d941d82dd1a1cc0a168022",
-    "reports/schools/michigan-stage5-close-20261209/native_stage5.py": "55618e8d31c71b4b401e21a803b6f8364338801aa8ad1f901c0d53b445823c5e",
+    "reports/schools/michigan-stage5-close-20261209/native_stage5.py": "281ccf227e81cb32f70fb83c4e3859f8efa3bba379689decaca270c076743125",
     "reports/schools/michigan-stage5-close-20261209/native_stage5.slurm": "5e73396f7e4a810f5ea0ecb10c2591c9cc788e7fe8260f0f881a3d816a9b24ea",
-    "reports/schools/michigan-stage5-close-20261209/promote_native.py": "8f62e1874535ec43f1ac1ba2dc6c0a637a53ad7112b09b86f2dda4ec9b6977f9",
+    "reports/schools/michigan-stage5-close-20261209/promote_native.py": "ed695f8cd5a6f42b712d1f7423fdfaf36b7881f7187bd629f53195f1f925714f",
     "reports/schools/michigan-stage5-close-20261209/role_repairs.py": "7308d18edf9a1c9613ad146c4aad9e64a9a876242367673645fd432e387b69c9",
     "reports/schools/michigan-stage5-close-20261209/seal_private_plan.py": "39fc4c5e5116d87ae6d5dfe4344500b0d34cb40aac547fcbaf8b2f88a48896ce",
     "reports/schools/michigan-stage5-close-20261209/website_checkpoint.py": "bc142b92d7462edfec282f9ff6bfd46d29ee2e9a3f1a868e3b45b14f3567905d",
@@ -27225,5 +27225,20 @@
         "reason_retained_without_new_claims": false
       }
     ]
+  },
+  "runtime_reseal": {
+    "prior_board": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/michigan-title-repair/prepare-32836158/repair-board.json",
+      "sha256": "a6fc5ef942e1402fc03ca305bee0d3eaed175cc9849754c6cc42f460f76a868a"
+    },
+    "prior_board_seal_job": {
+      "job": "32836234",
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "runtime_commit": "d32de1b601a17566167df01c0865f6686136b101",
+    "method": "Enumerate exact committed runtime pins only. Every source, SCI operation, API receipt, export and cache binding is byte-logically identical to the completed prior board; independent exact runtime review and actual new checkpoint raw verification remain required.",
+    "scientific_writes": 0,
+    "scientific_api_replayed": false
   }
 }
