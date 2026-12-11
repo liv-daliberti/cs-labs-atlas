@@ -1,32 +1,18 @@
-# Current all-school progress — December 6, 2026
+# Current all-school progress — December 11, 2026
 
-All 40 schools have fresh measurements of their current canonical native packages, live gate findings and exact-inventory local-copy counts. Each row retains its actual observation time and pinned measurement-code revision. Scores use the existing formula and are reranked from these measured facts. The current receipt identifies working-tree evidence versions, including pending source edits, without treating the refresh as approval of those edits.
+[All-school table](table.md) · [CSV](table.csv) · [Machine-readable snapshot](snapshot-ranked.json) · [Validation](validation.json)
 
-**Stages 0–5: 32/40 original schools pass every gate.** All 40 pass gates 0–4. PKU is newly delivered; exact outstanding cases are in [NEXT-WINS.md](NEXT-WINS.md).
+The table now covers every configured school, with a separate, fixed original-100 subtotal for the overnight stage 0/1 work. Each school shows stage 0 and stage 1 explicitly, alongside **open / partial historical roster years**. Stage 1 tests whether each department has a roster source; a passing gate does not mean its historical roster coverage is complete. Open and partial department-years receive no historical-completeness credit.
 
-[Full 40-school table](table.md) · [CSV](table.csv) · [Easiest next wins](NEXT-WINS.md) · [Machine-readable snapshot](snapshot-ranked.json) · [Yesterday's local acquisitions](YESTERDAY-LOCAL.md)
+Available native packages are recounted using the established PI, student-role, paper and home/website definitions. All stages 0–9 are evaluated for nonempty native packages; schools awaiting a native package retain unknown scientific denominators, receive provisional credit only for evaluated gates, and list later stages as not run. Existing source co-reference warnings remain in force. This report does not admit faculty, rebuild scientific packages, or publish a release.
 
-The table also monitors **Stage 11: paper code discovery** using separate
-searched-paper and code-found counts for every university. Per-lab and per-paper
-reports live in each school's routed reports directory. See
-[the collection workflow](../../../docs/PAPER-CODE.md) for research and recording
-commands. Refresh the baseline with `atlas paper-code status all --write` (or
-submit `paper-code.slurm` with the existing snapshot environment), then rerun
-`render.py` with `PYTHONPATH="$PWD/tools"`. No repository is counted as found
-until its exact paper association has captured evidence. These observations
-retain their own timestamps and do not change existing scores.
+Scores retain the formula: 30% student coverage, 20% PI-paper coverage, 20% resolved homes/websites, 20% gates and 10% qualifying local-copy coverage. A resolved home/website outcome can include a supported bounded reason. It does not guarantee a working lab website. Native PI and stage-3 process inventories can differ.
 
-**November 29 local acquisitions: 973 distinct qualifying catalog papers, including 972 in the current lab inventories.** The calendar day uses America/New_York, from November 29 05:00 UTC through, but excluding, November 30 05:00 UTC. Exact original hashes, native work identity and DOI deduplicate acquisitions across schools. Of the 972 lab papers, 808 have remote-source acquisition provenance and 164 have only recorded local-file import provenance. This counts retained qualifying acquisitions, not HTTP requests or a reconstructed net library-stock change. The linked acquisition report gives the school breakdown and evidence and preserves its original inventory baseline and measurement window.
+Copy recounts use the exact current paper inventory and native quality/identity checks. Counters and new quality-cache entries stay inside this report; existing collectors and shared counters are preserved. Each scientific observation retains its own time and source signatures. Stage 11 code-discovery observations keep their independent measurement times; stale or absent results remain explicitly unmeasured. See [the collection process](../../../docs/PAPER-CODE.md).
 
-## Measurement and interpretation
+The Live column retains the independently observed provisional website baseline in `website-publication.json`. It is not a fresh deployment check or research-release approval. Scientific scores and website publication remain separate observations.
 
-Scores retain the formula: 30% student coverage, 20% PI-paper coverage, 20% resolved homes/websites, 20% gates and 10% qualifying local-copy coverage. Copy recounts use the exact current native paper inventory and PDF quality rules version 2. Reviewed slide decks do not count as local research papers. A changed scope, identity, paper assignment or copy-quality decision can change a denominator or count without a new download.
-
-The home/website column measures resolved process outcomes, including supported bounded reasons and official links that could not be fetched under the recorded access policy. It does not mean every PI has a working lab website. A prospective process inventory can differ from the built PI census; the table preserves those distinct denominators. An explicitly unproven appointment year remains unproven even when the relevant workflow gate passes.
-
-The Live column retains the independently observed provisional website-publication baseline in website-publication.json. It is not a fresh deployment check or a formal research-release approval. The December 1 update reconciles these measurements with the latest website publication; it does not approve uncommitted research decisions or declare the formal research release complete.
-
-`refresh.py` and `render.py` preserve the table recipe. `LATEST-REFRESH-EVIDENCE-20261206.json` binds all 40 December 6 observations, the execution helpers, isolated copy counters and input-version checks. Actively collected KAIST and UIUC capture databases are read from consistent SQLite backups; the live collectors and catalogs remain unchanged. Accuracy summaries are read from canonical live data, including retained local review rounds. Each row guards declared native and reviewed inputs, its accuracy summaries and package files; all sources are rechecked before rendering. Recent exact-inventory counters from this refresh may be reused with their original `counted_at` retained. Earlier all-school evidence and `STAGE-WRAP-EVIDENCE-20261130.json` remain historical records of their own measurements. Original catalogs, shared counters, school decisions and scientific outputs are preserved.
+`refresh_all.py` refreshes all configured schools with three worker processes and per-school checkpoints. Run it on a compute node using the configured interpreter, `PYTHONPATH`, school-config root and a pinned code snapshot, then run `render.py` with the same `ATLAS_PROGRESS_OUT_DIR`. `--resume` reuses only checkpoints from the same revision whose recorded native/source inputs still agree. `first100-cohort.json` fixes the comparison cohort. `onboarding-snapshot.json` now records every additional school outside the original 40, preserving the original cohort's reviewed notes.
 
 ## Historical completed November 26 batch
 
