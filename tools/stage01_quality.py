@@ -77,7 +77,8 @@ def inspect_sources(key, rows):
         path = P.data(name, key)
         if path.exists():
             con = sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True)
-            tables = {r[0] for r in con.execute("select name from sqlite_master where type='table'")}
+            tables = {r[0]: {c[1] for c in con.execute(f'pragma table_info({r[0]})')}
+                      for r in con.execute("select name from sqlite_master where type='table' and name in ('captures','live')")}
             dbs.append((con, tables))
     findings, verified = [], 0
     try:
@@ -90,14 +91,27 @@ def inspect_sources(key, rows):
                 for table, urlfield, statusfield in [('captures', 'capture_url', 'http_status'), ('live', 'url', 'status')]:
                     if table not in tables:
                         continue
-                    raw = con.execute(f'select {statusfield},sha256,raw_zlib from {table} where {urlfield}=? and sha256=?', (url, sha)).fetchone()
+                    columns = tables[table]
+                    if statusfield not in columns:
+                        statusfield = 'status'
+                    bodyfield = 'raw_zlib' if 'raw_zlib' in columns else 'content'
+                    if not {urlfield, statusfield, 'sha256', bodyfield} <= columns:
+                        continue
+                    raw = con.execute(f'select {statusfield},sha256,{bodyfield} from {table} where {urlfield}=? and sha256=?', (url, sha)).fetchone()
                     if raw is None:
                         continue
                     found = True
-                    try:
-                        valid = raw[0] == 200 and raw[1] == sha and raw[2] and hashlib.sha256(zlib.decompress(raw[2])).hexdigest() == sha
-                    except zlib.error:
-                        valid = False
+                    valid = False
+                    if raw[0] == 200 and raw[1] == sha and raw[2]:
+                        # Legacy lab stores used plain `content`; later writes
+                        # compressed it. In either case the original must hash
+                        # to this exact cited receipt, never just exist.
+                        valid = bodyfield == 'content' and hashlib.sha256(raw[2]).hexdigest() == sha
+                        if not valid:
+                            try:
+                                valid = hashlib.sha256(zlib.decompress(raw[2])).hexdigest() == sha
+                            except zlib.error:
+                                pass
                     if valid:
                         verified += 1
                     else:
