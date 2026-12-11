@@ -42,3 +42,20 @@ def test_cards_2018_and_2024_keep_faculty_titles_only():
 def test_any_dispatches_both_templates():
     assert F.psu_eecs_directory_any(D2016) == F.psu_eecs_directory_2016(D2016)
     assert F.psu_eecs_directory_any(D2024) == F.psu_eecs_directory_cards(D2024)
+
+
+# Department sub-lists of 2020H1 (ladder 2): cards cut from the real stored Wayback captures of www.eecs.psu.edu/departments/cse-faculty-list.aspx and
+# ee-faculty-list.aspx (both 20200201), the same cards as the faculty-staff-list directory with address, phone and e-mail lines removed.
+CSE_LIST_2020H1 = '<span id="uc1_dl_Directory"><span><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=MKA9"><img id="uc1_dl_Directory_image2_0" src="/dir/photos/ALMEKKAWY-MOHAMED.jpg" alt="Photo of Mohamed Almekkawy" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=MKA9">Mohamed Almekkawy</a></p>\r\n                        <p class="title">Assistant Research Professor</p>\r\n                    </div><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=B58"><img id="uc1_dl_Directory_image2_1" src="/dir/photos/BARLOW-JESSE.jpg" alt="Photo of Jesse Barlow" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=B58">Jesse Barlow</a></p>\r\n                        <p class="title">Professor</p>\r\n                    </div><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=LXB50"><img id="uc1_dl_Directory_image2_2" src="/dir/photos/BILEN-LENNART.jpg" alt="Photo of Lennart Bilen" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=LXB50">Lennart Bilen</a></p>\r\n                        <p class="title">Instructor</p>\r\n                    </div></span></span>'
+EE_LIST_2020H1 = '<span id="uc1_dl_Directory"><span><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=AQX"><img id="uc1_dl_Directory_image2_0" src="/dir/photos/AYDIN-KULTEGIN.jpg" alt="Photo of Kultegin Aydin" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=AQX">Kultegin Aydin</a></p>\r\n                        <p class="title">Department Head of EE and Professor</p>\r\n                    </div><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=JKB1"><img id="uc1_dl_Directory_image2_2" src="/dir/photos/BREAKALL-JAMES.jpg" alt="Photo of James Breakall" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=JKB1">James Breakall</a></p>\r\n                        <p class="title">Professor</p>\r\n                    </div><div class="fluid results-individual-revised">\r\n                        <a href="directory-detail-g.aspx?q=VXC12"><img id="uc1_dl_Directory_image2_3" src="/dir/photos/CADAMBE-VIVECK.jpg" alt="Photo of Viveck Cadambe" /></a>\r\n                        <p class="name"><a href="directory-detail-g.aspx?q=VXC12">Viveck Cadambe</a></p>\r\n                        <p class="title">Assistant Professor</p>\r\n                    </div></span></span>'
+
+
+def test_department_sublists_2020h1_parse_like_the_directory():
+    for page, names in ((CSE_LIST_2020H1, ['Mohamed Almekkawy', 'Jesse Barlow', 'Lennart Bilen']), (EE_LIST_2020H1, ['Kultegin Aydin', 'James Breakall', 'Viveck Cadambe'])):
+        rows = F.psu_eecs_directory_any(page)
+        assert F.parse(page, 'psu_eecs_directory_any')[1] == rows
+        assert [r['name_listed'] for r in rows] == names
+        assert rows[0]['profile'].startswith('directory-detail-g.aspx?q=')
+        _clean(rows)
+        assert not F.is_paged(page)
+    assert F.psu_eecs_directory_any(CSE_LIST_2020H1)[2]['titles'] == ['Instructor']
