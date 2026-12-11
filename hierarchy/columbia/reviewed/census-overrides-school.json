@@ -435,7 +435,17 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-07"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Nima Mesgarani": {
   "openalex": [
@@ -452,7 +462,17 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-07"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Matthias Preindl": {
   "openalex": [
@@ -469,7 +489,17 @@
     "reviewed_by": "codex-usc-followup-20261207",
     "reviewed_on": "2026-12-07"
    }
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Xun Yu Zhou": {
   "openalex": [
@@ -489,7 +519,17 @@
   ],
   "aliases": [
    "Xunyu Zhou"
-  ]
+  ],
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Marcel Nutz": {
   "openalex": [
@@ -1134,7 +1174,42 @@
     "quote": "Wiggins, Chris Associate Professor of Applied Mathematics and Systems Biology"
    }
   ],
-  "why_home_department": "His title on the Statistics directory (affiliated faculty) and the Engineering bulletin is Associate Professor of Applied Mathematics and Systems Biology: the appointment unit is Applied Physics and Applied Mathematics."
+  "why_home_department": "His title on the Statistics directory (affiliated faculty) and the Engineering bulletin is Associate Professor of Applied Mathematics and Systems Biology: the appointment unit is Applied Physics and Applied Mathematics.",
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_chris_wiggins",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160116134414id_/http://stat.columbia.edu:80/department-directory/",
+      "sha256": "d68b58b07f926749a3a8ca1abde74dd89fbf1c44f8eca31f6bfba212ab92853f",
+      "quote": "Wiggins, Chris Associate Professor",
+      "observed": "2016-01-16",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20240305113037id_/https://www.apam.columbia.edu/faculty/chris-wiggins",
+      "sha256": "a9fd67b21e5c0e0d3d0695534eb697afbce7c68f9ec05b297db5f707c5cffcb7",
+      "quote": "Chris H. Wiggins ASSOCIATE PROFESSOR OF APPLIED MATHEMATICS AND SYSTEMS BIOLOGY 428 S",
+      "observed": "2024-03-05",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Chris H. Wiggins Associate Professor of Applied Mathematics and Systems Biology",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2025: listings, and for the gap years [2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Daniel Bienstock": {
   "home_department": "Industrial Engineering and Operations Research",
@@ -1145,7 +1220,11 @@
     "quote": "Daniel Bienstock Professor Office: 342 S. W. Mudd Building"
    }
   ],
-  "why_home_department": "Listed as Professor on the IEOR faculty page (ieor.columbia.edu e-mail); the Engineering bulletin titles them Professor of IEOR and of Applied Physics and Applied Mathematics."
+  "why_home_department": "Listed as Professor on the IEOR faculty page (ieor.columbia.edu e-mail); the Engineering bulletin titles them Professor of IEOR and of Applied Physics and Applied Mathematics.",
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Donald Goldfarb": {
   "home_department": "Industrial Engineering and Operations Research",
@@ -1156,7 +1235,11 @@
     "quote": "Donald Goldfarb Alexander and Hermine Avanessians Professor Office: 330 S. W. Mudd Building"
    }
   ],
-  "why_home_department": "Listed as a named Professor on the IEOR faculty page (ieor.columbia.edu e-mail)."
+  "why_home_department": "Listed as a named Professor on the IEOR faculty page (ieor.columbia.edu e-mail).",
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Dimitris Anastassiou": {
   "home_department": "Electrical Engineering",
@@ -1167,7 +1250,13 @@
     "quote": "Dimitris Anastassiou Columbia Engineering Charles Batchelor Professor of Electrical Engineering"
    }
   ],
-  "why_home_department": "The DSI listing gives his Columbia Engineering title first: Charles Batchelor Professor of Electrical Engineering (second title in Systems Biology at the medical school)."
+  "why_home_department": "The DSI listing gives his Columbia Engineering title first: Charles Batchelor Professor of Electrical Engineering (second title in Systems Biology at the medical school).",
+  "unproven_years": [
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Suzanne Bakken": {
   "home_department": "School of Nursing",
@@ -1227,7 +1316,17 @@
     "quote": "Kenneth L. Shepard Lau Family Professor of Electrical Engineering and Professor of Biomedical Engineering"
    }
   ],
-  "why_home_department": "The bulletin names the Electrical Engineering chair first and the Biomedical Engineering professorship second (claude-cohort-stage3-1204, 2026-12-08)."
+  "why_home_department": "The bulletin names the Electrical Engineering chair first and the Biomedical Engineering professorship second (claude-cohort-stage3-1204, 2026-12-08).",
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  },
  "Shalmali Joshi": {
   "home_department": "Biomedical Informatics",
@@ -1255,5 +1354,609 @@
    }
   ],
   "why_home_department": "The IEOR profile says the person joined that department in 2008; they are on the IEOR faculty lists of 2016 and 2018, and their own homepage gives the IEOR department as the Columbia address; the Statistics list of 2017 is the joint unit (claude-cohort-stage3-1204, 2026-12-08)."
+ },
+ "Adam N. Elmachtoub": {
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_adam_n_elmachtoub",
+    "start": "2016",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20160103131207id_/http://ieor.columbia.edu:80/people/faculty",
+      "sha256": "b6576cd0934e006b76e1813228078c553f83d9d9600a15bb4944cf320075672f",
+      "quote": "Adam Elmachtoub Assistant Professor",
+      "observed": "2016-01-03",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20190123083507id_/http://www.columbia.edu:80/~ae2516/",
+      "sha256": "ad8f9f69ee45e90b68d60726133ca2d477ca1560ab209d8a31e906c3caf4f848",
+      "quote": "Adam Elmachtoub Assistant Professor of Industrial Engineering and Operations Research at Columbia University About Publi",
+      "observed": "2019-01-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200122122500id_/http://www.columbia.edu:80/~ae2516/",
+      "sha256": "e3f026c72d25b34ab85b7840b4897ccac21e93c24e55de6eb8f425664df14034",
+      "quote": "Adam Elmachtoub Assistant Professor of Industrial Engineering and Operations Research at Columbia University About Stude",
+      "observed": "2020-01-22",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210119185028id_/http://www.columbia.edu/~ae2516/",
+      "sha256": "84c355583087f1d1bf08b73f058fadea66a41b2b9f029a1bbaf11f57ea28b8d2",
+      "quote": "Adam Elmachtoub Associate Professor of Industrial Engineering and Operations Research at Columbia University About Stude",
+      "observed": "2021-01-19",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220121144406id_/http://www.columbia.edu/~ae2516/",
+      "sha256": "c2c2be581f05433c1ecc027191bbe7547bdc364e2f5185fc1057c37b6e49a734",
+      "quote": "Adam Elmachtoub Associate Professor of Industrial Engineering and Operations Research at Columbia University About Team ",
+      "observed": "2022-01-21",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230304171739id_/http://www.columbia.edu/~ae2516/",
+      "sha256": "fd489314a783a4eac906944bc2907ebd4157a028cf3eecbec222a77088c89322",
+      "quote": "Adam Elmachtoub Associate Professor of Industrial Engineering and Operations Research at Columbia University About Team ",
+      "observed": "2023-03-04",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240318150737id_/https://www.columbia.edu/~ae2516/",
+      "sha256": "5ed217a7f193b56baf2b0ad2eb7170deb75ef85b09b49f1e411f902ec960c565",
+      "quote": "Adam Elmachtoub Associate Professor of Industrial Engineering and Operations Research at Columbia University About Team ",
+      "observed": "2024-03-18",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Adam Elmachtoub Associate Professor of Industrial Engineering and Operations Research",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2016-2025: listings, and for the gap years [2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "John Wright": {
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_john_wright",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "John Wright Associate Professor of Electrical Engineering",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180119002105id_/http://www.columbia.edu:80/~jw2966/",
+      "sha256": "512651dbe48d77d602362a09f7860addf720d90a12c21f7361639ebea8b4630b",
+      "quote": "John Wright Associate Professor",
+      "observed": "2018-01-19",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190117022339id_/http://www.columbia.edu:80/~jw2966/",
+      "sha256": "e13e3a1d5f74e413ba653c499cd9402fb05881de37af840ae6e05eab03c2b0ab",
+      "quote": "John Wright Associate Professor",
+      "observed": "2019-01-17",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200116104835id_/http://www.columbia.edu:80/~jw2966/",
+      "sha256": "90df8098a1a20e684bd633d4af22ee5f2c8026159687a64cab4bef6e6e95e8d4",
+      "quote": "John Wright Associate Professor",
+      "observed": "2020-01-16",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210506201928id_/http://www.columbia.edu/~jw2966/",
+      "sha256": "162791035745b9f1034c4bb3a85568d1e6576864e0fe7b0df1217b36d9680e33",
+      "quote": "John Wright Associate Professor",
+      "observed": "2021-05-06",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220121100052id_/http://www.columbia.edu/~jw2966/",
+      "sha256": "e59f59350783c7bed8e549e55af42cba08e092987b57156cd7d78ddb6e02f4a4",
+      "quote": "John Wright Associate Professor",
+      "observed": "2022-01-21",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230604223849id_/http://www.columbia.edu/~jw2966/",
+      "sha256": "554cba235af5c93904d4766e2f64632784ebe6edaa80c616f505c5a675f4143a",
+      "quote": "John Wright Associate Professor",
+      "observed": "2023-06-04",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240224123959id_/http://www.columbia.edu/~jw2966/",
+      "sha256": "e7b0f197eaa2c16935d6201508cc20c350bcf870745b17b6323259f677914ec5",
+      "quote": "John Wright Associate Professor",
+      "observed": "2024-02-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "John Wright Associate Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2025: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Michael I. Weinstein": {
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_michael_i_weinstein",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180124132419id_/http://www.columbia.edu:80/~miw2103/",
+      "sha256": "badae94a9041a0ef1a13f18a389daf1fc4eada12bdddd524f5bc51b013cab1a4",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2018-01-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190211000253id_/http://www.columbia.edu:80/~miw2103/",
+      "sha256": "40b0fbe5736036aee638fadac8b4b31264b14f6be36578b36eb8575948a9ca34",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2019-02-11",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200223235011id_/http://www.columbia.edu:80/~miw2103/",
+      "sha256": "49d86235bddc35c6f4e20d5b5b34fbb9c84ef76f074d6f3168571c3c3521d83e",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2020-02-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210416232126id_/http://www.columbia.edu/~miw2103/",
+      "sha256": "763a0e1944e24bbdd57471a2de478411e337e7af6fc1b883e8707e4f941945bc",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2021-04-16",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220407103055id_/http://www.columbia.edu/~miw2103/",
+      "sha256": "cfc9224a1a135d44687d2cb178e1d7b00ea3d364e6f936cdceef4edd05f1ac4b",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2022-04-07",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230302083816id_/http://www.columbia.edu/~miw2103/",
+      "sha256": "f142b7c7898d8da83335fb969017410dad97725c118d091d7d2dcc4479417140",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2023-03-02",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240129110311id_/http://www.columbia.edu/~miw2103/",
+      "sha256": "2aa63e640e75960e19b8a5f128f2105e19dd1d2f4646d0754a9e9e8df332a69a",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics Professor of Mathematics Columbia University email",
+      "observed": "2024-01-29",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Michael I. Weinstein Professor of Applied Mathematics and of Mathematics",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2025: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Peter R. Kinget": {
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_peter_r_kinget",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://kingetgroup.ee.columbia.edu/people.html",
+      "sha256": "5f6e923b7fdf5d164b883f634d1a4c9cb8d0e57c661e4b87bed2362989255d2e",
+      "quote": "Peter Kinget is the Bernard J. Lechner Professor of Electrical Engineering at Columbia University",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181222052642id_/http://www.kingetgroup.ee.columbia.edu/people.html",
+      "sha256": "036f5862cdee68d35c1f8570c2eb48526c28659cd01b64411e0c2357e04beb6b",
+      "quote": "Peter Kinget is the Department Chair and Bernard J. Lechner Professor of Electrical Engineering at Columbia University in New York",
+      "observed": "2018-12-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190622160356id_/http://www.kingetgroup.ee.columbia.edu/people.html",
+      "sha256": "ccb8ab1eb7f78b36a393b4a81007c926e7f6ba4ddbd3a088cf23499769cad79a",
+      "quote": "Peter Kinget is the Department Chair and Bernard J. Lechner Professor of Electrical Engineering at Columbia University in New York",
+      "observed": "2019-06-22",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200715195636id_/http://www.ee.columbia.edu/%7Ekinget/",
+      "sha256": "7fe040cf741c0a6973e97b579ec5ef876c5075c9e93b05e5fb364d4b144dc8fc",
+      "quote": "Peter Kinget Bernard J. Lechner Professor of Electrical Engineering office",
+      "observed": "2020-07-15",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210424202142id_/https://www.ee.columbia.edu/~kinget/",
+      "sha256": "977f462d52bf6c67d9c4b7ec9362a7cff4c4a4f88261cccc626b35b4e3344489",
+      "quote": "Peter Kinget Bernard J. Lechner Professor of Electrical Engineering office",
+      "observed": "2021-04-24",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220123034540id_/https://www.ee.columbia.edu/~kinget/",
+      "sha256": "977f462d52bf6c67d9c4b7ec9362a7cff4c4a4f88261cccc626b35b4e3344489",
+      "quote": "Peter Kinget Bernard J. Lechner Professor of Electrical Engineering office",
+      "observed": "2022-01-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230327192152id_/https://www.kingetgroup.ee.columbia.edu/people.html",
+      "sha256": "8cf84051f8045f7ac44eed81b0103b39fe702c4a4b7a6e61f59ed54313b900d4",
+      "quote": "Peter Kinget is the Bernard J. Lechner Professor of Electrical Engineering at Columbia University in New York",
+      "observed": "2023-03-27",
+      "kind": "unit_page_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20241004015948id_/https://www.ee.columbia.edu/~kinget/",
+      "sha256": "591c34cf36081f9663d25b245f6f714a912adf6114372b4937a331294a3f8857",
+      "quote": "Peter Kinget Bernard J. Lechner Professor of Electrical Engineering office",
+      "observed": "2024-10-04",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Peter R. Kinget Bernard J. Lechner Professor of Electrical Engineering",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2025: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Qiang Du": {
+  "periods": [
+   {
+    "id": "override_period_gaps_columbia_qiang_du",
+    "start": "2017",
+    "end": null,
+    "asof": "2025",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Engineering_Bulletin_2017-2018_.pdf",
+      "sha256": "781a30d9b0a287c8d752b5fbb78ed4d3da0c07d5b9bd24f8e93f0f8dff9973c9",
+      "quote": "Qiang Du The Fu Foundation Professor of Applied Mathematics",
+      "observed": "2017",
+      "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180118192938id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "f964348da3d5a19e2763ac424219392d98587ea179debb1f911ae1c77f7e9532",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics Applied Physics and Applied Mathematics, and Data Science Ins",
+      "observed": "2018-01-18",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20190122002728id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "d7fe92c678ab8dde1e8978e3f7ea3a9a5ba6dd38806c16ddbb4f4860bae1d415",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics Applied Physics and Applied Mathematics, and Data Science Ins",
+      "observed": "2019-01-22",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20200106062956id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "797fcd68bdb6b1cd20d8e38ac4c5977987f9d2a4708d436038d4388f9d8d2f0a",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics Applied Physics and Applied Mathematics, and Data Science Ins",
+      "observed": "2020-01-06",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20210123090145id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "4b2c01a006d94b43e49a8b6b001902212dd9715457ffefa2560871e4dc9cdb18",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics Applied Physics and Applied Mathematics, and Data Science Ins",
+      "observed": "2021-01-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20220212232325id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "dbecefda25ad2302a24a8d0f6ab264968056f1c5391b2451672a19bdfd6ea415",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics Applied Physics and Applied Mathematics, and Data Science Ins",
+      "observed": "2022-02-12",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20230127172615id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "0219b23e9c844cfc7264fc2e281f78dd16b89fc105ad5187ad63e3591da346be",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics, Applied Physics and Applied Mathematics, and Data Science In",
+      "observed": "2023-01-27",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://web.archive.org/web/20240223010043id_/http://www.columbia.edu/~qd2125/",
+      "sha256": "838b6501244d51bfbbc829f7456a4756724795b49aeb38715f7a7e7ff222a476",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics, Applied Physics and Applied Mathematics, and Data Science In",
+      "observed": "2024-02-23",
+      "kind": "homepage_capture"
+     },
+     {
+      "url": "https://bulletin.columbia.edu/columbia-engineering/bulletin-pdf/Bulletin_2025-2026_PDF_with_cover_page_.pdf",
+      "sha256": "a915b0ee3a3256fa167456d828d7dca68245ebfb7fb5bb20610baefedea714ad",
+      "quote": "Qiang Du Fu Foundation Professor of Applied Mathematics",
+      "observed": "2025",
+      "kind": "dept_listing"
+     }
+    ],
+    "note": "Bridged from dated evidence for every year 2017-2025: listings, and for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024] dated Wayback captures naming the PI with a professor title (hierarchy/columbia/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "reviewed": "periods_school_gaps_20261030"
+   }
+  ],
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+ },
+ "Andrew W. Smyth": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Aurel A. Lazar": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Christine P. Hendon": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Elisa E. Konofagou": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Garud Iyengar": {
+  "unproven_years": [
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Haim Waisman": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Harish Krishnaswamy": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Henry Hess": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Jay Sethuraman": {
+  "unproven_years": [
+   2020,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "John W. Paisley": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Karl Sigman": {
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Vijay Modi": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Vineet Goyal": {
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Xiaodong Wang": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 9 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Mingoo Seok": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Keren Bergman": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Xuan Di": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Paul Sajda": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 0 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Yuri Faenza": {
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Agostino Capponi": {
+  "unproven_years": [
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+ },
+ "Yannis Tsividis": {
+  "unproven_years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
  }
 }
