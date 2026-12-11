@@ -55,3 +55,9 @@ Task UCI-S4L2-1211. Gate 4 before: 1 UNRESOLVED (Ito). After: 1 UNRESOLVED (Ito)
 - Own homepage itofisher.com: robots bar this project (ours and AI groups both false), not used. UCI News: no URL with evidence of naming her professor in 2021-2025; not queried.
 - Left or retired? No. The 2026-12-06 profile shows her still Professor in Residence, so D-0148 does not apply and her period is not ended.
 - Not reachable: itofisher.com (robots); Wayback CDX answered in 4-5 minutes per query this run.
+
+## Source ladder, leftovers round (D-0143/D-0149, 2026-12-11, task UCI-S4L3-1211)
+Gate 4 before: Mizuko Ito, 5 gap years (2021-2025). After: still UNRESOLVED, 3 gap years (2021, 2022, 2025). No gap was accepted.
+- **Closed per year (D-0149 `gap_year_evidence`):** 2023 by UC Irvine Magazine Spring 2023 issue ("Virtual Solace": "informatics professor-in-residence"); 2024 by the Spring 2024 issue ("Generating the Future with AI": "Ito is professor-in-residence of informatics"). Both on news.uci.edu, fetched live through the kit on 2026-12-11; host added to the charter (`live`, robots allows `*`, Crawl-delay 30).
+- **Still open:** 2021, 2022, 2025. Tried this round: news.uci.edu 2025 articles (2025-03-26, 2025-08-04) and socialecology.uci.edu (event July 2025, news item): none prints a professor title for her; the 2022 "UCI in the News" item the search index cites answers 404; the Informatics site (ics.uci.edu / informatics.uci.edu) is barred by robots (host use = none). No retirement or departure: faculty.uci.edu still shows "Professor in Residence".
+- Owner decision candidate: a dated "Professor in Residence since X" statement would close all three under D-0148; none was found on a permitted host.

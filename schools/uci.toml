@@ -321,6 +321,12 @@ purpose = "Legacy Statistics host (redirects to stat.ics.uci.edu): ClaudeBot dis
 probe = "https://www.stat.uci.edu/"
 
 [[hosts]]
+host = "news.uci.edu"
+use = "live"
+purpose = "UCI News and UC Irvine Magazine (dated articles naming faculty titles, D-0149 2026-12-11); robots.txt allows * with Crawl-delay 30 (checked via school_web 2026-12-11)"
+probe = "https://news.uci.edu/"
+
+[[hosts]]
 host = "escholarship.org"
 use = "wayback-only"
 purpose = "UC open-access repository, theses with adviser metadata"
