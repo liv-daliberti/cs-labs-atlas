@@ -37,7 +37,7 @@ def main(key):
     path = P.data('rows.json', key)
     rows = json.loads(path.read_text())
     out = dedupe(rows)
-    per = lambda rs: {d: len(v) for d, v in sorted(collections.Counter(r['dept'] for r in rs).items())}  # noqa: E731
+    per = lambda rs: dict(sorted(collections.Counter(r['dept'] for r in rs).items()))  # noqa: E731
     stats = dict(rows_before=len(rows), rows_after=len(out), per_dept_before=per(rows), per_dept_after=per(out))
     path.write_text(json.dumps(out, indent=0, ensure_ascii=False))
     P.data_w('rows-dedupe.json', key).write_text(json.dumps(stats, indent=1))
