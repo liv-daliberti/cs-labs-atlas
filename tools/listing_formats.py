@@ -9081,7 +9081,7 @@ def _unccat_split_commas(s):
 
 def _unccat_person(piece):
     """(name, extra titles, appointment note) for one printed item, or None when it does not read as a person's name."""
-    piece = ' '.join(piece.split()).strip(' ,;')
+    piece = ' '.join(piece.replace('\u200b', '').split()).strip(' ,;')
     if not piece:
         return None
     extras, note = [], None
@@ -9107,11 +9107,11 @@ def _unccat_person(piece):
             first = parts[1].strip(' .')
             if first and _UNCCAT_DISTINCTION.search(first) and len(first.split()) <= 8:
                 extras.append(first)
-    # a nickname in parentheses ('Christopher (Cal) Lee') is part of the printed name; any other parenthesis is dropped
-    name = re.sub(r'\(([^)]*)\)', lambda m: m.group(0) if re.fullmatch(r"[A-Za-z.'\-]+", m.group(1).strip()) and not _UNCCAT_DISTINCTION.search(m.group(1)) and not _UNCCAT_NOTE.search(m.group(1)) else ' ', name)
+    # a nickname in parentheses inside the name ('Christopher (Cal) Lee'; a trailing '(Biostatistics)' is not one) is part of the printed name; any other parenthesis is dropped
+    name = re.sub(r'\(([^)]*)\)', lambda m: m.group(0) if name[m.end():].strip() and re.fullmatch(r"[A-Za-z.'\-]+", m.group(1).strip()) and not _UNCCAT_DISTINCTION.search(m.group(1)) and not _UNCCAT_NOTE.search(m.group(1)) else ' ', name)
     name = ' '.join(name.split()).strip(' ,;')
     if name.endswith('.') and not re.search(r'(?:\bJr|\bSr|\b[A-Z])\.$', name):
-        name = name[:-1]
+        name = name[:-1].strip()
     toks = name.split()
     if not (2 <= len(toks) <= 6) or re.search(r'\d', name) or not name[0].isupper() or _UNCCAT_DISTINCTION.fullmatch(name):
         return None

@@ -93,3 +93,10 @@ def test_format_is_registered_and_detected_and_not_paged():
     assert not F.is_paged(CS_2020)
     assert F.unc_catalog_faculty('<div id="facultytextcontainer"> </div>') == []
     assert F.unc_catalog_faculty('<html></html>') == []
+
+
+def test_parenthetical_role_leaves_a_clean_name_and_bold_names_win_over_research_text():
+    es = F.unc_catalog_faculty(wrap('<h3>Clinical Professor</h3><p>Paul Jones (Director, ibiblio).</p>'))
+    assert names(es) == [('Paul Jones', ['Clinical Professor', 'Director, ibiblio'])]
+    es = F.unc_catalog_faculty(wrap('<h2>Joint Professors</h2><p><strong>Jason Fine</strong> (Biostatistics) Nonparametrics<br/> <strong>Michael Kosorok (Biostatistics),</strong> Empirical Processes<br/>Probabilistic Combinatorial Optimization</p>'))
+    assert [n for n, _ in names(es)] == ['Jason Fine', 'Michael Kosorok']
