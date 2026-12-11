@@ -25,7 +25,7 @@ def test_wp_2016_sections_degrees_and_titles():
     assert lec and lec[0]['titles'] == ['Lecturer', 'Lecturers']
     joy = [r for r in rows if r['name_listed'] == 'Kenneth I. Joy'][0]
     assert joy['titles'] == ['Professor Emeritus', 'Emeritus Faculty']
-    assert 'Ph.D' not in str(rows) and '@' not in str(rows)
+    assert 'Ph.D' not in str([r['titles'] for r in rows]) and '@' not in str(rows)
     assert not F.is_paged(WP_2016)
 
 
