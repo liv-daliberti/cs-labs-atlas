@@ -125,7 +125,7 @@ foreign_title_exception = false
 listing_continuity = false
 
 # CSE: Department of Computer Science and Engineering, College of Science and Engineering (Twin Cities). The college site cse.umn.edu hosts it since the 2021 web
-# consolidation; earlier www.cs.umn.edu. Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+# consolidation; earlier www.cs.umn.edu. Stage 1 (2026-12-11) settled the eras with exact-URL CDX queries: www.cs.umn.edu/people/faculty to 2020-10, then cse.umn.edu/cs/faculty-directory, /cs/faculty, /cs/faculty-instructor-directory.
 [[departments]]
 code = "CSE"
 name = "Department of Computer Science and Engineering"
@@ -138,17 +138,31 @@ url = "https://cse.umn.edu/cs/faculty-instructor-directory"
   kind = "main"
   url = "www.cs.umn.edu/people/faculty"
   from = "20160101"
-  to = "20211231"
-  format = ""
+  to = "20201031"
+  format = "umn_cs_d7_faculty"
+  [[departments.listings]]
+  slot = "CS&E faculty (college site)"
+  kind = "main"
+  url = "cse.umn.edu/cs/faculty-directory"
+  from = "20201101"
+  to = "20211015"
+  format = "umn_cse_any"
+  [[departments.listings]]
+  slot = "CS&E faculty (college site)"
+  kind = "main"
+  url = "cse.umn.edu/cs/faculty"
+  from = "20211016"
+  to = "20231231"
+  format = "umn_cse_any"
   [[departments.listings]]
   slot = "CS&E faculty (college site)"
   kind = "main"
   url = "cse.umn.edu/cs/faculty-instructor-directory"
-  from = "20220101"
+  from = "20240101"
   to = "20261231"
-  format = ""
+  format = "umn_cse_any"
 
-# Duluth campus Department of Computer Science (Swenson College of Science and Engineering): same legal university, not ranked separately by GRAS (D-0135). Listing unverified.
+# Duluth campus Department of Computer Science (Swenson College of Science and Engineering): same legal university, not ranked separately by GRAS (D-0135). Stage 1: www.d.umn.edu/cs/faculty(.html) to 2017-06, then 301 to scse.d.umn.edu (faculty-staff, later faculty).
 [[departments]]
 code = "CSD"
 name = "Department of Computer Science (Duluth)"
@@ -159,17 +173,31 @@ url = "https://scse.d.umn.edu/about/departments-and-programs/computer-science-de
   [[departments.listings]]
   slot = "Duluth CS faculty (legacy host)"
   kind = "main"
-  url = "www.d.umn.edu/cs/people/faculty.html"
+  url = "www.d.umn.edu/cs/faculty.html"
   from = "20160101"
-  to = "20221231"
-  format = ""
+  to = "20161231"
+  format = "umn_duluth_cs_legacy"
+  [[departments.listings]]
+  slot = "Duluth CS faculty (legacy host)"
+  kind = "main"
+  url = "www.d.umn.edu/cs/faculty/index.html"
+  from = "20170101"
+  to = "20170630"
+  format = "umn_duluth_cs_legacy"
+  [[departments.listings]]
+  slot = "Duluth CS faculty (SCSE site)"
+  kind = "main"
+  url = "scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty-staff"
+  from = "20170701"
+  to = "20210630"
+  format = "umn_scse_any"
   [[departments.listings]]
   slot = "Duluth CS faculty (SCSE site)"
   kind = "main"
   url = "scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
-  from = "20230101"
+  from = "20210701"
   to = "20261231"
-  format = ""
+  format = "umn_scse_any"
 
 # ECE is a separate department (not combined with CS): affiliated, as Michigan / Stanford EE. Listing URLs unverified.
 [[affiliated_units]]
