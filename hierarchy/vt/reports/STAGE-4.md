@@ -37,3 +37,16 @@ Every gap year of each has its own evidence item; each PI's `unproven_years` and
 - `catalog.vt.edu` (2024-25 onward): robots status 202; the 2024-25 undergraduate catalog PDF found in scratch lists ECE faculty by initials only.
 
 New gate 4 counts: `{period: 87, contiguous_listings: 50, gap_unresolved: 4}`, open 4 (was 31).
+
+## Source ladder round 2 (D-0143, D-0148, D-0149, D-0151, 2026-12-11)
+
+Gate 4 open: 4 before, 2 after.
+
+Closed (reviewed `periods` entry, all gap years evidenced):
+- Angelos Stavrou 2025: own CV on the lab host (`nss.ece.vt.edu/angelos/resume/cv_stavrou_latest.pdf`, stored by the kit 2026-12-11): "August 2020 - Present Professor, Innovation Campus & Bradley Department of Electrical and Computer Engineering" (kind `profile_career_span`, D-0151). The CV cites 2025 papers, so the "Present" is post-2025.
+- Yang Yi 2025: VT News item `news.vt.edu/articles/2025/12/...yang-cindy-yi-faculty-fellowship.html`: "professor of electrical and computer engineering ... awarded a Bradley Senior Faculty Fellowship" (kind `news_item`). The page text has no date line; the date is the URL path (2025/12).
+
+Still UNRESOLVED:
+- Thinh T. Doan 2025: UT Austin's own page (`ae.utexas.edu/person/thinh-doan/`, stored) says he joined UT in August 2024 and was before that an assistant professor in VT ECE. That is a dated departure (D-0148), but his census 2026 listing is `wireless.vt.edu/Directory/faculty.html`, which a departure statement would contradict, and D-0148 forbids shortening a period against a later listing. Left open for an owner ruling (recommend: that directory page is stale; end the period at 2024).
+- Jia-Bin Huang 2020: his own CV (`filebox.ece.vt.edu/~jbhuang/CV.html`, "Fall 2016 - Assistant Professor") could not be fetched (robots request timed out, stored as -1). The 2018-19/2020-21 catalogs do not list him. BOV 2020-21 and 2025-26 salary reports via Wayback: one CDX prefix query (`bov.vt.edu/assets/bov-202`) was sent through the kit but the Wayback CDX answered 503 for the whole session and never returned; no file was fetched. Not done.
+- Initial-only ruling (same department, given name in alias list) was applied to no new entry: none of the four appear in the catalogs under an initial.

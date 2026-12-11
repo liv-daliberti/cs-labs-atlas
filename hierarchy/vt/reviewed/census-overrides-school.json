@@ -6103,30 +6103,42 @@
   ]
  },
  "Angelos Stavrou": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
   "gap_ladder": {
    "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
-   "2025": [
-    "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
-    "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
-    "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
-    "step 4: no archived JSON found"
-   ]
+   "2025": "closed: profile_career_span, own CV on the lab host, 'August 2020 - Present, Professor ... Bradley Department of Electrical and Computer Engineering' (D-0151)"
   },
-  "gap_year_evidence": [
+  "periods": [
    {
-    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
-    "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
-    "quote": "Angelos Stavrou Professor Columbia ’07",
-    "observed": "2026-11-10",
-    "kind": "annual_report",
-    "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
-    "proves_years": [
-     2024
-    ]
+    "id": "override_period_ladder_vt_angelos_stavrou",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Angelos Stavrou Professor Columbia ’07",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://nss.ece.vt.edu/angelos/resume/cv_stavrou_latest.pdf",
+      "sha256": "b5f82643f4cf07854236ccc65ba228c7b20cabaa52fcf1b1007afd215d8ffb48",
+      "quote": "August 2020 - Present Professor, Innovation Campus & Bradley Department of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143, D-0151), 2026-12-11: gap years bridged by dated rank entries; start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
    }
   ]
  },
@@ -6608,54 +6620,67 @@
   ]
  },
  "Yang Yi": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
   "gap_ladder": {
    "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
    "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
    "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
-   "2025": [
-    "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
-    "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
-    "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
-    "step 4: no archived JSON found"
-   ]
+   "2025": "closed: news_item news.vt.edu 2025/12 naming her professor of electrical and computer engineering (D-0151)"
   },
-  "gap_year_evidence": [
+  "periods": [
    {
-    "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
-    "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
-    "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
-    "observed": "2026-11-10",
-    "kind": "official_catalog",
-    "academic_year": "2019-2020",
-    "proves_years": [
-     2019
-    ]
-   },
-   {
-    "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
-    "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
-    "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
-    "observed": "2026-12-11",
-    "kind": "official_catalog",
-    "academic_year": "2020-2021",
-    "proves_years": [
-     2020
-    ]
-   },
-   {
-    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
-    "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
-    "quote": "Yang (Cindy) Yi Associate Professor Texas A&M ’09",
-    "observed": "2026-11-10",
-    "kind": "annual_report",
-    "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
-    "proves_years": [
-     2024
-    ]
+    "id": "override_period_ladder_vt_yang_yi",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Yang (Cindy) Yi Associate Professor Texas A&M ’09",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://news.vt.edu/articles/2025/12/eng-ece-yang-cindy-yi-faculty-fellowship.html",
+      "sha256": "68d30d4856636cbe11b5bfa7e15dc71039e3e633467927a9e5beeabe5aef95e7",
+      "quote": "Yang “Cindy” Yi, professor of electrical and computer engineering in the College of Engineering at Virginia Tech, has been awarded a Bradley Senior Faculty Fellowship",
+      "observed": "2026-12-11",
+      "edition": "news item; dated by its URL path 2025/12 (page text carries no date line)",
+      "kind": "news_item",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder round 2 (D-0143, D-0151), 2026-12-11: gap years bridged by dated rank entries; start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
    }
   ]
  },
