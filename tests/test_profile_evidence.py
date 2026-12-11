@@ -494,7 +494,6 @@ def test_dated_evidence_manifest_is_a_registered_data_file_and_pdf_needs_pdftote
 def test_dated_evidence_capture_backed_pdf_source():
     """A Wayback-only source (OSU Trustees PDF, live host behind a challenge): receipt = sha256 + wayback_timestamp of the stored capture; the date is the printed one."""
     import shutil
-    from pathlib import Path
     import listing_rows as R
     import school_web as sw
     import atlas_paths as P
