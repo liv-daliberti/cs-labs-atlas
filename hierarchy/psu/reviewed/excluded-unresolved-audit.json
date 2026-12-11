@@ -373,6 +373,358 @@
   "Zhong Wang",
   "Zongqing Lu"
  ],
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-psu-s2-reviewer-1",
+ "verdicts": [
+  {
+   "name": "Adwait Jog",
+   "source_id": "https://dblp.org/pid/64/11467",
+   "verdict": "pass",
+   "evidence": "At UVA/William & Mary as faculty; Penn State listing is his PhD period.",
+   "fixed": false
+  },
+  {
+   "name": "Angappa Gunasekaran",
+   "source_id": "https://openalex.org/A5046110173",
+   "verdict": "pass",
+   "evidence": "Penn State Harrisburg professor of supply chain management / business school director 2021-2023 (harrisburg.psu.edu faculty page, search snippet); research is operations/supply chain, not computing-as-object; pass on scope.",
+   "fixed": false
+  },
+  {
+   "name": "Anton Nekrutenko",
+   "source_id": "https://openalex.org/A5065292926",
+   "verdict": "fail",
+   "evidence": "FAIL. https://science.psu.edu/news/anton-nekrutenko-named-huck-chair-in-genomics (opened via kit, 2024-03-04): 'Anton Nekrutenko, professor of biochemistry and molecular biology in the Eberly College of Science at Penn State'; his lab is 'the birthplace of Galaxy, an open, web-based platform for accessible, reproducible and transparent computational research' (computing platform/bioinformatics as object). Full professor, University Park, 2016-2026. Fix: accept as Eberly College of Science / Biochemistry & Molecular Biology (bioinformatics), years 2016-2026, if owner agrees bioinformatics platform work is CS-related.",
+   "fixed": false
+  },
+  {
+   "name": "Ashkan Negahban",
+   "source_id": "https://openalex.org/A5050785938",
+   "verdict": "pass",
+   "evidence": "Penn State Great Valley associate professor of engineering management (greatvalley.psu.edu snippet); research simulation modeling, statistics and optimization - industrial engineering/OR, judged not computing-scoped. BORDERLINE: owner may count simulation modeling; if so fix = accept Great Valley, engineering management.",
+   "fixed": false
+  },
+  {
+   "name": "Cheng Peng",
+   "source_id": "https://dblp.org/pid/82/3044-5",
+   "verdict": "pass",
+   "evidence": "DBLP Penn State affiliation in Energy & Mineral Engineering likely student/visiting; no faculty source found.",
+   "fixed": false
+  },
+  {
+   "name": "Christopher Griffin",
+   "source_id": "https://dblp.org/pid/36/3318",
+   "verdict": "pass",
+   "evidence": "Penn State pages list Research Professor (ARL; math/IME directory snippets), not ladder-equivalent.",
+   "fixed": false
+  },
+  {
+   "name": "Delvin Ce Zhang",
+   "source_id": "https://dblp.org/pid/97/919-4",
+   "verdict": "pass",
+   "evidence": "Sheffield lecturer; Penn State was postdoc/student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Enyan Dai",
+   "source_id": "https://openalex.org/A5091395218",
+   "verdict": "pass",
+   "evidence": "Penn State PhD student then HKUST(GZ); no Penn State faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Ertugrul N. Ciftcioglu",
+   "source_id": "https://dblp.org/pid/51/2907",
+   "verdict": "pass",
+   "evidence": "CSE affiliation is his PhD period; later US Army Research Lab; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Farnaz Tehranchi",
+   "source_id": "https://openalex.org/A5068106628",
+   "verdict": "fail",
+   "evidence": "FAIL. WebSearch leads (snippets; direct pages blocked/redirected via kit): Penn State directory (sedi.psu.edu / ime.psu.edu directory-detail fjt5064) lists her as assistant professor, School of Engineering Design and Innovation, affiliations Engineering Design and Industrial & Manufacturing Eng; director of Human-Centered AI Research Laboratory; cognitive modeling (ACT-R), AI judges papers. Year ~2021-2026 (a 2024 teaching award on her listing). Computing as method/object (AI, cognitive architectures). Fix: accept as SEDI/IME (engineering design), tenure-line assistant professor, years to be pinned; borderline on computing scope, owner may judge.",
+   "fixed": false
+  },
+  {
+   "name": "Fernando Ferreira",
+   "source_id": "https://dblp.org/pid/36/429-1",
+   "verdict": "pass",
+   "evidence": "Lisbon logician; Penn State Math listing is a visiting stay; no appointment proven.",
+   "fixed": false
+  },
+  {
+   "name": "Guangyu Chen",
+   "source_id": "https://dblp.org/pid/c/GuangyuChen",
+   "verdict": "pass",
+   "evidence": "Penn State affiliation from his grad/early-career era (2000s); no 2016-2026 faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Gül E. Kremer",
+   "source_id": "https://dblp.org/pid/118/8903",
+   "verdict": "pass",
+   "evidence": "Penn State professor of engineering design/IE until leaving for Iowa State in 2016 (psu.edu news snippet); research is design engineering, not computing-scoped; no Penn State appointment in window shown.",
+   "fixed": false
+  },
+  {
+   "name": "Jian Sun",
+   "source_id": "https://dblp.org/pid/68/4942-27",
+   "verdict": "pass",
+   "evidence": "Penn State geoscience affiliation is a postdoc/visitor; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Jiawei Chen",
+   "source_id": "https://dblp.org/pid/03/1390-3",
+   "verdict": "pass",
+   "evidence": "Penn State University Park affiliation consistent with student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Jiaxi Yang",
+   "source_id": "https://dblp.org/pid/293/9901-3",
+   "verdict": "pass",
+   "evidence": "Likely Penn State PhD student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Jiayan Zhao",
+   "source_id": "https://openalex.org/A5037890861",
+   "verdict": "pass",
+   "evidence": "Penn State PhD 2020, later postdoc and Wageningen assistant professor; never Penn State faculty per search.",
+   "fixed": false
+  },
+  {
+   "name": "Jingyi Xie",
+   "source_id": "https://dblp.org/pid/156/1408-1",
+   "verdict": "pass",
+   "evidence": "Penn State PhD student (IST) after San Jose State; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "John Gershenson",
+   "source_id": "https://openalex.org/A5109277015",
+   "verdict": "pass",
+   "evidence": "Penn State lists him as Research Professor / Teaching Professor (sia.psu.edu, me.psu.edu snippets), not ladder, and mechanical design.",
+   "fixed": false
+  },
+  {
+   "name": "John McKay",
+   "source_id": "https://dblp.org/pid/343/6351-2",
+   "verdict": "pass",
+   "evidence": "Single DBLP Penn State affiliation, student-like (13 papers); no faculty source found.",
+   "fixed": false
+  },
+  {
+   "name": "Juan Feng",
+   "source_id": "https://dblp.org/pid/52/6711-1",
+   "verdict": "pass",
+   "evidence": "Faculty at Tsinghua/CityU HK/Florida/NUS; Penn State link not a faculty appointment found.",
+   "fixed": false
+  },
+  {
+   "name": "Junyu Luo",
+   "source_id": "https://dblp.org/pid/198/0850",
+   "verdict": "pass",
+   "evidence": "Penn State PhD student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Kay Wijekumar",
+   "source_id": "https://dblp.org/pid/79/1688",
+   "verdict": "pass",
+   "evidence": "Penn State Beaver IST appointment predates window (education researcher, now Texas A&M); no 2016+ source.",
+   "fixed": false
+  },
+  {
+   "name": "Krishna Kant",
+   "source_id": "https://dblp.org/pid/25/2574-1",
+   "verdict": "pass",
+   "evidence": "Temple/GMU professor; Penn State appointment long past (pre-2000s); none in window found.",
+   "fixed": false
+  },
+  {
+   "name": "Kyle Williams",
+   "source_id": "https://dblp.org/pid/59/8213",
+   "verdict": "pass",
+   "evidence": "No Penn State IST faculty listing found (search); Penn State affiliation is PhD era.",
+   "fixed": false
+  },
+  {
+   "name": "Ling Qiu",
+   "source_id": "https://dblp.org/pid/35/587-1",
+   "verdict": "pass",
+   "evidence": "Single Penn State State College affiliation, student-like; no faculty source found.",
+   "fixed": false
+  },
+  {
+   "name": "Marylyn D. Ritchie",
+   "source_id": "https://dblp.org/pid/65/714",
+   "verdict": "pass",
+   "evidence": "Moved to Penn (UPenn) in 2015; Penn State appointment before window.",
+   "fixed": false
+  },
+  {
+   "name": "Md Amit Hasan Arovi",
+   "source_id": "https://dblp.org/pid/405/3596",
+   "verdict": "pass",
+   "evidence": "Penn State CSE PhD student per own homepage (advisor Nikolaev).",
+   "fixed": false
+  },
+  {
+   "name": "Min Li",
+   "source_id": "https://dblp.org/pid/82/0-8",
+   "verdict": "pass",
+   "evidence": "Name too common; no Penn State faculty tie found; DBLP affiliations elsewhere.",
+   "fixed": false
+  },
+  {
+   "name": "Peyman Alavi",
+   "source_id": "https://dblp.org/pid/271/6851",
+   "verdict": "pass",
+   "evidence": "Student-like EECS affiliation; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Ranran Haoran Zhang",
+   "source_id": "https://dblp.org/pid/278/1532",
+   "verdict": "pass",
+   "evidence": "Penn State PhD student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Sandeep Purao",
+   "source_id": "https://dblp.org/pid/09/6014",
+   "verdict": "pass",
+   "evidence": "Bentley/Singapore faculty; Penn State listing is brief/visiting; no ladder source.",
+   "fixed": false
+  },
+  {
+   "name": "Satish M. Srinivasan",
+   "source_id": "https://openalex.org/A5021929717",
+   "verdict": "fail",
+   "evidence": "FAIL. WebSearch lead (snippet, greatvalley.psu.edu/node/311, Great Valley faculty directory): 'Associate Professor of Information Science, Engineering Division'; research data mining, machine learning, big data, software engineering. Page itself returned 301 via kit, so rank is from the snippet only; years not pinned (assistant earlier, associate later; within 2016-2026 likely). Great Valley is in charter lineage (D-0135). Fix: accept as Penn State Great Valley, Information Science, assoc prof, years to be pinned from Wayback of the Great Valley directory.",
+   "fixed": false
+  },
+  {
+   "name": "Shahid Hussain",
+   "source_id": "https://dblp.org/pid/60/7385-1",
+   "verdict": "pass",
+   "evidence": "Penn State listing is a visiting/student stay; later Innopolis/Kohat; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Tao Zhang",
+   "source_id": "https://dblp.org/pid/15/4777-32",
+   "verdict": "pass",
+   "evidence": "Penn State CSE listing is PhD era, then NVIDIA; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Wen-Li Wang",
+   "source_id": "https://openalex.org/A5100653373",
+   "verdict": "pass",
+   "evidence": "Associate professor at Penn State Behrend (behrend.psu.edu/person/wen-li-wang snippet); Behrend is out of scope per charter D-0135.",
+   "fixed": false
+  },
+  {
+   "name": "Xiao Yang",
+   "source_id": "https://dblp.org/pid/57/3385-10",
+   "verdict": "pass",
+   "evidence": "HDFS (human development) affiliation; not computing and no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Xiaodong Jia",
+   "source_id": "https://dblp.org/pid/58/9181-4",
+   "verdict": "pass",
+   "evidence": "Faculty at Univ. of Cincinnati since 2022; Penn State was student/postdoc; no Penn State faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Xiaoyan Sun",
+   "source_id": "https://dblp.org/pid/13/1574-3",
+   "verdict": "pass",
+   "evidence": "Faculty at WPI/CSU Sacramento; Penn State was PhD era.",
+   "fixed": false
+  },
+  {
+   "name": "Xinjie Li",
+   "source_id": "https://dblp.org/pid/67/950-2",
+   "verdict": "pass",
+   "evidence": "Student-like Penn State affiliation; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Xinyang Zhang",
+   "source_id": "https://dblp.org/pid/29/2669-1",
+   "verdict": "pass",
+   "evidence": "Penn State PhD then Adobe; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Yi Zheng",
+   "source_id": "https://openalex.org/A5076493823",
+   "verdict": "pass",
+   "evidence": "No Yi Zheng on Penn State faculty found in search; common name, no tie.",
+   "fixed": false
+  },
+  {
+   "name": "Yu Wu",
+   "source_id": "https://dblp.org/pid/22/0-17",
+   "verdict": "pass",
+   "evidence": "IST affiliation consistent with student; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Yuan Xue",
+   "source_id": "https://dblp.org/pid/41/5526-2",
+   "verdict": "pass",
+   "evidence": "Lehigh/JHU affiliations; Penn State IST listing is student-era; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Zhao Zhang",
+   "source_id": "https://dblp.org/pid/87/6853-16",
+   "verdict": "pass",
+   "evidence": "Agricultural & Biological Eng student-era; now NDSU; no Penn State faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Zhen Lei",
+   "source_id": "https://dblp.org/pid/55/112-5",
+   "verdict": "pass",
+   "evidence": "Penn State energy economics professor (Energy & Mineral Engineering), a different person or not computing; no CS tie shown.",
+   "fixed": false
+  },
+  {
+   "name": "Zhen Yang",
+   "source_id": "https://dblp.org/pid/70/2539-23",
+   "verdict": "pass",
+   "evidence": "DBLP affiliations are Chinese universities; no Penn State faculty tie.",
+   "fixed": false
+  },
+  {
+   "name": "Zhiwei Zhang",
+   "source_id": "https://dblp.org/pid/68/1980-28",
+   "verdict": "pass",
+   "evidence": "Penn State State College affiliation, student-like; no faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Zhong Wang",
+   "source_id": "https://dblp.org/pid/02/2025-1",
+   "verdict": "pass",
+   "evidence": "Dalian/Beijing Forestry/Cornell affiliations; no Penn State faculty source.",
+   "fixed": false
+  },
+  {
+   "name": "Zongqing Lu",
+   "source_id": "https://dblp.org/pid/99/965-2",
+   "verdict": "pass",
+   "evidence": "Peking University professor; Penn State string is a DBLP concatenation artifact.",
+   "fixed": false
+  }
+ ],
+ "reviewed_at": "2026-12-11T14:27:59Z"
 }
