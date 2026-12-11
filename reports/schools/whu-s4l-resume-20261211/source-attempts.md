@@ -10,11 +10,11 @@ All originals and unsuccessful attempts remain under
 | Source class | Actual observation | Treatment |
 | --- | --- | --- |
 | March/May 2019 professor, December 2019 CS department, January 2021 professor and March 2022 associate rosters | Literal rows independently read, actual replay/Memento dates verified | Accepted finite missing-year facts in phase 1; lecturer rows grant nothing |
-| Six initial career statements | Original ownership and historical bounds independently read | Finite missing-year facts in phase 1; He Fazhi's combined-rank item later moved to nonoperative history and replaced by literal 2019/2021 professor rows |
-| Eight additional career originals in older retained raw pools | Explicit eligible rank spans, exact subject pages; Ma/Peng personal pages directly linked by named official faculty originals | Twelve finite missing-year facts, independently reviewed and applied in phase 2 |
+| Six initial career statements | Original ownership and historical bounds independently read | Finite missing-year facts in phase 1; 何发智's combined-rank item later moved to nonoperative history and replaced by literal 2019/2021 professor rows |
+| Eight additional career originals in older retained raw pools | Explicit eligible rank spans, exact subject pages; 马于涛/彭煜玮 personal pages directly linked by named official faculty originals | Twelve finite missing-year facts, independently reviewed and applied in phase 2 |
 | January 2022 professor table | 66 literal professor rows; 谢榕 named as professor, profile 368 | One missing 2022 fact, independently reviewed and applied in phase 2 |
 | July 2022 software-department table | 48 mixed-rank rows; no new needed qualifying row | Zero new credit; the original remains retained |
-| Song Wei and Zhu Rong mixed-rank career statements | Named original pages verified, but rank changes have no allocated dates | Zero new credit under D-0151; both remain unresolved for 2021 |
+| 宋伟 and 朱荣 mixed-rank career statements | Named original pages verified, but rank changes have no allocated dates | Zero new credit under D-0151; both remain unresolved for 2021 |
 | 2021 `teacher.aspx` prefix CDX | Job 32838207 completed successfully after one logged 503 retry; exactly January/April/September professor-category records returned | Discovery only; no all-rank or associate-category hit in this query's scope; not a finding that no other institutional source exists |
 | December 2019 default `teacher.aspx` original | HTTP 200, actual replay/Memento 20191219070132; one table header row and zero faculty rows/profile links | Zero credit; an empty template does not prove anyone absent. Packet `roster-proposal-checkpoint-08/source-proposal.json`, SHA-256 `74f28bd6d11b9551eb50b6840fa6e6feb057bb49c55c6890d1279cd51dbc20d9` |
 
