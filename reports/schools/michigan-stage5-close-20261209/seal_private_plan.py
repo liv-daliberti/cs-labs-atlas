@@ -84,6 +84,44 @@ def bootstrap():
     return P, E
 
 
+def candidate_holds(proposal_path, review_path, baseline, workers):
+    """Read independently reviewed withholding decisions, never positive grants."""
+    require(bool(proposal_path) == bool(review_path), 'Candidate holds require their exact independent review')
+    if not proposal_path:
+        return [], []
+    proposal, review = load(proposal_path), load(review_path)
+    require(proposal.get('schema_version') == 1 and proposal.get('school') == 'michigan', 'Wrong candidate-hold source')
+    require(review.get('verdict') == 'pass', 'Candidate holds are not independently accepted')
+    require(review.get('reviewer') and review['reviewer'] not in set(workers) | set(proposal['source_workers']),
+            'Candidate-hold reviewer authored the source')
+    require(review.get('accepted_proposal') == ref(proposal_path), 'Candidate-hold review covers another proposal')
+    check_ref(review['accepted_proposal'])
+    check_ref(proposal['native_scope_diagnostic'])
+    check_ref(proposal['baseline_store'])
+    cases = proposal['cases']
+    people = [c['person'] for c in cases]
+    require(people and len(set(people)) == len(people), 'Duplicate or empty candidate-hold population')
+    verdicts = review['cases']
+    if isinstance(verdicts, list):
+        require(len(verdicts) == len({v.get('person') for v in verdicts}), 'Duplicate candidate-hold verdict')
+        verdicts = {v['person']: v for v in verdicts}
+    require(set(verdicts) == set(people) and all(v.get('verdict') == 'pass' for v in verdicts.values()),
+            'Candidate-hold review must cover every exact decision')
+    for case in cases:
+        old = baseline.get('identity-bindings-school.json', {}).get(case['person']) or {}
+        new, pid = case['record'], case['candidate_pid']
+        require(old == case['before_record'], 'Candidate-hold source preimage changed')
+        require(pid.startswith('https://dblp.org/pid/') and pid not in case['prior_native_identity']['dblp'],
+                'Cannot withhold a prior native DBLP grant')
+        require(pid not in (old.get('dblp') or []), 'Cannot withhold a prior reviewed DBLP grant')
+        require({k: v for k, v in new.items() if k not in {'dblp_drop', 'why_dblp_drop'}} ==
+                {k: v for k, v in old.items() if k not in {'dblp_drop', 'why_dblp_drop'}},
+                'Candidate withholding changed another scientific field')
+        require(new.get('dblp_drop') == list(old.get('dblp_drop') or []) + [pid] and new.get('why_dblp_drop'),
+                'Candidate withholding must append only the exact unreviewed PID and its reason')
+    return cases, [ref(proposal_path), ref(review_path)]
+
+
 def check_plan(plan):
     require(plan.get('schema_version') == 2, 'Regenerate the draft with deterministic source reconstruction')
     require(plan['school'] == 'michigan' and plan['all84_source_cases_researched'], 'Wrong school/population')
@@ -191,6 +229,13 @@ def make_plan(args):
     for person, binding in bindings.items():
         operation('identity-bindings-school.json', person, binding, args.out,
                   'Full84 source repair, positive identifiers and source-bounded calendars; no eligibility deletion or no-publications mask.')
+    holds, hold_refs = candidate_holds(getattr(args, 'candidate_holds', None),
+                                       getattr(args, 'candidate_holds_review', None), baseline,
+                                       [args.decided_by, *args.source_worker])
+    for case in holds:
+        require(case['person'] not in bindings, 'Supplementary hold overlaps a positive source-repair case')
+        operation('identity-bindings-school.json', case['person'], copy.deepcopy(case['record']), args.candidate_holds,
+                  'Withhold only a newly inferred unreviewed PID; preserve all prior reviewed identity grants and positive facts.')
     for person, works in credits.items():
         require(all(all(w.get(k) for k in ('title', 'url', 'sha256', 'quote')) for w in works), 'Incomplete finite source: ' + person)
         previous = baseline.get('pi-publication-lists.json', {}).get(person, [])
@@ -227,6 +272,9 @@ def make_plan(args):
     arguments = {name: str(Path(getattr(args, name)).resolve())
                  for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out')}
     arguments.update(decided_by=args.decided_by, source_worker=args.source_worker)
+    if holds:
+        arguments.update(candidate_holds=str(Path(args.candidate_holds).resolve()),
+                         candidate_holds_review=str(Path(args.candidate_holds_review).resolve()))
     result = dict(schema_version=2, school='michigan', all84_source_cases_researched=True,
                   draft_arguments=arguments,
                   decided_by=args.decided_by, source_workers=workers,
@@ -241,6 +289,10 @@ def make_plan(args):
                                 for group, rows in [('A', a), ('B', b), ('C', c)] for name in rows],
                   new_layers=[dict(name=n, shape='map') for n in ('identity-bindings-school.json', 'pi-publication-lists.json') if n not in baseline],
                   operations=operations)
+    if holds:
+        result['receipts'].extend(hold_refs)
+        result['supplemental_candidate_holds'] = dict(proposal=hold_refs[0], independent_review=hold_refs[1],
+                                                      people=[c['person'] for c in holds])
     result['scientific_operations_sha256'] = scientific_hash(result)
     return result
 
@@ -300,7 +352,7 @@ def check_approved(plan):
                                          plan['a_source'] if group == 'A' else None)
     require(approval['reviewers'] == reviewers and approval['reviewer'] == '; '.join(sorted(set(reviewers.values()))),
             'Approval reviewer mapping differs from the exact signed receipts')
-    initial = 5
+    initial = 5 + (2 if plan.get('supplemental_candidate_holds') else 0)
     require(plan['receipts'][initial:] == [refs[group] for group in ('A', 'B', 'C')], 'Approval receipt chain is not exact')
     check_ref(plan['draft_plan'])
     require(Path(plan['draft_plan']['path']).resolve() == Path(plan['draft_arguments']['out']).resolve(), 'Changed original draft reference')
@@ -495,6 +547,8 @@ def board(args):
                  private_cache_receipt=ref(args.cache_receipt), cache_preservation=cache_check,
                  runtime_sha256=pins, native_admissions_certified=False,
                  final_seeded_audit_signed=False, canonical_promotion_approved=False)
+    if plan.get('supplemental_candidate_holds'):
+        board['supplemental_candidate_holds'] = plan['supplemental_candidate_holds']
     write(args.out, board)
 
 
@@ -506,6 +560,8 @@ def main():
         d.add_argument('--' + name, type=Path, required=True)
     d.add_argument('--decided-by', required=True)
     d.add_argument('--source-worker', action='append', default=[])
+    d.add_argument('--candidate-holds', type=Path)
+    d.add_argument('--candidate-holds-review', type=Path)
     for name in ('approve', 'manifest', 'board'):
         command = commands.add_parser(name)
         command.add_argument('--plan', type=Path, required=True)
