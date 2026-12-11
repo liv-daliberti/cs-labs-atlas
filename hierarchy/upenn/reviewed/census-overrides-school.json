@@ -150,10 +150,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/upenn/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_upenn_michelle_j_johnson",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-03-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180315234801id_/http://www.med.upenn.edu:80/rehabilitation-robotics-lab/about-us.html",
+      "sha256": "7bd2ce9e3bf94f03a61376e662cc77f39a17a2b1d0904afe7eaca071513560d7",
+      "quote": "Michelle J. Johnson, PhD, is an Assistant Professor of Physical Medicine and Rehabilitation at the University of Pennsylvania",
+      "observed": "2018-03-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 between the 2017 and 2019 GRASP people captures: the Rehabilitation Robotics Lab About Us page (Perelman, Dept of Physical Medicine and Rehabilitation) captured 2018-03-15 prints her ladder title. No end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 8 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "unit page capture: www.med.upenn.edu/rehabilitation-robotics-lab/about-us.html 2018-03-15 (Assistant Professor of PM&R)"
+  }
  },
  "Zhenling Jiang": {
   "home_department": "Marketing",
@@ -617,7 +639,21 @@
    2020,
    2021
   ],
-  "why_unproven": "Second look 2026-11-04: 10 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-10 (D-0143): Wang 2020, 2021: step 1 the CIS directory pages (old php directory 5 captures 2020, new directory.seas 9 captures 2020-11..2021-10; first 4 per URL read) do not list him in either year (he is listed there only from 2022); step 2 PNGC site and his lab homepage: the lab homepage capture 2021-12-07 carries no title, PNGC (penn-ngc.org) has captures only from 2021-09 and none was usable, the vitae page has 0 captures; step 3 catalog.upenn.edu returns a 202 challenge to the kit (not used) and no dated catalog edition was reachable; step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
+  "gap_ladder": {
+   "2020": [
+    "step 1: directory.seas CIS captures 2020-11-08, 2020-12-13 and old php directory 2020-05..2020-11: no Wang",
+    "step 2: lisanwanglab.org/lswang/vitae/ 0 captures 2020-21; penn-ngc.org no 2020 capture",
+    "step 3: catalog.upenn.edu challenge (202), not used",
+    "step 4: none found"
+   ],
+   "2021": [
+    "step 1: directory.seas CIS captures 2021-01..2021-10: no Wang (first four read)",
+    "step 2: lisanwanglab.org/lswang/ 2021-12-07 no title; penn-ngc.org captures from 2021-09 only, not read",
+    "step 3: catalog.upenn.edu challenge (202), not used",
+    "step 4: none found"
+   ]
+  }
  },
  "Scott Weinstein": {
   "home_department": "Philosophy",
@@ -1755,7 +1791,15 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-10 (D-0143): Bhaswar B. Bhattacharya 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
+  "gap_ladder": {
+   "2018": [
+    "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
+    "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof)",
+    "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
+    "step 4: none found"
+   ]
+  }
  },
  "Boon Thau Loo": {
   "openalex": [
@@ -2044,11 +2088,43 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/upenn/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2020,
-   2021
+  "periods": [
+   {
+    "id": "override_period_ladder_upenn_jan_van_der_spiegel",
+    "start": "2016",
+    "end": null,
+    "asof": "2021-06-04",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200604214107id_/https://www.seas.upenn.edu/directory/departments.php?departments=Electrical%20and%20Systems%20Engineering%20(ESE)",
+      "sha256": "f6235b75fb110e6226abac9281011a3b7c72a9cbb9f1e0fa7218d0e3ea6ae420",
+      "quote": "Jan Van der Spiegel Professor Electrical and Systems Engineering (ESE)",
+      "observed": "2020-06-04",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210604032037id_/https://directory.seas.upenn.edu/electrical-and-systems-engineering/",
+      "sha256": "cab2533d048dee9cde0de8b92a717b169fa67419ce0a6c1d7b50fa3f32dd4e7d",
+      "quote": "Jan Van der Spiegel Professor Electrical and Systems Engineering",
+      "observed": "2021-06-04",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2021
+      ]
+     }
+    ],
+    "note": "Bridged 2020 and 2021 between the 2019 and 2022 ESE roster captures. 2020: the old SEAS directory (www.seas.upenn.edu/directory/departments.php, ESE filter) captured 2020-06-04 prints Professor; 2021: the new SEAS directory captured 2021-06-04 prints Professor. A 2020-11-08 and 2020-12-13 capture of directory.seas.upenn.edu lists him under Professor Emeritus; that is not used and is reported (the next capture, 2021-06, prints Professor). No end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 33 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2020": "step 3-equivalent dept page same year: SEAS directory php ESE capture 2020-06-04 (Professor)",
+   "2021": "department page same year: directory.seas ESE capture 2021-06-04 (Professor)"
+  }
  },
  "Jean H. Gallier": {
   "openalex": [
@@ -2196,7 +2272,15 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-10 (D-0143): Linda Zhao 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
+  "gap_ladder": {
+   "2018": [
+    "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
+    "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof)",
+    "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
+    "step 4: none found"
+   ]
+  }
  },
  "Lingjie Liu": {
   "openalex": [
@@ -2790,6 +2874,14 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-10 (D-0143): Edgar Dobriban 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
+  "gap_ladder": {
+   "2018": [
+    "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
+    "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof); statistics home page 2018-06-11 features Dobriban without a title",
+    "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
+    "step 4: none found"
+   ]
+  }
  }
 }

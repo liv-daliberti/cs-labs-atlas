@@ -32,3 +32,38 @@ After the two removals Jadbabaie and Metaxa count as contiguous listings instead
 The derived `deep-gap-evidence.json` and `holds.json` stay untracked in schools/upenn/derived.
 
 **Not done here:** no census or build was re-run. Stage-7 paper windows pick up the new periods at the school's next rebuild.
+
+## Source ladder (D-0143, 2026-12-10)
+
+Task UPENN-S4L-1210. Gate 4 before: 6 UNRESOLVED PIs (gap_unresolved). After: 4 (149 contiguous listings, 3 reviewed periods (1 before, 2 new), 4 `gap_unresolved`). Every page below was fetched through the project kit; sha256 values are in the
+reviewed periods or in `schools/upenn/raw/school-captures.sqlite`.
+
+**ESE 2020-2021 (Jan Van der Spiegel): CLOSED.** The 2021 capture was already in `gap-year-evidence.json`.
+- Step 2 (department page, same year): the old SEAS directory (`www.seas.upenn.edu/directory/departments.php?departments=...ESE`) captured
+  2020-06-04 prints "Jan Van der Spiegel Professor Electrical and Systems Engineering (ESE)" (sha f6235b75...). Closes 2020.
+- Caveat: `directory.seas.upenn.edu/electrical-and-systems-engineering/` captured 2020-11-08 and 2020-12-13 lists him under Professor Emeritus.
+  Not used as proof; the 2021-06-04 capture of the same page prints Professor again. Owner may want to look at this.
+
+**PM&R / GRASP 2018 (Michelle J. Johnson): CLOSED.**
+- Step 2: GRASP `/people` has 0 captures in 2018 (three URL forms). Her Rehabilitation Robotics Lab home page (`www.med.upenn.edu/rehabilitation-robotics-lab/`, 8
+  captures in 2018) names her only as director; its About Us page captured 2018-03-15 prints "Michelle J. Johnson, PhD, is an Assistant Professor
+  of Physical Medicine and Rehabilitation at the University of Pennsylvania" (sha 7bd2ce9e...). Closes 2018.
+
+**Wharton Statistics 2018 (Linda Zhao, Edgar Dobriban, Bhaswar B. Bhattacharya): UNRESOLVED.**
+- Step 1: `statistics.wharton.upenn.edu/faculty/faculty-list/` has 0 captures in 2018 (any status; with and without slash). The `/faculty/` prefix,
+  `faculty-awards`, `department-information/faculty-gallery`, `postdocs-scholars`, `find-an-expert`, `research/research-listing`, `/profile/dobriban`
+  and `www.wharton.upenn.edu/faculty/{zhao,dobriban,bhattacharya}.cfm` also have 0 captures in 2018. The roster has captures 2016-06, 2017-10 and 2019-01 only.
+- Step 2: the Wharton faculty directory (`www.wharton.upenn.edu/faculty-directory/`, 10 captures in 2018; the 2018-03-26 and 2018-04-02 ones read) lists
+  all three by name with no title, so it is corroboration, not proof. The statistics home page 2018-06-11 features Dobriban ("Featured Faculty") with no title.
+  Zhao's old home page 2018-12-02 is a one-line welcome.
+- Step 3: `catalog.upenn.edu` answers the kit with a 202 (challenge); not worked around. No dated Wharton or Penn catalog edition was reachable.
+- Step 4: no archived JSON found.
+
+**Pathology / CIS 2020-2021 (Li-San Wang): UNRESOLVED.**
+- Step 1: the CIS directories (old php directory 2020, 5 captures; `directory.seas` 2020-11 to 2021-10, 9 captures; first four read per URL) do not list him
+  (he appears there as a CIS secondary from 2022).
+- Step 2: his lab home page (2021-12-07) has no title; `lisanwanglab.org/lswang/vitae/` has 0 captures in 2020-21; `penn-ngc.org` has captures from 2021-09 only (listed, not read).
+- Step 3: as above, no catalog reachable. Step 4: none.
+
+**Not reachable:** `catalog.upenn.edu` (202 challenge, robots unreadable). Penn Medicine faculty pages (`www.med.upenn.edu/apps/faculty/...`) were not queried: no
+URL for Wang or the Wharton PIs is known from evidence.
