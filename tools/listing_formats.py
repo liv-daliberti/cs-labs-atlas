@@ -8874,8 +8874,8 @@ FORMATS['tuwien_wp_team'] = (tuwien_wp_team, re.compile(r'wpTissPersonNameHeader
 def tamu_catalog_faculty(h):
     """Texas A&M graduate catalog, Department of Computer Science and Engineering (catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/,
     one printed edition per academic year, the edition printed in the page title block as 'Texas A&M ... 2020-2021'). The Faculty tab (div#facultycontainer) holds one
-    `<div class="keeptogether"><p>Last, First M, Rank<br>Department<br>Degree, University, Year</p></div>` per member. The printed rank and department line are the
-    titles ('Rank, Department'); the degree line is not kept. No contact lines exist on the page."""
+    `<div class="keeptogether"><p>Last, First M, Rank<br>Department<br>Degree, University, Year</p></div>` per member. The printed rank and department line, read as one run of text, are the
+    title ('Rank Department'); the degree line is not kept. No contact lines exist on the page."""
     soup = BeautifulSoup(h, 'html.parser')
     box = soup.find(id='facultycontainer')
     if box is None:
@@ -8890,7 +8890,7 @@ def tamu_catalog_faculty(h):
         name, _, rank = first.rpartition(', ')
         if not name or not rank or ',' not in name and len(name.split()) < 2:
             continue
-        out.append(dict(name_listed=name, titles=[f'{rank}, {dept}'], homepage=None, profile=None, division=None, quote_parts=[first, dept]))
+        out.append(dict(name_listed=name, titles=[f'{rank} {dept}'], homepage=None, profile=None, division=None, quote_parts=[f'{first} {dept}']))
     return out
 
 

@@ -85,11 +85,11 @@ def test_catalog_faculty_2021_editions():
         fmt, rows = F.parse(cap, 'tamu_catalog_faculty')
         assert fmt == 'tamu_catalog_faculty' and len(rows) == n
         assert not F.is_paged(cap)
-        assert all(r['name_listed'].count(',') >= 1 and r['titles'][0].endswith('Computer Science & Engineering') for r in rows)
-        assert all(r['quote_parts'][0].startswith(r['name_listed'] + ', ') for r in rows)
+        assert all(r['name_listed'].count(',') >= 1 and r['titles'][0].endswith(' Computer Science & Engineering') for r in rows)
+        assert all(r['quote_parts'][0].startswith(r['name_listed'] + ', ') and r['titles'][0] in r['quote_parts'][0] for r in rows)
         assert '@' not in str(rows)
     assert F.tamu_catalog_faculty(CAT_2021H1)[0]['name_listed'] == 'Ahmed, Sarker T'
-    assert F.tamu_catalog_faculty(CAT_2021H1)[0]['titles'] == ['Instructional Assistant Professor, Computer Science & Engineering']
+    assert F.tamu_catalog_faculty(CAT_2021H1)[0]['titles'] == ['Instructional Assistant Professor Computer Science & Engineering']
 
 
 def test_catalog_faculty_not_a_catalog_page():

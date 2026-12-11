@@ -1,6 +1,6 @@
 # Texas A&M University (tamu): stage 1 report, 2026-12-10 (task TAMU-S1-1210)
 
-Gate: `stage-gate tamu 0 1` passes. Roster years open: 1 (2021).
+Gate: `stage-gate tamu 0 1` passes. Roster years open: 0 (gap pass 2026-12-10, branch `agent/tamu-s1gap`, below).
 
 ## Departments and slots
 One department slot, `CSE faculty` (Department of Computer Science and Engineering). ECE, ISEN and Statistics are `[[affiliated_units]]` and get no stage-1 slots (stage 2).
@@ -24,8 +24,17 @@ Total: 1,655 rows, 177 distinct people in CSE (listing_rows: 0 entries without a
 The first run dropped 68 entries as `entries_without_quote`. They were 10 people WITH titles (groups: Faculty 7, Emeritus 1, Affiliated 2) in 2019-2026, not title-less or staff entries: their names or titles carry HTML entities in the feed (`&quot;`, `&#263;`, `&Uuml;`, `&#146;`) that the page text keeps, so the decoded quote did not match. The format now prints titles as the page does, decodes the name for `name_listed` and quotes the printed form (`quote_name`).
 
 ## Open years
-- 2021: no Wayback capture of the feed (index has 2020-07, then 2022-04); recorded in `listing_gaps`. 2018H2 and 2023H2 have no capture of their own; the year is covered by H1.
-- 2016-2018 pages list Faculty only (no emeritus/affiliated groups).
+None (2026-12-10 gap pass). 2021 H1 and H2, and the two half-years that had no capture of their own (2018H2, 2023H2), are covered by the graduate catalog (below).
+
+## Gap pass (2026-12-10, owner: no accepted gaps)
+Open before: 2021H1, 2021H2 (and 2018H2, 2023H2 noted at stage 1). After: all four covered; nothing UNRESOLVED.
+- Step 1 (same page, other copies): CDX prefix `engineering.tamu.edu/profile` 2021-01..12 = 0 captures (no feed under any query string or per-department profile-data variant); `cse.tamu.edu` (host prefix) = 0; `/cse/profiles/index.html` has 12 monthly 200 captures in 2021 but is an empty script shell (cfprofiles JS, same as every year).
+- Step 2: `/cse/research/areas/*.html` (e.g. algorithms-and-theory, 20210306) hold 19 profile links each only for that area; `/cse/profiles/<name>.html` person pages exist (about 60 in 2021). Not needed once step 3 worked.
+- Step 3 (dated publication, edition-dated): the Texas A&M graduate catalog, Department of Computer Science and Engineering, `catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/`: the Faculty tab (div#facultycontainer) prints name, rank, department and degree. One edition per academic year at one URL; the edition is printed in the page. Captures read by the planner (all 200, `tamu_catalog_faculty`): 20181002214449 prints 2018-2019 (2018H2), 20210413140005 prints 2020-2021 (2021H1), 20211221215227 prints 2021-2022 (2021H2), 20231126213626 prints 2023-2024 (2023H2). The slot is limited to those half-years so each reads the capture of its own edition (the charter's `edition` setting of the profile-evidence branch is not needed).
+  Distinct people per half: 2018H2 69, 2021H1 69, 2021H2 72, 2023H2 87 (catalog) against 93-95 in the adjacent feed halves (2020H2, 2022H1), which also list emeritus and affiliated faculty: the catalog lists the department's graduate faculty (ranks: ladder 58-63, lecturers 4-6, teaching 3-5, visiting 0-2 in 2021), so these halves are a faithful roster of those members but not of emeriti and affiliates. Titles are the printed `Rank Department` run of text. Format fixtures: `tests/test_tamu_listing_formats.py` (2 real captures).
+- robots: `catalog.tamu.edu` live robots.txt (2026-12-10) and the archived one (capture 20210102050549, read by the kit): only `User-agent: *` with `/archives/`, `/admin/` etc. disallowed; no group names a Claude or anthropic crawler (D-0141). Only the current-edition URL (not under any Disallow) is read, and only through Wayback (host `catalog.tamu.edu`, wayback-only, `school_hosts.py tamu` run).
+- Chain `tamu-gap-captures`: 32821181 (COMPLETED, `unplanned slot-halves: 0`), 32821182-32821184 (afterany spares).
+- `listing_rows.py tamu` (overlay tree): 1,952 rows, 236 distinct people (was 1,655 / 177 before the catalog slot).
 
 ## Notes for stage 2
 - The feed is college-wide: ECE (`electrical`), ISEN (`industrial`) and other units can be read from the same captures.
