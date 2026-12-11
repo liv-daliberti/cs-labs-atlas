@@ -842,17 +842,24 @@ def profile_evidence_rows(key, cfg, rw, tm):
 def dated_evidence(key, cfg, rw, tm):
     """Rows and coverage of the reviewed dated-evidence manifest (tools/profile_evidence.dated_evidence_rows); nothing without the file."""
     import profile_evidence as PE
-    manifest = P.data('dated-evidence.json', key)
+    manifest = P.reviewed_path('dated-evidence.json', key, code=Path(__file__).resolve().parents[1])
     if not manifest.exists():
         return [], [], collections.Counter()
+    source_text = {}
     def flat_of(raw, ct, url):
+        stamp = (hashlib.sha256(raw).hexdigest(), ct, url)
+        if stamp in source_text:
+            return source_text[stamp]
         if (ct or '').lower().startswith('application/pdf') or wb_body(raw)[:5] == b'%PDF-':   # a PDF catalog or report: pdftotext, never a silent empty page
             try:
                 out = subprocess.run(['pdftotext', '-layout', '-', '-'], input=wb_body(raw), capture_output=True, check=True).stdout
             except FileNotFoundError as exc:
                 raise RuntimeError('pdftotext (poppler-utils) is required to read a PDF dated-evidence source') from exc
-            return ' '.join(out.decode('utf8', 'replace').split())
-        return ' '.join(' '.join(t for _, t in html_extract.blocks(wb_body(raw), ct, url)).split())
+            flat = ' '.join(out.decode('utf8', 'replace').split())
+        else:
+            flat = ' '.join(' '.join(t for _, t in html_extract.blocks(wb_body(raw), ct, url)).split())
+        source_text[stamp] = flat
+        return flat
     with sqlite3.connect(f'file:{P.data("school-captures.sqlite", key)}?mode=ro', uri=True) as c:
         return PE.dated_evidence_rows(json.loads(manifest.read_text()), c, {d['code'] for d in S.listing_units(cfg)}, rw, tm, listing_rank, public_quote, flat_of,
                                       tuple(cfg.get('window') or (2000, 2100)), given_first)

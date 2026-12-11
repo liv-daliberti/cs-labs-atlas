@@ -9,6 +9,7 @@ import collections
 import contextlib
 import hashlib
 import json
+import re
 import sqlite3
 import zlib
 from pathlib import Path
@@ -63,6 +64,30 @@ def snapshot_evidence(key):
     return result
 
 
+def dated_row_key(row):
+    """The exact dated assertion, including excerpts and its original receipt."""
+    return tuple(row.get(k) for k in ('dept', 'slot', 'year', 'half', 'observed', 'name_listed',
+                                     'capture_url', 'sha256', 'source_kind', 'quote', 'academic_year',
+                                     'date_text', 'fetched_at')) + (tuple(row.get('titles') or []),)
+
+
+def verified_academic_rows(key):
+    """Recheck reviewed edition assertions through the original source importer.
+
+    An academic_year label attached to a row cannot exempt it by itself. The
+    native importer verifies the retained bytes, printed edition, quotes and
+    supported halves before these exact assertions are accepted.
+    """
+    try:
+        cfg = S.get(key)
+        rw = (cfg.get('census') or {}).get('rank_words') or {}
+        tm = {d['code']: re.compile(d.get('title_match') or r'.', re.I) for d in S.listing_units(cfg)}
+        rows, _, _ = LR.dated_evidence(key, cfg, rw, tm)
+        return {dated_row_key(r) for r in rows if r.get('academic_year')}
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, sqlite3.Error):
+        return set()
+
+
 def inspect_sources(key, rows):
     """Hash each distinct cited original once, preserving unresolved legacy paths."""
     by_source = collections.defaultdict(list)
@@ -80,7 +105,7 @@ def inspect_sources(key, rows):
             tables = {r[0]: {c[1] for c in con.execute(f'pragma table_info({r[0]})')}
                       for r in con.execute("select name from sqlite_master where type='table' and name in ('captures','live','js_render')")}
             dbs.append((con, tables))
-    findings, verified = [], 0
+    findings, verified, academic_rows = [], 0, None
     try:
         for (url, sha), people in by_source.items():
             if not url or not sha:
@@ -131,7 +156,10 @@ def inspect_sources(key, rows):
             for row in people:
                 observed = str(row.get('observed') or '')
                 if observed[:4].isdigit() and int(observed[:4]) != row.get('year'):
-                    findings.append(dict(issue='row_year_differs_from_observation', url=url, year=row.get('year'), observed=observed))
+                    if row.get('academic_year') and academic_rows is None:
+                        academic_rows = verified_academic_rows(key)
+                    if dated_row_key(row) not in (academic_rows or set()):
+                        findings.append(dict(issue='row_year_differs_from_observation', url=url, year=row.get('year'), observed=observed))
                 if row.get('name_listed'):
                     quote = row.get('quote') or ''
                     shown = row.get('quote_name') or row['name_listed']

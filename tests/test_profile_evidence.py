@@ -503,6 +503,7 @@ def test_dated_evidence_manifest_is_a_registered_data_file_and_pdf_needs_pdftote
                date_text='2020', entries=[dict(name='A B', quote='A B')])
     man.write_text(json.dumps(dict(sources=[src])))
     monkeypatch.setattr(R.P, 'data', lambda name, school=None, **k: man if name == 'dated-evidence.json' else db)
+    monkeypatch.setattr(R.P, 'reviewed_path', lambda *a, **k: man)
     monkeypatch.setattr(R.S, 'listing_units', lambda cfg: [{'code': 'CS'}])
     def fake_run(cmd, **kw):
         assert cmd[0] == 'pdftotext' and cmd[1] == '-layout' and kw['input'] == raw

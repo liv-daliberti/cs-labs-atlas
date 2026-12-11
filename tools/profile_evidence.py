@@ -584,6 +584,7 @@ def edition_coverage(covered, names):
 # ---------------------------------------------------------------- reviewed dated evidence (ladder steps 3 and 5 share one row path)
 
 DATED_KINDS = re.compile(r'[a-z][a-z0-9_]{2,40}$')
+DATED_EDITION = re.compile(r'(\d{4})\s*[-–—/]\s*(\d{4}|\d{2})(?!\d)')
 DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
 
 
@@ -610,6 +611,8 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
         complete, expected, entries = src.get('complete') is True, src.get('expected_entries'), src.get('entries') or []
         if not entries or not isinstance(src.get('date_text'), str) or not src['date_text'].strip():
             raise ValueError(f'dated evidence needs entries and the date_text that proves the date: {where}')
+        if ay and (parse_edition(src['date_text'], DATED_EDITION) != ay or not int(ay[:4]) <= year <= int(ay[-4:])):
+            raise ValueError(f'dated evidence academic_year must match its explicit edition date_text and include its anchor year: {where}')
         if complete and (type(expected) is not int or expected != len(entries)):
             raise ValueError(f'complete dated evidence needs expected_entries equal to the entries: {where}')
         cap_url = src.get('capture_url')
@@ -633,11 +636,21 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
         if norm(src['date_text']) not in flat and norm(src['date_text']) not in url:
             raise ValueError(f'dated evidence date_text is not in the page or its URL: {where}')
         # an academic-year source covers S H2 .. E H1 (2018-2019: 2018H2, 2019H1; the same rule as an edition-dated capture); a half source its own half
-        spans = edition_halves(ay) if ay else [(year, half)]
+        spans = [(y, h) for y, h in edition_halves(ay) if window[0] <= y <= window[1]] if ay else [(year, half)]
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         for e in entries:
             name, title, quote = norm(e.get('name')), norm(e.get('title')), norm(e.get('quote'))
-            if not name or not quote or quote not in flat or name not in quote or (title and title not in flat):
+            parts = e.get('quote_parts')
+            if parts is not None:
+                if (quote or not isinstance(parts, list) or not parts
+                        or any(not isinstance(p, str) or not norm(p) for p in parts)):
+                    raise ValueError(f'dated evidence quote_parts must be nonempty excerpts without another quote: {where}')
+                parts = [norm(p) for p in parts]
+                if (not name or name not in parts[0] or any(p not in flat for p in parts)
+                        or (title and not any(title in p for p in parts))):
+                    raise ValueError(f'dated evidence quote_parts/name/title are not verbatim in the page: {where}: {name!r}')
+                quote = ' [...] '.join(parts)
+            elif not name or not quote or quote not in flat or name not in quote or (title and title not in quote):
                 raise ValueError(f'dated evidence entry quote/name/title is not verbatim in the page: {where}: {name!r}')
             titles = [title] if title else []
             for y, h in spans:
