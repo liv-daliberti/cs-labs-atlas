@@ -138,13 +138,36 @@ url = "https://cispa.de/en/about/people"
 # One full unit: CISPA's six research areas (Algorithmic Foundations and Cryptography; Trustworthy Information Processing; Reliable Security Guarantees;
 # Threat Detection and Defenses; Secure Connected and Mobile Systems; Empirical and Behavioral Security) are topics, not separate units, and the
 # people page carries one 'Faculty' section. Stage 1 must find the pre-2019 eras (cispa.saarland, cispa.de /en/people ...) and the listing format.
+  # Eras found by exact-URL CDX 2026-12-11 (cispa.saarland about_cispa/faculty: 2016H1 only; cispa.saarland people/gallery: 2019H1-2020H1;
+  # cispa.de/en/people: 2020H2-2025H1; cispa.de/en/about/people: 2025H2-). 2016H2-2018H2: no roster URL archived (see STAGE-1 / listing_gaps).
+  [[departments.listings]]
+  slot = "People"
+  kind = "main"
+  url = "cispa.saarland/about_cispa/faculty/"
+  from = "20160101"
+  to = "20161231"
+  format = "cispa_people_any"
+  [[departments.listings]]
+  slot = "People"
+  kind = "main"
+  url = "cispa.saarland/people/gallery/"
+  from = "20190101"
+  to = "20200630"
+  format = "cispa_people_any"
+  [[departments.listings]]
+  slot = "People"
+  kind = "main"
+  url = "cispa.de/en/people"
+  from = "20200701"
+  to = "20250630"
+  format = "cispa_people_any"
   [[departments.listings]]
   slot = "People"
   kind = "main"
   url = "cispa.de/en/about/people"
-  from = "20160101"
+  from = "20250701"
   to = "20261231"
-  format = "cispa_faculty_section"
+  format = "cispa_people_any"
 
 [thesis]
 kind = "none"
