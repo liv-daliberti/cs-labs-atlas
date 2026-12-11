@@ -2,6 +2,7 @@
 import importlib.util
 import hashlib
 import json
+import os
 from pathlib import Path
 import runpy
 
@@ -126,6 +127,30 @@ def passed_audit():
                 population={'PI A': 'old-fingerprint', 'PI B': 'unchanged'},
                 sample=['PI A', 'PI B'],
                 verdicts=[dict(name=name, verdict='pass') for name in ['PI A', 'PI B']])
+
+
+def test_install_materializes_after_reviewed_sync_without_changing_scientific_provenance(delivery, tmp_path):
+    source, destination = tmp_path / 'source.json', tmp_path / 'destination.json'
+    source.write_text('{"builtAt":"2020-01-01","producer":"original-scientific-build"}')
+    destination.write_text('previous canonical bytes')
+    row = dict(name='pis.json', source=str(source), destination=str(destination),
+               before=delivery.C.fingerprint(destination), after=delivery.C.fingerprint(source))
+    out = tmp_path / 'receipt'
+    out.mkdir()
+    suffix = '.staged'
+    delivery.stage_rows([row], out, suffix)
+    temporary = destination.with_name(destination.name + suffix)
+    os.utime(temporary, (1, 1))  # the preserved old pre-SCI materialization, fixture only
+    reviewed = tmp_path / 'cs-related-review.json'
+    reviewed.write_text('actual regenerated reviewed input')
+    stamp = delivery.materialize_for_install(row, suffix)
+    assert stamp >= reviewed.stat().st_mtime_ns
+    assert temporary.read_bytes() == source.read_bytes()
+    assert destination.read_text() == 'previous canonical bytes'
+    source.write_text('changed source after staging')
+    with pytest.raises(AssertionError, match='Source changed before install'):
+        delivery.materialize_for_install(row, suffix)
+    assert temporary.read_text().startswith('{"builtAt":"2020-01-01"')
 
 
 def test_audit_rejects_changed_population_even_when_every_sample_passed(delivery):

@@ -168,6 +168,20 @@ def stage_rows(rows, out, suffix):
         assert C.fingerprint(temporary) == row['after']
 
 
+def materialize_for_install(row, suffix):
+    """Copy verified bytes after SCI sync; preserve scientific content provenance."""
+    source, destination = Path(row['source']), Path(row['destination'])
+    temporary = destination.with_name(destination.name + suffix)
+    assert C.fingerprint(source) == row['after'], ('Source changed before install', source)
+    assert C.fingerprint(temporary) == row['after'], ('Staged bytes changed', temporary)
+    with temporary.open('wb') as stream, source.open('rb') as original:
+        shutil.copyfileobj(original, stream)
+        stream.flush()
+        os.fsync(stream.fileno())
+    assert C.fingerprint(temporary) == row['after']
+    return temporary.stat().st_mtime_ns
+
+
 def claimed_export(view):
     """A handoff follows the live writer claim, preserving its exact branch."""
     session = os.environ.get('ATLAS_SESSION')
@@ -395,6 +409,9 @@ def promote(candidate, review_path, review_sha, view, out, apply=False):
                 assert C.fingerprint(dst) == row['before'], dst
                 temporary = dst.with_name(dst.name + suffix)
                 assert C.fingerprint(temporary) == row['after'], temporary
+                materialized_ns = materialize_for_install(row, suffix)
+                emit('native_materialized_for_install', name=row['name'], modified_ns=materialized_ns,
+                     scientific_content_unchanged=True)
                 emit('native_install_intent', name=row['name'])
                 temporary.replace(dst)
                 assert C.fingerprint(dst) == row['after']
