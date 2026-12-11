@@ -12,8 +12,10 @@ def test_mit_legacy_faculty_keeps_printed_title_and_excludes_navigation():
     </li></ul>'''
     assert mit_eecs_legacy_faculty(html) == [
         dict(name_listed='Ada Example', titles=['Associate Professor of EECS'],
+             quote_parts=['Ada Example', 'Associate Professor of EECS'],
              homepage=None, division=None, profile='/person/one'),
         dict(name_listed='Grace Example', titles=['Senior Lecturer'],
+             quote_parts=['Grace Example', 'Senior Lecturer'],
              homepage=None, division=None, profile=None),
     ]
 
@@ -27,6 +29,7 @@ def test_mit_faculty_role_cards_ignore_research_terms_and_email():
     </div></div>'''
     assert mit_eecs_faculty_cards(html) == [dict(
         name_listed='Ada Example', titles=['Professor, [CS and AI+D]'],
+        quote_parts=['Ada Example', 'Professor, [CS and AI+D]'],
         homepage=None, division=None, profile='/people/ada/')]
 
 

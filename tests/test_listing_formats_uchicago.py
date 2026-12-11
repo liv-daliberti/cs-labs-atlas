@@ -45,7 +45,8 @@ def test_uc_people_li_keeps_only_faculty_groups():
 
 
 def test_uc_card_ttic_media_and_ttic_table():
-    assert L.parse(CARD)[1][0] == dict(name_listed='Aaron Elmore', titles=['Associate Professor, Department of Computer Science'], homepage=None, division=None,
+    assert L.parse(CARD)[1][0] == dict(name_listed='Aaron Elmore', titles=['Associate Professor, Department of Computer Science'],
+                                       quote_parts=['Aaron Elmore', 'Associate Professor, Department of Computer Science'], homepage=None, division=None,
                                        profile='https://cs.uchicago.edu/people/aaron-elmore/')
     fmt, es = L.parse(TTIC_MEDIA)
     assert fmt == 'ttic_media' and es[0]['name_listed'] == 'Avrim Blum' and es[0]['titles'] == ['Professor and Chief Academic Officer'] and es[0]['homepage'] == 'http://www.ttic.edu/blum'
