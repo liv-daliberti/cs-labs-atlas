@@ -90,8 +90,8 @@ def test_catalog_and_rendered_originals_are_checked_by_their_actual_hash(tmp_pat
     db = tmp_path / 'source.sqlite'
     with sqlite3.connect(db) as con:
         if rendered:
-            con.execute('create table js_render(url,status,dom_sha256,dom_zlib)')
-            con.execute('insert into js_render values(?,?,?,?)', ('source', 'ok', sha, zlib.compress(raw)))
+            con.execute('create table js_render(url,status,dom_sha256,dom_zlib,raw_zlib)')
+            con.execute('insert into js_render values(?,?,?,?,?)', ('source', 'ok', sha, zlib.compress(raw), zlib.compress(b'<p>Empty shell</p>')))
         else:
             con.execute('create table captures(url,status,sha256,raw_zlib)')
             con.execute('insert into captures values(?,?,?,?)', ('source', 200, sha, zlib.compress(raw)))

@@ -98,7 +98,8 @@ def inspect_sources(key, rows):
                     if statusfield not in columns:
                         statusfield = 'status'
                     shafield = 'dom_sha256' if table == 'js_render' else 'sha256'
-                    bodyfield = next((f for f in ('raw_zlib', 'body_zlib', 'dom_zlib', 'content') if f in columns), None)
+                    bodyfield = ('dom_zlib' if table == 'js_render' else
+                                 next((f for f in ('raw_zlib', 'body_zlib', 'content') if f in columns), None))
                     if not {urlfield, statusfield, shafield, bodyfield} <= columns:
                         continue
                     raw = con.execute(f'select {statusfield},{shafield},{bodyfield} from {table} where {urlfield}=? and {shafield}=?', (url, sha)).fetchone()
