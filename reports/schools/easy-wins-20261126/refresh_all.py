@@ -12,7 +12,9 @@ import multiprocessing
 import os
 from pathlib import Path
 import shutil
+import sqlite3
 import subprocess
+import tempfile
 from zoneinfo import ZoneInfo
 
 import atlas_paths as P
@@ -33,6 +35,37 @@ def inputs(key):
               'report.json', 'lab_papers.jsonl.gz', 'census-faculty.json']}
     paths['charter'] = S.DIR / f'{key}.toml'
     return paths
+
+
+def native_measure(key, gates, folder):
+    """Use SQLite's consistent backup API for indexed reads off shared storage."""
+    catalog = P.store(key) / 'catalog.sqlite'
+    if not catalog.is_file():
+        return R.measure_native(key, gates, folder)
+    original_connect = sqlite3.connect
+    with tempfile.TemporaryDirectory(prefix='table-catalog-', dir='/dev/shm') as temporary:
+        local = Path(temporary) / 'catalog.sqlite'
+        with original_connect(catalog.resolve().as_uri() + '?mode=ro', uri=True, timeout=120) as source:
+            with original_connect(local) as target:
+                source.backup(target, pages=4096, sleep=0.05)
+        digest = hashlib.sha256()
+        with local.open('rb') as stream:
+            for block in iter(lambda: stream.read(1048576), b''):
+                digest.update(block)
+        receipt = dict(source=str(catalog), sha256=digest.hexdigest(), bytes=local.stat().st_size,
+                       observed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                       method='Consistent read-only SQLite backup; original asset paths retained.')
+        def connect(database, *args, **kwargs):
+            if str(database) == f'file:{catalog}?mode=ro':
+                database = local.as_uri() + '?mode=ro'
+            return original_connect(database, *args, **kwargs)
+        sqlite3.connect = connect
+        try:
+            native = R.measure_native(key, gates, folder)
+        finally:
+            sqlite3.connect = original_connect
+        native['catalog_snapshot'] = receipt
+        return native
 
 
 def measure(task):
@@ -64,7 +97,7 @@ def measure(task):
             gates[str(stage)] = dict(gate, checked_at_utc=stamp, code_commit=commit)
         print('NATIVE_RECOUNT_START', key, flush=True)
         try:
-            native = R.measure_native(key, gates, folder)
+            native = native_measure(key, gates, folder)
         except AssertionError:
             if attempt < 2:
                 continue
