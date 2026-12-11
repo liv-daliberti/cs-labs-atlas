@@ -91,6 +91,61 @@ def original_paths(value, out):
             original_paths(item, out)
 
 
+def sealed_source_documents(candidate, seal):
+    """Follow only exact JSON provenance references rooted in the sealed board.
+
+    Scientific exports keep url/SHA/quote but may omit local original paths.
+    The already approved source plan and signed source receipts retain those
+    declarations. A filename guessed from a missing SHA is never a source.
+    """
+    board_path = Path(candidate) / 'repair-board.json'
+    if sha(board_path) != seal['repair_board_sha256']:
+        raise ValueError('Repair board differs from the native input seal')
+    board = read(board_path)
+    roots = [board['source_plan']] + list(board.get('receipts') or [])
+    roots.extend((board.get('independent_source_review') or {}).get('receipts', {}).values())
+    pending, seen, documents = list(roots), {}, []
+
+    def references(value):
+        if isinstance(value, dict):
+            h = value.get('sha256')
+            if isinstance(h, str) and re.fullmatch('[0-9a-f]{64}', h):
+                # These are provenance document references, not original
+                # response paths or a directory to scan for matching names.
+                for key in ('path', 'receipt'):
+                    name = value.get(key)
+                    if isinstance(name, str) and Path(name).is_absolute() and Path(name).suffix == '.json':
+                        yield dict(path=name, sha256=h)
+            for child in value.values():
+                yield from references(child)
+        elif isinstance(value, list):
+            for child in value:
+                yield from references(child)
+
+    while pending:
+        reference = pending.pop(0)
+        # The roots and every transitive edge must declare an exact digest.
+        refs = list(references(reference))
+        if not refs:
+            raise ValueError('Sealed provenance reference lacks an absolute JSON path and SHA')
+        for ref in refs:
+            name, expected = ref['path'], ref['sha256']
+            if name in seen:
+                if seen[name] != expected:
+                    raise ValueError('Conflicting sealed source document hashes: ' + name)
+                continue
+            path = Path(name)
+            if not path.is_file() or sha(path) != expected:
+                raise ValueError('Sealed source document missing or changed: ' + name)
+            doc = read(path)
+            if not isinstance(doc, (dict, list)):
+                raise ValueError('Sealed source document is not a JSON object/list: ' + name)
+            seen[name] = expected
+            documents.append((ref, doc))
+            pending.extend(references(doc))
+    return documents
+
+
 def source_proofs(wanted, declared, seal, formats=None):
     """Rehash declared originals and original capture blobs, using read-only DBs."""
     result = {h: [] for h in wanted}
@@ -404,6 +459,9 @@ def main():
             if expected and sha(path) != expected:
                 raise ValueError('Reviewed private input changed: ' + logical)
     original_paths([pis[n] for n in PEOPLE], declared)
+    reviewed_source_documents = sealed_source_documents(candidate, seal)
+    for _, document in reviewed_source_documents:
+        original_paths(document, declared)
     evidence_shas = set()
     for n in PEOPLE:
         for r in additions[n]:
@@ -528,6 +586,7 @@ def main():
                    checker_commit=os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'), native_producer_commit=seal['code_commit'],
                    checker_source_sha256=sha(Path(__file__)), stock_helper_sha256=controls, source_repository=str(repository),
                    appointment_source_formats=source_formats,
+                   reviewed_source_documents=[ref for ref, _ in reviewed_source_documents],
                    native_terminal_accounting=dict(job=match[1], state='COMPLETED', exit_code='0:0', raw=account.stdout),
                    baseline=dict(path=str(baseline), sha256=sha(baseline)),
                    pi_work_originals=pi_work_receipts,
