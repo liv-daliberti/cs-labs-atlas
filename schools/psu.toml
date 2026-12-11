@@ -120,7 +120,9 @@ home_units = { "School of Electrical Engineering and Computer Science" = 'electr
 rank_words = {}
 
 [sweep_check]
-exceptions = []
+exceptions = [
+  { test = "institutions", institution_id = "I4405270512", reason = "Penn State Greater Allegheny (lineage child of I130769515, in scope per D-0137) has an institution record in the 2026-10-14 snapshot but zero works carry the id (works_by_lineage returns none, checked 2026-12-11); its campus authorships are attributed to the Penn State parent, which the sweep covers. Re-check at the next snapshot refresh." },
+]
 
 [cs_related]
 not_faculty = {}
