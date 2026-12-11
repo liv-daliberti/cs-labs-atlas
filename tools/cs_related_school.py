@@ -863,6 +863,12 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                 core += _m.group(0) if _m else ''  # 'Professor Emeritus' is emeritus, not ladder (Toronto 2026-11-10)
                 quote_end = max(pt.end(), len(core))
                 post_unit_suffix = ROLE_SUFFIX.match(seg[tail_start:])
+                if post_unit_suffix and not post_unit_suffix.group().lstrip(' ,').startswith('(') and re.match(
+                        r'\s+(?:(?:Assistant|Associate|Full)\s+)?Professor\b',
+                        seg[tail_start + post_unit_suffix.end():], re.I):
+                    # A new prefixed title after a unit belongs to a secondary
+                    # appointment, e.g. 'Professor ECE Adjunct Professor'.
+                    post_unit_suffix = None
                 if post_unit_suffix:
                     quote_end = max(quote_end, tail_start + post_unit_suffix.end())
                 if start_state:
