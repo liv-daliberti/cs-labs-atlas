@@ -11,7 +11,7 @@ set -euo pipefail
 . "${CS_ATLAS_CODE:?}/paths.sh"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 checker="$CS_ATLAS_TOOLS/../reports/schools/michigan-stage5-close-20261209/check_new_identifier_claims.py"
-candidate="$CS_ATLAS_SCRATCH/michigan-stage5-close-20261209/native-32831443"
+candidate="${1:-$CS_ATLAS_SCRATCH/michigan-stage5-close-20261209/native-32831443}"
 native_commit=$({ "$CS_ATLAS_PY" -c 'import json,sys; print(json.load(open(sys.argv[1]))["code_commit"])' "$candidate/input-seal.json"; })
 native_tools_root="$CS_ATLAS_SNAPSHOT/native-producer"
 mkdir "$native_tools_root"
