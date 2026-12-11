@@ -1065,8 +1065,14 @@ def main(key, out_dir=None, live_manifest=None):
                                  **page_links(cap, e), capture_url=cap, sha256=sha, quote=q,
                                  **({'quote_name': e['quote_name']} if e.get('quote_name') else {})))
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
-            if page_quotes:
+            if page_quotes == len(es) and page_quotes:
                 proofs[dept, slot, year, half].append(proof)
+            elif page_quotes:
+                # A complete pager does not repair entries whose claimed name
+                # or role cannot be quoted from their retained original.
+                status_key = f'{slot} {half}'
+                if cov[dept][year][status_key] in ('ok', PAGED_PARTIAL):
+                    cov[dept][year][status_key] = f'partial: complete source quotes for {page_quotes} of {len(es)} parsed entries'
             elif es:
                 cov[dept][year][f'{slot} {half}'] = 'unusable: no faculty entries have complete source quotes'
         if parsed_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
