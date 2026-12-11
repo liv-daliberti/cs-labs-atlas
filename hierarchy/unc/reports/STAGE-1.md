@@ -1,6 +1,6 @@
 # UNC Chapel Hill: Stage 1 (sources and captures)
 
-Gate (overlay run 2026-12-10): stage 0 pass, stage 1 pass, `roster_years_open` 8 (all SDS, pre-2024). Row counts are as `listing_rows.py` produces them: duplicates across the undergraduate and graduate slots are per-slot observations and are merged downstream.
+Gate (overlay run 2026-12-10): stage 0 pass, stage 1 pass, `roster_years_open` 8 (all SDS, 2016-2023). Row counts are as `listing_rows.py` produces them: duplicates across the undergraduate and graduate slots are per-slot observations and are merged downstream.
 
 ## Departments and slots
 All four department hosts name our crawler in robots.txt (groups `User-agent: anthropic-ai` and `User-agent: ClaudeBot`, `Disallow: /`; D-0141). They stay `use = "none"` for every year, live and archived. Their archived 2016, 2020 and 2024 robots.txt files do not name our crawler (cs, sils; stat-or has no 2024 capture; sdis has none), but the owner ruled on 2026-12-10 that the live bar holds for archived pages. No page of cs, stat-or, sils, sdis or renci was requested, only robots.txt. Other UNC hosts (college, oira, provost, registrar, facultygov, datascience) carry the same two named groups and are barred too.
@@ -34,9 +34,9 @@ Chain 1: 32815161-66 (85 captures planned, all six hit the 59-minute limit; abou
 | SDS | 209 | 70 | 2024 24, 2025 37, 2026 68 |
 Total 5233 rows; 3616 distinct dept/year/half/name keys.
 
-## UNRESOLVED half-years (never accepted)
+## Open half-years (never accepted)
 Ladder log for all: step 1 prefix CDX (no-slash variants, all status codes) over 2020H1 for the six CS/STOR/SILS pages and 2021H2 for both SILS pages found no other copy; step 2 other hosts (college, oira, provost, registrar, facultygov, datascience) are barred by named groups, sds.unc.edu and ir.unc.edu are unreachable, `/archives/` is disallowed; steps 3-5 below.
-- **2020H1 (CS, STOR, SILS) and SILS 2021H2 and SILS 2023H1: edition-dating pending.** Evidence the tool will use: the 2019-20 edition is shown by the 2019-08-10 capture of all six pages (also 2019-10/11 captures); the 2021-22 edition by the SILS capture of 2022-01-21 (graduate page; undergraduate 2022-01-21 too); the 2022-23 edition by the SILS graduate captures of 2022H2. Next step: rebase onto the profile-evidence `edition` slot setting and add edition regexes.
+- **2020H1 (CS, STOR, SILS), SILS 2021H2 and SILS 2023H1: closed by edition-dating (2026-12-11).** The slot setting `edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}` reads the footer label of each catalog capture (tested on the stored 2019H2, 2022H1 and 2022H2 captures: 2019-2020, 2021-2022, 2022-2023). Gate 1 lists `edition_dated_halves`: CS 2020H1; STOR 2020H1; SILS 2020H1, 2021H2 and 2023H1 (plus slot-level halves a sibling slot already covered). The edition's list is the department roster as in the neighbouring halves, so these are covered, not partial. Row counts: 6377 rows (1144 edition-extended), people CS 158, STOR 64, SILS 140, SDS 70.
 - **SDS 2022H2-2023H2: needs a new source.** The first undergraduate capture is 2024-06-19 (edition 2024-25); the 2023-08 graduate capture has an empty faculty tab; dated publications on other hosts are barred. SDS 2016-2022H1 are pre-founding (owner review above).
 
 ## Reviewed files and owner questions

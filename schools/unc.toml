@@ -150,7 +150,7 @@ unit = "College of Arts and Sciences"
 title_match = 'computer science'
 coverage = "full"
 url = "https://cs.unc.edu/people/faculty/"
-  listing_gaps = { "2020" = "2020H1 UNRESOLVED, edition-dating pending: no archived 200 capture of either catalog page in 2020H1 (exact-URL CDX; prefix CDX for no-slash variants over 2020-01-01..06-30 found none; other UNC hosts are barred by named robots groups). The 2019-20 edition is shown by the 2019-08-10 captures of both CS pages (also 2019-10/11); the 2019-20 edition covers 2019H2 and 2020H1, so edition-dating (slot `edition`, covers academic_year) closes it. 2026-12-10 search." }
+  listing_gaps = { "2020" = "2020H1 covered by edition-dating (2026-12-11): no archived 200 capture of either catalog page in 2020H1 (exact-URL and prefix CDX), but the 2019-2020 edition printed in the footer of the 2019H2 captures of both CS pages covers 2019H2 and 2020H1, and the page is the same department roster as in the neighbouring halves. Slot `edition` regex on the footer 'YYYY-YYYY Copyright'." }
   [[departments.listings]]
   slot = "CS catalog undergraduate"
   kind = "main"
@@ -158,6 +158,7 @@ url = "https://cs.unc.edu/people/faculty/"
   from = "20160101"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listings]]
   slot = "CS catalog graduate"
   kind = "main"
@@ -165,6 +166,7 @@ url = "https://cs.unc.edu/people/faculty/"
   from = "20160101"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listing_groups]]
   name = "catalog undergraduate page"
   from = "20160101"
@@ -183,7 +185,7 @@ unit = "College of Arts and Sciences"
 title_match = 'statistics\s+and\s+operations\s+research'
 coverage = "affiliated"
 url = "https://stat-or.unc.edu/people/faculty/"
-  listing_gaps = { "2020" = "2020H1 UNRESOLVED, edition-dating pending: no archived 200 capture of either catalog page in 2020H1 (exact-URL CDX; prefix CDX for no-slash variants over 2020-01-01..06-30 found none; other UNC hosts are barred by named robots groups). The 2019-20 edition is shown by the 2019-08-10 captures of both STOR pages (also 2019-10/11); the 2019-20 edition covers 2019H2 and 2020H1, so edition-dating (slot `edition`, covers academic_year) closes it. 2026-12-10 search." }
+  listing_gaps = { "2020" = "2020H1 covered by edition-dating (2026-12-11): no archived 200 capture of either catalog page in 2020H1 (exact-URL and prefix CDX); the 2019-2020 edition printed in the 2019H2 captures of both STOR pages covers 2020H1, same department roster as the neighbouring halves." }
   [[departments.listings]]
   slot = "STOR catalog undergraduate"
   kind = "main"
@@ -191,6 +193,7 @@ url = "https://stat-or.unc.edu/people/faculty/"
   from = "20160101"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listings]]
   slot = "STOR catalog graduate"
   kind = "main"
@@ -198,6 +201,7 @@ url = "https://stat-or.unc.edu/people/faculty/"
   from = "20160101"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listing_groups]]
   name = "catalog undergraduate page"
   from = "20160101"
@@ -216,7 +220,7 @@ unit = "School of Information and Library Science"
 title_match = 'information\s+and\s+library\s+science|school\s+of\s+information'
 coverage = "affiliated"
 url = "https://sils.unc.edu/people/faculty/"
-  listing_gaps = { "2020" = "2020H1 UNRESOLVED, edition-dating pending: no archived 200 capture of either catalog page in 2020H1 (exact-URL CDX; prefix CDX for no-slash variants over 2020-01-01..06-30 found none; other UNC hosts are barred by named robots groups). The 2019-20 edition is shown by the 2019-08-10 captures of the SILS ug and grad pages (also 2019-10/11); the 2019-20 edition covers 2019H2 and 2020H1, so edition-dating (slot `edition`, covers academic_year) closes it. 2026-12-10 search.", "2021" = "2021H2 UNRESOLVED, edition-dating pending: the SILS graduate slot has no capture in 2021H2 (prefix CDX over 2021-07-01..12-31 found no other copy). The 2021-22 edition (published June 2021) is shown by the SILS graduate and undergraduate captures of 2022-01-21, so edition-dating closes it. 2026-12-10 search.", "2023" = "2023H1 UNRESOLVED, edition-dating pending: the SILS graduate slot has no 2023H1 capture (the ug slot ends 2020 under the plan-economy rule). The 2022-23 edition is shown by the SILS graduate captures of 2022H2, so edition-dating closes it. 2026-12-10 search." }
+  listing_gaps = { "2020" = "2020H1 covered by edition-dating (2026-12-11): no archived 200 capture of the SILS catalog pages in 2020H1 (exact-URL and prefix CDX); the 2019-2020 edition printed in the 2019H2 undergraduate capture covers 2020H1, same ladder roster as the neighbouring halves (adjuncts are listed only from 2021, see the scope note).", "2021" = "2021H2 covered by edition-dating (2026-12-11): the SILS graduate slot has no 2021H2 capture (prefix CDX over 2021-07-01..12-31 found no other copy); the 2021-2022 edition printed in the 2022H1 graduate capture covers 2021H2, same roster as the neighbouring halves.", "2023" = "2023H1 covered by edition-dating (2026-12-11): the SILS graduate slot has no 2023H1 capture; the 2022-2023 edition printed in the 2022H2 graduate capture covers 2023H1, same roster as the neighbouring halves." }
   [[departments.listings]]
   slot = "SILS catalog undergraduate"
   kind = "main"
@@ -224,6 +228,7 @@ url = "https://sils.unc.edu/people/faculty/"
   from = "20160101"
   to = "20201231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listings]]
   slot = "SILS catalog graduate"
   kind = "main"
@@ -231,6 +236,7 @@ url = "https://sils.unc.edu/people/faculty/"
   from = "20210101"
   to = "20260531"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listings]]
   slot = "SILS catalog graduate"
   kind = "main"
@@ -238,6 +244,7 @@ url = "https://sils.unc.edu/people/faculty/"
   from = "20260601"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   # Scope note (coordinator 2026-12-10): adjuncts are listed only from 2021, because the 2016-2020 undergraduate page lists no adjuncts; the ladder faculty of 2016-2020 are complete from it.
   # Plan economy (coordinator 2026-12-10): the graduate page lists the same ladder faculty as the undergraduate page (compared on the 2016, 2020 and 2024 captures: 27 of 28 names
   # equal in 2016) and adds adjuncts, so from 2021 only the graduate page is planned; 2016-2020 stay on the undergraduate captures already stored. The 2026-27 catalog merged SILS and SDS
@@ -268,6 +275,7 @@ url = "https://sdis.unc.edu/people/"
   from = "20220101"
   to = "20260531"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
   [[departments.listings]]
   slot = "SDS catalog undergraduate"
   kind = "main"
@@ -275,6 +283,7 @@ url = "https://sdis.unc.edu/people/"
   from = "20260601"
   to = "20261231"
   format = "unc_catalog_faculty"
+  edition = {regex = '(\d{4})-(\d{4})\s+Copyright', covers = "academic_year"}
 
 [[affiliated_units]]
 code = "RENCI"
