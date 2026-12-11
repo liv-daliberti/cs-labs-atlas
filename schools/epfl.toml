@@ -89,6 +89,9 @@ legacy_sweep = "claude-epfl-20261019"
 foreign_title_exception = true
 
 [census]
+# Archived IC cards inherit these literal section headings; no translated rank
+# is inserted into the source quote.
+rank_words = { ladder = '^(?:professors|professeurs)$', research = '^senior scientists$|^maîtres d.enseignement et de recherche$', adjunct = 'professeurs titulaires externes' }
 computing_departments = []   # listed_not_in_census.py; [] = every listed department
 not_pi = [
   {name = "Martin Rajman", reason = "coordinator ruling 2026-11-18 (owner D-0001 item 6): not a PI without a professor title. His stored people.epfl.ch profile (sha256 25e07802cead07287699da475f8f53abee3e77a0d84624a1bfb04fbf11e61205) lists Senior Scientist, Executive Director and Strategic Projects Head positions only"},

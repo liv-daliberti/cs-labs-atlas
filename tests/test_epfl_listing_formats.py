@@ -20,10 +20,14 @@ def test_epfl_legacy_sections_keep_rank_categories():
     name, rows = F.parse(html)
     assert name == "epfl_ic_legacy"
     assert [(r["name_listed"], r["titles"]) for r in rows] == [
-        ("Martin Odersky", ["Professor"]),
-        ("Martin Rajman", ["Senior Scientist"]),
-        ("Retired Person", ["Honorary Professor"]),
+        ("Martin Odersky", ["Professors"]),
+        ("Martin Rajman", ["Senior Scientists"]),
+        ("Retired Person", ["Honorary Professors"]),
     ]
+    from listing_rows import rank_of
+    import school_config as S
+    words = S.get('epfl')['census']['rank_words']
+    assert [rank_of(r['titles'], words) for r in rows] == ['ladder', 'research', 'other']
 
 
 def test_epfl_contact_list_handles_multiline_tags_and_missing_title():
@@ -60,6 +64,13 @@ def test_epfl_legacy_french_rank_section_is_not_dropped():
     name, rows = F.parse(html)
     assert name == "epfl_ic_legacy"
     assert [(r["name_listed"], r["titles"]) for r in rows] == [
-        ("Martin Odersky", ["Professor"]),
-        ("Research Teacher", ["Maître d'enseignement et de recherche"]),
+        ("Martin Odersky", ["Professeurs"]),
+        ("Research Teacher", ["Maîtres d'enseignement et de recherche"]),
     ]
+    from listing_rows import quote_of, rank_of
+    import school_config as S
+    words = S.get('epfl')['census']['rank_words']
+    flat = "Professeurs Martin Odersky Maîtres d'enseignement et de recherche Research Teacher"
+    assert quote_of(flat, rows[0]) == 'Martin Odersky [...] Professeurs'
+    assert quote_of(flat, rows[1]) == "Research Teacher [...] Maîtres d'enseignement et de recherche"
+    assert [rank_of(r['titles'], words) for r in rows] == ['ladder', 'research']

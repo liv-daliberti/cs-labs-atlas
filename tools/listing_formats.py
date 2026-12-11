@@ -1434,29 +1434,23 @@ def epfl_ic_legacy(h):
     appointment category, including courtesy, adjunct, scientist and honorary.
     """
     section_titles = {
-        'Professors': 'Professor',
-        'Professeurs': 'Professor',
-        'Courtesy Appointments': 'Courtesy Appointment',
-        'Senior Scientists': 'Senior Scientist',
-        "Maîtres d'enseignement et de recherche": "Maître d'enseignement et de recherche",
-        'External adjunct Professors': 'External adjunct Professor',
-        'Professeurs titulaires externes': 'Professeur titulaire externe',
-        'Honorary Professors': 'Honorary Professor',
-        'Professeurs honoraires': 'Professeur honoraire',
+        'Professors', 'Professeurs', 'Courtesy Appointments', 'Senior Scientists',
+        "Maîtres d'enseignement et de recherche", 'External adjunct Professors',
+        'Professeurs titulaires externes', 'Honorary Professors', 'Professeurs honoraires',
     }
     out = []
     for section in re.split(r'<div\b[^>]*class="\s*htmlBox"[^>]*>', h)[1:]:
         heading = re.search(r'<h2\b[^>]*>(.*?)</h2>', section, re.S)
         category = clean(heading.group(1)) if heading else ''
-        title = section_titles.get(category)
-        if not title:
+        if category not in section_titles:
             continue
         for card in re.split(r'<div\s+class="g-span-1_4"[^>]*>', section)[1:]:
             name = re.search(r'<h2\b[^>]*itemprop="name"[^>]*>(.*?)</h2>', card, re.S)
             if not name:
                 continue
             link = re.search(r'<a\b[^>]*href="([^"]+)"', name.group(1))
-            out.append(dict(name_listed=clean(name.group(1)), titles=[title],
+            printed = clean(name.group(1))
+            out.append(dict(name_listed=printed, titles=[category], quote_parts=[printed, category],
                             homepage=H.unescape(link.group(1)) if link else None, division=category))
     return out
 
