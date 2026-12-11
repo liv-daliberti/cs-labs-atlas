@@ -66,4 +66,18 @@ The original histories for 宋伟 and 朱荣 with unallocated mixed ranks have b
 read and retained as unsuccessful attempts; they receive zero new year credit
 under D-0151. No historical rank transition is invented.
 
+The same conservative rule was rechecked for 何发智. His prior combined
+associate/full-professor career item is now retained only in nonoperative
+`gap_year_evidence_history`, together with its original approval and commit.
+Its two operative proofs are replaced by literal professor rows in the actual
+March 2019 and January 2021 originals, both linking profile 244. This changes
+zero year coverage and creates no rank-transition interpretation. Exact one-record
+replacement approval:
+`scratch/og40-completion-20261211/whu-independent-hefazhi-replacement-v1/REVIEW.json`
+(SHA-256 `55966a3fdec453b519188125834013f1f0aa0434046b519d91831f9d06248373`).
+The replacement's fresh private gate is
+`scratch/whu-s4l-resume-20261211/hefazhi-replacement-g4.txt`;
+the reviewed after-image SHA-256 is
+`8daa925742c4c2c5296eafc92988a64f41c8b39b6b24fc2e2b06269bb4f634d2`.
+
 Only the worker branch has changed. This report grants no canonical promotion.
