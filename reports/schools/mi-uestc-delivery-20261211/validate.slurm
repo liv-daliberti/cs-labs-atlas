@@ -12,6 +12,13 @@ set -euo pipefail
 export TMPDIR="$CS_ATLAS_SCRATCH/mi-uestc-delivery-20261211/test-tmp-${SLURM_JOB_ID}"
 mkdir "$TMPDIR"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+# The routing audit enumerates tracked paths. Give the immutable archive its
+# own index and read-only access to existing objects, never the writer's index.
+git init --quiet "$CS_ATLAS_SNAPSHOT"
+shared_git_dir=$(git -C "$SNAPSHOT_REPO" rev-parse --git-common-dir)
+printf '%s\n' "$shared_git_dir/objects" > "$CS_ATLAS_SNAPSHOT/.git/objects/info/alternates"
+git -C "$CS_ATLAS_SNAPSHOT" read-tree "$CS_ATLAS_SNAPSHOT_COMMIT"
+git -C "$CS_ATLAS_SNAPSHOT" update-ref HEAD "$CS_ATLAS_SNAPSHOT_COMMIT"
 cd "$CS_ATLAS_TOOLS/.."
 bin/atlas test
 bin/atlas lint
