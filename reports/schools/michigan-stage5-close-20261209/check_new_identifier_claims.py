@@ -53,20 +53,102 @@ def atom(row):
     return encoded({key: row.get(key) for key in ATOM})
 
 
-def source_position_groups(matches):
-    """Replay the stock identity reader's equivalent-provider duplicate rule.
+def authorship_projection(author):
+    return dict(position=author.get('author_position'), raw_name=author.get('raw_author_name'),
+                author_id=(author.get('author') or {}).get('id'),
+                institutions=[i.get('display_name') for i in author.get('institutions') or []],
+                raw_affiliations=author.get('raw_affiliation_strings') or [])
 
-    Preserve every original position; only position/corresponding annotations
-    may differ for the same nonempty ID and otherwise identical identity facts.
-    Different whole-work versions remain separate, even with the same OA ID.
+
+def reconcile_source_witnesses(row, originals, evaluate):
+    """Reconcile a complete native claim, retaining every alternative original.
+
+    Date/title/appointment evidence selects a claim witness rather than a whole
+    JSON hash or an arbitrary source version. Identity facts and the complete
+    byline remain separate guards: contradictory supported views do not merge.
+    ``evaluate`` runs the pinned stock date, school and appointment helpers.
     """
-    groups = set()
-    for _, work, position, author in matches:
-        aid = (author.get('author') or {}).get('id')
+    native_author = row.get('authorship') or {}
+    expected_projection = {k: native_author.get(k) for k in authorship_projection({})}
+    candidates, versions = [], []
+    for ref, work in originals:
+        work_hash = digest(encoded(work).encode())
+        byline = [(a.get('raw_author_name') or (a.get('author') or {}).get('display_name'))
+                  for a in work.get('authorships') or []]
+        versions.append(dict(raw_page=ref, original_work_sha256=work_hash,
+                             raw_publication_date=work.get('publication_date'), raw_publication_year=work.get('publication_year'),
+                             raw_title=work.get('title'), raw_byline=byline,
+                             raw_authorship_positions=[dict(index=i, authorship=a) for i, a in enumerate(work.get('authorships') or [])]))
+        for position, author in enumerate(work.get('authorships') or []):
+            projection = authorship_projection(author)
+            same_name = projection['raw_name'] and projection['raw_name'] == native_author.get('raw_name')
+            same_id = projection['author_id'] and projection['author_id'] == native_author.get('author_id')
+            if same_name or same_id or projection == expected_projection:
+                candidates.append((ref, work, work_hash, position, author, projection, byline))
+    # identity.hits reads the sweep first, suppressing pi-works for a work that
+    # already supplied a sweep hit. Here an exact native tuple is the witness
+    # for that hit; mere work-ID presence in a sweep is not sufficient.
+    sweep_hit = any(ref.get('kind') != 'pi_works' and projection == expected_projection
+                    for ref, _, _, _, _, projection, _ in candidates)
+    records, supported, groups = [], [], set()
+    for ref, work, work_hash, position, author, projection, byline in candidates:
+        result = evaluate(work, position, author)
+        reasons = list(result.get('metadata_failures') or [])
+        if sweep_hit and ref.get('kind') == 'pi_works':
+            reasons.append('stock pi-works source suppressed by an exact sweep hit')
+        if work.get('title') != row.get('title'):
+            reasons.append('raw source title differs from this native claim')
+        if not result['date_check']['pass']:
+            reasons.append('stock replayed date/year/dated_by differs from this native claim')
+        if not result['appointment_check']['pass']:
+            reasons.extend('stock appointment: ' + f for f in result['appointment_check']['failures'])
+        if result.get('school_route_failure'):
+            reasons.append(result['school_route_failure'])
+        record = dict(raw_page=ref, original_work_sha256=work_hash, authorship_index_zero_based=position,
+                      raw_authorship=author, raw_publication_date=work.get('publication_date'),
+                      raw_publication_year=work.get('publication_year'), raw_title=work.get('title'),
+                      raw_full_byline=byline, native_full_byline_match=byline == row.get('byline'),
+                      native_authorship_projection_match=projection == expected_projection,
+                      stock_individual_school_via=result['school_via'],
+                      date_check=result['date_check'], appointment_check=result['appointment_check'],
+                      eligible_complete_witness=not reasons, nonselected_reasons=reasons)
+        records.append(record)
+        if reasons:
+            continue
         identity = {k: v for k, v in author.items() if k not in {'author_position', 'is_corresponding'}}
-        key = ('provider', aid, encoded(identity)) if aid else ('position', position)
-        groups.add((digest(encoded(work).encode()), key))
-    return groups
+        aid = (author.get('author') or {}).get('id')
+        author_key = ('provider', aid, encoded(identity)) if aid else ('position', position, encoded(identity))
+        # Date/title are already checked against the complete claim. Raw
+        # metadata such as locations does not create a second identity, while
+        # changed author/ORCID facts, byline order and school evidence do.
+        key = encoded(dict(author=author_key, full_byline=byline, school_via=result['school_via']))
+        groups.add(key)
+        record['supported_identity_group_sha256'] = digest(key.encode())
+        supported.append(record)
+    failures = []
+    if len(groups) != 1:
+        failures.append('complete supported claim witnesses select ' + str(len(groups)) + ' distinct identity groups, expected one')
+    if not any(r['native_authorship_projection_match'] for r in supported):
+        failures.append('no supported source reproduces the exact native authorship tuple')
+    if any(not r['native_full_byline_match'] for r in supported):
+        failures.append('supported source full byline differs from the native claim')
+    # Duplicate positions may vary only in annotations. Every actual position
+    # is retained; no min(position), matches[0], or latest-source tie breaker.
+    date_values = {encoded({k: v for k, v in r['date_check'].items() if k != 'raw_date'}) for r in supported}
+    appointment_values = {encoded(r['appointment_check']) for r in supported}
+    if len(date_values) != 1:
+        failures.append('supported sources do not establish one exact stock date replay')
+    if len(appointment_values) != 1:
+        failures.append('supported sources do not establish one exact stock appointment replay')
+    date_check = json.loads(next(iter(date_values))) if len(date_values) == 1 else dict(checked=bool(records), **{'pass': False})
+    app = json.loads(next(iter(appointment_values))) if len(appointment_values) == 1 else dict(checked=bool(records), failures=['no unique supported appointment replay'], **{'pass': False})
+    return dict(source_records=records, raw_source_versions=versions, supported_identity_groups=len(groups),
+                matched_raw_authorship_positions=sorted({r['authorship_index_zero_based'] for r in records}),
+                supported_positions=sorted({r['authorship_index_zero_based'] for r in supported}),
+                exact_native_projection_positions=sorted({r['authorship_index_zero_based'] for r in supported if r['native_authorship_projection_match']}),
+                individual_school_affiliated=bool(supported) and all(bool(r['stock_individual_school_via']) for r in supported),
+                date_check=date_check, appointment_check=app, failures=failures,
+                raw_authorship_checked=not failures, sweep_hit_suppresses_pi_works=sweep_hit)
 
 
 def write(path, value):
@@ -432,9 +514,9 @@ def main():
             ref = dict(year=year, page=page, compressed_sha256=digest(body), rows=len(works))
             page_receipts.append(ref)
             count += len(works)
-            for work in works:
+            for ordinal, work in enumerate(works):
                 if work.get('id') in wanted_ids:
-                    originals[work['id']].append((ref, work))
+                    originals[work['id']].append((dict(ref, ordinal_in_page=ordinal), work))
             if len(page_receipts) % 100 == 0:
                 print('RAW_PAGES', len(page_receipts), 'WORKS', count, flush=True)
     finally:
@@ -498,68 +580,50 @@ def main():
         for r in additions[n]:
             failures = []
             au = r.get('authorship') or {}
-            matches = []
-            for ref, w in originals.get(r.get('oa'), []):
-                for pos, a in enumerate(w.get('authorships') or []):
-                    projection = dict(position=a.get('author_position'), raw_name=a.get('raw_author_name'),
-                                      author_id=(a.get('author') or {}).get('id'),
-                                      institutions=[i.get('display_name') for i in a.get('institutions') or []],
-                                      raw_affiliations=a.get('raw_affiliation_strings') or [])
-                    if projection == {k: au.get(k) for k in projection}:
-                        matches.append((ref, w, pos, a))
-            groups = source_position_groups(matches)
-            unambiguous = len(groups) == 1
-            matched_positions = sorted({pos for _, _, pos, _ in matches})
-            if not unambiguous:
-                failures.append('raw source/authorship tuple selects ' + str(len(groups)) + ' distinct identity/work groups, expected one')
-            own_school, source_checks = False, []
-            date_checks = {'checked': False, 'pass': False}
-            for ref, w, pos, a in matches:
+            def evaluate_source(w, pos, a):
                 scoped = common.school_scope_work(w, 'michigan')
                 a_scoped = scoped['authorships'][pos]
                 own = papers._authorship_school_via(scoped, a_scoped, ctx.inst, ctx.aff, school='michigan')
-                own_school = own_school or bool(own)
-                source_checks.append(dict(raw_page=ref, original_work_sha256=digest(encoded(w).encode()),
-                                          authorship_index_zero_based=pos, raw_authorship=a,
-                                          stock_individual_school_via=own,
-                                          raw_publication_date=w.get('publication_date'), raw_publication_year=w.get('publication_year')))
-            if matches and unambiguous:
-                w = matches[0][1]
                 rawdate = w.get('publication_date') or str(w.get('publication_year') or '')
-                date_checks = dict(checked=True, raw_date=rawdate, claim_date=r.get('date'), dated_by=r.get('dated_by'), **{'pass': False})
+                date_check = dict(checked=True, raw_date=rawdate, claim_date=r.get('date'),
+                                  dated_by=r.get('dated_by'), **{'pass': False})
+                replay_row = dict(r)
                 try:
                     date, proof = papers.venue_version_date(w, ctx.dblp_venue[n], ctx)
                     date, proof = publisher_issue_dates.resolve(ctx, n, w, date, proof)
                     year = int(date[:4]) if proof else w.get('publication_year')
-                    date_checks.update(replayed_date=date, replayed_dated_by=proof, replayed_year=year)
-                    date_checks['pass'] = date == r.get('date') and proof == r.get('dated_by') and r.get('year') == year
+                    date_check.update(replayed_date=date, replayed_dated_by=proof, replayed_year=year)
+                    date_check['pass'] = date == r.get('date') and proof == r.get('dated_by') and r.get('year') == year
+                    replay_row.update(date=date, year=year)
                 except (ValueError, KeyError, TypeError) as error:
-                    date_checks['parser_error'] = str(error)
-                if not date_checks['pass']:
-                    failures.append('publication date/year not replayed from exact raw source and stock date proofs')
-            else:
-                failures.append('publication date cannot be tied to one exact original authorship')
-            try:
-                app = appointment(r, pis[n], own_school, proofs, periods, certificates)
-            except (ValueError, KeyError, TypeError) as error:
-                app = dict(checked=True, failures=['stock appointment parser failed: ' + str(error)], **{'pass': False})
-            failures.extend(app['failures'])
-            via = au.get('school_via') or []
-            # A true own-affiliation route must exactly reproduce the native
-            # truncated stock helper result. Other routes are exposed, not
-            # silently described as individual school credits.
-            if papers.direct_via(via) and matches and via != source_checks[0]['stock_individual_school_via'][:3]:
-                failures.append('declared direct school basis differs from individual raw authorship')
+                    date_check['parser_error'] = str(error)
+                try:
+                    app = appointment(replay_row, pis[n], bool(own), proofs, periods, certificates)
+                except (ValueError, KeyError, TypeError) as error:
+                    app = dict(checked=True, failures=['stock appointment parser failed: ' + str(error)], **{'pass': False})
+                via = au.get('school_via') or []
+                school_failure = None
+                if papers.direct_via(via) and via != own[:3]:
+                    school_failure = 'declared direct school basis differs from individual raw authorship'
+                metadata_failures = []
+                if common.ndoi(w.get('doi')) != common.ndoi(r.get('doi')):
+                    metadata_failures.append('raw DOI differs from this native claim')
+                if w.get('type') != r.get('type'):
+                    metadata_failures.append('raw publication type differs from this native claim')
+                return dict(school_via=own, date_check=date_check, appointment_check=app,
+                            school_route_failure=school_failure, metadata_failures=metadata_failures)
+
+            reconciled = reconcile_source_witnesses(r, originals.get(r.get('oa'), []), evaluate_source)
+            failures.extend(reconciled['failures'])
+            exact_positions = reconciled['exact_native_projection_positions']
             checks.append(dict(claim={k: r.get(k) for k in ATOM}, claim_sha256=digest(atom(r).encode()),
                                known_pair_metadata_change=(n, r.get('work'), r.get('oa')) in old_pairs,
                                native_identity=r.get('identity'), native_authorship=au,
-                               raw_authorship_checked=unambiguous,
-                               matched_raw_authorship_positions=matched_positions,
-                               selected_raw_position=min(matched_positions) if unambiguous else None,
-                               equivalent_duplicate_positions_collapsed=matched_positions if unambiguous and len(matched_positions) > 1 else [],
-                               individual_school_affiliated=own_school, native_school_route=via,
-                               source_records=source_checks, date_check=date_checks,
-                               appointment_check=app, failures=failures, verdict='fail' if failures else 'pass'))
+                               selected_raw_position=exact_positions[0] if len(exact_positions) == 1 else None,
+                               equivalent_duplicate_positions_collapsed=reconciled['supported_positions']
+                                   if not failures and len(reconciled['supported_positions']) > 1 else [],
+                               native_school_route=au.get('school_via') or [], **reconciled,
+                               verdict='fail' if failures else 'pass'))
         failures = [dict(claim_sha256=x['claim_sha256'], reasons=x['failures']) for x in checks if x['failures']]
         cases[n] = dict(verdict='fail' if failures else 'pass',
                         all_new_claims_checked=len(checks) == len(additions[n]),
