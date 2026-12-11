@@ -1,0 +1,35 @@
+# uwashington stage 4
+
+Gate 4 lists PIs whose census span has years no dated source names (D-0143: gaps are never accepted).
+
+## Source ladder (D-0143, 2026-12-11)
+
+Worker claude-uwashington-s4l-1211, task UWASHINGTON-S4L-1210. Baseline: 15 UNRESOLVED PIs, 23 PI-years. After: 11 PIs (the gate still lists Garbini with all six years; 14 PI-years are truly open), 9 PI-years closed: 4 PIs fully closed (a reviewed `override_period_ladder_uwashington_*` period each) and 5 PI-years of Garbini closed without closing him.
+
+### Closed
+| PI | year | source | quote (shortened) |
+|---|---|---|---|
+| David R. Haynor | 2018 | UW Medicine provider biography on uwmedicine.org (university medical system), capture 2018-04-26; own-page rule D-0148 | "a UW professor of Radiology and Neuroradiology and adjunct professor of Bioengineering" |
+| Paul E. Kinahan | 2019 | Bioengineering faculty directory captures 2019-08-16, 2019-10-17, 2019-12-09 (the 2018-12 and 2019 entries) | "Joint Professor of Radiology and Bioengineering" |
+| Charlotte P. Lee | 2018 | Information School faculty directory captures 2018-04-25, 05-25, 07-25 (stored but never read as a listing: the census read only 2020 onward) | "Adjunct Associate Professor" |
+| David W. McDonald | 2018 | same Information School directory captures | "Adjunct Professor" |
+| Joseph L. Garbini | 2019-2023 | Mechanical Engineering faculty finder captures 2019-03-05, 2020-04-16, 2021-02-25, 2022-03-08 (rank field blank, row names the James B. Morrison Endowed Chair, which the 2017 row calls "James Morrison Endowed Professor") and 2023-12-10 (rank Professor) | see ladder_year_proofs |
+
+Lee and McDonald rest on an adjunct title in the Information School; the census already counts that directory as a listing for both in later years (listed_in INFO). Garbini 2019-2022 rest on an endowed chair with the rank field empty (decision for the owner, below). Garbini 2018 stays open.
+
+### Still UNRESOLVED
+| PI | years | what was tried |
+|---|---|---|
+| Beth Kolko, David Ribes, Daniela Rosner, Mark Zachry | 2018 | HCDE faculty roster has no 200 Wayback capture in 2018 under www.hcde.washington.edu/faculty (also :80), hcde.washington.edu/faculty prefix, www.hcde.washington.edu/people, hcde.uw.edu/faculty (4 CDX queries, 0 rows); person pages /kolko /ribes /rosner /zachry /lee /mcdonald: 0 captures in 2018; Information School 2018 directory does not list them |
+| Rekha R. Thomas | 2018 | math.washington.edu/people/faculty and prefix /people/ have 0 captures in 2018 (CDX); the earlier reviewed Math biography and ICM pages do not date a 2018 rank |
+| Gina-Anne Levow, Shane Steinert-Threlkeld | 2022 | Linguistics faculty list captures of 2022 (20220308, 20220624, 20221001, 20221205, also ?interests=790 and /facultyProfessorsBENDER 2022) and the two people pages are StackPath bot-challenge stubs ("Please Enable Cookies"); never worked around; 232 other 2022 people pages listed by CDX, none a roster |
+| Chantel S. Prat | 2022 | same Linguistics 2022 stubs; psych.washington.edu/people 2022: 0 captures |
+| Prashanth Rajivan | 2023 | ISE facultyfinder 2023 captures hold page 0 only; ise facultyfinder?page=1 2023: 0 captures |
+| Duane Storti | 2018, 2019, 2020, 2023 | ME facultyfinder lists him only on ?page=1/2 in 2021-2022; ?page=1 for 2018-2020: 0 captures; 2023 captures do not include him |
+| Joseph L. Garbini | 2018 | no ME roster capture of 2018 (CDX shows 2017 and 2019 on) |
+
+### Catalog dead end (tip said to try it)
+The UW General Catalog archive is live (https://www.washington.edu/students/gencat/archive/); editions GenCat2018-20, 2020-22, 2022-24 and 2024-26 were fetched live and pdftotext'd: they carry course lists with instructor surnames only, no faculty rows. Only GenCat2016-18v05 (already used for 2016) prints faculty with degrees. sha256: 1e2fe6bef54c36330793b42a1775bee7cb4f7f9e98c3f9bf997b1f7d10d7cd8b, 1ed41e6e8026ce181a98ce513fb4a16eee155ae7c667418993fdf1729e507ca9, 0bb32dde861ebc5df64f4e4cab27df5fef4ee86f72b42d8c9e6c37f5145853de, d7628db3b31c67662b0f1ddfc0d5798f75243cf91b46db2820d939055a0ff9b2.
+
+### Gate mechanics
+`stage_gate.period_basis` needs `unproven_years` to be a superset of the remaining gaps, so PIs with partial closure (Garbini) keep their original list plus `unproven_years_open`.
