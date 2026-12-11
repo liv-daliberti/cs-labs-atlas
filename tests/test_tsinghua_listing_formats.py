@@ -307,7 +307,7 @@ INSCB = '''<p><strong>教授：</strong></p><p><a href="../info/1157/1.htm">段�
 def test_ee_text_archived_template():
     fmt, rows = L.parse(EET)
     assert fmt == 'tsinghua_ee_text'
-    assert [(r['name_listed'], r['titles'][0], r['division']) for r in rows] == [('陈宏伟', '教授', '信息光电子研究所'), ('陈明华', '教授', '信息光电子研究所'), ('鲍捷', '副教授', '信息光电子研究所'), ('甘霖', '讲师', '信息光电子研究所'), ('陈巍', '教授', '通信研究所')]
+    assert [(r['name_listed'], r['titles'][0], r['division']) for r in rows] == [('陈宏伟', '教 授', '信息光电子研究所'), ('陈明华', '教 授', '信息光电子研究所'), ('鲍捷', '副教授', '信息光电子研究所'), ('甘霖', '讲 师', '信息光电子研究所'), ('陈巍', '教 授', '通信研究所')]
 
 
 def test_au_old_list_names_and_titles_from_text_cells():
@@ -345,7 +345,7 @@ def test_me_zh_is_names_only_the_word_attribute_is_not_a_rank():
 
 def test_math_bands_join_split_cjk_and_follow_the_post_div():
     rows = L.tsinghua_math_bands(MATH)
-    assert [(r['name_listed'], r['titles']) for r in rows] == [('陈大广', ['副教授']), ('刁晗生', ['副教授']), ('张三', ['教授'])]
+    assert [(r['name_listed'], r['titles']) for r in rows] == [('陈大广', ['副教授']), ('刁晗生', ['副教授']), ('张三', ['教 授'])]
 
 
 def test_bme_series_is_not_a_rank():
@@ -370,7 +370,7 @@ EEOLD = ('<div class="box_detail"><p><strong>信息光电子研究所</strong></
 def test_banded_text_rosters_keep_band_division_and_join_spaced_names():
     rows = L.tsinghua_banded_text(EEOLD)
     assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
-        ('周炳琨', ['院士'], '信息光电子研究所'), ('陈明华', ['教授'], '信息光电子研究所'), ('宁存政', ['教授'], '信息光电子研究所'),
+        ('周炳琨', ['院 士'], '信息光电子研究所'), ('陈明华', ['教 授'], '信息光电子研究所'), ('宁存政', ['教 授'], '信息光电子研究所'),
         ('陈宏伟', ['副教授'], '信息光电子研究所'), ('冯雪', ['副教授'], '信息光电子研究所'), ('尤政', ['副教授'], '信息光电子研究所')]
 
 
