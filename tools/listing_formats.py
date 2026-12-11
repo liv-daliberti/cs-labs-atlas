@@ -10258,3 +10258,173 @@ FORMATS.update({
     'korea_professor_cards': (korea_professor_cards, re.compile(r'(?!)')),
     'korea_data_science_head': (korea_data_science_head, re.compile(r'(?!)')),
 })
+
+
+def umn_cs_d7_faculty(h):
+    """UMN CS&E Faculty Directory on the legacy Drupal 7 host www.cs.umn.edu/people/faculty (2016-2020): a grid table per section
+    ('Tenured and Tenure Track Faculty', 'Instructors', 'Emeritus Faculty', 'In Memoriam'), one cell per person with the name in
+    `strong.field-content` (a link from 2019 on). The page prints no per-person rank, so the section heading is the title. Photo, email
+    (script-written), phone and office lines are never kept. 'In Memoriam' lists deceased faculty, not an appointment: skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('h2.pane-title'):
+        section = clean(str(head))
+        if re.search(r'memoriam', section, re.I):
+            continue
+        pane = head.find_parent(class_=re.compile(r'\bpane\b')) or head.parent
+        for cell in pane.select('td.noborder'):
+            nm = cell.select_one('.views-field-title strong.field-content')
+            if not nm:
+                continue
+            name = clean(str(nm))
+            link = nm.find('a', href=True)
+            home = cell.select_one('.views-field-field-quick-links-links a[href]')
+            out.append(dict(name_listed=name, titles=[section], profile=link['href'] if link else None,
+                            homepage=home['href'] if home else None, division=None, quote_parts=[name, section]))
+    return out
+
+
+FORMATS['umn_cs_d7_faculty'] = (umn_cs_d7_faculty, re.compile(r'view-id-instructors|views-field-field-umn-experts-url'))
+
+
+def umn_cse_people_listing(h):
+    """UMN CS&E faculty & instructor directory on the Drupal 10 college site cse.umn.edu/cs (2024-): `people-listing` blocks of `views-row`
+    cards (name link in `.people-title`, printed rank in `.people-jobroles`). The first block has no heading; 'Retired Faculty' follows
+    with cards that print no rank (the heading is the title) and 'In Memoriam' (skipped: deceased). Contact lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for block in soup.select('div.people-listing'):
+        wrap = block.find_parent(class_='paragraph--type--content-listing-advanced-')
+        head = wrap.select_one('h2.widget-title') if wrap else None
+        section = clean(str(head)) if head else ''
+        if re.search(r'memoriam', section, re.I):
+            continue
+        for row in block.select('div.views-row'):
+            nm = row.select_one('.people-title')
+            if not nm:
+                continue
+            name = clean(str(nm))
+            role = row.select_one('.people-jobroles')
+            title = clean(str(role)) if role else section
+            if not name or not title:
+                continue
+            link = nm.find('a', href=True)
+            out.append(dict(name_listed=name, titles=[title], profile=link['href'] if link else None, homepage=None, division=None,
+                            quote_parts=[name, title]))
+    return out
+
+
+FORMATS['umn_cse_people_listing'] = (umn_cse_people_listing, re.compile(r'class="people-listing\b'))
+
+
+def umn_scse_fac_staff(h):
+    """UMN Duluth Swenson College site (scse.d.umn.edu, Drupal 10) department faculty list: `fac-staff__item` cards with the name in
+    `h4.fac-staff-list__name` and the printed title in `.views-field-field-professional-title` (retired and emeritus titles are
+    printed as such). Contact, office and photo lines are never kept. A card without a printed title is skipped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.fac-staff__item'):
+        nm = card.select_one('.fac-staff-list__name')
+        role = card.select_one('.views-field-field-professional-title')
+        if not nm or not role:
+            continue
+        name, title = clean(str(nm)), clean(str(role))
+        if not name or not title:
+            continue
+        link = nm.find('a', href=True)
+        out.append(dict(name_listed=name, titles=[title], profile=link['href'] if link else None, homepage=None, division=None,
+                        quote_parts=[name, title]))
+    return out
+
+
+FORMATS['umn_scse_fac_staff'] = (umn_scse_fac_staff, re.compile(r'fac-staff__item'))
+
+
+def umn_duluth_cs_legacy(h):
+    """UMN Duluth Computer Science faculty page on the legacy host www.d.umn.edu/cs (2016-2017H1, `faculty.html` and `faculty/index.html`):
+    one `<h4>` per person in the form 'Dr. Name - Title' (honorifics Dr./Mr./Ms./Prof. are dropped from the name, the title is the page's
+    own words after the dash). Biography, office, phone, email and homepage lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for h4 in soup.find_all('h4'):
+        text = clean(str(h4))
+        m = re.fullmatch(r'((?:Dr|Mr|Ms|Mrs|Prof)\.?\s+)?(.+?)\s+-\s+(.+)', text)
+        if not m or not re.search(r'professor|instructor|lecturer|emerit|chair|dean|director', m.group(3), re.I):
+            continue
+        out.append(dict(name_listed=m.group(2), quote_name=text, titles=[m.group(3)], profile=None, homepage=None, division=None,
+                        quote_parts=[text]))
+    return out
+
+
+FORMATS['umn_duluth_cs_legacy'] = (umn_duluth_cs_legacy, re.compile(r'<div class="facultyImage">'))
+
+
+def umn_scse_fac_staff_d7(h):
+    """UMN Duluth Swenson College site (scse.d.umn.edu, 2017H2-2021H1 Drupal 7 'Faculty & Staff Directory' of the Computer Science
+    Department): `views-row` cards with the name in `h4.fac_staff_list__name` and the printed title in
+    `.views-field-field-professional-title`. The name is printed with an honorific ('Dr.', none for some staff) and sometimes a degree
+    ('Ph.D.', 'Ed.D'); both are dropped from name_listed and kept in quote_name. Office, email and phone lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for nm in soup.select('h4.fac_staff_list__name'):
+        card = nm.find_parent(class_='panel-panel-inner') or nm.parent
+        role = card.select_one('.views-field-field-professional-title')
+        shown = clean(str(nm))
+        title = clean(str(role)) if role else ''
+        if not shown or not title:
+            continue
+        name = re.sub(r'^(?:Dr|Mr|Ms|Mrs|Prof)\.?\s+', '', shown)
+        name = re.sub(r'[,\s]+(?:Ph\.?\s?D\.?|Ed\.?\s?D\.?|M\.?\s?S\.?)\s*$', '', name).strip()
+        link = nm.find('a', href=True)
+        out.append(dict(name_listed=name, quote_name=shown, titles=[title], profile=link['href'] if link else None, homepage=None,
+                        division=None, quote_parts=[shown, title]))
+    return out
+
+
+FORMATS['umn_scse_fac_staff_d7'] = (umn_scse_fac_staff_d7, re.compile(r'fac_staff_list__name'))
+
+
+def umn_scse_any(h):
+    """Duluth CS faculty list on scse.d.umn.edu in either template: Drupal 7 (2017H2-2021H1) or Drupal 10 (2021-)."""
+    return umn_scse_fac_staff_d7(h) if 'fac_staff_list__name' in h else umn_scse_fac_staff(h)
+
+
+FORMATS['umn_scse_any'] = (umn_scse_any, re.compile(r'fac_staff_list__name|fac-staff__item'))
+
+
+def umn_cse_person_entries(h):
+    """UMN CS&E faculty & instructor directory on cse.umn.edu/cs/faculty (2021H2-2023, Drupal 10 'person-entry-container' cards): sections
+    ('Faculty', 'Instructors', 'Adjunct Professors', 'Retired Faculty', 'In Memoriam') are `h2.widget-title`; each card has the name link in
+    `.person-name` and the printed title in `.field--name-field-person-job-title` (a card without one takes the section heading as its
+    title). 'In Memoriam' is skipped (deceased). Email, phone and office fields are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.person-entry-container'):
+        head = card.find_previous('h2', class_='widget-title')
+        section = clean(str(head)) if head else ''
+        if re.search(r'memoriam', section, re.I):
+            continue
+        nm = card.select_one('.person-name')
+        if not nm:
+            continue
+        name = clean(str(nm))
+        role = card.select_one('.field--name-field-person-job-title')
+        title = clean(str(role)) if role else section
+        if not name or not title:
+            continue
+        link = nm.find('a', href=True)
+        out.append(dict(name_listed=name, titles=[title], profile=link['href'] if link else None, homepage=None, division=None,
+                        quote_parts=[name, title]))
+    return out
+
+
+FORMATS['umn_cse_person_entries'] = (umn_cse_person_entries, re.compile(r'person-entry-container'))
+
+
+def umn_cse_any(h):
+    """CS&E faculty directory on cse.umn.edu in any of its templates: the 2020H2-2023 'person-entry-container' cards (faculty-directory, then
+    faculty) or the 2024- `people-listing` cards (faculty-instructor-directory)."""
+    return umn_cse_person_entries(h) if 'person-entry-container' in h else umn_cse_people_listing(h)
+
+
+FORMATS['umn_cse_any'] = (umn_cse_any, re.compile(r'person-entry-container|class="people-listing\b'))
