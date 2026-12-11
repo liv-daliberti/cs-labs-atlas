@@ -8713,3 +8713,18 @@ def gmu_cs_adjunct_table(h):
 
 
 FORMATS['gmu_cs_adjunct_table'] = (gmu_cs_adjunct_table, re.compile(r'<h2 class="title">\s*Adjunct Faculty\s*</h2>|class="jobtitle"'))
+
+
+def ucsc_baskin_cards_truncated(h):
+    """The engineering.ucsc.edu cards page read from a body the archive itself cut at 1 MiB (2023-03-25: no closing </html>, ends mid-alphabet at 47 of about 70 people).
+    `ucsc_baskin_cards` rejects such a body; this reads the cards that are whole, drops a last card that the cut may have split, and is used only by a slot that covers a
+    half-year with no complete capture. The people are a PARTIAL roster (flagged by the slot and the charter's listing_gaps), never a complete one."""
+    if '</html>' in h.lower():
+        return ucsc_baskin_cards(h)
+    cut = h.rfind('<div class="section-item')
+    if cut > 0:
+        h = h[:cut]   # the last card may be split mid-field: drop it, keep every whole card before it
+    return ucsc_baskin_cards(h + '</html>')
+
+
+FORMATS['ucsc_baskin_cards_truncated'] = (ucsc_baskin_cards_truncated, re.compile(r'<h2[^>]*id="faculty"'))

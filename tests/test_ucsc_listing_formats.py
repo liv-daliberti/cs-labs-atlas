@@ -126,3 +126,23 @@ def test_wordpress_cards_only_after_faculty_heading():
 
 def test_cards_cut_before_the_end_of_the_page_are_not_a_roster():
     assert F.ucsc_cse_any(CARDS_2026.replace('</body></html>', '')) == []
+
+
+# Shape of the stored 2023-03-25 capture of engineering.ucsc.edu/.../computer-science-and-engineering/people/ (cut at 1 MiB by the archive: no closing tags, the
+# last card split mid-field); e-mail rows dropped.
+def _card(name, title):
+    return ('<div class="section-item h-card wrap"><div class="item-body"><h3 class="item-name"><a class="u-url" href="https://campusdirectory.ucsc.edu/cd_detail?uid=x">'
+            f'<span class="p-name">{name}</span></a></h3><ul class="item-info list-renderer"><li><strong>Title</strong><ul class="inline-list"><li>{title}</li></ul></li></ul></div></div>')
+
+
+CARDS_CUT_2023 = ('<html><body><h2 id="faculty"><strong>Faculty</strong></h2>' + _card('Martin Abadi', 'Professor Emeritus') + _card('Peter Alvaro', 'Associate Professor')
+                  + '<div class="section-item h-card wrap"><div class="item-body"><h3 class="item-name"><a class="u-url" href="https://campus')
+
+
+def test_truncated_cards_are_a_partial_roster_only_in_the_truncated_format():
+    assert F.ucsc_cse_any(CARDS_CUT_2023) == []
+    e = F.ucsc_baskin_cards_truncated(CARDS_CUT_2023)
+    assert [(x['name_listed'], x['titles']) for x in e] == [('Martin Abadi', ['Professor Emeritus']), ('Peter Alvaro', ['Associate Professor'])]
+    assert 'ucsc_baskin_cards_truncated' in F.FORMATS
+    whole = CARDS_CUT_2023 + '</div></body></html>'
+    assert len(F.ucsc_baskin_cards_truncated(whole)) == len(F.ucsc_baskin_cards(whole))
