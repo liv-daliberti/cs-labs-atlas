@@ -1,7 +1,7 @@
 # WHU retained source attempts, 2026-12-11
 
-Current scientific state: 131 independently reviewed missing PI-year facts,
-51 unresolved people and 67 remaining PI-years. The native PI population remains
+Current scientific state: 132 independently reviewed missing PI-year facts,
+50 unresolved people and 66 remaining PI-years. The native PI population remains
 233. This is an incomplete source repair, not a completed stage 4.
 
 All originals and unsuccessful attempts remain under
@@ -13,6 +13,7 @@ All originals and unsuccessful attempts remain under
 | Six initial career statements | Original ownership and historical bounds independently read | Finite missing-year facts in phase 1; 何发智's combined-rank item later moved to nonoperative history and replaced by literal 2019/2021 professor rows |
 | Eight additional career originals in older retained raw pools | Explicit eligible rank spans, exact subject pages; 马于涛/彭煜玮 personal pages directly linked by named official faculty originals | Twelve finite missing-year facts, independently reviewed and applied in phase 2 |
 | January 2022 professor table | 66 literal professor rows; 谢榕 named as professor, profile 368 | One missing 2022 fact, independently reviewed and applied in phase 2 |
+| April 2021 university news on its official account | Literal CS associate-professor role for 桂浩; publisher numeric account independently bound to the actual official university homepage | One finite 2021 fact independently source/operation reviewed and applied; prior attribution-only withholding retained |
 | July 2022 software-department table | 48 mixed-rank rows; no new needed qualifying row | Zero new credit; the original remains retained |
 | 宋伟 and 朱荣 mixed-rank career statements | Named original pages verified, but rank changes have no allocated dates | Zero new credit under D-0151; both remain unresolved for 2021 |
 | 2021 `teacher.aspx` prefix CDX | Job 32838207 completed successfully after one logged 503 retry; exactly January/April/September professor-category records returned | Discovery only; no all-rank or associate-category hit in this query's scope; not a finding that no other institutional source exists |

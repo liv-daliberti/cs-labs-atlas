@@ -1,10 +1,10 @@
 # WHU stage 4 source repair — 2026-12-11
 
-Stage 4 remains **FAIL**. Two independently reviewed source classes close
-131 of 198 missing PI-years and 58 of 109 unresolved people. The latest private
+Stage 4 remains **FAIL**. Three independently reviewed source classes close
+132 of 198 missing PI-years and 59 of 109 unresolved people. The latest private
 gate, reading this branch's reviewed JSON against the unchanged 233 native PIs,
-reports 123 contiguous-listing cases, 59 period cases, and 51 unresolved people
-with 67 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
+reports 124 contiguous-listing cases, 59 period cases, and 50 unresolved people
+with 66 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
 
 The first class adds only finite `gap_year_evidence` and corresponding `gap_ladder`
 entries to 82 existing census override records. Original `unproven_years` and
@@ -79,5 +79,23 @@ The replacement's fresh private gate is
 `scratch/whu-s4l-resume-20261211/hefazhi-replacement-g4.txt`;
 the reviewed after-image SHA-256 is
 `8daa925742c4c2c5296eafc92988a64f41c8b39b6b24fc2e2b06269bb4f634d2`.
+
+The third class supplies 桂浩's missing 2021 year from the university's dated
+April 30 news report, explicitly naming him as a CS associate professor at its
+April 24 event. The retained Sina publisher widget's numeric account 1666177401
+matches the actual retained official university homepage's self-media link and
+Wuhan University Weibo context. The earlier attribution-only withholding and
+the later independent account-binding review both remain intact. This is a
+finite historical role claim, not a biography dated from its retrieval time.
+
+Exact one-record operation approval:
+`scratch/og40-completion-20261211/whu-independent-guihao-2021-v1/REVIEW.json`
+(SHA-256 `569ed02c8d59740ddd9609119f5199de62c106c2c22f1ebe662e0778215dae53`).
+Its after-image SHA-256 is
+`664fac55e28de46a1b4a3c603021589d02934f8cfb0ee66d3554d857f021429f`,
+using the existing one-space JSON format. The fresh private receipt is
+`scratch/whu-s4l-resume-20261211/guihao-2021-g4.txt`: **FAIL, 50 unresolved**;
+the actual remaining 66 years are recorded in `remaining-phase3.json` under
+the worker's report directory. The native PI file remains byte-identical.
 
 Only the worker branch has changed. This report grants no canonical promotion.
