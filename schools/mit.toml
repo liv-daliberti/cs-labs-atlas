@@ -95,7 +95,7 @@ relation_dois = true                      # MIT puts the published version DOI i
 # Hosts the mit tools contact (stage 0, 2026-11-10). Derived from evidence: the raw capture stores (hierarchy/mit/raw/*captures*.sqlite) and the full-text download ledger (stores/mit/fulltext_assets.csv). The long tail of faculty personal sites is read per capture under school_web robots checks and is not enumerated here.
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-11-10: probe skipped: https://web.archive.org/web/2020id_/https://www.mit.edu/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Michigan and Harvard charters]"
 probe = ""
 
@@ -103,7 +103,7 @@ probe = ""
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex API (snapshot first; the shared 10k/day key; 50 captures in the raw stores)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I63966007"
 
 [[hosts]]
 host = "dblp.org"
@@ -121,7 +121,7 @@ probe = ""
 host = "storage.googleapis.com"
 use = "live"
 purpose = "Third-party source: 10049 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1605/1605.02129v1.pdf"
 
 [[hosts]]
 host = "dspace.mit.edu"
@@ -133,7 +133,7 @@ probe = "https://dspace.mit.edu/home"
 host = "pmc-oa-opendata.s3.amazonaws.com"
 use = "live"
 purpose = "Third-party source: 1720 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://pmc-oa-opendata.s3.amazonaws.com/PMC5917073.1/PMC5917073.1.xml"
 
 [[hosts]]
 host = "cf003.cdn.4science.cloud"
@@ -145,31 +145,31 @@ probe = ""
 host = "proceedings.mlr.press"
 use = "live"
 purpose = "Third-party source: 676 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.mlr.press/v134/brennan21a/brennan21a.pdf"
 
 [[hosts]]
 host = "papers.nips.cc"
 use = "live"
 purpose = "Third-party source: 667 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://papers.nips.cc/paper_files/paper/2019/file/8e036cc193d0af59aa9b22821248292b-Paper.pdf"
 
 [[hosts]]
 host = "drops.dagstuhl.de"
 use = "live"
 purpose = "Third-party source: 421 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://drops.dagstuhl.de/storage/00lipics/lipics-vol101-swat2018/LIPIcs.SWAT.2018.3/LIPIcs.SWAT.2018.3.pdf"
 
 [[hosts]]
 host = "aclanthology.org"
 use = "live"
 purpose = "Third-party source: 390 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://aclanthology.org/W19-4104.pdf"
 
 [[hosts]]
 host = "raw.githubusercontent.com"
 use = "live"
 purpose = "Third-party source: 361 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://raw.githubusercontent.com/mlresearch/v291/main/assets/haghtalab25a/haghtalab25a.pdf"
 
 [[hosts]]
 host = "www.csail.mit.edu"
@@ -181,7 +181,7 @@ probe = "https://www.csail.mit.edu/"
 host = "openaccess.thecvf.com"
 use = "live"
 purpose = "Third-party source: 338 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://openaccess.thecvf.com/content_CVPRW_2019/papers/Sight%20and%20Sound/Angie_W_Boggust_Grounding_Spoken_Words_in_Unlabeled_Video_CVPRW_2019_paper.pdf"
 
 [[hosts]]
 host = "catalog.mit.edu"
@@ -193,7 +193,7 @@ probe = "https://catalog.mit.edu/"
 host = "people.csail.mit.edu"
 use = "live"
 purpose = "School site: 285 captures in the raw stores (285 live, 0 via Wayback; 275 HTTP 200); 44 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://people.csail.mit.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://people.csail.mit.edu/moitra/"
 
 [[hosts]]
 host = "www.eecs.mit.edu"
@@ -211,7 +211,7 @@ probe = "https://www.rle.mit.edu/"
 host = "groups.csail.mit.edu"
 use = "live"
 purpose = "School site: 96 captures in the raw stores (96 live, 0 via Wayback; 92 HTTP 200); 16 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://groups.csail.mit.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://groups.csail.mit.edu/ana/"
 
 [[hosts]]
 host = "www.mit.edu"

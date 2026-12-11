@@ -77,7 +77,7 @@ reason = "CloudFront answers 403 'Request blocked' to this client for /robots.tx
 # Hosts the berkeley tools contact (stage 0, 2026-11-10). Derived from evidence: the raw capture stores (hierarchy/berkeley/raw/*captures*.sqlite) and the full-text download ledger (stores/berkeley/fulltext_assets.csv). The long tail of faculty personal sites is read per capture under school_web robots checks and is not enumerated here.
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-11-10: probe skipped: https://web.archive.org/web/2020id_/https://www.berkeley.edu/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Michigan and Harvard charters]"
 probe = ""
 
@@ -85,7 +85,7 @@ probe = ""
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex API (snapshot first; the shared 10k/day key; 362 captures in the raw stores)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I95457486"
 
 [[hosts]]
 host = "dblp.org"
@@ -103,7 +103,7 @@ probe = ""
 host = "storage.googleapis.com"
 use = "live"
 purpose = "Third-party source: 11496 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2404/2404.06675v2.pdf"
 
 [[hosts]]
 host = "www2.eecs.berkeley.edu"
@@ -115,19 +115,19 @@ probe = "https://www2.eecs.berkeley.edu/"
 host = "proceedings.mlr.press"
 use = "live"
 purpose = "Third-party source: 873 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.mlr.press/v144/jadbabaie21a/jadbabaie21a.pdf"
 
 [[hosts]]
 host = "papers.nips.cc"
 use = "live"
 purpose = "Third-party source: 858 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://papers.nips.cc/paper_files/paper/2017/file/f5f8590cd58a54e94377e6ae2eded4d9-Paper.pdf"
 
 [[hosts]]
 host = "pmc-oa-opendata.s3.amazonaws.com"
 use = "live"
 purpose = "Third-party source: 733 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://pmc-oa-opendata.s3.amazonaws.com/PMC13622033.1/PMC13622033.1.xml"
 
 [[hosts]]
 host = "people.eecs.berkeley.edu"
@@ -139,25 +139,25 @@ probe = "https://people.eecs.berkeley.edu/"
 host = "raw.githubusercontent.com"
 use = "live"
 purpose = "Third-party source: 518 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://raw.githubusercontent.com/mlresearch/v291/main/assets/haghtalab25a/haghtalab25a.pdf"
 
 [[hosts]]
 host = "aclanthology.org"
 use = "live"
 purpose = "Third-party source: 504 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://aclanthology.org/2024.naacl-tutorials.5.pdf"
 
 [[hosts]]
 host = "openaccess.thecvf.com"
 use = "live"
 purpose = "Third-party source: 453 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w56/Rao_Quality_and_Relevance_Metrics_for_Selection_of_Multimodal_Pretraining_Data_CVPRW_2020_paper.pdf"
 
 [[hosts]]
 host = "proceedings.iclr.cc"
 use = "live"
 purpose = "Third-party source: 409 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://proceedings.iclr.cc/paper_files/paper/2026/file/2f992baabfee60ab6add5e4f63b414b1-Paper-Conference.pdf"
 
 [[hosts]]
 host = "lavaei.ieor.berkeley.edu"
@@ -167,9 +167,9 @@ probe = "https://lavaei.ieor.berkeley.edu/"
 
 [[hosts]]
 host = "www.cs.berkeley.edu"
-use = "live"
+use = "wayback-only" # observed canonical-host redirect; dated evidence retained
 purpose = "School site: 87 captures in the raw stores (87 live, 0 via Wayback; 59 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.cs.berkeley.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://www.cs.berkeley.edu/"
 
 [[hosts]]
 host = "math.berkeley.edu"
@@ -221,9 +221,9 @@ probe = "https://nlp.cs.berkeley.edu/"
 
 [[hosts]]
 host = "www.icsi.berkeley.edu"
-use = "live"
+use = "wayback-only" # observed canonical-host redirect; dated evidence retained
 purpose = "School site: 35 captures in the raw stores (35 live, 0 via Wayback; 22 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.icsi.berkeley.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://www.icsi.berkeley.edu/"
 
 [[hosts]]
 host = "www1.icsi.berkeley.edu"
@@ -263,9 +263,9 @@ probe = "https://humnetlab.berkeley.edu/"
 
 [[hosts]]
 host = "www.me.berkeley.edu"
-use = "live"
+use = "wayback-only" # observed canonical-host redirect; dated evidence retained
 purpose = "School site: 21 captures in the raw stores (21 live, 0 via Wayback; 10 HTTP 200) (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://www.me.berkeley.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://www.me.berkeley.edu/"
 
 [[hosts]]
 host = "kellylab.berkeley.edu"
@@ -321,3 +321,9 @@ source = "store"   # since 2026-11-17 (R3b method, after Michigan and Princeton)
 shared = "store"
 # files a tool regenerates (student_recall.py: the 30-PI recall check and its dated copies) are audit samples, not decisions: they stay outside the store and the guard
 unmanaged = ["student-recall-check*.json", "listings-input.json"]   # listings-input: the dated-listing toolkit input (Q-0366, 2026-11-29)
+
+[[hosts]]
+host = "icsi.berkeley.edu"
+use = "live"
+purpose = "Canonical host explicitly named by the saved www.icsi.berkeley.edu redirect; existing ICSI evidence scope is unchanged"
+probe = "https://icsi.berkeley.edu/"

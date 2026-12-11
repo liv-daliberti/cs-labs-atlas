@@ -135,10 +135,26 @@ url = "https://ee.stanford.edu/people/faculty"
   from = "20220101"
   to = "20261231"
   format = "stanford_ee_cards"
+  # Indexed full-page variants; the active-faculty filter matches the normal
+  # directory, and the larger limit avoids its incompletely archived pager.
+  [[departments.listings]]
+  slot = "EE faculty directory"
+  kind = "main"
+  url = "ee.stanford.edu/people/faculty?limit=148&sort=asc&type=active"
+  from = "20230101"
+  to = "20231231"
+  format = "stanford_ee_cards"
+  [[departments.listings]]
+  slot = "EE faculty directory"
+  kind = "main"
+  url = "ee.stanford.edu/people/faculty?limit=151&sort=asc&type=active"
+  from = "20250101"
+  to = "20251231"
+  format = "stanford_ee_cards"
 
 [[hosts]]
 host = "web.archive.org"
-use = "live"
+use = "wayback-only" # archive traffic uses the shared throttled client
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages) [stage 0 2026-11-10: probe skipped: https://web.archive.org/web/2020id_/https://www.stanford.edu/ answers http 302 (redirect to the nearest snapshot); entry otherwise as in the Michigan and Harvard charters]"
 probe = ""
 
@@ -146,7 +162,7 @@ probe = ""
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex API (snapshot first; the shared 10k/day key; 0 captures in the raw stores)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I97018004"
 
 [[hosts]]
 host = "dblp.org"
@@ -164,13 +180,13 @@ probe = ""
 host = "storage.googleapis.com"
 use = "live"
 purpose = "Third-party source: 8385 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2104/2104.00793v3.pdf"
 
 [[hosts]]
 host = "pmc-oa-opendata.s3.amazonaws.com"
 use = "live"
 purpose = "Third-party source: 2224 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://pmc-oa-opendata.s3.amazonaws.com/PMC13622029.1/PMC13622029.1.xml"
 
 [[hosts]]
 host = "profiles.stanford.edu"
@@ -188,19 +204,19 @@ probe = "https://purl.stanford.edu/"
 host = "web.stanford.edu"
 use = "live"
 purpose = "School site: 268 captures in the raw stores (268 live, 0 via Wayback; 192 HTTP 200); 193 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://web.stanford.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://web.stanford.edu/~mohamwad/"
 
 [[hosts]]
 host = "papers.nips.cc"
 use = "live"
 purpose = "Third-party source: 307 full-text assets in the download ledger (derived 2026-11-10 from evidence)"
-probe = ""
+probe = "https://papers.nips.cc/paper_files/paper/2019/file/a724b9124acc7b5058ed75a31a9c2919-Paper.pdf"
 
 [[hosts]]
 host = "cs.stanford.edu"
 use = "live"
 purpose = "School site: 191 captures in the raw stores (191 live, 0 via Wayback; 78 HTTP 200); 33 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://cs.stanford.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://cs.stanford.edu/people/ebrun/index.html"
 
 [[hosts]]
 host = "www.cs.stanford.edu"
@@ -218,7 +234,7 @@ probe = "https://theory.stanford.edu/"
 host = "stanford.edu"
 use = "live"
 purpose = "School site: 33 captures in the raw stores (33 live, 0 via Wayback; 30 HTTP 200); 51 full-text assets in the download ledger (derived 2026-11-10 from evidence) [stage 0 2026-11-10: probe skipped: https://stanford.edu/ only redirects (http 301); robots allowed]"
-probe = ""
+probe = "https://stanford.edu/~jacobfox/"
 
 [[hosts]]
 host = "graphics.stanford.edu"
