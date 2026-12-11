@@ -39,6 +39,8 @@ def authorization(school, receipt=APPROVAL):
     proof = json.loads(Path(receipt).read_text()) if Path(receipt).exists() else {}
     if proof.get('decision') != 'D-0145' or school not in proof.get('schools', []):
         raise Pending('No scoped D-0145 public-endpoint approval receipt')
+    if proof.get('halted'):
+        raise Pending('The scoped public recovery phase is halted; review the retained stop receipt before resuming')
     return proof
 
 
@@ -117,7 +119,7 @@ def query_rows(body, year, original=None):
 
 def cached_get(db, url, http=serial_get, retry_transient=False):
     row = db.execute('select status,raw_zlib,sha256,fetched_at from responses where url=?', (url,)).fetchone()
-    if row and retry_transient and row[0] in (500, 502, 503, 504):
+    if row and retry_transient and row[0] in (500, 502, 504):
         age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(row[3])).total_seconds()
         if age >= 300:
             db.execute('create table if not exists response_history as select * from responses where 0')

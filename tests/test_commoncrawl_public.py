@@ -23,6 +23,9 @@ def test_approval_is_scoped_to_the_actual_owner_decision(tmp_path):
     assert C.authorization('cmu', path)['decision'] == 'D-0145'
     with pytest.raises(C.Pending):
         C.authorization('unapproved', path)
+    path.write_text(json.dumps(dict(decision='D-0145', schools=['cmu'], halted=dict(reason='SlowDown'))))
+    with pytest.raises(C.Pending, match='halted'):
+        C.authorization('cmu', path)
 
 
 @pytest.mark.parametrize('status', [301, 401, 403, 429, 503])
@@ -37,6 +40,10 @@ def test_refusal_is_retained_and_not_retried(status):
             C.cached_get(db, QUERY, http)
     assert calls == [QUERY]
     assert db.execute('select status from responses').fetchone()[0] == status
+    db.execute("update responses set fetched_at='2020-01-01T00:00:00+00:00'")
+    with pytest.raises(C.Pending):
+        C.cached_get(db, QUERY, http, retry_transient=True)
+    assert calls == [QUERY]  # even an explicit delayed retry cannot override a stop
 
 
 def test_only_explicit_no_capture_message_means_an_empty_index():
