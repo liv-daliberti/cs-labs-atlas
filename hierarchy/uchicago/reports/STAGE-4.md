@@ -41,3 +41,6 @@ The 2017 CS directory is archived only as page 1 of a paged list, so no departme
 - John H. Reppy: own Department of Computer Science profile, "I have been a faculty member at the University of Chicago since the Autumn of 2002".
 Each is a reviewed period starting at the first listing year (2016) with no end. Host added to the charter: news.uchicago.edu (live; robots allows `*`). All three pages were fetched live through the kit on 2026-12-11 and are stored in schools/uchicago/raw/school-captures.sqlite (table live).
 Owner note: this reads "joined in X, listed again later" as continuous service. If the owner wants a dated 2017 listing instead, these three reopen.
+
+### Coordinator ruling (2026-12-11)
+Franklin, Reppy and Stevens are NOT closed: "Joined UChicago faculty: X" and "faculty member since X" on current pages are start dates without a dated rank span (D-0151), so 2017 stays UNRESOLVED for all three.
