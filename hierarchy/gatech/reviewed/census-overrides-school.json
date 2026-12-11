@@ -1402,55 +1402,197 @@
   "unproven_years": [
    2025
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): four stored 2025 BME rosters do not name him; no other source. Still UNRESOLVED.",
+  "gap_ladder": {
+   "2025": "step 1: BME faculty roster captures of 2025-01-17, 2025-02-06, 2025-04-12 and 2025-05-19 (stored) do not list him (Melissa Kemp only); the later 2025 roster captures (07-12, 08-09, 09-10) were not fetched; step 3-4: none"
+  }
  },
  "David W. Rosen": {
   "unproven_years": [
    2023,
    2025
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): his ME person page, captured 2023-03-21 and 2025-02-01, names him Professor Emeritus with no retirement date, so neither a 2023/2025 active year nor a D-0148 end can be proven. Still UNRESOLVED.",
+  "gap_ladder": {
+   "2023": "step 2: ME person page me.gatech.edu/faculty/rosen captured 2023-03-21 and 2025-02-01 reads 'David W. Rosen Professor Emeritus' with no date; ME roster pages 4-10 of 2023 and 2025 were never archived; step 3-4: none",
+   "2025": "step 2: ME person page me.gatech.edu/faculty/rosen captured 2023-03-21 and 2025-02-01 reads 'David W. Rosen Professor Emeritus' with no date; ME roster pages 4-10 of 2023 and 2025 were never archived; step 3-4: none"
+  }
  },
  "John E. Taylor": {
-  "unproven_years": [
-   2020,
-   2021
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_john_e_taylor",
+    "start": "2017",
+    "end": null,
+    "asof": "2021-02-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200106195541id_/https://ce.gatech.edu/people",
+      "sha256": "3f3add5e63688f0eb83138197f1eef6adc6a17db9b3208f22c5c9c226933e061",
+      "quote": "John E. Taylor Associate Chair for Graduate Programs and Research Innovation & Frederick Law Olmsted Professor Construction and Infrastructure Systems Engineering J",
+      "observed": "2020-01-06",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210228124850id_/https://ce.gatech.edu/people",
+      "sha256": "9c3361631efe2c183c0e1758bbc64997203ce0c3d17b03480e8ecfdeb236e752",
+      "quote": "John E. Taylor Associate Chair for Graduate Programs and Research Innovation & Frederick Law Olmsted Professor Construction and Infrastructure Systems Engineering J",
+      "observed": "2021-02-28",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     }
+    ],
+    "note": "Bridged 2020 and 2021 from the School of Civil and Environmental Engineering people page (ce.gatech.edu/people), captures of 2020-01-06 and 2021-02-28, stored but never read as listings: 'Associate Chair for Graduate Programs and Research Innovation & Frederick Law Olmsted Professor'.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2020, 2021]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2020": "closed: department_roster_other_copy 2020-01-06",
+   "2021": "closed: department_roster_other_copy 2021-02-28"
+  }
  },
  "Julie Linsey": {
-  "unproven_years": [
-   2023,
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_julie_linsey",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-18",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230216005457id_/https://www.me.gatech.edu/faculty/linsey",
+      "sha256": "982b3b4456da906c7fe9b5fb3e2dc97b52e0a7005a5d883b70ea2a3480edc185",
+      "quote": "Julie Linsey Professor",
+      "observed": "2023-02-16",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250118034723id_/https://me.gatech.edu/faculty/linsey",
+      "sha256": "e692c6eeb43ba94665d2344beebce4d29da7e3ec3b6f38394533e381cdb461b2",
+      "quote": "Julie Linsey Professor",
+      "observed": "2025-01-18",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2023, 2025 from the Mechanical Engineering person page me.gatech.edu/faculty/linsey (kit captures dated 2023-02-16, 2025-01-18). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-02-16",
+   "2025": "closed: unit_page_capture 2025-01-18"
+  }
  },
  "Kinsey Herrin": {
   "unproven_years": [
    2023,
    2025
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): his ME person page (capture 2023-01-30) gives 'Senior Research Scientist'; the census 'ladder' basis ran into the next row's title ('Nolan E. Hertel Professor'). Likely not a faculty PI (owner question: remove, as Shapero). Still UNRESOLVED.",
+  "gap_ladder": {
+   "2023": "step 2: ME person page me.gatech.edu/faculty/herrin captured 2023-01-30 reads 'Kinsey Herrin Senior Research Scientist'; no professor title in any source",
+   "2025": "step 2: ME person page me.gatech.edu/faculty/herrin captured 2023-01-30 reads 'Kinsey Herrin Senior Research Scientist'; no professor title in any source"
+  }
  },
  "Nader Sadegh": {
-  "unproven_years": [
-   2023,
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_nader_sadegh",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-02-01",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230129115707id_/https://www.me.gatech.edu/faculty/sadegh",
+      "sha256": "9816761cc73e7c3bc7a01c793f35435c53f9398623c3635ebb12d108e5faf015",
+      "quote": "Nader Sadegh Associate Professor",
+      "observed": "2023-01-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250201114330id_/https://www.me.gatech.edu/faculty/sadegh",
+      "sha256": "e4d748f699fee533490a1abdfd5362f5a657f6b4d8f9c86c4b4d67bf2498b313",
+      "quote": "Nader Sadegh Associate Professor",
+      "observed": "2025-02-01",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2023, 2025 from the Mechanical Engineering person page me.gatech.edu/faculty/sadegh (kit captures dated 2023-01-29, 2025-02-01). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-01-29",
+   "2025": "closed: unit_page_capture 2025-02-01"
+  }
  },
  "Nassim Parvin": {
   "unproven_years": [
    2017
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): the only stored 2017 LMC roster does not name her; no other 2017 source. Still UNRESOLVED.",
+  "gap_ladder": {
+   "2017": "step 1: LMC faculty capture of 2017-05-15 (the only 2017 capture) does not name her (nor Jafarinaimi); step 2-4: none"
+  }
  },
  "Roger Jianxin Jiao": {
-  "unproven_years": [
-   2023,
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_roger_jianxin_jiao",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-02-01",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230130022932id_/https://www.me.gatech.edu/faculty/jiao",
+      "sha256": "615bea7f5b4b4ae1ea09a712250f02a3310a9e76ba9a09cf61f8c33b0a449bad",
+      "quote": "Roger Jiao Associate Professor",
+      "observed": "2023-01-30",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250201113903id_/https://me.gatech.edu/faculty/jiao",
+      "sha256": "89f5af09c24158aded2ed73bba50df0bc2ae6e0c34588cccbeca98ce47c1c149",
+      "quote": "Roger Jiao Associate Professor",
+      "observed": "2025-02-01",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2023, 2025 from the Mechanical Engineering person page me.gatech.edu/faculty/jiao (kit captures dated 2023-01-30, 2025-02-01). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 21 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-01-30",
+   "2025": "closed: unit_page_capture 2025-02-01"
+  }
  },
  "Wei Wang": {
   "periods": [
@@ -1554,26 +1696,61 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): four stored 2018 Math rosters omit him and the capture of 2019-01-01 lists 'William T. Trotter Professor Emeritus' with no date, so no active 2018 year and no D-0148 end year is proven. Still UNRESOLVED.",
+  "gap_ladder": {
+   "2018": "step 1: Mathematics people captures of 2018-01-05, 02-06, 03-03 and 04-06 (stored) do not list him; 2019-01-01 lists him under Professor Emeritus; the other 2018 captures (05-12) were not fetched; step 3-4: none"
+  }
  },
  "Yan Wang": {
   "unproven_years": [
-   2023,
    2024
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2023 closed on the ME person page me.gatech.edu/faculty/wang ('Yan Wang Professor', capture 2023-03-21; gap_year_evidence). 2024 still open: the ME roster pages of 2024 that would list him were not all archived and no 2024 person-page capture is stored.",
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20230321120828id_/https://me.gatech.edu/faculty/wang",
+    "sha256": "1a13199efb050c8e975516f1a6c25fc32f35d43de18cc1cceb44b847f34b8a95",
+    "quote": "Yan Wang Professor",
+    "observed": "2023-03-21",
+    "kind": "unit_page_capture",
+    "proves_years": [
+     2023
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2024": "step 1-2: ME roster pages of 2024 (13 stored captures) hold pages 1-3 and 9-12 only; no 2024 capture of me.gatech.edu/faculty/wang found stored; step 3-4: none"
+  }
  },
  "Yu (Jeffrey) Hu": {
-  "unproven_years": [
-   2017
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_yu_jeffrey_hu",
+    "start": "2016",
+    "end": null,
+    "asof": "2017-01-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170120141939id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "7ff9bdddc35834b7088c0b8e2c40d23af15dde17ee2b1222297502328d082e41",
+      "quote": "Hu, Yu JeffreyProfessor Faculty IT Management, Business Analytics",
+      "observed": "2017-01-20",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Bridged 2017 from the Scheller College of Business directory capture of 2017-01-20 (stored, not read as a listing): 'Hu, Yu Jeffrey Professor | Faculty'.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2017": "closed: department_roster_other_copy 2017-01-20"
+  }
  },
  "Kok-Meng Lee": {
-  "unproven_years": [
-   2023
-  ],
-  "why_unproven": "Second look 2026-11-04: 21 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5083153534"
   ],
@@ -1586,7 +1763,33 @@
     "observed": "2026-03-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_kok_meng_lee",
+    "start": "2016",
+    "end": null,
+    "asof": "2023-02-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230203195213id_/https://www.me.gatech.edu/faculty/lee",
+      "sha256": "e20cb46beed69fd32705c60b8f680594cefa311a81a4c615d131b2a61fa3f9ef",
+      "quote": "Kok-Meng Lee Professor",
+      "observed": "2023-02-03",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Bridged 2023 from the Mechanical Engineering person page me.gatech.edu/faculty/lee (kit captures dated 2023-02-03). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-02-03"
+  }
  },
  "Molei Tao": {
   "periods": [
@@ -1773,10 +1976,6 @@
   ]
  },
  "Frank L. Hammond": {
-  "unproven_years": [
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5044726844"
   ],
@@ -1789,14 +1988,35 @@
     "observed": "2025-01-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_frank_l_hammond",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-17",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20250117035907id_/https://www.me.gatech.edu/faculty/hammond",
+      "sha256": "0772200eab945a4220dde113fc56e0d75c04dab2593932dcbf5027d894450edf",
+      "quote": "Frank L. Hammond III Assistant Professor",
+      "observed": "2025-01-17",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2025 from the Mechanical Engineering person page me.gatech.edu/faculty/hammond (kit captures dated 2025-01-17). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2025": "closed: unit_page_capture 2025-01-17"
+  }
  },
  "Anirban Mazumdar": {
-  "unproven_years": [
-   2023,
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5001052726"
   ],
@@ -1809,7 +2029,44 @@
     "observed": "2026-01-08",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_anirban_mazumdar",
+    "start": "2018",
+    "end": null,
+    "asof": "2025-03-28",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230321114010id_/https://me.gatech.edu/faculty/mazumdar",
+      "sha256": "c5dd4ab688c2d020e6a307e2e42e5f3b23835cad4ef68bc7a3da5a427f0858a0",
+      "quote": "Anirban Mazumdar Assistant Professor",
+      "observed": "2023-03-21",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250328033109id_/https://me.gatech.edu/faculty/mazumdar",
+      "sha256": "0b8eff780fb77eae1c99c9e6d24175eafe769d660252dfb7cefaf56d3c06911a",
+      "quote": "Anirban Mazumdar Assistant Professor",
+      "observed": "2025-03-28",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2023 and 2025 from the ME person page me.gatech.edu/faculty/mazumdar (captures 2023-03-21, 2025-03-28); roster pages 4-10 of those years were never archived.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-03-21",
+   "2025": "closed: unit_page_capture 2025-03-28"
+  }
  },
  "Ilija Uzelac": {
   "unproven_years": [
@@ -1819,7 +2076,7 @@
    2022,
    2023
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2019, 2020, 2021, 2022, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): the Physics people pages (2016-12-23, 2017-05-16, 2018-01-10, 2024-06-27) list him as Postdoctoral Fellow, then Research Scientist; the census 'ladder' basis ran into the next row's title (\"Turgay Uzer Regents' Professor\"). Likely not a faculty PI (owner question: remove). Still UNRESOLVED.",
   "openalex": [
    "https://openalex.org/A5090625304"
   ],
@@ -1832,14 +2089,16 @@
     "observed": "2024-10-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2019": "step 1-2: Physics faculty/people page captures list him as Postdoctoral Fellow (2016-2018) and Research Scientist (2024); no professor title in any source",
+   "2020": "step 1-2: Physics faculty/people page captures list him as Postdoctoral Fellow (2016-2018) and Research Scientist (2024); no professor title in any source",
+   "2021": "step 1-2: Physics faculty/people page captures list him as Postdoctoral Fellow (2016-2018) and Research Scientist (2024); no professor title in any source",
+   "2022": "step 1-2: Physics faculty/people page captures list him as Postdoctoral Fellow (2016-2018) and Research Scientist (2024); no professor title in any source",
+   "2023": "step 1-2: Physics faculty/people page captures list him as Postdoctoral Fellow (2016-2018) and Research Scientist (2024); no professor title in any source"
+  }
  },
  "William Singhose": {
-  "unproven_years": [
-   2023,
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5069918633"
   ],
@@ -1852,20 +2111,46 @@
     "observed": "2026-01-28",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_william_singhose",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20230607233443id_/https://www.me.gatech.edu/faculty/singhose",
+      "sha256": "153a97d46dc5ff2c96ba029db5deb8778a5c39c3a5b2a6bf60c63164b5a72130",
+      "quote": "William E. Singhose Professor",
+      "observed": "2023-06-07",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250131102637id_/https://www.me.gatech.edu/faculty/singhose",
+      "sha256": "32ba65ce0a73d3142afbb57dc2724f0898d47c94eee2f75f7cce8568bb4a56b0",
+      "quote": "William E. Singhose Professor",
+      "observed": "2025-01-31",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2023, 2025 from the Mechanical Engineering person page me.gatech.edu/faculty/singhose (kit captures dated 2023-06-07, 2025-01-31). ME roster pages 4-10 of 2023 and 2025 were never archived (CDX lists only pages 1-3 and 11-13), so no roster of those years names him; the own page on the institution's host names the title in the year (D-0148).",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2023": "closed: unit_page_capture 2023-06-07",
+   "2025": "closed: unit_page_capture 2025-01-31"
+  }
  },
  "Sudheer Chava": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5029248881",
    "https://openalex.org/A5112933779",
@@ -1902,7 +2187,110 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_sudheer_chava",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-01-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180109023232id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "2dc1d9614dd9a0f19d78b5ad1654e2de755104edd667c1a3c93808aa32e17f02",
+      "quote": "Chava, SudheerAlton M. Costley Chair Faculty Finance, Business Analytics, QCF, Sustainability",
+      "observed": "2018-01-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190117032456id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "101bd62af48629b1f79c85bd82c91328e768fb7e28dbff02b37940214ed74c4e",
+      "quote": "Chava, SudheerAlton M. Costley Chair Faculty Finance, Business Analytics, QCF, Sustainability",
+      "observed": "2019-01-17",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200101193109id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "94372e91588342ef485bda19c2c11a8da5e7e4536204e02d6f7c64e20e29b75b",
+      "quote": "Chava, SudheerAlton M. Costley Chair Faculty Finance, Business Analytics, QCF, Sustainability",
+      "observed": "2020-01-01",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20211028135127id_/https://www.cc.gatech.edu/people/sudheer-chava",
+      "sha256": "9eeabfa17c85e094de0d63d2cc67ed86847ac4b22739d0c3e8659e6580f0af4c",
+      "quote": "Sudheer Chava Adjunct Professor https://www.scheller.gatech.edu/directo",
+      "observed": "2021-10-28",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220519045616id_/https://www.cc.gatech.edu/people/sudheer-chava",
+      "sha256": "b0a0447a3c4ffa84e9b20f9094256cdd4bc855a38a6915c0eaa1e93711307fc0",
+      "quote": "Sudheer Chava Adjunct Professor https://www.scheller.gatech.edu/directo",
+      "observed": "2022-05-19",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230202205209id_/https://www.cc.gatech.edu/people/sudheer-chava",
+      "sha256": "6c6fc7fa0a6976353404b4f5f94508fb7cc9896a82dd22a5f7a3eee6b8f83667",
+      "quote": "Sudheer Chava Adjunct Professor https://www.scheller.gatech.edu/directo",
+      "observed": "2023-02-02",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240301040043id_/https://www.cc.gatech.edu/people/sudheer-chava",
+      "sha256": "16d8fb037ed9d383df377470717bd0142ab930879ae0fe201e2c891f6588c4c1",
+      "quote": "Sudheer Chava Adjunct Professor https://www.scheller.gatech.edu/directo",
+      "observed": "2024-03-01",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250131182826id_/https://www.cc.gatech.edu/people/sudheer-chava",
+      "sha256": "33a322e7532dddf381f1b4db6834ebff2c55c357390b14099c2a8cc3ac886af1",
+      "quote": "Sudheer Chava Adjunct Professor https://www.scheller.gatech.edu/directo",
+      "observed": "2025-01-31",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2018-2025. 2018-2020: Scheller directory captures list him in the Faculty category with the Alton M. Costley Chair (the row has a chair title and no rank word: owner question). 2021-2025: his College of Computing profile page (www.cc.gatech.edu/people/sudheer-chava) says 'Sudheer Chava Adjunct Professor' and links his Scheller page, a courtesy cross-listing inside a professor span.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed: department_roster_other_copy 2018-01-09",
+   "2019": "closed: department_roster_other_copy 2019-01-17",
+   "2020": "closed: department_roster_other_copy 2020-01-01",
+   "2021": "closed: unit_page_capture 2021-10-28",
+   "2022": "closed: unit_page_capture 2022-05-19",
+   "2023": "closed: unit_page_capture 2023-02-02",
+   "2024": "closed: unit_page_capture 2024-03-01",
+   "2025": "closed: unit_page_capture 2025-01-31"
+  }
  },
  "Young Mi Choi": {
   "periods": [
@@ -1965,7 +2353,7 @@
   "unproven_years": [
    2025
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): the 2025 ME roster pages that would list him were not archived and no person-page capture of 2025 exists. Still UNRESOLVED.",
   "openalex": [
    "https://openalex.org/A5019247599"
   ],
@@ -1978,15 +2366,17 @@
     "observed": "2026-06-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2025": "step 1: ME roster pages 4-10 of 2025 never archived; step 2: no me.gatech.edu/faculty/<slug> capture of his page in the 2025 CDX; step 3-4: none"
+  }
  },
  "Jon Sanford": {
   "unproven_years": [
    2022,
-   2023,
-   2024
+   2023
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022, 2023, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2024 closed on his own ID page (capture 2024-12-03, 'Adjunct Professor, School of Industrial Design'; gap_year_evidence); the ID roster of 2025-01 also lists him as Adjunct Professor. 2022 and 2023 still open: the ID rosters of 2022-05 and 2023-01 do not name him and no person-page capture exists for those years.",
   "openalex": [
    "https://openalex.org/A5048794035"
   ],
@@ -1999,20 +2389,25 @@
     "observed": "2021-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20241203160739id_/https://id.gatech.edu/people/jon-sanford",
+    "sha256": "a859675a73cdb1143114dc26dcb66df28a40a5a4a9b6947f70371211ff9ae35f",
+    "quote": "Jon Sanford Adjunct Professor, School of Industrial Design Contact Jo",
+    "observed": "2024-12-03",
+    "kind": "unit_page_capture",
+    "proves_years": [
+     2024
+    ]
+   }
+  ],
+  "gap_ladder": {
+   "2022": "step 1: School of Industrial Design rosters 2022-05-26 and 2023-01-28 do not list him; step 2: id.gatech.edu/people/jon-sanford has no 2022 or 2023 capture (CDX 2017-2024 lists none); step 3-4: none stored",
+   "2023": "step 1: School of Industrial Design rosters 2022-05-26 and 2023-01-28 do not list him; step 2: id.gatech.edu/people/jon-sanford has no 2022 or 2023 capture (CDX 2017-2024 lists none); step 3-4: none stored"
+  }
  },
  "Alexander Oettl": {
-  "unproven_years": [
-   2018,
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
-  ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "openalex": [
    "https://openalex.org/A5020267226"
   ],
@@ -2025,13 +2420,116 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_gatech_alexander_oettl",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-02-09",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180109023232id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "2dc1d9614dd9a0f19d78b5ad1654e2de755104edd667c1a3c93808aa32e17f02",
+      "quote": "Oettl, AlexanderAssociate Professor Faculty Strategy & Innovation",
+      "observed": "2018-01-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190117032456id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "101bd62af48629b1f79c85bd82c91328e768fb7e28dbff02b37940214ed74c4e",
+      "quote": "Oettl, AlexanderAssociate Professor Faculty Strategy & Innovation",
+      "observed": "2019-01-17",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200101193109id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "94372e91588342ef485bda19c2c11a8da5e7e4536204e02d6f7c64e20e29b75b",
+      "quote": "Oettl, AlexanderAssociate Professor Faculty Strategy & Innovation",
+      "observed": "2020-01-01",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210119075812id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "4b25e26c7cddedd9f1e6ba2c301082da703c2943aee46ba6ecc4c784e3a6d753",
+      "quote": "Oettl, AlexanderAssociate Professor Faculty Strategy & Innovation",
+      "observed": "2021-01-19",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220117045055id_/https://www.scheller.gatech.edu/directory/index.html",
+      "sha256": "ec894860309d3b3a502c8287121057670eba8a261bd3344530889d01f9f84f6e",
+      "quote": "Oettl, AlexanderAssociate Professor Faculty Strategy & Innovation",
+      "observed": "2022-01-17",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230530234845id_/https://www.scheller.gatech.edu/directory/faculty/oettl/",
+      "sha256": "98555849a938b8bd9a601fe74f0674e8f6f297f3383392e52bcda177e1e4b915",
+      "quote": "Alexander Oettl Dean’s Distinguished Term Professorship Professor; PhD Coordinator, Strategy &",
+      "observed": "2023-05-30",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240212020916id_/https://www.scheller.gatech.edu/directory/faculty/oettl/",
+      "sha256": "f5aa889c772d7af8f3ee96adfc6d23c8e4c995496d46e83e6b581a610c75ea61",
+      "quote": "Alexander Oettl Dean’s Distinguished Term Professorship Professor; Co-Site Lead, CDL-Atlanta Do",
+      "observed": "2024-02-12",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250209110521id_/https://www.scheller.gatech.edu/directory/faculty/oettl/",
+      "sha256": "88ca3f5c3ac00fc62c5c5cbffccbd37cb42d5739cfaff3bc7d6702c09e8b22f6",
+      "quote": "Alexander Oettl Dean’s Distinguished Term Professorship Professor of Strategy and Innovation Do",
+      "observed": "2025-02-09",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2018-2025. 2018-2022: Scheller directory (www.scheller.gatech.edu/directory/index.html) captures list him as Associate Professor in the Faculty category. 2023-2025: his own Scheller page (www.scheller.gatech.edu/directory/faculty/oettl/), captures 2023-05-30, 2024-02-12, 2025-02-09, names him Professor (Dean's Distinguished Term Professorship); the script-built directory of those years holds no names, but the person page is an exact-URL capture the first pass had not tried.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2018": "closed: department_roster_other_copy 2018-01-09",
+   "2019": "closed: department_roster_other_copy 2019-01-17",
+   "2020": "closed: department_roster_other_copy 2020-01-01",
+   "2021": "closed: department_roster_other_copy 2021-01-19",
+   "2022": "closed: department_roster_other_copy 2022-01-17",
+   "2023": "closed: unit_page_capture 2023-05-30",
+   "2024": "closed: unit_page_capture 2024-02-12",
+   "2025": "closed: unit_page_capture 2025-02-09"
+  }
  },
  "Roger Ball": {
   "unproven_years": [
    2025
   ],
-  "why_unproven": "Second look 2026-11-04: 20 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2025]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): four 2025 ID rosters omit him; no 2025 person-page capture. Still UNRESOLVED.",
   "openalex": [
    "https://openalex.org/A5085530450"
   ],
@@ -2044,7 +2542,10 @@
     "observed": "2025-09-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/gatech/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "gap_ladder": {
+   "2025": "step 1: School of Industrial Design roster captures of 2025-01-24, 2025-03-03, 2025-05-18 and 2025-08-19 do not list him (he is listed 2024-02 and 2026-01); step 2: id.gatech.edu/people/roger-ball has no 2025 capture; step 3-4: none"
+  }
  },
  "Francisco Romero": {
   "dblp": [

@@ -34,3 +34,20 @@ Next: stage 5 (identity) after the owner decides the 28 open PIs. See PROTOCOL-F
 - **ML Center is not a home** (`[census].center_units = ["ML"]`): 14 people now have the evidenced academic school as home and the ML Center as `also` (Mavris, Theodorou, Y. Chen, Feigh: Aerospace; M. Wang, Clifford: BME; Goldman, Skolnick, H. Choi: Biological Sciences (Goldman also Physics); Tao, Kang, Zhu, Liao: Mathematics; Chava, Oettl: Scheller (Oettl from the 2017 ML listing that names Scheller); Boukouvala, Scott: ChBE; Lerch: Music; Ivanova: Psychology).
   Zhu, Liao, Chava and Ivanova are evidenced by their own live profile pages (2026-11-04, `cs-related-hand.json`). Samuel Shapero is removed (`[cs_related].not_faculty`). **Reza Sameni is held** (no academic school evidenced: his profile page names no GT unit); he is out of the PI set until the owner supplies one.
 - **Gate:** `atlas stage-gate gatech 3`: pass (454 PIs, 454 homes); `atlas stage-gate gatech 4`: **pass** (40 periods, 390 contiguous listings, 24 reviewed unproven gaps).
+
+## Source ladder (D-0143, 2026-12-11)
+Gate 4 before: 21 UNRESOLVED PIs (50 PI-years). After: 10 PIs (14 PI-years). No gap was accepted.
+
+**Closed (11 PIs).**
+- ME per-person pages (step 2, own pages on the institution's host): pages 4-10 of the 2023 and 2025 Mechanical Engineering faculty list were never archived (CDX lists only pages 1-3 and 11-13), which is why those years had no roster. The kit-captured pages me.gatech.edu/faculty/<slug> name the title in the year: Linsey, Sadegh, Jiao, Singhose 2023 and 2025; Kok-Meng Lee 2023; Frank Hammond 2025; Anirban Mazumdar 2023 and 2025 (captures 2023-01-29 to 2025-04).
+- CEE people page (ce.gatech.edu/people, stored 2020-01-06 and 2021-02-28, never read as listings): John E. Taylor 2020-2021.
+- Scheller directory capture of 2017-01-20 (stored): Yu (Jeffrey) Hu 2017.
+- Sudheer Chava 2018-2025: Scheller directory 2018-2020 (Faculty category with chair title, no rank word) and his College of Computing page 2021-2025 ("Adjunct Professor").
+- Alexander Oettl 2018-2025: Scheller directory 2018-2022 (Associate Professor) and his own Scheller page 2023-2025 (Professor), found by an exact-URL CDX query.
+
+**Still UNRESOLVED (10 PIs).** Partial proofs are in `gap_year_evidence` (D-0149).
+- Yan Wang 2024 (2023 proven on me.gatech.edu/faculty/wang); Jon Sanford 2022, 2023 (2024 proven on his ID page): no capture of those years found.
+- David W. Rosen 2023, 2025: his ME page says Professor Emeritus, undated.
+- Kinsey Herrin 2023, 2025 and Ilija Uzelac 2019-2023: sources give Senior Research Scientist / Postdoctoral Fellow, Research Scientist; the census "ladder" basis ran into the next row's title. Likely not PIs (owner question).
+- Kemp 2025, Ball 2025 (four stored 2025 rosters omit them), Kousik 2025, Trotter 2018 (Professor Emeritus by 2019-01, undated), Parvin 2017: nothing found.
+Not tried: later 2025 BME rosters (07-12, 08-09, 09-10), later 2018 Math captures, 2024 ME person-page CDX for Yan Wang; the Wayback slot answered one fetch per ~5 minutes. The GT catalog's administration-faculty PDF lists administrators only.
