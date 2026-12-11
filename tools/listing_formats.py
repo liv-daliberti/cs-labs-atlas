@@ -9136,11 +9136,32 @@ def unc_catalog_faculty(h):
         line_mode = bool(el.find(['br', 'strong'])) or el.name == 'ul'
         if el.name == 'ul':
             pieces = [li.get_text(' ', strip=True) for li in el.find_all('li')]
-        else:
+        elif line_mode:
+            # a line's name is what the page prints bold when it prints any (graduate lines carry research areas after the name, sometimes outside the bold run)
             for br in el.find_all('br'):
                 br.replace_with('\n')
-            txt = el.get_text('', strip=False)
-            pieces = [ln for ln in txt.split('\n')] if line_mode else _unccat_split_commas(txt)
+            for st in el.find_all('strong'):
+                st.insert_before('\x01')
+                st.insert_after('\x02')
+            pieces, inside = [], False
+            for ln in el.get_text('', strip=False).split('\n'):
+                bold, tail = '', ''
+                for ch in ln:
+                    if ch == '\x01':
+                        inside = True
+                    elif ch == '\x02':
+                        inside = False
+                    elif inside:
+                        bold += ch
+                    else:
+                        tail += ch
+                if bold.strip():
+                    first = tail.split(',')[0].strip() if tail.strip(' ,') else ''
+                    pieces.append(bold.strip(' ,') + (', ' + first if first and _UNCCAT_DISTINCTION.search(first) else ''))
+                elif not el.find('strong'):
+                    pieces.append(tail)   # (a block with bold names ignores unbolded wrapped research-area lines)
+        else:
+            pieces = _unccat_split_commas(el.get_text('', strip=False))
         for piece in pieces:
             r = _unccat_person(piece)
             if r is None or (r[0], head) in seen:

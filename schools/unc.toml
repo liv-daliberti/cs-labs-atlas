@@ -219,20 +219,13 @@ url = "https://sils.unc.edu/people/faculty/"
   kind = "main"
   url = "catalog.unc.edu/undergraduate/schools-college/information-library-science/"
   from = "20160101"
-  to = "20260531"
-  format = "unc_catalog_faculty"
-  [[departments.listings]]
-  slot = "SILS catalog undergraduate"
-  kind = "main"
-  url = "catalog.unc.edu/undergraduate/schools-college/data-information-sciences/"
-  from = "20260601"
-  to = "20261231"
+  to = "20201231"
   format = "unc_catalog_faculty"
   [[departments.listings]]
   slot = "SILS catalog graduate"
   kind = "main"
   url = "catalog.unc.edu/graduate/schools-departments/information-library-science/"
-  from = "20160101"
+  from = "20210101"
   to = "20260531"
   format = "unc_catalog_faculty"
   [[departments.listings]]
@@ -242,14 +235,17 @@ url = "https://sils.unc.edu/people/faculty/"
   from = "20260601"
   to = "20261231"
   format = "unc_catalog_faculty"
+  # Plan economy (coordinator 2026-12-10): the graduate page lists the same ladder faculty as the undergraduate page (compared on the 2016, 2020 and 2024 captures: 27 of 28 names
+  # equal in 2016) and adds adjuncts, so from 2021 only the graduate page is planned; 2016-2020 stay on the undergraduate captures already stored. The 2026-27 catalog merged SILS and SDS
+  # into one School of Data and Information Sciences page (/data-information-sciences/): its 2026H2 faculty list is shared by SILS (graduate slot) and SDS (undergraduate slot).
   [[departments.listing_groups]]
-  name = "catalog undergraduate page"
+  name = "catalog undergraduate page 2016-2020"
   from = "20160101"
-  to = "20261231"
+  to = "20201231"
   slots = ["SILS catalog undergraduate"]
   [[departments.listing_groups]]
-  name = "catalog graduate page"
-  from = "20160101"
+  name = "catalog graduate page 2021-2026"
+  from = "20210101"
   to = "20261231"
   slots = ["SILS catalog graduate"]
 
