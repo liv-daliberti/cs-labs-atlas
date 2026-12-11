@@ -73,12 +73,12 @@ def inspect_sources(key, rows):
     # capture stores (for example Michigan's 2016 CSE directory). A receipt must
     # still match the exact URL, status and verified original bytes.
     for name in ('listings-captures.sqlite', 'school-captures.sqlite',
-                 'labpage-captures.sqlite', 'labpage-audit-captures.sqlite'):
+                 'labpage-captures.sqlite', 'labpage-audit-captures.sqlite', 'catalog-captures.sqlite'):
         path = P.data(name, key)
         if path.exists():
             con = sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True)
             tables = {r[0]: {c[1] for c in con.execute(f'pragma table_info({r[0]})')}
-                      for r in con.execute("select name from sqlite_master where type='table' and name in ('captures','live')")}
+                      for r in con.execute("select name from sqlite_master where type='table' and name in ('captures','live','js_render')")}
             dbs.append((con, tables))
     findings, verified = [], 0
     try:
@@ -88,21 +88,26 @@ def inspect_sources(key, rows):
                 continue
             found = False
             for con, tables in dbs:
-                for table, urlfield, statusfield in [('captures', 'capture_url', 'http_status'), ('live', 'url', 'status')]:
+                for table, urlfield, statusfield in [('captures', 'capture_url', 'http_status'), ('live', 'url', 'status'),
+                                                   ('js_render', 'url', 'status')]:
                     if table not in tables:
                         continue
                     columns = tables[table]
+                    if urlfield not in columns:
+                        urlfield = 'url'
                     if statusfield not in columns:
                         statusfield = 'status'
-                    bodyfield = 'raw_zlib' if 'raw_zlib' in columns else 'content'
-                    if not {urlfield, statusfield, 'sha256', bodyfield} <= columns:
+                    shafield = 'dom_sha256' if table == 'js_render' else 'sha256'
+                    bodyfield = next((f for f in ('raw_zlib', 'body_zlib', 'dom_zlib', 'content') if f in columns), None)
+                    if not {urlfield, statusfield, shafield, bodyfield} <= columns:
                         continue
-                    raw = con.execute(f'select {statusfield},sha256,{bodyfield} from {table} where {urlfield}=? and sha256=?', (url, sha)).fetchone()
+                    raw = con.execute(f'select {statusfield},{shafield},{bodyfield} from {table} where {urlfield}=? and {shafield}=?', (url, sha)).fetchone()
                     if raw is None:
                         continue
                     found = True
                     valid = False
-                    if raw[0] == 200 and raw[1] == sha and raw[2]:
+                    expected_status = 'ok' if table == 'js_render' else 200
+                    if raw[0] == expected_status and raw[1] == sha and raw[2]:
                         # Legacy lab stores used plain `content`; later writes
                         # compressed it. In either case the original must hash
                         # to this exact cited receipt, never just exist.

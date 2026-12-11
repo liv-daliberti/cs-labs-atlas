@@ -81,3 +81,22 @@ def test_snapshot_checks_institution_ror_and_real_work_presence(tmp_path, monkey
     con.execute('insert into work_inst values(?)', ('I9',))
     assert Q.snapshot_evidence('u')['works_present']
     con.close()
+
+
+@pytest.mark.parametrize('rendered', [False, True])
+def test_catalog_and_rendered_originals_are_checked_by_their_actual_hash(tmp_path, monkeypatch, rendered):
+    raw = b'<h1>Faculty Roster</h1><p>Ada Able</p>'
+    sha = hashlib.sha256(raw).hexdigest()
+    db = tmp_path / 'source.sqlite'
+    with sqlite3.connect(db) as con:
+        if rendered:
+            con.execute('create table js_render(url,status,dom_sha256,dom_zlib)')
+            con.execute('insert into js_render values(?,?,?,?)', ('source', 'ok', sha, zlib.compress(raw)))
+        else:
+            con.execute('create table captures(url,status,sha256,raw_zlib)')
+            con.execute('insert into captures values(?,?,?,?)', ('source', 200, sha, zlib.compress(raw)))
+    name = 'school-captures.sqlite' if rendered else 'catalog-captures.sqlite'
+    monkeypatch.setattr(Q.P, 'data', lambda n, key: db if n == name else tmp_path / n)
+    row = dict(capture_url='source', sha256=sha)
+    assert Q.inspect_sources('u', [row]) == dict(distinct_sources=1, verified_sources=1, findings=[])
+    assert Q.inspect_sources('u', [dict(row, sha256='wrong')])['verified_sources'] == 0
