@@ -904,7 +904,7 @@ def ustc_cs_legacy_sidebar(h):
             name = ' '.join(link.get_text(' ', strip=True).split())
             if name and '名单' not in name:
                 out.append(dict(name_listed=name, titles=[title], homepage=None, division=None,
-                                profile=href))
+                                profile=href, quote_parts=[name, title]))
     return out
 
 

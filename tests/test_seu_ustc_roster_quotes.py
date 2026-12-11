@@ -29,3 +29,12 @@ def test_seu_quotes_the_printed_teacher_category_and_its_academic_department():
     assert quote == '姓名79 [...] 教师按系别 [...] 计算机科学系'
     assert rows[-1]['titles'] == ['教师']
     assert R.quote_of(flat(html).replace('教师按系别', '目录'), rows[-1]) is None
+
+
+def test_legacy_sidebar_heading_is_retained_for_the_last_named_professor():
+    html = '<a class="gk">教授</a><table><tr><td>'
+    html += ''.join(f'<a href="/p/{n}.html">姓名{n}</a> ' for n in range(80))
+    html += '</td></tr></table>'
+    rows = F.ustc_cs_legacy_sidebar(html)
+    assert len(rows) == 80
+    assert R.quote_of(flat(html), rows[-1]) == '姓名79 [...] 教授'
