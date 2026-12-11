@@ -1,4 +1,4 @@
-"""Replay a fully reviewed plan into a new private store and seal its board."""
+"""Replay a reviewed plan privately and retain inputs for worktree board sealing."""
 import argparse
 import hashlib
 import json
@@ -63,12 +63,17 @@ def main():
     prepare = runpy.run_path(str(helpers / 'materialize_dblp.py'))['prepare']
     cache = out / 'cache'
     prepare(manifest, sha(manifest), index, cache, source)
-    board = out / 'repair-board.json'
-    sealer['board'](argparse.Namespace(plan=args.plan, plan_sha256=args.plan_sha256,
-        applied_receipt=applied, cache_receipt=cache / 'receipt.json', out=board))
     assert sha(baseline) == plan['baseline_store']['sha256']
-    print(json.dumps(dict(board=str(board), sha256=sha(board), private_store=str(target),
-                          canonical_scientific_writes=False)), flush=True)
+    # runtime_pins deliberately enumerates the committed worktree. A git-archive
+    # snapshot has no Git index; seal the board from that exact worktree after
+    # this job, binding these completed application/cache receipts.
+    request = dict(plan=str(args.plan), plan_sha256=args.plan_sha256,
+        applied_receipt=str(applied), cache_receipt=str(cache / 'receipt.json'),
+        out=str(out / 'repair-board.json'), preparation_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
+        private_store=str(target), canonical_scientific_writes=False)
+    with (out / 'board-request.json').open('x') as stream:
+        stream.write(json.dumps(request, indent=2) + '\n')
+    print(json.dumps(request), flush=True)
 
 
 if __name__ == '__main__':
