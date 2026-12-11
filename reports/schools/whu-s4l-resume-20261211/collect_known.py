@@ -20,6 +20,7 @@ parser.add_argument('--resume-sha256')
 parser.add_argument('--manifest', type=Path)
 parser.add_argument('--manifest-sha256')
 parser.add_argument('--max-new-captures', type=int, default=20)
+parser.add_argument('--discover-official-news', action='store_true')
 args = parser.parse_args()
 out = root / ('capture-' + os.environ['SLURM_JOB_ID'])
 out.mkdir()
@@ -78,11 +79,27 @@ for row in rows:
         stop_reason = 'access refusal'
         print('STOP_ACCESS_REFUSAL', status, flush=True)
         break
+news_discovery = None
+if args.discover_official_news and receipts and receipts[-1]['http_status'] == 200:
+    news_url = 'https://cs.whu.edu.cn/info/1029/1622.htm'
+    print('OFFICIAL_NEWS_POINTER_CDX', news_url, flush=True)
+    found = W.cdx_rows(db, news_url, frm='2021', to='2026')
+    params = dict(url=news_url, **{'from': '2021', 'to': '2026'}, output='json',
+                  fl='urlkey,timestamp,original,statuscode,digest,mimetype', limit='30000',
+                  filter='statuscode:200', collapse='timestamp:6')
+    query = 'https://web.archive.org/cdx/search/cdx?' + urllib.parse.urlencode(params)
+    status, body = db.execute('select status,body from cdx where query=?', (query,)).fetchone()
+    news_discovery = dict(url=news_url, query=query, response_status=status,
+                         body_sha256=hashlib.sha256(body.encode()).hexdigest(), rows=found,
+                         source_pointer_only=True, scientific_acceptance=False)
+    (out / 'news-discovery.json').write_text(json.dumps(news_discovery, ensure_ascii=False, indent=2) + '\n')
+    print('OFFICIAL_NEWS_CDX_RESULT', status, len(found), flush=True)
 result = dict(school='whu', snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
               manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest(),
               private_database=str(private), captures=receipts,
               checkpoint_source=str(original.resolve()),
               new_captures=new_captures, stop_reason=stop_reason,
+              official_news_discovery=news_discovery,
               canonical_writes=False, scientific_acceptance=False)
 (out / 'receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 print('PRIVATE_CAPTURE_FINISHED', out, flush=True)
