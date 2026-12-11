@@ -635,25 +635,43 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/upenn/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2020,
-   2021
-  ],
-  "why_unproven": "Source ladder 2026-12-10 (D-0143): Wang 2020, 2021: step 1 the CIS directory pages (old php directory 5 captures 2020, new directory.seas 9 captures 2020-11..2021-10; first 4 per URL read) do not list him in either year (he is listed there only from 2022); step 2 PNGC site and his lab homepage: the lab homepage capture 2021-12-07 carries no title, PNGC (penn-ngc.org) has captures only from 2021-09 and none was usable, the vitae page has 0 captures; step 3 catalog.upenn.edu returns a 202 challenge to the kit (not used) and no dated catalog edition was reachable; step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
   "gap_ladder": {
-   "2020": [
-    "step 1: directory.seas CIS captures 2020-11-08, 2020-12-13 and old php directory 2020-05..2020-11: no Wang",
-    "step 2: lisanwanglab.org/lswang/vitae/ 0 captures 2020-21; penn-ngc.org no 2020 capture",
-    "step 3: catalog.upenn.edu challenge (202), not used",
-    "step 4: none found"
-   ],
-   "2021": [
-    "step 1: directory.seas CIS captures 2021-01..2021-10: no Wang (first four read)",
-    "step 2: lisanwanglab.org/lswang/ 2021-12-07 no title; penn-ngc.org captures from 2021-09 only, not read",
-    "step 3: catalog.upenn.edu challenge (202), not used",
-    "step 4: none found"
-   ]
-  }
+   "2020": "closed by round 2: Pathology department people page captured 2020-01-10 (department_page_same_year): Associate Professor of Pathology and Laboratory Medicine",
+   "2021": "closed by round 2: PNGC faculty page captured 2021-09-20 (unit_page_capture): Professor, Pathology & Laboratory Medicine"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_upenn_li_san_wang",
+    "start": "2016",
+    "end": null,
+    "asof": "2021-09-20",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20200110044524id_/http://pathology.med.upenn.edu:80/department/people/511/li-san-wang",
+      "sha256": "4197bd168d382f53b485ec3877f47d3e6a03a16ee139fbb7424d357a9d980a74",
+      "quote": "Li-San Wang, PhD Associate Professor of Pathology and Laboratory Medicine Associate Professor of Genetics Co-Director, Penn Neurodegeneration Genomics Center",
+      "observed": "2020-01-10",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210920060737id_/https://www.penn-ngc.org/faculty/",
+      "sha256": "2ddb110c2552943c80cdccda9a7bb72375bdc473890db89ed2c402404f027f6f",
+      "quote": "Li-San Wang, PhD Co-Director, Penn Neurodegeneration Genomics Center Professor, Pathology & Laboratory Medicine",
+      "observed": "2021-09-20",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2021
+      ]
+     }
+    ],
+    "note": "Bridged 2020 and 2021 between the 2019 and 2022 roster captures. 2020: the Department of Pathology and Laboratory Medicine people page for him (pathology.med.upenn.edu/department/people/511/li-san-wang) captured 2020-01-10 prints Associate Professor of Pathology and Laboratory Medicine. 2021: the Penn Neurodegeneration Genomics Center faculty page captured 2021-09-20 prints Professor, Pathology & Laboratory Medicine (corroborated by Penn Almanac vol 67 no 26, 2021-02-09, 'Li-San Wang, professor of pathology and laboratory medicine'; not cited as evidence).",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Scott Weinstein": {
   "home_department": "Philosophy",
@@ -1788,18 +1806,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/upenn/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder 2026-12-10 (D-0143): Bhaswar B. Bhattacharya 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
   "gap_ladder": {
-   "2018": [
-    "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
-    "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof)",
-    "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
-    "step 4: none found"
-   ]
-  }
+   "2018": "closed by round 2: own page www-stat.wharton.upenn.edu/~bhaswar/ captured 2018-05-03 (profile_capture): Assistant Professor in the Department of Statistics at the Wharton School"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_upenn_bhaswar_b_bhattacharya",
+    "start": "2017",
+    "end": null,
+    "asof": "2018-05-03",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180503004729id_/http://www-stat.wharton.upenn.edu:80/~bhaswar/",
+      "sha256": "8a0b828f5bfaaaee18fff67d42a241ead4e39643efad11135d9be30585e84637",
+      "quote": "Bhaswar B. Bhattacharya Assistant Professor Wharton Statistics Department University of Pennsylvania ... I am an Assistant Professor in the Department of Statistics at the Wharton School, University of Pennsylvania.",
+      "observed": "2018-05-03",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 between the 2017 and 2019 Wharton Statistics roster captures. His own page on the Wharton Statistics host (www-stat.wharton.upenn.edu/~bhaswar/), captured 2018-05-03 (same bytes at the 2018-05-04 index.html capture), prints 'Assistant Professor, Wharton Statistics Department' (D-0148: own pages count).",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Boon Thau Loo": {
   "openalex": [
@@ -2269,18 +2301,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/upenn/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2018
-  ],
-  "why_unproven": "Source ladder 2026-12-10 (D-0143): Linda Zhao 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
   "gap_ladder": {
-   "2018": [
-    "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
-    "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof)",
-    "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
-    "step 4: none found"
-   ]
-  }
+   "2018": "closed by round 2: own page www-stat.wharton.upenn.edu/~lzhao/me/ captured 2018-01-14 (profile_capture): professor of statistics at the University of Pennsylvania"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_upenn_linda_zhao",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180114020434id_/http://www-stat.wharton.upenn.edu:80/~lzhao/me/",
+      "sha256": "3ccb18e1baae6cec01af5eafaf81e045697c9f7f7e0cdf721a0a80f0068504d1",
+      "quote": "Linda Zhao Department of Statistics The Wharton School University of Pennsylvania ... I am a professor of statistics at the University of Pennsylvania.",
+      "observed": "2018-01-14",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 between the 2017 and 2019 Wharton Statistics roster captures. Her own page on the Wharton Statistics host (www-stat.wharton.upenn.edu/~lzhao/me/), captured 2018-01-14, states the Department of Statistics, The Wharton School, and 'I am a professor of statistics at the University of Pennsylvania' (D-0148: own pages count).",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Lingjie Liu": {
   "openalex": [
@@ -2874,13 +2920,16 @@
   "unproven_years": [
    2018
   ],
-  "why_unproven": "Source ladder 2026-12-10 (D-0143): Edgar Dobriban 2018 (Wharton Statistics roster): step 1 statistics.wharton.upenn.edu/faculty/faculty-list/ (with and without slash), /faculty/ prefix, faculty-awards, faculty-gallery, find-an-expert, postdocs-scholars and research-listing have 0 Wayback captures in 2018, any status; step 2 the Wharton faculty directory (www.wharton.upenn.edu/faculty-directory/, 10 captures in 2018, 2 read) names the PI but prints no title, and the statistics home page 2018-06-11 features Edgar Dobriban without a title; step 3 no dated Wharton or Penn catalog edition reachable (catalog.upenn.edu answers the kit with a 202 challenge); step 4 no archived JSON found. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time. UNRESOLVED in gate 4.",
+  "why_unproven": "Source ladder rounds 1-2 (D-0143): Edgar Dobriban 2018 (Wharton Statistics): round 1 steps 1-4 as in gap_ladder. Round 2: Wayback CDX of statistics.wharton.upenn.edu (all 2018 200 captures, 346 rows: home page 2018-01-07 and 2018-06-11 plus six other-person profiles; no Dobriban profile), www-stat.wharton.upenn.edu (1011 rows; own pages exist for Zhao and Bhattacharya, none for Dobriban), dobriban.github.io (0 captures in 2018), www.wharton.upenn.edu/faculty/dobriban.cfm (0), Penn Almanac vol 64 no 16-36 and vol 65 no 1-18 read in full (no mention of him). Home pages feature him without a title. UNRESOLVED in gate 4.",
   "gap_ladder": {
    "2018": [
     "step 1: faculty-list and the other /faculty/ pages have 0 captures in 2018",
     "step 2: Wharton faculty directory 2018-03-26 and 2018-04-02 list the name without a title (not proof); statistics home page 2018-06-11 features Dobriban without a title",
     "step 3: no dated catalog edition reachable (catalog.upenn.edu 202 challenge)",
-    "step 4: none found"
+    "step 4: none found",
+    "round 2 step 1/2: CDX prefix statistics.wharton.upenn.edu/ 2018 (346 rows) and www-stat.wharton.upenn.edu/ 2018 (1011 rows) hold no Dobriban page; /profile/dobriban/, /profile/33028/, dobriban.github.io, www-stat/~dobriban, wharton.upenn.edu/faculty/dobriban.cfm 0 captures",
+    "round 2 step 3: Penn Almanac vol 64 no 16-36 and vol 65 no 1-18 (live, dated issues, 39 read) do not mention him; no 2018 promotion/appointment list names him",
+    "round 2 step 4: statistics.wharton.upenn.edu/wp-json/ root captured 2018-01-07 only; no wp/v2 endpoint captured"
    ]
   }
  }

@@ -67,3 +67,28 @@ reviewed periods or in `schools/upenn/raw/school-captures.sqlite`.
 
 **Not reachable:** `catalog.upenn.edu` (202 challenge, robots unreadable). Penn Medicine faculty pages (`www.med.upenn.edu/apps/faculty/...`) were not queried: no
 URL for Wang or the Wharton PIs is known from evidence.
+
+## Source ladder round 2 (D-0143/D-0148, 2026-12-11)
+
+Task UPENN-S4L2-1211. Gate 4 before: 4 UNRESOLVED (Wharton Statistics 2018 x3, Li-San Wang 2020-2021). After: 1 (Edgar Dobriban 2018); 6 reviewed periods.
+All pages were fetched through the project kit (Wayback via `school_web`/`wb`, Penn Almanac live under its robots, Crawl-delay 10); every sha256 cited is in `schools/upenn/raw/school-captures.sqlite`.
+
+**Wharton Statistics 2018: Linda Zhao and Bhaswar B. Bhattacharya CLOSED, Edgar Dobriban still UNRESOLVED.**
+- New step-2 source: the department's old per-person host `www-stat.wharton.upenn.edu` (CDX prefix, 2018: 1011 rows). Round 1 had only tried `statistics.wharton.upenn.edu` pages.
+  - Zhao: `~lzhao/me/` captured 2018-01-14 (sha 3ccb18e1...): "Department of Statistics The Wharton School University of Pennsylvania ... I am a professor of statistics at the University of Pennsylvania." Closes 2018 (own page, D-0148).
+  - Bhattacharya: `~bhaswar/` captured 2018-05-03 (sha 8a0b828f...): "Assistant Professor Wharton Statistics Department University of Pennsylvania". Closes 2018.
+- Dobriban has no page on that host and none on `statistics.wharton.upenn.edu` in 2018: CDX prefix of the host in 2018 (346 rows) holds the home page (2018-01-07, 2018-06-11), six other people's profiles, and no `/profile/dobriban/` or `/profile/33028/`; `dobriban.github.io` 0 captures in 2018; `www.wharton.upenn.edu/faculty/{dobriban,zhao,bhattacharya}.cfm` 0 (200) captures.
+  The home pages feature him ("Featured Faculty") without a title.
+- Penn Almanac (almanac.upenn.edu), vol 64 no 16-36 and vol 65 no 1-18 (Jan-Dec 2018, 39 issues, read in full): no promotion, honors or appointment item names Dobriban, Zhao or Bhattacharya with a title. The only hit is Linda Zhao as widow in the Lawrence Brown death notice (no title). Nothing used.
+- Statistics `wp-json` root was captured 2018-01-07; no `wp/v2` endpoint was. Wharton faculty directory 2018 captures (4 stored: 03-26, 04-02, 05-07, 06-04) are name lists only.
+
+**Pathology / CIS 2020-2021 (Li-San Wang): CLOSED.**
+- 2020: the Pathology department site `pathology.med.upenn.edu/department/people/511/li-san-wang` captured 2020-01-10 (sha 4197bd16...): "Associate Professor of Pathology and Laboratory Medicine, Associate Professor of Genetics, Co-Director, Penn Neurodegeneration Genomics Center". Found through the CDX prefix of the pathology host (1815 rows in 2020-21); round 1 had not queried that host.
+- 2021: the PNGC faculty page `www.penn-ngc.org/faculty/` captured 2021-09-20 (sha 2ddb110c...): "Co-Director ... Professor, Pathology & Laboratory Medicine". Almanac vol 67 no 26 (2021-02-09) also prints "Li-San Wang, professor of pathology and laboratory medicine" (corroboration, not cited).
+- His own lab/personal pages (2020-03 `~lswang/`, 2020-11 wp-json page) carry no title.
+
+**Jan Van der Spiegel (emeritus wobble): unchanged.** The 2020-11/12 `directory.seas` captures list him under Professor Emeritus, but the 2021-06 capture prints Professor again; a later contradicting listing means no D-0148 retirement date exists. Closed status stays.
+
+**Not reachable:** `catalog.upenn.edu` (challenge, not worked around).
+
+Gate 4 after: 149 contiguous listings, 6 periods, 1 `gap_unresolved` (Edgar Dobriban 2018).
