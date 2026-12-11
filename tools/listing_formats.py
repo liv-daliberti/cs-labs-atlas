@@ -334,6 +334,13 @@ def berkeley_eecs_directory(h):
     return out
 
 
+def _mit_inline_role(node):
+    """Preserve real inline spacing; a closing span does not add a space."""
+    for br in node.find_all('br'):
+        br.replace_with('\n')
+    return ' '.join(node.get_text('', strip=False).split())
+
+
 def mit_csail_pi(h):
     """CSAIL PI roster: old JSON, Drupal cards, or complete Solr response."""
     try:
@@ -366,9 +373,10 @@ def mit_csail_pi(h):
         if not link or not title:
             continue
         name = link.get_text(' ', strip=True)
-        role = title.get_text(' ', strip=True)
+        role = _mit_inline_role(title)
         if name and role:
-            out.append(dict(name_listed=name, titles=[role], homepage=None,
+            shown = ' '.join(name.split())
+            out.append(dict(name_listed=name, quote_name=shown, quote_parts=[shown, role], titles=[role], homepage=None,
                             division=None, profile=profile['href'] if profile else None))
     return out
 
@@ -693,9 +701,9 @@ def mit_eecs_faculty_cards(h):
         if not link or not title:
             continue
         name = ' '.join(link.get_text(' ', strip=True).split())
-        rank = ' '.join(title.get_text(' ', strip=True).split())
+        rank = _mit_inline_role(title)
         if name and rank:
-            out.append(dict(name_listed=name, titles=[rank], homepage=None,
+            out.append(dict(name_listed=name, quote_parts=[name, rank], titles=[rank], homepage=None,
                             division=None, profile=link['href']))
     return out
 

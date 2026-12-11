@@ -35,6 +35,23 @@ def test_mit_omits_contacts_and_keeps_independent_cards():
     assert [quote(html, row) for row in rows] == ['Ada Able [...] Professor', 'Bob Baker [...] Lecturer']
 
 
+def test_mit_modern_inline_annotation_does_not_add_a_space_before_comma():
+    html = ('<div class="facetwp-template"><div class="people-entry"><h5><a href="person">Ada Able</a></h5>'
+            '<p>RSA Professor <span>(Post-Tenure)</span>, [CS]</p></div></div>')
+    row, = F.mit_eecs_faculty_cards(html)
+    assert row['titles'] == ['RSA Professor (Post-Tenure), [CS]']
+    assert quote(html, row) == 'Ada Able [...] RSA Professor (Post-Tenure), [CS]'
+
+
+def test_csail_raw_name_spacing_is_retained_but_printed_quote_is_collapsed():
+    html = ('<div class="info-block"><a href="person"><h2 class="card-heading">Arvind  Satyanarayan</h2></a>'
+            '<div class="field--name-field-title">Assistant Professor</div></div>')
+    row, = F.mit_csail_pi(html)
+    assert row['name_listed'] == 'Arvind  Satyanarayan'
+    assert row['quote_name'] == 'Arvind Satyanarayan'
+    assert quote(html, row) == 'Arvind Satyanarayan [...] Assistant Professor'
+
+
 def test_berkeley_quotes_own_role_cell_without_contact_columns():
     html = ('<table class="eecs-static-table"><tbody><tr><td><a href="person">Able, Ada</a></td>'
             '<td>Office</td><td>Phone</td><td>contact@example.edu</td><td>Faculty</td><td>EE</td><td>details</td></tr>'
