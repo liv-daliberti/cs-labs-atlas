@@ -328,7 +328,7 @@ def berkeley_eecs_directory(h):
         name = cells[0].get_text(' ', strip=True)
         link = cells[0].select_one('a[href]')
         if name:
-            out.append(dict(name_listed=name, titles=[status], homepage=None,
+            out.append(dict(name_listed=name, titles=[status], quote_parts=[name, status], homepage=None,
                             division=cells[5].get_text(' ', strip=True),
                             profile=link['href'] if link else None))
     return out
@@ -662,6 +662,11 @@ def princeton_cs_faculty(h):
 
 def mit_eecs_legacy_faculty(h):
     """EECS Faculty & Advisors, 2016–2021 Drupal directory."""
+    # html.parser drops the semicolon of an unknown entity such as
+    # '&Technology;'. A browser and our original-source text reader retain it.
+    # Escape only references HTML's own decoder leaves completely unchanged.
+    h = re.sub(r'&[A-Za-z][A-Za-z0-9]*;',
+               lambda m: '&amp;' + m[0][1:] if H.unescape(m[0]) == m[0] else m[0], h)
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for row in soup.select('ul.faculty-list > li.views-row'):
@@ -673,7 +678,7 @@ def mit_eecs_legacy_faculty(h):
         name = ' '.join(name_field.get_text(' ', strip=True).split())
         rank = ' '.join(title.get_text(' ', strip=True).split())
         if name and rank:
-            out.append(dict(name_listed=name, titles=[rank], homepage=None,
+            out.append(dict(name_listed=name, titles=[rank], quote_parts=[name, rank], homepage=None,
                             division=None, profile=link['href'] if link else None))
     return out
 
@@ -984,7 +989,10 @@ def uc_card(h):
             continue
         pos = re.search(r'<div class="card__position">(.*?)</div>', p, re.S)
         url = re.search(r'<a class="card__url" href="([^"]+)"', p)
-        out.append(dict(name_listed=clean(nm.group(1)), titles=_ln(pos.group(1)) if pos else [], homepage=None, division=None, profile=url.group(1) if url else None))
+        name = clean(nm.group(1))
+        titles = _ln(pos.group(1)) if pos else []
+        out.append(dict(name_listed=name, titles=titles, quote_parts=[name] + titles,
+                        homepage=None, division=None, profile=url.group(1) if url else None))
     return out
 
 
