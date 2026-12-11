@@ -118,3 +118,15 @@ def test_cse_people_listing_2024():
     assert _names(rows) == ['Ali Anwar', 'Phillip Barry', 'Eugene Shragowitz']
     assert rows[1]['titles'] == ['Teaching Professor, Associate Department Head of Instruction']
     assert rows[2]['titles'] == ['Retired Faculty'] and not F.is_paged(CSE_LISTING_2024)
+
+
+def test_umn_personal_profile_reads_name_and_title_only():
+    spec = importlib.util.spec_from_file_location('profile_formats', Path(__file__).resolve().parents[1].joinpath('tools', 'profile_formats.py'))
+    pf = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pf)
+    # shape of www-users.cs.umn.edu/~boley/ (capture 20180129091720); contact lines removed
+    page = ('<html><head><title>Daniel Boley</title></head><body><h1>Daniel Boley</h1><p>Professor</p><p>interests: Numerical Linear Algebra, Data Mining.</p>'
+            '<script>var x=1</script></body></html>')
+    out = pf.parse(page, 'umn_personal_profile')
+    assert out == dict(name_listed='Daniel Boley', titles=['Professor'])
+    assert pf.parse('<html><body><h1>Index of /</h1><p>files</p></body></html>', 'umn_personal_profile') is None

@@ -173,3 +173,32 @@ def cityu_staff_profile(html):
 
 
 FORMATS['cityu_staff_profile'] = cityu_staff_profile
+
+
+# ---- UMN (append new schools' formats below) ------------------------------------------------------------------------------------------
+
+UMN_RANK = re.compile(r'\b((?:Assistant |Associate |Adjunct |Emeritus |Distinguished |McKnight |Regents |University |Senior |Research )*'
+                      r'(?:Professor|Lecturer|Instructor)(?: Emerit\w+)?)\b', re.I)
+
+
+def umn_personal_profile(html):
+    """UMN CS&E personal pages (www-users.cs.umn.edu/~<id>/, 2016-2020 rosters link them as 'Homepage'): the page's own <h1> or <title> names the
+    person; the title is the first Professor/Lecturer/Instructor phrase within the first 400 characters of the visible text (these pages open with
+    'Name Professor interests: ...'). Contact lines (email, office, address, phone) are never read: the title is cut before them. Anything less
+    returns None."""
+    soup = BeautifulSoup(html, 'html.parser')
+    for tag in soup(['script', 'style', 'template', 'noscript', 'nav', 'footer', 'header']):
+        tag.decompose()
+    h1 = soup.find('h1')
+    name = squash(h1.get_text(' ')) if h1 is not None else ''
+    if not name and soup.title is not None:
+        name = squash(re.split(r'\s[-|–]\s|,', soup.title.get_text(' '))[0])
+    name = re.sub(r"(?i)[’']s\s+(?:home\s*page|web\s*(?:page|site)|page)\b.*$|^(?:home\s*page|welcome)\s+(?:of|to)\s+|^(?:prof(?:essor)?|dr)\.?\s+", '', name).strip()
+    head = squash(soup.get_text(' '))[:400]
+    m = UMN_RANK.search(head)
+    if not name or not m or len(name.split()) > 5:
+        return None
+    return dict(name_listed=name, titles=[squash(m.group(0))[:160]])
+
+
+FORMATS['umn_personal_profile'] = umn_personal_profile
