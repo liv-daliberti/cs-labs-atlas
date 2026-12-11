@@ -34,7 +34,10 @@ def main(args):
     needed = {name: set(value.get('unproven_years') or []) for name, value in overrides.items()
               if name in repair_people and value.get('unproven_years')}
     assert set(needed) == repair_people
-    manifest = json.loads(Path(__file__).with_name('known-captures.json').read_text())
+    manifest_path = args.manifest or Path(__file__).with_name('known-captures.json')
+    if args.manifest:
+        assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == args.manifest_sha256
+    manifest = json.loads(manifest_path.read_text())
     selected = {(r['timestamp'], r['original']) for r in manifest}
     args.out.mkdir(parents=True)
     originals = args.out / 'originals'
@@ -98,6 +101,7 @@ def main(args):
     result = dict(school='whu', baseline_reviewed=dict(path=str(overrides_path), sha256=hashlib.sha256(overrides_raw).hexdigest()),
                   baseline_pis=dict(path=str(pis_path), sha256=hashlib.sha256(pis_raw).hexdigest()),
                   repair_population=dict(path=str(population_path), sha256=hashlib.sha256(population_path.read_bytes()).hexdigest()),
+                  manifest=dict(path=str(manifest_path.resolve()), sha256=hashlib.sha256(manifest_path.read_bytes()).hexdigest()),
                   source_database=str(args.database.resolve()), selected_captures=len(selected),
                   observed_captures=len(known), not_yet_captured=sorted(selected - known), source_documents=docs,
                   proposals=proposals, proposed_proven_pi_years=sum(len(x['proposed_proven_years']) for x in proposals.values()),
@@ -113,4 +117,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--database', type=Path, required=True)
     parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--manifest', type=Path)
+    parser.add_argument('--manifest-sha256')
     main(parser.parse_args())
