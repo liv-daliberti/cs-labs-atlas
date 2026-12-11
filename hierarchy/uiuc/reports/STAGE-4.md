@@ -1,0 +1,24 @@
+# University of Illinois Urbana-Champaign, stage 4: periods
+
+Stage 4 for this school is recorded in `hierarchy/uiuc/reviewed/census-overrides-school.json` (reviewed periods, `year_proofs` from the Gray Book annual appointment rosters, `unproven_years` for gaps no dated source closes). This file holds the source-ladder log.
+
+## Source ladder (D-0143, 2026-12-11)
+Gate 4 before: 9 UNRESOLVED PIs, 62 PI-years. After: **5 PIs, 30 PI-years** (4 PIs closed; nothing marked accepted).
+
+**What the sources are.** The Board of Trustees Gray Book (annual Urbana-Champaign appointment roster, one edition per August, 2016-2026, all stored in `live`) is the dated source for active years; it lists only people on active appointment. Every PI below has a run of Gray Book years and then no row, so the gaps are the years after the person left the roster. The department site cs.illinois.edu keeps one capture per profile URL (CDX prefix `cs.illinois.edu/about/people/all-faculty`, 2018-2026: 749 URLs, one capture each), 2020-08-05 for the emeritus profiles.
+
+**Closed by D-0148 (retirement closes the period), period 2016-2019:**
+- Roy H Campbell: Gray Book 2017 p59 and 2018 p55 list "Campbell, R H PROF" in 434 Computer Science (the same name form as the accepted 2016 row), and the department news item dated 2019-06-07 reads "After 43 Years, Roy Campbell Retires". Closes 2017-2019; 2020-2025 are post-retirement.
+- Leonard B Pitt: Gray Book 2017 p61 and 2018 p58 (PROF row under an associate-head line), news dated 2019-03-14, "about to retire" this spring after 33 years. Closes 2017-2019.
+- Marc Snir: news dated 2019-05-06, still "the Michael Faiman Professor of Computer Science", "officially end this summer when Snir retires". Closes 2019 (2016-2018 were already proven).
+- Laxmikant V Kale: news dated 2019-08-20, "Kale retired from Illinois CS in June after 34 years, leaving as the Paul and Cynthia Saylor Professor of Computer Science". Closes 2019.
+- Each retiree's cs.illinois.edu profile captured 2020-08-05 titles them Professor Emeritus (stored). The news pages are on siebelschool.illinois.edu (live, stored with sha256); the 2019 dates are the pages' own.
+
+**Still UNRESOLVED (5):**
+- Gul A Agha 2019-2025: Gray Book 2019-2026 has no row; 2020-08-05 profile "Emeritus Professor"; no page dates the retirement.
+- David Padua 2021-2025: Gray Book 2020 PROF is the last row; 2020-08-05 profile "Donald Biggar Willett Professor in Engineering"; the live profile says Professor Emeritus with no date; the department faculty list captured 2021-01-23 (sha256 f7fcf9f59a356143fcfa9d7c7b9ba82ae20768ead34de8c93970f76de266b808) no longer names him while the 2020-06-26 all-faculty list (sha256 defa2c4ac317f0cdbeba6e762d56d3c4755ab1f2aa23d7a7b6806d6d07aca854) still does; a 2024 news item calls him "CS professor" but that proves no active year.
+- Gerald F DeJong II 2017-2025: last Gray Book row is 2016; 2020-08-05 profile "Professor Emeritus", no date and no news item.
+- Christopher Fletcher 2024-2025: last Gray Book row is 2023 (ASSOC PROF); the affiliate lists of 2024-04-06 and 2025-04-01 do not name him.
+- Aditya G Parameswaran 2019-2025: no Gray Book row after 2018. The affiliate list captured 2025-04-01 names him "Adjunct Assistant Professor" (courtesy title); this is recorded in his `gap_ladder` and not as a period, because gate 4 treats any period as closing the whole PI (a one-year period dropped him from the list while 2019-2024 stay open). 2019-2024 have no source; his 2021-05-17 cs.illinois.edu profile capture holds no profile text.
+
+**Not reachable / needs the owner:** the Board of Trustees meeting minutes (emeritus appointments with effective dates) would date the Agha, Padua and DeJong retirements; the kit has no listing of those PDFs and the host is not in the charter's `[[hosts]]`.
