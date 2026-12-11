@@ -14,3 +14,9 @@ Still UNRESOLVED (dated sources found for some years, but a partial period would
 - 罗浩 2019, 2020, 2022 open; 2021, 2023, 2024, 2025 have dated own-card captures (person.zju.edu.cn/luohao, sha256 prefixes 000878a4, 7dabb8c4, 3406ac54, 72eb00ae). No card capture in 2019-2020 or 2022; the AERO roster URL is not in the stored sources.
 
 Not tried: an AERO college roster (URL unknown), mypage.zju.edu.cn/luohao (probe stopped).
+
+## Source ladder, leftovers round (D-0143/D-0149, 2026-12-11, task ZJU-S4L3-1211)
+Gate 4 before: 金韬 [2020-2023], 罗浩 [2019-2025]. After: 金韬 [2020, 2021], 罗浩 [2019, 2020, 2022]. No gap was accepted.
+- The years the first pass had proven only in `gap_ladder` text are now `gap_year_evidence` items (D-0149): 金韬 2022 and 2023 (ISEE 师资介绍 list captures 2022-08-14 and 2023-04-01, "金韬 教授"); 罗浩 2021, 2023, 2024, 2025 (own card captures, "副教授 ... 航空航天学院").
+- New searches: CDX prefix person.zju.edu.cn/luohao 2019-2022 (only 2021-12-07; the other hits are a different person, luohaoze); mypage.zju.edu.cn/0096016 2019-2022 and person.zju.edu.cn/0096016 2019-2021: 0 captures. The stored cards carry no dated career span with rank (D-0151).
+- Still open: 金韬 2020-2021 (no ISEE list or card capture before 2022); 罗浩 2019, 2020, 2022 (no card capture; no AERO roster stored). A dated 2019-2022 AERO or ISEE roster, or a career-span profile, would close them.

@@ -9521,25 +9521,43 @@
   },
   "unproven_years": [
    2020,
-   2021,
-   2022,
-   2023
+   2021
   ],
-  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2022 and 2023 have dated ISEE list captures (gap_ladder; kept in unproven_years because the gate reads proof from deep-gap-evidence and a partial period would hide the open years). 2020 and 2021 stay open: no capture of the ISEE list exists before 2022-08, and his card person.zju.edu.cn/0096016 is first captured 2022-10-06. Not accepted.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143, D-0149): 2022 and 2023 are proven per year by dated ISEE 师资介绍 list captures (gap_year_evidence). 2020 and 2021 stay open: no capture of the ISEE list exists before 2022-08 (CDX), his card person.zju.edu.cn/0096016 is first captured 2022-10-06, and CDX prefix queries person.zju.edu.cn/0096016 (2019-2021) and mypage.zju.edu.cn/0096016 (2019-2022) return 0 captures this round. No stored page of his gives a dated career span with rank (D-0151). Not accepted.",
   "gap_ladder": {
    "2022": "CLOSED step 2: ISEE 师资介绍 list http://www.isee.zju.edu.cn/szjs2/list.htm capture 2022-08-14 sha256 e1eeb5af72b7a35ce1ad9fea5a31939702cea84db5c426f54cfbc26b41cc11bc (also 2022-12-01 1f1cacb7ec...) lists 金韬 教授 under the institute lists in the page HTML (title attribute); the stored text extraction omits it. Not written as a period because 2020 and 2021 remain open.",
    "2023": "CLOSED step 2: same list captures 2023-04-01 (46a578eb...) and 2023-08-11 (f67efcfd...) list 金韬 教授 in the HTML. Same reason, no period yet.",
    "2020": [
-    "step 1: CDX of isee szjs2/list.htm: first capture 2022-08-14, none in 2020 or 2021",
-    "step 2: person.zju.edu.cn/0096016 first capture 2022-10-06; mypage.zju.edu.cn/0096016 has no capture",
-    "step 3-4: none found"
+    "leftovers round: CDX person.zju.edu.cn/0096016 prefix 2019-2021 and mypage.zju.edu.cn/0096016 prefix 2019-2022: 0 captures"
    ],
    "2021": [
     "step 1: same CDX, none",
     "step 2: same card CDX, none",
     "step 3-4: none found"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20220814163502id_/http://www.isee.zju.edu.cn/szjs2/list.htm",
+    "sha256": "e1eeb5af72b7a35ce1ad9fea5a31939702cea84db5c426f54cfbc26b41cc11bc",
+    "quote": "金韬 教授",
+    "observed": "2022-08-14",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2022
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230401145538id_/http://www.isee.zju.edu.cn/szjs2/list.htm",
+    "sha256": "46a578eb632511baf67b50935d2d1da0fb0d63ed5dad351538c112b0ceef3ef7",
+    "quote": "金韬 教授",
+    "observed": "2023-04-01",
+    "kind": "department_roster_other_copy",
+    "proves_years": [
+     2023
+    ]
+   }
+  ]
  },
  "王玮": {
   "no_identity": true,
@@ -11200,22 +11218,16 @@
   "unproven_years": [
    2019,
    2020,
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
+   2022
   ],
-  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2021, 2023, 2024 and 2025 have dated captures of his own card (gap_ladder; kept in unproven_years because the gate reads proof from deep-gap-evidence and a partial period would hide the open years). 2019, 2020 and 2022 stay open: no card capture in those years and no AERO roster capture is stored. Not accepted.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143, D-0149): 2021, 2023, 2024 and 2025 are proven per year by dated captures of his own card (gap_year_evidence). 2019, 2020 and 2022 stay open: CDX prefix person.zju.edu.cn/luohao 2019-2022 returns only the 2021-12-07 capture (plus a different person, luohaoze), no AERO roster capture is stored, and the stored cards carry no dated career span with rank (D-0151). Not accepted.",
   "gap_ladder": {
    "2021": "CLOSED step 1: own card person.zju.edu.cn/luohao capture 2021-12-07 sha256 000878a4c2f6c117ef025433dde1d638acfd29286e79f447ec0216b00581b97a: 罗浩 博士 副教授 | 硕士生导师 单位 航空航天学院",
    "2023": "CLOSED step 1: own card capture 2023-01-28 sha256 7dabb8c427ae9e905eb681c535b496d09b7e62907f117f10121a0ea8a257fe9b same wording",
    "2024": "CLOSED step 1: own card capture 2024-04-22 sha256 3406ac5452afb71a6c6071e9559463ecea6a5599777388f84480f05c407f920f same wording",
    "2025": "CLOSED step 1: own card capture 2025-06-01 sha256 72eb00ae763b321077e1f7999258cbc045a0948271bafddb18151867808356a0 same wording",
    "2019": [
-    "step 1: CDX person.zju.edu.cn/luohao: captures 2017-2018 then 2021-12-07, none in 2019-2020 or 2022",
-    "step 2: AERO roster URL not in stored sources",
-    "step 3-4: none found"
+    "leftovers round: CDX prefix person.zju.edu.cn/luohao 2019-2022: only 2021-12-07 (other URL luohaoze is a different person)"
    ],
    "2020": [
     "step 1: no card capture",
@@ -11225,7 +11237,49 @@
     "step 1: no card capture (2021-12-07 then 2023-01-28)",
     "step 2-4: none found"
    ]
-  }
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://web.archive.org/web/20211207081455id_/https://person.zju.edu.cn/luohao",
+    "sha256": "000878a4c2f6c117ef025433dde1d638acfd29286e79f447ec0216b00581b97a",
+    "quote": "罗浩 博士 副教授 硕士生导师 单位 航空航天学院",
+    "observed": "2021-12-07",
+    "kind": "profile_capture",
+    "proves_years": [
+     2021
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230128123555id_/https://person.zju.edu.cn/luohao",
+    "sha256": "7dabb8c427ae9e905eb681c535b496d09b7e62907f117f10121a0ea8a257fe9b",
+    "quote": "罗浩 博士 副教授 硕士生导师 单位 航空航天学院",
+    "observed": "2023-01-28",
+    "kind": "profile_capture",
+    "proves_years": [
+     2023
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20240422150823id_/https://person.zju.edu.cn/luohao",
+    "sha256": "3406ac5452afb71a6c6071e9559463ecea6a5599777388f84480f05c407f920f",
+    "quote": "罗浩 博士 副教授 硕士生导师 单位 航空航天学院",
+    "observed": "2024-04-22",
+    "kind": "profile_capture",
+    "proves_years": [
+     2024
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250601235237id_/https://person.zju.edu.cn/luohao",
+    "sha256": "72eb00ae763b321077e1f7999258cbc045a0948271bafddb18151867808356a0",
+    "quote": "罗浩 博士 副教授 硕士生导师 单位 航空航天学院",
+    "observed": "2025-06-01",
+    "kind": "profile_capture",
+    "proves_years": [
+     2025
+    ]
+   }
+  ]
  },
  "孙奇": {
   "no_identity": false,
