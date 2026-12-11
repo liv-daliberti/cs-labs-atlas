@@ -20,6 +20,7 @@ import school_config as S
 import stage_gate as G
 import listing_rows as LR
 import oa_snapshot as O
+import profile_evidence as PE
 
 
 def read(path, default=None):
@@ -69,11 +70,11 @@ def dated_row_key(row):
     """The exact dated assertion, including excerpts and its original receipt."""
     return tuple(row.get(k) for k in ('dept', 'slot', 'year', 'half', 'observed', 'name_listed',
                                      'capture_url', 'sha256', 'source_kind', 'quote', 'academic_year',
-                                     'date_text', 'fetched_at')) + (tuple(row.get('titles') or []),)
+                                     'date_text', 'fetched_at', 'source_encoding')) + (tuple(row.get('titles') or []),)
 
 
 def verified_academic_rows(key):
-    """Recheck reviewed edition assertions through the original source importer.
+    """Recheck reviewed edition and encoding assertions through the source importer.
 
     An academic_year label attached to a row cannot exempt it by itself. The
     native importer verifies the retained bytes, printed edition, quotes and
@@ -84,7 +85,7 @@ def verified_academic_rows(key):
         rw = (cfg.get('census') or {}).get('rank_words') or {}
         tm = {d['code']: re.compile(d.get('title_match') or r'.', re.I) for d in S.listing_units(cfg)}
         rows, _, _ = LR.dated_evidence(key, cfg, rw, tm)
-        return {dated_row_key(r) for r in rows if r.get('academic_year')}
+        return {dated_row_key(r) for r in rows if r.get('academic_year') or r.get('source_encoding')}
     except (OSError, ValueError, KeyError, TypeError, RuntimeError, sqlite3.Error):
         return set()
 
@@ -201,15 +202,32 @@ def inspect_sources(key, rows):
             if not found:
                 findings.append(dict(issue='receipt_not_in_current_capture_stores', url=url, sha256=sha, rows=len(people),
                                      action='Locate the retained legacy, catalog or rendered source; do not infer it is invalid.'))
-            quotes = {r['quote'] for r in people if r.get('name_listed') and r.get('quote')}
-            literal = None
-            if original is not None and quotes:
-                try:
-                    literal = literal_source_quotes(original, content_type, url, quotes)
-                except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
-                    findings.append(dict(issue='source_quote_text_unreadable', url=url, sha256=sha, rows=len(people),
-                                         error=f'{type(exc).__name__}: {exc}'))
+            literal_by_encoding = {}
+            for encoding in (None, 'windows-1252'):
+                selected = [r for r in people if r.get('source_encoding') == encoding]
+                if encoding is not None:
+                    if academic_rows is None:
+                        academic_rows = verified_academic_rows(key)
+                    for row in selected:
+                        if dated_row_key(row) not in academic_rows:
+                            findings.append(dict(issue='row_source_encoding_not_verified', url=url, sha256=sha,
+                                                 name=row.get('name_listed')))
+                    selected = [r for r in selected if dated_row_key(r) in academic_rows]
+                quotes = {r['quote'] for r in selected if r.get('name_listed') and r.get('quote')}
+                if original is not None and quotes:
+                    try:
+                        reader_type = PE.reviewed_html_content_type(original, content_type, encoding)
+                        literal_by_encoding[encoding] = literal_source_quotes(original, reader_type, url, quotes)
+                    except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+                        findings.append(dict(issue='source_quote_text_unreadable', url=url, sha256=sha, rows=len(selected),
+                                             error=f'{type(exc).__name__}: {exc}'))
             for row in people:
+                encoding = row.get('source_encoding')
+                if encoding not in (None, 'windows-1252'):
+                    findings.append(dict(issue='row_source_encoding_not_verified', url=url, sha256=sha,
+                                         name=row.get('name_listed')))
+                    continue
+                literal = literal_by_encoding.get(encoding)
                 observed = str(row.get('observed') or '')
                 if observed[:4].isdigit() and int(observed[:4]) != row.get('year'):
                     if row.get('academic_year') and academic_rows is None:

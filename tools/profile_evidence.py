@@ -588,6 +588,30 @@ DATED_EDITION = re.compile(r'(\d{4})\s*[-–—/]\s*(\d{4}|\d{2})(?!\d)')
 DATED_PARTIAL = re.compile(r'partial: ([a-z][a-z0-9_]+) \((\d+) names?\)')
 
 
+def reviewed_html_content_type(raw, content_type, encoding):
+    """A reviewed reader setting never rewrites the original receipt or its bytes.
+
+    Western legacy HTML can omit a charset and contain non-UTF-8 names. Require
+    an explicit reviewed choice; never override a declaration or guess a codec.
+    https://html.spec.whatwg.org/multipage/parsing.html#determining-the-character-encoding
+    """
+    if encoding is None:
+        return content_type
+    if (encoding != 'windows-1252' or not (content_type or '').lower().startswith('text/html')
+            or re.search(r'charset\s*=', content_type or '', re.I)
+            or re.search(rb'<meta\b[^>]*charset\s*=', raw, re.I)
+            or raw.startswith((b'\xef\xbb\xbf', b'\xff\xfe', b'\xfe\xff'))):
+        raise ValueError('source_encoding requires undeclared legacy HTML and windows-1252')
+    try:
+        raw.decode('utf-8')
+    except UnicodeDecodeError:
+        pass
+    else:
+        raise ValueError('source_encoding is unnecessary for valid UTF-8')
+    raw.decode('windows-1252')  # fail on unmappable bytes rather than supplying replacement names
+    return content_type + '; charset=windows-1252'
+
+
 def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match, listing_rank, public_quote, flat_of, window=(2000, 2100), given_first=None):
     """([row], [(dept, year, coverage name, status)], Counter) from the reviewed hierarchy/<key>/reviewed/dated-evidence.json.
 
@@ -631,7 +655,9 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
                 raise ValueError(f'dated evidence receipt (sha256, fetched_at) does not match the stored live page: {where}')
         if hashlib.sha256(zlib.decompress(saved[3])).hexdigest() != saved[2]:
             raise ValueError(f'dated evidence stored bytes do not hash to the receipt: {where}')
-        flat = flat_of(saved[3], saved[4], url)
+        encoding = src.get('source_encoding')
+        reader_type = reviewed_html_content_type(zlib.decompress(saved[3]), saved[4], encoding)
+        flat = flat_of(saved[3], reader_type, url)
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         if norm(src['date_text']) not in flat and norm(src['date_text']) not in url:
             raise ValueError(f'dated evidence date_text is not in the page or its URL: {where}')
@@ -656,7 +682,8 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
             for y, h in spans:
                 dt = [t for t in titles if title_match[dept].search(t)]
                 observed = f'{y}{"0101" if h != "H2" else "0701"}' if not ay else f'{spans[0][0]}0701'
-                extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **cap_extra, **({'academic_year': ay} if ay else {}))
+                extra = dict(fetched_at=saved[0], date_text=norm(src['date_text']), **cap_extra, **({'academic_year': ay} if ay else {}),
+                             **({'source_encoding': encoding} if encoding else {}))
                 row = evidence_row(dept, src['slot'], y, h, observed, name, titles, dt, listing_rank(titles, dt, 'main', rank_words, None, y),
                                    url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
                 if given_first:   # the listing formats' normalisation: 'Last, First' -> 'First Last' (name_listed keeps the printed form)
