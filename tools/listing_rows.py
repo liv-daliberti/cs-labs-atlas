@@ -187,7 +187,7 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 query = urllib.parse.urlencode(sorted(urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)))
                 return parsed._replace(query=query, fragment='').geturl()
             reviewed_urls = {normalized(p['url']) for p in source['pages']}
-            group_rows, buckets = [], set()
+            group_rows, buckets, smu_pages = [], set(), []
             for page in source['pages']:
                 url = page['url']
                 if page.get('rendered_at'):
@@ -219,6 +219,8 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                 if complete and missing:
                     raise ValueError(f'complete live listing has unreviewed linked pages: {slot}: {sorted(missing)}')
                 fmt, entries = LF.parse(html, source.get('format'))
+                if fmt == 'smu_rendered_faculty' and 'smu-faculty-cards' in html:
+                    smu_pages.append(LF.smu_rendered_page_proof(html))
                 flat = ' '.join(' '.join(t for _, t in html_extract.blocks(data, ct, url)).split())
                 n[f'live_captures_{fmt}'] += 1
                 for entry in entries:
@@ -242,6 +244,11 @@ def live_listing_rows(key, cfg, rw, tm, title_filters, kind_of, manifest_path=No
                                            **({'quote_name': entry['quote_name']} if entry.get('quote_name') else {})))
             if len(buckets) != 1:
                 raise ValueError(f'live listing pages must belong to one observed half-year: {slot}')
+            if complete and smu_pages:
+                identities = {(r['name_listed'], r.get('profile')) for r in group_rows}
+                if (len(smu_pages) != len(source['pages']) or len(identities) != len(group_rows)
+                        or not LF.smu_roster_pages_complete(smu_pages, len(group_rows))):
+                    raise ValueError(f'complete SMU listing must retain every distinct printed page and result: {slot}')
             if expected is not None and len(group_rows) != expected:
                 raise ValueError(f'live listing entry count mismatch for {slot}: reviewed {expected}, parsed {len(group_rows)}')
             year, half = next(iter(buckets))

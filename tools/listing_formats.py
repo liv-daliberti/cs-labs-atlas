@@ -3104,7 +3104,8 @@ def is_paged(html):
     uestc = re.search(r'\bPAGENUM=([2-9]|[1-9]\d+)\b', html)
     sitebuilder = 'class="p_pages"' in html and bool(re.search(r'class="p_no"><a href="[^"]+/\d+\.htm"', html))   # Webplus p_pages pager (PKU CS)
     onethink = bool(re.search(r'class="onethink pagination[^"]*"[^>]*>(?:(?!</div>).)*?<a class="num" href="index\d+\.htm"', html, re.S))   # PKU WICT cards (indexN.htm)
-    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1)
+    smu = smu_rendered_page_proof(html) if 'smu-faculty-pagination' in html else None
+    return query_pager or bool(uestc) or sitebuilder or onethink or bool(_cas_pager_total(html)) or bool('class="wp_paging' in html and wp and int(wp.group(1)) > 1) or bool(smu and smu[1] > 1)
 
 
 def page_links(html, base_url):
@@ -8933,3 +8934,60 @@ def ucsb_coe_directory(h):
 
 
 FORMATS['ucsb_coe_directory'] = (ucsb_coe_directory, re.compile(r'view-people-directory-page'))
+
+
+def smu_rendered_page_proof(h):
+    """Printed current page, page count and result count of SMU's faculty widget."""
+    soup = BeautifulSoup(h, 'html.parser')
+    pages = {tuple(map(int, m.groups())) for el in soup.select('.smu-faculty-page-info')
+             if (m := re.fullmatch(r'Page (\d+) of (\d+)', clean(el.get_text(' ', strip=True))))}
+    counts = {int(m.group(1)) for el in soup.select('.smu-faculty-results-count')
+              if (m := re.fullmatch(r'(\d+) result\(s\)', clean(el.get_text(' ', strip=True))))}
+    if len(pages) != 1 or len(counts) != 1:
+        return None
+    (page, total), = pages
+    count, = counts
+    return (page, total, count) if 1 <= page <= total <= 40 and count > 0 else None
+
+
+def smu_roster_pages_complete(proofs, entries):
+    """A complete widget needs all distinct pages and its printed total of entries."""
+    if not proofs or any(p is None for p in proofs):
+        return False
+    sizes = {(p[1], p[2]) for p in proofs}
+    if len(sizes) != 1:
+        return False
+    pages, total = sizes.pop()
+    return sorted(p[0] for p in proofs) == list(range(1, pages + 1)) and entries == total
+
+
+def smu_rendered_faculty(h):
+    """Printed SMU faculty cards or instructor cards; exclude biographies and award lists."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('article.smu-faculty-card'):
+        name = card.select_one('.smu-faculty-card-name-link[href]')
+        designation = card.select_one('.smu-faculty-card-designation')
+        category = card.select_one('.smu-faculty-badge-type')
+        if name is None or designation is None or category is None:
+            continue
+        shown, title, role = [clean(x.get_text(' ', strip=True)) for x in (name, designation, category)]
+        if shown and title and role:
+            titles = list(dict.fromkeys([title, role]))
+            out.append(dict(name_listed=shown, titles=titles, profile=name['href'],
+                            quote_parts=[shown, *titles]))
+    if out:
+        return out
+    for card in soup.select('.card-profile-horizontal'):
+        body = card.select_one(':scope > .card-body > .row > .col-md-9')
+        name = body.find('h4', recursive=False) if body else None
+        role = name.find_next_sibling('p') if name else None
+        if name is None or role is None:
+            continue
+        shown, title = [clean(x.get_text(' ', strip=True)) for x in (name, role)]
+        if shown and title and re.search(r'\bInstructor\b', title):
+            out.append(dict(name_listed=shown, titles=[title], profile=None, quote_parts=[shown, title]))
+    return out
+
+
+FORMATS['smu_rendered_faculty'] = (smu_rendered_faculty, re.compile(r'(?!)'))

@@ -59,21 +59,27 @@ url = "https://computing.smu.edu.sg/people/full-time-faculty"
   url = "computing.smu.edu.sg/people/full-time-faculty"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "smu_rendered_faculty"
   [[departments.listings]]
   slot = "Professor emeritus"
   kind = "emeritus"
   url = "computing.smu.edu.sg/people/professor-emeritus"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "smu_rendered_faculty"
+  min_entries = 1
   [[departments.listings]]
   slot = "Instructors"
   kind = "lecturer"
   url = "computing.smu.edu.sg/people/instructors"
   from = "20160101"
   to = "20261231"
-  format = ""
+  format = "smu_rendered_faculty"
+  [[departments.listing_groups]]
+  name = "SCIS full-time, emeritus and instructor faculty"
+  from = "20260101"
+  to = "20261231"
+  slots = ["Full-time faculty", "Professor emeritus", "Instructors"]
 [[affiliated_units]]
 code = "ECON"
 name = "School of Economics"
