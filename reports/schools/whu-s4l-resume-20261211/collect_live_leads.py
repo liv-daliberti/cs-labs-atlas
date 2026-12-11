@@ -18,6 +18,7 @@ import school_web as W
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--source-database', type=Path, required=True)
 parser.add_argument('--source-sha256', required=True)
+parser.add_argument('--batch', choices=['initial', 'ccf_authority'], default='initial')
 args = parser.parse_args()
 root = P.SCRATCH / 'whu-s4l-resume-20261211'
 assert args.source_database.resolve().is_relative_to(root.resolve())
@@ -34,6 +35,12 @@ leads = [
     ('syndication_authority_lead_only', 'https://news.sina.cn/2021-04-30/detail-ikmyaawc2780581.d.html?vt=4'),
     ('publication_version_question_only', 'https://cjc.ict.ac.cn/online/onlinepaper/hyx-202032575015.pdf'),
 ]
+if args.batch == 'ccf_authority':
+    leads = [
+        ('official_school_media_authority', 'https://www.whu.edu.cn/yhtd/fk.htm'),
+        ('ccf_membership_context', 'https://www.ccf.org.cn/Chapters/Working_Committees/Membership_Chapters/News/2021-09-28/761852.shtml'),
+        ('ccf_database_event_context', 'https://tc.ccf.org.cn/tcdb/zjgxxlbg/2021-12-13/751354.shtml'),
+    ]
 receipts = []
 for kind, url in leads:
     print('EXACT_LIVE_LEAD', kind, url, flush=True)
@@ -64,9 +71,21 @@ for kind, url in leads:
                     if host == 'whu.edu.cn' or host.endswith('.whu.edu.cn'):
                         links.append(dict(url=target, quote=anchor.get_text(' ', strip=True)))
                 receipt['institutional_links'] = links
+                receipt['official_source_links'] = [
+                    dict(url=urllib.parse.urljoin(url, anchor['href']), quote=anchor.get_text(' ', strip=True))
+                    for anchor in soup.select('a[href]')
+                    if (urllib.parse.urlsplit(urllib.parse.urljoin(url, anchor['href'])).hostname or '').lower()
+                    in ('yocsef.org.cn', 'www.yocsef.org.cn', 'www.ccf.org.cn', 'tc.ccf.org.cn', 'weibo.com', 'www.weibo.com')
+                ]
                 receipt['metadata'] = [dict(tag.attrs) for tag in soup.select('meta[name],meta[property]')]
     (out / 'checkpoint.json').write_text(json.dumps(receipts, ensure_ascii=False, indent=2) + '\n')
     print('LIVE_LEAD_RESULT', receipt.get('status', 'robots_or_host_disallowed'), receipt.get('sha256'), flush=True)
+    if kind == 'ccf_membership_context' and got is not None and receipt.get('status') in (404, -1):
+        # The coordinator supplied this alternate only for an ordinary missing
+        # page/transport failure after the host policy allowed the first path.
+        # Refusals, challenges or an unreadable/disallowing robots file never
+        # trigger another path on that host.
+        leads.append(('ccf_membership_alternate_after_ordinary_error', 'https://www.ccf.org.cn/Membership/Individual_member/Updates/2021-09-28/744711.shtml'))
 (out / 'receipt.json').write_text(json.dumps(dict(school='whu', snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
     private_database=str(private), source_checkpoint=str(args.source_database), source_sha256=args.source_sha256,
     receipts=receipts, archive_requests=False, canonical_writes=False, scientific_acceptance=False,
