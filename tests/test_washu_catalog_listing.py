@@ -18,6 +18,8 @@ def test_washu_catalog_coverage_requires_all_original_faculty_sections(tmp_path,
     raw_dir = tmp_path / 'listings' / 'washu' / 'raw'  # route-ok: legacy root fixture
     reviewed.mkdir(parents=True)
     raw_dir.mkdir(parents=True)
+    monkeypatch.setattr(R.P, 'reviewed_path', lambda name, key, code=None: reviewed / name)
+    (reviewed / 'bulletin-listing-sources.json').write_text(json.dumps(dict(school='washu', sources=[])))
     records = []
     with sqlite3.connect(raw_dir / 'catalog-captures.sqlite') as c:
         c.execute('create table captures(url text,year integer,status integer,sha256 text,raw_zlib blob,content_type text)')
