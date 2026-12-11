@@ -451,6 +451,7 @@ def manifest(args):
 def runtime_pins():
     paths = subprocess.check_output(['git', '-C', str(SOURCE), 'ls-files', '-z', 'tools', 'vendor', 'schools/michigan.toml',
                                      'reports/schools/michigan-stage5-close-20261209',
+                                     'reports/schools/mi-uestc-delivery-20261211/michigan-websites',
                                      'reports/schools/seu-stage5-close-20261208/positive_facts.py'], text=True).split('\0')
     paths = [p for p in paths if p and (p.endswith(('.py', '.toml', '.sh', '.slurm')))]
     return {p: sha(SOURCE / p) for p in paths}
