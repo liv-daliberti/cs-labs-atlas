@@ -10603,3 +10603,87 @@ def ucf_cs_any(h):
 
 
 FORMATS['ucf_cs_any'] = (ucf_cs_any, re.compile(r'(?!)'))
+
+
+def cispa_faculty_wp2016(h):
+    """CISPA WordPress site 2016 (cispa.saarland/about_cispa/faculty/): one block per person, the name as `strong.cispa` ('Backes, Michael'), the
+    position in the `span` that follows ('Professor (UdS-CS), Fellow (MPI-SWS)'). Research areas, the personal-webpage link and portraits are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for strong in soup.select('strong.cispa'):
+        name = clean(str(strong))
+        span = strong.find_next_sibling('span')
+        title = clean(str(span)) if span else ''
+        if not name or not title:
+            continue
+        out.append(dict(name_listed=name, titles=[title], homepage=None, division='CISPA Faculty', quote_parts=[name, title]))
+    return out
+
+
+FORMATS['cispa_faculty_wp2016'] = (cispa_faculty_wp2016, re.compile(r'(?!)'))
+
+
+def cispa_faculty_cards(h):
+    """CISPA people page 2020-08 on (cispa.de/en/people, from 2025-07 cispa.de/en/about/people): `div.people-headline` sections ('Faculty', 'Postdoc',
+    'Research Assistants', ...) each followed by `div.contact-card` cards; only the 'Faculty' section is kept. The card gives the name (`h3.contact-title`)
+    and the profile link; it carries no title, so the title is the section heading, the page's own word. E-mail icons, research-area tags and images are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('div.people-headline'):
+        title = clean(str(head.find('h3') or head))
+        if title.lower() != 'faculty':
+            continue
+        for sib in head.find_next_siblings():
+            if sib.name == 'div' and 'people-headline' in (sib.get('class') or []):
+                break
+            for card in sib.select('div.contact-card'):
+                name_el = card.select_one('.contact-title')
+                link = card.select_one('a.contact-contact[href]')
+                name = clean(str(name_el)) if name_el else ''
+                if not name:
+                    continue
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division='Faculty', quote_parts=[name, title],
+                                **({'profile': link['href']} if link else {})))
+    return out
+
+
+FORMATS['cispa_faculty_cards'] = (cispa_faculty_cards, re.compile(r'(?!)'))
+
+
+def cispa_gallery_2019(h):
+    """CISPA site 2019 to 2020-05 (cispa.saarland/people/gallery/): `h3` section headings ('Faculty', 'Research Group Leaders & Senior Researchers',
+    'Postdoctoral Researchers', 'PhD Students & Scientific Staff', ...) each followed by portrait cards (`a` with an `h5` name split by <br>); the
+    two leadership sections are kept, the title is the section heading (the cards carry none). The people database page of the same era lists everyone
+    without a section, so it is not a roster. Images and mail icons are dropped."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.find_all('h3'):
+        title = clean(str(head))
+        if title not in ('Faculty', 'Research Group Leaders & Senior Researchers'):
+            continue
+        for sib in head.find_next_siblings():
+            if sib.name == 'h3':
+                break
+            for h5 in sib.select('h5'):
+                name = clean(str(h5))
+                if not name:
+                    continue
+                link = h5.find_parent('a', href=True)
+                out.append(dict(name_listed=name, titles=[title], homepage=None, division=title, quote_parts=[name, title],
+                                **({'profile': link['href']} if link else {})))
+    return out
+
+
+FORMATS['cispa_gallery_2019'] = (cispa_gallery_2019, re.compile(r'(?!)'))
+
+
+def cispa_people_any(h):
+    """CISPA people page, every era: the 2016 faculty blocks, the 2019-2020 gallery, or the 2020-08 on contact cards."""
+    if 'class="cispa"' in h:
+        return cispa_faculty_wp2016(h)
+    if 'people-gallery' in h:
+        return cispa_gallery_2019(h)
+    return cispa_faculty_cards(h)
+
+
+FORMATS['cispa_people_any'] = (cispa_people_any, re.compile(r'(?!)'))
