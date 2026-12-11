@@ -2409,7 +2409,7 @@ def tsinghua_banded_text(h):
     def emit(text):
         if band and _TS_FACULTY_BAND.search(band) and not _TS_NOT_FACULTY.search(band):
             for n, shown in _ts_names(text):
-                out.append(dict(name_listed=n, titles=[band], profile=None, homepage=None, division=division, **({'quote_name': shown} if shown != n else {})))
+                out.append(dict(name_listed=n, titles=[band], profile=None, homepage=None, division=division, quote_parts=[shown, band], **({'quote_name': shown} if shown != n else {})))
     for line in _ts_lines(str(box)):
         for _ in range(3):
             line = re.sub(r'[（(][^（）()]*[）)]', '', line)   # remarks such as （按姓氏拼音排序） and award lists
@@ -2459,19 +2459,26 @@ def tsinghua_me_column(h):
 
 
 def tsinghua_bme_person_table(h):
-    """Tsinghua School of Medicine site 2017-2020 (www.med.tsinghua.edu.cn/Person?method=101&param=124, 生物医学工程系): `div.cont_item` with an `<h2>` series
-    (教研系列, ...), then table rows `td.title` research area + `li a[href*=perId]` names. The series is the title, the area the division."""
+    """Medicine BME roster: every faculty/staff series, with its own heading.
+
+    Research-and-teaching members sit in area tables; teaching, research and
+    technical members have sibling name lists outside those tables.
+    """
     out = []
     for item in BeautifulSoup(h, 'html.parser').select('div.content div.cont_item'):
-        series = item.find('h2')
-        series = clean(series.get_text(' ', strip=True)) if series else None
-        for tr in item.select('tr'):
-            area = tr.select_one('td.title')
-            for a in tr.select('li a[href]'):
-                name = re.sub(r'[\s　]+', '', a.get_text('', strip=True))
-                if name:
-                    out.append(dict(name_listed=name, titles=[series] if series else [], profile=a['href'], homepage=None,
-                                    division=clean(area.get_text(' ', strip=True)) if area else None))
+        heading = item.find('h2')
+        series = clean(heading.get_text('', strip=True)) if heading else None
+        for a in item.select('li a[href*="perId="]'):
+            printed = clean(a.get_text(''))
+            name = re.sub(r'[\s　]+', '', printed)
+            if not name:
+                continue
+            tr = a.find_parent('tr')
+            area = tr.select_one('td.title') if tr else None
+            titles = [series] if series else []
+            out.append(dict(name_listed=name, quote_name=printed, titles=titles,
+                            quote_parts=[printed, *titles], profile=a['href'], homepage=None,
+                            division=clean(area.get_text(' ', strip=True)) if area else None))
     return out
 
 
@@ -4143,12 +4150,15 @@ def nju_software_joomla_faculty(h):
                 heading = ' '.join(strong.get_text(' ', strip=True).split())
             continue
         for td in el.find_all('td'):
-            text = ' '.join(td.get_text(' ', strip=True).replace('\xa0', ' ').split())
+            for br in td.find_all('br'):
+                br.replace_with(' ')
+            text = ' '.join(td.get_text('').replace('\xa0', ' ').split())
             name, tags = _nju_split_name(text)
             if not name or not re.search(r'[一-鿿A-Za-z]', name):
                 continue
             a = td.find('a', href=True)
             out.append(dict(name_listed=name, quote_name=text, titles=[t for t in [heading] + tags if t],
+                            quote_parts=[text] + ([heading] if heading else []),
                             profile=a['href'].strip() if a else None, homepage=None, division=None))
     return out
 
