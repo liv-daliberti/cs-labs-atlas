@@ -122,9 +122,10 @@ school_regex = '''\buniv(?:ersity|\.)?\s+(?:of\s+)?central\s+florida\b'''
 foreign_title_exception = false
 listing_continuity = false
 
-# CS: the Department of Computer Science of the College of Engineering and Computer Science. Until the EECS era ended (about 2018, to be settled by stage 1 from archived pages) the
-# school was the combined School of Electrical Engineering and Computer Science (EECS): that combined era is FULL, so EECS listings feed this department; after the split ECE is affiliated.
-# Listing URLs are the best known at stage 0 and are NOT verified: stage 1 settles the eras with exact-URL CDX queries.
+# CS: the Department of Computer Science of the College of Engineering and Computer Science. Stage 1 (2026-12-10) corrected stage 0: the split of the former Department of Electrical
+# Engineering and Computer Science into CS and ECE happened BEFORE the window (www.eecs.ucf.edu capture 20160523: "The former UCF Department of Electrical Engineering and Computer Science
+# is now two departments"; www.cs.ucf.edu/people/index.php is already the CS department's own roster on 20160604), so there is no combined-EECS slot and no founding inside 2016-2026.
+# Listing eras from exact-URL CDX: people/index.php (to 20191111), people/all-faculty/ (20191201 to 20250501), faculty-directory/ (20250612 on).
 [[departments]]
 code = "CS"
 name = "Department of Computer Science"
@@ -133,19 +134,26 @@ title_match = 'computer\s+science|electrical\s+engineering\s+and\s+computer\s+sc
 coverage = "full"
 url = "https://www.cs.ucf.edu/people/faculty/"
   [[departments.listings]]
-  slot = "EECS faculty (combined era)"
+  slot = "CS faculty (people/index.php)"
   kind = "main"
-  url = "www.eecs.ucf.edu/faculty"
+  url = "www.cs.ucf.edu/people/index.php"
   from = "20160101"
-  to = "20181231"
-  format = ""
+  to = "20191130"
+  format = "ucf_cs_any"
   [[departments.listings]]
-  slot = "CS faculty"
+  slot = "CS faculty (all-faculty)"
   kind = "main"
-  url = "www.cs.ucf.edu/people/faculty/"
-  from = "20160101"
+  url = "www.cs.ucf.edu/people/all-faculty/"
+  from = "20191201"
+  to = "20250531"
+  format = "ucf_cs_any"
+  [[departments.listings]]
+  slot = "CS faculty (faculty-directory)"
+  kind = "main"
+  url = "www.cs.ucf.edu/faculty-directory/"
+  from = "20250601"
   to = "20261231"
-  format = ""
+  format = "ucf_cs_any"
 
 # ECE: separate department after the split: affiliated (computing as object or method), as Michigan / Stanford EE.
 [[affiliated_units]]
