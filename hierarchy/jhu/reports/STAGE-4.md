@@ -45,3 +45,9 @@ copy closes four 2018 gaps at once. The 2023 copies are browser-built (no names)
 ### Other not reachable
 - The e-catalogue.jhu.edu prefix queries returned nothing; the 2018 BME people list (bme.jhu.edu/people/faculty and complete-faculty URL
   eras) and the 2018 LCSR list have no 200 capture, so the Whiting directory was the only 2018 department-level list.
+
+## Source ladder, leftovers round (D-0143, 2026-12-11, task JHU-S4L3-1211)
+Gate 4 before: Mehran Armand [2018]. After: unchanged, still UNRESOLVED. No gap was accepted.
+- Orthopaedic Surgery research-faculty pages (hopkinsmedicine.org/orthopaedic-surgery/research/researchers): CDX 2016-2020 returns 0 captures. His BIGSS lab people page (bigss.lcsr.jhu.edu/people) is archived only 2019-08-25 and 2019-10-16. The exact Medicine profile URL has no 2018 capture.
+- APL pages: jhuapl.edu is in the charter's excluded hosts; not used. Hub appointment lists are not in the charter and showed no hit for him.
+- A different-year source cannot bridge: a 2024-25 move to the University of Arkansas is a departure after 2018, not evidence for 2018.
