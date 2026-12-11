@@ -29,6 +29,12 @@ class Pending(RuntimeError):
     pass
 
 
+class Transient(Pending):
+    def __init__(self, status):
+        super().__init__(f'HTTP {status}; index result remains unknown')
+        self.cached = False
+
+
 def authorization(school, receipt=APPROVAL):
     proof = json.loads(Path(receipt).read_text()) if Path(receipt).exists() else {}
     if proof.get('decision') != 'D-0145' or school not in proof.get('schools', []):
@@ -80,6 +86,8 @@ def serial_get(url, http=http_get):
 
 
 def valid_response(status, body):
+    if status in (500, 502, 504):
+        raise Transient(status)
     if status != 200:
         raise Pending(f'HTTP {status}; stopped, no alternate path or automatic retry')
     if W.CHALLENGE.search(body[:20000].decode('utf-8', 'replace')):
@@ -137,7 +145,11 @@ def cached_get(db, url, http=serial_get, retry_transient=False):
             message = body.decode('utf-8', 'replace').strip()
         if message.startswith('No Captures found for:'):
             return b''
-    valid_response(status, body)
+    try:
+        valid_response(status, body)
+    except Transient as exc:
+        exc.cached = row is not None
+        raise
     return body
 
 
@@ -148,8 +160,12 @@ def run(school, queries, out, approval=APPROVAL, http=serial_get, retry_transien
         db.execute('create table if not exists responses(url text primary key,fetched_at text,status int,sha256 text,raw_zlib blob,headers text)')
         robots = cached_get(db, 'https://index.commoncrawl.org/robots.txt', http, retry_transient)
         c = W.con(school)
-        found = []
-        for query in queries:
+        found, pending, new_failures = [], [], 0
+        # Spread the first bounded pass across crawl collections. A broken
+        # old collection must not be mistaken for no records in all 2018.
+        originals = list(dict.fromkeys(index_query(q)[1] for q in queries))
+        ordered = [q for original in originals for q in queries if index_query(q)[1] == original]
+        for query in ordered:
             year, original = index_query(query)
             source = original if '://' in original else 'https://' + original
             host = urllib.parse.urlsplit(source).hostname
@@ -161,11 +177,22 @@ def run(school, queries, out, approval=APPROVAL, http=serial_get, retry_transien
             if not D.decide(status, rules, source) or not D.decide(200, robots, query):
                 raise Pending('A robots group naming our crawler disallows the request')
             limited = query + '&limit=3'
-            records = query_rows(cached_get(db, limited, http, retry_transient), year, original)
+            try:
+                records = query_rows(cached_get(db, limited, http, retry_transient), year, original)
+            except Transient as exc:
+                pending.append(dict(query=limited, reason=str(exc), cached=exc.cached))
+                (out / 'index-pending.json').write_text(json.dumps(pending, indent=1) + '\n')
+                print(json.dumps(pending[-1]), flush=True)
+                new_failures += not exc.cached
+                if new_failures >= 3:
+                    raise Pending('Three new transient index failures; pause this run before querying further collections') from exc
+                continue
             entry = dict(query=limited, records=records, discovery_only=True)
             found.append(entry)
             (out / 'index-results.json').write_text(json.dumps(found, indent=1) + '\n')
             print(json.dumps(dict(original=original, crawl_year=year, records=len(records))), flush=True)
+        if pending:
+            raise Pending('Some exact index queries remain unknown; their failures were retained separately from empty results')
     return found
 
 
