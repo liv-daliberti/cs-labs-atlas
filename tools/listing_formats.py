@@ -334,6 +334,12 @@ def berkeley_eecs_directory(h):
     return out
 
 
+def _literal_named_references(h):
+    """Keep punctuation in references HTML leaves literal, e.g. &Technology;."""
+    return re.sub(r'&[A-Za-z][A-Za-z0-9]*;',
+                  lambda m: '&amp;' + m[0][1:] if H.unescape(m[0]) == m[0] else m[0], h)
+
+
 def _mit_inline_role(node):
     """Preserve real inline spacing; a closing span does not add a space."""
     for br in node.find_all('br'):
@@ -673,9 +679,7 @@ def mit_eecs_legacy_faculty(h):
     # html.parser drops the semicolon of an unknown entity such as
     # '&Technology;'. A browser and our original-source text reader retain it.
     # Escape only references HTML's own decoder leaves completely unchanged.
-    h = re.sub(r'&[A-Za-z][A-Za-z0-9]*;',
-               lambda m: '&amp;' + m[0][1:] if H.unescape(m[0]) == m[0] else m[0], h)
-    soup = BeautifulSoup(h, 'html.parser')
+    soup = BeautifulSoup(_literal_named_references(h), 'html.parser')
     out = []
     for row in soup.select('ul.faculty-list > li.views-row'):
         name_field = row.select_one('.views-field-title .card-title')
@@ -991,16 +995,17 @@ def uc_people_li(h):
 
 def uc_card(h):
     out = []
-    for p in re.split(r'<div class="card card--person[^"]*"[^>]*>', h)[1:]:
-        nm = re.search(r'<h3 class="card__title">(.*?)</h3>', p, re.S)
+    soup = BeautifulSoup(_literal_named_references(h), 'html.parser')
+    for card in soup.select('div.card.card--person'):
+        nm = card.select_one('h3.card__title')
         if not nm:
             continue
-        pos = re.search(r'<div class="card__position">(.*?)</div>', p, re.S)
-        url = re.search(r'<a class="card__url" href="([^"]+)"', p)
-        name = clean(nm.group(1))
-        titles = _ln(pos.group(1)) if pos else []
+        pos = card.select_one('div.card__position')
+        url = card.select_one('a.card__url[href]')
+        name = clean(nm.decode_contents())
+        titles = _ln(pos.decode_contents()) if pos else []
         out.append(dict(name_listed=name, titles=titles, quote_parts=[name] + titles,
-                        homepage=None, division=None, profile=url.group(1) if url else None))
+                        homepage=None, division=None, profile=url['href'] if url else None))
     return out
 
 

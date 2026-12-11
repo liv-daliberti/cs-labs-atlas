@@ -76,3 +76,11 @@ def test_chicago_missing_role_does_not_borrow_from_next_card():
             '<div class="card card--person"><h3 class="card__title">Bob Baker</h3><div class="card__position">Professor</div></div>')
     rows = F.uc_card(html)
     assert rows[0]['titles'] == [] and quote(html, rows[0]) == 'Ada Able'
+
+
+def test_chicago_last_card_does_not_borrow_a_footer_role_or_profile():
+    html = ('<div class="card card--person"><h3 class="card__title">Ada Able</h3></div>'
+            '<footer><div class="card__position">Professor</div><a class="card__url" href="unrelated">Elsewhere</a></footer>')
+    row, = F.uc_card(html)
+    assert row['titles'] == [] and row['profile'] is None
+    assert quote(html, row) == 'Ada Able'
