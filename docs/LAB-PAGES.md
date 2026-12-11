@@ -109,8 +109,18 @@ eScholarship are never fetched; no e-mail address is sent. Michigan is audited r
 | `new_arrival_no_site_yet` | none_found | joined in 2025 or later; no school lab site yet |
 | `emeritus_or_admin_no_lab` | none_found | emeritus or administrative appointment, no lab site |
 
-Classification: a page is a **lab site** when its title names a lab, laboratory, group, team or centre, or its host is a
-lab/group host, or its people page is a separate members page; otherwise it is the PI's homepage.
+Classification follows `lab_websites.site_kind`, including its 2026-11-25 personal-path precedence:
+a selected personal path (`~user`, `/people/<person>`, `/personal/`, and the other paths defined there) is the
+PI's homepage even when its source names a research group or links members. Preserve those literal group and
+member facts. For other paths, a lab/group title or own heading, actual own members, a separate own members page,
+or a dedicated school host outside the department hosts establishes a lab site. A publication title, prospective
+recruitment text, or another group's link does not establish an own roster. Classify an archived source's underlying
+site and recognize URL-encoded personal paths; retain the recorded source URL and bytes.
+
+The website register's historical `pi_homepage_only_no_lab_site` code describes the selected homepage fallback;
+it does not prove that no separate lab site exists anywhere. Its `coverage: website` describes website evidence,
+not student or publication completeness. Historical upstream audit metadata remains historical. When the selected
+source changes, preserve the old metadata as provenance and leave the new sections unaudited until their own audit.
 
 ### Students (`students.page_status`, `missing_from_build[].reason_code`)
 

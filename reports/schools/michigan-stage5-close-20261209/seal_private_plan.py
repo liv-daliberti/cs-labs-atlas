@@ -276,6 +276,16 @@ def make_plan(args):
     require(not any((op['layer'], op['before_id']) in existing for op in role_ops),
             'Source-role correction overlaps another exact source repair')
     operations.extend(role_ops)
+    website_ops, website_refs, website_cases = [], [], []
+    if getattr(args, 'website_repairs', None) or getattr(args, 'website_repairs_review', None):
+        website_helper = runpy.run_path(str(SOURCE / 'reports/schools/mi-uestc-delivery-20261211/michigan-websites/repairs.py'))
+        website_ops, website_refs, website_cases = website_helper['reviewed_repairs'](
+            getattr(args, 'website_repairs', None), getattr(args, 'website_repairs_review', None),
+            args.baseline_stores, [args.decided_by, *args.source_worker], E.find)
+    existing = {(op['layer'], op.get('before_id')) for op in operations if op.get('before_id') is not None}
+    require(not any((op['layer'], op['before_id']) in existing for op in website_ops),
+            'Website correction overlaps another exact scientific repair')
+    operations.extend(website_ops)
     workers = sorted(set(args.source_worker) | {v.get('reviewer') for v in bindings.values() if v.get('reviewer')})
     arguments = {name: str(Path(getattr(args, name)).resolve())
                  for name in ('a', 'b', 'c', 'a_source', 'intake', 'baseline_stores', 'out')}
@@ -286,6 +296,9 @@ def make_plan(args):
     if role_ops:
         arguments.update(role_repairs=str(Path(args.role_repairs).resolve()),
                          role_repairs_review=str(Path(args.role_repairs_review).resolve()))
+    if website_ops:
+        arguments.update(website_repairs=str(Path(args.website_repairs).resolve()),
+                         website_repairs_review=str(Path(args.website_repairs_review).resolve()))
     result = dict(schema_version=2, school='michigan', all84_source_cases_researched=True,
                   draft_arguments=arguments,
                   decided_by=args.decided_by, source_workers=workers,
@@ -308,6 +321,10 @@ def make_plan(args):
         result['receipts'].extend(role_refs)
         result['supplemental_role_repairs'] = dict(proposal=role_refs[0], independent_review=role_refs[1],
                                                   cases=role_cases)
+    if website_ops:
+        result['receipts'].extend(website_refs)
+        result['supplemental_website_repairs'] = dict(proposal=website_refs[0], independent_review=website_refs[1],
+                                                     cases=website_cases)
     result['scientific_operations_sha256'] = scientific_hash(result)
     return result
 
@@ -367,7 +384,9 @@ def check_approved(plan):
                                          plan['a_source'] if group == 'A' else None)
     require(approval['reviewers'] == reviewers and approval['reviewer'] == '; '.join(sorted(set(reviewers.values()))),
             'Approval reviewer mapping differs from the exact signed receipts')
-    initial = 5 + (2 if plan.get('supplemental_candidate_holds') else 0) + (2 if plan.get('supplemental_role_repairs') else 0)
+    initial = (5 + (2 if plan.get('supplemental_candidate_holds') else 0)
+               + (2 if plan.get('supplemental_role_repairs') else 0)
+               + (2 if plan.get('supplemental_website_repairs') else 0))
     require(plan['receipts'][initial:] == [refs[group] for group in ('A', 'B', 'C')], 'Approval receipt chain is not exact')
     check_ref(plan['draft_plan'])
     require(Path(plan['draft_plan']['path']).resolve() == Path(plan['draft_arguments']['out']).resolve(), 'Changed original draft reference')
@@ -566,6 +585,8 @@ def board(args):
         board['supplemental_candidate_holds'] = plan['supplemental_candidate_holds']
     if plan.get('supplemental_role_repairs'):
         board['supplemental_role_repairs'] = plan['supplemental_role_repairs']
+    if plan.get('supplemental_website_repairs'):
+        board['supplemental_website_repairs'] = plan['supplemental_website_repairs']
     write(args.out, board)
 
 
@@ -581,6 +602,8 @@ def main():
     d.add_argument('--candidate-holds-review', type=Path)
     d.add_argument('--role-repairs', type=Path)
     d.add_argument('--role-repairs-review', type=Path)
+    d.add_argument('--website-repairs', type=Path)
+    d.add_argument('--website-repairs-review', type=Path)
     for name in ('approve', 'manifest', 'board'):
         command = commands.add_parser(name)
         command.add_argument('--plan', type=Path, required=True)

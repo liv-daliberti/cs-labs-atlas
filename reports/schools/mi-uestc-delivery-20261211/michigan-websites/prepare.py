@@ -91,7 +91,7 @@ def main():
             title = ' '.join(soup.title.get_text(' ', strip=True).split()) if soup.title else ''
             headings = [' '.join(tag.get_text(' ', strip=True).split()) for tag in soup.find_all(['h1', 'h2', 'h3'])]
             links = [dict(text=tag.get_text(' ', strip=True), href=tag['href']) for tag in soup.find_all('a', href=True)
-                     if any(word in tag.get_text(' ', strip=True).lower() for word in ('people', 'members', 'team', 'alumni', 'group', 'lab'))]
+                     if any(word in tag.get_text(' ', strip=True).lower() for word in ('people', 'members', 'students', 'postdoc', 'team', 'alumni', 'group', 'lab'))]
             for tag in soup(['script', 'style', 'nav', 'footer']):
                 tag.decompose()
             text_path = originals / (row['sha256'] + '.txt')

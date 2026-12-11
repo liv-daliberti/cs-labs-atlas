@@ -1,9 +1,65 @@
 """Delivery must stop before writes on stale inputs or failed independent audits."""
 import importlib.util
+import hashlib
 import json
 from pathlib import Path
+import runpy
 
 import pytest
+
+
+def website_repair_fixture(tmp_path, extra_field=None):
+    root = Path(__file__).resolve().parents[1]
+    helper = runpy.run_path(str(root / 'reports/schools/mi-uestc-delivery-20261211/michigan-websites/repairs.py'))
+    original = tmp_path / 'original.html'
+    original.write_text('<title>Ada Lab</title><h1>Ada Lab</h1>')
+    digest = hashlib.sha256(original.read_bytes()).hexdigest()
+    before = dict(pi='Ada Example', url='https://ada.example/', sha256=digest, kind='pi_homepage',
+                  reason_code='pi_homepage_only_no_lab_site', reason='Selected homepage')
+    records = [before] + [dict(pi=f'Reason {i}', reason_code='profile_only_no_homepage') for i in range(380)]
+    rows = [(i, 0, i, None, None, record) for i, record in enumerate(records)]
+
+    def write(name, value):
+        path = tmp_path / name
+        path.write_text(json.dumps(value))
+        return helper['reference'](path)
+
+    cases = [dict(person=record['pi'], before=dict(id=i, container=0, entry_key=None, record=record),
+                  source_available=i == 0,
+                  source=dict(original=str(original)) if i == 0 else None, title='Ada Lab')
+             for i, record in enumerate(records)]
+    inventory = write('inventory.json', dict(cases=cases))
+    policy = write('policy.json', dict(verdict='pass'))
+    after = dict(before, kind='lab_site', reason_code='lab_site', reason='Captured lab/group website.',
+                 classification_source_review=dict(reviewed_by='worker', source_sha256=digest,
+                     source_url=before['url'], literal_title='Ada Lab', why='Actual lab title'))
+    if extra_field:
+        after[extra_field] = 'unreviewed scientific change'
+    proposal = write('proposal.json', dict(schema_version=1, school='michigan', source_worker='worker',
+        inventory=inventory, classification_policy_review=policy, source_cases=cases,
+        operations=[dict(layer='lab-websites.json', entry_key=None, container=0, before_id=0,
+                         before_record=before, record=after, note='Exact kind correction')]))
+    review = write('review.json', dict(verdict='pass', reviewer='independent', accepted_proposal=proposal,
+        whole_class_inventory=inventory, cases={'Ada Example': dict(verdict='pass')}))
+    return helper['reviewed_repairs'], proposal, review, rows, original
+
+
+@pytest.mark.parametrize('field', ['url', 'pi', 'orcid', 'students'])
+def test_website_kind_review_cannot_authorize_unrelated_scientific_changes(tmp_path, field):
+    check, proposal, review, rows, _ = website_repair_fixture(tmp_path, field)
+    with pytest.raises(ValueError, match='changed ownership, URL, source, coverage, member or paper facts'):
+        check(proposal['path'], review['path'], None, ['worker'], lambda *a, **kw: rows)
+
+
+def test_website_review_requires_all_prior_rows_and_original_bytes(tmp_path):
+    check, proposal, review, rows, original = website_repair_fixture(tmp_path)
+    operations, _, _ = check(proposal['path'], review['path'], None, ['worker'], lambda *a, **kw: rows)
+    assert len(operations) == 1
+    with pytest.raises(ValueError, match='complete existing register'):
+        check(proposal['path'], review['path'], None, ['worker'], lambda *a, **kw: rows[:-1])
+    original.write_text('changed source after independent review')
+    with pytest.raises(ValueError, match='Original website bytes changed'):
+        check(proposal['path'], review['path'], None, ['worker'], lambda *a, **kw: rows)
 
 
 @pytest.fixture
