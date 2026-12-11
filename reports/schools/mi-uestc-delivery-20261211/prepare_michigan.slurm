@@ -9,5 +9,6 @@
 #SBATCH --time=00:20:00
 set -euo pipefail
 . "${CS_ATLAS_CODE:?}/paths.sh"
+export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/mi-uestc-delivery-20261211/job-code-${SLURM_JOB_ID}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
 "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/../reports/schools/mi-uestc-delivery-20261211/prepare_michigan.py" "$@"
