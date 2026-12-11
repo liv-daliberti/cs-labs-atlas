@@ -5075,7 +5075,9 @@ def cas_text_names(h):
     title = _cas_rank_title(soup)
     out = []
     for para in body.find_all('p'):
-        text = para.get_text(' ')
+        # Inline font/span boundaries do not print an extra space. Preserve
+        # the actual no-break spaces that separate names and name characters.
+        text = para.get_text('')
         if '排名不分先后' in text or not text.strip():
             continue
         pieces = [p.strip() for p in _CAS_SPACE.split(text) if p.strip()]

@@ -44,6 +44,14 @@ def test_cas_missing_visible_role_cannot_make_quote():
     assert quote(html, row) is None
 
 
+def test_iscas_inline_font_does_not_insert_a_space_inside_name():
+    html = ('<div class="wrap-main"><h2>研究员（正高级工程师）</h2></div>'
+            '<div id="xlmain"><div class="text"><p>柳<font>欣欣</font>\xa0王\xa0 青</p></div></div>')
+    rows = F.cas_text_names(html)
+    assert [r['name_listed'] for r in rows] == ['柳欣欣', '王青']
+    assert [quote(html, r) for r in rows] == ['柳欣欣 [...] 研究员（正高级工程师）', '王 青 [...] 研究员（正高级工程师）']
+
+
 def test_cas_supervisor_kind_stays_with_own_paragraph():
     html = '<div id="xlmain"><p><strong>研究室</strong></p><p>博导：陈恺、王青（共2人）</p><p>硕导：李昂生（共1人）</p></div>'
     rows = F.cas_iie_supervisors(html)
