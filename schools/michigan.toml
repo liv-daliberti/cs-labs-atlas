@@ -393,13 +393,13 @@ probe = "https://web.eecs.umich.edu/"
 host = "api.openalex.org"
 use = "live"
 purpose = "the institution sweep and author lookups (key from ~/.config/cs-atlas/openalex.env)"
-probe = ""
+probe = "https://api.openalex.org/institutions/I27837315"
 
 [[hosts]]
 host = "api.ror.org"
 use = "live"
 purpose = "ROR relationships (stage 0)"
-probe = ""
+probe = "https://api.ror.org/v2/organizations/00jmfr291"
 
 [collector]
 # 2026-11-10 (owner): discovery channels re-enabled for every loop. wayback_acm stays OFF (and WAYBACK_HOLD=1 in the loop scripts) while Wayback listing captures run; CORE is allowed everywhere (DECISIONS 2026-11-15): core and core_bulk added to the list 2026-11-16.

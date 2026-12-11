@@ -394,11 +394,13 @@ probe = "https://knowledge.uchicago.edu/"
 
 [[hosts]]
 host = "api.openalex.org"
+probe = "https://api.openalex.org/institutions/I40347166"
 use = "live"
 purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
 
 [[hosts]]
 host = "api.ror.org"
+probe = "https://api.ror.org/v2/organizations/024mw5h28"
 use = "live"
 purpose = "ROR verification"
 
