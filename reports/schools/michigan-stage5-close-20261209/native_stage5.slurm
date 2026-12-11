@@ -10,5 +10,5 @@ set -euo pipefail
 . "${ATLAS_TASK_SOURCE_ROOT:-${SLURM_SUBMIT_DIR:?Submit from the committed worktree}}/paths.sh"
 export SNAPSHOT_DIR="$CS_ATLAS_SCRATCH/michigan-stage5-close-20261209/job-code-${SLURM_JOB_ID}"
 . "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
-trap snapshot_remove EXIT
+# Mechanical claim verification reopens producer paths; retain this exact snapshot.
 "$CS_ATLAS_PY" -I -u "$CS_ATLAS_TOOLS/../reports/schools/michigan-stage5-close-20261209/native_stage5.py"

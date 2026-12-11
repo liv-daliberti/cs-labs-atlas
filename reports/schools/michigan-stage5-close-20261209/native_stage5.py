@@ -108,9 +108,15 @@ for folder in {O.out_part(overlay, key, 'reviewed', layout=O.layout_of()), P.dat
     shutil.rmtree(folder)
     frozen.rename(folder)
 E.sync(key, overlay, stores)
+if E.shared_of(key) == 'store':
+    E.sync_shared(key, overlay, stores)
 assert not E.check_view(key, root=overlay, stores_dir=stores), 'Private export must match its store'
 for name, expected in board['private_reviewed_sha256'].items():
     assert sha(P.reviewed_path(name, key, code=overlay)) == expected, name
+reviewed_paths = [P.reviewed_path(name, key, code=overlay) for name in board['private_reviewed_sha256']]
+reviewed_paths += [P.data(name, root=overlay) for name in E.shared_texts(key, overlay, stores)]
+assert all(overlay.resolve() in path.resolve().parents and not path.is_symlink() for path in reviewed_paths)
+private_reviewed_inputs = {str(path): sha(path) for path in reviewed_paths}
 for label in ('persons', 'pages'):
     ref = cache_receipt['prepared_outputs'][label]
     assert sha(ref['path']) == ref['sha256']
@@ -138,6 +144,7 @@ for tool in ('census_build.py', 'home_departments_school.py'):
 write('input-seal.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], canonical_inputs=before,
                             private_store=store_ref, private_cache_receipt=cache, cache_verification=cache_verification,
                             private_reviewed_sha256=board['private_reviewed_sha256'], overlay=str(overlay),
+                            consumed_private_reviewed_sha256=private_reviewed_inputs,
                             canonical_output_preimages=preimages, repair_board_sha256=sha(board_path),
                             consumed_raw_inputs_sha256=sha(out / 'consumed-raw-inputs.json'),
                             baseline_fact_counts={k: len(v) for k, v in baseline.items()},
@@ -155,6 +162,7 @@ after = state()
 assert sealer['raw_inputs'](overlay, cache_receipt['prepared_outputs']) == consumed_raw_before, 'Consumed private raw inputs changed during native build'
 changed = [p for p in before if before[p] != after[p]]
 assert sha(store_ref['path']) == store_ref['sha256'], 'Private source store changed during build'
+assert {str(path): sha(path) for path in reviewed_paths} == private_reviewed_inputs, 'Consumed private reviewed inputs changed during native build'
 write('output-receipt.json', dict(school=key, code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],
                                  canonical_unchanged=not changed, changed_inputs=changed,
                                  all_admitted_facts_preserved=not missing, canonical_promotion=False,
