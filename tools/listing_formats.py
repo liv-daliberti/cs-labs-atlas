@@ -9758,19 +9758,20 @@ def ncsu_iaa_staff_table(h):
     photo are never read; rows whose dd has no title line are dropped."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
-    for dd in soup.select('table dl dd'):
+    cells = soup.select('table dl dd') or [td for td in soup.select('table td') if td.find('strong') is not None]   # 2025-: plain cell, no dl/dd
+    for dd in cells:
         strong = dd.find('strong')
         if strong is None:
             continue
         name = _ncsu_text(strong)
-        title = ' '.join(' '.join(t for t in dd.stripped_strings if t != strong.get_text(' ', strip=True)).split())
+        title = ' '.join(' '.join(t for t in dd.stripped_strings if t != strong.get_text(' ', strip=True) and t != 'Email').split())
         if not name or not title:
             continue
         out.append(dict(name_listed=name, titles=[title], homepage=None, profile=None, division=None, quote_parts=[name, title]))
     return out
 
 
-FORMATS['ncsu_iaa_staff_table'] = (ncsu_iaa_staff_table, re.compile(r'<dd>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
+FORMATS['ncsu_iaa_staff_table'] = (ncsu_iaa_staff_table, re.compile(r'<(?:dd|td[^>]*)>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
 
 
 def ncsu_stat_any(h):
@@ -9802,7 +9803,7 @@ def ncsu_iaa_any(h):
     return ncsu_iaa_staff_table(h)
 
 
-FORMATS['ncsu_iaa_any'] = (ncsu_iaa_any, re.compile(r'class="person-card"|<dd>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
+FORMATS['ncsu_iaa_any'] = (ncsu_iaa_any, re.compile(r'class="person-card"|<(?:dd|td[^>]*)>(?:<a [^>]*>)?<strong>[^<]+</strong>(?:</a>)?<br\s*/?>'))
 
 
 def ncsu_cs_category_table(h):

@@ -152,3 +152,11 @@ def test_catalog_faculty_uses_group_heading_when_no_title_and_keeps_one_row_per_
     assert by['Tiffany M. Barnes']['titles'] == ['Distinguished Professors']
     assert by['Georgios N. Rouskas']['titles'] == ['Interim Department Head and Alumni Distinguished Graduate Professor']
     assert by['Min Chi']['titles'] == ['Full Professor'] and F.ncsu_catalog_faculty('<p>none</p>') == []
+
+
+IAA_2025 = '<table><tbody><tr><td><img/></td><td style="padding-left: 24px;"><strong>Dr. Bill Rand</strong><br /> Goodnight Executive Director<br /> <a href="mailto:person@ncsu.edu">Email</a></td></tr><tr><td></td><td><a href="https://youtu.be/x" target="_blank"><strong>Dr. Christopher Healey</strong></a><br /> Goodnight Distinguished Professor<br /> <a href="mailto:person@ncsu.edu">Email</a></td></tr></tbody></table>'
+
+
+def test_iaa_plain_cell_table_2025_drops_email_link_text():
+    rows = F.ncsu_iaa_any(IAA_2025)
+    assert _names(rows) == ['Dr. Bill Rand', 'Dr. Christopher Healey'] and _titles(rows) == ['Goodnight Executive Director', 'Goodnight Distinguished Professor']
