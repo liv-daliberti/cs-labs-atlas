@@ -89,3 +89,31 @@ def test_transient_retry_is_explicit_delayed_and_preserves_the_old_receipt():
     assert C.cached_get(db, QUERY, recovered, retry_transient=True) == b''
     assert len(calls) == 1
     assert db.execute('select status from response_history').fetchone()[0] == 504
+
+
+def test_run_resumes_past_cached_unknown_collections_without_repeating_them(tmp_path, monkeypatch):
+    approval = tmp_path / 'approval.json'
+    approval.write_text(json.dumps(dict(decision='D-0145', schools=['cmu'])))
+    monkeypatch.setattr(C.W, 'con', lambda key: None)
+    monkeypatch.setattr(C.W, 'robots_row', lambda c, host: (200, 'User-agent: *\nAllow: /'))
+    monkeypatch.setattr(C.S, 'get', lambda key: dict(web=dict(domains=['cmu.edu'])))
+    monkeypatch.setattr(C.S, 'host_use', lambda key, host: 'live')
+    queries = [QUERY.replace('2018-22', '2018-' + week) for week in ['05', '09', '13', '17']]
+    calls = []
+    def unavailable(url):
+        calls.append(url)
+        return (200, {}, b'User-agent: *\nDisallow: /') if url.endswith('robots.txt') else (504, {}, b'timeout')
+    out = tmp_path / 'results'
+    with pytest.raises(C.Pending, match='Three new'):
+        C.run('cmu', queries, out, approval, unavailable)
+    assert len(calls) == 4  # robots plus three bounded queries
+    calls.clear()
+    row = dict(timestamp='20180401010203', status='200', url='https://csd.cs.cmu.edu/directory/faculty')
+    def available(url):
+        calls.append(url)
+        return 200, {}, json.dumps(row).encode()
+    with pytest.raises(C.Pending, match='remain unknown'):
+        C.run('cmu', queries, out, approval, available)
+    assert calls == [queries[-1] + '&limit=3']
+    saved = json.loads((out / 'index-results.json').read_text())
+    assert saved[0]['records'] == [row] and saved[0]['discovery_only']
