@@ -20,3 +20,16 @@ Still UNRESOLVED (14 WICT PIs, year 2018): 肖建国 彭宇新 郭宗明 陈晓�
 Step 1: no 2018 capture of the WICT team list (CDX: 2016-10, 2017-09, then 2019-01). Step 2: the 2018-08-22 home page links the
 list only as /index.php?s=/Home/Team/lists.html, which has 0 CDX rows. Steps 3-4: no dated source stored.
 Not tried: graduate supervisor lists and catalogs outside the stores.
+
+## Source ladder round 2 (D-0143, D-0151, 2026-12-11)
+
+Gate 4 open: 14 before, 12 after (all WICT, year 2018).
+
+Closed by own-page dated career spans with rank (kind `profile_career_span`, D-0151), reviewed periods:
+- 彭宇新 (`https://mipl.pku.edu.cn/pengyuxin/`): "2010年8月-2017年8月任北京大学教授，2017年9月至今任北京大学二级教授".
+- 连宙辉 (`https://wict.pku.edu.cn/zlian/`): "08/2015~01/2026, Associate Professor, Wangxuan Institute of Computer Technology, Peking University".
+Both pages were stored by the kit on 2026-12-11 and name the school but, for 彭宇新, not the institute; his WICT listings before and after 2018 make the department the same (D-0151).
+
+Tried and not usable: 刘家瑛's own page (`39.96.165.147/people/liujiaying_profile.html`, "Associate Professor ... 08/2012 - 07/2025") is stored only in the labpage store and the host is an IP with a self-signed certificate (robots fetch fails), so the kit refuses it; 胡玮's page has only "04/24/2017: Join Peking University as Assistant Professor" (no span, not usable); `wict.pku.edu.cn/{liujiaying,muyadong}/` are 404; web searches for the other homepages found nothing.
+Graduate supervisor lists and the CS school's 2018 list: no 2018 capture of a list naming WICT PIs in the stores.
+Wayback CDX prefix queries for www.icst.pku.edu.cn/team/ and /xztd/ in 2018 were sent through the kit but the archive answered only 503 back-offs; stopped, nothing fetched. Still to try: those two queries (per-person pages content_NNN.htm may have 2018 captures).
