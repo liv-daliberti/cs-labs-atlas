@@ -6,6 +6,10 @@ import os
 from pathlib import Path
 import runpy
 import sqlite3
+import urllib.parse
+import zlib
+
+from bs4 import BeautifulSoup
 
 runpy.run_path(str(Path(os.environ['CS_ATLAS_TOOLS']) / 'school_web.py'), run_name='trusted_school_web_bootstrap')
 import atlas_paths as P
@@ -28,12 +32,39 @@ def main(args):
     # source links. Prefix matching includes differently ordered/encoded query
     # parameters, which exact rank-specific CDX queries may not discover.
     url = 'http://cs.whu.edu.cn/teacher.aspx'
+    primary_parent = None
+    if args.kind == 'faculty_portal':
+        parent_db = P.data('school-captures.sqlite', 'whu', root=P.SCRATCH / 'top25-labs-20261107', layout='split')
+        parent_sha = '7f774d70914b97444b625626ae4eebb1a1c7384446b5e744ae90395d50fe3fa4'
+        with sqlite3.connect(parent_db.resolve().as_uri() + '?mode=ro', uri=True) as parent:
+            parent_url, fetched_at, status, raw = parent.execute(
+                'select url,fetched_at,status,raw_zlib from live where sha256=?', (parent_sha,)).fetchone()
+        body = zlib.decompress(raw)
+        assert status == 200 and hashlib.sha256(body).hexdigest() == parent_sha
+        soup = BeautifulSoup(body, 'html.parser')
+        title = soup.title.get_text(' ', strip=True)
+        assert title == '计算机学院教师列表-武汉大学教师主页中文综合门户'
+        parsed = urllib.parse.urlsplit(parent_url)
+        assert parsed.hostname == 'jszy.whu.edu.cn' and parsed.path == '/xyjslb.jsp'
+        assert urllib.parse.parse_qs(parsed.query)['id'] == ['2012']
+        parent_file = out / (parent_sha + '.raw')
+        parent_file.write_bytes(body)
+        primary_parent = dict(url=parent_url, source_db=str(parent_db), sha256=parent_sha,
+                              fetched_at=fetched_at, subject_title=title, source_file=str(parent_file))
+        url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, '', ''))
     print('BOUNDED_PREFIX_CDX', url, '2021', flush=True)
     rows = W.cdx_rows(db, url, exact=False, frm='2021', to='2021')
+    relevant = rows
+    if args.kind == 'faculty_portal':
+        relevant = [row for row in rows if urllib.parse.parse_qs(
+            urllib.parse.urlsplit(row['original']).query).get('id') == ['2012']]
     result = dict(school='whu', source_checkpoint=str(source), source_sha256=args.source_sha256,
                   snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], private_database=str(private),
                   query=dict(url=url, exact=False, frm='2021', to='2021'),
-                  rows=rows, count=len(rows), canonical_writes=False, scientific_acceptance=False,
+                  source_kind=args.kind, primary_parent=primary_parent,
+                  rows=rows, count=len(rows), relevant_rows=relevant, relevant_count=len(relevant),
+                  response_may_be_truncated=len(rows) >= 30000,
+                  canonical_writes=False, scientific_acceptance=False,
                   limitations='Discovery only. Every proposed appointment still requires original body, actual date and independent review.')
     (out / 'receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print('PRIVATE_DISCOVERY_FINISHED', out, len(rows), flush=True)
@@ -43,4 +74,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-database', type=Path, required=True)
     parser.add_argument('--source-sha256', required=True)
+    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal'], default='legacy_roster')
     main(parser.parse_args())
