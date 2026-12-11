@@ -10750,12 +10750,12 @@ FORMATS['monash_az_staff'] = (monash_az_staff, re.compile(r'<h1>A-Z research sta
 
 def monash_pure_persons(h):
     """Monash research portal (research.monash.edu/en/organisations/faculty-of-information-technology/persons/, Pure; 50 per page, '1 - 50 out of N', ?page=K for the
-    rest): li.grid-result-item, h3.title link = name, ul.relations.organisations li = unit link plus span.minor.dimmed ' - Senior Lecturer' (the page's own title, one per
+    rest): li (2021-) or div (2019) .grid-result-item, h3 (2019: h2).title link = name, ul.relations.organisations li = unit link plus span.minor.dimmed ' - Senior Lecturer' (the page's own title, one per
     unit line). All printed unit titles are kept; the first unit is `division`. E-mail items, photos and metrics are never read."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
-    for li in soup.select('li.grid-result-item'):
-        a = li.select_one('h3.title a')
+    for li in soup.select('.grid-result-item'):
+        a = li.select_one('h2.title a, h3.title a')
         if a is None:
             continue
         name = clean(str(a))
@@ -10768,6 +10768,10 @@ def monash_pure_persons(h):
             t = re.sub(r'^[\s\-\u2013]+', '', clean(str(t))) if t else ''
             if t and t not in titles:
                 titles.append(t)
+        kind = li.select_one('p.type')
+        if not titles and kind is not None:
+            kind = re.sub(r'^Person:\s*', '', clean(str(kind)))   # 2019 pages print no unit title, only the person type ('Research')
+            titles = [kind] if kind else []
         if name:
             out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=division))
     return out

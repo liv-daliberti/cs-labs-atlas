@@ -1,5 +1,5 @@
 """Monash Faculty of IT listing formats. Fixtures are cards and rows cut from real stored Wayback captures (images removed): www.monash.edu/it/our-research/find-a-researcher 20161209,
-/it/research/find-a-researcher 20200406 and 20220509, /it/our-research/A-Z-research-staff 20170428 and 20190415, research.monash.edu/en/organisations/faculty-of-information-technology/persons 20210419 (e-mail items and photos removed)."""
+/it/research/find-a-researcher 20200406 and 20220509, /it/our-research/A-Z-research-staff 20170428 and 20190415, research.monash.edu/en/organisations/faculty-of-information-technology/persons 20190719 and 20210419 (e-mail items and photos removed)."""
 import importlib.util
 from pathlib import Path
 
@@ -66,3 +66,12 @@ def test_pure_persons_is_paged_with_page_links():
     assert F.is_paged(PURE_2021)
     links = F.page_links(PURE_2021, 'https://research.monash.edu/en/organisations/faculty-of-information-technology/persons/')
     assert sorted(links) == [1, 2, 3]
+
+
+PURE_2019 = '<div class="grid-result-item grid-result-item-0"> <div class="rendering rendering_person rendering_short rendering_person_short"><h2 class="title"><a rel="Person" href="https://research.monash.edu/en/persons/zahraa-abdallah" class="link person"><span>Zahraa Abdallah</span></a></h2><ul class="relations organisations"><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/ctr-for-data-science" class="link organisation"><span>Ctr for Data Science</span></a></li></ul><p class="type"><span class="family">Person: </span>Research</p></div> </div><div class="grid-result-item grid-result-item-3"> <div class="rendering rendering_person rendering_short rendering_person_short"><h2 class="title"><a rel="Person" href="https://research.monash.edu/en/persons/david-albrecht" class="link person"><span>David Albrecht</span></a></h2><ul class="relations organisations"><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/data-science-ai" class="link organisation"><span>Data Science &amp; AI</span></a><span class="minor dimmed"> - Senior Lecturer</span></li><li><a rel="Organisation" href="https://research.monash.edu/en/organisations/ctr-for-data-science" class="link organisation"><span>Ctr for Data Science</span></a></li></ul><p class="type"><span class="family">Person: </span>Academic, Research</p></div> </div>'
+
+
+def test_pure_persons_2019_div_items_without_unit_title():
+    got = F.monash_pure_persons('<div class="grid-results">' + PURE_2019 + '</div>')
+    assert len(got) == 2 and got[0]['name_listed'] == 'Zahraa Abdallah'
+    assert got[0]['titles'] == ['Research'] and got[0]['division'] == 'Ctr for Data Science'
