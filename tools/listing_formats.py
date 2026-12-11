@@ -1787,7 +1787,7 @@ def zju_cad_fixed_researchers(h):
             continue
         name = re.sub(r'\s+', '', m.group(1))
         if 1 < len(name) <= 4:
-            out.append(dict(name_listed=name, quote_name=printed.split(m.group(2))[0].strip() + ' ' + m.group(2), titles=[m.group(2)], profile=None, homepage=None,
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed], titles=[m.group(2)], profile=None, homepage=None,
                             division='实验室固定研究人员'))
     return out
 
@@ -5054,7 +5054,8 @@ def cas_thumbs(h):
         link = card.select_one('h5 a[href]')
         name = ''.join(link.get_text('', strip=True).split()) if link else ''
         if name and title:
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+            printed = ' '.join(link.get_text(' ', strip=True).split())
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=link['href']))
     return out
 
 
@@ -5081,11 +5082,13 @@ def cas_text_names(h):
         i = 0
         while i < len(pieces):
             piece = pieces[i]
+            printed = ' '.join(piece.split())
             if re.fullmatch(r'[一-鿿]', piece) and i + 1 < len(pieces) and re.fullmatch(r'[一-鿿]', pieces[i + 1]):
+                printed = piece + ' ' + pieces[i + 1]
                 piece, i = piece + pieces[i + 1], i + 1
             i += 1
             if re.search(r'[一-鿿]{2,4}|[A-Za-z]', piece) and title:
-                out.append(dict(name_listed=' '.join(piece.split()), titles=[title], homepage=None, division=None, profile=None))
+                out.append(dict(name_listed=' '.join(piece.split()), quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=None))
     return out
 
 
@@ -5097,13 +5100,14 @@ def cas_td_names(h):
     title = _cas_rank_title(soup)
     out = []
     for cell in (body.find_all('td') if body else []):
-        name = ' '.join(_CAS_SPACE.sub(' ', cell.get_text(' ')).split())
+        printed = ' '.join(_CAS_SPACE.sub(' ', cell.get_text(' ')).split())
+        name = printed
         if re.fullmatch(r'[一-鿿](?: ?[一-鿿]){1,3}', name):
             name = name.replace(' ', '')
         elif not re.fullmatch(r"[A-Za-z][A-Za-z .'-]{3,40}", name):
             continue
         if title:
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=None))
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=None))
     return out
 
 
@@ -5123,7 +5127,8 @@ def cas_sourcedb_cards(h):
     for link in soup.find_all('a', href=re.compile(r'sourcedb\.ia\.cas\.cn/cn/iaexpert/')):
         name = ''.join(link.get_text('', strip=True).split())
         if title and re.fullmatch(r'[一-鿿]{2,4}', name):
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+            printed = ' '.join(link.get_text(' ', strip=True).split())
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=link['href']))
     return out
 
 
@@ -5137,7 +5142,8 @@ def cas_ict_table(h):
         name = ''.join(link.get_text('', strip=True).split())
         if name and title and link['href'] not in seen:
             seen.add(link['href'])
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+            printed = ' '.join(link.get_text(' ', strip=True).split())
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=link['href']))
     return out
 
 
@@ -5150,7 +5156,8 @@ def cas_ict_avatars(h):
         for link in card.select('a[href]'):
             name = ''.join(link.get_text('', strip=True).split())
             if name and title:
-                out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+                printed = ' '.join(link.get_text(' ', strip=True).split())
+                out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=link['href']))
                 break
     return out
 
@@ -5164,7 +5171,8 @@ def cas_name_cards(h):
         node = link.select_one('div.name')
         name = ''.join((node.get_text('', strip=True) if node else link.get('title', '')).split())
         if name and title:
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=link['href']))
+            printed = ' '.join((node.get_text(' ', strip=True) if node else link.get('title', '')).split())
+            out.append(dict(name_listed=name, quote_name=printed, quote_parts=[printed, title], titles=[title], homepage=None, division=None, profile=link['href']))
     return out
 
 
@@ -5205,7 +5213,7 @@ def cas_ucas_joomla(h):
             if text.startswith('Post:'):
                 post = text[5:].strip()
         if name:
-            out.append(dict(name_listed=name, titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
+            out.append(dict(name_listed=name, quote_parts=[name] + ([post] if post else []), titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
     return out
 
 
@@ -5229,7 +5237,7 @@ def cas_iie_supervisors(h):
         names = re.sub(r'[（(][^）)]*人[）)]\s*$', '', m.group(2))
         for name in re.split(r'[、,，;；]', names):
             if re.fullmatch(r'[一-鿿·]{2,5}', name):
-                out.append(dict(name_listed=name, titles=[m.group(1)], homepage=None, division=room, profile=None))
+                out.append(dict(name_listed=name, quote_parts=[name, m.group(1)], titles=[m.group(1)], homepage=None, division=room, profile=None))
     return out
 
 
@@ -5251,7 +5259,8 @@ def cas_iie_supervisor_table(h):
             continue
         name = cells[0].replace(' ', '')
         if re.fullmatch(r'[一-鿿·]{2,5}', name):
-            out.append(dict(name_listed=name, titles=[t for t in cells[1:3] if t], homepage=None, division=room, profile=None))
+            titles = [t for t in cells[1:3] if t]
+            out.append(dict(name_listed=name, quote_name=cells[0], quote_parts=[cells[0]] + titles, titles=titles, homepage=None, division=room, profile=None))
     return out
 
 
