@@ -1,12 +1,12 @@
 # WHU stage 4 source repair — 2026-12-11
 
-Stage 4 remains **FAIL**. The first independently reviewed source class closes
-118 of 198 missing PI-years and 49 of 109 unresolved people. A fresh private
+Stage 4 remains **FAIL**. Two independently reviewed source classes close
+131 of 198 missing PI-years and 58 of 109 unresolved people. The latest private
 gate, reading this branch's reviewed JSON against the unchanged 233 native PIs,
-reports 114 contiguous-listing cases, 59 period cases, and 60 unresolved people
-with 80 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
+reports 123 contiguous-listing cases, 59 period cases, and 51 unresolved people
+with 67 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
 
-The change adds only finite `gap_year_evidence` and corresponding `gap_ladder`
+The first class adds only finite `gap_year_evidence` and corresponding `gap_ladder`
 entries to 82 existing census override records. Original `unproven_years` and
 `why_unproven` observations remain, as do every prior period, identity, alias,
 student and paper decision. No appointment interval is inferred from adjacent
@@ -47,5 +47,23 @@ original logs, all successful originals, partial receipts, failed attempts and
 the checkpoint databases remain private and intact. A bounded 2021 roster-prefix
 CDX query takes priority over further equivalent professor-table copies. Existing
 retained career/profile/publication originals are searched before new fetches.
+
+The second class adds 13 independently reviewed finite facts to nine existing
+records: eight explicit ranked career statements and the literal January 2022
+professor row for 谢榕. Its exact operation proposal is
+`scratch/whu-s4l-resume-20261211/phase2-operations-proposal-v1.json`
+(SHA-256 `3b7e284f3a330144c8f8d5fb9308baeb5511977f1280ad37f11a0fdf8b322e77`),
+approved by
+`scratch/og40-completion-20261211/whu-independent-phase2-ops-v1/REVIEW.json`
+(SHA-256 `6340f86f7b69ac64fea6840a5b6c230ad9a35ef9f8ce97e3601d94f7ef9ca9fa`).
+All 118 prior facts and all other fields remain. Its fresh result is
+`scratch/whu-s4l-resume-20261211/phase2-g4.txt`: **FAIL, 51 unresolved**.
+The exact remaining list is `reports/schools/whu-s4l-resume-20261211/remaining-phase2.json`.
+The after-image SHA-256 is
+`e0270895098dfd1545ea4fcef8cd6f53cead52bf5c2e228cbebc899891e38398`.
+
+The original histories for 宋伟 and 朱荣 with unallocated mixed ranks have been
+read and retained as unsuccessful attempts; they receive zero new year credit
+under D-0151. No historical rank transition is invented.
 
 Only the worker branch has changed. This report grants no canonical promotion.
