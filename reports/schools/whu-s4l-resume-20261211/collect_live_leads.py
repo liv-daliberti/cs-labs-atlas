@@ -18,7 +18,7 @@ import school_web as W
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--source-database', type=Path, required=True)
 parser.add_argument('--source-sha256', required=True)
-parser.add_argument('--batch', choices=['initial', 'ccf_authority'], default='initial')
+parser.add_argument('--batch', choices=['initial', 'ccf_authority', 'yocsef_canonical'], default='initial')
 args = parser.parse_args()
 root = P.SCRATCH / 'whu-s4l-resume-20261211'
 assert args.source_database.resolve().is_relative_to(root.resolve())
@@ -41,6 +41,16 @@ if args.batch == 'ccf_authority':
         ('ccf_membership_context', 'https://www.ccf.org.cn/Chapters/Working_Committees/Membership_Chapters/News/2021-09-28/761852.shtml'),
         ('ccf_database_event_context', 'https://tc.ccf.org.cn/tcdb/zjgxxlbg/2021-12-13/751354.shtml'),
     ]
+if args.batch == 'yocsef_canonical':
+    # The actual retained CCF primary page points to this canonical YOCSEF
+    # namespace. The legacy report path is coordinator supplied. This is a
+    # locator probe, never a content/year assumption or an access-bar bypass.
+    parent_url = 'https://www.ccf.org.cn/Chapters/Working_Committees/Membership_Chapters/News/2021-09-28/761852.shtml'
+    status, raw = db.execute('select status,raw_zlib from live where url=?', (parent_url,)).fetchone()
+    assert status == 200
+    parent = BeautifulSoup(zlib.decompress(raw), 'html.parser')
+    assert any(a['href'] == 'https://www.ccf.org.cn/YOCSEF/' and a.get_text(' ', strip=True) == 'YOCSEF' for a in parent.select('a[href]'))
+    leads = [('official_canonical_organizer_report', 'https://www.ccf.org.cn/YOCSEF/Branches/Wuhan/News/lt/2021-09-27/744664.shtml')]
 receipts = []
 for kind, url in leads:
     print('EXACT_LIVE_LEAD', kind, url, flush=True)

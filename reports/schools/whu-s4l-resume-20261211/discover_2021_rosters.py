@@ -34,6 +34,20 @@ def main(args):
     url = 'http://cs.whu.edu.cn/teacher.aspx'
     primary_parent = None
     exact = False
+    frm, to = '2021', '2021'
+    if args.kind == 'historical_teacher_index':
+        parent_file = root / '02aa04fe8f2ab6cbd1f428110c0d92952c644e5db634a7e3b4417b7407798349.raw'
+        assert hashlib.sha256(parent_file.read_bytes()).hexdigest() == parent_file.stem
+        soup = BeautifulSoup(parent_file.read_bytes(), 'html.parser')
+        anchor = next(a for a in soup.select('a[href]') if a.get_text(' ', strip=True) == '教师索引')
+        target = urllib.parse.urljoin('http://jszy.whu.edu.cn/', anchor['href'])
+        parsed = urllib.parse.urlsplit(target)
+        assert parsed.path == '/jssy.jsp'
+        url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, '', ''))
+        frm, to = '2019', '2021'
+        primary_parent = dict(source_file=str(parent_file), sha256=parent_file.stem,
+                              observed='20210615202904', source_url='http://jszy.whu.edu.cn/xyjslb.jsp?urltype=tsites.CollegeTeacherList&wbtreeid=1006&st=0&id=2076&lang=zh_CN',
+                              literal_anchor='教师索引', href=anchor['href'], discovery_only=True)
     if args.kind == 'database_course_team':
         url = 'https://db.whu.edu.cn/e8_af_be_e7_a8_8b_e7_bb_84_e6_88_90_e5_91_98.html'
         exact = True
@@ -57,15 +71,15 @@ def main(args):
         primary_parent = dict(url=parent_url, source_db=str(parent_db), sha256=parent_sha,
                               fetched_at=fetched_at, subject_title=title, source_file=str(parent_file))
         url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, '', ''))
-    print('BOUNDED_CDX', url, '2021', 'exact=' + str(exact), flush=True)
-    rows = W.cdx_rows(db, url, exact=exact, frm='2021', to='2021')
+    print('BOUNDED_CDX', url, frm + '..' + to, 'exact=' + str(exact), flush=True)
+    rows = W.cdx_rows(db, url, exact=exact, frm=frm, to=to)
     relevant = rows
     if args.kind == 'faculty_portal':
         relevant = [row for row in rows if urllib.parse.parse_qs(
             urllib.parse.urlsplit(row['original']).query).get('id') == ['2012']]
     result = dict(school='whu', source_checkpoint=str(source), source_sha256=args.source_sha256,
                   snapshot=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'], private_database=str(private),
-                  query=dict(url=url, exact=exact, frm='2021', to='2021'),
+                  query=dict(url=url, exact=exact, frm=frm, to=to),
                   source_kind=args.kind, primary_parent=primary_parent,
                   rows=rows, count=len(rows), relevant_rows=relevant, relevant_count=len(relevant),
                   response_may_be_truncated=len(rows) >= 30000,
@@ -79,5 +93,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-database', type=Path, required=True)
     parser.add_argument('--source-sha256', required=True)
-    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team'], default='legacy_roster')
+    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team', 'historical_teacher_index'], default='legacy_roster')
     main(parser.parse_args())
