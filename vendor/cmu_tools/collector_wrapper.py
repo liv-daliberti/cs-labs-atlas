@@ -455,9 +455,45 @@ def _reject(row, path, ev, why):
             f.unlink()  # a rejected file is not a paper; the manifest keeps its record
 
 
+# Renamed preprints (owner 2026-12-11, "Renamed-preprint rule: accept a preprint as the paper when the title changed but the
+# identity is otherwise proven"): the base check refuses an arXiv copy whose embedded first-page title differs from the
+# catalog title (a preprint retitled at publication). Such a copy is kept only when the arXiv id is the paper's own: the id
+# in the URL it was downloaded from, the arXiv stamp on page 1 and the id the work's own DOI maps to (Semantic Scholar /
+# OpenAlex, or an arXiv DOI itself) are one id, and the first author is on page 1 (identity_rule.judge 'pass_arxiv').
+# Anything less keeps the refusal. IACR and other hosts are not covered (no page-1 id stamp to bind).
+RETITLED = 'Embedded first-page article title differs from catalog title'
+RETITLED_TAG = 'auto_arxiv_id_doi_mapping_retitled'
+_ARXIV_URL = re.compile(r'(?:^https?://(?:www\.|export\.)?arxiv\.org/(?:pdf|abs)/|^https://storage\.googleapis\.com/arxiv-dataset/arxiv/arxiv/pdf/\d{4}/)'
+                        r'(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$', re.I)
+
+
+def _retitled_preprint(row, path):
+    """RETITLED_TAG when the renamed-preprint rule proves the copy, else None."""
+    m = _ARXIV_URL.search(getattr(_TIER, 'final', None) or '')
+    if not m:
+        return None
+    doi = str(row.get('doi') or '')
+    mapped = doi.lower().split('arxiv.', 1)[1] if doi.lower().startswith('10.48550/arxiv.') else IR.mapped_arxiv(doi, _s2_cache(), P.FT_RAW / 'ledger_openalex.jsonl')
+    mapped = re.sub(r'v\d+$', '', mapped) if mapped else None
+    if mapped != m.group(1):
+        return None
+    store = Path(path).parents[1]
+    first, auth = IR.first_author(CODE_ROOT, store.name, row['id'], row.get('title'), doi, catalog=store / 'catalog.sqlite')
+    if not first or not auth:
+        return None
+    verdict, ev = IR.judge(IR.page_text(path, 1, 1), row.get('title'), first, doi, getattr(_TIER, 'final', None), mapped,
+                           p12=IR.page_text(path, 1, 2), author_authoritative=auth)
+    return RETITLED_TAG if verdict == 'pass_arxiv' and ev.get('arxiv_stamp') == m.group(1) else None
+
+
 def check_identity(row, path):
     loose, _TIER.loose = getattr(_TIER, 'loose', False), False
-    identity = _check_identity(row, path)
+    try:
+        identity = _check_identity(row, path)
+    except ValueError as e:
+        if str(e) == RETITLED and (tag := _retitled_preprint(row, path)):
+            return tag
+        raise
     if identity != IR.PENDING:
         return identity
     store = Path(path).parents[1]

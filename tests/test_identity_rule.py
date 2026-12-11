@@ -82,3 +82,59 @@ def test_wrapper_undecided_keeps_pending(store, monkeypatch):
 def test_review_access_reads_the_rejection():
     from review_access import cause
     assert cause(dict(url='https://x/a.pdf', status='unavailable', detail='identity unconfirmed: 10% of the title')) == ('identity_mismatch', False)
+
+
+RETITLED_PAGE = 'arXiv:2101.00001v2 [cs.LG]  Something Else Entirely  Ada Lovelace, Department of Physics, University of the North ' + 'y' * 200
+GCS = 'https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2101/2101.00001v2.pdf'
+
+
+def _retitled(W, monkeypatch, final, mapped, page=RETITLED_PAGE, author=('lovelace', True)):
+    def base(row, path):
+        raise ValueError(W.RETITLED)
+    monkeypatch.setattr(W, '_check_identity', base)
+    monkeypatch.setattr(IR, 'mapped_arxiv', lambda *a, **k: mapped)
+    monkeypatch.setattr(IR, 'first_author', lambda *a, **k: author)
+    monkeypatch.setattr(IR, 'page_text', lambda *a: page)
+    W._TIER.final = final
+
+
+def test_renamed_preprint_passes_only_when_url_stamp_and_doi_mapping_agree_with_the_author(store, monkeypatch):
+    """Owner 2026-12-11: a retitled arXiv preprint counts when its id is the paper's own (URL = page-1 stamp = the id the
+    work's DOI maps to) and the first author is on page 1; every weaker case keeps the base refusal."""
+    st, W = store
+    pdf = st / 'objects' / 'a.pdf'
+    _retitled(W, monkeypatch, GCS, '2101.00001')
+    assert W.check_identity(ROW, pdf) == 'auto_arxiv_id_doi_mapping_retitled'
+    _retitled(W, monkeypatch, 'https://arxiv.org/pdf/2101.00001v2', '2101.00001v2')
+    assert W.check_identity(ROW, pdf) == 'auto_arxiv_id_doi_mapping_retitled'
+    arxiv_doi = dict(ROW, doi='10.48550/arXiv.2101.00001')
+    _retitled(W, monkeypatch, GCS, None)
+    assert W.check_identity(arxiv_doi, pdf) == 'auto_arxiv_id_doi_mapping_retitled'      # the work's own DOI is the arXiv DOI
+    refused = [
+        dict(final=GCS, mapped=None),                                              # the DOI maps to no arXiv id
+        dict(final=GCS, mapped='2101.00002'),                                      # the DOI maps to another id
+        dict(final='https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2101/2101.00003v1.pdf', mapped='2101.00003'),  # stamp != URL
+        dict(final='https://eprint.iacr.org/2021/001.pdf', mapped='2101.00001'),   # not an arXiv URL
+        dict(final=None, mapped='2101.00001'),                                     # final URL unknown
+        dict(final=GCS, mapped='2101.00001', author=('babbage', True)),            # first author not on page 1
+        dict(final=GCS, mapped='2101.00001', author=('lovelace', False)),          # first author not authoritative
+        dict(final=GCS, mapped='2101.00001', author=('', True)),                   # no first author
+        dict(final=GCS, mapped='2101.00001', page=RETITLED_PAGE.replace('arXiv:2101.00001v2 [cs.LG]', '')),  # no stamp
+    ]
+    for case in refused:
+        _retitled(W, monkeypatch, **case)
+        with pytest.raises(ValueError, match='Embedded first-page article title differs'):
+            W.check_identity(ROW, pdf)
+    assert pdf.exists()
+
+
+def test_other_base_refusals_are_untouched(store, monkeypatch):
+    st, W = store
+    def base(row, path):
+        raise ValueError('Primary arXiv identifier differs from catalog DOI')
+    monkeypatch.setattr(W, '_check_identity', base)
+    monkeypatch.setattr(IR, 'mapped_arxiv', lambda *a, **k: '2101.00001')
+    monkeypatch.setattr(IR, 'page_text', lambda *a: RETITLED_PAGE)
+    W._TIER.final = GCS
+    with pytest.raises(ValueError, match='Primary arXiv identifier differs'):
+        W.check_identity(ROW, st / 'objects' / 'a.pdf')
