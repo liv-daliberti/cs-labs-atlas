@@ -33,3 +33,50 @@ worked through the source ladder too (other copies, the school's other pages, da
 The derived `deep-gap-evidence.json` and `holds.json` stay untracked in schools/nju/derived.
 
 **Not done here:** no census or build was re-run. Stage-7 paper windows pick up the new periods at the school's next rebuild.
+
+## Source ladder (D-0143, D-0146; 2026-12-11)
+
+Task NJU-S4L-1210. Gate 4 before: 24 UNRESOLVED (22 PIs with a D-0080 interpolated Software Institute department-year, plus 王帅 and 陈振宇).
+Gate 4 after (gate with D-0146, `agent/s4-gate-interp`): **20 UNRESOLVED**, 7 period, 240 contiguous_listings. Closed: 陈振宇, 葛季栋, 任桐炜, 汤恩义.
+Not closed, but 2 of 3 years closed: 骆斌 (2023 closed, 2021 open).
+
+All Wayback queries went through the kit (`tools/school_web.py`, one shared slot; `software.nju.edu.cn` is `wayback-only` in the charter). Every cited
+capture is stored in `schools/nju/raw/school-captures.sqlite` with its sha256. A whole-host prefix CDX query of software.nju.edu.cn answered 503 and was
+abandoned; every query below is an exact URL.
+
+### Department-years (Software Institute faculty list)
+| year | step 1 other copies | step 2 other SE pages | step 3 publications / step 4 JSON |
+|---|---|---|---|
+| 2017 | exact CDX (200) of the three list URLs: Joomla `id=8&catid=4&Itemid=3` only 2016-09-02; `index.php/filing-materials/8` first 2018-09-14; `szll/szdw/index.html` none. Research-supervisor page `id=17&catid=8&Itemid=3` only 2016-09-01. | 2017-18 homepage menu leads to committees `id=6`, 师资队伍 `id=8`, 研究生导师 `id=17`. The `id=6` capture of 2017-06-18 names 骆斌, 郑滔, 赵志宏, 邵栋, 王浩然, 贝佳, 黄细良 as committee members, with no professor title. | none reached; the 2017 site is server-rendered Joomla (no JSON) |
+| 2021 | `//szll/szdw/index.html` has 2022-04-15 and 2022-12-05 only; the single-slash form has 2020-04-07 then 2022 | `//szll/yjsds/index.html` (科研团队) only 2022-04-15; `//szll/index.html` none | none |
+| 2023 | same: no 2023 capture under any form tried | same | none |
+
+No department-level source exists for 2017, 2021 or 2023 in Wayback. What closed PIs is each PI's own page on the SE host (step 5), found by exact CDX of
+`software.nju.edu.cn/<slug>/` for 17 slugs (the slugs the 2020/2024 SE lists link), 2016-2024:
+
+| slug | PI | years with a 200 capture |
+|---|---|---|
+| luobin | 骆斌 | 2017-2024 (the two 2021 captures are empty page shells) |
+| gjd | 葛季栋 | 2017-2024 |
+| rentw | 任桐炜 | 2017-2024 |
+| eytang | 汤恩义 | 2018, 2019, 2021-2024 |
+| zt, dongshao, mxp, fenggh, fuxiao, fengliu, zzhjzbd | 郑滔, 邵栋, 潘敏学, 冯桂焕, 伏晓, 刘峰, 赵志宏 | 2024 only |
+| beijia, liujia, hezhang, wangjq, qinliu | 贝佳, 刘嘉, 张贺, 王金庆, 刘钦 | none |
+
+### Closed (dated page naming the PI with a ladder title, quoted in the override)
+- **陈振宇** (all five years; `deep` tried 2 URLs and missed these):
+  2017 `software.nju.edu.cn/zychen/` capture 2017-01-24 ("Ph.D. Professor ... Software Institute, Nanjing University");
+  2018 and 2019: the SE roster's other copy `index.php/filing-materials/8`, captures 2018-09-14 and 2019-06-30 ("陈振宇 （教授）");
+  2021 capture 2021-11-28 and 2023 capture 2023-02-03 of the same homepage ("南京大学软件学院教授、博导"). The census had missed the 2018 and 2019 roster captures.
+- **葛季栋** 2017 (2017-02-07), 2021 (2021-01-26), 2023 (2023-03-30): his page says "Associate Professor in Software Institute, Nanjing University".
+- **任桐炜** 2021 (2021-03-01): CV "Associate Professor, Software Institute, Nanjing University (Jun. 2014 - present)"; 2023 (2023-03-30): "Professor ... (Jan. 2022 - present)".
+- **汤恩义** 2021 (2021-05-09) and 2023 (2023-12-06): "Enyi Tang Associate Professor", heading 软件学院.
+- **骆斌** 2023 (2023-03-30): "骆斌教授是南京大学软件学院的主要创建人", 现任 ... 教授. His 2021 captures are empty shells, so 2021 stays open.
+
+### Still UNRESOLVED (20), each with its `gap_ladder` in the override
+- Department-year only, no PI page found: 陈佩佩, 金志权, 赵志宏, 黄细良, 费祥林, 王浩然, 黄卫华 (2017); 郑滔, 邵栋, 贝佳 (2017, 2021, 2023);
+  刘嘉, 潘敏学, 张贺, 王金庆, 冯桂焕, 伏晓 (2021, 2023); 刘峰, 刘钦 (2023); 骆斌 (2021).
+  For the 2017-only PIs the slug is unknown (they are not on the 2020+ lists), so step 5 was not run.
+- **王帅** (2018-2025): probably two people. The CS 王帅 (computer architecture, NJU BSc 2003, NJIT PhD 2010, CS associate professor 2016-2017) and
+  the IS 王帅 (准聘副教授, intelligent audio, BSc 2014 Northwestern Polytechnical, PhD SJTU 2020, formerly Tencent and CUHK-Shenzhen; live profile
+  fetched 2026-12-11) share a name only. Splitting the census entry would remove the gap; no source shows one career.
