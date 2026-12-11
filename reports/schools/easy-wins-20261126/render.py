@@ -101,6 +101,17 @@ if onboarding:
   r['paper_code']=PC.progress(r['school'])
   table[-1].update(PC.cells(r['paper_code']))
  x['onboarding']=onboarding
+# Expose source presence and historical completeness independently for every row.
+by_label={r['label']:r for r in rows}
+if onboarding:
+ by_label.update({r['label']:r for r in onboarding['rows']})
+for cell in table:
+ r=by_label[cell['School']]
+ coverage=r.get('roster_coverage') or r['gates'].get('1',{})
+ cell['Stage 0']=r['gates'].get('0',{}).get('gate','not run')
+ cell['Stage 1']=r['gates'].get('1',{}).get('gate','not run')
+ cell['Roster years open / partial']=(f"{coverage['roster_years_open']} / {coverage['roster_years_partial']}"
+                                      if 'roster_years_open' in coverage else 'unmeasured')
 x['rows']=rows
 x['ranking_formula']={'weights_percent':weights,'formula':'30*student_fraction +20*paper_fraction +20*home_website_fraction +20*(resolved_gates_0_to_9/10) +10*local_copy_fraction','gates_resolved':'pass or valid owner-approved waiver','missing_policy':'Unavailable components receive no verified completion credit. Their factual columns remain Error/unmeasured. Provisional scores are marked with an asterisk; upper bound is retained per row.','tie_break':'Unrounded score, then resolved-gate share, student share, home/website share, school label.'}
 x.pop('score_note',None)
@@ -121,8 +132,13 @@ elif x.get('measurement_runs') and x.get('final_gates_code_commit'):
 else:
  measurement_note=f"Measured {x['started_at_utc']} through {x['generated_at_eastern']}. Code: `{x['main_commit']}`. {live_note}"
 if onboarding:
- measurement_note+=f" Tracking also includes {len(onboarding['rows'])} onboarding schools, checked {onboarding['generated_at_eastern']}; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators."
+ measurement_note+=f" Tracking also includes {len(onboarding['rows'])} additional schools, checked {onboarding['generated_at_eastern']}; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators."
 intro=['# All-school progress refresh','',measurement_note,'']
+if x.get('stage01_summary'):
+ summary=x['stage01_summary']['first100']
+ intro += [f"Original first 100 schools: **stage 0 {summary['stage0_pass']}/100; stage 1 {summary['stage1_pass']}/100; complete historical roster years {summary['historical_complete']}/100**. "
+           f"There are **{summary['incomplete_department_years']:,} incomplete department-years**. Stage 1 tests roster-source presence; its pass does not certify complete historical coverage. "
+           "Open and partial years remain visible separately for each school. This refresh includes every configured school; additional schools are outside the original-100 subtotal.",'']
 intro+=['Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).','']
 notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.']
 if onboarding:
