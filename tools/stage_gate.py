@@ -182,13 +182,22 @@ def unit_founding_year(key, department, cfg):
     error = [f"{department['code']}: invalid founded_year evidence; full school window required"]
     if not isinstance(evidence, dict):
         return None, error
-    url, sha, quote = (evidence.get(k) for k in ('url', 'sha256', 'quote'))
+    # Owner 2026-12-11: a Wayback receipt (capture_url + wayback_timestamp + sha256 of a stored capture) may prove founding
+    # when the live host cannot be read; a quote that prints no year then takes the capture's year as the founding year.
+    url, sha, quote, cap, ts = (evidence.get(k) for k in ('url', 'sha256', 'quote', 'capture_url', 'wayback_timestamp'))
+    if cap is not None:
+        if not isinstance(cap, str) or not isinstance(ts, str) or not re.fullmatch(r'\d{8,14}', ts):
+            return None, error
+        year_ok = isinstance(quote, str) and (str(year) in quote or (
+            not re.search(r'(?<!\d)(?:19|20)\d\d(?!\d)', quote) and ts[:4] == str(year)))
+    else:
+        year_ok = isinstance(quote, str) and str(year) in quote
     if (type(year) is not int or not 1000 <= year <= cfg['window'][1]
             or evidence.get('reviewed_by') != 'owner' or not isinstance(evidence.get('owner_quote'), str)
             or not evidence['owner_quote'].strip()
             or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(evidence.get('reviewed_on', '')))
             or not isinstance(url, str) or not isinstance(sha, str) or not isinstance(quote, str)
-            or not quote.strip() or str(year) not in quote or not re.fullmatch(r'[0-9a-f]{64}', sha)):
+            or not quote.strip() or not year_ok or not re.fullmatch(r'[0-9a-f]{64}', sha)):
         return None, error
     try:
         datetime.date.fromisoformat(evidence.get('reviewed_on', ''))
@@ -200,12 +209,21 @@ def unit_founding_year(key, department, cfg):
             return None, error
         path = Path(P.data('school-captures.sqlite', key))
         with sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True) as db:
-            row = db.execute('select status, sha256, raw_zlib from live where url=?', (url,)).fetchone()
+            if cap is not None:   # the capture must be of the same page (url) at the receipt's timestamp
+                row = db.execute('select http_status, sha256, raw_zlib, wayback_timestamp, page_url from captures where capture_url=?',
+                                 (cap,)).fetchone()
+                if not row or row[3] != ts or urlsplit(row[4] or '')._replace(scheme='').geturl().rstrip('/') != parsed._replace(scheme='').geturl().rstrip('/'):
+                    return None, error
+            else:
+                row = db.execute('select status, sha256, raw_zlib from live where url=?', (url,)).fetchone()
         if not row or row[0] != 200 or row[1] != sha or not row[2]:
             return None, error
         raw = zlib.decompress(row[2])
         if hashlib.sha256(raw).hexdigest() != sha:
             return None, error
+        if raw[:2] == b'\x1f\x8b':   # a body stored with its Content-Encoding (school_web.body does the same)
+            import gzip
+            raw = gzip.decompress(raw)
         soup = BeautifulSoup(raw, 'html.parser')
         for node in soup(['script', 'style', 'template', 'noscript']):
             node.decompose()

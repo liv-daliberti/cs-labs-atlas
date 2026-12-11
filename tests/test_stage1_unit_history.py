@@ -82,3 +82,57 @@ def test_hidden_script_is_not_founding_proof(history):
     db.execute('update live set sha256=?,raw_zlib=?', (evidence['sha256'], zlib.compress(raw)))
     db.commit()
     assert len(G.g1_years('u')) == 5 and len(G.g1('u')[0]) == 1
+
+
+@pytest.fixture
+def wayback(history):
+    """A Wayback-only history page (owner 2026-12-11): capture_url + wayback_timestamp + sha256 of a stored capture."""
+    department, evidence, db = history
+    raw = '<html><p>Faculty Profiles</p><p>The new AI Department was formed.</p></html>'.encode()
+    cap = 'https://web.archive.org/web/20200529203834id_/https://air.school.edu/history'
+    evidence.update(sha256=hashlib.sha256(raw).hexdigest(), quote='The new AI Department was formed.',
+                    capture_url=cap, wayback_timestamp='20200529203834')
+    db.execute('create table captures (capture_url text, page_url text, wayback_timestamp text, http_status int, sha256 text, raw_zlib blob)')
+    db.execute('insert into captures values (?,?,?,200,?,?)',
+               (cap, 'https://air.school.edu/history/', '20200529203834', evidence['sha256'], zlib.compress(raw)))
+    db.execute('delete from live')
+    db.commit()
+    return department, evidence, db
+
+
+def test_wayback_receipt_with_capture_year_bounds_the_window(wayback):
+    bad, counts = G.g1('u')
+    assert bad == [] and counts['unit_founding_years'] == {'AIR': 2020}
+
+
+def test_wayback_receipt_reads_a_gzip_stored_body(wayback):
+    import gzip
+    _, evidence, db = wayback
+    stored = gzip.compress(b'<html><p>The new AI Department was formed.</p></html>')
+    evidence['sha256'] = hashlib.sha256(stored).hexdigest()
+    db.execute('update captures set sha256=?, raw_zlib=?', (evidence['sha256'], zlib.compress(stored)))
+    db.commit()
+    assert G.g1('u')[1]['unit_founding_years'] == {'AIR': 2020}
+
+
+@pytest.mark.parametrize('change', [dict(wayback_timestamp='20210529203834'),      # capture year is not the founding year
+                                   dict(wayback_timestamp='20200529'),            # receipt timestamp differs from the stored one
+                                   dict(wayback_timestamp=20200529203834),
+                                   dict(quote='The new AI Department was formed in 2019.'),   # a printed other year wins over the capture year
+                                   dict(url='https://air.school.edu/other'),      # capture is of another page
+                                   dict(capture_url='https://web.archive.org/web/20200529203834id_/https://x.edu/'),
+                                   dict(sha256='0' * 64), dict(reviewed_by='agent')])
+def test_invalid_wayback_receipt_never_removes_required_years(wayback, change):
+    _, evidence, _ = wayback
+    evidence.update(change)
+    bad, counts = G.g1('u')
+    assert 'invalid founded_year evidence' in bad[0] and 'unit_founding_years' not in counts
+
+
+def test_wayback_quote_printing_the_year_needs_no_capture_year(wayback):
+    _, evidence, db = wayback
+    raw = b'<html><p>The school was founded in 2020.</p></html>'
+    evidence.update(sha256=hashlib.sha256(raw).hexdigest(), quote='The school was founded in 2020.', wayback_timestamp='20220709120000')
+    db.execute('update captures set sha256=?, raw_zlib=?, wayback_timestamp=?', (evidence['sha256'], zlib.compress(raw), '20220709120000'))
+    db.commit()
+    assert G.g1('u')[1]['unit_founding_years'] == {'AIR': 2020}

@@ -17,6 +17,9 @@ with an official school-domain history URL, original captured SHA-256, literal v
 the owner's review (`reviewed_by`, `reviewed_on`, `owner_quote`). Stage 1 verifies the saved HTTP-200 bytes and quote;
 missing or invalid proof keeps the entire school window required and fails the gate. Owner approved AIR's 2020–2026
 source window on 2026-11-16: “Review AIR from its 2020 founding (Recommended)”. AIR's 2020–2021 source gaps remain open.
+Owner 2026-12-11: `founded_evidence` may instead be a Wayback receipt (`capture_url`, `wayback_timestamp`, `sha256` of the stored
+capture of `url`) when the live history page cannot be read; when the quote prints no year, the capture's year is the founding year
+(a quote printing another year never qualifies).
 
 ### R-HIER-01 (2026-10-21, owner)
 School → department → PI lab → papers + students → student papers. Every census faculty member with `is_pi` gets one

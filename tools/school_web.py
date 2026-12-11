@@ -311,7 +311,7 @@ def robots_ruled_hosts():
 
     Scoped exceptions deliberately stay out of lpcap's host-wide override set.
     """
-    return frozenset(host for host, r in _robots_no_rules_rulings().items() if not r.get('allowed_paths'))
+    return frozenset(host for host, r in _robots_no_rules_rulings().items() if not (r.get('allowed_paths') or r.get('allowed_path_regex')))
 
 
 def robots_ruled_no_rules(host, status, body, url=None):
@@ -322,15 +322,23 @@ def robots_ruled_no_rules(host, status, body, url=None):
     ruling = _robots_no_rules_rulings().get((host or '').lower().split(':')[0])
     if ruling is None:
         return False
-    paths = ruling.get('allowed_paths')
-    if paths:
+    paths, path_rx = ruling.get('allowed_paths'), ruling.get('allowed_path_regex')
+    if paths or path_rx:
         parts = urllib.parse.urlsplit(url or '')
-        if parts.query or parts.fragment or parts.path.casefold() not in {p.casefold() for p in paths}:
+        if parts.query or parts.fragment:
             return False
-        # The finite faculty-list ruling covers the observed 200 error stub,
-        # never a new HTTP refusal or a challenge response.
-        if status != 200 or CHALLENGE.search(body or ''):
+        if paths and parts.path.casefold() not in {p.casefold() for p in paths}:
             return False
+        if path_rx and not re.fullmatch(path_rx, parts.path):
+            return False
+        # The finite faculty-list ruling covers the observed 200 error stub, never a new HTTP refusal or a challenge response.
+        # A scoped ruling may name the refusal status the owner ruled on (robots.statuses; UCSC registrar PDFs on the
+        # WordPress CDN, robots.txt 403 AccessDenied, owner 2026-12-11); any other status still refuses.
+        ruled = (ruling.get('robots') or {}).get('statuses') or [200]
+        if status not in ruled or CHALLENGE.search(body or ''):
+            return False
+        if status != 200:
+            return True
     if status == 405:
         return True
     b = body or ''
