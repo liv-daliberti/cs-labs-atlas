@@ -59,3 +59,11 @@ infer a 2023 or 2026 Aaron appointment. The 2022 original has SHA256
 Approved native job **32659482**, snapshot `402e47eb`, passes gate 4 with **zero open items** across 252 PIs. The source batch adds bounded starts for Nie (2007), Rhoades (2012), Leok (July 2009) and Suk (2017), plus nine exact profile-year observations. Meyer's unproven 2023–2025 years remain held. Michael B. Taylor's conflicting 2016/2017 departure evidence is retained, and stale post-2017 listings do not admit papers. Exact 2025/2026 nonprimary-role holds for Henrik Wann Jensen, Kamalika Chaudhuri and Arun Kumar remain separate from ordinary School appointments.
 
 A dated professor listing establishes its observed calendar year, not an intervening interval. Group membership, programme faculty status, an old alumni header or a current profile never fabricates an appointment start or continuity. All original responses are retained and hashed before gzip decoding. The final native preservation check explains every retired prior PI-paper key and admits no foreign student proposals.
+
+## Source points (D-0143, 2026-12-10)
+
+The official archived2023–24,2024–25 and2025–26 catalogs name David A. Meyer in Mathematics under Professors, without an emeritus designation. Each edition proves its beginning calendar year only; the accepted2022 profile point remains.
+
+The sole remaining appointment-gap person (David A. Meyer) now has proof for all 3 previously unresolved calendar years. Stock gate4: pass,0open; all gates0–5: pass. Each source is only a same-year faculty observation; no continuous interval, identity or new publication claim was granted. All prior native package files and managed reviewed inputs were hash-preserved; Princeton’s canonical evidence store was also unchanged.
+
+The exact source evidence, independent reviews, guarded before/after installation and gate readbacks are retained in `reports/schools/og40-stage5-points-20261210/`. Original response bytes remain at their cited capture-store/file paths. Historical unproven search records remain preserved; the stock gate now reads the independently verified positive year proofs in its derived evidence artifact.
