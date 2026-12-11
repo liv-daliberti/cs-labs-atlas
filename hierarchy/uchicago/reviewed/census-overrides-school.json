@@ -418,19 +418,32 @@
   }
  },
  "Michael Franklin": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. The only 2017 Franklin page found belongs to a different person.",
   "gap_ladder": {
-   "2017": [
-    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
-    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
-    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
-    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
-    "step 5 (per-person): people.cs.uchicago.edu/~dmfranklin is Diana Franklin (checked 2017-07-10: \"Prof. Diana Franklin\"), not him; his 2018-01-29 directory profile is 2018"
-   ]
-  }
+   "2017": "D-0148 appointment statement: University of Chicago News faculty profile (fetched live through the kit 2026-12-11): 'Joined UChicago faculty: 2016'. He is listed in 2016 and from 2018, so the appointment began in 2016 and continued; the only gap year 2017 lies inside continuous service (D-0148 appointment statement starts the period). Start is the first listing year; no end is claimed."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_michael_franklin",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://news.uchicago.edu/profile/michael-franklin",
+      "sha256": "d4b48f6a8db5810c093bdf88f5ef3ddcd7cf1098977de80faa2337e4eef816a2",
+      "quote": "Joined UChicago faculty: 2016",
+      "observed": "2026-12-11",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "University of Chicago News faculty profile (fetched live through the kit 2026-12-11): 'Joined UChicago faculty: 2016'. He is listed in 2016 and from 2018, so the appointment began in 2016 and continued; the only gap year 2017 lies inside continuous service (D-0148 appointment statement starts the period). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "John Goldsmith": {
   "home_department": "Computer Science",
@@ -592,19 +605,32 @@
   }
  },
  "John H. Reppy": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. Frameset page shows no title.",
   "gap_ladder": {
-   "2017": [
-    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
-    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
-    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
-    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
-    "step 5 (per-person): people.cs.uchicago.edu/~jhr 2017 captures are a frameset (\"This page uses frames\", 4 captures stored) with no title text; the frame source people.cs.uchicago.edu/~jhr/home.html was requested for 2017-07 and Wayback answered 302 (no capture)"
-   ]
-  }
+   "2017": "D-0148 appointment statement: His own Department of Computer Science profile (fetched live through the kit 2026-12-11): 'I have been a faculty member at the University of Chicago since the Autumn of 2002'. He is listed in 2016 and from 2018, so the appointment began in 2002 and continued; the only gap year 2017 lies inside continuous service (D-0148 own page, appointment statement starts the period). Start is the first listing year; no end is claimed."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_john_h_reppy",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://cs.uchicago.edu/people/john-h-reppy/",
+      "sha256": "187696e8313f4038177b4a84d03e9d65ad748d5512c2d421fde596be69d1be5c",
+      "quote": "I have been a faculty member at the University of Chicago since the Autumn of 2002.",
+      "observed": "2026-12-11",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "His own Department of Computer Science profile (fetched live through the kit 2026-12-11): 'I have been a faculty member at the University of Chicago since the Autumn of 2002'. He is listed in 2016 and from 2018, so the appointment began in 2002 and continued; the only gap year 2017 lies inside continuous service (D-0148 own page, appointment statement starts the period). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Anne Rogers": {
   "no_identity": true,
@@ -637,10 +663,6 @@
   }
  },
  "Rick Stevens": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "Source ladder worked 2026-12-11 (steps 1-4, D-0143): no dated 2017 source names the person with a professor title in the department. No 2017 page of his found.",
   "joint_appointments": [
    {
     "institution": "I1282105669",
@@ -652,14 +674,31 @@
    }
   ],
   "gap_ladder": {
-   "2017": [
-    "step 1 (other copies): the CS directory table has one 2017 capture, 2017-08-29 (page 1 of 8, 5 of 39 faculty: Amit, Babai, Chien, Chong, Chugh); exact-prefix CDX cs.uchicago.edu/directories 2017-18 returns only that capture; cs.uchicago.edu/people/ 2017-11-05 is page 1 of 261 (alphabetical, A only)",
-    "step 2 (other pages): CDX prefix cs.uchicago.edu/people 2017-18 lists 15 URLs, all 2018 except /people/; per-person directory pages www.cs.uchicago.edu/directory/<name> have 2017 captures only for Mulmuley, Chien, Sheikhi, Ding",
-    "step 3 (catalogs): College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles; no Graduate Announcements faculty list found archived",
-    "step 4 (archived JSON): none; Drupal 7 site had no JSON endpoint",
-    "step 5 (per-person): no 2017 capture of a Stevens page on the university host found in the CDX answers stored for the school"
-   ]
-  }
+   "2017": "D-0148 appointment statement: University of Chicago News faculty profile (fetched live through the kit 2026-12-11): Professor of Computer Science, 'Joined UChicago faculty: 1999'. He is listed in 2016 and from 2018, so the appointment began in 1999 and continued; the only gap year 2017 lies inside continuous service (D-0148 appointment statement starts the period). Start is the first listing year; no end is claimed."
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uchicago_rick_stevens",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://news.uchicago.edu/profile/rick-l-stevens",
+      "sha256": "c28cb90516da71a6ffd210311e3f81e48ca13f8b81b16c45214aa78b1bb05e27",
+      "quote": "Professor of Computer Science; Associate Laboratory Director, Computing, Environment and Life Sciences, Argonne National Laboratory ... Joined UChicago faculty: 1999",
+      "observed": "2026-12-11",
+      "kind": "profile_capture",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "University of Chicago News faculty profile (fetched live through the kit 2026-12-11): Professor of Computer Science, 'Joined UChicago faculty: 1999'. He is listed in 2016 and from 2018, so the appointment began in 1999 and continued; the only gap year 2017 lies inside continuous service (D-0148 appointment statement starts the period). Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "James A. Evans": {
   "unproven_years": [],

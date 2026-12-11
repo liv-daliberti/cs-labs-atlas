@@ -32,3 +32,12 @@ Gate 4 before: 9 UNRESOLVED PIs, 9 PI-years (all CS, all 2017). After: **3 PIs, 
 - Franklin: `~dmfranklin` is Diana Franklin, a different person; his own directory profile is first captured 2018-01-29. Reppy: `~jhr` 2017 captures are a frameset with no text. Stevens: no 2017 page of his on the university host in the stored CDX answers.
 - Catalog step: the College Catalog 2017-2018 Computer Science page (captured 2018-11-29, sha256 ab695ebebfba3ef3a99ce84e6f9dac71164a90f5865f928605a3bff33683960b) lists courses and instructor names only, no faculty titles, so it proves no appointment. No archived Graduate Announcements faculty list was found.
 - Step 4 (archived JSON): the Drupal 7 site had no JSON endpoint.
+
+## Source ladder, leftovers round (D-0143/D-0148, 2026-12-11, task UCHICAGO-S4L3-1211)
+Gate 4 before: 3 UNRESOLVED PIs (Franklin, Reppy, Stevens, all 2017). After: 0. No gap was accepted.
+The 2017 CS directory is archived only as page 1 of a paged list, so no department list can name them. D-0148 appointment statements on UChicago's own pages instead place each person in continuous service across the single gap year (listed 2016 and 2018 onward):
+- Michael Franklin: University of Chicago News faculty profile, "Joined UChicago faculty: 2016".
+- Rick Stevens: University of Chicago News faculty profile, "Professor of Computer Science ... Joined UChicago faculty: 1999".
+- John H. Reppy: own Department of Computer Science profile, "I have been a faculty member at the University of Chicago since the Autumn of 2002".
+Each is a reviewed period starting at the first listing year (2016) with no end. Host added to the charter: news.uchicago.edu (live; robots allows `*`). All three pages were fetched live through the kit on 2026-12-11 and are stored in schools/uchicago/raw/school-captures.sqlite (table live).
+Owner note: this reads "joined in X, listed again later" as continuous service. If the owner wants a dated 2017 listing instead, these three reopen.

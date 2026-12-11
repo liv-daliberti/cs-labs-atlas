@@ -387,6 +387,12 @@ purpose = "Psychology faculty (affiliated-unit search)"
 probe = "https://psychology.uchicago.edu/people/faculty"
 
 [[hosts]]
+host = "news.uchicago.edu"
+use = "live"
+purpose = "University of Chicago News faculty profiles (dated appointment statements, D-0148, 2026-12-11); robots.txt allows * (checked via school_web 2026-12-11)"
+probe = "https://news.uchicago.edu/profile/rick-l-stevens"
+
+[[hosts]]
 host = "knowledge.uchicago.edu"
 use = "live"
 purpose = "Knowledge@UChicago, the thesis repository (stage 6 source 1: advisor field). robots.txt 2026-11-03: '*' only (no AI-agent rules), Crawl-delay 10, Disallow /search /api /administration /uploads: record pages only, never search or API"
