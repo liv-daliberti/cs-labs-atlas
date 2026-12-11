@@ -1,6 +1,6 @@
 # Penn State (psu), stage 1: sources and captures
 
-Date 2026-12-10. Branch `agent/psu-s1`. Task PSU-S1-1210. Gates: `bin/atlas stage-gate psu 0 1` both PASS (stage 1: 1 department, `roster_years_open` 0, 1 reviewed gap year).
+Date 2026-12-10. Branch `agent/psu-s1`. Task PSU-S1-1210. Gates: `bin/atlas stage-gate psu 0 1` both PASS (stage 1: 1 department, `roster_years_open` 0, 1 reviewed gap year at stage 1; 0 after the gap pass of 2026-12-10, branch `agent/psu-s1gap`, below).
 
 ## Departments and slots
 - EECS (School of Electrical Engineering and Computer Science, `coverage = "full"`): one slot, "EECS faculty and staff directory", `www.eecs.psu.edu/departments/faculty-staff-list.aspx`, 2016-2026.
@@ -24,7 +24,17 @@ Date 2026-12-10. Branch `agent/psu-s1`. Task PSU-S1-1210. Gates: `bin/atlas stag
 - CSE spot checks present in every year: Kandemir, Madduri, Sencun Zhu; Giles 2016-2024, Jaeger 2016-2023, Acharya 2016 (director). Division (CSE/EE) is recorded only for 2016-17; from 2018 CSE and EE faculty cannot be separated from the listing.
 
 ## Open years
-- 2020H1: no archived 200 capture (CDX has none in 2020-01..06). Recorded in `listing_gaps` (key 2020). 2020H2 is complete. 2019H1 does have a capture (2019-05-02).
+None (2026-12-10 gap pass).
+
+## Gap pass (2026-12-10, owner: no accepted gaps)
+Open before: 2020H1. After: covered; nothing UNRESOLVED.
+- Step 1: faculty-staff-list.aspx has no 200 capture in 2020-01..06 (every capture that half is a 302 of the `:80` URL; no other query form or trailing variant has a 200). Prefix CDX (collapse=urlkey) of `eecs.psu.edu/` for 2020-01..06 lists the site crawl of 2020-02-01.
+- Step 2 (other department pages of that year): that crawl holds `departments/cse-faculty-list.aspx` and `departments/ee-faculty-list.aspx` (200, 20200201002809 and 20200201002805), the two department faculty lists behind the directory; same card markup, so `psu_eecs_directory_any` reads them unchanged (fixture: `tests/test_psu_listing_formats.py`, cards cut from those captures with contact lines removed). 54 CSE and 51 EE cards, 98 distinct names after the people listed in both. Two new slots limited to 2020H1: `EECS CSE faculty list (2020H1)` and `EECS EE faculty list (2020H1)`; the directory slot is split so it covers 2016-2019 and 2020H2-2026.
+  Also in that crawl and deliberately not read: adjunct (7), emeritus (24) and the two staff lists; the directory slot lists neither emeriti nor adjuncts.
+  Comparison with the directory page: 98 names in the two lists against 94 on the directory pages of 2019-05 and 2020-08; 7 names of the lists are absent from the 2020-08 directory (Tucker, Heller, Conejo-Lopez, Kang, Irwin, N. Zhang, Narayanan) and 3 of the directory are absent from the lists (Welch, Murzabulatov, R. Zhang, who arrive later). Distinct names per half by observed date: 2019H1 94, 2019H2 97, 2020H1 98, 2020H2 101, 2021H1 104.
+- Steps 3-5 not needed. (The Graduate Bulletin faculty list is a link to a live Graduate School page, not a dated list.)
+- robots: no new host. `www.eecs.psu.edu` live robots.txt is HTTP 404 (none); archived robots.txt: CDX has no capture in 2020-01..06 (nothing names any crawler). No group names a Claude or anthropic crawler (D-0141).
+- Chain `psu-gap-captures`: 32821200 (COMPLETED, `unplanned slot-halves: 0`), 32821201, 32821202 (afterany spares). `listing_rows.py psu` on an overlay tree: 2,249 rows, 259 distinct people (2,144 / 257 before).
 
 ## Reviewed files
 - None new.
