@@ -9530,3 +9530,31 @@ def tudelft_people_any(h):
 
 FORMATS['tudelft_names_only'] = (tudelft_names_only, re.compile(r'(?!)'))
 FORMATS['tudelft_people_any'] = (tudelft_people_any, re.compile(r'(?!)'))
+
+
+def tudelft_graphics_people(h):
+    """Computer Graphics and Visualization group site (graphics.tudelft.nl/people, WordPress, 2016-2021): the page text after the 'People' menu entry is a run of
+    headings ('Professor', 'Faculty', 'Post Docs', 'PhD Candidates', 'Support', 'MSc students') each followed by name lines. Only the 'Professor' and 'Faculty'
+    blocks (the group's academic staff) are kept, names only (no title is printed per person), division = the block heading."""
+    soup = BeautifulSoup(h, 'html.parser')
+    for t in soup(['script', 'style', 'noscript', 'nav', 'header', 'footer']):
+        t.decompose()
+    lines = [' '.join(x.split()) for x in soup.get_text('\n').split('\n')]
+    lines = [x for x in lines if x]
+    stops = {'Post Docs', 'Postdocs', 'Post-docs', 'PhD Candidates', 'Support', 'System Support', 'Secretary', 'MSc students', 'Former staff and students'}
+    if 'Professor' not in lines:
+        return []
+    out, block = [], None
+    for ln in lines[lines.index('Professor'):]:
+        if ln in ('Professor', 'Faculty'):
+            block = ln
+        elif ln in stops:
+            if ln == 'Support' or block:
+                block = None
+            continue
+        elif block and _TUDELFT_NAME.match(ln) and len(ln.split()) <= 6 and not ln.startswith('('):
+            out.append(dict(name_listed=ln, titles=[], homepage=None, profile=None, division=block))
+    return out
+
+
+FORMATS['tudelft_graphics_people'] = (tudelft_graphics_people, re.compile(r'(?!)'))

@@ -80,3 +80,17 @@ def test_wis_picture_table_names_from_cell_titles():
 
 def test_names_only_skips_lab_cards_and_rank_pages_keep_ranks():
     assert F.tudelft_names_only('<h1>People</h1><a class="card" href="x"><h3>The Delft Bioinformatics Lab</h3></a>') == []
+
+
+GRAPHICS_2017 = (
+    '<html><body><nav>Home</nav><h1>People</h1><p>Professor</p><p>Elmar Eisemann</p><p>Faculty</p><p>Rafael Bidarra</p><p>Klaus Hildebrandt</p>'
+    '<p>Anna Vilanova</p><p>Post Docs</p><p>Bert Buchholz</p><p>PhD Candidates</p><p>Niels de Hoon</p><p>MSc students</p><p>Rick Baksteen</p></body></html>'
+)
+
+
+def test_graphics_people_keeps_professor_and_faculty_blocks_only():
+    from tools.listing_formats import tudelft_graphics_people
+
+    rows = tudelft_graphics_people(GRAPHICS_2017)
+    assert [r['name_listed'] for r in rows] == ['Elmar Eisemann', 'Rafael Bidarra', 'Klaus Hildebrandt', 'Anna Vilanova']
+    assert {r['division'] for r in rows} == {'Professor', 'Faculty'}

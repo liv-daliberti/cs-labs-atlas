@@ -331,7 +331,9 @@ url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/intelligent-syste
   url = "graphics.tudelft.nl/people"
   from = "20160101"
   to = "20211231"
-  format = "tudelft_people_lines"
+  # graphics.tudelft.nl/people holds the group list until the 2021-10-27 capture; from 2022-09 its archived captures are the tudelft.nl page of the slot above.
+  format = "tudelft_graphics_people"
+  min_entries = 3
   [[departments.listing_groups]]
   name = "section people pages 2016-2018"
   from = "20160101"
