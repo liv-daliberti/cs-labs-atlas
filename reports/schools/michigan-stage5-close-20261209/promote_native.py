@@ -93,6 +93,15 @@ def checkpoint_source(candidate, board):
     return source
 
 
+def excluded_slots(rows, original, replacement):
+    """Freeze actual list slots; legacy audit rows may share the same seq."""
+    assert len(rows) == len(replacement['verdicts']) == 50
+    assert len({row[0] for row in rows}) == 50
+    assert all(row[1] == 0 and isinstance(row[2], int) and row[2] >= 0
+               and row[3] is None and row[4] is None for row in rows)
+    assert [row[5] for row in rows] == original['verdicts'], 'Audit slots differ from actual rendered verdict order'
+
+
 def private_populations(overlay, review):
     """Recompute stock populations and seeded samples without opening audit tables."""
     env = dict(os.environ, CS_ATLAS_CODE=str(overlay), CS_ATLAS_WORK=str(overlay),
@@ -336,10 +345,8 @@ def preflight(candidate, review_path, review_sha, view):
                              before=before['fingerprint'], after=item['fingerprint']))
     docs = private_populations(overlay, review)
     excluded_rows = [list(row) for row in E.find(KEY, 'excluded-unresolved-audit.json')] if 'excluded' in docs else []
-    if excluded_rows:
-        assert len(excluded_rows) == len(docs['excluded']['verdicts']) == 50
-        assert {r[1] for r in excluded_rows} == {0}
-        assert [r[2] for r in excluded_rows] == list(range(50))
+    if 'excluded' in docs:
+        excluded_slots(excluded_rows, json.loads(E.rendered(KEY)['excluded-unresolved-audit.json']), docs['excluded'])
     view_helper = view / 'reports/schools/michigan-stage5-close-20261209/promote_native.py'
     assert sha(view_helper) == sha(__file__), 'Worktree delivery helper differs from its submitted snapshot'
     return dict(candidate=str(candidate), source_plan=ref(plan_path), final_review=ref(review_path),
@@ -347,23 +354,27 @@ def preflight(candidate, review_path, review_sha, view):
                 excluded_rows=excluded_rows), plan, docs
 
 
-def transfer_audits(docs, prior_rows, view, review_ref, emit):
+def transfer_excluded(doc, prior_rows, review_ref, emit):
     writer = os.environ['ATLAS_SESSION']
+    layer = 'excluded-unresolved-audit.json'
+    excluded_slots(prior_rows, json.loads(E.rendered(KEY)[layer]), doc)
+    for key, value in doc.items():
+        if key == 'verdicts':
+            continue
+        emit('audit_metadata_intent', key=key)
+        E.set_meta(KEY, layer, key, value, source=review_ref,
+                   decided_by=writer, reviewed_by=doc['reviewer'])
+    for old, verdict in zip(prior_rows, doc['verdicts'], strict=True):
+        emit('audit_verdict_intent', evidence_id=old[0])
+        E.record(KEY, layer, verdict, source=review_ref,
+                 decided_by=writer, reviewed_by=doc['reviewer'],
+                 supersede=old[0], container=old[1], entry_key=old[3], sub_key=old[4])
+    assert json.loads(E.rendered(KEY)[layer]) == doc
+
+
+def transfer_audits(docs, prior_rows, view, review_ref, emit):
     if 'excluded' in docs:
-        doc = docs['excluded']
-        layer = 'excluded-unresolved-audit.json'
-        for key, value in doc.items():
-            if key == 'verdicts':
-                continue
-            emit('audit_metadata_intent', key=key)
-            E.set_meta(KEY, layer, key, value, source=review_ref,
-                       decided_by=writer, reviewed_by=doc['reviewer'])
-        for old, verdict in zip(prior_rows, doc['verdicts'], strict=True):
-            emit('audit_verdict_intent', evidence_id=old[0])
-            E.record(KEY, layer, verdict, source=review_ref,
-                     decided_by=writer, reviewed_by=doc['reviewer'],
-                     supersede=old[0], container=old[1], entry_key=old[3], sub_key=old[4])
-        assert json.loads(E.rendered(KEY)[layer]) == doc
+        transfer_excluded(docs['excluded'], prior_rows, review_ref, emit)
     for cls in CLASSES:
         if cls != 'excluded' and cls in docs:
             emit('audit_run_intent', cls=cls)

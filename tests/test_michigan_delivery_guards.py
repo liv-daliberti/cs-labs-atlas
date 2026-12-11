@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import runpy
+import sqlite3
 
 import pytest
 
@@ -150,6 +151,52 @@ def test_checkpoint_uses_exact_retained_native_runtime_and_rejects_mutation(deli
     pinned.write_text('changed producer after native seal')
     with pytest.raises(ValueError, match='Native runtime differs'):
         delivery.checkpoint_source(candidate, board)
+
+
+def test_real_api_preserves_fifty_tied_excluded_slots_and_old_records(delivery, tmp_path, monkeypatch):
+    evidence = delivery.E
+    root, stores = tmp_path / 'code', tmp_path / 'stores'
+    (root / 'hierarchy').mkdir(parents=True)
+    folder = evidence.school_dir('aa', root)
+    folder.mkdir(parents=True)
+    evidence.shared_dir(root).mkdir(parents=True)
+    layer = 'excluded-unresolved-audit.json'
+    original = dict(school='aa', reviewer='old-reviewer',
+        verdicts=[dict(name=f'Original {i}', verdict='pass', evidence='Prior literal source') for i in range(50)])
+    (folder / layer).write_text(json.dumps(original))
+    evidence.import_all(['aa'], dest=stores, root=root, log=lambda *_: None)
+    store_path = evidence.store_path
+    path = store_path('aa', stores)
+    with sqlite3.connect(path) as connection:
+        # Reproduce historical tied slots in this disposable fixture only.
+        connection.execute('UPDATE evidence SET seq=0')
+    monkeypatch.setattr(evidence, 'store_path', lambda key, stores_dir=None: store_path(key, stores_dir or stores))
+    monkeypatch.setattr(evidence, 'source_of', lambda _: 'store')
+    monkeypatch.setattr(delivery, 'KEY', 'aa')
+    monkeypatch.setenv('ATLAS_SESSION', 'source-worker')
+    rows = evidence.find('aa', layer)
+    assert len(rows) == 50 and {row[2] for row in rows} == {0}
+    assert json.loads(evidence.rendered('aa')[layer]) == original
+    replacement = dict(school='aa', reviewer='independent-reviewer',
+        verdicts=[dict(name=f'Current {i}', verdict='pass', evidence='Current reviewed source') for i in range(50)])
+    delivery.excluded_slots(rows, original, replacement)
+    invalid_rows = [[], rows[:-1], [rows[0], rows[0], *rows[2:]]]
+    for coordinate, value in [(1, 1), (3, 'unexpected-map-key')]:
+        changed = [list(row) for row in rows]
+        changed[0][coordinate] = value
+        invalid_rows.append(changed)
+    for invalid in invalid_rows:
+        with pytest.raises(AssertionError):
+            delivery.excluded_slots(invalid, original, replacement)
+    with pytest.raises(AssertionError, match='rendered verdict order'):
+        delivery.excluded_slots(list(reversed(rows)), original, replacement)
+    delivery.transfer_excluded(replacement, rows, 'independent-review.json', lambda *a, **kw: None)
+    actual = evidence.find('aa', layer)
+    assert [row[:5] for row in actual] == [row[:5] for row in rows]
+    assert json.loads(evidence.rendered('aa')[layer]) == replacement
+    with sqlite3.connect(path) as connection:
+        history = connection.execute('SELECT evidence_id, old_record FROM write_log ORDER BY id').fetchall()
+    assert history == [(row[0], evidence.compact(row[5])) for row in rows]
 
 
 def test_install_materializes_after_reviewed_sync_without_changing_scientific_provenance(delivery, tmp_path):
