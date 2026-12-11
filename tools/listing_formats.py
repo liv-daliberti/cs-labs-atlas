@@ -2026,9 +2026,10 @@ def tsinghua_cs_old_list(h):
         m = re.match(r'\s*([^：:]{1,10})[：:]', p.get_text('', strip=False).replace('\xa0', ' '))
         band = clean(m.group(1)) if m else None
         for a in p.find_all('a', href=True):
-            name = clean(a.get_text(' ', strip=True)).replace(' ', '')
+            shown = clean(a.get_text(''))
+            name = shown.replace(' ', '')
             if name:
-                out.append(dict(name_listed=name, titles=[band] if band else [], profile=a['href'], homepage=None, division=division))
+                out.append(dict(name_listed=name, quote_name=shown, titles=[band] if band else [], quote_parts=[shown] + ([band] if band else []), profile=a['href'], homepage=None, division=division))
     return out
 
 
@@ -2124,13 +2125,14 @@ def tsinghua_sw_old_list(h):
         links = p.find_all('a', href=True)
         seen = set()
         for a in links:
-            name = clean(a.get_text(' ', strip=True)).replace(' ', '')
+            shown = clean(a.get_text(''))
+            name = shown.replace(' ', '')
             if name:
-                out.append(dict(name_listed=name, titles=[band], profile=a['href'], homepage=None, division=None)); seen.add(name)
+                out.append(dict(name_listed=name, quote_name=shown, titles=[band], quote_parts=[shown, band], profile=a['href'], homepage=None, division=None)); seen.add(name)
         rest = clean(' '.join(t for t in p.find_all(string=True) if t.find_parent('a') is None).replace('\xa0', ' '))
         for tok in rest.split():
             if tok and tok not in seen and re.search(r'[\u4e00-\u9fff]{2,4}|[A-Za-z]{2,}', tok) and tok not in ('、', '，'):
-                out.append(dict(name_listed=tok, titles=[band], profile=None, homepage=None, division=None))
+                out.append(dict(name_listed=tok, titles=[band], quote_parts=[tok, band], profile=None, homepage=None, division=None))
     return out
 
 
@@ -2186,9 +2188,10 @@ def tsinghua_au_old_list(h):
             continue
         divs = el.find_all('div', recursive=False)
         if len(divs) >= 2 and divs[0].find('a', href=True):
-            name = clean(divs[0].get_text(' ', strip=True)).replace(' ', '')
+            shown = clean(divs[0].get_text(''))
+            name = shown.replace(' ', '')
             if name:
-                out.append(dict(name_listed=name, titles=[clean(divs[1].get_text(' ', strip=True))], profile=divs[0].find('a')['href'], homepage=None, division=division))
+                out.append(dict(name_listed=name, quote_name=shown, titles=[clean(divs[1].get_text(''))], quote_parts=[shown, clean(divs[1].get_text(''))], profile=divs[0].find('a')['href'], homepage=None, division=division))
     return out
 
 
@@ -2227,7 +2230,7 @@ def tsinghua_me_zh(h):
     from bs4 import BeautifulSoup
     out = []
     for a in BeautifulSoup(h, 'html.parser').select('a[word][title][href]'):
-        out.append(dict(name_listed=re.sub(r'[\s\u3000]+', '', a['title']), titles=[], profile=a['href'], homepage=None, division=None))
+        out.append(dict(name_listed=re.sub(r'[\s\u3000]+', '', a['title']), quote_name=clean(a['title']), titles=[], profile=a['href'], homepage=None, division=None))
     return out
 
 
@@ -2239,7 +2242,7 @@ def tsinghua_me_en(h):
         if el.name == 'h2':
             band = clean(el.get_text(' ', strip=True))
         elif band:
-            out.append(dict(name_listed=clean(el['title']), titles=[band], profile=el['href'], homepage=None, division=None))
+            out.append(dict(name_listed=clean(el['title']), titles=[band], quote_parts=[clean(el['title']), band], profile=el['href'], homepage=None, division=None))
     return out
 
 
@@ -2251,11 +2254,12 @@ def tsinghua_math_bands(h):
         dl = post.find_next_sibling('dl')
         if dl is None:
             continue
-        band = re.sub(r'(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])', '', clean(post.get_text(' ', strip=True)))
+        band = clean(post.get_text(''))
         for a in dl.select('dd a'):
-            name = clean(a.get_text(' ', strip=True)).replace(' ', '')
+            shown = clean(a.get_text(''))
+            name = shown.replace(' ', '')
             if name:
-                out.append(dict(name_listed=name, titles=[band], profile=a.get('href'), homepage=None, division=None))
+                out.append(dict(name_listed=name, quote_name=shown, titles=[band], quote_parts=[shown, band], profile=a.get('href'), homepage=None, division=None))
     return out
 
 
@@ -2404,12 +2408,18 @@ def tsinghua_banded_text(h):
     soup = BeautifulSoup(h, 'html.parser')
     box = soup.select_one('div.box_detail') or soup.select_one('div.gp-article') or soup.body or soup
     band = division = None
+    source_text = clean(box.get_text(''))
     out = []
+
+    def printed_band(label):
+        pattern = r'\s*'.join(re.escape(ch) for ch in label)
+        match = re.search(pattern + r'(?=\s*[：:（(])', source_text)
+        return clean(match.group(0)) if match else label
 
     def emit(text):
         if band and _TS_FACULTY_BAND.search(band) and not _TS_NOT_FACULTY.search(band):
             for n, shown in _ts_names(text):
-                out.append(dict(name_listed=n, titles=[band], profile=None, homepage=None, division=division, quote_parts=[shown, band], **({'quote_name': shown} if shown != n else {})))
+                out.append(dict(name_listed=n, titles=[printed_band(band)], profile=None, homepage=None, division=division, quote_parts=[shown, printed_band(band)], **({'quote_name': shown} if shown != n else {})))
     for line in _ts_lines(str(box)):
         for _ in range(3):
             line = re.sub(r'[（(][^（）()]*[）)]', '', line)   # remarks such as （按姓氏拼音排序） and award lists
@@ -2578,6 +2588,8 @@ def tsinghua_ee_text(h):
     t = BeautifulSoup(h, 'html.parser').get_text(' ')
     i = t.find('图片列表')
     area = t[i + 4:] if i >= 0 else t
+    role_rx = r'((?:副\s*)?教\s*授|讲\s*师|(?:副\s*)?高\s*级|中\s*级|院\s*士|博\s*士\s*后|(?:副\s*)?研\s*究\s*员)\s*[：:]'
+    printed_bands = {re.sub(r'\s+', '', m.group(1)): clean(m.group(1)) for m in re.finditer(role_rx, area)}
     area = re.sub(r'([教讲高中副助])\s+([授师级理])', r'\1\2', area)
     out, division, band = [], None, None
     for tok in area.replace('\xa0', ' ').split():
@@ -2586,9 +2598,10 @@ def tsinghua_ee_text(h):
         if re.search(r'(?:研究所|中心)$', tok) and len(tok) <= 14:
             division, band = tok, None
         elif tok.endswith(('：', ':')):
-            band = tok.rstrip('：:')
+            parsed_band = tok.rstrip('：:')
+            band = printed_bands.get(parsed_band, parsed_band)
         elif band and division and re.fullmatch(r'[\u4e00-\u9fff]{2,4}', tok):
-            out.append(dict(name_listed=tok, titles=[band], profile=None, homepage=None, division=division))
+            out.append(dict(name_listed=tok, titles=[band], quote_parts=[tok, band], profile=None, homepage=None, division=division))
         elif re.search(r'版权所有|Copyright', tok):
             break
     return out
@@ -4104,8 +4117,11 @@ def nju_software_szdw(h):
             name, tags = _nju_split_name(full)
             if not name:
                 continue
-            out.append(dict(name_listed=name, quote_name=' '.join(full.split()), titles=[rank] + tags,
-                            profile=a['href'].strip(), homepage=None, division=None))
+            # A mixed professor/engineer category does not identify each
+            # member's individual rank. Keep its words as source context.
+            titles = tags if '、' in rank else [rank] + tags
+            out.append(dict(name_listed=name, quote_name=' '.join(full.split()), titles=titles, quote_parts=[' '.join(full.split()), rank],
+                            profile=a['href'].strip(), homepage=None, division=rank if '、' in rank else None))
     return out
 
 

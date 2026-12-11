@@ -39,3 +39,28 @@ def test_insc_preceding_rank_bands_use_own_literal_heading():
     entries = F.tsinghua_banded_text(html)
     assert [(e['name_listed'], e['titles']) for e in entries] == [('毕军', ['正高']), ('段海新', ['正高']), ('安长青', ['副高']), ('包丛笑', ['副高'])]
     assert all(literal_quotes(html, entries))
+
+
+def test_nju_mixed_rank_heading_remains_context():
+    html = '<div class="con_title">副教授、高级工程师</div><table><tr><td><a href="/x">王金庆</a></td></tr></table>'
+    entry, = F.nju_software_szdw(html)
+    assert entry['titles'] == []
+    assert entry['division'] == '副教授、高级工程师'
+    assert literal_quotes(html, [entry])[0]
+
+
+def test_tsinghua_spaced_names_and_printed_roles_are_literal():
+    examples = [
+        (F.tsinghua_au_old_list, '<div class="box_detail"><p>系统研究所</p><table><tr><td><div><a href="/x">吴 澄</a></div><div>教授</div></td></tr></table></div>'),
+        (F.tsinghua_cs_old_list, '<div class="box_detail"><h1>计算机软件研究所</h1><li><p>正高：<a href="/x">冯 铃</a></p></li></div>'),
+        (F.tsinghua_me_zh, '<a word="中级" title="庞　媛" href="/x">庞　媛</a>'),
+        (F.tsinghua_me_en, '<h2 class="sz_tit">Professor</h2><li class="ss"><a title="Zhipeng Cai" href="/x">Zhipeng Cai</a></li>'),
+        (F.tsinghua_math_bands, '<div class="post">教 授</div><dl><dd><a href="/x">张 三</a></dd></dl>'),
+        (F.tsinghua_sw_old_list, '<div id="s2_right_con"><p><strong>教授</strong></p><p><a href="/x">孙 家广</a></p></div>'),
+        (F.tsinghua_ee_text, '<div>图片列表 通信研究所 教 授： 陈巍 讲 师： 甘霖 版权所有</div>'),
+        (F.tsinghua_banded_text, '<div class="box_detail"><p>通信研究所</p><p>院 士： 陆建华</p></div>'),
+    ]
+    for parser, html in examples:
+        entries = parser(html)
+        assert entries
+        assert all(literal_quotes(html, entries)), parser.__name__
