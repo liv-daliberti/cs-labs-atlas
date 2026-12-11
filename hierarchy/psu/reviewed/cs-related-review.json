@@ -23,12 +23,12 @@
   "STAT"
  ],
  "counts": {
-  "pending_source_coverage": 287,
-  "accepted": 143,
+  "pending_source_coverage": 276,
+  "accepted": 161,
   "research_or_other_rank": 5,
   "pending_identity_collision": 6,
-  "census_alias": 2,
-  "faculty_not_computing": 1
+  "faculty_not_computing": 3,
+  "too_few_school_works": 2
  },
  "decisions": [
   {
@@ -2376,14 +2376,14 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5112530402",
-       "why": "namesake: ORCID 0009-0000-7167-5644, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 3
-      },
-      {
        "author": "https://openalex.org/A5100451306",
        "why": "namesake: ORCID 0000-0003-0992-5854, not the busiest ORCID 0000-0002-6515-1390",
        "n": 3
+      },
+      {
+       "author": "https://openalex.org/A5101980525",
+       "why": "namesake: ORCID 0000-0002-1361-4293, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 5
       },
       {
        "author": "https://openalex.org/A5100751121",
@@ -2391,9 +2391,9 @@
        "n": 6
       },
       {
-       "author": "https://openalex.org/A5101980525",
-       "why": "namesake: ORCID 0000-0002-1361-4293, not the busiest ORCID 0000-0002-6515-1390",
-       "n": 5
+       "author": "https://openalex.org/A5112530402",
+       "why": "namesake: ORCID 0009-0000-7167-5644, not the busiest ORCID 0000-0002-6515-1390",
+       "n": 3
       }
      ],
      "authors": [
@@ -8366,9 +8366,9 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5063381554",
-       "why": "namesake: ORCID 0000-0002-2628-4676, not the busiest ORCID 0000-0001-5997-6823",
-       "n": 4
+       "author": "https://openalex.org/A5106482292",
+       "why": "namesake: ORCID 0000-0002-6264-742X, not the busiest ORCID 0000-0001-5997-6823",
+       "n": 3
       },
       {
        "author": "https://openalex.org/A5108053323",
@@ -8376,9 +8376,9 @@
        "n": 18
       },
       {
-       "author": "https://openalex.org/A5106482292",
-       "why": "namesake: ORCID 0000-0002-6264-742X, not the busiest ORCID 0000-0001-5997-6823",
-       "n": 3
+       "author": "https://openalex.org/A5063381554",
+       "why": "namesake: ORCID 0000-0002-2628-4676, not the busiest ORCID 0000-0001-5997-6823",
+       "n": 4
       }
      ],
      "authors": [
@@ -9403,13 +9403,13 @@
        "n": 4
       },
       {
-       "author": "https://openalex.org/A5024517475",
-       "why": "namesake: ORCID 0000-0002-4969-7158, not the busiest ORCID 0000-0002-6052-408X",
+       "author": "https://openalex.org/A5100405681",
+       "why": "namesake: ORCID 0000-0002-3108-8645, not the busiest ORCID 0000-0002-6052-408X",
        "n": 3
       },
       {
-       "author": "https://openalex.org/A5100405681",
-       "why": "namesake: ORCID 0000-0002-3108-8645, not the busiest ORCID 0000-0002-6052-408X",
+       "author": "https://openalex.org/A5024517475",
+       "why": "namesake: ORCID 0000-0002-4969-7158, not the busiest ORCID 0000-0002-6052-408X",
        "n": 3
       }
      ],
@@ -16711,13 +16711,13 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5100346908",
-       "why": "namesake: ORCID 0000-0003-4175-504X, not the busiest ORCID 0000-0002-5091-8464",
+       "author": "https://openalex.org/A5101956864",
+       "why": "namesake: ORCID 0000-0001-6004-3887, not the busiest ORCID 0000-0002-5091-8464",
        "n": 3
       },
       {
-       "author": "https://openalex.org/A5101956864",
-       "why": "namesake: ORCID 0000-0001-6004-3887, not the busiest ORCID 0000-0002-5091-8464",
+       "author": "https://openalex.org/A5100346908",
+       "why": "namesake: ORCID 0000-0003-4175-504X, not the busiest ORCID 0000-0002-5091-8464",
        "n": 3
       }
      ],
@@ -17774,8 +17774,8 @@
    "name": "Qiang Duan",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (ABG listing, professor rank) with 92 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/67/6644-2"
@@ -17790,10 +17790,97 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Pennsylvania State University, Abinbton, PA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5001056903"
+     ],
+     "school_works": 121,
+     "dblp_indexed": 92,
+     "share": 0.76,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5026045154",
+       "why": "namesake: ORCID 0009-0005-5439-7298, not the busiest ORCID 0000-0001-7832-1937",
+       "n": 4
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5001056903",
+       "basis": "full name: Qiang Duan",
+       "works": 121,
+       "dblp_indexed": 92,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Qiang Duan",
+        "Duan, Qiang"
+       ],
+       "orcids": [
+        "0000-0001-7832-1937"
+       ],
+       "venues": [
+        "IEEE International Conference on Web Services (ICWS)",
+        "IEEE Internet of Things Journal",
+        "IEEE Network"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2356575447",
+         "year": 2016,
+         "title": "Run-time resolution of service property conflicts in web service composition",
+         "venue": "International Journal of Web and Grid Services"
+        },
+        {
+         "oa": "https://openalex.org/W2482438884",
+         "year": 2016,
+         "title": "A K-means-based network partition algorithm for controller placement in software defined network",
+         "venue": "International Conference on Communications"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2548695198",
+         "year": 2016,
+         "title": "Topology control for building scalable energy-efficient Internet of Things",
+         "venue": "Institution of Engineering and Technology eBooks"
+        },
+        {
+         "oa": "https://openalex.org/W2724889674",
+         "year": 2016,
+         "title": "Anticipatory Cyber Security Research: An Ultimate Technique for the First-Move Advantage",
+         "venue": "TEM Journal"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "ABG",
+     "url": "https://web.archive.org/web/20161013233437id_/http://abington.psu.edu/node/4275",
+     "sha256": "cde4aefbc55dd1132e20805baebddbbbf7b1964d4afd92dc07baa87c6bbfbca1",
+     "observed": "20161013233437",
+     "quote": "Qiang Duan, Ph.D. Associate Professor of IST Rydal Executive Plaza, 311, ",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -17820,23 +17907,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Qiang Zeng",
@@ -17984,8 +18055,8 @@
    "name": "Qingxiao Zheng",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IST listing, professor rank) with 30 DBLP records 2016-2026; share test cannot measure (0 of 3 school works DBLP-indexed (share 0.00; 1 OpenAlex author ids))",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/269/6224-1"
@@ -18002,10 +18073,75 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Pennsylvania State University, College of Information Sciences and Technology, University Park, PA, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [
+      "https://openalex.org/A5033922624"
+     ],
+     "school_works": 3,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5033922624",
+       "basis": "full name: Qingxiao Zheng",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Qingxiao Zheng"
+       ],
+       "orcids": [
+        "0000-0003-0368-0032"
+       ],
+       "venues": [
+        "Journal of Autism and Developmental Disorders"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7212254507",
+         "year": 2026,
+         "title": "Parent’s AI Coach (PaiCoach): A Single-Case Experimental Study of an AI-Supported Parent Coaching System for Autistic Children",
+         "venue": "Journal of Autism and Developmental Disorders"
+        },
+        {
+         "oa": "https://openalex.org/W7221076414",
+         "year": 2026,
+         "title": "From Individual Guidance to Team Support: AI in XR Professional Training",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://ist.psu.edu/directory/qpz5159",
+     "sha256": "9f87ff48a759c1932a4cc88dcb650fac81863870395e82514edab10d3a833148",
+     "observed": "20261211",
+     "quote": "Qingxiao Zheng Human-Centered Computing and Social Informatics Assistant Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -18034,23 +18170,7 @@
     "matched_by": [
      "affiliation_note"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Quinn Burke",
@@ -18678,8 +18798,8 @@
    "name": "Réka Albert",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (SCI listing, professor rank) with 20 DBLP records 2016-2026 naming the school",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/41/3360"
@@ -18694,10 +18814,92 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Penn State, University Park, USA"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5012905268"
+     ],
+     "school_works": 67,
+     "dblp_indexed": 15,
+     "share": 0.224,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5012905268",
+       "basis": "full name: Réka Albert",
+       "works": 67,
+       "dblp_indexed": 15,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Réka Albert",
+        "Reka Albert",
+        "RÉKA ALBERT"
+       ],
+       "orcids": [
+        "0000-0002-9485-0828"
+       ],
+       "venues": [
+        "PLoS Computational Biology",
+        "Physical review. E",
+        "Scientific Reports"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2336657814",
+         "year": 2016,
+         "title": "Node-independent elementary signaling modes: A measure of redundancy in Boolean signaling transduction networks",
+         "venue": "Network Science"
+        },
+        {
+         "oa": "https://openalex.org/W2515422453",
+         "year": 2016,
+         "title": "Analysis of a dynamic model of guard cell signaling reveals the stability of signal propagation",
+         "venue": "BMC Systems Biology"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2408987114",
+         "year": 2016,
+         "title": "A comparative study of qualitative and quantitative dynamic models of biological regulatory networks",
+         "venue": "EPJ Nonlinear Biomedical Physics"
+        },
+        {
+         "oa": "https://openalex.org/W2475911727",
+         "year": 2016,
+         "title": "Top‐down network analysis characterizes hidden termite–termite interactions",
+         "venue": "Ecology and Evolution"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "SCI",
+     "url": "https://web.archive.org/web/20260206231846id_/https://www.huck.psu.edu/people/reka-albert",
+     "sha256": "e6c8451b6ecb95dccfa9dde45d614908b91175d186ae2b9f70c796b2039bb490",
+     "observed": "20260206231846",
+     "quote": "Reka Albert Distinguished Professor of Physics and Biology Huck Co-hire with Eberly College of Science 152E Davey Labora",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -18725,23 +18927,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Saeed Abdullah",
@@ -23185,13 +23371,13 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5102018134",
-       "why": "namesake: ORCID 0000-0003-3400-6075, not the busiest ORCID 0000-0002-4163-6641",
+       "author": "https://openalex.org/A5031601145",
+       "why": "namesake: ORCID 0000-0001-6622-0661, not the busiest ORCID 0000-0002-4163-6641",
        "n": 5
       },
       {
-       "author": "https://openalex.org/A5031601145",
-       "why": "namesake: ORCID 0000-0001-6622-0661, not the busiest ORCID 0000-0002-4163-6641",
+       "author": "https://openalex.org/A5102018134",
+       "why": "namesake: ORCID 0000-0003-3400-6075, not the busiest ORCID 0000-0002-4163-6641",
        "n": 5
       }
      ],
@@ -24077,11 +24263,6 @@
      "namesake_orcids": false,
      "excluded": [
       {
-       "author": "https://openalex.org/A5100651136",
-       "why": "namesake: ORCID 0000-0002-1017-742X, not the busiest ORCID 0000-0003-0940-6595",
-       "n": 3
-      },
-      {
        "author": "https://openalex.org/A5100368876",
        "why": "namesake: ORCID 0000-0002-6647-0713, not the busiest ORCID 0000-0003-0940-6595",
        "n": 3
@@ -24090,6 +24271,11 @@
        "author": "https://openalex.org/A5100368865",
        "why": "namesake: ORCID 0000-0002-5201-3802, not the busiest ORCID 0000-0003-0940-6595",
        "n": 4
+      },
+      {
+       "author": "https://openalex.org/A5100651136",
+       "why": "namesake: ORCID 0000-0002-1017-742X, not the busiest ORCID 0000-0003-0940-6595",
+       "n": 3
       },
       {
        "author": "https://openalex.org/A5100368805",
@@ -28671,8 +28857,8 @@
    "name": "Zhenhui Jessie Li",
    "aliases": [],
    "source": "dblp_affiliation",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IST listing, professor rank) with 10 DBLP records 2016-2026; share test cannot measure (0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids))",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/216/3138"
@@ -28689,10 +28875,68 @@
       "source": "DBLP dump dblp-2026-09-01.xml.gz",
       "quote": "Yunqi Academy of Engineering, Hangzhou, China"
      }
-    ]
+    ],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [],
+     "school_works": 0,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20160125022335id_/http://ist.psu.edu:80/directory/faculty",
+     "sha256": "30785db3c0bbedc9c90bb8b37dd221d0cc2b76d96d2e24d0d36e2d69168fddeb",
+     "observed": "20160125022335",
+     "quote": "Zhenhui (Jessie) Li Assistant Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20170322094916id_/https://ist.psu.edu/directory/faculty",
+     "sha256": "0bbaa77ad35173949c7f130ea0e5c92fdb590cc8059248bf7cddb96fafa8e131",
+     "observed": "20170322094916",
+     "quote": "Zhenhui (Jessie) Li Assistant Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20190402075616id_/https://ist.psu.edu/directory",
+     "sha256": "6d06db487339f5d31b25af2148e2661e18f6a7608071540a0a08a88647c0daf3",
+     "observed": "20190402075616",
+     "quote": "Zhenhui (Jessie) Li Associate Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20200115145727id_/https://ist.psu.edu/directory",
+     "sha256": "9550b281be0c3c5f260e98f32f9c87b0bec502e9c0bdb4cdbfc9aceae198ae84",
+     "observed": "20200115145727",
+     "quote": "Zhenhui (Jessie) Li Associate Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016,
+    2017,
+    2019,
+    2020
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -28725,23 +28969,7 @@
      "affiliation_note",
      "url_domain"
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Zhiwei Zhang",
@@ -29780,41 +30008,195 @@
    }
   },
   {
-   "name": "Chita R. Das",
-   "aliases": [
-    "Chita Das",
-    "Das, Chita R.",
-    "Chita R Das"
-   ],
-   "source": "openalex_rule",
-   "decision": "census_alias",
-   "census_name": "Chitaranjan Das",
-   "source_id": "https://openalex.org/A5054027488",
-   "reason": "the census person Chitaranjan Das (source identity reconciled with the census)",
-   "cs_basis": {
-    "dblp": [],
-    "openalex": [
-     "https://openalex.org/A5054027488"
-    ]
-   }
-  },
-  {
    "name": "S. Shyam Sundar",
    "aliases": [
     "S Shyam Sundar",
     "Sundar, S. Shyam"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (COMM listing, professor rank); computing-share test passes: 93 of 133 school works DBLP-indexed (share 0.70; 3 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5009893200",
+      "https://openalex.org/A5110900342",
+      "https://openalex.org/A5122078822"
+     ],
+     "school_works": 133,
+     "dblp_indexed": 93,
+     "share": 0.699,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5009893200",
+       "basis": "candidate author id",
+       "works": 121,
+       "dblp_indexed": 91,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "S Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "CHI Conference on Human Factors in Computing Systems",
+        "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+        "Computers in Human Behavior"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2295291151",
+         "year": 2016,
+         "title": "Power of the Swipe: Why Mobile Websites Should Add Horizontal Swiping to Tapping, Clicking, and Scrolling Interaction Techniques",
+         "venue": "International Journal of Human-Computer Interaction"
+        },
+        {
+         "oa": "https://openalex.org/W2298780101",
+         "year": 2016,
+         "title": "Senior citizens on Facebook: How do they interact and why?",
+         "venue": "Computers in Human Behavior"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2286974147",
+         "year": 2016,
+         "title": "When Self Is the Source: Effects of Media Customization on Message Processing",
+         "venue": "Media Psychology"
+        },
+        {
+         "oa": "https://openalex.org/W2522763680",
+         "year": 2016,
+         "title": "Talking Health With a Machine: How Does Message Interactivity Affect Attitudes and Cognitions?",
+         "venue": "Human Communication Research"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5110900342",
+       "basis": "full name: S. Shyam Sundar",
+       "works": 7,
+       "dblp_indexed": 1,
+       "years": [
+        2022,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "Social Media + Society",
+        "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+        "Human-Computer Interaction"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4225295761",
+         "year": 2022,
+         "title": "Designing for Responsible Trust in AI Systems: A Communication Perspective",
+         "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4403143618",
+         "year": 2024,
+         "title": "Communicating and combating algorithmic bias: effects of data diversity, labeler diversity, performance bias, and user feedback on AI trust",
+         "venue": "Human-Computer Interaction"
+        },
+        {
+         "oa": "https://openalex.org/W4404600500",
+         "year": 2024,
+         "title": "Can Social Media Engagement Predict Election Results? Bandwagon Effects of Tweets About US Senate Candidates",
+         "venue": "Social Media + Society"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5122078822",
+       "basis": "full name: S. Shyam Sundar",
+       "works": 5,
+       "dblp_indexed": 1,
+       "years": [
+        2025,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "S Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "New Media & Society",
+        "BMC Geriatrics",
+        "Media Psychology"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7117476084",
+         "year": 2025,
+         "title": "MindfulBreath: Every Breath You Take, Every Mind You Wake",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7118523784",
+         "year": 2026,
+         "title": "Close to you: How location cue affects responses to self-disclosures on social media",
+         "venue": "New Media & Society"
+        },
+        {
+         "oa": "https://openalex.org/W7150856164",
+         "year": 2026,
+         "title": "Efficacy of digital cognitive stimulation therapy for people with dementia: a systematic review and meta-analysis",
+         "venue": "BMC Geriatrics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "COMM",
+     "url": "https://media.psu.edu/expert/s-shyam-sundar",
+     "sha256": "53c557f3a04f489d5f2f5d6274e20227a6399133d08f9a1b435e4e05583c84bf",
+     "observed": "20261211",
+     "quote": "S. Shyam Sundar James P. Jimirro Professor of Media Effects, Director, Center for Socially Responsible Artificial Intelligence,",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -29846,23 +30228,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Joanna F. DeFranco",
@@ -30223,16 +30589,147 @@
     "Alan Richard Wagner"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 50 of 95 school works DBLP-indexed (share 0.53; 2 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5045198429",
+      "https://openalex.org/A5137857852"
+     ],
+     "school_works": 95,
+     "dblp_indexed": 50,
+     "share": 0.526,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5045198429",
+       "basis": "candidate author id",
+       "works": 90,
+       "dblp_indexed": 48,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Alan R. Wagner",
+        "Alan Wagner",
+        "Wagner, Alan R."
+       ],
+       "orcids": [
+        "0000-0002-7941-3814"
+       ],
+       "venues": [
+        "SpringerBriefs in ethics",
+        "Lecture notes in computer science",
+        "IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2529415061",
+         "year": 2016,
+         "title": "Using Games to Learn Games: Game-Theory Representations as a Source for Guided Social Learning",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2746230258",
+         "year": 2017,
+         "title": "Conceptualizing Overtrust in Robots: Why Do People Trust a Robot That Previously Failed?",
+         "venue": "Springer eBooks"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2654410556",
+         "year": 2017,
+         "title": "A Theoretical Conceptualization for Overtrust",
+         "venue": "Advances in intelligent systems and computing"
+        },
+        {
+         "oa": "https://openalex.org/W2810520519",
+         "year": 2018,
+         "title": "Human-intuitable Collision Avoidance for Autonomous and Semi-Autonomous Aerial Vehicles",
+         "venue": "Vertical Flight Society Annual Forum and Technology Display"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5137857852",
+       "basis": "full name: Alan R. Wagner",
+       "works": 5,
+       "dblp_indexed": 2,
+       "years": [
+        2018,
+        2026
+       ],
+       "names": [
+        "Alan R. Wagner",
+        "Wagner, Alan R."
+       ],
+       "orcids": [],
+       "venues": [
+        "Lecture notes in computer science",
+        "SIMULATION",
+        "International Joint Conference on Artificial Intelligence"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4231968477",
+         "year": 2018,
+         "title": "Social Robotics",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W3005390965",
+         "year": 2019,
+         "title": "Social Robotics",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7163511925",
+         "year": 2026,
+         "title": "From Algorithm to Empathy: Advancing CSR Authenticity Through AI",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7164191985",
+         "year": 2026,
+         "title": "Developing shooter movement models from virtual reality simulation",
+         "venue": "SIMULATION"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=azw78",
+     "sha256": "8d956cad8b4101e75a3bb536049636937e963384af34adab32c2af9c965d590f",
+     "observed": "20261211",
+     "quote": "Alan R. Wagner Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -30265,23 +30762,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Uday V. Shanbhag",
@@ -33258,6 +33739,14 @@
    "faculty_evidence": [
     {
      "unit": "IST",
+     "url": "https://web.archive.org/web/20220818161212id_/https://www.ist.psu.edu/research-faculty",
+     "sha256": "42069a5fe0778688e0e79901ed38ca3130b7bb7152b87882fe2acfbbb5c50f6a",
+     "observed": "20220818161212",
+     "quote": "Laszka Aron Data Sciences and Artificial Intelligence Assistant Professor",
+     "ladder": true
+    },
+    {
+     "unit": "IST",
      "url": "https://web.archive.org/web/20230127152314id_/https://www.ist.psu.edu/directory",
      "sha256": "86c0113bc5eff2dbba2c87b22052fbffadf25b1272983778af212f23d062fde2",
      "observed": "20230127152314",
@@ -33274,14 +33763,6 @@
     },
     {
      "unit": "IST",
-     "url": "https://web.archive.org/web/20250123212956id_/https://www.ist.psu.edu/directory",
-     "sha256": "ff46672a9941ab534cc953b9a32db330ceee4217c01a1962f1dfcdb828214b36",
-     "observed": "20250123212956",
-     "quote": "Aron Laszka Assistant Professor",
-     "ladder": true
-    },
-    {
-     "unit": "IST",
      "url": "https://web.archive.org/web/20260113070839id_/https://ist.psu.edu/about/directory/faculty",
      "sha256": "2a06069e3f04adf4e4fcba21eed73e4c5b624ce276b4388669c0728a57df3b05",
      "observed": "20260113070839",
@@ -33290,6 +33771,7 @@
     }
    ],
    "years_listed": [
+    2022,
     2023,
     2024,
     2025,
@@ -35220,16 +35702,143 @@
     "XianBiao Hu"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (CEE listing, professor rank); computing-share test passes: 20 of 58 school works DBLP-indexed (share 0.34; 2 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5074171950",
+      "https://openalex.org/A5140179842"
+     ],
+     "school_works": 58,
+     "dblp_indexed": 20,
+     "share": 0.345,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5074171950",
+       "basis": "candidate author id",
+       "works": 54,
+       "dblp_indexed": 19,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Xianbiao Hu",
+        "Xianbiao (XB) Hu",
+        "XianBiao Hu"
+       ],
+       "orcids": [
+        "0000-0002-0149-1847"
+       ],
+       "venues": [
+        "Transportation Research Record Journal of the Transportation Research Board",
+        "Journal of Intelligent Transportation Systems",
+        "IEEE Transactions on Intelligent Transportation Systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4200151326",
+         "year": 2021,
+         "title": "Learning electric vehicle driver range anxiety with an initial state of charge-oriented gradient boosting approach",
+         "venue": "Journal of Intelligent Transportation Systems"
+        },
+        {
+         "oa": "https://openalex.org/W4214826520",
+         "year": 2022,
+         "title": "Online longitudinal trajectory planning for connected and autonomous vehicles in mixed traffic flow with deep reinforcement learning approach",
+         "venue": "Journal of Intelligent Transportation Systems"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3194271180",
+         "year": 2021,
+         "title": "A hybrid approach for examining the drivers of energy consumption in Shanghai",
+         "venue": "Renewable and Sustainable Energy Reviews"
+        },
+        {
+         "oa": "https://openalex.org/W3211879818",
+         "year": 2021,
+         "title": "Development of Operation Guidelines for Leader–Follower Autonomous Maintenance Vehicles at Work Zone Locations",
+         "venue": "Transportation Research Record Journal of the Transportation Research Board"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5140179842",
+       "basis": "full name: Xianbiao Hu",
+       "works": 4,
+       "dblp_indexed": 1,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Xianbiao Hu",
+        "Hu, Xianbiao"
+       ],
+       "orcids": [
+        "0000-0002-0149-1847"
+       ],
+       "venues": [
+        "Artificial Intelligence for Transportation",
+        "Lecture notes in computer science",
+        "IEEE Intelligent Vehicles Symposium"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7171766975",
+         "year": 2026,
+         "title": "HMPDM: A Diffusion Model for Driving Video Prediction with Historical Motion Priors",
+         "venue": "IEEE Intelligent Vehicles Symposium"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7161244470",
+         "year": 2026,
+         "title": "From clear to adverse: a survey of all-weather LiDAR semantic segmentation for autonomous driving",
+         "venue": "Artificial Intelligence for Transportation"
+        },
+        {
+         "oa": "https://openalex.org/W7167593319",
+         "year": 2026,
+         "title": "VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "CEE",
+     "url": "https://www.cee.psu.edu/department/directory-detail-g.aspx?q=xzh5180",
+     "sha256": "f673afb68100ffe822109155c23d32e9a4570413a8be697865f6e0d3d38986fc",
+     "observed": "20261211",
+     "quote": "Xianbiao (XB) Hu Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -35261,23 +35870,7 @@
      2021,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Xiantao Li",
@@ -36787,16 +37380,97 @@
     "Singla, Puneet"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 14 of 69 school works DBLP-indexed (share 0.20; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5022429401"
+     ],
+     "school_works": 69,
+     "dblp_indexed": 14,
+     "share": 0.203,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5022429401",
+       "basis": "candidate author id",
+       "works": 69,
+       "dblp_indexed": 14,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Puneet Singla",
+        "Singla, Puneet"
+       ],
+       "orcids": [
+        "0000-0002-2441-2531"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "The Journal of the Astronautical Sciences",
+        "Journal of Guidance Control and Dynamics"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2886393534",
+         "year": 2018,
+         "title": "A Conjugate Unscented Transform-Based Scheme for Optimal Control with Terminal State Constraints",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        },
+        {
+         "oa": "https://openalex.org/W2972791642",
+         "year": 2019,
+         "title": "Derivative Based Global Sensitivity Analysis using Conjugate Unscented Transforms",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2564914401",
+         "year": 2016,
+         "title": "COMPARISON OF LINEARIZATION AND GRAPH CLUSTERING METHODS FOR UNCERTAINTY QUANTIFICATION OF LARGE SCALE DYNAMICAL SYSTEMS",
+         "venue": "International Journal for Uncertainty Quantification"
+        },
+        {
+         "oa": "https://openalex.org/W2773069665",
+         "year": 2017,
+         "title": "Adaptive Split/Merge-Based Gaussian Mixture Model Approach for Uncertainty Propagation",
+         "venue": "Journal of Guidance Control and Dynamics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=pxs433",
+     "sha256": "364556015f70d70204bee6d3ecf28259eb76032297bbf4f32b91b96f252df732",
+     "observed": "20261211",
+     "quote": "Puneet Singla Harry and Arlene Schell Professor of Engineering Affiliation",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -36827,23 +37501,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Satish M. Srinivasan",
@@ -37337,16 +37995,97 @@
     "Geng, Junyi"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 13 of 30 school works DBLP-indexed (share 0.43; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5014226370"
+     ],
+     "school_works": 30,
+     "dblp_indexed": 13,
+     "share": 0.433,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5014226370",
+       "basis": "candidate author id",
+       "works": 30,
+       "dblp_indexed": 13,
+       "years": [
+        2017,
+        2026
+       ],
+       "names": [
+        "Junyi Geng",
+        "Geng, Junyi"
+       ],
+       "orcids": [
+        "0000-0002-6494-6810"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+        "IEEE Robotics and Automation Letters"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2998785217",
+         "year": 2020,
+         "title": "Efficient and Interpretable Deep Blind Image Deblurring Via Algorithm Unrolling",
+         "venue": "IEEE Transactions on Computational Imaging"
+        },
+        {
+         "oa": "https://openalex.org/W3132380390",
+         "year": 2020,
+         "title": "Bio-inspired Inverted Landing Strategy in a Small Aerial Robot Using Policy Gradient",
+         "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2571170484",
+         "year": 2017,
+         "title": "A Quasi Polar Local Occupancy Grid Approach for Vision-based Obstacle Avoidance",
+         "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit"
+        },
+        {
+         "oa": "https://openalex.org/W2910628451",
+         "year": 2019,
+         "title": "Implementation And Demonstration Of Coordinated Transport Of A Slung Load By A Team Of Rotorcraft",
+         "venue": "AIAA SciTech Forum"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jxg1052",
+     "sha256": "25b406cb09faabe3f7492aed4cc4f1eb5a04d707453e0d05d0153281731c2d4a",
+     "observed": "20261211",
+     "quote": "Junyi Geng Assistant Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -37377,23 +38116,7 @@
      2017,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "José A. Ventura",
@@ -38268,16 +38991,98 @@
     "Sangwan, Raghvinder S."
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (GV listing, professor rank); computing-share test passes: 12 of 29 school works DBLP-indexed (share 0.41; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5037800748"
+     ],
+     "school_works": 29,
+     "dblp_indexed": 12,
+     "share": 0.414,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5037800748",
+       "basis": "candidate author id",
+       "works": 29,
+       "dblp_indexed": 12,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Raghvinder S. Sangwan",
+        "Raghvinder Sangwan",
+        "Raghvinder S Sangwan"
+       ],
+       "orcids": [
+        "0000-0002-3575-5441"
+       ],
+       "venues": [
+        "Procedia Computer Science",
+        "ASEE Annual Conference & Exposition",
+        "Computer"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2443368914",
+         "year": 2016,
+         "title": "Integrating object-process methodology with attibute driven design",
+         "venue": "2020 IEEE International Systems Conference (SysCon)"
+        },
+        {
+         "oa": "https://openalex.org/W2487330908",
+         "year": 2016,
+         "title": "Missed Architectural Dependencies: The Elephant in the Room",
+         "venue": "Working IEEE/IFIP Conference on Software Architecture (WICSA)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2467369159",
+         "year": 2016,
+         "title": "Improving collaborative learning in online software engineering education",
+         "venue": "European Journal of Engineering Education"
+        },
+        {
+         "oa": "https://openalex.org/W2896896575",
+         "year": 2018,
+         "title": "Ranking Critical Activities in Process Architectures",
+         "venue": "Procedia Computer Science"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "GV",
+     "url": "https://web.archive.org/web/20220122204915id_/https://greatvalley.psu.edu/directory/engineering",
+     "sha256": "33082d0545de031e7dd22344f280aec84cf35a48dfaab9f191ec819b369d7f82",
+     "observed": "20220122204915",
+     "quote": "Raghvinder (Raghu) S. Sangwan Professor-in-Charge, Master of Software Engineering Director, Big Data Lab – IoT, Analytics, AI Associate Professor of Software Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2022
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -38310,23 +39115,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Eric N. Johnson",
@@ -38336,16 +39125,167 @@
     "Eric N Johnson"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMB, GEOG, GV, HBG, IME, IST, MATH, ME, SCIS, SEDI, STAT; directory coverage and pagination require review before exclusion",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (AERO); computing-share test fails: 12 of 62 school works DBLP-indexed (share 0.19; 3 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5103218805",
+      "https://openalex.org/A5124962526",
+      "https://openalex.org/A5136531585"
+     ],
+     "school_works": 62,
+     "dblp_indexed": 12,
+     "share": 0.194,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5103218805",
+       "basis": "candidate author id",
+       "works": 55,
+       "dblp_indexed": 12,
+       "years": [
+        2018,
+        2026
+       ],
+       "names": [
+        "Eric N. Johnson",
+        "Eric Johnson",
+        "Eric Norman Johnson"
+       ],
+       "orcids": [
+        "0000-0001-5845-3641"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "AIAA Information Systems-AIAA Infotech @ Aerospace",
+        "Sensors"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2899279310",
+         "year": 2018,
+         "title": "Autonomous Flight Control for Multirotors by a Simple Input-Output Linearization with Nested Saturation",
+         "venue": "IEEE Conference on Control Technology and Applications (CCTA)"
+        },
+        {
+         "oa": "https://openalex.org/W3014335551",
+         "year": 2020,
+         "title": "Robust Outlier-Adaptive Filtering for Vision-Aided Inertial Navigation",
+         "venue": "Sensors"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2781677061",
+         "year": 2018,
+         "title": "Trajectory Generation using Deep Neural Network",
+         "venue": "AIAA Information Systems-AIAA Infotech @ Aerospace"
+        },
+        {
+         "oa": "https://openalex.org/W2782249170",
+         "year": 2018,
+         "title": "Least Square Sparse Mapping and Octree-based A* Algorithm",
+         "venue": "AIAA Information Systems-AIAA Infotech @ Aerospace"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5136531585",
+       "basis": "full name: Eric Johnson",
+       "works": 4,
+       "dblp_indexed": 0,
+       "years": [
+        2023,
+        2026
+       ],
+       "names": [
+        "Eric Johnson",
+        "Johnson, Eric"
+       ],
+       "orcids": [],
+       "venues": [
+        "Vertical Flight Society Annual Forum and Technology Display",
+        "AIAA/CEAS Aeroacoustics Conference"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4382364961",
+         "year": 2023,
+         "title": "An Experimental Investigation of eVTOL Flight State Variance on Noise",
+         "venue": "Vertical Flight Society Annual Forum and Technology Display"
+        },
+        {
+         "oa": "https://openalex.org/W6892493368",
+         "year": 2023,
+         "title": "Optimal Waypoint Guidance for Collision Scenarios",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5124962526",
+       "basis": "full name: Eric N. Johnson",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Eric N. Johnson"
+       ],
+       "orcids": [],
+       "venues": [
+        "AIAA SciTech Forum",
+        "AIAA AVIATION Forum"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7127319527",
+         "year": 2026,
+         "title": "Robust Trajectory Tracking Flight Control of a Tailsitter UAS",
+         "venue": "AIAA SciTech Forum"
+        },
+        {
+         "oa": "https://openalex.org/W7127383978",
+         "year": 2026,
+         "title": "Kinematically Constrained Joint Pose Estimation of a UAS and Non-Cooperative Moving Platform",
+         "venue": "AIAA SciTech Forum"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=enj4",
+     "sha256": "c089518e1c1e3954bb4f2d270d7d5dfb5ee991a0b10bb9fe24bad6e37d1cc233",
+     "observed": "20261211",
+     "quote": "Eric Johnson Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMB",
     "GEOG",
@@ -38378,23 +39318,7 @@
      2018,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMB",
-    "GEOG",
-    "GV",
-    "HBG",
-    "IME",
-    "IST",
-    "MATH",
-    "ME",
-    "SCIS",
-    "SEDI",
-    "STAT"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Ae Ja Yee",
@@ -43850,24 +44774,6 @@
    }
   },
   {
-   "name": "Wang-Chien Lee",
-   "aliases": [
-    "Lee, Wang-Chien",
-    "Lee, Wang-chien"
-   ],
-   "source": "openalex_rule",
-   "decision": "census_alias",
-   "census_name": "Wang Lee",
-   "source_id": "https://openalex.org/A5091716232",
-   "reason": "the census person Wang Lee (source identity reconciled with the census)",
-   "cs_basis": {
-    "dblp": [],
-    "openalex": [
-     "https://openalex.org/A5091716232"
-    ]
-   }
-  },
-  {
    "name": "Shaowen Bardzell",
    "aliases": [],
    "source": "official_profile_ladder",
@@ -44208,6 +45114,1531 @@
     "unit": "IST",
     "source_url": "https://www.ist.psu.edu/directory/suh972",
     "source_sha256": "f07ff5e0686008822b6913d7a4b2cde162d05584dbde25235409ec99c95d371f"
+   }
+  },
+  {
+   "name": "Qingxiao Zheng",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "too_few_school_works",
+   "reason": "faculty (IST); fewer than 8 school works and no pass, no decided DBLP record: 0 of 3 school works DBLP-indexed (share 0.00; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [
+      "https://openalex.org/A5033922624"
+     ],
+     "school_works": 3,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5033922624",
+       "basis": "full name: Qingxiao Zheng",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Qingxiao Zheng"
+       ],
+       "orcids": [
+        "0000-0003-0368-0032"
+       ],
+       "venues": [
+        "Journal of Autism and Developmental Disorders"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7212254507",
+         "year": 2026,
+         "title": "Parent’s AI Coach (PaiCoach): A Single-Case Experimental Study of an AI-Supported Parent Coaching System for Autistic Children",
+         "venue": "Journal of Autism and Developmental Disorders"
+        },
+        {
+         "oa": "https://openalex.org/W7221076414",
+         "year": 2026,
+         "title": "From Individual Guidance to Team Support: AI in XR Professional Training",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://ist.psu.edu/directory/qpz5159",
+     "sha256": "9f87ff48a759c1932a4cc88dcb650fac81863870395e82514edab10d3a833148",
+     "observed": "20261211",
+     "quote": "Qingxiao Zheng Human-Centered Computing and Social Informatics Assistant Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:27d4893c7b644367371738432bdd184bfdbf62f64699c76ebc6f9b0e0b8af274",
+   "source_record": {
+    "name": "Qingxiao Zheng",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "IST",
+    "source_url": "https://ist.psu.edu/directory/qpz5159",
+    "source_sha256": "9f87ff48a759c1932a4cc88dcb650fac81863870395e82514edab10d3a833148"
+   }
+  },
+  {
+   "name": "Alan R. Wagner",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 50 of 95 school works DBLP-indexed (share 0.53; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5045198429",
+      "https://openalex.org/A5137857852"
+     ],
+     "school_works": 95,
+     "dblp_indexed": 50,
+     "share": 0.526,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5045198429",
+       "basis": "full name: Alan R. Wagner",
+       "works": 90,
+       "dblp_indexed": 48,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Alan R. Wagner",
+        "Alan Wagner",
+        "Wagner, Alan R."
+       ],
+       "orcids": [
+        "0000-0002-7941-3814"
+       ],
+       "venues": [
+        "SpringerBriefs in ethics",
+        "Lecture notes in computer science",
+        "IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2529415061",
+         "year": 2016,
+         "title": "Using Games to Learn Games: Game-Theory Representations as a Source for Guided Social Learning",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W2746230258",
+         "year": 2017,
+         "title": "Conceptualizing Overtrust in Robots: Why Do People Trust a Robot That Previously Failed?",
+         "venue": "Springer eBooks"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2654410556",
+         "year": 2017,
+         "title": "A Theoretical Conceptualization for Overtrust",
+         "venue": "Advances in intelligent systems and computing"
+        },
+        {
+         "oa": "https://openalex.org/W2810520519",
+         "year": 2018,
+         "title": "Human-intuitable Collision Avoidance for Autonomous and Semi-Autonomous Aerial Vehicles",
+         "venue": "Vertical Flight Society Annual Forum and Technology Display"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5137857852",
+       "basis": "full name: Alan R. Wagner",
+       "works": 5,
+       "dblp_indexed": 2,
+       "years": [
+        2018,
+        2026
+       ],
+       "names": [
+        "Alan R. Wagner",
+        "Wagner, Alan R."
+       ],
+       "orcids": [],
+       "venues": [
+        "Lecture notes in computer science",
+        "SIMULATION",
+        "International Joint Conference on Artificial Intelligence"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4231968477",
+         "year": 2018,
+         "title": "Social Robotics",
+         "venue": "Lecture notes in computer science"
+        },
+        {
+         "oa": "https://openalex.org/W3005390965",
+         "year": 2019,
+         "title": "Social Robotics",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7163511925",
+         "year": 2026,
+         "title": "From Algorithm to Empathy: Advancing CSR Authenticity Through AI",
+         "venue": null
+        },
+        {
+         "oa": "https://openalex.org/W7164191985",
+         "year": 2026,
+         "title": "Developing shooter movement models from virtual reality simulation",
+         "venue": "SIMULATION"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=azw78",
+     "sha256": "8d956cad8b4101e75a3bb536049636937e963384af34adab32c2af9c965d590f",
+     "observed": "20261211",
+     "quote": "Alan R. Wagner Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:12ede47a95c2be9213699e56896a42e07431cd394d12b564f011feeacdfa98fb",
+   "source_record": {
+    "name": "Alan R. Wagner",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=azw78",
+    "source_sha256": "8d956cad8b4101e75a3bb536049636937e963384af34adab32c2af9c965d590f"
+   }
+  },
+  {
+   "name": "Zhenhui Jessie Li",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "too_few_school_works",
+   "reason": "faculty (IST); fewer than 8 school works and no pass, no decided DBLP record: 0 of 0 school works DBLP-indexed (share 0.00; 0 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "too_few_school_works",
+     "ids": [],
+     "school_works": 0,
+     "dblp_indexed": 0,
+     "share": 0.0,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20160125022335id_/http://ist.psu.edu:80/directory/faculty",
+     "sha256": "30785db3c0bbedc9c90bb8b37dd221d0cc2b76d96d2e24d0d36e2d69168fddeb",
+     "observed": "20160125022335",
+     "quote": "Zhenhui (Jessie) Li Assistant Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20170322094916id_/https://ist.psu.edu/directory/faculty",
+     "sha256": "0bbaa77ad35173949c7f130ea0e5c92fdb590cc8059248bf7cddb96fafa8e131",
+     "observed": "20170322094916",
+     "quote": "Zhenhui (Jessie) Li Assistant Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20190402075616id_/https://ist.psu.edu/directory",
+     "sha256": "6d06db487339f5d31b25af2148e2661e18f6a7608071540a0a08a88647c0daf3",
+     "observed": "20190402075616",
+     "quote": "Zhenhui (Jessie) Li Associate Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "IST",
+     "url": "https://web.archive.org/web/20200115145727id_/https://ist.psu.edu/directory",
+     "sha256": "9550b281be0c3c5f260e98f32f9c87b0bec502e9c0bdb4cdbfc9aceae198ae84",
+     "observed": "20200115145727",
+     "quote": "Zhenhui (Jessie) Li Associate Professor of Information Sciences and Technology",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016,
+    2017,
+    2019,
+    2020
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:b1da4469f7856423806339a9a10db2f11bcded093d8be166ced9f3258a63f89c",
+   "source_record": {
+    "name": "Zhenhui Jessie Li",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "IST",
+    "source_url": "https://web.archive.org/web/20160125022335id_/http://ist.psu.edu:80/directory/faculty",
+    "source_sha256": "30785db3c0bbedc9c90bb8b37dd221d0cc2b76d96d2e24d0d36e2d69168fddeb"
+   }
+  },
+  {
+   "name": "Raghvinder S. Sangwan",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (GV listing, professor rank); computing-share test passes: 12 of 29 school works DBLP-indexed (share 0.41; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5037800748"
+     ],
+     "school_works": 29,
+     "dblp_indexed": 12,
+     "share": 0.414,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5037800748",
+       "basis": "full name: Raghvinder S. Sangwan",
+       "works": 29,
+       "dblp_indexed": 12,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Raghvinder S. Sangwan",
+        "Raghvinder Sangwan",
+        "Raghvinder S Sangwan"
+       ],
+       "orcids": [
+        "0000-0002-3575-5441"
+       ],
+       "venues": [
+        "Procedia Computer Science",
+        "ASEE Annual Conference & Exposition",
+        "Computer"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2443368914",
+         "year": 2016,
+         "title": "Integrating object-process methodology with attibute driven design",
+         "venue": "2020 IEEE International Systems Conference (SysCon)"
+        },
+        {
+         "oa": "https://openalex.org/W2487330908",
+         "year": 2016,
+         "title": "Missed Architectural Dependencies: The Elephant in the Room",
+         "venue": "Working IEEE/IFIP Conference on Software Architecture (WICSA)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2467369159",
+         "year": 2016,
+         "title": "Improving collaborative learning in online software engineering education",
+         "venue": "European Journal of Engineering Education"
+        },
+        {
+         "oa": "https://openalex.org/W2896896575",
+         "year": 2018,
+         "title": "Ranking Critical Activities in Process Architectures",
+         "venue": "Procedia Computer Science"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "GV",
+     "url": "https://web.archive.org/web/20220122204915id_/https://greatvalley.psu.edu/directory/engineering",
+     "sha256": "33082d0545de031e7dd22344f280aec84cf35a48dfaab9f191ec819b369d7f82",
+     "observed": "20220122204915",
+     "quote": "Raghvinder (Raghu) S. Sangwan Professor-in-Charge, Master of Software Engineering Director, Big Data Lab – IoT, Analytics, AI Associate Professor of Software Engineering",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2022
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:f66c9880b1a8c87c30ce86137b12b9046a1156af3073cb41a22a3743a65e18e1",
+   "source_record": {
+    "name": "Raghvinder S. Sangwan",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "GV",
+    "source_url": "https://web.archive.org/web/20220122204915id_/https://greatvalley.psu.edu/directory/engineering",
+    "source_sha256": "33082d0545de031e7dd22344f280aec84cf35a48dfaab9f191ec819b369d7f82"
+   }
+  },
+  {
+   "name": "Puneet Singla",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 14 of 69 school works DBLP-indexed (share 0.20; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5022429401"
+     ],
+     "school_works": 69,
+     "dblp_indexed": 14,
+     "share": 0.203,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5022429401",
+       "basis": "full name: Puneet Singla",
+       "works": 69,
+       "dblp_indexed": 14,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Puneet Singla",
+        "Singla, Puneet"
+       ],
+       "orcids": [
+        "0000-0002-2441-2531"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "The Journal of the Astronautical Sciences",
+        "Journal of Guidance Control and Dynamics"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2886393534",
+         "year": 2018,
+         "title": "A Conjugate Unscented Transform-Based Scheme for Optimal Control with Terminal State Constraints",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        },
+        {
+         "oa": "https://openalex.org/W2972791642",
+         "year": 2019,
+         "title": "Derivative Based Global Sensitivity Analysis using Conjugate Unscented Transforms",
+         "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2564914401",
+         "year": 2016,
+         "title": "COMPARISON OF LINEARIZATION AND GRAPH CLUSTERING METHODS FOR UNCERTAINTY QUANTIFICATION OF LARGE SCALE DYNAMICAL SYSTEMS",
+         "venue": "International Journal for Uncertainty Quantification"
+        },
+        {
+         "oa": "https://openalex.org/W2773069665",
+         "year": 2017,
+         "title": "Adaptive Split/Merge-Based Gaussian Mixture Model Approach for Uncertainty Propagation",
+         "venue": "Journal of Guidance Control and Dynamics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=pxs433",
+     "sha256": "364556015f70d70204bee6d3ecf28259eb76032297bbf4f32b91b96f252df732",
+     "observed": "20261211",
+     "quote": "Puneet Singla Harry and Arlene Schell Professor of Engineering Affiliation",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:5c962b69924f97535b7be9873e742281658c124d865a7497c146b4c246ca9013",
+   "source_record": {
+    "name": "Puneet Singla",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=pxs433",
+    "source_sha256": "364556015f70d70204bee6d3ecf28259eb76032297bbf4f32b91b96f252df732"
+   }
+  },
+  {
+   "name": "Junyi Geng",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (AERO listing, professor rank); computing-share test passes: 13 of 30 school works DBLP-indexed (share 0.43; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5014226370"
+     ],
+     "school_works": 30,
+     "dblp_indexed": 13,
+     "share": 0.433,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5014226370",
+       "basis": "full name: Junyi Geng",
+       "works": 30,
+       "dblp_indexed": 13,
+       "years": [
+        2017,
+        2026
+       ],
+       "names": [
+        "Junyi Geng",
+        "Geng, Junyi"
+       ],
+       "orcids": [
+        "0000-0002-6494-6810"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+        "IEEE Robotics and Automation Letters"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2998785217",
+         "year": 2020,
+         "title": "Efficient and Interpretable Deep Blind Image Deblurring Via Algorithm Unrolling",
+         "venue": "IEEE Transactions on Computational Imaging"
+        },
+        {
+         "oa": "https://openalex.org/W3132380390",
+         "year": 2020,
+         "title": "Bio-inspired Inverted Landing Strategy in a Small Aerial Robot Using Policy Gradient",
+         "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2571170484",
+         "year": 2017,
+         "title": "A Quasi Polar Local Occupancy Grid Approach for Vision-based Obstacle Avoidance",
+         "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit"
+        },
+        {
+         "oa": "https://openalex.org/W2910628451",
+         "year": 2019,
+         "title": "Implementation And Demonstration Of Coordinated Transport Of A Slung Load By A Team Of Rotorcraft",
+         "venue": "AIAA SciTech Forum"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jxg1052",
+     "sha256": "25b406cb09faabe3f7492aed4cc4f1eb5a04d707453e0d05d0153281731c2d4a",
+     "observed": "20261211",
+     "quote": "Junyi Geng Assistant Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:b35513ce0cd9687cb88ad5de67397e6205e2ea783b2569ee409a64f2d21d7fad",
+   "source_record": {
+    "name": "Junyi Geng",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=jxg1052",
+    "source_sha256": "25b406cb09faabe3f7492aed4cc4f1eb5a04d707453e0d05d0153281731c2d4a"
+   }
+  },
+  {
+   "name": "Reka Albert",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (SCI listing, professor rank); computing-share test passes: 15 of 67 school works DBLP-indexed (share 0.22; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5012905268"
+     ],
+     "school_works": 67,
+     "dblp_indexed": 15,
+     "share": 0.224,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5012905268",
+       "basis": "full name: Réka Albert",
+       "works": 67,
+       "dblp_indexed": 15,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Réka Albert",
+        "Reka Albert",
+        "RÉKA ALBERT"
+       ],
+       "orcids": [
+        "0000-0002-9485-0828"
+       ],
+       "venues": [
+        "PLoS Computational Biology",
+        "Physical review. E",
+        "Scientific Reports"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2336657814",
+         "year": 2016,
+         "title": "Node-independent elementary signaling modes: A measure of redundancy in Boolean signaling transduction networks",
+         "venue": "Network Science"
+        },
+        {
+         "oa": "https://openalex.org/W2515422453",
+         "year": 2016,
+         "title": "Analysis of a dynamic model of guard cell signaling reveals the stability of signal propagation",
+         "venue": "BMC Systems Biology"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2408987114",
+         "year": 2016,
+         "title": "A comparative study of qualitative and quantitative dynamic models of biological regulatory networks",
+         "venue": "EPJ Nonlinear Biomedical Physics"
+        },
+        {
+         "oa": "https://openalex.org/W2475911727",
+         "year": 2016,
+         "title": "Top‐down network analysis characterizes hidden termite–termite interactions",
+         "venue": "Ecology and Evolution"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "SCI",
+     "url": "https://web.archive.org/web/20260206231846id_/https://www.huck.psu.edu/people/reka-albert",
+     "sha256": "e6c8451b6ecb95dccfa9dde45d614908b91175d186ae2b9f70c796b2039bb490",
+     "observed": "20260206231846",
+     "quote": "Reka Albert Distinguished Professor of Physics and Biology Huck Co-hire with Eberly College of Science 152E Davey Labora",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:fe717e27e2daa72d4793500dd73a8313b12c08c08f1ebe27f62dae364fc316e2",
+   "source_record": {
+    "name": "Reka Albert",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "SCI",
+    "source_url": "https://web.archive.org/web/20260206231846id_/https://www.huck.psu.edu/people/reka-albert",
+    "source_sha256": "e6c8451b6ecb95dccfa9dde45d614908b91175d186ae2b9f70c796b2039bb490"
+   }
+  },
+  {
+   "name": "S. Shyam Sundar",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (COMM listing, professor rank); computing-share test passes: 93 of 133 school works DBLP-indexed (share 0.70; 3 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5009893200",
+      "https://openalex.org/A5110900342",
+      "https://openalex.org/A5122078822"
+     ],
+     "school_works": 133,
+     "dblp_indexed": 93,
+     "share": 0.699,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5009893200",
+       "basis": "full name: S. Shyam Sundar",
+       "works": 121,
+       "dblp_indexed": 91,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "S Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "CHI Conference on Human Factors in Computing Systems",
+        "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+        "Computers in Human Behavior"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2295291151",
+         "year": 2016,
+         "title": "Power of the Swipe: Why Mobile Websites Should Add Horizontal Swiping to Tapping, Clicking, and Scrolling Interaction Techniques",
+         "venue": "International Journal of Human-Computer Interaction"
+        },
+        {
+         "oa": "https://openalex.org/W2298780101",
+         "year": 2016,
+         "title": "Senior citizens on Facebook: How do they interact and why?",
+         "venue": "Computers in Human Behavior"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2286974147",
+         "year": 2016,
+         "title": "When Self Is the Source: Effects of Media Customization on Message Processing",
+         "venue": "Media Psychology"
+        },
+        {
+         "oa": "https://openalex.org/W2522763680",
+         "year": 2016,
+         "title": "Talking Health With a Machine: How Does Message Interactivity Affect Attitudes and Cognitions?",
+         "venue": "Human Communication Research"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5110900342",
+       "basis": "full name: S. Shyam Sundar",
+       "works": 7,
+       "dblp_indexed": 1,
+       "years": [
+        2022,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "Social Media + Society",
+        "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+        "Human-Computer Interaction"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4225295761",
+         "year": 2022,
+         "title": "Designing for Responsible Trust in AI Systems: A Communication Perspective",
+         "venue": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4403143618",
+         "year": 2024,
+         "title": "Communicating and combating algorithmic bias: effects of data diversity, labeler diversity, performance bias, and user feedback on AI trust",
+         "venue": "Human-Computer Interaction"
+        },
+        {
+         "oa": "https://openalex.org/W4404600500",
+         "year": 2024,
+         "title": "Can Social Media Engagement Predict Election Results? Bandwagon Effects of Tweets About US Senate Candidates",
+         "venue": "Social Media + Society"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5122078822",
+       "basis": "full name: S. Shyam Sundar",
+       "works": 5,
+       "dblp_indexed": 1,
+       "years": [
+        2025,
+        2026
+       ],
+       "names": [
+        "S. Shyam Sundar",
+        "S Shyam Sundar",
+        "Sundar, S. Shyam"
+       ],
+       "orcids": [
+        "0000-0002-5779-8864"
+       ],
+       "venues": [
+        "New Media & Society",
+        "BMC Geriatrics",
+        "Media Psychology"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7117476084",
+         "year": 2025,
+         "title": "MindfulBreath: Every Breath You Take, Every Mind You Wake",
+         "venue": null
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7118523784",
+         "year": 2026,
+         "title": "Close to you: How location cue affects responses to self-disclosures on social media",
+         "venue": "New Media & Society"
+        },
+        {
+         "oa": "https://openalex.org/W7150856164",
+         "year": 2026,
+         "title": "Efficacy of digital cognitive stimulation therapy for people with dementia: a systematic review and meta-analysis",
+         "venue": "BMC Geriatrics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "COMM",
+     "url": "https://media.psu.edu/expert/s-shyam-sundar",
+     "sha256": "53c557f3a04f489d5f2f5d6274e20227a6399133d08f9a1b435e4e05583c84bf",
+     "observed": "20261211",
+     "quote": "S. Shyam Sundar James P. Jimirro Professor of Media Effects, Director, Center for Socially Responsible Artificial Intelligence,",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:5231f338140d297bfefe54831ae367580d99ae96c1208afa959545a812d3ffb7",
+   "source_record": {
+    "name": "S. Shyam Sundar",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "COMM",
+    "source_url": "https://media.psu.edu/expert/s-shyam-sundar",
+    "source_sha256": "53c557f3a04f489d5f2f5d6274e20227a6399133d08f9a1b435e4e05583c84bf"
+   }
+  },
+  {
+   "name": "Eric N. Johnson",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "faculty_not_computing",
+   "reason": "faculty (AERO); computing-share test fails: 12 of 62 school works DBLP-indexed (share 0.19; 3 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "not_computing",
+     "ids": [
+      "https://openalex.org/A5103218805",
+      "https://openalex.org/A5124962526",
+      "https://openalex.org/A5136531585"
+     ],
+     "school_works": 62,
+     "dblp_indexed": 12,
+     "share": 0.194,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5103218805",
+       "basis": "full name: Eric N. Johnson",
+       "works": 55,
+       "dblp_indexed": 12,
+       "years": [
+        2018,
+        2026
+       ],
+       "names": [
+        "Eric N. Johnson",
+        "Eric Johnson",
+        "Eric Norman Johnson"
+       ],
+       "orcids": [
+        "0000-0001-5845-3641"
+       ],
+       "venues": [
+        "AIAA SciTech Forum",
+        "AIAA Information Systems-AIAA Infotech @ Aerospace",
+        "Sensors"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2899279310",
+         "year": 2018,
+         "title": "Autonomous Flight Control for Multirotors by a Simple Input-Output Linearization with Nested Saturation",
+         "venue": "IEEE Conference on Control Technology and Applications (CCTA)"
+        },
+        {
+         "oa": "https://openalex.org/W3014335551",
+         "year": 2020,
+         "title": "Robust Outlier-Adaptive Filtering for Vision-Aided Inertial Navigation",
+         "venue": "Sensors"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2781677061",
+         "year": 2018,
+         "title": "Trajectory Generation using Deep Neural Network",
+         "venue": "AIAA Information Systems-AIAA Infotech @ Aerospace"
+        },
+        {
+         "oa": "https://openalex.org/W2782249170",
+         "year": 2018,
+         "title": "Least Square Sparse Mapping and Octree-based A* Algorithm",
+         "venue": "AIAA Information Systems-AIAA Infotech @ Aerospace"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5136531585",
+       "basis": "full name: Eric Johnson",
+       "works": 4,
+       "dblp_indexed": 0,
+       "years": [
+        2023,
+        2026
+       ],
+       "names": [
+        "Eric Johnson",
+        "Johnson, Eric"
+       ],
+       "orcids": [],
+       "venues": [
+        "Vertical Flight Society Annual Forum and Technology Display",
+        "AIAA/CEAS Aeroacoustics Conference"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W4382364961",
+         "year": 2023,
+         "title": "An Experimental Investigation of eVTOL Flight State Variance on Noise",
+         "venue": "Vertical Flight Society Annual Forum and Technology Display"
+        },
+        {
+         "oa": "https://openalex.org/W6892493368",
+         "year": 2023,
+         "title": "Optimal Waypoint Guidance for Collision Scenarios",
+         "venue": null
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5124962526",
+       "basis": "full name: Eric N. Johnson",
+       "works": 3,
+       "dblp_indexed": 0,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Eric N. Johnson"
+       ],
+       "orcids": [],
+       "venues": [
+        "AIAA SciTech Forum",
+        "AIAA AVIATION Forum"
+       ],
+       "dblp_examples": [],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7127319527",
+         "year": 2026,
+         "title": "Robust Trajectory Tracking Flight Control of a Tailsitter UAS",
+         "venue": "AIAA SciTech Forum"
+        },
+        {
+         "oa": "https://openalex.org/W7127383978",
+         "year": 2026,
+         "title": "Kinematically Constrained Joint Pose Estimation of a UAS and Non-Cooperative Moving Platform",
+         "venue": "AIAA SciTech Forum"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "AERO",
+     "url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=enj4",
+     "sha256": "c089518e1c1e3954bb4f2d270d7d5dfb5ee991a0b10bb9fe24bad6e37d1cc233",
+     "observed": "20261211",
+     "quote": "Eric Johnson Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:db0782b61528b6460d3c78a728671732ddeeccc5425f63c4aa5a8a28cb9e6f11",
+   "source_record": {
+    "name": "Eric N. Johnson",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "AERO",
+    "source_url": "https://www.aero.psu.edu/department/directory-detail-g.aspx?q=enj4",
+    "source_sha256": "c089518e1c1e3954bb4f2d270d7d5dfb5ee991a0b10bb9fe24bad6e37d1cc233"
+   }
+  },
+  {
+   "name": "Xianbiao Hu",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (CEE listing, professor rank); computing-share test passes: 20 of 58 school works DBLP-indexed (share 0.34; 2 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5074171950",
+      "https://openalex.org/A5140179842"
+     ],
+     "school_works": 58,
+     "dblp_indexed": 20,
+     "share": 0.345,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5074171950",
+       "basis": "full name: Xianbiao Hu",
+       "works": 54,
+       "dblp_indexed": 19,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Xianbiao Hu",
+        "Xianbiao (XB) Hu",
+        "XianBiao Hu"
+       ],
+       "orcids": [
+        "0000-0002-0149-1847"
+       ],
+       "venues": [
+        "Transportation Research Record Journal of the Transportation Research Board",
+        "Journal of Intelligent Transportation Systems",
+        "IEEE Transactions on Intelligent Transportation Systems"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W4200151326",
+         "year": 2021,
+         "title": "Learning electric vehicle driver range anxiety with an initial state of charge-oriented gradient boosting approach",
+         "venue": "Journal of Intelligent Transportation Systems"
+        },
+        {
+         "oa": "https://openalex.org/W4214826520",
+         "year": 2022,
+         "title": "Online longitudinal trajectory planning for connected and autonomous vehicles in mixed traffic flow with deep reinforcement learning approach",
+         "venue": "Journal of Intelligent Transportation Systems"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3194271180",
+         "year": 2021,
+         "title": "A hybrid approach for examining the drivers of energy consumption in Shanghai",
+         "venue": "Renewable and Sustainable Energy Reviews"
+        },
+        {
+         "oa": "https://openalex.org/W3211879818",
+         "year": 2021,
+         "title": "Development of Operation Guidelines for Leader–Follower Autonomous Maintenance Vehicles at Work Zone Locations",
+         "venue": "Transportation Research Record Journal of the Transportation Research Board"
+        }
+       ]
+      },
+      {
+       "author": "https://openalex.org/A5140179842",
+       "basis": "full name: Xianbiao Hu",
+       "works": 4,
+       "dblp_indexed": 1,
+       "years": [
+        2026,
+        2026
+       ],
+       "names": [
+        "Xianbiao Hu",
+        "Hu, Xianbiao"
+       ],
+       "orcids": [
+        "0000-0002-0149-1847"
+       ],
+       "venues": [
+        "Artificial Intelligence for Transportation",
+        "Lecture notes in computer science",
+        "IEEE Intelligent Vehicles Symposium"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W7171766975",
+         "year": 2026,
+         "title": "HMPDM: A Diffusion Model for Driving Video Prediction with Historical Motion Priors",
+         "venue": "IEEE Intelligent Vehicles Symposium"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W7161244470",
+         "year": 2026,
+         "title": "From clear to adverse: a survey of all-weather LiDAR semantic segmentation for autonomous driving",
+         "venue": "Artificial Intelligence for Transportation"
+        },
+        {
+         "oa": "https://openalex.org/W7167593319",
+         "year": 2026,
+         "title": "VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving",
+         "venue": null
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "CEE",
+     "url": "https://www.cee.psu.edu/department/directory-detail-g.aspx?q=xzh5180",
+     "sha256": "f673afb68100ffe822109155c23d32e9a4570413a8be697865f6e0d3d38986fc",
+     "observed": "20261211",
+     "quote": "Xianbiao (XB) Hu Associate Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:1080f8b8855f21fb44911c0ec4928af4880190749c6cee41b04cc19bb7b0bdfb",
+   "source_record": {
+    "name": "Xianbiao Hu",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "CEE",
+    "source_url": "https://www.cee.psu.edu/department/directory-detail-g.aspx?q=xzh5180",
+    "source_sha256": "f673afb68100ffe822109155c23d32e9a4570413a8be697865f6e0d3d38986fc"
+   }
+  },
+  {
+   "name": "Qiang Duan",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "decision": "accepted",
+   "reason": "faculty (ABG listing, professor rank); computing-share test passes: 92 of 121 school works DBLP-indexed (share 0.76; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5001056903"
+     ],
+     "school_works": 121,
+     "dblp_indexed": 92,
+     "share": 0.76,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [
+      {
+       "author": "https://openalex.org/A5026045154",
+       "why": "namesake: ORCID 0009-0005-5439-7298, not the busiest ORCID 0000-0001-7832-1937",
+       "n": 4
+      }
+     ],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5001056903",
+       "basis": "full name: Qiang Duan",
+       "works": 121,
+       "dblp_indexed": 92,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Qiang Duan",
+        "Duan, Qiang"
+       ],
+       "orcids": [
+        "0000-0001-7832-1937"
+       ],
+       "venues": [
+        "IEEE International Conference on Web Services (ICWS)",
+        "IEEE Internet of Things Journal",
+        "IEEE Network"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2356575447",
+         "year": 2016,
+         "title": "Run-time resolution of service property conflicts in web service composition",
+         "venue": "International Journal of Web and Grid Services"
+        },
+        {
+         "oa": "https://openalex.org/W2482438884",
+         "year": 2016,
+         "title": "A K-means-based network partition algorithm for controller placement in software defined network",
+         "venue": "International Conference on Communications"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2548695198",
+         "year": 2016,
+         "title": "Topology control for building scalable energy-efficient Internet of Things",
+         "venue": "Institution of Engineering and Technology eBooks"
+        },
+        {
+         "oa": "https://openalex.org/W2724889674",
+         "year": 2016,
+         "title": "Anticipatory Cyber Security Research: An Ultimate Technique for the First-Move Advantage",
+         "venue": "TEM Journal"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "ABG",
+     "url": "https://web.archive.org/web/20161013233437id_/http://abington.psu.edu/node/4275",
+     "sha256": "cde4aefbc55dd1132e20805baebddbbbf7b1964d4afd92dc07baa87c6bbfbca1",
+     "observed": "20161013233437",
+     "quote": "Qiang Duan, Ph.D. Associate Professor of IST Rydal Executive Plaza, 311, ",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2016
+   ],
+   "units_searched": [
+    "BMB",
+    "GEOG",
+    "GV",
+    "HBG",
+    "IME",
+    "IST",
+    "MATH",
+    "ME",
+    "SCIS",
+    "SEDI",
+    "STAT"
+   ],
+   "source_id": "source-record:7402e457d5d95f1c5a8d8c934cff105dcd981b1bdcd1a03e85a59b28e6ba28aa",
+   "source_record": {
+    "name": "Qiang Duan",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "ABG",
+    "source_url": "https://web.archive.org/web/20161013233437id_/http://abington.psu.edu/node/4275",
+    "source_sha256": "cde4aefbc55dd1132e20805baebddbbbf7b1964d4afd92dc07baa87c6bbfbca1"
    }
   }
  ]
