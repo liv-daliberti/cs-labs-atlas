@@ -138,3 +138,38 @@ def bu_profile_single(html):
 
 
 FORMATS['bu_profile_single'] = bu_profile_single
+
+
+# ---- CityU (append new schools' formats below) ---------------------------------------------------------------------------------------
+
+_CITYU_HONORIFIC = re.compile(r'^(?:prof(?:essor)?|dr|mr|ms|mrs|miss|ir)\.?\s+', re.I)
+_CJK = re.compile(r'[⺀-鿿豈-﫿＀-￯()（）]+')
+
+
+def cityu_staff_profile(html):
+    """CityU staff profile (www6.cityu.edu.hk/stfprofile/<id>.htm and www.cs.cityu.edu.hk/profile/<id>.html, 2016-2019 template): the page's <h1> is the
+    person ('Prof. JIA Xiaohua (CJK)', 'Prof LI, Qing CJK'), the first <h2> after it the title ('Head & Chair Professor of CS', 'Professor'). The honorific and
+    the Chinese characters are dropped; a page that prints the family name first without a comma ('JIA Xiaohua') returns None: no verbatim form of it passes same_person with a full name. The Contact Information
+    block, the research text and the publications are never read."""
+    soup = BeautifulSoup(html, 'html.parser')
+    for tag in soup(['script', 'style']):
+        tag.decompose()
+    h1 = soup.find('h1')
+    if h1 is None:
+        return None
+    name = squash(_CJK.sub(' ', _CITYU_HONORIFIC.sub('', squash(h1.get_text(' '))))).strip()
+    if ',' not in name:
+        words = name.split()
+        fam = []
+        while words and len(words[0]) > 1 and words[0].isupper():
+            fam.append(words.pop(0))
+        if fam and words:
+            return None   # 'JIA Xiaohua': family name first without a comma cannot be both verbatim and read by same_person (the row would carry the family name alone)
+    h2 = h1.find_next('h2')
+    title = squash(h2.get_text(' ')) if h2 is not None else ''
+    if not name or not title or re.match(r'(?i)contact', title):
+        return None
+    return dict(name_listed=name, titles=[title])
+
+
+FORMATS['cityu_staff_profile'] = cityu_staff_profile
