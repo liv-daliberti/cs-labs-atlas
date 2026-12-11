@@ -9303,7 +9303,8 @@ def ucdavis_cs_wp_lists(h):
                 continue
             a = li.find('a', href=re.compile(r'^(?!mailto:|tel:)'))   # lecturers are linked to their mail address: never kept
             titles = ([rest] if rest else []) + [section]
-            out.append(dict(name_listed=name, titles=titles, homepage=a['href'] if a else None, division=section, profile=None))
+            # the section heading precedes the list, so the quote binds the person's own line and the heading as separate verbatim excerpts
+            out.append(dict(name_listed=name, titles=titles, homepage=a['href'] if a else None, division=section, profile=None, quote_parts=[text, section]))
     return out
 
 
@@ -9329,10 +9330,12 @@ def ucdavis_cs_sitefarm_cards(h):
             continue
         lis = [clean(str(li)) for li in el.select('ul.vm-teaser__position > li')]
         lis = [x for x in lis if x and x != '…' and not re.match(r'last update', x, re.I)]
+        quote_parts = None
         if group and group != 'Faculty' and group not in lis:
+            quote_parts = [' '.join([name] + lis), group]   # the heading precedes the cards: two verbatim excerpts
             lis = lis + [group]   # the group heading is the page's own word for the role ('External Graduate Program Faculty', 'Emeriti Faculty', ...)
         a = t.find('a', href=True)
-        out.append(dict(name_listed=name, titles=lis, homepage=None, division=group, profile=a['href'] if a else None))
+        out.append(dict(name_listed=name, titles=lis, homepage=None, division=group, profile=a['href'] if a else None, **({'quote_parts': quote_parts} if quote_parts else {})))
     return out
 
 
