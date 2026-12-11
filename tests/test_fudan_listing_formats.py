@@ -68,3 +68,16 @@ def test_rendered_ranked_blocks_take_the_page_rank_as_title():
     assert ranked and all(r['titles'][0] == '青年研究员' for r in ranked)
     assert any(not r['titles'] for r in rows)
     assert F.parse(RENDERED)[0] == 'fudan_cs_rendered_ranked'
+
+
+# Cut from the stored archived copy (20250831224915) of cs.fudan.edu.cn/_wp3services/generalQuery?queryObj=teacherHome.
+FEED = '{"total":287,"data":[{"columnId":37039,"siteId":577,"title":"曹袖","career":"","exField1":"高级工程师","exField6":"教授级高级工程师","exField7":"","cnUrl":"http://cs.fudan.edu.cn/cx/list.htm"},{"columnId":37042,"siteId":577,"title":"曹瑜","career":"","exField1":"助理研究员","exField6":"无","exField7":"","cnUrl":"http://cs.fudan.edu.cn/cy_37042/list.htm"},{"columnId":37045,"siteId":577,"title":"柴洪峰","career":"","exField1":"教授","exField6":"教授","exField7":"","cnUrl":"http://cs.fudan.edu.cn/chf/list.htm"},{"columnId":1,"siteId":577,"title":"薄格","career":"","exField1":"","exField6":"无","exField7":"","cnUrl":"http://cs.fudan.edu.cn/bg/list.htm"}]}'
+
+
+def test_wp3_teacherhome_feed_2025():
+    rows = F.fudan_cs_wp3_teacherhome(FEED)
+    assert [r['name_listed'] for r in rows] == ['曹袖', '曹瑜', '柴洪峰', '薄格']
+    assert [r['titles'] for r in rows] == [['教授级高级工程师'], ['助理研究员'], ['教授'], []]
+    assert rows[0]['profile'].endswith('/cx/list.htm') and 'mailto' not in str(rows)
+    assert F.fudan_cs_wp3_teacherhome('<html></html>') == []
+    assert F.FORMATS['fudan_cs_wp3_teacherhome'][1].search(FEED)

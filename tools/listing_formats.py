@@ -8722,3 +8722,32 @@ def ucsc_baskin_cards_truncated(h):
 
 
 FORMATS['ucsc_baskin_cards_truncated'] = (ucsc_baskin_cards_truncated, re.compile(r'<h2[^>]*id="faculty"'))
+
+
+# ---- Fudan CS (fudan) gap pass 2026-12-10: the Webplus teacher feed behind the JavaScript roster pages ----
+def fudan_cs_wp3_teacherhome(h):
+    """Fudan CS 在职教师 feed (cs.fudan.edu.cn/_wp3services/generalQuery?queryObj=teacherHome, the JSON the 2025 JavaScript roster pages load; one archived GET copy
+    of 2025-08-31): `{"total":N,"data":[{"title": <name>, "exField6": <rank word>, "cnUrl": <profile>, ...}]}`. The name is `title`; the rank is `exField6`, else the job title `exField1`
+    (empty and `无` mean none printed). Picture, visit-count and other fields are not read; no contact field exists in the feed."""
+    import json
+    try:
+        data = json.loads(h).get('data') or []
+    except (ValueError, AttributeError):
+        return []
+    out, seen = [], set()
+    for rec in data:
+        name = re.sub(r'[\s　]+', '', str(rec.get('title') or ''))
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        rank = ' '.join(str(rec.get('exField6') or '').split())
+        if rank in ('', '无'):   # no rank group: the feed's own job-title field (exField1) is the page's word
+            rank = ' '.join(str(rec.get('exField1') or '').split())
+        entry = dict(name_listed=name, quote_name=name, titles=[rank] if rank else [], profile=rec.get('cnUrl') or None, homepage=None, division=None)
+        if rank:
+            entry['quote_parts'] = [name, rank]
+        out.append(entry)
+    return out
+
+
+FORMATS['fudan_cs_wp3_teacherhome'] = (fudan_cs_wp3_teacherhome, re.compile(r'^\s*\{"total":\d+,"data":\['))
