@@ -9222,7 +9222,7 @@ def renmin_info_faculty(h):
     if box:
         for t in box.select('.active, .click'):
             word = _renmin_clean(t)
-            if word and word != '不限':
+            if word and word != '不限' and re.search(r'教授|讲师|博士后|研究员|助教|工程师', word):   # the 按导师专业 pages name a specialty in this box: not a rank
                 tab = word
     out = []
     for card in soup.select('div.card, div.research'):

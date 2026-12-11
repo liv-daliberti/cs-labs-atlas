@@ -112,28 +112,11 @@ listing_gaps = {}
   prefix = false
   match = ""
   format = "renmin_info_faculty"
+  min_entries = 1
   [[departments.listings]]
   slot = "CS faculty CMS all-rank cards (ajxjgcx/bx/bx1)"
   kind = "main"
   url = "info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm"
-  from = "20220701"
-  to = "20261231"
-  prefix = false
-  match = ""
-  format = "renmin_info_faculty"
-  [[departments.listings]]
-  slot = "CS master supervisors by specialty (adszycx/sssds)"
-  kind = "main"
-  url = "info.ruc.edu.cn/jsky/szdw/adszycx/sssds/index.htm"
-  from = "20220701"
-  to = "20261231"
-  prefix = false
-  match = ""
-  format = "renmin_info_faculty"
-  [[departments.listings]]
-  slot = "CS doctoral supervisors by specialty (adszycx/bssds)"
-  kind = "main"
-  url = "info.ruc.edu.cn/jsky/szdw/adszycx/bssds/index.htm"
   from = "20220701"
   to = "20261231"
   prefix = false
@@ -163,6 +146,7 @@ listing_gaps = {2016 = "the school was founded in 2019 (owner-visible fact, to b
   prefix = false
   match = ""
   format = "renmin_ai_faculty"
+  min_entries = 2
   [[departments.listings]]
   slot = "AI tutor group (ai.ruc.edu.cn student/tutorGroup)"
   kind = "main"
