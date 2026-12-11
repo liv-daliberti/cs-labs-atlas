@@ -270,7 +270,7 @@ path = "stores/asu"
 host = "web.archive.org"
 use = "live"
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
-probe = ""
+probe = "https://web.archive.org/web/20160330223045id_/http://cidse.engineering.asu.edu:80/facultyandresearch/directory/faculty/"
 
 [[hosts]]
 host = "www.asu.edu"
@@ -324,6 +324,7 @@ probe = "https://keep.lib.asu.edu/"
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+probe = "https://api.openalex.org/"
 
 [[hosts]]
 host = "api.ror.org"

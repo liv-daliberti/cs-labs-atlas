@@ -191,7 +191,7 @@ path = "stores/fudan"
 host = "web.archive.org"
 use = "live"
 purpose = "Wayback id_ captures and CDX (listings 2016-2026, lab pages)"
-probe = ""
+probe = "https://web.archive.org/web/20211208193053id_/https://cs.fudan.edu.cn/24826/list.htm"
 
 [[hosts]]
 host = "www.fudan.edu.cn"
@@ -233,6 +233,7 @@ probe = "https://shmc.fudan.edu.cn/"
 host = "api.openalex.org"
 use = "live"
 purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
+probe = "https://api.openalex.org/"
 
 [[hosts]]
 host = "api.ror.org"
