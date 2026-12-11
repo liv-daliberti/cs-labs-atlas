@@ -375,7 +375,8 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
    ]
   }
  },
@@ -751,18 +752,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwashington/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2022
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2022]. Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2022": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
-   ]
-  }
+   "2022": "closed (profile_career_span): own CV on the UW faculty host states \"September, 2014- 2025: Associate Professor, Linguistics Department\" (D-0151 career span with rank)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_gina_anne_levow",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://faculty.washington.edu/levow/cv.htm",
+      "sha256": "75871ec4301447db3607631520c964717a136d4e6ba7042781321ec88cd1cc7f",
+      "quote": "September, 2014- 2025: Associate Professor, Linguistics Department",
+      "observed": "2026-12-11",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 round 2 (2026-12-11): bridges gap year(s) [2022]; own CV on the UW faculty host states \"September, 2014- 2025: Associate Professor, Linguistics Department\" (D-0151 career span with rank). Start is the first listed year, a lower bound; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ]
  },
  "Andrea L Hartzler": {
   "openalex": [
@@ -1211,18 +1226,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwashington/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2022
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2022]. Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2022": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
-   ]
-  }
+   "2022": "closed (profile_career_span): own CV (homepage) states \"Assistant Professor, Linguistics 2019 - 2024\" (D-0151 career span with rank)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_shane_steinert_threlkeld",
+    "start": "2019",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.shane.st/cv/",
+      "sha256": "c53ee927cbe60720f18a0c3f8f49d9f002f74910585c8e046376675aab61f831",
+      "quote": "Assistant Professor, Linguistics 2019 - 2024",
+      "observed": "2026-12-11",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 round 2 (2026-12-11): bridges gap year(s) [2022]; own CV (homepage) states \"Assistant Professor, Linguistics 2019 - 2024\" (D-0151 career span with rank). Start is the first listed year, a lower bound; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ]
  },
  "Bamdad Hosseini": {
   "openalex": [
@@ -1454,10 +1483,6 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwashington/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2023
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2023]. Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "not_papers": [
    {
     "oa": "https://openalex.org/W3124976365",
@@ -1479,13 +1504,31 @@
    }
   ],
   "gap_ladder": {
-   "2023": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
-   ]
-  }
+   "2023": "closed (news_item): ISE news index (live fetch 2026-12-11) lists the dated item \"Fri, 07/14/2023 Prof. Prashanth Rajivan Honored with Junior Faculty Award\" (D-0151 dated school news item with professor title)"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_prashanth_rajivan",
+    "start": "2019",
+    "end": null,
+    "asof": "2023-07-14",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ise.washington.edu/news?page=4",
+      "sha256": "6b53615c4f2ee6fe6be3363adcb620a132a96d71b3e323030f874170c466ae54",
+      "quote": "Prof. Prashanth Rajivan Honored with Junior Faculty Award",
+      "observed": "2023-07-14",
+      "kind": "news_item",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 round 2 (2026-12-11): bridges gap year(s) [2023]; ISE news index (live fetch 2026-12-11) lists the dated item \"Fri, 07/14/2023 Prof. Prashanth Rajivan Honored with Junior Faculty Award\" (D-0151 dated school news item with professor title). Start is the first listed year, a lower bound; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ]
  },
  "Debabrata Dey": {
   "openalex": [
@@ -1649,18 +1692,32 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/uwashington/openalex-sweep.sqlite)"
    }
   ],
-  "unproven_years": [
-   2022
-  ],
-  "why_unproven": "Source ladder (D-0143, 2026-12-11): steps 1-4 worked, nothing found for [2022]. Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time.",
   "gap_ladder": {
-   "2022": [
-    "step 1: no other copy of the roster for this year found in the capture store or by CDX",
-    "step 2: other department pages for the year are bot-challenge stubs or not archived",
-    "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
-   ]
-  }
+   "2022": "closed (profile_career_span): own CV page on the I-LABS host (University of Washington institute) states a dated span with rank (D-0151); the LING listing title for her is \"Professor of Psychology\", the same department as the CV"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_uwashington_chantel_s_prat",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ilabs.uw.edu/chantel-prat-phd-cv/",
+      "sha256": "b7c70f225ed3db314890a1dbfc6a6fad037b2f1b413c7a61cbbb69af4322e2f9",
+      "quote": "2021 – Present Full Professor, Department of Psychology and Institute for Learning and Brain Sciences, University of Washington, Seattle",
+      "observed": "2026-12-11",
+      "kind": "profile_career_span",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder D-0143 round 2 (2026-12-11): bridges gap year(s) [2022]; own CV page on the I-LABS host (University of Washington institute) states a dated span with rank (D-0151); the LING listing title for her is \"Professor of Psychology\", the same department as the CV. Start is the first listed year, a lower bound; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ]
  },
  "Jeffrey D. Shulman": {
   "openalex": [
@@ -1816,25 +1873,29 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: ME profile undated; no CV found"
    ],
    "2019": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: ME profile undated; no CV found"
    ],
    "2020": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: ME profile undated; no CV found"
    ],
    "2023": [
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: ME profile undated; no CV found"
    ]
   }
  },
@@ -2277,7 +2338,8 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
    ]
   }
  },
@@ -2319,7 +2381,8 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
    ]
   }
  },
@@ -2333,7 +2396,8 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: HCDE news/awards/history/media pages and profiles give no dated rank for 2018 (see STAGE-4.md); own CV not found"
    ]
   }
  },
@@ -3181,7 +3245,8 @@
     "step 1: no other copy of the roster for this year found in the capture store or by CDX",
     "step 2: other department pages for the year are bot-challenge stubs or not archived",
     "step 3: no dated catalog edition lists faculty (UW General Catalog 2018-26 has no faculty rows)",
-    "step 4: no archived JSON"
+    "step 4: no archived JSON",
+    "round 2: Math honors page and news archive checked; own page gives a fellowship span 2017-2020 without a rank (owner decision)"
    ]
   }
  },

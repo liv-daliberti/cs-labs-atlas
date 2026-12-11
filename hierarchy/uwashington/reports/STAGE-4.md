@@ -33,3 +33,26 @@ The UW General Catalog archive is live (https://www.washington.edu/students/genc
 
 ### Gate mechanics
 `stage_gate.period_basis` needs `unproven_years` to be a superset of the remaining gaps, so PIs with partial closure (Garbini) keep their original list plus `unproven_years_open`.
+
+## Source ladder round 2 (D-0143, D-0151, 2026-12-11)
+
+Worker claude-uwashington-s4l2-1211, task UWASHINGTON-S4L2-1211, built on round 1 (agent/uwashington-s4l). Gate 4 open: 11 before, 7 after (4 PIs closed, 4 PI-years).
+
+### Closed (each a reviewed `override_period_ladder_uwashington_*` period; sources fetched live through the kit on 2026-12-11)
+| PI | year | source | quote |
+|---|---|---|---|
+| Gina-Anne Levow | 2022 | own CV on faculty.washington.edu/levow/cv.htm (career span with rank, D-0151) | "September, 2014- 2025: Associate Professor, Linguistics Department" |
+| Shane Steinert-Threlkeld | 2022 | own CV on www.shane.st/cv/ | "Assistant Professor, Linguistics 2019 - 2024" |
+| Chantel S. Prat | 2022 | own CV on ilabs.uw.edu/chantel-prat-phd-cv/ (rank at UW in the Psychology department; the LING listing prints "Professor of Psychology", the same title) | "2021 – Present Full Professor, Department of Psychology and Institute for Learning and Brain Sciences, University of Washington, Seattle" |
+| Prashanth Rajivan | 2023 | ISE news index (ise.washington.edu/news?page=4), item dated 07/14/2023 (D-0151 dated news item) | "Prof. Prashanth Rajivan Honored with Junior Faculty Award" |
+
+### Still UNRESOLVED
+| PI | years | what round 2 tried |
+|---|---|---|
+| Kolko, Ribes, Rosner, Zachry (HCDE) | 2018 | HCDE news index (live pages 11-17 reach 2021 only; no 2018 items), awards page (names, no rank), department history (joined-in years only, no span), /media/2018 (redirects to the current research-updates page), email newsletters 2018 (404), HCDE profile pages (no span), tat-lab people pages (redirect/404); no own CV found; Wayback CDX queries for 2018 profile pages did not return within the time budget |
+| Rekha R. Thomas | 2018 | Math honors page: her entries are Warfield Term Faculty Fellow 2019-2022 and Phelps Professor 2008-2012 (the McKibben-Merner chair 2016-2019 is Toro's); own page says "Warfield Jr. Faculty Fellowship from 2017-2020" (a fellowship span, no rank; owner decision below); Math news archive pages 3-8 hold no 2018 item on her |
+| Duane Storti | 2018, 2019, 2020, 2023 | ME profile pages are undated; old research/faculty/storti URL redirects to the profile; no CV found |
+| Joseph L. Garbini | 2018 | no new source |
+
+### Not reachable
+Wayback CDX (shared slot) did not answer for the HCDE profile pages and the old ME Storti URL inside the budget; it was stopped.
