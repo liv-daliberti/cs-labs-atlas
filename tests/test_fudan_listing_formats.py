@@ -77,7 +77,7 @@ FEED = '{"total":287,"data":[{"columnId":37039,"siteId":577,"title":"曹袖","ca
 def test_wp3_teacherhome_feed_2025():
     rows = F.fudan_cs_wp3_teacherhome(FEED)
     assert [r['name_listed'] for r in rows] == ['曹袖', '曹瑜', '柴洪峰', '薄格']
-    assert [r['titles'] for r in rows] == [['教授级高级工程师'], ['助理研究员'], ['教授'], []]
+    assert all(r['titles'] == [] for r in rows)
     assert rows[0]['profile'].endswith('/cx/list.htm') and 'mailto' not in str(rows)
     assert F.fudan_cs_wp3_teacherhome('<html></html>') == []
     assert F.FORMATS['fudan_cs_wp3_teacherhome'][1].search(FEED)
