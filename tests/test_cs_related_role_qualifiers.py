@@ -91,3 +91,24 @@ def test_a_secondary_research_appointment_does_not_revoke_the_primary_ladder_rol
 def test_greedy_unit_text_cannot_attach_the_next_persons_future_start():
     row, = evidence('Ankit Goyal Assistant Professor of Robotics Bob Jones Research Associate Professor (Fall 2027)')
     assert row['ladder']
+
+
+@pytest.mark.parametrize('note,observed', [
+    ('effective Sept. 1, 2019', '20190724'),
+    ('effective Jan. 1, 2021', '20200213'),
+    ('effective Aug. 26, 2024', '20240402'),
+    ('effective Winter term 2023', '20220930'),
+    ('effective Sept. 2021', '20210411'),
+])
+def test_printed_abbreviations_term_names_and_effective_days(note, observed):
+    assert evidence(f'Ankit Goyal Assistant Professor ({note})', observed) == []
+
+
+def test_actual_day_after_start_in_same_month_is_supported_without_backdating():
+    text = 'Ankit Goyal Assistant Professor (effective Sept. 1, 2026)'
+    row, = evidence(text, '20260930')
+    assert row['ladder'] and row['quote'] == text
+
+
+def test_concatenated_sibling_title_spans_cannot_hide_the_coming_start():
+    assert evidence('Ankit Goyal Assistant Professor, EECS – Electrical and Computer EngineeringComing Fall 2026', '20260402') == []

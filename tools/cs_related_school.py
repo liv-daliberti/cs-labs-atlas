@@ -113,8 +113,8 @@ NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross
 ROLE_START = re.compile(
     r'^\s*\(?\s*(?:(?:coming|joining|starting|beginning|from|effective)\s+(?:in\s+)?)?'
     r'(?:(?P<iso>20\d{2}-\d{1,2}-\d{1,2})|(?P<us>\d{1,2}/\d{1,2}/(?:20)?\d{2})|'
-    r'(?P<word>spring|summer|fall|autumn|winter|january|february|march|april|may|june|'
-    r'july|august|september|october|november|december)\s+(?P<word_year>(?:20)?\d{2})|'
+    r'(?P<word>spring|summer|fall|autumn|winter|' + '|'.join(sorted(ENGLISH_MONTHS, key=len, reverse=True)) +
+    r')\.?\s+(?:term\s+)?(?:(?P<day>\d{1,2}),?\s+)?(?P<word_year>(?:20)?\d{2})|'
     r'(?P<year>20\d{2}))\s*\)?(?:\s|$)', re.I)
 ROLE_SUFFIX = re.compile(
     r'[\s,]*(?:\(?Emerit\w+\)?|Adjunct|Affiliate\b|\(?Status[- ]only\)?|'
@@ -123,7 +123,7 @@ ROLE_SUFFIX = re.compile(
 ROLE_UNIT_TAIL = re.compile(
     r'(?:\s*[,–—-]?\s*(?:EECS|ECE|Electrical|Engineering|Computer|Science|Sciences|'
     r'and|of|the|&|Robotics|Mechanical|Mathematics|Statistics|Information|Department))+'
-    r'\b', re.I)
+    r'(?=\s|[,–—/(\-]|Coming\b|Joining\b|Starting\b|Beginning\b|$)', re.I)
 
 
 def role_start_state(note, observed):
@@ -155,6 +155,9 @@ def role_start_state(note, observed):
         if year != observation.year:
             return 'future' if year > observation.year else 'past'
         month = ENGLISH_MONTHS.get((match['word'] or '').lower())
+        if month and match['day']:
+            start = datetime.date(year, month, int(match['day']))
+            return ('future' if start > observation else 'past') if obs[2] else 'unresolved'
         if month and obs[2] and month != observation.month:
             return 'future' if month > observation.month else 'past'
         return 'unresolved'
