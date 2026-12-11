@@ -11,3 +11,19 @@ For 53 people, remaining appointment years are explicitly unproven after the ret
 Validation: complete-input native job 32715219 (commit bc6d4106a) passes gates 0–4 with zero findings and no waivers. All 547 input fingerprints match the finished receipt. The rebuilt package has 198 PIs, 12,653 lab papers, 63 students and 157 student-paper links; the student and link counts are unchanged. Results and hashes are recorded in STAGE-4-VALIDATION-20261203.json; canonical installation remains separately guarded.
 
 Independent review reverified all original source bytes and required five corrections. Archived observation dates are now normalized before choosing the latest source; Xiaoyan Sun’s malformed observation was corrected. Wenyi Zhang, Huarui Yin, Jun Du and Xiaohui Chen are narrowed to their dated capture-year faculty roles because their earlier joining/employment statements do not identify the initial academic role. The ledger distinguishes missing year-specific archive captures from years established by an explicit retrospective faculty history. Superseded native trials 32714132/32714303 are retained as diagnostics, never promotion approval.
+
+
+## Source ladder (D-0143, D-0148, D-0149; 2026-12-11)
+
+Gate 4 before: 45 UNRESOLVED PIs (193 PI-years). After (gate with the D-0149 partial-closure change): 17 UNRESOLVED PIs. 28 PIs are fully closed and now carry a reviewed `override_period_ladder_ustc_*` period; 11 PIs are partly closed through `gap_year_evidence` and stay UNRESOLVED for the years listed below.
+
+**Sources used (each capture proves only its own calendar year; the capture's memento-datetime is the evidence date).**
+- Step 1/2 (other copies, other department pages): stored but never-read captures of the School of Cyber Science and Technology faculty list (cybersec szdw_23805/list.htm, 2022-2025), which lists full-time professors (正高) and associate professors (副高) from CS, EEIS, Automation and others; the CS legacy rank sidebar and rank list pages 2017-2025 from the stage-1 listings store (names joined by identical CJK name inside the one CS list); the Automation faculty page (c25976a484875, 2025). Newly fetched through the kit (13 captures): Mathematics szdw list 2021, 2023, 2024, 2025; Automation 25976 list 2023, 2024; EEIS 2699 list 2021, 2025; SME js list 2023, 2024, 2025 (the SME captures closed no one); EEIS 2648 2019 and 2615 2021.
+- Step 3 (catalogs, supervisor lists): none stored for USTC; graduate-school supervisor lists were not found in the CDX cache.
+- Step 4 (archived JSON): none found.
+- Rows copied from the stage-1 listings store into raw/school-captures.sqlite so every cited sha256 is checkable there.
+- Research-track headings (特任副研究员) and the external-supervisor heading (外聘博导) were not counted as professor titles: Yubo Yan 2021-2023 (research heading) and Yong Liao 2022 stay open.
+
+**Closed (period added):** Wenbo Zhou, Yan Chen, Fuyou Miao, Hao Zhou, Jian Yang, Tong Xu, Xiang-Yang Li, Guiquan Liu, Junmin Wu, Kai Xing, Yong Wang, Jun Yu, Ligang Liu, Renjie Chen, Weihai Li, Qingchen Liu, Jiansong Deng, Wei Gong, Yongkun Li, Linli Xu, Xiaoping Chen, Falai Chen, Zilei Wang, Shangfei Wang, Zheng-Jun Zha, Kejiang Chen, Mengping Zhang, Wenjun Lv.
+
+**Still UNRESOLVED (years open):** Wu Liu 2025; Xiaodong Xu 2019-2021, 2025; Yan Song 2025; Yong Liao 2022 (external-supervisor heading only); Jie Wang 2025; Xi Jin 2023-2025; Bin Li 2019, 2021, 2025; Yubo Yan 2021-2023 (research-track heading); Kaiping Xue 2017, 2019, 2021; Xun Chen 2021, 2025; Zhijun Li 2024-2025; Xiaowei Qin 2019-2021, 2025; Zhen-Hua Ling 2025; Bin Liu 2017-2019, 2022-2025 (the Cyber-School 刘斌 is not bound to the EEIS PI: common name); Xiao-Ming Fu 2021-2025; Xin Li 2021; Feng Wu 2025. Each has `gap_ladder` entries; typical missing sources are EEIS/Automation rosters for 2019-2021 and 2025 (about 60 CDX-known captures were not fetched: the shared Wayback slot took about 5 minutes per request).
