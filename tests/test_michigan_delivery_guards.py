@@ -156,7 +156,6 @@ def test_checkpoint_uses_exact_retained_native_runtime_and_rejects_mutation(deli
 def test_real_api_preserves_fifty_tied_excluded_slots_and_old_records(delivery, tmp_path, monkeypatch):
     evidence = delivery.E
     root, stores = tmp_path / 'code', tmp_path / 'stores'
-    (root / 'hierarchy').mkdir(parents=True)
     folder = evidence.school_dir('aa', root)
     folder.mkdir(parents=True)
     evidence.shared_dir(root).mkdir(parents=True)
