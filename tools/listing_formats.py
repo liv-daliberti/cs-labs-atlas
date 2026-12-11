@@ -9277,3 +9277,71 @@ def renmin_ai_faculty(h):
 
 
 FORMATS['renmin_ai_faculty'] = (renmin_ai_faculty, re.compile(r'class="teacher_list"|class="tutor media'))
+
+
+_UCDAVIS_DEGREES = re.compile(r'^(?:(?:ph\.?\s?d|m\.?\s?s|m\.?\s?a|ed\.?\s?d|j\.?\s?d|b\.?\s?s|m\.?\s?eng|d\.?\s?sc|mba|m\.?\s?d)\.?\s*(?:,|$)\s*)+', re.I)
+
+
+def ucdavis_cs_wp_lists(h):
+    """UC Davis Computer Science, WordPress era (www.cs.ucdavis.edu/people/faculty/, 2016 to early 2020): `<h3>` section headings ('Department Faculty', 'Adjunct
+    Faculty', 'Lecturers', 'Emeritus Faculty') each followed by a `<ul>` of `<li>Name, Ph.D., Title</li>`. Degrees are dropped; the title is the page's own words
+    after them (it can be empty, a few lines name only the person); the section is kept as division and as the last title."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.find_all('h3'):
+        section = ' '.join(head.get_text(' ', strip=True).split())
+        ul = head.find_next_sibling()
+        if not section or ul is None or ul.name != 'ul' or not re.search(r'faculty|lecturer|emerit', section, re.I):
+            continue
+        for li in ul.find_all('li', recursive=False):
+            text = ' '.join(li.get_text(' ', strip=True).split())
+            text = re.sub(r'\s+,', ',', text)
+            name, _, rest = text.partition(',')
+            name = name.strip()
+            rest = _UCDAVIS_DEGREES.sub('', rest.strip()).strip(' ,')
+            if not name or '@' in name:
+                continue
+            a = li.find('a', href=re.compile(r'^(?!mailto:|tel:)'))   # lecturers are linked to their mail address: never kept
+            titles = ([rest] if rest else []) + [section]
+            out.append(dict(name_listed=name, titles=titles, homepage=a['href'] if a else None, division=section, profile=None))
+    return out
+
+
+FORMATS['ucdavis_cs_wp_lists'] = (ucdavis_cs_wp_lists, re.compile(r'<h3[^>]*>\s*Department Faculty\s*</h3>'))
+
+
+def ucdavis_cs_sitefarm_cards(h):
+    """UC Davis Computer Science, SiteFarm Drupal era (cs.ucdavis.edu/directory from 2020-03, one page of every group; cs.ucdavis.edu/people is the same view paged ten per page): `article.node--type-sf-person` teasers, with the title in
+    `ul.vm-teaser__position` (first item the position, later items the units) and a person page under /directory/. A group heading ('Faculty', 'Adjunct Faculty', 'External Graduate Program Faculty', 'Researchers', 'Lecturers', 'Emeriti Faculty', 'Staff'; `<h2>` to 2025, `<h3>` in 2026) is kept as division and
+    the Staff group is dropped. The directory pager is `?page=N` (the 2022 form also carries empty `first=&last=&title=&unit=` filters). Contact lines are never kept."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    group = None
+    for el in soup.select('div.view-content > h2, div.view-content > h3, article.node--type-sf-person'):
+        if el.name in ('h2', 'h3'):
+            group = clean(str(el))
+            continue
+        if group and re.fullmatch(r'staff', group, re.I):
+            continue   # the directory groups staff under their own heading: not faculty
+        t = el.select_one('.vm-teaser__title')
+        name = clean(str(t)) if t else ''
+        if not name:
+            continue
+        lis = [clean(str(li)) for li in el.select('ul.vm-teaser__position > li')]
+        lis = [x for x in lis if x and x != '…' and not re.match(r'last update', x, re.I)]
+        if group and group != 'Faculty' and group not in lis:
+            lis = lis + [group]   # the group heading is the page's own word for the role ('External Graduate Program Faculty', 'Emeriti Faculty', ...)
+        a = t.find('a', href=True)
+        out.append(dict(name_listed=name, titles=lis, homepage=None, division=group, profile=a['href'] if a else None))
+    return out
+
+
+FORMATS['ucdavis_cs_sitefarm_cards'] = (ucdavis_cs_sitefarm_cards, re.compile(r'vm-teaser__position'))
+
+
+def ucdavis_cs_any(h):
+    """UC Davis CS: the WordPress list era or the SiteFarm cards era, whichever the page is."""
+    return ucdavis_cs_wp_lists(h) or ucdavis_cs_sitefarm_cards(h)
+
+
+FORMATS['ucdavis_cs_any'] = (ucdavis_cs_any, re.compile(r'<h3[^>]*>\s*Department Faculty\s*</h3>|vm-teaser__position'))

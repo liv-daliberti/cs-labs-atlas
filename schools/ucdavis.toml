@@ -104,7 +104,7 @@ computing_departments = ["CS", "ECE", "STAT", "MATH", "DATALAB"]
 center_units = ["DATALAB"]
 home_units = { "Computer Science" = "computer science$|^cs$|^cse$", "Electrical and Computer Engineering" = "electrical and computer engineering|^ece$", "Statistics" = "^statistics$|^stat$", "Mathematics" = "^mathematics$|^math$", "DataLab" = "datalab|data science and analytics", "Biomedical Engineering" = "biomedical engineering", "Mechanical and Aerospace Engineering" = "mechanical and aerospace engineering", "Civil and Environmental Engineering" = "civil and environmental engineering", "Physics and Astronomy" = "physics and astronomy|^physics$", "Linguistics" = "^linguistics$", "Psychology" = "^psychology$", "Biomedical Informatics" = "biomedical informatics|public health sciences", "Genome Center" = "genome center", "Evolution and Ecology" = "evolution and ecology" }
 not_pi = []
-rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b|\bjoint\s+appointment\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching|\bprofessor of clinical|\bassistant\s+professor\s+of\s+teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b|\badjunct\s+professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+rank_words = { courtesy = '\bexternal graduate program faculty\b|\baffiliate(?:d)?\b|\bcourtesy\b|\bjoint\s+appointment\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching|\bprofessor of clinical|\bassistant\s+professor\s+of\s+teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b|\badjunct\s+professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
 
 [sweep_check]
 exceptions = []
@@ -124,7 +124,7 @@ school_regex = '''\buniv(?:ersity|\.)?\s+of\s+california\s*(?:[,(\-–—/]\s*|a
 foreign_title_exception = false
 listing_continuity = false
 
-# Computing department. Listing URL eras are discovered at stage 1 (exact-URL CDX); the slot below is the current known listing URL, not yet verified by capture.
+# Computing department. Listing URL eras verified at stage 1 (exact-URL CDX, 2026-12-10).
 [[departments]]
 code = "CS"
 name = "Computer Science"
@@ -137,9 +137,19 @@ url = "https://www.cs.ucdavis.edu/people/faculty"
   kind = "main"
   url = "cs.ucdavis.edu/people/faculty"
   from = "20160101"
+  to = "20200630"
+  format = "ucdavis_cs_any"
+  # WordPress era (archived 2016-01-04 to 2020-03-06): /people/faculty/ with h3 sections (Department Faculty, Adjunct Faculty, Lecturers, Emeritus Faculty).
+
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "cs.ucdavis.edu/directory"
+  from = "20200701"
   to = "20261231"
-  format = ""
-  # Older eras (cs.ucdavis.edu/people/faculty/, /faculty/) are found at stage 1 by exact-URL CDX.
+  format = "ucdavis_cs_any"
+  # SiteFarm Drupal era (archived 2020-03-28 to 2026-10-24): one page holding every group (Faculty, Adjunct, External Graduate Program Faculty, Researchers,
+  # Lecturers, Emeriti, Staff); /people is the same view paged ten per page and is not needed (it has gaps in 2020H2, 2021H1, 2023, 2024H1, 2026).
 
 # Electrical and Computer Engineering: separate department (not a combined EECS), affiliated.
 [[affiliated_units]]
