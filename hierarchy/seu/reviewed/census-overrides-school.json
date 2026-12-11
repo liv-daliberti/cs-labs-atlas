@@ -1254,10 +1254,6 @@
     }
   },
   "吴巍炜": {
-    "unproven_years": [
-      2020
-    ],
-    "why_unproven": "Source ladder worked 2026-12-11 (D-0143): no dated source names him/her in 2020. step 1: the 2020 domain CDX of cse.seu.edu.cn (768 URLs) holds no copy of the department lists (22621-22625, dsmd); step 2: the 2020 captures are news lists, 8 teacher profile pages (c23024, none his/hers) and /people pages that return error pages; step 3: no dated catalog or report found; step 4: no archived JSON; the live profile gives no span covering 2020.",
     "reviewed_by": "claude-ns-a-1118",
     "reviewed_on": "2026-11-18",
     "no_identity": false,
@@ -1298,8 +1294,31 @@
       "pack": "identity-audit-pack-B.json"
     },
     "gap_ladder": {
-      "2020": "steps 1-4: no 2020 roster, profile or dated mention found (2020 CDX of cse.seu.edu.cn searched; stored 2020 captures read)"
-    }
+      "2020": "step 5 (D-0151): own CS page career span \"Professor ... 2019-Now\" (profile_career_span)"
+    },
+    "periods": [
+      {
+        "id": "override_period_ladder_seu_wu_weiwei",
+        "start": "2016",
+        "end": null,
+        "asof": "2026-12-01",
+        "datePrecision": "year",
+        "evidence": [
+          {
+            "url": "https://cs.seu.edu.cn/2019/0103/c23024a257230/page.psp",
+            "sha256": "35c7c2ceea8eb63ee44aa1256f207fcb9a6c774ed490a6a63556a1a9c75be482",
+            "quote": "Professor, Southeast University, China, 2019-Now. Associate Professor, Southeast University, China, 2012.11-2019.",
+            "observed": "2026-12-01",
+            "kind": "profile_career_span",
+            "proves_years": [
+              2020
+            ]
+          }
+        ],
+        "note": "Stage-4 ladder round 2 (D-0151): his own CS-school page (posted 2019-01-03) states a dated career span with rank, Professor 2019-Now, which covers 2020.",
+        "reviewed": "s4_ladder_20261211"
+      }
+    ]
   },
   "吴文甲": {
     "unproven_years": [

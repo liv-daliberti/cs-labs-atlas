@@ -16,3 +16,13 @@ Gate 4 before: 48 open (45 PIs with the single gap year 2020 incl. 王红兵 and
 **Still UNRESOLVED (2020):** 33 PIs, each with a `gap_ladder` log; includes 王红兵 and 李小平 (interpolated item kept as history). Their live profiles give no span covering 2020 (several say only "joined in 2016" with no end).
 
 Gate 4 after: 36 open (33 + the 3 partial PIs).
+
+## Source ladder round 2 (D-0151, 2026-12-11)
+
+Gate 4 before: 38 open. Worked: the stored own-profile captures of all 36 open PIs (school-captures.sqlite, live table) plus live fetches through the kit of 周德宇 (cs.seu.edu.cn/dzhou) and 张敏灵 (palm.seu.edu.cn/zhangml).
+
+**Closed:** 吴巍炜 2020. His own CS page (posted 2019-01-03) lists "Professor, Southeast University, China, 2019-Now" and "Associate Professor ... 2012.11-2019" (kind `profile_career_span`).
+
+**Not closed (no dated rank span covering 2020):** most profiles state a rank without dates or have an empty 工作经历 section. 金嘉晖 ("2016年4月加入, 2019年晋升副教授") and 周德宇 ("2010年 副教授; 2016年 教授") give start years with no stated end, so D-0146 bars them. 杨鹏 ("2006/04-至今 历任讲师、副教授、教授") lists ranks without years. 汪芸 ("1997年4月加入至今") has no rank. 薛晖's PALM page and 张敏灵's homepage state the rank without dates. 曹玖新, 陶军 and 胡轶宁 keep their round-1 partial evidence.
+
+Gate 4 after: 37 open.
