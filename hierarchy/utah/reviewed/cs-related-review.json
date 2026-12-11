@@ -17,8 +17,8 @@
   "SCI"
  ],
  "counts": {
-  "accepted": 51,
-  "pending_source_coverage": 123,
+  "accepted": 53,
+  "pending_source_coverage": 121,
   "census_alias": 3,
   "research_or_other_rank": 3,
   "faculty_not_computing": 1
@@ -13219,16 +13219,98 @@
     "Eric G Poitras"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (EDPS listing, professor rank); computing-share test passes: 9 of 32 school works DBLP-indexed (share 0.28; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5067339659"
+     ],
+     "school_works": 32,
+     "dblp_indexed": 9,
+     "share": 0.281,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5067339659",
+       "basis": "candidate author id",
+       "works": 32,
+       "dblp_indexed": 9,
+       "years": [
+        2016,
+        2022
+       ],
+       "names": [
+        "Eric G. Poitras",
+        "Eric Poitras",
+        "Eric G Poitras"
+       ],
+       "orcids": [
+        "0000-0003-0563-7978"
+       ],
+       "venues": [
+        "Society for Information Technology & Teacher Education International Conference",
+        "Educational Technology Research and Development",
+        "Australasian Journal of Educational Technology"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2414914708",
+         "year": 2016,
+         "title": "Co-regulation and knowledge construction in an online synchronous problem based learning setting",
+         "venue": "Education and Information Technologies"
+        },
+        {
+         "oa": "https://openalex.org/W2803457429",
+         "year": 2018,
+         "title": "The Allocation of Time Matters to Students’ Performance in Clinical Reasoning",
+         "venue": "Lecture notes in computer science"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2223741719",
+         "year": 2016,
+         "title": "Comparing virtual and location-based augmented reality mobile learning: emotions and learning outcomes",
+         "venue": "Educational Technology Research and Development"
+        },
+        {
+         "oa": "https://openalex.org/W2337918365",
+         "year": 2016,
+         "title": "Using an Intelligent Web Browser for Teacher Professional Development: Preliminary Findings from Simulated Learners",
+         "venue": "Society for Information Technology & Teacher Education International Conference"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "EDPS",
+     "url": "https://web.archive.org/web/20250206155144id_/https://ed-psych.utah.edu/news/eric-award.php",
+     "sha256": "0ba34277da78532ad09af5492ab09d580b8127415af974557c69450fccb36261",
+     "observed": "20250206155144",
+     "quote": "Eric Poitras receives Early Career Researcher Award Eric Poitras, Assistant Professor",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2025
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -13254,17 +13336,7 @@
      2016,
      2022
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Nancy Staggers",
@@ -13966,16 +14038,98 @@
     "Jonathan R Nebeker"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "no faculty evidence in the collected pages of BMI, ECE, MATH, ME, SCI; directory coverage and pagination require review before exclusion",
+   "decision": "accepted",
+   "reason": "faculty (IM listing, professor rank); computing-share test passes: 7 of 22 school works DBLP-indexed (share 0.32; 1 OpenAlex author ids)",
    "cs_basis": {
     "dblp": [],
     "dblp_window": 0,
     "affiliation_notes": [],
-    "evidence": []
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5069032571"
+     ],
+     "school_works": 22,
+     "dblp_indexed": 7,
+     "share": 0.318,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5069032571",
+       "basis": "candidate author id",
+       "works": 22,
+       "dblp_indexed": 7,
+       "years": [
+        2016,
+        2026
+       ],
+       "names": [
+        "Jonathan R. Nebeker",
+        "Jonathan Nebeker",
+        "Jonathan R Nebeker"
+       ],
+       "orcids": [
+        "0000-0001-5355-5008"
+       ],
+       "venues": [
+        "Journal of Biomedical Informatics",
+        "Journal of the American Medical Informatics Association",
+        "Journal of General Internal Medicine"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W2612116204",
+         "year": 2017,
+         "title": "Effect of health information exchange on recognition of medication discrepancies is interrupted when data charges are introduced: results of a cluster",
+         "venue": "Journal of the American Medical Informatics Association"
+        },
+        {
+         "oa": "https://openalex.org/W2989900079",
+         "year": 2019,
+         "title": "A Tale of Two Databases: The DoD and VA Infrastructure for Clinical Intelligence (DaVINCI)",
+         "venue": "Studies in health technology and informatics"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W2465617760",
+         "year": 2016,
+         "title": "Translation of Contextual Control Model to chronic disease management: A paradigm to guide design of cognitive support systems",
+         "venue": "Journal of Biomedical Informatics"
+        },
+        {
+         "oa": "https://openalex.org/W2623510753",
+         "year": 2017,
+         "title": "Modeling the mind: How do we design effective decision-support?",
+         "venue": "Journal of Biomedical Informatics"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
    },
-   "faculty_evidence": [],
-   "years_listed": [],
+   "faculty_evidence": [
+    {
+     "unit": "IM",
+     "url": "https://medicine.utah.edu/faculty/jonathan-nebeker",
+     "sha256": "bc4deeb6de3abe71e787588cadbc84f84100a29192e939b1d5ac8a4429eedf58",
+     "observed": "20261211",
+     "quote": "Professor of Medicine at the University of Utah",
+     "ladder": true,
+     "hand": true
+    }
+   ],
+   "years_listed": [
+    2026
+   ],
    "units_searched": [
     "BMI",
     "ECE",
@@ -14002,17 +14156,7 @@
      2016,
      2026
     ]
-   },
-   "converted_from": "pending_source_coverage",
-   "reason_code": "no_source_covers_window",
-   "sources_tried": [
-    "BMI",
-    "ECE",
-    "MATH",
-    "ME",
-    "SCI"
-   ],
-   "converted_on": "2026-12-11"
+   }
   },
   {
    "name": "Benjamin Sanchez",
