@@ -5714,12 +5714,26 @@
     2022,
     2023
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2019, 2020, 2022, 2023], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2019, 2020, 2022, 2023]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01).",
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2019, 2020, 2022, 2023] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
    "orcid": "0000-0002-9453-4614",
    "openalex": [
     "https://openalex.org/A5060883946"
    ],
-   "why_openalex": "2026-11-11 (stage 5 identity review): OpenAlex A5060883946 'Jorn Dengjel' (University of Fribourg, ORCID 0000-0002-9453-4614). Stored work 'Integration of Heterogeneous Experimental Data Improves Global Map of Human Protein Complexes' (2019) has Dengjel with CMU co-authors Lugo-Martinez, Bar-Joseph and Murphy, and a 2017 work with Gregory R. Johnson (CMU); the CBD visiting-faculty listing (2016-2026) names him Visiting Professor. Only 4 stored works; appointment is a visiting one at Fribourg's institution."
+   "why_openalex": "2026-11-11 (stage 5 identity review): OpenAlex A5060883946 'Jorn Dengjel' (University of Fribourg, ORCID 0000-0002-9453-4614). Stored work 'Integration of Heterogeneous Experimental Data Improves Global Map of Human Protein Complexes' (2019) has Dengjel with CMU co-authors Lugo-Martinez, Bar-Joseph and Murphy, and a 2017 work with Gregory R. Johnson (CMU); the CBD visiting-faculty listing (2016-2026) names him Visiting Professor. Only 4 stored works; appointment is a visiting one at Fribourg's institution.",
+   "gap_ladder": {
+    "2019": [
+     "step 2: the CBD visiting-faculty page captured 2019-03-28 and 2019-10-01 lists \"Joern Dengjel Visiting Professor\" under the \"Past Visiting Faculty\" heading: a past visitor, not an active year"
+    ],
+    "2020": [
+     "step 2: the same page captured 2020-01-28 and 2020-10-27 lists him under \"Past Visiting Faculty\"; no active year"
+    ],
+    "2022": [
+     "steps 1-3: no stored 2022 capture of any CBD, catalog or directory page names him"
+    ],
+    "2023": [
+     "steps 1-3: no stored 2023 capture names him"
+    ]
+   }
   },
   "Jionghao Lin": {
    "exclude": true,
@@ -5729,10 +5743,21 @@
     "sha256": "1a944f1409630cfd339c3b597683ce495fa831be07978a92d5ebf02f02737186",
     "quote": "Hello! I am currently an Assistant Professor in Learning Technologies at the Faculty of Education , University of Hong Kong ."
    },
-   "unproven_years": [
-    2025
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20250826001715id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+     "sha256": "2003cd4c45b34af51f4eede08530b55675acb0fc614230419ed39ff644783d03",
+     "quote": "Jionghao Lin Faculty | Courtesy Special Faculty | Human-Computer Interaction Institute",
+     "observed": "2025-08-26",
+     "kind": "archived_json",
+     "proves_years": [
+      2025
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2025]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2025": "closed (D-0149): archived_json 2025-08-26: \"Jionghao Lin Faculty | Courtesy Special Faculty | Human-Computer Interaction Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)"
+   }
   },
   "Valentina Nisi": {
    "exclude": true,
@@ -5891,7 +5916,7 @@
    "unproven_years": [
     2025
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2025]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01).",
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2025] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
    "dblp": [
     "https://dblp.org/pid/301/8854"
    ],
@@ -5899,7 +5924,12 @@
    "openalex": [
     "https://openalex.org/A5049293538"
    ],
-   "why_openalex": "2026-11-11 (stage 5 identity review): OpenAlex A5049293538 (55 works 2016-2026, 46 Carnegie Mellon University, ORCID 0000-0003-3414-1357; sea star/sea urchin genomics); DBLP 301/8854 'Veronica F. Hinman' shares 4 of 5 titles."
+   "why_openalex": "2026-11-11 (stage 5 identity review): OpenAlex A5049293538 (55 works 2016-2026, 46 Carnegie Mellon University, ORCID 0000-0003-3414-1357; sea star/sea urchin genomics); DBLP 301/8854 'Veronica F. Hinman' shares 4 of 5 titles.",
+   "gap_ladder": {
+    "2025": [
+     "steps 1-3: no stored 2025 capture of the CBD or Biological Sciences pages names her"
+    ]
+   }
   },
   "C. Joel McManus": {
    "aliases": [
@@ -11378,10 +11408,21 @@
      "source": "OpenAlex sweep 2026-10-29 (hierarchy/cmu/openalex-sweep.sqlite)"
     }
    ],
-   "unproven_years": [
-    2019
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20190202213222id_/https://www.isri.cmu.edu/people/core-faculty.html",
+     "sha256": "49e6d3354ba3a879262cfa9023cc656b7f08ebd8429a2c3e6cdb2d2281008348",
+     "quote": "William Scherlis Director of ISR; Professor",
+     "observed": "2019-02-02",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2019
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2019], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2019]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2019": "closed (D-0149): department_page_same_year 2019-02-02: \"William Scherlis Director of ISR; Professor\" (https://www.isri.cmu.edu/people/core-faculty.html)"
+   }
   },
   "Kathryn Roeder": {
    "pi_basis": {
@@ -12020,84 +12061,268 @@
    "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
   },
   "Umut Acar": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "UMUT ACAR, Associate Professor, Computer Science Department",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 10 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"UMUT ACAR, Associate Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)"
+   }
   },
   "George Amvrosiadis": {
-   "unproven_years": [
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Amvrosiadis,",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Amvrosiadis,\" (https://csd.cmu.edu/directory/faculty)"
+   }
   },
   "Christopher Granger Atkeson": {
-   "unproven_years": [
-    2023,
-    2024
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20230307221306id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "714bf7cb152e478266f28090f9c7c4d6dce239e056dc9e46c56ca86c860b9514",
+     "quote": "CHRISTOPHER ATKESON, Professor, Robotics Institute",
+     "observed": "2023-03-07",
+     "kind": "official_catalog",
+     "proves_years": [
+      2023
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20230912001302id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "2be242eba480e454edf1f65f88cb5d77b0102cacf86ce6e20624b8e1bb994151",
+     "quote": "CHRISTOPHER ATKESON, Professor, Robotics Institute",
+     "observed": "2024-01-04",
+     "kind": "official_catalog",
+     "proves_years": [
+      2024
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2023, 2024] (years [2025] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2023": "closed (D-0149): official_catalog 2023-03-07: \"CHRISTOPHER ATKESON, Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2024": "closed (D-0149): official_catalog 2024-01-04: \"CHRISTOPHER ATKESON, Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)"
+   }
   },
   "Mor Harchol-Balter": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "MOR HARCHOL-BALTER, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 9 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"MOR HARCHOL-BALTER, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Nathan Beckmann": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "NATHAN BECKMANN, Assistant Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"NATHAN BECKMANN, Assistant Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "David Brumley": {
-   "unproven_years": [
-    2018,
-    2020,
-    2021,
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "David Brumley Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
+     "quote": "Brumley,",
+     "observed": "2020-10-31",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
+     "quote": "Brumley,",
+     "observed": "2021-04-20",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220309011525id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "8cdb256454a40613d9094a8cfc6b5504709e17f5e6694574444941283c3d72c2",
+     "quote": "David Brumley Professor",
+     "observed": "2022-03-09",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"David Brumley Professor\" (https://www.ece.cmu.edu/directory/faculty.html)",
+    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Brumley,\" (https://csd.cmu.edu/directory/faculty)",
+    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Brumley,\" (https://csd.cmu.edu/directory/faculty)",
+    "2022": "closed (D-0149): department_page_same_year 2022-03-09: \"David Brumley Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Anupam Datta": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Anupam Datta Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Anupam Datta Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Kayvon Fatahalian": {
    "unproven_years": [
-    2018,
-    2019,
     2020,
-    2021,
-    2022
+    2021
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2019, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2019, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2018, 2019, 2022] are proven in gap_year_evidence; years [2020, 2021] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "KAYVON FATAHALIAN, Assistant Professor of Computer Science; Courtesy Faculty of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20190403035407id_/http://coursecatalog.web.cmu.edu:80/collegeofengineering/departmentofelectricalandcomputerengineering/",
+     "sha256": "d456f38cbc776e63d606b7631bd0cc6ab483b2bfa2c791539d378edbd446720d",
+     "quote": "KAYVON FATAHALIAN, Assistant Professor of Computer Science; Courtesy Faculty of Electrical and Computer Engineering",
+     "observed": "2019-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2019
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Fatahalian,",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"KAYVON FATAHALIAN, Assistant Professor of Computer Science; Courtesy Faculty of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)",
+    "2019": "closed (D-0149): official_catalog 2019-04-03: \"KAYVON FATAHALIAN, Assistant Professor of Computer Science; Courtesy Faculty of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/collegeofengineering/departmentofelectricalandcomputerengineering/)",
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Fatahalian,\" (https://csd.cmu.edu/directory/faculty)",
+    "2020": [
+     "steps 1-3: the CSD faculty list captures of this year (2020-10-31; 2021-04-20, 2021-10-16) do not name him, and the SCS and ECE course catalogs of 2020-2022 do not list him; only 2022 (adjunct, CSD list) is sourced"
+    ],
+    "2021": [
+     "steps 1-3: the CSD faculty list captures of this year (2020-10-31; 2021-04-20, 2021-10-16) do not name him, and the SCS and ECE course catalogs of 2020-2022 do not list him; only 2022 (adjunct, CSD list) is sourced"
+    ]
+   }
   },
   "Jonathan Francis": {
    "unproven_years": [
     2022,
     2023,
-    2024,
-    2025
+    2024
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2022, 2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2022, 2023, 2024, 2025]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2025] are proven in gap_year_evidence; years [2022, 2023, 2024] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20250826001715id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+     "sha256": "2003cd4c45b34af51f4eede08530b55675acb0fc614230419ed39ff644783d03",
+     "quote": "Jonathan Francis Faculty | Courtesy Faculty | Robotics Institute",
+     "observed": "2025-08-26",
+     "kind": "archived_json",
+     "proves_years": [
+      2025
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2025": "closed (D-0149): archived_json 2025-08-26: \"Jonathan Francis Faculty | Courtesy Faculty | Robotics Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)",
+    "2022": [
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+    ],
+    "2023": [
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+    ],
+    "2024": [
+     "steps 1-3: no stored capture of this year names him; he appears as a PhD student 2019-2021 (the span starts from those student rows) and the first faculty-title source is the 2025 directory JSON (Courtesy Faculty)"
+    ]
+   }
   },
   "Robert E Frederking": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "ROBERT FREDERKING, Principal Systems Scientist, Language Technologies Institute",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"ROBERT FREDERKING, Principal Systems Scientist, Language Technologies Institute\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)"
+   }
   },
   "Matthew Fredrikson": {
-   "unproven_years": [
-    2018,
-    2020,
-    2021,
-    2022
-   ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01).",
    "dblp": [
     "https://dblp.org/pid/38/2612"
    ],
@@ -12105,166 +12330,662 @@
    "openalex": [
     "https://openalex.org/A5057424614"
    ],
-   "why_openalex": "2026-11-11 (stage 5 identity review): DBLP 38/2612 ('Matt Fredrikson'/'Matthew Fredrikson') carries ORCID 0000-0003-1820-1698, which OpenAlex A5057424614 (Carnegie Mellon University) also carries; 72 titles shared."
+   "why_openalex": "2026-11-11 (stage 5 identity review): DBLP 38/2612 ('Matt Fredrikson'/'Matthew Fredrikson') carries ORCID 0000-0003-1820-1698, which OpenAlex A5057424614 (Carnegie Mellon University) also carries; 72 titles shared.",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20200412155158id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "1cf2ec6e7ea426ea253146b143ee58dac3a0482fbd4820ef3dd208d93855f6a0",
+     "quote": "MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department",
+     "observed": "2020-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210412221137id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "fd46c688143d41c11a80d0af5ddce485f1054d6006e14386d8e8eaeffa9f1a87",
+     "quote": "MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department",
+     "observed": "2021-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220314210539id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "071f7918ef1e47233811d02e06a8671129580f2427175237beb55af207ed2fe3",
+     "quote": "MATTHEW FREDRIKSON, Associate Professor, Computer Science Department",
+     "observed": "2022-03-14",
+     "kind": "official_catalog",
+     "proves_years": [
+      2022
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)",
+    "2020": "closed (D-0149): official_catalog 2020-04-12: \"MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2021": "closed (D-0149): official_catalog 2021-04-12: \"MATTHEW FREDRIKSON, Assistant Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2022": "closed (D-0149): official_catalog 2022-03-14: \"MATTHEW FREDRIKSON, Associate Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)"
+   }
   },
   "Gregory Ganger": {
-   "unproven_years": [
-    2018,
-    2020,
-    2021,
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20200412160013id_/http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/",
+     "sha256": "4f9604fcc936566f0ff501eab1314bc7c3260c2729651cfee0796973b94446dc",
+     "quote": "GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab",
+     "observed": "2020-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210412220714id_/http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/",
+     "sha256": "1ad27b17db240db6e308bc12f9a3864f2fa80d09ed252091a36caeadf9db1c38",
+     "quote": "GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab",
+     "observed": "2021-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220407021945id_/http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/",
+     "sha256": "34a60a92b4829ee756de06c482b92dcde534ee0ef7dbf564968dd1cc34dcd95a",
+     "quote": "GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab",
+     "observed": "2022-04-07",
+     "kind": "official_catalog",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)",
+    "2020": "closed (D-0149): official_catalog 2020-04-12: \"GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab\" (http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/)",
+    "2021": "closed (D-0149): official_catalog 2021-04-12: \"GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab\" (http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/)",
+    "2022": "closed (D-0149): official_catalog 2022-04-07: \"GREGORY R. GANGER, Jatras Professor of Electrical and Computer Engineering and Computer Science; Director Parallel Data Lab\" (http://coursecatalog.web.cmu.edu/schools-colleges/collegeofengineering/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Claire Le Goues": {
-   "unproven_years": [
-    2019
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20190202213222id_/https://www.isri.cmu.edu/people/core-faculty.html",
+     "sha256": "49e6d3354ba3a879262cfa9023cc656b7f08ebd8429a2c3e6cdb2d2281008348",
+     "quote": "Claire Le Goues Assistant Professor",
+     "observed": "2019-02-02",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2019
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2019], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2019]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2019": "closed (D-0149): department_page_same_year 2019-02-02: \"Claire Le Goues Assistant Professor\" (https://www.isri.cmu.edu/people/core-faculty.html)"
+   }
   },
   "Alexander Hauptmann": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "ALEXANDER HAUPTMANN, Research Professor, Computer Science Department",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 11 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"ALEXANDER HAUPTMANN, Research Professor, Computer Science Department\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)"
+   }
   },
   "Ralph Hollis": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Ralph Hollis Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Ralph Hollis Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Kenneth J Holstein": {
    "unproven_years": [
-    2021,
-    2022,
-    2023,
-    2024
+    2021
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2021, 2022, 2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 10 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2021, 2022, 2023, 2024] (years [2025] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2022, 2023, 2024] are proven in gap_year_evidence; years [2021] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20220403152958id_/https://www.hcii.cmu.edu/people/faculty",
+     "sha256": "87e2227d6a5702e33d65e25c493d55c97db926459468688fa22e70f52f64acba",
+     "quote": "Ken Holstein Assistant Professor",
+     "observed": "2022-04-03",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20230401233254id_/https://hcii.cmu.edu/people/faculty",
+     "sha256": "ca8607400e86fd3b5343f054e42793cdda69c4f9b363ea4035b9e5cda1d0a73c",
+     "quote": "Ken Holstein Assistant Professor",
+     "observed": "2023-04-01",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2023
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20240423012420id_/https://hcii.cmu.edu/people/faculty",
+     "sha256": "87287d7ce3647ca857a4ad1f1d30105f71a2e09853605ec515902b2c7bedd58b",
+     "quote": "Ken Holstein Assistant Professor",
+     "observed": "2024-04-23",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2024
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2022": "closed (D-0149): department_page_same_year 2022-04-03: \"Ken Holstein Assistant Professor\" (https://www.hcii.cmu.edu/people/faculty)",
+    "2023": "closed (D-0149): department_page_same_year 2023-04-01: \"Ken Holstein Assistant Professor\" (https://hcii.cmu.edu/people/faculty)",
+    "2024": "closed (D-0149): department_page_same_year 2024-04-23: \"Ken Holstein Assistant Professor\" (https://hcii.cmu.edu/people/faculty)",
+    "2021": [
+     "step 2: the HCII faculty page captured 2021-04-02 and 2021-10-02 lists \"Ken Holstein\" among names with no title (titles first appear on the 2022-09-30 capture), so it proves no professor title for 2021"
+    ]
+   }
   },
   "Limin Jia": {
-   "unproven_years": [
-    2018,
-    2020,
-    2021,
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Limin Jia Associate Research Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
+     "quote": "Jia,",
+     "observed": "2020-10-31",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
+     "quote": "Jia,",
+     "observed": "2021-04-20",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Jia, Limin Associate Research Professor; Affiliated Faculty",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Limin Jia Associate Research Professor\" (https://www.ece.cmu.edu/directory/faculty.html)",
+    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Jia,\" (https://csd.cmu.edu/directory/faculty)",
+    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Jia,\" (https://csd.cmu.edu/directory/faculty)",
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Jia, Limin Associate Research Professor; Affiliated Faculty\" (https://csd.cmu.edu/directory/faculty)"
+   }
   },
   "Aaron M Johnson": {
-   "unproven_years": [
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180322213247id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofmechanicalengineering/",
+     "sha256": "db604d488e1b3f4b6f2b7610f4c735f755377dd8953df7cefff28b4133fdf5a0",
+     "quote": "AARON M. JOHNSON, Assistant Professor of Mechanical Engineering",
+     "observed": "2018-03-22",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20190413031434id_/http://www.meche.engineering.cmu.edu:80/directory/index.html",
+     "sha256": "413f61b709ffd06cfa512ab7bef660e56e3e1d05717edd15b9085a83d64b4fb4",
+     "quote": "Aaron Johnson Assistant Professor",
+     "observed": "2019-04-13",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2019
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20200414143134id_/https://www.meche.engineering.cmu.edu/directory/index.html",
+     "sha256": "3e84a849f0b56ac48aba179251a8812a0152f774e2a1a3ebfe07e90a63e52081",
+     "quote": "Aaron Johnson Assistant Professor",
+     "observed": "2020-04-14",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210404125651id_/https://www.meche.engineering.cmu.edu/directory/index.html",
+     "sha256": "7898a16cb7c05e46302012d86fec62208a7c349441167cbc838e54823688c483",
+     "quote": "Aaron Johnson Assistant Professor",
+     "observed": "2021-04-04",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220307194911id_/https://www.ece.cmu.edu/directory/courtesy-faculty.html",
+     "sha256": "f143e3fc336b0f0646e0d1d3403f31413ed36474f805a7db4b778ae2dc177968",
+     "quote": "Aaron Johnson Courtesy Professor",
+     "observed": "2022-03-07",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20230325071406id_/https://ece.cmu.edu/directory/courtesy-faculty.html",
+     "sha256": "6d717492fd3816ea7b771b900691b2f87c38ed9fe5918a56be62a8f8a1770125",
+     "quote": "Aaron Johnson Courtesy Professor",
+     "observed": "2023-03-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2023
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20240407090657id_/https://www.ece.cmu.edu/directory/courtesy-faculty.html",
+     "sha256": "e2a3cefe32db590133395090aecca3781b9fc20c1247f007f1ecb45ab0addc96",
+     "quote": "Aaron Johnson Courtesy Professor",
+     "observed": "2024-04-07",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2024
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 4 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2019, 2020, 2021, 2022, 2023, 2024] (years [2025] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-03-22: \"AARON M. JOHNSON, Assistant Professor of Mechanical Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofmechanicalengineering/)",
+    "2019": "closed (D-0149): department_page_same_year 2019-04-13: \"Aaron Johnson Assistant Professor\" (http://www.meche.engineering.cmu.edu:80/directory/index.html)",
+    "2020": "closed (D-0149): department_page_same_year 2020-04-14: \"Aaron Johnson Assistant Professor\" (https://www.meche.engineering.cmu.edu/directory/index.html)",
+    "2021": "closed (D-0149): department_page_same_year 2021-04-04: \"Aaron Johnson Assistant Professor\" (https://www.meche.engineering.cmu.edu/directory/index.html)",
+    "2022": "closed (D-0149): department_page_same_year 2022-03-07: \"Aaron Johnson Courtesy Professor\" (https://www.ece.cmu.edu/directory/courtesy-faculty.html)",
+    "2023": "closed (D-0149): department_page_same_year 2023-03-25: \"Aaron Johnson Courtesy Professor\" (https://ece.cmu.edu/directory/courtesy-faculty.html)",
+    "2024": "closed (D-0149): department_page_same_year 2024-04-07: \"Aaron Johnson Courtesy Professor\" (https://www.ece.cmu.edu/directory/courtesy-faculty.html)"
+   }
   },
   "Angel Jordan": {
    "unproven_years": [
     2017,
-    2018,
-    2020,
-    2021,
-    2022
+    2018
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017, 2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017, 2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2020, 2021, 2022] are proven in gap_year_evidence; years [2017, 2018] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
+     "quote": "Angel Jordan Professor of Computer Science",
+     "observed": "2020-10-31",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
+     "quote": "Angel Jordan Professor of Computer Science",
+     "observed": "2021-04-20",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Angel Jordan University Professor of Computer Science",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Angel Jordan Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
+    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Angel Jordan Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Angel Jordan University Professor of Computer Science\" (https://csd.cmu.edu/directory/faculty)",
+    "2017": [
+     "step 3: SCS course catalog captured 2017-04-01 lists \"ANGEL JORDAN, University Professor Emeritus, Robotics Institute\"; emeritus proves no active year (brief)"
+    ],
+    "2018": [
+     "step 3: SCS course catalog captured 2018-04-03 lists \"University Professor Emeritus, Robotics Institute\"; emeritus proves no active year (brief)"
+    ]
+   }
   },
   "Michael Kaess": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Michael Kaess Assistant Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Michael Kaess Assistant Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "George A Kantor": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "George A. Kantor Senior Systems Scientist, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"George A. Kantor Senior Systems Scientist, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Kris M Kitani": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Kris M. Kitani Assistant Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Kris M. Kitani Assistant Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Swarun Kumar": {
-   "unproven_years": [
-    2018,
-    2020
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Swarun S. Kumar Assistant Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
+     "quote": "Kumar, Swarun Assistant Professor",
+     "observed": "2020-10-31",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 12 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020] (years [2021] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Swarun S. Kumar Assistant Professor\" (https://www.ece.cmu.edu/directory/faculty.html)",
+    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Kumar, Swarun Assistant Professor\" (https://csd.cmu.edu/directory/faculty)"
+   }
   },
   "Maxim Likhachev": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Maxim Likhachev Associate Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Maxim Likhachev Associate Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Brandon Lucia": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Brandon Lucia Assistant Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Brandon Lucia Assistant Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Nathan Michael": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Nathan Michael Associate Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 3 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Nathan Michael Associate Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Todd Mowry": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "TODD MOWRY, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering; Co-Director CALCM",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"TODD MOWRY, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering; Co-Director CALCM\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Jean Oh": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Jean Hyaejin Oh Systems Scientist, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Jean Hyaejin Oh Systems Scientist, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Bryan Parno": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Bryan Parno Associate Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Bryan Parno Associate Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Andre Platzer": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "ANDRE PLATZER, Associate Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"ANDRE PLATZER, Associate Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Ariel Procaccia": {
-   "unproven_years": [
-    2021,
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
+     "quote": "Procaccia, Ariel Associate Professor",
+     "observed": "2021-04-20",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Procaccia, Ariel Associate Professor",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 8 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Procaccia, Ariel Associate Professor\" (https://csd.cmu.edu/directory/faculty)",
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Procaccia, Ariel Associate Professor\" (https://csd.cmu.edu/directory/faculty)"
+   }
   },
   "Cameron N Riviere": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Cameron Riviere Research Professor, RI/BioMed",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Cameron Riviere Research Professor, RI/BioMed\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Mahadev Satyanarayanan": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "MAHADEV SATYANARAYANAN, Carnegie Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"MAHADEV SATYANARAYANAN, Carnegie Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Sebastian Scherer": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Sebastian Scherer Systems Scientist, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Sebastian Scherer Systems Scientist, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Dana Scott": {
    "unproven_years": [
@@ -12273,84 +12994,335 @@
     2021,
     2022
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2018, 2020, 2021, 2022] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_ladder": {
+    "2018": [
+     "step 3: the SCS course catalog (2018-04-03, 2020-04-12, 2021-04-12, 2022-03-14) and the CSD faculty list name him \"Professor Emeritus, Computer Science Department\" in this year; emeritus proves no active year (brief), so it is recorded here and not as gap_year_evidence"
+    ],
+    "2020": [
+     "step 3: the SCS course catalog (2018-04-03, 2020-04-12, 2021-04-12, 2022-03-14) and the CSD faculty list name him \"Professor Emeritus, Computer Science Department\" in this year; emeritus proves no active year (brief), so it is recorded here and not as gap_year_evidence"
+    ],
+    "2021": [
+     "step 3: the SCS course catalog (2018-04-03, 2020-04-12, 2021-04-12, 2022-03-14) and the CSD faculty list name him \"Professor Emeritus, Computer Science Department\" in this year; emeritus proves no active year (brief), so it is recorded here and not as gap_year_evidence"
+    ],
+    "2022": [
+     "step 3: the SCS course catalog (2018-04-03, 2020-04-12, 2021-04-12, 2022-03-14) and the CSD faculty list name him \"Professor Emeritus, Computer Science Department\" in this year; emeritus proves no active year (brief), so it is recorded here and not as gap_year_evidence"
+    ]
+   }
   },
   "Vyas Sekar": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Vyas Sekar Associate Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Vyas Sekar Associate Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Srinivasan Seshan": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "SRINIVASAN SESHAN, Associate Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"SRINIVASAN SESHAN, Associate Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Rita Singh": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "RITA SINGH, Research Faculty Language Technologies Institute; Courtesy Pfrofessor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"RITA SINGH, Research Faculty Language Technologies Institute; Courtesy Pfrofessor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)"
+   }
   },
   "Stephen F Smith": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Stephen Smith Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Stephen Smith Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Ravi Starzl": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "RAVI STARZL, Assistant Teaching Professor, Language Technologies Institute",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"RAVI STARZL, Assistant Teaching Professor, Language Technologies Institute\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)"
+   }
   },
   "Peter Steenkiste": {
-   "unproven_years": [
-    2018
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180717153248id_/https://www.ece.cmu.edu/directory/faculty.html",
+     "sha256": "ef4eabd710500cb06337eb22ba4d633aa895e2f201703c57b416a29327afe3c1",
+     "quote": "Peter Steenkiste Professor",
+     "observed": "2018-07-17",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2018
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018] (years [2020, 2021, 2022] were proven and are not claimed unproven). That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): department_page_same_year 2018-07-17: \"Peter Steenkiste Professor\" (https://www.ece.cmu.edu/directory/faculty.html)"
+   }
   },
   "Anthony Stentz": {
    "unproven_years": [
-    2017,
-    2020,
     2021,
     2022,
     2023,
-    2024,
-    2025
+    2024
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017, 2020, 2021, 2022, 2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 5 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017, 2020, 2021, 2022, 2023, 2024, 2025]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2017, 2020, 2025] are proven in gap_year_evidence; years [2021, 2022, 2023, 2024] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170401165339id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "4af9e861ec0ac06ac93800a9217cf2784082e3c891f87dce494b5a6344c4cce2",
+     "quote": "ANTHONY STENTZ, Research Professor, Robotics Institute",
+     "observed": "2017-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2017
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20200412155158id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "1cf2ec6e7ea426ea253146b143ee58dac3a0482fbd4820ef3dd208d93855f6a0",
+     "quote": "ANTHONY STENTZ, Research Professor, Robotics Institute",
+     "observed": "2020-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20250826001715id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+     "sha256": "2003cd4c45b34af51f4eede08530b55675acb0fc614230419ed39ff644783d03",
+     "quote": "Anthony Stentz Faculty | Courtesy Faculty | Robotics Institute",
+     "observed": "2025-08-26",
+     "kind": "archived_json",
+     "proves_years": [
+      2025
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2017": "closed (D-0149): official_catalog 2017-04-01: \"ANTHONY STENTZ, Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)",
+    "2020": "closed (D-0149): official_catalog 2020-04-12: \"ANTHONY STENTZ, Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2025": "closed (D-0149): archived_json 2025-08-26: \"Anthony Stentz Faculty | Courtesy Faculty | Robotics Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)",
+    "2021": [
+     "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him"
+    ],
+    "2022": [
+     "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him"
+    ],
+    "2023": [
+     "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him"
+    ],
+    "2024": [
+     "steps 1-3: the RI faculty list captures 2021-04-13, 2022-03-19, 2022-10-26, 2023-03-27, 2023-09-21, 2024-03-29 and 2024-10-01 do not name him, and the SCS catalog of 2021-2024 does not list him"
+    ]
+   }
   },
   "George D Stetten": {
-   "unproven_years": [
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "George D. Stetten Research Professor, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20180403233520id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "52e693c2a3edcaf62bdd3108369dccf1fb896853b6f98b28bd1a12cae077e42b",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2018-04-03",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20190410163337id_/http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/",
+     "sha256": "5e77db3ae69f162ea612146a4896503dfd3b269da778f363a75b690b8462b062",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2019-04-10",
+     "kind": "official_catalog",
+     "proves_years": [
+      2019
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20200412155158id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "1cf2ec6e7ea426ea253146b143ee58dac3a0482fbd4820ef3dd208d93855f6a0",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2020-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210412221137id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "fd46c688143d41c11a80d0af5ddce485f1054d6006e14386d8e8eaeffa9f1a87",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2021-04-12",
+     "kind": "official_catalog",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220314210539id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "071f7918ef1e47233811d02e06a8671129580f2427175237beb55af207ed2fe3",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2022-03-14",
+     "kind": "official_catalog",
+     "proves_years": [
+      2022
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20230307221306id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "714bf7cb152e478266f28090f9c7c4d6dce239e056dc9e46c56ca86c860b9514",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2023-03-07",
+     "kind": "official_catalog",
+     "proves_years": [
+      2023
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20230912001302id_/http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/",
+     "sha256": "2be242eba480e454edf1f65f88cb5d77b0102cacf86ce6e20624b8e1bb994151",
+     "quote": "GEORGE STETTEN, Adjunct Research Professor, Robotics Institute",
+     "observed": "2024-01-04",
+     "kind": "official_catalog",
+     "proves_years": [
+      2024
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20250826001715id_/https://www.cs.cmu.edu/directory/api/v1/all.json",
+     "sha256": "2003cd4c45b34af51f4eede08530b55675acb0fc614230419ed39ff644783d03",
+     "quote": "George D Stetten Faculty | Courtesy Faculty | Robotics Institute",
+     "observed": "2025-08-26",
+     "kind": "archived_json",
+     "proves_years": [
+      2025
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 3 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"George D. Stetten Research Professor, RI\" (http://ri.cmu.edu:80/people/faculty/)",
+    "2018": "closed (D-0149): official_catalog 2018-04-03: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)",
+    "2019": "closed (D-0149): official_catalog 2019-04-10: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu:80/schoolofcomputerscience/)",
+    "2020": "closed (D-0149): official_catalog 2020-04-12: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2021": "closed (D-0149): official_catalog 2021-04-12: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2022": "closed (D-0149): official_catalog 2022-03-14: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2023": "closed (D-0149): official_catalog 2023-03-07: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2024": "closed (D-0149): official_catalog 2024-01-04: \"GEORGE STETTEN, Adjunct Research Professor, Robotics Institute\" (http://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/)",
+    "2025": "closed (D-0149): archived_json 2025-08-26: \"George D Stetten Faculty | Courtesy Faculty | Robotics Institute\" (https://www.cs.cmu.edu/directory/api/v1/all.json)"
+   }
   },
   "Matthew J Travers": {
-   "unproven_years": [
-    2017
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20170829230939id_/http://ri.cmu.edu:80/people/faculty/",
+     "sha256": "3b4994afd3581260b7ddcd372aa8732ddaa66eafbf7570a03060fec92f96ca2a",
+     "quote": "Matthew J. Travers Systems Scientist, RI",
+     "observed": "2017-08-29",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2017
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 6 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2017": "closed (D-0149): department_page_same_year 2017-08-29: \"Matthew J. Travers Systems Scientist, RI\" (http://ri.cmu.edu:80/people/faculty/)"
+   }
   },
   "Wenshan Wang": {
    "unproven_years": [
     2020,
     2021,
-    2022,
-    2023
+    2022
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2020, 2021, 2022, 2023], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 7 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2020, 2021, 2022, 2023]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [2023] are proven in gap_year_evidence; years [2020, 2021, 2022] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20230921220716id_/https://www.ri.cmu.edu/people/faculty/",
+     "sha256": "5409cc008dd39f820f05dac17f64b2569a7c5662a6b6290dd5af94f9295462c0",
+     "quote": "Wenshan Wang Systems Scientist",
+     "observed": "2023-09-21",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2023
+     ]
+    }
+   ],
+   "gap_ladder": {
+    "2023": "closed (D-0149): department_page_same_year 2023-09-21: \"Wenshan Wang Systems Scientist\" (https://www.ri.cmu.edu/people/faculty/)",
+    "2020": [
+     "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)"
+    ],
+    "2021": [
+     "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)"
+    ],
+    "2022": [
+     "steps 1-3: the RI faculty and special-faculty captures of this year do not name him (postdoc 2018-2019; first Systems Scientist source is the RI faculty list of 2023-09-21, which proves 2023)"
+    ]
+   }
   },
   "Chenyan Xiong": {
    "unproven_years": [
@@ -12360,22 +13332,85 @@
     2021,
     2022
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2019, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 9 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2019, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2018, 2019, 2020, 2021, 2022] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_ladder": {
+    "2018": [
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+    ],
+    "2019": [
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+    ],
+    "2020": [
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+    ],
+    "2021": [
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+    ],
+    "2022": [
+     "steps 1-4: no stored capture of this year names him; the census span starts from his 2016-2017 PhD-student rows and his first professor listing is 2023"
+    ]
+   }
   },
   "Hui Zhang": {
-   "unproven_years": [
-    2018,
-    2020,
-    2021,
-    2022
+   "gap_year_evidence": [
+    {
+     "url": "https://web.archive.org/web/20180401152944id_/http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/",
+     "sha256": "09aba23862858aa035ab368eab808d2b309833ea6f4d454bab0f8a207237fff2",
+     "quote": "HUI ZHANG, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering",
+     "observed": "2018-04-01",
+     "kind": "official_catalog",
+     "proves_years": [
+      2018
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20201031022857id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "96cd7c3aacbb17976f7590b3d8a380c3cf205c932ed778c39160c89beab2a9f3",
+     "quote": "Zhang, Hui Consulting Professor",
+     "observed": "2020-10-31",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2020
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20210420112437id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "ffbd56a3225db1afefb8f5629063fd6ac49627cb1250c79e2a0f41946c9e5bf3",
+     "quote": "Zhang, Hui Consulting Professor",
+     "observed": "2021-04-20",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2021
+     ]
+    },
+    {
+     "url": "https://web.archive.org/web/20220525050402id_/https://csd.cmu.edu/directory/faculty",
+     "sha256": "72e9a2c915d593262b8eb345a460d25f0bf31606b72eff703a63876bdbeac8b0",
+     "quote": "Zhang, Hui Consulting Professor",
+     "observed": "2022-05-25",
+     "kind": "department_page_same_year",
+     "proves_years": [
+      2022
+     ]
+    }
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2018, 2020, 2021, 2022], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 9 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2018, 2020, 2021, 2022]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "gap_ladder": {
+    "2018": "closed (D-0149): official_catalog 2018-04-01: \"HUI ZHANG, Professor of Computer Science; Courtesy Professor of Electrical and Computer Engineering\" (http://coursecatalog.web.cmu.edu:80/carnegieinstituteoftechnology/departmentofelectricalandcomputerengineering/)",
+    "2020": "closed (D-0149): department_page_same_year 2020-10-31: \"Zhang, Hui Consulting Professor\" (https://csd.cmu.edu/directory/faculty)",
+    "2021": "closed (D-0149): department_page_same_year 2021-04-20: \"Zhang, Hui Consulting Professor\" (https://csd.cmu.edu/directory/faculty)",
+    "2022": "closed (D-0149): department_page_same_year 2022-05-25: \"Zhang, Hui Consulting Professor\" (https://csd.cmu.edu/directory/faculty)"
+   }
   },
   "Ji Zhang": {
    "unproven_years": [
     2017
    ],
-   "why_unproven": "Searched 2026-11-11 (tools/periods_school.py gaps): for the gap years [2017], the Wayback CDX index and dated captures (monthly, at most 4 per URL and year) of 10 URL(s) (listed in hierarchy/cmu/reviewed/gap-year-evidence.json urls_tried) were checked; no capture found names the PI with a professor title in [2017]. That is all the search found: it does not show the PI was absent in those years, so they prove nothing (R-PAP-01)."
+   "why_unproven": "Source ladder worked 2026-12-11 (D-0143, D-0149) on the stored capture store (listings/raw/captures.sqlite, 950 dated pages, 2016-2026: department rosters, course catalogs, directory JSON; no new Wayback requests). Years [] are proven in gap_year_evidence; years [2017] stay UNRESOLVED: see gap_ladder. They prove nothing (R-PAP-01).",
+   "gap_ladder": {
+    "2017": [
+     "steps 1-3: no stored 2017 capture names him; the census span starts from his 2016 student row and he is a Postdoctoral Fellow in 2019 and a Systems Scientist from 2020 (RI faculty list)"
+    ]
+   }
   },
   "Akshitha Sriraman": {
    "periods": [
