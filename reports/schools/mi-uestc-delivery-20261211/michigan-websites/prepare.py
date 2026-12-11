@@ -36,6 +36,7 @@ def main():
     view = P.reviewed_path('lab-websites.json', 'michigan', code=Path(seal['overlay']))
     rows = json.loads(view.read_text())['labs']
     source_store = Path(board['private_store']['path'])
+    assert sha(source_store) == board['private_store']['sha256']
     stored = {record['pi']: dict(id=ident, container=container, entry_key=entry_key, record=record)
               for ident, container, _, entry_key, _, record in E.find('michigan', 'lab-websites.json', stores_dir=source_store.parents[1])}
     assert len(stored) == len(rows) == 381
@@ -108,6 +109,7 @@ def main():
         scientific_operations_authored=0, canonical_writes=0, status='source_worker_inventory_pending_full_read')
     with (args.out / 'inventory.json').open('x') as stream:
         stream.write(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
+    assert sha(source_store) == board['private_store']['sha256']
     print(args.out / 'inventory.json', receipt['source_bodies'], receipt['missing_sources'])
 
 
