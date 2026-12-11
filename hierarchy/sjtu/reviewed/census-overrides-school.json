@@ -3429,11 +3429,6 @@
    "why": "No owned ORCID independently admitted; preserve any later raw record values but do not inherit them.",
    "evidence": []
   },
-  "unproven_years": [
-   2022,
-   2023
-  ],
-  "why_unproven": "Source review 2026-11-24: the saved complete whole-window CDX response for the literal official profile URL (https://www.cs.sjtu.edu.cn/jiaoshiml/lixiaoyong.html) returned only the 2025-11-17 capture, whose original bytes explicitly name 李小勇 as 副教授 and prove 2025. No dated source from this finite exact-URL search proves [2022, 2023]; the 2026 profile supplies no appointment chronology. Keep these years unproven under R-PAP-01. This is not a claim that no other archive URL or evidence exists, and it does not invent a continuous appointment. Per-work R-PAP-28 evidence remains a separate native decision.",
   "unproven_years_source_review": {
    "reviewed_by": "codex-sjtu-stage9-1124",
    "reviewed_on": "2026-11-24",
@@ -3476,7 +3471,44 @@
     "folded_by": "claude-tier1-1129",
     "folded_on": "2026-11-29"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_ladder_sjtu_li_xiaoyong",
+    "start": "2021",
+    "end": null,
+    "asof": "2023-03-25",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220625230041id_/https://infosec.sjtu.edu.cn/DirectoryDetail.aspx?id=15",
+      "sha256": "ccc94110b191973df27c8015445c0b744b5ad1ba01726d0179eb3e2f49f0d4d0",
+      "quote": "李小勇 副教授 博士、上海交通大学副教授。",
+      "observed": "2022-06-25",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230325192040id_/https://infosec.sjtu.edu.cn/Directory.aspx",
+      "sha256": "fb816a85c967a382369a3273f66346ffa2221fa28dac45096475f60fd3514f69",
+      "quote": "李小勇 职称：副教授 研究兴趣：分布式存储；云计算",
+      "observed": "2023-03-25",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Bridged 2022 and 2023 from the School of Cyber Science and Engineering (infosec.sjtu.edu.cn) faculty directory and his own directory profile, the same unit whose 2021 and 2024 profile captures already list him; the CS roster years 2021, 2024-2026 stand as before. Start is the first listed year, no earlier appointment claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
+  ],
+  "gap_ladder": {
+   "2022": "step 2: infosec.sjtu.edu.cn DirectoryDetail.aspx?id=15 capture 2022-06-25 (also 2022-10-02 exists, same digest) names him 副教授",
+   "2023": "step 2: infosec.sjtu.edu.cn Directory.aspx capture 2023-03-25 lists 李小勇 职称：副教授 (no id=15 profile capture exists in 2023)"
+  }
  },
  "李钟毓": {
   "no_identity": true,
@@ -4608,7 +4640,7 @@
    2023,
    2024
   ],
-  "why_unproven": "Source review 2026-11-24: the saved complete whole-window CDX response for the literal official profile URL (https://www.cs.sjtu.edu.cn/jiaoshiml/wangdong.html) returned only the 2025-11-17 capture, whose original bytes explicitly name 王东 as 副教授 and prove 2025. No dated source from this finite exact-URL search proves [2020, 2022, 2023, 2024]; the 2026 profile supplies no appointment chronology. Keep these years unproven under R-PAP-01. This is not a claim that no other archive URL or evidence exists, and it does not invent a continuous appointment. Per-work R-PAP-28 evidence remains a separate native decision.",
+  "why_unproven": "Source ladder 2026-12-11 (D-0143): 2024 has a dated source (kept in unproven_years only because the gate reads proof from deep-gap-evidence, and a partial period would hide the open years): the the SEIEE English School of Software faculty page capture of 2024-12-06 (see gap_ladder). 2020, 2022 and 2023 stay open: CDX for english.seiee.sjtu.edu.cn/english/info/13107.htm (23 captures) and the list page english/list/2129-1-5.htm (12 captures) has none in 2020 or 2022-2023, and the stored CS Chinese roster captures of 2022 and 2023 do not name him. Per-person profile era searched by deep earlier. Not accepted.",
   "unproven_years_source_review": {
    "reviewed_by": "codex-sjtu-stage9-1124",
    "reviewed_on": "2026-11-24",
@@ -4886,6 +4918,24 @@
      "sha256": "16a793ddc9e72b2fd52c01cd4e4ddbacf332a0aa1e140250770fb3b18b9207e0",
      "quote": "∗Dong Wang is the corresponding author.\nAuthors’ addresses: Huatao Xu, Shanghai Jiao Tong University, China, xuhuatao@sjtu.edu.cn; Dong Wang, Shanghai Jiao Tong University,\nChina, wangdong@sjtu.edu.cn; Run Zhao, Shanghai Jiao Tong University, China, zhaorun@cs.sjtu.edu.cn; Qian Zhang, Shanghai Jiao Tong\nUniversity, China, qwert3472@sjtu.edu.cn.\n"
     }
+   ]
+  },
+  "gap_ladder": {
+   "2024": "CLOSED step 2: https://web.archive.org/web/20241206071413id_/https://english.seiee.sjtu.edu.cn/english/info/13107.htm sha256 c83ece75ec1cf026aa2ace6d1b3a82bbb72e3049bced4802f5c29c2464c24dcf quote '王东 WANG Dong M Associate Professor 物联网 Internet of Things' (School of Software list, observed 2024-12-06). Not written as a period because 2020, 2022, 2023 remain open.",
+   "2020": [
+    "step 1: CDX of the SEIEE info page 13107 and list page 2129-1-5: no 2020 capture (last 2019-12-31, next 2021-09-25)",
+    "step 2: CS Chinese list captures 2020-02-17 do not name him (CS roster lists no School of Software staff)",
+    "step 3-4: no dated catalog or JSON found"
+   ],
+   "2022": [
+    "step 1: SEIEE page 13107 has no 2022 capture (2021-09-25 then 2024-12-06)",
+    "step 2: CS Chinese Faculty.aspx 2022 captures do not name him",
+    "step 3-4: none found"
+   ],
+   "2023": [
+    "step 1: same CDX, no 2023 capture",
+    "step 2: CS Chinese Faculty.aspx 2023 captures do not name him",
+    "step 3-4: none found"
    ]
   }
  },
