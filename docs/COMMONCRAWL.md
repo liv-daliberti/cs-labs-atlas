@@ -1,5 +1,21 @@
 # Common Crawl as a second historical source (pilot 2026-11-07)
 
+## Scoped public-route authorization (D-0145, 2026-12-10)
+
+The owner directly authorized the public index and data endpoints for recovering
+historical faculty rosters of the original first 100 schools: “Authorize this
+public Common Crawl route.” The concrete initial plan contains 36 exact-URL
+queries for CMU's 2018 CSD and LTI rosters. Requests run serially, at least five
+seconds apart; only bounded matching WARC records may be retrieved, and raw
+evidence stays private. A disallow naming our crawler remains binding. Access
+refusals, rate limits, challenges and logins stop the run.
+
+`tools/commoncrawl_public.py` implements index discovery with a separate scoped
+approval receipt at `cache/commoncrawl/PUBLIC-ENDPOINTS-OWNER-APPROVED.json`.
+An index match does not establish roster completeness. The older S3 client,
+its marker and its default restrictions remain unchanged. D-0145 supersedes the
+earlier S3-only restriction only for this first100 roster-recovery scope.
+
 Status (2026-11-10): **S3 anonymous access denied; route blocked.** Code (`listings/scripts/cc.py`, `cc_fill.py`, `cc_fill.slurm`) stays landed, inert
 and fail-closed (owner-approval marker, bucket host only). No Common Crawl coverage was measured.
 
