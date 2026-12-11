@@ -118,3 +118,16 @@ aliases to the IS home. Separately, `census_build nju` fails on main with the cu
 50 SE Joomla rows, so 75 reviewed source_identity_groups observations read as stale. It builds only with ce09da197-era tools.
 The alias, override and person-website-review changes are reverted. 王帅 stays UNRESOLVED (2018–2025), with the two-person evidence
 kept in `why_unproven`. Next step: task NJU-CENSUS-DRIFT-1211 (fix the drift, then split with fresh homes/websites audits).
+
+## Source ladder round 3 (D-0143, D-0148, D-0149; 2026-12-11)
+
+Task NJU-S4L3-1211. Gate 4 before: 20 open (19 PIs with a D-0080 department-year gap, plus 王帅). After: **20 open**. Nothing closed, and no
+`gap_year_evidence` item was added, because no source met the rule (a dated source naming the PI with a professor title).
+- grawww.nju.edu.cn `/1046/list.htm` of 2023-06-10 (stored, sha256 0487f206...): the 导师名单 body is empty like the 2017 and 2021 copies. Unusable.
+- Per-PI slugs mxp, fenggh, fuxiao, fengliu, beijia, liujia, hezhang, wangjq, qinliu, luobin: their CDX answers were already cached (both `slug/` and
+  `//slug/index.html`). Only 冯桂焕 has a gap-year capture: `//fenggh/index.html` of 2021-10-17 (fetched now, sha256 8d595cb3...). It shows the name and
+  "Software Institute" and no title (the CV is an embedded file), so it does not prove 2021. Every other slug has 2024+ captures only, or none. 骆斌's 2021
+  `luobin/` captures remain empty shells.
+- The 2017-06-18 SE committee page (`id=6`, stored) lists committee members with no professor title: not proof.
+- 王帅: untouched (no split, as instructed). Still UNRESOLVED 2018-2025 pending NJU-CENSUS-DRIFT-1211.
+Each affected `gap_ladder` year carries a "round 3" line. The 2017-only PIs have no known slug and no 2017 SE list copy exists.
