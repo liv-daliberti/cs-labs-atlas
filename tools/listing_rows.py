@@ -724,6 +724,75 @@ def dated_evidence(key, cfg, rw, tm):
                                       tuple(cfg.get('window') or (2000, 2100)), given_first)
 
 
+PAGED_PARTIAL = 'partial: paged listing without saved continuation pages'
+
+
+def roster_page_url(url):
+    """Compare saved roster URLs, retaining filters and non-default page numbers."""
+    url = re.sub(r'^https?://web\.archive\.org/web/\d+(?:id_)?/', '', url)
+    p = urllib.parse.urlsplit(url if '://' in url else 'https://' + url)
+    host = (p.hostname or '').lower().removeprefix('www.')
+    port = p.port
+    if port and port not in (80, 443):
+        host += f':{port}'
+    query = sorted((k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+                   if not (k == 'page' and v == '0'))
+    return host, p.path.rstrip('/') or '/', tuple(query)
+
+
+def archived_page_proof(html, original, specs, observed):
+    """A quoted, hash/date-verified page and its explicitly reviewed URL aliases."""
+    url = roster_page_url(original)
+    aliases = {roster_page_url(s['url']) for s in specs
+               if s.get('url') and s.get('from', '0') <= observed[:8] <= s.get('to', '9')}
+    available = aliases | {url} if url in aliases else {url}
+    paged = LF.is_paged(html)
+    needed = {roster_page_url(u) for u in LF.page_links(html, original).values()} if paged else set()
+    # A final Drupal page may link only back to the first page, with no query
+    # parameter. Those actual pager anchors prove its continuation relationship.
+    anchors = set()
+    if paged:
+        for a in BeautifulSoup(html, 'html.parser').select('.pager a[href], .pagination a[href]'):
+            target = roster_page_url(urllib.parse.urljoin(original, a['href']))
+            if target[:2] == url[:2]:
+                anchors.add(target)
+    return dict(available=available, needed=needed | anchors, paged=paged,
+                unknown=paged and not (needed or anchors), observed=observed)
+
+
+def reconcile_archived_pagers(cfg, cov, proofs):
+    """Require every linked page, using same-half companions only in declared groups."""
+    units = {d['code']: d for d in S.listing_units(cfg)}
+
+    def complete(pages):
+        available = set().union(*(p['available'] for p in pages))
+        needed = set().union(*(p['needed'] for p in pages))
+        return bool(pages) and not any(p['unknown'] for p in pages) and needed <= available
+
+    for (dept, slot, year, half), own in proofs.items():
+        name = f'{slot} {half}'
+        if cov[dept][year][name] != PAGED_PARTIAL:
+            continue
+        if complete(own):
+            cov[dept][year][name] = 'ok'
+            continue
+        for group in units[dept].get('listing_groups') or []:
+            if slot not in group['slots']:
+                continue
+            pages = []
+            for member in group['slots']:
+                source = proofs.get((dept, member, year, half), [])
+                status = cov[dept][year].get(f'{member} {half}')
+                if (not source or status not in ('ok', PAGED_PARTIAL)
+                        or any(not group['from'] <= p['observed'][:8] <= group['to'] for p in source)):
+                    break
+                pages.extend(source)
+            else:
+                if complete(pages):
+                    cov[dept][year][name] = 'ok'
+                    break
+
+
 def main(key, out_dir=None, live_manifest=None):
     """Replay saved originals; out_dir keeps a review separate from live outputs."""
     cfg = S.get(key)
@@ -743,6 +812,9 @@ def main(key, out_dir=None, live_manifest=None):
     has_pages = bool(c and c.execute("select 1 from sqlite_master where name='plan_pages'").fetchone())
     rows, n = [], collections.Counter()
     cov = collections.defaultdict(lambda: collections.defaultdict(dict))
+    proofs = collections.defaultdict(list)
+    specs = {(d['code'], slot): [s for s in d.get('listings') or [] if s['slot'] == slot]
+             for d in S.listing_units(cfg) for slot in {s['slot'] for s in d.get('listings') or []}}
     has_plan = bool(c and c.execute("select 1 from sqlite_master where name='plan'").fetchone())
     plan = c.execute('select slot, dept, year, half, capture_url, status, reason from plan order by slot, year, half') if has_plan else []
     for slot, dept, year, half, cap, status, reason in plan:
@@ -779,17 +851,24 @@ def main(key, out_dir=None, live_manifest=None):
                 fmt, es = LF.parse(h)
             parsed_entries += len(es)
             n[f'captures_{fmt}'] += 1
-            if LF.is_paged(h) and es and not pages:
-                # a paged directory: this capture holds one page of several (UChicago CS 2017: 5 of ~45 people); the next pages may not be archived
+            original = re.sub(r'^https?://web\.archive\.org/web/\d+(?:id_)?/', '', cap)
+            proof = archived_page_proof(h, original, specs.get((dept, slot), []), obs)
+            if proof['paged'] and es:
+                # Reconcile linked continuations after all separate group slots
+                # have been checked, including their hashes, dates and quotes.
                 n['captures_paged'] += 1; print(json.dumps(dict(paged_listing=cap, entries=len(es))), flush=True)
-                cov[dept][year][f'{slot} {half}'] = 'partial: paged listing without saved continuation pages'
+                if cov[dept][year][f'{slot} {half}'] == 'ok':
+                    cov[dept][year][f'{slot} {half}'] = PAGED_PARTIAL
             if not es:
                 n['captures_without_entries'] += 1; print(json.dumps(dict(no_entries=cap, fmt=fmt)), flush=True)
+                cov[dept][year][f'{slot} {half}'] = 'unusable: capture parses zero faculty entries'
+            page_quotes = 0
             for e in es:
                 q = quote_of(flat, e, h)
                 if not q:
                     n['entries_without_quote'] += 1; continue
                 quoted_entries += 1
+                page_quotes += 1
                 # A school-wide listing can supply one department's rows without
                 # making every other discipline ladder faculty in that department.
                 # Filter here, after capture usability and all-page completeness.
@@ -803,12 +882,17 @@ def main(key, out_dir=None, live_manifest=None):
                                  **page_links(cap, e), capture_url=cap, sha256=sha, quote=q,
                                  **({'quote_name': e['quote_name']} if e.get('quote_name') else {})))
                 n['coverage_only_rows' if slot in coverage_only else 'rows'] += 1
+            if page_quotes:
+                proofs[dept, slot, year, half].append(proof)
+            elif es:
+                cov[dept][year][f'{slot} {half}'] = 'unusable: no faculty entries have complete source quotes'
         if parsed_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
             cov[dept][year][f'{slot} {half}'] = 'unusable: capture parses zero faculty entries'
         elif quoted_entries == 0 and cov[dept][year][f'{slot} {half}'] == 'ok':
             cov[dept][year][f'{slot} {half}'] = 'unusable: no faculty entries have complete source quotes'
     if c:
         c.close()
+    reconcile_archived_pagers(cfg, cov, proofs)
     if edition_slots:
         import profile_evidence as _PE
         ed_rows, ed_covered = _PE.edition_extension(rows, edition_slots, edition_of, lambda dept, slot, y, h: cov[dept][y].get(f'{slot} {h}') == 'ok')
