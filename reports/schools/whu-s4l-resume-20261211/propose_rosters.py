@@ -1,5 +1,6 @@
 """Expose literal WHU dated roster rows as unapproved gap-source proposals."""
 import argparse
+import email.utils
 import hashlib
 import json
 import os
@@ -40,16 +41,28 @@ def main(args):
     originals.mkdir()
     docs, proposals, known = [], {}, set()
     with sqlite3.connect(args.database.resolve().as_uri() + '?mode=ro', uri=True) as db:
-        for cap, ts, original, status, sha, raw in db.execute(
-                'SELECT capture_url,wayback_timestamp,page_url,http_status,sha256,raw_zlib FROM captures ORDER BY wayback_timestamp'):
+        for cap, ts, original, status, sha, raw, final, note in db.execute(
+                'SELECT capture_url,wayback_timestamp,page_url,http_status,sha256,raw_zlib,final_url,note FROM captures ORDER BY wayback_timestamp'):
             if (ts, original) not in selected:
                 continue
             known.add((ts, original))
-            doc = dict(url=cap, original_url=original, timestamp=ts, status=status, sha256=sha)
+            headers = {k.lower(): v for k, v in json.loads(note or '{}').items()}
+            doc = dict(url=cap, original_url=original, timestamp=ts, status=status, sha256=sha,
+                       final_url=final, response_headers=headers)
             docs.append(doc)
             if status != 200 or not raw:
                 doc['usable'] = False
                 continue
+            final_match = re.search(r'/web/(\d{14})id_/', final or '')
+            if not final_match or final_match[1][:4] != ts[:4]:
+                doc.update(usable=False, reason='Actual replay date does not bind the requested year')
+                continue
+            observed = final_match[1]
+            if headers.get('memento-datetime'):
+                actual = email.utils.parsedate_to_datetime(headers['memento-datetime']).strftime('%Y%m%d%H%M%S')
+                if actual != observed:
+                    doc.update(usable=False, reason='Response Memento date differs from final replay URL')
+                    continue
             served = zlib.decompress(raw)
             assert hashlib.sha256(served).hexdigest() == sha
             raw_path = originals / (sha + '.raw')
@@ -66,10 +79,10 @@ def main(args):
                 quote = ' '.join(tr.get_text(' ', strip=True).split())
                 row = dict(name=name, rank=rank, quote=quote, profile_href=a['href'])
                 rows.append(row)
-                year = int(ts[:4])
+                year = int(observed[:4])
                 if year not in needed.get(name, set()) or not re.fullmatch(r'(?:副)?教授', rank):
                     continue
-                evidence = dict(url=cap, sha256=sha, quote=quote, observed=ts,
+                evidence = dict(url=cap, sha256=sha, quote=quote, observed=observed,
                                 kind='department_roster_other_copy', proves_years=[year],
                                 source_file=str(raw_path), original_url=original,
                                 profile_href=a['href'])
