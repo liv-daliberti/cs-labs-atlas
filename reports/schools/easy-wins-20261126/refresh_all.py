@@ -11,6 +11,7 @@ import json
 import multiprocessing
 import os
 from pathlib import Path
+import shutil
 import subprocess
 from zoneinfo import ZoneInfo
 
@@ -37,7 +38,16 @@ def inputs(key):
 def measure(task):
     key, label, folder, commit = task
     folder = Path(folder)
+    # Reuse unchanged-file quality evidence, but keep new cache entries private.
+    cache_dir = folder / 'copy-quality' / key
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    cache = cache_dir / '.copy-quality-cache.jsonl'
+    source_cache = P.store(key) / '.copy-quality-cache.jsonl'
+    if not cache.exists() and source_cache.is_file():
+        shutil.copyfile(source_cache, cache)
+    os.environ['COPY_QUALITY_CACHE_DIR'] = str(cache_dir)
     for attempt in range(3):
+        print('MEASURE_START', key, 'attempt', attempt + 1, flush=True)
         paths = inputs(key)
         before = {name: signature(path) for name, path in paths.items()}
         stamp = dt.datetime.now(dt.timezone.utc).isoformat()
@@ -46,11 +56,13 @@ def measure(task):
         ready = ready and bool(G.read(P.data('pis.json', key), []))
         gates = {}
         for stage in (range(10) if ready else range(3)):
+            print('GATE_START', key, stage, flush=True)
             try:
                 gate = G.evaluate(key, stage)
             except Exception as exc:
                 gate = dict(stage=stage, gate='error', error=str(exc), items=[str(exc)])
             gates[str(stage)] = dict(gate, checked_at_utc=stamp, code_commit=commit)
+        print('NATIVE_RECOUNT_START', key, flush=True)
         try:
             native = R.measure_native(key, gates, folder)
         except AssertionError:
