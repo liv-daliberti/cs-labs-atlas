@@ -480,88 +480,533 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Evangelos Kalogerakis": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_evangelos_kalogerakis",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Kalogerakis, Evangelos Assistant Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011033140id_/https://www.cics.umass.edu/research/area/robotics-computer-vision-and-graphics",
+      "sha256": "79dea795e518305ea88706607bdf83acd0f7feb2b1bb7e91aef84d1323335c9d",
+      "quote": "Evangelos Kalogerakis, Assistant Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Kalogerakis, Evangelos Assistant Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Gerome Miklau": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019,
-   2021,
-   2022
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_gerome_miklau",
+    "start": "2016",
+    "end": null,
+    "asof": "2022-01-07",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Miklau, Gerome Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011020215id_/https://www.cics.umass.edu/research/area/data-management",
+      "sha256": "66ae249289930878fbeb5594a0790fa87df4cea8ccdc046216e363cdfb4e4950",
+      "quote": "Gerome Miklau, Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Miklau, Gerome Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210115173711id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "a548f4a6db3a36a60403efcb425a6d9d916646596c9620dd0a56c8f28932f7f8",
+      "quote": "Miklau, Gerome Professor",
+      "observed": "2021-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220107232257id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "fe674d0e1d5691dbb6b34a7f44f08b608e15929e770ba01cba377da4d1e6a5a5",
+      "quote": "Miklau, Gerome Professor",
+      "observed": "2022-01-07",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2022
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019, 2021, 2022]. 2018 closed by the 2018 CICS research-area faculty page (research/area/data-management) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2021, 2022]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/data-management) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Neil Immerman": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_neil_immerman",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Immerman, Neil Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011034921id_/https://www.cics.umass.edu/research/area/theoretical-computer-science",
+      "sha256": "e80ad307fff9ca19726836465833a5e4f2a6a65559b39a3d5e50652d6827bc83",
+      "quote": "Neil Immerman, Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Immerman, Neil Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/theoretical-computer-science) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/theoretical-computer-science) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Phillipa Gill": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_phillipa_gill",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Gill, Phillipa Assistant Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20180303031223id_/https://people.cs.umass.edu/~phillipa/",
+      "sha256": "e7fcaf9d65ea771c5d21c425b807990cfc70b97cfe1cf1b15ca7a35c5a9c3d2a",
+      "quote": "Phillipa Gill, PhD (page title); \"I am an assistant professor of computer science at the University of Massachusetts -- Amherst.\"",
+      "observed": "2018-03-03",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Gill, Phillipa Associate Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 personal homepage capture (PI page, title and self-description) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 personal homepage capture (PI page, title and self-description) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Roderic A. Grupen": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_roderic_a_grupen",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Grupen, Roderic A. Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011033140id_/https://www.cics.umass.edu/research/area/robotics-computer-vision-and-graphics",
+      "sha256": "79dea795e518305ea88706607bdf83acd0f7feb2b1bb7e91aef84d1323335c9d",
+      "quote": "Roderic Grupen, Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Grupen, Roderic A. Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Rui Wang": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019,
-   2021,
-   2022,
-   2024
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_rui_wang",
+    "start": "2016",
+    "end": null,
+    "asof": "2024-01-19",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Wang, Rui Associate Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011033140id_/https://www.cics.umass.edu/research/area/robotics-computer-vision-and-graphics",
+      "sha256": "79dea795e518305ea88706607bdf83acd0f7feb2b1bb7e91aef84d1323335c9d",
+      "quote": "Rui Wang, Associate Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Wang, Rui Associate Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210115173711id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "a548f4a6db3a36a60403efcb425a6d9d916646596c9620dd0a56c8f28932f7f8",
+      "quote": "Wang, Rui Associate Professor",
+      "observed": "2021-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220107232257id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "fe674d0e1d5691dbb6b34a7f44f08b608e15929e770ba01cba377da4d1e6a5a5",
+      "quote": "Wang, Rui Associate Professor",
+      "observed": "2022-01-07",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240119105900id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "a78bea9b80cf848397b826e9e08d247814e82d51f14fea864b3cf75852717ba9",
+      "quote": "Wang, Rui Associate Professor",
+      "observed": "2024-01-19",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2024
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019, 2021, 2022, 2024]. 2018 closed by the 2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019, 2021, 2022, 2024]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/robotics-computer-vision-and-graphics) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Yanlei Diao": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_yanlei_diao",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Diao, Yanlei Associate Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011020215id_/https://www.cics.umass.edu/research/area/data-management",
+      "sha256": "66ae249289930878fbeb5594a0790fa87df4cea8ccdc046216e363cdfb4e4950",
+      "quote": "Yanlei Diao, Associate Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Diao, Yanlei Associate Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/data-management) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 17 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/data-management) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Arya Mazumdar": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_arya_mazumdar",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Mazumdar, Arya Assistant Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011034921id_/https://www.cics.umass.edu/research/area/theoretical-computer-science",
+      "sha256": "e80ad307fff9ca19726836465833a5e4f2a6a65559b39a3d5e50652d6827bc83",
+      "quote": "Arya Mazumdar, Assistant Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Mazumdar, Arya Assistant Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/theoretical-computer-science) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/theoretical-computer-science) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Barna Saha": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_barna_saha",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Saha, Barna Assistant Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011034921id_/https://www.cics.umass.edu/research/area/theoretical-computer-science",
+      "sha256": "e80ad307fff9ca19726836465833a5e4f2a6a65559b39a3d5e50652d6827bc83",
+      "quote": "Barna Saha, Assistant Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Saha, Barna Assistant Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/theoretical-computer-science) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/theoretical-computer-science) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  },
  "Arjun Guha": {
-  "unproven_years": [
-   2017,
-   2018,
-   2019
+  "periods": [
+   {
+    "id": "override_period_ladder_umass_arjun_guha",
+    "start": "2016",
+    "end": null,
+    "asof": "2019-01-15",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170829234232id_/https://www.cics.umass.edu/faculty/faculty-directory",
+      "sha256": "0004dbee0c5f231fa7f7a9893c905a2993e37458c9c9a81059d5abc133ba195c",
+      "quote": "Guha, Arjun Assistant Professor",
+      "observed": "2017-08-29",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181011040619id_/https://www.cics.umass.edu/research/area/security-and-privacy",
+      "sha256": "06532adb54e6b96612f24a857bb443f81f64313673daae069873001f1f73ac58",
+      "quote": "Arjun Guha, Assistant Professor",
+      "observed": "2018-10-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190115110659id_/https://www.cics.umass.edu/people/tenure-and-teaching",
+      "sha256": "dd709f9b6e90f7ba8009733ff69dcc0bbbc13209b5a107e43a913264aec742cd",
+      "quote": "Guha, Arjun Assistant Professor",
+      "observed": "2019-01-15",
+      "kind": "unit_page_capture",
+      "proves_years": [
+       2019
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143): gap years [2017, 2018, 2019]. 2018 closed by the 2018 CICS research-area faculty page (research/area/security-and-privacy) (step 2: other department pages from that year); other gap years by the dated CICS directory captures in hierarchy/umass/reviewed/gap-year-evidence.json. Start is the first listing year; no end is claimed.",
+    "reviewed": "s4_ladder_20261210"
+   }
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2019]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "gap_ladder": {
+   "2018": "2018 CICS research-area faculty page (research/area/security-and-privacy) [step 1: no 2018 CDX copy of /faculty/faculty-directory, /people/tenure-and-teaching, /people/faculty, /people/all-faculty-staff, /about/directory; step 2 hit]"
+  }
  }
 }
