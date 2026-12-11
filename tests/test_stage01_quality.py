@@ -45,6 +45,24 @@ def test_batches_are_three_in_order_and_last_school_is_retained(tmp_path, monkey
     assert json.loads((tmp_path / 'batch-02.json').read_text()) == [{'school': 'd', 'position': 4}]
 
 
+def test_retained_lab_audit_original_requires_the_exact_receipt_and_valid_bytes(tmp_path, monkeypatch):
+    raw = b'<h1>Faculty</h1><p>Ada Able</p>'
+    sha = hashlib.sha256(raw).hexdigest()
+    db = tmp_path / 'audit.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(capture_url, http_status, sha256, raw_zlib)')
+        con.execute('insert into captures values(?,?,?,?)', ('original', 200, sha, zlib.compress(raw)))
+    monkeypatch.setattr(Q.P, 'data', lambda name, key: db if name == 'labpage-audit-captures.sqlite' else tmp_path / name)
+    row = dict(capture_url='original', sha256=sha)
+    assert Q.inspect_sources('u', [row]) == dict(distinct_sources=1, verified_sources=1, findings=[])
+    missing = Q.inspect_sources('u', [dict(row, capture_url='different')])
+    assert missing['verified_sources'] == 0
+    assert missing['findings'][0]['issue'] == 'receipt_not_in_current_capture_stores'
+    with sqlite3.connect(db) as con:
+        con.execute('update captures set raw_zlib=?', (zlib.compress(b'changed'),))
+    assert Q.inspect_sources('u', [row])['findings'][0]['issue'] == 'capture_bytes_or_status_invalid'
+
+
 def test_snapshot_checks_institution_ror_and_real_work_presence(tmp_path, monkeypatch):
     con = sqlite3.connect(tmp_path / 'snapshot.sqlite')
     con.execute('create table institutions(id,name,ror,body)')

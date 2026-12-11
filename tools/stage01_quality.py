@@ -69,7 +69,11 @@ def inspect_sources(key, rows):
     for row in rows:
         by_source[(row.get('capture_url'), row.get('sha256'))].append(row)
     dbs = []
-    for name in ('listings-captures.sqlite', 'school-captures.sqlite'):
+    # Historical roster imports also retained originals in the registered lab
+    # capture stores (for example Michigan's 2016 CSE directory). A receipt must
+    # still match the exact URL, status and verified original bytes.
+    for name in ('listings-captures.sqlite', 'school-captures.sqlite',
+                 'labpage-captures.sqlite', 'labpage-audit-captures.sqlite'):
         path = P.data(name, key)
         if path.exists():
             con = sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True)
