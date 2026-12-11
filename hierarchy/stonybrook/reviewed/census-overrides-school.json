@@ -2304,7 +2304,16 @@
   "unproven_years": [
    2023
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "D-0143 ladder preflight, 2026-12-10: the original BMI roster's successful CDX index contains no capture in these gap years. Dated graduate bulletins were discovered, but the kit retains an access-refusal block for www.stonybrook.edu. Alternate department pages, actual underscore-style profiles and Drupal node copies have source-backed URLs; their archive searches are pending under STONYBROOK-S4L-1210. No new dated appointment proof has been established; all listed years remain UNRESOLVED.",
+  "gap_ladder": {
+   "2023": [
+    "step 1: bmi.stonybrookmedicine.edu/people, successful 2017-2023 CDX index: 8 captures, none in 2017/2018/2023. Trailing-slash copy lookup pending.",
+    "step 2: bmi.stonybrookmedicine.edu/people/faculty and department homepage; URLs linked by saved rosters. Dated copies pending.",
+    "step 3: https://www.stonybrook.edu/bulletin-archives/_media/fall2023gradbulletin.pdf discovered; kit blocks www.stonybrook.edu following stored 403 access refusal. Edition not fetched or treated as proof.",
+    "step 4: saved raw roster already contains faculty names; Drupal currentPath exposes node/106 and node/562 as alternate copies. Archived node lookups pending; no separate faculty-data endpoint identified.",
+    "step 5: actual /people/rajarsi_gupta profile was absent from the prior hyphen-pattern queries. Exact URL and source-discovered node copy queued; no gap-year proof yet."
+   ]
+  }
  },
  "George Teodoro": {
   "unproven_years": [
@@ -2312,6 +2321,51 @@
    2018,
    2023
   ],
-  "why_unproven": "Second look 2026-11-04: 16 URLs tried (the PI's homepages, profile-URL variants on the home unit's hosts across URL eras, person-supplied URLs) over the Wayback window; no dated capture names the PI with a ladder title in [2017, 2018, 2023]. These years prove nothing (R-PAP-01); R-PAP-28 bridges the papers at build time."
+  "why_unproven": "D-0143 ladder preflight, 2026-12-10: the original BMI roster's successful CDX index contains no capture in these gap years. Dated graduate bulletins were discovered, but the kit retains an access-refusal block for www.stonybrook.edu. Alternate department pages, actual underscore-style profiles and Drupal node copies have source-backed URLs; their archive searches are pending under STONYBROOK-S4L-1210. No new dated appointment proof has been established; all listed years remain UNRESOLVED.",
+  "gap_ladder": {
+   "2017": [
+    "step 1: bmi.stonybrookmedicine.edu/people, successful 2017-2023 CDX index: 8 captures, none in 2017/2018/2023. Trailing-slash copy lookup pending.",
+    "step 2: bmi.stonybrookmedicine.edu/people/faculty and department homepage; URLs linked by saved rosters. Dated copies pending.",
+    "step 3: https://www.stonybrook.edu/bulletin-archives/_media/gradbulletin-spring2017.pdf discovered; kit blocks www.stonybrook.edu following stored 403 access refusal. Edition not fetched or treated as proof.",
+    "step 4: saved raw roster already contains faculty names; Drupal currentPath exposes node/106 and node/562 as alternate copies. Archived node lookups pending; no separate faculty-data endpoint identified.",
+    "step 5: actual /people/george_teodoro profile was absent from the prior hyphen-pattern queries. Exact URL and source-discovered node copy queued; no gap-year proof yet."
+   ],
+   "2018": [
+    "step 1: bmi.stonybrookmedicine.edu/people, successful 2017-2023 CDX index: 8 captures, none in 2017/2018/2023. Trailing-slash copy lookup pending.",
+    "step 2: bmi.stonybrookmedicine.edu/people/faculty and department homepage; URLs linked by saved rosters. Dated copies pending.",
+    "step 3: https://www.stonybrook.edu/bulletin-archives/_media/gradbulletin-spring2018.pdf discovered; kit blocks www.stonybrook.edu following stored 403 access refusal. Edition not fetched or treated as proof.",
+    "step 4: saved raw roster already contains faculty names; Drupal currentPath exposes node/106 and node/562 as alternate copies. Archived node lookups pending; no separate faculty-data endpoint identified.",
+    "step 5: actual /people/george_teodoro profile was absent from the prior hyphen-pattern queries. Exact URL and source-discovered node copy queued; no gap-year proof yet."
+   ],
+   "2023": [
+    "step 1: bmi.stonybrookmedicine.edu/people, successful 2017-2023 CDX index: 8 captures, none in 2017/2018/2023. Trailing-slash copy lookup pending.",
+    "step 2: bmi.stonybrookmedicine.edu/people/faculty and department homepage; URLs linked by saved rosters. Dated copies pending.",
+    "step 3: https://www.stonybrook.edu/bulletin-archives/_media/fall2023gradbulletin.pdf discovered; kit blocks www.stonybrook.edu following stored 403 access refusal. Edition not fetched or treated as proof.",
+    "step 4: saved raw roster already contains faculty names; Drupal currentPath exposes node/106 and node/562 as alternate copies. Archived node lookups pending; no separate faculty-data endpoint identified.",
+    "step 5: actual /people/george_teodoro profile was absent from the prior hyphen-pattern queries. Exact URL and source-discovered node copy queued; no gap-year proof yet."
+   ]
+  },
+  "appointment_source_review": {
+   "status": "unresolved_source_conflict",
+   "reviewed_by": "codex-ladder-1210",
+   "reviewed_on": "2026-12-10",
+   "task": "STONYBROOK-TEODORO-SOURCE-REVIEW-1210",
+   "finding": "The census quote truncates the full roster entry before its foreign department and institution. A foreign professor title on BMI's roster does not establish a Stony Brook professorship. Admission and appointment require source review before any bridge.",
+   "evidence": [
+    {
+     "url": "https://web.archive.org/web/20160410202404id_/https://bmi.stonybrookmedicine.edu/people",
+     "sha256": "8ce8f10b7da81ea2847f2f362b88039ebd60f04081fb5fa1c67100a04ba2993d",
+     "quote": "George Teodoro, PhD, Assistant Professor, Department of Computer Science-UnB University of Brazil",
+     "observed": "2016-04-10",
+     "kind": "unit_page_capture"
+    },
+    {
+     "url": "https://bmi.stonybrookmedicine.edu/people/george_teodoro",
+     "sha256": "239e61d77f74300a5981a767c26cdf16914bfbbb248622ff8297fe1fb240dcb6",
+     "quote": "Affiliated Collaborator, Department of Biomedical Informatics, Stony Brook University",
+     "kind": "profile_capture"
+    }
+   ]
+  }
  }
 }
