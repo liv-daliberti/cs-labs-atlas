@@ -139,7 +139,7 @@ unit = "College of Engineering, Texas A&M University (listed at the college site
 title_match = 'computer science|\bcse\b|computing'
 coverage = "full"
 url = "https://engineering.tamu.edu/cse/profiles/index.html"
-listing_gaps = { "2021" = "2026-12-10 search: engineering.tamu.edu/profile-data.json (the roster source 2019-2026) has no 200 Wayback capture in 2021 (index 22 captures: 2019-03..2020-07, then 2022-04); /cse/profiles/index.html is an empty script shell in every capture; cse.tamu.edu has no 200 capture of any page. Open year, no waiver. 2018H2 and 2023H2 have no capture of their own half-year; the rows count 2018H1 and 2023H1 only." }
+# listing_gaps: see the ladder log below the slots (2021 closed 2026-12-10 through the graduate catalog editions; 2018H2 and 2023H2 are reported in STAGE-1.md).
   [[departments.listings]]
   slot = "CSE faculty"
   kind = "main"
@@ -160,6 +160,35 @@ listing_gaps = { "2021" = "2026-12-10 search: engineering.tamu.edu/profile-data.
   # 2019-2026: engineering.tamu.edu/cse/profiles/index.html is an empty shell in every capture; cfprofiles.js fills it from the college-wide JSON feed
   # /profile-data.json (tag cse, or csce in a tag set). The feed is archived 2019-03 to 2026-11 (22 captures; half-years 2019H1-2020H2, 2022H1-2022H2,
   # 2023H1, 2024H1-2026H2; none in 2021 or 2023H2). cse.tamu.edu and www.cse.tamu.edu have no 200 capture of any page.
+
+  # Gap-closing era (2026-12-10, owner: no accepted gaps; ladder step 3). 2021 has no capture of the feed (22 captures: 2019-03..2020-07, then 2022-04), of cse.tamu.edu,
+  # or of any /cse/profiles/ index. The Texas A&M graduate catalog prints the department's Faculty list (name, rank, department, degree) in the page itself, one edition per
+  # academic year, at one stable URL. Wayback has 200 captures 2020-06..2022-06; the edition is printed in each capture: 20210413140005 prints 2020-2021 (2021H1),
+  # 20211221215227 prints 2021-2022 (2021H2). The slot is limited to calendar 2021 so each half-year reads the capture of its own edition. catalog.tamu.edu is wayback-only
+  # (robots `User-agent: *` disallows /archives/ and similar, never read live; no group names a Claude or anthropic crawler; see the host entry).
+  [[departments.listings]]
+  slot = "CSE faculty (graduate catalog)"
+  kind = "main"
+  url = "catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/"
+  from = "20210101"
+  to = "20211231"
+  format = "tamu_catalog_faculty"
+  # The same catalog URL also has the two other half-years that the feed and the 2016-2018 page leave without a capture of their own (2018H2, 2023H2); the
+  # edition printed in the chosen capture is checked in STAGE-1.md.
+  [[departments.listings]]
+  slot = "CSE faculty (graduate catalog)"
+  kind = "main"
+  url = "catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/"
+  from = "20180701"
+  to = "20181231"
+  format = "tamu_catalog_faculty"
+  [[departments.listings]]
+  slot = "CSE faculty (graduate catalog)"
+  kind = "main"
+  url = "catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/"
+  from = "20230701"
+  to = "20231231"
+  format = "tamu_catalog_faculty"
 
 [[affiliated_units]]
 code = "ECE"
@@ -237,3 +266,9 @@ host = "oaktrust.library.tamu.edu"
 use = "none"
 purpose = "OAKTrust thesis repository: robots names ClaudeBot and AI agents (Disallow), plain fetches get HTTP 403"
 probe = "https://oaktrust.library.tamu.edu/"
+
+[[hosts]]
+host = "catalog.tamu.edu"
+use = "wayback-only"
+purpose = "Texas A&M graduate catalog (CourseLeaf), Department of Computer Science and Engineering: the Faculty tab lists name, rank, department and degree, one printed edition per academic year; read from Wayback captures of the current-edition URL only (live robots.txt 2026-12-10: User-agent * disallows /archives/ and similar, no group names a Claude or anthropic crawler)"
+probe = "https://catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/"
