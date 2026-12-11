@@ -1,31 +1,23 @@
-**Result:** Michigan Stage 5 repair is in progress; completion and integration are not yet asserted.
+**Result:** Michigan passes canonical gates 0–5 after source repairs, independent audits and guarded promotion. Its reviewed exports are committed; final main integration is pending. UESTC remains in active source repair.
 
-**Landed:** Not landed. Work is on `agent/michigan-stage5-close-20261209`, rebased onto integrated main `ba1ea2aa4`. Research, builds, tests and audits run without the global landing lock; acquire it only for the final verified fast-forward and release it immediately.
+**Landed:** Michigan school exports `40cb9008b`; shared appointment export `31f61c46b`, on `agent/mi-uestc-delivery-1211`. No push. The landing lock is used only for the final checked fast-forward.
 
 **Numbers:**
 
-| Measurement | Baseline | Current repair evidence |
+| Michigan measurement | Before | After |
 |---|---:|---:|
-| Stage 5 findings | 157 | Final native evaluation pending |
-| People requiring source research | 84 | 84 source packets prepared |
-| Independent source review | 0 | All 84 exact source payloads accepted |
-| Role and career repair proposal | — | 82 people / 122 operations independently reviewed; complete 216-operation private replay running |
-| Retained original records indexed | — | 688,473 |
-| Raw ORCID authorships indexed | — | 1,619,388 |
-| Admitted faculty / paper claims | 381 / 14,934 | Private native 32822938: 378 / 16,444; superseded, not promoted |
+| PIs | 381 | 378 |
+| Paper claims | 14,934 | 16,440 |
+| Student links | 7,791 | 8,192 |
+| Members | 2,282 | 2,282 |
+| Stage 5 findings | 157 | 0 |
 
-**Owner decisions:** Scope is the original 40, with Michigan first. D-0143 keeps unproven appointment gaps open. Stable measurement 32830827 at 09:31 EST on December 11 found four Stage 5 failures and 10/40 schools passing every gate 0–5.
+**Owner decisions:** Finish Michigan through stage 5, commit it, then finish UESTC here. Independent reviewer authorized in this chat.
 
 **Caveats:**
 
-- Finish the complete repair class before the final native build and seeded independent audit. The complete additional 2022 source variants for Maggie Makar, Elizabeth Bondi-Kelly and Lin Ma now have exact independent operation approval. The corrected candidate must retain Avestruz's supported 2025 paper; 2026 remains unproved.
-- Michigan is store-sourced. Decisions use the evidence-store APIs and a guarded private candidate; canonical scientific records have not changed. Native artifacts, publication editions and all valid prior facts require reconciliation before promotion.
-- The provenance checker now verifies explicitly sealed original-byte leaves, including Peter Chen's PDF; nine tests and an independent traversal of 398 source documents pass. Final complete claim checks, host probes and fresh required audits remain pending.
+- Canonical promotion32838135 completed0:0: all268 evidence-store operations and14 logical native files independently read back. Gates0–5 pass without waivers; allfour required audits pass (153 independently reviewed rows).
+- Complete conservation,1,531 new atoms across86 people, source chronology and website classes were independently reconciled. All failed attempts remain preserved. Full integration validation32837681 passed7,978 tests with25 skips; a final current-main validation follows this documentation commit.
+- UESTC candidate32838003 has265 PIs,14,589 paper claims and225 paper-bearing PIs; it still has68 Stage5 findings and a stale website audit. No UESTC canonical promotion has occurred.
 
-**Files:**
-
-- Source originals, sealed packets and independent receipts: `/n/fs/resemble/homogenizing-science/scratch/michigan-stage5-close-20261209`.
-- `index_sources.py`, `index_corpus.py`, `lookup_corpus.py`: complete retained-source discovery; matches grant no identity.
-- `materialize_dblp.py`, `cache_preservation.py`: exact selected-PID cache extension and independent delta verification; 23 fixture checks pass.
-- `apply_store_plan.py`, `native_stage5.py`: guarded evidence replay and private native preparation.
-- `check_new_identifier_claims.py`: metadata, byline, source and appointment reconciliation for the entire repair population.
+**Files:** Canonical promotion and exact signed readback are recorded in ../mi-uestc-delivery-20261211/DELIVERY-RECEIPTS.json. Michigan sources/failed attempts remain in `scratch/michigan-stage5-close-20261209`; delivery and UESTC source receipts remain in `scratch/mi-uestc-delivery-20261211`. Coordination uses only `atlas note`.
