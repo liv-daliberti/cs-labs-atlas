@@ -62,6 +62,53 @@ def test_website_review_requires_all_prior_rows_and_original_bytes(tmp_path):
         check(proposal['path'], review['path'], None, ['worker'], lambda *a, **kw: rows)
 
 
+def test_website_class_uses_exact_effective_state_after_prior_approved_operations(tmp_path):
+    check, proposal_ref, review_ref, rows, _ = website_repair_fixture(tmp_path)
+
+    def write(name, value):
+        path = tmp_path / name
+        path.write_text(json.dumps(value))
+        return dict(path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+
+    proposal = json.loads(Path(proposal_ref['path']).read_text())
+    review = json.loads(Path(review_ref['path']).read_text())
+    inventory = json.loads(Path(proposal['inventory']['path']).read_text())
+    old = rows[1][5]
+    replacement = dict(old, reason='Existing earlier source correction')
+    prior_ops = [dict(layer='lab-websites.json', before_id=1, entry_key=None,
+                      before_record=old, record=replacement)]
+    prior_plan = write('prior-plan.json', dict(operations=prior_ops))
+    application = dict(plan=prior_plan, canonical_scientific_writes=False,
+                       operations=[dict(layer='lab-websites.json', entry_key=None, superseded_id=1, evidence_id=900)])
+    application_ref = write('prior-application.json', application)
+    store = tmp_path / 'prior-private-store'
+    store.write_text('Immutable prior store fingerprint fixture')
+    store_ref = dict(path=str(store), sha256=hashlib.sha256(store.read_bytes()).hexdigest())
+    accepted = dict(verdict='pass', plan=prior_plan, private_application=application_ref, private_source_store=store_ref)
+    inventory['cases'][1]['before'].update(id=900, record=replacement)
+    inventory_ref = write('inventory.json', inventory)
+    proposal.update(inventory=inventory_ref, baseline_store=store_ref, prior_approved_plan=prior_plan,
+                    prior_private_application=application_ref,
+                    prior_application_independent_review=write('prior-review.json', accepted))
+    proposal_ref = write('proposal.json', proposal)
+    review.update(accepted_proposal=proposal_ref, whole_class_inventory=inventory_ref)
+    review_ref = write('review.json', review)
+    operations, _, _ = check(proposal_ref['path'], review_ref['path'], None, ['worker'],
+                              lambda *a, **kw: rows, prior_operations=prior_ops)
+    assert operations[0]['before_id'] == 0  # the later operation keeps its original replay preimage
+    application['operations'][0]['evidence_id'] = 901
+    application_ref = write('prior-application.json', application)
+    accepted['private_application'] = application_ref
+    proposal.update(prior_private_application=application_ref,
+                    prior_application_independent_review=write('prior-review.json', accepted))
+    proposal_ref = write('proposal.json', proposal)
+    review['accepted_proposal'] = proposal_ref
+    review_ref = write('review.json', review)
+    with pytest.raises(ValueError, match='Website inventory preimage changed'):
+        check(proposal_ref['path'], review_ref['path'], None, ['worker'],
+              lambda *a, **kw: rows, prior_operations=prior_ops)
+
+
 @pytest.fixture
 def delivery(monkeypatch):
     root = Path(__file__).resolve().parents[1]

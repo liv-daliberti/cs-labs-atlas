@@ -33,7 +33,7 @@ def checked(item):
     return json.loads(Path(item['path']).read_text())
 
 
-def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find):
+def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find, prior_operations=None):
     require(bool(proposal_path) == bool(review_path), 'Website repairs require exact independent acceptance')
     if not proposal_path:
         return [], [], []
@@ -51,6 +51,27 @@ def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find)
     baseline = {record['pi']: dict(id=ident, container=container, entry_key=entry_key, record=record)
                 for ident, container, _, entry_key, _, record in rows}
     require(len(baseline) == len(rows) == 381, 'Website correction must bind the complete existing register')
+    if prior_operations:
+        prior = checked(proposal['prior_approved_plan'])
+        applied = checked(proposal['prior_private_application'])
+        accepted = checked(proposal['prior_application_independent_review'])
+        require(prior['operations'] == prior_operations and applied['plan'] == proposal['prior_approved_plan']
+                and applied['canonical_scientific_writes'] is False, 'Website inventory binds another prior scientific replay')
+        require(accepted.get('verdict') == 'pass' and accepted.get('plan') == proposal['prior_approved_plan']
+                and accepted.get('private_application') == proposal['prior_private_application']
+                and accepted.get('private_source_store') == proposal['baseline_store'], 'Prior private replay lacks exact independent acceptance')
+        require(reference(proposal['baseline_store']['path']) == proposal['baseline_store'], 'Prior private source store changed')
+        require(len(applied['operations']) == len(prior_operations), 'Incomplete prior API replay')
+        for op, actual in zip(prior_operations, applied['operations']):
+            require((actual['layer'], actual.get('entry_key'), actual.get('superseded_id'))
+                    == (op['layer'], op.get('entry_key'), op.get('before_id')), 'Prior API result sequence changed')
+            if op['layer'] == 'lab-websites.json':
+                person = op['before_record']['pi']
+                current = baseline[person]
+                require(current['id'] == op['before_id'] and current['record'] == op['before_record']
+                        and op['record']['pi'] == person, 'Prior website operation preimage changed')
+                baseline[person] = dict(id=actual['evidence_id'], container=current['container'],
+                                        entry_key=current['entry_key'], record=copy.deepcopy(op['record']))
     cases = inventory['cases']
     require(len(cases) == len({c['person'] for c in cases}) == 381
             and {c['person'] for c in cases} == set(baseline), 'Website inventory is incomplete')
@@ -76,6 +97,8 @@ def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find)
         old, new = op['before_record'], op['record']
         person = old['pi']
         current = baseline[person]
+        require(not any(p['layer'] == op['layer'] and p.get('before_record', {}).get('pi') == person
+                        for p in prior_operations or []), 'Website correction overlaps a prior scientific operation')
         require(op['layer'] == 'lab-websites.json' and op['before_id'] == current['id']
                 and op.get('container') == current['container'] and op.get('entry_key') == current['entry_key']
                 and not op.get('sub_key') and not op.get('shared'), 'Website API location changed')
@@ -137,5 +160,6 @@ def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find)
                 and source_review.get('source_url') == expected_url
                 and source_review.get('literal_title') == expected_title
                 and source_review.get('why'), 'Website correction lost its source-qualified explanation')
-        result.append(dict(copy.deepcopy(op), source=str(Path(proposal_path).resolve())))
+        result.append(dict(copy.deepcopy(op), source=str(Path(proposal_path).resolve()),
+                           independent_reviewer=review['reviewer']))
     return result, [reference(proposal_path), reference(review_path)], copy.deepcopy(proposal['source_cases'])

@@ -281,7 +281,7 @@ def make_plan(args):
         website_helper = runpy.run_path(str(SOURCE / 'reports/schools/mi-uestc-delivery-20261211/michigan-websites/repairs.py'))
         website_ops, website_refs, website_cases = website_helper['reviewed_repairs'](
             getattr(args, 'website_repairs', None), getattr(args, 'website_repairs_review', None),
-            args.baseline_stores, [args.decided_by, *args.source_worker], E.find)
+            args.baseline_stores, [args.decided_by, *args.source_worker], E.find, prior_operations=operations)
     existing = {(op['layer'], op.get('before_id')) for op in operations if op.get('before_id') is not None}
     require(not any((op['layer'], op['before_id']) in existing for op in website_ops),
             'Website correction overlaps another exact scientific repair')

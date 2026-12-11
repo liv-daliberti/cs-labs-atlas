@@ -52,7 +52,7 @@ def replay_operations(plan, stores, view, journal_path):
             for index, op in enumerate(plan['operations']):
                 emit('operation_intent', index=index, layer=op['layer'], before_id=op.get('before_id'))
                 ident = E.record('michigan', op['layer'], op['record'], source=op['source'],
-                    decided_by=plan['decided_by'], reviewed_by=plan['independent_source_review']['reviewer'],
+                    decided_by=plan['decided_by'], reviewed_by=op.get('independent_reviewer', plan['independent_source_review']['reviewer']),
                     supersede=op.get('before_id'), entry_key=op.get('entry_key'),
                     sub_key=op.get('sub_key'), container=op.get('container'), shared=op.get('shared', False),
                     stores_dir=stores, note=op['note'])
