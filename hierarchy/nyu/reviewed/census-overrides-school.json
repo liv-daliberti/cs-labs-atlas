@@ -26,11 +26,43 @@
   ],
   "primary_stated": true,
   "why_home_department": "2026-11-24: the cs.nyu.edu listing gives his chair as 'Leonard J. Shustek Professor of Computer Science, NYU Tandon' (the NYU Shanghai deanship is a second appointment).",
-  "unproven_years": [
-   2022,
-   2023
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_keith_ross",
+    "start": "2019",
+    "end": null,
+    "asof": "2023-03-31",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20220119143144id_/https://engineering.nyu.edu/faculty/keith-ross",
+      "sha256": "b5a9a7f890f9dade473ec9a6ffe1f285304788051b687e3c84851c02abe8fe02",
+      "quote": "Keith Ross Leonard J. Shustek Professor Computer Science and Engineering ... the Leonard J. Shustek Chair Professor of Computer Science at NYU Tandon",
+      "observed": "2022-01-19",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230331003203id_/https://engineering.nyu.edu/faculty/keith-ross",
+      "sha256": "1ba4e0c8bf65c1066b93f32a2bdaed2cf35925fd18e6c6284c0d55cf1ab6f779",
+      "quote": "Keith Ross Leonard J. Shustek Professor ... the Leonard J. Shustek Chair Professor of Computer Science at NYU Tandon",
+      "observed": "2023-03-31",
+      "kind": "profile_capture",
+      "proves_years": [
+       2023
+      ]
+     }
+    ],
+    "note": "Bridged 2022 and 2023 from the PI's own NYU Tandon faculty page (engineering.nyu.edu/faculty/keith-ross), captured 2022-01-19 and 2023-03-31 (D-0148: own pages on the institution host count), which names him Leonard J. Shustek Chair Professor of Computer Science at NYU Tandon. Start is the first listing year in the census (2019); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2022, 2023] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: https://engineering.nyu.edu/faculty/keith-ross; http://cis.poly.edu/~ross/; https://engineering.nyu.edu/academics/departments/computer-science-and-engineering/people; https://cs.nyu.edu/dynamic/people/faculty/; engineering.nyu.edu/faculty/keith-ross; cs.nyu.edu/people/faculty/keith-ross; https://engineering.nyu.edu/faculty/keith-ross/. Dated captures naming the PI with a ladder title exist for ['2022'] only (recorded in the evidence file), which does not bridge the span. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2022": "step 3/own page: Tandon faculty page capture 2022-01-19 names the chair professorship in Computer Science",
+   "2023": "own page: Tandon faculty page capture 2023-03-31 (same text; further captures 2023-06-21, 2023-09-29, 2023-11-06)"
+  }
  },
  "Arthur Spirling": {
   "openalex": [
@@ -81,13 +113,57 @@
       "quote": "Arthur Spirling Professor of Politics and Data Science",
       "observed": "2023-03-22",
       "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180130101018id_/http://as.nyu.edu:80/politics/directory.arthur-spirling.html",
+      "sha256": "5396c7a87694495652a12b7c0d9e16a6d921aadf7e65a6968eef179394147a0e",
+      "quote": "Arthur Spirling Associate Professor of Politics ... Arthur Spirling is Associate Professor of Politics and Data Science",
+      "observed": "2018-01-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190614074146id_/http://as.nyu.edu:80/politics/directory.arthur-spirling.html",
+      "sha256": "31f4231d976d6ad6a800f51fd98736f9f530cbae892e2f34ecfb463feab6b25d",
+      "quote": "Arthur Spirling Associate Professor of Politics",
+      "observed": "2019-06-14",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181005004754id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "279d1fca046c32cb8bc0f8b7631bf9db7372871ee6ee97309d7662951d1f529e",
+      "quote": "Arthur Spirling Deputy Director of Center for Data Science; Director of Graduate Studies for Center for Data Science MS Program; Associate Professor of Politics and Data Science",
+      "observed": "2018-10-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190723110803id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "4c833aa93f7aaf7de130e10a27d8e2ad1ff511073abb71d40a22d0151224760e",
+      "quote": "Arthur Spirling Associate Professor of Politics and Data Science",
+      "observed": "2019-07-23",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
      }
     ],
     "note": "Bridged from dated evidence for every year 2016-2023: listings, and for the gap years [2018, 2019] dated Wayback captures naming the PI with a professor title (hierarchy/nyu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
     "reviewed": "periods_school_gaps_20261030"
    }
   ],
-  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "gap_ladder": {
+   "2018": "step 2: Politics department profile page (as.nyu.edu/politics/directory.arthur-spirling.html), capture 2018-01-30: Associate Professor of Politics (and Data Science) | step 1/2: CDS faculty list (cds.nyu.edu/our-people/faculty/), capture 2018-10-05 (the earlier cds.nyu.edu/people/ URL era stops in 2017)",
+   "2019": "step 2: same Politics profile page, capture 2019-06-14 (monthly captures through 2019) | step 1/2: CDS faculty list capture 2019-07-23"
+  }
  },
  "Austin Rovinski": {
   "openalex": [
@@ -898,13 +974,57 @@
       "quote": "Carlos Fernandez-Granda Associate Professor of Mathematics and Data Science",
       "observed": "2024-08-09",
       "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20190921151030id_/https://math.nyu.edu/~cfgranda/",
+      "sha256": "2859d4c1418f75fe92f772d8ca653c32b95b9c69bce6ccc8b95dbe9b094e450f",
+      "quote": "Carlos Fernandez-Granda Assistant Professor of Mathematics and Data Science Courant Institute of Mathematical Science and Center for Data Science New York University",
+      "observed": "2019-09-21",
+      "kind": "profile_capture",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Fernandez-Granda, Carlos ... Assistant Professor of Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181005004754id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "279d1fca046c32cb8bc0f8b7631bf9db7372871ee6ee97309d7662951d1f529e",
+      "quote": "Carlos Fernandez-Granda Assistant Professor of Mathematics and Data Science",
+      "observed": "2018-10-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190723110803id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "4c833aa93f7aaf7de130e10a27d8e2ad1ff511073abb71d40a22d0151224760e",
+      "quote": "Carlos Fernandez-Granda Assistant Professor of Mathematics and Data Science",
+      "observed": "2019-07-23",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
      }
     ],
     "note": "Bridged from dated evidence for every year 2016-2024: listings, and for the gap years [2018, 2019] dated Wayback captures naming the PI with a professor title (hierarchy/nyu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
     "reviewed": "periods_school_gaps_20261030"
    }
   ],
-  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Assistant Professor of Mathematics | step 1/2: CDS faculty list (cds.nyu.edu/our-people/faculty/), capture 2018-10-05 (the earlier cds.nyu.edu/people/ URL era stops in 2017)",
+   "2019": "own page capture 2019-09-21 (math.nyu.edu/~cfgranda): Assistant Professor of Mathematics and Data Science, Courant and Center for Data Science; MaD group core faculty page capture 2019-10-17 agrees | step 1/2: CDS faculty list capture 2019-07-23"
+  }
  },
  "Samuel Bowman": {
   "periods": [
@@ -942,13 +1062,57 @@
       "quote": "Samuel Bowman Associate Professor of Computer Science and Data Science",
       "observed": "2026-10-24",
       "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20180429110116id_/https://www.nyu.edu/projects/bowman/",
+      "sha256": "32bfb254abbb10b90bf59174a8845c619d4ba15258b57b5ee2b89ada63d4f0fe",
+      "quote": "2016– Assistant Professor Department of Linguistics & Center for Data Science (joint)",
+      "observed": "2018-04-29",
+      "kind": "profile_capture",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190723025332id_/https://www.nyu.edu/projects/bowman/",
+      "sha256": "12b72f1d15457405bde678e1ef232096f2ecea73e7e20d908904c468b827e189",
+      "quote": "2016– Assistant Professor Dept. of Linguistics & Center for Data Science (primary affiliations)",
+      "observed": "2019-07-23",
+      "kind": "profile_capture",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181005004754id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "279d1fca046c32cb8bc0f8b7631bf9db7372871ee6ee97309d7662951d1f529e",
+      "quote": "Sam Bowman Assistant Professor of Linguistics and Data Science",
+      "observed": "2018-10-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190723110803id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "4c833aa93f7aaf7de130e10a27d8e2ad1ff511073abb71d40a22d0151224760e",
+      "quote": "Sam Bowman Assistant Professor of Linguistics and Data Science",
+      "observed": "2019-07-23",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
      }
     ],
     "note": "Bridged from dated evidence for every year 2016-2026: listings, and for the gap years [2018, 2019] dated Wayback captures naming the PI with a professor title (hierarchy/nyu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
     "reviewed": "periods_school_gaps_20261030"
    }
   ],
-  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "gap_ladder": {
+   "2018": "own page on nyu.edu host, capture 2018-04-29 (also 2018-11-07): Assistant Professor, Linguistics and Center for Data Science (joint) | step 1/2: CDS faculty list (cds.nyu.edu/our-people/faculty/), capture 2018-10-05 (the earlier cds.nyu.edu/people/ URL era stops in 2017)",
+   "2019": "own page capture 2019-07-23 (also 2019-08-28, 2019-09-19, 2019-10-12): Assistant Professor, Linguistics and CDS (primary affiliations) | step 1/2: CDS faculty list capture 2019-07-23"
+  }
  },
  "Cristina Savin": {
   "periods": [
@@ -986,13 +1150,37 @@
       "quote": "Cristina Savin Assistant Professor of Neural Science and Data Science",
       "observed": "2024-08-09",
       "kind": "dept_listing"
+     },
+     {
+      "url": "https://web.archive.org/web/20181005004754id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "279d1fca046c32cb8bc0f8b7631bf9db7372871ee6ee97309d7662951d1f529e",
+      "quote": "Cristina Savin Assistant Professor of Neural Science and Data Science",
+      "observed": "2018-10-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20190723110803id_/https://cds.nyu.edu/our-people/faculty/",
+      "sha256": "4c833aa93f7aaf7de130e10a27d8e2ad1ff511073abb71d40a22d0151224760e",
+      "quote": "Cristina Savin Assistant Professor of Neural Science and Data Science",
+      "observed": "2019-07-23",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
      }
     ],
-    "note": "Bridged from dated evidence for every year 2016-2024: listings, and for the gap years [2018, 2019] dated Wayback captures naming the PI with a professor title (hierarchy/nyu/gap-year-evidence.json). Start is a lower bound (the first listing in the window); no end is claimed.",
+    "note": "Bridged 2018 and 2019 from the Center for Data Science faculty list at its 2018-2019 URL (cds.nyu.edu/our-people/faculty/, captures 2018-10-05 and 2019-07-23), which names her Assistant Professor of Neural Science and Data Science. The older cds.nyu.edu/people/ list has no archived capture after 2017. 2018 is counted on the October 2018 capture; her former institute page, dated early 2018, says she will move to NYU 'next June', which the census's 2016 start does not reflect (not changed here). Start is the first listing year in the census (2016); no end is claimed.",
     "reviewed": "periods_school_gaps_20261030"
    }
   ],
-  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
+  "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps).",
+  "gap_ladder": {
+   "2018": "step 1/2: CDS faculty list (cds.nyu.edu/our-people/faculty/), capture 2018-10-05 (the earlier cds.nyu.edu/people/ URL era stops in 2017)",
+   "2019": "step 1/2: CDS faculty list capture 2019-07-23"
+  }
  },
  "Qi Lei": {
   "periods": [
@@ -1069,70 +1257,359 @@
   "why_periods": "Gap years closed by dated captures (tools/periods_school.py gaps)."
  },
  "Aaditya V. Rangan": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_aaditya_v_rangan",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Rangan, Aaditya ... Associate Professor of Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: https://www.math.nyu.edu/~rangan/; https://cims.nyu.edu/people/profiles/RANGAN_Aaditya.html; http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/rangan/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Associate Professor of Mathematics"
+  }
  },
  "Alex Mogilner": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_alex_mogilner",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-05",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180105083846id_/http://as.nyu.edu:80/biology/people/faculty.html",
+      "sha256": "0d3e3b7d193f428efae60368927cb00a52b3e81a7b899e42c01fdca84b0cb3e0",
+      "quote": "Alexander Mogilner Professor of Mathematics and Biology",
+      "observed": "2018-01-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Biology department faculty page of the same year (as.nyu.edu/biology/people/faculty.html, capture 2018-01-05), the joint-appointment department's roster; the Courant Mathematics list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://cims.nyu.edu/~mogilner/; http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; https://as.nyu.edu/departments/biology/people/faculty.html; math.nyu.edu/faculty/mogilner/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Biology department faculty roster (other department of the joint appointment), capture 2018-01-05: Professor of Mathematics and Biology"
+  }
  },
  "Lai-Sang Young": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_lai_sang_young",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Young, Lai-Sang ... Silver Professor of Mathematics and the Henry & Lucy Moses Professor of Science",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/young/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Silver Professor of Mathematics and the Henry & Lucy Moses Professor of Science"
+  }
  },
  "Michael J. Shelley": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_michael_j_shelley",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Shelley, Michael J. ... Professor of Mathematics, Neural Science, and Mechanical Engineering, and the Lilian and George Lyttle Professor of Applied Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/shelley/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Professor of Mathematics, Neural Science, and Mechanical Engineering, and the Lilian and George Lyttle Professor of Applied Mathematics"
+  }
  },
  "Olof B. Widlund": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_olof_b_widlund",
+    "start": "2016",
+    "end": "2017",
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20170102180810id_/http://math.nyu.edu:80/dynamic/people/faculty/",
+      "sha256": "496e138f88fc59439f87362ff0a21238ce69a52b58c32d1c4e488d0e1e780a34",
+      "quote": "Widlund, Olof ... Silver Professor of Computer Science and Mathematics",
+      "observed": "2017-01-02",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2016,
+       2017
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Widlund, Olof ... Professor Emeritus of Computer Science and Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": []
+     }
+    ],
+    "note": "D-0148: the Mathematics list of 2017-01-02 names him Silver Professor; the Courant Institute list of 2018-12-30 names him Professor Emeritus, and every later Courant list (2019-2026) says the same. The emeritus date is not printed, so the period ends at the last proven active year (2017); 2018 and the emeritus listings of 2019-2026 prove no active year. Start is the first listing year in the census (2016).",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://www.cs.nyu.edu/faculty/widlund/; http://math.nyu.edu:80/dynamic/people/faculty/; math.nyu.edu/faculty/widlund/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant list capture 2018-12-30 names him Professor Emeritus: retired by then (D-0148); 2018 is not shown active, and 2019-2026 are post-retirement"
+  }
  },
  "Stanislav Sobolevsky": {
-  "unproven_years": [
-   2019,
-   2020,
-   2021,
-   2022,
-   2023,
-   2024,
-   2025
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_stanislav_sobolevsky",
+    "start": "2016",
+    "end": null,
+    "asof": "2025-03-19",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20190109190459id_/http://cusp.nyu.edu:80/people/faculty/",
+      "sha256": "3dc4477930f8051e66de90e9ce95c05aa88d04a76384d65f28829a32fa93ca58",
+      "quote": "Stanislav Sobolevsky Associate Professor of Practice ... Stanislav Sobolevsky is an Associate Professor of Practice at the Center for Urban Science and Progress at New York University",
+      "observed": "2019-01-09",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20200924024528id_/https://cusp.nyu.edu/people/faculty/",
+      "sha256": "f603475de961f1ca90701e2ece445a82035fdb72c677f04dbcef3dfac8ddd462",
+      "quote": "Stanislav Sobolevsky Associate Professor of Practice ... Associate Professor of Practice and Director Of Urban Complexity Lab at the Center for Urban Science",
+      "observed": "2020-09-24",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20210305172754id_/https://cusp.nyu.edu/people/faculty/",
+      "sha256": "6d7b949faa10d49ae988f4702a8477fbd2df735d0223a3fad28777d17beca237",
+      "quote": "Stanislav Sobolevsky Associate Professor of Practice ... Associate Professor of Practice and Director Of Urban Complexity Lab at the Center for Urban Science",
+      "observed": "2021-03-05",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2021
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20220819234928id_/https://engineering.nyu.edu/faculty/stanislav-sobolevsky",
+      "sha256": "f08986988fb188392d53cc210a5c013dff92758bd523e3c7b35e21f0f1b258ad",
+      "quote": "Stanislav Sobolevsky Industry Associate Professor Center for Urban Science and Progress",
+      "observed": "2022-08-19",
+      "kind": "profile_capture",
+      "proves_years": [
+       2022
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20230607025010id_/https://engineering.nyu.edu/faculty/stanislav-sobolevsky",
+      "sha256": "d672c658adf6af54b9349a7bc0369b16517a39a6367d3518091969e61d3c8a96",
+      "quote": "Stanislav Sobolevsky Industry Professor Center for Urban Science and Progress",
+      "observed": "2023-06-07",
+      "kind": "profile_capture",
+      "proves_years": [
+       2023
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240224165013id_/https://engineering.nyu.edu/faculty/stanislav-sobolevsky",
+      "sha256": "b517e05d7f34486a58088a823d8be3524b929a65e3c58000d4b78a8e02fdf68f",
+      "quote": "Stanislav Sobolevsky Industry Professor Center for Urban Science and Progress",
+      "observed": "2024-02-24",
+      "kind": "profile_capture",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250319225726id_/https://engineering.nyu.edu/faculty/stanislav-sobolevsky",
+      "sha256": "3c0fd3297a90815cd63063bb0b516277e38daf93cba92a2f6ebb0ceeec8b0d5d",
+      "quote": "Stanislav Sobolevsky Research Professor Center for Urban Science and Progress",
+      "observed": "2025-03-19",
+      "kind": "profile_capture",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Bridged 2019-2025 from the CUSP faculty page (cusp.nyu.edu/people/faculty/, captures 2019-01-09, 2020-09-24, 2021-03-05: Associate Professor of Practice) and his NYU Tandon faculty page (engineering.nyu.edu/faculty/stanislav-sobolevsky, captures 2022-08-19 to 2025-03-19: Industry Associate Professor, Industry Professor, Research Professor), both naming the Center for Urban Science and Progress. His own homepage (sobolevsky.net) still described an MIT SENSEable City Lab role in 2019-2020 and is not read as a departure: the CUSP page lists him in the same years. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2019, 2020, 2021, 2022, 2023, 2024, 2025] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://cusp.nyu.edu/people/stanislav-sobolevsky/; http://sobolevsky.net/; http://cusp.nyu.edu:80/people/; https://engineering.nyu.edu/faculty/stanislav-sobolevsky; engineering.nyu.edu/faculty/stanislav-sobolevsky. Dated captures naming the PI with a ladder title exist for ['2022', '2023', '2024'] only (recorded in the evidence file), which does not bridge the span. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2019": "step 2: CUSP faculty page capture 2019-01-09 (the 2019-01-01 CUSP people page loads names by script and omits him)",
+   "2020": "step 2: CUSP faculty page capture 2020-09-24",
+   "2021": "step 2: CUSP faculty page capture 2021-03-05",
+   "2022": "own page: Tandon faculty page capture 2022-08-19",
+   "2023": "own page: capture 2023-06-07",
+   "2024": "own page: capture 2024-02-24",
+   "2025": "own page: capture 2025-03-19 (also 2025-09-11, 2025-12-09)"
+  }
  },
  "Eric Vanden-Eijnden": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_eric_vanden_eijnden",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Vanden-Eijnden, Eric ... Professor of Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/eijnden/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Professor of Mathematics"
+  }
  },
  "John Rinzel": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_john_rinzel",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Rinzel, John ... Professor of Neural Science and Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; https://as.nyu.edu/departments/cns/people/CoreFaculty.html; math.nyu.edu/faculty/rinzel/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Professor of Neural Science and Mathematics"
+  }
  },
  "Alan D. Sokal": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_alan_d_sokal",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-01-19",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20180119074217id_/http://as.nyu.edu:80/physics/people/faculty.html",
+      "sha256": "85873b37b61e8d025a85ca078d42a44efa3febd52d68aecd57f52075f4f557a8",
+      "quote": "Alan Sokal Professor of Physics",
+      "observed": "2018-01-19",
+      "kind": "department_roster_other_copy",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Physics department faculty page of the same year (as.nyu.edu/physics/people/faculty.html, capture 2018-01-19), the other department of his joint appointment; the Courant Mathematics list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/sokal/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Physics department faculty page (other department of the joint appointment), capture 2018-01-19: Professor of Physics"
+  }
  },
  "Antoine Cerfon": {
-  "unproven_years": [
-   2018
+  "periods": [
+   {
+    "id": "override_period_ladder_nyu_antoine_cerfon",
+    "start": "2016",
+    "end": null,
+    "asof": "2018-12-30",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://web.archive.org/web/20181230194404id_/https://cims.nyu.edu/people/faculty.html",
+      "sha256": "67d3d413993af73f9bcee0d1a13fe5a4a6ff7e005910b1e9afb913874cfe803f",
+      "quote": "Cerfon, Antoine ... Associate Professor of Mathematics",
+      "observed": "2018-12-30",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2018
+      ]
+     }
+    ],
+    "note": "Bridged 2018 from the Courant Institute people list captured 2018-12-30 (cims.nyu.edu/people/faculty.html), which names him in the department with his professor title; the math.nyu.edu faculty list has no archived 2018 capture. Start is the first listing year in the census (2016); no end is claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ],
-  "why_unproven": "Searched 2026-12-02 (tools/periods_school.py gaps, hierarchy/nyu/reviewed/gap-year-evidence.json): for each of [2018] the dated Wayback captures (CDX over 2016-2026, status 200, up to 4 per month-year) of the PI's homepage, the unit listing pages and per-person profile URLs: http://math.nyu.edu:80/dynamic/people/faculty/; https://math.nyu.edu/dynamic/people/faculty/; math.nyu.edu/faculty/cerfon/. No dated capture of any of these URLs in the missing year(s) names the PI with a ladder title. These years prove nothing (R-PAP-01); no appointment is claimed for them, and R-PAP-28 bridges papers at build time."
+  "gap_ladder": {
+   "2018": "step 2: Courant Institute people list (cims.nyu.edu/people/faculty.html), capture 2018-12-30, a dated whole-department list (the math.nyu.edu/dynamic/people/faculty list has no archived 2018 capture): Associate Professor of Mathematics"
+  }
  },
  "Benjamin Goldberg": {
   "no_papers": true,
