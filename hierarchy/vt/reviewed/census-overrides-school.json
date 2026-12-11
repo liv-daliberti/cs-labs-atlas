@@ -5997,14 +5997,6 @@
   ]
  },
  "A. Lynn Abbott": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6033,49 +6025,283 @@
     "unit": "Computer Science",
     "role": "courtesy appointment explicitly listed in 2025 capture"
    }
+  ],
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_a_lynn_abbott",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "ABBOTT, A. Lynn (1990), Assoc. Prof. of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "ABBOTT, A. Lynn (1990), Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "ABBOTT, A. Lynn (1990), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "A. Lynn Abbott Professor Illinois ’90",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "A. Lynn Abbott Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ]
  },
  "Angelos Stavrou": {
   "unproven_years": [
-   2024,
    2025
   ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
+  "gap_ladder": {
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": [
+    "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
+    "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
+    "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
+    "step 4: no archived JSON found"
+   ]
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+    "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+    "quote": "Angelos Stavrou Professor Columbia ’07",
+    "observed": "2026-11-10",
+    "kind": "annual_report",
+    "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+    "proves_years": [
+     2024
+    ]
+   }
+  ]
  },
  "Binoy Ravindran": {
-  "unproven_years": [
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_binoy_ravindran",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "RAVINDRAN, Binoy (1998), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Binoy Ravindran Professor UT Arlington ’98",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Binoy Ravindran Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Haibo Zeng": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_haibo_zeng",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "ZENG, Haibo (2014), Asst. Prof. of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "ZENG, Haibo (2014), Asst. Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "ZENG, Haibo (2014), Asst. Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Haibo Zeng Associate Professor Berkeley ’08",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Haibo Zeng Associate Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Haining Wang": {
-  "unproven_years": [
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_haining_wang",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Haining Wang Professor Michigan ’03",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Haining Wang Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jeffrey H. Reed": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6104,60 +6330,364 @@
     "unit": "Computer Science",
     "role": "courtesy appointment explicitly listed in 2025 capture"
    }
+  ],
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_jeffrey_h_reed",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "REED, Jeffrey H. (1992), Willis G. Worcester Prof. of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "REED, Jeffrey H. (1992), Willis G. Worcester Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "REED, Jeffrey H. (1992), Willis G. Worcester Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Jeffrey H. Reed Willis G. Worcester Professor UC Davis ’87",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Jeffrey H. Reed Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ]
  },
  "Jianhua Xuan": {
-  "unproven_years": [
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_jianhua_xuan",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "XUAN, Jianhua (2006), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Jason J. Xuan Professor Maryland ’97",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Jianhua Xuan Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Michael S. Hsiao": {
-  "unproven_years": [
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_michael_s_hsiao",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "HSIAO, Michael S. (2001), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Michael S. Hsiao Professor Illinois ’97",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Michael S. Hsiao Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Ming Jin": {
-  "unproven_years": [
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_ming_jin",
+    "start": "2021",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Ming Jin Assistant Professor Berkeley ’17",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Ming Jin Assistant Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Ryan K. Williams": {
-  "unproven_years": [
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_ryan_k_williams",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "WILLIAMS, Ryan (2016), Assistant Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+      "quote": "Ryan K. Williams Associate Professor Southern California ’14",
+      "observed": "2026-11-10",
+      "kind": "annual_report",
+      "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2025/Annual%20Report%202025-WEB.pdf",
+      "sha256": "401c43998e8465555641aff1ba3d0997a1c7ad909867c6f0468c30dd646e448f",
+      "quote": "Ryan K. Williams Associate Professor",
+      "observed": "2026-12-11",
+      "kind": "annual_report",
+      "edition": "2025 Annual Report, ECE Faculty, Instructors & Researchers roster (pp. 40-42)",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yang Yi": {
   "unproven_years": [
-   2019,
-   2020,
-   2024,
    2025
   ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2019, 2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
+  "gap_ladder": {
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": [
+    "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
+    "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
+    "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
+    "step 4: no archived JSON found"
+   ]
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+    "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+    "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
+    "observed": "2026-11-10",
+    "kind": "official_catalog",
+    "academic_year": "2019-2020",
+    "proves_years": [
+     2019
+    ]
+   },
+   {
+    "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+    "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+    "quote": "YI, Yang(Cindy) (2017), Asst. Professor of Electrical and Computer Engineering",
+    "observed": "2026-12-11",
+    "kind": "official_catalog",
+    "academic_year": "2020-2021",
+    "proves_years": [
+     2020
+    ]
+   },
+   {
+    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+    "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+    "quote": "Yang (Cindy) Yi Associate Professor Texas A&M ’09",
+    "observed": "2026-11-10",
+    "kind": "annual_report",
+    "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+    "proves_years": [
+     2024
+    ]
+   }
+  ]
  },
  "Thinh T. Doan": {
   "unproven_years": [
-   2024,
    2025
   ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
+  "gap_ladder": {
+   "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+   "2025": [
+    "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
+    "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
+    "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
+    "step 4: no archived JSON found"
+   ]
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+    "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+    "quote": "Thinh Doan Assistant Professor Illinois ’18",
+    "observed": "2026-11-10",
+    "kind": "annual_report",
+    "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+    "proves_years": [
+     2024
+    ]
+   }
+  ]
  },
  "Jung-Min Park": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6191,13 +6721,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_jung-min_park",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "PARK, Jung-Min (2003), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Peter M. Athanas": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6231,15 +6784,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_peter_m_athanas",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "ATHANAS, Peter M. (1992), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Virgilio Centeno": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6273,14 +6847,60 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_virgilio_centeno",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "CENTENO, Virgilio (2001), Assoc. Prof. of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "CENTENO, Virgilio (2001), Assoc. Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "CENTENO, Virgilio (2001), Assoc. Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yue Joseph Wang": {
-  "unproven_years": [
-   2019,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6314,13 +6934,48 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_yue_joseph_wang",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "WANG, Yue Joseph (2002), Grant A. Dove Professor of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "WANG, Yue Joseph (2002), Grant A. Dove Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2019, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Allen B. MacKenzie": {
-  "unproven_years": [
-   2017
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6354,13 +7009,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_allen_b_mackenzie",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-11-10",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "MACKENZIE, Allen B. (2003), Assoc. Prof. of Electrical and Computer Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "T. Charles Clancy": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6394,13 +7072,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_t_charles_clancy",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "CLANCY, Charles (2011), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "A. A. Louis Beex": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6434,13 +7135,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_a_a_louis_beex",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "BEEX, Aloysius A. (1979), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "R. Michael Buehrer": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6475,14 +7199,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_r_michael_buehrer",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "BUEHRER, Michael (2001), Professor of Electrical and Computer Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Montasir M. Abbas": {
-  "unproven_years": [
-   2017,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2019, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Civil and Environmental Engineering",
   "home_department_evidence": [
@@ -6516,13 +7262,48 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_montasir_m_abbas",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "ABBAS, Montasir (2005), Assoc. Prof. of Civil and Environmental Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "ABBAS, Montasir (2005), Prof. of Civil and Environmental Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "John A. Burns": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Mathematics",
   "home_department_evidence": [
@@ -6556,15 +7337,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_john_a_burns",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "BURNS, John A. (1974), Hatcher Prof. of Mathematics",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Yili Hong": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Statistics",
   "home_department_evidence": [
@@ -6612,14 +7414,60 @@
     "unit": "Industrial and Systems Engineering",
     "role": "affiliate faculty; not an additional regular-professor rank"
    }
+  ],
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_yili_hong",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "HONG, Yili (2009), Asst. Prof. of Statistics",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "HONG, Yili (2009), Assoc. Prof. of Statistics",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "HONG, Yili (2009), Assoc. Prof. of Statistics",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ]
  },
  "Zhenyu James Kong": {
-  "unproven_years": [
-   2017,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2019, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Industrial and Systems Engineering",
   "home_department_evidence": [
@@ -6653,13 +7501,48 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_zhenyu_james_kong",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "KONG, Zhenyu (James) (2013), Assoc. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "KONG, Zhenyu \"James\" (2013), Prof. of Industrial and Systems Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Hesham A. Rakha": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2017, 2018, 2019, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Civil and Environmental Engineering",
   "home_department_evidence": [
@@ -6707,14 +7590,36 @@
     "unit": "Electrical and Computer Engineering",
     "role": "courtesy professor"
    }
+  ],
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_hesham_a_rakha",
+    "start": "2017",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "RAKHA, Hesham A. (1999), Samuel Reynolds Pritchard Prof. of Civil and Environmental Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
   ]
  },
  "Robert Hildebrand": {
-  "unproven_years": [
-   2019,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2021, 2022, 2023] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Industrial and Systems Engineering",
   "home_department_evidence": [
@@ -6748,13 +7653,48 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_robert_hildebrand",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "HILDEBRAND, Robert (2017), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "HILDEBRAND, Robert (2017), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2019, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Gretchen L. Matthews": {
-  "unproven_years": [
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2019, 2021, 2022] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Mathematics",
   "home_department_evidence": [
@@ -6788,14 +7728,36 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_gretchen_l_matthews",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "MATTHEWS, Gretchen L. (2018), Prof. of Mathematics",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Weijun Xie": {
-  "unproven_years": [
-   2019,
-   2020
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2021, 2022] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Industrial and Systems Engineering",
   "home_department_evidence": [
@@ -6829,32 +7791,178 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_weijun_xie",
+    "start": "2018",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "XIE, Weijun (2017), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "XIE, Weijun (2017), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2019, 2020] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Tao Lin": {
-  "unproven_years": [
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2017, 2018, 2019, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: department_page_same_year https://web.archive.org/web/20240425050118id_/https://math.vt.edu/people/faculty.html",
+   "2025": "closed: department_page_same_year https://web.archive.org/web/20250311181133id_/https://math.vt.edu/people/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_tao_lin",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "LIN, Tao (1989), Prof. of Mathematics",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240425050118id_/https://math.vt.edu/people/faculty.html",
+      "sha256": "37d50fc7961bd6672baf7a53582e2928340ca53a0927120d82436f8c5b991165",
+      "quote": "Tao Lin , bio Professor Tao Lin's main research interest is the numerical analysis",
+      "observed": "2024-04-25",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250311181133id_/https://math.vt.edu/people/faculty.html",
+      "sha256": "b6844baf78f4bead5590fa4e7155170a95d7856f6ec75d23abd0551793e6d654",
+      "quote": "Tao Lin , bio Professor Tao Lin's main research interest is the numerical analysis",
+      "observed": "2025-03-11",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Xi Chen": {
-  "unproven_years": [
-   2017,
-   2019,
-   2020,
-   2024,
-   2025
-  ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2016, 2018, 2021, 2022, 2023, 2026] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2017, 2019, 2020, 2024, 2025], so those years prove nothing (R-PAP-01) and no paper of those years is admitted."
+  "gap_ladder": {
+   "2017": "closed: official_catalog 2017-2018 https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+   "2019": "closed: official_catalog 2019-2020 https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+   "2020": "closed: official_catalog 2020-2021 https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+   "2024": "closed: department_page_same_year https://web.archive.org/web/20240920044823id_/https://www.ise.vt.edu/people/faculty.html",
+   "2025": "closed: department_page_same_year https://web.archive.org/web/20250328023153id_/https://www.ise.vt.edu/people/faculty.html"
+  },
+  "periods": [
+   {
+    "id": "override_period_ladder_vt_xi_chen",
+    "start": "2016",
+    "end": null,
+    "asof": "2026-12-11",
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1718/faculty.html",
+      "sha256": "8246ea3a45d8a0dcadfedf3b1a31552ff1674a6e1d54b13e2d8be1833ea44bb4",
+      "quote": "CHEN, Xi (2014), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2017-2018",
+      "proves_years": [
+       2017
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/1920/faculty.html",
+      "sha256": "706b6fe5c66b488ab6ef095e74603a3eea5329ca2dbf230b73464069ecdeaacb",
+      "quote": "CHEN, Xi (2014), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-11-10",
+      "kind": "official_catalog",
+      "academic_year": "2019-2020",
+      "proves_years": [
+       2019
+      ]
+     },
+     {
+      "url": "https://www.undergradcatalog.registrar.vt.edu/2021/faculty.html",
+      "sha256": "811a86e23421958e9177da55ffcfe75e6ae03e4d751c006177f5cc5cf27815a7",
+      "quote": "CHEN, Xi (2014), Asst. Prof. of Industrial and Systems Engineering",
+      "observed": "2026-12-11",
+      "kind": "official_catalog",
+      "academic_year": "2020-2021",
+      "proves_years": [
+       2020
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20240920044823id_/https://www.ise.vt.edu/people/faculty.html",
+      "sha256": "1dda9112d91cb43e5257978a74e3673d6d0711978623d2e0f7fe458b5d08fb09",
+      "quote": "Xi Chen , bio Associate Professor",
+      "observed": "2024-09-20",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2024
+      ]
+     },
+     {
+      "url": "https://web.archive.org/web/20250328023153id_/https://www.ise.vt.edu/people/faculty.html",
+      "sha256": "8ed5e16d3c817e946054470ec11f2a3b0a1c9bba754ed16473cd814912fd2a64",
+      "quote": "Xi Chen , bio Associate Professor",
+      "observed": "2025-03-28",
+      "kind": "department_page_same_year",
+      "proves_years": [
+       2025
+      ]
+     }
+    ],
+    "note": "Source ladder (D-0143), 2026-12-11: gap years [2017, 2019, 2020, 2024, 2025] bridged by dated full-name professor entries (registrar undergraduate catalog editions, or archived department faculty pages naming the rank); start is the first listing year (lower bound), no end claimed.",
+    "reviewed": "s4_ladder_20261211"
+   }
+  ]
  },
  "Jia-Bin Huang": {
   "unproven_years": [
-   2019,
    2020
   ],
-  "why_unproven": "2026-11-18 stage 4 (local first): ladder-professor rows proven for [2018, 2021] from the stored official documents (Board of Visitors salary reports 2016-17..2023-24, registrar catalog faculty directories 2017-19, the 2026 listing); no stored dated document names this person for [2019, 2020], so those years prove nothing (R-PAP-01) and no paper of those years is admitted.",
+  "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2020]; years proved so far are in gap_year_evidence.",
   "before_whole_population_affiliation_cleanup": {},
   "home_department": "Electrical and Computer Engineering",
   "home_department_evidence": [
@@ -6887,7 +7995,29 @@
    }
   ],
   "home_reviewed_by": "codex-purdue-vt-stage3-1129",
-  "home_reviewed_on": "2026-11-29"
+  "home_reviewed_on": "2026-11-29",
+  "gap_ladder": {
+   "2019": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2019_AR.pdf",
+   "2020": [
+    "step 1: ece.vt.edu faculty page has no 2019/2020 capture in the stored CDX (first capture 2021-12)",
+    "step 2: 2020 ECE Annual Report is web-only (21 story pages fetched, none lists faculty ranks; no Jia-Bin Huang mention)",
+    "step 3: registrar undergraduate catalogs 1920 (2019-20) and 2021 (2020-21) faculty directories do not list him at all; BOV 2020-21 salary report host bov.vt.edu answers 302 to robots, not fetched",
+    "step 4: no archived JSON found"
+   ]
+  },
+  "gap_year_evidence": [
+   {
+    "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/pdf/2019_AR.pdf",
+    "sha256": "c71d4f7113ce8e36f2b5c8e2ba6221c5a7e46e3423fb54d38d51d7d09aeef401",
+    "quote": "Jia-Bin Huang Assistant Professor Illinois ’16",
+    "observed": "2026-12-11",
+    "kind": "annual_report",
+    "edition": "2019 Annual Report, FACULTY roster",
+    "proves_years": [
+     2019
+    ]
+   }
+  ]
  },
  "Joseph G. Tront": {
   "periods": [
