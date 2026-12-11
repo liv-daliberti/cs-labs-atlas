@@ -44,13 +44,13 @@ Overlapping half-years (2016H2, 2017H2, 2018H2, 2019H1, 2019H2, 2020H2, 2021H1) 
 
 ## Gap closing (owner 2026-12-10: no accepted gaps), task UCSC-S1GAP-1210, branch agent/ucsc-s1gap
 Open before: 2017H1, 2018H1, 2020H1 (no capture of any CS/CE/CSE/school faculty URL) and 2023H1 (only capture truncated). 2016H1 is covered by the school-wide list.
-After: 2017H1 and 2023H1 PARTIAL, 2018H1 and 2020H1 UNRESOLVED (edition-dating pending). `stage-gate ucsc 0 1` passes (roster_years_open 0, reviewed_gap_years 4).
+After (current, 2026-12-11): 2017H1, 2018H1 and 2023H1 PARTIAL; 2020H1 PARTIAL with 1 of 68 adjacent-roster people (profile evidence; no further source known, see Step 5 below). `stage-gate ucsc 0 1` passes (roster_years_open 0, reviewed_gap_years 4).
 
 | Half | Status | Evidence | Names |
 |---|---|---|---|
 | 2017H1 | PARTIAL | registrar 2016-17 General Catalog, Teaching Staff page, Wayback capture 2017-05-06 (inside the half) | 54 CS/CE of about 70 (41 on the 2017H2 roster of 71) |
 | 2018H1 | PARTIAL (2026-12-11, see PDF round) | 2017-18 General Catalog Teaching Staff page, archived only from 2018-12-13; staged as an academic_year source | 54 (same names as 2016-17) |
-| 2020H1 | PARTIAL, 1 of 68 (profile evidence; the 2019-20 PDF prints no faculty list) | 2019-20 edition exists only as a PDF: Wayback copy cut at 1 MiB, live copy on a CDN host whose robots answers AccessDenied | 0 |
+| 2020H1 | PARTIAL, 1 of 68 (profile evidence; the 2019-20 PDF prints no faculty list) | the 2019-20 catalog PDF (Wayback copy cut at 1 MiB; live copy read under the owner's CDN ruling) has no faculty list; one archived profile page (Ethan L. Miller, 2020-03-10) | 1 |
 | 2023H1 | PARTIAL, truncated | the archive-cut 2023-03-25 capture of the engineering people page (slot "CSE faculty (Baskin, truncated archive copy)", format `ucsc_baskin_cards_truncated`) plus the 2022-23 catalog faculty list | 46 of about 70 (all 46 recur in 2023H2's 70); catalog 63 |
 
 2023H1 mechanism: the main slot's format still rejects a cut body (so 2023H2 and 2024H2 come from complete captures only). A second slot with its own format, restricted to 2023H1, reads the whole cards before the cut and drops the last, possibly split, card. Rows: 1,670 to 1,716 (+46). The slot name carries the "truncated" flag; no shared tool was edited. Fixture: `tests/test_ucsc_listing_formats.py` (6 tests). Chain: job 32819521 (plan + captures, complete, unplanned 0); `ucsc-gap-chain.txt`.
