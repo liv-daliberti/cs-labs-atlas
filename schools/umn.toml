@@ -133,6 +133,7 @@ unit = "College of Science and Engineering, University of Minnesota Twin Cities"
 title_match = 'computer science|\bcs&e\b|\bcse\b'
 coverage = "full"
 url = "https://cse.umn.edu/cs/faculty-instructor-directory"
+listing_gaps = {2018 = "2018 H2 UNRESOLVED (2026-12-11 ladder log). Step 1: exact-URL CDX of www.cs.umn.edu/people/faculty (www, bare host, trailing slash) lists captures to 2018-06-08 then 2019-02-26, none in 2018H2; any-status CDX 2018-04..2019-02 adds nothing. Step 2: prefix CDX www.cs.umn.edu/people for 2018-06..2019-01 has no 200 capture (so no sibling or profile pages either); homepage capture 2018 links only to /people/faculty, research_staff, office_staff. Graduate catalog PDFs, archived captures (capture_url base https://web.archive.org/web/<ts>id_/): UMNTC_GRAD_CSE.pdf 2016-18 ts 20170403192938 sha256 0692c895f2000e1db71d2c644fedc3d3ecab0c79c26216edc86ae36f9ea9af4c; CSE2018-20.pdf ts 20180921200530 sha256 731dfa3289ecb3ee649dd7f0fdaf295648685fe4fb01448a7eedbd788ada1b94; DuluthGradPrograms2018-20.pdf ts 20180921200544 sha256 87824d472436adfa8482d1cda5c1e42a6ac434b9146e35cb986cd81efcfd2b63; DuluthGradPrograms2018.pdf ts 20181003195630 sha256 c6faec793b36657e37b375944ccaffe5d5995d01f03d51efa74e9c2a260dc8a9; UMNDL_GRAD_2016.pdf ts 20170403192948 sha256 d02ed25264d308aa586fa2507788c259952dcc9272886be0b7cbc004b0b4a2ae. Archived robots.txt 2016/2017/2018 name no crawler of ours (D-0141). Ladder step 3 NEGATIVE: each program entry prints only 'Link to a list of faculty for this program', no faculty names (checked CSE 2016-18, CSE 2018-20 and Duluth 2018-20 with pdftotext; names Gini, Banerjee, Willemsen, Pedersen absent). Untried: CS&E reports-newsletters index (Phase B). Open, no waiver."}
   [[departments.listings]]
   slot = "CS&E faculty (legacy host)"
   kind = "main"
@@ -170,6 +171,7 @@ unit = "Swenson College of Science and Engineering, University of Minnesota Dulu
 title_match = 'computer science'
 coverage = "full"
 url = "https://scse.d.umn.edu/about/departments-and-programs/computer-science-department/faculty"
+listing_gaps = {2018 = "2018 H1 UNRESOLVED (2026-12-11 ladder log). Step 1: scse faculty-staff captures are 2017-07 then 2018-08 (any-status CDX 2017-11..2018-07 empty); www.d.umn.edu/cs/faculty.html and /faculty/ answer 301 to scse from 2017-06. Step 2: scse computer-science-department home has no 200 capture. Graduate catalog PDFs, archived captures (capture_url base https://web.archive.org/web/<ts>id_/): UMNTC_GRAD_CSE.pdf 2016-18 ts 20170403192938 sha256 0692c895f2000e1db71d2c644fedc3d3ecab0c79c26216edc86ae36f9ea9af4c; CSE2018-20.pdf ts 20180921200530 sha256 731dfa3289ecb3ee649dd7f0fdaf295648685fe4fb01448a7eedbd788ada1b94; DuluthGradPrograms2018-20.pdf ts 20180921200544 sha256 87824d472436adfa8482d1cda5c1e42a6ac434b9146e35cb986cd81efcfd2b63; DuluthGradPrograms2018.pdf ts 20181003195630 sha256 c6faec793b36657e37b375944ccaffe5d5995d01f03d51efa74e9c2a260dc8a9; UMNDL_GRAD_2016.pdf ts 20170403192948 sha256 d02ed25264d308aa586fa2507788c259952dcc9272886be0b7cbc004b0b4a2ae. Archived robots.txt 2016/2017/2018 name no crawler of ours (D-0141). Ladder step 3 NEGATIVE: each program entry prints only 'Link to a list of faculty for this program', no faculty names (checked CSE 2016-18, CSE 2018-20 and Duluth 2018-20 with pdftotext; names Gini, Banerjee, Willemsen, Pedersen absent). Untried: per-person pages dated 2018H1 (Phase B prefix CDX, profile_evidence). Open, no waiver."}
   [[departments.listings]]
   slot = "Duluth CS faculty (legacy host)"
   kind = "main"
@@ -296,3 +298,9 @@ host = "conservancy.umn.edu"
 use = "wayback-only"
 purpose = "University Digital Conservancy: theses and dissertations repository (a plain probe returned HTTP 403 on 2026-12-09, so Wayback only)"
 probe = "https://conservancy.umn.edu/"
+
+[[hosts]]
+host = "catalogs.umn.edu"
+use = "wayback-only"
+purpose = "graduate catalog PDFs checked 2026-12-11: print no faculty names (ladder step 3 negative); live robots.txt unreachable, archived robots 2016-2018 name no crawler of ours"
+probe = ""
