@@ -131,7 +131,7 @@ unit = "School of Computer Science and Technology, Huazhong University of Scienc
 title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
 coverage = "full"
 url = "https://cs.hust.edu.cn/"
-listing_gaps = {2020 = "szll Webplus directory 2020: all seven pages that exist are archived (page total 140 = the page's own 共140条 count, 7 pages); the charter slot for szll/8.htm only exists for the 9-page 2018-2019 layout, so the group reports it missing. Counts match; kept open only because the gate reads the group.", 2021 = "szll directory 2021H1 holds 3 of 7 pages (szll.htm, szll/1.htm, szll/6.htm: 51 of 131 people per the page's own 共131条) and 2021H2 only szll.htm (20 of 132): the other pages have no archived 200 capture (exact-URL CDX 2026-12-10). No szll capture exists after 2021-12-05, so 2022H1 has none either; 2022H2 onward is the names-only 教师名录. The by-rank pages (jsfc_fjs.jsp 1554, jsfc_js1.jsp 1555) have no archived capture; only jsfc_js.jsp 1553 (教授/研究员, 60 names, 2024H2-2026) is archived, so no complete titled roster exists for 2022H2 onward."}
+listing_gaps = {2021 = "PARTIAL. 2021H1: the Webplus szll directory (page total 131 per its own 共131条) has only szll.htm, szll/1.htm and szll/6.htm archived (51 people); the same people are also listed by unit (ccs 34, jss 26, sjs 30, zns 13, mts 20, jxzx 8 = 131 per the unit pages' own counts), archived 2021-06-19 as first pages only, so the union is 105 distinct people of 131 (80%); missing: the second pages ccs/1, jss/1, sjs/1 and szll/2-5 (no 200 capture, exact and prefix CDX 2026-12-10). 2021H2: only szll.htm page 1 (20 of 132 people); no later capture of any szll page or unit page. Ladder: step 1 (other URL forms: CDX keys fold http/https and www; no ?page or mobile form captured), step 2 (unit pages, used), step 4 (no JSON/jsp behind the lists: pages are static Webplus), step 3 (graduate admissions gszs.hust.edu.cn archived .doc files sampled: 复试 rules, not supervisor lists), step 5 not run (profile-evidence tool not on main). UNRESOLVED for the other 26 people of 2021H1 and the other 112 of 2021H2.", 2022 = "2022H1: no archived 200 capture of any szll or unit page after 2021-12-05, and the 教师名录 (axmpyszmlb, names only) starts 2022-10-31 (2022H2). Prefix CDX on cs.hust.edu.cn 2021-2022 lists no other roster page (only rcpy, szdw/bsh, rczp, sygcry, szjs, xksz, which are not rosters). UNRESOLVED for 2022H1."}
 
   [[departments.listings]]
   slot = "CS teacher directory 2016-2018 (teacher/index)"
@@ -224,6 +224,87 @@ listing_gaps = {2020 = "szll Webplus directory 2020: all seven pages that exist 
   match = ""
   format = "hust_cs_title_table"
   [[departments.listings]]
+  slot = "CS szll unit page ccs (szll/ccs.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/ccs.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page jss (szll/jss.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/jss.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page sjs (szll/sjs.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/sjs.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page zns (szll/zns.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/zns.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page mts (szll/mts.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/mts.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page jxzx (szll/jxzx.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/jxzx.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page ccs/1 (szll/ccs/1.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/ccs/1.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page jss/1 (szll/jss/1.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/jss/1.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
+  slot = "CS szll unit page sjs/1 (szll/sjs/1.htm)"
+  kind = "main"
+  url = "cs.hust.edu.cn/szdw/szll/sjs/1.htm"
+  from = "20210101"
+  to = "20211231"
+  prefix = false
+  match = ""
+  format = "hust_cs_title_table"
+  [[departments.listings]]
   slot = "CS name index by pinyin (axmpyszmlb)"
   kind = "main"
   url = "cs.hust.edu.cn/szdw/jsml/axmpyszmlb.htm"
@@ -242,10 +323,22 @@ listing_gaps = {2020 = "szll Webplus directory 2020: all seven pages that exist 
   to = "20180630"
   slots = ["CS teacher directory 2016-2018 (teacher/index)"]
   [[departments.listing_groups]]
-  name = "szll Webplus directory, every page, 2017H2-2021"
+  name = "szll Webplus directory, nine-page layout, 2017H2-2019"
   from = "20170701"
-  to = "20211231"
+  to = "20191231"
   slots = ["CS szll directory page 1 (szll.htm)", "CS szll directory file 1 (szll/1.htm)", "CS szll directory file 2 (szll/2.htm)", "CS szll directory file 3 (szll/3.htm)", "CS szll directory file 4 (szll/4.htm)", "CS szll directory file 5 (szll/5.htm)", "CS szll directory file 6 (szll/6.htm)", "CS szll directory file 7 (szll/7.htm)", "CS szll directory file 8 (szll/8.htm)"]
+  [[departments.listing_groups]]
+  name = "szll Webplus directory, seven-page layout, 2020-2021"
+  from = "20200101"
+  to = "20211231"
+  slots = ["CS szll directory page 1 (szll.htm)", "CS szll directory file 1 (szll/1.htm)", "CS szll directory file 2 (szll/2.htm)", "CS szll directory file 3 (szll/3.htm)", "CS szll directory file 4 (szll/4.htm)", "CS szll directory file 5 (szll/5.htm)", "CS szll directory file 6 (szll/6.htm)"]
+  # 2021: the same 131 people are also listed by unit (系/所/中心): ccs, jss, sjs, zns, mts, jxzx, with a second page (unit/1.htm) for ccs, jss, sjs. Only the first pages
+  # are archived (2021-06-19), so the group stays incomplete through the three second-page slots.
+  [[departments.listing_groups]]
+  name = "szll unit pages, first and second pages, 2021"
+  from = "20210101"
+  to = "20211231"
+  slots = ["CS szll unit page ccs (szll/ccs.htm)", "CS szll unit page jss (szll/jss.htm)", "CS szll unit page sjs (szll/sjs.htm)", "CS szll unit page zns (szll/zns.htm)", "CS szll unit page mts (szll/mts.htm)", "CS szll unit page jxzx (szll/jxzx.htm)", "CS szll unit page ccs/1 (szll/ccs/1.htm)", "CS szll unit page jss/1 (szll/jss/1.htm)", "CS szll unit page sjs/1 (szll/sjs/1.htm)"]
   [[departments.listing_groups]]
   name = "name index 2022H2-2026 (names only)"
   from = "20220701"
@@ -259,7 +352,7 @@ unit = "School of Cyber Science and Engineering, Huazhong University of Science 
 title_match = '''教授|研究员|讲师|副教授|博士后|工程师|Professor|Lecturer|Researcher'''
 coverage = "full"
 url = "https://cse.hust.edu.cn/"
-listing_gaps = {2016 = "no archived 200 capture of any cse.hust.edu.cn page before 2019-10-08 (homepage CDX 2016-2026, 2026-12-10). The school's own introduction (live cse.hust.edu.cn/xygk/xyjj.htm, 2026-12-10) says 2016年学校...成立网络空间安全学院, so the unit existed; the roster is simply not archived.", 2017 = "same search as 2016", 2018 = "same search as 2016", 2019 = "rank lists js/fjs/js1: only the 2019H2 capture (20191119) exists and its team list is empty (script-filled); no names", 2020 = "rank lists: only the 2020H2 capture (20200824) exists and its team list is empty", 2021 = "no archived 200 capture of szdw/js.htm, fjs.htm or js1.htm in 2021 (CDX: 2019H2, 2020H2, 2023H1 only)", 2022 = "same search as 2021", 2025 = "department lists: only wlkjaqx.htm has 2025 captures (to 2025-07); xxaqx.htm, mmkxyjsx.htm and jcxkpt.htm have none in 2025 (CDX 2026-12-10)", 2026 = "department lists: wlkjaqx.htm has no capture after 2025-07; the other three exist only in late 2026"}
+listing_gaps = {2016 = "UNRESOLVED. The unit exists from 2016 (live cse.hust.edu.cn/xygk/lsyg.htm: 2016年...成立网络空间安全学院), so these years are not 'not applicable'. Ladder log: no archived 200 capture of any cse.hust.edu.cn URL before 2019-10-08 (prefix CDX on the whole host, 1187 URLs, 2026-12-10); the 2019 copy of the site carries a 2018 copyright line, so the web roster began after 2018; no department/系 pages before 2023-12; graduate admissions docs on gszs.hust.edu.cn are 复试 rules. Proposal JSON in scratch/onboard44-s1-1210/hustgap_cyber_proposal.json.", 2017 = "UNRESOLVED, same search as 2016.", 2018 = "UNRESOLVED, same search as 2016.", 2019 = "UNRESOLVED. szdw/js, fjs, js1 captured 2019-11-19 hold an empty static Webplus list (<ul></ul> in the server-rendered team_list, not script-filled; no JSON or jsp endpoint exists), so the school itself listed no names; no other 2019 roster page (host CDX: 169 URLs in 2019, none a roster).", 2020 = "UNRESOLVED. Same empty static lists (capture 2020-08-24); host CDX has no other roster page in 2020.", 2021 = "UNRESOLVED. No archived 200 capture of szdw/js, fjs or js1 in 2021 (host CDX: 52 URLs in 2021, none a roster; xygk/jgsz.htm is an organisation page); graduate-school supervisor list gs.hust.edu.cn/xwgz/dsdw.htm is archived only from 2023-02 and its list is empty.", 2022 = "UNRESOLVED. Same as 2021 (host CDX: 26 URLs in 2022, none a roster).", 2025 = "PARTIAL. Only wlkjaqx.htm has 2025 captures (2025-04-28 and 2025-07-09): 28 people against 90 in 2024 and 2026H2; xxaqx, mmkxyjsx and jcxkpt have none in 2025 (exact CDX); live pages (2026-12-10) cannot date 2025. UNRESOLVED for the other three departments.", 2026 = "PARTIAL for 2026H1: only mmkxyjsx.htm (2026-03-08, 15 people) is archived; 2026H2 is complete (four department pages, archive 2026-08 plus live 2026-12-10 through hierarchy/hust/reviewed/live-listing-sources.json: 90 people; live robots.txt answers a 404 page, no rules). UNRESOLVED for the other three departments in 2026H1."}
 
   [[departments.listings]]
   slot = "CYBER professors (szdw/js.htm)"
