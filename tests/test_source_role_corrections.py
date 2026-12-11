@@ -58,6 +58,18 @@ def test_qualified_emeritus_source_preserves_a_historical_pis_listing_year(revie
     assert SRC.rejected_observations(review) == set()
 
 
+def test_actual_reviewed_replacement_selects_a_readable_same_year_witness():
+    old = dict(url='unavailable', sha256='a' * 64, quote='Alex Example Professor', observed='20160408')
+    replacement = dict(url='available', sha256='b' * 64, quote='Alex Example Professor', observed='20161009',
+                       appointment_witness_priority='reviewed_replacement')
+    unrelated = dict(url='other-year', sha256='c' * 64, quote='Alex Example Professor', observed='20170101')
+    x = dict(name='Alex Example', sources=[old, unrelated])
+    original = copy.deepcopy(x)
+    actual = pi_listings(x, {}, collections.Counter(), dict(year_proofs=[replacement]))
+    assert actual[2016]['url'] == 'available' and actual[2017]['url'] == 'other-year'
+    assert x == original
+
+
 @pytest.mark.parametrize('field,value', [('independently_reviewed_by', 'worker'), ('why', ''), ('observations', [])])
 def test_incomplete_or_self_signed_correction_fails_closed(review, field, value):
     review['source_role_corrections'][field] = value
@@ -73,8 +85,8 @@ def test_a_correction_requires_an_exact_source_assertion(review, field, value):
         SRC.rejected_observations(review)
 
 
-@pytest.mark.parametrize('availability_only', [False, True])
-def test_rebuilding_census_keeps_sources_but_uses_a_valid_later_role(tmp_path, monkeypatch, review, availability_only):
+@pytest.mark.parametrize('availability_only,only_future_raw', [(False, False), (True, False), (False, True)])
+def test_rebuilding_census_keeps_sources_but_uses_a_valid_later_role(tmp_path, monkeypatch, review, availability_only, only_future_raw):
     def path(name, key=None):
         return tmp_path / (key or 'shared') / name
 
@@ -93,6 +105,12 @@ def test_rebuilding_census_keeps_sources_but_uses_a_valid_later_role(tmp_path, m
         profile='https://example.edu/alex') for observed, year, title, url, sha in [
             ('20250402000000', 2025, 'Assistant Professor (Fall 2027)', 'https://example.edu/future', 'a' * 64),
             ('20261102000000', 2026, 'Assistant Professor', 'https://example.edu/current', 'b' * 64)]]
+    if only_future_raw:
+        rows = [dict(rows[0], observed='20260402000000', year=2026)]
+        proof = dict(url='https://example.edu/current', sha256='b' * 64, quote='Alex Example Assistant Professor',
+                     observed='2026-12-02', rank='ladder', appointment_witness_priority='reviewed_replacement')
+        review.update(pi_basis=dict(kind='ladder_faculty', **{k: proof[k] for k in ('url', 'sha256', 'quote', 'observed')},
+                                   role='Observed current faculty role.'), year_proofs=[proof])
     writable('rows.json', 'test').write_text(json.dumps(rows))
     if availability_only:
         review = dict(pi_basis=dict(kind='ladder_faculty', url='https://example.edu/current', sha256='b' * 64,
@@ -101,9 +119,13 @@ def test_rebuilding_census_keeps_sources_but_uses_a_valid_later_role(tmp_path, m
     C.main('test')
     person, = json.loads(path('census-faculty.json', 'test').read_text())['faculty']
     assert person['is_pi'] and person['years_listed'] == ([2025, 2026] if availability_only else [2026])
+    if not only_future_raw:
+        assert person['ranks_by_year']['2025'] == (['ladder'] if availability_only else ['other'])
+    assert person['ranks_by_year']['2026'] == (['ladder', 'other'] if only_future_raw else ['ladder'])
+    assert person['rank'] == 'ladder'
     assert person['pi_basis']['url'] == 'https://example.edu/current'
     assert len(person['sources']) == 2
     if not availability_only:
-        assert person['sources'][0]['appointment_role_proven'] is False
+        assert any(s.get('appointment_role_proven') is False for s in person['sources'])
     yearly = {'Alex Example': json.loads(path('listings.json', 'test').read_text())}
     assert set(pi_listings(person, yearly, collections.Counter(), review)) == ({2025, 2026} if availability_only else {2026})

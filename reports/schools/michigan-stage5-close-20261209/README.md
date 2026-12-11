@@ -1,6 +1,6 @@
 **Result:** Michigan Stage 5 repair is in progress; completion and integration are not yet asserted.
 
-**Landed:** Not landed. Exact private replay of 91 source decisions passed; the scientific native build remains pending. Work is on `agent/michigan-stage5-close-20261209`.
+**Landed:** Not landed. The first private native completed but failed scientific acceptance; broader corrections precede the replacement build. Work is on `agent/michigan-stage5-close-20261209`.
 
 **Numbers:**
 
@@ -9,15 +9,16 @@
 | Stage 5 findings | 157 | Final native evaluation pending |
 | People requiring source research | 84 | 84 source packets prepared |
 | Independent source review | 0 | All 84 exact source payloads accepted |
+| Role and career repair proposal | — | 81 people / 121 operations; exact review pending |
 | Retained original records indexed | — | 688,473 |
 | Raw ORCID authorships indexed | — | 1,619,388 |
 | Admitted faculty / paper claims | 381 / 14,934 | Preserved baseline pinned |
 
-**Owner decisions:** Scope is the original 40. D-0143 keeps unproven appointment gaps open; current all-gate completion is 9/40 (job 32819137), superseding the earlier 36/40 checkpoint.
+**Owner decisions:** Scope is the original 40, with Michigan first. D-0143 keeps unproven appointment gaps open. Measurement 32820485 found 12/40 passing gates 0–5; later shared-input changes require remeasurement.
 
 **Caveats:**
 
-- Finish the complete repair class before the final native build and seeded independent audit. Source review found ownership, document-date and unsupported appointment-interpolation errors; earlier packets remain preserved. The new 2022 gap now has an independently reviewed, dated professor point proof.
+- Finish the complete repair class before the final native build and seeded independent audit. All 381 primary roles and all 13 collected career intervals were reviewed. The 2022 gap has independently reviewed professor-point proof; Avestruz 2026 remains unproved.
 - Michigan is store-sourced. Decisions use the evidence-store APIs and a guarded private candidate; canonical scientific records have not changed. Native artifacts, publication editions and all valid prior facts require reconciliation before promotion.
 - The stock whole-school saved-source planner stopped on an older Atul Prakash cache hash mismatch. Its failed log remains in task scratch; only individually rehashed originals enter this repair batch.
 

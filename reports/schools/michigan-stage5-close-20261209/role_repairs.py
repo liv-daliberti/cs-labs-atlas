@@ -11,6 +11,9 @@ from pathlib import Path
 
 
 FIELDS = {
+    'faculty-periods.json': {'retired_by_source_review', 'ongoingAsOf', 'facultyLastConfirmed',
+        'facultyStart', 'datePrecision', 'qualification', 'facultyPeriodStatus',
+        'boundaryYearUncertain', 'boundaryMonthUncertain'},
     'census-additions.json': {'rank', 'title_as_listed', 'years_listed', 'ranks_by_year',
         'sources', 'is_pi', 'pi_basis', 'not_pi_reason', 'reviewed_by', 'reviewed_on'},
     'cs-related-review.json': {'decision', 'reason', 'reason_code', 'sources_tried',
@@ -49,6 +52,8 @@ def reviewed_repairs(proposal_path, review_path, baseline_stores, workers, find)
             'Source-role review must accept the exact proposal')
     require(review.get('reviewer') and review['reviewer'] not in set(workers) | set(proposal['source_workers']),
             'Source-role reviewer authored the proposal')
+    for item in proposal.get('source_receipts') or []:
+        read_ref(item)
     matrix = read_ref(proposal['complete_role_class_review'])
     native = read_ref(proposal['baseline_native_pi'])
     require(isinstance(native, list) and all(isinstance(p, dict) and p.get('pi') for p in native),

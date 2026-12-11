@@ -112,3 +112,19 @@ def test_actual_day_after_start_in_same_month_is_supported_without_backdating():
 
 def test_concatenated_sibling_title_spans_cannot_hide_the_coming_start():
     assert evidence('Ankit Goyal Assistant Professor, EECS – Electrical and Computer EngineeringComing Fall 2026', '20260402') == []
+
+
+@pytest.mark.parametrize('heading,separator', [('h3', '\n'), ('span class="faculty-name"', '\n'),
+                                             ('span class="faculty-name"', '')])
+def test_named_professorship_is_not_the_name_of_the_owning_faculty_card(heading, separator):
+    tag = heading.split()[0]
+    html = f'''<div class="faculty-row"><{heading}>Kon-Well Wang</{tag}>{separator}<span>A. Galip Ulsoy Distinguished University Professor of Engineering</span></div>
+    <div class="faculty-row"><{heading}>Galip Ulsoy</{tag}>{separator}<span>Professor Emeritus, Mechanical Engineering</span></div>'''
+    url = 'https://me.engin.umich.edu/people/faculty/'
+    original = C.W.flat(C.W.extract.blocks(html.encode(), 'text/html', url))
+    text = C.directory_entry_text(html, url, original)
+    rows = C.faculty_evidence([('ME', url, 'sha', '20240109', text)], ['A. Galip Ulsoy', 'Galip Ulsoy'])
+    assert rows and all(not r['ladder'] for r in rows)
+    assert all('Distinguished University' not in r['quote'] for r in rows)
+    wang, = C.faculty_evidence([('ME', url, 'sha', '20240109', text)], ['Kon-Well Wang'])
+    assert wang['ladder']

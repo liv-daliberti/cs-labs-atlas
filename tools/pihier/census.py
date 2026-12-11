@@ -53,6 +53,8 @@ def load(ctx):
         x = read(pf)
         reject_person_export(x)
         periods += x if isinstance(x, list) else x.get('periods', [])
+    import source_role_corrections as SRC
+    periods = SRC.active_periods(periods)
     inst = 'https://openalex.org/' + INST[school]; aff = re.compile(AFF[school], re.I)
     pls = collections.defaultdict(list)
     for l in C['personLinks']:

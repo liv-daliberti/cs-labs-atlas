@@ -53,6 +53,17 @@ def atom(row):
     return encoded({key: row.get(key) for key in ATOM})
 
 
+def complete_claim_population(identity_people, baseline, candidate, native_people):
+    """Keep the full identity batch and inspect every additional new school claim."""
+    if len(identity_people) != 84 or len(set(identity_people)) != 84:
+        raise ValueError('Expected the entire sealed 84-person identity source batch')
+    old = {atom(row) for row in baseline}
+    changed = {row['pi'] for row in candidate if atom(row) not in old}
+    if not changed <= set(native_people):
+        raise ValueError('A new paper claim has no native PI record')
+    return tuple(identity_people) + tuple(sorted(changed - set(identity_people)))
+
+
 def authorship_projection(author):
     return dict(position=author.get('author_position'), raw_name=author.get('raw_author_name'),
                 author_id=(author.get('author') or {}).get('id'),
@@ -478,7 +489,7 @@ def main():
             raise ValueError('Native output path/hash mismatch: ' + logical)
     controls = {}
     for rel in ('pihier/common.py', 'pihier/census.py', 'pihier/identity.py', 'pihier/periods.py', 'pihier/papers.py',
-                'pihier/publication_dates.py', 'pihier/publisher_issue_dates.py', 'school_config.py'):
+                'pihier/publication_dates.py', 'pihier/publisher_issue_dates.py', 'school_config.py', 'source_role_corrections.py'):
         h = sha(tools / rel)
         original = subprocess.run(['git', '-C', str(repository), 'show', seal['code_commit'] + ':tools/' + rel],
                                   check=True, capture_output=True).stdout
@@ -494,6 +505,8 @@ def main():
         raise ValueError('Native PI output is missing a requested person')
     old = read(baseline)
     rows = read(private['lab_papers.jsonl.gz'])
+    identity_people = PEOPLE
+    PEOPLE = complete_claim_population(identity_people, old, rows, pis)
     old_atoms = {atom(r) for r in old}
     additions = {n: [r for r in rows if r['pi'] == n and atom(r) not in old_atoms] for n in PEOPLE}
     # Every new atomic claim is retained, including changes to known PI/work pairs.
@@ -657,6 +670,8 @@ def main():
                    raw_sweep=dict(path=str(source), input_seal_fingerprint=before, source_unchanged=True,
                                   pages_scanned=len(page_receipts), records_scanned=count, page_receipts=page_receipts),
                    dblp_inputs=dblp_receipts, per_person=cases, mechanical_only=True,
+                   identity_source_people=list(identity_people),
+                   additional_new_claim_people=sorted(set(PEOPLE) - set(identity_people)),
                    limits='Exact original metadata, affiliation projections, cited-source hashes and stock date/appointment rules only. No independent human per-paper accuracy or global identity acceptance is asserted. Non-direct affiliation routes remain explicitly labeled; this does not reapprove their scientific basis. Editions are identifiers associated with the admitted lead; only the actual new lead claim carries an appointment assertion.',
                    completed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                    verdict='pass' if all(c['verdict'] == 'pass' for c in cases.values()) else 'fail')

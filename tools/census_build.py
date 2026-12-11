@@ -565,7 +565,7 @@ def main(key):
         role_rows = [r for r in rs if not SRC.rejected(r, rejected_roles)]
         ranks_by_year = collections.defaultdict(set)
         for r in rs:
-            ranks_by_year[r['year']].add(r['rank'])
+            ranks_by_year[r['year']].add('other' if SRC.rejected(r, rejected_roles) else r['rank'])
         best = {y: min(v, key=ORDER.index) for y, v in ranks_by_year.items()}
         depts = sorted({r['dept'] for r in rs}, key=lambda d: list(coverage).index(d) if d in coverage else 99)
         latest = max(rs, key=lambda r: r['observed'])
@@ -651,7 +651,8 @@ def main(key):
                 by_dy[k] = r
         for (d, y), r in sorted(by_dy.items()):
             listing_rows.append(dict(pi=name, school=key, department=d, year=y, capture_url=r['capture_url'], sha256=r['sha256'], quote=r['quote'],
-                                     rank_as_listed='; '.join(r['dept_title'] or r['titles']), rank=r['rank'], emeritus=r['rank'] == 'emeritus',
+                                     rank_as_listed='; '.join(r['dept_title'] or r['titles']),
+                                     rank='other' if SRC.rejected(r, rejected_roles) else r['rank'], emeritus=r['rank'] == 'emeritus',
                                      visiting=r['rank'] == 'visiting', observed=r['observed'], slot=r['slot'],
                                      **({'appointment_role_proven': False} if SRC.rejected(r, rejected_roles) else {})))
     for x in read(P.data('census-additions.json', key), []):  # accepted CS-related faculty of other units: a person record each

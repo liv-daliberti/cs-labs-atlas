@@ -108,6 +108,9 @@ def main(args):
     assert rows == [[job, 'COMPLETED', '0:0']], rows
     allowed = board['allowed_changed_people']
     assert len(allowed) == len(set(allowed)) == 84
+    identity_people = list(allowed)
+    role_people = [c['person'] for c in (board.get('supplemental_role_repairs') or {}).get('cases', [])]
+    allowed = sorted(set(allowed) | set(role_people))
     overlay = Path(seal['overlay']).resolve()
     assert candidate in overlay.parents
     refs, old, new = {}, {}, {}
@@ -137,6 +140,7 @@ def main(args):
                   native_output_manifest_sha256=bindings['native-output-manifest.json'],
                   repair_board_sha256=bindings['repair-board.json'],
                   checker_sha256=sha(__file__), recorded_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                  identity_source_people=identity_people, role_source_people=role_people,
                   diagnostic_only=True, promotion_approved=False,
                   limits='Every difference requires inspection. This diagnostic grants no source, identity, calendar, affiliation or conservation exception.')
     args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -175,7 +175,11 @@ def pi_listings(x, yearly, n, source_role_override=None):
     aliases = [a for a in aliases if len(a) >= 2 and all(len(t) > 1 for t in a)]
     literal_aliases = [literal_cjk_name(a) for a in [x['name']] + list(x.get('aliases') or [])]
     literal_aliases = [a for a in literal_aliases if a and len(a) >= 2]
-    for s in x.get('sources') or []:
+    # A separately reviewed replacement is the selected witness for that year;
+    # old observations remain in the source history, including unavailable ones.
+    replacements = [s for s in (source_role_override or {}).get('year_proofs') or []
+                    if s.get('appointment_witness_priority') == 'reviewed_replacement']
+    for s in replacements + list(x.get('sources') or []):
         s = SRC.qualified(s, role_observations)
         if s.get('appointment_role_proven') is False or SRC.rejected(s, rejected_roles):
             n['listing_sources_rejected_by_role_review'] += 1

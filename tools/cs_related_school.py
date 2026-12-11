@@ -598,6 +598,15 @@ def LF_ntu_text(html):
     return LF.ntu_unit_text(html)
 
 
+class DirectoryEntryText(str):
+    """Literal card text with the spans of source-owned name headings."""
+
+    def __new__(cls, value, owner_spans):
+        result = super().__new__(cls, value)
+        result.owner_spans = owner_spans
+        return result
+
+
 def directory_entry_text(html, url, flat):
     """Keep known directory cards apart without changing their source text.
 
@@ -606,15 +615,23 @@ def directory_entry_text(html, url, flat):
     """
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, 'html.parser')
-    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li, ul.people-list > li')
+    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li, ul.people-list > li, .faculty-row, .eecs_person_wrapper, .faculty-card')
     if not cards:
         return None
-    rows = []
+    rows, owner_spans, offset = [], [], 0
     for card in cards:
         text = W.flat(W.extract.blocks(str(card).encode(), 'text/html', url))
         if text and text in flat:
+            if {'faculty-row', 'eecs_person_wrapper', 'faculty-card'}.intersection(card.get('class') or []):
+                heading = card.select_one('.faculty-name') or card.select_one('h2, h3, h4')
+                if heading:
+                    owner = W.flat(W.extract.blocks(str(heading).encode(), 'text/html', url))
+                    if owner and owner in text:
+                        start = text.index(owner)
+                        owner_spans.append((offset, offset + len(text), offset + start, offset + start + len(owner)))
             rows.append(text + ' Profile')
-    return ' '.join(rows) if rows else None
+            offset += len(rows[-1]) + 1
+    return DirectoryEntryText(' '.join(rows), owner_spans) if rows else None
 
 
 def unit_pages(key):
@@ -748,10 +765,13 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
             hit = None
             korean = f in kforms
             for m in re.finditer(f if f in rxs else re.escape(f), flat):
+                owner = next((span for span in getattr(flat, 'owner_spans', ()) if span[0] <= m.start() < span[1]), None)
+                if owner and not (owner[2] <= m.start() and m.end() <= owner[3]):
+                    continue   # a chair named after this person is not that card's owner
                 nxt = flat[m.end():m.end() + 1]
                 if korean and ((nxt and HANGUL_LETTER.match(nxt)) or (m.start() and HANGUL_LETTER.match(flat[m.start() - 1]))):
                     continue   # inside a longer Hangul name
-                if nxt and (nxt.isalnum() or nxt in "-'") and not korean:
+                if nxt and (nxt.isalnum() or nxt in "-'") and not korean and not (owner and m.end() == owner[3]):
                     continue
                 if not korean and not source_name_match(names, m.group()):
                     continue   # an inserted middle name cannot silently replace a different full given name
