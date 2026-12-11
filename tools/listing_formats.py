@@ -10703,3 +10703,53 @@ def cispa_people_any(h):
 
 
 FORMATS['cispa_people_any'] = (cispa_people_any, re.compile(r'(?!)'))
+
+
+_MONASH_PREFIX = re.compile(r'^((?:(?:Emeritus|Adjunct|Honorary|Visiting|Senior|Associate|Assoc|Assistant|Asst|Distinguished)\s+)*(?:Professor|Prof)|Dr|Mr|Mrs|Ms|Miss|Mx)\.?\s+(?=\S)', re.I)
+
+
+def monash_find_researcher(h):
+    """Monash Faculty of IT 'Find a researcher' (www.monash.edu/it/our-research/find-a-researcher 2016-2019, /it/research/find-a-researcher 2020-2023): result cards,
+    h3.box-listing-element__heading > span = printed prefix + name ('Assoc Professor Rashina Hoda'), the 'View profile' link is the research-portal profile. The
+    prefix is the title (the page's own words) and is cut from the name. A capture holds only the first 48 of the 'N researchers found' (the rest load by script), so
+    is_paged flags it. Fields of research, images and every other line are never read."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for hd in soup.select('h3.box-listing-element__heading'):
+        printed = clean(str(hd))
+        if not printed:
+            continue
+        m = _MONASH_PREFIX.match(printed)
+        name = printed[m.end():].strip() if m else printed
+        title = m.group(1) if m else None
+        card = hd.find_parent('div', class_='result')
+        a = card.find('a', href=re.compile(r'/persons/')) if card else None
+        out.append(dict(name_listed=name, quote_name=printed, titles=[title] if title else [], profile=a['href'] if a else None, homepage=None, division=None))
+    return out
+
+
+FORMATS['monash_find_researcher'] = (monash_find_researcher, re.compile(r'<h3 class="box-listing-element__heading"><span>[^<]+</span></h3>'))
+
+
+def monash_az_staff(h):
+    """Monash Faculty of IT 'A-Z research staff' (www.monash.edu/it/our-research/A-Z-research-staff, 2017-2019): letter headings and <ul><li><a href='.../persons/slug'>Name</a> (2017) or table cells <td><a href='https://research.monash.edu/en/persons/slug'>Name</a> (2019);
+    names only (no title), the research-portal profile as `profile`. The page lists about 100 of the faculty's researchers, not every staff member."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for a in soup.find_all('a', href=re.compile(r'/persons/')):
+        if a.find_parent(['li', 'td']) is None:
+            continue
+        name = clean(str(a))
+        if name:
+            out.append(dict(name_listed=name, titles=[], profile=a['href'], homepage=None, division=None))
+    return out
+
+
+FORMATS['monash_az_staff'] = (monash_az_staff, re.compile(r'<h1>A-Z research staff</h1>'))
+
+
+_monash_is_paged_base = is_paged
+
+
+def is_paged(html):   # noqa: F811  Monash 'Find a researcher' loads its pages by script (div.pagination data-pagination ...start_rank=49), which the base test does not read
+    return _monash_is_paged_base(html) or bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html))
