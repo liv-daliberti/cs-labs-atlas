@@ -150,9 +150,19 @@ listings = ["ece.osu.edu/people/faculty"]
 # listed in their home departments) and the Ohio Supercomputer Center (a separate state entity) are NOT charter units: owner questions in STAGE-0.md.
 [[affiliated_units]]
 code = "STAT"
+title_match = "."
 name = "Department of Statistics"
 url = "https://stat.osu.edu/people"
 listings = ["stat.osu.edu/people"]
+# Append this slot to the existing STAT affiliated unit; preserve its other fields.
+# Set STAT title_match = '.' so its literal category headings remain rank evidence.
+[[affiliated_units.slots]]
+slot = "STAT current faculty positions 2026"
+url = "https://stat.osu.edu/people"
+from = "20261209"
+to = "20261231"
+format = "osu_stat_bux_people"
+
 
 [thesis]
 kind = "none"
@@ -224,3 +234,55 @@ host = "trustees.osu.edu"
 use = "wayback-only"
 purpose = "Board of Trustees resolutions and minutes (PDFs under /sites/default/files/documents): faculty personnel actions as dated evidence. Live requests meet a Cloudflare challenge, so Wayback only. Archived robots.txt read for 2019 and 2024 (HTTP 200): only 'User-agent: *', no group names our crawler."
 probe = "https://trustees.osu.edu/robots.txt"
+
+# Stage2 source-observed faculty contexts only; individual cards/CVs do not certify complete unit rosters.
+
+[[affiliated_units]]
+code = "MATH"
+name = "Department of Mathematics"
+url = "https://math.osu.edu/people"
+listings = []
+
+[[affiliated_units]]
+code = "LING"
+name = "Department of Linguistics"
+url = "https://linguistics.osu.edu/people"
+listings = []
+
+[[affiliated_units]]
+code = "GEOG"
+name = "Department of Geography"
+url = "https://geography.osu.edu/people"
+listings = []
+
+[[affiliated_units]]
+code = "OSU"
+name = "The Ohio State University: source-proven faculty; home department unresolved"
+url = "https://u.osu.edu/pcvlab/members/"
+listings = []
+
+# Individual named-professorship actions prove College of Engineering only.
+[[affiliated_units]]
+code = "ENG"
+name = "College of Engineering: individual Trustees personnel actions"
+title_match = "."
+url = "https://trustees.osu.edu/"
+listings = []
+
+[[affiliated_units.slots]]
+slot = "ENG Trustees individual actions 2022"
+url = "https://trustees.osu.edu/sites/default/files/documents/2022/11/Certified%20Resolutions%20Formatted.pdf"
+from = "20220101"
+to = "20221231"
+
+[[affiliated_units.slots]]
+slot = "ENG Trustees individual actions 2023"
+url = "https://trustees.osu.edu/sites/default/files/documents/2023/10/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20August%202023.pdf"
+from = "20230101"
+to = "20231231"
+
+[[affiliated_units.slots]]
+slot = "ENG Trustees individual actions 2025"
+url = "https://trustees.osu.edu/sites/default/files/documents/2025/08/Certified%20Resolutions%20Formatted%20with%20signatures%20-%20August%202025_updated.pdf"
+from = "20250101"
+to = "20251231"

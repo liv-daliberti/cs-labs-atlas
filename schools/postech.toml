@@ -253,3 +253,38 @@ host = "home.postech.ac.kr"
 use = "live"
 purpose = "Official 2023 annual university faculty directory and research profiles"
 probe = "https://home.postech.ac.kr/_res/postech/kor/etc/research_team2023.pdf"
+
+# Stage 2 source-verified unit: Actual Dept. of IME footer href in Minseok Song primary source. No observed faculty-directory URL; individual professor source only.
+[[affiliated_units]]
+code = "IME"
+name = "Department of Industrial and Management Engineering"
+url = "https://ime.postech.ac.kr/"
+listings = []
+
+# Source-observed affiliated context only; no full historical roster coverage asserted.
+[[affiliated_units]]
+code = "SEMIDEP"
+name = "Department of Semiconductor Engineering"
+url = "https://ics-lab.postech.ac.kr/people/advisor"
+listings = ["ics-lab.postech.ac.kr/people/advisor"]
+
+# Source-observed affiliated context only; no full historical roster coverage asserted.
+[[affiliated_units]]
+code = "LIFE"
+name = "Department of Life Sciences"
+url = "https://www.postech.ac.kr/eng/research/researcher_search_list.do?mode=view&id=e8e9c9ec81986f8f38a8b1f430a52b9f&pager.offset=0&pagerLimit=12&srSearchVal=%EA%B9%80%EC%A2%85"
+listings = ["www.postech.ac.kr/eng/research/researcher_search_list.do?mode=view&id=e8e9c9ec81986f8f38a8b1f430a52b9f&pager.offset=0&pagerLimit=12&srSearchVal=%EA%B9%80%EC%A2%85"]
+
+# Source-observed affiliated context only; no full historical roster coverage asserted.
+[[affiliated_units]]
+code = "POSTECH"
+name = "POSTECH observed individual appointment (home unit unresolved)"
+url = "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf"
+listings = ["www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf"]
+
+# One source-observed computing-method faculty card; no complete mathematical roster or historical coverage asserted.
+[[affiliated_units]]
+code = "MATH"
+name = "Department of Mathematics"
+url = "http://mathhome.postech.ac.kr/~kweon/"
+listings = ["mathhome.postech.ac.kr/~kweon/"]

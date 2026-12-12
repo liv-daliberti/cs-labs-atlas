@@ -1,0 +1,454 @@
+{
+ "school": "osu",
+ "reviewer": "codex-easy10-audit-b-1212",
+ "reviewed_at": "2026-12-12T14:22:15.919398+00:00",
+ "independent": true,
+ "worker": "codex-s2-audit-c-1211",
+ "seed": "dfb7db597c28",
+ "frozen_population_count": 366,
+ "frozen_audit_sha256": "9bd9faff62358f488abe8d9da24074ba56e88fd5120e06f11aa7ea6cc08996f5",
+ "frozen_review_sha256": "28f606f2ebd8ee9e1ba2fd7723c3ad01a4f89d66f44b0bfb4708e6416d225a10",
+ "status": "failed_class_rework_required",
+ "sample_size": 50,
+ "rows_adjudicated": 3,
+ "failed_rows": 3,
+ "stopped_early": true,
+ "unreviewed_sample_rows": [
+  "Anastasios Sidiropoulos",
+  "Andrzej Kloczkowski",
+  "Atanas Rountev",
+  "Chuang Wang",
+  "Chuyang Chen",
+  "Daniel Janies",
+  "DeLiang Wang",
+  "Eylem Ekici",
+  "Fang Liu",
+  "Feng Chen",
+  "Gonzalo E. Constante-Flores",
+  "Graeme E. Smith",
+  "Guoqing Harry Xu",
+  "Hanqi Guo",
+  "Hojjat Adeli",
+  "Hui Shen",
+  "Jayashree Ramanathan",
+  "Jin-Woo Kim",
+  "Joel T. Johnson",
+  "Kai Zhang",
+  "Lee C. Potter",
+  "Liming Wang",
+  "Lori A. Dalton",
+  "Michael I. Mandel",
+  "Mikhail Belkin",
+  "Ming Zhang",
+  "Qadeer Ahmed",
+  "Qi Wang",
+  "Rui Hu",
+  "Rui Li",
+  "Run Wang",
+  "Sachin Kumar",
+  "Shih-Chun Lin",
+  "Sriram Chellappan",
+  "Ting Zhu",
+  "Vadim I. Utkin",
+  "Wenxin Li",
+  "Xiang Wan",
+  "Xiaoyi Lu",
+  "Yan Zhang",
+  "Yin Sun",
+  "Yingbin Liang",
+  "Yinqian Zhang",
+  "Yue Lin",
+  "Yue Zhang",
+  "Zaher M. Kassas",
+  "Ziyu Yao"
+ ],
+ "verdicts": [
+  {
+   "name": "Dongbin Xiu",
+   "source_id": "https://openalex.org/A5030218917",
+   "frozen_fingerprint": "6c2d7af64b21c38d",
+   "verdict": "fail",
+   "fixed": false,
+   "evidence": "The personally owned OSU source explicitly establishes professor appointment. Multiple personally credited publication titles exactly match distinct original work records carrying this full-name exact OpenAlex author selector; the original raw pages were independently scanned in source-only Slurm job32849029. Candidate computing-share threshold passes in the frozen source record. A name match alone was not used. Source provenance and rank qualifiers must be integrated into the class, with original listing/candidate role dates preserved.",
+   "primary_source": {
+    "url": "https://people.math.osu.edu/xiu.16/",
+    "sha256": "8277b2e35f56583af7a104936b227e03f131bafa0626c873779683aca8b47179",
+    "observed": "2026-12-12T02:06:52",
+    "source_db": "/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite",
+    "table": "live",
+    "quote": "2016 Professor and Ohio Eminent Scholar.",
+    "publication_source": {
+     "url": "https://people.math.osu.edu/xiu.16/publication.htm",
+     "sha256": "007806c436c2aa5bc1f9c01bfe8baf2473e50a3f5265742a7d4d1f6e0da1b142",
+     "observed": "2026-12-12T02:09:53",
+     "source_db": "/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite",
+     "table": "live"
+    },
+    "owned_title_matches": [
+     {
+      "work_id": "https://openalex.org/W2606717284",
+      "title": "Multi-fidelity stochastic collocation method for computation of statistical moments",
+      "publication_year": 2017,
+      "doi": "https://doi.org/10.1016/j.jcp.2017.04.022",
+      "authorship": {
+       "author": {
+        "display_name": "Dongbin Xiu",
+        "id": "https://openalex.org/A5030218917",
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "author_position": "last",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics, The Ohio State University, Columbus, OH 43210, USA"
+       ],
+       "raw_author_name": "Dongbin Xiu",
+       "is_corresponding": true
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2017,
+       "page": 14,
+       "fetched_at": "2026-12-11T23:23:19Z",
+       "stored_blob_sha256": "be2302ac2b3d6dfc3cb532243b9fbf99d9df79fc69e2178a3666518b935959b8",
+       "decoded_page_sha256": "9875ce6f1cfdbe62b3bd5dd179c11e5b64230e6be32d1437f5af6f9a3e37f21e"
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2767807005",
+      "title": "Sequential function approximation on arbitrarily distributed point sets",
+      "publication_year": 2017,
+      "doi": "https://doi.org/10.1016/j.jcp.2017.10.020",
+      "authorship": {
+       "author": {
+        "display_name": "Dongbin Xiu",
+        "id": "https://openalex.org/A5030218917",
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "author_position": "last",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics, The Ohio State University, Columbus, OH 43210, USA"
+       ],
+       "raw_author_name": "Dongbin Xiu",
+       "is_corresponding": true
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2017,
+       "page": 44,
+       "fetched_at": "2026-12-11T23:23:24Z",
+       "stored_blob_sha256": "1fd3e33c6a58eb0d1aa2e28dd3e4a41a794810cd00508551581aa7e3554cc3c0",
+       "decoded_page_sha256": "99680eb35f31d76a5118f73b73d8f5ae768342c5281776933ab843a216866d81"
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2806624819",
+      "title": "Sequential function approximation with noisy data",
+      "publication_year": 2018,
+      "doi": "https://doi.org/10.1016/j.jcp.2018.05.042",
+      "authorship": {
+       "author": {
+        "display_name": "Dongbin Xiu",
+        "id": "https://openalex.org/A5030218917",
+        "orcid": null,
+        "observed_orcids": []
+       },
+       "author_position": "last",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics, The Ohio State University, Columbus, OH 43210, USA"
+       ],
+       "raw_author_name": "Dongbin Xiu",
+       "is_corresponding": true
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2018,
+       "page": 22,
+       "fetched_at": "2026-12-11T23:24:02Z",
+       "stored_blob_sha256": "fef3cfbe2282931a8c848a23cf54498afe94e3020e924420e280bd68a42b44a7",
+       "decoded_page_sha256": "4735e52e4ac0b6530bc9b28417c28938976250a10f614bea4dabbef523a97eb6"
+      }
+     }
+    ]
+   },
+   "frozen_computing_record": {
+    "name": "Dongbin Xiu",
+    "aliases": [
+     "Xiu, Dongbin"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5030218917"
+    ],
+    "oa_works": 63,
+    "oa_dblp_works": 29,
+    "oa_cs_share": 0.46,
+    "oa_years": [
+     2016,
+     2026
+    ]
+   }
+  },
+  {
+   "name": "Dustin G. Mixon",
+   "source_id": "https://openalex.org/A5015279113",
+   "frozen_fingerprint": "7d7205430ad883fd",
+   "verdict": "fail",
+   "fixed": false,
+   "evidence": "The personally owned OSU source explicitly establishes professor appointment. Multiple personally credited publication titles exactly match distinct original work records carrying this full-name exact OpenAlex author selector; the original raw pages were independently scanned in source-only Slurm job32849029. Candidate computing-share threshold passes in the frozen source record. A name match alone was not used. Source provenance and rank qualifiers must be integrated into the class, with original listing/candidate role dates preserved.",
+   "primary_source": {
+    "url": "https://people.math.osu.edu/mixon.23/",
+    "sha256": "c67ee23bce50318067259924b57b3a66c25f1f1fc8d10cb48c82312b38dc381d",
+    "observed": "2026-12-12T02:09:55",
+    "source_db": "/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite",
+    "table": "live",
+    "quote": "Dustin G. Mixon Assistant Professor Department of Mathematics The Ohio State University",
+    "publication_source": {
+     "url": "https://people.math.osu.edu/mixon.23/",
+     "sha256": "c67ee23bce50318067259924b57b3a66c25f1f1fc8d10cb48c82312b38dc381d",
+     "observed": "2026-12-12T02:09:55",
+     "source_db": "/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite",
+     "table": "live"
+    },
+    "owned_title_matches": [
+     {
+      "work_id": "https://openalex.org/W1639211413",
+      "title": "Compressive Classification and the Rare Eclipse Problem",
+      "publication_year": 2017,
+      "doi": "https://doi.org/10.1007/978-3-319-69802-1_6",
+      "authorship": {
+       "author": {
+        "display_name": "Dustin G. Mixon",
+        "id": "https://openalex.org/A5015279113",
+        "orcid": "https://orcid.org/0000-0003-2743-7010",
+        "observed_orcids": [
+         "https://orcid.org/0000-0003-2743-7010"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "Wright-Patterson Air Force Base",
+         "id": "https://openalex.org/I2799950915",
+         "lineage": [
+          "https://openalex.org/I1330347796",
+          "https://openalex.org/I2799950915",
+          "https://openalex.org/I4210089612",
+          "https://openalex.org/I4210102105"
+         ],
+         "ror": "https://ror.org/0097e1k27",
+         "type": "other"
+        },
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        },
+        {
+         "country_code": "US",
+         "display_name": "U.S. Air Force Institute of Technology",
+         "id": "https://openalex.org/I55061410",
+         "lineage": [
+          "https://openalex.org/I1294991024",
+          "https://openalex.org/I1330347796",
+          "https://openalex.org/I2802362820",
+          "https://openalex.org/I4210089612",
+          "https://openalex.org/I4210102105",
+          "https://openalex.org/I55061410"
+         ],
+         "ror": "https://ror.org/03f9f1d95",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics and Statistics, Air Force Institute of Technology, Wright-Patterson AFB, Dayton, OH, USA",
+        "Department of Mathematics, The Ohio State University, Columbus, OH, USA",
+        "Air Force Institute of Technology, Wright-Patterson AFB",
+        "The Ohio State University"
+       ],
+       "raw_author_name": "Dustin G. Mixon",
+       "is_corresponding": false
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2017,
+       "page": 0,
+       "fetched_at": "2026-12-11T23:23:14Z",
+       "stored_blob_sha256": "9038ff98821897106d62086ca3c8c493d145b7a69671aefe29d8388f9d0a0924",
+       "decoded_page_sha256": "365455062a41e5f04cf5728a67fbb7d0cae0ac89ba56d5c08d120894d0bdbd93"
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2267744374",
+      "title": "Tremain equiangular tight frames",
+      "publication_year": 2017,
+      "doi": "https://doi.org/10.1016/j.jcta.2017.08.005",
+      "authorship": {
+       "author": {
+        "display_name": "Dustin G. Mixon",
+        "id": "https://openalex.org/A5015279113",
+        "orcid": "https://orcid.org/0000-0003-2743-7010",
+        "observed_orcids": [
+         "https://orcid.org/0000-0003-2743-7010"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics, The Ohio State University, Columbus, OH 43210, USA",
+        "Department of Mathematics, The Ohio State University, Columbus, OH, 43210, USA"
+       ],
+       "raw_author_name": "Dustin G. Mixon",
+       "is_corresponding": true
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2017,
+       "page": 0,
+       "fetched_at": "2026-12-11T23:23:14Z",
+       "stored_blob_sha256": "9038ff98821897106d62086ca3c8c493d145b7a69671aefe29d8388f9d0a0924",
+       "decoded_page_sha256": "365455062a41e5f04cf5728a67fbb7d0cae0ac89ba56d5c08d120894d0bdbd93"
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2733176766",
+      "title": "Packings in Real Projective Spaces",
+      "publication_year": 2018,
+      "doi": "https://doi.org/10.1137/17m1137528",
+      "authorship": {
+       "author": {
+        "display_name": "Dustin G. Mixon",
+        "id": "https://openalex.org/A5015279113",
+        "orcid": "https://orcid.org/0000-0003-2743-7010",
+        "observed_orcids": [
+         "https://orcid.org/0000-0003-2743-7010"
+        ]
+       },
+       "author_position": "last",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "The Ohio State University",
+         "id": "https://openalex.org/I52357470",
+         "lineage": [
+          "https://openalex.org/I52357470"
+         ],
+         "ror": "https://ror.org/00rs6vg23",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Mathematics , The Ohio State University , Columbus , OH 43210 USA"
+       ],
+       "raw_author_name": "Dustin G. Mixon",
+       "is_corresponding": false
+      },
+      "original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/schools/osu/raw/openalex-sweep.sqlite",
+       "year": 2018,
+       "page": 0,
+       "fetched_at": "2026-12-11T23:23:54Z",
+       "stored_blob_sha256": "f6fa2d85a5966930cb64f40b0537f8456d77d021e4d0bf0e77b0b213736d54ce",
+       "decoded_page_sha256": "91dc2ff74dd8682d005c71c3d44debd014d6e52ec0d81754e376b09d037fa0bf"
+      }
+     }
+    ]
+   },
+   "frozen_computing_record": {
+    "name": "Dustin G. Mixon",
+    "aliases": [
+     "Mixon, Dustin G.",
+     "Dustin G Mixon",
+     "DUSTIN G. MIXON"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5015279113"
+    ],
+    "oa_works": 74,
+    "oa_dblp_works": 20,
+    "oa_cs_share": 0.27,
+    "oa_years": [
+     2017,
+     2026
+    ]
+   }
+  },
+  {
+   "name": "Michael White",
+   "source_id": "https://dblp.org/pid/76/6763-1",
+   "frozen_fingerprint": "72bd3ff1e909fc97",
+   "verdict": "fail",
+   "fixed": false,
+   "evidence": "Exact original DBLP76/6763-1 points to this OSU-owned professor homepage and shares ORCID0000-0002-3062-1719 printed by the primary source. It explicitly names Professor, Department of Linguistics; body describes natural language generation, dialogue systems and computational semantics. Frozen candidate has33DBLPwindowrecords. Separate dated current Linguistics roster also prints Michael White Professor. Unrelated anecdotal text on primary page was not used as evidence.",
+   "primary_source": {
+    "url": "https://u.osu.edu/white.1240/",
+    "sha256": "f44d0a4da878079fa9eea840e5c25ce409e1fd05bb385b257b105636d6d1d2f2",
+    "observed": "2026-12-12T02:09:52",
+    "source_db": "/n/fs/resemble/homogenizing-science/schools/osu/raw/school-captures.sqlite",
+    "table": "live",
+    "quote": "Professor, Department of Linguistics"
+   },
+   "original_provider": {
+    "pid": "https://dblp.org/pid/76/6763-1",
+    "record_key": "homepages/76/6763-1",
+    "sha256": "c95ff0517193d1223957eec87f5e0598f5bac521353ca59c6ad090900688bb5d",
+    "original_xml": "<www mdate=\"2025-06-07\" key=\"homepages/76/6763-1\">\n<author>Michael White 0001</author>\n<title>Home Page</title>\n<note type=\"affiliation\">Ohio State University, Columbus, OH, USA</note>\n<note type=\"affiliation\" label=\"former\">University of Edinburgh, UK</note>\n<note type=\"affiliation\" label=\"PhD 1994\">University of Pennsylvania, Philadelphia, PA, USA</note>\n<url>http://u.osu.edu/white.1240/</url>\n<url>https://scholar.google.com/citations?user=n2ohF50AAAAJ</url>\n<url>https://orcid.org/0000-0002-3062-1719</url>\n<url>https://www.wikidata.org/entity/Q87928480</url>\n<url>https://www.scopus.com/authid/detail.uri?authorId=55472924600</url>\n</www>"
+   }
+  }
+ ],
+ "ruling": "More than2admissible sampled exclusions require full-class rework and a new seeded draw. No passing audit or verdicts for47unreviewed rows are recorded."
+}

@@ -1,0 +1,106 @@
+{
+ "school": "postech",
+ "at": "2026-12-12T19:53:42.190365+00:00",
+ "code_commit": "96badc548af77184d7745f583c13d33ca1b9e2b8",
+ "source_receipts": 51,
+ "candidate_inventory": {
+  "before": 212,
+  "after": 213,
+  "source_selectors_dropped": 0
+ },
+ "historical_periods_validated": 7,
+ "audit": {
+  "seed": "0c78cc4cbb2e",
+  "population": 98,
+  "sample": 50,
+  "reviewer": null
+ },
+ "gates": {
+  "0": {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 6,
+   "snapshot_works": 56784
+  },
+  "1": {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 2,
+   "reviewed_gap_years": 0,
+   "roster_coverage": {
+    "CSE": {
+     "partial_or_uncovered": [
+      "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+      "2017: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+      "2018: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+      "2019: unusable: capture parses zero faculty entries",
+      "2020: unusable: capture parses zero faculty entries",
+      "2021: unusable: capture parses zero faculty entries",
+      "2022: unusable: capture parses zero faculty entries",
+      "2026: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+     ],
+     "has_roster_source": true
+    },
+    "GSAI": {
+     "partial_or_uncovered": [
+      "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+      "2020: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries; unusable: listing format postech_ai_faculty_any parses 0 person entries (< 1)",
+      "2021: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries",
+      "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries",
+      "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries",
+      "2024: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries",
+      "2025: nocapture: no archived 200 capture of the listing URL(s) in this half-year; unusable: capture parses zero faculty entries"
+     ],
+     "has_roster_source": true
+    }
+   },
+   "roster_years_open": 15,
+   "roster_years_partial": 0,
+   "unit_founding_years": {
+    "GSAI": 2019
+   },
+   "pre_founding_years_not_applicable": [
+    "GSAI 2016",
+    "GSAI 2017",
+    "GSAI 2018"
+   ]
+  },
+  "2": {
+   "stage": 2,
+   "gate": "fail",
+   "open": 1,
+   "items": [
+    "excluded_unresolved audit: no independent reviewer recorded"
+   ],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [
+    "excluded_unresolved audit: no independent reviewer recorded"
+   ],
+   "candidates": 213,
+   "excluded_unresolved": 98,
+   "accepted": 89,
+   "census_alias": 26,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 84,
+    "identity_collision": 8,
+    "faculty_source_identity_unresolved": 6
+   },
+   "audit_sample": 50,
+   "audit_failed": 0,
+   "audit_seed": "0c78cc4cbb2e",
+   "unresolved_roster_source_groups": 0,
+   "unresolved_roster_source_observations": 0
+  }
+ }
+}

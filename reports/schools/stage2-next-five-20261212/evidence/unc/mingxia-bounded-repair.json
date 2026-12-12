@@ -1,0 +1,154 @@
+{
+ "school": "unc",
+ "bounded_sample_failure_repair": "Mingxia Liu",
+ "fixed_source_ids": [
+  "https://dblp.org/pid/07/8657"
+ ],
+ "new_source_only_ids": [
+  "source-record:c0a6e8f1c9e63dec4028b72d41a7be947a4e26cd6f40a150eb96ba8217b0939a"
+ ],
+ "remaining_negative_population": 172,
+ "original_audit_population": 173,
+ "original_seed": "e72d99e1b586",
+ "unaffected_negative_fingerprints_unchanged": 172,
+ "ordinary_role_observation": "20261212",
+ "no_backfill": true,
+ "new_global_identifier_anchors": 0,
+ "new_admission_rows": 2,
+ "new_unique_CIDs": 1,
+ "source_database": "/n/fs/resemble/homogenizing-science/scratch/next5-unc-author-1212/overlay/school-data/unc/raw/school-captures.sqlite",
+ "required_primary_manifest": [
+  {
+   "source_db": "/n/fs/resemble/homogenizing-science/scratch/next5-unc-author-1212/overlay/school-data/unc/raw/school-captures.sqlite",
+   "table": "live",
+   "url": "https://www.med.unc.edu/radiology/people/mingxia-liu/",
+   "sha256": "4422ce8f53c92f16c39df4140cceb6b135048b317861d96c32eec1bde2bee647"
+  }
+ ],
+ "gates": {
+  "0": {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 7,
+   "snapshot_works": 353413
+  },
+  "1": {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 4,
+   "reviewed_gap_years": 7,
+   "roster_coverage": {
+    "CS": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true,
+     "edition_dated_halves": [
+      "2020H1: edition 2019-2020 (CS catalog graduate)",
+      "2020H1: edition 2019-2020 (CS catalog undergraduate)",
+      "2023H1: edition 2022-2023 (CS catalog undergraduate)",
+      "2025H1: edition 2024-2025 (CS catalog graduate)"
+     ]
+    },
+    "STOR": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true,
+     "edition_dated_halves": [
+      "2020H1: edition 2019-2020 (STOR catalog graduate)",
+      "2020H1: edition 2019-2020 (STOR catalog undergraduate)",
+      "2021H2: edition 2021-2022 (STOR catalog undergraduate)",
+      "2023H1: edition 2022-2023 (STOR catalog graduate)"
+     ]
+    },
+    "SILS": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true,
+     "edition_dated_halves": [
+      "2016H2: edition 2016-2017 (SILS catalog undergraduate)",
+      "2017H1: edition 2016-2017 (SILS catalog undergraduate)",
+      "2020H2: edition 2020-2021 (SILS catalog graduate)",
+      "2020H1: edition 2019-2020 (SILS catalog undergraduate)",
+      "2021H2: edition 2021-2022 (SILS catalog graduate)",
+      "2021H1: edition 2020-2021 (SILS catalog undergraduate)",
+      "2023H1: edition 2022-2023 (SILS catalog graduate)"
+     ]
+    },
+    "SDS": {
+     "partial_or_uncovered": [
+      "2022: nocapture: no archived 200 capture of the listing URL(s) in this half-year",
+      "2023: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+     ],
+     "has_roster_source": true
+    }
+   },
+   "roster_years_open": 2,
+   "roster_years_partial": 0,
+   "edition_dated_halves": [
+    "CS 2020H1: edition 2019-2020 (CS catalog graduate)",
+    "CS 2020H1: edition 2019-2020 (CS catalog undergraduate)",
+    "CS 2023H1: edition 2022-2023 (CS catalog undergraduate)",
+    "CS 2025H1: edition 2024-2025 (CS catalog graduate)",
+    "STOR 2020H1: edition 2019-2020 (STOR catalog graduate)",
+    "STOR 2020H1: edition 2019-2020 (STOR catalog undergraduate)",
+    "STOR 2021H2: edition 2021-2022 (STOR catalog undergraduate)",
+    "STOR 2023H1: edition 2022-2023 (STOR catalog graduate)",
+    "SILS 2016H2: edition 2016-2017 (SILS catalog undergraduate)",
+    "SILS 2017H1: edition 2016-2017 (SILS catalog undergraduate)",
+    "SILS 2020H2: edition 2020-2021 (SILS catalog graduate)",
+    "SILS 2020H1: edition 2019-2020 (SILS catalog undergraduate)",
+    "SILS 2021H2: edition 2021-2022 (SILS catalog graduate)",
+    "SILS 2021H1: edition 2020-2021 (SILS catalog undergraduate)",
+    "SILS 2023H1: edition 2022-2023 (SILS catalog graduate)"
+   ],
+   "unit_founding_years": {
+    "SDS": 2022
+   },
+   "pre_founding_years_not_applicable": [
+    "SDS 2016",
+    "SDS 2017",
+    "SDS 2018",
+    "SDS 2019",
+    "SDS 2020",
+    "SDS 2021"
+   ]
+  },
+  "2": {
+   "stage": 2,
+   "gate": "fail",
+   "open": 1,
+   "items": [
+    "excluded_unresolved audit stale: 0 rows added/changed and 1 rows removed since the draw (Mingxia Liu...); redraw and re-review"
+   ],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [
+    "excluded_unresolved audit stale: 0 rows added/changed and 1 rows removed since the draw (Mingxia Liu...); redraw and re-review"
+   ],
+   "candidates": 324,
+   "too_few_school_works": 42,
+   "faculty_not_computing": 36,
+   "accepted": 69,
+   "excluded_unresolved": 172,
+   "research_or_other_rank": 1,
+   "excluded_scope": 2,
+   "census_alias": 2,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 164,
+    "identity_collision": 8
+   },
+   "audit_sample": 50,
+   "audit_failed": 0,
+   "audit_seed": "e72d99e1b586",
+   "unresolved_roster_source_groups": 0,
+   "unresolved_roster_source_observations": 0
+  }
+ }
+}

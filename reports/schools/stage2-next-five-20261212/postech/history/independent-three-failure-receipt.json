@@ -1,0 +1,915 @@
+{
+  "school": "postech",
+  "reviewer": "codex-easy10-audit-b-1212",
+  "independent": true,
+  "worker": "codex-stage2-ten-1212",
+  "reviewed_at": "2026-12-12T17:09:42.546862+00:00",
+  "seed": "4d649766fd47",
+  "frozen_population_count": 102,
+  "sample_size": 50,
+  "frozen_audit_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/postech-frozen-audit-r2.json",
+  "frozen_audit_sha256": "e43dfda80aedb82372ee5b7137e357415359f615cc460b70fc546eeaaa77ba0d",
+  "frozen_review_commit": "a06e9e218",
+  "frozen_review_sha256": "e13c2c1a72e57f5be7655f914a81898f3aaafd667d7945ca2d48541ea76e03f1",
+  "source_union_sha256": "61eb3eb068ce9e6dc83e4df7e00b0233859caa33785b24b6d96e0c92099c64eb",
+  "status": "failed_class_rework_required",
+  "rows_adjudicated": 3,
+  "failed_rows": 3,
+  "stopped_early": true,
+  "remaining_sample_without_verdict": [
+    "Ali Abdi",
+    "Bongkoo Kang",
+    "Changsu Kim",
+    "Chanho Park",
+    "Chanyoung Park",
+    "Hojin Lee",
+    "Howon Kim",
+    "Hyun Woo Kim",
+    "Hyun-jeong Kwon",
+    "Hyunmin Noh",
+    "Jae Ryong Kweon",
+    "Jae-Ho Choi",
+    "Jaechang Kim",
+    "Jahyun Koo",
+    "Jeonghun Cho",
+    "Jeongwoo Kim",
+    "Jian Li",
+    "Jinsu Jeong",
+    "Jinwoo Choi",
+    "Jongmin Lee",
+    "Jongwon Choi",
+    "Ju H. Park",
+    "Jun-Sik Yoon [https://dblp.org/pid/238/6701]",
+    "Jun-Sik Yoon [https://openalex.org/A5051115409]",
+    "Jungtaek Kim",
+    "Junyoung Kim",
+    "Ki-Sang Hong",
+    "Kyungchan Ko",
+    "Min Su Kim",
+    "Minjun Kim [https://dblp.org/pid/75/10333-3]",
+    "Minjung Son",
+    "Minsoo Choi",
+    "Sanghyun Park",
+    "Seonghwan Park",
+    "Seunghoon Lee",
+    "Seunghwan Lee [https://openalex.org/A5100410203]",
+    "Seungsik Moon",
+    "Shaoning Pang",
+    "Sungho Jeon",
+    "Sungjae Lee",
+    "Taehoon Ahn",
+    "Taejoong Chung",
+    "Taewook Kim",
+    "Won-Yong Shin",
+    "Younghoon Byun",
+    "Yulhwa Kim",
+    "Yunmin Go"
+  ],
+  "verdicts": [
+    {
+      "school": "postech",
+      "reviewer": "codex-easy10-audit-b-1212",
+      "independent": true,
+      "reviewed_at": "2026-12-12T16:50:54.711599+00:00",
+      "seed": "4d649766fd47",
+      "frozen_audit_sha256": "e43dfda80aedb82372ee5b7137e357415359f615cc460b70fc546eeaaa77ba0d",
+      "frozen_review_sha256": "e13c2c1a72e57f5be7655f914a81898f3aaafd667d7945ca2d48541ea76e03f1",
+      "name": "Gary Lee",
+      "source_id": "https://openalex.org/A5139850533",
+      "frozen_fingerprint": "bcc54ccb8235c8cf",
+      "verdict": "fail",
+      "fixed": false,
+      "reason": "Exact sampled OA5139850533 is source-resolved to existing Professor GaryGeunbaeLee. This is a multiple-publication title/byline crosswalk between original short GaryLee credits and personally credited full GaryGeunbaeLee source citations, not a name-only inference. The2026individualprofessorcard suppliesone exact paper and explicitly owns theNLP labhomepage; that sameownedlab publication source suppliesadditional exactpapers explicitlycrediting GaryGeunbaeLee. Independentfacultyrole isnotinferred fromcoauthorship.",
+      "faculty_role_source": {
+        "url": "https://cse.postech.ac.kr/_res/postech/csepostech/etc/POSTECH_CSE_brochure__260227%28Web%29001.pdf",
+        "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/extra-originals.sqlite",
+        "source_table": "live",
+        "stored_original_sha256": "c4e99ee0157c35c02abd3f0a62d0a34b235fd55711ad31391c7bc6f82556ef27",
+        "decoded_original_sha256": "c4e99ee0157c35c02abd3f0a62d0a34b235fd55711ad31391c7bc6f82556ef27",
+        "fetched_at": "2026-12-12T10:22:01",
+        "physical_pdf_page": 26,
+        "literal_name_role_quote": "Prof. Gary Geunbae Lee 이근배 교수Natural Language Processing Lab.",
+        "literal_career_quote": "Professor, POSTECH",
+        "source_document_year": 2026,
+        "literal_homepage_uri": "http://nlp.postech.ac.kr",
+        "supported_observation_years": [
+          2026
+        ],
+        "date_limit": "Brochure2026observationonly; do not treat1991.9–Present as new globallyreviewed exactappointmentspan withoutparentperiodreview."
+      },
+      "identity_matches": [
+        {
+          "work_id": "https://openalex.org/W7126410039",
+          "title": "Autoregressive Score Generation for Multi-trait Essay Scoring",
+          "year": 2024,
+          "doi": "https://doi.org/10.18653/v1/2024.findings-eacl.115",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Gary Lee",
+              "id": "https://openalex.org/A5139850533",
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of CSE , POSTECH , Republic of Korea",
+              "Graduate School of AI , POSTECH , Republic of Korea"
+            ],
+            "raw_author_name": "Gary Lee",
+            "is_corresponding": false
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2024,
+            "page": 14,
+            "fetched_at": "2026-12-11T23:25:36Z",
+            "stored_blob_sha256": "07275d8d0300f793e789ff7c7f0e679aef232f93a71f6b80cd9f0ac2890805d3",
+            "decoded_page_sha256": "9ed7478eb58f11733f425877f6855c148c8661a54bb2c71eba09b8503faa9f89"
+          },
+          "owned_citation_source": {
+            "url": "https://cse.postech.ac.kr/_res/postech/csepostech/etc/POSTECH_CSE_brochure__260227%28Web%29001.pdf",
+            "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/extra-originals.sqlite",
+            "source_table": "live",
+            "stored_original_sha256": "c4e99ee0157c35c02abd3f0a62d0a34b235fd55711ad31391c7bc6f82556ef27",
+            "decoded_original_sha256": "c4e99ee0157c35c02abd3f0a62d0a34b235fd55711ad31391c7bc6f82556ef27",
+            "fetched_at": "2026-12-12T10:22:01"
+          },
+          "physical_pdf_page": 26,
+          "owned_citation_context": "uage-Agnostic Speaker Replication\", EACL 2024\nHeejin Do, Yunsu Kim and Gary Geunbae Lee, \"Autoregressive Score \nGeneration for Multi-trait Essay Scoring\", EACL 2024 findings\nSoonchoul Kwon, Gary Geunbae Lee, \"Self-feeding Training Method for \nSemi-supervised Grammatical Error Correction\", Computer Speech & \nLanguage 2023\nHeejin Do, Gary Geunbae Lee, \"Target-Or"
+        },
+        {
+          "work_id": "https://openalex.org/W7138198320",
+          "title": "Speak & Spell: LLM-Driven Controllable Phonetic Error Augmentation for Robust Dialogue State Tracking",
+          "year": 2025,
+          "doi": "https://doi.org/10.18653/v1/2025.ijcnlp-short.9",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Gary Lee",
+              "id": "https://openalex.org/A5139850533",
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering , POSTECH , Republic of Korea",
+              "Graduate School of Artificial Intelligence , POSTECH , Republic of Korea"
+            ],
+            "raw_author_name": "Gary Lee",
+            "is_corresponding": false
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2025,
+            "page": 14,
+            "fetched_at": "2026-12-11T23:25:39Z",
+            "stored_blob_sha256": "b570a5ea3f19af6c294309b51ba753cf18019e7a88b6bd665d258ac2d24e37bb",
+            "decoded_page_sha256": "f098fdc57fd00f6c096e4c099b3cf234344356dc481bf1707760f1cbeb6f6941"
+          },
+          "owned_citation_source": {
+            "url": "https://nlp.postech.ac.kr/publications/international",
+            "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/follow-originals.sqlite",
+            "source_table": "live",
+            "stored_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "decoded_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "fetched_at": "2026-12-12T10:36:17"
+          },
+          "physical_pdf_page": null,
+          "owned_citation_context": "Heejin Do, Sangwon Ryu, Gary Geunbae Lee Expert Systems With Applications 2025 Conference Speak & Spell: LLM-Driven Controllable Phonetic Error Augmentation for Robust Dialogue State Tracking Jihyun Lee, Solee Im, Wonjun Lee, Gary Geunbae Lee IJCNLP-AACL 2025 GuRE:Generative Query REwriter for Legal Passage Retrieval Daehee Kim, Deokhyung Kang, Jonghwi Kim, Sangwon Ryu, Gary Geunbae Lee EMNLP NLLP "
+        },
+        {
+          "work_id": "https://openalex.org/W7166796678",
+          "title": "Behavior-Aware Item Modeling via Dynamic Procedural Solution Representations for Knowledge Tracing",
+          "year": 2026,
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1125",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Gary Lee",
+              "id": "https://openalex.org/A5139850533",
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "CSE , POSTECH"
+            ],
+            "raw_author_name": "Gary Lee",
+            "is_corresponding": false
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2026,
+            "page": 7,
+            "fetched_at": "2026-12-11T23:25:41Z",
+            "stored_blob_sha256": "e2c6ff96525fa754a88c73ffdf3966ed79ac083a3b3db28363281563af006534",
+            "decoded_page_sha256": "c3e389118e38f611d7cbb01294377893f1ac8a93c19a8ca60c0e91b837e0a755"
+          },
+          "owned_citation_source": {
+            "url": "https://nlp.postech.ac.kr/publications/international",
+            "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/follow-originals.sqlite",
+            "source_table": "live",
+            "stored_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "decoded_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "fetched_at": "2026-12-12T10:36:17"
+          },
+          "physical_pdf_page": null,
+          "owned_citation_context": "stractor Generation Seokhoon Kang, Yejin Jeon, Seonjeong Hwang, Gary Geunbae Lee ACL 2026 Behavior-Aware Item Modeling via Dynamic Procedural Solution Representations for Knowledge Tracing Jun Seo*, Sangwon Ryu*, Heejin Do†, Hyounghun Kim, Gary Geunbae Lee† ACL Findings 2026 Why Do Multilingual Reasoning Gaps Emerge in Reasoning Language Models? Deokhyung Kang, Seonjeong Hwang, Daehui Kim, Hyoun"
+        },
+        {
+          "work_id": "https://openalex.org/W7166832658",
+          "title": "Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models",
+          "year": 2026,
+          "doi": "https://doi.org/10.18653/v1/2026.acl-long.1113",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Gary Lee",
+              "id": "https://openalex.org/A5139850533",
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of Computer Science and Engineering , POSTECH , Republic of Korea ,",
+              "Graduate School of Artificial Intelligence , POSTECH , Republic of Korea,"
+            ],
+            "raw_author_name": "Gary Lee",
+            "is_corresponding": false
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2026,
+            "page": 7,
+            "fetched_at": "2026-12-11T23:25:41Z",
+            "stored_blob_sha256": "e2c6ff96525fa754a88c73ffdf3966ed79ac083a3b3db28363281563af006534",
+            "decoded_page_sha256": "c3e389118e38f611d7cbb01294377893f1ac8a93c19a8ca60c0e91b837e0a755"
+          },
+          "owned_citation_source": {
+            "url": "https://nlp.postech.ac.kr/publications/international",
+            "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/follow-originals.sqlite",
+            "source_table": "live",
+            "stored_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "decoded_original_sha256": "36bcc053a5fd70ea2566551a63cf01f5ceccae0d88db072afde037869fa86977",
+            "fetched_at": "2026-12-12T10:36:17"
+          },
+          "physical_pdf_page": null,
+          "owned_citation_context": "Heejin Do, Jun Seo, Daehui Kim, Yunsu Kim, Gary Geunbae Lee, Jungseul Ok INTERSPEECH 2026 Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models San Kim, Gary Geunbae Lee ACL 2026 Mixture-of-Experts with Intermediate CTC Supervision for Accented Speech Recognition Wonjun Lee, Hyounghun Kim, Gary Geunbae Lee ACL 2026 Can LLMs Estimate Cognitive Complexi"
+        }
+      ],
+      "original_candidate_measurement": {
+        "n": 9,
+        "cs": 9,
+        "last": 7,
+        "years": [
+          2024,
+          2025,
+          2026
+        ],
+        "raw": {
+          "Gary Lee": 9
+        },
+        "orcids": {},
+        "venues": {
+          "Annual Meeting of the Association for Computational Linguistics (ACL)": 5,
+          "Findings of the Association for Computational Linguistics: EACL": 2,
+          "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)": 1
+        },
+        "cs_venues": {
+          "Annual Meeting of the Association for Computational Linguistics (ACL)": 5,
+          "Findings of the Association for Computational Linguistics: EACL": 2,
+          "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)": 1,
+          "unknown venue": 1
+        },
+        "dblp_examples": [
+          {
+            "oa": "https://openalex.org/W7126410039",
+            "year": 2024,
+            "title": "Autoregressive Score Generation for Multi-trait Essay Scoring",
+            "venue": "Findings of the Association for Computational Linguistics: EACL"
+          },
+          {
+            "oa": "https://openalex.org/W7138198320",
+            "year": 2025,
+            "title": "Speak & Spell: LLM-Driven Controllable Phonetic Error Augmentation for Robust Dialogue State Tracking",
+            "venue": "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)"
+          },
+          {
+            "oa": "https://openalex.org/W7140134148",
+            "year": 2026,
+            "title": "Exploring Iterative Controllable Summarization with Large Language Models",
+            "venue": "Findings of the Association for Computational Linguistics: EACL"
+          }
+        ],
+        "other_examples": []
+      },
+      "scope_evidence": "Individualfacultycard explicitly describes dialogue/questionanswering/machinetranslation/ASR/TTS algorithms and systems. Exactsample9originalNLPpapercredits retained; existingoriginalcandidate measurementn9,cs9. ExistingadmittedsubjectGaryGeunbaeLeequalifies; onlythisexactOAselectorremainswronglyexcluded.",
+      "required_fix": "Parentauthor an exactcensus_alias/accepted source disposition to the already source-proven canonicalGaryGeunbaeLee, conservingtheoldsamplefailureandverdict; do not createa duplicatePI.",
+      "progress": "Oneadmissiblefailurecurrentlyconfirmed; remainingactual50reviewcontinues. Not a classpass or early-stop decision."
+    },
+    {
+      "school": "postech",
+      "reviewer": "codex-easy10-audit-b-1212",
+      "independent": true,
+      "reviewed_at": "2026-12-12T17:06:39.662403+00:00",
+      "seed": "4d649766fd47",
+      "frozen_audit_sha256": "e43dfda80aedb82372ee5b7137e357415359f615cc460b70fc546eeaaa77ba0d",
+      "frozen_review_sha256": "e13c2c1a72e57f5be7655f914a81898f3aaafd667d7945ca2d48541ea76e03f1",
+      "name": "Kwang-Jae Kim",
+      "source_id": "https://openalex.org/A5005081871",
+      "frozen_fingerprint": "848a6351c2f3f6f3",
+      "verdict": "fail",
+      "fixed": false,
+      "reason": "Exact sampledOA5005081871 is source-bound to the ordinaryPOSTECHProfessorKimKwangJae/김광재 through multiple exact personallyowned quality-labpublication titles. The original2017individualprofessorcard explicitly ownshttp://quality.postech.ac.kr/; actual301→302→303 redirects reach the preservedqualitylabsite andactualpublicationlinks. Atleast9originalsampledselectorworks occur onthatownpublicationlist, including3distinct computationalmethods papers below. Not a name-onlyfacultyinference.",
+      "faculty_role_source": {
+        "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/07/2018_Research-Human-Resources-Guide.pdf",
+        "sha256": "dff941fb190066658e662edbc32ba99df427b8576a5a747f3ce26e7593ff7f43",
+        "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/final-source-originals.sqlite",
+        "source_table": "live",
+        "physical_pdf_page": 147,
+        "literal_name": "Kim, Kwang Jae",
+        "literal_native_name": "김광재",
+        "literal_role": "Prof.",
+        "literal_contact": "kjk@postech.ac.kr",
+        "literal_homepage_uri": "http://quality.postech.ac.kr/",
+        "source_document_year": 2017,
+        "supported_observation_years": [
+          2017
+        ],
+        "source_year_note": "Actualcover/runningheader2017; mirrorfilename2018isnotemploymentsourceyear."
+      },
+      "identity_matches": [
+        {
+          "work_id": "https://openalex.org/W3208761568",
+          "title": "An oversampling method for wafer map defect pattern classification considering small and imbalanced data",
+          "year": 2021,
+          "doi": "https://doi.org/10.1016/j.cie.2021.107767",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Kwang-Jae Kim",
+              "id": "https://openalex.org/A5005081871",
+              "orcid": "https://orcid.org/0000-0003-3744-8792",
+              "observed_orcids": [
+                "https://orcid.org/0000-0003-3744-8792"
+              ]
+            },
+            "author_position": "middle",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, 77 Cheongam-ro, Nam-gu, Pohang, Gyeongbuk 37673, Republic of Korea"
+            ],
+            "raw_author_name": "Kwang-Jae Kim",
+            "is_corresponding": false
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2021,
+            "page": 9,
+            "fetched_at": "2026-12-11T23:25:28Z",
+            "stored_blob_sha256": "4d89a91a8b9bebe4f833b9284ae994091d16560899dc3d59a5b754a983f63a9f",
+            "decoded_page_sha256": "5879b65fb578e101cbad3ac6840a2501041cf90aeb5a301f2d1c40ee5f4f321a"
+          },
+          "owned_citation_source": {
+            "url": "https://quality.postech.ac.kr/quality/pub/international_journal.do",
+            "sha256": "c7531979d33751fa123e7357082b8fe5a3a3b5f5923d269b8d7f42b36c43ee94",
+            "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/quality-terminal-originals.sqlite",
+            "fetched_at": "2026-12-12T12:04:04"
+          },
+          "owned_citation_context": "od,” Expert Systems with Applications (ESWA), Vol. 195, 116606, 2022. 자세히보기 105 An oversampling method for wafer map defect pattern classification considering small and imbalanced data Kim, E., Choi, S., Lee, D., Kim, K., Bae, Y., and Oh, Y., “An oversampling method for wafer map defect pattern classification considering small and imbalanced data,” Computers & Industrial Engineering, Vol. 162, 107767,"
+        },
+        {
+          "work_id": "https://openalex.org/W4385988699",
+          "title": "Detecting abnormal behavior of automatic test equipment using autoencoder with event log data",
+          "year": 2023,
+          "doi": "https://doi.org/10.1016/j.cie.2023.109547",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Kwang-Jae Kim",
+              "id": "https://openalex.org/A5005081871",
+              "orcid": "https://orcid.org/0000-0003-3744-8792",
+              "observed_orcids": [
+                "https://orcid.org/0000-0003-3744-8792"
+              ]
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, Pohang 37673, Republic of Korea"
+            ],
+            "raw_author_name": "Kwang-Jae Kim",
+            "is_corresponding": true
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2023,
+            "page": 8,
+            "fetched_at": "2026-12-11T23:25:33Z",
+            "stored_blob_sha256": "382765969a10e5b764f61d6dbaeacb39b74a46daee274fcec000ff527e3ef507",
+            "decoded_page_sha256": "11b94c4a44320a189821dce5a0af40157c2155696921b71498d62e3665440b88"
+          },
+          "owned_citation_source": {
+            "url": "https://quality.postech.ac.kr/quality/pub/international_journal.do",
+            "sha256": "c7531979d33751fa123e7357082b8fe5a3a3b5f5923d269b8d7f42b36c43ee94",
+            "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/quality-terminal-originals.sqlite",
+            "fetched_at": "2026-12-12T12:04:04"
+          },
+          "owned_citation_context": "e,” Renewable and Sustainable Energy Reviews, Vol. 189, 113851, 2024. 자세히보기 109 Detecting abnormal behavior of automatic test equipment using autoencoder with event log data Bae, Y., Kim, Y., Seo, J., Kim, H., Shin, C., Son, J., Lee, G., and Kim, K., “Detecting Abnormal Behavior of Automatic Test Equipment using Autoencoder with Event Log Data,” Computers & Industrial Engineering, Vol.183, "
+        },
+        {
+          "work_id": "https://openalex.org/W4394770858",
+          "title": "Development of a spatial dimension-based taxonomy for classifying the defect patterns in a wafer bin map",
+          "year": 2024,
+          "doi": "https://doi.org/10.1016/j.aei.2024.102540",
+          "original_author_credit": {
+            "author": {
+              "display_name": "Kwang-Jae Kim",
+              "id": "https://openalex.org/A5005081871",
+              "orcid": "https://orcid.org/0000-0003-3744-8792",
+              "observed_orcids": [
+                "https://orcid.org/0000-0003-3744-8792"
+              ]
+            },
+            "author_position": "last",
+            "institutions": [
+              {
+                "country_code": "KR",
+                "display_name": "Pohang University of Science and Technology",
+                "id": "https://openalex.org/I123900574",
+                "lineage": [
+                  "https://openalex.org/I123900574"
+                ],
+                "ror": "https://ror.org/04xysgw12",
+                "type": "education"
+              }
+            ],
+            "raw_affiliation_strings": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, 77, Cheongam-ro, Nam-gu, Pohang, Gyung-buk 37673, Republic of Korea"
+            ],
+            "raw_author_name": "Kwang-Jae Kim",
+            "is_corresponding": true
+          },
+          "original_page_receipt": {
+            "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+            "year": 2024,
+            "page": 3,
+            "fetched_at": "2026-12-11T23:25:35Z",
+            "stored_blob_sha256": "9791f18d98d11d0d1cfe3fe772dd54d851718f16c2a65dd5615a7d6d2c471de8",
+            "decoded_page_sha256": "f8cf28e4f6d631cca7fdfd01ac00a0246a215c911341b3e5479a94e2deb4db66"
+          },
+          "owned_citation_source": {
+            "url": "https://quality.postech.ac.kr/quality/pub/international_journal.do",
+            "sha256": "c7531979d33751fa123e7357082b8fe5a3a3b5f5923d269b8d7f42b36c43ee94",
+            "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/quality-terminal-originals.sqlite",
+            "fetched_at": "2026-12-12T12:04:04"
+          },
+          "owned_citation_context": "Processes,” Expert Systems with Applications, Vol. 269, 126480, 2025. 자세히보기 111 Development of a spatial dimension-based taxonomy for classifying the defect patterns in a wafer bin map Choi, S., Lee, D., Kim, E., Bae, Y., Oh, Y. and Kim, K., “Development of a Spatial Dimension-based Taxonomy for Classifying the Defect Patterns in a Wafer Bin Map,” Advanced Engineering Informatics, Vol. 60, 102540, 202"
+        }
+      ],
+      "original_candidate_measurement": {
+        "n": 49,
+        "cs": 17,
+        "last": 28,
+        "years": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw": {
+          "Kwang-Jae Kim": 47,
+          "Kim, Kwang-Jae": 1,
+          "Ki-Hun Kim": 1
+        },
+        "orcids": {
+          "0000-0003-3744-8792": 49
+        },
+        "venues": {
+          "Service Business": 4,
+          "Computers & Industrial Engineering": 4,
+          "Quality Engineering": 3,
+          "Journal of Manufacturing Systems": 3,
+          "Journal of Intelligent Manufacturing": 3
+        },
+        "cs_venues": {
+          "Computers & Industrial Engineering": 4,
+          "Journal of Intelligent Manufacturing": 3,
+          "IEEE Transactions on Reliability": 2,
+          "Expert Systems with Applications": 2,
+          "Lecture notes in business information processing": 1
+        },
+        "dblp_examples": [
+          {
+            "oa": "https://openalex.org/W2462649746",
+            "year": 2016,
+            "title": "Data-driven Approach to New Service Concept Design",
+            "venue": "Lecture notes in business information processing"
+          },
+          {
+            "oa": "https://openalex.org/W2563702873",
+            "year": 2016,
+            "title": "Robust fuzzy programming method for MRO problems considering location effect, dispersion effect and model uncertainty",
+            "venue": "Computers & Industrial Engineering"
+          },
+          {
+            "oa": "https://openalex.org/W2575524187",
+            "year": 2016,
+            "title": "Toward smarter service systems through service-oriented data analytics",
+            "venue": "2022 IEEE 20th International Conference on Industrial Informatics (INDIN)"
+          }
+        ],
+        "other_examples": [
+          {
+            "oa": "https://openalex.org/W2307744211",
+            "year": 2016,
+            "title": "Developing a quality prioritization procedure for IPTV service",
+            "venue": "Service Business"
+          },
+          {
+            "oa": "https://openalex.org/W2342340578",
+            "year": 2016,
+            "title": "Development of a scale to measure the quality of mobile location-based services",
+            "venue": "Service Business"
+          },
+          {
+            "oa": "https://openalex.org/W2606383066",
+            "year": 2017,
+            "title": "Approach to service design based on customer behavior data: a case study on eco-driving service design using bus drivers’ behavior data",
+            "venue": "Service Business"
+          }
+        ]
+      },
+      "current_home_source": {
+        "url": "https://quality.postech.ac.kr/quality/index.do",
+        "sha256": "f29b9b103997e30f7170022ce305fe4d053bc88e36c6cac40ba264fd6e2d8890",
+        "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/quality-terminal-originals.sqlite",
+        "fetched_at": "2026-12-12T12:04:01"
+      },
+      "current_rank_limit": "Current2026qualityhomepage announces retirement/emeritus ceremony in newsdated2026-09-03; preserve this as separatecurrentcontext. Thisfailureuses actualordinaryProfessor2017card(andotherretained2023–25facultycards), not a fabricatedcurrent2026ordinaryrank or exactemploymentenddate.",
+      "literal_current_news": "[2026. 09. 03.] 김광재 교수의 정년퇴임 및 명예교수 추대식 개최",
+      "redirect_receipts": [
+        {
+          "candidate": "Kwang-Jae Kim",
+          "url": "http://quality.postech.ac.kr/",
+          "basis": "Literal named faculty-card homepage from original2017/2023/2025 faculty source",
+          "result": [
+            301,
+            "6392f4b68951a48ae89d25ea79efe5c56c209e7f477e266d7878da0cb4fe1ca3"
+          ],
+          "status": 301,
+          "sha256": "6392f4b68951a48ae89d25ea79efe5c56c209e7f477e266d7878da0cb4fe1ca3",
+          "fetched_at": "2026-12-12T12:02:01",
+          "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/corrected-card-homepage-originals.sqlite",
+          "redirect": {
+            "requested_url": "http://quality.postech.ac.kr/",
+            "location": "https://quality.postech.ac.kr/",
+            "status": "redirect_requires_policy_review"
+          }
+        },
+        {
+          "candidate": "Kwang-Jae Kim",
+          "url": "https://quality.postech.ac.kr/",
+          "basis": "Actual original response Location; newtarget ordinaryrobots policy required",
+          "result": [
+            302,
+            "38c15bc922d5c8512d18a83599d57f446b406a7e6c1d6ecc361a7bb13beba14c"
+          ],
+          "status": 302,
+          "sha256": "38c15bc922d5c8512d18a83599d57f446b406a7e6c1d6ecc361a7bb13beba14c",
+          "fetched_at": "2026-12-12T12:02:05",
+          "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/corrected-card-homepage-originals.sqlite",
+          "redirect": {
+            "requested_url": "https://quality.postech.ac.kr/",
+            "location": "https://quality.postech.ac.kr/index.do",
+            "status": "redirect_requires_policy_review"
+          }
+        },
+        {
+          "candidate": "Kwang-Jae Kim",
+          "url": "https://quality.postech.ac.kr/index.do",
+          "basis": "Actual original response Location; newtarget ordinaryrobots policy required",
+          "result": [
+            303,
+            "e7e66866343c358059d0073b7d3df4e10d9f21f46a9018e0f916181946537d0a"
+          ],
+          "status": 303,
+          "sha256": "e7e66866343c358059d0073b7d3df4e10d9f21f46a9018e0f916181946537d0a",
+          "fetched_at": "2026-12-12T12:02:07",
+          "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/corrected-card-homepage-originals.sqlite",
+          "redirect": {
+            "requested_url": "https://quality.postech.ac.kr/index.do",
+            "location": "/quality/index.do",
+            "status": "redirect_requires_policy_review"
+          }
+        }
+      ],
+      "scope": "Rawcandidate n49/cs17 clears existingmeasurement threshold; ownpublications explicitly concern waferdefectclassification, autoencoders andprocessoptimization. Newsource iseligibility/identityevidence, not a globalbibliographyanchororcompleteappointmentspan.",
+      "required_fix": "Parentauthor the exactsourceID facultyadmission or source-proven alias if canonicalexists, retainingnativeidentity and2017ordinaryfacultyobservation. Do not upgradecurrentemeritusrole.",
+      "discarded_non_source_attempt": "The earlyqirl.postech.ac.krURIwasunverified and isnotpartofthisproof. ActualfacultycardURIisquality.postech.ac.kr; onlytheliteralURIandactualredirect/publicationlinkchain areused.",
+      "progress": "Secondconfirmedactualsamplefailure; all50read, finaloneTaeHyunOh bibliographicrouteawaitingactualoriginalbytes. No passorclassreworkverdict yet."
+    },
+    {
+      "school": "postech",
+      "reviewer": "codex-easy10-audit-b-1212",
+      "independent": true,
+      "reviewed_at": "2026-12-12T17:09:42.502323+00:00",
+      "seed": "4d649766fd47",
+      "frozen_audit_sha256": "e43dfda80aedb82372ee5b7137e357415359f615cc460b70fc546eeaaa77ba0d",
+      "frozen_review_sha256": "e13c2c1a72e57f5be7655f914a81898f3aaafd667d7945ca2d48541ea76e03f1",
+      "name": "Tae-Hyun Oh",
+      "source_id": "https://openalex.org/A5078114111",
+      "frozen_fingerprint": "2c9a955e5f585608",
+      "verdict": "fail",
+      "fixed": false,
+      "reason": "The exact sampledOA5078114111 shares originalORCID0000-0003-0468-1571 with originalDBLPWWW119/1450. That originalperson record defines exact canonicalauthor stringsTae-HyunOh andTaeHyunOh. Three distinct personallycredited papers in the dedicated2023faculty achievementpanel were independently replayed from originalDBLPpublicationXML under those exact canonicalauthor strings, with suffixes never stripped or guessed. The true2023facultycard independently givesProf.Tae-HyunOh/오태현 inEE. This is an exactidentifier+multiple-owned-publication bridge, not a same-namefacultyinference.",
+      "faculty_role_source": {
+        "url": "https://home.postech.ac.kr/_res/postech/kor/etc/research_team2023.pdf",
+        "source_db": "/n/fs/resemble/homogenizing-science/schools/postech/raw/school-captures.sqlite",
+        "source_table": "live",
+        "stored_original_sha256": "57392004fa424402cdf484a64088326e43c3bc1fc75b977c9d9411d3083fe690",
+        "decoded_original_sha256": "57392004fa424402cdf484a64088326e43c3bc1fc75b977c9d9411d3083fe690",
+        "fetched_at": "2026-12-11T01:05:15",
+        "physical_pdf_page": 92,
+        "panel": "upper-right originalprofessorcard",
+        "literal_role": "Prof.",
+        "literal_english_name": "Tae-Hyun Oh",
+        "literal_native_name": "오태현",
+        "literal_contact": "taehyun@postech.ac.kr",
+        "literal_owned_homepage": "https://ami.postech.ac.kr/",
+        "supported_observation_years": [
+          2023
+        ],
+        "source_document_year": 2023,
+        "visual_source": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-b/postech-final-r2/taehyun-2023-p92.png"
+      },
+      "individual_publication_panel": {
+        "url": "https://home.postech.ac.kr/_res/postech/kor/etc/research_team2023.pdf",
+        "source_db": "/n/fs/resemble/homogenizing-science/schools/postech/raw/school-captures.sqlite",
+        "source_table": "live",
+        "stored_original_sha256": "57392004fa424402cdf484a64088326e43c3bc1fc75b977c9d9411d3083fe690",
+        "decoded_original_sha256": "57392004fa424402cdf484a64088326e43c3bc1fc75b977c9d9411d3083fe690",
+        "fetched_at": "2026-12-11T01:05:15",
+        "physical_pdf_page": 28,
+        "literal_subject_name": "Tae-Hyun Oh",
+        "literal_native_name": "오태현",
+        "unit": "Electrical Engineering",
+        "proof": "Named institutional individualresearchachievementpanel explicitly listsall3personallycreditedoriginalpapers; not anotherPIcoauthorbibliography."
+      },
+      "original_OA_identifier_receipt": {
+        "work_id": "https://openalex.org/W2986131686",
+        "title": "Learning to Localize Sound Sources in Visual Scenes: Analysis and Applications",
+        "year": 2019,
+        "doi": "https://doi.org/10.1109/tpami.2019.2952095",
+        "original_author_credit": {
+          "author": {
+            "display_name": "Tae-Hyun Oh",
+            "id": "https://openalex.org/A5078114111",
+            "orcid": "https://orcid.org/0000-0003-0468-1571",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0468-1571"
+            ]
+          },
+          "author_position": "middle",
+          "institutions": [
+            {
+              "country_code": "KR",
+              "display_name": "Pohang University of Science and Technology",
+              "id": "https://openalex.org/I123900574",
+              "lineage": [
+                "https://openalex.org/I123900574"
+              ],
+              "ror": "https://ror.org/04xysgw12",
+              "type": "education"
+            }
+          ],
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering, POSTECH, Pohang, Korea"
+          ],
+          "raw_author_name": "Tae-Hyun Oh",
+          "is_corresponding": false
+        },
+        "original_page_receipt": {
+          "database": "/n/fs/resemble/homogenizing-science/schools/postech/raw/openalex-sweep.sqlite",
+          "year": 2019,
+          "page": 8,
+          "fetched_at": "2026-12-11T23:25:23Z",
+          "stored_blob_sha256": "b0e3f3d399a600b8c0c6a84695228d4c33758a99fbad2083ba23a5ce9f959557",
+          "decoded_page_sha256": "d5070a2c547ab0ea2469b80fedfe9a59de87027f28df6b78207ca1ec7369e92f"
+        }
+      },
+      "original_global_DBLP_person": {
+        "pid": "https://dblp.org/pid/119/1450",
+        "matched_exact_orcids": [
+          "0000-0003-0468-1571"
+        ],
+        "matched_name_discovery_only": [
+          "tae-hyun oh"
+        ],
+        "sha256": "ead5d329d1697c7c59f580b47660b791fc481fa660c881f5cdfa9eee75b3c46a",
+        "original_xml": "<www mdate=\"2025-07-10\" key=\"homepages/119/1450\">\n<author>Tae-Hyun Oh</author>\n<author>Tae Hyun Oh</author>\n<title>Home Page</title>\n<url>https://scholar.google.com/citations?user=dMCBjeIAAAAJ</url>\n<url>https://openreview.net/profile?id=~Tae-Hyun_Oh3</url>\n<url>https://mathgenealogy.org/id.php?id=277529</url>\n<url>https://orcid.org/0000-0003-0468-1571</url>\n<url>https://www.wikidata.org/entity/Q61479885</url>\n</www>"
+      },
+      "exact_original_owned_publications": [
+        {
+          "record_key": "conf/icassp/KimSO23",
+          "year": 2023,
+          "title": "Prefix Tuning for Automated Audio Captioning.",
+          "exact_original_author_credit": "<author>Tae-Hyun Oh</author>",
+          "original_xml": "<inproceedings mdate=\"2026-09-01\" key=\"conf/icassp/KimSO23\">\n<author orcid=\"0000-0001-6668-0844\">Minkyu Kim</author>\n<author>Sung-Bin Kim</author>\n<author>Tae-Hyun Oh</author>\n<title>Prefix Tuning for Automated Audio Captioning.</title>\n<pages>1-5</pages>\n<year>2023</year>\n<booktitle>ICASSP</booktitle>\n<ee>https://doi.org/10.1109/ICASSP49357.2023.10096877</ee>\n<crossref>conf/icassp/2023</crossref>\n<url>db/conf/icassp/icassp2023.html#KimSO23</url>\n</inproceedings>",
+          "sha256": "e9941d7cbc6f5783083ceede5964603cc6a8fd35261248ed11e605e00a3343b7"
+        },
+        {
+          "record_key": "conf/cvpr/Sung-BinSHOO23",
+          "year": 2023,
+          "title": "Sound to Visual Scene Generation by Audio-to-Visual Latent Alignment.",
+          "exact_original_author_credit": "<author>Tae-Hyun Oh</author>",
+          "original_xml": "<inproceedings mdate=\"2026-03-25\" key=\"conf/cvpr/Sung-BinSHOO23\">\n<author>Sung-Bin Kim</author>\n<author>Arda Senocak</author>\n<author>Hyunwoo Ha</author>\n<author>Andrew Owens</author>\n<author>Tae-Hyun Oh</author>\n<title>Sound to Visual Scene Generation by Audio-to-Visual Latent Alignment.</title>\n<pages>6430-6440</pages>\n<year>2023</year>\n<booktitle>CVPR</booktitle>\n<ee>https://doi.org/10.1109/CVPR52729.2023.00622</ee>\n<crossref>conf/cvpr/2023</crossref>\n<url>db/conf/cvpr/cvpr2023.html#Sung-BinSHOO23</url>\n</inproceedings>",
+          "sha256": "524ad225ab172bcd6e201eabce92fa24d897243b1c094e22179741318a78886c"
+        },
+        {
+          "record_key": "conf/cvpr/OhDKMFRM19",
+          "year": 2019,
+          "title": "Speech2Face: Learning the Face Behind a Voice.",
+          "exact_original_author_credit": "<author>Tae-Hyun Oh</author>",
+          "original_xml": "<inproceedings mdate=\"2020-11-04\" key=\"conf/cvpr/OhDKMFRM19\">\n<author>Tae-Hyun Oh</author>\n<author>Tali Dekel</author>\n<author>Changil Kim 0001</author>\n<author>Inbar Mosseri</author>\n<author>William T. Freeman</author>\n<author>Michael Rubinstein</author>\n<author>Wojciech Matusik</author>\n<title>Speech2Face: Learning the Face Behind a Voice.</title>\n<pages>7539-7548</pages>\n<year>2019</year>\n<booktitle>CVPR</booktitle>\n<ee type=\"oa\">http://openaccess.thecvf.com/content_CVPR_2019/html/Oh_Speech2Face_Learning_the_Face_Behind_a_Voice_CVPR_2019_paper.html</ee>\n<ee>https://doi.org/10.1109/CVPR.2019.00772</ee>\n<crossref>conf/cvpr/2019</crossref>\n<url>db/conf/cvpr/cvpr2019.html#OhDKMFRM19</url>\n</inproceedings>",
+          "sha256": "010af0881c41afcd18192166c3aaa2ffb3ce79054320d7055993627e7845be46"
+        }
+      ],
+      "original_publication_dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz",
+      "retrospective_historical_corrobation": {
+        "url": "https://cs.kaist.ac.kr/board/view?bbs_id=events&bbs_sn=11561&menu=86",
+        "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-easy10-1212/audit-a/postech-rework-r2/more-originals.sqlite",
+        "source_table": "live",
+        "stored_original_sha256": "3d5ad706978a790dbb73e6508f7a403d615ec7ec3653bd90692c31857278be68",
+        "decoded_original_sha256": "3d5ad706978a790dbb73e6508f7a403d615ec7ec3653bd90692c31857278be68",
+        "fetched_at": "2026-12-12T10:25:57",
+        "literal_role_date_excerpt": "2020–2023 as an Assistant Professor and 2023-2025 as an Associate Professor",
+        "scope": "OfficialKAIST2025colloquium biography explicitly describes priorPOSTECHfacultyappointments. This is corroboration; no globalappointmentoverridewrittenhere and no2026POSTECHordinaryrankinferred."
+      },
+      "original_candidate_measurement": {
+        "n": 54,
+        "cs": 52,
+        "last": 31,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw": {
+          "Tae-Hyun Oh": 47,
+          "Oh, Tae-Hyun": 7
+        },
+        "orcids": {
+          "0000-0003-0468-1571": 54
+        },
+        "venues": {
+          "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings": 6,
+          "IEEE/CVF International Conference on Computer Vision (ICCV)": 6,
+          "Lecture notes in computer science": 6,
+          "IEEE Transactions on Pattern Analysis and Machine Intelligence": 3,
+          "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)": 3
+        },
+        "cs_venues": {
+          "unknown venue": 7,
+          "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings": 6,
+          "IEEE/CVF International Conference on Computer Vision (ICCV)": 6,
+          "Lecture notes in computer science": 6,
+          "IEEE Transactions on Pattern Analysis and Machine Intelligence": 3
+        },
+        "dblp_examples": [
+          {
+            "oa": "https://openalex.org/W2986131686",
+            "year": 2019,
+            "title": "Learning to Localize Sound Sources in Visual Scenes: Analysis and Applications",
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+          },
+          {
+            "oa": "https://openalex.org/W3034658206",
+            "year": 2020,
+            "title": "Listen to Look: Action Recognition by Previewing Audio",
+            "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings"
+          },
+          {
+            "oa": "https://openalex.org/W3034999977",
+            "year": 2020,
+            "title": "Globally Optimal Relative Pose Estimation for Camera on a Selfie Stick",
+            "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings"
+          }
+        ],
+        "other_examples": [
+          {
+            "oa": "https://openalex.org/W4293812269",
+            "year": 2022,
+            "title": "Neural-Network-Based Automated Synthesis of Transformer Matching Circuits for RF Amplifier Design",
+            "venue": "IEEE Transactions on Microwave Theory and Techniques"
+          },
+          {
+            "oa": "https://openalex.org/W4391505881",
+            "year": 2024,
+            "title": "Computational discovery of microstructured composites with optimal stiffness-toughness trade-offs",
+            "venue": "Science Advances"
+          }
+        ]
+      },
+      "required_fix": "Parentauthor exactsourceIDfacultyadmission orsource-provenalias to anexistingqualifyingcanonicalsubject. Preserveactual2023Professorobservation and anyseparatelyreviewed2020–25dates; do not inferordinaryPOSTECHrankin2026.",
+      "progress": "Third independently confirmedfailure inactualfresh50; protocolrequireswholeclassreworkandredraw. No passverdict allowed even ifthreeindividualrowsarefixed."
+    }
+  ],
+  "inspection_status": "All50originalsourcepackets were inspected forrole/identityleads; thissealedreceipt adjudicatesonlythe3positivefailures. Theother47have no certifiedpassverdict. Stoppedon thethirdadmissiblefailure asprotocolrequiresclassrework.",
+  "source_replay": {
+    "original_primary_source_units_rehashed": 580,
+    "original_source_units_missing": 0,
+    "original_physical_pdf_pages_extracted": 2192,
+    "sampled_raw_OA_author_credits_replayed": 664,
+    "sampled_raw_OA_source_pages_replayed": 134,
+    "original_global_person_discovery_records_rehashed": 290,
+    "new_quality_lab_original_sources": 4
+  },
+  "ruling": "Morethan2admissiblefailures mean theentireexcludedclass mustbereworked andredrawn. Merelyfixingthese3rowscannotmake thisoldauditpass. Retainthisfailedauditandalloriginalsourceclaims; thenafreshindependentreviewerchecks thefreshdraw.",
+  "scope_limits": [
+    "No blanketfacultyabsenceinference forunresolvedexactselectors.",
+    "Mirrorfilename2018isnotthesourcedocumentyear; actualcoverandrunningheadersare2017.",
+    "Kwang-Jaecurrent2026retirement/emeritusnewsdoesnotinvalidateactualordinary2017Prof.card; preservecurrentrankseparately.",
+    "Tae-Hyun2023Prof.cardand2025retrospective2020–25historydonotcreatea2026ordinaryPOSTECHappointment.",
+    "TheunverifiedqirlURLwasdiscarded; Kwang-Jaeevidenceusesonlyliteralquality.postech.ac.kr andactualredirect/linkchain.",
+    "Blocked/DNS/robot-unknownAMI,IIP,mathhomefollowups arecollectionlimits, notidentityorfacultyabsenceproof."
+  ],
+  "no_parent_reviewed_inputs_modified": true
+}

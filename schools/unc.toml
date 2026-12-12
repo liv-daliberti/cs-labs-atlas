@@ -123,7 +123,7 @@ legacy_sweep = ""
 computing_departments = ["CS", "STOR", "SILS", "SDS"]
 center_units = []
 home_units = { "Computer Science" = '^computer science$', "Statistics and Operations Research" = 'statistics\s+and\s+operations\s+research', "Information and Library Science" = 'information\s+and\s+library\s+science', "Data Science and Society" = 'data\s+science\s+and\s+society' }
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant\s+|associate\s+)?professor|\bprofessor of the practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant\s+|associate\s+)?professor|\bprofessors? of (?:the )?practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', courtesy = '\bjoint professors?\b', ladder = '\bprofessors\b' }
 
 [sweep_check]
 exceptions = []
@@ -363,3 +363,131 @@ host = "cdr.lib.unc.edu"
 use = "live"
 purpose = "Carolina Digital Repository thesis repository (robots-checked; not read at stage 0)"
 probe = "https://cdr.lib.unc.edu/"
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "BICB"
+name = "CURRICULUM IN BIOINFORMATICS AND COMPUTATIONAL BIOLOGY (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "BIOST"
+name = "Department of Biostatistics (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "MATH"
+name = "Department of Mathematics (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "BME"
+name = "DEPARTMENT OF BIOMEDICAL ENGINEERING (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "BUS"
+name = "Kenan–Flagler Business School (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "NEUROB"
+name = "NEUROBIOLOGY CURRICULUM (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "JOUR"
+name = "SCHOOL OF MEDIA AND JOURNALISM (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "ECON"
+name = "DEPARTMENT OF ECONOMICS (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "SOC"
+name = "Department of Sociology (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "HPM"
+name = "DEPARTMENT OF HEALTH POLICY AND MANAGEMENT (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "GMB"
+name = "CURRICULUM IN GENETICS AND MOLECULAR BIOLOGY (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "TOX"
+name = "Curriculum in Toxicology (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "DENT"
+name = "UNC Adams School of Dentistry (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "POLI"
+name = "DEPARTMENT OF POLITICAL SCIENCE (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "NURS"
+name = "SCHOOL OF NURSING (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
+
+# Source-observed academic context from the2020-2021 graduate catalog only.
+# No new full-department historical roster coverage or appointment interval is asserted.
+[[affiliated_units]]
+code = "BIO"
+name = "Department of Biology (GRAD)"
+url = "https://catalog.unc.edu/pdf/2020-21-grad.pdf"
+listings = ["catalog.unc.edu/pdf/2020-21-grad.pdf"]
