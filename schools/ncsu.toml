@@ -110,7 +110,7 @@ legacy_sweep = ""
 computing_departments = ["CS", "ECE", "STAT", "ISE", "IAA"]
 center_units = []
 home_units = { "Computer Science" = '^computer science$', "Electrical and Computer Engineering" = 'electrical.*computer engineering', "Statistics" = '^statistics$', "Industrial and Systems Engineering" = 'industrial.*systems engineering', "Advanced Analytics" = 'advanced analytics' }
-rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant|associate)?\s*professor|\bprofessor of the practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
+rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant|associate)?\s*professor|\bprofessors? of (?:the )?practice|\blecturers?\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', ladder = '\bprofessors\b' }
 
 [sweep_check]
 exceptions = []
