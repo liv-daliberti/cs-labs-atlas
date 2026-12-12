@@ -91,7 +91,7 @@ legacy_sweep = ""
 [census]
 unit_wayback_years = [2016, 2019, 2022]
 computing_departments = ["CSE", "ECE", "CM", "STAT", "AM", "GI"]
-center_units = ["GI"]
+center_units = ["GI", "CSIDE"]
 home_units = { "Computer Science and Engineering" = "computer science(?: and engineering)?$|^cse$", "Electrical and Computer Engineering" = "electrical and computer engineering|^ece$", "Computational Media" = "computational media|game design|^cm$", "Statistics" = "^statistics$|^stat$", "Applied Mathematics" = "applied mathematics", "Biomolecular Engineering" = "biomolecular engineering", "Technology and Information Management" = "technology and information management", "UCSC Genomics Institute" = "genomics institute", "Mathematics" = "^mathematics$", "Physics" = "^physics$", "Astronomy and Astrophysics" = "astronomy and astrophysics", "Computational Biology" = "computational biology", "Psychology" = "^psychology$", "Linguistics" = "^linguistics$" }
 not_pi = []
 rank_words = { courtesy = '\baffiliate(?:d)?\b|\bcourtesy\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', lecturer = '\blecturer\b|\bsenior lecturer\b|\blecturer with potential security of employment\b|\blpsoe\b', teaching = '\bteaching\s+professor|\bprofessor of teaching', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor|\bassociate\s+research\b|^researchers?$|^scientist\b|\bproject\s+scientist\b', adjunct = '\badjunct\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|visiting|affiliated|affiliate|clinical)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
@@ -219,7 +219,56 @@ listings = ["engineering.ucsc.edu/departments/applied-mathematics/people/"]
 code = "GI"
 name = "UCSC Genomics Institute"
 url = "https://genomics.ucsc.edu/"
-listings = []  # no people-list page at a stable URL (genomics.ucsc.edu/people/ is 404); people reach stage 2 through DBLP and OpenAlex candidate rules
+listings = ["genomics.ucsc.edu/team/"]  # Exact Team link on the retained GI homepage, captured 2026-12-12; roles, not automatic faculty/PI status. The old /people/ 404 is retained.
+
+# These source units were stated in complete saved campus/college faculty lists.
+# The whole-school source is cited per person in cs-related-hand.json; an empty
+# listings array claims no complete historical unit roster and no absence.
+[[affiliated_units]]
+code = "LING"
+name = "Linguistics"
+url = "https://catalog.ucsc.edu/en/2022-2023/general-catalog/teaching-and-administrative-staff/2022-23-ucsc-faculty"
+listings = []
+
+[[affiliated_units]]
+code = "PSY"
+name = "Psychology"
+url = "https://catalog.ucsc.edu/en/2022-2023/general-catalog/teaching-and-administrative-staff/2022-23-ucsc-faculty"
+listings = []
+
+[[affiliated_units]]
+code = "BME"
+name = "Biomolecular Engineering"
+url = "https://engineering.ucsc.edu/departments/biomolecular-engineering/"
+listings = []
+
+# The following two names are the historical source's own appointment units;
+# they assert no continuation into the current AM, STAT or other departments.
+[[affiliated_units]]
+code = "AMS"
+name = "Applied Mathematics and Statistics (historical source unit)"
+url = "https://engineering.ucsc.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "TM"
+name = "Technology Management (historical source unit)"
+url = "https://engineering.ucsc.edu/"
+listings = []
+
+# A bare professor card on the saved college-wide directory proves the college
+# affiliation only; no individual academic department is inferred from interests.
+[[affiliated_units]]
+code = "BASKIN"
+name = "Baskin School of Engineering"
+url = "https://engineering.ucsc.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "CSIDE"
+name = "Center for the Study of Imaging and Dynamics of the Earth"
+url = "https://registrar.ucsc.edu/calendars-resources/general-catalog/"
+listings = []
 
 [thesis]
 kind = "none"
