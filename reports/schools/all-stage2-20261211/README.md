@@ -4,7 +4,7 @@ Fresh baseline: **62/105 schools pass every gate through Stage 2; 13 additional 
 
 All 105 schools pass gates 0 and 1 in this baseline. Stage 1 checks source presence, not complete historical roster coverage. The all-school Stage 2 goal remains in progress.
 
-NCSU has an unchanged, independently signed 50-row audit with zero failures. Its full private census and candidate replay also passes gates 0–2. Canonical promotion is held until its existing source-receipt runtime dependencies land and final integration checks pass. It is not included in the 62 passing total.
+NCSU has an unchanged, independently signed 50-row audit with zero failures. Its full private census and candidate replay also passes gates 0–2. Canonical native outputs already match the private rebuild: all 811 faculty records and 164 PI flags, collection, listings and candidates are identical; only a build timestamp differs. Its source-name bindings are also already present unchanged in canonical data. The reviewed decisions and signed audit await final integration checks and landing. It is not included in the 62 passing total.
 
 The independent Renmin audit of frozen seed `1886c72b22f5` found three source-proven missed faculty identities: Ruihua Song, Zhiwu Lu and Wei Lu. All 236 population fingerprints and the original 50-row draw are preserved; the other 47 rows remain unjudged. The affected class needs whole-class rework and a fresh independent audit. See [the exact findings](evidence/renmin-independent-75/1886c72b22f5-independent-partial-failure.json).
 
@@ -94,7 +94,7 @@ The baseline measurements and every gate finding are in [target75-baseline.json]
 | University of Colorado Boulder | pass | pass | open | Source screening and independent review required |
 | The University of Hong Kong | pass | pass | open | Source screening and independent review required |
 | Mohamed bin Zayed University of Artificial Intelligence | pass | pass | open | Existing easy-ten worker |
-| North Carolina State University | pass | pass | open | Private pass; runtime integration required |
+| North Carolina State University | pass | pass | open | Private pass; reviewed-input integration required |
 | The Ohio State University | pass | pass | open | Existing easy-ten worker |
 | Renmin University of China | pass | pass | open | Whole-class source repair and fresh audit required |
 | Rice University | pass | pass | open | Source screening and independent review required |

@@ -20859,7 +20859,19 @@
     "excluded": 144,
     "audit_sample": 50,
     "audit_failures": 0,
-    "pending": "Integrate the source-receipt runtime prerequisites, complete fresh full validation, land the exact source packet, then promote native outputs with preimage guards and recheck canonical gates."
+    "pending": "Complete fresh full validation and land the exact reviewed source packet; canonical native outputs already match, so no native promotion is needed. Recheck canonical gates after landing.",
+    "canonical_native_comparison": {
+      "faculty_records": 811,
+      "pi_flags": 164,
+      "same_faculty": true,
+      "same_collection": true,
+      "same_listings": true,
+      "same_candidates": true,
+      "same_census_report": true,
+      "only_census_difference": "built_at timestamp",
+      "same_canonical_name_bindings": true,
+      "note": "The known source-receipt rebuild dependency predates this packet because the canonical source-name bindings are unchanged. The existing shared-code owner retains that work."
+    }
   },
   "renmin_audit": {
     "seed": "1886c72b22f5",
