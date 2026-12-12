@@ -110,7 +110,7 @@ legacy_sweep = ""
 [census]
 computing_departments = ["CS", "APMA", "DSI", "ENGN"]
 center_units = []
-home_units = { "Computer Science" = '^computer science$', "Applied Mathematics" = 'applied mathematics', "Data Science Institute" = 'data science', "Engineering" = 'engineering' }
+home_units = { "Computer Science" = '^computer science$', "Applied Mathematics" = 'applied mathematics', "Data Science Institute" = 'data science', "Engineering" = 'engineering', "Mathematics" = '^mathematics$', "Economics" = '^economics$', "Cognitive, Linguistic and Psychological Sciences" = '^cognitive,?\s*(?:&|and)?\s*(?:linguistic,?\s*(?:&|and)?\s*)?psychological sciences', "Medical Science" = '^medical science$', "Health Services, Policy and Practice" = '^health services,? policy,? and practice$', "Biostatistics" = '^biostatistics$', "Neuroscience" = '^neuroscience$', "Emergency Medicine" = '^emergency medicine$', "Pediatrics" = '^pediatrics$', "Radiology" = '^radiology$', "Linguistics" = '^linguistics$', "Biology" = '^biology$', "Earth, Environmental, and Planetary Sciences" = '^earth,? environmental,? and planetary sciences$' }
 rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bprofessor of the practice|\bassociate\s+professor of the practice|\bassistant\s+professor of the practice|\bprofessor of (?:computer science|engineering|applied mathematics) \(research\)|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b' }
 
 [sweep_check]
