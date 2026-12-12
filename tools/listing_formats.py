@@ -6114,6 +6114,31 @@ def ucr_profile_embed_cards(h):
 FORMATS['ucr_profile_embed_cards'] = (ucr_profile_embed_cards, re.compile(r'<app-profile-card'))
 
 
+def uva_engineering_people(h):
+    """UVA Engineering department directory: each people_list_item prints its own name, profile and title spans.
+    Keep the printed faculty categories (including courtesy and emeritus); biography and recruiting text do not supply ranks.
+    Completeness and continuation pages are reviewed separately against each retained original.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for card in soup.select('div.people_list div.people_list_item'):
+        link = card.select_one('h2.people_list_item_name a[href]')
+        if link is None:
+            continue
+        label = link.select_one('.contact_block_name_link_label') or link
+        name = ' '.join(label.get_text(' ', strip=True).replace('\ufeff', '').split())
+        if not name:
+            continue
+        titles = [' '.join(t.get_text(' ', strip=True).split()) for t in card.select('.people_list_item_title_group > .people_list_item_title')]
+        titles = [t for t in titles if t]
+        out.append(dict(name_listed=name, quote_name=name, titles=titles, profile=link['href'], homepage=None, division=None,
+                        quote_parts=[name, *titles]))
+    return out
+
+
+FORMATS['uva_engineering_people'] = (uva_engineering_people, re.compile(r'people_list_item_name'))
+
+
 def uva_cs_legacy_faculty(h):
     """UVA CS 2016-17 faculty cards; award footnotes are not part of names or ranks."""
     soup = BeautifulSoup(h, 'html.parser')
