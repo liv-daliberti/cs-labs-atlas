@@ -1,4 +1,5 @@
 import csv,json,os
+import copy as _copy
 import paper_code as PC
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -18,8 +19,20 @@ onboarding_path=D/'onboarding-snapshot.json'
 onboarding=json.loads(onboarding_path.read_text()) if onboarding_path.exists() else None
 original_schools={r['school'] for r in rows}
 refresh_scope=x.get('refresh_scope') or {}
-refreshed_schools=set(refresh_scope.get('remeasured_schools',[]))
-stage01_only=bool(refresh_scope.get('stage01_rechecked_schools'))
+partial_native=x.get('partial_native_refresh') or {}
+refreshed_schools=set(partial_native.get('schools',refresh_scope.get('remeasured_schools',[])))
+stage01_only=bool(refresh_scope.get('stage01_rechecked_schools')) and not partial_native
+retained_code={}
+if partial_native.get('retain_stage11_observations'):
+ prior=json.loads((D/'snapshot-ranked.json').read_text())
+ for row in prior['rows']+(prior.get('onboarding') or {}).get('rows',[]):
+  if 'paper_code' in row:retained_code[row['school']]=row['paper_code']
+
+def code_progress(school):
+ if partial_native.get('retain_stage11_observations'):
+  assert school in retained_code,('missing retained stage11 observation',school)
+  return _copy.deepcopy(retained_code[school])
+ return PC.progress(school)
 if onboarding:
  cohort=[r['school'] for r in onboarding['rows']]
  assert len(cohort)==len(set(cohort)) and not original_schools.intersection(cohort)
@@ -50,7 +63,7 @@ def ranges(nums):
 for r in rows:
  score_gates=[g for s,g in r['gates'].items() if 0<=int(s)<10]
  cp=r['copies'];home=None if not r['stage3_total'] else r['stage3_done']/r['stage3_total']
- copy=None if not cp or cp.get('local_share') is None else cp.get('local',0)/cp['lab_papers'] if cp['lab_papers'] else 0
+ copy=None if r.get('copy_inventory_status')=='stale' or not cp or cp.get('local_share') is None else cp.get('local',0)/cp['lab_papers'] if cp['lab_papers'] else 0
  components=dict(students=r['student_percent']/100,papers=r['paper_percent']/100,homes_websites=home,gates=sum(g['gate'] in ('pass','waived') for g in score_gates)/10,copies=copy)
  missing=[k for k,v in components.items() if v is None]
  if any(g['gate']=='error' for g in score_gates):missing.append('gate_errors')
@@ -78,7 +91,8 @@ for i,r in enumerate(rows,1):
  waived=[s for s,g in gs.items() if g['gate']=='waived']
  if waived:failing+='; waived: '+','.join(waived)
  table.append({'#':i,'School':r['label'],'Score':f"{r['completion_score']:.1f}"+('*' if r['score_provisional'] else ''),'PIs':r['pis'],'PIs w/ students':f"{r['student_percent']:.1f}%",'PIs w/ papers':f"{r['paper_percent']:.1f}%",'Lab homes & websites (PIs done)':f'{round(100*done/total)}% ({done}/{total})' if total else 'Error','Copies':f"{round(cp['local_share']*100)}%" if cp and cp.get('local_share') is not None else 'unmeasured','Live':'✅' if r['published'] else '—','Gates passed':passed,'Gates failing (open items)':failing})
- r['paper_code']=PC.progress(r['school'])
+ if r.get('copy_inventory_status')=='stale' and table[-1]['Copies']!='unmeasured':table[-1]['Copies']+=' (stale)'
+ r['paper_code']=code_progress(r['school'])
  table[-1].update(PC.cells(r['paper_code']))
 # Schools without a usable native package retain unknown denominators. Their
 # provisional score credits only gates actually passed, using the same weights.
@@ -100,7 +114,7 @@ if onboarding:
   r['unmeasured_components']=['students','papers','homes_websites','copies']
   r['score_components']=dict(students=None,papers=None,homes_websites=None,gates=gate_share,copies=None)
   table.append({'#':'—','School':r['label'],'Score':f"{r['completion_score']:.1f}*",'PIs':'—','PIs w/ students':'—','PIs w/ papers':'—','Lab homes & websites (PIs done)':'—','Copies':'—','Live':'—','Gates passed':passed,'Gates failing (open items)':'; '.join(value for value in [failed,unrun] if value) or '—'})
-  r['paper_code']=PC.progress(r['school'])
+  r['paper_code']=code_progress(r['school'])
   table[-1].update(PC.cells(r['paper_code']))
  x['onboarding']=onboarding
 # Expose source presence and historical completeness independently for every row.
@@ -124,7 +138,12 @@ lines=['| '+' | '.join(table[0])+' |','| '+' | '.join(['---']*len(table[0]))+' |
 (D/'table.txt').write_text('\n'.join(lines)+'\n')
 live_note=(f"Live means provisionally visible on {website['public_url']} (verified baseline `{website['publication']}`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json." if x.get('website_publication') else f"Live indicates formal research release inclusion in `{x['release']}`.")
 scope=x.get('refresh_scope') or {}
-if stage01_only:
+if partial_native:
+ measurement_note=(f"Partial native refresh {partial_native['at_utc']}: {', '.join(partial_native['schools'])}. "
+                   f"{partial_native['note']} Measurement code: `{partial_native['code_commit']}`. {live_note}")
+ if x.get('stage01_checkpoint'):
+  measurement_note+=f" The all-school Stage 0/1 checkpoint remains dated {x['stage01_checkpoint']['at_utc']}."
+elif stage01_only:
  checkpoint=x['stage01_checkpoint']
  measurement_note=(f"Stages 0 and 1 and historical roster coverage rechecked for all {len(scope['stage01_rechecked_schools'])} schools "
                    f"at {checkpoint['at_utc']}, using code `{checkpoint['code_commit']}`. "
@@ -157,14 +176,25 @@ if x.get('stage01_summary'):
             f"stage 1 {all_summary['stage1_pass']}/{all_summary['schools']}; {all_summary['incomplete_department_years']:,} incomplete department-years**. "
             "Historical totals include both open and partial years.",'']
 intro+=['Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).','']
-notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',('Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else 'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.']
+copy_note=('Copy observations retain their recorded inventories and dates; a stale inventory earns no current-copy score credit. ' if partial_native else
+           'Copy counts retain their individual measurement times; newly measured rows use a fresh native recount of the current unique-paper inventory. ' if scope.get('remeasured_schools') else
+           'Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. ')
+notes=['','Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.','','Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.','',copy_note+'Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.','','An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.']
 if onboarding:
  notes+=['','Onboarding schools with native packages are measured and ranked using the same formula. Their scores remain provisional while census review or a stable native build receipt is missing; counts refer to the current admitted package and can change as the census is resolved. Remaining schools are unranked; their provisional scores credit only verified gates. A dash in scientific coverage means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.']
  for note in onboarding.get('scientific_denominator_notes',[]):
   notes+=['',note]
+if partial_native:
+ notes+=['',partial_native['downstream_note']]
 (D/'table.md').write_text('\n'.join(intro+lines+notes)+'\n')
 validation=dict(rows=len(rows),ranked_by_current_score=True,prior_scores_and_ranks_unused=True,all_pis_counted=True,all_student_percentages_recounted=True,all_rows_stable_during_read=not any(r['inputs_changed_during_read'] for r in rows),package_student_count_disagreements=[r['school'] for r in rows if not r['pis_student_count_agrees']],provisional_scores={r['school']:{'score':r['completion_score'],'maximum':r['completion_score_max'],'unknown':r['unmeasured_components']} for r in rows if r['score_provisional']},gate_errors={r['school']:{s:g['error'] for s,g in r['gates'].items() if g['gate']=='error'} for r in rows if any(g['gate']=='error' for g in r['gates'].values())})
-if stage01_only:
+if partial_native:
+ validation.update(all_student_percentages_recounted=False,live_native_freshness_scope=sorted(refreshed_schools),
+                   newly_measured_schools=sorted(refreshed_schools),other_school_measurements_retained=True,
+                   copy_recounted_schools=[],stage11_observations_retained=True,
+                   stage01_checkpoint_retained=x.get('stage01_checkpoint'),
+                   measurement_note=partial_native['note']+' '+partial_native['downstream_note'])
+elif stage01_only:
  validation.update(all_student_percentages_recounted=False,live_native_freshness_scope=[],newly_measured_schools=[],
                    stage01_rechecked_schools=scope['stage01_rechecked_schools'],other_school_measurements_retained=True,
                    measurement_note='Only stages 0 and 1 and historical roster coverage were rechecked; scientific measurements retain their recorded observation times and source receipts.')
