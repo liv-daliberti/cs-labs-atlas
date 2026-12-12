@@ -1549,8 +1549,8 @@
   {
    "pi": "Michael P. Flynn",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T10:43:39+00:00",
    "checks": [
     {
@@ -1724,7 +1724,7 @@
    "students_page_status": "audited",
    "papers_page_status": "page_not_captured",
    "url": "http://web.eecs.umich.edu/~mpflynn/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://web.eecs.umich.edu/~mpflynn/people.html",
    "alumni_page": null,
    "pubs_page": "http://web.eecs.umich.edu/~mpflynn/publications.html",
@@ -1757,7 +1757,17 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "flynn research group university of michigan flynn research group home research p"
+   "verification_quote": "flynn research group university of michigan flynn research group home research p",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "1aac34a7d682a0920735ab68e7280c834c2d36947f2db044892c26526112a0af",
+    "source_url": "http://web.eecs.umich.edu/~mpflynn/",
+    "literal_title": "Flynn Research Group - University of Michigan",
+    "underlying_site_url": "http://web.eecs.umich.edu/~mpflynn/",
+    "why": "The selected personal URL remains a PI homepage under personal-path precedence, or the page is a personal profile without own member-page or lab-heading context. Actual lab names and external links remain preserved.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "James S. Freudenberg",
@@ -2217,8 +2227,8 @@
   {
    "pi": "Alfred O. Hero",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T10:44:28+00:00",
    "checks": [
     {
@@ -2342,7 +2352,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://web.archive.org/web/2025id_/https://hero.engin.umich.edu/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://herogroup.engin.umich.edu/hero-group/",
    "alumni_page": null,
    "pubs_page": null,
@@ -2376,7 +2386,17 @@
     "url": "https://web.archive.org/web/2025id_/https://hero.engin.umich.edu/",
     "rejected_url": null
    },
-   "verification_quote": "alfred hero home alfred o hero iii john h holland distinguished university professor of"
+   "verification_quote": "alfred hero home alfred o hero iii john h holland distinguished university professor of",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "b67582d3d636772bfbef1356c5df910a96f630b39ff01a73d701d98b89c9d502",
+    "source_url": "https://web.archive.org/web/2025id_/https://hero.engin.umich.edu/",
+    "literal_title": "Alfred Hero Home",
+    "underlying_site_url": "https://hero.engin.umich.edu/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Ian A. Hiskens",
@@ -4181,8 +4201,8 @@
   {
    "pi": "Necmiye Ozay",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-10-31T12:04:33+00:00",
    "checks": [
     {
@@ -4290,7 +4310,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://web.eecs.umich.edu/~necmiye/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://web.eecs.umich.edu:80/~necmiye/group.html",
    "alumni_page": null,
    "pubs_page": null,
@@ -4324,7 +4344,17 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "necmiye ozay necmiye ozay home publications research group teaching bio misc necmiye oza"
+   "verification_quote": "necmiye ozay necmiye ozay home publications research group teaching bio misc necmiye oza",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "536b201a37a63f773812377b93e66430bf77764d74dca659406324e1abc12d05",
+    "source_url": "http://web.eecs.umich.edu/~necmiye/",
+    "literal_title": "Necmiye Ozay",
+    "underlying_site_url": "http://web.eecs.umich.edu/~necmiye/",
+    "why": "The selected personal URL remains a PI homepage under personal-path precedence, or the page is a personal profile without own member-page or lab-heading context. Actual lab names and external links remain preserved.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Marios Papaefthymiou",
@@ -6191,8 +6221,8 @@
   {
    "pi": "David D. Wentzloff",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-10-31T12:10:37+00:00",
    "checks": [
     {
@@ -6275,7 +6305,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.eecs.umich.edu/~wentzlof/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://wics.engin.umich.edu/people/",
    "alumni_page": null,
    "pubs_page": null,
@@ -6307,7 +6337,17 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "david wentzloff david wentzloff assistant professor electrical engineering and compute"
+   "verification_quote": "david wentzloff david wentzloff assistant professor electrical engineering and compute",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "97ed589d5a7485883fec4d05b2848924143342c394cced34de50f29107be9378",
+    "source_url": "http://www.eecs.umich.edu/~wentzlof/",
+    "literal_title": "David Wentzloff",
+    "underlying_site_url": "http://www.eecs.umich.edu/~wentzlof/",
+    "why": "The selected personal URL remains a PI homepage under personal-path precedence, or the page is a personal profile without own member-page or lab-heading context. Actual lab names and external links remain preserved.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Zhengya Zhang",
@@ -6900,9 +6940,9 @@
   {
    "pi": "Eytan Adar",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
-   "audited_at": "2026-10-31T12:12:40+00:00",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
+   "audited_at": null,
    "checks": [
     {
      "source": "department_listing",
@@ -7113,6 +7153,16 @@
      "at": "2026-10-31T12:12:40+00:00",
      "result": "ok_wayback",
      "sha256": "1198b4af4a4649494bc67f396e2574c1a2928a18b0de583e28613095f6e74837"
+    },
+    {
+     "source": "department_listing_link",
+     "url": "http://www.cond.org/",
+     "on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
+     "at": "2026-10-31T11:53:23+00:00",
+     "source_sha256": "c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e",
+     "source_original": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/michigan-websites/c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e.raw",
+     "anchor": "Adar, Eytan",
+     "href": "http://www.cond.org/"
     }
    ],
    "places_checked": [
@@ -7126,39 +7176,77 @@
     "wayback_capture:ok_wayback",
     "wayback_cdx:3 captures"
    ],
-   "checked_at": "2026-10-31T12:12:40+00:00",
-   "students_page_status": "audited",
-   "papers_page_status": "no_pubs_page",
-   "url": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
-   "kind": "pi_homepage",
-   "people_page": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
+   "checked_at": "2026-12-11T19:01:22.754887+00:00",
+   "students_page_status": null,
+   "papers_page_status": null,
+   "url": "http://www.cond.org/",
+   "kind": "lab_site",
+   "people_page": "http://www.cond.org/",
    "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "school_profile_link",
-   "listed_on": "http://www.cond.org/",
-   "sha256": "1198b4af4a4649494bc67f396e2574c1a2928a18b0de583e28613095f6e74837",
+   "pubs_page": "http://www.cond.org/",
+   "found_via": "department_listing_link",
+   "listed_on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
+   "sha256": "55e816f48e968543383356ed2e78cd558fdd8c7b4120775137f1278b89d14268",
    "evidence": {
-    "url": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
-    "sha256": "1198b4af4a4649494bc67f396e2574c1a2928a18b0de583e28613095f6e74837",
-    "quote": "udents. If you’re a student and just want the… | by Eytan Adar | Aug, 2026 | Medium Sitemap Open in app Sign up Sign in Medi",
-    "capture_url": "https://web.archive.org/web/20260916003510id_/https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91"
+    "url": "http://www.cond.org/",
+    "sha256": "55e816f48e968543383356ed2e78cd558fdd8c7b4120775137f1278b89d14268",
+    "quote": "Eytan Adar Professor of Information and of Computer Science University of Michigan",
+    "observed": "2026-10-31"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
-     "at": "2026-10-31T12:11:30+00:00",
-     "result": "listed",
-     "anchor": "AI-Native PhD Students",
-     "on": "http://www.cond.org/"
+     "source": "department_listing_link",
+     "url": "http://www.cond.org/",
+     "on": "https://www.eecs.umich.edu/eecs/faculty/csefaculty.html",
+     "at": "2026-10-31T11:53:23+00:00",
+     "source_sha256": "c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e",
+     "source_original": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/michigan-websites/c3341d0b10b5d810236a65507cd3680ea24aa306e2b4bc7ccf06d44ebcf3982e.raw",
+     "anchor": "Adar, Eytan",
+     "href": "http://www.cond.org/"
     }
    ],
    "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "upstream_audit_reason": null,
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "phd students if you re a student and just want the by eytan adar aug 2026 medium sitemap open in app sign up sign in medium logo get app wri"
+   "verification_quote": "Eytan Adar Professor of Information and of Computer Science University of Michigan",
+   "verified_by": "hand_review",
+   "verification_reason": "Exact retained cond.org own homepage names Eytan Adar and University of Michigan and lists his actual students; retained CSE faculty listing explicitly links Adar, Eytan to this URL.",
+   "prior_website_selection": {
+    "url": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
+    "sha256": "1198b4af4a4649494bc67f396e2574c1a2928a18b0de583e28613095f6e74837",
+    "kind": "pi_homepage",
+    "reason": "Preserved authored Medium article and locator, incorrectly selected as homepage; no authorship or positive source evidence revoked.",
+    "former_active_metadata": {
+     "people_page": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
+     "pubs_page": null,
+     "listed_on": "http://www.cond.org/",
+     "evidence": {
+      "url": "https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91",
+      "sha256": "1198b4af4a4649494bc67f396e2574c1a2928a18b0de583e28613095f6e74837",
+      "quote": "udents. If you’re a student and just want the… | by Eytan Adar | Aug, 2026 | Medium Sitemap Open in app Sign up Sign in Medi",
+      "capture_url": "https://web.archive.org/web/20260916003510id_/https://eytanadar.medium.com/ai-native-phd-students-f9f6eebc1f91"
+     },
+     "verification_quote": "phd students if you re a student and just want the by eytan adar aug 2026 medium sitemap open in app sign up sign in medium logo get app wri",
+     "audited_at": "2026-10-31T12:12:40+00:00",
+     "checked_at": "2026-10-31T12:12:40+00:00",
+     "students_page_status": "audited",
+     "papers_page_status": "no_pubs_page",
+     "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers"
+    }
+   },
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "55e816f48e968543383356ed2e78cd558fdd8c7b4120775137f1278b89d14268",
+    "source_url": "http://www.cond.org/",
+    "literal_title": "Eytan Adar",
+    "member_evidence_used": true,
+    "why": "Select actual retained own homepage in place of a technical Medium article; actual Students/My students include section satisfies current nonpersonal-member criterion.",
+    "scope": "Exact selected-source correction; no change to PI, paper, student or role facts.",
+    "completeness_scope": "Actual inline Students and publications sections identified; their completeness is not audited here. Former article-based audit status remains solely in prior_website_selection."
+   }
   },
   {
    "pi": "Satinder Singh Baveja",
@@ -7741,8 +7829,8 @@
   {
    "pi": "Mosharaf Chowdhury",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-10-31T12:15:25+00:00",
    "checks": [
     {
@@ -7828,7 +7916,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.mosharaf.com/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://symbioticlab.org/people/",
    "alumni_page": null,
    "pubs_page": null,
@@ -7860,7 +7948,17 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "mosharaf chowdhury skip to content mosharaf chowdhury search primary menu home publicatio"
+   "verification_quote": "mosharaf chowdhury skip to content mosharaf chowdhury search primary menu home publicatio",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "3a3c5264309cc2343449ae225aee7f8b55e1bfe8bd82afabfcd372016255995a",
+    "source_url": "http://www.mosharaf.com/",
+    "literal_title": "Mosharaf Chowdhury",
+    "underlying_site_url": "http://www.mosharaf.com/",
+    "why": "The selected personal URL remains a PI homepage under personal-path precedence, or the page is a personal profile without own member-page or lab-heading context. Actual lab names and external links remain preserved.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Kevyn Collins-Thompson",
@@ -8420,8 +8518,8 @@
   {
    "pi": "Tawanna Ruth Dillahunt",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:17:42+00:00",
    "checks": [
     {
@@ -8556,7 +8654,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://www.socialinnovations.us",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://socialinnovations.us/#team",
    "alumni_page": null,
    "pubs_page": "https://socialinnovations.us/#about",
@@ -8583,7 +8681,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "mentado l winton h katzman j l berry s rowe z sanders k and dillahunt t r in acm cscw companion 26 keywords paper keywords endif pdf confron"
+   "verification_quote": "mentado l winton h katzman j l berry s rowe z sanders k and dillahunt t r in acm cscw companion 26 keywords paper keywords endif pdf confron",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "deb427fffb2ad5291ff2caca0c1aacd5a9615aeed26608b1da4edb42c6682fb4",
+    "source_url": "https://www.socialinnovations.us",
+    "literal_title": "Social Innovations",
+    "underlying_site_url": "https://www.socialinnovations.us",
+    "why": "Actual Social Innovations Group introduction and Core member roster name her Principal Investigator/Team Lead; not a paper title.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Our Amazing Team"
+   }
   },
   {
    "pi": "Ronald Dreslinski",
@@ -12170,8 +12279,8 @@
   {
    "pi": "Emily Mower Provost",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-02T10:59:39+00:00",
    "checks": [
     {
@@ -12304,7 +12413,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.eecs.umich.edu/~emilykmp",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://web.eecs.umich.edu:80/~emilykmp/people.html",
    "alumni_page": null,
    "pubs_page": null,
@@ -12336,7 +12445,17 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "emily mower provost s research page emily mower provost assistant professor university of mi"
+   "verification_quote": "emily mower provost s research page emily mower provost assistant professor university of mi",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "f28a91280aa672ad82903f19b154365432342c4904caf16cc2bc5bfc757a3814",
+    "source_url": "http://www.eecs.umich.edu/~emilykmp",
+    "literal_title": "Emily Mower Provost's Research Page",
+    "underlying_site_url": "http://www.eecs.umich.edu/~emilykmp",
+    "why": "The selected personal URL remains a PI homepage under personal-path precedence, or the page is a personal profile without own member-page or lab-heading context. Actual lab names and external links remain preserved.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Barzan Mozafari",
@@ -14090,8 +14209,8 @@
   {
    "pi": "Daniel Romero",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:00:31+00:00",
    "checks": [
     {
@@ -14162,7 +14281,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.dromero.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "a37c0b8186e1f6e5cb39f30c9c34d4f116e50926c70dc7510db80247f31d8551",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -14189,7 +14308,18 @@
     "url": "https://www.dromero.org/",
     "rejected_url": null
    },
-   "verification_quote": "daniel m romero university of michigan skip to main content daniel m romero about publica"
+   "verification_quote": "daniel m romero university of michigan skip to main content daniel m romero about publica",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "a37c0b8186e1f6e5cb39f30c9c34d4f116e50926c70dc7510db80247f31d8551",
+    "source_url": "https://www.dromero.org/",
+    "literal_title": "Daniel M. Romero — University of Michigan",
+    "underlying_site_url": "https://www.dromero.org/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Grant Schoenebeck",
@@ -15929,8 +16059,8 @@
   {
    "pi": "Jieping Ye",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:01:00+00:00",
    "checks": [
     {
@@ -15991,7 +16121,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "http://www.yelabs.net/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "7d380c01a87f751f25f793e1996732936ebf8225eba3484b5021408226b97209",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -16018,7 +16148,18 @@
     "url": "http://www.yelabs.net/",
     "rejected_url": null
    },
-   "verification_quote": "jieping ye ph d jieping ye ph d search primary menu skip to content home news service pu"
+   "verification_quote": "jieping ye ph d jieping ye ph d search primary menu skip to content home news service pu",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "7d380c01a87f751f25f793e1996732936ebf8225eba3484b5021408226b97209",
+    "source_url": "http://www.yelabs.net/",
+    "literal_title": "Jieping Ye, Ph.D.",
+    "underlying_site_url": "http://www.yelabs.net/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Shuheng Zhou",
@@ -16934,8 +17075,8 @@
   {
    "pi": "Ceren Budak",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:41:55+00:00",
    "checks": [
     {
@@ -17032,7 +17173,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://cbudak.com/index.html",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://cbudak.com/index.html",
    "alumni_page": null,
    "pubs_page": null,
@@ -17064,7 +17205,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ceren budak ceren budak home publications research teaching cv ceren budak associate p"
+   "verification_quote": "ceren budak ceren budak home publications research teaching cv ceren budak associate p",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "066e569dff69fd953ebd5254cc06af10bc11d7eb9e21e8d78f79931a6674fcc6",
+    "source_url": "http://cbudak.com/index.html",
+    "literal_title": "Ceren Budak",
+    "underlying_site_url": "http://cbudak.com/index.html",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Matthew Kay",
@@ -18598,8 +18750,8 @@
   {
    "pi": "Jean-Baptiste Jeannin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:44:38+00:00",
    "checks": [
     {
@@ -18675,7 +18827,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://jeannin.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://jeannin.github.io/",
    "alumni_page": null,
    "pubs_page": null,
@@ -18708,13 +18860,24 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jean baptiste jeannin jean baptiste jeannin associate professor department of aerospace engine"
+   "verification_quote": "jean baptiste jeannin jean baptiste jeannin associate professor department of aerospace engine",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "83f0f4f020ad4b636a88f35962ab435657ea23188cf23c1735bc54cf91a62fb5",
+    "source_url": "https://jeannin.github.io/",
+    "literal_title": "Jean-Baptiste Jeannin",
+    "underlying_site_url": "https://jeannin.github.io/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Nikola Banovic",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:44:49+00:00",
    "checks": [
     {
@@ -18849,7 +19012,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.nikolabanovic.net/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://www.nikolabanovic.net/",
    "alumni_page": null,
    "pubs_page": "https://www.nikolabanovic.net/#Research",
@@ -18881,7 +19044,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "nikola banovic associate professor u m computer science engineering skip to main conten"
+   "verification_quote": "nikola banovic associate professor u m computer science engineering skip to main conten",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "3d0604dbd7ef351a04ec4b6013c575d3196d3953b695b2d62e3c58040c56626a",
+    "source_url": "http://www.nikolabanovic.net/",
+    "literal_title": "Nikola Banovic — Associate Professor, U-M Computer Science & Engineering",
+    "underlying_site_url": "http://www.nikolabanovic.net/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "David Fouhey",
@@ -19259,8 +19433,8 @@
   {
    "pi": "Eric Gilbert",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:45:57+00:00",
    "checks": [
     {
@@ -19334,7 +19508,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://eegilbert.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://eegilbert.org/students/",
    "alumni_page": null,
    "pubs_page": null,
@@ -19368,7 +19542,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "eric gilbert eric gilbert professor school of information university of michigan bio "
+   "verification_quote": "eric gilbert eric gilbert professor school of information university of michigan bio ",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "9852b6348d1516e6c5ab94727bade644b58a3820be83a4bea210be41c8758deb",
+    "source_url": "http://eegilbert.org/",
+    "literal_title": "Eric Gilbert",
+    "underlying_site_url": "http://eegilbert.org/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "David Jurgens",
@@ -19667,8 +19852,8 @@
   {
    "pi": "Joshua Welch",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:04:19+00:00",
    "checks": [
     {
@@ -19752,7 +19937,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://welch-lab.github.io/team/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://welch-lab.github.io/team/",
    "alumni_page": null,
    "pubs_page": null,
@@ -19790,7 +19975,17 @@
     "url": "https://welch-lab.github.io/team/",
     "rejected_url": null
    },
-   "verification_quote": "welch lab team welch lab the university of michigan home team publications resea"
+   "verification_quote": "welch lab team welch lab the university of michigan home team publications resea",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "c72f4cb897cf6804100cbfa0a450dc7915452bbf2b1e44a051357232273abb23",
+    "source_url": "https://welch-lab.github.io/team/",
+    "literal_title": "Welch Lab - Team",
+    "underlying_site_url": "https://welch-lab.github.io/team/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Justin Johnson",
@@ -20912,8 +21107,8 @@
   {
    "pi": "Jie Liu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:05:34+00:00",
    "checks": [
     {
@@ -20965,7 +21160,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://jieliu6.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "5ba18bd81ecd657e491cfc15f1b7861f9776972bd7446734c852e541d2949936",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -20992,7 +21187,17 @@
     "url": "https://jieliu6.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "liu lab search liu lab liu lab home news projects publications people contact ji"
+   "verification_quote": "liu lab search liu lab liu lab home news projects publications people contact ji",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "5ba18bd81ecd657e491cfc15f1b7861f9776972bd7446734c852e541d2949936",
+    "source_url": "https://jieliu6.github.io/",
+    "literal_title": "Liu Lab",
+    "underlying_site_url": "https://jieliu6.github.io/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Cyrus Omar",
@@ -21860,8 +22065,8 @@
   {
    "pi": "Greg Bodwin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:09:01+00:00",
    "checks": [
     {
@@ -21954,7 +22159,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://web.archive.org/web/2025id_/https://bodwin.engin.umich.edu/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://bodwin.engin.umich.edu/",
    "alumni_page": null,
    "pubs_page": null,
@@ -21988,13 +22193,23 @@
     "url": "https://web.archive.org/web/2025id_/https://bodwin.engin.umich.edu/",
     "rejected_url": null
    },
-   "verification_quote": "greg bodwin research home for greg bodwin research skip to content search publication"
+   "verification_quote": "greg bodwin research home for greg bodwin research skip to content search publication",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "34a320c33630623f7ecc00c61484fd51cfaa2453a038ecf77ad33125736ed768",
+    "source_url": "https://web.archive.org/web/2025id_/https://bodwin.engin.umich.edu/",
+    "literal_title": "Greg Bodwin Research – Home for Greg Bodwin Research",
+    "underlying_site_url": "https://bodwin.engin.umich.edu/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Paramveer Dhillon",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:09:02+00:00",
    "checks": [
     {
@@ -22076,7 +22291,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.pdhillon.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://pdhillon.com/#students",
    "alumni_page": null,
    "pubs_page": "http://pdhillon.com/#selectpubs",
@@ -22108,7 +22323,19 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "paramveer dhillon paramveer dhillon associate professor school of information computer sci"
+   "verification_quote": "paramveer dhillon paramveer dhillon associate professor school of information computer sci",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "08f73f32d077c9284709150c8aec4de90c1299645b8f52f2e00619995fd7bc15",
+    "source_url": "http://www.pdhillon.com/",
+    "literal_title": "Paramveer Dhillon",
+    "underlying_site_url": "http://www.pdhillon.com/",
+    "why": "Own Research Group section explicitly lists current PhD students and former students.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Research Group",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Paul Grubbs",
@@ -22199,8 +22426,8 @@
   {
    "pi": "Anhong Guo",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:49:11+00:00",
    "checks": [
     {
@@ -22282,7 +22509,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://guoanhong.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://guoanhong.com/",
    "alumni_page": null,
    "pubs_page": null,
@@ -22315,7 +22542,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "anhong guo anhong guo my research develops personal assistive technology a new class of"
+   "verification_quote": "anhong guo anhong guo my research develops personal assistive technology a new class of",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "d9f80c8ab46a1282b19b4f6148b1d28c025430f147fca123143b9f08e34081f8",
+    "source_url": "https://guoanhong.com/",
+    "literal_title": "Anhong Guo",
+    "underlying_site_url": "https://guoanhong.com/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Vineet Kamat",
@@ -22910,8 +23148,8 @@
   {
    "pi": "Max New",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:49:33+00:00",
    "checks": [
     {
@@ -22977,7 +23215,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://maxsnew.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://maxsnew.com/",
    "alumni_page": null,
    "pubs_page": null,
@@ -23010,7 +23248,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "max s new max s new teaching cv publications blog misc mastodon address room 4628 bob "
+   "verification_quote": "max s new max s new teaching cv publications blog misc mastodon address room 4628 bob ",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "e7a0cacd5bc06945e79ec57e102e5f3db7c833e8d7d8c0b3358a41a8d360c996",
+    "source_url": "http://maxsnew.com/",
+    "literal_title": "Max S. New",
+    "underlying_site_url": "http://maxsnew.com/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Pei Zhang",
@@ -23381,8 +23630,8 @@
   {
    "pi": "Benjamin Fish",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:10:15+00:00",
    "checks": [
     {
@@ -23435,7 +23684,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "http://ben.fish/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "1270ddbe74f9fa3a1229fe46133405e95e410762bc84378e43606c01a3c7c3ff",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -23462,13 +23711,24 @@
     "url": "http://ben.fish/",
     "rejected_url": null
    },
-   "verification_quote": "benjamin fish benjamin fish home papers email dropdown action another action something el"
+   "verification_quote": "benjamin fish benjamin fish home papers email dropdown action another action something el",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "1270ddbe74f9fa3a1229fe46133405e95e410762bc84378e43606c01a3c7c3ff",
+    "source_url": "http://ben.fish/",
+    "literal_title": "Benjamin Fish",
+    "underlying_site_url": "http://ben.fish/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Wei Hu",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:50:17+00:00",
    "checks": [
     {
@@ -23533,7 +23793,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://weihu.me/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://weihu.me/",
    "alumni_page": null,
    "pubs_page": null,
@@ -23566,13 +23826,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "wei hu wei hu wei hu email vvh at umich dot edu google scholar twitter linkedin abou"
+   "verification_quote": "wei hu wei hu wei hu email vvh at umich dot edu google scholar twitter linkedin abou",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "40a21278dc9b15d421bee7dcc78340eed8b44eb75761e9bf18ebe75f97fdee95",
+    "source_url": "https://weihu.me/",
+    "literal_title": "Wei Hu",
+    "underlying_site_url": "https://weihu.me/",
+    "why": "Own Group atUMich explicitly lists current and past lab members; current on-leave status remains unchanged.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Group at UMich",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Maggie Makar",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:10:20+00:00",
    "checks": [
     {
@@ -23662,7 +23934,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://mymakar.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://mymakar.github.io/students.html",
    "alumni_page": null,
    "pubs_page": null,
@@ -23701,7 +23973,18 @@
     "url": "https://mymakar.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "maggie makar home publications how to join students teaching 6 s897 mit ml whirlwind mi"
+   "verification_quote": "maggie makar home publications how to join students teaching 6 s897 mit ml whirlwind mi",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "7c1b9b21074e382ba6c04472ee28a5dd162f1abb26a696995472e70d515967fa",
+    "source_url": "https://mymakar.github.io/",
+    "literal_title": "Maggie Makar",
+    "underlying_site_url": "https://mymakar.github.io/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Elizabeth Bondi-Kelly",
@@ -25003,8 +25286,8 @@
   {
    "pi": "Todd Hollon",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:11:38+00:00",
    "checks": [
     {
@@ -25084,7 +25367,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://mlins.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://mlins.org/students/",
    "alumni_page": null,
    "pubs_page": "https://mlins.org/publications/",
@@ -25111,7 +25394,19 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "todd hollon university of michigan todd hollon associate professor neurosurgery compu"
+   "verification_quote": "todd hollon university of michigan todd hollon associate professor neurosurgery compu",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "eee230fc0f3ceaacdfc4d175ce1fb07d204dadf5d892a95e14805da99d346418",
+    "source_url": "https://mlins.org/",
+    "literal_title": "Todd Hollon | University of Michigan",
+    "underlying_site_url": "https://mlins.org/",
+    "why": "Actual MLiNS Lab statement identifies PI and literal own /students/ member page.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Photos and Bios of MLiNS Team",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Jeong Joon Park",
@@ -26245,8 +26540,8 @@
   {
    "pi": "Dallas Card",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:11:55+00:00",
    "checks": [
     {
@@ -26301,7 +26596,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://dallascard.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "22d51a5ceb0c7a827f72f6065f7bd13e8eeb38f01ae994a1138f5ca8be1e2b68",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -26328,13 +26623,24 @@
     "url": "https://dallascard.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "dallas card dallas card email dalc umich edu office leinweber 5474 office north quad 34"
+   "verification_quote": "dallas card dallas card email dalc umich edu office leinweber 5474 office north quad 34",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "22d51a5ceb0c7a827f72f6065f7bd13e8eeb38f01ae994a1138f5ca8be1e2b68",
+    "source_url": "https://dallascard.github.io/",
+    "literal_title": "Dallas Card",
+    "underlying_site_url": "https://dallascard.github.io/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Amrita Roy Chowdhury",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:11:56+00:00",
    "checks": [
     {
@@ -26419,7 +26725,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://sites.google.com/wisc.edu/amrita-roy-chowdhury/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -26446,7 +26752,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "amrita roy chowdhury search this site embedded files skip to main content skip to navigatio"
+   "verification_quote": "amrita roy chowdhury search this site embedded files skip to main content skip to navigatio",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "1918bacd47fa5d284ee8dc3af0b0f8d4903a1c930e6a8d154ec324e69fb51b3d",
+    "source_url": "https://sites.google.com/wisc.edu/amrita-roy-chowdhury/",
+    "literal_title": "Amrita Roy Chowdhury",
+    "underlying_site_url": "https://sites.google.com/wisc.edu/amrita-roy-chowdhury/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Muhammad Shahbaz",
@@ -26567,8 +26884,8 @@
   {
    "pi": "Ke Sun",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:11:58+00:00",
    "checks": [
     {
@@ -26654,7 +26971,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://samsonsjarkal.github.io/KeSun/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://samsonsjarkal.github.io/KeSun/students.html",
    "alumni_page": null,
    "pubs_page": "https://samsonsjarkal.github.io/KeSun/publication.html",
@@ -26681,7 +26998,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ke sun s homepage toggle navigation ke sun home ami lab research publication studen"
+   "verification_quote": "ke sun s homepage toggle navigation ke sun home ami lab research publication studen",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "4b0bc52026b01a87f735f5e321d9cce29cdea4c9684ab21080f1717555207b53",
+    "source_url": "https://samsonsjarkal.github.io/KeSun/",
+    "literal_title": "Ke Sun's homepage",
+    "underlying_site_url": "https://samsonsjarkal.github.io/KeSun/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Yang Zhang",
@@ -27181,8 +27509,8 @@
   {
    "pi": "Hao-Wen (Herman) Dong",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:12:08+00:00",
    "checks": [
     {
@@ -27259,7 +27587,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://hermandong.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://hermandong.com/",
    "alumni_page": null,
    "pubs_page": "https://hermandong.com/publications",
@@ -27294,13 +27622,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "hao wen dong homepage hao wen herman dong assistant professor performing arts technology"
+   "verification_quote": "hao wen dong homepage hao wen herman dong assistant professor performing arts technology",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "2fe6b05ed339788009df94ef74df63be5f4f5fb6750de493b57870b34cd589d1",
+    "source_url": "https://hermandong.com/",
+    "literal_title": "Hao-Wen Dong | Homepage",
+    "underlying_site_url": "https://hermandong.com/",
+    "why": "Actual current Team/Graduate Students/Alumni section; historical internship team names are not the classification basis.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Team",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Q. Vera Liao",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:12:11+00:00",
    "checks": [
     {
@@ -27369,7 +27709,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://qveraliao.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://qveraliao.com/",
    "alumni_page": null,
    "pubs_page": "https://qveraliao.com/#publication",
@@ -27396,7 +27736,19 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "q vera liao q vera liao toggle navigation home about publications outreach mentoring hc"
+   "verification_quote": "q vera liao q vera liao toggle navigation home about publications outreach mentoring hc",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "752eea80bfcae2d78965f14f35c50e68c5b0f3a732d3d5b9bd64507d0045eb6f",
+    "source_url": "https://qveraliao.com/",
+    "literal_title": "Q. Vera Liao",
+    "underlying_site_url": "https://qveraliao.com/",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team. The coming-soon standalone-lab qualification is retained: this classifies the existing roster-bearing selected page, not a claim a new standalone lab website has launched.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true,
+    "source_qualification": "Current PhD Students and Postdoc (lab website coming soon!)"
+   }
   },
   {
    "pi": "Jiayu Zhou",
@@ -28564,8 +28916,8 @@
   {
    "pi": "Asaf Cohen",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T12:54:24+00:00",
    "checks": [
     {
@@ -28640,7 +28992,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://sites.google.com/site/asafcohentau/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sites.google.com/site/asafcohentau/ph-d-students",
    "alumni_page": null,
    "pubs_page": null,
@@ -28667,7 +29019,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "asaf cohen search this site embedded files skip to main content skip to navigation as"
+   "verification_quote": "asaf cohen search this site embedded files skip to main content skip to navigation as",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "4dc1aa9aa9fba7c9c64ffd260bde38eb6ce334f85e207d9ecb3c596cb522d9f2",
+    "source_url": "https://sites.google.com/site/asafcohentau/",
+    "literal_title": "Asaf Cohen",
+    "underlying_site_url": "https://sites.google.com/site/asafcohentau/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Ben Green",
@@ -29033,8 +29396,8 @@
   {
    "pi": "Carol C. Menassa",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:12:33+00:00",
    "checks": [
     {
@@ -29115,7 +29478,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/a/umich.edu/sicislab/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "515d4aa8344344c2bb446b5ed93c8e890ec875758fa78510d796785101840bf3",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -29142,7 +29505,18 @@
     "url": "https://sites.google.com/a/umich.edu/sicislab/",
     "rejected_url": null
    },
-   "verification_quote": "nitiative to learn more vist our website here may 2026 prof menassa r eceives robert i carr collegiate professorship more information can be"
+   "verification_quote": "nitiative to learn more vist our website here may 2026 prof menassa r eceives robert i carr collegiate professorship more information can be",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "515d4aa8344344c2bb446b5ed93c8e890ec875758fa78510d796785101840bf3",
+    "source_url": "https://sites.google.com/a/umich.edu/sicislab/",
+    "literal_title": "Home",
+    "underlying_site_url": "https://sites.google.com/a/umich.edu/sicislab/",
+    "why": "Selected sicislab site has actual separate own People and Alumni pages; literal /a/umich.edu/sicislab/people and /alumni links.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Charles P. Friedman",
@@ -30213,8 +30587,8 @@
   {
    "pi": "Elliott J. Rouse",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T13:01:26+00:00",
    "checks": [
     {
@@ -30341,7 +30715,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.elliottjrouse.com",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -30368,13 +30742,24 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "elliott rouse personal website ejr personal website profile elliott j rouse elliott j ro"
+   "verification_quote": "elliott rouse personal website ejr personal website profile elliott j rouse elliott j ro",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "1cc7f9df2ac45783d35bd8dacfc96ca16a70526bf5f2da2e2f3ed9e270d7ada9",
+    "source_url": "http://www.elliottjrouse.com",
+    "literal_title": "Elliott Rouse | Personal Website",
+    "underlying_site_url": "http://www.elliottjrouse.com",
+    "why": "Actual named research-work heading identifies own Neurobionics Lab, with descriptive group context; no personal-path URL exception.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "literal_heading": "Neurobionics Lab"
+   }
   },
   {
    "pi": "Erhan Bayraktar",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T13:03:26+00:00",
    "checks": [
     {
@@ -30650,7 +31035,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.lsa.umich.edu/erhan/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://sites.lsa.umich.edu/erhan/phd-students/",
    "alumni_page": null,
    "pubs_page": "https://sites.lsa.umich.edu/erhan/publications/",
@@ -30678,7 +31063,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "erhan bayraktar susan m smith professor of mathematics skip to content erhan bayraktar"
+   "verification_quote": "erhan bayraktar susan m smith professor of mathematics skip to content erhan bayraktar",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "3dacc495a88e43de4a7b389e58d33a572cdd9dfedf0caa86519fca2aae385316",
+    "source_url": "https://sites.lsa.umich.edu/erhan/",
+    "literal_title": "Erhan Bayraktar – Susan M. Smith Professor of Mathematics",
+    "underlying_site_url": "https://sites.lsa.umich.edu/erhan/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Gary M. Olson",
@@ -32022,8 +32418,8 @@
   {
    "pi": "Lionel P. Robert Jr.",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:13:30+00:00",
    "checks": [
     {
@@ -32307,7 +32703,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://sites.google.com/umich.edu/lionelrobert/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://mavric.si.umich.edu/team",
    "alumni_page": "https://mavric.si.umich.edu/alumni",
    "pubs_page": "https://mavric.si.umich.edu/publications",
@@ -32346,7 +32742,18 @@
     "url": "https://sites.google.com/umich.edu/lionelrobert/",
     "rejected_url": null
    },
-   "verification_quote": "ular press articles workshops announcements lionel p robert jr professor of information and robotics school of information co llege of engin"
+   "verification_quote": "ular press articles workshops announcements lionel p robert jr professor of information and robotics school of information co llege of engin",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "320b74fe0421191908936e7e6f83d539e76ea1f4e6d3e008909336e0fcc3d49e",
+    "source_url": "https://sites.google.com/umich.edu/lionelrobert/",
+    "literal_title": "Home",
+    "underlying_site_url": "https://sites.google.com/umich.edu/lionelrobert/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Mark S. Daskin",
@@ -32638,8 +33045,8 @@
   {
    "pi": "Oliver L. Haimson",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T13:10:19+00:00",
    "checks": [
     {
@@ -32765,7 +33172,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://oliverhaimson.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://hcil.umd.edu/bbl-speaker-series/",
    "alumni_page": null,
    "pubs_page": null,
@@ -32792,7 +33199,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": " analytics com analytics js ga ga create g 924zes11cc oliverhaimson com ga send pageview oliver l haimson ph d oliver l haimson ph d associa"
+   "verification_quote": " analytics com analytics js ga ga create g 924zes11cc oliverhaimson com ga send pageview oliver l haimson ph d oliver l haimson ph d associa",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "0685f6f55e38821e5a1032833864c8d829b995187fec1224ef7028097a7c7162",
+    "source_url": "http://oliverhaimson.com/",
+    "literal_title": "Oliver L. Haimson, Ph.D.",
+    "underlying_site_url": "http://oliverhaimson.com/",
+    "why": "Actual own research team link team.html and own research-group news context, not external conference Group links.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Patrícia Alves-Oliveira",
@@ -33314,8 +33732,8 @@
   {
    "pi": "Ramanarayan Vasudevan",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:14:15+00:00",
    "checks": [
     {
@@ -33508,7 +33926,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.roahmlab.com/current-1",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "http://www.roahmlab.com/current-1",
    "alumni_page": "http://www.roahmlab.com/alumni-1",
    "pubs_page": "http://www.roahmlab.com/publications",
@@ -33546,7 +33964,17 @@
     "url": "http://www.roahmlab.com/current-1",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "unverified_reason": "stored page does not carry the PI full name (surname present)",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "88ddf3c85d1e9e6ede57955a0ca9ea84201ce227f093a2521d00304fe9def51a",
+    "source_url": "http://www.roahmlab.com/current-1",
+    "literal_title": "Current Lab Members — Roahm Lab",
+    "underlying_site_url": "http://www.roahmlab.com/current-1",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Sarita Yardi Schoenebeck",
@@ -33724,8 +34152,8 @@
   {
    "pi": "Silvia Lindtner",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-10-31T13:14:39+00:00",
    "checks": [
     {
@@ -33918,7 +34346,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "http://www.silvialindtner.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://www.silvialindtner.com/students",
    "alumni_page": null,
    "pubs_page": null,
@@ -33950,7 +34378,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "silvia m lindtner books articles students contact menu silvia m lindtner street address c"
+   "verification_quote": "silvia m lindtner books articles students contact menu silvia m lindtner street address c",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "62340cdb1d6735758d2d4f97492a0c62b49e4b4615dfe202828ff54e48642f75",
+    "source_url": "http://www.silvialindtner.com/",
+    "literal_title": "Silvia M. Lindtner",
+    "underlying_site_url": "http://www.silvialindtner.com/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Tiffany C. Veinot",
@@ -38880,8 +39319,8 @@
   {
    "pi": "Talia Y. Moore",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:44+00:00",
    "checks": [
     {
@@ -39000,7 +39439,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.embirlab.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "825e23e3497e6a004e07e61b566a785c2e0a0e9836e74c4769f56c3e9833f34e",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -39027,7 +39466,17 @@
     "url": "https://www.embirlab.com/",
     "rejected_url": null
    },
-   "verification_quote": "ion and motion of biology and robotics team members talia y moore robotics assistant professor mechanical engineering assistant professor af"
+   "verification_quote": "ion and motion of biology and robotics team members talia y moore robotics assistant professor mechanical engineering assistant professor af",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "825e23e3497e6a004e07e61b566a785c2e0a0e9836e74c4769f56c3e9833f34e",
+    "source_url": "https://www.embirlab.com/",
+    "literal_title": "Team — EMBiR Lab",
+    "underlying_site_url": "https://www.embirlab.com/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "James W. Cutler",
@@ -39928,8 +40377,8 @@
   {
    "pi": "Andrea K. Thomer",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -39981,7 +40430,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.akthomer.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "063fb2e2140ca412a5f687e622c72fc6c8f0dbb52c9b7fce4e0f6e1179f733b8",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -40008,7 +40457,18 @@
     "url": "https://www.akthomer.com/",
     "rejected_url": null
    },
-   "verification_quote": "andrea k thomer phd search this site embedded files skip to main content skip to navigati"
+   "verification_quote": "andrea k thomer phd search this site embedded files skip to main content skip to navigati",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "063fb2e2140ca412a5f687e622c72fc6c8f0dbb52c9b7fce4e0f6e1179f733b8",
+    "source_url": "https://www.akthomer.com/",
+    "literal_title": "Andrea K. Thomer, PhD",
+    "underlying_site_url": "https://www.akthomer.com/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Andreas Blass",
@@ -40190,8 +40650,8 @@
   {
    "pi": "Branko Kerkez",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -40243,7 +40703,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.digitalwaterlab.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "9f997e505bee0049b83083c4024938ed4568384299cea18ff56bb5e4c0034b5e",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -40270,7 +40730,17 @@
     "url": "https://www.digitalwaterlab.org/",
     "rejected_url": null
    },
-   "verification_quote": "rmwater projects nov 18 2024 nov 18 2024 aug 27 2024 branko kerkez appointed to national academies water science and technology board aug 27"
+   "verification_quote": "rmwater projects nov 18 2024 nov 18 2024 aug 27 2024 branko kerkez appointed to national academies water science and technology board aug 27",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "9f997e505bee0049b83083c4024938ed4568384299cea18ff56bb5e4c0034b5e",
+    "source_url": "https://www.digitalwaterlab.org/",
+    "literal_title": "Digital Water Lab @ U-M",
+    "underlying_site_url": "https://www.digitalwaterlab.org/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Brian E. Weeks",
@@ -40915,8 +41385,8 @@
   {
    "pi": "Cong Ma",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:57+00:00",
    "checks": [
     {
@@ -40977,7 +41447,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/congmalab/home",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "0aa2eccc567e61f56a1ee09d42c68b59db6bdf4ededba1703ee57ba758a10e72",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -41004,7 +41474,17 @@
     "url": "https://sites.google.com/view/congmalab/home",
     "rejected_url": null
    },
-   "verification_quote": "cong ma lab umich search this site skip to main content skip to navigation cong ma la"
+   "verification_quote": "cong ma lab umich search this site skip to main content skip to navigation cong ma la",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "0aa2eccc567e61f56a1ee09d42c68b59db6bdf4ededba1703ee57ba758a10e72",
+    "source_url": "https://sites.google.com/view/congmalab/home",
+    "literal_title": "Cong Ma Lab @ UMich",
+    "underlying_site_url": "https://sites.google.com/view/congmalab/home",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Cong Shi",
@@ -41100,8 +41580,8 @@
   {
    "pi": "Daniel Bruder",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:52+00:00",
    "checks": [
     {
@@ -41182,7 +41662,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "http://www.freelaboratory.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "073e44de7da80e52e56a17290d2d9de2425017219f23e8952f533a3d28a7f5d9",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -41209,7 +41689,17 @@
     "url": "http://www.freelaboratory.org/",
     "rejected_url": null
    },
-   "verification_quote": "arch publications videos code join contact professor daniel bruder assistant professor mechanical engineering bruderd umich edu phd students"
+   "verification_quote": "arch publications videos code join contact professor daniel bruder assistant professor mechanical engineering bruderd umich edu phd students",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "073e44de7da80e52e56a17290d2d9de2425017219f23e8952f533a3d28a7f5d9",
+    "source_url": "http://www.freelaboratory.org/",
+    "literal_title": "People · FREE Lab",
+    "underlying_site_url": "http://www.freelaboratory.org/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Daniel G. Brown",
@@ -41299,8 +41789,8 @@
   {
    "pi": "Dawen Cai",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -41352,7 +41842,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.cai-lab.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "45db5edf089762fc35af0fd3183a3f22d8d7c21746b4651969b15316de41d4ce",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -41379,7 +41869,17 @@
     "url": "https://www.cai-lab.org/",
     "rejected_url": null
    },
-   "verification_quote": "cai lab search this site embedded files skip to main content skip to navigation "
+   "verification_quote": "cai lab search this site embedded files skip to main content skip to navigation ",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "45db5edf089762fc35af0fd3183a3f22d8d7c21746b4651969b15316de41d4ce",
+    "source_url": "https://www.cai-lab.org/",
+    "literal_title": "Cai Lab",
+    "underlying_site_url": "https://www.cai-lab.org/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Di (Andrew) Wu",
@@ -42336,8 +42836,8 @@
   {
    "pi": "Ibrahim Ekren",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:52+00:00",
    "checks": [
     {
@@ -42399,7 +42899,7 @@
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/site/ibrahimekren",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "d942c3ec9a9a9eb99aa32e99e10cefd5c1afee244f2220b5a6c44403b99e88e2",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -42426,13 +42926,24 @@
     "url": "https://sites.google.com/site/ibrahimekren",
     "rejected_url": null
    },
-   "verification_quote": "edded files skip to main content skip to navigation ibrahim ekren associate professor of ma thematics university of michigan department of m"
+   "verification_quote": "edded files skip to main content skip to navigation ibrahim ekren associate professor of ma thematics university of michigan department of m",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "d942c3ec9a9a9eb99aa32e99e10cefd5c1afee244f2220b5a6c44403b99e88e2",
+    "source_url": "https://sites.google.com/site/ibrahimekren",
+    "literal_title": "Home",
+    "underlying_site_url": "https://sites.google.com/site/ibrahimekren",
+    "why": "Actual own student/postdoc/advising roster in the retained selected page; not prospective recruitment or an unrelated publication/internship team.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Ilya Kolmanovsky",
    "status": "found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:01+00:00",
    "checks": [
     {
@@ -42537,7 +43048,7 @@
     "pubs_page": null
    },
    "url": "https://sites.google.com/a/umich.edu/kolmanovsky/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "found_via": "school_profile_link",
    "listed_on": "http://www.engin.umich.edu:80/aero/people/faculty/ilya-kolmanovsky",
    "sha256": "5a220b5daaa2ec9e271938eef5aae5e4e53866d30f4ee084d0f1a38deb342ac8",
@@ -42558,7 +43069,18 @@
     }
    ],
    "verified": true,
-   "verification_quote": "kolmanovsky search this site embedded files skip to main content skip to navigat"
+   "verification_quote": "kolmanovsky search this site embedded files skip to main content skip to navigat",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "5a220b5daaa2ec9e271938eef5aae5e4e53866d30f4ee084d0f1a38deb342ac8",
+    "source_url": "https://sites.google.com/a/umich.edu/kolmanovsky/",
+    "literal_title": "Kolmanovsky",
+    "underlying_site_url": "https://sites.google.com/a/umich.edu/kolmanovsky/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Indika Rajapakse",
@@ -44165,8 +44687,8 @@
   {
    "pi": "Marisa C. Eisenberg",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -44218,7 +44740,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://epimath.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "0f0622c768e80e3bec56bb6669c8f7407f014c19215c5b8e04c98a2f204c081c",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -44245,7 +44767,17 @@
     "url": "https://epimath.org/",
     "rejected_url": null
    },
-   "verification_quote": "epimath lab marisa eisenberg toggle navigation home people research publications teaching cv misc e"
+   "verification_quote": "epimath lab marisa eisenberg toggle navigation home people research publications teaching cv misc e",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "0f0622c768e80e3bec56bb6669c8f7407f014c19215c5b8e04c98a2f204c081c",
+    "source_url": "https://epimath.org/",
+    "literal_title": "Epimath Lab - Marisa Eisenberg",
+    "underlying_site_url": "https://epimath.org/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Mark A. Helvie",
@@ -44397,8 +44929,8 @@
   {
    "pi": "Matt J. O'Meara",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:08+00:00",
    "checks": [
     {
@@ -44450,7 +44982,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://maomlab.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "d7311fcff4006517f1f2ff34ed7d5f794d09d64177adec6a9c9a2ad8cc177c53",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -44477,7 +45009,17 @@
     "url": "https://maomlab.github.io/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "unverified_reason": "stored page does not carry the PI full name (surname present)",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "d7311fcff4006517f1f2ff34ed7d5f794d09d64177adec6a9c9a2ad8cc177c53",
+    "source_url": "https://maomlab.github.io/",
+    "literal_title": "Maom Lab - Team",
+    "underlying_site_url": "https://maomlab.github.io/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Matthew Bui",
@@ -44883,8 +45425,8 @@
   {
    "pi": "Patricia Garcia",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:52+00:00",
    "checks": [
     {
@@ -44957,7 +45499,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://patriciagarcia.info/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://patriciagarcia.info/publications/",
@@ -44984,7 +45526,18 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "patricia garcia patricia garcia menu skip to content research publications just tech lab "
+   "verification_quote": "patricia garcia patricia garcia menu skip to content research publications just tech lab ",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "bfb8f86bc4332e886b7003d8846ffd2aad776e027f4fe7a86e8db4e7fd5be2a8",
+    "source_url": "https://patriciagarcia.info/",
+    "literal_title": "Patricia Garcia",
+    "underlying_site_url": "https://patriciagarcia.info/",
+    "why": "Literal own Just.Tech Lab Group link to /research-team/ under the same selected host.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Photios G. Ioannou",
@@ -46107,8 +46660,8 @@
   {
    "pi": "Thad A. Polk",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:15:57+00:00",
    "checks": [
     {
@@ -46160,7 +46713,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.lsa.umich.edu/polklab/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "454a2c237e23b2309c11405c2c1f462f5ccc79567bf7de5e06be273fc6aa2ef3",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -46187,7 +46740,17 @@
     "url": "https://sites.lsa.umich.edu/polklab/",
     "rejected_url": null
    },
-   "verification_quote": "polk lab skip to content polk lab menu close home research publications open men"
+   "verification_quote": "polk lab skip to content polk lab menu close home research publications open men",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "454a2c237e23b2309c11405c2c1f462f5ccc79567bf7de5e06be273fc6aa2ef3",
+    "source_url": "https://sites.lsa.umich.edu/polklab/",
+    "literal_title": "Polk Lab",
+    "underlying_site_url": "https://sites.lsa.umich.edu/polklab/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Tulga Ersal",
@@ -46300,8 +46863,8 @@
   {
    "pi": "Uday V. Shanbhag",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -46352,7 +46915,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://udaybag2.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "2ba4ff9072d336ac6199235caff06b012ee4069858cfbc52d4e5336cd50fb6ce",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -46379,7 +46942,18 @@
     "url": "https://udaybag2.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "uday v shanbhag uday v shanbhag home bio research publications students service editori"
+   "verification_quote": "uday v shanbhag uday v shanbhag home bio research publications students service editori",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "2ba4ff9072d336ac6199235caff06b012ee4069858cfbc52d4e5336cd50fb6ce",
+    "source_url": "https://udaybag2.github.io/",
+    "literal_title": "Uday V. Shanbhag",
+    "underlying_site_url": "https://udaybag2.github.io/",
+    "why": "Literal separate own student/member page link under the selected personal site scope; current stock member-context criterion applies to this nonpersonal URL path.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "V. G. Vinod Vydiswaran",
@@ -46959,8 +47533,8 @@
   {
    "pi": "Yang Chen",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:05+00:00",
    "checks": [
     {
@@ -47012,7 +47586,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://yangchenfunstatistics.github.io/yangchen.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "dc6728f6255cbff96290271e97f606de14647130b519f46a7401687e4f0452cb",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -47039,7 +47613,18 @@
     "url": "https://yangchenfunstatistics.github.io/yangchen.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "about me yang chen you are using an outdated browser please upgrade your browser to improve yo"
+   "verification_quote": "about me yang chen you are using an outdated browser please upgrade your browser to improve yo",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "dc6728f6255cbff96290271e97f606de14647130b519f46a7401687e4f0452cb",
+    "source_url": "https://yangchenfunstatistics.github.io/yangchen.github.io/",
+    "literal_title": "About me - Yang Chen",
+    "underlying_site_url": "https://yangchenfunstatistics.github.io/yangchen.github.io/",
+    "why": "Literal own People link to nested /group_member/; do not conflate namesake Yang Chen websites.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim.",
+    "member_evidence_used": true
+   }
   },
   {
    "pi": "Yang Zhang [DCMB]",
@@ -47397,8 +47982,8 @@
   {
    "pi": "Yongqun He",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-02T11:16:08+00:00",
    "checks": [
     {
@@ -47439,7 +48024,7 @@
    "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "url": "https://hegroup.org/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "2b5ace1ab7c0b3ba6a3a9ea1d5e5e19d7738f943befe155792f969e4bd59ac60",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -47466,7 +48051,17 @@
     "url": "https://hegroup.org/",
     "rejected_url": null
    },
-   "verification_quote": "welcome to he group webpage home people projects publications faqs links news contact us we"
+   "verification_quote": "welcome to he group webpage home people projects publications faqs links news contact us we",
+   "classification_source_review": {
+    "reviewed_by": "codex-mi-uestc-finish-1211",
+    "reviewed_on": "2026-12-11",
+    "source_sha256": "2b5ace1ab7c0b3ba6a3a9ea1d5e5e19d7738f943befe155792f969e4bd59ac60",
+    "source_url": "https://hegroup.org/",
+    "literal_title": "Welcome to He Group Webpage",
+    "underlying_site_url": "https://hegroup.org/",
+    "why": "The exact literal selected-page title or underlying original-source host establishes this kind under the existing stock policy.",
+    "scope": "Selected retained page classification only; no global absence or student/paper audit claim."
+   }
   },
   {
    "pi": "Yuekai Sun",

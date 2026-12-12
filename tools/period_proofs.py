@@ -111,13 +111,27 @@ def add_to(person, rows):
 def merge_year_proofs(census, key, root=None):
     """census_build: fold the reviewed year_proofs of census-overrides-school.json into the census rows (is_pi ones)."""
     import census_overrides as CO
+    from census_build import ORDER
+    from pihier.common import source_year
     sec = CO.section(key, resolve=(lambda n, s=None: P.data(n, s, root=root)) if root else None)
     for r in census:
-        for s in (sec.get(r['name']) or {}).get('year_proofs') or []:
-            y = int(str(s['observed'])[:4])
-            if not any(str(x.get('observed'))[:4] == str(y) for x in r['sources']):
+        proofs = (sec.get(r['name']) or {}).get('year_proofs') or []
+        replacements = [s for s in proofs if s.get('appointment_witness_priority') == 'reviewed_replacement']
+        if replacements:
+            r['sources'] = list(replacements) + [s for s in r['sources'] if s not in replacements]
+        for s in proofs:
+            y = source_year(s)
+            if y is None:
+                raise ValueError('Reviewed year proof lacks a supported role year: ' + r['name'])
+            if not any(source_year(x) == y and x.get('appointment_role_proven') is not False for x in r['sources']):
                 r['sources'].append(s)
             r['years_listed'] = sorted(set(r.get('years_listed') or []) | {y})
+            if s.get('rank') in ORDER:
+                ranks = r.setdefault('ranks_by_year', {})
+                ranks[str(y)] = sorted(set(ranks.get(str(y)) or []) | {s['rank']}, key=ORDER.index)
+        if r.get('ranks_by_year'):
+            latest = max(r['ranks_by_year'], key=int)
+            r['rank'] = min(r['ranks_by_year'][latest], key=ORDER.index)
 
 
 def run_proofs(key, apply, root):

@@ -19,7 +19,7 @@ import school_config as S
 import stage_gate as G
 
 
-def measure_native(key, gates, out_dir):
+def measure_native(key, gates, out_dir, *, recount_copies=True):
     """Recount the native package with the same student, paper, home and copy definitions as refresh.py."""
     import gzip
     import lab_paper_copies as C
@@ -50,7 +50,8 @@ def measure_native(key, gates, out_dir):
         papers = [json.loads(line) for line in stream if line.strip()]
     unique = len({paper['work'] or paper['oa'] for paper in papers})
     copies_dir = out_dir / 'onboarding-copy-counts' / key
-    copies_dir.mkdir(parents=True, exist_ok=True)
+    if recount_copies:
+        copies_dir.mkdir(parents=True, exist_ok=True)
     original_write, original_attach = P.data_w, C.attach_ledger
 
     def private_write(name, school=None, **kwargs):
@@ -60,11 +61,13 @@ def measure_native(key, gates, out_dir):
     try:
         P.data_w = private_write
         C.attach_ledger = lambda school, out=None: original_attach(school, out=copies_dir)
-        C.run(key)
+        if recount_copies:
+            C.run(key)
     finally:
         P.data_w, C.attach_ledger = original_write, original_attach
-    copies = G.read(copies_dir / 'copies.json', {})['summary']
-    assert copies['lab_papers'] == unique, (key, 'copy denominator differs from current inventory')
+    copies = G.read(copies_dir / 'copies.json', {})['summary'] if recount_copies else None
+    if recount_copies:
+        assert copies['lab_papers'] == unique, (key, 'copy denominator differs from current inventory')
     done = total = None
     if gates['3']['gate'] != 'error':
         inventory = PS.Names(key)
@@ -84,13 +87,14 @@ def measure_native(key, gates, out_dir):
                 stored_pis_with_students=sum(pi.get('counts', {}).get('students', 0) > 0 for pi in pis),
                 report_pis_with_members=report.get('counts', {}).get('pis_with_students'),
                 student_rows=sum(sum(student_role_ok(student) for student in students.get(pi['pi'], [])) for pi in pis),
+                member_rows=sum(len(members) for members in students.values()),
                 stage3_done=done, stage3_total=total, copies=copies, unique_papers=unique,
                 pi_paper_rows=len(papers), built_at=report.get('builtAt'),
                 measured_at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
                 sources={name: str(path) for name, path in paths.items()}, source_signatures=before,
                 source_sha256={name: hashlib.sha256(path.read_bytes()).hexdigest()
                                for name, path in paths.items() if path.is_file()},
-                copy_recount_path=str(copies_dir / 'copies.json'),
+                copy_recount_path=str(copies_dir / 'copies.json') if recount_copies else None,
                 native_build_receipt_present=paths['report.json'].with_name('.incremental-build.json').is_file(),
                 native_provenance=report.get('provenance'))
 

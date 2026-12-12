@@ -106,10 +106,63 @@ ENGLISH_MONTHS.update({name[:3]: month for name, month in list(ENGLISH_MONTHS.it
 ENGLISH_MONTHS['sept'] = 9
 KPROF_T = re.compile(r'(?<![가-힣])(?:(?:명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력(?:중점)?)\s*(?:\([^)]*\)\s*)?)?(?:조교수|부교수|정교수|석좌교수|교수)')
 K_NOT_LADDER = re.compile(r'^(?:명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력)')
-FUTURE_APPOINTMENT = re.compile(r'\b(?:will\s+join|joining\s+(?:in\s+)?(?:(?:spring|summer|fall|autumn|winter)(?:\s+semester)?|(?:early\s+|late\s+)?20\d{2}|january|february|march|april|may|june|july|august|september|october|november|december))\b|(?:부임|임용|임명|합류)\s*예정', re.I)
+FUTURE_APPOINTMENT = re.compile(r'\b(?:will\s+join|(?:joining|coming|starting|beginning)\s+(?:in\s+)?(?:(?:spring|summer|fall|autumn|winter)(?:\s+semester)?|(?:early\s+|late\s+)?20\d{2}|\d{1,2}/\d{1,2}/\d{2,4}|january|february|march|april|may|june|july|august|september|october|november|december))\b|(?:부임|임용|임명|합류)\s*예정', re.I)
 HANGUL_LETTER = re.compile(r'[\uac00-\ud7af]')
 PROF_T = re.compile(r'\b(?:(?:Assistant|Associate|Full|Collegiate|University|Distinguished|Arthur F\. Thurnau)\s+)?Professor\b(?:\s+of\s+[A-Z][\w&,\- ]{2,80})?', re.I)
-NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross[- ]appointed|visiting|research\s+(?:assistant\s+|associate\s+)?professor|clinical|courtesy|professor\s+of\s+(?:the\s+)?practice|lecturer|postdoc', re.I)
+NOT_LADDER = re.compile(r'emerit|adjunct|status[- ]only|teaching[- ]stream|cross[- ]appointed|visiting|research\s+(?:assistant\s+|associate\s+)?professor|clinical|courtesy|professor\s+of\s+(?:the\s+)?practice|lecturer|post[ -]*doc', re.I)
+ROLE_START = re.compile(
+    r'^\s*\(?\s*(?:(?:coming|joining|starting|beginning|from|effective)\s+(?:in\s+)?)?'
+    r'(?:(?P<iso>20\d{2}-\d{1,2}-\d{1,2})|(?P<us>\d{1,2}/\d{1,2}/(?:20)?\d{2})|'
+    r'(?P<word>spring|summer|fall|autumn|winter|' + '|'.join(sorted(ENGLISH_MONTHS, key=len, reverse=True)) +
+    r')\.?\s+(?:term\s+)?(?:(?P<day>\d{1,2}),?\s+)?(?P<word_year>(?:20)?\d{2})|'
+    r'(?P<year>20\d{2}))\s*\)?(?:\s|$)', re.I)
+ROLE_SUFFIX = re.compile(
+    r'[\s,]*(?:\(?Emerit\w+\)?|Adjunct|Affiliate\b|\(?Status[- ]only\)?|'
+    r'\(cross-appointed\)|Teaching[- ]Stream|CLTA|'
+    r'/\s*Post[ -]*Doctoral(?:\s*/\s*Presidential\s+Fellow)?)', re.I)
+ROLE_UNIT_TAIL = re.compile(
+    r'(?:\s*[,–—-]?\s*(?:EECS|ECE|Electrical|Engineering|Computer|Science|Sciences|'
+    r'and|of|the|&|Robotics|Mechanical|Mathematics|Statistics|Information|Department))+'
+    r'(?=\s|[,–—/(\-]|Coming\b|Joining\b|Starting\b|Beginning\b|$)', re.I)
+
+
+def role_start_state(note, observed):
+    """Past, future or unresolved start, using only the date precision printed.
+
+    A season is kept at year precision: a term name never invents a start day.
+    Same-year seasons therefore require a separate observed appointment source.
+    """
+    match = ROLE_START.match(note)
+    if not match:
+        return None
+    obs = re.match(r'(20\d{2})(?:-?(\d{2})-?(\d{2}))?', str(observed))
+    if not obs:
+        return 'unresolved'
+    try:
+        observation = datetime.date(int(obs[1]), int(obs[2] or 1), int(obs[3] or 1))
+        if match['iso'] or match['us']:
+            if match['iso']:
+                year, month, day = map(int, match['iso'].split('-'))
+            else:
+                month, day, year = map(int, match['us'].split('/'))
+                year += 2000 if year < 100 else 0
+            start = datetime.date(year, month, day)
+            if not obs[2] and year == int(obs[1]):
+                return 'unresolved'
+            return 'future' if start > observation else 'past'
+        year = int(match['year'] or match['word_year'])
+        year += 2000 if year < 100 else 0
+        if year != observation.year:
+            return 'future' if year > observation.year else 'past'
+        month = ENGLISH_MONTHS.get((match['word'] or '').lower())
+        if month and match['day']:
+            start = datetime.date(year, month, int(match['day']))
+            return ('future' if start > observation else 'past') if obs[2] else 'unresolved'
+        if month and obs[2] and month != observation.month:
+            return 'future' if month > observation.month else 'past'
+        return 'unresolved'
+    except ValueError:
+        return 'unresolved'
 
 
 def read(p, default=None):
@@ -545,6 +598,15 @@ def LF_ntu_text(html):
     return LF.ntu_unit_text(html)
 
 
+class DirectoryEntryText(str):
+    """Literal card text with the spans of source-owned name headings."""
+
+    def __new__(cls, value, owner_spans):
+        result = super().__new__(cls, value)
+        result.owner_spans = owner_spans
+        return result
+
+
 def directory_entry_text(html, url, flat):
     """Keep known directory cards apart without changing their source text.
 
@@ -553,15 +615,23 @@ def directory_entry_text(html, url, flat):
     """
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, 'html.parser')
-    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li, ul.people-list > li')
+    cards = soup.select('.directory-list .item.person, article.profile-card, .profile-teaser, ul.faculty-list > li, ul.people-list > li, .faculty-row, .eecs_person_wrapper, .faculty-card')
     if not cards:
         return None
-    rows = []
+    rows, owner_spans, offset = [], [], 0
     for card in cards:
         text = W.flat(W.extract.blocks(str(card).encode(), 'text/html', url))
         if text and text in flat:
+            if {'faculty-row', 'eecs_person_wrapper', 'faculty-card'}.intersection(card.get('class') or []):
+                heading = card.select_one('.faculty-name') or card.select_one('h2, h3, h4')
+                if heading:
+                    owner = W.flat(W.extract.blocks(str(heading).encode(), 'text/html', url))
+                    if owner and owner in text:
+                        start = text.index(owner)
+                        owner_spans.append((offset, offset + len(text), offset + start, offset + start + len(owner)))
             rows.append(text + ' Profile')
-    return ' '.join(rows) if rows else None
+            offset += len(rows[-1]) + 1
+    return DirectoryEntryText(' '.join(rows), owner_spans) if rows else None
 
 
 def unit_pages(key):
@@ -695,10 +765,13 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
             hit = None
             korean = f in kforms
             for m in re.finditer(f if f in rxs else re.escape(f), flat):
+                owner = next((span for span in getattr(flat, 'owner_spans', ()) if span[0] <= m.start() < span[1]), None)
+                if owner and not (owner[2] <= m.start() and m.end() <= owner[3]):
+                    continue   # a chair named after this person is not that card's owner
                 nxt = flat[m.end():m.end() + 1]
                 if korean and ((nxt and HANGUL_LETTER.match(nxt)) or (m.start() and HANGUL_LETTER.match(flat[m.start() - 1]))):
                     continue   # inside a longer Hangul name
-                if nxt and (nxt.isalnum() or nxt in "-'") and not korean:
+                if nxt and (nxt.isalnum() or nxt in "-'") and not korean and not (owner and m.end() == owner[3]):
                     continue
                 if not korean and not source_name_match(names, m.group()):
                     continue   # an inserted middle name cannot silently replace a different full given name
@@ -738,9 +811,27 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                         pt, korean_title = kt, True
                 if not pt or pt.start() > 60:
                     continue
-                suffix = re.match(r'\s*\([^)]*\)', seg[pt.end():])
-                if FUTURE_APPOINTMENT.search(seg[:pt.start()] + (suffix.group() if suffix else '')):
+                # The optional 'of <unit>' regex may extend across a secondary
+                # appointment or another name. Start qualifier parsing at the
+                # primary rank, then cross only recognized unit words.
+                primary_end = pt.end() if korean_title else pt.start() + re.search(r'Professor', seg[pt.start():], re.I).end()
+                tail_start = primary_end
+                unit_tail = ROLE_UNIT_TAIL.match(seg[tail_start:])
+                if unit_tail:
+                    tail_start += unit_tail.end()
+                suffix = re.match(r'\s*\([^)]*\)', seg[tail_start:])
+                future_tail = suffix.group() if suffix else ''
+                # A separate title line may read 'Coming Fall 2026'. Only the
+                # title's own immediately adjacent unit words may precede it.
+                bare_plan = re.match(r'\s*(?:Coming|Joining|Starting|Beginning)\b[^.;]*', seg[tail_start:], re.I)
+                if bare_plan:
+                    future_tail = bare_plan.group()
+                start_state = role_start_state(future_tail, obs)
+                if FUTURE_APPOINTMENT.search(seg[:pt.start()]) or (
+                        start_state is None and FUTURE_APPOINTMENT.search(future_tail)):
                     continue   # a planned appointment is not an observed faculty appointment
+                if start_state in {'future', 'unresolved'}:
+                    continue   # '(Fall 2027)' on a 2026 source is not a 2026 appointment
                 if korean_title:   # a directly adjacent Korean title, including a bilingual card
                     rank_suffix = suffix.group() if suffix and re.search(r'명예|겸임|겸직|초빙|방문|연구|대우|강의전담|산학협력', suffix.group()) else ''
                     q = flat[m.start():m.end() + off + pt.end() + len(rank_suffix)]
@@ -764,15 +855,28 @@ def faculty_evidence(pages, names, teaching_title='', single_person=False):
                 nm = re.match(r'\s+([A-Z][\w’\'-]+)\s+[A-Z][\w’\'-]+', after_title)
                 if not single_person and pt.group(0).lower() == 'professor' and nm and nm.group(1).lower() not in ROLE_WORDS:
                     continue
-                q = flat[m.start():m.end() + off + pt.end()]
                 # the rank is read up to the title's own 'Professor': the 'of <unit>' tail can run on into a second
                 # appointment ('Associate Professor of Information, School of Information and Research Associate
                 # Professor, ICPSR', learned 2026-10-30, Libby Hemphill)
                 core = seg[:pt.start() + re.search(r'Professor', seg[pt.start():], re.I).end()]
-                _m = re.match(r'[\s,]*(?:Emerit\w+|Adjunct|Affiliate\b|\(?Status[- ]only\)?|\(cross-appointed\)|Teaching[- ]Stream|CLTA)', seg[len(core):], re.I)
+                _m = ROLE_SUFFIX.match(seg[len(core):])
                 core += _m.group(0) if _m else ''  # 'Professor Emeritus' is emeritus, not ladder (Toronto 2026-11-10)
+                quote_end = max(pt.end(), len(core))
+                post_unit_suffix = ROLE_SUFFIX.match(seg[tail_start:])
+                if post_unit_suffix and not post_unit_suffix.group().lstrip(' ,').startswith('(') and re.match(
+                        r'\s+(?:(?:Assistant|Associate|Full)\s+)?Professor\b',
+                        seg[tail_start + post_unit_suffix.end():], re.I):
+                    # A new prefixed title after a unit belongs to a secondary
+                    # appointment, e.g. 'Professor ECE Adjunct Professor'.
+                    post_unit_suffix = None
+                if post_unit_suffix:
+                    quote_end = max(quote_end, tail_start + post_unit_suffix.end())
+                if start_state:
+                    quote_end = max(quote_end, tail_start + len(future_tail))
+                q = flat[m.start():m.end() + off + quote_end]
                 hit = dict(unit=unit, url=url, sha256=sha, observed=obs, quote=q,
-                           ladder=not NOT_LADDER.search(core) and not (teaching and teaching.search(core)))
+                           ladder=not NOT_LADDER.search(core + (post_unit_suffix.group() if post_unit_suffix else ''))
+                           and not (teaching and teaching.search(core)))
                 break
             if hit is True:
                 break

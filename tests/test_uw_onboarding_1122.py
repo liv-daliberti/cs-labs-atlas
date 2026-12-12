@@ -83,6 +83,19 @@ def test_role_phrase_after_the_rank_is_not_the_next_persons_name():
     assert C.faculty_evidence([('X', 'u', 's', '2026', flat)], ['Chao Li']) == []
 
 
+def test_secondary_prefixed_title_does_not_qualify_primary_professor():
+    for secondary in ('Adjunct Professor', 'Adjunct Associate Professor', 'Affiliate Assistant Professor'):
+        flat = 'Ada Example Professor Electrical Engineering ' + secondary
+        evidence = C.faculty_evidence([('X', 'u', 's', '2026', flat)], ['Ada Example'])
+        assert evidence and evidence[0]['ladder']
+        assert evidence[0]['quote'] == 'Ada Example Professor'
+    for suffix in ('Adjunct', '(Emeritus)', 'Status-only'):
+        flat = 'Ada Example Professor Electrical Engineering ' + suffix
+        evidence = C.faculty_evidence([('X', 'u', 's', '2026', flat)], ['Ada Example'])
+        assert evidence and not evidence[0]['ladder']
+        assert evidence[0]['quote'].endswith(suffix)
+
+
 def test_affiliate_titles_are_not_ladder_only_where_the_charter_says_so():
     flat = ('Hoifung Poon, PhD Assistant Professor Affiliate BHI hoifung@microsoft.com Wanda Pratt, PhD, FACMI Professor Adjunct BHI '
             'Kim Example Affiliate Assistant Professor ')

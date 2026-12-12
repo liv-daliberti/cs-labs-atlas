@@ -610,6 +610,8 @@ def period_basis(key, x, have, ov):
 def periods_have(key):
     """Names with a reviewed period (faculty-periods file or a census-overrides `periods`), and the overrides section."""
     per = read(P.data('faculty-periods.json', key), [])
+    import source_role_corrections as SRC
+    per = SRC.active_periods(per)
     ov = CO.section(key)
     return per, ov, {p['name'] for p in per} | {k for k, v in ov.items() if isinstance(v, dict) and v.get('periods')}
 
