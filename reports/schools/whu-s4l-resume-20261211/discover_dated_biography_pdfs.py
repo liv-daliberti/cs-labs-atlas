@@ -27,7 +27,7 @@ def main():
     native_file = P.data('pis.json', 'whu')
     dump_file = P.data('dblp-dump-persons-school.json.gz', 'whu')
     sweep_file = P.data('openalex-sweep.sqlite', 'whu')
-    remaining_file = Path(__file__).with_name('remaining-phase3.json')
+    remaining_file = Path(__file__).with_name('remaining-phase4.json')
     remaining = json.loads(remaining_file.read_text())
     people = {row['pi']: row for row in json.loads(native_file.read_text())}
     dump = json.loads(gzip.decompress(dump_file.read_bytes()))
@@ -54,7 +54,8 @@ def main():
                 'select year,page,fetched_at,body from pages where year in (2019,2020,2021) order by year,page'):
             raw = zlib.decompress(body)
             document = json.loads(raw)
-            for work in document.get('results', []):
+            works = document if isinstance(document, list) else document.get('results', [])
+            for work in works:
                 scanned += 1
                 hits = by_doi.get(doi_key(work.get('doi')), [])
                 if not hits:
