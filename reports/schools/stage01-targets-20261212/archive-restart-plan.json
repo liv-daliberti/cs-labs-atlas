@@ -1,0 +1,25 @@
+{
+  "reason": "Existing archive phase stopped on a transport error; preserve stop and require owner approval before any restart.",
+  "existing_question": "Q-0373",
+  "health_probe": "https://web.archive.org/web/20071020062256id_/http://scse.buaa.edu.cn/robots.txt",
+  "prerequisite": "Only a valid HTTP200 response permits collection; otherwise stop and retain failure.",
+  "schools": {
+    "beihang": 57,
+    "uva": 60,
+    "stonybrook": 60,
+    "cuhksz": 60,
+    "sysu": 60
+  },
+  "max_new_requests_including_probe": 298,
+  "delay_seconds": 15,
+  "seconds_per_school": {
+    "beihang": 1015,
+    "uva": 1200,
+    "stonybrook": 1200,
+    "cuhksz": 1200,
+    "sysu": 1200
+  },
+  "source_scope": "Exact declared official roster URLs and links actually found in retained pages; shared project archive client only.",
+  "stop_policy": "Stop the entire phase on transport failure, refusal, named-AI robots denial, challenge or rate response; no automatic retry, alternate provider, cache circumvention or reset of spent budgets.",
+  "approval": "D-0154"
+}
