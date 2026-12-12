@@ -189,6 +189,458 @@
   "Yair Zick"
  ],
  "sample_hash": "9deb791a738e1db0",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-1212-umass-websites-reviewer-r3",
+ "verdicts": [
+  {
+   "name": "Adam O'Neill",
+   "verdict": "pass",
+   "evidence": "sha256 8493ef93097a44068f5bfca255b0418b4d32328b494a7507c09e424eda16fe28 | quote: \"I am an Assistant Professor at the College of Information and Computer Sciences, University of Massachusetts Amherst\" | His own group site (header: Adam O'Neill, Assistant Professor at CICS); it names UMass and his post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Alexandra Meliou",
+   "verdict": "pass",
+   "evidence": "https://dream.cs.umass.edu/ | quote: \"Welcome to the DREAM Lab at the College of Information and Computer Sciences, University of Massachusetts Amherst\" | DREAM lab at UMass; its people page lists Meliou as faculty and she is the lab's PI (profile lists it as her lab).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Andrew McCallum",
+   "verdict": "fail",
+   "evidence": "http://www.iesl.cs.umass.edu | quote: \"Information Extraction and Synthesis Lab\" | Row cites the shared UMass NLP members page (nlp.cs.umass.edu: 'made up of faculty and students'), a collective group no one leads; his CICS profile links the lab he does lead, IESL (www.iesl.cs.umass.edu). Correct URL: the IESL site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Andrew McGregor",
+   "verdict": "pass",
+   "evidence": "sha256 b0c0a00d437831a1276e51223f70836053c4562ad54a3870300466b8860a50f9 | quote: \"Hi, I'm a Professor in the College of Information and Computer Sciences at the University of Massachusetts, Amherst\" | Own homepage (archived), names UMass post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Anna Green",
+   "verdict": "pass",
+   "evidence": "sha256 0427ceed498d3d3797a2c164b8a431c7667f0310351492aa36092d089ed918d5 | quote: \"The Sequence Analysis and Genomics lab at UMass Amherst\" | SAGE Lab site, her group; names UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Annie Raymond",
+   "verdict": "pass",
+   "evidence": "sha256 7526e2ebaaa2b02bd03811a48cb956bc4a196460907ae6a2573db6df24f8b3c9 | quote: \"I am an associate professor in the Department of Mathematics and Statistics at the University of Massachusetts, Amherst\" | Own Google Sites homepage naming UMass post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Arjun Guha",
+   "verdict": "pass",
+   "evidence": "sha256 2f2c937e343acf51e91e3988d4e52642978a0d65f78629c86088dc00b9b1d0c3 | quote: \"Associate Professor University of Massachusetts, Amherst\" | Own homepage, archived 2022 copy from his UMass years.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Brendan O'Connor",
+   "verdict": "fail",
+   "evidence": "https://www.cics.umass.edu/about/directory/brendan-oconnor | quote: \"Primary research Lab Statistical Social Language Analysis Lab\" | Row cites the shared UMass NLP members page, a group he does not lead. His official CICS profile lists a personal 'Website' (https://brenocon.com/) and his own lab SSLA; correct row is his personal site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Cindy Xiong Bearfield",
+   "verdict": "pass",
+   "evidence": "sha256 c119f59ed958a551b24782f3b9aea31ac719f0ca0a7630e3b33ee48e56df40d0 | quote: \"I am an Assistant Professor in the College of Information and Computer Sciences at the University of Massachusetts Amherst\" | Own homepage (2023 archive), names UMass post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Dan Sheldon",
+   "verdict": "pass",
+   "evidence": "sha256 4980994ee48f66df30c78c72492aa1e175bf5252b5bb0796d8ca5aacbfcecd0d | quote: \"I am a professor in the Manning College of Information and Computer Sciences at the University of Massachusetts Amherst\" | Own homepage naming UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "David Irwin",
+   "verdict": "pass",
+   "evidence": "sha256 fe1ce1adcd4473e0a79be08d4ec12ccd18291e8351c17898ac91b45e1a4e17cd | quote: \"I lead the Sustainable Computing Lab\" | Own site; states his post at UMass Amherst ECE and that he leads a lab.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Don Towsley",
+   "verdict": "pass",
+   "evidence": "sha256 c26c25f2c4322ecdaac4a31a2f715e08a8d967bc8752127c4ef1a021597541ad | quote: \"Founded by Professor Don Towsley in 2022\" | ACQuIRe lab site founded by him, at UMass CICS.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Ethan Zuckerman",
+   "verdict": "pass",
+   "evidence": "sha256 39cf29ee4d9db10b9d56c5b4ae1a071e6fc07462f944ac9d0df0518c69e3c442 | quote: \"Upholding Democracy in the Age of AI: remarks from UMass\" | Own personal site; it names UMass (recent UMass talk); weak but it is his own site and mentions the school.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Fatima M. Anwar",
+   "verdict": "pass",
+   "evidence": "sha256 bb0d72dc270292fc0ad590aed6f963c96b34d26199d9889fc297def2d46db4dc | quote: \"EMTECH Lab is directed by professor Fatima Muhammad Anwar at UMass Amherst\" | Her lab site on people.umass.edu.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Grant Van Horn",
+   "verdict": "pass",
+   "evidence": "sha256 5ddbcbb4d0c96a64e256f008c180be6901db0f3f02b35d881e0531713bf6a511 | quote: \"Assistant Professor in the Manning College of Information and Computer Sciences at the University of Massachusetts, Amherst\" | Own homepage naming UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hamed Zamani",
+   "verdict": "pass",
+   "evidence": "sha256 8a8d706105852455e79b0460a408dfd3b3fe2727895a4747eb3f57161b6ffa21 | quote: \"I am an Associate Professor in the Manning College of Information and Computer Sciences (CICS) at the University of Massachusetts Amherst\" | Own group page naming UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hao Zhang",
+   "verdict": "pass",
+   "evidence": "sha256 a7ba6354db679aa6f4d5e7e6ae06c16fc23897db7d31929dd2fdda913986ce98 | quote: \"director of the Human-Centered Robotics Laboratory (HCRLab) at UMass\" | His own page on the lab he directs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hong Yu",
+   "verdict": "pass",
+   "evidence": "sha256 2f55bb876bd6158394cd81e24f419bdee303707ee80d04871ad02d6ba91b2c85 | quote: \"Led by Dr. Hong Yu, UMass BioNLP Lab\" | Lab he leads, lists members at UMass Amherst.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hossein Pishro-Nik",
+   "verdict": "pass",
+   "evidence": "https://web.archive.org/web/20220804045222id_/https://blogs.umass.edu/pishro/ | quote: \"pishro's blog Just another blogs.umass.edu site\" | His official engineering profile does link an 'Academic Page' (blogs.umass.edu/pishro) contrary to the row's wording, but it is an untouched default WordPress placeholder (one Hello world post, 2013) with no usable content, so the no-website outcome stands. Flag: reason text is inaccurate.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hui Guan",
+   "verdict": "pass",
+   "evidence": "sha256 acb6e1168435f462b39085d3dc91beb307474a3f1f63e4e45fd6d54498dd19be | quote: \"I am an Associate Professor at the Manning College of Information and Computer Sciences at the University of Massachusetts Amherst\" | Own homepage naming UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Hung Le",
+   "verdict": "fail",
+   "evidence": "https://www.cics.umass.edu/about/directory/hung-le | quote: \"Hung Le has been focusing on designing algorithms for graph problems\" | Row cites the multi-faculty Theory Group site (theory.cs.umass.edu), which he does not lead. His official CICS profile links his own site https://hunglvosu.github.io/ (listed as 'Website'). Correct URL: that site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Ina Fiterau Brostean",
+   "verdict": "pass",
+   "evidence": "sha256 1008fcbf98197398c8183116f4f231b722ed5f2bf1b3092184e797bea72e26ac | quote: \"The Information Fusion Lab is led by Dr. Ina Fiterau\" | Her lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "James Allan",
+   "verdict": "pass",
+   "evidence": "sha256 ab36c4dbf4d8c6be21cb828b4804530450621475b9fd816e0725118bb38eaee3 | quote: \"I am a Distinguished Professor and Associate Dean for Research and Engagement in the Manning College of Information and Computer Sciences at UMass Amherst\" | Own homepage naming UMass post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "James MacGregor Smith",
+   "verdict": "pass",
+   "evidence": "https://www.umass.edu/engineering/news/jim-smith | quote: \"of the UMass Amherst Mechanical and Industrial Engineering (MIE) Department passed away at his home in Amherst\" | College news page confirms he died; no site of his own turned up in the stores (only an obituary and memorial pages); reason is real.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Juan Zhai",
+   "verdict": "pass",
+   "evidence": "https://laser.cs.umass.edu/people/ | quote: \"Lab Directors Juan Zhai Assistant Professor\" | LASER's people page lists her among the lab directors, so it is a group she leads; her profile links LASER and no personal site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Justin Domke",
+   "verdict": "pass",
+   "evidence": "sha256 33391bc5b08acef620e8e59b85a19af56083c780cefffd8185f033819d4627b4 | quote: \"Associate Professor College of Computing and Information Sciences University of Massachusetts, Amherst\" | Own homepage (archived) naming UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Laure Thompson",
+   "verdict": "pass",
+   "evidence": "sha256 bd742bc88120554e30c79bf982fb8df5b0b6a5500c6eb3b087fecc77d7a6a242 | quote: \"assistant professor in the College of Computer and Information Sciences at UMass\" | Own homepage; it names her former UMass post.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Lee Spector",
+   "verdict": "pass",
+   "evidence": "sha256 6e58c18e22871e24c00d3ffb09e2d6cbcf41735d0bc25d920b436741147ff19b | quote: \"Institutional home pages: Amherst College, Hampshire College, UMass Amherst\" | Own site, which lists UMass Amherst among his institutional homes and links the PUSH Lab he runs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Lixin Gao",
+   "verdict": "pass",
+   "evidence": "https://www.umass.edu/engineering/about/directory/lixin-gao | quote: \"Distinguished Professor, Electrical and Computer Engineering\" | Official profile has no website link; an old www.ecs.umass.edu/ece/lgao/ has no archive capture in the window; nothing found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Maciej J. Ciesielski",
+   "verdict": "pass",
+   "evidence": "sha256 c380fd849857a8e4e01c29ba3ea31d7c40c37b5218e563c1a0d285ddae49dcca | quote: \"This group is led by Prof. Maciej Ciesielski\" | His VLSI CAD Lab at UMass ECE.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Meghan E. Huber",
+   "verdict": "pass",
+   "evidence": "sha256 97917a2d7663fadbcd92df55139370cf5aad5537312ee2e16fb588359bdce724 | quote: \"The Human Robot Systems Laboratory (HRSL) is part of the Department of Mechanical and Industrial Engineering at the University of Massachusetts Amherst\" | Her HRSL lab page; she is its senior author on the listed work; the people page was not rendered so leadership is not directly shown, not disproved.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Michael Zink",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20191022164615id_/http://www.ecs.umass.edu/ece/zink/Home.html | quote: \"Michael Zink Associate Professor Department of Electrical and Computer Engineering\" | The row calls the old ECE address empty, but the capture is a meta-refresh forward to Home.html, which is his own homepage (2019 archive) naming his UMass ECE post. Correct URL: that page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Mohammad Hajiesmaili",
+   "verdict": "pass",
+   "evidence": "sha256 8a3963ba31c6bd959886d938c2fe4d5531f0f940d762c9f8c244fb289642538a | quote: \"I direct the SOLAR (Sustainability, Optimization, Learning, and Algorithms Research) Lab\" | Own group page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Muhammad Taqi Raza",
+   "verdict": "pass",
+   "evidence": "sha256 3119226e807aa433526c606ff132ca650cf43fc37795466e23b1adde8617b780 | quote: \"I direct the UMass Khwarizmi Lab\" | Own homepage naming UMass ECE.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Paul Siqueira",
+   "verdict": "pass",
+   "evidence": "sha256 bd433c6f219e336e48290318e911def52e1341c015c43ed2771e5ce38efd2075 | quote: \"co-directed by Professors Stephen Frasier and Paul Siqueira\" | MIRSL at UMass ECE, which he co-directs.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Philip Thomas",
+   "verdict": "fail",
+   "evidence": "https://all.cs.umass.edu/ | quote: \"Faculty Affiliate Philip S. Thomas\" | Row cites the Autonomous Learning Laboratory, whose page names Bruno Castro da Silva as Director and Thomas only as a 'Faculty Affiliate', so it is not a group he leads. His CICS profile links his own site https://people.cs.umass.edu/~pthomas/ (and CMAW lab). Correct URL: his own page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Prashant Shenoy",
+   "verdict": "pass",
+   "evidence": "https://lass.cs.umass.edu/people.html | quote: \"Faculty Prashant Shenoy Distinguished Professor\" | LASS lists him as its only faculty member, so it is his group.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Pubali Datta",
+   "verdict": "pass",
+   "evidence": "sha256 49e6ee60fb1e66758161580f0ba260723b8bedaaf2aade1ae91d7313455c0f32 | quote: \"I am an assistant professor in the Manning College of Information & Computer Sciences (CICS) at the University of Massachusetts Amherst\" | Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Ramesh Sitaraman",
+   "verdict": "pass",
+   "evidence": "sha256 552ce4bb19dce89bee9e733bbc237774dd483cb6ccf7706f62331a2eeadafbda | quote: \"Ramesh K. Sitaraman Distinguished University Professor of Computer Science\" | Own page on groups.cs.umass.edu with his LIDS lab link, UMass header.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Roderic A. Grupen",
+   "verdict": "pass",
+   "evidence": "sha256 2fd03ba11e38b9e00fdc418dfc01cb772df846d0361033683611e990782aa585 | quote: \"Director, Laboratory for Perceptual Robotics\" | Own page (archived), names UMass.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Russell Tessier",
+   "verdict": "fail",
+   "evidence": "https://web.archive.org/web/20240423073823id_/http://www.ecs.umass.edu/ece/tessier/rcg/index.html | quote: \"The Reconfigurable Computing Group is under the direction of Professor Russell Tessier\" | Row says the old ECE address has only empty archives and the profile links only a CV; but the capture is a meta-refresh forward to /tessier/rcg/, his lab site (which his official profile links as 'Reconfigurable Computing Group'), naming UMass. Correct URL: that page.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Sandip Kundu",
+   "verdict": "pass",
+   "evidence": "https://www.umass.edu/engineering/about/directory/sandip-kundu | quote: \"Sandip Kundu He/Him Professor, Electrical and Comp\" | Official profile links only LinkedIn; no own site found in the stores.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Scott Niekum",
+   "verdict": "pass",
+   "evidence": "sha256 a89f1e9769084dee603c52d95545e9f1cee21c8cdcd00fbda6b834081c2b20bc | quote: \"I am a Professor and the director of the Safe, Confident, and Aligned Learning + Robotics Lab (SCALAR)\" | Own page, 2026 archive.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Senay Solak",
+   "verdict": "pass",
+   "evidence": "https://www.isenberg.umass.edu/people/senay-solak | quote: \"Senay Solak\" | Official profile links only LinkedIn, ORCID (not visited) and SSRN, no own site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Shiqing Ma",
+   "verdict": "pass",
+   "evidence": "sha256 ef1780e69f8f143a86dc066f9fd53dac5ca2c72213bd10b2498c8a2b7950a1cd | quote: \"Associate Professor Manning CICS, UMass Amherst\" | Own homepage.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Sridhar Mahadevan",
+   "verdict": "pass",
+   "evidence": "sha256 2b482530968b13f55c7758ddb207adc5cc26cc485465c8023b9e34a512fab793 | quote: \"After 17 years of being a full-time faculty member at UMass\" | Own page (2020 archive) about his UMass years.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Stefan Krastanov",
+   "verdict": "pass",
+   "evidence": "sha256 3fb1cbce9cbabef5769f4c3feb564624c960c85bb92b98f5315ceae60c20ec20 | quote: \"Krastanov Lab @ UMass Amherst\" | His own lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "VP Nguyen",
+   "verdict": "pass",
+   "evidence": "sha256 c194791307ef289f8046e568f3123bfa235ac0801d445df56fce6bffb3c705ac | quote: \"our lab at UMass Amherst\" | WSSL lab site, news refers to Prof. Nguyen and the lab at UMass Amherst.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Wayne P. Burleson",
+   "verdict": "pass",
+   "evidence": "https://www.umass.edu/engineering/about/directory/wayne-burleson | quote: \"Wayne Burleson He/Him Professor, Electrical and Comp\" | Official profile links only Scholar and LinkedIn; no own site found.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  },
+  {
+   "name": "Yair Zick",
+   "verdict": "pass",
+   "evidence": "sha256 e14d0787a4517b04ce7a1b0c18f0feb494e94be05b81ba517a8824187cb95259 | quote: \"Yair Zick is an associate professor at the College of Information Systems and Computer Sciences, UMass Amherst\" | Own homepage (archived).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-1212-umass-websites-reviewer-r3",
+   "seed": "cohort-stage3-umass-websites-20261205-r2",
+   "sample_hash": "9deb791a738e1db0"
+  }
+ ],
+ "reviewed_at": "2026-12-12T22:15:00Z"
 }
