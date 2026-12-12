@@ -1299,6 +1299,10 @@ def uw_ee_mainlist(h):
     m = re.search(r'<table class="mainlist">(.*?)</table>', h, re.S)
     if not m:
         return []
+    soup = BeautifulSoup(h, 'html.parser')
+    table = soup.select_one('table.mainlist')
+    heading = table.find_previous(['h1', 'h2', 'h3']) if table else None
+    caption = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
     out, seen = [], set()
     for r in re.finditer(r'<td nowrap>\s*<strong>\s*(?:<a href="([^"]+)">)?\s*([^<]+?)\s*(?:</a>)?\s*</strong>', m.group(1)):
         listed = clean(r.group(2))
@@ -1308,7 +1312,10 @@ def uw_ee_mainlist(h):
         if not name or name in seen or len(name.split()) < 2:
             continue
         seen.add(name)
-        out.append(dict(name_listed=name, quote_name=listed, titles=['Faculty'], homepage=H.unescape(r.group(1)) if r.group(1) else None, division=None))
+        entry = dict(name_listed=name, quote_name=listed, titles=['Faculty'], homepage=H.unescape(r.group(1)) if r.group(1) else None, division=None)
+        if caption == 'Research and Teaching Faculty':
+            entry['quote_parts'] = [listed, caption]
+        out.append(entry)
     return out
 
 
@@ -5606,15 +5613,20 @@ def tum_math_cards(h):
                 continue
             printed = _tum_t(strong)
             name, lead = _tum_strip_lead(printed)
+            first = ps[0] if ps else ''
+            suffix = first[len(printed):].strip() if first.startswith(printed) else ''
+            acting = suffix if re.fullmatch(r'\(kommissarisch\)', suffix, re.I) else ''
             area = next((x for x in ps[1:] if x and not re.search(r'\(at\)|^secretariat$|^sekretariat$', x, re.I)), '')
             if not name:
                 continue
             link = el.find_previous('a', href=True)
             link = link if link is not None and link.find('img') is not None else None
-            titles = [x for x in (lead, area, group if group != main else '') if x]
+            titles = [x for x in (lead, acting, area, group if group != main else '') if x]
             quote = ' '.join(x for x in (printed, area) if x)
             entry = dict(name_listed=name, titles=titles, homepage=link['href'] if link else None, division=group)
-            if group and group != main:
+            if acting:
+                entry['quote_parts'] = [x for x in (first, area, group if group != main else '') if x]
+            elif group and group != main:
                 entry['quote_parts'] = [quote, group]
             else:
                 entry['quote'] = quote
