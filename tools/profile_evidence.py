@@ -612,6 +612,35 @@ def reviewed_html_content_type(raw, content_type, encoding):
     return content_type + '; charset=windows-1252'
 
 
+def dated_table_name_order(raw_zlib):
+    """Read explicit family/given columns; a flat name never authorizes reversal."""
+    from bs4 import BeautifulSoup
+    from school_web import body
+    expected = ['Last Name', 'First Name', 'Title', 'Department']
+    found, names = False, collections.defaultdict(list)
+    for table in BeautifulSoup(body(raw_zlib), 'html.parser').select('table'):
+        rows = table.find_all('tr')
+        if not rows:
+            continue
+        cells = lambda row: [' '.join(c.get_text(' ', strip=True).split())  # noqa: E731
+                             for c in row.find_all(['td', 'th'], recursive=False)]
+        if cells(rows[0]) != expected:
+            continue
+        if found:
+            raise ValueError('dated evidence family_given_table has ambiguous original column headers')
+        found = True
+        for row in rows[1:]:
+            values = cells(row)
+            if len(values) == 4 and all(values):
+                family, given, title, department = values
+                names[(family + ' ' + given, title, ' '.join(values))].append(
+                    dict(name=given + ' ' + family, family=family, given=given,
+                         department=department))
+    if not found:
+        raise ValueError('dated evidence family_given_table needs explicit original Last Name / First Name / Title / Department columns')
+    return names
+
+
 def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match, listing_rank, public_quote, flat_of, window=(2000, 2100), given_first=None):
     """([row], [(dept, year, coverage name, status)], Counter) from the reviewed hierarchy/<key>/reviewed/dated-evidence.json.
 
@@ -661,6 +690,10 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
         if norm(src['date_text']) not in flat and norm(src['date_text']) not in url:
             raise ValueError(f'dated evidence date_text is not in the page or its URL: {where}')
+        order = src.get('name_order')
+        if order not in (None, 'family_given_table'):
+            raise ValueError(f'dated evidence unknown name_order: {where}')
+        ordered_names = dated_table_name_order(saved[3]) if order else None
         # an academic-year source covers S H2 .. E H1 (2018-2019: 2018H2, 2019H1; the same rule as an edition-dated capture); a half source its own half
         spans = [(y, h) for y, h in edition_halves(ay) if window[0] <= y <= window[1]] if ay else [(year, half)]
         norm = lambda t: ' '.join((t or '').split())  # noqa: E731
@@ -678,6 +711,12 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
                 quote = ' [...] '.join(parts)
             elif not name or not quote or quote not in flat or name not in quote or (title and title not in quote):
                 raise ValueError(f'dated evidence entry quote/name/title is not verbatim in the page: {where}: {name!r}')
+            ordered = None
+            if ordered_names is not None:
+                matches = ordered_names.get((name, title, quote), [])
+                if len(matches) != 1:
+                    raise ValueError(f'dated evidence family_given_table needs one exact original name/title/department row: {where}: {name!r}')
+                ordered = matches[0]
             titles = [title] if title else []
             for y, h in spans:
                 dt = [t for t in titles if title_match[dept].search(t)]
@@ -688,6 +727,11 @@ def dated_evidence_rows(manifest, live_con, dept_codes, rank_words, title_match,
                                    url, url, saved[2], public_quote(quote), kind, f'{kind}: evidence date {ay or str(y) + h}, fetched {saved[0][:10]}', **extra)
                 if given_first:   # the listing formats' normalisation: 'Last, First' -> 'First Last' (name_listed keeps the printed form)
                     row['name'] = given_first(name)
+                if ordered:
+                    canonical = given_first(ordered['name']) if given_first else ordered['name']
+                    row.update(name=canonical, reviewed_name_forms=list(dict.fromkeys([canonical, name])), source_name_order=order,
+                               source_name_parts=dict(family=ordered['family'], given=ordered['given']),
+                               source_table_department=ordered['department'])
                 rows.append(row)
                 counts['dated_rows'] += 1
                 groups[(dept, y, f'{kind} {h}')]['names'].add(row['name'])
