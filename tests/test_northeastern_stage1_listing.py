@@ -1,4 +1,6 @@
 import listing_formats as F
+import listing_rows as L
+from bs4 import BeautifulSoup
 
 
 def _card(name, pos):
@@ -23,7 +25,25 @@ def test_ccs_headshots_name_title_profile():
     fmt, rows = F.parse(html)
     assert fmt == 'northeastern_ccs_headshots'
     assert rows == [dict(name_listed='Amal Ahmed', titles=['Assistant Professor'], homepage=None, division=None,
-                         profile='http://www.ccs.neu.edu/people/faculty/member/ahmed/')]
+                         profile='http://www.ccs.neu.edu/people/faculty/member/ahmed/',
+                         quote_parts=['Amal Ahmed', 'Assistant Professor'])]
+
+
+def test_ccs_headshot_quotes_use_own_preceding_roles_without_contacts():
+    html = '''<div class="headshot"><a href="/aslam"><p class="position">Professor and Associate Dean</p>
+      <p class="contact">private@example.edu 555-1234</p><p class="name">Javed A. Aslam</p></a></div>
+      <div class="headshot"><a href="/other"><p class="position">Visiting Scientist</p>
+      <p class="name">Other Person</p></a></div>
+      <div class="headshot"><a href="/untitled"><p class="name">Untitled Person</p></a></div>'''
+    _, rows = F.parse(html, 'northeastern_ccs_headshots')
+    flat = ' '.join(BeautifulSoup(html, 'html.parser').get_text(' ', strip=True).split())
+    assert [L.quote_of(flat, row) for row in rows] == [
+        'Javed A. Aslam [...] Professor and Associate Dean',
+        'Other Person [...] Visiting Scientist',
+    ]
+    assert len(rows) == 2
+    assert rows[0]['titles'] == ['Professor and Associate Dean']
+    assert rows[1]['titles'] == ['Visiting Scientist']
 
 
 def test_khoury_profile_name_and_position():

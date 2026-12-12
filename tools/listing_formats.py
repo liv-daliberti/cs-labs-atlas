@@ -3743,7 +3743,10 @@ def northeastern_ccs_headshots(h):
         titles = [t for t in titles if t]
         nm = ' '.join(name.get_text(' ', strip=True).split())
         if nm and titles:
-            out.append(dict(name_listed=nm, titles=titles, homepage=None, division=None, profile=link['href']))
+            # The archived card prints its role before its name. Bind the
+            # excerpts here; a page-wide forward search can find another role.
+            out.append(dict(name_listed=nm, titles=titles, homepage=None, division=None,
+                            profile=link['href'], quote_parts=[nm, *titles]))
     return out
 
 
