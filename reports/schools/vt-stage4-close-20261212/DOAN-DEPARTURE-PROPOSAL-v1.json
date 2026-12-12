@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "school": "vt",
+  "worker": "codex-mi-uestc-finish-1211",
+  "recorded_at_utc": "2026-12-12T18:55:18.765828+00:00",
+  "status": "pending_exact_independent_departure_review",
+  "canonical_writes": 0,
+  "baseline_document": {
+    "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/vt/reviewed/census-overrides-school.json",
+    "sha256": "d02757bebeb59462d10928384e74a248b0d4310d9c2f2e43a9772284ddf15358"
+  },
+  "full_prior_row": {
+    "unproven_years": [
+      2025
+    ],
+    "why_unproven": "2026-12-11 stage 4 source ladder (D-0143) worked: still no dated source naming a professor title for [2025]; years proved so far are in gap_year_evidence.",
+    "gap_ladder": {
+      "2024": "closed: annual_report https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+      "2025": [
+        "step 1: ece.vt.edu/people/faculty.html Wayback 20250104025230 (stored) lists names with no rank, so it proves no title; no other 2025 copy exists in the 6-capture CDX answer",
+        "step 2: 2025 department Annual Report ECE roster (sha 401c4399...) omits this person; no other 2025 ECE page names a rank",
+        "step 3: 2025-26 undergraduate catalog is on catalog.vt.edu (robots status 202, not usable) and the 2024-25 PDF lists initials only; BOV 2025-26 salary report host bov.vt.edu answers 302 to robots, not fetched",
+        "step 4: no archived JSON found"
+      ]
+    },
+    "gap_year_evidence": [
+      {
+        "url": "https://ece.vt.edu/content/dam/ece_vt_edu/research/annual-report/2024/VT_ECE_24127_2024AnnReport_Web.pdf",
+        "sha256": "d32c8f4d0068323868ee16a8474b50042f5997e347390e61356aca0761b10690",
+        "quote": "Thinh Doan Assistant Professor Illinois ’18",
+        "observed": "2026-11-10",
+        "kind": "annual_report",
+        "edition": "2024 Annual Report, ECE Faculty roster (pp. 62-64)",
+        "proves_years": [
+          2024
+        ]
+      }
+    ]
+  },
+  "operations": [
+    {
+      "file": "census-overrides-school.json",
+      "person": "Thinh T. Doan",
+      "field": "periods",
+      "before": [],
+      "after": [
+        {
+          "start": null,
+          "end": "2024-08",
+          "asof": null,
+          "datePrecision": "month",
+          "evidence": [
+            {
+              "url": "https://ae.utexas.edu/person/thinh-doan/",
+              "sha256": "e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc",
+              "quote": "Thinh T. Doan joined us as an assistant professor in the Department of Aerospace Engineering and Engineering Mechanics in August of 2024. Before joining UT’s Cockrell School of Engineering, he was an assistant professor in the Department of Electrical and Computer Engineering (ECE) at Virginia Tech (VT).",
+              "kind": "faculty_end_moved",
+              "original": {
+                "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc.html",
+                "sha256": "e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc"
+              },
+              "observed": "2026-12-11T16:37:13"
+            }
+          ],
+          "reviewed_by": "codex-mi-uestc-finish-1211",
+          "reviewed_on": "2026-12-12",
+          "reviewed": "Departure-only record: source explicitly states UT faculty start August2024 and previous VirginiaTech AssistantProfessor appointment. Start is unknown and supplies no continuous period. End month is the move bound, not a particular lastVTday. R-PAP03 preserves2026wirelessdirectory row as listingsAfterMove; all prior actual2021/22/23faculty observations remain.",
+          "scope": "Departure constraint only, no positive faculty-year or paper-window admission from this incomplete period."
+        }
+      ]
+    }
+  ],
+  "measured_existing_papers": {
+    "total": 24,
+    "years": {
+      "2021": 10,
+      "2022": 10,
+      "2023": 4
+    },
+    "papers_2024_or_later": 0
+  },
+  "source_rules": [
+    "R-PAP-03: explicit move makes later stale directory rows listingsAfterMove",
+    "start:null permitted by census-overrides and pis schema; contains() returns unresolved for an unknown start so this record itself grants no positive publication interval"
+  ],
+  "limits": "One departure-only period. Preserve every source field, prior search/unproven log and original listing as provenance; no invented faculty start or specific lastVTday. Actual native build and all24completepaperrecords plus students/links conservation required. No2025VTprofessor proof, admission or audit grant.",
+  "source_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/receipt.json",
+    "sha256": "b8bcf82c8d8f95040c5b506901b537053c264255f2649286d8704cfc00460cd7"
+  }
+}

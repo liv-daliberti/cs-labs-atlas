@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "school": "vt",
+  "reviewer": "codex-mi-review-here-1211",
+  "source_worker": "codex-mi-uestc-finish-1211",
+  "verdict": "pass",
+  "accepted_proposal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/doan-2024-positive-move-departure-only-proposal-v1.json",
+    "sha256": "991f63cfc0b60db90893cac0fc7cea12c6f0f6fe751b0aa382328470b083fb30"
+  },
+  "operative_inputs_approved": true,
+  "private_replay_approved": true,
+  "canonical_promotion_approved": false,
+  "cases": [
+    {
+      "person": "Thinh T. Doan",
+      "field": "periods",
+      "verdict": "pass",
+      "exact_before": [],
+      "exact_after": [
+        {
+          "start": null,
+          "end": "2024-08",
+          "asof": null,
+          "datePrecision": "month",
+          "evidence": [
+            {
+              "url": "https://ae.utexas.edu/person/thinh-doan/",
+              "sha256": "e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc",
+              "quote": "Thinh T. Doan joined us as an assistant professor in the Department of Aerospace Engineering and Engineering Mechanics in August of 2024. Before joining UT’s Cockrell School of Engineering, he was an assistant professor in the Department of Electrical and Computer Engineering (ECE) at Virginia Tech (VT).",
+              "kind": "faculty_end_moved",
+              "original": {
+                "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc.html",
+                "sha256": "e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc"
+              },
+              "observed": "2026-12-11T16:37:13"
+            }
+          ],
+          "reviewed_by": "codex-mi-uestc-finish-1211",
+          "reviewed_on": "2026-12-12",
+          "reviewed": "Departure-only record: source explicitly states UT faculty start August2024 and previous VirginiaTech AssistantProfessor appointment. Start is unknown and supplies no continuous period. End month is the move bound, not a particular lastVTday. R-PAP03 preserves2026wirelessdirectory row as listingsAfterMove; all prior actual2021/22/23faculty observations remain.",
+          "scope": "Departure constraint only, no positive faculty-year or paper-window admission from this incomplete period."
+        }
+      ]
+    }
+  ],
+  "baseline_document": {
+    "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/vt/reviewed/census-overrides-school.json",
+    "sha256": "d02757bebeb59462d10928384e74a248b0d4310d9c2f2e43a9772284ddf15358"
+  },
+  "actual_source": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc.html",
+    "sha256": "e37f83b8c2ea9526eda96637dde4c510a71b32473f1831e2e9b417c13f5185fc"
+  },
+  "actual_capture_timestamp": "2026-12-11T16:37:13",
+  "actual_retained_capture_row_verified": true,
+  "source_rule": "R-PAP03 explicit institution move: own official UT biography names samefullThinhTDoan, August2024UTAssistantProfessor start and previous VT ECEAssistantProfessor job. This supports a departure constraint, not a positive VT2025appointment or historical start.",
+  "schema_support": {
+    "path": "/n/fs/resemble/homogenizing-science/code/schemas/census-overrides.schema.json",
+    "sha256": "0062df6e0adbf9b023dc98fed524366cde9f189f0657531756ced0da74d985e5"
+  },
+  "null_start_and_asof_explicitly_permitted_by_schema": true,
+  "end_matches_schema_date_pattern": true,
+  "consumer_module": {
+    "path": "/n/fs/resemble/homogenizing-science/code/tools/pihier/periods.py",
+    "sha256": "d789883dacf40a0e7be36374280efd19e6d08e24d640c3297f9aeeea780d9fd9"
+  },
+  "unknown_start_contains_always_unresolved": true,
+  "synthetic_stale_listing_years": [
+    2026
+  ],
+  "original_2026_listing_preserved": {
+    "url": "https://wireless.vt.edu/Directory/faculty.html",
+    "sha256": "6156dc9cde696be6d60594f1ba4fb6ca3c714b250ec6efa2210269cd6d76b0e1",
+    "quote": "Thinh T. Doan Assistant Professor",
+    "kind": "unit_listing:ECE",
+    "year": 2026
+  },
+  "existing_native_PI_counts": {
+    "verifiedWorks": 0,
+    "labPapers": 24,
+    "students": 6,
+    "members": 6,
+    "studentPaperLinks": 5
+  },
+  "full_prior_doan_paper_baseline": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/independent-vt/doan-review/prior-canonical-doan24-full-paper-records.json",
+    "sha256": "881f4bbb02a52283f38c7cbf4d1a388551c98f4c44c3d3775f3ea5b023d75cf8"
+  },
+  "actual_prior_papers": 24,
+  "actual_prior_paper_years": {
+    "2021": 10,
+    "2022": 10,
+    "2023": 4
+  },
+  "all_other_source_fields_search_logs_and_unproven_history_preserved": true,
+  "preserved_own_checker_failure": "Initial inline checker imported unavailable jsonschema before any review writes. Successor reads exact schema null types/date pattern directly and tests actual stock consumers; no source changed and no claim of full package validation.",
+  "limits": [
+    "Only exact departure-only period with unknownstart and monthbound2024-08. No particular lastVTday or positive faculty interval/year grant inferred.",
+    "Actual native must preserve all24completepaperrecords plus6members/6students/5links and allotherVTfacts; original2026wirelesslisting must remain as listingsAfterMove/source provenance.",
+    "Unknown-start period itself cannot admit any new paper. Any new2024-or-later Doanclaim requires exact ordinary departure/boundary/affiliation review; no blanket admission granted.",
+    "Actual native/gates/fullrecordconservation and finaltestedtree/readback remain required. No2025proof, identity, paper/student/audit or canonical application approved.",
+    "Refused UT CV-index route remains preserved; only already retained official biography read, no network/alternate route used."
+  ],
+  "canonical_writes": 0,
+  "audit_draws": 0,
+  "recorded_at_utc": "2026-12-12T19:01:57.979340+00:00"
+}
