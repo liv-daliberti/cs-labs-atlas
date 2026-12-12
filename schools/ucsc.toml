@@ -370,3 +370,27 @@ host = "escholarship.org"
 use = "wayback-only"
 purpose = "UC open-access repository, theses with adviser metadata"
 probe = "https://escholarship.org/"
+
+[[hosts]]
+host = "campusdirectory.ucsc.edu"
+use = "live"
+purpose = "Exact institution-owned faculty name and rank profile linked by a saved department roster"
+probe = "https://campusdirectory.ucsc.edu/cd_detail?uid=cfchung"
+
+[[hosts]]
+host = "genome.ucsc.edu"
+use = "live"
+purpose = "Genome Browser project and staff pages linked by the saved GI affiliated-labs page; source roles do not automatically establish independent PI basis"
+probe = "https://genome.ucsc.edu/index.html"
+
+[[hosts]]
+host = "sip.ucsc.edu"
+use = "live"
+purpose = "Independent UCSC Science Internship Program2026source explicitly publishes the Chia-Fang/Christina Chung name alias; advisor label alone is not PI basis"
+probe = "https://sip.ucsc.edu/2026-research-projects/"
+
+[[hosts]]
+host = "cfchung.com"
+use = "none"
+purpose = "2026-12-12 retained robots200explicitly disallows ClaudeBot, anthropic-ai and Claude-Web. No page fetched; no retry, mirror or archive used."
+probe = "http://cfchung.com"
