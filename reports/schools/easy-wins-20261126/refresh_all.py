@@ -170,7 +170,9 @@ def main():
                                       formal_release_included=old[key].get('formal_release_included', False)))
         else:
             prior = old.get(key, {})
-            added_rows.append(dict(prior, **row))
+            updated = dict(prior, **row)
+            updated.pop('stage01_source_receipt', None)
+            added_rows.append(updated)
     first100 = json.loads((RECIPE / 'first100-cohort.json').read_text())
     def summary(cohort):
         rr = [results[key] for key in cohort]
@@ -190,11 +192,13 @@ def main():
     original.pop('final_gates_code_commit', None)
     original.pop('partial_native_refresh', None)
     original.pop('stage01_checkpoint', None)
+    original['source_signatures_rechecked_at_utc'] = stamp.isoformat()
     onboarding.update(rows=added_rows, generated_at_utc=stamp.isoformat(),
                       generated_at_eastern=original['generated_at_eastern'], code_commit=commit,
                       all_stage_0_and_1_pass=all(r['gates'][str(stage)]['gate'] == 'pass'
                                                for r in added_rows for stage in [0, 1]),
                       scope='Every configured school outside the original 40; native packages measured where available.')
+    onboarding.pop('latest_partial_refresh', None)
     (folder / 'snapshot.json').write_text(json.dumps(original, indent=2) + '\n')
     (folder / 'onboarding-snapshot.json').write_text(json.dumps(onboarding, indent=2) + '\n')
     print(json.dumps(original['stage01_summary']), flush=True)
