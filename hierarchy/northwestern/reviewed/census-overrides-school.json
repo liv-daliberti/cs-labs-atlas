@@ -18,6 +18,11 @@
   "also_home_departments": [],
   "home_department_evidence": [
    {
+    "url": "https://web.archive.org/web/20211206063035id_/https://www.mccormick.northwestern.edu/computer-science/people/faculty.html",
+    "sha256": "a6882246913d2cb9ae15fcb6613db981061a980fbd45d09809bde26c9ee52c48",
+    "quote": "Brent Hecht Associate Professor of Computer Science Associate Professor of Communication Studies"
+   },
+   {
     "subject": "Brent J. Hecht",
     "url": "https://www.brenthecht.com/bhecht_cv.pdf",
     "sha256": "5c0d61ff4a4c402d2c3cf63ef1f09529ab9a91646b297c04019958f156b8bc81",
@@ -42,7 +47,7 @@
     "literal_validation_extractor": "actual_visible_DOM"
    }
   ],
-  "why_home_department": "Literal source-proof normalization for the unchanged source-supported home; no new primary or appointment claim.",
+  "why_home_department": "The CS faculty listing (2020-2022) gives two ordinary titles, Associate Professor of Computer Science and of Communication Studies. No captured page states which is primary (R-HOME-01), so the row is primary_unresolved and the home is the reporting unit only. Found by the stage-3 screen of every Northwestern home row after homes audit r3 (claude-s3-1212-northwestern-homes-reviewer-r3).",
   "year_proofs": [
    {
     "url": "https://web.archive.org/web/20200711000149id_/https://www.mccormick.northwestern.edu/computer-science/people/faculty.html",
@@ -74,6 +79,10 @@
     "reviewed_by": "codex-nw-second-20261207",
     "reviewed_on": "2026-12-06"
    }
+  ],
+  "primary_unresolved": [
+   "Computer Science",
+   "Communication Studies"
   ]
  },
  "V.S. Subrahmanian": {
@@ -11400,7 +11409,25 @@
     "reviewed_by": "codex-nw-second-20261207",
     "reviewed_on": "2026-12-06"
    }
-  ]
+  ],
+  "home_department": "Biomedical Engineering",
+  "primary_unresolved": [
+   "Biomedical Engineering",
+   "Radiology"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.mccormick.northwestern.edu/biomedical/people/faculty/",
+    "sha256": "c6af933db00714c5c2880ed13c411314ba3a1adf2df78b1da38e96b74100bd0f",
+    "quote": "Laleh Rad Associate Professor of Biomedical Engineering and Radiology Director of PhD Admissions of Biomedical Engineering"
+   },
+   {
+    "url": "https://web.archive.org/web/20230320183837id_/https://www.mccormick.northwestern.edu/electrical-computer/people/faculty.html",
+    "sha256": "ed53a77aedd43854705b1d6251b49cb1d3676ea3f909fc107b0f65fe3c4c3128",
+    "quote": "Laleh Rad Assistant Professor of Biomedical Engineering and Radiology and (by courtesy) Electrical and Computer Engineering"
+   }
+  ],
+  "why_home_department": "Her title is Professor of Biomedical Engineering and Radiology (ECE only by courtesy, kept in also); she directs BME PhD admissions, but no page states a primary between BME and Radiology. Failed as ECE in homes audit r3 (claude-s3-1212-northwestern-homes-reviewer-r3). No captured page states which is primary (R-HOME-01), so the row is primary_unresolved and the home is the reporting unit only."
  },
  "Igor Kadota": {
   "year_proofs": [
@@ -11726,5 +11753,20 @@
     "reviewed_on": "2026-12-06"
    }
   ]
+ },
+ "Oliver Cossairt": {
+  "home_department": "Electrical and Computer Engineering",
+  "primary_unresolved": [
+   "Electrical and Computer Engineering",
+   "Computer Science"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20220525140511id_/https://www.mccormick.northwestern.edu/electrical-computer/people/faculty.html",
+    "sha256": "bdd32e8334626f329f922d835729ffc32930851e13c8e7bd450f70e4e82e8844",
+    "quote": "Oliver Cossairt Associate Professor of Computer Science Associate Professor of Electrical and Computer Engineering"
+   }
+  ],
+  "why_home_department": "The ECE faculty listing (2019-2023) gives two ordinary titles, Associate Professor of Computer Science and of Electrical and Computer Engineering (adjunct in both from 2024). No captured page states which is primary (R-HOME-01), so the row is primary_unresolved and the home is the reporting unit only. Found by the stage-3 screen of every Northwestern home row after homes audit r3 (claude-s3-1212-northwestern-homes-reviewer-r3)."
  }
 }
