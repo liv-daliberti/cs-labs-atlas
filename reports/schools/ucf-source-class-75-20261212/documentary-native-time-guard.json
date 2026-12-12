@@ -1,0 +1,115 @@
+{
+  "rule": "No observed/date/observedAt field on non-calendar documentary source records; actual retrieval retained in retrieved_at, faculty_evidence.observed remains original source receipt date.",
+  "corrected_source_records": [
+    {
+      "name": "Jaeyoung Lee",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2018/10/UCFUGRDCatalog1718.pdf",
+      "retrieved_at": "2026-12-12T11:12:59",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2017,
+        "date_basis": "Printed cover2017-2018 and title-pagecopyright2017; sourcepublicationyear2017, no continuity through2018 inferred.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Junjian Qi",
+      "url": "https://www.ece.ucf.edu/~qu/wp-content/uploads/2020/02/IEEE_NNLS_2020.pdf",
+      "retrieved_at": "2026-12-12T09:39:09",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2020,
+        "date_basis": "ActualPDFfirstpage acceptedJanuary11,2020; DOI10.1109/TNNLS.2020.2968486 andcopyright2020IEEE; printeddownloadFebruary24,2020. Retrieved2026 separately.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Brian N. Kim",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6361518/",
+      "retrieved_at": "2026-12-12T11:17:54",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2018,
+        "date_basis": "Author manuscript of exact original DOI10.1109/TBCAS.2018.2861220. Primarymanuscriptheader finaleditedpublishedJuly30,2018; issueDecember2018; PMCdeposit2019 is not sourcefacultyyear.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Yier Jin",
+      "url": "https://www.jinyier.me/papers/TIFS16_PCH.pdf",
+      "retrieved_at": "2026-12-12T11:31:04",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2017,
+        "date_basis": "Actual primary PDF issueheaderIEEE TIFSvolume12number2February2017. Copyright2016 and originalOAyear2016 retained separately; no2026appointment asserted.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Ram N. Mohapatra",
+      "url": "https://www.daiict.ac.in/sites/default/files/other-files/03/3.3.3_1675195878_9387.pdf",
+      "retrieved_at": "2026-12-12T11:37:58",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2020,
+        "date_basis": "Actual signedUCFletter printedAugust15,2020; hostupload2023 and2026retrievalarenotfacultyyear.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Mary Jean Amon",
+      "url": "https://www.ist.ucf.edu/wp-content/uploads/sites/10/2024/02/IEEE-SMC-SMST-UCF-Workshop-Feb-16-2024_Full-Program.pdf",
+      "retrieved_at": "2026-12-12T11:27:57",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2024,
+        "date_basis": "ActualprogramdateFebruary16,2024; historicalrankonly.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Mary Jean Amon",
+      "url": "https://documents.house.mo.gov/billtracking/bills241/witnesses/HB1998Testimony.pdf",
+      "retrieved_at": "2026-12-12T11:31:05",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2024,
+        "date_basis": "Ownsignedpublictestimonyprinted4/23/2024andSUBMITDATE4/23/2024; governmentprimaryrecord.",
+        "not_a_calendar_year_listing": true
+      }
+    },
+    {
+      "name": "Steve G. Sutton",
+      "url": "https://business.ucf.edu/wp-content/uploads/sites/4/2014/12/Sutton-2022-Vita.pdf",
+      "retrieved_at": "2026-12-12T11:12:58",
+      "source_date_precision": {
+        "precision": "source_stated_historical_year_bounds",
+        "start": "2005",
+        "end": "2017"
+      }
+    },
+    {
+      "name": "Juin J. Liou",
+      "url": "https://www.et.ntust.edu.tw/et/faculty.php?user=liou",
+      "retrieved_at": "2026-12-12T11:31:11",
+      "source_date_precision": {
+        "precision": "source_stated_historical_year_bounds",
+        "start": "1997",
+        "end": "2018"
+      }
+    },
+    {
+      "name": "Felipe A. C. Viana",
+      "url": "https://arxiv.org/pdf/1901.05512",
+      "retrieved_at": "2026-12-12T11:59:49",
+      "source_date_precision": {
+        "precision": "document_year",
+        "year": 2019,
+        "date_basis": "ActualauthoredPDFprintedJanuary18,2019; originalarXivsubmissionJan16separate. \u2020markerbindsVianatofacultyfootnote, \u2217NascimentofootnoteGraduateResearchAssistantnotmixed.",
+        "not_a_calendar_year_listing": true
+      }
+    }
+  ],
+  "native_check": "pihier.common.source_year and pihier.periods.pi_listings must produce no invented annual listing from these sources.",
+  "calendar_listing_years_not_created": true
+}
