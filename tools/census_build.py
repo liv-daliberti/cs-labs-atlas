@@ -198,7 +198,7 @@ def reviewed_source_names(key, rows, doc):
     if doc.get('school') != key:
         raise ValueError('source-name review school mismatch')
     import listing_formats as LF
-    from listing_rows import quote_of, quote_matches
+    from listing_rows import quote_of, quote_matches, page_links
     from school_web import body, wb
     def pointer(url):
         return profile_key(url) or url or None
@@ -264,10 +264,10 @@ def reviewed_source_names(key, rows, doc):
                     if '/web/' not in ev['url']:   # a live page: the flat text listing_rows.live_listing_rows builds from the raw bytes
                         from school_web import extract as html_extract
                         flat = ' '.join(' '.join(t for _, t in html_extract.blocks(zlib.decompress(saved[2]), 'text/html', ev['url'])).split())
-                    if '/web/' not in ev['url']:   # a live page's rows carry absolute profile urls (listing_rows.live_listing_rows)
-                        entries = [dict(e, profile=urllib.parse.urljoin(ev['url'], e['profile'])) if e.get('profile') else e for e in entries]
-                    else:   # a Wayback capture resolves relative profile links against its ORIGINAL url, as listing_rows does (UMD links '/people/hal3')
-                        entries = [dict(e, profile=urllib.parse.urljoin(wayback_original(ev['url']), e['profile'])) if e.get('profile') else e for e in entries]
+                    # Match the native row producer exactly: resolve a source-relative
+                    # HTTP(S) profile and discard javascript/mailto placeholders.
+                    entries = [dict(e, profile=page_links(wayback_original(ev['url']), e).get('profile'))
+                               for e in entries]
                     source_cache[cache_key] = (html, entries, flat)
                 html, entries, flat = source_cache[cache_key]
                 ev_profile = ev.get('profile')   # reviewed evidence may store the page-relative link as listed (ZJU redir.php): resolve it like the entries; absolute links are unchanged
