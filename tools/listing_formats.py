@@ -5312,6 +5312,22 @@ def cas_ucas_joomla(h):
                 post = text[5:].strip()
         if name:
             out.append(dict(name_listed=name, quote_parts=[name] + ([post] if post else []), titles=[post] if post else [], homepage=None, division=None, profile=link['href']))
+    # The same official people directory uses dated article links for these
+    # two categories. The active breadcrumb binds the role to this list;
+    # navigation copies of a role cannot label an unrelated staff/news list.
+    heading = soup.select_one('.b-pagepath.breadcrumb li.active')
+    category = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
+    role = {'Associate Professors': ('associate-professors', 'Associate Professor'),
+            'Lecturers': ('lecturers', 'Lecturer')}.get(category)
+    if not out and role:
+        for li in soup.select('.b-pagecontent ul.b-list > li'):
+            link = li.find('a', href=True, recursive=False)
+            if not link or not re.fullmatch(r'/index\.php/(?:zh-CN|en)/people/' + re.escape(role[0]) + r'/\d+-[^/?#]+', link['href']):
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            if name:
+                out.append(dict(name_listed=name, quote_parts=[name, category], titles=[role[1]],
+                                homepage=None, division=None, profile=link['href']))
     return out
 
 
