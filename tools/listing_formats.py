@@ -2271,18 +2271,35 @@ def tsinghua_math_bands(h):
 
 
 def tsinghua_bme_cards(h):
-    """Tsinghua Biomedical Engineering 在职教师 series page (ryqk/zzjs/jyxl.htm): `<h2>教研系列（…）</h2>` series heading, then `li a[title]` cards with `<p>NAME</p>`; the series is not a rank."""
+    """Bind each BME person card to its own printed faculty-series heading.
+
+    The series names a source category, not an individual academic rank.
+    Preserve a spaced printed name separately so every quote stays literal.
+    """
     from bs4 import BeautifulSoup
-    soup = BeautifulSoup(h, 'html.parser')
-    h2 = soup.select_one('div.ny-right h2')
-    series = re.split(r'[（(]', clean(h2.get_text(' ', strip=True)))[0] if h2 else None
-    if not series:
-        return []
     out = []
-    for a in soup.select('div.ny-right li a[title][href]'):
-        p = a.select_one('div.info p')
-        if p is not None:
-            out.append(dict(name_listed=clean(p.get_text(' ', strip=True)).replace(' ', ''), titles=[series], profile=a['href'], homepage=None, division=None))
+    allowed_series = {'教研系列', '研究系列', '教学系列', '实验技术系列'}
+    for box in BeautifulSoup(h, 'html.parser').select('div.ny-right'):
+        headings = box.select('div.position h2')
+        if len(headings) != 1:
+            continue
+        series = re.split(r'[（(]', clean(headings[0].get_text(' ', strip=True)))[0]
+        if series not in allowed_series:
+            continue
+        for a in box.select('li a[title][href]'):
+            label = a.select_one('div.info p')
+            if label is None:
+                continue
+            shown = clean(label.get_text(' ', strip=True))
+            name = shown.replace(' ', '')
+            if not name or clean(a['title']).replace(' ', '') != name:
+                raise ValueError('BME card name does not match its own profile label')
+            href = a['href'].strip()
+            if not href or re.match(r'javascript:|mailto:|#', href, re.I):
+                raise ValueError('BME person card has no individual profile link')
+            out.append(dict(name_listed=name, titles=[series], quote_parts=[shown, series],
+                            profile=href, homepage=None, division=None,
+                            **({'quote_name': shown} if shown != name else {})))
     return out
 
 

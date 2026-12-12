@@ -474,3 +474,30 @@ def test_insc_inline_titles_reset_band_and_include_plain_text_emeritus():
     assert quote_of('助理研究员： 曹 家浩 高等研究院：王小云', rows[0]) == '曹 家浩 [...] 助理研究员'
 
 
+
+
+def test_bme_card_quotes_bind_each_printed_series_without_promoting_it_to_a_rank():
+    from bs4 import BeautifulSoup
+    from listing_rows import quote_of
+    html = BME + BME.replace('教研系列', '研究系列').replace('丁长海', '王 乙').replace('1598.htm', '2000.htm')
+    entries = L.tsinghua_bme_cards(html)
+    flat = ' '.join(BeautifulSoup(html, 'html.parser').get_text(' ', strip=True).split())
+    assert [(e['name_listed'], e['titles']) for e in entries] == [('丁长海', ['教研系列']), ('王乙', ['研究系列'])]
+    assert [quote_of(flat, e) for e in entries] == ['丁长海 [...] 教研系列', '王 乙 [...] 研究系列']
+    assert entries[1]['quote_name'] == '王 乙'
+    assert not any('教授' in title for e in entries for title in e['titles'])
+
+
+@pytest.mark.parametrize('replacement', [
+    ('<h2> 教研系列（按姓氏音序横向排列）</h2>', '<h2>新闻</h2>'),
+    ('<h2> 教研系列（按姓氏音序横向排列）</h2>', ''),
+    ('<h2> 教研系列（按姓氏音序横向排列）</h2>', '<h2>研究系列</h2><h2>教研系列</h2>'),
+])
+def test_bme_does_not_borrow_a_series_from_navigation_or_an_ambiguous_heading(replacement):
+    assert L.tsinghua_bme_cards('<nav>教研系列</nav>' + BME.replace(*replacement)) == []
+
+
+@pytest.mark.parametrize('replacement', [('title="丁长海"', 'title="其他人"'), ('../../info/1118/1598.htm', 'javascript:void(0)')])
+def test_bme_rejects_a_card_with_a_conflicting_identity_or_no_profile(replacement):
+    with pytest.raises(ValueError):
+        L.tsinghua_bme_cards(BME.replace(*replacement))
