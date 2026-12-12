@@ -1,6 +1,6 @@
 **Result:** Michigan passes canonical gates 0–5 after source repairs, independent audits and guarded promotion. Its reviewed exports and shared appointment corrections are committed. UESTC remains in active source repair.
 
-**Landed:** School exports `40cb9008b`; shared appointment export `31f61c46b`, on `agent/mi-uestc-delivery-1211`. The shared task queue records the final local-main fast-forward under MI-UESTC-DELIVERY-1211. No push. The landing lock is used only for the checked fast-forward.
+**Landed:** School exports `40cb9008b`; shared appointment export `31f61c46b`, on `agent/mi-uestc-delivery-1211`. Main and remote `dev` integration are tracked under MICHIGAN-REMOTE-DEV-INTEGRATION-1212, explicitly authorized by the owner on 2026-12-12. The landing lock is used only for the checked fast-forward; the final delivered commit is recorded in Git and the shared queue.
 
 **Numbers:**
 
