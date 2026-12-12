@@ -36,6 +36,21 @@ def main(args):
     primary_parent = None
     exact = False
     frm, to = '2021', '2021'
+    if args.kind == 'historical_profiles':
+        parent_sha = 'ffa136ce7749b02e85d4e16319e8b4a807a4644175e3c84591f062dddbe87742'
+        row = db.execute('select capture_url,wayback_timestamp,http_status,raw_zlib from captures where sha256=?',
+                         (parent_sha,)).fetchone()
+        assert row and row[1] == '20210128080133' and row[2] == 200
+        body = zlib.decompress(row[3])
+        assert hashlib.sha256(body).hexdigest() == parent_sha
+        html = gzip.decompress(body) if body.startswith(b'\x1f\x8b') else body
+        soup = BeautifulSoup(html, 'html.parser')
+        anchor = next(a for a in soup.select('a[href]')
+                      if a.get_text(' ', strip=True) == '何发智' and a['href'] == 'teacherinfo.aspx?id=244')
+        url = 'http://cs.whu.edu.cn/teacherinfo.aspx'
+        primary_parent = dict(capture_url=row[0], sha256=parent_sha, observed=row[1],
+                              literal_anchor=anchor.get_text(' ', strip=True), href=anchor['href'],
+                              discovery_only=True)
     if args.kind == 'historical_cs_directory':
         parent_sha = '5b77a961400ac2e10f626f6e9ad87ac4e35fe119bf6de9c80a782274a324289f'
         row = db.execute('select capture_url,wayback_timestamp,http_status,raw_zlib from captures where sha256=?',
@@ -114,5 +129,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-database', type=Path, required=True)
     parser.add_argument('--source-sha256', required=True)
-    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team', 'historical_teacher_index', 'historical_cs_directory'], default='legacy_roster')
+    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team', 'historical_teacher_index', 'historical_cs_directory', 'historical_profiles'], default='legacy_roster')
     main(parser.parse_args())
