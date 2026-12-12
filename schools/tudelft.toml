@@ -170,7 +170,8 @@ url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technolo
   url = "pl.ewi.tudelft.nl/people"
   from = "20160101"
   to = "20181231"
-  format = "tudelft_people_lines"
+  format = "tudelft_pl_faculty"
+  min_entries = 3 # The complete printed Faculty list has exactly three members; other sections remain excluded.
 
   [[departments.listings]]
   slot = "ST Web Information Systems people (wis.ewi)"

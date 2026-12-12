@@ -9641,6 +9641,36 @@ _TUDELFT_RANK = re.compile(r'^(?:\((?:affiliated|adjunct|part-time)\)\s*)?(?:(?:
 _TUDELFT_NAME = re.compile(r"^(?:(?:Prof|Dr|Ir|Drs|Mr|Ing|MSc|PhD)\.?\s*)*[^\W\d_][^\d@:;|/]{1,58}$")
 
 
+def tudelft_pl_faculty(h):
+    """The2017-2018 PL directory prints three members in the Faculty ordered list, with inline parenthetical ranks.
+    Read only that immediate list; visitors, postdocs and students belong to separate headings.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('h2,h3'):
+        if head.get_text(' ', strip=True) != 'Faculty':
+            continue
+        members = head.find_next_sibling()
+        if members is None or members.name not in ('ol', 'ul'):
+            continue
+        for li in members.find_all('li', recursive=False):
+            link = li.find('a', href=True)
+            if link is None:
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            shown = ' '.join(li.get_text(' ', strip=True).split())
+            if not name or not shown.startswith(name):
+                continue
+            rest = shown[len(name):].strip()
+            title = rest[1:-1] if rest.startswith('(') and rest.endswith(')') else rest
+            out.append(dict(name_listed=name, titles=[title] if title else [], homepage=link['href'], profile=None,
+                            division=None, quote_parts=[shown]))
+    return out
+
+
+FORMATS['tudelft_pl_faculty'] = (tudelft_pl_faculty, re.compile(r'(?!)'))
+
+
 def tudelft_people_lines(h):
     """TU Delft section 'People' pages (tudelft.nl/ewi/.../<section>/people, the groups' own wis/alg/ens/pl.ewi.tudelft.nl/people sites): every section site and era
     uses its own template, but all print one person as a name line followed at once by a title line ('Full Professor', 'assistant professor (tenure track)',
