@@ -637,6 +637,50 @@ format = "tsinghua_bme_med_bands"
 title_filter = "^(?:教研系列|教学系列|研究系列)$"
 
 
+# All printed active staff series are required; a teaching/research-series page
+# alone cannot establish a complete BME roster year. Series labels are not ranks.
+[[departments.listings]]
+slot = "BME research series 2025-2026"
+kind = "main"
+url = "bme.tsinghua.edu.cn/ryqk/zzjs/yjxl.htm"
+from = "20250101"
+to = "20261231"
+format = "tsinghua_bme_cards"
+min_entries = 1
+title_filter = ''
+
+[[departments.listings]]
+slot = "BME teaching series 2025-2026"
+kind = "main"
+url = "bme.tsinghua.edu.cn/ryqk/zzjs/jxxl.htm"
+from = "20250101"
+to = "20261231"
+format = "tsinghua_bme_cards"
+min_entries = 1
+title_filter = ''
+
+[[departments.listings]]
+slot = "BME technical series 2025-2026"
+kind = "main"
+url = "bme.tsinghua.edu.cn/ryqk/zzjs/syjsxl_.htm"
+from = "20250101"
+to = "20261231"
+format = "tsinghua_bme_cards"
+min_entries = 1
+title_filter = ''
+
+[[departments.listing_groups]]
+name = "BME all staff series 2025"
+from = "20250101"
+to = "20251231"
+slots = ["BME jyxl archive 2025", "BME research series 2025-2026", "BME teaching series 2025-2026", "BME technical series 2025-2026"]
+
+[[departments.listing_groups]]
+name = "BME all staff series 2026"
+from = "20260101"
+to = "20261231"
+slots = ["BME jyxl current2026", "BME research series 2025-2026", "BME teaching series 2025-2026", "BME technical series 2025-2026"]
+
 [[departments]]
 code = "PI"
 name = "Department of Precision Instrument"
