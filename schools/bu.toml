@@ -120,6 +120,7 @@ affiliation_strings = ["Boston University", "BU School of Medicine", "Boston Uni
 legacy_sweep = ""         # pre-protocol schools only: the base sweep holding cached DBLP lists (pi_hierarchy.DBLP)
 
 [census]
+unit_wayback_years = [2016, 2019, 2022]
 computing_departments = ["CS", "CDS", "ECE", "MET"]   # department codes listed_not_in_census.py treats as computing; [] = every listed department
 center_units = ["HIC"]            # affiliated-unit codes that are centers, never a PI's home (the ML Center): the home is the latest other unit with ladder evidence, the center goes to `also`
 profile_id_pattern = ''      # regex with ONE group over a listing row's `profile` URL
