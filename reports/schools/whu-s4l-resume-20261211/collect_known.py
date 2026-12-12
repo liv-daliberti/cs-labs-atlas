@@ -54,7 +54,12 @@ for row in rows:
     assert parsed.scheme in ('http', 'https')
     if parsed.hostname == 'jszy.whu.edu.cn':
         query = {key.lower(): value for key, value in urllib.parse.parse_qs(parsed.query).items()}
-        assert parsed.path == '/xyjslb.jsp' and query.get('id') in (['2012'], ['2076'])
+        if parsed.path == '/jssy.jsp':
+            assert query == {'urltype': ['tree.TreeTempUrl'], 'wbtreeid': ['1008']}
+            assert row['timestamp'] == '20210921145946'
+            assert row.get('source_kind') == 'historical_teacher_index'
+        else:
+            assert parsed.path == '/xyjslb.jsp' and query.get('id') in (['2012'], ['2076'])
         # 2076 is the one actually discovered 2021 pointer. Its historical unit
         # must be read from the original; neither this ID nor today's 2012 CS
         # mapping supplies any faculty-year credit.
