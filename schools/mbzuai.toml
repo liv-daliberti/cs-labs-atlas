@@ -101,7 +101,11 @@ home_units = {}              # canonical home-unit name = regex over the spellin
 rank_words = {}              # this school's title words per rank, added to tools/listing_rows.py RANKS: {teaching = '\\binstructional\\s+professor', adjunct = '\\badjoint\\b'}
 
 [sweep_check]
-exceptions = []           # reviewed exceptions to tools/sweep_check.py: {test, year?, reason, verify? = "papers_normal"}
+exceptions = [
+  {test = "year_outlier", year = 2019, reason = "Startup-year low count: 2 works exactly matches the complete 2026-10-14 snapshot extraction (pages sum(n) = count = source metadata; institution share 1.0, no duplicate work IDs). MBZUAI launched in 2019; the owner-accepted first faculty capture is 2020-05-29, sha256 b085f4a51b62373788689fac0e5535f9b044aad1402ea38bab69250595ff3c34, https://web.archive.org/web/20200529203834id_/https://mbzuai.ac.ae/study . Initial growth explains this low year; no failed page or unknown denominator is excused. Reviewed codex-all-stage2-20261211, 2026-12-12."},
+  {test = "year_outlier", year = 2020, reason = "Startup-year low count: 62 works exactly matches the complete 2026-10-14 snapshot extraction (pages sum(n) = count = source metadata; institution share 1.0, no duplicate work IDs). MBZUAI launched in 2019; the owner-accepted first faculty capture is 2020-05-29, sha256 b085f4a51b62373788689fac0e5535f9b044aad1402ea38bab69250595ff3c34, https://web.archive.org/web/20200529203834id_/https://mbzuai.ac.ae/study . Initial growth explains this low year; no failed page or unknown denominator is excused. Reviewed codex-all-stage2-20261211, 2026-12-12."},
+  {test = "year_outlier", year = 2021, reason = "Startup-year low count: 156 works exactly matches the complete 2026-10-14 snapshot extraction (pages sum(n) = count = source metadata; institution share 1.0, no duplicate work IDs). MBZUAI launched in 2019; the owner-accepted first faculty capture is 2020-05-29, sha256 b085f4a51b62373788689fac0e5535f9b044aad1402ea38bab69250595ff3c34, https://web.archive.org/web/20200529203834id_/https://mbzuai.ac.ae/study . Initial growth explains this low year; no failed page or unknown denominator is excused. Reviewed codex-all-stage2-20261211, 2026-12-12."},
+]
 
 [cs_related]
 not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty whose unit-listing quote a rule misread (research engineer, staff); decided not_faculty_listed
