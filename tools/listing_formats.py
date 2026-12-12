@@ -1206,9 +1206,9 @@ def jhu_bme_complete_faculty(h):
             cells = tr.select('td.people')
             if len(cells) != 2:
                 continue
-            printed = ' '.join(cells[0].stripped_strings)
+            printed = ' '.join(cells[0].get_text(' ', strip=True).split())
             person = re.sub(r'(?:,\s*(?:MD|MSE|MS|PhD|ScD|MPH))+$', '', printed, flags=re.I)
-            title = ' '.join(cells[1].stripped_strings)
+            title = ' '.join(cells[1].get_text(' ', strip=True).split())
             if len(person.split()) < 2 or not title:
                 continue
             link = cells[0].find('a', href=True)
@@ -3576,10 +3576,15 @@ def pku_wict_team_nav(h):
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for a in soup.select('li.leftchild > a[href]'):
-        name, sep, title = _pku_clean(a.get_text('', strip=True)).partition('_')
+        printed, sep, title = _pku_clean(a.get_text('', strip=True)).partition('_')
+        printed = printed.strip()
+        name = printed
         name, title = name.replace(' ', ''), title.strip()
         if sep and name and title:
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a['href']))
+            entry = dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a['href'])
+            if printed != name:
+                entry.update(quote_name=printed, quote_parts=[printed, title])
+            out.append(entry)
     return out
 
 
@@ -3589,10 +3594,14 @@ def pku_wict_cards(h):
     out = []
     for tt in soup.select('ul.m-list div.m-tt'):
         a, em = tt.select_one('a[href]'), tt.select_one('em')
-        name = _pku_clean(a.get_text(' ', strip=True)).replace(' ', '') if a else ''
+        printed = _pku_clean(a.get_text(' ', strip=True)) if a else ''
+        name = printed.replace(' ', '')
         title = _pku_clean(em.get_text(' ', strip=True)) if em else ''
         if name and title:
-            out.append(dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a['href']))
+            entry = dict(name_listed=name, titles=[title], homepage=None, division=None, profile=a['href'])
+            if printed != name:
+                entry.update(quote_name=printed, quote_parts=[printed, title])
+            out.append(entry)
     return out
 
 
