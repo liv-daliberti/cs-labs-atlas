@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school": "vt",
+  "worker": "codex-mi-uestc-finish-1211",
+  "recorded_at_utc": "2026-12-12T18:35:21.203464+00:00",
+  "canonical_writes": 0,
+  "status": "pending_independent_source_review",
+  "baseline_document": {
+    "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/vt/reviewed/gap-year-evidence.json",
+    "sha256": "baef2bb2edda78df3a5f0e3510bf9a85b3a04f3212833a6d3dce56991f068a0e"
+  },
+  "source_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/receipt.json",
+    "sha256": "b8bcf82c8d8f95040c5b506901b537053c264255f2649286d8704cfc00460cd7"
+  },
+  "operations": [
+    {
+      "file": "gap-year-evidence.json",
+      "person": "Jia-Bin Huang",
+      "before": null,
+      "after": {
+        "evidence": {
+          "2020": {
+            "url": "https://jbhuang0604.github.io/Huang_CV.pdf",
+            "sha256": "a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4",
+            "quote": "2016-2021 Department of Electrical and Computer Engineering, Virginia Tech. Assistant Professor",
+            "observed": "2026-12-12T12:53:50",
+            "proves_years": [
+              2020
+            ],
+            "rank": "ladder",
+            "role": "Assistant Professor",
+            "kind": "explicit_ranked_faculty_career_span",
+            "pdf_page": 1,
+            "original": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4.pdf",
+              "sha256": "a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4"
+            },
+            "explicit_career_span": {
+              "start": "2016",
+              "end": "2021",
+              "institution": "Virginia Tech",
+              "unit": "Department of Electrical and Computer Engineering",
+              "rank": "Assistant Professor"
+            },
+            "source_context": "Same CV separately lists Summer2020 and Summer2019 Facebook Visiting Research Scientist appointments. They supply no leave, resignation or change to the printed2016–2021 VirginiaTech AssistantProfessor span.",
+            "why": "D-0151 explicit ranked dated faculty span, requested2020 falls inside. This is one target year only; no other appointment or paper eligibility is changed."
+          }
+        },
+        "closed": true
+      }
+    }
+  ],
+  "limits": "Single2020 gap proof; preserve every existing row and search log. No Doan2025 proof, continuous interval operation, identity, paper/student/audit or canonical promotion grants."
+}

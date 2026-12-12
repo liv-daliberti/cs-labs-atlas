@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "school": "vt",
+  "reviewer": "codex-mi-review-here-1211",
+  "source_worker": "codex-mi-uestc-finish-1211",
+  "verdict": "pass",
+  "accepted_proposal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/huang-2020-explicit-ranked-span-point-proposal-v1.json",
+    "sha256": "cba075bc50f8966b2d5a08cb44ecbab78c99485cd7b79f9f7833052951908d17"
+  },
+  "operative_inputs_approved": true,
+  "private_replay_approved": true,
+  "canonical_promotion_approved": false,
+  "cases": [
+    {
+      "person": "Jia-Bin Huang",
+      "year": 2020,
+      "verdict": "pass",
+      "exact_before": null,
+      "exact_after": {
+        "evidence": {
+          "2020": {
+            "url": "https://jbhuang0604.github.io/Huang_CV.pdf",
+            "sha256": "a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4",
+            "quote": "2016-2021 Department of Electrical and Computer Engineering, Virginia Tech. Assistant Professor",
+            "observed": "2026-12-12T12:53:50",
+            "proves_years": [
+              2020
+            ],
+            "rank": "ladder",
+            "role": "Assistant Professor",
+            "kind": "explicit_ranked_faculty_career_span",
+            "pdf_page": 1,
+            "original": {
+              "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4.pdf",
+              "sha256": "a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4"
+            },
+            "explicit_career_span": {
+              "start": "2016",
+              "end": "2021",
+              "institution": "Virginia Tech",
+              "unit": "Department of Electrical and Computer Engineering",
+              "rank": "Assistant Professor"
+            },
+            "source_context": "Same CV separately lists Summer2020 and Summer2019 Facebook Visiting Research Scientist appointments. They supply no leave, resignation or change to the printed2016–2021 VirginiaTech AssistantProfessor span.",
+            "why": "D-0151 explicit ranked dated faculty span, requested2020 falls inside. This is one target year only; no other appointment or paper eligibility is changed."
+          }
+        },
+        "closed": true
+      }
+    }
+  ],
+  "baseline_document": {
+    "path": "/n/fs/resemble/homogenizing-science/code/hierarchy/vt/reviewed/gap-year-evidence.json",
+    "sha256": "baef2bb2edda78df3a5f0e3510bf9a85b3a04f3212833a6d3dce56991f068a0e"
+  },
+  "actual_source_receipt": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/receipt.json",
+    "sha256": "b8bcf82c8d8f95040c5b506901b537053c264255f2649286d8704cfc00460cd7"
+  },
+  "actual_originals": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/7c3269c788ad5228670a4307103a42804a53b17b1b84641cc0c2e7b3d3336172.html",
+      "sha256": "7c3269c788ad5228670a4307103a42804a53b17b1b84641cc0c2e7b3d3336172"
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-resume-20261212/original40/vt/career-sources-32851379/a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4.pdf",
+      "sha256": "a7b327548eae715dd0947259b12e0a0e658b7ef460dba5c78af8edad857c55c4"
+    }
+  ],
+  "actual_capture_rows_verified": true,
+  "literal_named_homepage_to_CV_href_verified": true,
+  "independently_rendered_and_viewed_CV_page1": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/independent-vt/huang-cv-page-1.png",
+    "sha256": "b2f23613d9c4882aa96533c006168bcdb44a0bb14006973b3a0a76c6a1271b61"
+  },
+  "source_semantics": "D0151 explicit closed ranked career span2016-2021 VirginiaTech ECE AssistantProfessor; requested2020 is strictly inside both boundaries. Separate Summer2019/2020Facebook visiting research jobs do not state leave/resignation or modify that faculty span.",
+  "exact_reviewer_only_projection": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mi-uestc-delivery-20261211/independent-vt/reviewer-only-exact-projected-gap-year-evidence.json",
+    "sha256": "e73a6f524f53b33d9e1802cfea3bd7c46f67331ff8ce7c8b034311540450767b"
+  },
+  "consumer_check": {
+    "stock_module": {
+      "path": "/n/fs/resemble/homogenizing-science/code/tools/stage_gate.py",
+      "sha256": "39f8095f270212cab7df677e797d518f6e8c5e22762619037afb5c5be23c66f1"
+    },
+    "old_proven": [],
+    "new_proven": [
+      2020
+    ],
+    "newly_proven": [
+      2020
+    ],
+    "raw_listing_span_gaps": [
+      2019,
+      2020
+    ],
+    "g4_before": [
+      [
+        "Thinh T. Doan: UNRESOLVED gap years [2025] (searched, not closed): work the source ladder (other copies, other department pages, dated catalogs, archived JSON, profiles)",
+        "Jia-Bin Huang: UNRESOLVED gap years [2020] (searched, not closed): work the source ladder (other copies, other department pages, dated catalogs, archived JSON, profiles)"
+      ],
+      {
+        "period": 89,
+        "contiguous_listings": 50,
+        "gap_unresolved": 2
+      }
+    ],
+    "g4_after": [
+      [
+        "Thinh T. Doan: UNRESOLVED gap years [2025] (searched, not closed): work the source ladder (other copies, other department pages, dated catalogs, archived JSON, profiles)"
+      ],
+      {
+        "period": 89,
+        "contiguous_listings": 51,
+        "gap_unresolved": 1
+      }
+    ],
+    "method": "Unchanged stock consumers with reviewer-process-only route to exact projected source; actual stage4 resolves only Huang2020 and leaves Doan2025."
+  },
+  "all_other_rows_and_search_logs_preserved": true,
+  "preserved_own_checker_failure": "Initial inline checker assumed both raw span_gaps2019/2020 were unresolved. StockG4 actually only reports2020because other2019authority exists. Corrected check uses actualG4, grants2020only; no proposal/source changed.",
+  "limits": [
+    "Single2020point only; no whole interval operation,2019proof, new identity/PI admission, paper/student/audit or canonical output grant.",
+    "No visiting research job is converted to leave or nonprimary faculty. Ordinary affiliation/cross-company rules still apply.",
+    "No Doan2025proof or full VTclosure; actual departurecase/source refusal remains separate.",
+    "Source-worker must apply exact operation and check final current gates/readback."
+  ],
+  "canonical_writes": 0,
+  "audit_draws": 0,
+  "recorded_at_utc": "2026-12-12T18:44:45.597964+00:00"
+}
