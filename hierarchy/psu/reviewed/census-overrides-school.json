@@ -549,7 +549,18 @@
     "observed": "2026-06-04",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Penn State Berks, Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20210111023107id_/https://ist.psu.edu/directory",
+    "sha256": "7beda9437b8647c0e667eb3bf33c6fca00be168740858ce2e17ab1aa5afe14fc",
+    "quote": "Abdullah Konak Professor of Information Sciences and Technology, Penn State Berks"
+   }
+  ],
+  "superseded_home_department": "College of Information Sciences and Technology",
+  "why_superseded_home_department": "The College of IST mapping was inferred from the IST directory, which lists campus-college IST faculty alongside University Park; the row itself names Penn State Berks.",
+  "why_home_department": "The IST directory row names Penn State Berks: a campus-college IST appointment, not the University Park College of IST. Independent homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2) failed the College of IST home for campus faculty; the stage-3 screen of every PSU home row then found the same campus-college pattern here."
  },
  "Abhronil Sengupta": {
   "openalex": [
@@ -1149,7 +1160,18 @@
     "observed": "2026-01-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Penn State Harrisburg, School of Science, Engineering and Technology (computer science and mathematics)",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20190819191100id_/https://harrisburg.psu.edu/directory/school-science-engineering-and-technology/computer-science-mathematics",
+    "sha256": "2a88956c2af764e531189a6aac191e8cbb4c61c3e25b306103353398a31f9179",
+    "quote": "Dariush Khezrimotlagh, Ph.D. Assistant Professor of Mathematics, Science, Engineering, and Technology"
+   }
+  ],
+  "superseded_home_department": "Mathematics",
+  "why_superseded_home_department": "\"Mathematics\" was matched from the title words; the listing is the Penn State Harrisburg School of Science, Engineering, and Technology computer science and mathematics directory, not the University Park Department of Mathematics.",
+  "why_home_department": "Listed on the Penn State Harrisburg School of Science, Engineering, and Technology (computer science and mathematics) directory as Assistant Professor of Mathematics, Science, Engineering, and Technology. Failed in homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2)."
  },
  "David Koslicki": {
   "openalex": [
@@ -1899,7 +1921,17 @@
     "observed": "2026-02-16",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Materials Science and Engineering (College of Earth and Mineral Sciences)",
+  "primary_stated": true,
+  "home_department_evidence": [
+   {
+    "url": "https://www.matse.psu.edu/directory/joan-redwing",
+    "sha256": "4cb9a4f8106b3b7da48a9ce9e8ecee54d36c042e8e607320b0ae894d34afdd48",
+    "quote": "Title Distinguished Professor of Materials Science and Engineering and of Electrical Engineering Director of NSF 2D Crystal Consortium (2DCC) Materials Innovation Platform Unit Department of Materials Science and Engineering"
+   }
+  ],
+  "why_home_department": "The MatSE directory profile (live 2026-12-12) states the unit as the Department of Materials Science and Engineering; the Electrical Engineering title is secondary and the EECS listing stays in also. Found by the stage-3 screen of every PSU home row after homes audit r2."
  },
  "Joanna F. DeFranco": {
   "openalex": [
@@ -2034,7 +2066,18 @@
     "observed": "2025-01-17",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Penn State Altoona, Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200115145727id_/https://ist.psu.edu/directory",
+    "sha256": "9550b281be0c3c5f260e98f32f9c87b0bec502e9c0bdb4cdbfc9aceae198ae84",
+    "quote": "Jungwoo Ryoo Professor of Information Sciences and Technology, Penn State Altoona"
+   }
+  ],
+  "superseded_home_department": "College of Information Sciences and Technology",
+  "why_superseded_home_department": "The College of IST mapping was inferred from the IST directory, which lists campus-college IST faculty alongside University Park; the row itself names Penn State Altoona.",
+  "why_home_department": "The IST directory row names Penn State Altoona: a campus-college IST appointment, not the University Park College of IST. Independent homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2) failed the College of IST home for campus faculty; the stage-3 screen of every PSU home row then found the same campus-college pattern here."
  },
  "Justine I. Blanford": {
   "openalex": [
@@ -2514,7 +2557,31 @@
     "observed": "2026-03-14",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "School of Electrical Engineering and Computer Science",
+  "primary_unresolved": [
+   "School of Electrical Engineering and Computer Science",
+   "Biomedical Engineering (College of Engineering)",
+   "Engineering Science and Mechanics (College of Engineering)"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://www.bme.psu.edu/department/directory-detail-g.aspx?q=nuz2",
+    "sha256": "f3ea0022ce7d91f1eda9908a5d0aaacd0334faa72c87533944b0cbc058b7f68d",
+    "quote": "Nanyin Zhang Dorothy Foehr Huck and J. Lloyd Huck Chair in Brain Imaging Affiliation(s): Biomedical Engineering Electrical Engineering School of Electrical Engineering and Computer Science Engineering Science and Mechanics"
+   },
+   {
+    "url": "https://www.bme.psu.edu/department/faculty-list.aspx",
+    "sha256": "b4f1e6ce63dac45313224a3b5f2b66a63c5ffa8b134be4378c5a66decf07319a",
+    "quote": "Nanyin Zhang Dorothy Foehr Huck and J. Lloyd Huck Chair in Brain Imaging W341 Millennium Science Complex"
+   },
+   {
+    "url": "https://web.archive.org/web/20200201002805id_/https://www.eecs.psu.edu/departments/ee-faculty-list.aspx",
+    "sha256": "9e48c433770619410bd4eb10d67d7e50becd2d5adeec561e328a3ba519e2e084",
+    "quote": "Zhang Huck Professor of Brain Imaging W341 Millennium Science Complex"
+   }
+  ],
+  "why_home_department": "R-HOME-01: the College of Engineering profile lists four affiliations (Biomedical Engineering, Electrical Engineering, School of EECS, Engineering Science and Mechanics) in directory order, and both the BME and the EE faculty lists carry him; no captured page states a primary, so EECS is the reporting unit only. Found by the stage-3 screen."
  },
  "Necdet Serhat Aybat": {
   "openalex": [
@@ -2754,7 +2821,18 @@
     "observed": "2026-01-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Penn State Beaver, Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20220118231927id_/https://ist.psu.edu/directory",
+    "sha256": "46bf589a968d6a6f041b6a15023d167dc6a4ac659c7ecc95f69f88bf0ac69b37",
+    "quote": "Richard Lomotey Assistant Professor of Information Sciences and Technology, Penn State Beaver"
+   }
+  ],
+  "superseded_home_department": "College of Information Sciences and Technology",
+  "why_superseded_home_department": "The College of IST mapping was inferred from the IST directory, which lists campus-college IST faculty alongside University Park; the row itself names Penn State Beaver.",
+  "why_home_department": "The IST directory row names Penn State Beaver: a campus-college IST appointment, not the University Park College of IST. Independent homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2) failed the College of IST home for campus faculty; the stage-3 screen of every PSU home row then found the same campus-college pattern here."
  },
  "Robert Collins": {
   "openalex": [
@@ -3228,7 +3306,17 @@
     "observed": "2026-01-19",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Materials Science and Engineering (College of Earth and Mineral Sciences)",
+  "primary_stated": true,
+  "home_department_evidence": [
+   {
+    "url": "https://www.matse.psu.edu/directory/susan-trolier-mckinstry",
+    "sha256": "16370eb5914f393e45b320ae3809be13fd9af8f3f2435d8954962ede7fd683ef",
+    "quote": "Professor of Electrical Engineering Unit Department of Materials Science and Engineering"
+   }
+  ],
+  "why_home_department": "The MatSE directory profile (live 2026-12-12) states the unit as the Department of Materials Science and Engineering; the Electrical Engineering title is secondary and the EECS listing stays in also. Found by the stage-3 screen of every PSU home row after homes audit r2."
  },
  "Suvrat Dhanorkar": {
   "openalex": [
@@ -3258,7 +3346,22 @@
     "observed": "2026-02-06",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Materials Science and Engineering (College of Earth and Mineral Sciences)",
+  "primary_stated": true,
+  "home_department_evidence": [
+   {
+    "url": "https://www.matse.psu.edu/directory/suzanne-mohney",
+    "sha256": "04c17d3f96452c465bbc90d8e06592cafe13bbf0b09253a24ac99a3c0070ca40",
+    "quote": "Title Professor of Materials Science and Engineering and of Electrical Engineering Unit Department of Materials Science and Engineering"
+   },
+   {
+    "url": "https://www.matse.psu.edu/directory/suzanne-mohney",
+    "sha256": "04c17d3f96452c465bbc90d8e06592cafe13bbf0b09253a24ac99a3c0070ca40",
+    "quote": "also holds the courtesy title Professor of Electrical Engineering"
+   }
+  ],
+  "why_home_department": "The MatSE directory profile (live 2026-12-12) states the unit as the Department of Materials Science and Engineering; the Electrical Engineering title is secondary and the EECS listing stays in also. Found by the stage-3 screen of every PSU home row after homes audit r2."
  },
  "Sven Bilén": {
   "openalex": [
@@ -3498,7 +3601,21 @@
     "observed": "2026-05-24",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "College of Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20210111023107id_/https://ist.psu.edu/directory",
+    "sha256": "7beda9437b8647c0e667eb3bf33c6fca00be168740858ce2e17ab1aa5afe14fc",
+    "quote": "Vasant Honavar Professor and Edward Frymoyer Chair of Information Sciences and Technology"
+   },
+   {
+    "url": "https://web.archive.org/web/20261104231747id_/https://www.eecs.psu.edu/departments/faculty-staff-list.aspx",
+    "sha256": "a8179d7f0d0cab752e507fea71a102a458b6df77cd1bfe796df8863a054e85ae",
+    "quote": "Honavar Professor and Edward Frymoyer Chair of Information Sciences and Technology"
+   }
+  ],
+  "why_home_department": "Both the IST directory and the EECS listing give \"Professor and Edward Frymoyer Chair of Information Sciences and Technology\": his title names IST only; the EECS listing stays in also. Found by the stage-3 screen of every PSU home row after homes audit r2."
  },
  "Vernon M. Chinchilli": {
   "openalex": [
@@ -3513,7 +3630,16 @@
     "observed": "2026-02-11",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Public Health Sciences (College of Medicine)",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200517091455id_/https://science.psu.edu/people?department=17&person_type=47",
+    "sha256": "fcb25bd3a5f2a51d0d41f95fd56159f8f968781a692f5d7d3c65153ddcf1b147",
+    "quote": "Vernon Chinchilli Distinguished Professor and Chair of Public Health Sciences; Professor of Statistics A210 Public Health Sciences, Hershey"
+   }
+  ],
+  "why_home_department": "The Eberly Statistics listing gives \"Distinguished Professor and Chair of Public Health Sciences; Professor of Statistics\" with a Hershey (College of Medicine) office: he chairs Public Health Sciences, and Statistics stays as a secondary appointment in also. Failed in homes audit r2."
  },
  "Victor Pasko": {
   "openalex": [
@@ -4106,7 +4232,21 @@
     "observed": "2025-09-18",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Mathematics",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200921122609id_/https://math.psu.edu/people",
+    "sha256": "c33a142bb9dde7efc6c9308764e42719835d520fcc73c9b61a6d6884dc2da3bc",
+    "quote": "Jinchao Xu Verne M. Willaman Professor"
+   },
+   {
+    "url": "https://web.archive.org/web/20210111023107id_/https://ist.psu.edu/directory",
+    "sha256": "7beda9437b8647c0e667eb3bf33c6fca00be168740858ce2e17ab1aa5afe14fc",
+    "quote": "Jinchao Xu Affiliate Professor of Information Sciences and Technology 314 McAllister Building"
+   }
+  ],
+  "why_home_department": "The Department of Mathematics faculty listing gives the Verne M. Willaman Professorship (McAllister Building, the Mathematics building); the IST directory lists him as Affiliate Professor of IST, which stays in also. Found by the stage-3 screen."
  },
  "Amulya Yadav": {
   "openalex": [
@@ -4567,7 +4707,18 @@
     "observed": "2020-10-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "home_department": "Penn State Altoona, Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200115145727id_/https://ist.psu.edu/directory",
+    "sha256": "9550b281be0c3c5f260e98f32f9c87b0bec502e9c0bdb4cdbfc9aceae198ae84",
+    "quote": "Syed Rizvi Associate Professor in Information Sciences and Technology, Penn State Altoona"
+   }
+  ],
+  "superseded_home_department": "College of Information Sciences and Technology",
+  "why_superseded_home_department": "The College of IST mapping was inferred from the IST directory, which lists campus-college IST faculty alongside University Park; the row itself names Penn State Altoona.",
+  "why_home_department": "The IST directory row names Penn State Altoona: a campus-college IST appointment, not the University Park College of IST. Independent homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2) failed the College of IST home for campus faculty; the stage-3 screen of every PSU home row then found the same campus-college pattern here."
  },
  "Xiang Zhang": {
   "openalex": [
@@ -4731,5 +4882,18 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
+ },
+ "Wei-Fan Chen": {
+  "home_department": "Penn State Wilkes-Barre, Information Sciences and Technology",
+  "home_department_evidence": [
+   {
+    "url": "https://web.archive.org/web/20200115145727id_/https://ist.psu.edu/directory",
+    "sha256": "9550b281be0c3c5f260e98f32f9c87b0bec502e9c0bdb4cdbfc9aceae198ae84",
+    "quote": "Wei-Fan Chen Associate Professor in Information Sciences and Technology, Penn State Wilkes-Barre"
+   }
+  ],
+  "superseded_home_department": "College of Information Sciences and Technology",
+  "why_superseded_home_department": "The College of IST mapping was inferred from the IST directory, which lists campus-college IST faculty alongside University Park; the row itself names Penn State Wilkes-Barre.",
+  "why_home_department": "The IST directory row names Penn State Wilkes-Barre: a campus-college IST appointment, not the University Park College of IST. Independent homes audit r2 (claude-s3-1212-psu-homes-reviewer-r2) failed the College of IST home for campus faculty; the stage-3 screen of every PSU home row then found the same campus-college pattern here."
  }
 }
