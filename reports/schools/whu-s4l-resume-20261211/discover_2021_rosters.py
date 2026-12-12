@@ -1,5 +1,6 @@
 """Preserve one bounded 2021 CDX prefix query in a private WHU checkpoint."""
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -35,6 +36,26 @@ def main(args):
     primary_parent = None
     exact = False
     frm, to = '2021', '2021'
+    if args.kind == 'historical_cs_directory':
+        parent_sha = '5b77a961400ac2e10f626f6e9ad87ac4e35fe119bf6de9c80a782274a324289f'
+        row = db.execute('select capture_url,wayback_timestamp,http_status,raw_zlib from captures where sha256=?',
+                         (parent_sha,)).fetchone()
+        assert row and row[1] == '20210614093346' and row[2] == 200
+        body = zlib.decompress(row[3])
+        assert hashlib.sha256(body).hexdigest() == parent_sha
+        html = gzip.decompress(body) if body.startswith(b'\x1f\x8b') else body
+        soup = BeautifulSoup(html, 'html.parser')
+        anchors = [a for a in soup.select('a[href]') if a.get_text(' ', strip=True) in ('教师队伍', '教师查询')]
+        assert {(a.get_text(' ', strip=True), a['href']) for a in anchors} == {
+            ('教师队伍', '/jiaoshi_list.aspx?category_id=56'),
+            ('教师查询', '/jiaoshi_list.aspx?category_id=85')}
+        url = 'http://cs.whu.edu.cn/jiaoshi_list.aspx'
+        parent_file = out / (parent_sha + '.raw')
+        parent_file.write_bytes(body)
+        primary_parent = dict(source_file=str(parent_file), sha256=parent_sha,
+                              capture_url=row[0], observed=row[1],
+                              literal_anchors=[dict(quote=a.get_text(' ', strip=True), href=a['href']) for a in anchors],
+                              discovery_only=True)
     if args.kind == 'historical_teacher_index':
         parent_file = root / '02aa04fe8f2ab6cbd1f428110c0d92952c644e5db634a7e3b4417b7407798349.raw'
         assert hashlib.sha256(parent_file.read_bytes()).hexdigest() == parent_file.stem
@@ -93,5 +114,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-database', type=Path, required=True)
     parser.add_argument('--source-sha256', required=True)
-    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team', 'historical_teacher_index'], default='legacy_roster')
+    parser.add_argument('--kind', choices=['legacy_roster', 'faculty_portal', 'database_course_team', 'historical_teacher_index', 'historical_cs_directory'], default='legacy_roster')
     main(parser.parse_args())
