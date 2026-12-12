@@ -121,6 +121,14 @@ url = "https://scs.gatech.edu/"
   url = "scs.gatech.edu/people/faculty"
   from = "20160101"
   to = "20261231"
+  # The saved 2016 current-page-1 source is the unfiltered blank-title URL
+  # linked back from each retained continuation, with the same faculty cards.
+  [[departments.listings]]
+  slot = "SCS faculty"
+  kind = "main"
+  url = "scs.gatech.edu/people/faculty?title="
+  from = "20160101"
+  to = "20161231"
 
 [[departments]]
 code = "IC"
@@ -135,6 +143,12 @@ url = "https://ic.gatech.edu/"
   url = "www.ic.gatech.edu/person/faculty"
   from = "20160101"
   to = "20230630"
+  [[departments.listings]]
+  slot = "IC faculty"
+  kind = "main"
+  url = "www.ic.gatech.edu/person/faculty?title="
+  from = "20160101"
+  to = "20161231"
   [[departments.listings]]
   slot = "IC faculty"
   url = "ic.gatech.edu/people/faculty"
