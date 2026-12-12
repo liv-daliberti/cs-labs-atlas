@@ -1827,10 +1827,17 @@ def merge_editions(rows, n, preferred=None, diagnostics=None):
         for r in g[1:]:
             identity = (r['oa'], r.get('work'), ndoi(r.get('doi')))
             if identity not in seen:
-                aliases.append(dict(oa=r['oa'], work=r.get('work'), doi=r.get('doi'), year=r['year'], venue=r.get('venue')))
+                alias = dict(oa=r['oa'], work=r.get('work'), doi=r.get('doi'), year=r['year'], venue=r.get('venue'))
+                if 'date' in r:
+                    alias['date'] = r['date']
+                aliases.append(alias)
                 seen.add(identity)
         dups = [d for r in g for d in r.get('_dups') or []]
-        aliases.extend({k: d[k] for k in ('oa', 'work', 'doi', 'year', 'venue')} for d in dups)
+        for duplicate in dups:
+            alias = {k: duplicate[k] for k in ('oa', 'work', 'doi', 'year', 'venue')}
+            if 'date' in duplicate:
+                alias['date'] = duplicate['date']
+            aliases.append(alias)
         lead['editions'] = aliases
         source_reviews = [d for r in g for d in r.get('sourceMetadataReviews') or []]
         if source_reviews:

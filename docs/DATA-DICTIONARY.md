@@ -147,6 +147,7 @@ One row per unique paper and lab (JSON lines, gzip): an OpenAlex work by the PI,
 | `editions[].work` | string \| null | yes | Collection work. |  |  |
 | `editions[].doi` | string \| null | yes | DOI. | pattern `^(10\.\S+/\S*)?$` |  |
 | `editions[].year` | integer \| null | yes | Year. |  |  |
+| `editions[].date` | string \| null | no | The existing native date of this edition, retained without inferring or changing its precision. Primary-source date corrections remain separately reviewed. |  |  |
 | `editions[].venue` | string \| null | yes | Venue. |  |  |
 | `dated_by` | object | no | A date supported by the owned DBLP venue version or a reviewed original publisher issue. | no other keys | R-PAP-26 |
 | `dated_by.oa_date` | string | yes | OpenAlex's own date. |  |  |

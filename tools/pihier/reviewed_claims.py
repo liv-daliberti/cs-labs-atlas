@@ -187,7 +187,10 @@ def _joined(target, source):
     result = copy.deepcopy(target)
     result['_bylines'] = copy.deepcopy(target.get('_bylines') or [(target.get('byline') or [], target.get('byline_school') or [])])
     result['_bylines'] += copy.deepcopy(source.get('_bylines') or [(source.get('byline') or [], source.get('byline_school') or [])])
-    editions = list(target.get('editions') or []) + [{k: source.get(k) for k in ('oa', 'work', 'doi', 'year', 'venue')}] + list(source.get('editions') or [])
+    source_edition = {k: source.get(k) for k in ('oa', 'work', 'doi', 'year', 'venue')}
+    if 'date' in source:
+        source_edition['date'] = source['date']
+    editions = list(target.get('editions') or []) + [source_edition] + list(source.get('editions') or [])
     seen = {(target.get('oa'), target.get('work'), ndoi(target.get('doi')))}
     result['editions'] = []
     for e in editions:
