@@ -1,10 +1,10 @@
 # WHU stage 4 source repair — 2026-12-11
 
-Stage 4 remains **FAIL**. Three independently reviewed source classes close
-132 of 198 missing PI-years and 59 of 109 unresolved people. The latest private
+Stage 4 remains **FAIL**. Four independently reviewed source classes close
+133 of 198 missing PI-years and 60 of 109 unresolved people. The latest private
 gate, reading this branch's reviewed JSON against the unchanged 233 native PIs,
-reports 124 contiguous-listing cases, 59 period cases, and 50 unresolved people
-with 66 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
+reports 125 contiguous-listing cases, 59 period cases, and 49 unresolved people
+with 65 remaining PI-years. No school-wide stage-4 or stage-5 completion is claimed.
 
 The first class adds only finite `gap_year_evidence` and corresponding `gap_ladder`
 entries to 82 existing census override records. Original `unproven_years` and
@@ -99,3 +99,24 @@ the actual remaining 66 years are recorded in `remaining-phase3.json` under
 the worker's report directory. The native PI file remains byte-identical.
 
 Only the worker branch has changed. This report grants no canonical promotion.
+
+The fourth class is a case-specific finite 2021 fact for 肖晶 from the firsthand
+CCF YOCSEF event organizer's own dated report. It explicitly identifies the
+Wuhan University associate professor discussing her university's curriculum at
+the September 25 event, published September 27. The existing unique CS identity
+matches actual primary 2020 and 2022 roster rows. Those brackets supply identity
+context, not an interpolated 2021 listing. The report has no exact department or
+faculty-profile backlink; both that limitation and the independent held-source
+finding remain preserved. This is a primary society organizer source, not
+university-owned news or an own-school profile under D-0151.
+
+Exact case and one-record approval:
+`scratch/og40-completion-20261211/whu-independent-xiaojing-2021-v1/REVIEW.json`
+(SHA-256 `e42c0ca58cf803881bfa5e11b4edd1d29eff5c922ad65e84c4389baf9c96d93a`).
+The full approved after-image SHA-256 is
+`dafdbe323eb68272ff2dcefdcc4a243a165e7d0ce8b868078f7b82b87c3503e6`.
+The fresh private gate receipt is
+`scratch/whu-s4l-resume-20261211/xiaojing-2021-g4.txt`: **FAIL, 49 unresolved**;
+the actual 65 remaining years are listed in `remaining-phase4.json`. It uses
+the branch's WHU reviewed-file resolver and unchanged native derived inputs.
+The native 233-PI file remains byte-identical.

@@ -1,7 +1,7 @@
 # WHU retained source attempts, 2026-12-11
 
-Current scientific state: 132 independently reviewed missing PI-year facts,
-50 unresolved people and 66 remaining PI-years. The native PI population remains
+Current scientific state: 133 independently reviewed missing PI-year facts,
+49 unresolved people and 65 remaining PI-years. The native PI population remains
 233. This is an incomplete source repair, not a completed stage 4.
 
 All originals and unsuccessful attempts remain under
@@ -36,16 +36,20 @@ their bounded scopes. None supplies calendar credit.
 
 The historical directory's actual 教师索引 link led to a bounded `jssy.jsp`
 2019–2021 CDX discovery (job 32839922), which retained an exact September 2021
-pointer. One-original retrieval job 32840108 is pending. The earlier launcher
+pointer. One-original retrieval job 32840108 completed HTTP 200 with matching
+September 21 replay and Memento dates. Its body is an AJAX search template with
+zero literal faculty records, so it grants no calendar credit or absence finding.
+Its actual historical dropdown maps 计算机学院 to ID 2012. The earlier launcher
 32840068 failed before bootstrap or HTTP because its required source-root
 environment variable was missing; that failure remains in its log. The corrected
 launcher was tested separately before submission.
 
 The retained primary CCF YOCSEF September 2021 report names 武汉大学肖晶副教授
 at its own event. Its actual date, bytes and same-person CS roster context have
-an independent held-source review. The finite one-year operation remains a
-proposal pending root's case-specific source-class and operation review. It is
-not included in the 132 accepted facts above. The actual CCF 2021 黄浩 sources
+an independent held-source review, preserved together with its missing exact
+department and backlink limitations. Root independently accepted this finite
+primary-organizer case and exact one-record operation; its one 2021 fact is
+included in the 133 accepted facts above. The actual CCF 2021 黄浩 sources
 say 研究员, so no professor title or new year has been inferred from them.
 
 All 145 retained target-year PDFs were hash-checked and their text inspected,
@@ -61,6 +65,6 @@ public Common Crawl request has been issued here and no marker was changed.
 A bounded three-query exact-URL plan and coordination question Q-0372 are
 retained for review of the stop receipt and shared request slot.
 
-The exact current unresolved population is in `remaining-phase3.json`.
+The exact current unresolved population is in `remaining-phase4.json`.
 Every future source still requires its actual date, literal own role and
 independent review before any proposed credit. Stage 4 remains incomplete.
