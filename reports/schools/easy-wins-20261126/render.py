@@ -23,6 +23,9 @@ partial_native=x.get('partial_native_refresh') or {}
 refreshed_schools=set(partial_native.get('schools',refresh_scope.get('remeasured_schools',[])))
 stage01_only=bool(refresh_scope.get('stage01_rechecked_schools')) and not partial_native
 retained_code={}
+if refresh_scope.get('all_configured_schools'):
+ for row in rows+(onboarding or {}).get('rows',[]):
+  if 'paper_code' in row:retained_code[row['school']]=row['paper_code']
 if partial_native.get('retain_stage11_observations'):
  prior=json.loads((D/'snapshot-ranked.json').read_text())
  for row in prior['rows']+(prior.get('onboarding') or {}).get('rows',[]):
@@ -31,6 +34,8 @@ if partial_native.get('retain_stage11_observations'):
 def code_progress(school):
  if partial_native.get('retain_stage11_observations'):
   assert school in retained_code,('missing retained stage11 observation',school)
+  return _copy.deepcopy(retained_code[school])
+ if refresh_scope.get('all_configured_schools') and school in retained_code:
   return _copy.deepcopy(retained_code[school])
  return PC.progress(school)
 if onboarding:

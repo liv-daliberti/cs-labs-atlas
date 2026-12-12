@@ -166,7 +166,8 @@ def test_numbered_stage_and_closeout_include_parallel_code_track(case, monkeypat
     assert 11 not in S.STAGES[10][1]
 
 
-def test_renderer_adds_code_columns_without_counting_stage11_in_existing_score(tmp_path, monkeypatch):
+@pytest.mark.parametrize('full_refresh', [False, True])
+def test_renderer_adds_code_columns_without_counting_stage11_in_existing_score(tmp_path, monkeypatch, full_refresh):
     import csv
     from pathlib import Path
     import runpy
@@ -180,6 +181,10 @@ def test_renderer_adds_code_columns_without_counting_stage11_in_existing_score(t
                  inputs_changed_during_read=False, pis_student_count_agrees=True) for s in schools]
     snapshot = dict(rows=rows, started_at_utc='2026-12-04T12:00:00+00:00',
                     generated_at_eastern='2026-12-04T07:00:00-05:00', main_commit='fixture', release='fixture')
+    if full_refresh:
+        snapshot['refresh_scope'] = dict(all_configured_schools=schools)
+        for row in rows:
+            row['paper_code'] = dict(gate='fail', summary=dict(papers=10, searched=3, found=2))
     (tmp_path / 'snapshot.json').write_text(json.dumps(snapshot))
     monkeypatch.setenv('ATLAS_PROGRESS_OUT_DIR', str(tmp_path))
     monkeypatch.setattr(C, 'progress', lambda school: dict(gate='fail', summary=dict(papers=10, searched=2, found=1)))
@@ -188,6 +193,7 @@ def test_renderer_adds_code_columns_without_counting_stage11_in_existing_score(t
     assert all(row['completion_score'] == 95 for row in ranked)
     assert all(row['gates']['11']['gate'] == 'pass' for row in ranked)
     table = list(csv.DictReader((tmp_path / 'table.csv').open()))
-    assert all(row['Code searched (papers)'] == '2/10' and row['Code found (papers)'] == '1/10' for row in table)
+    searched, found = ('3/10', '2/10') if full_refresh else ('2/10', '1/10')
+    assert all(row['Code searched (papers)'] == searched and row['Code found (papers)'] == found for row in table)
     assert all(row['Gates passed'] == '0–9' for row in table)
     assert 'Code searched (papers)' in (tmp_path / 'table.md').read_text()

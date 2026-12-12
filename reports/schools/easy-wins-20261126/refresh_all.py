@@ -21,6 +21,7 @@ import atlas_paths as P
 import school_config as S
 import stage_gate as G
 import refresh_onboarding as R
+import paper_code as PC
 
 RECIPE = Path(__file__).resolve().parent
 
@@ -98,7 +99,8 @@ def measure(task):
         print('NATIVE_RECOUNT_START', key, flush=True)
         try:
             native = native_measure(key, gates, folder)
-        except AssertionError:
+            code = PC.compute(key)
+        except (AssertionError, ValueError):
             if attempt < 2:
                 continue
             raise
@@ -109,6 +111,7 @@ def measure(task):
             raise RuntimeError(f'{key}: inputs changed during read: {changed}')
         _, coverage = G.g1(key)
         row = dict(school=key, label=label, gates=gates, native=native,
+                   paper_code={k: v for k, v in code.items() if k not in ('papers', 'labs')},
                    checked_at_utc=stamp, code_commit=commit, roster_coverage=coverage,
                    input_paths={name: str(path) for name, path in paths.items()},
                    input_signatures=before,
@@ -162,6 +165,7 @@ def main():
             native = dict(row['native'])
             native.pop('status')
             original_rows.append(dict(native, school=key, label=row['label'], gates=row['gates'],
+                                      paper_code=row['paper_code'],
                                       roster_coverage=row['roster_coverage'], published=False,
                                       formal_release_included=old[key].get('formal_release_included', False)))
         else:
@@ -184,6 +188,8 @@ def main():
                     refresh_scope=dict(all_configured_schools=keys))
     original.pop('measurement_runs', None)
     original.pop('final_gates_code_commit', None)
+    original.pop('partial_native_refresh', None)
+    original.pop('stage01_checkpoint', None)
     onboarding.update(rows=added_rows, generated_at_utc=stamp.isoformat(),
                       generated_at_eastern=original['generated_at_eastern'], code_commit=commit,
                       all_stage_0_and_1_pass=all(r['gates'][str(stage)]['gate'] == 'pass'
