@@ -5946,8 +5946,16 @@ def northwestern_mccormick_faculty(h):
             else:
                 titles.append(title)
         link = head.find('a', href=True)
-        out.append(dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
-                        homepage=None, division=None, quote_parts=[name] + source_titles))
+        entry = dict(name_listed=name, titles=titles, profile=link['href'] if link else None,
+                     homepage=None, division=None, quote_parts=[name] + source_titles)
+        # A directory can announce next year's hire. Keep the date from this
+        # person's own title so listing_rank can compare it with the capture year.
+        for title in source_titles:
+            note = re.search(r'\((beginning on [A-Za-z]+ \d{1,2},? 20\d{2})\)', title, re.I)
+            if note:
+                entry['appointment_note'] = note.group(1)
+                break
+        out.append(entry)
     return out
 
 
