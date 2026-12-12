@@ -149,7 +149,21 @@
     }
    ],
    "basis": "The OpenAlex author record https://openalex.org/A5054027488 carries ORCID 0000-0002-4746-7578 on all of its works in the snapshot (hierarchy oa-author-stats), the same ORCID as the DBLP person record bound to this census person; no provider id is borrowed by name."
-  }
+  },
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Chita R. Das', 'Das, Chita R.'; ORCID 0000-0002-4746-7578; SIGMETRICS, ISCA/ICDCS/HPCA venues (computer architecture and systems); 102 works 2016-2026; listed 2016-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7162289651",
+    "sha256": "ebea0b83939665356cf577fded34c59283cff6ad2ff419714e909c97f2a9f223",
+    "quote": "Das, Chita | The Pennsylvania State University",
+    "observed": "2026-05-22",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Chita R. Das",
+   "Chita Das"
+  ]
  },
  "Alan R. Wagner": {
   "home_department": "Aerospace Engineering",
@@ -4073,9 +4087,10 @@
  },
  "Jinchao Xu": {
   "openalex": [
-   "https://openalex.org/A5014166483"
+   "https://openalex.org/A5014166483",
+   "https://openalex.org/A5101494424"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5014166483: candidate author id",
+  "why_openalex": "2026-10-30 (reviewed): Two OpenAlex splits, raw names 'Jinchao Xu'/'Xu, Jinchao', 47 and 32 school works 2016-2025: Journal of Computational Physics, Numerische Mathematik, multigrid and finite element methods, all Penn State; listed 2018-2024 (Math, IST affiliate). The second id carries a different ORCID (0009-0004-4132-0227): same field and name, kept as a split.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W4396769167",
@@ -4083,28 +4098,35 @@
     "quote": "Jinchao Xu | Computer, Electrical and Mathematical Science and Engineering Division, King Abdullah University of Science and Technology, Thuwal 23955, Saudi Arabia",
     "observed": "2024-05-09",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4414460327",
+    "sha256": "75ccb24e4e5bc563b57c10d01b282f64c446afa0a434e4538dc148774ec76c26",
+    "quote": "Jinchao Xu | Computer, Electrical and Mathematical Science and Engineering Division, King Abdullah University of Science and Technology, Jeddah, Saudi Arabia",
+    "observed": "2025-09-18",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
  },
  "Amulya Yadav": {
   "openalex": [
-   "https://openalex.org/A5100740875",
-   "https://openalex.org/A5103827486"
+   "https://openalex.org/A5103827486",
+   "https://openalex.org/A5100740875"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5103827486: candidate author id; A5100740875: full name: Amulya Yadav",
+  "why_openalex": "2026-10-30 (reviewed): Two OpenAlex splits of one author: raw names 'Amulya Yadav'/'Yadav, Amulya', same ORCID 0009-0005-4638-9140 on both; AAAI/IJCAI/AAMAS/KDD/CIKM venues fit IST AI work; years 2019-2026 match listing 2019-2026.",
   "openalex_evidence": [
-   {
-    "url": "https://api.openalex.org/works/W7166589251",
-    "sha256": "cbd8700fd4624e99df78cfb31ee5aeaf651e99c4c2c8e9852f179added896c29",
-    "quote": "Amulya Yadav | Information Science and Technologies, Pennsylvania State University, University Park, USA",
-    "observed": "2026-06-25",
-    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
-   },
    {
     "url": "https://api.openalex.org/works/W4415332935",
     "sha256": "55cee58d55113d666c5f47855e6f99aeb17da1e6b5353b8efcbb83899fa39afe",
     "quote": "Amulya Yadav | College of Information Sciences and Technology, The Pennsylvania State University, University Park, PA, USA",
     "observed": "2026-06-23",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7166589251",
+    "sha256": "cbd8700fd4624e99df78cfb31ee5aeaf651e99c4c2c8e9852f179added896c29",
+    "quote": "Amulya Yadav | Information Science and Technologies, Pennsylvania State University, University Park, USA",
+    "observed": "2026-06-25",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
@@ -4113,7 +4135,7 @@
   "openalex": [
    "https://openalex.org/A5000534132"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5000534132: candidate author id",
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Cheng, Minhao'; ORCID 0000-0003-3965-4215; KDD, NeurIPS, CIKM, LNCS fit IST machine learning; 30 works 2024-2026; listed 2024-2026.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7118721933",
@@ -4128,7 +4150,7 @@
   "openalex": [
    "https://openalex.org/A5109582233"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5109582233: candidate author id",
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Sriperumbudur, Bharath K.'; 45 school works 2016-2026 in Bernoulli, Found. Comput. Math., Annals of Statistics, EJS (his field; Statistics and Mathematics); listing years 2016-2025.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7139934469",
@@ -4142,10 +4164,10 @@
  "Ilya Kovalenko": {
   "openalex": [
    "https://openalex.org/A5065261986",
-   "https://openalex.org/A5124368771",
-   "https://openalex.org/A5140884049"
+   "https://openalex.org/A5140884049",
+   "https://openalex.org/A5124368771"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5065261986: candidate author id; A5140884049: full name: Ilya Kovalenko; A5124368771: full name: Ilya Kovalenko",
+  "why_openalex": "2026-10-30 (reviewed): Three OpenAlex splits, raw names 'Ilya Kovalenko'/'Kovalenko, Ilya'; ORCID 0000-0003-4764-9117 on two; automation, discrete-event systems, robotics, manufacturing venues fit Mechanical/Industrial Engineering; works 2022-2026 match listing 2022-2026 (third id titles: LLM task planning in manufacturing, digital twins for robotics education, all Penn State).",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7220679040",
@@ -4155,17 +4177,17 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    },
    {
-    "url": "https://api.openalex.org/works/W7126169356",
-    "sha256": "aac58a95b9dd001ea33a1a42098300632f89b6be1eca9cd6e2fae7cc6511825a",
-    "quote": "Ilya Kovalenko | Department of Mechanical Engineering, Pennsylvania State University, University Park, 16802, USA",
-    "observed": "2026-01-31",
-    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
-   },
-   {
     "url": "https://api.openalex.org/works/W7162140093",
     "sha256": "1bd5f172429cc59ef78efc6524febed4c41bcf970e960e56b77c5efb78709f13",
     "quote": "Ilya Kovalenko | Department of Mechanical Engineering and Industrial and Manufacturing Engineering, Pennsylvania State University, University Park, PA, USA",
     "observed": "2026-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7126169356",
+    "sha256": "aac58a95b9dd001ea33a1a42098300632f89b6be1eca9cd6e2fae7cc6511825a",
+    "quote": "Ilya Kovalenko | Department of Mechanical Engineering, Pennsylvania State University, University Park, 16802, USA",
+    "observed": "2026-01-31",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
@@ -4173,9 +4195,10 @@
  "Truong X. Tran": {
   "openalex": [
    "https://openalex.org/A5021490756",
+   "https://openalex.org/A5102840591",
    "https://openalex.org/A5121018368"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5021490756: candidate author id; A5121018368: full name: Truong X. Tran",
+  "why_openalex": "2026-10-30 (reviewed): Harrisburg computer science. Three splits, raw 'Truong X. Tran'/'Truong Tran'/'Xuan-Truong Tran', all Penn State, networking/federated learning/incremental learning works 2022-2026; listed 2022 (Harrisburg listing). ORCIDs differ between splits (0000-0002-3214-010X, 0000-0001-7213-0304, none).",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7156229582",
@@ -4185,25 +4208,44 @@
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    },
    {
+    "url": "https://api.openalex.org/works/W4408585377",
+    "sha256": "f5d31054476aa5b7dcb9828d3ae59deecc6765ab9524959952d650d98d97dbdf",
+    "quote": "Truong X. Tran | School of Science, Engineering and Technology, Penn State Harrisburg, The Pennsylvania State University, Harrisburg, PA, USA",
+    "observed": "2025-03-18",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
     "url": "https://api.openalex.org/works/W7129479978",
     "sha256": "647c9931de2637956cbdff3d09ef815300c75e21292b3bb5e51885844f7a0c33",
     "quote": "Truong X. Tran | Pennsylvania State University",
     "observed": "2026-02-17",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
+  ],
+  "aliases": [
+   "Xuan-Truong Tran",
+   "Truong Tran"
   ]
  },
  "Partha Mukherjee": {
   "openalex": [
-   "https://openalex.org/A5101478042"
+   "https://openalex.org/A5101478042",
+   "https://openalex.org/A5101800479"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5101478042: candidate author id",
+  "why_openalex": "2026-10-30 (reviewed): Great Valley data analytics. Two ids, both raw 'Partha Mukherjee', all works Penn State: NLP/social-media text analysis 2016-2018 and ML/misinformation/testability 2021-2023; computing venues; no ORCID tie between the two (0000-0002-4002-7406 vs 0000-0001-9244-8600), so the pair rests on name, school and field. Listed 2022. Weaker than a single-id match.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W3191666038",
     "sha256": "682da5594c8303f0886227e10bc30f9392ed4285b1b25b9d1830170d1356cbe2",
     "quote": "Partha Mukherjee | The Pennsylvania State University , Malvern , USA",
     "observed": "2022-01-18",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4220800309",
+    "sha256": "4c4dae8df08bbf9101fe52daf2479db1389b9ac0d416bc968fdffbc4857a3432",
+    "quote": "Partha Mukherjee | Pennsylvania State University",
+    "observed": "2022-03-01",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
@@ -4212,13 +4254,464 @@
   "openalex": [
    "https://openalex.org/A5000467703"
   ],
-  "why_openalex": "2026-10-30 (share_test): computing-share identity rule (hierarchy/psu/cs-related-review.json, The Pennsylvania State University): A5000467703: full name: Sharon X. Huang",
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Sharon X. Huang', 'Sharon Xiaolei Huang', 'Xiaolei Huang'; ORCID 0000-0003-2338-6535; LNCS, CVPR, ISBI, Computational Visual Media (medical image analysis and vision); 68 works 2019-2026. The other candidate, 'Shengxi Huang' (ACS Nano), is a namesake.",
   "openalex_evidence": [
    {
     "url": "https://api.openalex.org/works/W7166043599",
     "sha256": "1b693563fc6bc220f97dbc181f89449f8e0f1d1ccf7984d537d03eaaaa0b55e7",
     "quote": "Sharon X. Huang | The Pennsylvania State University, University Park, PA, 16802, USA",
     "observed": "2026-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Xiaolei Huang",
+   "Sharon Xiaolei Huang"
+  ]
+ },
+ "Abhinav Verma": {
+  "openalex": [
+   "https://openalex.org/A5101988843"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): ORCID 0000-0002-9820-8285 on the id equals the census/DBLP ORCID; raw names 'Verma, Abhinav'; 8 school works 2024-2026 (AAAI, IJCAI, LNCS); listed 2022-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7128490639",
+    "sha256": "753837cf506733f96470e5bbde6fe1a461a61ac14c69fa8c6a0e466053de28c8",
+    "quote": "Verma, Abhinav | Pennsylvania State University University Park , PA 16802",
+    "observed": "2026-02-08",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Chunhao Wang": {
+  "openalex": [
+   "https://openalex.org/A5101484939"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Wang, Chunhao'/'Chunhao Wang', ORCID 0000-0002-9983-5774; AAAI, J. ACM, Commun. Math. Phys., ACM Trans. Quantum Computing fit his quantum-algorithms field; 15 works 2018-2025. Other candidates rejected: 'Chao-Yang Wang' (batteries, Journal of Power Sources) and 'C. Wang' (geomechanics).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4414976986",
+    "sha256": "e7ed100f73ad25b52db12a3b0ac195a828e6d067e78d41685b6a895c7c4515ab",
+    "quote": "Wang, Chunhao | Department of Computer Science and Engineering , Pennsylvania State University , USA",
+    "observed": "2025-10-07",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Gül E. Kremer": {
+  "openalex": [
+   "https://openalex.org/A5009644347"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Gül Okudan-Kremer', 'Gul Okudan Kremer', 'Gül E. Okudan Kremer' (her publishing name); ASEE, industrial and production engineering, construction venues fit her engineering-design field; 28 works 2016-2025, listed 2016; DBLP pid 118/8903 also in census.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4406494269",
+    "sha256": "1247e23a55cbdd4ac6e5d071ba3d7a9129c90229ad024a196e321828ac65ed0c",
+    "quote": "Gul E. Okudan Kremer | Penn State University Park",
+    "observed": "2025-01-17",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Gül Okudan-Kremer",
+   "Gul Okudan Kremer",
+   "Gül E. Okudan Kremer"
+  ]
+ },
+ "Jia Li": {
+  "openalex": [
+   "https://openalex.org/A5000257551",
+   "https://openalex.org/A5100405681",
+   "https://openalex.org/A5100648219",
+   "https://openalex.org/A5103240065",
+   "https://openalex.org/A5043094331",
+   "https://openalex.org/A5084715845"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Statistics professor (computer vision, Wasserstein/discrete distributions). A5000257551 carries her DBLP ORCID 0000-0002-6052-408X; the other ids' work titles are in her DBLP record (pid 23/6950-1): 'Beyond Saliency', ARBEE, 'Variable-Block' clustering, 'Determining Gains ... Discrete Distribution Clustering', 'visual characteristics of complex scenes that evoke human emotion', 'Block-Wise Variable Selection for Clustering', 'Epsilon Consistent Mixup'. All Penn State, 2016-2026. Rejected: politics (Democratization, Utah State), catalysis, weather (Monthly Weather Review), physics-fluids, etc.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7128735812",
+    "sha256": "062dde211be0301afa2d9da5e098d1c35bf13b1aac4c436997b8e759c1b2d811",
+    "quote": "Jia Li | Department of Statistics and (by courtesy) Computer Science and Engineering, The Pennsylvania State University, University Park, PA, USA",
+    "observed": "2026-02-12",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2888816955",
+    "sha256": "1486084846baf3664dc029f622dc78f260884059258eccfbee2f3e18d276523f",
+    "quote": "Jia Li | Department of Statistics, The Pennsylvania State University, University Park, PA, USA",
+    "observed": "2019-08-31",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2739844977",
+    "sha256": "c94dfaec03c19c35740a2e7cdb592c9062873b254996da8fa160c286fce69954",
+    "quote": "Jia Li | The Hong Kong Polytechnic University , Hong Kong",
+    "observed": "2017-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4415191887",
+    "sha256": "9158fe7cbb531b8b9d56aac50b7f5ff9bbd81583a5fb25c3085857056cbefa61",
+    "quote": "Li, Jia | Department of Statistics , Eberly College of Science , The Pennsylvania State University",
+    "observed": "2025-08-07",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3200385069",
+    "sha256": "417d719b5224745b2fd10d137aaa15db117d3d36b2b4c83bc7a8eeafa9855a89",
+    "quote": "Jia Li | Department of Statistics, The Pennsylvania State University, University Park, PA",
+    "observed": "2021-09-21",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3202578950",
+    "sha256": "7ffdefbf2a2bb201dd09eede470d477928e1001438c01fa9680365d7c190fe4f",
+    "quote": "Jia Li | Department of Statistics Pennsylvania State University  State College PA 16801 USA",
+    "observed": "2021-09-30",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Kiwan Maeng": {
+  "openalex": [
+   "https://openalex.org/A5035750684"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): ORCID 0000-0002-0321-8406 equals census ORCID; raw names 'Maeng, Kiwan'; ASPLOS/HPCA/CAL/RecSys, 29 works 2022-2026; listed 2021-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7127607249",
+    "sha256": "22614bb649fe4e65735995c5c5b2094ed0a7cf3b13b08302f5f00b22d7364784",
+    "quote": "Kiwan Maeng | Penn State University",
+    "observed": "2026-06-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Mehrdad Mahdavi": {
+  "openalex": [
+   "https://openalex.org/A5076083402"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Mahdavi, Mehrdad'; ORCID 0000-0003-2679-6679; KDD, Machine Learning, EJS fit his ML-theory field; 42 works 2017-2026; listed 2018-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7163696099",
+    "sha256": "b0ecd2bbef6f67e80566b6149b28b97df9d1504dcbe2912c32744a6eeb5b9751",
+    "quote": "Mahdavi, Mehrdad | The Pennsylvania State University",
+    "observed": "2026-06-04",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Phillip A. Laplante": {
+  "openalex": [
+   "https://openalex.org/A5083864231",
+   "https://openalex.org/A5112740411"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Two OpenAlex splits ('Phillip A. Laplante', 'Phil Laplante'), same ORCID 0000-0002-0415-271X; IEEE Computer, IT Professional, IEEE Software; 2016-2026; listed 2022-2024; DBLP pid 64/5645.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7130755413",
+    "sha256": "ce236196322a3b9cd76246f3b8ec4c1c2b19f7b8e29adf2a3fa9c7a59b33f4ad",
+    "quote": "Phillip A. Laplante | The Pennsylvania State University, University Park, PA, USA",
+    "observed": "2026-02-20",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4413639910",
+    "sha256": "503903549c6e6d54375f4894a45f387168df6a2736ce1717f28475243d643556",
+    "quote": "Phil Laplante | Penn State,PA,USA,16802",
+    "observed": "2025-07-08",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Phil Laplante"
+  ]
+ },
+ "Qiming Zhang": {
+  "openalex": [
+   "https://openalex.org/A5100639012",
+   "https://openalex.org/A5101566002",
+   "https://openalex.org/A5100360289",
+   "https://openalex.org/A5050134290",
+   "https://openalex.org/A5113134129"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Distinguished Professor, EE (electroactive polymers, electrocaloric effect, ferroelectrics, magnetoelectric sensors). Five splits, raw names 'Q. M. Zhang'/'Q.M. Zhang'/'Qiming Zhang', all Penn State; titles checked (electrocaloric polymers, polymer dielectrics, magnetoelectric susceptometer, hydrogel ionic diodes); years 2016-2024 within listing 2016-2025. No DBLP id or ORCID in the census; this is the only anchor.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4406866179",
+    "sha256": "94c1f97f32572adcad8e796218d076ccd59fcd2d7cef20e0f6c002dc369fd200",
+    "quote": "Q. M. Zhang | School of Electrical Engineering and Computer Science, Materials Research Institute, The Pennsylvania State University 3 , University Park, Pennsylvania 16802,",
+    "observed": "2025-01-27",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3134372658",
+    "sha256": "8be3a467d1b994e568798085684dd54e9a2e15dcdf57e94f574691f0c981aafd",
+    "quote": "Q.M. Zhang | Department of Electrical Engineering and Materials Research Institute The Pennsylvania State University, University Park, PA 16802, United States",
+    "observed": "2021-02-27",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4399721626",
+    "sha256": "7cf92807090644e68844043276845ea6f63b86f8c2acbaea48ad20e1378994bb",
+    "quote": "Q.M. Zhang | School of Electrical Engineering and Computer Science, Materials Research Institute, The Pennsylvania State University, University Park, PA 16802, USA",
+    "observed": "2024-06-17",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3165929172",
+    "sha256": "9712e6db87f84881144a3311b84492f6143de708e93ff94e29aeab463c018dda",
+    "quote": "Q.M. Zhang | Department of Materials Science and Engineering, The Pennsylvania State University, University Park, PA 16802, USA",
+    "observed": "2021-06-06",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4323538836",
+    "sha256": "33d71bbc499e3b805cf37bd7190e32450dafec0eca9f5e1b5fa21b0586f757a5",
+    "quote": "Q M Zhang | Materials Research Institute, The Pennsylvania State University, University Park, PA 16802, United States of America",
+    "observed": "2023-03-08",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Q. M. Zhang",
+   "Q.M. Zhang"
+  ]
+ },
+ "Rui Zhang": {
+  "openalex": [
+   "https://openalex.org/A5100779490",
+   "https://openalex.org/A5100421929",
+   "https://openalex.org/A5100422057",
+   "https://openalex.org/A5100422075"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): EECS associate professor (NLP/LLMs). Only ids whose works are his: 'When Can LLMs Actually Correct Their Own Mistakes?' (TACL 2024), XSemPLR (ACL 2023), GreaterPrompt (ACL 2025), HRScene (2025), all Penn State. Rejected: ids in chemistry, rock mechanics, physics, EnergyChem and the 'Rui Zhang' id mixed with 'Runyu Zhang' limestone work (A5073388270), unrelated single works without computing venues. DBLP pid 60/2536-37 is the main anchor.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4399400998",
+    "sha256": "38987710603bb41dbd94a69a17da36eed775d13968cb9fa917ba2800ee29f38a",
+    "quote": "Zhang, Rui | Penn State University",
+    "observed": "2024-06-03",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4385570411",
+    "sha256": "18a2373d97e5919c8b127ea2a889be6c7ba789361ed33e9afb382ad8b86d054f",
+    "quote": "Rui Zhang | Penn State University",
+    "observed": "2023-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4412887104",
+    "sha256": "eba91e753a1c13fe9e97e8e38a5ed5dfeb1c7405b93b9734d277c59ede71a209",
+    "quote": "Rui Zhang | Penn State University",
+    "observed": "2025-01-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4417166450",
+    "sha256": "02dc50ed39c62b11571234d98290e164cc7aa8bf31bb0452805c4e8e13b3000e",
+    "quote": "Rui Zhang | Penn State University",
+    "observed": "2025-10-19",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Siyang Zheng": {
+  "openalex": [
+   "https://openalex.org/A5086903169"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Si-Yang Zheng'/'Siyang Zheng'; ORCID 0000-0002-0616-030X; Small, ACS AMI, Nature Biomedical Engineering (biomedical microdevices; he was listed in EECS 2016-2019); 25 works 2016-2020. The other candidate 'Songguo Zheng' (immunology) is a namesake.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3072584029",
+    "sha256": "2af4c5c50983693e85f5d0e6e3d317c74eaa2549c8f800315bf38e929771c02b",
+    "quote": "Si-Yang Zheng | Biomedical Engineering and Electrical & Computer Engineering, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213, United States",
+    "observed": "2020-08-19",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Si-Yang Zheng"
+  ]
+ },
+ "Syed Rizvi": {
+  "openalex": [
+   "https://openalex.org/A5027757956",
+   "https://openalex.org/A5086845534"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Penn State Altoona IST. Raw 'Syed Rizvi', Android malware/mobile security works 2019-2022 (software-security conference, River Publishers); matches his DBLP record (pid 81/8826-1, mobile and cloud security). Rejected: 'Syed M. Rizvi' pharmacology.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3160246359",
+    "sha256": "372b3ada6857504931209c8df46d2b300808245e12f63d092900c5281a5b6893",
+    "quote": "Syed Rizvi | Division of Business, Engineering, and Information Sciences & Technology (Altoona)",
+    "observed": "2022-09-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3195586271",
+    "sha256": "e902c90bb754991e54d012e0af22f9a0f32d1cfcaa18f75fda1e64018c0b2455",
+    "quote": "Syed Rizvi | Pennsylvania State University,Department of Information Sciences and Technology,Altoona,PA,USA",
+    "observed": "2020-10-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Xiang Zhang": {
+  "openalex": [
+   "https://openalex.org/A5100368903",
+   "https://openalex.org/A5100368865",
+   "https://openalex.org/A5100368929",
+   "https://openalex.org/A5100368911",
+   "https://openalex.org/A5100368855"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): IST associate professor (DBLP pid 91/4353-1, ORCID 0000-0003-0940-6595 is not on these ids). Each id's Penn State works are in his DBLP record: ranking causal anomalies (2017), InfoGCL / multi-task recurrent modular networks / AutoDistil / imbalanced node classification, time-series contrastive learning (2023), disease gene prioritization (2016), eQTL sparse regression (2016). Excluded A5100651136 as mixed: DyExplainer, Parameterized Explainer and Universal Prompt Optimizer are his, but it also holds Chinese remote-sensing works (soil moisture, hydrology).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W2731886076",
+    "sha256": "dde1682673af2e2e52d2307cb699cb9032429411d4b84846c88592dc47ea095a",
+    "quote": "Xiang Zhang | Pennsylvania State University, University Park, PA",
+    "observed": "2017-06-29",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4226088434",
+    "sha256": "5afcdb5c61a4981f0e1c624e077c9051181c2d3d75c5243dbc56f246b8c86916",
+    "quote": "Zhang, Xiang | The Pennsylvania State University",
+    "observed": "2022-01-29",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W4382239668",
+    "sha256": "4e01cf285e55cbe703eeebbaf109edc3b7f0beffbb60532f2fa6d53b6ca1034a",
+    "quote": "Xiang Zhang | Microsoft",
+    "observed": "2023-06-26",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W2772094226",
+    "sha256": "e6f0dfbe23ec58a8465144f35e66ca2864b1c3e612f27ac09e8cd26cd60e47b9",
+    "quote": "Xiang Zhang | College of Information Sciences and Technology, Pennsylvania State University",
+    "observed": "2017-11-01",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W3013750904",
+    "sha256": "15805edc98606382c3d09f273ba9a7064fa79fbbf5b31ca7eda294c811d007a2",
+    "quote": "Xiang Zhang | College Information Sciences and Technology, The Pennsylvania State University, University Park, PA, USA",
+    "observed": "2019-12-17",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Yue Zhang": {
+  "openalex": [
+   "https://openalex.org/A5100333710"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Supply-chain professor (Smeal). DBLP pid 47/722-17 ORCID 0000-0002-3885-8075 equals the ORCID on this id (Operations Research 2017, serial inventory systems, Penn State). Other 'Yue Zhang' ids (medicine, biosensors) are namesakes.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W3122964437",
+    "sha256": "8e1ea035bfbdbd9116ec505aec73f666f12a3066ca15b42daace3410f2950973",
+    "quote": "Yue Zhang | Smeal College of Business, The Pennsylvania State University, University Park, Pennsylvania 16802",
+    "observed": "2017-06-27",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Ning Li": {
+  "openalex": [
+   "https://openalex.org/A5100369044",
+   "https://openalex.org/A5100369057"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): EECS associate professor (phase-change memory, analog in-memory computing). Raw 'Ning Li', both Penn State 2024-2026: 'Optimization of electrical phase change memory for in-memory computing' and 'Progress and challenges of phase change memory...' / 'Methods for Setting Device Specifications for Analog In-Memory Computing Inference'. Different ORCIDs on the two splits (0000-0002-7529-1653, 0000-0002-8416-367X); same topic, school and years (listed 2024-2026).",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4403059124",
+    "sha256": "a9f88127b29f4a92653547f2698028ffb8a5c8ed1eff4fab2149cb97ca4d27c4",
+    "quote": "Ning Li | The Pennsylvania State Univ. (United States)",
+    "observed": "2024-10-02",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   },
+   {
+    "url": "https://api.openalex.org/works/W7134259416",
+    "sha256": "535c4436e390cb39f9957d0735a4f2cd0b6fd8f4ed0f99c55f10d9254954a5b8",
+    "quote": "Ning Li | Department of Electrical Engineering Pennsylvania State University  University Park Pennsylvania USA",
+    "observed": "2026-03-09",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ]
+ },
+ "Antonio Blanca Pimentel": {
+  "openalex": [
+   "https://openalex.org/A5008395399"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Same person as the census entry 'Antonio Blanca' (same EECS profile azb1015, Associate Professor; the 2019-2024 listings use the longer name). Raw 'Antonio Blanca'/'Blanca, Antonio', ORCID 0000-0002-4675-2596; Annals of Applied Probability, SIAM, ACM Trans. Algorithms; 34 works 2019-2026.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4410468487",
+    "sha256": "d4e239474e8157a85b5c3da16350e8b3172234822ab9a8ecb9adf3b9ed2cc2f1",
+    "quote": "Antonio Blanca | School of Electrical Engineering and Computer Science, Pennsylvania State University, USA",
+    "observed": "2026-07-09",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Antonio Blanca"
+  ]
+ },
+ "Chris Giebink": {
+  "openalex": [
+   "https://openalex.org/A5048751608"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'Noel C. Giebink', 'N. C. Giebink' (first name differs from the listing's 'Chris'; unique surname in the school's EE works, so a hand match, not a name match); ORCID 0000-0002-3798-5830; Nano Letters, Nature Communications, Advanced Energy Materials (organic and photonic devices, EE); 98 works 2016-2025; listed 2016-2023.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4408814141",
+    "sha256": "df677151963cf957704b4d97a272ef54ac4af18e2c442ed30ad99b6d61d9404e",
+    "quote": "Noel C. Giebink | Department of Electrical Engineering",
+    "observed": "2025-03-25",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "Noel C. Giebink"
+  ]
+ },
+ "Kenneth Jenkins": {
+  "openalex": [
+   "https://openalex.org/A5110597971"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw names 'W. K. Jenkins', 'W. Kenneth Jenkins'; adaptive digital filtering, firefly algorithms, residue number systems; every work Penn State School of EECS/EE, 2016-2024; emeritus listed 2016-2018; DBLP pid 28/5739.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W4402716011",
+    "sha256": "29a3120099de09a62b532a4fc2bb5320723c1820869fff9dfe222908f71f8e22",
+    "quote": "W. K. Jenkins | School of Elec. and Comp. Engr., Pennsylvania State University,University Park,PA",
+    "observed": "2024-08-11",
+    "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
+   }
+  ],
+  "aliases": [
+   "W. Kenneth Jenkins",
+   "W. K. Jenkins"
+  ]
+ },
+ "Young Kun Ko": {
+  "openalex": [
+   "https://openalex.org/A5047101336"
+  ],
+  "why_openalex": "2026-10-30 (reviewed): Raw 'Ko, Young Kun'; five works 2024-2026 with the Penn State CSE affiliation, all theory (cell-probe lower bounds, fine-grained complexity), matching his profile (Theoretical Computer Science, FOCS 2026); no ORCID.",
+  "openalex_evidence": [
+   {
+    "url": "https://api.openalex.org/works/W7143288729",
+    "sha256": "ab11e1469e50d905ee6c1eb180d3d77b5cf9eb50eb0bf4a855b83e072475a762",
+    "quote": "Ko, Young Kun | Department of Computer Science and Engineering , Pennsylvania State University",
+    "observed": "2026-03-26",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/psu/openalex-sweep.sqlite)"
    }
   ]
