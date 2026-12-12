@@ -4165,7 +4165,7 @@ def nju_software_szdw(h):
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for head in soup.select('div.con_title'):
-        rank = re.sub(r'[(（][^()（）]*[)）]', '', head.get_text(' ', strip=True)).strip()
+        rank = re.sub(r'[(（]按[^()（）]*[)）]', '', head.get_text(' ', strip=True)).strip()
         tbl = head.find_next_sibling('table')
         if not tbl:
             continue
@@ -10359,8 +10359,8 @@ FORMATS['brown_engn_any'] = (brown_engn_any, re.compile(r'(?!)'))
 def beihang_faculty_embedded(h):
     """The complete client-side `ret` array of Beihang's 全体教师 pages.
 
-    Quote only each object's printed name and explicit zc field. Article dates,
-    biographies and contact fields establish no roster date or appointment.
+    Keep each object's explicit rank, appointment qualifier and personal-site
+    link. Article dates, biographies and contact fields establish no roster date.
     """
     import json
     if not re.search(r'id=["\']showdatainfo["\']', h):
@@ -10380,9 +10380,13 @@ def beihang_faculty_embedded(h):
         if not isinstance(item, dict) or item.get('treename') != '全体教师':
             raise ValueError('Beihang faculty array contains an unreviewed record type')
         name = item.get('showTitle')
-        title = (item.get('fields') or {}).get('zc') or ''
+        properties = item.get('fields') or {}
+        title = properties.get('zc') or ''
+        qualifier = item.get('showIntroTitle') or ''
         if not isinstance(name, str) or not name.strip() or not isinstance(title, str):
             raise ValueError('Beihang faculty array has no literal name or role field')
+        if not isinstance(qualifier, str):
+            raise ValueError('Beihang faculty array has an invalid appointment qualifier')
         name_field = re.search(r'"showTitle"\s*:\s*"(?:\\.|[^"\\])*"', raw)
         role_field = re.search(r'"zc"\s*:\s*"(?:\\.|[^"\\])*"', raw) if title else None
         fields = [name_field] + ([role_field] if title else [])
@@ -10391,8 +10395,16 @@ def beihang_faculty_embedded(h):
         quote = raw[min(field.start() for field in fields):max(field.end() for field in fields)]
         if '@' in quote or re.search(r'"(?:yx|bgdd|showAbstract)"\s*:', quote):
             raise ValueError('Beihang faculty quote would retain contact or biography fields')
-        out.append(dict(name_listed=name.strip(), titles=[title] if title else [], profile=item.get('url'),
-                        homepage=None, division=None, quote_raw=quote))
+        entry = dict(name_listed=name.strip(), titles=[title] if title else [], profile=item.get('url'),
+                     homepage=properties.get('grzy') if isinstance(properties.get('grzy'), str) else None,
+                     division=None, quote_raw=quote)
+        if qualifier.strip():
+            qualifier_field = re.search(r'"showIntroTitle"\s*:\s*"(?:\\.|[^"\\])*"', raw)
+            if qualifier_field is None:
+                raise ValueError('Beihang appointment qualifier cannot be quoted from its own record')
+            entry['titles'].append(qualifier.strip())
+            entry['quote_raw_parts'] = [quote, qualifier_field.group()]
+        out.append(entry)
         pos = re.match(r'\s*', h[end:]).end() + end
         if h[pos:pos + 1] == ',':
             pos += 1
@@ -11004,3 +11016,27 @@ def uiuc_all_faculty_cards(h):
 
 
 FORMATS['uiuc_all_faculty_cards'] = (uiuc_all_faculty_cards, re.compile(r'class=["\'][^"\']*\bitem\b[^"\']*\bperson\b[^"\']*\bcs\b'))
+
+
+def osu_stat_bux_people(h):
+    """Read literal faculty sections and roles from OSU Statistics Bux cards."""
+    soup = BeautifulSoup(h, 'html.parser')
+    allowed = {'Chair, Faculty', 'Faculty', 'Emeriti (in residence)', 'Courtesy Faculty', 'Lecturers'}
+    text = lambda tag: ' '.join(tag.get_text(' ', strip=True).split()) if tag else ''  # noqa: E731
+    out = []
+    for grid in soup.select('div.views-view-grid'):
+        group = text(grid.find_previous_sibling('h2'))
+        if group not in allowed:
+            continue
+        for card in grid.select('div.bux-person'):
+            name = card.select_one('.bux-person__name a[href]')
+            title = text(card.select_one('.bux-person__details'))
+            shown = text(name)
+            if not shown or not re.search(r'\b(?:professor|lecturer)\b', title, re.I):
+                continue
+            out.append(dict(name_listed=shown, titles=[title, group], homepage=None,
+                            profile=name['href'], division=group, quote_parts=[shown, title, group]))
+    return out
+
+
+FORMATS['osu_stat_bux_people'] = (osu_stat_bux_people, re.compile(r'(?!)'))

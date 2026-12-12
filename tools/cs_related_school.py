@@ -493,14 +493,24 @@ def shell_capture(text):
     return len(tx) < 500 or tx.count('Professor') + tx.count('教授') + tx.count('교수') < 3
 
 
+def unit_host_use(key, url):
+    """Apply the source host's charter policy to live and archived unit pages."""
+    from urllib.parse import urlsplit
+    original = re.sub(r'^https?://web\.archive\.org/web/\d+[a-z_]*/', '', url or '')
+    return S.host_use(key, urlsplit(original if '://' in original else 'https://' + original).hostname or '')
+
+
 def units(key):
     cfg = S.get(key); c = W.con(key)
     n = collections.Counter(); per_unit = {}
     plan = []
     for u in cfg.get('affiliated_units') or []:
         for url in u.get('listings') or []:
-            host = re.sub(r'^https?://', '', url).split('/')[0]
-            if S.host_use(key, host) == 'live':   # the current listing of a live host is a dated capture of its year: no Wayback needed
+            policy = unit_host_use(key, url)
+            if policy == 'none':
+                n['barred_listing'] += 1
+                continue
+            if policy == 'live':   # the current listing of a live host is a dated capture of its year: no Wayback needed
                 lurl = url if url.startswith('http') else 'https://' + url
                 res = W.live(c, lurl)
                 n['live'] += 1
@@ -508,12 +518,15 @@ def units(key):
                     import listing_formats as LF
                     lh = W.live_html(c, lurl) or ''
                     for _, lu in (LF.page_links(lh, lurl) or LF.letter_links(lh, lurl)).items() if LF.is_paged(lh) else []:
-                        if W.live(c, lu):
+                        if unit_host_use(key, lu) == 'live' and W.live(c, lu):
                             n['live_pages'] += 1
             if PAGER_CHILD.search(url):  # a pager child (/page/N/, ?page=N) is followed from its first page's capture by unit_pages_of, never queried on its own
                 continue
             sampled = (cfg.get('census') or {}).get('unit_wayback_years')   # owner-sampled years (Northeastern D-0066); None = every year
             for r in W.cdx_rows(c, re.sub(r'^https?://', '', url), collapse='timestamp:4'):
+                if unit_host_use(key, r['original']) == 'none':
+                    n['barred_archive_target'] += 1
+                    continue
                 if sampled and int(r['timestamp'][:4]) not in sampled:
                     continue
                 plan.append((u['code'], url, r))
@@ -522,12 +535,15 @@ def units(key):
         n[f'wayback_{st}'] += 1
         print(json.dumps(dict(unit=code, ts=r['timestamp'], status=st, blocks=len(b), shell=len(b) < 5)), flush=True)
         if st == 200:
-            n['paged_pages'] += unit_pages_of(c, cap, r, code, url)
+            n['paged_pages'] += unit_pages_of(c, cap, r, code, url, key=key)
     for u in cfg.get('affiliated_units') or []:
-        shells = sorted({ts[:4] for ts, tx in c.execute("select wayback_timestamp, text from captures where department=? and http_status=200", (u['code'],))
+        captures = [(ts, tx) for ts, tx, page, cap in c.execute(
+            "select wayback_timestamp, text, page_url, capture_url from captures where department=? and http_status=200", (u['code'],))
+                    if unit_host_use(key, page) != 'none' and unit_host_use(key, cap) != 'none']
+        shells = sorted({ts[:4] for ts, tx in captures
                          if shell_capture(tx)})
         n['unit_years_without_blocks'] += len(shells)
-        per_unit[u['code']] = dict(listings=list(u.get('listings') or []), captures=c.execute("select count(*) from captures where department=? and http_status=200", (u['code'],)).fetchone()[0], shell_years=shells)
+        per_unit[u['code']] = dict(listings=list(u.get('listings') or []), captures=len(captures), shell_years=shells)
         if shells:  # R5 (Georgia Tech friction 18): a capture with almost no text is a script shell and proves nothing, say so
             print(json.dumps(dict(unit=u['code'], shell_years=shells, warning='captures of these years hold < 500 characters or name fewer than 3 professors (script shells or nav pages): they prove nothing')), flush=True)
     P.data_w('units-done.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.now().isoformat(timespec='seconds'), units=per_unit), indent=1))
@@ -556,18 +572,23 @@ def page_cdx_all_years(c, want):
     return _PAGE_CDX[key]
 
 
-def unit_pages_of(c, cap, r, code, url):
+def unit_pages_of(c, cap, r, code, url, *, key=None):
     """The other pages of a paged unit directory (`?page=N`, A-Z letter pages; Georgia Tech friction 10/18): each page's capture nearest in time within
     the same calendar year, stored under the unit's code so unit_pages() reads it like the first page. -> pages captured."""
     import listing_formats as LF
+    if key is not None and any(unit_host_use(key, u) == 'none' for u in (url, r['original'])):
+        return 0
     h = W.raw_html(c, cap)
     if not LF.is_paged(h):
         return 0
     links = LF.page_links(h, r['original']) or LF.letter_links(h, r['original'])
     got, ts0 = 0, r['timestamp']
     for _, u in links.items():
+        if key is not None and unit_host_use(key, u) == 'none':
+            continue
         want = re.sub(r'^https?://', '', u)
-        rows = [x for x in page_cdx_all_years(c, want) if x['timestamp'].startswith(ts0[:4])]
+        rows = [x for x in page_cdx_all_years(c, want) if x['timestamp'].startswith(ts0[:4])
+                and (key is None or unit_host_use(key, x['original']) != 'none')]
         if not rows:
             continue
         x = min(rows, key=lambda z: abs(int(z['timestamp'][:8]) - int(ts0[:8])))
@@ -640,6 +661,8 @@ def unit_pages(key):
     codes = {}
     for u in cfg.get('affiliated_units') or []:
         for url in u.get('listings') or []:
+            if unit_host_use(key, url) == 'none':
+                continue
             codes[re.sub(r'^(?:https?://)?(?:www\.)?', '', url).split('?')[0].rstrip('/').lower()] = u['code']  # a listing may be an API URL with a query (Toronto ECE wp-json)
 
     def code_of(k):  # a live page of the listing itself, one of its ?page=N pages or one of its A-Z letter pages
@@ -650,6 +673,8 @@ def unit_pages(key):
     out = []
     has_raw = any(r[1] == 'raw_zlib' for r in c.execute('pragma table_info(captures)'))   # a fixture store may hold only the text
     for cap, page, dept, ts, st, sha, txt, rawz in c.execute('select capture_url, page_url, department, wayback_timestamp, http_status, sha256, text, ' + ('raw_zlib' if has_raw else 'NULL') + ' from captures'):
+        if unit_host_use(key, page) == 'none' or unit_host_use(key, cap) == 'none':
+            continue
         k = re.sub(r'^https?://(www\.)?', '', page or '').rstrip('/').lower()
         if st == 200 and txt and (k in codes or dept in codes.values()):
             y = int(str(ts)[:4])
@@ -662,6 +687,8 @@ def unit_pages(key):
                     flat_ = nt or flat_
                 out.append((codes.get(k, dept), cap, sha, str(ts), flat_))
     for url, at, st, sha, raw in c.execute('select url, fetched_at, status, sha256, raw_zlib from live'):
+        if unit_host_use(key, url) != 'live':
+            continue
         k = re.sub(r'^https?://(www\.)?', '', url).rstrip('/').lower()
         if st == 200 and code_of(k):
             import zlib
@@ -679,6 +706,8 @@ def unit_pages(key):
         for url, at, st, dsha, dz in c.execute("select url, fetched_at, status, dom_sha256, dom_zlib from js_render where status in ('ok', 'not_settled') order by fetched_at"):
             newest[url] = (at, dsha, dz)
         for url, (at, dsha, dz) in newest.items():
+            if unit_host_use(key, url) != 'live':
+                continue
             k = re.sub(r'^https?://(www\.)?', '', url).rstrip('/').lower()
             if code_of(k):
                 out = [o for o in out if not (o[1] == url and o[2] != dsha)]   # the live shell of the same URL says nothing
@@ -929,12 +958,12 @@ def historical_appointment(key, entry):
     if bounds is None:
         return None
     start, end = (bounds.get(k) for k in ('start', 'end')) if isinstance(bounds, dict) else (None, None)
-    if not all(isinstance(v, str) and re.fullmatch(r'\d{4}(?:-\d{2})?', v) for v in (start, end)) or len(start) != len(end):
-        raise SystemExit(f"{entry['name']}: historical appointment needs explicit start/end years or months of equal precision")
-    precision = 'year' if len(start) == 4 else 'month'
+    if not all(isinstance(v, str) and re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', v) for v in (start, end)) or len(start) != len(end):
+        raise SystemExit(f"{entry['name']}: historical appointment needs explicit start/end years, months or days of equal precision")
+    precision = {4: 'year', 7: 'month', 10: 'day'}[len(start)]
     for label, value in (('start', start), ('end', end)):
         try:
-            datetime.date.fromisoformat(value + ('-01-01' if precision == 'year' else '-01'))
+            datetime.date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[precision])
         except ValueError as exc:
             raise SystemExit(f"{entry['name']}: historical appointment has an invalid {label} date") from exc
     if not (start <= end and int(start[:4]) <= 2026 and int(end[:4]) >= 2016):
@@ -945,6 +974,8 @@ def historical_appointment(key, entry):
     if not re.fullmatch(r'\d{4}', observed_year) or int(end[:4]) > int(observed_year):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
     if precision == 'month' and (len(observed) < 6 or end.replace('-', '') > observed[:6]):
+        raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
+    if precision == 'day' and (len(observed) < 8 or end.replace('-', '') > observed[:8]):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
     if not entry.get('ladder', True) and entry.get('appointment_rank') not in NONLADDER_PI_RANKS:
         raise SystemExit(f"{entry['name']}: historical non-ladder appointment needs its original non-ladder rank")
@@ -958,9 +989,15 @@ def historical_appointment(key, entry):
             normalized = f'{numeric_month[2]}-{int(numeric_month[1]):02d}'
         if isinstance(literal, str) and re.fullmatch(r'\d{4}/\d{2}', literal):
             normalized = literal.replace('/', '-')
+        year_dot_month = re.fullmatch(r'(\d{4})\.(\d{1,2})', literal) if isinstance(literal, str) else None
+        if year_dot_month:
+            normalized = f'{year_dot_month[1]}-{int(year_dot_month[2]):02d}'
         named_month = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{4})', literal) if isinstance(literal, str) else None
         if named_month and named_month[1].lower() in ENGLISH_MONTHS:
             normalized = f'{named_month[2]}-{ENGLISH_MONTHS[named_month[1].lower()]:02d}'
+        named_day = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{1,2}),\s+(\d{4})', literal) if isinstance(literal, str) else None
+        if named_day and named_day[1].lower() in ENGLISH_MONTHS:
+            normalized = f'{named_day[3]}-{ENGLISH_MONTHS[named_day[1].lower()]:02d}-{int(named_day[2]):02d}'
         short_range = re.fullmatch(r'(\d{4})\s*[-–—]\s*(\d{2})', literal) if isinstance(literal, str) else None
         # An abbreviated end year needs its entire range, including this
         # appointment's start. Never expand an isolated number or a century.
@@ -968,7 +1005,7 @@ def historical_appointment(key, entry):
             expanded = start[:2] + short_range[2]
             if expanded >= start:
                 normalized = expanded
-        boundary = r'\w' if named_month or short_range else r'\d'
+        boundary = r'\w' if named_month or named_day or short_range else r'\d'
         if (not isinstance(literal, str) or normalized != value
                 or not re.search(r'(?<!' + boundary + ')' + re.escape(literal) + r'(?!' + boundary + ')', entry['quote'])):
             raise SystemExit(f"{entry['name']}: historical appointment bounds are absent from its source quote")

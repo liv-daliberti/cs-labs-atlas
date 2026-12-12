@@ -27,7 +27,7 @@ listings  listings/<key>/listings.json: one row per (person, department, year): 
 -> census/<key>-faculty.json, census/<key>-report.md, hierarchy/<key>/collection.json.gz, listings/<key>/listings.json
 usage: census_build.py <key>
 """
-import collections, datetime, gzip, hashlib, json, re, sqlite3, sys, unicodedata, urllib.parse, zlib
+import collections, contextlib, datetime, gzip, hashlib, json, re, sqlite3, sys, unicodedata, urllib.parse, zlib
 from pathlib import Path
 
 import atlas_paths as P  # noqa: E402
@@ -206,9 +206,10 @@ def reviewed_source_names(key, rows, doc):
         return (url, sha, listed, pointer(profile), quote)
     mapping, spellings, canonical_names = {}, set(), set()
     qualified_profiles = {profile_key(item.get('profile')) for item in doc.get('profile_names') or []} - {None}
-    source_cache = {}
+    source_cache, receipt_rows = {}, {}
     db = P.data('listings-captures.sqlite', key)
-    with sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True) as c:
+    with contextlib.ExitStack() as stack:
+        c = stack.enter_context(sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True)) if db.is_file() else None
         for item in bindings:
             name = item.get('canonical_name')
             if item.get('identity_status') not in (None, 'resolved', 'source_record_only'):
@@ -217,9 +218,41 @@ def reviewed_source_names(key, rows, doc):
                 raise ValueError('source-name review lacks canonical name or evidence')
             canonical_names.add(name)
             for ev in item['evidence']:
+                receipt = ev.get('receipt_kind')
+                if receipt:
+                    # These readers replay the reviewed manifest against original
+                    # bytes, including PDF text and rendered-page receipts. Never
+                    # authorize a binding by trusting derived rows.json alone.
+                    if receipt not in receipt_rows:
+                        import listing_rows as LR
+                        cfg = S.get(key)
+                        rw = S.field(cfg, 'census.rank_words', {}) or {}
+                        units = S.listing_units(cfg)
+                        tm = {d['code']: re.compile(d.get('title_match') or r'.', re.I) for d in units}
+                        if receipt == 'catalog':
+                            receipt_rows[receipt] = LR.catalog_person_rows(key)
+                        elif receipt == 'dated_evidence':
+                            receipt_rows[receipt] = LR.dated_evidence(key, cfg, rw, tm)[0]
+                        elif receipt == 'live_listing':
+                            filters = {s['slot']: re.compile(s['title_filter'], re.I)
+                                       for d in units for s in d.get('listings') or [] if s.get('title_filter')}
+                            kinds = {s['slot']: s.get('kind', 'main') for d in units for s in d.get('listings') or []}
+                            receipt_rows[receipt] = LR.live_listing_rows(key, cfg, rw, tm, filters, kinds)[0]
+                        else:
+                            raise ValueError('unknown source-name receipt kind: ' + str(receipt))
+                    expected = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev.get('profile'), ev['quote'])
+                    matches = [r for r in receipt_rows[receipt]
+                               if row_key(r['capture_url'], r['sha256'], r['name_listed'], r.get('profile'), r['quote']) == expected]
+                    if not matches:
+                        raise ValueError('source-name receipt heading mismatch: ' + ev['url'])
+                    if expected in mapping:
+                        raise ValueError('duplicate reviewed source-name row: ' + ev['url'])
+                    mapping[expected] = (name, item.get('identity_status'))
+                    spellings.add(ev['name_listed'])
+                    continue
                 cache_key = (ev['url'], ev['sha256'], ev['format'])
                 if cache_key not in source_cache:
-                    saved = c.execute('select http_status,sha256,raw_zlib,text from captures where capture_url=?', (ev['url'],)).fetchone()
+                    saved = c.execute('select http_status,sha256,raw_zlib,text from captures where capture_url=?', (ev['url'],)).fetchone() if c is not None else None
                     if not saved:   # a reviewed current (live) listing page lives in school-captures.sqlite's live table (tools/live_listing_manifest.py)
                         with sqlite3.connect(P.data('school-captures.sqlite', key).resolve().as_uri() + '?mode=ro', uri=True) as lc:
                             saved = lc.execute('select status,sha256,raw_zlib,text from live where url=?', (ev['url'],)).fetchone()

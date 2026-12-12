@@ -112,7 +112,7 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
     monkeypatch.setattr(C, 'unit_pages', lambda key: [])
     monkeypatch.setattr(C.W, 'con', lambda key: db)
     periods = [dict(start=(historical or {}).get('start', '2010'), end=(historical or {}).get('end', '2021'),
-                    datePrecision='month' if len((historical or {}).get('start', '2010')) == 7 else 'year', evidence=[dict(url=url, sha256=sha, quote=role['quote'])])]
+                    datePrecision={4: 'year', 7: 'month', 10: 'day'}[len((historical or {}).get('start', '2010'))], evidence=[dict(url=url, sha256=sha, quote=role['quote'])])]
     if period_review == 'missing':
         periods = []
     elif period_review == 'different_bounds':
@@ -144,6 +144,38 @@ def test_year_slash_month_does_not_invent_unstated_month_precision(monkeypatch, 
     with pytest.raises(SystemExit, match='bounds are absent'):
         research_review(monkeypatch, tmp_path, rank='adjunct', historical=bounds,
             period_text='2012/7–2018/06: Adjunct Professor at University of Cambridge.')
+
+
+@pytest.mark.parametrize('literal_start,start', [('2015.3', '2015-03'), ('2017.02', '2017-02')])
+def test_literal_dot_month_history_does_not_create_a_current_listing(monkeypatch, tmp_path, literal_start, start):
+    bounds = dict(start=start, end='2018-11', start_quote=literal_start, end_quote='2018.11')
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text=f'{literal_start} -- 2018.11: Assistant Professor at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start=start, end='2018-11')
+    assert additions[0]['years_listed'] == decision['years_listed'] == []
+    assert additions[0]['sources'][0]['kind'] == 'historical_appointment:CS'
+
+
+def test_dot_month_history_rejects_a_different_month(monkeypatch, tmp_path):
+    bounds = dict(start='2015-04', end='2018-11', start_quote='2015.3', end_quote='2018.11')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='2015.3 -- 2018.11: Assistant Professor at University of Cambridge.')
+
+
+def test_source_stated_day_bounds_preserve_the_former_faculty_period(monkeypatch, tmp_path):
+    bounds = dict(start='2013-07-01', end='2018-08-31', start_quote='July 1, 2013', end_quote='August 31, 2018')
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='July 1, 2013 to August 31, 2018: Assistant Professor at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2013-07-01', end='2018-08-31')
+    assert additions[0]['years_listed'] == decision['years_listed'] == []
+
+
+def test_historical_day_precision_cannot_be_inferred_from_months(monkeypatch, tmp_path):
+    bounds = dict(start='2013-07-01', end='2018-08-31', start_quote='July 2013', end_quote='August 2018')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='July 2013 to August 2018: Assistant Professor at University of Cambridge.')
 
 
 @pytest.mark.parametrize('invalid', [None, 'participant', 'grant_month', 'overlap_year', 'no_faculty_overlap'])

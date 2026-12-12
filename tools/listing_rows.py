@@ -117,6 +117,14 @@ def quote_matches(reviewed, computed):
 
 
 def quote_of(flat, e, raw=None):
+    if 'quote_raw_parts' in e:
+        parts = e['quote_raw_parts']
+        if (raw is None or not isinstance(parts, list) or not parts
+                or any(not isinstance(part, str) or not part.strip() or part not in raw for part in parts)
+                or e['name_listed'] not in parts[0]
+                or any(not any(title in part for part in parts) for title in e['titles'])):
+            return None
+        return ' [...] '.join(parts)
     if 'quote_parts' in e:
         parts = e['quote_parts']
         if not isinstance(parts, list) or not parts or any(not isinstance(p, str) or not p.strip() for p in parts):
