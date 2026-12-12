@@ -246,7 +246,7 @@ def reviewed_source_names(key, rows, doc):
                 if len({(e['name_listed'], pointer(e.get('profile')), quote_of(flat, e, html)) for e in matches}) != 1:
                     raise ValueError('source-name heading mismatch: ' + ev['url'])
                 # the saved listing row carries the literal quote; the reviewed file may hold its public form (listing_rows.public_quote)
-                binding = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev.get('profile'), quote_of(flat, matches[0], html))
+                binding = row_key(ev['url'], ev['sha256'], ev['name_listed'], ev_profile, quote_of(flat, matches[0], html))
                 if binding in mapping:
                     raise ValueError('duplicate reviewed source-name row: ' + ev['url'])
                 mapping[binding] = (name, item.get('identity_status'))
