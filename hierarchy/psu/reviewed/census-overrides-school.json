@@ -323,5 +323,19 @@
    }
   ],
   "why_home_department": "Penn State Abington campus page lists him Associate Professor of IST (the page abbreviates the division as IST; same page names the Abington campus directory, two quotes)."
+ },
+ "Don Welch": {
+  "is_pi": false,
+  "exclude": true,
+  "reason_code": "affiliate_title_not_ladder",
+  "evidence": [
+   {
+    "url": "https://web.archive.org/web/20190926000235id_/https://www.eecs.psu.edu/departments/faculty-staff-list.aspx",
+    "sha256": "a9af5a7541d0488ed58511d3dfe480b0c2de439cd6bef1a4749ee05ad05d1f55",
+    "quote": "Don Welch [...] Affiliate Professor and Penn State's Acting Vice President for Information Technology and Chief Information Officer"
+   }
+  ],
+  "review_note": "D-0156 stage 3 (claude-s3-1212, 2026-12-12), following D-0009 (Cornell, Pollack): every EECS listing row 2019-2022 gives \"Affiliate Professor and Penn State's (Acting) Vice President for Information Technology and Chief Information Officer\"; an affiliate title is not a ladder appointment (stage 3 PI basis) and an administrative post is not an own lab. census_build classed the row ladder only because the PSU charter has no rank_words. Reversible if a ladder appointment or dated advising/lab source appears.",
+  "why": "Affiliate Professor (not ladder) and university CIO on every listing row 2019-2022; no ladder appointment, so not a PI. Reversible."
  }
 }
