@@ -9105,6 +9105,49 @@ def tuwien_wp_team(h):
 FORMATS['tuwien_wp_team'] = (tuwien_wp_team, re.compile(r'wpTissPersonNameHeader|wpContentElementTeaserHeader'))
 
 
+def tuwien_tiss_phonebook(h):
+    """Read current faculty ranks from TU Wien's explicitly linked institute phonebook.
+
+    Roles belong to the same person list item, never to the next member or a
+    group heading. Keep printed name order and profile identity. TISS abbreviates
+    Dozent as Doz.; assistants and scientists without faculty ranks stay outside
+    the existing professor/Dozent scope. Student, general staff and retired
+    entries are excluded. Repeated head/department entries share a profile.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    faculty = re.compile(r'Prof\b|Professor|(?:Privat|Priv|Univ)[.\s-]*Doz\b|Dozent', re.I)
+    excluded = re.compile(r'Student|Non-scientific|Allgemeine.*Bedienstete|Sekretariat|Secretary', re.I)
+    out, seen = [], set()
+    for group in soup.select('li.funktion-ueberschrift'):
+        label = group.find('label', recursive=False)
+        section = ' '.join(label.get_text(' ', strip=True).split()) if label else ''
+        if excluded.search(section) or _TUWIEN_GONE.search(section):
+            continue
+        members = group.find('ul', recursive=False)
+        for member in members.find_all('li', recursive=False) if members else []:
+            anchor = member.find('a', href=re.compile(r'^/adressbuch/adressbuch/person/\d+$'))
+            if anchor is None:
+                continue
+            name = ' '.join(anchor.get_text(' ', strip=True).split())
+            text = ' '.join(member.get_text(' ', strip=True).split())
+            if not name or not text.startswith(name):
+                continue
+            title = text[len(name):].split('(', 1)[0].strip()
+            if not faculty.search(title) or _TUWIEN_GONE.search(title):
+                continue
+            identity = (anchor['href'], title)
+            if identity in seen:
+                continue
+            seen.add(identity)
+            out.append(dict(name_listed=name, titles=[title], homepage=None,
+                            profile=anchor['href'], division=section or None,
+                            quote_parts=[name, title]))
+    return out
+
+
+FORMATS['tuwien_tiss_phonebook'] = (tuwien_tiss_phonebook, re.compile(r'funktion-ueberschrift'))
+
+
 def tamu_catalog_faculty(h):
     """Texas A&M graduate catalog, Department of Computer Science and Engineering (catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/,
     one printed edition per academic year, the edition printed in the page title block as 'Texas A&M ... 2020-2021'). The Faculty tab (div#facultycontainer) holds one
