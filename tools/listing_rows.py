@@ -860,24 +860,42 @@ def dated_evidence(key, cfg, rw, tm):
     manifest = P.reviewed_path('dated-evidence.json', key, code=Path(__file__).resolve().parents[1])
     if not manifest.exists():
         return [], [], collections.Counter()
+    reviewed = json.loads(manifest.read_text())
+    pdf_modes = {}
+    for source in reviewed.get('sources') or []:
+        mode = source.get('pdf_text_mode', 'layout')
+        if mode not in ('layout', 'raw'):
+            raise ValueError('pdf_text_mode must be layout or raw')
+        url = source.get('capture_url') or source.get('url')
+        if pdf_modes.setdefault(url, mode) != mode:
+            raise ValueError('one PDF source cannot mix text modes')
     source_text = {}
     def flat_of(raw, ct, url):
-        stamp = (hashlib.sha256(raw).hexdigest(), ct, url)
+        mode = pdf_modes.get(url, 'layout')
+        stamp = (hashlib.sha256(raw).hexdigest(), ct, url, mode)
         if stamp in source_text:
             return source_text[stamp]
         if (ct or '').lower().startswith('application/pdf') or wb_body(raw)[:5] == b'%PDF-':   # a PDF catalog or report: pdftotext, never a silent empty page
             try:
-                out = subprocess.run(['pdftotext', '-layout', '-', '-'], input=wb_body(raw), capture_output=True, check=True).stdout
+                # A reviewed raw-order source preserves names wrapped inside a
+                # table cell; layout order can interleave the adjacent columns.
+                out = subprocess.run(['pdftotext', '-' + mode, '-', '-'], input=wb_body(raw), capture_output=True, check=True).stdout
             except FileNotFoundError as exc:
                 raise RuntimeError('pdftotext (poppler-utils) is required to read a PDF dated-evidence source') from exc
             flat = ' '.join(out.decode('utf8', 'replace').split())
         else:
+            if mode != 'layout':
+                raise ValueError('pdf_text_mode raw requires a PDF source')
             flat = ' '.join(' '.join(t for _, t in html_extract.blocks(wb_body(raw), ct, url)).split())
         source_text[stamp] = flat
         return flat
     with sqlite3.connect(f'file:{P.data("school-captures.sqlite", key)}?mode=ro', uri=True) as c:
-        return PE.dated_evidence_rows(json.loads(manifest.read_text()), c, {d['code'] for d in S.listing_units(cfg)}, rw, tm, listing_rank, public_quote, flat_of,
-                                      tuple(cfg.get('window') or (2000, 2100)), given_first)
+        result = PE.dated_evidence_rows(reviewed, c, {d['code'] for d in S.listing_units(cfg)}, rw, tm, listing_rank, public_quote, flat_of,
+                                        tuple(cfg.get('window') or (2000, 2100)), given_first)
+    for row in result[0]:
+        if pdf_modes.get(row['capture_url']) == 'raw':
+            row['pdf_text_mode'] = 'raw'
+    return result
 
 
 PAGED_PARTIAL = 'partial: paged listing without saved continuation pages'
