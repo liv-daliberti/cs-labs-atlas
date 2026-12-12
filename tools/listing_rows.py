@@ -906,7 +906,7 @@ def roster_page_url(url):
     if port and port not in (80, 443):
         host += f':{port}'
     query = sorted((k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
-                   if not (k == 'page' and v == '0'))
+                   if not (k == 'page' and v == '0' or k == 'pg' and v == '1'))
     return host, p.path.rstrip('/') or '/', tuple(query)
 
 
