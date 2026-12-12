@@ -48,7 +48,9 @@ def toks(n):
     """Name tokens without a generational suffix ('Charles Isbell, Jr.' is charles/isbell). Read with the suffix as the family
     name, every 'X Jr.' of a school was one 'jr' family and nickname-equal first names merged them (Georgia Tech 2026-11-04:
     Isbell, Lever and Sutlief became one person)."""
-    return nosuffix(_toks(n))
+    # A printed doctor honorific is not a shared given name: Dr. Annie Wu and
+    # Dr. Di Wu are distinct people, while Annie Wu / Dr. Annie Wu may agree.
+    return nosuffix(_toks(re.sub(r'^Dr\.?\s+', '', n, flags=re.I)))
 
 
 def has_suffix(n):
