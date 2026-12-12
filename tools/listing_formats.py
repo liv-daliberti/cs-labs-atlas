@@ -10834,3 +10834,37 @@ def is_paged(html):   # noqa: F811  Monash 'Find a researcher' loads its pages b
     if 'monash.edu' not in html:   # coordinator 12-11: the extra markers are Monash-only; other schools keep the base test unchanged
         return False
     return bool(re.search(r'class="pagination" data-pagination="[^"]*start_rank%3D\d+', html)) or bool(re.search(r'<nav class="pages" aria-label="Pagination">.*?\?page=\d+', html, re.S))
+
+
+def uiuc_all_faculty_cards(h):
+    """UIUC's static All Faculty directory, with only each card's printed role."""
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for section in soup.find_all('section'):
+        heading = section.find('h2')
+        if heading is None or not re.fullmatch(r'All\s+Faculty', heading.get_text(' ', strip=True), re.I):
+            continue
+        for card in section.select('.directory-list .item.person.cs[data-unit="cs"]'):
+            name_node = card.select_one('.details .name')
+            role_node = card.select_one('.details .title')
+            if name_node is None:
+                continue
+            name = ' '.join(name_node.get_text(' ', strip=True).split())
+            role = ' '.join(role_node.get_text(' ', strip=True).split()) if role_node else ''
+            if not name:
+                continue
+            link = name_node.find('a', href=True)
+            title, note = role, None
+            start = re.search(r'\s*\(((?:starting|joining|arriving|beginning(?: on)?) [A-Za-z]+ (?:\d{1,2},? )?20\d{2})\)\s*$', role, re.I)
+            if start:
+                title, note = role[:start.start()].strip(), start.group(1)
+            entry = dict(name_listed=name, titles=[title] if title else [],
+                         profile=link['href'] if link else None, homepage=None, division=None,
+                         quote_parts=[name] + ([role] if role else []))
+            if note:
+                entry['appointment_note'] = note
+            out.append(entry)
+    return out
+
+
+FORMATS['uiuc_all_faculty_cards'] = (uiuc_all_faculty_cards, re.compile(r'class=["\'][^"\']*\bitem\b[^"\']*\bperson\b[^"\']*\bcs\b'))
