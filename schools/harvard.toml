@@ -194,25 +194,6 @@ url = "https://seas.harvard.edu/computer-science"
   to = "20261231"
   format = "seas_directory"
 
-  # All sixteen 2023 H1 people pages are retained. Keep each printed academic
-  # appointment while excluding student/admin cards and future incoming roles.
-  [[departments.listings]]
-  slot = "SEAS CS academic people 2023"
-  kind = "main"
-  url = "seas.harvard.edu/computer-science/people"
-  from = "20230101"
-  to = "20231231"
-  format = "seas_directory"
-  title_filter = '''^[^()（）]*\b(?:professor|lecturer|preceptor|dean)\b'''
-  [[departments.listings]]
-  slot = "SEAS CS academic people 2023"
-  kind = "main"
-  url = "seas.harvard.edu/computer-science/people?search=&page=%2C0"
-  from = "20230101"
-  to = "20231231"
-  format = "seas_directory"
-  title_filter = '''^[^()（）]*\b(?:professor|lecturer|preceptor|dean)\b'''
-
 # --- units searched for computing-related faculty (stage 2). Only computing labs count (owner 2026-11-05). -----------------------------
 [[affiliated_units]]
 code = "SEAS"
