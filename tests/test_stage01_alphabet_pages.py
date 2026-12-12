@@ -52,6 +52,22 @@ def test_malformed_unrelated_links_cannot_abort_a_valid_saved_traversal(href):
     assert reconciled(html=INDEX + f'<a href="{href}">Unrelated</a>') == 'ok'
 
 
+def test_printed_all_index_can_use_its_complete_sibling_letter_filters():
+    root = 'https://u.edu/faculty/ALL.htm'
+    urls = {letter: ('T1' if letter == 't' else letter.upper()) + '.htm' for letter in ALPHABET}
+    page = '<ul class="pager"><a href="ALL/1.htm?page=1">2</a></ul>' + ''.join(
+        f'<a href="{urls[letter]}">{letter.upper()}</a>' for letter in ALPHABET)
+    slot = dict(slot='Faculty', url=root)
+    cfg = dict(departments=[dict(code='CS', listings=[slot])])
+    proof = R.archived_page_proof(page, root, [slot], '20261201120000')
+    assert len(proof['alternative_needed'][0]) == 26
+    own = [proof] + [R.archived_page_proof('', 'https://u.edu/faculty/' + url, [slot], '20261201120000')
+                     for url in urls.values()]
+    cov = {'CS': {2026: {'Faculty H2': R.PAGED_PARTIAL}}}
+    R.reconcile_archived_pagers(cfg, cov, {('CS', 'Faculty', 2026, 'H2'): own})
+    assert cov['CS'][2026]['Faculty H2'] == 'ok'
+
+
 @pytest.mark.parametrize('url', ['https://other.edu/faculty/b', '/other-unit/b', '/faculty/b?area=AI', '/faculty/bio'])
 def test_foreign_unit_filtered_or_profile_links_cannot_replace_a_letter(url):
     html = INDEX.replace('href="/faculty/b"', 'href="' + url + '"')

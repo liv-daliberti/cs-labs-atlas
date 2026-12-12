@@ -922,6 +922,7 @@ def archived_page_proof(html, original, specs, observed):
     # parameter. Those actual pager anchors prove its continuation relationship.
     anchors = set()
     letters = set()
+    letter_labels = set()
     if paged:
         soup = BeautifulSoup(html, 'html.parser')
         for a in soup.select('.pager a[href], .pagination a[href]'):
@@ -939,13 +940,19 @@ def archived_page_proof(html, original, specs, observed):
                 # establish a roster page or abort the saved-source replay.
                 continue
             letter = re.fullmatch(re.escape(url[1].rstrip('/')) + r'/([A-Za-z])', target[1])
+            if not letter and url[1].endswith('/ALL.htm'):
+                # PKU's printed A-Z filters are sibling A.htm ... Z.htm;
+                # its T filter is explicitly linked as T1.htm.
+                parent = url[1].rsplit('/', 1)[0]
+                letter = re.fullmatch(re.escape(parent) + r'/([A-Za-z])\d*\.htm', target[1])
             shown = ' '.join(a.get_text(' ', strip=True).split())
             if (target[0] == url[0] and not target[2] and letter
                     and shown.lower() == letter.group(1).lower()):
                 letters.add(target)
+                letter_labels.add(shown.lower())
         # A few incidental letter/profile links do not prove an alternative
         # traversal. Require the source to advertise the entire alphabet.
-        if {target[1].rsplit('/', 1)[-1].lower() for target in letters} != set('abcdefghijklmnopqrstuvwxyz'):
+        if letter_labels != set('abcdefghijklmnopqrstuvwxyz'):
             letters.clear()
     return dict(available=available, needed=needed | anchors, paged=paged,
                 alternative_needed=[sorted(letters)] if letters else [],
