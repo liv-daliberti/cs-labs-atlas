@@ -44,3 +44,11 @@ def test_nonfaculty_sections_and_explicit_other_unit_cards_are_excluded():
     html = directory(card('Staff Member', 'Professor'), 'Staff')
     html += directory(card('Other Unit', 'Professor', unit='ece'))
     assert F.uiuc_all_faculty_cards(html) == []
+
+
+def test_older_cards_without_unit_metadata_require_the_literal_uiuc_cs_page_title():
+    html = directory(card('Legacy Faculty', 'Professor').replace(' data-unit="cs"', ''))
+    cs_page = '<title>All Faculty | Computer Science | UIUC</title>' + html
+    assert F.uiuc_all_faculty_cards(cs_page)[0]['name_listed'] == 'Legacy Faculty'
+    other_page = '<title>All Faculty | Mathematics | UIUC</title>' + html
+    assert F.uiuc_all_faculty_cards(other_page) == []

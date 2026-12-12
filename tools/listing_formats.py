@@ -10839,12 +10839,16 @@ def is_paged(html):   # noqa: F811  Monash 'Find a researcher' loads its pages b
 def uiuc_all_faculty_cards(h):
     """UIUC's static All Faculty directory, with only each card's printed role."""
     soup = BeautifulSoup(h, 'html.parser')
+    legacy_cs = bool(soup.title and re.fullmatch(r'All Faculty\s*\|\s*Computer Science\s*\|\s*UIUC',
+                                               ' '.join(soup.title.get_text(' ', strip=True).split()), re.I))
     out = []
     for section in soup.find_all('section'):
         heading = section.find('h2')
         if heading is None or not re.fullmatch(r'All\s+Faculty', heading.get_text(' ', strip=True), re.I):
             continue
-        for card in section.select('.directory-list .item.person.cs[data-unit="cs"]'):
+        for card in section.select('.directory-list .item.person.cs'):
+            if card.get('data-unit') != 'cs' and not (legacy_cs and card.get('data-unit') is None):
+                continue
             name_node = card.select_one('.details .name')
             role_node = card.select_one('.details .title')
             if name_node is None:
