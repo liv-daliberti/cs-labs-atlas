@@ -68,3 +68,28 @@ def test_nyu_tandon_main_and_courtesy_groups_do_not_mix():
             + '<h2>Associated Faculty</h2>' + card('C Assoc', 'Associate Professor') + '<h2>Emeritus Faculty</h2>' + card('D Emer', 'Professor Emeritus'))
     assert [r['name_listed'] for r in parse(html, 'nyu_tandon_main')[1]] == ['A Core', 'D Emer']
     assert [r['name_listed'] for r in parse(html, 'nyu_tandon_courtesy')[1]] == ['B Aff', 'C Assoc']
+
+
+def test_tandon_2018_h4_cards_keep_literal_faculty_groups_and_own_titles():
+    def card(name, title):
+        return ('<article class="node node--type-profile"><div class="card-body">'
+                f'<h4 class="mb-0"><a href="/faculty/person">{name}</a></h4>'
+                f'<div class="field--name-field-title">{title}</div>'
+                '<p>private@example.edu</p></div></article>')
+    html = ('<h2>Faculty</h2>' + card('Boris Aronov', 'Professor')
+            + '<h2>Teaching Faculty</h2>' + card('Greg Aloupis', 'Industry Professor')
+            + '<h2>Researching Professors</h2>' + card('Nan Cao', 'Research Assistant Professor')
+            + '<h2>Presidential Fellows</h2>' + card('David Goodman', 'Professor Emeritus')
+            + '<h2>Affiliates</h2>' + card('Nizar Habash', 'Professor')
+            + '<h2>Global Network Faculty</h2>' + card('Other Campus', 'Professor')
+            + '<h2>Staff</h2>' + card('Staff Member', 'Department Manager'))
+    main = parse(html, 'nyu_tandon_main')[1]
+    assert [(r['name_listed'], r['titles'], r['division']) for r in main] == [
+        ('Boris Aronov', ['Professor'], 'Faculty'),
+        ('Greg Aloupis', ['Industry Professor'], 'Teaching Faculty'),
+        ('Nan Cao', ['Research Assistant Professor'], 'Researching Professors'),
+        ('David Goodman', ['Professor Emeritus'], 'Presidential Fellows'),
+    ]
+    courtesy = parse(html, 'nyu_tandon_courtesy')[1]
+    assert [(r['name_listed'], r['division']) for r in courtesy] == [('Nizar Habash', 'Affiliates')]
+    assert 'private@example.edu' not in str(main + courtesy)

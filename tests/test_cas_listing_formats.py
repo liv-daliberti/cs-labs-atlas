@@ -145,3 +145,12 @@ def test_iie_2017_supervisor_table_reads_rank_kind_and_room():
     rows = F.FORMATS['cas_iie_supervisor_table'][0](IIE_TABLE)
     assert [(r['name_listed'], r['titles'], r['division']) for r in rows] == [
         ('林东岱', ['研究员', '博导'], '第一研究室'), ('杨义先', ['教授', '客座博导'], '第一研究室')]
+
+
+def test_iie_2021_supervisor_url_accepts_its_earlier_table_layout():
+    rows = F.parse(IIE_TABLE, 'cas_iie_supervisors')[1]
+    assert [(r['name_listed'], r['titles'], r['quote_parts']) for r in rows] == [
+        ('林东岱', ['研究员', '博导'], ['林东岱', '研究员', '博导']),
+        ('杨义先', ['教授', '客座博导'], ['杨义先', '教授', '客座博导']),
+    ]
+    assert 'x@iie.ac.cn' not in str(rows)

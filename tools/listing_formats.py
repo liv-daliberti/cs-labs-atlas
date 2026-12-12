@@ -4015,12 +4015,15 @@ FORMATS['nyu_cs_dynamic'] = (nyu_cs_dynamic, re.compile(r'<p class="name bold">'
 FORMATS['nyu_cds_wp_2017'] = (nyu_cds_wp_2017, re.compile(r'class="post-list-title">CDS Faculty<'))
 
 
-NYU_TANDON_GROUPS = ('Core Faculty', 'Associated Faculty', 'Research Faculty', 'Affiliated Faculty', 'Emeritus Faculty')
+NYU_TANDON_MAIN_GROUPS = ('Core Faculty', 'Research Faculty', 'Emeritus Faculty', 'Faculty',
+                          'Teaching Faculty', 'Researching Professors', 'Research Professors', 'Presidential Fellows')
+NYU_TANDON_COURTESY_GROUPS = ('Associated Faculty', 'Affiliated Faculty', 'Affiliates')
+NYU_TANDON_GROUPS = NYU_TANDON_MAIN_GROUPS + NYU_TANDON_COURTESY_GROUPS
 
 
 def nyu_tandon_cards(h):
-    """NYU Tandon department sites 2023/24- (engineering.nyu.edu/academics/departments/<dept>/people): article.node--type-profile cards, the name in
-    h3 > a, the title in div.field--name-field-title, grouped under h2 headings. Core, Associated, Research, Affiliated and Emeritus Faculty are kept
+    """NYU Tandon department sites (engineering.nyu.edu/academics/departments/<dept>/people): article.node--type-profile cards, the name in
+    h3/h4 > a, the title in div.field--name-field-title, grouped under h2 headings. The printed faculty groups are kept
     (the group is the `division`); Staff and the Global Network Faculty (NYU Shanghai / Abu Dhabi, other campuses) are not."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
@@ -4029,7 +4032,7 @@ def nyu_tandon_cards(h):
         group = ' '.join(head.get_text(' ', strip=True).split()) if head else ''
         if group not in NYU_TANDON_GROUPS:
             continue
-        a, t = art.select_one('h3 a, .h4 a'), art.select_one('.field--name-field-title')
+        a, t = art.select_one('h3 a, h4 a, .h4 a'), art.select_one('.field--name-field-title')
         if a is None or t is None:
             continue
         name = ' '.join(a.get_text(' ', strip=True).split())
@@ -4066,8 +4069,8 @@ def _nyu_tandon_group(groups):
     return lambda h: [e for e in nyu_tandon_cards(h) if e['division'] in groups]
 
 
-for _name, _groups in (('nyu_tandon_main', ('Core Faculty', 'Research Faculty', 'Emeritus Faculty')),
-                       ('nyu_tandon_courtesy', ('Associated Faculty', 'Affiliated Faculty'))):
+for _name, _groups in (('nyu_tandon_main', NYU_TANDON_MAIN_GROUPS),
+                       ('nyu_tandon_courtesy', NYU_TANDON_COURTESY_GROUPS)):
     FORMATS[_name] = (_nyu_tandon_group(_groups), re.compile(r'(?!)'))
 FORMATS['nyu_cs_affiliated'] = (nyu_cs_affiliated, re.compile(r'(?!)'))
 
@@ -5339,7 +5342,8 @@ FORMATS['cas_ucas_joomla'] = (cas_ucas_joomla, re.compile(r'class="b-listphoto')
 
 def cas_iie_supervisors(h):
     """IIE graduate-supervisor list (iie.cas.cn/xsjy2020/dsjs2020/, 2021-2026): one article, per research room a bold room heading, then paragraphs
-    '博导：name、name（共N人）' and '硕导：...'. The supervisor kind (博导 / 硕导) is the title; the room is the division."""
+    '博导：name、name（共N人）' and '硕导：...'. The supervisor kind (博导 / 硕导) is the title; the room is the division.
+    The earlier capture at this same URL uses the institute's supervisor-table layout."""
     soup = BeautifulSoup(h, 'html.parser')
     body = soup.select_one('#xlmain')
     out = []
@@ -5355,7 +5359,7 @@ def cas_iie_supervisors(h):
         for name in re.split(r'[、,，;；]', names):
             if re.fullmatch(r'[一-鿿·]{2,5}', name):
                 out.append(dict(name_listed=name, quote_parts=[name, m.group(1)], titles=[m.group(1)], homepage=None, division=room, profile=None))
-    return out
+    return out or cas_iie_supervisor_table(h)
 
 
 FORMATS['cas_iie_supervisors'] = (cas_iie_supervisors, re.compile(r'(?!)'))
