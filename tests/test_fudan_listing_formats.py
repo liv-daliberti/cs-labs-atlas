@@ -81,3 +81,23 @@ def test_wp3_teacherhome_feed_2025():
     assert rows[0]['profile'].endswith('/cx/list.htm') and 'mailto' not in str(rows)
     assert F.fudan_cs_wp3_teacherhome('<html></html>') == []
     assert F.FORMATS['fudan_cs_wp3_teacherhome'][1].search(FEED)
+
+
+# The retained 2026 roster prints two 张凯 entries with different profile URLs.
+def test_rendered_same_name_profiles_keep_their_own_rank():
+    page = '<div class="letter"><div class="let_Tt">Z</div><span class="news_title"><a href="/zk/list.htm" title="张凯">张凯</a></span><span class="news_title"><a href="/zk1/list.htm" title="张凯">张凯</a></span></div><div class="letter"><div class="let_Tt">教授</div><span class="news_title"><a href="/zk/list.htm" title="张凯">张凯</a></span></div>'
+    rows = F.fudan_cs_rendered_ranked(page)
+    assert len(rows) == 2
+    by_profile = {r['profile']: r for r in rows}
+    assert by_profile['/zk/list.htm']['titles'] == ['教授']
+    assert by_profile['/zk/list.htm']['quote_parts'] == ['张凯', '教授']
+    assert by_profile['/zk1/list.htm']['titles'] == []
+    assert 'quote_parts' not in by_profile['/zk1/list.htm']
+
+
+def test_rendered_ranked_and_alphabetical_repeat_is_one_source_entry():
+    page = '<div class="letter"><div class="let_Tt">A</div><span class="news_title"><a href="/a/list.htm" title="敖海荣">敖海荣</a></span></div><div class="letter"><div class="let_Tt">副教授</div><span class="news_title"><a href="/a/list.htm" title="敖海荣">敖海荣</a></span></div>'
+    rows = F.fudan_cs_rendered_ranked(page)
+    assert len(rows) == 1
+    assert rows[0]['titles'] == ['副教授']
+    assert rows[0]['profile'] == '/a/list.htm'
