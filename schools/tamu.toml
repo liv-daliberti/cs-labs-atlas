@@ -108,6 +108,7 @@ affiliation_strings = ["Texas A&M University", "Texas A&M University, College St
 legacy_sweep = ""
 
 [census]
+unit_wayback_years = [2016, 2019, 2022]   # D-0147 (applies D-0066): affiliated units sample these Wayback years; unsampled unit years are reported listing gaps
 computing_departments = ["CSE", "ECE", "ISEN", "STAT"]
 center_units = []
 profile_id_pattern = ''
@@ -194,19 +195,44 @@ listing_gaps = {2018 = "2018H2 PARTIAL (2026-12-10 coverage check): read from th
 code = "ECE"
 name = "Electrical and Computer Engineering"
 url = "https://engineering.tamu.edu/electrical/profiles/index.html"
-listings = []
+listings = ["engineering.tamu.edu/electrical/people/faculty", "engineering.tamu.edu/electrical/profiles/index.html"]
+# 2016-2018 (CDX 2026-12-11): /electrical/people/faculty has 21 captures 20160310..20180123; /electrical/profiles/index.html from 20180916 is a script shell (like CSE's) that the
+# college feed fills; ece.tamu.edu (36 captures to 2020, older host) has no /people capture. The 2019-2026 names are read from the college feed under the ENGR unit.
 
 [[affiliated_units]]
 code = "ISEN"
 name = "Industrial and Systems Engineering"
 url = "https://engineering.tamu.edu/industrial/profiles/index.html"
-listings = []
+listings = ["engineering.tamu.edu/industrial/people/faculty", "engineering.tamu.edu/industrial/profiles/index.html"]
+# 2016-2018: /industrial/people/faculty 22 captures 20160310..20180205; 2019-2026 /industrial/profiles/index.html is a shell, names from the college feed (ENGR).
+
+[[affiliated_units]]
+code = "ENGR"
+name = "College of Engineering profile feed (every engineering department: ECE, ISEN, Aerospace, Mechanical, Biomedical, Chemical, Civil, Materials)"
+url = "https://engineering.tamu.edu/profile-data.json"
+listings = ["engineering.tamu.edu/profile-data.json"]
+# The college-wide JSON feed (22 Wayback captures 2019-03..2026-11) behind every /<dept>/profiles page; names with titles (department named in the title from 2022). Sampled 2019, 2022 and live.
 
 [[affiliated_units]]
 code = "STAT"
 name = "Statistics"
 url = "https://artsci.tamu.edu/statistics/contact/profiles/index.html"
-listings = []
+listings = ["stat.tamu.edu/people/", "artsci.tamu.edu/statistics/contact/profiles/index.html"]
+# stat.tamu.edu/people/ 61 captures 20160116..20240802 (every half-year 2016-2024); artsci.tamu.edu/statistics/contact/profiles/index.html 17 captures 20240814..20260813.
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://math.tamu.edu/people/faculty.html"
+listings = ["math.tamu.edu/people/faculty.html"]
+# math.tamu.edu/people/faculty.html 5 captures 20160311..20250609 (2016H1 2020H2 2021H2 2023H2 2025H1; only 2016 is a sampled year). The current directory artsci.tamu.edu/mathematics/contact/profiles/ is a script shell filled from the college feed (ARTSCI).
+
+[[affiliated_units]]
+code = "ARTSCI"
+name = "College of Arts and Sciences profile feed (Mathematics, Geography, Atmospheric Sciences, Communication, Physics, Psychology and the other departments)"
+url = "https://artsci.tamu.edu/profile-data.json"
+listings = ["artsci.tamu.edu/profile-data.json"]
+# The college-wide JSON feed behind every artsci.tamu.edu /<dept>/contact/profiles page (live 2026-12-11: 3094 entries, per-entry tags of department and group). Live page only unless a sampled-year capture exists.
 
 [thesis]
 kind = "none"
@@ -260,6 +286,12 @@ host = "stat.tamu.edu"
 use = "wayback-only"
 purpose = "Legacy Statistics host (301 to artsci.tamu.edu/statistics); historical captures"
 probe = "https://stat.tamu.edu/people/"
+
+[[hosts]]
+host = "math.tamu.edu"
+use = "wayback-only"
+purpose = "Legacy Mathematics host (older faculty listing); historical captures"
+probe = "https://math.tamu.edu/people/faculty.html"
 
 [[hosts]]
 host = "oaktrust.library.tamu.edu"

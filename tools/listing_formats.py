@@ -5896,6 +5896,10 @@ def tau_phonebook(h):
             heading = table.find_previous(['h2', 'h3', 'h4'])
             group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
             category = [group] if re.search(r'emerit|retired', group, re.I) else []
+            cells = row.find_all('td', recursive=False)
+            status = ' '.join(cells[1].get_text(' ', strip=True).split()) if len(cells) > 1 else ''
+            if re.search(r'\b(?:emerit\w*|retired|adjunct|visiting)\b', status, re.I):
+                category = list(dict.fromkeys(category + [status]))
             name = re.sub(r'\[[^]]*\]', '', match[2]).strip()
             if name.endswith(' Retired'):
                 name = name[:-8].strip()
@@ -9639,6 +9643,36 @@ FORMATS['tudelft_professors_any'] = (tudelft_professors_any, re.compile(r'(?!)')
 _TUDELFT_RANK = re.compile(r'^(?:\((?:affiliated|adjunct|part-time)\)\s*)?(?:(?:full|associate|assistant|emeritus|visiting|adjunct|honorary|guest|part-time|extraordinary)\s+)*(?:professor|lecturer)\b'
                            r'|^(?:hoogleraar|universitair\s+(?:hoofd)?docent)\b', re.I)
 _TUDELFT_NAME = re.compile(r"^(?:(?:Prof|Dr|Ir|Drs|Mr|Ing|MSc|PhD)\.?\s*)*[^\W\d_][^\d@:;|/]{1,58}$")
+
+
+def tudelft_pl_faculty(h):
+    """The2017-2018 PL directory prints three members in the Faculty ordered list, with inline parenthetical ranks.
+    Read only that immediate list; visitors, postdocs and students belong to separate headings.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    out = []
+    for head in soup.select('h2,h3'):
+        if head.get_text(' ', strip=True) != 'Faculty':
+            continue
+        members = head.find_next_sibling()
+        if members is None or members.name not in ('ol', 'ul'):
+            continue
+        for li in members.find_all('li', recursive=False):
+            link = li.find('a', href=True)
+            if link is None:
+                continue
+            name = ' '.join(link.get_text(' ', strip=True).split())
+            shown = ' '.join(li.get_text(' ', strip=True).split())
+            if not name or not shown.startswith(name):
+                continue
+            rest = shown[len(name):].strip()
+            title = rest[1:-1] if rest.startswith('(') and rest.endswith(')') else rest
+            out.append(dict(name_listed=name, titles=[title] if title else [], homepage=link['href'], profile=None,
+                            division=None, quote_parts=[shown]))
+    return out
+
+
+FORMATS['tudelft_pl_faculty'] = (tudelft_pl_faculty, re.compile(r'(?!)'))
 
 
 def tudelft_people_lines(h):

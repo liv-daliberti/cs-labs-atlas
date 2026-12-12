@@ -106,7 +106,7 @@ profile_patterns = ["www.cc.gatech.edu/people/{first}-{last}", "scs.gatech.edu/p
 
 # --- departments (College of Computing: four schools) ----------------------------------------------------------------------
 # Listing URLs below are the CURRENT ones (probed live 2026-11-03); stage 1 finds the URL eras with tools/discover_listings.py. Cybersecurity and
-# Privacy was founded 2022-23, so its slot has no 2016-2021 capture by construction (a reviewed listing_gaps entry will say so).
+# Privacy launched in 2020 (owner-reviewed source below); every active year from 2020 remains required.
 [[departments]]
 code = "CS"
 name = "School of Computer Science"
@@ -171,6 +171,8 @@ url = "https://cse.gatech.edu/"
 
 [[departments]]
 code = "CSP"
+founded_year = 2020
+founded_evidence = {url = "https://scp.cc.gatech.edu/history-school-cybersecurity-and-privacy", sha256 = "4ffd2bfc00b65a770ff14400785132b9f090b450f08c8c56982b950624508d45", quote = "In November 2020, 22 years after the Nunn Forum, the School of Cybersecurity and Privacy launched amid the COVID-19 pandemic", reviewed_by = "owner", reviewed_on = "2026-12-12", owner_quote = "Approve Georgia Tech 2020"}
 name = "School of Cybersecurity and Privacy"
 unit = "College of Computing"
 title_match = '''Cybersecurity'''
