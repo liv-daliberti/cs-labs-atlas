@@ -138,6 +138,9 @@ listing_gaps = {}
 
 [[departments]]
 code = "AI"
+# D-0167: retain the AI institute from2018, including its years before the2024school formation.
+founded_year = 2018
+founded_evidence = { url = "https://news.buaa.edu.cn/info/1002/66113.htm", sha256 = "9cbc8d92686357aba53fe32071b7943920e588bfc32a3a5db666a4ede3518c63", quote = "2018年，北航在国内高校中率先成立人工智能研究院。", reviewed_by = "owner", reviewed_on = "2026-12-12", owner_quote = "Approve the two founding dates" }
 name = "School of Artificial Intelligence"
 unit = "Beihang University"
 title_match = '人工智能学院|Artificial Intelligence'
@@ -169,6 +172,9 @@ listing_gaps = {}
 
 [[departments]]
 code = "CST"
+# D-0167: the school formed in2017; all CS/SE and affiliated predecessor requirements remain.
+founded_year = 2017
+founded_evidence = { url = "https://news.buaa.edu.cn/info/1002/24952.htm", sha256 = "ffd75f3027741b3cf04c90422b99ddeefd1a8dcd405732868d68f6c45328a224", quote = "网络空间安全学院成立于2017年8月28日", reviewed_by = "owner", reviewed_on = "2026-12-12", owner_quote = "Approve the two founding dates" }
 name = "School of Cyber Science and Technology"
 unit = "Beihang University"
 title_match = '网络空间安全学院|Cyber Science'
@@ -209,6 +215,12 @@ code = "SEIE"
 name = "School of Electronic Information Engineering"
 url = "https://sei.buaa.edu.cn/"
 listings = []
+
+[[affiliated_units]]
+code = "SAA"
+name = "航空科学与工程学院"
+url = ""
+listings = [] # Literal unit in the original Jinzhi Lu and Zhihua Wang faculty profiles; no directory URL inferred.
 
 [thesis]
 kind = "none"

@@ -49,6 +49,13 @@ def test_nju_mixed_rank_heading_remains_context():
     assert literal_quotes(html, [entry])[0]
 
 
+def test_nju_postdoctoral_heading_keeps_role_qualifier():
+    html = '<div class="con_title">研究系列（博士后）人员（按姓氏笔画排序）</div><table><tr><td><a href="/x">程紫峰</a></td></tr></table>'
+    entry, = F.nju_software_szdw(html)
+    assert entry['titles'] == ['研究系列（博士后）人员']
+    assert literal_quotes(html, [entry]) == ['程紫峰 [...] 研究系列（博士后）人员']
+
+
 def test_tsinghua_spaced_names_and_printed_roles_are_literal():
     examples = [
         (F.tsinghua_au_old_list, '<div class="box_detail"><p>系统研究所</p><table><tr><td><div><a href="/x">吴 澄</a></div><div>教授</div></td></tr></table></div>'),

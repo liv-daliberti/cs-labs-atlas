@@ -4165,7 +4165,7 @@ def nju_software_szdw(h):
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for head in soup.select('div.con_title'):
-        rank = re.sub(r'[(（][^()（）]*[)）]', '', head.get_text(' ', strip=True)).strip()
+        rank = re.sub(r'[(（]按[^()（）]*[)）]', '', head.get_text(' ', strip=True)).strip()
         tbl = head.find_next_sibling('table')
         if not tbl:
             continue
@@ -9105,6 +9105,49 @@ def tuwien_wp_team(h):
 FORMATS['tuwien_wp_team'] = (tuwien_wp_team, re.compile(r'wpTissPersonNameHeader|wpContentElementTeaserHeader'))
 
 
+def tuwien_tiss_phonebook(h):
+    """Read current faculty ranks from TU Wien's explicitly linked institute phonebook.
+
+    Roles belong to the same person list item, never to the next member or a
+    group heading. Keep printed name order and profile identity. TISS abbreviates
+    Dozent as Doz.; assistants and scientists without faculty ranks stay outside
+    the existing professor/Dozent scope. Student, general staff and retired
+    entries are excluded. Repeated head/department entries share a profile.
+    """
+    soup = BeautifulSoup(h, 'html.parser')
+    faculty = re.compile(r'Prof\b|Professor|(?:Privat|Priv|Univ)[.\s-]*Doz\b|Dozent', re.I)
+    excluded = re.compile(r'Student|Non-scientific|Allgemeine.*Bedienstete|Sekretariat|Secretary', re.I)
+    out, seen = [], set()
+    for group in soup.select('li.funktion-ueberschrift'):
+        label = group.find('label', recursive=False)
+        section = ' '.join(label.get_text(' ', strip=True).split()) if label else ''
+        if excluded.search(section) or _TUWIEN_GONE.search(section):
+            continue
+        members = group.find('ul', recursive=False)
+        for member in members.find_all('li', recursive=False) if members else []:
+            anchor = member.find('a', href=re.compile(r'^/adressbuch/adressbuch/person/\d+$'))
+            if anchor is None:
+                continue
+            name = ' '.join(anchor.get_text(' ', strip=True).split())
+            text = ' '.join(member.get_text(' ', strip=True).split())
+            if not name or not text.startswith(name):
+                continue
+            title = text[len(name):].split('(', 1)[0].strip()
+            if not faculty.search(title) or _TUWIEN_GONE.search(title):
+                continue
+            identity = (anchor['href'], title)
+            if identity in seen:
+                continue
+            seen.add(identity)
+            out.append(dict(name_listed=name, titles=[title], homepage=None,
+                            profile=anchor['href'], division=section or None,
+                            quote_parts=[name, title]))
+    return out
+
+
+FORMATS['tuwien_tiss_phonebook'] = (tuwien_tiss_phonebook, re.compile(r'funktion-ueberschrift'))
+
+
 def tamu_catalog_faculty(h):
     """Texas A&M graduate catalog, Department of Computer Science and Engineering (catalog.tamu.edu/graduate/colleges-schools-interdisciplinary/engineering/computer-science/,
     one printed edition per academic year, the edition printed in the page title block as 'Texas A&M ... 2020-2021'). The Faculty tab (div#facultycontainer) holds one
@@ -10316,8 +10359,8 @@ FORMATS['brown_engn_any'] = (brown_engn_any, re.compile(r'(?!)'))
 def beihang_faculty_embedded(h):
     """The complete client-side `ret` array of Beihang's 全体教师 pages.
 
-    Quote only each object's printed name and explicit zc field. Article dates,
-    biographies and contact fields establish no roster date or appointment.
+    Keep each object's explicit rank, appointment qualifier and personal-site
+    link. Article dates, biographies and contact fields establish no roster date.
     """
     import json
     if not re.search(r'id=["\']showdatainfo["\']', h):
@@ -10337,9 +10380,13 @@ def beihang_faculty_embedded(h):
         if not isinstance(item, dict) or item.get('treename') != '全体教师':
             raise ValueError('Beihang faculty array contains an unreviewed record type')
         name = item.get('showTitle')
-        title = (item.get('fields') or {}).get('zc') or ''
+        properties = item.get('fields') or {}
+        title = properties.get('zc') or ''
+        qualifier = item.get('showIntroTitle') or ''
         if not isinstance(name, str) or not name.strip() or not isinstance(title, str):
             raise ValueError('Beihang faculty array has no literal name or role field')
+        if not isinstance(qualifier, str):
+            raise ValueError('Beihang faculty array has an invalid appointment qualifier')
         name_field = re.search(r'"showTitle"\s*:\s*"(?:\\.|[^"\\])*"', raw)
         role_field = re.search(r'"zc"\s*:\s*"(?:\\.|[^"\\])*"', raw) if title else None
         fields = [name_field] + ([role_field] if title else [])
@@ -10348,8 +10395,16 @@ def beihang_faculty_embedded(h):
         quote = raw[min(field.start() for field in fields):max(field.end() for field in fields)]
         if '@' in quote or re.search(r'"(?:yx|bgdd|showAbstract)"\s*:', quote):
             raise ValueError('Beihang faculty quote would retain contact or biography fields')
-        out.append(dict(name_listed=name.strip(), titles=[title] if title else [], profile=item.get('url'),
-                        homepage=None, division=None, quote_raw=quote))
+        entry = dict(name_listed=name.strip(), titles=[title] if title else [], profile=item.get('url'),
+                     homepage=properties.get('grzy') if isinstance(properties.get('grzy'), str) else None,
+                     division=None, quote_raw=quote)
+        if qualifier.strip():
+            qualifier_field = re.search(r'"showIntroTitle"\s*:\s*"(?:\\.|[^"\\])*"', raw)
+            if qualifier_field is None:
+                raise ValueError('Beihang appointment qualifier cannot be quoted from its own record')
+            entry['titles'].append(qualifier.strip())
+            entry['quote_raw_parts'] = [quote, qualifier_field.group()]
+        out.append(entry)
         pos = re.match(r'\s*', h[end:]).end() + end
         if h[pos:pos + 1] == ',':
             pos += 1
@@ -10961,3 +11016,27 @@ def uiuc_all_faculty_cards(h):
 
 
 FORMATS['uiuc_all_faculty_cards'] = (uiuc_all_faculty_cards, re.compile(r'class=["\'][^"\']*\bitem\b[^"\']*\bperson\b[^"\']*\bcs\b'))
+
+
+def osu_stat_bux_people(h):
+    """Read literal faculty sections and roles from OSU Statistics Bux cards."""
+    soup = BeautifulSoup(h, 'html.parser')
+    allowed = {'Chair, Faculty', 'Faculty', 'Emeriti (in residence)', 'Courtesy Faculty', 'Lecturers'}
+    text = lambda tag: ' '.join(tag.get_text(' ', strip=True).split()) if tag else ''  # noqa: E731
+    out = []
+    for grid in soup.select('div.views-view-grid'):
+        group = text(grid.find_previous_sibling('h2'))
+        if group not in allowed:
+            continue
+        for card in grid.select('div.bux-person'):
+            name = card.select_one('.bux-person__name a[href]')
+            title = text(card.select_one('.bux-person__details'))
+            shown = text(name)
+            if not shown or not re.search(r'\b(?:professor|lecturer)\b', title, re.I):
+                continue
+            out.append(dict(name_listed=shown, titles=[title, group], homepage=None,
+                            profile=name['href'], division=group, quote_parts=[shown, title, group]))
+    return out
+
+
+FORMATS['osu_stat_bux_people'] = (osu_stat_bux_people, re.compile(r'(?!)'))

@@ -240,6 +240,26 @@ name = "School of Electronic Science and Engineering"
 url = "https://eng.nju.edu.cn/"
 listings = []
 
+# Source-observed faculty units; these entries do not assert complete rosters.
+[[affiliated_units]]
+code = "IC"
+name = "School of Integrated Circuits"
+url = "https://yuxiangfunju.github.io/"
+listings = ["https://yuxiangfunju.github.io/"]
+
+[[affiliated_units]]
+code = "GEO"
+name = "School of Geography and Ocean Science"
+url = "https://sgos.nju.edu.cn/zg/list.htm"
+listings = ["https://sgos.nju.edu.cn/zg/list.htm"]
+
+# A university-wide role receipt supplies no department assignment.
+[[affiliated_units]]
+code = "NJU"
+name = "Nanjing University"
+url = "https://www.nju.edu.cn/"
+listings = []
+
 [thesis]
 kind = "none"
 base_url = ""
@@ -321,3 +341,17 @@ purpose = "OpenAlex (snapshot first; the shared 10k/day key)"
 host = "api.ror.org"
 use = "none"
 purpose = "ROR lookup held: not queried; local OpenAlex snapshot supplies the recorded ROR ID"
+
+# Source-observed affiliated appointment context only; no full historical roster coverage asserted.
+[[affiliated_units]]
+code = "SME"
+name = "School of Management and Engineering (工程管理学院)"
+url = "https://sme.nju.edu.cn/ccl/list.htm"
+listings = ["sme.nju.edu.cn/ccl/list.htm"]
+
+# Individual source-positive faculty context; computing-method eligibility remains explicitly unresolved.
+[[affiliated_units]]
+code = "BUS"
+name = "Business School, Department of Marketing and E-Business"
+url = "https://nubs.nju.edu.cn/spj_en/listm.htm"
+listings = ["nubs.nju.edu.cn/spj_en/listm.htm"]

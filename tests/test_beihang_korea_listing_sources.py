@@ -80,6 +80,29 @@ def test_beihang_role_cannot_borrow_biography_or_contact_field():
         F.beihang_faculty_embedded(beihang([item]))
 
 
+def test_beihang_dual_appointment_and_personal_site_are_source_bound():
+    item = person()
+    item['showIntroTitle'] = '双聘'
+    item['fields']['grzy'] = 'https://person.example/'
+    html = beihang([item, person('张三')])
+    first, second = F.beihang_faculty_embedded(html)
+    assert first['titles'] == ['教授', '双聘']
+    assert first['homepage'] == 'https://person.example/'
+    quote = R.quote_of('', first, html)
+    assert '双聘' in quote and 'contact' not in quote and 'biography' not in quote
+    assert R.listing_rank(first['titles'], [], 'main', {'adjunct': '双聘'}) == 'adjunct'
+    assert second['titles'] == ['教授'] and '双聘' not in R.quote_of('', second, html)
+    assert R.quote_of('', first, html.replace('"showIntroTitle": "双聘"', '"showIntroTitle": ""')) is None
+
+
+def test_raw_fragment_quote_requires_every_literal_and_its_own_name_and_role():
+    html = beihang([dict(person(), showIntroTitle='双聘')])
+    row, = F.beihang_faculty_embedded(html)
+    assert R.quote_of('', row, None) is None
+    assert R.quote_of('', dict(row, titles=['访问教授']), html) is None
+    assert R.quote_of('', dict(row, name_listed='王五'), html) is None
+
+
 def test_korea_no_personal_rank_is_guessed_from_the_directory_category():
     html = korea('Dept of Artificial Intelligence')
     row, = F.korea_professor_cards(html)
