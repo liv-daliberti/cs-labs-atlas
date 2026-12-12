@@ -8008,13 +8008,36 @@
     "literal_validation_extractor": "production_W.flat_or_rawPDF"
    }
   ],
-  "why_home_department": "Use the actual named academic department; Feinberg is the parent school/context, not a substituted department.",
+  "why_home_department": "Use the actual named academic department; Feinberg is the parent school/context, not a substituted department. R-HOME-01 (2026-12-12): the Feinberg profile gives two ordinary titles, Associate Professor of Anesthesiology and Associate Professor, McCormick School of Engineering, and no captured page states which is primary; Anesthesiology is the reporting unit only. Failed as listed_title in homes audit r4 (claude-s3-1212-northwestern-homes-reviewer-r4).",
   "primary_stated": false,
-  "superseded_home_department": "Feinberg School of Medicine",
-  "why_superseded_home_department": "The parent-school default is replaced by the department explicitly stated in the subject appointment source. This corrects the level of the inference and does not deny a real Feinberg affiliation.",
   "home_source_review_notes": {
    "parent_school_appointment_note": "Feinberg individual profile also names McCormickSchoolofEngineering; preserve that source context without inventing a specific engineering department or inferring formal primary from it."
-  }
+  },
+  "primary_unresolved": [
+   "Anesthesiology",
+   "McCormick School of Engineering"
+  ],
+  "superseded_also_home_departments": [
+   {
+    "home_department": "Feinberg School of Medicine",
+    "why": "The parent-school default is replaced by the department explicitly stated in the subject appointment source. This corrects the level of the inference and does not deny a real Feinberg affiliation. (Recorded here since 2026-12-12: the row is now primary_unresolved, which the tool keeps separate from a superseded home.)",
+    "evidence": [
+     {
+      "url": "https://www.feinberg.northwestern.edu/sites/anesthesiology/faculty/profile.html?xid=42645",
+      "sha256": "01e1397140fc0ce0572709857d97fb073029a28c81170ac3cb1ef6de568cf358",
+      "quote": "Associate Professor, Anesthesiology (Multispecialty Anesthesiology) Associate Professor, McCormick School of Engineering",
+      "observed": "2026-12-03T18:22:30",
+      "source_store": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage3-1204/home-prep-northwestern/home-proof-originals.sqlite",
+      "source_table": "live",
+      "subject": "Mozziyar Etemadi",
+      "source_scope": "subject-scoped individual appointment title; source-heading Mozziyar  Etemadi",
+      "source_original_database": "/n/fs/resemble/homogenizing-science/scratch/cohort-stage3-1204/home-prep-northwestern/FROZEN-school-captures.sqlite",
+      "source_original_table": "live",
+      "literal_validation_extractor": "production_W.flat_or_rawPDF"
+     }
+    ]
+   }
+  ]
  },
  "Kaylee Payne Kruzan": {
   "home_department": "Preventive Medicine",
