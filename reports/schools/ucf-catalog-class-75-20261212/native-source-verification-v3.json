@@ -1,0 +1,2548 @@
+{
+  "school": "ucf",
+  "at": "2026-12-12T20:03:46.487120+00:00",
+  "source_commit": "34355baebb340205626ec85aa0dca5b593b7d727",
+  "native_code_commit": "34355baebb340205626ec85aa0dca5b593b7d727",
+  "job": "32853070",
+  "gate_results": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 13,
+      "snapshot_works": 90994
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "candidates": 353,
+      "excluded_unresolved": 85,
+      "accepted": 165,
+      "census_alias": 12,
+      "faculty_not_computing": 59,
+      "excluded_scope": 1,
+      "too_few_school_works": 31,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 85
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "5eda7af6c243",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "candidates": 353,
+  "decisions": {
+    "excluded_unresolved": 85,
+    "accepted": 165,
+    "census_alias": 12,
+    "faculty_not_computing": 59,
+    "excluded_scope": 1,
+    "too_few_school_works": 31
+  },
+  "class_original106": {
+    "accepted": 20,
+    "census_alias": 1,
+    "excluded_unresolved": 85
+  },
+  "core_faculty_before": 218,
+  "core_faculty_after": 218,
+  "collection_people_before": 332,
+  "collection_people_after": 337,
+  "native_pis_before": 210,
+  "native_pis_after": 215,
+  "all132_old_additions_exactly_conserved": true,
+  "all_prior_nonexcluded_decisions_exactly_conserved": true,
+  "all353_source_selectors_conserved": true,
+  "new_native_documentary_quote_checks": 5,
+  "stock_hand_entries": 9,
+  "yearless_people_checked": [
+    "Jaeyoung Lee",
+    "Junjian Qi",
+    "Brian N. Kim",
+    "Yier Jin",
+    "Ram N. Mohapatra",
+    "Mary Jean Amon",
+    "Steve G. Sutton",
+    "Juin J. Liou",
+    "Felipe A. C. Viana",
+    "Brian F. Goldiez",
+    "Daniel J. Barber",
+    "Gerald Matthews",
+    "Thomas T. H. Wan",
+    "Thomas Wu"
+  ],
+  "yearless_source_records": 15,
+  "raw_original_versions_rehashed": 476,
+  "all_raw_receipts": [
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/people/faculty/",
+      "sha256": "315aef0adf4ca68f78135b59d1bf62cb085138531756323be0bddd5b6721f1ff"
+    },
+    {
+      "table": "live",
+      "url": "http://www.eecs.ucf.edu/faculty",
+      "sha256": "68daa2430b02e810c254b60557b3697b882a90b4d0bd869b283ab7b98a3c4e2e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ece.ucf.edu/people/faculty/",
+      "sha256": "176819485e9650e1e9e666f524e2e5001bc270253171342336a466943a436881"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ist.ucf.edu/people/",
+      "sha256": "d0228eae4f2f8daf031dbf2ef9098fc561e5bfc05bc6c027c25ab24dc11d3a23"
+    },
+    {
+      "table": "live",
+      "url": "https://www.iems.ucf.edu/people/faculty/",
+      "sha256": "35ed85b4bd438320f4357d94d29fe90ecd125cb9e2740d8a5f31db4feaf4bc54"
+    },
+    {
+      "table": "live",
+      "url": "https://www.creol.ucf.edu/people/faculty/",
+      "sha256": "03bd6d28da6d2526561aac8b81bf240ca3c0c099c4900ff00f26a2a459929183"
+    },
+    {
+      "table": "live",
+      "url": "https://www.nanoscience.ucf.edu/people/",
+      "sha256": "cfc6e47b4a5d289e2bcda8c2b722e752f79e63f0b5d76cba1ef6ce9d635710cb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.fsec.ucf.edu/people/",
+      "sha256": "fff412cb04de5cd41ffdd607c31ce7f5be57b2d827dc447e571d951725e62110"
+    },
+    {
+      "table": "live",
+      "url": "https://www.crcv.ucf.edu/",
+      "sha256": "a58a1886e9df841746b322dd112d7942d3fc21d246cd5c4070d178fe1e23032e"
+    },
+    {
+      "table": "live",
+      "url": "https://stars.library.ucf.edu/",
+      "sha256": "27152745f287b1eeb22c3e11b5312ca2a6a1d6ddb682a5835c6d90b21a6b10d5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ucf.edu/",
+      "sha256": "555d6a10617262a6ed692133b63960ed14fbd8fa94e769ef2fc07fdf69ad7457"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/faculty-directory/",
+      "sha256": "4941a20fe4742fefd68a559e713e5f562be6522fa7bdc5a509d332896024a70d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/",
+      "sha256": "c2689e5e9062cbc7cb99ace8aafbd9467f43109843c3fb9ea0eaa82bb7a8ce11"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ece.ucf.edu/faculty-directory/",
+      "sha256": "ae5043fe2057838852076b7c7073849f4127ef725e6c946487de12a67da0a02f"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/people/",
+      "sha256": "e63bbb9c0a12cbb8737495256919663c41888a7cc4e2c111aabbeb68ca51aa80"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ist.ucf.edu/",
+      "sha256": "889f823f7c3d1b441e61bdb29fc643f1097da51602db9607e91fc9f6f2f06e44"
+    },
+    {
+      "table": "live",
+      "url": "https://iems.ucf.edu/faculty-honors/",
+      "sha256": "62f24851d63f9172e09905536eb42fa4840079d5694184b1ec6a93bf0f5a9614"
+    },
+    {
+      "table": "live",
+      "url": "https://creol.ucf.edu/people/faculty/",
+      "sha256": "d849968c8edd779f695dc0d8b566ff8f7439edbef7170f9bfefcbf47e01ab1ea"
+    },
+    {
+      "table": "live",
+      "url": "https://nanoscience.ucf.edu/people/",
+      "sha256": "bd06891b9fdbdd16256d6c411ab0d1ff27854949b25822627aee3727ad9d1d55"
+    },
+    {
+      "table": "live",
+      "url": "https://energyresearch.ucf.edu/",
+      "sha256": "bf13948f83d45b4b8b085d69979c71a7f9f4f86f04c6304bef863b13a6187ad8"
+    },
+    {
+      "table": "live",
+      "url": "https://nanoscience.ucf.edu/faculty/",
+      "sha256": "03c03070bf34e0ed47d616f77bc4f6c0d5d8ca9f4deb8a5dd7eaad518942310a"
+    },
+    {
+      "table": "live",
+      "url": "https://business.ucf.edu/leigh",
+      "sha256": "8518dbff6083db81a6b6d47eef5a4cf50b7c9b783076c5c3874e57fbfe517d42"
+    },
+    {
+      "table": "live",
+      "url": "https://cil.cs.ucf.edu/people/faculty/",
+      "sha256": "4c7903c1abfadd1bedf1e9e8412caa91d6980ebacbace667a6649f0290452e1c"
+    },
+    {
+      "table": "live",
+      "url": "https://creol.ucf.edu/person/kathleen-a-richardson/",
+      "sha256": "6a82344a0a09f5dc730cd1352fba048c779811092d5fb7d8204708d218ac9a88"
+    },
+    {
+      "table": "live",
+      "url": "https://iems.ucf.edu/faculty/gavriel-salvendy/",
+      "sha256": "cec11484bfd34725986038cdc6a745e7d5fd4a725aed0b6087159236c3452473"
+    },
+    {
+      "table": "live",
+      "url": "https://iems.ucf.edu/faculty/niloofar-yousefi/",
+      "sha256": "caff31883793967ea9e0e0f2f12b4211716fa51bb5ba0bc3553fa848d0375cf2"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/math/person/yue-zhao/",
+      "sha256": "1db8b1c14f964c81fb31d30b4247239ee9fb194893d00a4558e50dd8b4b5681f"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/psychology/people/hancock-peter/",
+      "sha256": "11e7480d88727f229ee915e9dd65420eeff9defd9fddb76f10c50cd359b22c00"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/statistics/person/larry-tang/",
+      "sha256": "911ccd701e468745553d39d9c9cfb151a6c3173c8966c0cda9f33e69e77377b3"
+    },
+    {
+      "table": "live",
+      "url": "https://sreal.ucf.edu/",
+      "sha256": "c274ef9a5eea588fea7cdfeb92f821ab4cbc67becfe58ca9396bd9ec88c2bf7a"
+    },
+    {
+      "table": "live",
+      "url": "https://sreal.ucf.edu/people/bruder/",
+      "sha256": "5d7ccee1bdcc0323565a1a7710b4500910e70e64b471dd3061be82d0ac364dac"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cass.eecs.ucf.edu/",
+      "sha256": "02df6b5580cac71b3d752997ed107aedc1281462d5f0b96d9c7dc38198a62bcb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/george-atia/",
+      "sha256": "91d9b70d6a4c54695d81c0bb1d2d2b95e4596afbc6d28f35e473b6219a601390"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jiann-shiun-yuan/",
+      "sha256": "32db14139f833267e1cd46d1fd7282397482c4bdb941e01edc951de887e9dd0a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/lei-wei/",
+      "sha256": "83e4b875e1dff8ba12dd18dcbe6fb21c52acf957b481297eba383d76779ac0ab"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shaojie-zhang/",
+      "sha256": "4de0f8658465b2c02ef09f953ac0af318d3740243f1253b96d1997f8506d6a95"
+    },
+    {
+      "table": "live",
+      "url": "https://www.crcv.ucf.edu/chenchen/",
+      "sha256": "194f3c1d8c080aefb3756ce5b7af437be38311ef60f7a74865bc2e00c2e451e2"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/person/dirk-reiners/",
+      "sha256": "065c7e5fd8b7425198c913e8e2d851e66b0421ea5b1417e7e0e90232732fc5ae"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/person/elaine-weyuker/",
+      "sha256": "065c7e5fd8b7425198c913e8e2d851e66b0421ea5b1417e7e0e90232732fc5ae"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/person/kien-a-hua/",
+      "sha256": "065c7e5fd8b7425198c913e8e2d851e66b0421ea5b1417e7e0e90232732fc5ae"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/~mohaisen/",
+      "sha256": "9409f026d7966d1982d2cad7acfa028f1d54d4d0d451a8cb945d8e20cb42b9ab"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/~shzhang/",
+      "sha256": "964ca11c9a5aa0f047fd5df4cc87126139bd5a62eed7a6dc25d924cc126fa795"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cs.ucf.edu/~sumant/",
+      "sha256": "5cdaaf9f8f7b0e5b92e5016d2feaa3d11fef2264c8999039b75960ca555fa080"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ece.ucf.edu/person/lei-wei/",
+      "sha256": "96a7d2cc92e118422aff4778c2712bcc0fd1b4050a25313264e9cce9aec236b3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ece.ucf.edu/~kamali/",
+      "sha256": "dba4337d47ba10ad1c9abc93e5589750ee9f228d9ba3f3a6ba885b365f3d13df"
+    },
+    {
+      "table": "live",
+      "url": "http://business.ucf.edu/person/carol-saunders/",
+      "sha256": "71da5c6ead35e52f3f97abc148d4693b76a711138a694e35855948f0ee51f010"
+    },
+    {
+      "table": "live",
+      "url": "http://cal.ucf.edu/demara/",
+      "sha256": "e06ec951421446055404cd1e2d77d4e888bc8122c25367e28c5e764f5345c268"
+    },
+    {
+      "table": "live",
+      "url": "http://cece.ucf.edu/people/chang/",
+      "sha256": "7b8d7f122521ae346904b8fc9ca3274f403f71ea51ca1a752c4e989f6b03798b"
+    },
+    {
+      "table": "live",
+      "url": "http://csl.cs.ucf.edu/~heinrich/",
+      "sha256": "ad88f09cdae6f32c03634d8f0aad3c9fc291ae1bc20ab60b2638d43e32e49f3a"
+    },
+    {
+      "table": "live",
+      "url": "http://ivan.research.ucf.edu/",
+      "sha256": "13241b37f9a512ab61b78911ac23b33dac850fa28b2f544fab766bbd892a4843"
+    },
+    {
+      "table": "live",
+      "url": "http://longwood.cs.ucf.edu/~gomez/",
+      "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880"
+    },
+    {
+      "table": "live",
+      "url": "http://people.cecs.ucf.edu/lei/",
+      "sha256": "0f839c8f047a0cbd6357055a585fcdf54bb3a0dc883cfdbd61294b30604b1a68"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cecs.ucf.edu/faculty/ali-orooji/",
+      "sha256": "23506939a0a92bc80e825b8c2730c184c0cd55a79238d15581e115a9d601a442"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/csdept/faculty/bassi.html",
+      "sha256": "57add55bb69995f59824c7d57e0501ddefa717f97a03e1ff890cab462b5e9e32"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~acampbel/",
+      "sha256": "402787a808480205cc84a5d572fcb9cdd82ecbe16e1b5024690e424cb8d073b0"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~czou/",
+      "sha256": "7b5ed2e06edbb8ac4f00559ef25446d7878af7d082010927e3c0921aa0bb68f3"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~dcm/",
+      "sha256": "402787a808480205cc84a5d572fcb9cdd82ecbe16e1b5024690e424cb8d073b0"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~feiliu/",
+      "sha256": "f8603f2fa78bf0c5384f7319234d84de5babc2888c801eaef11e786a953b6018"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~guha/",
+      "sha256": "402787a808480205cc84a5d572fcb9cdd82ecbe16e1b5024690e424cb8d073b0"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~kstanley/",
+      "sha256": "f8603f2fa78bf0c5384f7319234d84de5babc2888c801eaef11e786a953b6018"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~lboloni/",
+      "sha256": "53ed0a0f1f479ede51de375dddc106433342c1c26c84fd6ad95578c90ce101d4"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~vision/faculty/shah.html",
+      "sha256": "f8603f2fa78bf0c5384f7319234d84de5babc2888c801eaef11e786a953b6018"
+    },
+    {
+      "table": "live",
+      "url": "http://www.cs.ucf.edu/~wzhang/",
+      "sha256": "1639e5c6cad955a71c53c574466135c01bcdc7af6372d94f6e00ec367d6df66c"
+    },
+    {
+      "table": "live",
+      "url": "http://www.ece.ucf.edu/~yuksem/",
+      "sha256": "2e7410c42e140ce2bd4bdbd91843f5f1c1daff5ca934ff8cc1f87be2c8014a63"
+    },
+    {
+      "table": "live",
+      "url": "http://www.iems.ucf.edu/people/pamela-mccauley",
+      "sha256": "511fc522e64dd1614cde8c9e9e3487d60585eefd1fa0003c53a1096588a78210"
+    },
+    {
+      "table": "live",
+      "url": "http://www.ist.ucf.edu/people/goldiezb/bgoldiez.htm",
+      "sha256": "82efd9bfe92db75fd7f498af76924c16b133d917fd138cf3a3bd39c98a5ec0ee"
+    },
+    {
+      "table": "live",
+      "url": "http://www.ist.ucf.edu/people/gwelch/",
+      "sha256": "39bd8b412cc61ff68ed5acfb9e9b84d0d7efd662b6cf8f055da6aa8600460bae"
+    },
+    {
+      "table": "live",
+      "url": "http://www.ist.ucf.edu/people/shumakerr/shumaker.htm",
+      "sha256": "43acac3979302c93591ff7ba68156a4e901fb996fda5697146850f3378b5f157"
+    },
+    {
+      "table": "live",
+      "url": "http://www.nursing.ucf.edu/research/bios/welch",
+      "sha256": "ae8475208666f388a6bbbc7f64a4b28f6008cc18c51f1bb51c31d883e0523a2c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/dazhong-wu/",
+      "sha256": "a0004ddaf66ca42746207614888554195e8112b0c5508df4a919d9805a0875c8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/benjamin-sawyer/",
+      "sha256": "99a17176559f8097022d892783c8a15907c0c659fe8dacd805670dd93c89b2fe"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qipeng-zheng/",
+      "sha256": "0fc47f20daf0fa73ebd8552a163bb91198116e98a96f5c52cbd7b1280975d5c6"
+    },
+    {
+      "table": "live",
+      "url": "https://iems.ucf.edu/wp-content/uploads/2022/05/Ben-D-Sawyer-Full-CV-December-2018.pdf",
+      "sha256": "fb16028ef604f883e7f25f3762ff01a3b3544fcf0a37fe291ce74e8e42a479b8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty-directory/",
+      "sha256": "d0fdbdaa023d28f87842f33d16473188406fd089002cf9662640679c2514cf08"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mohamed-abdel-aty/",
+      "sha256": "54883d561e52bd01b74d2aad9686f8f33941423f4f11a3334bc885137d01bb45"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shadi-abdel-gawad/",
+      "sha256": "c04ae2ebb35370d9d8f7667d110e6920d180c5b956f4117ab4eb93d1c97e103f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/reza-abdolvand/",
+      "sha256": "5c857bbac77b4d0b70f773138df2f2800cc4ae0fd50c25b3b7792b7097a1cab5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/zakhia-abichar/",
+      "sha256": "6cb6d92b4becb6095ad714b45e5feb9f343cc2de31a97d3bc9d692d280ff0817"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hatem-abou-senna/",
+      "sha256": "57cf4da3bff35331884df6931cf087562632d7a4237cd585aa1111f7f0502a7e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/abdraouf-abusoua/",
+      "sha256": "07a767f3b2e7f62ebf82a3b56af44a40ae1a2e1d7c6a8cd1270c5c06a2c659b5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shaurya-agarwal/",
+      "sha256": "50cabd0b18228608e4739d4ef23e1542876031ed15220201b17d6dcfd18b8090"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/pouria-ahmadi/",
+      "sha256": "5534f4b426608a379de4680d18af9019c7355d54e91062a9356eb9c4cc88b951"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kareem-ahmed/",
+      "sha256": "03e1ba8d7125b7203e20f9362559d063c0e57b6a2efc52187ff654a1e1584d24"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tanvir-ahmed/",
+      "sha256": "78f795e0088ae608bc40c9433fcc8adf6660284b4f1d28df523a32d5f27bfb16"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mitra-akhtari/",
+      "sha256": "a099291a9be4eefa8323867f44b2be3c36a10d69f2b2acca56000bec36b83516"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mohammed-al-kinoon/",
+      "sha256": "7f70eb2b985deac24cb73a963c59d0c33e0a030710a3c61f03705a4aed45f3e6"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/haitham-al-deek/",
+      "sha256": "1950409deaa9c6341a49b4e2f48d205f69c12cb42171250a836ea2bd2eb165d1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/awrad-mohammed-ali/",
+      "sha256": "b89820da0edca0a03a130ebc82eafd65d8a704f21168126928fb423eba71323a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/alialkinoon/",
+      "sha256": "2a4b38fcd651c2675358d4f30b6108a400f3b4c8ee7a9c8db86774f6645f3020"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/edward-amoruso/",
+      "sha256": "d2f49ed1860c4e15e9b10c776c305d2efa53c4949968ea7907d09ba0397050e2"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sarah-angell/",
+      "sha256": "0a496b36f511b398b191bd265dea894f4a4456c9a0c29ec26238e749bfd9fab5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/10983/",
+      "sha256": "f0dd489da4ae4eac7290ce13c3de29a2c9729b161eb19fdebcebd5f40fae992b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kimia-zamiri-azar/",
+      "sha256": "8f6c085f570474b9f9fa261c0e33695d586ea550fe3fe4b23109a9283f4cafdc"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/roger-azevedo/",
+      "sha256": "f8a4bea86e7dd5b61fa1247cec75d03db97945ae313a62a221dac9bf6b749920"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/salih-safa-bacanli/",
+      "sha256": "35c460c2b2da571de322b7f56977d05c992dcfd719228a6b63891137851fe8ce"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yuanli-bai/",
+      "sha256": "9a193cb5b7ee8b59107a10e1ce2779b8852428f8d56f0b6fce3a907b89f0910b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/parag-banerjee/",
+      "sha256": "85c87915d0838ee40ee66ff00d182fbf13f68a633fa6fe97b2be4773f72c014d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/issa-batarseh/",
+      "sha256": "454d551e15e7859325d5b62eb17d4e4ed5211527287c5f457f9c42955c1ffadb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/21197/",
+      "sha256": "f8b8e5c80e1297b70233898f227c48dd40e2246e551a9d778e5f59299cfc1581"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/aman-behal/",
+      "sha256": "3093a120586f3e43fc49ba13061236fb7ffdd9220407eb68d0a0ac51b83cdf3d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/samik-bhattacharya/",
+      "sha256": "613b08c883e76935321f1126ccd9f360d1814cbccaa838623278f3bf5431e139"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ral-bielawski/",
+      "sha256": "62986a5bde34f93fc06e1b69a6f2a0da41da66eafe34f0ec6ea2b49f22266371"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/vladimir-boginski/",
+      "sha256": "407ff269a88c6847395db8d9496482e8862e696be37ec5d3097716c76bb0bda9"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ladislau-boloni/",
+      "sha256": "49c98767ca4e55a35e2477979c237985bfa668a2d7435c797b0dfefa4732ee48"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mike-borowczak/",
+      "sha256": "784844e0913ab69916387375eb852d39cb384f19b0e20bd774e4d219b3475759"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/chase-brown/",
+      "sha256": "f52a0f30960915d3bbe08af10d38ea415fb3bb6408ac00e546f54ddd4a95fa10"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/needa-brown/",
+      "sha256": "18e2aa37a295f93f6bf110134f3768b150a4063ee3d5c8d8957c9b49457ea133"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/gerd-bruder/",
+      "sha256": "897100c091eb55cc5c8481247957075e40149de8ece8f2ad3288d07ab724dbd5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mark-calabrese/",
+      "sha256": "380bfe00fc96b140ec76f0722f776bf6b046bc0c5219ebedf61bc63592584a36"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yadi-cao/",
+      "sha256": "6d030fd90ffde498292d0ef16e7b4cd92bf915d17344da3711faf4116b157f9f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/necati-catbas/",
+      "sha256": "9f1c93f423b1dafa64a1dd8ce9ea482ebfb9536751eeb7be83c4b89d7f10c3d0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/chung-yong-chan/",
+      "sha256": "adc1ce4aa1d8af16d38a585dfadd36212bf6242884bdd1a9f08ab10022db827b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ni-bin-chang/",
+      "sha256": "55bab067a1c719be2095adb1ebf84d76508ff76b4c2258a979d1de5f23785aac"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/chen-chen/",
+      "sha256": "fb636f67329df9a4e950d05921a2592c905a22f10c644808bcea9bcf760405c8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jiannan-chen/",
+      "sha256": "e3e63e55c5f3b20bb86cb650a1675b3523d105fe50c82ea88408c090aee1213b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xin-chen/",
+      "sha256": "e5962015970acc1dfbec0d8f342babbb45f7186692dcb7f840f5d2f5dc7ed2b8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xinyu-chen/",
+      "sha256": "54d4a526c6675067a67816bed991252b497d403b2e966f1cc569bb4b02a245f0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hyoung-jin-cho/",
+      "sha256": "1b99a6da2a1aa205cde4c3af943b14c9c02a5178e45cfe30477b515770c7825b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hwan-choi/",
+      "sha256": "bdf03ff0d4ab66f44fb57699af8f6c747939866a420357797ac4d28a48194da6"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jongouk-choi/",
+      "sha256": "21fc73a74c6ef1b5451ce8fbcd389623060a56c562a92fdfd1321f661f1ea3c5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/manoj-chopra/",
+      "sha256": "69c9544b5a7535376d3eb6ff616ed632d14b0adb72929cb03be6b2ecb9a65dba"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/edward-clutter/",
+      "sha256": "c2d63ca7a2b5afb725ad8302d5eff62b30c5257027653d84c254c0d4597bf5ac"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kaitlyn-crawford/",
+      "sha256": "74c3c3083358d838e39a996c3c2981dcb4f16ce278749546035890dd561e4e55"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yohanna-cruz/",
+      "sha256": "8086b9bb40fdd3d7d14c8a428c757ed7d80733817b623f5d74bf1deaeca6a20d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/carolina-cruz-neira-2/",
+      "sha256": "ee7ecaeab2cfb42bc2c0d404a902bcb5ef5467a65f899179a70cdac2d3db2d11"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/niels-da-vitoria-lobo/",
+      "sha256": "f3e92211d38da39facf349bc3f45e56c719fdacdc811abef7a2c2b773c412c4b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sonali-das/",
+      "sha256": "b7ae09060fae5c72c21c3f662fd5e6d8578e8ceaea2d2e5bcc13fb80b5d32a18"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tuhin-das/",
+      "sha256": "f2468c6dc104c80141a42f3ddad51cdb77ebe8ca088a18a07f38784631ff1f3c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kristopher-davis/",
+      "sha256": "2785628fdbe84c9d030aa9cb9f80b6a00910f6c6ef17a01516e8b2766abe4352"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/paulo-eduardo-de-faria-jr/",
+      "sha256": "e42eeced3a30b8eb91cbc56d6bd62cdac816b48c216a1101ec3b3c1a2fa15591"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ronald-demara/",
+      "sha256": "74c9c684784f8c4328608682e26099dc12af703edb264499a5711cd5c9ed4a6f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kyle-dencker/",
+      "sha256": "a12854d360a42131b1b7e4b784a30790b6a2c4553e0c5523f056c959f2f30fce"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/zhipeng-deng/",
+      "sha256": "048b25d29d00504856f4d51bf9fc11ddb4610d9bf56192184c0742db56652965"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/rohit-deshmukh/",
+      "sha256": "857ea0dfe9c5398a8f3927b96586f029e82b967b583dc4043692e694a2bd4f39"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/saikat-dey/",
+      "sha256": "4bf5b28e40c3b2bfdff9b6b0134c88df36035a1ef904cd23af1abea81886788e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/aleksandar-dimitrovski/",
+      "sha256": "0e07cd50cd696d560a2970d8047fd4ebae8abbd155353a4c59f5c58f2b31b441"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/paula-do-vale-pereira/",
+      "sha256": "1406cc1e7bbe1f6ac3c78b1cd804228f8ae30f611b472d983c81d0bd1879c474"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/steven-duranceau/",
+      "sha256": "b27dc497ab14c23c89832f3f10ef4b547f9b3c8f0ecd936c78ab8fdeb0269798"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shady-elashhab/",
+      "sha256": "7aaabf05b4fc8b2da27770635b53f15924e9b933faa6a45047fd9af25b6fa040"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tarek-elgohary/",
+      "sha256": "5dfe9e81a420b1fc54e400ce49d92414f784642283250bc7cc5486f04f00ec2f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ahmad-elshennawy/",
+      "sha256": "58d89e3747c488f315585ac3cb106a3cee6b2c116532993dfb3d5bb5c1830ee1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/stergios-emmanouil/",
+      "sha256": "9748a21eb7977b484141126c47b03e581cde15a9bf2bf15e6e28b97a3c5352a8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/chinwendu-enyioha/",
+      "sha256": "a28f23b5b73fb2b616ae5b149dafda64a58ff301fa550da8d3b7c85420c5180b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yaser-pourmohammadi-fallah/",
+      "sha256": "b340d9e8f6f241d326e939b1681590e114ecd8f1a43cb09aa922b04a0a78044e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jiyu-fang/",
+      "sha256": "dfa4a45328d20e94bac21f85af4a5d98201956f8265a0180d4998a3131e66486"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/alessandro-fascetti/",
+      "sha256": "35c4b645cbd6c81d9c00d3e60acf25a6d6e5b6a20160dc4ace23f74ad8998f0c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/dennis-filler/",
+      "sha256": "c53328f3518db2fceb0bbcbca7a443facb4b449d01e73648a414270726d994be"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hassan-foroosh/",
+      "sha256": "ef932dfda865f0d072a45c552ef2d56be77bf686012dfeb96986d56e9cc77e4f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/grace-fox/",
+      "sha256": "03ff948772b8f0a77abaf4b52fb169ecb7f490ce4c1cae87af7049b0054b1c8a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qiushi-fu/",
+      "sha256": "9c273d0c6811a173ae3d8d179dbec2e89135fc39af1821eb98def05304d34de1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yu-fu/",
+      "sha256": "64ecbcba461e54c0ed91d5fe89341ec38ba041b97ee3398f975758ed69a9d0e5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/karthik-gajulapalli/",
+      "sha256": "1889fdb0106f04bd70bec4f709bee55780eaf23445da1afa81cf8bd1d72d1b79"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/nicholas-garber/",
+      "sha256": "93a6f95b7ad2eabb786835f2ca5559952711c227fd9333afb6bdf1867dace6b7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ivan-garibay/",
+      "sha256": "e8706f8879355961e361ca002ef0e885acc5925bb968a63c339da8cb01b071de"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ozlem-ozmen-garibay/",
+      "sha256": "45e311feb2e9226bfdaae4a009a4d0197190ba420cd359267fe52057f414fcef"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/paul-gazzillo/",
+      "sha256": "0b66427b503260bbdfe570888fa3a088d49517e0f46ab09039901aad9b15258f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/michael-georgiopoulos/",
+      "sha256": "a9fa5d171b8024addf94533578651e2a9f77623c7790c03d86e6922a0e47a6ed"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/matthew-gerber/",
+      "sha256": "1095667f3c8b23266c77fe284f38fcf9a32cadf3997ba6e0ec7164fc7b5c75ec"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/paria-gharavi/",
+      "sha256": "af0f8b6a12e98f6eab245862f5b080a6967345ceb4aeb8a78ae47edf30d2fd48"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ranajay-ghosh/",
+      "sha256": "372784b7c1a58dae25df3ce49ac08151190b414c68bb39c9d34194c5abdcc34e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/pelin-berik-giwa/",
+      "sha256": "9904ff7762519c610b37498828e3957690ac118cd8bb6c3037dcba97eef05be1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xun-gong/",
+      "sha256": "597bec2d4121a22a9f315b400739375737d841bff113328088274c60b338386f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jihua-gou/",
+      "sha256": "2db31c5c6cd79d89e664af51d94fa17bac039d1f0c82bc4e746378c57f66a722"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/arup-guha/",
+      "sha256": "6a37508cd89c0c8083e455c5bbdb6e2979757be6a106746209e8f52b25681afe"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sunny-gupta/",
+      "sha256": "300082b820e43d745e278305ec1ad03091a21bd31e2d32b3993b591e38553615"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/edgar-gutierrez-franco/",
+      "sha256": "72e486bb7d1cb012353b0ea903cd1bb9db609e816fc3e06d479f89a37f624192"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ivan-haigh/",
+      "sha256": "801a3976f57defd38226a2601f800b3cf1ed672209aeab52fda5a8785db3526c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/phillip-hargrove/",
+      "sha256": "4890b143f73c308d1777c8c928654832217f0b19a37a0fbbfc6b3d92f77651d8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/samiul-hasan/",
+      "sha256": "b51507ea8cc95f6c32b70b99ce34f8e2468b452e6f45e1d02293111f47dad951"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/veeraraghava-raju-hasti/",
+      "sha256": "6d3b6bd11f7ec8690916db156567a96b125da6bc176763b22d014fbf659417c9"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mark-heinrich/",
+      "sha256": "6099c0f39b7c2e9c28a980c4eaa0c8f3de33d26b0ac53ff9b67fd182e41344b8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/aaron-hoskins/",
+      "sha256": "e95dc67a0d92a97b32c5ea4e7ea4c1bba39f2b1b7b78d1e55eeb860fc9eb5559"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/haiyan-hu/",
+      "sha256": "39909fceae427139c8d46596cecb25fe64cb6abbeb2fee2fee3e37bb1fe08d7c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jing-hu/",
+      "sha256": "0779ffbede1878a589640480d01aec27d7bde2c4883da04266f6fcfce2170eeb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kien-hua/",
+      "sha256": "03eb8cbf241480821028019250c3eac9f3135b5542b0119b5b23918043ff63b4"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/helen-huang/",
+      "sha256": "aaf108ae0aed6cfd9d01eee3d1962915878339bb058f585e6b2170cfe1a6ec42"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/christopher-iannello/",
+      "sha256": "cd6e8d0ae550f3b82dfde62844983d6ab01b1851e38dcd910de866af0852d108"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shahana-ibrahim/",
+      "sha256": "c84b8236cb8c84d06d903378d8f90464d8c4779796115f23e538a814e6f1555a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/olusegun-ilegbusi/",
+      "sha256": "e34dd8bc0223dce63d27ad62778040caf210cc92b56b3be0a44d04cec25291ca"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/zubayer-islam/",
+      "sha256": "88d48790bc6ace56a8e346ec851342acd226a8248d5d6365c5993bef4b643ad0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shahram-jahani/",
+      "sha256": "9ea0856bb0844a91ac8d544ff498c10d84118e076a68c573454f9e0f01f8308e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/robert-andrew-jane/",
+      "sha256": "866945578d0616eb885fb43bed77bcc7a3a647a39523d03415e5ce35c66c4106"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/rhett-jefferies/",
+      "sha256": "53b962a66986d36bc279d367cffb390ba4be75839f0b47061b6fd52ad27e1856"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shin-young-jeong/",
+      "sha256": "114b698a040ad970a58ba0c11bb73190af19321996142f99ef730724e0012877"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tengfei-jiang/",
+      "sha256": "2cf6c738808f7797e6c0c543c68880b3a0a8b4fdd9f48134389bb905929b6a18"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sung-min-jo/",
+      "sha256": "25fb9852a82760a5a102393d5247213899f3f0128bdcf8d046ca55292f83a7de"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/w-linwood-jones/",
+      "sha256": "fa31f5be232b79a8c550a3e4d6c0cc6bbda677c99cff14afd5a064d2f067416e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yeonwoong-eric-jung/",
+      "sha256": "086f79a331988b2bc6210ca63102bda6add0b885ee4ed1f3c9fad0bc7f826b34"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/masoumeh-kalantari-khandani/",
+      "sha256": "195c456be936898ebc24bf2c7467e953e159ee95c2da38f634faa8f5f93e3610"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hadi-m-kamali/",
+      "sha256": "c4f5e23f5036fccba1ac2a45e01ac245c945e0c5c770965ba19acf5e631b1559"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jayanta-jayanta-kapatucf-edu/",
+      "sha256": "2cceeee123b4e4815cda4adc8882ef832bf766c84f8567e803ddc8d477967fa3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/santu-karmaker/",
+      "sha256": "271883936e7dbbc98d2da2b4006bc7f7e0b37c5fa294eb3fe3d735ac733d607c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/waldemar-karwowski/",
+      "sha256": "8a6f3652bb8fa5ba5d0c336efb78a4fafd5c4fe4848be538ce923a8d42eaf2c5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/alain-kassab/",
+      "sha256": "b3cf145f8a5d5865b941a54221bf5a7ac159e491e517740a1d6c367f2eeee3fa"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jeffrey-kauffman/",
+      "sha256": "3d0e211b58fa4cdef3924e9590bb8072f93b7d9d7129895253f757d2af3e9247"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/heather-keathley/",
+      "sha256": "6b3892c5216aad6b5672a3eda784e02d8cb6f6fb53ed4bfbe3658b2e3ab300d8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kelly-kibler/",
+      "sha256": "df45d867344d8d62f16f28b79efce141dabf17cd9d2199cf80da32840e15e53a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/efekan-kokcu/",
+      "sha256": "908b425c9da09bcd43c14b5123a9ea7b87fb08c9fd14f9a281d990a2450da7f4"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/gulsah-hancerliogullari-koksalmis/",
+      "sha256": "7d90d775320518d714ac4751cceff920dfce77df828efa1e17c3bf5ad76ce37c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/timothy-kotnour/",
+      "sha256": "d54f5fe2918e6e0e91bf0d730722a68d5b7314e2646020f8f8895cede59f50c5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/piotr-kulik/",
+      "sha256": "5c6a7faf41c5c740654e8b8175536b5254213cd24745e046af0c18fce2733ee3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kurt-kullu/",
+      "sha256": "bb10486b59dade9fb3dc34b9e5b44db10f792b0ad39e2f38dab86fe4ab973d6d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ranganathan-kumar/",
+      "sha256": "ede9eab8d51bf444afd34d1087f88715f2c9c2efb20591e81ec154d8fd43f76e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/akihiro-kushima/",
+      "sha256": "5ff15532a318ba6a821bbd016a881780e220a8430e0de1447858945c22ef0b0a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/vernet-lasrado/",
+      "sha256": "5471ff623d3827dd044f6760348c4692151ecd52cac79ae3dbf8e3f144a03f5b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/joseph-laviola/",
+      "sha256": "09052a707135ffe05cae30466e5f992da5690aeb5c4657a59dca6e6668f5c2bf"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/joshua-lazar/",
+      "sha256": "a446405aa83a49ba9c571b17b6997b76a44c4c22a0fee40a50b457f8e01d7fba"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jaesung-lee/",
+      "sha256": "352d51398b9275f55f614f45248500054cd4e1b0361479157a488290d064034f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/woo-hyoung-lee/",
+      "sha256": "c4ff746651d25afce64d3018aac200d55cca916e09ccfb51419c3f164b4241d5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sidong-lei/",
+      "sha256": "9d29661fd4eb7875f24d321011b289271219e2df3c64ce5b91ff3cd0d016e37b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/richard-leinecker/",
+      "sha256": "d7a42bf9633a0bd588e5578528d334b2aa4742e88453284c9d685ffa35010e5d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/lorraine-leon/",
+      "sha256": "90d721a77656e52073bc7c470ae02e3f42a855d383d5dde2353edc097449ff89"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hao-li/",
+      "sha256": "0345a251d195732a559525d3a653469f68de3a3938f5862c566e5142629a7ad3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/like-li/",
+      "sha256": "f38fd5b62573ac8f98b531747275163c8fb017f7d0d5e91131617de54152fcc3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mengjie-li/",
+      "sha256": "01d0fd94bf92a913e7dc98093a4b7c4c14465559d8ee3e16361c250c30b61a3f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qifeng-li/",
+      "sha256": "34934f55f41adfb44bc2e57d14470017d73f541f64317778919114f06a72c50e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yao-li/",
+      "sha256": "b22607fcefa412f97f388cdaf9632e2747d51ee867e82bec2e9a66d82c898114"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xishun-liao/",
+      "sha256": "d0343463a6891017e4eb9caae7328c9c56d2e70a5718aa852bbdc9195261482e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ser-nam-lim/",
+      "sha256": "8a5c425658a0493f41841f1e50942460b8e91e4ba87dfe73d78f33b120bf78f3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jie-lin/",
+      "sha256": "89211ef83c4a8a6fe71920060c9ef195157aad49b1ca35a56d89268535fbe376"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mingjie-lin/",
+      "sha256": "e1760ab519c3a65f23f1fda195b107a0650a84da0dff9fd64528ae2bb5a804b5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wu-lin/",
+      "sha256": "924267671e33b7910b60b6e9a5d348e5b8e7aa524753a3157e679810704d06b0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/haonan-ling/",
+      "sha256": "f950b7a606b625d04398c138374573f1e4a9977b7026cca097769e89b7b9fc25"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mark-llewellyn/",
+      "sha256": "b8cb49403f07aed6c8c313b077291781b74bdf611da755a3b00213ee2d8b6638"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qian-lou/",
+      "sha256": "f48f6f15d3e76a859982ebfe34e7ceb15484be4aa1b05e6b15a42b2ab6089db7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/junfeng-ma/",
+      "sha256": "06839b3ba5ff37ee887129bb541dd6360132bdd27bb58721ff27766f504a8837"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kevin-mackie/",
+      "sha256": "6aafcd22f9d2102c15a6f80b35509c763b1b0efdf5e52bac22610c0bc7c6200f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hansen-mansy/",
+      "sha256": "f67d3df38b7233d1b1b1386742ef85fae29608082ae4654165d39699dc5ff82e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sagnik-mazumdar/",
+      "sha256": "be07b9d6b65c847be38f3e301a4c68349665a4be32960a46fe7dbd440346604c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/michael-mcalpin/",
+      "sha256": "0b8f9f4ebbcccd84f7327c90adad87d6b17a54754b878c920de9d1ff65a6ac14"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/patrick-meagher/",
+      "sha256": "dce8e8387a7d3eae7540adda79175c194ab63d9379aaed1bc44abe6482182edd"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kirill-medvedev/",
+      "sha256": "b832a3c25c6613d46431ee8894a2670e92221e0d5a526ce6ed2d7527203c7431"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/johnathan-mell/",
+      "sha256": "b2f4647ce9deb6d100aa34ae8d5c9127857fbfe1272d6a07f51fc81821f2d569"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wasfy-mikhael/",
+      "sha256": "ae415cd02ffb4d12ed74f635c3558fb6a61e2bc947a8f30d697cbdec3e5fc397"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/david-mitchell/",
+      "sha256": "b15dd172e00b6e44c16484a3f7e014f53bcf938eb97257e6f4bcbcf5b772a7a0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/david-mohaisen/",
+      "sha256": "8c373a1e3d351481e432068b67cdf101cef7563a11a7861dad7371fd2faa9368"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mansooreh-mollaghasemi/",
+      "sha256": "6e1c723cb773499b23794b92b73ee22bb5f81f8817e4808e2714d78c413cd203"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kunal-mondal/",
+      "sha256": "3eb8ac42fe5ded84bb6ef0e1321fc5423dee6e9194d7d0e72a56702328b38e5b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sean-mondesire/",
+      "sha256": "2685f938452a3abbd44ba38c54123939d5db1ff0f811df3ca5a4399cd14e389a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kevin-moran/",
+      "sha256": "0067cc8269585f96393fe1062c0227566b0289a751d2660093e88d2fffb6f67d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kausik-mukhopadhyay/",
+      "sha256": "ae339321a708c93ce121d47cb6ccc6ab8c51e95be0d8c21d172db40150ab38d3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/marino-nader/",
+      "sha256": "e5a411e81e8cb149d6942a9bc18a04b443ce268bda8871e3434add8bf1b7471b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/thomas-nedorost/",
+      "sha256": "e34d4d77e3467c85f858d21cd95abd770480fca6b1c23b540dfb24d02fcdca64"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/truong-nghiem/",
+      "sha256": "6950d0775f3c58b33caef3289bc61cd3f93ab8e7368f9b470c24f3f8a2a92340"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/deborah-nightingale/",
+      "sha256": "6d16b5f77ad977d00b0b13fa16738e1483188adc659f8df184bbc40e808d21a7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/siyuan-niu/",
+      "sha256": "6939bf35f5de18d999229a1858a5ec0884b63d941fe3ed3df490805bf2107960"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/leland-nordin/",
+      "sha256": "b85b09df3afe780d47b98f083dcca84d5826b01ef3cd954bac42525ec94355cf"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/farzaneh-nosouhian/",
+      "sha256": "301ddfa512c28747bfce1416c0b379aff32056e22de081a948739fa624489a42"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/thomas-oneal/",
+      "sha256": "edd29d185a4401a1b6542287a8a657158e379c7e8d55d328445e7db826dcf8d7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/amr-oloufa/",
+      "sha256": "a0bfe530c21d43005bee2eb9edf3e47ae351ba05b1c75449f7f3d9aaffc950bb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/nina-orlovskaya/",
+      "sha256": "6005bd555ade9e1797a0d07c7fba422d3188877a7fb37850c40bd2a0c5627d1d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ahmet-ozbay/",
+      "sha256": "220031f3a857da4e8bb297fb2c8856183713891e56e7196e25d0481aea18490d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sudeshna-pal/",
+      "sha256": "0c14630af1f8c5d8a3fa625349169039b961ecc31cd87aee73cf02b2fb8e69ba"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/minas-pantelidakis/",
+      "sha256": "652fecbc4f42d4a90fb568149c639403bb33c0643b9d3dc56179aed253f0ccd2"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yancy-vance-paredes/",
+      "sha256": "2be46d9f6bab3e5e3afa27018a40bd6fceb3af0968196b53a852108a2151bd0c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sumanta-pattanaik/",
+      "sha256": "c61215c3275901f8c37fe3b14bbee4f93daa3cca0cd3905e7412500cc795eea1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yoav-peles/",
+      "sha256": "f67a0deaa75ca286bf32d7b78d3f6d00b22583a95e6662381970d690d93ddba3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/luigi-perotti/",
+      "sha256": "75fab4ce2e734cf52ff481db798f2dbab05267fa0ee3f2fd2451484e958c50ca"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/aleksandra-petelski-kulik/",
+      "sha256": "cf093b3fb26e53082b44c90f33ab0eea4d060b4ad2e815d38f2bae76ebf5f63a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kevin-pfeil/",
+      "sha256": "466dce1a70d6e7f246dde93eef25110272ec39a11d6b8c8c55f370d3baf7516b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/corey-pittman/",
+      "sha256": "b60e66550360057a625be44256382227eee509b3ec530d298f44fdcc3f615c85"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/vishnu-prabhu/",
+      "sha256": "32c3410d4326df8acee7c96c9bd29f9a3b2a829e2474681ea47d0e646347c076"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shawn-putnam/",
+      "sha256": "002c24424e0498fcef17e4a152bbf66d962d1c807f6ab6caa59e6d0f07bcf5a5"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wayesh-qarony/",
+      "sha256": "6855b6da5fb5751ad55b7f3e24ab53996a1c7d185ec15ba8f73f159447fb37a8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/zhihua-qu/",
+      "sha256": "8471303134f143ae98028c3141efd190958860ef2314334b8dcf429970186055"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mohiuddin-quadir/",
+      "sha256": "8b5c9b7f27e1fea3075131072bc29e87135d974349468209a0429cfc6730184a"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ghaith-rabadi/",
+      "sha256": "e594494c297c7250dd2ad143ebd133ae14e168669b32b4a8f42ea5125da573c9"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/luis-rabelo/",
+      "sha256": "e4e7ef9bcd33092495501ec13bd9e32a2b82a190ac845b3d0d5d7b644001be47"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/rachna-rachna/",
+      "sha256": "fbd2c74cd4b77885f275ec37c85e513d679d99966279920117d6c1c39a5756c1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/md-mahfuzur-rahaman/",
+      "sha256": "d32ea32ceec74c7508d0681de9f8ac4429edf33e174258509f3f148d20b8e9d7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sazadur-rahman/",
+      "sha256": "07e58ecb8c047c3dd7fa634d8d937cbfe69fb703a79382bb4e3770a533d2037d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/nazanin-rahnavard/",
+      "sha256": "ee02af0cc2b889b1f913106c6b43e7e9cba3117a37e97da7321cb4d7c9227cc6"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/swaminathan-rajaraman/",
+      "sha256": "52acd15c5f1f074e78505ea1888a774f981159c4292cf4a43c0b0633e49f8ee9"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mohsen-rakhshan/",
+      "sha256": "cf1aeee5d6f12f941b88500cca3f87034b0d7033eae908ee384714c9a7b2d06c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/andrew-randall/",
+      "sha256": "fcfb0b02c03e59e4912f9b63c4a22ff97a88eba888fca45ea9eb102bd8f0fe1c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yogesh-singh-rawat/",
+      "sha256": "bbfccc052bca1c1ad05e184c37e2b1f90215d32dcdafce94c3b46ba93901745d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/dirk-reiners/",
+      "sha256": "c75ccf300e21cc3dc7bdf83b21a1c130a2ef52ad97867ce68d6ac2d69db3cdba"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yuxun-ren/",
+      "sha256": "4b7cbe37d5f4524546b2eb842d828543f63148fc3e8c20ea001e56aa8693efa7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/juan-rodriguez/",
+      "sha256": "00082d875abe41de6edf61c4181b17bc1b2ae0360bcd3724c58653a8cf2b58eb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/soheil-sabri/",
+      "sha256": "988a59d65dd86c7b20822857e2715f8372c3f1aecdb171613d961ccc45a3f4ed"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/anwar-sadmani/",
+      "sha256": "a7f95fd4a96a8bbf8597781117324807b36736921d9eadfcfcfe487f01a3eacb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/saleem-sahawneh/",
+      "sha256": "cd8c07d135c2bf7e452a14a5f79231db0028b1ba2045b0e4677fbc7a97bdabaa"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/gavriel-salvendy/",
+      "sha256": "8260d97a6044c8c0eb1c40bb1388f6f1923cdacde567b840c4c80360849a250b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jorge-sarmiento/",
+      "sha256": "269dfcd3fcfc6b49a18646eedaeddae68bd20a6a52184be793b364bf5f2e400d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/alexandra-schueller/",
+      "sha256": "c6404fbf484857c0da4709f0122cbeda2a1b2bf9d9137b366ec05f8bc010dd6e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sudipta-seal/",
+      "sha256": "d50861443cc16e2a5e11e8877cd2ac38f54909a3cf62a61d9dbb3f090a52075c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mingyo-seo/",
+      "sha256": "c2f0aaeb732e00bbe470adc3d5fdaddec7c5378a06e8bf0c24be217a1ab29bc3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mubarak-shah/",
+      "sha256": "15124ba08f0eb2d61c4ba80592c7d83f79230f17d794eec2aefeaaf66047e6ef"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yuzhang-shang/",
+      "sha256": "aed879418d230de700ecb5691393ad5185ff41302badcd73f98daca09dfa6120"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/viktoryia-shautsova/",
+      "sha256": "f9b67f05f382920f9c5a47fdc4707c17ecd2baeb5c0b51f6379019cc17dbebdd"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wen-shen/",
+      "sha256": "c72dbb13eabc5f47f3ba6f5fde2408aac91cfbc3e636a1226b2f5990d68f1320"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ali-siahkoohi/",
+      "sha256": "6452a0fc36dc5e0885b24fd1566bc4cbb782d04eadabe294d49d14be046ecd07"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/marwan-simaan/",
+      "sha256": "a09be8cc68c4e695e1bfd87e97cdac3e09e3d06d6b32eb9080534161dbb1b8ea"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/arvind-singh/",
+      "sha256": "c77e3badcebf13d9face2e09070797da813f6c7edea1e92d4e17a301d45e5690"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yongho-sohn/",
+      "sha256": "54ce4a58b07dbcd467bd091067b9e4cd806df046f1c7cf4d3daefd57556efd6f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yan-solihin/",
+      "sha256": "36ad0a2c210076ba1f12cd4e6fc3714d6769543523ca3796eb81c048d1c92aea"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/seongmi-song/",
+      "sha256": "781ac3f6f89fa9c1c448623971c3694843e12faa1a624fd5367f193a1fdb92ac"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shashank-sonkar/",
+      "sha256": "0e3a069e61987a9c3d29ea12c2b78f0d4825f807c1d7b08ba3bab0e209e69ea3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/andrew-steinberg/",
+      "sha256": "4f4bd777b233372a440b06ac9bd64253b8d58f7c83ac3f8a57e07a45c036ffa3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/robert-steward/",
+      "sha256": "629301757275150bcae606f3e5914cab4fbe0f1e48f0de5a0c278a6e4aad0298"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kurt-stresau/",
+      "sha256": "8c36b272191c4658c6ee3f0d54bdcfe893cc6b01b985b6f0bfbd44042a344e6f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/suboh-suboh/",
+      "sha256": "df4d9dd05dd058536cdd5d33e8e3bfe0c360167e58fa0da1dd775e57ff5bd3ab"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/gita-sukthankar/",
+      "sha256": "755ebfbd229a1e92656ca7a28266bc85e35fdd3770656ca5b26d1d517554fbaa"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jacqueline-sullivan/",
+      "sha256": "4dd42c43d7af7c182a4d7b03beade7df0da17cf092f3fb0796282abb5832a366"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/peng-patrick-sun/",
+      "sha256": "46eb7c61dc3971d0a34fa4e25afff0aed52523e9940711d8218cfebdee75b844"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qun-zhou/",
+      "sha256": "576d24a9481215c5d4a05d642edc18ef22b8b3b06c71bcc0a66b6bbb655bc4da"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wei-sun/",
+      "sha256": "0350a3ba973469fbe076db2e7b89633e0bc189870b36bf2206d37d033220549f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/kalpathy-sundaram/",
+      "sha256": "498d2a491d424d9991f5754a131521fd7517da9c3d300cf6bbf69e523b9b8300"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sreeram-sundaresh/",
+      "sha256": "64ba6ce10e0afcb76114f140bcb58f9623b5fcc81b0eb9ee58d4d106b0144de3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/anna-maria-szopa/",
+      "sha256": "e50761c6b8163761012d901a9733afd0bd6f2a56fd3a8ee1478bb3f400a052ea"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jayan-thomas-2/",
+      "sha256": "02f3e2a3bd3dc431ee3a481e055208afb7d514aa04f0d9175802be71dcadcf51"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tian-tian/",
+      "sha256": "9c0a830982627f60bfdc608516625fce83efe2830b51a261ba8600d4087f1825"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yu-tian/",
+      "sha256": "f23feab52a0d232fef2d66ae845d435cb9f47c96e15d13408b41f64ea1dafe59"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jakub-tomczak/",
+      "sha256": "19c76df36c81108ec97f07d50ca4c74e51883ab9208a2615cf820d693a8c7446"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/damla-turgut/",
+      "sha256": "4b6fd7421ded4d5786f7d7afdef28e261c037802914014ba5c03cfb1614cf843"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/raj-vaidyanathan/",
+      "sha256": "5ffe1e76e94edd4450b48c2608def455e0a463f7a132221f8a3eba65d4c193cb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/subith-vasu/",
+      "sha256": "8884c0ef0f55f52f38de5a375dbd4de900d862eb1a7c951f118eef3fa5019609"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/adan-vela/",
+      "sha256": "f95f07af80b7dd1f7788ad84f2acd3fc53f26ccec665d0636c4a5211eeafd352"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/rohith-venkatakrishnan/",
+      "sha256": "66c3874b62a672a02f5cd55b2b122ef0fe655b5dd025a37b49837149f6a2ea20"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/roshan-venkatakrishnan/",
+      "sha256": "56b5a19b707a1dcd8693c2867374a7757bbe28486ea10ba4b0cb2bbb3ce9e7ba"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/azadeh-vosoughi/",
+      "sha256": "4868088b2e648c692294d0eb2fb21283378c72727e134d61eea738944d733f86"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/shruti-vyas/",
+      "sha256": "34046ed5d0b26418b25e4020c88fa0df5c01fab835f51879cfc8bae73abb7bda"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/thomas-wahl/",
+      "sha256": "2322610e116894172cbbbb1b9b975e3bfa35c6d0d4ad2b8cbb0d6f15d5898d6f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/chenghao-wan/",
+      "sha256": "087d4c63f7f40f780479fced470a1e7b4c01df55ea03ebbe98515f6f58fe302e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/dingbao-wang/",
+      "sha256": "d5db38a27271c843e2bbb24cea34f6fbd6dcac1e7f7b2e58f1364b00544d4ca2"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/jun-wang/",
+      "sha256": "d6e897ce0c48c2048ec54d2b2ddda4890fe8e22991cbf5a4cc6319d92be030eb"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/liqiang-wang/",
+      "sha256": "1575cb3a8fc999f7258213511e77b01cd34137344417146053681b63e80e1db2"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/song-wang/",
+      "sha256": "f3a2cf6206302ad6d9128d4e736dbc311873aae2baf4e50d305b998270b36217"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xueqiang-brandon-wang/",
+      "sha256": "6866da258062e513c58bdd1b1fce46320fcf73d05f92d4ece6507ca3c5dbfa4e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yue-wang/",
+      "sha256": "b380b086bd140dd20f5217f38189b927f8b877160de3b5dfe2d6f3ce67967a01"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/arthur-weeks/",
+      "sha256": "de1804965be1695fc4aaed28bb1770096c0ce8ebb6811aeddc5f4256cbb076fe"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yue-wen/",
+      "sha256": "3f44d6f4dcc955666f95bf18fdf858ee93719bece9b0ead5052360c9b7fe4103"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/elaine-weyuker/",
+      "sha256": "81ba034688a64b2864cf040f3d97317205e93d94188f27f8087f16599cf3aa43"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/annie-wu/",
+      "sha256": "dd00e467bb24d9a03479f72a34e4aa98864fc05950937aabee1a7f228747327c"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/di-wu/",
+      "sha256": "5945de389922c4c01ddb99b55145768a5b344e289671e609cbff439bf6341ff0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/tong-wu/",
+      "sha256": "82f965edbb26a1220dbfdb27e7f7210829caef154fd16d208103ebb20dcc6468"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ying-xie/",
+      "sha256": "0b2193160eaf0fa9b8d8fd8ac63f4a21d68f8fceeffee9c83e5f9c082ffc59fa"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/xin-xin/",
+      "sha256": "4b93586d01845355d5e7a62c5099cc11c1a8d9aebe7647b3c1ff722ff917b9a8"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yunjun-xu/",
+      "sha256": "af54581c14014352e5329af29f27fa5e1e515d301a466dc4850aa9e64e89ffb7"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/darshan-yadav/",
+      "sha256": "5d7881f419941e9e09a61b6209477ec00d0e0fb7ccb4865d270fb99c95361223"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/aashish-yadavally/",
+      "sha256": "bae7c5a10dcfadad8b11dcea6b169e376bf3d8840a69b654a3f910edc0f9074e"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/sihong-yan/",
+      "sha256": "b1c64c6be84c05df9f475c2a7a940e9c6720b37c6efb72e2192560547a16cd6d"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/qichen-yang/",
+      "sha256": "5b5f1c4d70d9e961ea435db7ad704795b729b3adb1669d981514b38e0699dc49"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/yang-yang-2/",
+      "sha256": "af05f6de640b12b71d2d5e0580b211a477a022415985317f1c84a12a6d28ff22"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/fan-yao/",
+      "sha256": "7adf9e59ccaf96b245a7dfa7e75616d794c4b75126e2cde4ccd508c20ad19483"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/samar-younes/",
+      "sha256": "1d943705863c398c2f618211138813d9e4cac633dc3d5e7e68d68a5b47e4b296"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/niloofar-yousefi/",
+      "sha256": "976cfa6b04437a4e515a977f55d77dbc7db86e1c8af8dc269624b3c5c6e5f948"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/haofei-yu/",
+      "sha256": "72e51e54170fa865864827b36e3a1779f4586be38e0fb9921a5eea48ccab4e24"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/liping-yu/",
+      "sha256": "c2465d05cdc08791ba5bbd49968a5855a74bdfe6eb831bf08fe1cedbb163cb90"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/murat-yuksel/",
+      "sha256": "be03129ace2fd1f304e1bef3597a3f2ecdb475a0bd38be09a5d4a4faeb89839b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hae-bum-yun/",
+      "sha256": "5bd6314bd7c37467e8ad8cbe457b96951bc30fc243aa997d1d9ce8c117ea4dd4"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/ricardo-zaurin/",
+      "sha256": "230369427e9c7d36ec5df62f62c416a64c4d2570b2e7d7c40f44d32b0a8b60ed"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/weiwei-zhan/",
+      "sha256": "52a2ed189779341537bbac8e477e9a38c43ede3d12ff17441938f117a21864e3"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/enxia-zhang/",
+      "sha256": "e4eae0076f038bfc00df5b9f0c39091d1c70348510d04e465e968ab1537838c0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wei-zhang/",
+      "sha256": "04d9517163ec8c03a803e4741b65f6bba4286ecce44c070804c37f7b0ccae7db"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/hao-zheng/",
+      "sha256": "a2fdd906530627409166ed6e8058bf6a694e7eb3f4469625597b8d309d767ede"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/mengxin-zheng/",
+      "sha256": "6ec46b9c3cc63d677bfcb92e1451bc54ae5cdc1db4ec9c04b8b7d76b6cbb01dc"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/wenzhong-zhou/",
+      "sha256": "22e0e2e0eeec7e42a0e519d85ac6c09a59140e6553cad5c0a8cc257575b3e53b"
+    },
+    {
+      "table": "live",
+      "url": "https://www.cecs.ucf.edu/faculty/cliff-zou/",
+      "sha256": "a0100eceb47757cfc66da17ce8be6879ec2fb0c720563c4fb59171f9e6c72ed2"
+    },
+    {
+      "table": "live",
+      "url": "https://arxiv.org/html/2504.02196v1",
+      "sha256": "bcc54d7fc1a3c8044b22c799939ff8f9e003a633a9d7cb9b828617db5c901ef3"
+    },
+    {
+      "table": "live",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2018/10/UCFUGRDCatalog1718.pdf",
+      "sha256": "cf33913304bcc2335162e03e76f17fcfc8f4bf9f9f9b12bb806ec372344c5422"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/xin-li/",
+      "sha256": "2662e3091679aeb363bf6f05db7043ba0509e80bd6df009f72a71ca1daba8c4a"
+    },
+    {
+      "table": "live",
+      "url": "https://arxiv.org/pdf/1707.01753",
+      "sha256": "9df18868976a285fa3ad2a62ee255718ae3e132c386d904dbfb5ea9024c8a3e0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ece.ucf.edu/~qu/wp-content/uploads/2020/02/IEEE_NNLS_2020.pdf",
+      "sha256": "4ba3b3fc79ac415c6aef6318bf5bcd259aa63ac44dcfdf8fe7fe6b4d53b40124"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/psychology/person/florian-jentsch/",
+      "sha256": "6dfbb392d53e35f98bd835c7e77678f952007675be85a8b5b0e1c1e00175e200"
+    },
+    {
+      "table": "live",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6361518/",
+      "sha256": "215ba96b24880167c8101fa257801606e7c1e0e4127e66641d7cda238b941987"
+    },
+    {
+      "table": "live",
+      "url": "https://business.ucf.edu/person/cuneyt-akcora/",
+      "sha256": "2ab614e1b01bf2e6f13f281acc0cd91b9e1c7ca911379ef4a1767b0c434132dd"
+    },
+    {
+      "table": "live",
+      "url": "https://cakcora.github.io/files/AkcoraCV.pdf",
+      "sha256": "6ddd9dd26932dcc98c1b2cbf252e3d3bc3304f85b118e4e5bc33da6bf72c47c6"
+    },
+    {
+      "table": "live",
+      "url": "https://www.jinyier.me/papers/TIFS16_PCH.pdf",
+      "sha256": "214b646f4b392083263f95fd2920ac9c1a4ccd6e3b84f337f25e1e9407249dd6"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/alexander-katsevich/",
+      "sha256": "3a039f018c6cffe94a3f1034f7b55caa8b70a3a3f3011fd3ee683b974723ef5c"
+    },
+    {
+      "table": "live",
+      "url": "https://par.nsf.gov/servlets/purl/10463380",
+      "sha256": "62ca16643cb581efc364d4bf1c61a2b176e62517a212f071f720760eaf423933"
+    },
+    {
+      "table": "live",
+      "url": "https://www.daiict.ac.in/sites/default/files/other-files/03/3.3.3_1675195878_9387.pdf",
+      "sha256": "1153a52be78a748cdf0962238df820c1ddae2d8a270723ea6cb8ad963100124e"
+    },
+    {
+      "table": "live",
+      "url": "https://yujor.fon.bg.ac.rs/index.php/yujor/article/download/975/963/949",
+      "sha256": "3530f3b1f317f4b7be601f468f04acc3221e3e5fed18aac0826e5f60977bd525"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/ram-n-mohapatra/",
+      "sha256": "1cd58db583afe4408ac7e7944629449b33669986dbb1174b5b71b090a5aa58cc"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/psychology/person/clint-bowers/",
+      "sha256": "40a9e0e95cf044a2a71fcb68d5acedfdbe1c6f7afaf1ba1cde0e7a86abb36ea1"
+    },
+    {
+      "table": "live",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01360/pdf",
+      "sha256": "d5d36c5238c9a218c64d102bd3d488dbe3ba0412ef5653a47281a2215a706565"
+    },
+    {
+      "table": "live",
+      "url": "https://www.lidsen.com/journals/icm/icm-03-04-024",
+      "sha256": "45d5f5064f4fbb6acd31a3383c1a66af3a4505ebcc50441693be0298cea8e267"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ist.ucf.edu/wp-content/uploads/sites/10/2024/02/IEEE-SMC-SMST-UCF-Workshop-Feb-16-2024_Full-Program.pdf",
+      "sha256": "ea376b0f14bdd8a69d2e9275e28891c02b262cc6e3d2dfb7d8ee1f354c974340"
+    },
+    {
+      "table": "live",
+      "url": "https://documents.house.mo.gov/billtracking/bills241/witnesses/HB1998Testimony.pdf",
+      "sha256": "81f35e932d7f5f9d0a69cb811aa3dd1ad1b71c03f81138de10cc3d3f46446477"
+    },
+    {
+      "table": "live",
+      "url": "https://par.nsf.gov/servlets/purl/10505406",
+      "sha256": "16260c786cf99a61c28b0790c8f8c7c6b0f665739b5d8bbd4f51cae842ca56cc"
+    },
+    {
+      "table": "live",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.813677/full",
+      "sha256": "9ce5a3441b7918edacd2087f91efe226159768790d5f65214e75a179b914d512"
+    },
+    {
+      "table": "live",
+      "url": "https://business.ucf.edu/wp-content/uploads/sites/4/2014/12/Sutton-2022-Vita.pdf",
+      "sha256": "8a1e81bbfa8197a7e8acb4c06071e1fb057d81e244b16e9879285a934d2e1d56"
+    },
+    {
+      "table": "live",
+      "url": "https://www.nhh.no/globalassets/centres/digaudit/publications/nhh-workshop---sutton.pdf",
+      "sha256": "7a1c467d2b7ef5f776bca88ab07340eae2b0a0c03d87954a4866656b37cbd6f1"
+    },
+    {
+      "table": "live",
+      "url": "https://cah.ucf.edu/person/mel-stanfill/",
+      "sha256": "124f87fb63870ae16b4f9c20de62d21c238fdc36b5aaa01cea4481e95eb26282"
+    },
+    {
+      "table": "live",
+      "url": "https://apps.cah.ucf.edu/common/files/cv/1196.pdf",
+      "sha256": "cf5d8f656bb646a11eada35b1c1884151e0474bfd31c98f7eda331180fa33848"
+    },
+    {
+      "table": "live",
+      "url": "https://arxiv.org/pdf/2003.11611",
+      "sha256": "e8e7e0c07462ef98512a2e4b89c7cb95e226aacdfec20f629102df0c3106d1c9"
+    },
+    {
+      "table": "live",
+      "url": "https://www.et.ntust.edu.tw/et/faculty.php?user=liou",
+      "sha256": "c988ec376b4edcd9e77b64984fdf005000c45ff20ab93303d106ba757c1a3f96"
+    },
+    {
+      "table": "live",
+      "url": "https://arxiv.org/pdf/1901.05512",
+      "sha256": "132f9257790105fb637f78b4dcc83d7301f8d2fc6a0945ba9b1c18a7d2ba06d3"
+    },
+    {
+      "table": "live",
+      "url": "https://anastasiasalter.net/CV.pdf",
+      "sha256": "e49f156af94c815effbed4f29f3c59274763001e48d97f680b1275b8ed37bcad"
+    },
+    {
+      "table": "live",
+      "url": "https://fctl.ucf.edu/wp-content/uploads/sites/15/2023/01/2017-SSTLC-agenda.pdf",
+      "sha256": "0a291eb75ff961af8ac7ddf6f1adc1756e8610a24046bce71541b59ab02289ed"
+    },
+    {
+      "table": "live",
+      "url": "https://psberge.com/wp-content/uploads/2023/05/Adventures-in-TwineSpace.pdf",
+      "sha256": "5b7391ba00028e540ba072b887a9c01c35d46bb3109873dc3ddff6bf395bf6a2"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/larry-tang/",
+      "sha256": "24b670fd284977a51643a0ec7dd9a924dc40d8390bf4a22dbf3f03e1d70f0e19"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/yue-zhao/",
+      "sha256": "38fe5b2e0547def3476824bf7f74d5320e01a7f3cc736c514cc934b1db33f948"
+    },
+    {
+      "table": "live",
+      "url": "https://karmake2.github.io/",
+      "sha256": "df497b6f2a642cb92c4280f19cd04efb52811916bf179e2f7890bef761687e66"
+    },
+    {
+      "table": "live",
+      "url": "https://xw48.github.io/",
+      "sha256": "e31f156e7c6d1d2ae63c075577d1e929970958f1465bb7682be40b4f1d39a922"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/physics/person/zhongzhou-chen/",
+      "sha256": "690098d6d8372c66d40d23359019ea23f552d077b22939dd2d59732dc23d5edc"
+    },
+    {
+      "table": "live",
+      "url": "https://med.ucf.edu/biomed/person/dr-xiaoman-s-li/",
+      "sha256": "fe3277868836319dd692a24cd9e6fa4df91862ba79a3818a401d6a2e148f34e6"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/qiyu-sun/",
+      "sha256": "eb703f0caecbcfbd73dbc0d1e0b49d04838498c09e20e59e7931d659ff012650"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/teng-zhang/",
+      "sha256": "b13ba90601956e6d8b1c0406b25cc556988d135040937763cd33ae5ec80c4c2a"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/marianna-pensky/",
+      "sha256": "dc3827b31b012b5d89ff2916d9753750eedb45facf54ba4fa2670821684ec8e7"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/sdmss/person/zixia-song/",
+      "sha256": "1e516210f7bdac4236a49301e7eb66dfe8d7d2766d0ec3c1be9a1a023870de60"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/psychology/person/janan-smither/",
+      "sha256": "00d9c1b2c91d05aaa870e77be62938edc53bc4266739b5f1ad2775972cb7a1c0"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ist.ucf.edu/faculty/fiore-steve/",
+      "sha256": "a2a35f2d9ef46827419f33e678e0120b5f4df8ebe28beef5afe43627c0f49c04"
+    },
+    {
+      "table": "live",
+      "url": "https://sciences.ucf.edu/psychology/person/peter-a-hancock/",
+      "sha256": "2ec02a575c95be509d530fb2840fbc2f43d45bc3d846d9cb113dbb5e0a20e82f"
+    },
+    {
+      "table": "live",
+      "url": "https://www.ist.ucf.edu/faculty/hancock-peter/",
+      "sha256": "e8b0fd4cd326e301e6219e0a9302b520965db753abe84ea1c3d8fe57f89eb720"
+    },
+    {
+      "table": "live",
+      "url": "https://communication.ucf.edu/person/matthew-mosher/",
+      "sha256": "199d28032308637d0f71eb3c6b76f1216b1394f6a2c762db65c019abba4e80d5"
+    },
+    {
+      "table": "live",
+      "url": "https://cah.ucf.edu/person/rudy-mcdaniel/",
+      "sha256": "87267202386865b13f808e39a14eca3caa830dde2b02cb44a5c2d6e1f9be7ee3"
+    },
+    {
+      "table": "live",
+      "url": "https://cah.ucf.edu/person/sonia-stephens/",
+      "sha256": "1fcffd5406c35e469ed8f61a2872a1f9db67de756f82587669f91d22281b8d1b"
+    },
+    {
+      "table": "live",
+      "url": "https://cah.ucf.edu/person/anastasia-salter/",
+      "sha256": "0ca360daaa05f27bb871644d6d3710d240de4ba36e7cc9303b62969ff3c94466"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160607060619id_/http://www.cs.ucf.edu:80/",
+      "sha256": "24bb8abfd6aba2d0e460bf93a940d0c25daa0f91b8c3c8a3e8d01a3c78d6ed00"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200527211619id_/https://www.cs.ucf.edu/",
+      "sha256": "5f3fd791b54f16f9f8d0efad11f39cea1f70bc4c18412af2e53ed7ed14a55552"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160523145714id_/http://www.eecs.ucf.edu:80/",
+      "sha256": "61813ebb4980ae781ea605b41e6f221b16053ddf40debf6fdb27c1db01717fdf"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200626174003id_/http://www.eecs.ucf.edu:80/",
+      "sha256": "86c57b26f565939f01ce1e3728ab23d4b5853d6067270ea141130aa23d978258"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160604072323id_/http://www.cs.ucf.edu:80/people/index.php",
+      "sha256": "e1cdbe96d6ebafa4ee2ba57d1e853d33dc6c0d8f263c5b5e2793a6af08ba2e60"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20180606191134id_/http://cs.ucf.edu:80/people/index.php",
+      "sha256": "1078a06874bacb5f3011d056e974a1bbd51b398dff01eb4afb16e08ffbc70a02"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160529083053id_/http://www.cs.ucf.edu:80/people/rank.php",
+      "sha256": "577e85a6be72f97de1089b143a9bb43c97bc484c91122b8ffb847c92701947f3"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20180604141302id_/http://www.cs.ucf.edu:80/people/rank.php",
+      "sha256": "f438443df5daf3cd549bc290a00d8b90c12e76b988a41816c0d13e81ac63cbf4"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210621092424id_/https://www.cs.ucf.edu/people/all-faculty/",
+      "sha256": "8faddfc05e0cd6de998e29cb5ebba4eae245271ae90bc1d7957fbac3d1ccd971"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240604200838id_/https://www.cs.ucf.edu/people/all-faculty/",
+      "sha256": "5885ca0f8c38fa493470a2499baf2a83f2c10b536ad09eddae56ff26bb33f79d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240503054536id_/https://www.cs.ucf.edu/people/faculty/",
+      "sha256": "31878f13405e90d3bf44bf7a4092712b996d75df1359f7f5050e02daa60173fb"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260608083426id_/http://www.cs.ucf.edu/faculty-directory/",
+      "sha256": "8ed5f62d64c760c31e8b236aebbca52c1d6015f6982caa6420ebfc03a9c3efa3"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160103181810id_/http://www.cs.ucf.edu/robots.txt",
+      "sha256": "342bc0cd39aa9e50d2f9bf1dcdcee6cb08a79f4a43db4e46139dc7298dab469a"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20170104214342id_/http://www.cs.ucf.edu/robots.txt",
+      "sha256": "fb061919dc74082dbbbd6d08a0e6c8233a6d125480a1e4f318825f0df3aa2d8e"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20180108022427id_/http://www.cs.ucf.edu/robots.txt",
+      "sha256": "fb061919dc74082dbbbd6d08a0e6c8233a6d125480a1e4f318825f0df3aa2d8e"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20190101190031id_/http://cs.ucf.edu/robots.txt",
+      "sha256": "fb061919dc74082dbbbd6d08a0e6c8233a6d125480a1e4f318825f0df3aa2d8e"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200105165649id_/http://www.cs.ucf.edu/robots.txt",
+      "sha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210109092822id_/https://www.cs.ucf.edu/robots.txt",
+      "sha256": "4ba729a7956b631da7cda9c4959b989c249e1ce13dd354a6bdbfd918541f138d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20220206155803id_/http://www.cs.ucf.edu/robots.txt",
+      "sha256": "4ba729a7956b631da7cda9c4959b989c249e1ce13dd354a6bdbfd918541f138d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230103164130id_/https://www.cs.ucf.edu/robots.txt",
+      "sha256": "4ba729a7956b631da7cda9c4959b989c249e1ce13dd354a6bdbfd918541f138d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240101222003id_/https://www.cs.ucf.edu/robots.txt",
+      "sha256": "4ba729a7956b631da7cda9c4959b989c249e1ce13dd354a6bdbfd918541f138d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250120100659id_/https://www.cs.ucf.edu/robots.txt",
+      "sha256": "4f7f6c52fe54bc1790dafab74e1a50d1d94857614a9399bfd2139b8ef3a98841"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260101063857id_/https://www.cs.ucf.edu/robots.txt",
+      "sha256": "efb46aa48ea3fa7bb5dc354c7e3150431a16b5557bd14ee1b288b8bf3e4e237d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260712092524id_/https://www.ece.ucf.edu/faculty-directory/",
+      "sha256": "c476c7c06d0fbb9a4c794229ff432523f6dabcbd6b0d238b236917032b086884"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260410160328id_/https://sciences.ucf.edu/sdmss/people/",
+      "sha256": "142fe82fdfd3841b4a61b187595848233d40bb832c92fd67a8bfc48f44fada65"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200204065758id_/https://www.ist.ucf.edu/",
+      "sha256": "eb3726b2e7d9b4906490aa2871902fd44adab26190bc3784dddfe17d2fd7edd5"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260101055317id_/https://www.ist.ucf.edu/",
+      "sha256": "cbf482e2ccd3d910a4a8a9ef0a8a866c7bbbb3851758ac0f6088b7028003135f"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260411023038id_/https://iems.ucf.edu/faculty-honors/",
+      "sha256": "afbc5134aab5ece690a2073ef2455570fea9f5d7a8039d9c98274a280214a979"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200811132859id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "508d22d709789574e92dd9afe5ae0e3899641827834c09bc28f0ad75a13d06e1"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260101034548id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "454ae17b5d4e48d858938a545efcb50f0b280409b28d6dadeb23a77d4afdfec1"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200118022327id_/http://nanoscience.ucf.edu:80/faculty/",
+      "sha256": "6c4dd265b412b3445aa2b394530cb6a9fd45dc5d5c27535dbd82e4605900918d"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260117044940id_/https://nanoscience.ucf.edu/faculty/",
+      "sha256": "bf5f2674eed321619e69ca77ca5039b63da5c81ee1763ef096c64ea7e5d87d64"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20200113232818id_/https://energyresearch.ucf.edu/",
+      "sha256": "0a955e262233e2eed3f592f471380df9bbb0fb43d42eda393d80e3ab484881a8"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20260101031744id_/https://energyresearch.ucf.edu/",
+      "sha256": "e91f220634c9913c41e38fa430f51b8e32bb4a12bf530494beab624fbefa2f66"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160113120809id_/http://www.ist.ucf.edu:80/",
+      "sha256": "e86c9a287b3b367c54f16d343dbb65bf161dcdbd8d362866e83dd1be19c1033b"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20170102004849id_/http://www.ist.ucf.edu/",
+      "sha256": "e4c041945cfdc9410d783877554aaa2f846efd1d7186b9464b5f3ae1a500eb1b"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20180103171833id_/http://www.ist.ucf.edu:80/",
+      "sha256": "a457d3b1318f612a163e41ff72b9fef5412b98611d181a2a15f5ed8a3c1b3155"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20190212091415id_/https://www.ist.ucf.edu/",
+      "sha256": "4da5db78091a5002f9d63f2568235aee55648ab7b4a2a8f8e512e9530647f595"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210226144453id_/https://www.ist.ucf.edu/",
+      "sha256": "26809872393a499d5a919869d43dca7157a9b98c7575883dd1adea0dca94f265"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20220103074649id_/https://www.ist.ucf.edu/",
+      "sha256": "b75e3753524e87c15981525c8f48120ad60fba4f45111113a9a7f448e460fd3a"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230104200107id_/https://www.ist.ucf.edu/",
+      "sha256": "3e745fab2b834b62255d57f00e4b13e192821ad4af54a603c54020ea275b9545"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240105033724id_/https://www.ist.ucf.edu/",
+      "sha256": "6d3adfaf8ce0a68a6bc2f2bf3fdfbac321ef6812b0a548ad791a351b7a0ac74f"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250115052053id_/https://www.ist.ucf.edu",
+      "sha256": "9af57b52834115a2f6d46c70dbdd2c0a1841431971f859422db0b8763ed84655"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230127014720id_/https://iems.ucf.edu/faculty-honors/",
+      "sha256": "8a499513dc2f28d06056656da9514e5564a806f25ce03c41071889fa2c2396cf"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240301081801id_/https://iems.ucf.edu/faculty-honors/",
+      "sha256": "abaaad31b0b91164088d94f758ea2b93f4b96a8627452e0ebf3938a4fc3d2c96"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250123005403id_/https://iems.ucf.edu/faculty-honors/",
+      "sha256": "b907dbf5be6353d94554e7f6c79779438a63b7b1b57ae081c8a0dd3f683efb1b"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20190626192846id_/https://www.creol.ucf.edu/people/faculty/",
+      "sha256": "903b340f872c0614bd55eddd08bad8605cbfb97dc60f2c4b2bd1a00ac5a7520f"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210127064933id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "5a274199e55092ced92b2290bca393c50181c9af3d2adef82d06f5a714f389ae"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20220107233858id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "fcbcc90c23b48312475b1ef27aa5bf42c57fd7c755aca63c91805876ffbcefd7"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230306095910id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "904bc39e186a5910a501ee3b770e43eb923d2842cf4cf16deb20c3f20c9709cb"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240225011609id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "84e06eb7f8d84d29f5869a5d75f72ba92951fb3b2dc692da93ef08db08245eed"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250122175048id_/https://creol.ucf.edu/people/faculty/",
+      "sha256": "aa927ce66f388339c404f14646a5034ada6d246773e0d90dcd460e611e018e27"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20160326063641id_/http://www.nanoscience.ucf.edu:80/faculty/",
+      "sha256": "f632796f2ae186724c9c4a5d4b2484f2d2422849d183b04112e41561e9995dcf"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20170104034154id_/http://nanoscience.ucf.edu:80/faculty/",
+      "sha256": "16f653c7052d94168becae7bf569250286713fa0f1f4bdcc1240f77f5b08f905"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20180107141522id_/http://nanoscience.ucf.edu:80/faculty/",
+      "sha256": "c062885a87ab5e86059308cbac6b93826fbaa1a3296999ba6498e9f6f8528bcc"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20190103014013id_/http://nanoscience.ucf.edu:80/faculty/",
+      "sha256": "656b279bddf6a73cd18f40bf3549cdbaca5000de0ea8c809be8964364ce52a7e"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210303091443id_/https://nanoscience.ucf.edu/faculty/",
+      "sha256": "038dc3082c21d3425ee2bb4de43fe668057ab6849d204735c5e4431039529a93"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20221207161257id_/http://www.nanoscience.ucf.edu/faculty/",
+      "sha256": "a3439ca10f20c983f545720faecf2d3a3be6d7a45683db00a7bddaca41a54832"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230130145229id_/http://nanoscience.ucf.edu/faculty/",
+      "sha256": "20721b4b3a8f8a32eb69a39821d9bc5b1e77b0dcbb1ee7d4bb9bbb4101ee1dbe"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240413133215id_/https://nanoscience.ucf.edu/faculty/",
+      "sha256": "69741c292de78cbf83d2e4b79edfad665c452343d639f3cc4a5e6d1e7198f964"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250520231634id_/https://nanoscience.ucf.edu/faculty/",
+      "sha256": "fac433434c85746731d42ab9dd3812f8273e8b36e5434f6717e9858217b10cca"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20190717191744id_/https://energyresearch.ucf.edu/",
+      "sha256": "32724617bf785bdc05f52c44fbc8f83a394faf64c313e1cc9760ab736a9e0c1e"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20210103063055id_/https://energyresearch.ucf.edu/",
+      "sha256": "298c9294015dc1897dc819ba8d987188e4ef6285638a03997e5673065fdf4de4"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20220107221334id_/https://energyresearch.ucf.edu/",
+      "sha256": "c4e23432eb87331ee12c5d953658d508c86d422aa19c3ec6f6999b35e2108944"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20230101034750id_/https://energyresearch.ucf.edu/",
+      "sha256": "b54fd57d880cf8ba973d7f9c3319964f7226bf23566490af2ae4ea1efbcef766"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20240101040101id_/https://energyresearch.ucf.edu/",
+      "sha256": "e6c94ceae39517622ee7cfa1e97b5dc76a2e832108312fe4b0a55d101f214ad0"
+    },
+    {
+      "table": "captures",
+      "url": "https://web.archive.org/web/20250103185418id_/https://energyresearch.ucf.edu/",
+      "sha256": "b9114ac5a8cd4a7cf27b5a019833619e948d0c3abc30a03cc714c5ef7e8302ac"
+    }
+  ],
+  "seed": "5eda7af6c243",
+  "population": 85,
+  "sample": 50,
+  "audit_has_no_judgments": true,
+  "native_files": {
+    "rows.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/listings/derived/rows.json",
+      "sha256": "e29c22c11f46d5abc3c16ba8e660edcf5bcdf42dd3ba52cb1728c9e52fb30489"
+    },
+    "census-faculty.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/derived/census-faculty.json",
+      "sha256": "06997c2605b3c92f4be9a675e3402aed6b8a1311fe2d84a4e79bbcd3447906b6"
+    },
+    "census-report.md": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/derived/report.md",
+      "sha256": "bc0e8edeaebe9284127b03904d83519699799a7c85346c142c0c853d37065435"
+    },
+    "collection.json.gz": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/derived/collection.json.gz",
+      "sha256": "1694b682ba0ecd631177eeea4dd7d101917a9abc1ac56eb639eef8c51b0dfcdd"
+    },
+    "listings.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/listings/derived/listings.json",
+      "sha256": "f34463a765ae152ed3f92234fdc40abc14b409b261d22b75fa667f6646e67882"
+    },
+    "cs-related-candidates.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/derived/cs-related-candidates.json",
+      "sha256": "77b3e6915c1e742e1406b966778c91177bcf71c6186d619ed197109698696196"
+    },
+    "cs-related-review.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/cs-related-review.json",
+      "sha256": "00dbe4e763118d4a77e04c124d62b8fc90338768d7bdb6265f55faf914963f07"
+    },
+    "census-additions.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/census-additions.json",
+      "sha256": "03576218e84eee07e4390c8892c25a5faf1a7781f2e74abd4af9744d4eb4fb8e"
+    },
+    "census-overrides-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/census-overrides-school.json",
+      "sha256": "f6ee8081fea381e932683ff45064caa7d3d7d6c20715f23c47e01e820d7c8188"
+    },
+    "cs-related-hand.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/cs-related-hand.json",
+      "sha256": "b402796c224938defa1a9a023882bc0eac97e04766b0a84230d3dbb6ea29f1e9"
+    },
+    "pi-basis-evidence.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/pi-basis-evidence.json",
+      "sha256": "de6546b85ce19deb956581724ee0992fa20bdb193c77de3a0d8ce08024b3703f"
+    },
+    "excluded-unresolved-audit.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/overlay/school-data/ucf/reviewed/excluded-unresolved-audit.json",
+      "sha256": "592bcf479d7d9376f9199a6ce6e875bafab3378869c860b8e723e910bc381d82"
+    }
+  },
+  "canonical_writes": false,
+  "network_requests": 0
+}

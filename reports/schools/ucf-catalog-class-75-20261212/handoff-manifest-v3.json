@@ -1,0 +1,387 @@
+{
+  "school": "ucf",
+  "version": "v3_full106_four_column_source_class",
+  "status": "source_and_native_checks_passed_fresh_independent50_required",
+  "frozen_at": "2026-12-12T20:07:04.285080+00:00",
+  "source_commit": "34355baebb340205626ec85aa0dca5b593b7d727",
+  "author": "codex-ucf-catalog-author-by-rice-75-1212",
+  "authors_ineligible_for_final_review": [
+    "codex-stage2-takeover-1212",
+    "codex-stage2-ten-1212",
+    "codex-easy10-audit-d-1212",
+    "codex-ucf-catalog-author-by-rice-75-1212"
+  ],
+  "prior_reviewer_not_fresh": "codex-tau-finalize-75",
+  "author_branch": "agent/ucf-catalog-author-by-rice-75-1212",
+  "source_seal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/authored-input-seal-v3.json",
+    "sha256": "dad8b49af76e207ccbde62704b46c28f21694ed6bc38b4829e6a1cfa34eb9c0f"
+  },
+  "fixed_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/excluded-unresolved-audit.json",
+    "sha256": "592bcf479d7d9376f9199a6ce6e875bafab3378869c860b8e723e910bc381d82",
+    "seed": "5eda7af6c243",
+    "n": 50,
+    "population": 85,
+    "reviewer": null,
+    "verdicts": 0
+  },
+  "fixed_queue": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/fresh-review-queue-v3.json",
+    "sha256": "7a2d4b72a54dfc8717ee509946d438c3a3e9d6ffda22d9902dfab5a91cc6a14d"
+  },
+  "original106_class": {
+    "accepted": 20,
+    "census_alias": 1,
+    "excluded_unresolved": 85,
+    "prior_repaired": 16,
+    "new_repaired": 5
+  },
+  "native_census_conservation": {
+    "core_faculty": 218,
+    "core_faculty_unchanged": true,
+    "old_additions": 132,
+    "new_additions": 137,
+    "all_old_additions_exactly_conserved": true,
+    "collection_people_before": 332,
+    "collection_people_after": 337,
+    "all_old_collection_person_records_exactly_conserved": true,
+    "merged_pis_before": 210,
+    "merged_pis_after": 215,
+    "all353_selectors_conserved": true,
+    "decision_counts": {
+      "excluded_unresolved": 85,
+      "accepted": 165,
+      "census_alias": 12,
+      "faculty_not_computing": 59,
+      "excluded_scope": 1,
+      "too_few_school_works": 31
+    },
+    "source_roster_rows": 2122,
+    "source_rows_unchanged": true,
+    "source_listings_unchanged": true
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 13,
+      "snapshot_works": 90994
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "candidates": 353,
+      "excluded_unresolved": 85,
+      "accepted": 165,
+      "census_alias": 12,
+      "faculty_not_computing": 59,
+      "excluded_scope": 1,
+      "too_few_school_works": 31,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 85
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "5eda7af6c243",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "native_job": {
+    "job": "32853070",
+    "result": "COMPLETED0:0",
+    "code_commit": "34355baebb340205626ec85aa0dca5b593b7d727"
+  },
+  "prior_verifier_failure": {
+    "job": "32853060",
+    "reason": "Verifier confused core census and combined collection count; stopped before draw. Fixed assertion only; source inputs unchanged."
+  },
+  "postcheck_job": {
+    "job": "32853095",
+    "result": "COMPLETED0:0",
+    "listed_not_in_census_likely_missing_pis": 0,
+    "schema_checked": 15,
+    "schema_violations": 0,
+    "later_stage_files_missing": 17
+  },
+  "source_verification": {
+    "raw_primary_versions_rehashed": 476,
+    "new_original_catalog_quotes_native_validated": 5,
+    "all_stock_hand_quotes_verified": 9,
+    "yearless_documentary_people": 14,
+    "yearless_source_records": 15,
+    "original_dblp_persons": 76,
+    "unique_original_dblp_publication_bodies": 3943,
+    "original_oa_pages": 258,
+    "original_exact_oa_ids": 30,
+    "original_oa_authorships": 1225,
+    "provider_job": "32852964",
+    "provider_job_result": "COMPLETED0:0"
+  },
+  "source_import_requirement": {
+    "plan": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/private-source-import-plan.json",
+    "sha256": "ea360ad380226d9cd0695df692aae4177a1fe35074cb68ce19698904362ac4de",
+    "new_live_versions": 50,
+    "same_live_versions": 359,
+    "conflicts": 0,
+    "instruction": "Append only still-absent exact live receipts after rechecking canonical preimages; preserve existing canonical source versions, robots and stop states. Do not replace a raw database."
+  },
+  "documentary_contract": "Academic2017–2018 point only; parenthetical first University employment dates are never rank/appointment starts or continuous intervals. Generic observed/date fallbacks absent from all yearless addition sources. ThomasWu original twoORCIDs remain unmerged metadata; no global identity anchor added.",
+  "preserved_complete_prior_failed_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/completed-independent-audit-failed-round.json",
+    "sha256": "4f2cb6aeb31a6885001dc7033d3239d4645024cc8b982ff0cac905cf61d4956f",
+    "signed_receipt_sha256": "ca2cdb942fa900d7f1d8fc0de020d1a5105a10fd8773141bbe06b3810235cd49",
+    "result": "45pass5fail0unjudged",
+    "audit_commit": "b415c749e"
+  },
+  "artifacts": [
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/authored-input-seal-v3.json",
+      "sha256": "dad8b49af76e207ccbde62704b46c28f21694ed6bc38b4829e6a1cfa34eb9c0f",
+      "bytes": 5953
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/native-source-verification-v3.json",
+      "sha256": "a84cfb719a2cde8344273940372158befef7563cc2db183adde11f0479384106",
+      "bytes": 95562
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-native-conservation-v3.json",
+      "sha256": "f9255e51d60a1371e01c69a9d49360922c08ba49a7c08a51fc07ab1f254dfe05",
+      "bytes": 5373
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-original-dependencies-v3.json",
+      "sha256": "4489d2acbe01e517deccf88f135c4c53b54d67297d10587efb88ed9e3b84f5b2",
+      "bytes": 4182
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/fresh-review-queue-v3.json",
+      "sha256": "7a2d4b72a54dfc8717ee509946d438c3a3e9d6ffda22d9902dfab5a91cc6a14d",
+      "bytes": 397600
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/five-authored-source-corrections.json",
+      "sha256": "567a6b53a8fe33167687cade180cfa34786290c443abd56c887da219ca611c0a",
+      "bytes": 57014
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/whole106-authored-four-column-ledger.json",
+      "sha256": "4a203362377bf51d1f5494f36f1d9a7b1358ac84e38a0aeb5c4c9c7f5c5c7a91",
+      "bytes": 95164
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/private-source-import-plan.json",
+      "sha256": "ea360ad380226d9cd0695df692aae4177a1fe35074cb68ce19698904362ac4de",
+      "bytes": 61664
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/native-32853070.log",
+      "sha256": "4deccdc12b4e62cbc352920a127134c21aaf50631bb304d6ae6db2b7a605627f",
+      "bytes": 778
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/postchecks-32853095.log",
+      "sha256": "a1cdea535e259f6384070580ca15210e113aa2e470c60f3e21a07f7038bf5424",
+      "bytes": 2237
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/provider-32852964.log",
+      "sha256": "f9b226f4aa5e07617348e904b9f8cbf06e3346f43a71c6b095c21400a1666add",
+      "bytes": 3907
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/validate-native-and-freeze.py",
+      "sha256": "2a1284459e65fedd4c78d04015f2bc3baa8f955dc4cd2aebb7888865d19fd06f",
+      "bytes": 6689
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/replay-original-oa.py",
+      "sha256": "4d5c2a2b4d40a1c5f912e97ca74958646d3f78f21282b073e75104ed9dc68f69",
+      "bytes": 1831
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/school-captures.sqlite",
+      "sha256": "bc9d50c326c7d1289843dc572fc11c3a5630cd5edcc46f5c39eae4b51083d97d",
+      "bytes": 40308736
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/listings-captures.sqlite",
+      "sha256": "4836afff50c40ff3e4e0661f64fe8f350fa20dcf3d1497f9aaf7586225949633",
+      "bytes": 1486848
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/openalex-sweep.sqlite",
+      "sha256": "a78e546a7c01a3fe4e7bbb0512aedb3d9b84fde840707608bdc59cc5d6092763",
+      "bytes": 32296960
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/whole106-original-dblp-publications.json.gz",
+      "sha256": "6d8c46b96a2963b575c12000e05480eb5ae80fe04a48bc038a0e01f2c668d479",
+      "bytes": 816423
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/whole106-frozen-source-inventory.json",
+      "sha256": "53dbee7e49845508735b344bfe327b8e5b7746c823359fd908e0797c58b52200",
+      "bytes": 163946
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/UCFUGRDCatalog1718.pdf",
+      "sha256": "cf33913304bcc2335162e03e76f17fcfc8f4bf9f9f9b12bb806ec372344c5422",
+      "bytes": 8573056
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/four-column-faculty-entries.json",
+      "sha256": "9e9849d865dc35740587b76dd305029f6307f7493e5bf8e30c636f28fb692182",
+      "bytes": 2716683
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/four-column-word-lines.json",
+      "sha256": "d698a5d3cdf5832cec7d3355fae785e29b03477ac762dc91d03f37df0867e6c5",
+      "bytes": 1851339
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/whole106-four-column-discovery.json",
+      "sha256": "d8487efef3cd54b4105a57011187092c7c9c9db2852f0d5f08633aa1d6e42389",
+      "bytes": 38153
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/frozen-authored-v3/originals/original106-oa-replay.json.gz",
+      "sha256": "a14ee5b320639fcf733be5657b76d080d9601799fe19e305ebf2a623ffd3af4f",
+      "bytes": 200765
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/rows.json",
+      "sha256": "e29c22c11f46d5abc3c16ba8e660edcf5bcdf42dd3ba52cb1728c9e52fb30489",
+      "bytes": 1193961
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/census-faculty.json",
+      "sha256": "06997c2605b3c92f4be9a675e3402aed6b8a1311fe2d84a4e79bbcd3447906b6",
+      "bytes": 1102265
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/census-report.md",
+      "sha256": "bc0e8edeaebe9284127b03904d83519699799a7c85346c142c0c853d37065435",
+      "bytes": 926
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/collection.json.gz",
+      "sha256": "1694b682ba0ecd631177eeea4dd7d101917a9abc1ac56eb639eef8c51b0dfcdd",
+      "bytes": 7155
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/listings.json",
+      "sha256": "f34463a765ae152ed3f92234fdc40abc14b409b261d22b75fa667f6646e67882",
+      "bytes": 527766
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/cs-related-candidates.json",
+      "sha256": "77b3e6915c1e742e1406b966778c91177bcf71c6186d619ed197109698696196",
+      "bytes": 111556
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/cs-related-review.json",
+      "sha256": "00dbe4e763118d4a77e04c124d62b8fc90338768d7bdb6265f55faf914963f07",
+      "bytes": 2129112
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/census-additions.json",
+      "sha256": "03576218e84eee07e4390c8892c25a5faf1a7781f2e74abd4af9744d4eb4fb8e",
+      "bytes": 537749
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/census-overrides-school.json",
+      "sha256": "f6ee8081fea381e932683ff45064caa7d3d7d6c20715f23c47e01e820d7c8188",
+      "bytes": 1285
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/cs-related-hand.json",
+      "sha256": "b402796c224938defa1a9a023882bc0eac97e04766b0a84230d3dbb6ea29f1e9",
+      "bytes": 17117
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/pi-basis-evidence.json",
+      "sha256": "de6546b85ce19deb956581724ee0992fa20bdb193c77de3a0d8ce08024b3703f",
+      "bytes": 528
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/sealed-native-v3/excluded-unresolved-audit.json",
+      "sha256": "592bcf479d7d9376f9199a6ce6e875bafab3378869c860b8e723e910bc381d82",
+      "bytes": 4512
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/committed69baa-cs-related-review.json",
+      "sha256": "984d61f25000d4f13c9942c7e1ad0dbe83b4b27de533f965170e883322467fd1",
+      "bytes": 2015824
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/signed-independent-review-receipt.json",
+      "sha256": "ca2cdb942fa900d7f1d8fc0de020d1a5105a10fd8773141bbe06b3810235cd49",
+      "bytes": 3943
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/native-active-audit-before-fresh-draw.json",
+      "sha256": "ed87633ba7273099350750087584904acc3ce4f1c9ab3fe529036124af177b62",
+      "bytes": 4657
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/committed69baa-census-additions.json",
+      "sha256": "b02f387e6891c71ccf351af1652e54a011b178353336c4429d83abf1de553045",
+      "bytes": 479231
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/completed-independent-audit-failed-round.json",
+      "sha256": "4f2cb6aeb31a6885001dc7033d3239d4645024cc8b982ff0cac905cf61d4956f",
+      "bytes": 86458
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/independent-verdicts-50.json",
+      "sha256": "1eaaaefdd9cee3f7b6fe123fa8e9dc45d8928249bed33708794244e1d014441b",
+      "bytes": 85169
+    },
+    {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/UCF-catalog-author-by-rice-75/preserved-failed-v2/independent-five-catalog-role-proofs.json",
+      "sha256": "4af858943eb04c893ce9c6776c5d367fffb67efc1155c92ca319e61ba0cf9309",
+      "bytes": 4947
+    }
+  ],
+  "network_requests": 0,
+  "canonical_writes": false,
+  "fresh_review_may_start": true,
+  "review_instructions": "Read immutable originals, exact DBLP/OA source selectors and role/date qualifiers independently; all50 require actual adjudication. Standard charter identity rules apply, no universal two-owned-title requirement. Do not modify this authored class or reuse the prior independent verdicts. All live/archive provider stop states remain in force."
+}
