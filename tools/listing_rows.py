@@ -921,13 +921,30 @@ def archived_page_proof(html, original, specs, observed):
     # A final Drupal page may link only back to the first page, with no query
     # parameter. Those actual pager anchors prove its continuation relationship.
     anchors = set()
+    letters = set()
     if paged:
-        for a in BeautifulSoup(html, 'html.parser').select('.pager a[href], .pagination a[href]'):
+        soup = BeautifulSoup(html, 'html.parser')
+        for a in soup.select('.pager a[href], .pagination a[href]'):
             target = roster_page_url(urllib.parse.urljoin(original, a['href']))
             if target[:2] == url[:2]:
                 anchors.add(target)
+        # The collector also accepts a complete A-Z traversal of this same
+        # directory. Keep it as an alternative to numeric pagination, requiring
+        # every linked letter, its exact URL/filter and the same capture half.
+        for a in soup.select('a[href]'):
+            target = roster_page_url(urllib.parse.urljoin(original, a['href']))
+            letter = re.fullmatch(re.escape(url[1].rstrip('/')) + r'/([A-Za-z])', target[1])
+            shown = ' '.join(a.get_text(' ', strip=True).split())
+            if (target[0] == url[0] and not target[2] and letter
+                    and shown.lower() == letter.group(1).lower()):
+                letters.add(target)
+        # A few incidental letter/profile links do not prove an alternative
+        # traversal. Require the source to advertise the entire alphabet.
+        if {target[1].rsplit('/', 1)[-1].lower() for target in letters} != set('abcdefghijklmnopqrstuvwxyz'):
+            letters.clear()
     return dict(available=available, needed=needed | anchors, paged=paged,
-                unknown=paged and not (needed or anchors), observed=observed)
+                alternative_needed=[sorted(letters)] if letters else [],
+                unknown=paged and not (needed or anchors or letters), observed=observed)
 
 
 def reconcile_archived_pagers(cfg, cov, proofs):
@@ -936,8 +953,14 @@ def reconcile_archived_pagers(cfg, cov, proofs):
 
     def complete(pages):
         available = set().union(*(p['available'] for p in pages))
-        needed = set().union(*(p['needed'] for p in pages))
-        return bool(pages) and not any(p['unknown'] for p in pages) and needed <= available
+        if not pages or any(p['unknown'] for p in pages):
+            return False
+        for page in pages:
+            choices = [page['needed']] if page['needed'] else []
+            choices.extend(set(alternative) for alternative in page.get('alternative_needed', []))
+            if page['paged'] and not any(choice <= available for choice in choices):
+                return False
+        return True
 
     for (dept, slot, year, half), own in proofs.items():
         name = f'{slot} {half}'
