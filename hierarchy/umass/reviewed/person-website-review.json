@@ -1297,23 +1297,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-09",
    "at": "2026-12-09T18:11:41+00:00",
-   "person": "Cindy Xiong Bearfield",
-   "decision": "absence",
-   "reason_code": "no_web_presence_found",
-   "reason": "No own site of theirs was found. The address cindyxiong.com belongs to a different person (its archived copy is an instructional designer's portfolio), and no CICS homepage of theirs has an archived copy.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20230603083702id_/https://www.cics.umass.edu/people/tenure-and-teaching",
-     "sha256": "bb3198f92b4bbc4e9f6fb97fa0fdca978a9a8da6f24e15764ea1aa9196e8a09d",
-     "quote": "Xiong, Cindy Ya Assistant Professor"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-09",
-   "at": "2026-12-09T18:11:41+00:00",
    "person": "James MacGregor Smith",
    "decision": "absence",
    "reason_code": "no_web_presence_found",
@@ -1725,18 +1708,6 @@
    "reason": "Found by a web search (2026-12-12) naming https://laurejt.github.io/ as this person's own page (the older people.cs.umass.edu/~laurejt page is superseded); fetched live (robots honoured), it prints the full name and the former post at UMass Amherst."
   },
   {
-   "person": "Ya Yang Xiong",
-   "url": "https://cyxiong.com/",
-   "decision": "website_found",
-   "reviewer": "claude-s3-1212-websites",
-   "reviewed_on": "2026-12-12",
-   "at": "2026-12-12T15:37:17+00:00",
-   "sha256": "25cb3d97b0f9b6229a9ea742813e40f6d10a170dff381d1696f5e56e1ff8203e",
-   "name_quote": "Cindy Xiong Bearfield",
-   "tie_quote": "A Brand-New UX Research Course at UMass Amherst",
-   "reason": "Found by a web search (2026-12-12) naming https://cyxiong.com/ as the own page of Cindy (Ya) Xiong Bearfield, the register's 'Ya Yang Xiong' (CICS tenure list 'Xiong, Cindy Ya'); fetched live (robots honoured), it prints the full name and her UMass Amherst teaching (she was assistant professor there 2021-2023, now Georgia Tech)."
-  },
-  {
    "person": "Akshay Krishnamurthy",
    "url": "https://web.archive.org/web/20261108011151id_/https://people.cs.umass.edu/~akshay/",
    "decision": "website_found",
@@ -1771,6 +1742,18 @@
    "name_quote": "J. Eliot B. Moss",
    "tie_quote": "Professor in the College of Information and Computer Sciences at the University of Massachusetts",
    "reason": "Found by a web search (2026-12-12): his CV and course pages sit on people.cs.umass.edu/~moss and alphaXiv lists it as his page. The official CICS profile (Professor Emeritus) carries no website link. The host refuses live fetches, so read from the archived copy of 2026-08-03; it prints the full name and the post at UMass."
+  },
+  {
+   "person": "Cindy Xiong Bearfield",
+   "url": "https://web.archive.org/web/20230930184535id_/https://cyxiong.com/",
+   "sha256": "c119f59ed958a551b24782f3b9aea31ac719f0ca0a7630e3b33ee48e56df40d0",
+   "name_quote": "Cindy Xiong Bearfield",
+   "tie_quote": "I am an Assistant Professor in the College of Information and Computer Sciences at the University of Massachusetts Amherst",
+   "reason": "Her own site, found by web search 2026-12-12 (see the earlier Ya Yang Xiong row, now merged into this PI: native_pi_merges). The live site now names Georgia Tech, so the archived copy from her UMass years (2023-09-30) is used. Replaces the 12-09 absence row, which had checked cindyxiong.com (another person), not cyxiong.com.",
+   "decision": "website_found",
+   "reviewer": "claude-s3-1212-websites",
+   "reviewed_on": "2026-12-12",
+   "at": "2026-12-12T22:00:22+00:00"
   }
  ]
 }
