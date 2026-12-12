@@ -382,8 +382,8 @@
   {
    "pi": "Oliver Cossairt",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.mccormick.northwestern.edu/computer-science/people/faculty/: ok; department_listing https://www.mccormick.northwestern.edu/electrical-computer/people/faculty.html: ok; school_profile https://www.mccormick.northwestern.edu/research-faculty/directory/affiliated/cossairt-oliver.html: ok; school_profile_link http://compphotolab.northwestern.edu/people/oliver-ollie-cossairt/: listed; 2 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:25:40+00:00",
    "checks": [
     {
@@ -447,6 +447,18 @@
      "at": "2026-12-12T15:25:40+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221207132439id_/http://compphotolab.northwestern.edu/",
+     "at": "2026-12-12T22:00:22+00:00",
+     "sha256": "6d53cc6da9c6de07590e883bb287716728e465ee993fcea25e18c890f1d11465",
+     "name_quote": "Oliver Cossairt",
+     "tie_quote": "The Computational Photography Lab is led by Prof. Oliver Cossairt, Associate Professor in the Department of Electrical Engineering and Computer Science at Northwestern University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The site of the lab he leads, linked from his McCormick directory profile (school_profile_link http://compphotolab.northwestern.edu/). The live host could not be read (robots.txt unknown, no connection: not a block), so the archived copy from his Northwestern years (2022-12-07) is used."
     }
    ],
    "places_checked": [
@@ -458,11 +470,38 @@
    "checked_at": "2026-12-12T15:25:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://web.archive.org/web/20221207132439id_/http://compphotolab.northwestern.edu/",
+   "kind": "pi_homepage",
+   "sha256": "6d53cc6da9c6de07590e883bb287716728e465ee993fcea25e18c890f1d11465",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20221207132439id_/http://compphotolab.northwestern.edu/",
+     "at": "2026-12-12T22:00:22+00:00",
+     "sha256": "6d53cc6da9c6de07590e883bb287716728e465ee993fcea25e18c890f1d11465",
+     "name_quote": "Oliver Cossairt",
+     "tie_quote": "The Computational Photography Lab is led by Prof. Oliver Cossairt, Associate Professor in the Department of Electrical Engineering and Computer Science at Northwestern University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The site of the lab he leads, linked from his McCormick directory profile (school_profile_link http://compphotolab.northwestern.edu/). The live host could not be read (robots.txt unknown, no connection: not a block), so the archived copy from his Northwestern years (2022-12-07) is used."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The site of the lab he leads, linked from his McCormick directory profile (school_profile_link http://compphotolab.northwestern.edu/). The live host could not be read (robots.txt unknown, no connection: not a block), so the archived copy from his Northwestern years (2022-12-07) is used.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://web.archive.org/web/20221207132439id_/http://compphotolab.northwestern.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Randy Freeman",
@@ -9334,8 +9373,8 @@
   {
    "pi": "Rob Voigt",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.mccormick.northwestern.edu/computer-science/people/faculty/: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T15:24:24+00:00",
    "checks": [
     {
@@ -9362,6 +9401,18 @@
      "url": null,
      "at": "2026-12-12T15:24:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.wcas.northwestern.edu/robvoigt/",
+     "at": "2026-12-12T22:00:22+00:00",
+     "sha256": "217c218567f3faf13715e91ae1c2ff1329860a045419b6b3051cb537c3868d75",
+     "name_quote": "Rob Voigt",
+     "tie_quote": "Assistant Professor of Linguistics and Computer Science (by courtesy) Northwestern University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His own Northwestern faculty site on the Weinberg College faculty host, found by web search 2026-12-12 and fetched live (robots honoured); now marked archival after his move to UC Davis, it still prints his Northwestern post. The 2024 Linguistics core-faculty listing (https://web.archive.org/web/20241213052719id_/https://linguistics.northwestern.edu/people/core-faculty/, sha ea022baefeec) names him and links his earlier page https://nlp.stanford.edu/robvoigt/. The automatic no_web_presence_found row was wrong."
     }
    ],
    "places_checked": [
@@ -9370,11 +9421,38 @@
    "checked_at": "2026-12-12T15:18:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.wcas.northwestern.edu/robvoigt/",
+   "kind": "lab_site",
+   "sha256": "217c218567f3faf13715e91ae1c2ff1329860a045419b6b3051cb537c3868d75",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.wcas.northwestern.edu/robvoigt/",
+     "at": "2026-12-12T22:00:22+00:00",
+     "sha256": "217c218567f3faf13715e91ae1c2ff1329860a045419b6b3051cb537c3868d75",
+     "name_quote": "Rob Voigt",
+     "tie_quote": "Assistant Professor of Linguistics and Computer Science (by courtesy) Northwestern University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His own Northwestern faculty site on the Weinberg College faculty host, found by web search 2026-12-12 and fetched live (robots honoured); now marked archival after his move to UC Davis, it still prints his Northwestern post. The 2024 Linguistics core-faculty listing (https://web.archive.org/web/20241213052719id_/https://linguistics.northwestern.edu/people/core-faculty/, sha ea022baefeec) names him and links his earlier page https://nlp.stanford.edu/robvoigt/. The automatic no_web_presence_found row was wrong."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "His own Northwestern faculty site on the Weinberg College faculty host, found by web search 2026-12-12 and fetched live (robots honoured); now marked archival after his move to UC Davis, it still prints his Northwestern post. The 2024 Linguistics core-faculty listing (https://web.archive.org/web/20241213052719id_/https://linguistics.northwestern.edu/people/core-faculty/, sha ea022baefeec) names him and links his earlier page https://nlp.stanford.edu/robvoigt/. The automatic no_web_presence_found row was wrong.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.wcas.northwestern.edu/robvoigt/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Xiao Wang",
