@@ -5896,6 +5896,10 @@ def tau_phonebook(h):
             heading = table.find_previous(['h2', 'h3', 'h4'])
             group = ' '.join(heading.get_text(' ', strip=True).split()) if heading else ''
             category = [group] if re.search(r'emerit|retired', group, re.I) else []
+            cells = row.find_all('td', recursive=False)
+            status = ' '.join(cells[1].get_text(' ', strip=True).split()) if len(cells) > 1 else ''
+            if re.search(r'\b(?:emerit\w*|retired|adjunct|visiting)\b', status, re.I):
+                category = list(dict.fromkeys(category + [status]))
             name = re.sub(r'\[[^]]*\]', '', match[2]).strip()
             if name.endswith(' Retired'):
                 name = name[:-8].strip()
