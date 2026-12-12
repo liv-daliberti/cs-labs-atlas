@@ -26,14 +26,41 @@ being stopped and cancelled. No interrupted HTTP response is described as a
 completed capture. The last job completed only the default 2019 original;
 its September 2021 request was still pending at the handoff.
 
-The next WHU routes are the retained September 2021 professor pointer and a
-bounded archived search of the official faculty-space college directory. The
-directory query is bound to the actual saved computer-science directory title,
-URL and college ID 2012. Dated official graduate/supervisor catalog or admissions
-appendices are a complementary route. Printed historical names, ranks and dates
-must be independently read before any proposed credit. The exact unresolved
-population is in `remaining-phase2.json`.
+WashU completed its two exact missing-year requests and explicitly released the
+single Wayback stream. WHU resumed only after that release. Its subsequent
+2021 college-directory discovery found one historical ID 2076 original. The
+actual June 2021 body is titled 医学职业技术学院教师列表 and contains zero rows;
+it supplies no CS evidence and no absence finding. The exact 2021 database-course
+team query and exact official CS news pointer query returned zero records in
+their bounded scopes. None supplies calendar credit.
 
-The single Wayback stream has been handed to the WashU worker for its two
-explicit missing-year captures. WHU will issue no further archive request until
-that worker explicitly releases the stream.
+The historical directory's actual 教师索引 link led to a bounded `jssy.jsp`
+2019–2021 CDX discovery (job 32839922), which retained an exact September 2021
+pointer. One-original retrieval job 32840108 is pending. The earlier launcher
+32840068 failed before bootstrap or HTTP because its required source-root
+environment variable was missing; that failure remains in its log. The corrected
+launcher was tested separately before submission.
+
+The retained primary CCF YOCSEF September 2021 report names 武汉大学肖晶副教授
+at its own event. Its actual date, bytes and same-person CS roster context have
+an independent held-source review. The finite one-year operation remains a
+proposal pending root's case-specific source-class and operation review. It is
+not included in the 132 accepted facts above. The actual CCF 2021 黄浩 sources
+say 研究员, so no professor title or new year has been inferred from them.
+
+All 145 retained target-year PDFs were hash-checked and their text inspected,
+including a CJK-normalized and generic-biography pass. No additional missing
+year was established. Two promising catalogue-2020 PDFs are actually fixed
+2022 editions, and an undated publisher biography is not dated by a 2021 book's
+publication field. These attempts remain private discovery evidence.
+
+D-0145 includes WHU in the authorized public Common Crawl recovery scope.
+However, the actual scoped receipt contains a global halted marker following
+HTTP 503 SlowDown, with no automatic retries or alternate-route requests. No
+public Common Crawl request has been issued here and no marker was changed.
+A bounded three-query exact-URL plan and coordination question Q-0372 are
+retained for review of the stop receipt and shared request slot.
+
+The exact current unresolved population is in `remaining-phase3.json`.
+Every future source still requires its actual date, literal own role and
+independent review before any proposed credit. Stage 4 remains incomplete.
