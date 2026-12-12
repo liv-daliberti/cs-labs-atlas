@@ -932,7 +932,12 @@ def archived_page_proof(html, original, specs, observed):
         # directory. Keep it as an alternative to numeric pagination, requiring
         # every linked letter, its exact URL/filter and the same capture half.
         for a in soup.select('a[href]'):
-            target = roster_page_url(urllib.parse.urljoin(original, a['href']))
+            try:
+                target = roster_page_url(urllib.parse.urljoin(original, a['href']))
+            except ValueError:
+                # Invalid ports/brackets in unrelated source links cannot
+                # establish a roster page or abort the saved-source replay.
+                continue
             letter = re.fullmatch(re.escape(url[1].rstrip('/')) + r'/([A-Za-z])', target[1])
             shown = ' '.join(a.get_text(' ', strip=True).split())
             if (target[0] == url[0] and not target[2] and letter

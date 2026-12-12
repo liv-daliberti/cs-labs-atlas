@@ -47,6 +47,11 @@ def test_incidental_letter_links_do_not_prove_a_complete_alphabet_traversal():
     assert reconciled(letters=('a', 'b'), html=html) == R.PAGED_PARTIAL
 
 
+@pytest.mark.parametrize('href', ['https://u.edu:99999/faculty/b', 'https://[broken/faculty/b'])
+def test_malformed_unrelated_links_cannot_abort_a_valid_saved_traversal(href):
+    assert reconciled(html=INDEX + f'<a href="{href}">Unrelated</a>') == 'ok'
+
+
 @pytest.mark.parametrize('url', ['https://other.edu/faculty/b', '/other-unit/b', '/faculty/b?area=AI', '/faculty/bio'])
 def test_foreign_unit_filtered_or_profile_links_cannot_replace_a_letter(url):
     html = INDEX.replace('href="/faculty/b"', 'href="' + url + '"')
