@@ -80,6 +80,7 @@ def test_tandon_2018_h4_cards_keep_literal_faculty_groups_and_own_titles():
             + '<h2>Teaching Faculty</h2>' + card('Greg Aloupis', 'Industry Professor')
             + '<h2>Researching Professors</h2>' + card('Nan Cao', 'Research Assistant Professor')
             + '<h2>Presidential Fellows</h2>' + card('David Goodman', 'Professor Emeritus')
+            + card('Honorary Fellow', 'Presidential Fellow')
             + '<h2>Affiliates</h2>' + card('Nizar Habash', 'Professor')
             + '<h2>Global Network Faculty</h2>' + card('Other Campus', 'Professor')
             + '<h2>Staff</h2>' + card('Staff Member', 'Department Manager'))

@@ -4037,6 +4037,10 @@ def nyu_tandon_cards(h):
             continue
         name = ' '.join(a.get_text(' ', strip=True).split())
         title = ' '.join(t.get_text(' ', strip=True).split())
+        if group == 'Presidential Fellows' and not re.search(r'\bprofessor\b', title, re.I):
+            # Honorary fellows have no faculty appointment unless their own
+            # printed role also states one, including professor emeritus.
+            continue
         if name and title:
             out.append(dict(name_listed=name, titles=[title], homepage=None, division=group, profile=a.get('href')))
     return out
