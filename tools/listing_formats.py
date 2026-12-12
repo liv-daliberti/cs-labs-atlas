@@ -6438,11 +6438,13 @@ def fudan_cs_rendered_ranked(h):
                 continue
             for a in block.select('span.news_title a'):
                 name = re.sub(r'[\s　]+', '', a.get('title') or a.get_text())
-                if not name or name in seen:
-                    continue
-                seen.add(name)
                 href = a.get('href') or ''
-                entry = dict(name_listed=name, quote_name=name, titles=[head] if is_rank else [], profile=None if href.startswith('javascript') else href,
+                profile = None if href.startswith('javascript') else href
+                source_key = (name, profile)
+                if not name or source_key in seen:
+                    continue
+                seen.add(source_key)
+                entry = dict(name_listed=name, quote_name=name, titles=[head] if is_rank else [], profile=profile,
                              homepage=None, division=None)
                 if is_rank:
                     entry['quote_parts'] = [name, head]
