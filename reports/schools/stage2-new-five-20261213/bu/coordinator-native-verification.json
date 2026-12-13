@@ -1,0 +1,156 @@
+{
+  "school": "bu",
+  "at": "2026-12-13T17:04:30.514092+00:00",
+  "job": "32869517",
+  "review_input_hashes": {
+    "dated-evidence.json": "b67565491ac0351b8168fb5e3bf4f7a311049a72170e6a0ce2039c0ac0d90317",
+    "excluded-converted-ledger.json": "8db6be18f94c4caf45b57ba4f5d76916cd56b6c761578f831afc6eedd01517c3",
+    "census-additions.json": "7cf3aa92f3cd1afac54c30c7c1be94e0fa3c1de4abe18aee28b2b5ba46281648",
+    "excluded-unresolved-audit.json": "5c992abb94ddb20439c75f89289ab5e6b3eaf6ab0685a3da1d4629941d5001ae",
+    "census-overrides-school.json": "4186d2ea7ed445908062aa63760b6ac2656742d7c5856f297ed5f887457e7848",
+    "cs-related-review.json": "16d29cb6bb0aaa899555e18c1d77f98d86a0cd81505d2c0af8e24c6b58276aaa",
+    "cs-related-hand.json": "2d6c62c0ce3c060ca6996fd22ac8c59f27aa72d41e8702cf7c1acbec34f19e9c",
+    "pi-basis-evidence.json": "05f4dbd7dec44a68505df89660187ea3f7b7ebdf4fd900f34d3c15e2f09666f7"
+  },
+  "native_hashes": {
+    "census-faculty.json": "afb92e1fa2a2db76f086eff584de7823ddd7565c21fc2d19cf89faeb4f81fc2c",
+    "census-report.md": "4b94ee3aa1f8e933392be92f551a6e0c2cf3a8d2ed1a0c8e9c46a9f5ba579f04",
+    "collection.json.gz": "39b67c45dcc6ad74e16c75c65cbc19b7232b993f798ee4f27dcdc6b5aad6073e",
+    "listings.json": "9a1a5732b9f42f21a223ebfc754c184bdc49922871b6c27022f09dae4c45e9ab",
+    "cs-related-candidates.json": "6c00b74cffd2c198cbd361f30b8611281f9774cad10251aff3c4dd7fa55789c0",
+    "listed-not-in-census.json": "eeacf215becac67d7955471c60aa30c4b2da15450187864964460bb3cd628da2"
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 4,
+      "snapshot_works": 225377
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 2,
+      "reviewed_gap_years": 5,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true,
+          "profile_evidence_halves": [
+            "2023H2: partial 19 of 88 adjacent-roster people"
+          ]
+        },
+        "CDS": {
+          "partial_or_uncovered": [
+            "2019: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+          ],
+          "has_roster_source": true,
+          "profile_evidence_halves": [
+            "2022H1: partial 11 of 52 adjacent-roster people",
+            "2023H2: partial 5 of 53 adjacent-roster people"
+          ],
+          "dated_evidence_halves": [
+            "2023 H2: partial news_announcement (4 names)"
+          ]
+        }
+      },
+      "roster_years_open": 1,
+      "roster_years_partial": 0,
+      "dated_evidence_halves": [
+        "CDS 2023 H2: partial news_announcement (4 names)"
+      ],
+      "profile_evidence_halves": [
+        "CS 2023H2: partial 19 of 88 adjacent-roster people",
+        "CDS 2022H1: partial 11 of 52 adjacent-roster people",
+        "CDS 2023H2: partial 5 of 53 adjacent-roster people"
+      ],
+      "unit_founding_years": {
+        "CDS": 2019
+      },
+      "pre_founding_years_not_applicable": [
+        "CDS 2016",
+        "CDS 2017",
+        "CDS 2018"
+      ]
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 185,
+      "accepted": 64,
+      "excluded_unresolved": 110,
+      "research_or_other_rank": 7,
+      "census_alias": 3,
+      "excluded_scope": 1,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 108,
+        "identity_collision": 2
+      },
+      "audit_sample": 50,
+      "audit_failed": 1,
+      "audit_seed": "cc53785d5a85",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 110,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 108,
+      "identity_collision": 2
+    },
+    "audit_sample": 50,
+    "audit_failed": 1,
+    "audit_seed": "cc53785d5a85"
+  },
+  "hand_verified": 71,
+  "pi_basis_verified": 4,
+  "baseline_faculty": 162,
+  "baseline_PI": 113,
+  "candidate_faculty": 162,
+  "candidate_PI": 114,
+  "missing_native_ids": [],
+  "changed_PI_flags": [
+    {
+      "id": "bu_fac_sang-peter-chin",
+      "before": false,
+      "after": true
+    }
+  ],
+  "lost_native_source_observations": [],
+  "positive_promotion_authority": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/reports/schools/stage2-new-five-20261213/bu/chin-promotion-authority.json",
+    "sha256": "443a3c31167dac65fe2863151a883e8f1eede5995c4945205e839af5882fb34a",
+    "reviewer": "codex-next5-bu-independent-1213",
+    "reviewed_positive_promotions": 1
+  },
+  "baseline_additions": 7,
+  "final_additions": 64,
+  "missing_original_additions": [],
+  "changed_original_addition_PI_flags": [],
+  "changed_original_addition_anchors": [],
+  "lost_original_addition_source_observations": [],
+  "baseline_candidate_records": 185,
+  "final_candidate_records": 185,
+  "missing_original_candidate_records": [],
+  "charter_sha256": "3c69f75f32d7671a5e79741c674348f352fad67379807005116f2d443da62f87",
+  "code_commit": "149ec5a30381e2789debc59751ec1a3af05927ea",
+  "network_requests": 0,
+  "canonical_writes": 0
+}

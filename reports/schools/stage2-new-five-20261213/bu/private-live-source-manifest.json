@@ -1,0 +1,4997 @@
+{
+ "school": "bu",
+ "private_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/bu/overlay/school-data/bu/raw/school-captures.sqlite",
+ "sources": [
+  {
+   "url": "https://www.bu.edu/",
+   "status": 200,
+   "sha256": "fcbba10575d70467e92a05a58174ba106574ab4c688cc43c65065b3dde6cad43",
+   "fetched_at": "2026-12-09T19:32:54",
+   "stored_original_bytes": 153598
+  },
+  {
+   "url": "https://open.bu.edu/",
+   "status": 200,
+   "sha256": "38683ce24c2b7d0618fc1c2831fabe9fea7af960cb9f4b47d02cdb619c42f046",
+   "fetched_at": "2026-12-09T19:33:55",
+   "stored_original_bytes": 654562
+  },
+  {
+   "url": "https://www.bumc.bu.edu/",
+   "status": 200,
+   "sha256": "25ba573031fbebd95dc44dfb7877e481691dbe68be587e666bb662a5ff6bf22b",
+   "fetched_at": "2026-12-09T19:33:55",
+   "stored_original_bytes": 105067
+  },
+  {
+   "url": "https://www.bmc.org/",
+   "status": 200,
+   "sha256": "e2a2de09dde23107e366a7d84aafb7e4bca3878ffbc6d527ae652b1813a6a369",
+   "fetched_at": "2026-12-09T19:34:56",
+   "stored_original_bytes": 131674
+  },
+  {
+   "url": "https://bu.edu/",
+   "status": 301,
+   "sha256": "b5c073e376307fbd6f6ccca3505f12e9f418b2b285f673e176efa2fbd4d58b9d",
+   "fetched_at": "2026-12-09T19:34:57",
+   "stored_original_bytes": 116
+  },
+  {
+   "url": "https://www.bu.edu/cs/people/faculty/",
+   "status": 301,
+   "sha256": "87a0de7db7206c60f9d02c5eafa47a64d1aed356a4ce5f86ac58afbf99653182",
+   "fetched_at": "2026-12-09T19:36:47",
+   "stored_original_bytes": 162
+  },
+  {
+   "url": "https://www.bu.edu/cs/about/people/faculty/",
+   "status": 200,
+   "sha256": "98afe51f5c3d91c5644ad5125c2454bf6ccc354c3ef71c3d71c77700584f618b",
+   "fetched_at": "2026-12-09T19:37:52",
+   "stored_original_bytes": 199337
+  },
+  {
+   "url": "https://www.bu.edu/articles/2023/new-faculty-of-computing-and-data-sciences/",
+   "status": 200,
+   "sha256": "54c8a153c8a965dee5d19f99c4e79297d18569ada9c574e5eec7efa5bb4c53ab",
+   "fetched_at": "2026-12-10T22:52:16",
+   "stored_original_bytes": 247375
+  },
+  {
+   "url": "https://www.bu.edu/cs/profiles/georgios-zervas/",
+   "status": 301,
+   "sha256": "bbdbbccb884da586c3cf82c4954c9ddd63b153d7a3ad3da1d01f666cbdf722e2",
+   "fetched_at": "2026-12-10T22:53:15",
+   "stored_original_bytes": 163
+  },
+  {
+   "url": "https://www.bu.edu/cds-faculty/profile/xuezhou-jack-zhang/",
+   "status": 200,
+   "sha256": "506ecf8df3383d320453b239ad1f970658d75bbff61d8e07289af08f0f5af4b3",
+   "fetched_at": "2026-12-10T22:53:16",
+   "stored_original_bytes": 118241
+  },
+  {
+   "url": "https://www.bu.edu/articles/2019/data-sciences-center-approval/",
+   "status": 200,
+   "sha256": "528c9a43a312971052e55e865765a3d195476513d4ba5a9aafdc5ed806d041db",
+   "fetched_at": "2026-12-11T09:35:31",
+   "stored_original_bytes": 251363
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/",
+   "status": 200,
+   "sha256": "87544e39feb595c504bd91b28efc133b3cf3d33e145a8a2af22fb06d31d2ff7a",
+   "fetched_at": "2026-12-12T01:07:53",
+   "stored_original_bytes": 131874
+  },
+  {
+   "url": "https://www.bu.edu/met/faculty-research/faculty/",
+   "status": 200,
+   "sha256": "a1b64f527888e5d4ad29a5717915f7eb477bbd20ef9640a9c60ff869360999a8",
+   "fetched_at": "2026-12-12T01:08:51",
+   "stored_original_bytes": 164945
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/",
+   "status": 200,
+   "sha256": "2b3e3df692fcafbbc950ddab60e6f0b632549f0e843edd6043c6014915fdd21e",
+   "fetched_at": "2026-12-12T01:09:36",
+   "stored_original_bytes": 146118
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q88351035",
+   "status": 303,
+   "sha256": "a5a1b0d48a881f14cac880f4ab442ac1a2c997b09fda94245b920305a3eec943",
+   "fetched_at": "2026-12-13T09:58:24",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://cs-people.bu.edu/araza/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T09:58:24",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=LVD2OI8AAAAJ",
+   "status": 200,
+   "sha256": "c5be0b927ef8f3df7d3f3b455665001721b23e3fdf56817b90e5dfee381acaa1",
+   "fetched_at": "2026-12-13T09:58:25",
+   "stored_original_bytes": 160268
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130936761",
+   "status": 303,
+   "sha256": "1ac1d61567746cb132f22013dab6d15c769fbe6adec7fd51b4a5ce9f37f90ab9",
+   "fetched_at": "2026-12-13T09:58:26",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://www.cs.stonybrook.edu/people/faculty/AllenTannenbaum",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T09:58:26",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "http://www.bme.gatech.edu/groups/bil/",
+   "status": 301,
+   "sha256": "b5ccc36528e54d922ef2753694a6f82fb45e0f7b4953d1e035b9508d62e83f53",
+   "fetched_at": "2026-12-13T09:58:27",
+   "stored_original_bytes": 157
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=w0Vl_lsAAAAJ",
+   "status": 200,
+   "sha256": "295bf145b1ece1c633ac607a54e24aae561fe462f96a134a9c5234ba03f3a7e4",
+   "fetched_at": "2026-12-13T09:58:28",
+   "stored_original_bytes": 173680
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Allen_Tannenbaum",
+   "status": 200,
+   "sha256": "6798f044351a08b774f0897a1da3b70327625028b5ab2991e73ac08af02bc8ec",
+   "fetched_at": "2026-12-13T09:58:30",
+   "stored_original_bytes": 121193
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q4731897",
+   "status": 303,
+   "sha256": "ef25b940d5f45858a013bb0b29e3663805d9981455b16acd13a97b238730d083",
+   "fetched_at": "2026-12-13T09:58:30",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q89866387",
+   "status": 303,
+   "sha256": "1989f484ce4282c2b2ccb500e5a972a3d607657eb55a572de461434bd8663cc0",
+   "fetched_at": "2026-12-13T09:58:32",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n81025536",
+   "status": 303,
+   "sha256": "afdbc0aceaa095873590fb2273f8902e41b54c7dac1005e7fc194509a29c2e67",
+   "fetched_at": "2026-12-13T09:58:33",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/141518510",
+   "status": -1,
+   "sha256": "81988e4c8e1ac83613ec46be093a406248c95405a63284a352fcc0cfc8439e52",
+   "fetched_at": "2026-12-13T09:58:34",
+   "stored_original_bytes": 293
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q136831381",
+   "status": 303,
+   "sha256": "9a8273d8166a4fe9326c6b1c2cbfa771edf2084d4b7b001aaa618cbe8556f225",
+   "fetched_at": "2026-12-13T09:58:34",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/ioannis-paschalidis/",
+   "status": 200,
+   "sha256": "257f189a70acc6042213c316c7810df9f1e784ccdedd810b1211a0d5e3686180",
+   "fetched_at": "2026-12-13T09:59:01",
+   "stored_original_bytes": 113496
+  },
+  {
+   "url": "https://sites.bu.edu/robotics/people/",
+   "status": 200,
+   "sha256": "835d8c418f5ed35c81b741d21a1a81ffaed777e9b797b7604aef37fcf7c19456",
+   "fetched_at": "2026-12-13T09:59:01",
+   "stored_original_bytes": 117279
+  },
+  {
+   "url": "https://www.bu.edu/cise/our-people/",
+   "status": 200,
+   "sha256": "fd44ab75f423166c90357966b5b5b89dc0ac527119fb65b8fd0d7c921190a8a6",
+   "fetched_at": "2026-12-13T09:59:16",
+   "stored_original_bytes": 167086
+  },
+  {
+   "url": "https://www.bu.edu/eng/files/2025/11/2020-2021-Systems-Engineering-Annual-Report.pdf",
+   "status": 200,
+   "sha256": "d70d30f1c6c92d075fa21ff3e004e84372ae50f72c9d71e4cba2b971e4e0cc84",
+   "fetched_at": "2026-12-13T09:59:32",
+   "stored_original_bytes": 6554389
+  },
+  {
+   "url": "https://people.bu.edu/blubin/",
+   "status": 200,
+   "sha256": "cc5ac3806e1c9744deeb671ab42b290db241da09f0a94eb3900600a8daa3b139",
+   "fetched_at": "2026-12-13T10:06:19",
+   "stored_original_bytes": 1790
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profile/benjamin-lubin/",
+   "status": 301,
+   "sha256": "9e72983c35e7ec88bb7afc5c9089271796cb40d61928757ab84ed83291a08e85",
+   "fetched_at": "2026-12-13T10:06:20",
+   "stored_original_bytes": 167
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profile/bin-gu/",
+   "status": 301,
+   "sha256": "f26ec14f1af69d1aef489f120a8518b7932af451b796b076a9cc22e624ca60c9",
+   "fetched_at": "2026-12-13T10:06:35",
+   "stored_original_bytes": 151
+  },
+  {
+   "url": "http://sites.bu.edu/hyness/calin/",
+   "status": 301,
+   "sha256": "a3ba36e09da9d2dd43de0c4b09c1ac7ff771260d450fbfa5219deb42e6c6156e",
+   "fetched_at": "2026-12-13T10:06:36",
+   "stored_original_bytes": 149
+  },
+  {
+   "url": "https://d-nb.info/gnd/1140025805",
+   "status": 303,
+   "sha256": "b0faa0b5cb6f62de467760835330924bb9d9f9b49c116552b1601f0c144cc64b",
+   "fetched_at": "2026-12-13T10:06:36",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2025039515",
+   "status": 303,
+   "sha256": "308f339652a030d4f30e1158f65223913530d59b4e1b2435ac42be86f368a637",
+   "fetched_at": "2026-12-13T10:06:37",
+   "stored_original_bytes": 185
+  },
+  {
+   "url": "https://publons.com/researcher/1676559",
+   "status": 301,
+   "sha256": "495e5869f0218a87056fa8e091dbf4583b69adcd44f778b1371c79aca5b66c4d",
+   "fetched_at": "2026-12-13T10:06:40",
+   "stored_original_bytes": 165
+  },
+  {
+   "url": "http://cs-people.bu.edu/cmav/",
+   "status": 301,
+   "sha256": "45f719e4b8de8f90c72fd730aac746facfd5c838da169153d8c47a5474d859b1",
+   "fetched_at": "2026-12-13T10:06:40",
+   "stored_original_bytes": 141
+  },
+  {
+   "url": "https://mchaupham.com/",
+   "status": 200,
+   "sha256": "f0350969837ebd7f0d8ba6def84f14527feebfb4b5df39e4f21c3c164447a251",
+   "fetched_at": "2026-12-13T10:06:41",
+   "stored_original_bytes": 36484
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n92112427",
+   "status": 303,
+   "sha256": "432c0da3c6f7434f67f3f880565154d673142b6399cdfa72d2902bd6b702f918",
+   "fetched_at": "2026-12-13T10:12:42",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/172642280",
+   "status": 303,
+   "sha256": "0cc8df210b1208661e8192ac60729f78bbe16d25603716832f8681d7996e99dd",
+   "fetched_at": "2026-12-13T10:12:43",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://kim-dahye.github.io/",
+   "status": 200,
+   "sha256": "33d1ac00e07520ec3ed5177658c61179d7fb0b43575d8d3df232c4024a5a0553",
+   "fetched_at": "2026-12-13T10:12:44",
+   "stored_original_bytes": 33953
+  },
+  {
+   "url": "https://github.com/kim-dahye",
+   "status": 200,
+   "sha256": "d1d4a8da875ce734054ebe00e82fa5ad9d7bfe8509ff34d3793bfd1f387210ff",
+   "fetched_at": "2026-12-13T10:12:45",
+   "stored_original_bytes": 159738
+  },
+  {
+   "url": "https://inspirehep.net/authors/1246648",
+   "status": 200,
+   "sha256": "b4c555f14c805783d43abe85bcdca328ca36357bc1b482ecd6d42fd99154ee79",
+   "fetched_at": "2026-12-13T10:15:48",
+   "stored_original_bytes": 2896
+  },
+  {
+   "url": "https://cs-people.bu.edu/fspaeh/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T10:15:48",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "http://www.cs.utah.edu/~lifeifei/",
+   "status": 301,
+   "sha256": "ef1059a92bf77e7bf64a819ff21eec48fdbbf942f0246d55b52395d3be8419a5",
+   "fetched_at": "2026-12-13T10:15:49",
+   "stored_original_bytes": 151
+  },
+  {
+   "url": "https://www.acm.org/articles/people-of-acm/2022/feifei-li",
+   "status": 403,
+   "sha256": "644c03b9aa28a305cf6e47104ec1fae5311d4e893f1a78356dcc55f246384d6e",
+   "fetched_at": "2026-12-13T10:15:50",
+   "stored_original_bytes": 45204
+  },
+  {
+   "url": "https://cs-people.bu.edu/grbrown/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T10:15:50",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://tdrinker.github.io/",
+   "status": 200,
+   "sha256": "428fcb50b3ac5b10f14d53c79c04dfb810bf0c48e058b2d1fa610e4cb5510efd",
+   "fetched_at": "2026-12-13T10:15:52",
+   "stored_original_bytes": 19827
+  },
+  {
+   "url": "https://www.amazon.science/author/hao-chen",
+   "status": 301,
+   "sha256": "55967035e38d39de25e721c469e0efd2fd369bedbb9ce736e0fada48a5c0f4ed",
+   "fetched_at": "2026-12-13T10:15:53",
+   "stored_original_bytes": 157
+  },
+  {
+   "url": "https://cs-people.bu.edu/haoyu/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T10:15:53",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n50027918",
+   "status": 303,
+   "sha256": "c78329ba72efee9c681cf7cb0fb89fcb0b365bd66d8c36b4a127b721b5c0675e",
+   "fetched_at": "2026-12-13T10:16:56",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/124434851",
+   "status": 303,
+   "sha256": "c76542d1f5ac3e37351f61bb1caeadce6c998c11e43d05779f6f8c7b06e415e0",
+   "fetched_at": "2026-12-13T10:16:57",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://cs-people.bu.edu/hxu/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T10:16:57",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?department=electrical-computer-engineering&affiliation=primary-affiliated-faculty&layout=list&num=1",
+   "status": 200,
+   "sha256": "239375213f21b6f8ac7037d642b61e6f362beb40d31f4e0f94e3c1b2d1a4a794",
+   "fetched_at": "2026-12-13T10:17:47",
+   "stored_original_bytes": 237414
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?department=electrical-computer-engineering&affiliation=primary-affiliated-faculty&layout=list&num=1#main",
+   "status": 200,
+   "sha256": "239375213f21b6f8ac7037d642b61e6f362beb40d31f4e0f94e3c1b2d1a4a794",
+   "fetched_at": "2026-12-13T10:18:02",
+   "stored_original_bytes": 237414
+  },
+  {
+   "url": "http://cs-people.bu.edu/jmzhang/",
+   "status": 301,
+   "sha256": "397821d6121107cf948b46682b529ebcc6437a58afbf1c54acea954d73edb300",
+   "fetched_at": "2026-12-13T10:18:58",
+   "stored_original_bytes": 147
+  },
+  {
+   "url": "http://people.bu.edu/johnb/",
+   "status": 301,
+   "sha256": "5e989468f83a14b7df1405b99644757b5af4fbfdce94106741756dcddf8929f4",
+   "fetched_at": "2026-12-13T10:18:59",
+   "stored_original_bytes": 137
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n85045563",
+   "status": 303,
+   "sha256": "f854390bf697ab17919923554e7a8aef67430885b1eae5ed0bb77acb56bfda78",
+   "fetched_at": "2026-12-13T10:19:00",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1080921958",
+   "status": 303,
+   "sha256": "3a082af670cfec863e6596842d079d57ec6f93bba6afef91e9420754a34f67e7",
+   "fetched_at": "2026-12-13T10:19:02",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "https://www.amazon.science/author/jon-wu",
+   "status": 200,
+   "sha256": "2c769b76352394cc2928cb6c15e8963d37b9ea033876a56d6a3ee6631cf5403a",
+   "fetched_at": "2026-12-13T10:19:02",
+   "stored_original_bytes": 288571
+  },
+  {
+   "url": "https://who.paris.inria.fr/Julia.Lawall/",
+   "status": 200,
+   "sha256": "bd875aafda5ea8503116610d31ff1e97d1e8b57238b6e89f430aa032955ac4bb",
+   "fetched_at": "2026-12-13T10:19:06",
+   "stored_original_bytes": 71229
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no95035897",
+   "status": 303,
+   "sha256": "bf55bd740824512544598e5828de71892c27253331e1eeac5fa21be3ef0b8ab0",
+   "fetched_at": "2026-12-13T10:20:07",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://www.wpi.edu/people/faculty/kleahy",
+   "status": 200,
+   "sha256": "7f9fb423d077a8c4069c6097a072976eeb632e62217d53f238862107b2124657",
+   "fetched_at": "2026-12-13T10:20:08",
+   "stored_original_bytes": 200156
+  },
+  {
+   "url": "https://kunhe.github.io/",
+   "status": 200,
+   "sha256": "c3b4aa186a4dcb486cd504cd042238827d2032756ffb47dfb7e160ec776d486f",
+   "fetched_at": "2026-12-13T10:21:10",
+   "stored_original_bytes": 40773
+  },
+  {
+   "url": "http://sites.bu.edu/tianlab/people/lei-tian/",
+   "status": 301,
+   "sha256": "35647ea97ab6b99b059c7076a0310f7063eb41202a5df62cb36665d2d9092ff7",
+   "fetched_at": "2026-12-13T10:21:11",
+   "stored_original_bytes": 171
+  },
+  {
+   "url": "https://publons.com/researcher/1200779",
+   "status": 301,
+   "sha256": "49dd3d4b5c53ca4e6ccb918b9dc3c2afcfa40a26e245bffeb50bcaf42e3d899e",
+   "fetched_at": "2026-12-13T10:21:12",
+   "stored_original_bytes": 165
+  },
+  {
+   "url": "https://lisun-ai.github.io/",
+   "status": 200,
+   "sha256": "db10471314d39c81fe371a3db4ffc5316b1dac3157f57b81bf6f3d4c2ca1f074",
+   "fetched_at": "2026-12-13T10:21:13",
+   "stored_original_bytes": 28252
+  },
+  {
+   "url": "https://github.com/lisun-ai",
+   "status": 200,
+   "sha256": "545a1e6f6d2a8015c535c70e7bda188e4c5239f7b6988e84199a991023ff266c",
+   "fetched_at": "2026-12-13T10:21:14",
+   "stored_original_bytes": 164732
+  },
+  {
+   "url": "http://lglinskih.com/",
+   "status": 301,
+   "sha256": "a4116f4fad68b181708c6098383a55389f2fc872dbab118758b4cf8a01cdb73b",
+   "fetched_at": "2026-12-13T10:21:15",
+   "stored_original_bytes": 125
+  },
+  {
+   "url": "https://sites.bu.edu/tcn/marc-howard/",
+   "status": 200,
+   "sha256": "36e952ff988b1bd0df195955949a3584beffec60fb7818bea1d000c9594494a7",
+   "fetched_at": "2026-12-13T10:21:16",
+   "stored_original_bytes": 94510
+  },
+  {
+   "url": "http://mark.bu.edu/",
+   "status": 301,
+   "sha256": "8a1a366ecbed5fdce6e25a754f490e203f3be9f6687567abb822f0f03d7920a2",
+   "fetched_at": "2026-12-13T10:21:17",
+   "stored_original_bytes": 121
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/mark-karpovsky/",
+   "status": 200,
+   "sha256": "9e7e8273539dd005591ba76f4b8a0c9ed7afe69883458ea4e2508fd45b80ba2f",
+   "fetched_at": "2026-12-13T10:21:18",
+   "stored_original_bytes": 110404
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n85204846",
+   "status": 303,
+   "sha256": "1241e3ed6e4aed5d59d40330db2fb813da3c71553d73670e7a1079d2d1f68711",
+   "fetched_at": "2026-12-13T10:22:19",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://people.bu.edu/herbordt/",
+   "status": 200,
+   "sha256": "5ef4689deb5856907cd40a3a76ff997efa143d6f0554530b5ccf1f618a100844",
+   "fetched_at": "2026-12-13T10:22:20",
+   "stored_original_bytes": 34124
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/martin-herbordt/",
+   "status": 200,
+   "sha256": "a44801cdd7d042acf5c2abc8a4f6611fd2c4aac3734a783c7c86339e6252f31a",
+   "fetched_at": "2026-12-13T10:22:20",
+   "stored_original_bytes": 111064
+  },
+  {
+   "url": "http://www.bu.edu/pcms/caramanis/",
+   "status": 301,
+   "sha256": "424d5a69f741d1cc6bc277cefb63ecc8a4ce132fab211d80341cc3610e0c31a2",
+   "fetched_at": "2026-12-13T10:22:36",
+   "stored_original_bytes": 149
+  },
+  {
+   "url": "https://github.com/scivision",
+   "status": 200,
+   "sha256": "4f8d5e7a93349d8418520131eabbc063188ed50af437410313bacd77524d2f1b",
+   "fetched_at": "2026-12-13T10:22:38",
+   "stored_original_bytes": 207888
+  },
+  {
+   "url": "http://blogs.bu.edu/gharib/",
+   "status": 301,
+   "sha256": "86278dc68bdfe5be4fa63802609c3b5e4b8d6f5c5cbde905b623016cd2d36184",
+   "fetched_at": "2026-12-13T10:22:38",
+   "stored_original_bytes": 137
+  },
+  {
+   "url": "http://myweb.sabanciuniv.edu/ghani/",
+   "status": 200,
+   "sha256": "d1af1f6440832784f7791ad29a96065e0ac4cb9f34fe2554706e7022b0627def",
+   "fetched_at": "2026-12-13T10:22:41",
+   "stored_original_bytes": 27365
+  },
+  {
+   "url": "https://publons.com/researcher/1370340",
+   "status": 301,
+   "sha256": "169e28631c57020ca85a13bea81996afc399cc366c8a6d5daf000de0cca431bf",
+   "fetched_at": "2026-12-13T10:22:42",
+   "stored_original_bytes": 165
+  },
+  {
+   "url": "https://publons.com/researcher/2528708",
+   "status": 301,
+   "sha256": "09cc0bcc9b242a0db828d3b3002b9b0ee8320c7521bc56ee6414ad99c9fb48ee",
+   "fetched_at": "2026-12-13T10:22:44",
+   "stored_original_bytes": 165
+  },
+  {
+   "url": "http://www.bu.edu/bme/people/joint/kopell/",
+   "status": 301,
+   "sha256": "e8ef40913682d4540e5ed764fbbb5d4550f02b4ff6fddb122f20886fc254b833",
+   "fetched_at": "2026-12-13T10:23:45",
+   "stored_original_bytes": 167
+  },
+  {
+   "url": "https://viaf.org/viaf/65581435",
+   "status": 307,
+   "sha256": "d5a169497e2df03cece1f763fa0be48a754b3ca061569e3b2244fe59e51156b6",
+   "fetched_at": "2026-12-13T10:23:47",
+   "stored_original_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n88607248",
+   "status": 303,
+   "sha256": "f35b0179436c791d5cdd1be420a7ef2e27e9cec9c5a0a2ae7f335e15396ce4c6",
+   "fetched_at": "2026-12-13T10:23:48",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1245067206",
+   "status": 303,
+   "sha256": "5700217942a3712fa86a7e7b76ed9bde955af09e27a168cfc77c0ddbb4abb799",
+   "fetched_at": "2026-12-13T10:23:48",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "https://cs-people.bu.edu/nnli/",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T10:23:49",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Nannan_Li5",
+   "status": 307,
+   "sha256": "7945a380d1360cbc1b57cf6368ac30c1e921e1b277a1566a9315d92d4a3101a9",
+   "fetched_at": "2026-12-13T10:23:50",
+   "stored_original_bytes": 176
+  },
+  {
+   "url": "https://github.com/NannanLi999",
+   "status": 200,
+   "sha256": "7370c613cc74654653bf8a2170fe89afc1d050586da7b98b3e6217dfbf6cce9e",
+   "fetched_at": "2026-12-13T10:23:50",
+   "stored_original_bytes": 157379
+  },
+  {
+   "url": "https://sites.google.com/view/nithin-varma/",
+   "status": 200,
+   "sha256": "6bfc42b3ea44054dec26097edd2202a9be911b28614a30d38591f7cf50e41054",
+   "fetched_at": "2026-12-13T10:23:51",
+   "stored_original_bytes": 155523
+  },
+  {
+   "url": "https://www.cmi.ac.in/~nithinvarma/",
+   "status": 404,
+   "sha256": "1fd38747ba4307b8f91c361c6b0c9a1c6b4f34bca3097f157ec185364820c232",
+   "fetched_at": "2026-12-13T10:23:58",
+   "stored_original_bytes": 316
+  },
+  {
+   "url": "http://www.omthakkar.com/",
+   "status": 200,
+   "sha256": "7a680904653b5aad3b90ac8f081c389301c58051bdb2f98ce01aed299e8ee275",
+   "fetched_at": "2026-12-13T10:23:59",
+   "stored_original_bytes": 94206
+  },
+  {
+   "url": "https://thepalakjain.com/",
+   "status": 200,
+   "sha256": "0404764da893c9044583dab9b812ea8b1ebda846a573589004fc360dd9f2b737",
+   "fetched_at": "2026-12-13T10:24:00",
+   "stored_original_bytes": 133551
+  },
+  {
+   "url": "https://www.bu.edu/ise/profile/panagiotis-andrianesis/",
+   "status": 302,
+   "sha256": "b9950e102a8c9accffc056f912cd0d32c93ff6706f2eada044e8009a55441eaa",
+   "fetched_at": "2026-12-13T10:24:00",
+   "stored_original_bytes": 159
+  },
+  {
+   "url": "http://people.bu.edu/sebas/",
+   "status": 301,
+   "sha256": "64ee71eeddada3e3729ff977cf17c4fdc9317804493e59b0a5b2837fa0ed06d3",
+   "fetched_at": "2026-12-13T10:24:01",
+   "stored_original_bytes": 137
+  },
+  {
+   "url": "https://www.howchenn.com/",
+   "status": 200,
+   "sha256": "a1c9389de073ad57c46be95e589bc06096dc5b27517d8238c3f29ee2507c619a",
+   "fetched_at": "2026-12-13T10:24:02",
+   "stored_original_bytes": 7474
+  },
+  {
+   "url": "https://urban.yale.edu/people/qingling-zhang",
+   "status": 404,
+   "sha256": "8c2f9dc360c90dc52429518a6b57b519c419db6ac41931ba485dab6bd351709d",
+   "fetched_at": "2026-12-13T10:24:02",
+   "stored_original_bytes": 25462
+  },
+  {
+   "url": "https://cset.mnsu.edu/departments/integrated-engineering/faculty-and-staff/rebecca-bates/",
+   "status": 200,
+   "sha256": "b8683ad93f6741be607bc11d9fc64734fca969f052b019a414b5632e29c2f455",
+   "fetched_at": "2026-12-13T10:24:05",
+   "stored_original_bytes": 41933
+  },
+  {
+   "url": "http://www.cs.bu.edu/~steng/",
+   "status": 302,
+   "sha256": "bc38ef0feda7bb3e46f9704434349de104feb91ab1589b70a1a5bc2614d92357",
+   "fetched_at": "2026-12-13T10:24:06",
+   "stored_original_bytes": 139
+  },
+  {
+   "url": "https://viaf.org/viaf/35662927",
+   "status": 307,
+   "sha256": "f39c5a8491890680fadbaecd5e7b0b6fd5a430c9e811d1cba5ba3c58437636f8",
+   "fetched_at": "2026-12-13T10:24:07",
+   "stored_original_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/nb99189521",
+   "status": 303,
+   "sha256": "c21dd2e5d047012a609b9a1114082cb8c94d258d82309f834aedac3ac66f763a",
+   "fetched_at": "2026-12-13T10:24:07",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://d-nb.info/gnd/134054806",
+   "status": 303,
+   "sha256": "ab4373f16ff5e89db653ed1b4b6cbd9d30901e58e7739aa5e6196f661707f6fa",
+   "fetched_at": "2026-12-13T10:24:08",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "http://sites.bu.edu/mrl/lab-members/",
+   "status": 301,
+   "sha256": "259f20333ff05e5f49615076fcf069e23d5cdf2f0086b533ddaa93d5143a0813",
+   "fetched_at": "2026-12-13T10:24:09",
+   "stored_original_bytes": 155
+  },
+  {
+   "url": "https://sinhasoham.com/",
+   "status": 200,
+   "sha256": "36a4e527e433fd098868f78d2744d2201f2a934d44ba48af3dc63e46299a9c41",
+   "fetched_at": "2026-12-13T10:24:11",
+   "stored_original_bytes": 9709
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n81034272",
+   "status": 303,
+   "sha256": "90f35ae90e1c6b78ba3b9a31494cb90aef854b3c24d7c9bde285419ae7fb75a5",
+   "fetched_at": "2026-12-13T10:27:13",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/133749894",
+   "status": 303,
+   "sha256": "6095938f353a8225dda11ee9bbc1e71569fad68c16e06e2125e89ee335a538d0",
+   "fetched_at": "2026-12-13T10:27:14",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://subhadeep.net/",
+   "status": 200,
+   "sha256": "efcf3f422600f0e488a022ac590c58cce885e0ae6385928743acdcd8649f4920",
+   "fetched_at": "2026-12-13T10:27:15",
+   "stored_original_bytes": 137764
+  },
+  {
+   "url": "https://bioinformatics.cs.vt.edu/~murali/",
+   "status": 200,
+   "sha256": "1f5cb84ee9bb46a08521f3331e70382270801a8a55e3e95b1b727fb2d8a39daf",
+   "fetched_at": "2026-12-13T10:27:16",
+   "stored_original_bytes": 12630
+  },
+  {
+   "url": "https://cte.cs.vt.edu/people/faculty/t.-m.-murali",
+   "status": 200,
+   "sha256": "fffb800a0c8561385905532f4989df593fe564cfb06178c825b2ab6824b0eaac",
+   "fetched_at": "2026-12-13T10:27:17",
+   "stored_original_bytes": 7565
+  },
+  {
+   "url": "http://robotics.stanford.edu/~murali/",
+   "status": 301,
+   "sha256": "fbbbc492148c8fca3a295597d6c32453e3492705ccf6a6a3b693e66407c112f2",
+   "fetched_at": "2026-12-13T10:27:18",
+   "stored_original_bytes": 157
+  },
+  {
+   "url": "https://github.com/tmmurali",
+   "status": 200,
+   "sha256": "f45d6667a272c6aaf02ca22f7be47dc37945474d6662cfd7c828d5a5d096380f",
+   "fetched_at": "2026-12-13T10:27:18",
+   "stored_original_bytes": 149450
+  },
+  {
+   "url": "https://themisharis.com/",
+   "status": 200,
+   "sha256": "3f8df91d4be38b3212df6193e7f4faa528497204d0412e97a1287fea0e8ecc08",
+   "fetched_at": "2026-12-13T10:27:20",
+   "stored_original_bytes": 15123
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Themistoklis_Haris1",
+   "status": 307,
+   "sha256": "bdc772dc640f6561a38d91042b60bed2ba5ddad2c4516817fa52f5fb3e62c07c",
+   "fetched_at": "2026-12-13T10:27:21",
+   "stored_original_bytes": 194
+  },
+  {
+   "url": "https://d-nb.info/gnd/11238675X",
+   "status": 303,
+   "sha256": "10eaea46f8b025ecb8bedbc585280b5c0200c1a60e00a6268baa3356d4916f8a",
+   "fetched_at": "2026-12-13T10:27:22",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://www.bu.edu/cs/profiles/timothy-jackman/",
+   "status": 404,
+   "sha256": "bf4caae54cbbea5f700a6aade059a51cd5687ffe42df86fadc3fd4ae68815991",
+   "fetched_at": "2026-12-13T10:27:23",
+   "stored_original_bytes": 104563
+  },
+  {
+   "url": "https://weifan-chen-bu.netlify.app/",
+   "status": 200,
+   "sha256": "a7141ae992f032c937552a897de75a2f4cf2841a8c84b8a7006a1d6f200eff2e",
+   "fetched_at": "2026-12-13T10:27:25",
+   "stored_original_bytes": 25450
+  },
+  {
+   "url": "https://github.com/wchen258",
+   "status": 200,
+   "sha256": "a5d048f8b830ef62b7cedf3218396b048e908d0ee73d28158c2a5562fce6d823",
+   "fetched_at": "2026-12-13T10:27:26",
+   "stored_original_bytes": 155691
+  },
+  {
+   "url": "https://shen-lab.github.io/",
+   "status": 200,
+   "sha256": "346cd47e87ada8a9dc213d0e52796c3ce55ec93a1c81008e2fdf049eed50e61c",
+   "fetched_at": "2026-12-13T10:27:27",
+   "stored_original_bytes": 50699
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Yang_Shen4",
+   "status": 307,
+   "sha256": "db110c0a9bd6062c6a0c87d09feb98125b960185a9f111673ebc77c92f2205d2",
+   "fetched_at": "2026-12-13T10:27:27",
+   "stored_original_bytes": 176
+  },
+  {
+   "url": "https://xuyanwu.github.io/",
+   "status": 200,
+   "sha256": "3896697f103659b1792e1dd7bfc5618dd7fba5b71e88537deb7e343f8dda2307",
+   "fetched_at": "2026-12-13T10:27:29",
+   "stored_original_bytes": 33998
+  },
+  {
+   "url": "https://www.merl.com/people/yewang",
+   "status": 200,
+   "sha256": "2226db0bcd66f7d9d2202f8c03d9e26078e9e16cbdfa3759a5deb7d29853d607",
+   "fetched_at": "2026-12-13T10:27:30",
+   "stored_original_bytes": 76188
+  },
+  {
+   "url": "https://users.cs.duke.edu/~yh218/",
+   "status": 200,
+   "sha256": "0a3785789ac8e2494ef36552f473c4868394ae21aa9268d122cf56bb265a9b68",
+   "fetched_at": "2026-12-13T10:27:31",
+   "stored_original_bytes": 26177
+  },
+  {
+   "url": "http://bioinfo.lab.mcgill.ca/yuxia.html",
+   "status": 301,
+   "sha256": "facd758ed00a8c29ce4cae7c83f8739edf894bdde81d30682d3eacf7a76bee3b",
+   "fetched_at": "2026-12-13T10:27:33",
+   "stored_original_bytes": 161
+  },
+  {
+   "url": "https://sites.bu.edu/tcn/files/2026/01/MarcHowardCV.pdf",
+   "status": 200,
+   "sha256": "8d1842171b874488bc97879ebe7b1dbe8240fb6cca7be76623cc88352f8c4c7e",
+   "fetched_at": "2026-12-13T10:29:20",
+   "stored_original_bytes": 120619
+  },
+  {
+   "url": "https://people.bu.edu/blubin/students.html",
+   "status": 200,
+   "sha256": "e69ed5f692ce37006c3f81acb55d2089c798451bcc3c285d88d25770c27a3edd",
+   "fetched_at": "2026-12-13T10:29:20",
+   "stored_original_bytes": 2203
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=2",
+   "status": 200,
+   "sha256": "eead0acbd420c7ae2d2c0e83e795c0b1a4013bb837661c3f111dd5e74f8c33cb",
+   "fetched_at": "2026-12-13T10:29:20",
+   "stored_original_bytes": 147913
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=3",
+   "status": 200,
+   "sha256": "2630146bf4dbcac68e9832358525f25f32bbe5fcd8e1d125ce913f71ed9efaa1",
+   "fetched_at": "2026-12-13T10:29:36",
+   "stored_original_bytes": 145962
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=38",
+   "status": 200,
+   "sha256": "ec7d9306888c4d5f55221de2848623d0dc539c0e0bb2e53669749db5f79a1040",
+   "fetched_at": "2026-12-13T10:29:51",
+   "stored_original_bytes": 117743
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=1",
+   "status": 200,
+   "sha256": "e9c5bae190ac21740c3346fc6c7e53231e259bde64e5c76d305d8fe206ff98ef",
+   "fetched_at": "2026-12-13T10:30:07",
+   "stored_original_bytes": 146117
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=4",
+   "status": 200,
+   "sha256": "0a979056df25f344f062a91cda188afb3a771e7af9c13827d45cda982970a9ee",
+   "fetched_at": "2026-12-13T10:30:23",
+   "stored_original_bytes": 147844
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2020048412",
+   "status": 303,
+   "sha256": "98fe300f065c43adb7d2d4b94a521de48ddea1dcf90479f792b5880885254462",
+   "fetched_at": "2026-12-13T10:30:34",
+   "stored_original_bytes": 185
+  },
+  {
+   "url": "https://yuezhang98.weebly.com/",
+   "status": 200,
+   "sha256": "074fb8925ac98b0920895253ccf456852685cbacb164c3d886384e75c09bb5bd",
+   "fetched_at": "2026-12-13T10:30:35",
+   "stored_original_bytes": 24948
+  },
+  {
+   "url": "http://blogs.bu.edu/joycez/",
+   "status": 301,
+   "sha256": "722f83fba15274e87c59f6403261baec123f5f6d1557437f3468dc9340c9d99d",
+   "fetched_at": "2026-12-13T10:30:35",
+   "stored_original_bytes": 137
+  },
+  {
+   "url": "https://ja4822.github.io/zijianguo.github.io/",
+   "status": 200,
+   "sha256": "69ea25ebca1845350e2f82819ed73b0b40545d3e5097478786519f415c81fe73",
+   "fetched_at": "2026-12-13T10:30:37",
+   "stored_original_bytes": 31661
+  },
+  {
+   "url": "https://github.com/Ja4822",
+   "status": 200,
+   "sha256": "61f18607de913ff87f9e55803bd769da9be150f17c4b51997696f27f227be080",
+   "fetched_at": "2026-12-13T10:30:37",
+   "stored_original_bytes": 165209
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=5",
+   "status": 200,
+   "sha256": "ec5cde4fcded9beab47151f08bea4890479f851a42269d8db1cceb9339274084",
+   "fetched_at": "2026-12-13T10:30:38",
+   "stored_original_bytes": 147357
+  },
+  {
+   "url": "http://web.stanford.edu/~zjwang/",
+   "status": 200,
+   "sha256": "6604068790584891708a80f892cf14328b33c60cf15ac9ae5a816f44cf3e3f92",
+   "fetched_at": "2026-12-13T10:30:39",
+   "stored_original_bytes": 31997
+  },
+  {
+   "url": "https://junewunder.com/",
+   "status": 200,
+   "sha256": "96dba9f269d7e4d76790eb0cec9170a2103ebce642b93d3033b48dd9123fcd4d",
+   "fetched_at": "2026-12-13T10:30:40",
+   "stored_original_bytes": 37570
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=37",
+   "status": 200,
+   "sha256": "07339f487be75328762f89d6431bee66b3c0785937504f80bf16169418229628",
+   "fetched_at": "2026-12-13T10:30:54",
+   "stored_original_bytes": 145722
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=36",
+   "status": 200,
+   "sha256": "424069f89787eed453989230c2c7cbc012eaf8b06b6aed2382aca9030c64e326",
+   "fetched_at": "2026-12-13T10:31:10",
+   "stored_original_bytes": 148058
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=6",
+   "status": 200,
+   "sha256": "1333fdfce96de67fdeab18e28157ec9d9e418454f5219cb03b8b673a626b1079",
+   "fetched_at": "2026-12-13T10:31:25",
+   "stored_original_bytes": 148246
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=7",
+   "status": 200,
+   "sha256": "ebf13d0ee3c2c60c6e1f4945519f28dfe8efb855e6c18f42b7382d688b539b47",
+   "fetched_at": "2026-12-13T10:31:41",
+   "stored_original_bytes": 145675
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=35",
+   "status": 200,
+   "sha256": "89a58a809b7ccf0a4f19efc40c28fdc3e2e8ea466a5983eb85e5bea49cdc40c9",
+   "fetched_at": "2026-12-13T10:31:56",
+   "stored_original_bytes": 148048
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=34",
+   "status": 200,
+   "sha256": "e2c6644ed26bfa1d9991c01b432f2e74b3fb96fc6fb288bd4eb9f0961fb325dc",
+   "fetched_at": "2026-12-13T10:32:11",
+   "stored_original_bytes": 146088
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=8",
+   "status": 200,
+   "sha256": "534162f2336ae100ad989381aa51426bdb38c964248d8a5f5cc70b3dc47090ac",
+   "fetched_at": "2026-12-13T10:32:27",
+   "stored_original_bytes": 147105
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=9",
+   "status": 200,
+   "sha256": "b5db7b014efc0246e55746b51eaed23c530b0baad107606990f842a9de747022",
+   "fetched_at": "2026-12-13T10:32:42",
+   "stored_original_bytes": 149140
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=33",
+   "status": 200,
+   "sha256": "f67e4a7d1b29c237b45c790009a675048ec953eaa796c1e52be39cff4a4c1288",
+   "fetched_at": "2026-12-13T10:32:58",
+   "stored_original_bytes": 146962
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=32",
+   "status": 200,
+   "sha256": "55a7016cf1882e8ec2993f3c988f73ff7764a90538bb9cd034c3f6c54e253f0a",
+   "fetched_at": "2026-12-13T10:33:13",
+   "stored_original_bytes": 148110
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=10",
+   "status": 200,
+   "sha256": "093a76d800f5125255b1954d56cb4e80e22c37b6710f192da7596faabc03a90a",
+   "fetched_at": "2026-12-13T10:33:29",
+   "stored_original_bytes": 148403
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=11",
+   "status": 200,
+   "sha256": "8d86e8880211c9149d9f1b794b6e22f0dbe73cba0726eb13ed614ffe181c1d87",
+   "fetched_at": "2026-12-13T10:33:44",
+   "stored_original_bytes": 147176
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=31",
+   "status": 200,
+   "sha256": "6608367d0c89a2ddcb62a68af083857086b39443914327360396bd4f63e82512",
+   "fetched_at": "2026-12-13T10:34:00",
+   "stored_original_bytes": 147686
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+   "status": 200,
+   "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+   "fetched_at": "2026-12-13T10:34:15",
+   "stored_original_bytes": 149039
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=12",
+   "status": 200,
+   "sha256": "80ddce1a4c8c8ecb31261b62271fc442c98526a99c52ad84b9848c997a7f55b4",
+   "fetched_at": "2026-12-13T10:34:31",
+   "stored_original_bytes": 146050
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=13",
+   "status": 200,
+   "sha256": "2615383234deedb3011117c494f2e56b14c94579068d24d7a9694c923323d2e2",
+   "fetched_at": "2026-12-13T10:34:46",
+   "stored_original_bytes": 145320
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=29",
+   "status": 200,
+   "sha256": "7c8ce1253263f81107c9588582985e241a6e4aee97e2834e3360c00875821a22",
+   "fetched_at": "2026-12-13T10:35:02",
+   "stored_original_bytes": 146666
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=28",
+   "status": 200,
+   "sha256": "6f492a471c514e74b27fb6a8d981e53956be23fc39b8b359e4d4dd5cae9a3cdb",
+   "fetched_at": "2026-12-13T10:35:17",
+   "stored_original_bytes": 146170
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=14",
+   "status": 200,
+   "sha256": "1e3ef45edcf2b2dc02da3eb3a3607cab23af1685da0b024813c4dc7d0065b98c",
+   "fetched_at": "2026-12-13T10:35:33",
+   "stored_original_bytes": 147247
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=15",
+   "status": 200,
+   "sha256": "171bbea39d210dbdfbc5c0470b4ae61dd260a263214b5899c079e31a3a747d17",
+   "fetched_at": "2026-12-13T10:35:48",
+   "stored_original_bytes": 148333
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=27",
+   "status": 200,
+   "sha256": "114c31c6465c9135ceb1cc7e693583cf16f67a0fe7f45fd0e0a8f973c310b049",
+   "fetched_at": "2026-12-13T10:36:03",
+   "stored_original_bytes": 147047
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=26",
+   "status": 200,
+   "sha256": "705ca31a458a2f9bb90e5b2578af694a15d32a98d7c374f56ac26abb351151db",
+   "fetched_at": "2026-12-13T10:36:19",
+   "stored_original_bytes": 148646
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=16",
+   "status": 200,
+   "sha256": "a4582acb58fc6c76b5a1ab7f0acdf0668be07989e7d1a45e82c1d8a74eecd715",
+   "fetched_at": "2026-12-13T10:36:34",
+   "stored_original_bytes": 147056
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=17",
+   "status": 200,
+   "sha256": "009dfc9ad0529fab51bbbeb6749f51c2ab6a10e161b48b7fabe1a76680680da2",
+   "fetched_at": "2026-12-13T10:36:50",
+   "stored_original_bytes": 147456
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=25",
+   "status": 200,
+   "sha256": "d06d8aa827884bc61cfe07f4f9042a6cac85e139e5318f4c56a30cf0e83a21dd",
+   "fetched_at": "2026-12-13T10:37:05",
+   "stored_original_bytes": 147905
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=24",
+   "status": 200,
+   "sha256": "fa6a5e4ad380dc553e4dcc0909d1fada0dbebdc13b8db9696a7fe71c63ced8fd",
+   "fetched_at": "2026-12-13T10:37:21",
+   "stored_original_bytes": 146585
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=18",
+   "status": 200,
+   "sha256": "11229a90eeb068a93ed5539aed80161e74694dc24dbe813e60520f5679d76d9f",
+   "fetched_at": "2026-12-13T10:37:36",
+   "stored_original_bytes": 146880
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=19",
+   "status": 200,
+   "sha256": "9b19f5d472cca615253ab2b18a573f60305d295481a5ffc62b355e0dc44f1bd0",
+   "fetched_at": "2026-12-13T10:37:52",
+   "stored_original_bytes": 145597
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=23",
+   "status": 200,
+   "sha256": "950b6a5dc13ab4fcdd728abd29738f076369603920c3d6534a492adbc3caf1ab",
+   "fetched_at": "2026-12-13T10:38:07",
+   "stored_original_bytes": 148632
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=22",
+   "status": 200,
+   "sha256": "8923f616457068a6b5bf878dbc8adef728ddc0748377ecdebe2a3606b1a53497",
+   "fetched_at": "2026-12-13T10:38:22",
+   "stored_original_bytes": 146503
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=20",
+   "status": 200,
+   "sha256": "3fe282f2d4f916fcd740262f6c9d49ad406f29275d057f13021354fac4ba85c4",
+   "fetched_at": "2026-12-13T10:38:38",
+   "stored_original_bytes": 146010
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=21",
+   "status": 200,
+   "sha256": "82a9d4e04cf617bb9bc5742a7ba7385165224e8669455cc244af45f61cf1ab00",
+   "fetched_at": "2026-12-13T10:38:53",
+   "stored_original_bytes": 147725
+  },
+  {
+   "url": "https://www.bu.edu/math/profile/nancy-kopell/",
+   "status": 200,
+   "sha256": "dcafcac7bb0fd12bcd59d203c64089cc6fbb73f2e0b7943b8b3ef9c753646a88",
+   "fetched_at": "2026-12-13T10:45:27",
+   "stored_original_bytes": 107006
+  },
+  {
+   "url": "https://www.bu.edu/neuro/profile/nancy-kopell/",
+   "status": 200,
+   "sha256": "b89f20cef8c770711c7c7633a7c7ebbadbb186d191ae8ccf81ac38ee34edfee5",
+   "fetched_at": "2026-12-13T10:45:43",
+   "stored_original_bytes": 112903
+  },
+  {
+   "url": "https://www.bu.edu/gdp-cn/profile/sang-peter-chin/",
+   "status": 200,
+   "sha256": "1781ec55418b47125c3a39f987eac4fb57bd26fad67a657400501be65a55112b",
+   "fetched_at": "2026-12-13T10:45:58",
+   "stored_original_bytes": 100416
+  },
+  {
+   "url": "https://www.bu.edu/csmet/files/2018/05/CS-625-Sum-1-2018.pdf",
+   "status": 200,
+   "sha256": "272a60896f4650d95320365ffa30d49d95a7268e009fbc0a9a70ed2eecbe42bc",
+   "fetched_at": "2026-12-13T10:46:13",
+   "stored_original_bytes": 428601
+  },
+  {
+   "url": "https://www.bu.edu/sph/news/articles/2018/karen-desalvo-to-deliver-2018-convocation-address/",
+   "status": 200,
+   "sha256": "bd69ac808fccfb06250c623dd1593de24a2ef21d093e36fdab7709a62f4f9265",
+   "fetched_at": "2026-12-13T10:48:42",
+   "stored_original_bytes": 150414
+  },
+  {
+   "url": "https://www.bu.edu/neuro/2016/09/",
+   "status": 200,
+   "sha256": "262d9c89de8bdaf64c868fe50938e735c0276a9240f1cecf411178cdc0721444",
+   "fetched_at": "2026-12-13T10:48:57",
+   "stored_original_bytes": 111452
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/gordon-burtch/",
+   "status": 200,
+   "sha256": "3e775cd6dce5f3328e88311bb80b52b8fb66ff34c99675ecd57dfd3e28ebf292",
+   "fetched_at": "2026-12-13T10:49:13",
+   "stored_original_bytes": 159483
+  },
+  {
+   "url": "https://www.bu.edu/physics/people/faculty-lecturers/",
+   "status": 200,
+   "sha256": "51a117cc3b9ba43c830964a07abb9212e6895f054cc9c4cb255836253aa1e8e3",
+   "fetched_at": "2026-12-13T10:49:28",
+   "stored_original_bytes": 125075
+  },
+  {
+   "url": "https://www.bu.edu/neuro/people/neuroscience-faculty/",
+   "status": 200,
+   "sha256": "4ee6e3f4e5733e903dce6952a4b706c6255afe0a484eeab07460c8d294a985ba",
+   "fetched_at": "2026-12-13T10:49:43",
+   "stored_original_bytes": 153649
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?affiliation=primary-affiliated-faculty&layout=list&num=1",
+   "status": 200,
+   "sha256": "1987a1934f294dae2a261f435d65f395c6b649819f474069bbabea531afc5f5f",
+   "fetched_at": "2026-12-13T10:49:59",
+   "stored_original_bytes": 243585
+  },
+  {
+   "url": "https://www.bu.edu/math/people/complete-directory/",
+   "status": 200,
+   "sha256": "4cc435a888574a3e153a67c50ad76526c07e80ddc456eaafdd32a43b9faa4770",
+   "fetched_at": "2026-12-13T10:50:15",
+   "stored_original_bytes": 262629
+  },
+  {
+   "url": "https://www.bu.edu/questrom/faculty/faculty-directory/",
+   "status": 200,
+   "sha256": "233e59a0184e62b80b390987e5d4586aa0ea4056919d48680fd13ed9e7c81a4f",
+   "fetched_at": "2026-12-13T10:50:30",
+   "stored_original_bytes": 302741
+  },
+  {
+   "url": "https://www.bu.edu/articles/2017/kilachand-center-for-integrated-life-sciences-and-engineering/",
+   "status": 200,
+   "sha256": "93cdd51177de4de26ccf2d726b3777cfa29c69ccff1a6340a9c6f1d6a1b70ea6",
+   "fetched_at": "2026-12-13T10:52:28",
+   "stored_original_bytes": 244756
+  },
+  {
+   "url": "https://sites.bu.edu/mkinsy/",
+   "status": 200,
+   "sha256": "63fbb7095bf51401c37a685effec06b3f89762c64799532d805e4ea96f5dd999",
+   "fetched_at": "2026-12-13T10:52:28",
+   "stored_original_bytes": 104250
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/steven-kou/",
+   "status": 200,
+   "sha256": "5f8e188ef4cf79c2b9904a7ba849c10e51db055a696644ede8d698dd973bc518",
+   "fetched_at": "2026-12-13T10:52:43",
+   "stored_original_bytes": 140517
+  },
+  {
+   "url": "https://www.bu.edu/earth/people/faculty/",
+   "status": 200,
+   "sha256": "38b14c0ed05ab6762ac61f12f2d3b19fd9d1660ecd24316014aa9f79f74ad00c",
+   "fetched_at": "2026-12-13T10:52:59",
+   "stored_original_bytes": 147206
+  },
+  {
+   "url": "https://open.bu.edu/bitstream/2144/30203/5/Baek_bu_0017E_13922.pdf",
+   "status": 200,
+   "sha256": "4df6d8a040c0ece6ea164a2620565ea8b34f6bc4e83505c67ed2fd7d21a82d90",
+   "fetched_at": "2026-12-13T10:53:00",
+   "stored_original_bytes": 755
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?affiliation=primary-affiliated-faculty&layout=list&num=1#main",
+   "status": 200,
+   "sha256": "1987a1934f294dae2a261f435d65f395c6b649819f474069bbabea531afc5f5f",
+   "fetched_at": "2026-12-13T10:55:03",
+   "stored_original_bytes": 243585
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=2",
+   "status": 200,
+   "sha256": "824f6137909b65f9f70d22fae2a4126207e4824c4e0dd26bfc9c0c6228b28f6f",
+   "fetched_at": "2026-12-13T10:55:19",
+   "stored_original_bytes": 239534
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=3",
+   "status": 200,
+   "sha256": "62737fcafcada812fd3b7e69ea8ea65c3be59dbefd7bee5daa93d795193600c9",
+   "fetched_at": "2026-12-13T10:55:35",
+   "stored_original_bytes": 240425
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=1",
+   "status": 200,
+   "sha256": "e00a5230ba26401afcd6df1c53c65af381d77cf6e53bd3863d60c135b8bb62ac",
+   "fetched_at": "2026-12-13T11:00:48",
+   "stored_original_bytes": 131874
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=3",
+   "status": 200,
+   "sha256": "8bc90a7eb05ce5b654b91376e3dda6a083e654b981ca122f2bf8085f9c6e9ba1",
+   "fetched_at": "2026-12-13T11:01:04",
+   "stored_original_bytes": 132586
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=4",
+   "status": 200,
+   "sha256": "36578e24009e0cabf17a0fd13d16e27300eb570473a6f28c8a771fe747d2fab2",
+   "fetched_at": "2026-12-13T11:01:19",
+   "stored_original_bytes": 134976
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=5",
+   "status": 200,
+   "sha256": "b6ce856df2e1e48536b5427dddadd3078bb8131308c73877c36aa0a488571d06",
+   "fetched_at": "2026-12-13T11:01:35",
+   "stored_original_bytes": 135718
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=2",
+   "status": 200,
+   "sha256": "c20b710fbc1e17aa048d4f6c030143178c9cb2638e2aa7bba9e414a98f13480b",
+   "fetched_at": "2026-12-13T11:01:50",
+   "stored_original_bytes": 131904
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=1",
+   "status": 200,
+   "sha256": "c1db7a5209162215b4346e70f635acddc31214f18531951afda66d28c64910c1",
+   "fetched_at": "2026-12-13T11:03:45",
+   "stored_original_bytes": 242798
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=4",
+   "status": 200,
+   "sha256": "db4872a7b016c38be73f04174b0df6704017a306f1b1d3edb5f4d845a9a9e090",
+   "fetched_at": "2026-12-13T11:04:01",
+   "stored_original_bytes": 243706
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=5",
+   "status": 200,
+   "sha256": "0febbbe85f7dfde05bca6300693a548c4834b3599e51efc25b3d711e45ea596f",
+   "fetched_at": "2026-12-13T11:04:16",
+   "stored_original_bytes": 192556
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=46",
+   "status": 200,
+   "sha256": "9738fa4b8d5c7d7948e629d20e6e09e14e487eaf1759d4ade7968a05e0df96a3",
+   "fetched_at": "2026-12-13T11:04:32",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=6",
+   "status": 200,
+   "sha256": "14398b5c2504a3a4b47dea49929853644ede0df82491fb82085f92f27bc4b86e",
+   "fetched_at": "2026-12-13T11:04:48",
+   "stored_original_bytes": 119589
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=7",
+   "status": 200,
+   "sha256": "252f2f1f09ee6412133355ca408d81dd11e0d160b1d833bc323fdd7c68939589",
+   "fetched_at": "2026-12-13T11:05:03",
+   "stored_original_bytes": 119589
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=45",
+   "status": 200,
+   "sha256": "5a7d37e459feb95f70bf1ef557c2602f25984b4c6512b9746d7644eea68cbb72",
+   "fetched_at": "2026-12-13T11:05:19",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=44",
+   "status": 200,
+   "sha256": "22d81f9bc564bc4210dad172cb63079ac25f2e39299fcf9af94c11e6bacda038",
+   "fetched_at": "2026-12-13T11:05:34",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=43",
+   "status": 200,
+   "sha256": "fa82183fba0bef7dd3cff265ccff4312889dc0d9812a3c53155294847008cb0d",
+   "fetched_at": "2026-12-13T11:05:50",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=42",
+   "status": 200,
+   "sha256": "17e2d6b1d9e65c3ba346270c0eaa71290925e2ecb69433b3b68eb376700dd684",
+   "fetched_at": "2026-12-13T11:06:05",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=41",
+   "status": 200,
+   "sha256": "f790d2a1b537dece06b96d96f2e42a5dc370afd75993ade0c5c2eb17bde77f87",
+   "fetched_at": "2026-12-13T11:06:21",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=40",
+   "status": 200,
+   "sha256": "9ddb8833ca69fed7215aa14ac3710cd188148bf097ddacb5b786825ae7017cc1",
+   "fetched_at": "2026-12-13T11:06:37",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=39",
+   "status": 200,
+   "sha256": "7bdc4862b580fe9623d3c63a597fc558bcd60d715158ca11396521c0595e76e4",
+   "fetched_at": "2026-12-13T11:06:52",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=38",
+   "status": 200,
+   "sha256": "6def9defad0b8ca170366e389750e9e1cc06b06db2a8541777aa6d990b41a08d",
+   "fetched_at": "2026-12-13T11:07:08",
+   "stored_original_bytes": 119590
+  },
+  {
+   "url": "https://sites.bu.edu/pierson/files/2025/03/PiersonCVMarch2025.pdf",
+   "status": 404,
+   "sha256": "fa4b0803342505535ab8d52a4cbbe3c2119418035c299fac2cba6a71556b0f40",
+   "fetched_at": "2026-12-13T11:10:08",
+   "stored_original_bytes": 242
+  },
+  {
+   "url": "https://www.bu.edu/urop/achievements/award-recipients/fall-2018-summer-2019-award-recipients/",
+   "status": 200,
+   "sha256": "fca8ce8059bb0e3e21540d48f0faaf178ac9702f6027075f5e3d83a1b11b1f01",
+   "fetched_at": "2026-12-13T11:10:08",
+   "stored_original_bytes": 273196
+  },
+  {
+   "url": "https://sites.bu.edu/mark/resume/",
+   "status": 200,
+   "sha256": "d6247bc133ff8a2e0e1004d490c94c59f36cac03de993be913fdc86e018f8302",
+   "fetched_at": "2026-12-13T11:10:10",
+   "stored_original_bytes": 195059
+  },
+  {
+   "url": "https://www.bu.edu/eng/2023/09/18/alyssa-pierson-receives-massrobotics-rising-star-award/",
+   "status": 200,
+   "sha256": "88d360ba729a95b633d99f8ed6143983dd9af0db064d9da7f29ab6365390b594",
+   "fetched_at": "2026-12-13T11:17:22",
+   "stored_original_bytes": 134901
+  },
+  {
+   "url": "https://www.bu.edu/articles/2019/taking-a-breather-from-teamwork/",
+   "status": 200,
+   "sha256": "f6b9249886d37315b8a51620fb2830ecd5b5eee003e8a98811799627ba628f49",
+   "fetched_at": "2026-12-13T11:17:38",
+   "stored_original_bytes": 234409
+  },
+  {
+   "url": "https://subhadeep.net/assets/resources/CV_SUBHADEEP_SARKAR.pdf",
+   "status": 200,
+   "sha256": "47e4c32a61710f69ded95a684519eb5926c8aa081050e1f3c0904d4c7571fe26",
+   "fetched_at": "2026-12-13T11:39:41",
+   "stored_original_bytes": 299433
+  },
+  {
+   "url": "https://subhadeepsarkar.bitbucket.io/CV_SUBHADEEP_SARKAR.pdf",
+   "status": 200,
+   "sha256": "77831ee094a049f7d230bbfde9aab0e87f430fc28e093f109859347f614bdeab",
+   "fetched_at": "2026-12-13T11:42:57",
+   "stored_original_bytes": 1297268
+  },
+  {
+   "url": "https://www.bu.edu/com/profile/james-e-katz/",
+   "status": 200,
+   "sha256": "5a4bc5b23e0baabfad91a761069ded05fbc61675fcba432d008567e978c42472",
+   "fetched_at": "2026-12-13T11:50:23",
+   "stored_original_bytes": 134995
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/",
+   "status": 200,
+   "sha256": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+   "fetched_at": "2026-12-13T11:50:53",
+   "stored_original_bytes": 153021
+  },
+  {
+   "url": "https://insights.bu.edu/life-science-execs-investors-say-more-help-needed-for-mass-to-maintain-leader-status/",
+   "status": 200,
+   "sha256": "98054a4e0588ef5d58198f609a1626a037cd1391774fca406f9ed810d4e9f0f4",
+   "fetched_at": "2026-12-13T11:51:38",
+   "stored_original_bytes": 390640
+  },
+  {
+   "url": "https://www.bu.edu/dbi/research/digital-health/",
+   "status": 200,
+   "sha256": "aef3f68422f3838b8da4631e775296b743dde6dee8eb899a259885b9221360c3",
+   "fetched_at": "2026-12-13T11:51:23",
+   "stored_original_bytes": 124875
+  },
+  {
+   "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+   "status": 200,
+   "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+   "fetched_at": "2026-12-13T11:54:44",
+   "stored_original_bytes": 3581055
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/bin-gu/",
+   "status": 200,
+   "sha256": "2c80f1533fc684695aea142890fbc5fd63322b21920f780d69ac168c5d442f9f",
+   "fetched_at": "2026-12-13T11:47:16",
+   "stored_original_bytes": 108534
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/james-cummings/",
+   "status": 200,
+   "sha256": "5b1f03e6b27d2c7649ca13930af0ac64311ac459002da093677d00d5bc324b60",
+   "fetched_at": "2026-12-13T11:46:46",
+   "stored_original_bytes": 108323
+  },
+  {
+   "url": "https://jesseshore.com/research",
+   "status": 200,
+   "sha256": "4b60cc597e9098a10fa965a6c2bbe2c5a775074d7aeb03b99233ee0216bb81a5",
+   "fetched_at": "2026-12-13T11:50:08",
+   "stored_original_bytes": 56328
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/james-katz/",
+   "status": 200,
+   "sha256": "6e0acfa41d9795c98def4cb04459abcb8a89ef65efe8f6353ef562881dae3d96",
+   "fetched_at": "2026-12-13T11:45:46",
+   "stored_original_bytes": 111697
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/gerry-tsoukalas/",
+   "status": 200,
+   "sha256": "1ad9860f9f9996359788ea869c79b18ac30148a00dc4230091cf584c6fd36b82",
+   "fetched_at": "2026-12-13T11:48:16",
+   "stored_original_bytes": 109536
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/andrey-fradkin/",
+   "status": 200,
+   "sha256": "8c0b0112a4e742715e1d02a476eec0d3591d6f7a01a1ebc3d797138b5c98cbf5",
+   "fetched_at": "2026-12-13T11:48:46",
+   "stored_original_bytes": 107841
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/chrysanthos-dellarocas/",
+   "status": 200,
+   "sha256": "9e8799df0a24b40c0047f0a85743d222447115b5d100951c4a8012ae43afbcdf",
+   "fetched_at": "2026-12-13T11:53:43",
+   "stored_original_bytes": 128250
+  },
+  {
+   "url": "https://www.bu.edu/hic/profile/traci-hong/",
+   "status": 200,
+   "sha256": "1116a7e80d494ca1e7870cb64182e23e164af0537c832205c9293744f7a9b229",
+   "fetched_at": "2026-12-13T11:46:16",
+   "stored_original_bytes": 109310
+  }
+ ],
+ "linked_url_attempts": [
+  {
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=57194219326",
+   "subjects": [
+    {
+     "name": "Akshay Agarwal",
+     "source_id": "https://dblp.org/pid/152/3672-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:23.279151+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q88351035",
+   "subjects": [
+    {
+     "name": "Akshay Agarwal",
+     "source_id": "https://dblp.org/pid/152/3672-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:23.729055+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "a5a1b0d48a881f14cac880f4ab442ac1a2c997b09fda94245b920305a3eec943",
+   "observed": "2026-12-13T09:58:24",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://cs-people.bu.edu/araza/",
+   "subjects": [
+    {
+     "name": "Ali Raza",
+     "source_id": "https://dblp.org/pid/28/9187-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:24.172698+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T09:58:24",
+   "raw_bytes": 196
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=LVD2OI8AAAAJ",
+   "subjects": [
+    {
+     "name": "Ali Raza",
+     "source_id": "https://dblp.org/pid/28/9187-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:24.569332+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "c5be0b927ef8f3df7d3f3b455665001721b23e3fdf56817b90e5dfee381acaa1",
+   "observed": "2026-12-13T09:58:25",
+   "raw_bytes": 160268
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130936761",
+   "subjects": [
+    {
+     "name": "Ali Raza",
+     "source_id": "https://dblp.org/pid/28/9187-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:25.158044+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "1ac1d61567746cb132f22013dab6d15c769fbe6adec7fd51b4a5ce9f37f90ab9",
+   "observed": "2026-12-13T09:58:26",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://www.cs.stonybrook.edu/people/faculty/AllenTannenbaum",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:26.255467+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T09:58:26",
+   "raw_bytes": 196
+  },
+  {
+   "url": "http://iss.bu.edu/tannenba/people/Allen.Tannenbaum/Allen.Tannenbaum.html",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:27.030611+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.bme.gatech.edu/groups/bil/",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:27.332511+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "b5ccc36528e54d922ef2753694a6f82fb45e0f7b4953d1e035b9508d62e83f53",
+   "observed": "2026-12-13T09:58:27",
+   "raw_bytes": 157
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=w0Vl_lsAAAAJ",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:27.995148+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "295bf145b1ece1c633ac607a54e24aae561fe462f96a134a9c5234ba03f3a7e4",
+   "observed": "2026-12-13T09:58:28",
+   "raw_bytes": 173680
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37282608400",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:28.400956+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:tannenbaum.allen-r",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:28.781533+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/170695",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:29.235790+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=19358",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:29.707687+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Allen_Tannenbaum",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:29.971221+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "6798f044351a08b774f0897a1da3b70327625028b5ab2991e73ac08af02bc8ec",
+   "observed": "2026-12-13T09:58:30",
+   "raw_bytes": 121193
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q4731897",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:30.369537+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "ef25b940d5f45858a013bb0b29e3663805d9981455b16acd13a97b238730d083",
+   "observed": "2026-12-13T09:58:30",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q89866387",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:31.292335+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "1989f484ce4282c2b2ccb500e5a972a3d607657eb55a572de461434bd8663cc0",
+   "observed": "2026-12-13T09:58:32",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n81025536",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:32.712470+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "afdbc0aceaa095873590fb2273f8902e41b54c7dac1005e7fc194509a29c2e67",
+   "observed": "2026-12-13T09:58:33",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/141518510",
+   "subjects": [
+    {
+     "name": "Allen R. Tannenbaum",
+     "source_id": "https://dblp.org/pid/t/AllenTannenbaum",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:33.198876+00:00",
+   "result": -1,
+   "status": -1,
+   "sha256": "81988e4c8e1ac83613ec46be093a406248c95405a63284a352fcc0cfc8439e52",
+   "observed": "2026-12-13T09:58:34",
+   "raw_bytes": 293
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q136831381",
+   "subjects": [
+    {
+     "name": "Anita Carson",
+     "source_id": "https://dblp.org/pid/354/3871",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:34.680147+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "9a8273d8166a4fe9326c6b1c2cbfa771edf2084d4b7b001aaa618cbe8556f225",
+   "observed": "2026-12-13T09:58:34",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/ioannis-paschalidis/",
+   "subjects": [
+    {
+     "name": null,
+     "discovery": "official source lead independently found by root"
+    }
+   ],
+   "at": "2026-12-13T14:59:00.359409+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "257f189a70acc6042213c316c7810df9f1e784ccdedd810b1211a0d5e3686180",
+   "observed": "2026-12-13T09:59:01",
+   "raw_bytes": 113496
+  },
+  {
+   "url": "https://sites.bu.edu/robotics/people/",
+   "subjects": [
+    {
+     "name": null,
+     "discovery": "official source lead independently found by root"
+    }
+   ],
+   "at": "2026-12-13T14:59:01.178928+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "835d8c418f5ed35c81b741d21a1a81ffaed777e9b797b7604aef37fcf7c19456",
+   "observed": "2026-12-13T09:59:01",
+   "raw_bytes": 117279
+  },
+  {
+   "url": "https://www.bu.edu/cise/our-people/",
+   "subjects": [
+    {
+     "name": null,
+     "discovery": "official source lead independently found by root"
+    }
+   ],
+   "at": "2026-12-13T14:59:01.829535+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "fd44ab75f423166c90357966b5b5b89dc0ac527119fb65b8fd0d7c921190a8a6",
+   "observed": "2026-12-13T09:59:16",
+   "raw_bytes": 167086
+  },
+  {
+   "url": "https://www.bu.edu/eng/files/2025/11/2020-2021-Systems-Engineering-Annual-Report.pdf",
+   "subjects": [
+    {
+     "name": null,
+     "discovery": "official source lead independently found by root"
+    }
+   ],
+   "at": "2026-12-13T14:59:16.778262+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d70d30f1c6c92d075fa21ff3e004e84372ae50f72c9d71e4cba2b971e4e0cc84",
+   "observed": "2026-12-13T09:59:32",
+   "raw_bytes": 6554389
+  },
+  {
+   "url": "http://cns.bu.edu/~shinn/",
+   "subjects": [
+    {
+     "name": "Barbara G. Shinn-Cunningham",
+     "source_id": "https://dblp.org/pid/26/6327",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:03:18.459587+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://people.bu.edu/blubin/",
+   "subjects": [
+    {
+     "name": "Benjamin Lubin",
+     "source_id": "https://dblp.org/pid/64/2199",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:18.939205+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "cc5ac3806e1c9744deeb671ab42b290db241da09f0a94eb3900600a8daa3b139",
+   "observed": "2026-12-13T10:06:19",
+   "raw_bytes": 1790
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profile/benjamin-lubin/",
+   "subjects": [
+    {
+     "name": "Benjamin Lubin",
+     "source_id": "https://dblp.org/pid/64/2199",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:19.718965+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "9e72983c35e7ec88bb7afc5c9089271796cb40d61928757ab84ed83291a08e85",
+   "observed": "2026-12-13T10:06:20",
+   "raw_bytes": 167
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profile/bin-gu/",
+   "subjects": [
+    {
+     "name": "Bin Gu",
+     "source_id": "https://dblp.org/pid/29/1758-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:20.483494+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "f26ec14f1af69d1aef489f120a8518b7932af451b796b076a9cc22e624ca60c9",
+   "observed": "2026-12-13T10:06:35",
+   "raw_bytes": 151
+  },
+  {
+   "url": "http://sites.bu.edu/hyness/calin/",
+   "subjects": [
+    {
+     "name": "Calin Belta",
+     "source_id": "https://dblp.org/pid/86/3295",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:35.831529+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "a3ba36e09da9d2dd43de0c4b09c1ac7ff771260d450fbfa5219deb42e6c6156e",
+   "observed": "2026-12-13T10:06:36",
+   "raw_bytes": 149
+  },
+  {
+   "url": "https://d-nb.info/gnd/1140025805",
+   "subjects": [
+    {
+     "name": "Calin Belta",
+     "source_id": "https://dblp.org/pid/86/3295",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:36.173258+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "b0faa0b5cb6f62de467760835330924bb9d9f9b49c116552b1601f0c144cc64b",
+   "observed": "2026-12-13T10:06:36",
+   "raw_bytes": 140
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2025039515",
+   "subjects": [
+    {
+     "name": "Calin Belta",
+     "source_id": "https://dblp.org/pid/86/3295",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:37.027631+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "308f339652a030d4f30e1158f65223913530d59b4e1b2435ac42be86f368a637",
+   "observed": "2026-12-13T10:06:37",
+   "raw_bytes": 185
+  },
+  {
+   "url": "https://www.researcherid.com/rid/T-7217-2018",
+   "subjects": [
+    {
+     "name": "Chaoyang Chen",
+     "source_id": "https://dblp.org/pid/124/0462",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:38.115881+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/38009311100",
+   "subjects": [
+    {
+     "name": "Chaoyang Chen",
+     "source_id": "https://dblp.org/pid/124/0462",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:39.188000+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://publons.com/researcher/1676559",
+   "subjects": [
+    {
+     "name": "Chaoyang Chen",
+     "source_id": "https://dblp.org/pid/124/0462",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:39.325229+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "495e5869f0218a87056fa8e091dbf4583b69adcd44f778b1371c79aca5b66c4d",
+   "observed": "2026-12-13T10:06:40",
+   "raw_bytes": 165
+  },
+  {
+   "url": "http://cs-people.bu.edu/cmav/",
+   "subjects": [
+    {
+     "name": "Charalampos Mavroforakis",
+     "source_id": "https://dblp.org/pid/127/6731",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:40.365380+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "45f719e4b8de8f90c72fd730aac746facfd5c838da169153d8c47a5474d859b1",
+   "observed": "2026-12-13T10:06:40",
+   "raw_bytes": 141
+  },
+  {
+   "url": "https://mchaupham.com/",
+   "subjects": [
+    {
+     "name": "Chau Pham",
+     "source_id": "https://dblp.org/pid/259/7023-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:40.673869+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "f0350969837ebd7f0d8ba6def84f14527feebfb4b5df39e4f21c3c164447a251",
+   "observed": "2026-12-13T10:06:41",
+   "raw_bytes": 36484
+  },
+  {
+   "url": "https://people.ok.ubc.ca/cfeng01/",
+   "subjects": [
+    {
+     "name": "Chen Feng",
+     "source_id": "https://dblp.org/pid/01/161-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:41.616448+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37088738782",
+   "subjects": [
+    {
+     "name": "Chi Chen",
+     "source_id": "https://dblp.org/pid/21/1794-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:42.105054+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://vita.bu.edu/cgc/",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:42.230089+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n92112427",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:42.587417+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "432c0da3c6f7434f67f3f880565154d673142b6399cdfa72d2902bd6b702f918",
+   "observed": "2026-12-13T10:12:42",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/172642280",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:42.976350+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "0cc8df210b1208661e8192ac60729f78bbe16d25603716832f8681d7996e99dd",
+   "observed": "2026-12-13T10:12:43",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37275001100",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:43.811008+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:cassandras.christos-g",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:43.965707+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=81153",
+   "subjects": [
+    {
+     "name": "Christos G. Cassandras",
+     "source_id": "https://dblp.org/pid/56/5288",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:44.115590+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://kim-dahye.github.io/",
+   "subjects": [
+    {
+     "name": "Dahye Kim",
+     "source_id": "https://dblp.org/pid/284/5599-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:44.262532+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "33d1ac00e07520ec3ed5177658c61179d7fb0b43575d8d3df232c4024a5a0553",
+   "observed": "2026-12-13T10:12:44",
+   "raw_bytes": 33953
+  },
+  {
+   "url": "https://github.com/kim-dahye",
+   "subjects": [
+    {
+     "name": "Dahye Kim",
+     "source_id": "https://dblp.org/pid/284/5599-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:45.051431+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d1d4a8da875ce734054ebe00e82fa5ad9d7bfe8509ff34d3793bfd1f387210ff",
+   "observed": "2026-12-13T10:12:45",
+   "raw_bytes": 159738
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37088904360",
+   "subjects": [
+    {
+     "name": "Daniel C. Wilson",
+     "source_id": "https://dblp.org/pid/296/0734",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:46.430190+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://cfwebprod.sandia.gov/cfdocs/CompResearch/templates/insert/profile.cfm?dtseidl",
+   "subjects": [
+    {
+     "name": "Daniel Thomas Seidl",
+     "source_id": "https://dblp.org/pid/165/9074",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:12:46.575741+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://iss.bu.edu/dac/",
+   "subjects": [
+    {
+     "name": "David A. Castañón",
+     "source_id": "https://dblp.org/pid/40/4377",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:47.115829+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://inspirehep.net/authors/1246648",
+   "subjects": [
+    {
+     "name": "Dylan S. Rankin",
+     "source_id": "https://dblp.org/pid/236/7096",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:47.296753+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "b4c555f14c805783d43abe85bcdca328ca36357bc1b482ecd6d42fd99154ee79",
+   "observed": "2026-12-13T10:15:48",
+   "raw_bytes": 2896
+  },
+  {
+   "url": "https://cs-people.bu.edu/fspaeh/",
+   "subjects": [
+    {
+     "name": "Fabian Spaeh",
+     "source_id": "https://dblp.org/pid/249/3514",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:48.407039+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T10:15:48",
+   "raw_bytes": 196
+  },
+  {
+   "url": "http://www.cs.utah.edu/~lifeifei/",
+   "subjects": [
+    {
+     "name": "Feifei Li",
+     "source_id": "https://dblp.org/pid/l/FeifeiLi",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:48.862166+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "ef1059a92bf77e7bf64a819ff21eec48fdbbf942f0246d55b52395d3be8419a5",
+   "observed": "2026-12-13T10:15:49",
+   "raw_bytes": 151
+  },
+  {
+   "url": "https://www.acm.org/articles/people-of-acm/2022/feifei-li",
+   "subjects": [
+    {
+     "name": "Feifei Li",
+     "source_id": "https://dblp.org/pid/l/FeifeiLi",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:49.570946+00:00",
+   "result": 403,
+   "status": 403,
+   "sha256": "644c03b9aa28a305cf6e47104ec1fae5311d4e893f1a78356dcc55f246384d6e",
+   "observed": "2026-12-13T10:15:50",
+   "raw_bytes": 45204
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37274800300",
+   "subjects": [
+    {
+     "name": "Feng Gao",
+     "source_id": "https://dblp.org/pid/10/2674-9",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:50.242966+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://cs-people.bu.edu/grbrown/",
+   "subjects": [
+    {
+     "name": "Gavin Brown",
+     "source_id": "https://dblp.org/pid/93/2057-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:50.431716+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T10:15:50",
+   "raw_bytes": 196
+  },
+  {
+   "url": "https://tdrinker.github.io/",
+   "subjects": [
+    {
+     "name": "Ge Gao",
+     "source_id": "https://dblp.org/pid/16/7040-6",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:50.981475+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "428fcb50b3ac5b10f14d53c79c04dfb810bf0c48e058b2d1fa610e4cb5510efd",
+   "observed": "2026-12-13T10:15:52",
+   "raw_bytes": 19827
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37087234281",
+   "subjects": [
+    {
+     "name": "Hanxiao Wang",
+     "source_id": "https://dblp.org/pid/157/3591-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:52.129567+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.amazon.science/author/hao-chen",
+   "subjects": [
+    {
+     "name": "Hao Chen",
+     "source_id": "https://dblp.org/pid/175/3324-24",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:52.317209+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "55967035e38d39de25e721c469e0efd2fd369bedbb9ce736e0fada48a5c0f4ed",
+   "observed": "2026-12-13T10:15:53",
+   "raw_bytes": 157
+  },
+  {
+   "url": "https://cs-people.bu.edu/haoyu/",
+   "subjects": [
+    {
+     "name": "Hao Yu",
+     "source_id": "https://dblp.org/pid/64/4832-14",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:53.660503+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T10:15:53",
+   "raw_bytes": 196
+  },
+  {
+   "url": "http://physics.bu.edu/people/show/hes",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:54.094820+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://polymer.bu.edu/hes/",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:15:54.451099+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:stanley.h-eugene",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:55.567672+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/166275",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:55.746216+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=155443",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:55.930725+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n50027918",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:56.110925+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "c78329ba72efee9c681cf7cb0fb89fcb0b365bd66d8c36b4a127b721b5c0675e",
+   "observed": "2026-12-13T10:16:56",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/124434851",
+   "subjects": [
+    {
+     "name": "Harry Eugene Stanley",
+     "source_id": "https://dblp.org/pid/24/5927",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:56.564459+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "c76542d1f5ac3e37351f61bb1caeadce6c998c11e43d05779f6f8c7b06e415e0",
+   "observed": "2026-12-13T10:16:57",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://cs-people.bu.edu/hxu/",
+   "subjects": [
+    {
+     "name": "Huijuan Xu",
+     "source_id": "https://dblp.org/pid/129/9444",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:57.489065+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T10:16:57",
+   "raw_bytes": 196
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086315259",
+   "subjects": [
+    {
+     "name": "Huijuan Xu",
+     "source_id": "https://dblp.org/pid/129/9444",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:57.910155+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.researcherid.com/rid/B-5768-2013",
+   "subjects": [
+    {
+     "name": "Iraj Sadegh Amiri",
+     "source_id": "https://dblp.org/pid/35/10430",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:58.090273+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.jjcummings.com/",
+   "subjects": [
+    {
+     "name": "James Cummings",
+     "source_id": "https://dblp.org/pid/34/9068",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:16:58.261142+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://cs-people.bu.edu/jmzhang/",
+   "subjects": [
+    {
+     "name": "Jianming Zhang",
+     "source_id": "https://dblp.org/pid/12/3933-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:18:58.572145+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "397821d6121107cf948b46682b529ebcc6437a58afbf1c54acea954d73edb300",
+   "observed": "2026-12-13T10:18:58",
+   "raw_bytes": 147
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37089263075",
+   "subjects": [
+    {
+     "name": "Jiaxin Zhang",
+     "source_id": "https://dblp.org/pid/287/9552",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:18:58.987724+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://people.bu.edu/johnb/",
+   "subjects": [
+    {
+     "name": "John Baillieul",
+     "source_id": "https://dblp.org/pid/36/2915",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:18:59.171488+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "5e989468f83a14b7df1405b99644757b5af4fbfdce94106741756dcddf8929f4",
+   "observed": "2026-12-13T10:18:59",
+   "raw_bytes": 137
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/29415",
+   "subjects": [
+    {
+     "name": "John Baillieul",
+     "source_id": "https://dblp.org/pid/36/2915",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:18:59.644932+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=129966",
+   "subjects": [
+    {
+     "name": "John Baillieul",
+     "source_id": "https://dblp.org/pid/36/2915",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:18:59.827897+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n85045563",
+   "subjects": [
+    {
+     "name": "John Baillieul",
+     "source_id": "https://dblp.org/pid/36/2915",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:00.016817+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "f854390bf697ab17919923554e7a8aef67430885b1eae5ed0bb77acb56bfda78",
+   "observed": "2026-12-13T10:19:00",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1080921958",
+   "subjects": [
+    {
+     "name": "John Baillieul",
+     "source_id": "https://dblp.org/pid/36/2915",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:01.559967+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "3a082af670cfec863e6596842d079d57ec6f93bba6afef91e9420754a34f67e7",
+   "observed": "2026-12-13T10:19:02",
+   "raw_bytes": 140
+  },
+  {
+   "url": "https://www.amazon.science/author/jon-wu",
+   "subjects": [
+    {
+     "name": "Jon Wu",
+     "source_id": "https://dblp.org/pid/123/5692-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:02.488218+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "2c769b76352394cc2928cb6c15e8963d37b9ea033876a56d6a3ee6631cf5403a",
+   "observed": "2026-12-13T10:19:02",
+   "raw_bytes": 288571
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37077726100",
+   "subjects": [
+    {
+     "name": "Jon Wu",
+     "source_id": "https://dblp.org/pid/123/5692-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:03.030210+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://who.paris.inria.fr/Julia.Lawall/",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:03.222913+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "bd875aafda5ea8503116610d31ff1e97d1e8b57238b6e89f430aa032955ac4bb",
+   "observed": "2026-12-13T10:19:06",
+   "raw_bytes": 71229
+  },
+  {
+   "url": "http://pagesperso-systeme.lip6.fr/Julia.Lawall/",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:19:06.164197+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:lawall.julia-l",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:06.647943+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/631315",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:06.836205+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=84307",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:07.030736+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37298438500",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:07.221914+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no95035897",
+   "subjects": [
+    {
+     "name": "Julia Lawall",
+     "source_id": "https://dblp.org/pid/l/JuliaLLawall",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:07.416791+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "bf55bd740824512544598e5828de71892c27253331e1eeac5fa21be3ef0b8ab0",
+   "observed": "2026-12-13T10:20:07",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://www.wpi.edu/people/faculty/kleahy",
+   "subjects": [
+    {
+     "name": "Kevin Leahy",
+     "source_id": "https://dblp.org/pid/156/8189",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:07.916395+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "7f9fb423d077a8c4069c6097a072976eeb632e62217d53f238862107b2124657",
+   "observed": "2026-12-13T10:20:08",
+   "raw_bytes": 200156
+  },
+  {
+   "url": "https://kjleahy.net/",
+   "subjects": [
+    {
+     "name": "Kevin Leahy",
+     "source_id": "https://dblp.org/pid/156/8189",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:20:09.096765+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://kunhe.github.io/",
+   "subjects": [
+    {
+     "name": "Kun He",
+     "source_id": "https://dblp.org/pid/59/1028-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:10.049160+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "c3b4aa186a4dcb486cd504cd042238827d2032756ffb47dfb7e160ec776d486f",
+   "observed": "2026-12-13T10:21:10",
+   "raw_bytes": 40773
+  },
+  {
+   "url": "http://sites.bu.edu/tianlab/people/lei-tian/",
+   "subjects": [
+    {
+     "name": "Lei Tian",
+     "source_id": "https://dblp.org/pid/04/2026-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:10.946987+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "35647ea97ab6b99b059c7076a0310f7063eb41202a5df62cb36665d2d9092ff7",
+   "observed": "2026-12-13T10:21:11",
+   "raw_bytes": 171
+  },
+  {
+   "url": "https://www.researcherid.com/rid/A-6463-2015",
+   "subjects": [
+    {
+     "name": "Lei Tian",
+     "source_id": "https://dblp.org/pid/04/2026-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:11.365522+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://publons.com/researcher/1200779",
+   "subjects": [
+    {
+     "name": "Lei Tian",
+     "source_id": "https://dblp.org/pid/04/2026-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:12.210501+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "49dd3d4b5c53ca4e6ccb918b9dc3c2afcfa40a26e245bffeb50bcaf42e3d899e",
+   "observed": "2026-12-13T10:21:12",
+   "raw_bytes": 165
+  },
+  {
+   "url": "https://lisun-ai.github.io/",
+   "subjects": [
+    {
+     "name": "Li Sun",
+     "source_id": "https://dblp.org/pid/57/2405-10",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:12.927859+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "db10471314d39c81fe371a3db4ffc5316b1dac3157f57b81bf6f3d4c2ca1f074",
+   "observed": "2026-12-13T10:21:13",
+   "raw_bytes": 28252
+  },
+  {
+   "url": "https://github.com/lisun-ai",
+   "subjects": [
+    {
+     "name": "Li Sun",
+     "source_id": "https://dblp.org/pid/57/2405-10",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:13.814874+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "545a1e6f6d2a8015c535c70e7bda188e4c5239f7b6988e84199a991023ff266c",
+   "observed": "2026-12-13T10:21:14",
+   "raw_bytes": 164732
+  },
+  {
+   "url": "http://lglinskih.com/",
+   "subjects": [
+    {
+     "name": "Ludmila Glinskih",
+     "source_id": "https://dblp.org/pid/209/9060",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:14.486487+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "a4116f4fad68b181708c6098383a55389f2fc872dbab118758b4cf8a01cdb73b",
+   "observed": "2026-12-13T10:21:15",
+   "raw_bytes": 125
+  },
+  {
+   "url": "https://sites.bu.edu/tcn/marc-howard/",
+   "subjects": [
+    {
+     "name": "Marc W. Howard",
+     "source_id": "https://dblp.org/pid/57/3087",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:15.404772+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "36e952ff988b1bd0df195955949a3584beffec60fb7818bea1d000c9594494a7",
+   "observed": "2026-12-13T10:21:16",
+   "raw_bytes": 94510
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/710320",
+   "subjects": [
+    {
+     "name": "Marc W. Howard",
+     "source_id": "https://dblp.org/pid/57/3087",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:16.145430+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mark.bu.edu/",
+   "subjects": [
+    {
+     "name": "Mark G. Karpovsky",
+     "source_id": "https://dblp.org/pid/62/1443",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:16.347848+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "8a1a366ecbed5fdce6e25a754f490e203f3be9f6687567abb822f0f03d7920a2",
+   "observed": "2026-12-13T10:21:17",
+   "raw_bytes": 121
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/mark-karpovsky/",
+   "subjects": [
+    {
+     "name": "Mark G. Karpovsky",
+     "source_id": "https://dblp.org/pid/62/1443",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:17.385447+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "9e7e8273539dd005591ba76f4b8a0c9ed7afe69883458ea4e2508fd45b80ba2f",
+   "observed": "2026-12-13T10:21:18",
+   "raw_bytes": 110404
+  },
+  {
+   "url": "https://math.bu.edu/people/mkon/",
+   "subjects": [
+    {
+     "name": "Mark Kon",
+     "source_id": "https://dblp.org/pid/92/4516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:21:18.407635+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n85204846",
+   "subjects": [
+    {
+     "name": "Mark Kon",
+     "source_id": "https://dblp.org/pid/92/4516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:18.840716+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "1241e3ed6e4aed5d59d40330db2fb813da3c71553d73670e7a1079d2d1f68711",
+   "observed": "2026-12-13T10:22:19",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:kon.mark-a",
+   "subjects": [
+    {
+     "name": "Mark Kon",
+     "source_id": "https://dblp.org/pid/92/4516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:19.491767+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://people.bu.edu/herbordt/",
+   "subjects": [
+    {
+     "name": "Martin C. Herbordt",
+     "source_id": "https://dblp.org/pid/87/324",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:19.673010+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "5ef4689deb5856907cd40a3a76ff997efa143d6f0554530b5ccf1f618a100844",
+   "observed": "2026-12-13T10:22:20",
+   "raw_bytes": 34124
+  },
+  {
+   "url": "https://www.bu.edu/eng/profile/martin-herbordt/",
+   "subjects": [
+    {
+     "name": "Martin C. Herbordt",
+     "source_id": "https://dblp.org/pid/87/324",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:20.225834+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a44801cdd7d042acf5c2abc8a4f6611fd2c4aac3734a783c7c86339e6252f31a",
+   "observed": "2026-12-13T10:22:20",
+   "raw_bytes": 111064
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37265497700",
+   "subjects": [
+    {
+     "name": "Martin C. Herbordt",
+     "source_id": "https://dblp.org/pid/87/324",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:21.065881+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.bu.edu/pcms/caramanis/",
+   "subjects": [
+    {
+     "name": "Michael C. Caramanis",
+     "source_id": "https://dblp.org/pid/56/5239",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:21.232067+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "424d5a69f741d1cc6bc277cefb63ecc8a4ce132fab211d80341cc3610e0c31a2",
+   "observed": "2026-12-13T10:22:36",
+   "raw_bytes": 149
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37284699100",
+   "subjects": [
+    {
+     "name": "Michael C. Caramanis",
+     "source_id": "https://dblp.org/pid/56/5239",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:36.771892+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://angel.co/michaelhirsch",
+   "subjects": [
+    {
+     "name": "Michael Hirsch",
+     "source_id": "https://dblp.org/pid/41/4748-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:36.950344+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://github.com/scivision",
+   "subjects": [
+    {
+     "name": "Michael Hirsch",
+     "source_id": "https://dblp.org/pid/41/4748-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:37.488456+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "4f8d5e7a93349d8418520131eabbc063188ed50af437410313bacd77524d2f1b",
+   "observed": "2026-12-13T10:22:38",
+   "raw_bytes": 207888
+  },
+  {
+   "url": "http://blogs.bu.edu/gharib/",
+   "subjects": [
+    {
+     "name": "Mohamed A. Elgharib",
+     "source_id": "https://dblp.org/pid/133/7276",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:38.179782+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "86278dc68bdfe5be4fa63802609c3b5e4b8d6f5c5cbde905b623016cd2d36184",
+   "observed": "2026-12-13T10:22:38",
+   "raw_bytes": 137
+  },
+  {
+   "url": "http://myweb.sabanciuniv.edu/ghani/",
+   "subjects": [
+    {
+     "name": "Muhammad Usman Ghani",
+     "source_id": "https://dblp.org/pid/150/2503-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:38.930759+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d1af1f6440832784f7791ad29a96065e0ac4cb9f34fe2554706e7022b0627def",
+   "observed": "2026-12-13T10:22:41",
+   "raw_bytes": 27365
+  },
+  {
+   "url": "https://www.researcherid.com/rid/I-7434-2019",
+   "subjects": [
+    {
+     "name": "Muhammad Usman Ghani",
+     "source_id": "https://dblp.org/pid/150/2503-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:41.115579+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.researcherid.com/rid/F-8067-2014",
+   "subjects": [
+    {
+     "name": "Muhammad Usman Ghani",
+     "source_id": "https://dblp.org/pid/150/2503-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:41.290557+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://publons.com/researcher/1370340",
+   "subjects": [
+    {
+     "name": "Muhammad Usman Ghani",
+     "source_id": "https://dblp.org/pid/150/2503-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:41.468295+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "169e28631c57020ca85a13bea81996afc399cc366c8a6d5daf000de0cca431bf",
+   "observed": "2026-12-13T10:22:42",
+   "raw_bytes": 165
+  },
+  {
+   "url": "https://publons.com/researcher/2528708",
+   "subjects": [
+    {
+     "name": "Muhammad Usman Ghani",
+     "source_id": "https://dblp.org/pid/150/2503-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:42.146988+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "09cc0bcc9b242a0db828d3b3002b9b0ee8320c7521bc56ee6414ad99c9fb48ee",
+   "observed": "2026-12-13T10:22:44",
+   "raw_bytes": 165
+  },
+  {
+   "url": "http://math.bu.edu/people/nk/",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:22:44.500163+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.bu.edu/bme/people/joint/kopell/",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:44.903415+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "e8ef40913682d4540e5ed764fbbb5d4550f02b4ff6fddb122f20886fc254b833",
+   "observed": "2026-12-13T10:23:45",
+   "raw_bytes": 167
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:kopell.nancy-j",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:45.320147+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/104775",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:45.502887+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=32567",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:45.699354+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://isni.org/isni/000000002957632X",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:45.889991+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://viaf.org/viaf/65581435",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:46.900545+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "d5a169497e2df03cece1f763fa0be48a754b3ca061569e3b2244fe59e51156b6",
+   "observed": "2026-12-13T10:23:47",
+   "raw_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n88607248",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:47.657239+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "f35b0179436c791d5cdd1be420a7ef2e27e9cec9c5a0a2ae7f335e15396ce4c6",
+   "observed": "2026-12-13T10:23:48",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1245067206",
+   "subjects": [
+    {
+     "name": "Nancy Kopell",
+     "source_id": "https://dblp.org/pid/54/4919",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:48.147080+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "5700217942a3712fa86a7e7b76ed9bde955af09e27a168cfc77c0ddbb4abb799",
+   "observed": "2026-12-13T10:23:48",
+   "raw_bytes": 140
+  },
+  {
+   "url": "https://cs-people.bu.edu/nnli/",
+   "subjects": [
+    {
+     "name": "Nannan Li",
+     "source_id": "https://dblp.org/pid/121/0837-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:49.088249+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T10:23:49",
+   "raw_bytes": 196
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Nannan_Li5",
+   "subjects": [
+    {
+     "name": "Nannan Li",
+     "source_id": "https://dblp.org/pid/121/0837-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:49.557820+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "7945a380d1360cbc1b57cf6368ac30c1e921e1b277a1566a9315d92d4a3101a9",
+   "observed": "2026-12-13T10:23:50",
+   "raw_bytes": 176
+  },
+  {
+   "url": "https://github.com/NannanLi999",
+   "subjects": [
+    {
+     "name": "Nannan Li",
+     "source_id": "https://dblp.org/pid/121/0837-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:50.255757+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "7370c613cc74654653bf8a2170fe89afc1d050586da7b98b3e6217dfbf6cce9e",
+   "observed": "2026-12-13T10:23:50",
+   "raw_bytes": 157379
+  },
+  {
+   "url": "https://sites.google.com/view/nithin-varma/",
+   "subjects": [
+    {
+     "name": "Nithin Varma",
+     "source_id": "https://dblp.org/pid/41/11199",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:50.974434+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "6bfc42b3ea44054dec26097edd2202a9be911b28614a30d38591f7cf50e41054",
+   "observed": "2026-12-13T10:23:51",
+   "raw_bytes": 155523
+  },
+  {
+   "url": "https://www.cmi.ac.in/~nithinvarma/",
+   "subjects": [
+    {
+     "name": "Nithin Varma",
+     "source_id": "https://dblp.org/pid/41/11199",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:51.729795+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "1fd38747ba4307b8f91c361c6b0c9a1c6b4f34bca3097f157ec185364820c232",
+   "observed": "2026-12-13T10:23:58",
+   "raw_bytes": 316
+  },
+  {
+   "url": "http://www.omthakkar.com/",
+   "subjects": [
+    {
+     "name": "Om Thakkar",
+     "source_id": "https://dblp.org/pid/166/1707",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:58.489358+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "7a680904653b5aad3b90ac8f081c389301c58051bdb2f98ce01aed299e8ee275",
+   "observed": "2026-12-13T10:23:59",
+   "raw_bytes": 94206
+  },
+  {
+   "url": "https://thepalakjain.com/",
+   "subjects": [
+    {
+     "name": "Palak Jain",
+     "source_id": "https://dblp.org/pid/221/3845-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:23:59.386383+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "0404764da893c9044583dab9b812ea8b1ebda846a573589004fc360dd9f2b737",
+   "observed": "2026-12-13T10:24:00",
+   "raw_bytes": 133551
+  },
+  {
+   "url": "https://www.bu.edu/ise/profile/panagiotis-andrianesis/",
+   "subjects": [
+    {
+     "name": "Panagiotis Andrianesis",
+     "source_id": "https://dblp.org/pid/178/2463",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:00.231728+00:00",
+   "result": 302,
+   "status": 302,
+   "sha256": "b9950e102a8c9accffc056f912cd0d32c93ff6706f2eada044e8009a55441eaa",
+   "observed": "2026-12-13T10:24:00",
+   "raw_bytes": 159
+  },
+  {
+   "url": "http://people.bu.edu/sebas/",
+   "subjects": [
+    {
+     "name": "Paola Sebastiani",
+     "source_id": "https://dblp.org/pid/s/PaolaSebastiani",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:00.694024+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "64ee71eeddada3e3729ff977cf17c4fdc9317804493e59b0a5b2837fa0ed06d3",
+   "observed": "2026-12-13T10:24:01",
+   "raw_bytes": 137
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086235289",
+   "subjects": [
+    {
+     "name": "Ping Hu",
+     "source_id": "https://dblp.org/pid/53/5490-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:01.096838+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.howchenn.com/",
+   "subjects": [
+    {
+     "name": "Po-Hao Chen",
+     "source_id": "https://dblp.org/pid/77/7648-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:01.284898+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a1c9389de073ad57c46be95e589bc06096dc5b27517d8238c3f29ee2507c619a",
+   "observed": "2026-12-13T10:24:02",
+   "raw_bytes": 7474
+  },
+  {
+   "url": "https://urban.yale.edu/people/qingling-zhang",
+   "subjects": [
+    {
+     "name": "Qingling Zhang",
+     "source_id": "https://dblp.org/pid/16/1451-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:02.212815+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "8c2f9dc360c90dc52429518a6b57b519c419db6ac41931ba485dab6bd351709d",
+   "observed": "2026-12-13T10:24:02",
+   "raw_bytes": 25462
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37089847747",
+   "subjects": [
+    {
+     "name": "Qingling Zhang",
+     "source_id": "https://dblp.org/pid/16/1451-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:03.716409+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37088449878",
+   "subjects": [
+    {
+     "name": "Qitong Wang",
+     "source_id": "https://dblp.org/pid/219/2237-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    },
+    {
+     "name": "Qitong Wang",
+     "source_id": "https://dblp.org/pid/219/2237-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:03.892286+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37090067589",
+   "subjects": [
+    {
+     "name": "Qitong Wang",
+     "source_id": "https://dblp.org/pid/219/2237-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:04.075860+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://cset.mnsu.edu/departments/integrated-engineering/faculty-and-staff/rebecca-bates/",
+   "subjects": [
+    {
+     "name": "Rebecca Bates",
+     "source_id": "https://dblp.org/pid/73/3913",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:04.263269+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "b8683ad93f6741be607bc11d9fc64734fca969f052b019a414b5632e29c2f455",
+   "observed": "2026-12-13T10:24:05",
+   "raw_bytes": 41933
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/38000771400",
+   "subjects": [
+    {
+     "name": "Rebecca Bates",
+     "source_id": "https://dblp.org/pid/73/3913",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:05.660949+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.cs.bu.edu/~steng/",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:05.846711+00:00",
+   "result": 302,
+   "status": 302,
+   "sha256": "bc38ef0feda7bb3e46f9704434349de104feb91ab1589b70a1a5bc2614d92357",
+   "observed": "2026-12-13T10:24:06",
+   "raw_bytes": 139
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:teng.shang-hua.1",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:06.429729+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/277028",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:06.616507+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=50349",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:06.803268+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://viaf.org/viaf/35662927",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:06.991567+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "f39c5a8491890680fadbaecd5e7b0b6fd5a430c9e811d1cba5ba3c58437636f8",
+   "observed": "2026-12-13T10:24:07",
+   "raw_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/nb99189521",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:07.470773+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "c21dd2e5d047012a609b9a1114082cb8c94d258d82309f834aedac3ac66f763a",
+   "observed": "2026-12-13T10:24:07",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://d-nb.info/gnd/134054806",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:07.926587+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "ab4373f16ff5e89db653ed1b4b6cbd9d30901e58e7739aa5e6196f661707f6fa",
+   "observed": "2026-12-13T10:24:08",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:teng.shanghua",
+   "subjects": [
+    {
+     "name": "Shang-Hua Teng",
+     "source_id": "https://dblp.org/pid/t/ShangHuaTeng",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:08.851729+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://sites.bu.edu/mrl/lab-members/",
+   "subjects": [
+    {
+     "name": "Sheila Russo",
+     "source_id": "https://dblp.org/pid/161/2145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:09.042760+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "259f20333ff05e5f49615076fcf069e23d5cdf2f0086b533ddaa93d5143a0813",
+   "observed": "2026-12-13T10:24:09",
+   "raw_bytes": 155
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086512230",
+   "subjects": [
+    {
+     "name": "Shuai Wang",
+     "source_id": "https://dblp.org/pid/42/1503-29",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:09.451928+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://sinhasoham.com/",
+   "subjects": [
+    {
+     "name": "Soham Sinha",
+     "source_id": "https://dblp.org/pid/183/8356-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:10.273615+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "36a4e527e433fd098868f78d2744d2201f2a934d44ba48af3dc63e46299a9c41",
+   "observed": "2026-12-13T10:24:11",
+   "raw_bytes": 9709
+  },
+  {
+   "url": "http://cns.bu.edu/~steve/",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:24:11.530503+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:grossberg.stephen",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:11.977316+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/77425",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:12.181636+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=17987",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:12.379723+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://isni.org/isni/0000000374094452",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:12.572931+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n81034272",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:12.772179+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "90f35ae90e1c6b78ba3b9a31494cb90aef854b3c24d7c9bde285419ae7fb75a5",
+   "observed": "2026-12-13T10:27:13",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/133749894",
+   "subjects": [
+    {
+     "name": "Stephen Grossberg",
+     "source_id": "https://dblp.org/pid/29/435",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:13.277910+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "6095938f353a8225dda11ee9bbc1e71569fad68c16e06e2125e89ee335a538d0",
+   "observed": "2026-12-13T10:27:14",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://subhadeep.net/",
+   "subjects": [
+    {
+     "name": "Subhadeep Sarkar",
+     "source_id": "https://dblp.org/pid/158/4862",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:14.222771+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "efcf3f422600f0e488a022ac590c58cce885e0ae6385928743acdcd8649f4920",
+   "observed": "2026-12-13T10:27:15",
+   "raw_bytes": 137764
+  },
+  {
+   "url": "https://bioinformatics.cs.vt.edu/~murali/",
+   "subjects": [
+    {
+     "name": "T. M. Murali",
+     "source_id": "https://dblp.org/pid/76/2280",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:15.417279+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "1f5cb84ee9bb46a08521f3331e70382270801a8a55e3e95b1b727fb2d8a39daf",
+   "observed": "2026-12-13T10:27:16",
+   "raw_bytes": 12630
+  },
+  {
+   "url": "https://cte.cs.vt.edu/people/faculty/t.-m.-murali",
+   "subjects": [
+    {
+     "name": "T. M. Murali",
+     "source_id": "https://dblp.org/pid/76/2280",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:16.356955+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "fffb800a0c8561385905532f4989df593fe564cfb06178c825b2ab6824b0eaac",
+   "observed": "2026-12-13T10:27:17",
+   "raw_bytes": 7565
+  },
+  {
+   "url": "http://robotics.stanford.edu/~murali/",
+   "subjects": [
+    {
+     "name": "T. M. Murali",
+     "source_id": "https://dblp.org/pid/76/2280",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:17.172288+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "fbbbc492148c8fca3a295597d6c32453e3492705ccf6a6a3b693e66407c112f2",
+   "observed": "2026-12-13T10:27:18",
+   "raw_bytes": 157
+  },
+  {
+   "url": "https://github.com/tmmurali",
+   "subjects": [
+    {
+     "name": "T. M. Murali",
+     "source_id": "https://dblp.org/pid/76/2280",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:18.257838+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "f45d6667a272c6aaf02ca22f7be47dc37945474d6662cfd7c828d5a5d096380f",
+   "observed": "2026-12-13T10:27:18",
+   "raw_bytes": 149450
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=79858",
+   "subjects": [
+    {
+     "name": "T. M. Murali",
+     "source_id": "https://dblp.org/pid/76/2280",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:18.964128+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://themisharis.com/",
+   "subjects": [
+    {
+     "name": "Themistoklis Haris",
+     "source_id": "https://dblp.org/pid/282/6452",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:19.166198+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "3f8df91d4be38b3212df6193e7f4faa528497204d0412e97a1287fea0e8ecc08",
+   "observed": "2026-12-13T10:27:20",
+   "raw_bytes": 15123
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Themistoklis_Haris1",
+   "subjects": [
+    {
+     "name": "Themistoklis Haris",
+     "source_id": "https://dblp.org/pid/282/6452",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:21.212260+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "bdc772dc640f6561a38d91042b60bed2ba5ddad2c4516817fa52f5fb3e62c07c",
+   "observed": "2026-12-13T10:27:21",
+   "raw_bytes": 194
+  },
+  {
+   "url": "http://iss.bu.edu/tdcl/",
+   "subjects": [
+    {
+     "name": "Thomas D. C. Little",
+     "source_id": "https://dblp.org/pid/l/TDCLittle",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:21.742747+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://d-nb.info/gnd/11238675X",
+   "subjects": [
+    {
+     "name": "Thomas D. C. Little",
+     "source_id": "https://dblp.org/pid/l/TDCLittle",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:21.941065+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "10eaea46f8b025ecb8bedbc585280b5c0200c1a60e00a6268baa3356d4916f8a",
+   "observed": "2026-12-13T10:27:22",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37333851900",
+   "subjects": [
+    {
+     "name": "Thomas D. C. Little",
+     "source_id": "https://dblp.org/pid/l/TDCLittle",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:22.889724+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.bu.edu/cs/profiles/timothy-jackman/",
+   "subjects": [
+    {
+     "name": "Tim Jackman",
+     "source_id": "https://dblp.org/pid/265/6253",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:23.095391+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "bf4caae54cbbea5f700a6aade059a51cd5687ffe42df86fadc3fd4ae68815991",
+   "observed": "2026-12-13T10:27:23",
+   "raw_bytes": 104563
+  },
+  {
+   "url": "http://iss.bu.edu/wckarl/",
+   "subjects": [
+    {
+     "name": "W. Clem Karl",
+     "source_id": "https://dblp.org/pid/73/1905",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:23.842118+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086963559",
+   "subjects": [
+    {
+     "name": "Wei Xiao",
+     "source_id": "https://dblp.org/pid/20/4794-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:24.046062+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://weifan-chen-bu.netlify.app/",
+   "subjects": [
+    {
+     "name": "Weifan Chen",
+     "source_id": "https://dblp.org/pid/99/6591-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:24.243535+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a7141ae992f032c937552a897de75a2f4cf2841a8c84b8a7006a1d6f200eff2e",
+   "observed": "2026-12-13T10:27:25",
+   "raw_bytes": 25450
+  },
+  {
+   "url": "https://github.com/wchen258",
+   "subjects": [
+    {
+     "name": "Weifan Chen",
+     "source_id": "https://dblp.org/pid/99/6591-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:25.523970+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a5d048f8b830ef62b7cedf3218396b048e908d0ee73d28158c2a5562fce6d823",
+   "observed": "2026-12-13T10:27:26",
+   "raw_bytes": 155691
+  },
+  {
+   "url": "https://shen-lab.github.io/",
+   "subjects": [
+    {
+     "name": "Yang Shen",
+     "source_id": "https://dblp.org/pid/95/5308-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:26.238162+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "346cd47e87ada8a9dc213d0e52796c3ce55ec93a1c81008e2fdf049eed50e61c",
+   "observed": "2026-12-13T10:27:27",
+   "raw_bytes": 50699
+  },
+  {
+   "url": "https://openreview.net/profile?id=~Yang_Shen4",
+   "subjects": [
+    {
+     "name": "Yang Shen",
+     "source_id": "https://dblp.org/pid/95/5308-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:27.442046+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "db110c0a9bd6062c6a0c87d09feb98125b960185a9f111673ebc77c92f2205d2",
+   "observed": "2026-12-13T10:27:27",
+   "raw_bytes": 176
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37089373421",
+   "subjects": [
+    {
+     "name": "Yang Shen",
+     "source_id": "https://dblp.org/pid/95/5308-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:27.987269+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://xuyanwu.github.io/",
+   "subjects": [
+    {
+     "name": "Yanwu Xu",
+     "source_id": "https://dblp.org/pid/59/9180-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:28.200493+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "3896697f103659b1792e1dd7bfc5618dd7fba5b71e88537deb7e343f8dda2307",
+   "observed": "2026-12-13T10:27:29",
+   "raw_bytes": 33998
+  },
+  {
+   "url": "https://www.merl.com/people/yewang",
+   "subjects": [
+    {
+     "name": "Ye Wang",
+     "source_id": "https://dblp.org/pid/44/6292-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:29.419479+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "2226db0bcd66f7d9d2202f8c03d9e26078e9e16cbdfa3759a5deb7d29853d607",
+   "observed": "2026-12-13T10:27:30",
+   "raw_bytes": 76188
+  },
+  {
+   "url": "https://users.cs.duke.edu/~yh218/",
+   "subjects": [
+    {
+     "name": "Yihao Hu",
+     "source_id": "https://dblp.org/pid/234/7986-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:30.519204+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "0a3785789ac8e2494ef36552f473c4868394ae21aa9268d122cf56bb265a9b68",
+   "observed": "2026-12-13T10:27:31",
+   "raw_bytes": 26177
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086436558",
+   "subjects": [
+    {
+     "name": "Yijia Zhang",
+     "source_id": "https://dblp.org/pid/65/2747-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:32.255077+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://bioinfo.lab.mcgill.ca/yuxia.html",
+   "subjects": [
+    {
+     "name": "Yu Xia",
+     "source_id": "https://dblp.org/pid/x/YuXia2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:32.465012+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "facd758ed00a8c29ce4cae7c83f8739edf894bdde81d30682d3eacf7a76bee3b",
+   "observed": "2026-12-13T10:27:33",
+   "raw_bytes": 161
+  },
+  {
+   "url": "http://www.csb.yale.edu/people/gerstein/yuxia/",
+   "subjects": [
+    {
+     "name": "Yu Xia",
+     "source_id": "https://dblp.org/pid/x/YuXia2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:27:33.320360+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2020048412",
+   "subjects": [
+    {
+     "name": "Yu Xia",
+     "source_id": "https://dblp.org/pid/x/YuXia2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:33.808103+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "98fe300f065c43adb7d2d4b94a521de48ddea1dcf90479f792b5880885254462",
+   "observed": "2026-12-13T10:30:34",
+   "raw_bytes": 185
+  },
+  {
+   "url": "https://yuezhang98.weebly.com/",
+   "subjects": [
+    {
+     "name": "Yue Zhang",
+     "source_id": "https://dblp.org/pid/47/722-19",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:34.265183+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "074fb8925ac98b0920895253ccf456852685cbacb164c3d886384e75c09bb5bd",
+   "observed": "2026-12-13T10:30:35",
+   "raw_bytes": 24948
+  },
+  {
+   "url": "http://blogs.bu.edu/joycez/",
+   "subjects": [
+    {
+     "name": "Yue Zhang",
+     "source_id": "https://dblp.org/pid/47/722-19",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:35.598422+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "722f83fba15274e87c59f6403261baec123f5f6d1557437f3468dc9340c9d99d",
+   "observed": "2026-12-13T10:30:35",
+   "raw_bytes": 137
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37635826500",
+   "subjects": [
+    {
+     "name": "Yujie Wang",
+     "source_id": "https://dblp.org/pid/00/8454-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:36.025147+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ja4822.github.io/zijianguo.github.io/",
+   "subjects": [
+    {
+     "name": "Zijian Guo",
+     "source_id": "https://dblp.org/pid/11/4679-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:36.218183+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "69ea25ebca1845350e2f82819ed73b0b40545d3e5097478786519f415c81fe73",
+   "observed": "2026-12-13T10:30:37",
+   "raw_bytes": 31661
+  },
+  {
+   "url": "https://github.com/Ja4822",
+   "subjects": [
+    {
+     "name": "Zijian Guo",
+     "source_id": "https://dblp.org/pid/11/4679-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:37.346487+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "61f18607de913ff87f9e55803bd769da9be150f17c4b51997696f27f227be080",
+   "observed": "2026-12-13T10:30:37",
+   "raw_bytes": 165209
+  },
+  {
+   "url": "http://web.stanford.edu/~zjwang/",
+   "subjects": [
+    {
+     "name": "Zijian Wang",
+     "source_id": "https://dblp.org/pid/03/4540-3",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:38.038158+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "6604068790584891708a80f892cf14328b33c60cf15ac9ae5a816f44cf3e3f92",
+   "observed": "2026-12-13T10:30:39",
+   "raw_bytes": 31997
+  },
+  {
+   "url": "https://junewunder.com/",
+   "subjects": [
+    {
+     "name": "june wunder",
+     "source_id": "https://dblp.org/pid/313/2463",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:30:39.178536+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "96dba9f269d7e4d76790eb0cec9170a2103ebce642b93d3033b48dd9123fcd4d",
+   "observed": "2026-12-13T10:30:40",
+   "raw_bytes": 37570
+  }
+ ],
+ "navigation_attempts": [
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?department=electrical-computer-engineering&affiliation=primary-affiliated-faculty&layout=list&num=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "239375213f21b6f8ac7037d642b61e6f362beb40d31f4e0f94e3c1b2d1a4a794",
+   "observed": "2026-12-13T10:17:47"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?department=electrical-computer-engineering&affiliation=primary-affiliated-faculty&layout=list&num=1#main",
+   "result": 200,
+   "status": 200,
+   "sha256": "239375213f21b6f8ac7037d642b61e6f362beb40d31f4e0f94e3c1b2d1a4a794",
+   "observed": "2026-12-13T10:18:02"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/",
+   "result": 200,
+   "status": 200,
+   "sha256": "2b3e3df692fcafbbc950ddab60e6f0b632549f0e843edd6043c6014915fdd21e",
+   "observed": "2026-12-12T01:09:36"
+  },
+  {
+   "url": "https://sites.bu.edu/tcn/files/2026/01/MarcHowardCV.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "8d1842171b874488bc97879ebe7b1dbe8240fb6cca7be76623cc88352f8c4c7e",
+   "observed": "2026-12-13T10:29:20"
+  },
+  {
+   "url": "https://people.bu.edu/blubin/students.html",
+   "result": 200,
+   "status": 200,
+   "sha256": "e69ed5f692ce37006c3f81acb55d2089c798451bcc3c285d88d25770c27a3edd",
+   "observed": "2026-12-13T10:29:20"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "eead0acbd420c7ae2d2c0e83e795c0b1a4013bb837661c3f111dd5e74f8c33cb",
+   "observed": "2026-12-13T10:29:20"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "2630146bf4dbcac68e9832358525f25f32bbe5fcd8e1d125ce913f71ed9efaa1",
+   "observed": "2026-12-13T10:29:36"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=38",
+   "result": 200,
+   "status": 200,
+   "sha256": "ec7d9306888c4d5f55221de2848623d0dc539c0e0bb2e53669749db5f79a1040",
+   "observed": "2026-12-13T10:29:51"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "e9c5bae190ac21740c3346fc6c7e53231e259bde64e5c76d305d8fe206ff98ef",
+   "observed": "2026-12-13T10:30:07"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=4",
+   "result": 200,
+   "status": 200,
+   "sha256": "0a979056df25f344f062a91cda188afb3a771e7af9c13827d45cda982970a9ee",
+   "observed": "2026-12-13T10:30:23"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=5",
+   "result": 200,
+   "status": 200,
+   "sha256": "ec5cde4fcded9beab47151f08bea4890479f851a42269d8db1cceb9339274084",
+   "observed": "2026-12-13T10:30:38"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=37",
+   "result": 200,
+   "status": 200,
+   "sha256": "07339f487be75328762f89d6431bee66b3c0785937504f80bf16169418229628",
+   "observed": "2026-12-13T10:30:54"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=36",
+   "result": 200,
+   "status": 200,
+   "sha256": "424069f89787eed453989230c2c7cbc012eaf8b06b6aed2382aca9030c64e326",
+   "observed": "2026-12-13T10:31:10"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=6",
+   "result": 200,
+   "status": 200,
+   "sha256": "1333fdfce96de67fdeab18e28157ec9d9e418454f5219cb03b8b673a626b1079",
+   "observed": "2026-12-13T10:31:25"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=7",
+   "result": 200,
+   "status": 200,
+   "sha256": "ebf13d0ee3c2c60c6e1f4945519f28dfe8efb855e6c18f42b7382d688b539b47",
+   "observed": "2026-12-13T10:31:41"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=35",
+   "result": 200,
+   "status": 200,
+   "sha256": "89a58a809b7ccf0a4f19efc40c28fdc3e2e8ea466a5983eb85e5bea49cdc40c9",
+   "observed": "2026-12-13T10:31:56"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=34",
+   "result": 200,
+   "status": 200,
+   "sha256": "e2c6644ed26bfa1d9991c01b432f2e74b3fb96fc6fb288bd4eb9f0961fb325dc",
+   "observed": "2026-12-13T10:32:11"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=8",
+   "result": 200,
+   "status": 200,
+   "sha256": "534162f2336ae100ad989381aa51426bdb38c964248d8a5f5cc70b3dc47090ac",
+   "observed": "2026-12-13T10:32:27"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=9",
+   "result": 200,
+   "status": 200,
+   "sha256": "b5db7b014efc0246e55746b51eaed23c530b0baad107606990f842a9de747022",
+   "observed": "2026-12-13T10:32:42"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=33",
+   "result": 200,
+   "status": 200,
+   "sha256": "f67e4a7d1b29c237b45c790009a675048ec953eaa796c1e52be39cff4a4c1288",
+   "observed": "2026-12-13T10:32:58"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=32",
+   "result": 200,
+   "status": 200,
+   "sha256": "55a7016cf1882e8ec2993f3c988f73ff7764a90538bb9cd034c3f6c54e253f0a",
+   "observed": "2026-12-13T10:33:13"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=10",
+   "result": 200,
+   "status": 200,
+   "sha256": "093a76d800f5125255b1954d56cb4e80e22c37b6710f192da7596faabc03a90a",
+   "observed": "2026-12-13T10:33:29"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=11",
+   "result": 200,
+   "status": 200,
+   "sha256": "8d86e8880211c9149d9f1b794b6e22f0dbe73cba0726eb13ed614ffe181c1d87",
+   "observed": "2026-12-13T10:33:44"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=31",
+   "result": 200,
+   "status": 200,
+   "sha256": "6608367d0c89a2ddcb62a68af083857086b39443914327360396bd4f63e82512",
+   "observed": "2026-12-13T10:34:00"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+   "result": 200,
+   "status": 200,
+   "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+   "observed": "2026-12-13T10:34:15"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=12",
+   "result": 200,
+   "status": 200,
+   "sha256": "80ddce1a4c8c8ecb31261b62271fc442c98526a99c52ad84b9848c997a7f55b4",
+   "observed": "2026-12-13T10:34:31"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=13",
+   "result": 200,
+   "status": 200,
+   "sha256": "2615383234deedb3011117c494f2e56b14c94579068d24d7a9694c923323d2e2",
+   "observed": "2026-12-13T10:34:46"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=29",
+   "result": 200,
+   "status": 200,
+   "sha256": "7c8ce1253263f81107c9588582985e241a6e4aee97e2834e3360c00875821a22",
+   "observed": "2026-12-13T10:35:02"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=28",
+   "result": 200,
+   "status": 200,
+   "sha256": "6f492a471c514e74b27fb6a8d981e53956be23fc39b8b359e4d4dd5cae9a3cdb",
+   "observed": "2026-12-13T10:35:17"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=14",
+   "result": 200,
+   "status": 200,
+   "sha256": "1e3ef45edcf2b2dc02da3eb3a3607cab23af1685da0b024813c4dc7d0065b98c",
+   "observed": "2026-12-13T10:35:33"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=15",
+   "result": 200,
+   "status": 200,
+   "sha256": "171bbea39d210dbdfbc5c0470b4ae61dd260a263214b5899c079e31a3a747d17",
+   "observed": "2026-12-13T10:35:48"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=27",
+   "result": 200,
+   "status": 200,
+   "sha256": "114c31c6465c9135ceb1cc7e693583cf16f67a0fe7f45fd0e0a8f973c310b049",
+   "observed": "2026-12-13T10:36:03"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=26",
+   "result": 200,
+   "status": 200,
+   "sha256": "705ca31a458a2f9bb90e5b2578af694a15d32a98d7c374f56ac26abb351151db",
+   "observed": "2026-12-13T10:36:19"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=16",
+   "result": 200,
+   "status": 200,
+   "sha256": "a4582acb58fc6c76b5a1ab7f0acdf0668be07989e7d1a45e82c1d8a74eecd715",
+   "observed": "2026-12-13T10:36:34"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=17",
+   "result": 200,
+   "status": 200,
+   "sha256": "009dfc9ad0529fab51bbbeb6749f51c2ab6a10e161b48b7fabe1a76680680da2",
+   "observed": "2026-12-13T10:36:50"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=25",
+   "result": 200,
+   "status": 200,
+   "sha256": "d06d8aa827884bc61cfe07f4f9042a6cac85e139e5318f4c56a30cf0e83a21dd",
+   "observed": "2026-12-13T10:37:05"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=24",
+   "result": 200,
+   "status": 200,
+   "sha256": "fa6a5e4ad380dc553e4dcc0909d1fada0dbebdc13b8db9696a7fe71c63ced8fd",
+   "observed": "2026-12-13T10:37:21"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=18",
+   "result": 200,
+   "status": 200,
+   "sha256": "11229a90eeb068a93ed5539aed80161e74694dc24dbe813e60520f5679d76d9f",
+   "observed": "2026-12-13T10:37:36"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=19",
+   "result": 200,
+   "status": 200,
+   "sha256": "9b19f5d472cca615253ab2b18a573f60305d295481a5ffc62b355e0dc44f1bd0",
+   "observed": "2026-12-13T10:37:52"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=23",
+   "result": 200,
+   "status": 200,
+   "sha256": "950b6a5dc13ab4fcdd728abd29738f076369603920c3d6534a492adbc3caf1ab",
+   "observed": "2026-12-13T10:38:07"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=22",
+   "result": 200,
+   "status": 200,
+   "sha256": "8923f616457068a6b5bf878dbc8adef728ddc0748377ecdebe2a3606b1a53497",
+   "observed": "2026-12-13T10:38:22"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=20",
+   "result": 200,
+   "status": 200,
+   "sha256": "3fe282f2d4f916fcd740262f6c9d49ad406f29275d057f13021354fac4ba85c4",
+   "observed": "2026-12-13T10:38:38"
+  },
+  {
+   "url": "https://www.bu.edu/hic/people-2/directory/?num=21",
+   "result": 200,
+   "status": 200,
+   "sha256": "82a9d4e04cf617bb9bc5742a7ba7385165224e8669455cc244af45f61cf1ab00",
+   "observed": "2026-12-13T10:38:53"
+  },
+  {
+   "url": "https://www.bu.edu/math/profile/nancy-kopell/",
+   "result": 200,
+   "status": 200,
+   "sha256": "dcafcac7bb0fd12bcd59d203c64089cc6fbb73f2e0b7943b8b3ef9c753646a88",
+   "observed": "2026-12-13T10:45:27"
+  },
+  {
+   "url": "https://www.bu.edu/neuro/profile/nancy-kopell/",
+   "result": 200,
+   "status": 200,
+   "sha256": "b89f20cef8c770711c7c7633a7c7ebbadbb186d191ae8ccf81ac38ee34edfee5",
+   "observed": "2026-12-13T10:45:43"
+  },
+  {
+   "url": "https://www.bu.edu/gdp-cn/profile/sang-peter-chin/",
+   "result": 200,
+   "status": 200,
+   "sha256": "1781ec55418b47125c3a39f987eac4fb57bd26fad67a657400501be65a55112b",
+   "observed": "2026-12-13T10:45:58"
+  },
+  {
+   "url": "https://www.bu.edu/csmet/files/2018/05/CS-625-Sum-1-2018.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "272a60896f4650d95320365ffa30d49d95a7268e009fbc0a9a70ed2eecbe42bc",
+   "observed": "2026-12-13T10:46:13"
+  },
+  {
+   "url": "https://www.bu.edu/sph/news/articles/2018/karen-desalvo-to-deliver-2018-convocation-address/",
+   "result": 200,
+   "status": 200,
+   "sha256": "bd69ac808fccfb06250c623dd1593de24a2ef21d093e36fdab7709a62f4f9265",
+   "observed": "2026-12-13T10:48:42"
+  },
+  {
+   "url": "https://www.bu.edu/neuro/2016/09/",
+   "result": 200,
+   "status": 200,
+   "sha256": "262d9c89de8bdaf64c868fe50938e735c0276a9240f1cecf411178cdc0721444",
+   "observed": "2026-12-13T10:48:57"
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/gordon-burtch/",
+   "result": 200,
+   "status": 200,
+   "sha256": "3e775cd6dce5f3328e88311bb80b52b8fb66ff34c99675ecd57dfd3e28ebf292",
+   "observed": "2026-12-13T10:49:13"
+  },
+  {
+   "url": "https://www.bu.edu/physics/people/faculty-lecturers/",
+   "result": 200,
+   "status": 200,
+   "sha256": "51a117cc3b9ba43c830964a07abb9212e6895f054cc9c4cb255836253aa1e8e3",
+   "observed": "2026-12-13T10:49:28"
+  },
+  {
+   "url": "https://www.bu.edu/neuro/people/neuroscience-faculty/",
+   "result": 200,
+   "status": 200,
+   "sha256": "4ee6e3f4e5733e903dce6952a4b706c6255afe0a484eeab07460c8d294a985ba",
+   "observed": "2026-12-13T10:49:43"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?affiliation=primary-affiliated-faculty&layout=list&num=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "1987a1934f294dae2a261f435d65f395c6b649819f474069bbabea531afc5f5f",
+   "observed": "2026-12-13T10:49:59"
+  },
+  {
+   "url": "https://www.bu.edu/math/people/complete-directory/",
+   "result": 200,
+   "status": 200,
+   "sha256": "4cc435a888574a3e153a67c50ad76526c07e80ddc456eaafdd32a43b9faa4770",
+   "observed": "2026-12-13T10:50:15"
+  },
+  {
+   "url": "https://www.bu.edu/questrom/faculty/faculty-directory/",
+   "result": 200,
+   "status": 200,
+   "sha256": "233e59a0184e62b80b390987e5d4586aa0ea4056919d48680fd13ed9e7c81a4f",
+   "observed": "2026-12-13T10:50:30"
+  },
+  {
+   "url": "https://www.bu.edu/articles/2017/kilachand-center-for-integrated-life-sciences-and-engineering/",
+   "result": 200,
+   "status": 200,
+   "sha256": "93cdd51177de4de26ccf2d726b3777cfa29c69ccff1a6340a9c6f1d6a1b70ea6",
+   "observed": "2026-12-13T10:52:28"
+  },
+  {
+   "url": "https://sites.bu.edu/mkinsy/",
+   "result": 200,
+   "status": 200,
+   "sha256": "63fbb7095bf51401c37a685effec06b3f89762c64799532d805e4ea96f5dd999",
+   "observed": "2026-12-13T10:52:28"
+  },
+  {
+   "url": "https://www.bu.edu/questrom/profiles/steven-kou/",
+   "result": 200,
+   "status": 200,
+   "sha256": "5f8e188ef4cf79c2b9904a7ba849c10e51db055a696644ede8d698dd973bc518",
+   "observed": "2026-12-13T10:52:43"
+  },
+  {
+   "url": "https://www.bu.edu/earth/people/faculty/",
+   "result": 200,
+   "status": 200,
+   "sha256": "38b14c0ed05ab6762ac61f12f2d3b19fd9d1660ecd24316014aa9f79f74ad00c",
+   "observed": "2026-12-13T10:52:59"
+  },
+  {
+   "url": "https://open.bu.edu/bitstream/2144/30203/5/Baek_bu_0017E_13922.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "4df6d8a040c0ece6ea164a2620565ea8b34f6bc4e83505c67ed2fd7d21a82d90",
+   "observed": "2026-12-13T10:53:00"
+  },
+  {
+   "url": "http://ascslab.org/mkinsy/kinsy-cv.pdf",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?affiliation=primary-affiliated-faculty&layout=list&num=1#main",
+   "result": 200,
+   "status": 200,
+   "sha256": "1987a1934f294dae2a261f435d65f395c6b649819f474069bbabea531afc5f5f",
+   "observed": "2026-12-13T10:55:03"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "824f6137909b65f9f70d22fae2a4126207e4824c4e0dd26bfc9c0c6228b28f6f",
+   "observed": "2026-12-13T10:55:19"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "62737fcafcada812fd3b7e69ea8ea65c3be59dbefd7bee5daa93d795193600c9",
+   "observed": "2026-12-13T10:55:35"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "e00a5230ba26401afcd6df1c53c65af381d77cf6e53bd3863d60c135b8bb62ac",
+   "observed": "2026-12-13T11:00:48"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "8bc90a7eb05ce5b654b91376e3dda6a083e654b981ca122f2bf8085f9c6e9ba1",
+   "observed": "2026-12-13T11:01:04"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=4",
+   "result": 200,
+   "status": 200,
+   "sha256": "36578e24009e0cabf17a0fd13d16e27300eb570473a6f28c8a771fe747d2fab2",
+   "observed": "2026-12-13T11:01:19"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=5",
+   "result": 200,
+   "status": 200,
+   "sha256": "b6ce856df2e1e48536b5427dddadd3078bb8131308c73877c36aa0a488571d06",
+   "observed": "2026-12-13T11:01:35"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?num=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "c20b710fbc1e17aa048d4f6c030143178c9cb2638e2aa7bba9e414a98f13480b",
+   "observed": "2026-12-13T11:01:50"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "c1db7a5209162215b4346e70f635acddc31214f18531951afda66d28c64910c1",
+   "observed": "2026-12-13T11:03:45"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=4",
+   "result": 200,
+   "status": 200,
+   "sha256": "db4872a7b016c38be73f04174b0df6704017a306f1b1d3edb5f4d845a9a9e090",
+   "observed": "2026-12-13T11:04:01"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=5",
+   "result": 200,
+   "status": 200,
+   "sha256": "0febbbe85f7dfde05bca6300693a548c4834b3599e51efc25b3d711e45ea596f",
+   "observed": "2026-12-13T11:04:16"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=46",
+   "result": 200,
+   "status": 200,
+   "sha256": "9738fa4b8d5c7d7948e629d20e6e09e14e487eaf1759d4ade7968a05e0df96a3",
+   "observed": "2026-12-13T11:04:32"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=6",
+   "result": 200,
+   "status": 200,
+   "sha256": "14398b5c2504a3a4b47dea49929853644ede0df82491fb82085f92f27bc4b86e",
+   "observed": "2026-12-13T11:04:48"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=7",
+   "result": 200,
+   "status": 200,
+   "sha256": "252f2f1f09ee6412133355ca408d81dd11e0d160b1d833bc323fdd7c68939589",
+   "observed": "2026-12-13T11:05:03"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=45",
+   "result": 200,
+   "status": 200,
+   "sha256": "5a7d37e459feb95f70bf1ef557c2602f25984b4c6512b9746d7644eea68cbb72",
+   "observed": "2026-12-13T11:05:19"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=44",
+   "result": 200,
+   "status": 200,
+   "sha256": "22d81f9bc564bc4210dad172cb63079ac25f2e39299fcf9af94c11e6bacda038",
+   "observed": "2026-12-13T11:05:34"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=43",
+   "result": 200,
+   "status": 200,
+   "sha256": "fa82183fba0bef7dd3cff265ccff4312889dc0d9812a3c53155294847008cb0d",
+   "observed": "2026-12-13T11:05:50"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=42",
+   "result": 200,
+   "status": 200,
+   "sha256": "17e2d6b1d9e65c3ba346270c0eaa71290925e2ecb69433b3b68eb376700dd684",
+   "observed": "2026-12-13T11:06:05"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=41",
+   "result": 200,
+   "status": 200,
+   "sha256": "f790d2a1b537dece06b96d96f2e42a5dc370afd75993ade0c5c2eb17bde77f87",
+   "observed": "2026-12-13T11:06:21"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=40",
+   "result": 200,
+   "status": 200,
+   "sha256": "9ddb8833ca69fed7215aa14ac3710cd188148bf097ddacb5b786825ae7017cc1",
+   "observed": "2026-12-13T11:06:37"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=39",
+   "result": 200,
+   "status": 200,
+   "sha256": "7bdc4862b580fe9623d3c63a597fc558bcd60d715158ca11396521c0595e76e4",
+   "observed": "2026-12-13T11:06:52"
+  },
+  {
+   "url": "https://www.bu.edu/eng/academics/departments-and-divisions/electrical-and-computer-engineering/people/?layout=list&num=38",
+   "result": 200,
+   "status": 200,
+   "sha256": "6def9defad0b8ca170366e389750e9e1cc06b06db2a8541777aa6d990b41a08d",
+   "observed": "2026-12-13T11:07:08"
+  },
+  {
+   "url": "https://sites.bu.edu/pierson/files/2025/03/PiersonCVMarch2025.pdf",
+   "result": 404,
+   "status": 404,
+   "sha256": "fa4b0803342505535ab8d52a4cbbe3c2119418035c299fac2cba6a71556b0f40",
+   "observed": "2026-12-13T11:10:08"
+  },
+  {
+   "url": "https://www.bu.edu/urop/achievements/award-recipients/fall-2018-summer-2019-award-recipients/",
+   "result": 200,
+   "status": 200,
+   "sha256": "fca8ce8059bb0e3e21540d48f0faaf178ac9702f6027075f5e3d83a1b11b1f01",
+   "observed": "2026-12-13T11:10:08"
+  },
+  {
+   "url": "https://sites.bu.edu/mark/resume/",
+   "result": 200,
+   "status": 200,
+   "sha256": "d6247bc133ff8a2e0e1004d490c94c59f36cac03de993be913fdc86e018f8302",
+   "observed": "2026-12-13T11:10:10"
+  },
+  {
+   "url": "https://open.bu.edu/server/api/discover/search/objects?query=dc.identifier.uri%3A%22http%3A%2F%2Fhdl.handle.net%2F2144%2F30203%22&dsoType=ITEM&size=10",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://www.bu.edu/eng/2023/09/18/alyssa-pierson-receives-massrobotics-rising-star-award/",
+   "result": 200,
+   "status": 200,
+   "sha256": "88d360ba729a95b633d99f8ed6143983dd9af0db064d9da7f29ab6365390b594",
+   "observed": "2026-12-13T11:17:22"
+  },
+  {
+   "url": "https://www.bu.edu/articles/2019/taking-a-breather-from-teamwork/",
+   "result": 200,
+   "status": 200,
+   "sha256": "f6b9249886d37315b8a51620fb2830ecd5b5eee003e8a98811799627ba628f49",
+   "observed": "2026-12-13T11:17:38"
+  }
+ ],
+ "post_audit_source_attempts_note": "Exact reviewer-captured originals copied with hash verification. Receipt pointers and original provenance are retained under independent-review/required-originals-manifest.json."
+}

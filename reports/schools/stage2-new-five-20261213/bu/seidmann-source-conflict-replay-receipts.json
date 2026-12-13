@@ -1,0 +1,469 @@
+[
+ {
+  "selector": {
+   "name": "Abraham Seidmann",
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5083376255"
+  },
+  "before": {
+   "review_sha256": "89971c997e1390066b2b2ce8307cd997ec97de44d6fd13a256d6c55f4064817f",
+   "additions_sha256": "8f76539a23678eb066bc05f9fe8dbb7e39fa4a30df2fe3bfa7603483e89430d3"
+  },
+  "after": {
+   "review_sha256": "59054e9d78618fdd7f11e1a92fd8648c9d9e88921067047b51c2faf78dbff372",
+   "additions_sha256": "202d431db268b915f27e88dafff381ec4d3dafb59429e378112e477327f2ccee"
+  },
+  "conflicting_original_observations": [
+   {
+    "unit": "HIC",
+    "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+    "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+    "observed": "20261213",
+    "quote": "Abraham Seidmann Information Systems, Questrom Professor",
+    "ladder": true
+   }
+  ],
+  "pre_correction_review_row": {
+   "name": "Abraham Seidmann",
+   "aliases": [
+    "Abraham Avi Seidmann",
+    "Seidmann, Abraham"
+   ],
+   "source": "openalex_rule",
+   "decision": "accepted",
+   "reason": "faculty (HIC listing, professor rank); computing-share test passes: 8 of 20 school works DBLP-indexed (share 0.40; 1 OpenAlex author ids)",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5083376255"
+     ],
+     "school_works": 20,
+     "dblp_indexed": 8,
+     "share": 0.4,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5083376255",
+       "basis": "candidate author id",
+       "works": 20,
+       "dblp_indexed": 8,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Abraham Seidmann",
+        "Abraham Avi Seidmann",
+        "A Seidmann"
+       ],
+       "orcids": [
+        "0000-0003-1822-5294"
+       ],
+       "venues": [
+        "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+        "Vaccines",
+        "Information Systems Research"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3212364321",
+         "year": 2021,
+         "title": "Racial Bias in Customer Service: Evidence from Twitter",
+         "venue": "Information Systems Research"
+        },
+        {
+         "oa": "https://openalex.org/W4205097216",
+         "year": 2022,
+         "title": "Estimating the Impact of Asymptomatic Carriers on the spread of Infectious Diseases: An interaction-based Model",
+         "venue": "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3146405053",
+         "year": 2021,
+         "title": "Reasons for Taking the COVID-19 Vaccine by US Social Media Users",
+         "venue": "Vaccines"
+        },
+        {
+         "oa": "https://openalex.org/W3213070788",
+         "year": 2021,
+         "title": "COVID-19 vaccination readiness: use of digital technologies for data-driven decision making",
+         "venue": "European Journal of Public Health"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "QST",
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "observed": "2024",
+     "quote": "Boston University, Questrom School of Business, 2024\nMajor Professor: Abraham Seidmann, PhD\nEverett W. Lord Distinguished Faculty Scholar\nProfessor of Information Systems",
+     "ladder": true,
+     "hand": true
+    },
+    {
+     "unit": "QST",
+     "url": "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/",
+     "sha256": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+     "observed": "2026-12-13T11:50:53",
+     "quote": "Abraham (Avi) Seidmann Professor Emeritus, Information Systems",
+     "ladder": false,
+     "hand": true,
+     "appointment_rank": "emeritus"
+    },
+    {
+     "unit": "HIC",
+     "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+     "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+     "observed": "20261213",
+     "quote": "Abraham Seidmann Information Systems, Questrom Professor",
+     "ladder": true
+    }
+   ],
+   "years_listed": [
+    2024,
+    2026
+   ],
+   "units_searched": [
+    "ECE",
+    "HIC",
+    "MET"
+   ],
+   "source_id": "https://openalex.org/A5083376255",
+   "source_record": {
+    "name": "Abraham Seidmann",
+    "aliases": [
+     "Abraham Avi Seidmann",
+     "A Seidmann",
+     "Seidmann, Abraham"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5083376255"
+    ],
+    "oa_works": 20,
+    "oa_dblp_works": 8,
+    "oa_cs_share": 0.4,
+    "oa_years": [
+     2021,
+     2026
+    ]
+   }
+  },
+  "pre_correction_addition": {
+   "name": "Abraham Seidmann",
+   "aliases": [
+    "Abraham Avi Seidmann",
+    "Seidmann, Abraham"
+   ],
+   "collection_person_id": "bu_fac_abraham-seidmann",
+   "rank": "ladder",
+   "title_as_listed": "Abraham Seidmann Information Systems, Questrom Professor",
+   "departments": [
+    "HIC",
+    "QST"
+   ],
+   "years_listed": [
+    2024,
+    2026
+   ],
+   "sources": [
+    {
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "quote": "Boston University, Questrom School of Business, 2024\nMajor Professor: Abraham Seidmann, PhD\nEverett W. Lord Distinguished Faculty Scholar\nProfessor of Information Systems",
+     "kind": "unit_listing:QST",
+     "observed": "2024"
+    },
+    {
+     "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+     "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+     "quote": "Abraham Seidmann Information Systems, Questrom Professor",
+     "kind": "unit_listing:HIC",
+     "observed": "20261213"
+    }
+   ],
+   "is_pi": true,
+   "pi_basis": {
+    "kind": "ladder_faculty",
+    "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+    "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be",
+    "quote": "Abraham Seidmann Information Systems, Questrom Professor",
+    "observed": "20261213",
+    "role": "professor title on the unit faculty listing",
+    "cs_related": {
+     "dblp": [],
+     "dblp_window": 0,
+     "openalex": [
+      "https://openalex.org/A5083376255"
+     ],
+     "share": 0.4
+    }
+   },
+   "lab_units": [],
+   "added": "cs_related_review_20261213"
+  },
+  "exact_originals_unchanged": {
+   "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+   "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+   "https://www.bu.edu/hic/people-2/directory/?num=30": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be"
+  },
+  "other_review_rows_exactly_conserved": 184,
+  "other_additions_exactly_conserved": 63
+ },
+ {
+  "selector": {
+   "name": "Abraham Seidmann",
+   "source": "openalex_rule",
+   "source_id": "https://openalex.org/A5083376255"
+  },
+  "before": {
+   "review_sha256": "16d29cb6bb0aaa899555e18c1d77f98d86a0cd81505d2c0af8e24c6b58276aaa",
+   "additions_sha256": "7cf3aa92f3cd1afac54c30c7c1be94e0fa3c1de4abe18aee28b2b5ba46281648"
+  },
+  "after": {
+   "review_sha256": "16d29cb6bb0aaa899555e18c1d77f98d86a0cd81505d2c0af8e24c6b58276aaa",
+   "additions_sha256": "7cf3aa92f3cd1afac54c30c7c1be94e0fa3c1de4abe18aee28b2b5ba46281648"
+  },
+  "conflicting_original_observations": [],
+  "pre_correction_review_row": {
+   "name": "Abraham Seidmann",
+   "aliases": [
+    "Abraham Avi Seidmann",
+    "Seidmann, Abraham"
+   ],
+   "source": "openalex_rule",
+   "decision": "accepted",
+   "reason": "Faculty at the printed2024 BU Questrom dissertation ordinary-professor point; the current2026 formal Questrom source states Professor Emeritus. The unqualified2026 HICcard is a documented stale/conflicting role observation and supplies no2026ladder admission. Computing-share eligibility remains independently supported.",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": [],
+    "openalex_share": {
+     "result": "computing",
+     "ids": [
+      "https://openalex.org/A5083376255"
+     ],
+     "school_works": 20,
+     "dblp_indexed": 8,
+     "share": 0.4,
+     "thresholds": {
+      "dblp_indexed": 5,
+      "share": 0.2,
+      "min_works_for_negative": 8
+     },
+     "namesake_orcids": false,
+     "excluded": [],
+     "authors": [
+      {
+       "author": "https://openalex.org/A5083376255",
+       "basis": "candidate author id",
+       "works": 20,
+       "dblp_indexed": 8,
+       "years": [
+        2021,
+        2026
+       ],
+       "names": [
+        "Abraham Seidmann",
+        "Abraham Avi Seidmann",
+        "A Seidmann"
+       ],
+       "orcids": [
+        "0000-0003-1822-5294"
+       ],
+       "venues": [
+        "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+        "Vaccines",
+        "Information Systems Research"
+       ],
+       "dblp_examples": [
+        {
+         "oa": "https://openalex.org/W3212364321",
+         "year": 2021,
+         "title": "Racial Bias in Customer Service: Evidence from Twitter",
+         "venue": "Information Systems Research"
+        },
+        {
+         "oa": "https://openalex.org/W4205097216",
+         "year": 2022,
+         "title": "Estimating the Impact of Asymptomatic Carriers on the spread of Infectious Diseases: An interaction-based Model",
+         "venue": "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences"
+        }
+       ],
+       "other_examples": [
+        {
+         "oa": "https://openalex.org/W3146405053",
+         "year": 2021,
+         "title": "Reasons for Taking the COVID-19 Vaccine by US Social Media Users",
+         "venue": "Vaccines"
+        },
+        {
+         "oa": "https://openalex.org/W3213070788",
+         "year": 2021,
+         "title": "COVID-19 vaccination readiness: use of digital technologies for data-driven decision making",
+         "venue": "European Journal of Public Health"
+        }
+       ]
+      }
+     ],
+     "source": "hierarchy/<key>/oa-author-stats.json.gz (OpenAlex sweep 2026-10-29, papers only)"
+    }
+   },
+   "faculty_evidence": [
+    {
+     "unit": "QST",
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "observed": "2024",
+     "quote": "Boston University, Questrom School of Business, 2024\nMajor Professor: Abraham Seidmann, PhD\nEverett W. Lord Distinguished Faculty Scholar\nProfessor of Information Systems",
+     "ladder": true
+    },
+    {
+     "unit": "QST",
+     "url": "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/",
+     "sha256": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+     "observed": "2026-12-13T11:50:53",
+     "quote": "Abraham (Avi) Seidmann Professor Emeritus, Information Systems",
+     "ladder": false,
+     "appointment_rank": "emeritus"
+    }
+   ],
+   "years_listed": [
+    2024
+   ],
+   "units_searched": [
+    "ECE",
+    "HIC",
+    "MET"
+   ],
+   "source_id": "https://openalex.org/A5083376255",
+   "source_record": {
+    "name": "Abraham Seidmann",
+    "aliases": [
+     "Abraham Avi Seidmann",
+     "A Seidmann",
+     "Seidmann, Abraham"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5083376255"
+    ],
+    "oa_works": 20,
+    "oa_dblp_works": 8,
+    "oa_cs_share": 0.4,
+    "oa_years": [
+     2021,
+     2026
+    ]
+   },
+   "appointment_source_conflict_review": {
+    "preferred_current": {
+     "url": "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/",
+     "sha256": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+     "appointment_rank": "emeritus"
+    },
+    "eligible_dated_point": {
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "year": 2024
+    },
+    "conflicting_undated_card": {
+     "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+     "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be"
+    },
+    "reviewed_by": "codex-next5-bu-gmu-author-1213",
+    "reviewed_on": "2026-12-13",
+    "interpretation_limit": "No raw observation deleted or relabeled. No continuous period or2026ladder appointment inferred. Replay required after native auto-review."
+   }
+  },
+  "pre_correction_addition": {
+   "name": "Abraham Seidmann",
+   "aliases": [
+    "Abraham Avi Seidmann",
+    "Seidmann, Abraham"
+   ],
+   "collection_person_id": "bu_fac_abraham-seidmann",
+   "rank": "ladder",
+   "title_as_listed": "Abraham (Avi) Seidmann Professor Emeritus, Information Systems",
+   "departments": [
+    "QST"
+   ],
+   "years_listed": [
+    2024
+   ],
+   "sources": [
+    {
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "quote": "Boston University, Questrom School of Business, 2024\nMajor Professor: Abraham Seidmann, PhD\nEverett W. Lord Distinguished Faculty Scholar\nProfessor of Information Systems",
+     "kind": "unit_listing:QST",
+     "observed": "2024"
+    }
+   ],
+   "is_pi": true,
+   "pi_basis": {
+    "kind": "ladder_faculty",
+    "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+    "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+    "quote": "Boston University, Questrom School of Business, 2024\nMajor Professor: Abraham Seidmann, PhD\nEverett W. Lord Distinguished Faculty Scholar\nProfessor of Information Systems",
+    "observed": "2024",
+    "role": "Professor of Information Systems at the printed2024 BU Questrom dissertation role point",
+    "cs_related": {
+     "dblp": [],
+     "dblp_window": 0,
+     "openalex": [
+      "https://openalex.org/A5083376255"
+     ],
+     "share": 0.4
+    }
+   },
+   "lab_units": [],
+   "added": "cs_related_review_20261213",
+   "appointment_source_conflict_review": {
+    "preferred_current": {
+     "url": "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/",
+     "sha256": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+     "appointment_rank": "emeritus"
+    },
+    "eligible_dated_point": {
+     "url": "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content",
+     "sha256": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+     "year": 2024
+    },
+    "conflicting_undated_card": {
+     "url": "https://www.bu.edu/hic/people-2/directory/?num=30",
+     "sha256": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be"
+    },
+    "reviewed_by": "codex-next5-bu-gmu-author-1213",
+    "reviewed_on": "2026-12-13",
+    "interpretation_limit": "No raw observation deleted or relabeled. No continuous period or2026ladder appointment inferred. Replay required after native auto-review."
+   }
+  },
+  "exact_originals_unchanged": {
+   "https://open.bu.edu/server/api/core/bitstreams/73595483-af4d-4e1b-962b-230bec288620/content": "a0b43899e2a91387bbe5677f9cbbf4172d70e5fe7abc6f9d9b47aa50a9ab2961",
+   "https://www.bu.edu/questrom/profiles/abraham-avi-seidmann/": "3924198bcef67f61f5ce5741b3f3eb3aa6effac21600ce683ac8a455c082e8d1",
+   "https://www.bu.edu/hic/people-2/directory/?num=30": "efc9690828e605239d0caf2c47183f49767687204420ba7402ebf6b3260921be"
+  },
+  "other_review_rows_exactly_conserved": 184,
+  "other_additions_exactly_conserved": 63
+ }
+]

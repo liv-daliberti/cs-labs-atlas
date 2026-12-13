@@ -1,0 +1,123 @@
+{
+  "school": "gmu",
+  "at": "2026-12-13T17:02:46.793662+00:00",
+  "job": "32869482",
+  "review_input_hashes": {
+    "dated-evidence.json": "69fe8db2d9e68cff115d33e2d044ef5962d26594a37d508716853bc13bdb23e7",
+    "census-name-aliases.json": "08edc8289ad29f583749c04d762e63b4b2e7732c723669c378475f369579fec2",
+    "excluded-converted-ledger.json": "b58d7af7d6386853c7cfa9a1286eb0c5195d5d85d5784e13a5ebb4b070b53d19",
+    "census-additions.json": "cb40c52387a332bbc658a8818828340ea10d7b8ad5e37a2a37b59e3b51306e33",
+    "excluded-unresolved-audit.json": "9d8666d8d13dd0f1b9058fa302618cdf40fe5f9d244adcdcc0d5c40481323f37",
+    "census-overrides-school.json": "525e518e6f0d437a8a8031d41d83c962a0478df4a3de6346cbe2080da96bae5b",
+    "live-listing-sources.json": "7513ad831e003c3805c83035d33a1d49a1520e5528361d8b2434d5e99dd7b81b",
+    "cs-related-review.json": "c43a0ce562fed9607bb32946995e4cd99ddebf8faff14b56c8a3d4046c0557b8",
+    "cs-related-hand.json": "d608de70108172f3d51dc7139c52a245651cfe0b94d5230d65f96f2c9f65df13",
+    "pi-basis-evidence.json": "842b64a0975f5b204d3c0dd75ac12a63272234786605e38a18dd338a95ece2da"
+  },
+  "native_hashes": {
+    "census-faculty.json": "6694a5f07ea551d6ec77816562ca275c03b0a200188f70ad0fa71bb78c92a8fc",
+    "census-report.md": "6423d44f31546bd4a1335fe484943b120dca6f756ae634406c0a99e972ab5504",
+    "collection.json.gz": "7b4c04adafadfc0d5828aef2edc508addace8f226f5ec7af0f236ef1c528b2a9",
+    "listings.json": "408c91505b470ce7487e03c7f44f9a30b4c8be8b9f317227ecf3a796a5921215",
+    "cs-related-candidates.json": "77ca1a1f1ede2279e9dae361d85158934ff21a4bf814031bc5ea56c4126254f8",
+    "listed-not-in-census.json": "af8c84d976516c5aa60a0955a17c5197b1d2ba116024c105205dacdfe7cd1b1e"
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 10,
+      "snapshot_works": 83858
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 4,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true,
+          "dated_evidence_halves": [
+            "2017 H2: partial catalog_faculty_list (81 names)",
+            "2018 H1: partial catalog_faculty_list (81 names)",
+            "2020 H2: partial catalog_faculty_list (80 names)",
+            "2021 H1: partial catalog_faculty_list (80 names)"
+          ]
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0,
+      "dated_evidence_halves": [
+        "CS 2017 H2: partial catalog_faculty_list (81 names)",
+        "CS 2018 H1: partial catalog_faculty_list (81 names)",
+        "CS 2020 H2: partial catalog_faculty_list (80 names)",
+        "CS 2021 H1: partial catalog_faculty_list (80 names)"
+      ]
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 190,
+      "research_or_other_rank": 10,
+      "excluded_unresolved": 76,
+      "accepted": 104,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 76
+      },
+      "audit_sample": 50,
+      "audit_failed": 2,
+      "audit_seed": "61c109660819",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 76,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 76
+    },
+    "audit_sample": 50,
+    "audit_failed": 2,
+    "audit_seed": "61c109660819"
+  },
+  "hand_verified": 103,
+  "pi_basis_verified": 3,
+  "baseline_faculty": 170,
+  "baseline_PI": 150,
+  "candidate_faculty": 170,
+  "candidate_PI": 150,
+  "missing_native_ids": [],
+  "changed_PI_flags": [],
+  "lost_native_source_observations": [],
+  "positive_promotion_authority": null,
+  "baseline_additions": 14,
+  "final_additions": 104,
+  "missing_original_additions": [],
+  "changed_original_addition_PI_flags": [],
+  "changed_original_addition_anchors": [],
+  "lost_original_addition_source_observations": [],
+  "baseline_candidate_records": 190,
+  "final_candidate_records": 190,
+  "missing_original_candidate_records": [],
+  "charter_sha256": "3dd83811864ac65f2882217c6cc800c0d26117add1dae4aaac203b8111b51bbf",
+  "code_commit": "149ec5a30381e2789debc59751ec1a3af05927ea",
+  "network_requests": 0,
+  "canonical_writes": 0
+}

@@ -1,0 +1,3 @@
+Scientific inputs and the default native 50-row exclusion sample are frozen for independent review. I explicitly hand ownership of the listed GMU school paths to the root coordinator for independent audit, any resulting source-backed fixes, and the shared-branch explicit-path commit. I have made no git commit and recorded no audit verdicts.
+
+Base faculty IDs and PI flags, plus every prior reviewed-addition ID and PI flag, are conserved. Base census and accepted additions are reported separately in author-conservation-and-freeze.json. Exact original source hashes, per-candidate source attempts and source limits are in the accompanying manifests and case matrix. Private capture data remains in the private overlay.

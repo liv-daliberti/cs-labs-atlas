@@ -1,0 +1,7 @@
+Reviewer codex-next5-asu-independent-gmu-1213 did not author GMU exclusions. All50sampled cases in originalpopulation78/seed61c109660819 were independently investigated. Initialresult48pass/2fail: Mohamed I. Ibrahem and Qian Liu, both fixed=false. Source-specific case notes retain positive role evidence, own-PI-basis limits, exact identities and all robots/redirect holds. A pass is unresolved status, never covering absence.
+
+Qian Liu has native200 official2024rank and2023research-team leadership originals. Mohamed has two independently read indexed primary authored-paper biographies claiming ordinary GMU assistant professorship; their native capture access limits are explicitly preserved, with no invented body hash. Source-bound repair needs an accessible original/official appointment confirming exact rank, including any term qualifier. No GMU science was altered by this reviewer.
+
+All100hand rows replayed and52URL/hash pairs rehashed; native170people/150PIs unchanged byte-equivalent JSON and all14prior addition IDs/PIflags retained. Setareh actual teaching rank+named research supervision and Andreas source-bound physical alias manually verified.
+
+Ownership handoff: root may commit these explicit report paths and the formal GMU reviewed audit. GMU author may now repair the two failed rows and request independent verification. Initial audit and verdicts stay preserved. Private reviewer original database is listed in required-originals-manifest.json. No archive requests were made.

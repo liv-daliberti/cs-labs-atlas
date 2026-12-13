@@ -121,7 +121,7 @@ legacy_sweep = ""         # pre-protocol schools only: the base sweep holding ca
 
 [census]
 unit_wayback_years = [2016, 2019, 2022]
-computing_departments = ["CS", "CDS", "ECE", "MET"]   # department codes listed_not_in_census.py treats as computing; [] = every listed department
+computing_departments = ["CS", "CDS", "ECE", "MET", "ME", "SE", "MATH", "QST", "WHEEL", "CHEM", "COM", "PHYS", "PSY", "CGS", "BIOSTAT", "BME", "EARTH"]   # department codes listed_not_in_census.py treats as computing; [] = every listed department
 center_units = ["HIC"]            # affiliated-unit codes that are centers, never a PI's home (the ML Center): the home is the latest other unit with ladder evidence, the center goes to `also`
 profile_id_pattern = ''      # regex with ONE group over a listing row's `profile` URL
 home_units = {}              # canonical home-unit name = regex over the spellings the listings use
@@ -135,7 +135,7 @@ not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty who
 share_test_settles = []      # acceptances the owner sent to the OpenAlex computing-share test (pending_openalex people always go to it)
 
 [site]
-depts = { CS = "Computer Science (College of Arts & Sciences)", CDS = "Faculty of Computing & Data Sciences", ECE = "Electrical and Computer Engineering (College of Engineering)", MET = "Computer Science (Metropolitan College)", HIC = "Hariri Institute for Computing" }                # department code = name, as the site builder's SCHOOLS table keys them
+depts = { CS = "Computer Science (College of Arts & Sciences)", CDS = "Faculty of Computing & Data Sciences", ECE = "Electrical and Computer Engineering (College of Engineering)", MET = "Computer Science (Metropolitan College)", HIC = "Hariri Institute for Computing", ME = "Mechanical Engineering", SE = "Systems Engineering", MATH = "Mathematics and Statistics", QST = "Questrom School of Business", WHEEL = "Wheelock College of Education and Human Development", CHEM = "Chemistry", COM = "College of Communication", PHYS = "Physics", PSY = "Psychological and Brain Sciences", CGS = "Natural Sciences and Mathematics, College of General Studies", BIOSTAT = "Biostatistics, School of Public Health", BME = "Biomedical Engineering", EARTH = "Earth and Environment" }                # department code = name, as the site builder's SCHOOLS table keys them
 full_codes = ["CS", "CDS"]           # codes covered in full
 
 [periods]
@@ -297,3 +297,94 @@ host = "www.bumc.bu.edu"
 use = "live"
 purpose = "Medical Campus site (Chobanian & Avedisian School of Medicine; CS-related rule only)"
 probe = "https://www.bumc.bu.edu/"
+
+[[affiliated_units]]
+code = "ME"
+name = "Mechanical Engineering"
+url = "https://www.bu.edu/eng/departments/me/"
+listings = []
+# Stage-2 discovery through exact official CISE faculty cards; full departmental roster coverage remains unclaimed.
+
+[[affiliated_units]]
+code = "SE"
+name = "Systems Engineering"
+url = "https://www.bu.edu/eng/departments/se/"
+listings = []
+# Stage-2 discovery through exact official CISE faculty cards; full departmental roster coverage remains unclaimed.
+
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics and Statistics"
+url = "https://www.bu.edu/math/"
+listings = []
+# Stage-2 discovery through exact official CISE faculty cards; full departmental roster coverage remains unclaimed.
+
+[[affiliated_units]]
+code = "QST"
+name = "Questrom School of Business"
+url = "https://www.bu.edu/questrom/"
+listings = []
+# Stage-2 discovery through exact official CISE faculty cards; full departmental roster coverage remains unclaimed.
+
+[[affiliated_units]]
+code = "WHEEL"
+name = "Wheelock College of Education and Human Development"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "CHEM"
+name = "Chemistry"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "COM"
+name = "College of Communication"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "PHYS"
+name = "Physics"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "PSY"
+name = "Psychological and Brain Sciences"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "CGS"
+name = "Natural Sciences and Mathematics, College of General Studies"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "BIOSTAT"
+name = "Biostatistics, School of Public Health"
+url = "https://www.bu.edu/hic/people-2/directory/"
+listings = []
+# Exact official source-bound faculty cards; no full historic departmental roster-coverage claim.
+
+[[affiliated_units]]
+code = "BME"
+name = "Biomedical Engineering"
+url = "https://www.bu.edu/eng/"
+listings = []
+# Exact primary faculty profiles/datedrolepoints only; full historic departmental coverage unclaimed.
+
+[[affiliated_units]]
+code = "EARTH"
+name = "Earth and Environment"
+url = "https://www.bu.edu/eng/"
+listings = []
+# Exact primary faculty profiles/datedrolepoints only; full historic departmental coverage unclaimed.

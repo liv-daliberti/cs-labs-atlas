@@ -1,0 +1,4112 @@
+{
+ "school": "gmu",
+ "private_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/gmu/overlay/school-data/gmu/raw/school-captures.sqlite",
+ "sources": [
+  {
+   "url": "https://cs.gmu.edu/directory/",
+   "status": 404,
+   "sha256": "c2f3698f85e46390af518eebdb48ca2a21fd7127a81f32c35a03f13fe6196107",
+   "fetched_at": "2026-12-09T18:56:58",
+   "stored_original_bytes": 31578
+  },
+  {
+   "url": "https://www.gmu.edu/",
+   "status": 200,
+   "sha256": "414d25c1db837108a747a30e89b8f9493cf11e8b8bcea4b0e68612bec71af2fc",
+   "fetched_at": "2026-12-09T18:56:58",
+   "stored_original_bytes": 111263
+  },
+  {
+   "url": "https://cec.gmu.edu/",
+   "status": 200,
+   "sha256": "7da5f9e734302463aaf5c3471d3c0db0d00e691a66205d29feeea8318808a8ee",
+   "fetched_at": "2026-12-09T18:56:59",
+   "stored_original_bytes": 80318
+  },
+  {
+   "url": "https://ece.gmu.edu/people/",
+   "status": 301,
+   "sha256": "47bf9539885b79b33383f465f815e2640087a9402dd421c100fa8db8482f32fa",
+   "fetched_at": "2026-12-09T18:56:59",
+   "stored_original_bytes": 135
+  },
+  {
+   "url": "https://ist.gmu.edu/people/",
+   "status": 301,
+   "sha256": "636a409adc1c3f8462f6aff7f927a68f11bc291b56ff663d2c74f3e3e8fb8613",
+   "fetched_at": "2026-12-09T18:56:59",
+   "stored_original_bytes": 135
+  },
+  {
+   "url": "https://cyse.gmu.edu/people/",
+   "status": 301,
+   "sha256": "87bd5a1ab2aafaae82a87121ff1c91a0c8940f8436f19b09ed2c13565fbdf3eb",
+   "fetched_at": "2026-12-09T18:57:00",
+   "stored_original_bytes": 139
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/",
+   "status": 301,
+   "sha256": "902cd5d075723f8d083becad16d3e8e4cda3faa3e536187db5e411e4e9d2e80a",
+   "fetched_at": "2026-12-09T18:57:00",
+   "stored_original_bytes": 149
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty",
+   "status": 200,
+   "sha256": "79dff1bccc4190d8b271813f0575183bd12bbd22c53772a54dfa7c042d68c1e3",
+   "fetched_at": "2026-12-09T18:57:28",
+   "stored_original_bytes": 48002
+  },
+  {
+   "url": "https://ece.gmu.edu/people",
+   "status": 200,
+   "sha256": "b79b08793dcb7d9bf9b2bfc627b1b0fd960716ccd66a0fc359c51c8f7df2e546",
+   "fetched_at": "2026-12-09T18:57:29",
+   "stored_original_bytes": 38392
+  },
+  {
+   "url": "https://ist.gmu.edu/people",
+   "status": 200,
+   "sha256": "49671cfd116a1c3288c05fcce4f7d7fba4f25a24d4de5347b7f5669a0177b956",
+   "fetched_at": "2026-12-09T18:57:29",
+   "stored_original_bytes": 35058
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people",
+   "status": 200,
+   "sha256": "0bc03f4da90118088cd7cc98fa742d58a3718560b6bd414fa457360ecf93c978",
+   "fetched_at": "2026-12-09T18:57:29",
+   "stored_original_bytes": 39473
+  },
+  {
+   "url": "https://statistics.gmu.edu/people",
+   "status": 200,
+   "sha256": "8d71fd8f5ec39385800fc22c9b3e8f237e65f7632c4d3dbab113e78034b2492e",
+   "fetched_at": "2026-12-09T18:57:29",
+   "stored_original_bytes": 45963
+  },
+  {
+   "url": "https://cos.gmu.edu/",
+   "status": 301,
+   "sha256": "6cb1d5c5ac904e4d0dd5868685ba8abd4eb03d63a35bec6577750cc3da51b533",
+   "fetched_at": "2026-12-09T18:57:30",
+   "stored_original_bytes": 125
+  },
+  {
+   "url": "https://science.gmu.edu/",
+   "status": 200,
+   "sha256": "560736b2b08bbf73e8cb33ad49c52a790c60d05d800fa88853d172c4fe08cd5f",
+   "fetched_at": "2026-12-09T18:57:37",
+   "stored_original_bytes": 147062
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=1",
+   "status": 200,
+   "sha256": "6f443b2fd460f48c0a922a07c48a4fc0e3ad7fdc50bec2a86096f579281120cc",
+   "fetched_at": "2026-12-10T17:13:36",
+   "stored_original_bytes": 48552
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=2",
+   "status": 200,
+   "sha256": "4eb8af0696986c38e4cb6de83881cdab5270e8ce46d7a9bca4017b71230c7d86",
+   "fetched_at": "2026-12-10T17:13:38",
+   "stored_original_bytes": 48606
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=3",
+   "status": 200,
+   "sha256": "63b26b5c0996ea4d8cbd6f87586774af181eb9ca2cf805319e9797d03986dc2b",
+   "fetched_at": "2026-12-10T17:13:40",
+   "stored_original_bytes": 48424
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=4",
+   "status": 200,
+   "sha256": "7890491033336fe0abf7ae4a0f1d1904382e2e4047022e989d2eef4dc105f538",
+   "fetched_at": "2026-12-10T17:13:42",
+   "stored_original_bytes": 48531
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=5",
+   "status": 200,
+   "sha256": "4d13555d10236340126cce2976ea7d7490b3d9682ecc26c6b31b6a804538b1cd",
+   "fetched_at": "2026-12-10T17:13:44",
+   "stored_original_bytes": 49036
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=6",
+   "status": 200,
+   "sha256": "9279101472069a1676e3b2f79a0d2c7eaaaa1cb8484e69552ba36a98c0a69d56",
+   "fetched_at": "2026-12-10T17:13:46",
+   "stored_original_bytes": 48866
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty?page=7",
+   "status": 200,
+   "sha256": "dd963af23bbde33965863e5ad5ba57ec68c3a9a849db626c8e66f31ec80e0751",
+   "fetched_at": "2026-12-10T17:13:48",
+   "stored_original_bytes": 48262
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty/emeriti-faculty",
+   "status": 200,
+   "sha256": "746e97a83b61b528a3495b3d1047dad6ab8fb17ae730bb3f7dc965bf1e028881",
+   "fetched_at": "2026-12-10T17:13:49",
+   "stored_original_bytes": 37339
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty/adjunct-faculty",
+   "status": 200,
+   "sha256": "bc3ade72f5c11387f464db0ffb52d7e4ef83542a9381a4693410c6a6664de22d",
+   "fetched_at": "2026-12-10T17:13:50",
+   "stored_original_bytes": 51174
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty/affiliate-faculty",
+   "status": 200,
+   "sha256": "5233530bd27fdcb62271f0712769eb32057bc4a41f62b4fd715e31e985c9d59a",
+   "fetched_at": "2026-12-10T17:13:51",
+   "stored_original_bytes": 46316
+  },
+  {
+   "url": "https://cs.gmu.edu/people/faculty/affiliate-faculty?page=1",
+   "status": 200,
+   "sha256": "d1d1b0dcd9a101f49e3962571689c33a33b6250efdd834a30806a81cc81d8498",
+   "fetched_at": "2026-12-10T17:13:53",
+   "stored_original_bytes": 44772
+  },
+  {
+   "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/school-computing/computer-science/",
+   "status": 200,
+   "sha256": "784c16b833bce646b819f141b09b03e39bf4db9ee1f30e4931b5826246d5d4ab",
+   "fetched_at": "2026-12-10T19:14:05",
+   "stored_original_bytes": 323692
+  },
+  {
+   "url": "http://mason.gmu.edu/~asamsono/",
+   "status": 302,
+   "sha256": "f7d1f3f79cfb28816e3bb0a1d4cf67795a167f8a2a7d17aaa1ccb3ee53f1b74c",
+   "fetched_at": "2026-12-13T09:58:25",
+   "stored_original_bytes": 145
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=AIvKvXcAAAAJ",
+   "status": 200,
+   "sha256": "c531f2d28718f80acf366a6f9d66c8957ca63d7b57e1ec15c2fcc8480fbb24f1",
+   "fetched_at": "2026-12-13T09:58:25",
+   "stored_original_bytes": 159258
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q80610113",
+   "status": 303,
+   "sha256": "85545bdc760cd1d3338cda8ff2e0f13a9f3688568839d983a76d58f106646d6e",
+   "fetched_at": "2026-12-13T09:58:26",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://dl.acm.org/profile/99659908937",
+   "status": 999,
+   "sha256": "b71350b4b874b031899ed247b08bae7a7782d9b30c8c538a0054868daa8e35ab",
+   "fetched_at": "2026-12-13T09:58:27",
+   "stored_original_bytes": 5496
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q47697391",
+   "status": 303,
+   "sha256": "f1e73ec46693347429c45f52f3338bca4b32dad68eb03d5b987a6e96203ccc9d",
+   "fetched_at": "2026-12-13T09:58:28",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "http://engineering.case.edu/groups/an-wang/",
+   "status": 301,
+   "sha256": "0669159d1bcbfa0e33ac45bde22a932ecf9d0408e8b7ce8423e2eb2face82b10",
+   "fetched_at": "2026-12-13T09:58:28",
+   "stored_original_bytes": 169
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=oiuMtQ4AAAAJ",
+   "status": 404,
+   "sha256": "1d953d43c1b1e4a2a12023b6a999875fd1e736a7ca0266130700e21ce16809f9",
+   "fetched_at": "2026-12-13T09:58:28",
+   "stored_original_bytes": 1588
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130955775",
+   "status": 303,
+   "sha256": "ffbe00409f550958f1627f91f9ee9a9d64d46aa674edb1142bb91247d7ca0876",
+   "fetched_at": "2026-12-13T09:58:30",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q103833068",
+   "status": 303,
+   "sha256": "6d55d08f9cb82264fc2165cdf99eccca66d00930069eee912d1a9b205c5d964b",
+   "fetched_at": "2026-12-13T09:58:32",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q102109727",
+   "status": 303,
+   "sha256": "eb3ce9024c2c76c1dd7f72b35854ab6d727bf1292c59b07c5f41f7cc9ece9df9",
+   "fetched_at": "2026-12-13T09:58:34",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://www.zuefle.org/",
+   "status": 200,
+   "sha256": "d67730ea21588e97466feb22594469d8db8bb98979d81e30b6e367c7cfcd8787",
+   "fetched_at": "2026-12-13T09:58:35",
+   "stored_original_bytes": 210698
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=s-FDyf4AAAAJ",
+   "status": 200,
+   "sha256": "919eb6dd4ab732dae07ca44617a53691b9b321d12eb54dd58e4ca630dfc288f2",
+   "fetched_at": "2026-12-13T09:58:35",
+   "stored_original_bytes": 182600
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130834234",
+   "status": 303,
+   "sha256": "25339f9c4db04ddc1efb36c81c7af1ee7780ee736f83fef4ea9eb961634a9ca5",
+   "fetched_at": "2026-12-13T09:58:36",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=RDQF0ScAAAAJ",
+   "status": 200,
+   "sha256": "0b51757184ecf06ba77808592932538821853b836763384cf14e41a70d3c6841",
+   "fetched_at": "2026-12-13T09:58:37",
+   "stored_original_bytes": 183717
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q47697432",
+   "status": 303,
+   "sha256": "8e70faa2d8e6d764963245264d764ed9bb921c21952dd5ee79303d09b4170d4a",
+   "fetched_at": "2026-12-13T09:58:38",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2019114971",
+   "status": 303,
+   "sha256": "158563f9deba7c6b77f8619cf5cf67b265a7e2981dd5fdd2175b03f33fbc9b76",
+   "fetched_at": "2026-12-13T09:58:39",
+   "stored_original_bytes": 185
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130971750",
+   "status": 303,
+   "sha256": "7114a3dd1edff3683122561b8c47ca2285395640a551874abd811026e01a1a9d",
+   "fetched_at": "2026-12-13T09:58:40",
+   "stored_original_bytes": 183
+  },
+  {
+   "url": "https://cehd.gmu.edu/people/faculty/aevmenov/",
+   "status": 200,
+   "sha256": "341529ed2397c6043ab2ce9dc1db2a6346388da31798ad0dde530cf4d757232e",
+   "fetched_at": "2026-12-13T09:58:41",
+   "stored_original_bytes": 39859
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=qulIaG4AAAAJ",
+   "status": 200,
+   "sha256": "69a53eda051837ae7fe82caa105222fd1f3bdf00a939f75125dba4304531a20a",
+   "fetched_at": "2026-12-13T09:58:41",
+   "stored_original_bytes": 157515
+  },
+  {
+   "url": "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/anowarul_kabir.aspx",
+   "status": 200,
+   "sha256": "2e69362d26adb308c2c1383c0fc6c1150ea6318d150b37fac4f1881a9614d598",
+   "fetched_at": "2026-12-13T09:58:42",
+   "stored_original_bytes": 61359
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=6vjzN7EAAAAJ",
+   "status": 200,
+   "sha256": "9b4ea2e7b4420398f3c76ec400db680b7b59564d3c08381bd3201c9ed90f95f3",
+   "fetched_at": "2026-12-13T09:58:43",
+   "stored_original_bytes": 180110
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q92439949",
+   "status": 303,
+   "sha256": "3a734c9ac135ebb997cf83f2e487f64d692b8935ca75f44e4f1101db7e970cd0",
+   "fetched_at": "2026-12-13T09:58:43",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://www.wichita.edu/profiles/academics/fairmount_college_of_liberal_arts_and_sciences/Psychology/Psychology_Faculty/Baldwin-Carryl.php",
+   "status": 200,
+   "sha256": "a78f18c79a648e1b87c7b82f510519d1b90c04977e329e5c3df49041906bbf9c",
+   "fetched_at": "2026-12-13T09:58:44",
+   "stored_original_bytes": 35825
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=TyqbsCoAAAAJ",
+   "status": 200,
+   "sha256": "10da84a544a26c58c77a3b1aea8cde3df9562117190519c8ccc7ca4d20904e3e",
+   "fetched_at": "2026-12-13T09:58:45",
+   "stored_original_bytes": 180557
+  },
+  {
+   "url": "https://orkg.org/resource/R53441",
+   "status": 308,
+   "sha256": "aca8ae2134bd9c7e1986dba83c0d51a43aa480301c69af93ed986b32bc1b0926",
+   "fetched_at": "2026-12-13T10:02:02",
+   "stored_original_bytes": 131
+  },
+  {
+   "url": "https://d-nb.info/gnd/1014000955",
+   "status": 303,
+   "sha256": "400369fef1a443a0c30eefb3ebe7933ac8ff5add3293f207c521c4c926aa39ce",
+   "fetched_at": "2026-12-13T10:02:03",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "https://mason.gmu.edu/~cwang51/",
+   "status": 403,
+   "sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3",
+   "fetched_at": "2026-12-13T10:02:03",
+   "stored_original_bytes": 9
+  },
+  {
+   "url": "https://u.osu.edu/mathelab/people/",
+   "status": 200,
+   "sha256": "0679628dab0db5af2ce1af4a80f268139b6a9fb8b79d3133f9cf9939e08af60b",
+   "fetched_at": "2026-12-13T10:05:52",
+   "stored_original_bytes": 46511
+  },
+  {
+   "url": "https://www.garymcgraw.com/",
+   "status": 301,
+   "sha256": "823e0e520b252a61a9ea249bba5c0d35c14593796f93336b0a9f62fbbab2e5c2",
+   "fetched_at": "2026-12-13T10:05:53",
+   "stored_original_bytes": 132
+  },
+  {
+   "url": "https://viaf.org/viaf/76495010",
+   "status": 307,
+   "sha256": "4a4f468f74d3b0de3d7c08584a3762a5af307f0c2569efcf2432954ac5ad835d",
+   "fetched_at": "2026-12-13T10:06:55",
+   "stored_original_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n96092286",
+   "status": 303,
+   "sha256": "188cd83c1dd460bb41415f9c40e2525a7d87fa5b8b0521eba43cf940f3eabe5e",
+   "fetched_at": "2026-12-13T10:06:56",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/128809868",
+   "status": 303,
+   "sha256": "adf2e56b67eae0b463391cb985bf332efd3815b2302d268e1cb9539e89ad2035",
+   "fetched_at": "2026-12-13T10:06:56",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://www.ece.ucf.edu/~kamali/",
+   "status": 200,
+   "sha256": "dba4337d47ba10ad1c9abc93e5589750ee9f228d9ba3f3a6ba885b365f3d13df",
+   "fetched_at": "2026-12-13T10:07:59",
+   "stored_original_bytes": 51375
+  },
+  {
+   "url": "https://github.com/hamdikavak",
+   "status": 200,
+   "sha256": "f1fe6641e223121e4427fcd30159520aea29d659ed407f0903a61dc15b20e957",
+   "fetched_at": "2026-12-13T10:08:00",
+   "stored_original_bytes": 211127
+  },
+  {
+   "url": "https://ist.gmu.edu/~hpurohit/",
+   "status": 404,
+   "sha256": "a48bdbc109ae99c15582cd8eaede1a75fa7c09a01a84e2014b264b0e1ea71318",
+   "fetched_at": "2026-12-13T10:08:00",
+   "stored_original_bytes": 27929
+  },
+  {
+   "url": "https://www.femto-st.fr/en/femto-people/jaafargaber",
+   "status": 404,
+   "sha256": "761698a010a9d9bacd9505e4f6d087bf89a730197c93d9a7b5fa4a0de34afbd1",
+   "fetched_at": "2026-12-13T10:08:03",
+   "stored_original_bytes": 33101
+  },
+  {
+   "url": "https://jaymiliu.github.io/JingLiu/",
+   "status": 200,
+   "sha256": "86c448ff870ef04808b4785ffb1f157f2db8a72579b312f4641b67c2d8d3c30b",
+   "fetched_at": "2026-12-13T10:08:05",
+   "stored_original_bytes": 9161
+  },
+  {
+   "url": "https://d-nb.info/gnd/172095689",
+   "status": 303,
+   "sha256": "ebd1224568fc62a2293cb940a288f35f1233c249d87da74b72140f057cfa41a9",
+   "fetched_at": "2026-12-13T10:08:06",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n50016498",
+   "status": 303,
+   "sha256": "e7b560ae3e61f5e70798991a28f3d31529f5b7c589d3a6cfb53109ced7527de3",
+   "fetched_at": "2026-12-13T10:08:06",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "http://ise.gmu.edu/~jwhittle/",
+   "status": 301,
+   "sha256": "77eab3942749a16bfd55dc96fdb937705f9ef58a5be57648c0902ad3d77858d8",
+   "fetched_at": "2026-12-13T10:08:07",
+   "stored_original_bytes": 141
+  },
+  {
+   "url": "https://www.joonseok.org/",
+   "status": 200,
+   "sha256": "9f8e72c85a0ba321f2b532247bff7d86adaa893954840779d50fc19b5edd446c",
+   "fetched_at": "2026-12-13T10:08:08",
+   "stored_original_bytes": 90594
+  },
+  {
+   "url": "https://d-nb.info/gnd/1192765516",
+   "status": 303,
+   "sha256": "bf7a744a0b64a4ad62c903ac28b665ffee6a2cfdb9c7ff43cbce2de168254e40",
+   "fetched_at": "2026-12-13T10:08:09",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "http://cfd.gmu.edu/~jcebral/",
+   "status": 301,
+   "sha256": "3cd00262a89e1408581ae8fe2be1ba12e6dd88655b4d960c7c91a9ae6469edb2",
+   "fetched_at": "2026-12-13T10:08:10",
+   "stored_original_bytes": 139
+  },
+  {
+   "url": "http://seor.gmu.edu/~klaskey/",
+   "status": 301,
+   "sha256": "34e4b97f741e1390b3d9ce089c96b8d270dbbabe1b37f2460f360c849cd048cf",
+   "fetched_at": "2026-12-13T10:08:11",
+   "stored_original_bytes": 141
+  },
+  {
+   "url": "https://d-nb.info/gnd/170548058",
+   "status": 303,
+   "sha256": "3862cd5d779de6d8c4a755d0509c91b2b353700afdfd6add01d3f70f219383d7",
+   "fetched_at": "2026-12-13T10:08:11",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no99086311",
+   "status": 303,
+   "sha256": "aaf1f190fd94e9c73a300adc86d9b6925f65e64b1ac1b7b2aa6cc12e212ce658",
+   "fetched_at": "2026-12-13T10:08:12",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "http://www.up.ac.za/en/centre-for-geoinformation-science/article/2145250/konrad-wessels-",
+   "status": 301,
+   "sha256": "70abd1de81e49df1e7d47c2809193a9c29e6f4485255c494718edcfec02a0697",
+   "fetched_at": "2026-12-13T10:08:15",
+   "stored_original_bytes": 259
+  },
+  {
+   "url": "https://idia.gmu.edu/faculty-directory/kuo-chu-chang/",
+   "status": 404,
+   "sha256": "d8531a1ac331414d357ac014ac8813b93c2c0ea1756542ad8bacb6d352ed4891",
+   "fetched_at": "2026-12-13T10:08:16",
+   "stored_original_bytes": 60
+  },
+  {
+   "url": "https://www.llin.org/",
+   "status": 200,
+   "sha256": "d68f852ea3b858b819af46590b6bc13743d17829b0551bef7895317585aae4da",
+   "fetched_at": "2026-12-13T10:08:18",
+   "stored_original_bytes": 5488
+  },
+  {
+   "url": "https://github.com/llin-csiss",
+   "status": 200,
+   "sha256": "2b3fe9257c877c387a5671ad0eacd29038624a55b43396250ab9c31f31d0a2cf",
+   "fetched_at": "2026-12-13T10:08:18",
+   "stored_original_bytes": 155591
+  },
+  {
+   "url": "https://sites.google.com/view/larrytang/",
+   "status": 200,
+   "sha256": "f6e0460b1ceb8532ad1e57b03d8c252d9b7462c40409632eb87538d7928ce316",
+   "fetched_at": "2026-12-13T10:08:19",
+   "stored_original_bytes": 110420
+  },
+  {
+   "url": "https://sciences.ucf.edu/statistics/person/larry-tang/",
+   "status": 301,
+   "sha256": "911ccd701e468745553d39d9c9cfb151a6c3173c8966c0cda9f33e69e77377b3",
+   "fetched_at": "2026-12-13T10:08:20",
+   "stored_original_bytes": 185
+  },
+  {
+   "url": "https://sst.umt.edu.pk/ai/Academics/Faculty/Dr-Muhammad-Shoaib-Farooq.aspx",
+   "status": 200,
+   "sha256": "942b24e43c92792dac3b6f422401639ccef6ad1735858d2cbffc6f84d743a658",
+   "fetched_at": "2026-12-13T10:08:27",
+   "stored_original_bytes": 178923
+  },
+  {
+   "url": "https://icosst.kics.edu.pk/2025/dr-muhammad-shoaib-farooq/",
+   "status": 500,
+   "sha256": "4b9443d1fac58409ab0efe11dba4dbcd7b18b65f8de36412511c5edeaad0332a",
+   "fetched_at": "2026-12-13T10:08:30",
+   "stored_original_bytes": 2482
+  },
+  {
+   "url": "https://sciprofiles.com/profile/664011",
+   "status": 200,
+   "sha256": "21f3896f2196bf5a66cccdabe918568d3c0abaecd300ca5797026f7ed407b0bc",
+   "fetched_at": "2026-12-13T10:08:41",
+   "stored_original_bytes": 2208
+  },
+  {
+   "url": "https://cse.buffalo.edu/~nasrinak/",
+   "status": 200,
+   "sha256": "f6a8ad4d0ed04a64564815b451e7ca40dbb4d83bafc2a5c0c3bc1d671bf92b50",
+   "fetched_at": "2026-12-13T10:08:41",
+   "stored_original_bytes": 30907
+  },
+  {
+   "url": "https://business.gmu.edu/facultyandresearch/faculty/profile/49/61/",
+   "status": 404,
+   "sha256": "d01d3ad3257e3f4a7d43795acb38e198ce59fab6ae3203a3820e05c6d2c3b569",
+   "fetched_at": "2026-12-13T10:08:41",
+   "stored_original_bytes": 55952
+  },
+  {
+   "url": "https://s2.ist.psu.edu/pliu/",
+   "status": 200,
+   "sha256": "92bfad90ba0e78cfecf32a11fe6f80f969766134cd62976b91c34488aa4842da",
+   "fetched_at": "2026-12-13T10:08:42",
+   "stored_original_bytes": 64233
+  },
+  {
+   "url": "https://ist.psu.edu/directory/pxl20",
+   "status": 200,
+   "sha256": "d02ea9c8bbaa1152c44d69c91cfc956e02d628b588b17168c4c392852423b53a",
+   "fetched_at": "2026-12-13T10:08:44",
+   "stored_original_bytes": 75662
+  },
+  {
+   "url": "https://www.cs.umb.edu/~pchen/",
+   "status": 200,
+   "sha256": "7975666cbe894589bd8e5fb801531b70b8e6780b7a185c96a304020b458dfcab",
+   "fetched_at": "2026-12-13T10:08:46",
+   "stored_original_bytes": 2389
+  },
+  {
+   "url": "https://www.cs.umb.edu/people/Ping_Chen/",
+   "status": 403,
+   "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+   "fetched_at": "2026-12-13T10:08:49",
+   "stored_original_bytes": 199
+  },
+  {
+   "url": "https://malek.ics.uci.edu/",
+   "status": 200,
+   "sha256": "15c941bbce5edc3160d915b1ebff0e8847696aa781f604fe26bacd84ab8e59fe",
+   "fetched_at": "2026-12-13T10:08:51",
+   "stored_original_bytes": 6254
+  },
+  {
+   "url": "http://csis.gmu.edu/jajodia/",
+   "status": 301,
+   "sha256": "bcf583effe3cace6ac66d760384acfddaff66f5f377b102f2e671eb72d74ca62",
+   "fetched_at": "2026-12-13T10:08:52",
+   "stored_original_bytes": 139
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/nr89003763",
+   "status": 303,
+   "sha256": "5802fb2ef04c29d7683e05582fdb20703a8286e237a8efc21e25531e0cc1d1f6",
+   "fetched_at": "2026-12-13T10:08:52",
+   "stored_original_bytes": 181
+  },
+  {
+   "url": "https://d-nb.info/gnd/120551683",
+   "status": 303,
+   "sha256": "83ce7bc47d4b5ea764591e216d70ef0c5acfc3227e9d9970b3771c6f50ce382d",
+   "fetched_at": "2026-12-13T10:08:53",
+   "stored_original_bytes": 138
+  },
+  {
+   "url": "https://science.gmu.edu/directory/taylor-anderson",
+   "status": 200,
+   "sha256": "51ef2cb98b3fc4ffb055d285b2fe7e315f7546c814f212e930253f15d562381f",
+   "fetched_at": "2026-12-13T10:08:53",
+   "stored_original_bytes": 104089
+  },
+  {
+   "url": "http://math.gmu.edu/faculty_staff/sauer.htm",
+   "status": 301,
+   "sha256": "1cf9938c02d62833ce02006d6e98d83659c6ec6da04a158a935cf35044105b54",
+   "fetched_at": "2026-12-13T10:08:54",
+   "stored_original_bytes": 169
+  },
+  {
+   "url": "http://math.gmu.edu/~tsauer/",
+   "status": 301,
+   "sha256": "431dcde8934a60782871702404bc3785673c9d3ad5f1851fc14c5834917e5ea8",
+   "fetched_at": "2026-12-13T10:08:56",
+   "stored_original_bytes": 139
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n93123486",
+   "status": 303,
+   "sha256": "c884c006b1db44cb83496fc38bb3425ade2c240b65733dd01d77cf668be5347c",
+   "fetched_at": "2026-12-13T10:08:57",
+   "stored_original_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1015018769",
+   "status": 303,
+   "sha256": "1f3217247684c6f9e45e823e122f0820bff5f1b83016f70f83f7814d19228014",
+   "fetched_at": "2026-12-13T10:08:57",
+   "stored_original_bytes": 140
+  },
+  {
+   "url": "https://sites.google.com/view/xinda/",
+   "status": 200,
+   "sha256": "a9764f051033183208e951056fc891b67d3f8ef9664debb39857bce624c2c693",
+   "fetched_at": "2026-12-13T10:08:58",
+   "stored_original_bytes": 287509
+  },
+  {
+   "url": "https://profiles.utdallas.edu/xinda.wang",
+   "status": 200,
+   "sha256": "0513ede56632f8a121c0b977bc478416c24fc442001562cdf963fec3283ca45a",
+   "fetched_at": "2026-12-13T10:08:59",
+   "stored_original_bytes": 20976
+  },
+  {
+   "url": "https://www.ece.rutgers.edu/yao-liu",
+   "status": 301,
+   "sha256": "3ef86e38b6f33cb8c996300613c0aa49c656c635f190ef14ee81e34157f56fc0",
+   "fetched_at": "2026-12-13T10:08:59",
+   "stored_original_bytes": 148
+  },
+  {
+   "url": "https://yaoliu-yl.github.io/",
+   "status": 200,
+   "sha256": "c45b9df9b36520da6cebee02ed78e12766afae02747705510fa97c78b9aa8679",
+   "fetched_at": "2026-12-13T10:09:00",
+   "stored_original_bytes": 108216
+  },
+  {
+   "url": "http://www.cs.binghamton.edu/~yaoliu/",
+   "status": 302,
+   "sha256": "b893684ba4d34edbd56fb6e7899095a95957586765c7c52086b9c31f670784b2",
+   "fetched_at": "2026-12-13T10:09:00",
+   "stored_original_bytes": 157
+  },
+  {
+   "url": "https://www.binghamton.edu/cs/people/yaoliu.html",
+   "status": 301,
+   "sha256": "a938ddbf12b20213702f04638e132141ac44436958c376920914db76c925d081",
+   "fetched_at": "2026-12-13T10:09:01",
+   "stored_original_bytes": 174
+  },
+  {
+   "url": "https://shengy10.github.io/",
+   "status": 200,
+   "sha256": "839be4415d617a176c15a3edfd4362cf5a04379eb162f9a5579dafff6cfa7258",
+   "fetched_at": "2026-12-13T10:09:02",
+   "stored_original_bytes": 6270
+  },
+  {
+   "url": "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/yi_sheng.aspx",
+   "status": 200,
+   "sha256": "2989b0baf08dc9e8487424834fe68e59068e7af38f111963715a14d496119c10",
+   "fetched_at": "2026-12-13T10:09:02",
+   "stored_original_bytes": 60315
+  },
+  {
+   "url": "https://yichez.site/",
+   "status": 200,
+   "sha256": "99245339511600ba7c9fa071c29783d36d9e416c0f8892a2702d3999bb60f4c7",
+   "fetched_at": "2026-12-13T10:09:03",
+   "stored_original_bytes": 92076
+  },
+  {
+   "url": "https://github.com/yichez16",
+   "status": 200,
+   "sha256": "b025d639328e619745f732166512b691b3cb07e612799f2c5948748938bcdfa6",
+   "fetched_at": "2026-12-13T10:09:04",
+   "stored_original_bytes": 158649
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty",
+   "status": 200,
+   "sha256": "6d8b7431ff17a249aaca1b2f75bf2a47a2c719b8d9f332eef552b59c88995bd5",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 44425
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty",
+   "status": 200,
+   "sha256": "4327f3c90ca9764e34bbcf9ad331dbdffa5c1e0da656eb44b0c51021060cc133",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 42758
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty",
+   "status": 200,
+   "sha256": "dce98bb28ab4bebb4b09fedf0343dc3998969afe7fbcca7574e364bb71ffdce0",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 44644
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty",
+   "status": 200,
+   "sha256": "41a3198d68db1b797511130d824213b9a776266734d5d1a5f8c799f2fb01e96f",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 52122
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty",
+   "status": 200,
+   "sha256": "b05c9e6bf7a868bcf3c911aabf8428d8aa23a917b1182571e71c53834095d9ac",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 63959
+  },
+  {
+   "url": "https://science.gmu.edu/directory",
+   "status": 200,
+   "sha256": "5204a3c57e75e73dbd285a4e9c1dadb64f4b2a4089d9f1e0c7a7e50fc6a364e7",
+   "fetched_at": "2026-12-13T10:09:50",
+   "stored_original_bytes": 315374
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty",
+   "status": 200,
+   "sha256": "6c92bc23deb0174d62b0b8576a23de6d7a49d5323dfb646a35392ada33f40d5b",
+   "fetched_at": "2026-12-13T10:09:52",
+   "stored_original_bytes": 73143
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=0",
+   "status": 200,
+   "sha256": "ba25bb1128186b4021c91f28dcab0ca5f4426fd224c416d29fbbb58ad48bd5ca",
+   "fetched_at": "2026-12-13T10:11:10",
+   "stored_original_bytes": 44339
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=1",
+   "status": 200,
+   "sha256": "79d7b2f71ad4c7b3205a8c4734635da479a56ff10af78f4741f39cb4c7e4486d",
+   "fetched_at": "2026-12-13T10:11:12",
+   "stored_original_bytes": 44668
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=2",
+   "status": 200,
+   "sha256": "778a4fe77b40c4b237488eee193fd9cba30e20a1c039100a9e3af224984b70bf",
+   "fetched_at": "2026-12-13T10:11:14",
+   "stored_original_bytes": 44917
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=3",
+   "status": 200,
+   "sha256": "a38cfd96f7f2eb6118b6610917d1780ec4de6717301a6257eb8a1630a2b91294",
+   "fetched_at": "2026-12-13T10:11:17",
+   "stored_original_bytes": 40724
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=0",
+   "status": 200,
+   "sha256": "335ce8e94e008cfe5fe3feb9a7ab591f77743b120d67a061f18541c45949d0c1",
+   "fetched_at": "2026-12-13T10:11:17",
+   "stored_original_bytes": 42672
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=1",
+   "status": 200,
+   "sha256": "0210379141a234e65da06445a775aba817da526e25541c252eabbd6477598c51",
+   "fetched_at": "2026-12-13T10:11:19",
+   "stored_original_bytes": 43047
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=2",
+   "status": 200,
+   "sha256": "8a9fc24985261d00bbd26f4dc4c6bcc5581537815fb89b234435bdbc9614524b",
+   "fetched_at": "2026-12-13T10:11:21",
+   "stored_original_bytes": 43303
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=3",
+   "status": 200,
+   "sha256": "20be5b611462203d479744b854eb6f0a2c6f56c0e9ca2fbfa3e17addb0df13ea",
+   "fetched_at": "2026-12-13T10:11:23",
+   "stored_original_bytes": 43028
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=4",
+   "status": 200,
+   "sha256": "836329fab2533d6b82cf9d6d2faf0346cc50e4ad49616bdb3fee4313dcff6e2e",
+   "fetched_at": "2026-12-13T10:11:26",
+   "stored_original_bytes": 38425
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty?page=0",
+   "status": 200,
+   "sha256": "d0cccbb5b8a7434d547a746d61112fea301799d37de1f85db6c8706c72f08391",
+   "fetched_at": "2026-12-13T10:11:26",
+   "stored_original_bytes": 44558
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty?page=1",
+   "status": 200,
+   "sha256": "a3eda39ea63163514f237fcd230792bd1f9fd05c07f50055fc3c1c4e97f0607c",
+   "fetched_at": "2026-12-13T10:11:28",
+   "stored_original_bytes": 43677
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=0",
+   "status": 200,
+   "sha256": "61ce91dbfe9c10d2ab8b23f0a2edb1ce35be7f941d8f6900ac2ecf070ce47909",
+   "fetched_at": "2026-12-13T10:11:29",
+   "stored_original_bytes": 52036
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=1",
+   "status": 200,
+   "sha256": "a41ff615e8633f3e01588aa25bd5c09da80292933a02d1acf40444ea484186ce",
+   "fetched_at": "2026-12-13T10:11:31",
+   "stored_original_bytes": 52484
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=2",
+   "status": 200,
+   "sha256": "375da7d5b2f53f82a926edc5b6d0014f4f5285a5f3591d855e3b5a0a567d86a2",
+   "fetched_at": "2026-12-13T10:11:33",
+   "stored_original_bytes": 44923
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=0",
+   "status": 200,
+   "sha256": "4d4c0cce56f4dd55b427589025c6abd2fb7a16c8dc75389b2ec98ef69248975a",
+   "fetched_at": "2026-12-13T10:11:33",
+   "stored_original_bytes": 63911
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=1",
+   "status": 200,
+   "sha256": "618b44154424da708a947f91cff0be19ada7e1e8c955c509cedc6cdfb75d2a8f",
+   "fetched_at": "2026-12-13T10:11:36",
+   "stored_original_bytes": 64508
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=2",
+   "status": 200,
+   "sha256": "ea853b53d8c7a094adba159d34dbe409fc7f82edeb2d99106a0a0247b5b9c923",
+   "fetched_at": "2026-12-13T10:11:38",
+   "stored_original_bytes": 56462
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=0",
+   "status": 200,
+   "sha256": "e4e0b6afed1f534cb47bbb6875d432b9412721adb634e3c8205112b881517f53",
+   "fetched_at": "2026-12-13T10:11:38",
+   "stored_original_bytes": 315402
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=1",
+   "status": 200,
+   "sha256": "3a88bbe213c26ecc6366626fca69de49f9b2a8546481b0a53b09e787b4da7bd7",
+   "fetched_at": "2026-12-13T10:11:40",
+   "stored_original_bytes": 325593
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=2",
+   "status": 200,
+   "sha256": "c8edbcae4cbd1f8a53c4d6f72bd84a4598bda4b1afed14ae44d008273455e80e",
+   "fetched_at": "2026-12-13T10:11:42",
+   "stored_original_bytes": 322354
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=3",
+   "status": 200,
+   "sha256": "4b4af437ccf1c299aba7e3103ab792d881262d4a90c46c4ad25558bf881a65dc",
+   "fetched_at": "2026-12-13T10:11:45",
+   "stored_original_bytes": 329756
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=4",
+   "status": 200,
+   "sha256": "1c91663d195d5ee69afaa383d185bcfc3d1c4b085faf7b43341b918098d95d8c",
+   "fetched_at": "2026-12-13T10:11:47",
+   "stored_original_bytes": 314780
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=5",
+   "status": 200,
+   "sha256": "fa57efdedec373baab416f7bbf4d8c3592f8876fa81fe94eb8ecfe81ad727ca6",
+   "fetched_at": "2026-12-13T10:11:49",
+   "stored_original_bytes": 341729
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=6",
+   "status": 200,
+   "sha256": "0925ea471353ee8f544c81d0f622290648df16e11fce5fd81fd6f2983e8e6f58",
+   "fetched_at": "2026-12-13T10:11:51",
+   "stored_original_bytes": 339836
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=7",
+   "status": 200,
+   "sha256": "7270e1ab2d6db3272deea8dd856a39bb17679a0e97325df36c11ea52f8a2ebdb",
+   "fetched_at": "2026-12-13T10:11:53",
+   "stored_original_bytes": 322788
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=8",
+   "status": 200,
+   "sha256": "2be71f04903b92d967d9e15e73397719adfd682fcd3e5551d580ebcb47016d9c",
+   "fetched_at": "2026-12-13T10:11:55",
+   "stored_original_bytes": 317952
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=24",
+   "status": 200,
+   "sha256": "605c4043904d7686cb521c18d188e9ca74acd5ada3822b497b3723b3028784a1",
+   "fetched_at": "2026-12-13T10:11:57",
+   "stored_original_bytes": 117875
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=9",
+   "status": 200,
+   "sha256": "deb538a67ecf311adc4e327095b42ce5845d2d9690fd2b1ec816225114453225",
+   "fetched_at": "2026-12-13T10:12:00",
+   "stored_original_bytes": 329306
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=10",
+   "status": 200,
+   "sha256": "b3c30f2bea23d22c430c895c0962674b8a5c23a7e9ce2be9e342ce3e3234db5f",
+   "fetched_at": "2026-12-13T10:12:02",
+   "stored_original_bytes": 334160
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=11",
+   "status": 200,
+   "sha256": "2e7f0f1a7289aab8bb8b3ba1d059f6f0adce3c977a2a9cc178cfa8579645cb06",
+   "fetched_at": "2026-12-13T10:12:04",
+   "stored_original_bytes": 311620
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=12",
+   "status": 200,
+   "sha256": "154380a89e810361786f6aed55f70c1e81f9a7ca553d000cbd47a6261cd13cd3",
+   "fetched_at": "2026-12-13T10:12:06",
+   "stored_original_bytes": 321708
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=23",
+   "status": 200,
+   "sha256": "442fc8191846827dc7782d61f97f5b73194f35f2724a36e065006fdc44c00dd7",
+   "fetched_at": "2026-12-13T10:12:08",
+   "stored_original_bytes": 322325
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=16",
+   "status": 200,
+   "sha256": "be194366307087f3ed3a228cf4bbf490c081f3ebbe28b0b9f6ec8592607aab95",
+   "fetched_at": "2026-12-13T10:12:10",
+   "stored_original_bytes": 330285
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=17",
+   "status": 200,
+   "sha256": "48f63b8d5a1e403bc02f88f2a24b1e0898c0cb7d6c319b7d4b9a64d4d1d0109c",
+   "fetched_at": "2026-12-13T10:12:12",
+   "stored_original_bytes": 321417
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=18",
+   "status": 200,
+   "sha256": "1fa4b8a745822c3b33c110ecc0273f0ae4f6bdf0525635cae0288772bb4c520e",
+   "fetched_at": "2026-12-13T10:12:14",
+   "stored_original_bytes": 338782
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=19",
+   "status": 200,
+   "sha256": "152c4fcc90ae706b9c21977dca376d4ec87f635e40ecc2643fa1d7818f09c7aa",
+   "fetched_at": "2026-12-13T10:12:18",
+   "stored_original_bytes": 322149
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=20",
+   "status": 200,
+   "sha256": "0123d7235ecf40b5305c7d0782e7097c93f2f92946b7fd7fac69dc6a51a7b0ca",
+   "fetched_at": "2026-12-13T10:12:21",
+   "stored_original_bytes": 316464
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=21",
+   "status": 200,
+   "sha256": "aac3174a828dd17755529de25f8647549494ada3415b99aa7b2d18652fc4a1e7",
+   "fetched_at": "2026-12-13T10:12:25",
+   "stored_original_bytes": 341066
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=22",
+   "status": 200,
+   "sha256": "c085e4ac996befeee143c51b3c5bbb5f752d9620eb786651af298e4c073b06e1",
+   "fetched_at": "2026-12-13T10:12:28",
+   "stored_original_bytes": 318536
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=13",
+   "status": 200,
+   "sha256": "355eb013aa9eb101133d73cdbf49e135dd1f44ff609da7396cc2431542ad148f",
+   "fetched_at": "2026-12-13T10:12:30",
+   "stored_original_bytes": 330297
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=14",
+   "status": 200,
+   "sha256": "2e69f529537711511a1e283768bcb7a32a4ac00323a4020e625210b1dbaad38f",
+   "fetched_at": "2026-12-13T10:12:32",
+   "stored_original_bytes": 300033
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=15",
+   "status": 200,
+   "sha256": "22490dd51de0fa3daac8956660f379b28c304ac7b665509997ace83174acfe8f",
+   "fetched_at": "2026-12-13T10:12:34",
+   "stored_original_bytes": 331252
+  },
+  {
+   "url": "https://science.gmu.edu/directory/giorgio-ascoli",
+   "status": 200,
+   "sha256": "95ae9e96a73cac8e8e77c0fd96a3495c1f381ee83296cd75d63bff1bf52237fa",
+   "fetched_at": "2026-12-13T10:16:08",
+   "stored_original_bytes": 100027
+  },
+  {
+   "url": "https://science.gmu.edu/directory/tyrus-berry",
+   "status": 200,
+   "sha256": "df19db49ff073cc42b0d8918fc5b8527ce3c3befd5d504ccc5c9de547ce253b0",
+   "fetched_at": "2026-12-13T10:16:10",
+   "stored_original_bytes": 105943
+  },
+  {
+   "url": "https://science.gmu.edu/directory/juan-cebral",
+   "status": 200,
+   "sha256": "f8659e6534f8f4aa2e5184c74af0388ed4555162ab879a31dbeb4171b90cbc12",
+   "fetched_at": "2026-12-13T10:16:12",
+   "stored_original_bytes": 104906
+  },
+  {
+   "url": "https://science.gmu.edu/directory/liping-di",
+   "status": 200,
+   "sha256": "f6df0f7a43b8f7e5edf6a60ab082b56bcec957d8e9410a583462a09537c64a3c",
+   "fetched_at": "2026-12-13T10:16:14",
+   "stored_original_bytes": 103257
+  },
+  {
+   "url": "https://science.gmu.edu/directory/olga-gkountouna",
+   "status": 200,
+   "sha256": "f872feceb89fc18c39c1a2849f38ebfd5a5defa4e846607b4d9e3f2ed369ccef",
+   "fetched_at": "2026-12-13T10:16:16",
+   "stored_original_bytes": 91427
+  },
+  {
+   "url": "https://science.gmu.edu/directory/dr-igor-griva",
+   "status": 200,
+   "sha256": "52aae06ccbaf277d6ac89dc51be4cf91cd192870b156ab509581f130e25ba75b",
+   "fetched_at": "2026-12-13T10:16:18",
+   "stored_original_bytes": 91127
+  },
+  {
+   "url": "https://science.gmu.edu/directory/liying-guo",
+   "status": 200,
+   "sha256": "6d8497dddceb7e99ca576085dfc84052e31b4b1d48c451bd90e9e884c3499673",
+   "fetched_at": "2026-12-13T10:16:20",
+   "stored_original_bytes": 78322
+  },
+  {
+   "url": "https://science.gmu.edu/directory/andreas-zuefle",
+   "status": 200,
+   "sha256": "e3157ca0360052d76969ca8bafceb8d0cf9771d6d5aaf907e4af82007200dfc5",
+   "fetched_at": "2026-12-13T10:16:22",
+   "stored_original_bytes": 78109
+  },
+  {
+   "url": "https://science.gmu.edu/directory/paul-houser",
+   "status": 200,
+   "sha256": "af629fe232865d9b8ffda492bf3f10d6ab577aca09d0588a719f1e626084a052",
+   "fetched_at": "2026-12-13T10:16:24",
+   "stored_original_bytes": 98336
+  },
+  {
+   "url": "https://science.gmu.edu/directory/hamdi-kavak",
+   "status": 200,
+   "sha256": "3bc3008cfd2c4873b4b2dba09c65de521a4a612793b15c98792a2f80dbc3e945",
+   "fetched_at": "2026-12-13T10:16:27",
+   "stored_original_bytes": 111078
+  },
+  {
+   "url": "https://science.gmu.edu/directory/william-kennedy",
+   "status": 200,
+   "sha256": "b991425280256adb59c25c56ebe844b9d52064599fdcb917697ec7c5acf8e4cd",
+   "fetched_at": "2026-12-13T10:16:29",
+   "stored_original_bytes": 106983
+  },
+  {
+   "url": "https://science.gmu.edu/directory/dmitri-klimov",
+   "status": 200,
+   "sha256": "b0312b912a96500290cecc6f8ef89643e049ea930bec2c98a2dee6121e955f30",
+   "fetched_at": "2026-12-13T10:16:31",
+   "stored_original_bytes": 101429
+  },
+  {
+   "url": "https://science.gmu.edu/directory/qian-liu-0",
+   "status": 200,
+   "sha256": "8343c24d81746ae7b41e92af029bca71b7c76b7c306456195de52961413353e8",
+   "fetched_at": "2026-12-13T10:16:33",
+   "stored_original_bytes": 78087
+  },
+  {
+   "url": "https://science.gmu.edu/directory/christopher-lockhart",
+   "status": 200,
+   "sha256": "64b73913af3859460e1c57f3bca3f7329dde1743921ffd8d8ca5317627838677",
+   "fetched_at": "2026-12-13T10:16:35",
+   "stored_original_bytes": 98619
+  },
+  {
+   "url": "https://science.gmu.edu/directory/ruixin-yang",
+   "status": 200,
+   "sha256": "0158463e5f1729a45725c04abe36d921c963fde9be7a48f5860ad149700839c5",
+   "fetched_at": "2026-12-13T10:16:37",
+   "stored_original_bytes": 103760
+  },
+  {
+   "url": "https://science.gmu.edu/directory/eugene-yu",
+   "status": 200,
+   "sha256": "18a997f1ec914b36dc9c6718af320cd218750e3c055a7703c99797d144c834d1",
+   "fetched_at": "2026-12-13T10:16:39",
+   "stored_original_bytes": 78302
+  },
+  {
+   "url": "https://science.gmu.edu/directory/chen-zhang",
+   "status": 200,
+   "sha256": "03f872afbdf83086cb82e24785bd05f87135c81197a1a1b3abdb83339fca9654",
+   "fetched_at": "2026-12-13T10:16:41",
+   "stored_original_bytes": 97035
+  },
+  {
+   "url": "https://science.gmu.edu/directory/john-qu",
+   "status": 200,
+   "sha256": "9de92389e339d392a6217cd63c05091ddf3805719adeb2d32fe95f8da1d55eb9",
+   "fetched_at": "2026-12-13T10:16:43",
+   "stored_original_bytes": 102095
+  },
+  {
+   "url": "https://science.gmu.edu/directory/matthias-renz",
+   "status": 200,
+   "sha256": "394e6818c18689903501c2da6556676ea69f6e8ebf9f86b7e9840a612ee9e0ca",
+   "fetched_at": "2026-12-13T10:16:45",
+   "stored_original_bytes": 79100
+  },
+  {
+   "url": "https://science.gmu.edu/directory/timothy-sauer",
+   "status": 200,
+   "sha256": "c483bfa70a4ed21d4fedc366a64abc4db54ac35809eb0af513b7232ab9e25f20",
+   "fetched_at": "2026-12-13T10:16:47",
+   "stored_original_bytes": 94383
+  },
+  {
+   "url": "https://science.gmu.edu/directory/donglian-sun",
+   "status": 200,
+   "sha256": "9cdb2265c8379e611dd4a43befa3a93b34bedef0ee0c51a7a47f82532294e5db",
+   "fetched_at": "2026-12-13T10:16:49",
+   "stored_original_bytes": 99001
+  },
+  {
+   "url": "https://science.gmu.edu/directory/ziheng-sun",
+   "status": 200,
+   "sha256": "1544b54f8b5afd3fef78cb2ec531cace99bd5534985f59c97bce8db19c024853",
+   "fetched_at": "2026-12-13T10:16:51",
+   "stored_original_bytes": 109533
+  },
+  {
+   "url": "https://science.gmu.edu/directory/iosif-vaisman",
+   "status": 200,
+   "sha256": "caece6a75b69bcae6c35fb4e3a8441f9d9ff97f176402d06377dacf243920775",
+   "fetched_at": "2026-12-13T10:16:54",
+   "stored_original_bytes": 100012
+  },
+  {
+   "url": "https://science.gmu.edu/directory/thomas-wanner",
+   "status": 200,
+   "sha256": "bd64ed7a84bd66330b8116f2b3d1b664077a926fc3b9a45e4cd529e44a98a158",
+   "fetched_at": "2026-12-13T10:16:56",
+   "stored_original_bytes": 92594
+  },
+  {
+   "url": "https://science.gmu.edu/directory/konrad-wessels",
+   "status": 200,
+   "sha256": "c50e22bde231c8d25fd260d19eb54b96e6188402c84ab94fb0a6ec9a4b721264",
+   "fetched_at": "2026-12-13T10:16:58",
+   "stored_original_bytes": 101439
+  },
+  {
+   "url": "https://science.gmu.edu/directory/steve-kan",
+   "status": 200,
+   "sha256": "110c292c8e2da47e8d2798d2a636945f619b2aacaaae904d8e9befdadd2f81f5",
+   "fetched_at": "2026-12-13T10:17:00",
+   "stored_original_bytes": 94672
+  },
+  {
+   "url": "https://science.gmu.edu/directory/david-wong",
+   "status": 200,
+   "sha256": "66b230962f989c17b96511115ace52fd2aa88c2b23aff1f3083a592a58092563",
+   "fetched_at": "2026-12-13T10:17:03",
+   "stored_original_bytes": 104889
+  },
+  {
+   "url": "https://science.gmu.edu/directory/chaowei-yang",
+   "status": 200,
+   "sha256": "9c9c76f8f4f539ad8ba2c0d7f1141f84f3949db9d424fe7773bf2137e8dac729",
+   "fetched_at": "2026-12-13T10:17:05",
+   "stored_original_bytes": 96172
+  },
+  {
+   "url": "https://catalog.gmu.edu/about-mason/faculty/",
+   "status": 200,
+   "sha256": "a69b8e8e5979f2743d220474bd4041ac79d3a3825f77d8548f6b9469a1ef6308",
+   "fetched_at": "2026-12-13T10:17:53",
+   "stored_original_bytes": 337498
+  },
+  {
+   "url": "https://science.gmu.edu/media/curriculum-vita-andreas-zueflepdf",
+   "status": 200,
+   "sha256": "3ac2ebe0ffe823efdc9040d34852f46129301a0fc9c4a0c4551a4edc4da22dcd",
+   "fetched_at": "2026-12-13T10:17:55",
+   "stored_original_bytes": 201558
+  },
+  {
+   "url": "https://science.gmu.edu/media/cos-academic-units-faculty-staff",
+   "status": 200,
+   "sha256": "d7bc90db7162756af33ba203c8c01d48a49058466ea8f464c7a8bc9572dd6fa9",
+   "fetched_at": "2026-12-13T10:24:59",
+   "stored_original_bytes": 239511
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Full-Board-Meeting-Book-October-10-2018-Updated-10-25-18.pdf",
+   "status": 200,
+   "sha256": "75f1b57678a12177f394391a643b4684785ad5eb35ccc0808fc0b8991ddf7d79",
+   "fetched_at": "2026-12-13T10:25:00",
+   "stored_original_bytes": 24193430
+  },
+  {
+   "url": "https://cina.gmu.edu/event/cina-distinguished-speaker-series-october/",
+   "status": 200,
+   "sha256": "749ffef7297ae10ec6be8be130b8df38c6a74600846a02862795f1a22093d56d",
+   "fetched_at": "2026-12-13T10:25:07",
+   "stored_original_bytes": 86447
+  },
+  {
+   "url": "https://malek.ics.uci.edu/malekCV.pdf",
+   "status": 200,
+   "sha256": "03d8979bdd5268f749769975ccf4a0a6eb8697d3a6937cbe14c99907df00722a",
+   "fetched_at": "2026-12-13T10:25:08",
+   "stored_original_bytes": 494424
+  },
+  {
+   "url": "http://studentsasscholarsgmu.blogspot.com/2016/03/ursp-student-highlights-milos-stevanovic.html",
+   "status": 200,
+   "sha256": "a13de58c8933b7e96b2219dc6f1ad47f33e80bc771be16ec9c2ec7323daac43b",
+   "fetched_at": "2026-12-13T10:27:43",
+   "stored_original_bytes": 108765
+  },
+  {
+   "url": "https://science.gmu.edu/assip/prior-assip-research",
+   "status": 200,
+   "sha256": "2892fe1614bb4bbb335ff582211acd4247beadf6e5288f55b1ff552a37be1976",
+   "fetched_at": "2026-12-13T10:27:43",
+   "stored_original_bytes": 469907
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/condensed-full-board-meeting-december-12-2019-as-of-11.22.19.pdf",
+   "status": 200,
+   "sha256": "0d965ef4d7c00b90d0068d87d43634d6c28c77da58b8e2ab8e383162a5be28a8",
+   "fetched_at": "2026-12-13T10:27:43",
+   "stored_original_bytes": 6226452
+  },
+  {
+   "url": "https://www.gmu.edu/news/2022-06/look-back-32-years-george-mason",
+   "status": 200,
+   "sha256": "0bcbc5729fcd901ac5a36b29eba5ab0e52e21f8b262b73c70dd045656f88dcd3",
+   "fetched_at": "2026-12-13T10:33:14",
+   "stored_original_bytes": 49358
+  },
+  {
+   "url": "https://krasnow1.gmu.edu/CENlab/avrama.html",
+   "status": 200,
+   "sha256": "99438b805a263291b7219cf7b42cdfaf90eb05a607cc8cd4339ad3aa564b5436",
+   "fetched_at": "2026-12-13T10:33:14",
+   "stored_original_bytes": 3478
+  },
+  {
+   "url": "https://catalog.gmu.edu/2019-20.pdf",
+   "status": 200,
+   "sha256": "e6d958d51f342e5277d72b3daf5dd847dbbf84fa6e498c913ad718d9f49c453c",
+   "fetched_at": "2026-12-13T10:33:56",
+   "stored_original_bytes": 26290861
+  },
+  {
+   "url": "https://cahmp.gmu.edu/affiliate-faculty/",
+   "status": 200,
+   "sha256": "4ba1c08de32448d1a5c85355ff49bb8a69bb8c36ef00863e01a3d1ce3897d289",
+   "fetched_at": "2026-12-13T10:38:05",
+   "stored_original_bytes": 137896
+  },
+  {
+   "url": "https://catalog.gmu.edu/colleges-schools/humanities-social-sciences/psychology/",
+   "status": 200,
+   "sha256": "6d821814fe61a073084e92e16e27ede8a0d35840b091303fc86cd7bd5047c5ee",
+   "fetched_at": "2026-12-13T10:38:05",
+   "stored_original_bytes": 235249
+  },
+  {
+   "url": "https://wirelesscyber.cec.gmu.edu/SECURIS/",
+   "status": 200,
+   "sha256": "9ad65017533e1f751929627ac69e03c81419e135f9115a565156ac5af89815ce",
+   "fetched_at": "2026-12-13T10:38:06",
+   "stored_original_bytes": 17367
+  },
+  {
+   "url": "https://humanfactors.gmu.edu/archives/history",
+   "status": 200,
+   "sha256": "f23d4babbf7488426608df899417a89b5686d43bd97f4bfe752c29541bc3389b",
+   "fetched_at": "2026-12-13T10:38:06",
+   "stored_original_bytes": 35047
+  },
+  {
+   "url": "https://ece.gmu.edu/news/2023-12/mason-faculty-part-17-million-ntia-wireless-innovation-fund-project-using-ai-test-o",
+   "status": 200,
+   "sha256": "ff7c5c3453a2fa5aadb5ff3ad8087d070cfce9af6c9cdb09173c20b0b5501549",
+   "fetched_at": "2026-12-13T10:38:07",
+   "stored_original_bytes": 36681
+  },
+  {
+   "url": "https://science.gmu.edu/community-and-alumni/galileos-science-cafe",
+   "status": 200,
+   "sha256": "89a7edec7c823f98402695218ce1e2e1f11d9990fa266494c32889f33c05b5ce",
+   "fetched_at": "2026-12-13T11:06:14",
+   "stored_original_bytes": 179621
+  },
+  {
+   "url": "https://science.gmu.edu/faculty-and-staff-resources/facultyfriday",
+   "status": 200,
+   "sha256": "b1c7d71a75d73e080ddd42411ac56ca161a2ab69162f9d5818606040af024211",
+   "fetched_at": "2026-12-13T11:04:00",
+   "stored_original_bytes": 1050214
+  },
+  {
+   "url": "https://catalog.gmu.edu/2022-23.pdf",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T11:31:31",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://catalog.gmu.edu/2021-22.pdf",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T11:31:34",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://catalog.gmu.edu/2023-24.pdf",
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "fetched_at": "2026-12-13T11:31:36",
+   "stored_original_bytes": 196
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Meeting-Book-Full-Board-Meeting-September-30-2021-updt-10-1-21v2.pdf",
+   "status": 200,
+   "sha256": "4873230b7cd2c9e91678e83953973a2f60055296560fe9aa844c13aee8da006c",
+   "fetched_at": "2026-12-13T11:33:08",
+   "stored_original_bytes": 39768249
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Board-of-Visitors-Meeting-Materials-December-2-2021-updt-12-2-2021.pdf",
+   "status": 200,
+   "sha256": "10b078a1e5e01d7ef89555a6e92dda513bad48da72488c782b04cc29594b8c55",
+   "fetched_at": "2026-12-13T11:33:19",
+   "stored_original_bytes": 32971155
+  }
+ ],
+ "linked_url_attempts": [
+  {
+   "url": "http://mason.gmu.edu/~asamsono/",
+   "subjects": [
+    {
+     "name": "Alexei V. Samsonovich",
+     "source_id": "https://dblp.org/pid/76/3479",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:25.091293+00:00",
+   "result": 302,
+   "status": 302,
+   "sha256": "f7d1f3f79cfb28816e3bb0a1d4cf67795a167f8a2a7d17aaa1ccb3ee53f1b74c",
+   "observed": "2026-12-13T09:58:25",
+   "raw_bytes": 145
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=AIvKvXcAAAAJ",
+   "subjects": [
+    {
+     "name": "Alexei V. Samsonovich",
+     "source_id": "https://dblp.org/pid/76/3479",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:25.563125+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "c531f2d28718f80acf366a6f9d66c8957ca63d7b57e1ec15c2fcc8480fbb24f1",
+   "observed": "2026-12-13T09:58:25",
+   "raw_bytes": 159258
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q80610113",
+   "subjects": [
+    {
+     "name": "Alexei V. Samsonovich",
+     "source_id": "https://dblp.org/pid/76/3479",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:25.954993+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "85545bdc760cd1d3338cda8ff2e0f13a9f3688568839d983a76d58f106646d6e",
+   "observed": "2026-12-13T09:58:26",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://publichealth.gmu.edu/profiles/aroess",
+   "subjects": [
+    {
+     "name": "Amira Roess",
+     "source_id": "https://dblp.org/pid/285/6670",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:26.122706+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://dl.acm.org/profile/99659908937",
+   "subjects": [
+    {
+     "name": "Amira Roess",
+     "source_id": "https://dblp.org/pid/285/6670",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:26.218597+00:00",
+   "result": 999,
+   "status": 999,
+   "sha256": "b71350b4b874b031899ed247b08bae7a7782d9b30c8c538a0054868daa8e35ab",
+   "observed": "2026-12-13T09:58:27",
+   "raw_bytes": 5496
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q47697391",
+   "subjects": [
+    {
+     "name": "Amira Roess",
+     "source_id": "https://dblp.org/pid/285/6670",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:27.554418+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "f1e73ec46693347429c45f52f3338bca4b32dad68eb03d5b987a6e96203ccc9d",
+   "observed": "2026-12-13T09:58:28",
+   "raw_bytes": 181
+  },
+  {
+   "url": "http://engineering.case.edu/groups/an-wang/",
+   "subjects": [
+    {
+     "name": "An Wang",
+     "source_id": "https://dblp.org/pid/06/4924-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:28.171455+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "0669159d1bcbfa0e33ac45bde22a932ecf9d0408e8b7ce8423e2eb2face82b10",
+   "observed": "2026-12-13T09:58:28",
+   "raw_bytes": 169
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=oiuMtQ4AAAAJ",
+   "subjects": [
+    {
+     "name": "An Wang",
+     "source_id": "https://dblp.org/pid/06/4924-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:28.425555+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "1d953d43c1b1e4a2a12023b6a999875fd1e736a7ca0266130700e21ce16809f9",
+   "observed": "2026-12-13T09:58:28",
+   "raw_bytes": 1588
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130955775",
+   "subjects": [
+    {
+     "name": "An Wang",
+     "source_id": "https://dblp.org/pid/06/4924-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:28.617604+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "ffbe00409f550958f1627f91f9ee9a9d64d46aa674edb1142bb91247d7ca0876",
+   "observed": "2026-12-13T09:58:30",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q103833068",
+   "subjects": [
+    {
+     "name": "Anand N. Vidyashankar",
+     "source_id": "https://dblp.org/pid/143/0685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:30.222078+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "6d55d08f9cb82264fc2165cdf99eccca66d00930069eee912d1a9b205c5d964b",
+   "observed": "2026-12-13T09:58:32",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q102109727",
+   "subjects": [
+    {
+     "name": "Anand N. Vidyashankar",
+     "source_id": "https://dblp.org/pid/143/0685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:32.266527+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "eb3ce9024c2c76c1dd7f72b35854ab6d727bf1292c59b07c5f41f7cc9ece9df9",
+   "observed": "2026-12-13T09:58:34",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=225",
+   "subjects": [
+    {
+     "name": "Anand N. Vidyashankar",
+     "source_id": "https://dblp.org/pid/143/0685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:34.314504+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:vidyashankar.anand-n",
+   "subjects": [
+    {
+     "name": "Anand N. Vidyashankar",
+     "source_id": "https://dblp.org/pid/143/0685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:34.465773+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.zuefle.org/",
+   "subjects": [
+    {
+     "name": "Andreas Züfle",
+     "source_id": "https://dblp.org/pid/18/2478",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:34.584071+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d67730ea21588e97466feb22594469d8db8bb98979d81e30b6e367c7cfcd8787",
+   "observed": "2026-12-13T09:58:35",
+   "raw_bytes": 210698
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=s-FDyf4AAAAJ",
+   "subjects": [
+    {
+     "name": "Andreas Züfle",
+     "source_id": "https://dblp.org/pid/18/2478",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:35.587181+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "919eb6dd4ab732dae07ca44617a53691b9b321d12eb54dd58e4ca630dfc288f2",
+   "observed": "2026-12-13T09:58:35",
+   "raw_bytes": 182600
+  },
+  {
+   "url": "https://dl.acm.org/profile/81414621004",
+   "subjects": [
+    {
+     "name": "Andreas Züfle",
+     "source_id": "https://dblp.org/pid/18/2478",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:36.539754+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130834234",
+   "subjects": [
+    {
+     "name": "Andreas Züfle",
+     "source_id": "https://dblp.org/pid/18/2478",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:36.578226+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "25339f9c4db04ddc1efb36c81c7af1ee7780ee736f83fef4ea9eb961634a9ca5",
+   "observed": "2026-12-13T09:58:36",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://www.buffalo.edu/cas/geography/faculty/faculty_directory/andrew-crooks.html",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:36.685081+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=RDQF0ScAAAAJ",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:36.817398+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "0b51757184ecf06ba77808592932538821853b836763384cf14e41a70d3c6841",
+   "observed": "2026-12-13T09:58:37",
+   "raw_bytes": 183717
+  },
+  {
+   "url": "https://dl.acm.org/profile/81442595416",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.026846+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:crooks.a",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.074169+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.linkedin.com/in/andrew-crooks-6203a14",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.109016+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://twitter.com/andycrooks",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.306417+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q47697432",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.469901+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "8e70faa2d8e6d764963245264d764ed9bb921c21952dd5ee79303d09b4170d4a",
+   "observed": "2026-12-13T09:58:38",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://www.researcherid.com/rid/L-2018-2017",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:38.744609+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no2019114971",
+   "subjects": [
+    {
+     "name": "Andrew T. Crooks",
+     "source_id": "https://dblp.org/pid/122/5107",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:39.433113+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "158563f9deba7c6b77f8619cf5cf67b265a7e2981dd5fdd2175b03f33fbc9b76",
+   "observed": "2026-12-13T09:58:39",
+   "raw_bytes": 185
+  },
+  {
+   "url": "https://dl.acm.org/profile/99659053320",
+   "subjects": [
+    {
+     "name": "Ankit Shah",
+     "source_id": "https://dblp.org/pid/04/1935-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:39.640941+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q130971750",
+   "subjects": [
+    {
+     "name": "Ankit Shah",
+     "source_id": "https://dblp.org/pid/04/1935-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:39.680469+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "7114a3dd1edff3683122561b8c47ca2285395640a551874abd811026e01a1a9d",
+   "observed": "2026-12-13T09:58:40",
+   "raw_bytes": 183
+  },
+  {
+   "url": "https://cehd.gmu.edu/people/faculty/aevmenov/",
+   "subjects": [
+    {
+     "name": "Anna Evmenova",
+     "source_id": "https://dblp.org/pid/240/3155",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:40.791189+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "341529ed2397c6043ab2ce9dc1db2a6346388da31798ad0dde530cf4d757232e",
+   "observed": "2026-12-13T09:58:41",
+   "raw_bytes": 39859
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=qulIaG4AAAAJ",
+   "subjects": [
+    {
+     "name": "Anna Evmenova",
+     "source_id": "https://dblp.org/pid/240/3155",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:41.382458+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "69a53eda051837ae7fe82caa105222fd1f3bdf00a939f75125dba4304531a20a",
+   "observed": "2026-12-13T09:58:41",
+   "raw_bytes": 157515
+  },
+  {
+   "url": "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/anowarul_kabir.aspx",
+   "subjects": [
+    {
+     "name": "Anowarul Kabir",
+     "source_id": "https://dblp.org/pid/252/8441",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:42.425816+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "2e69362d26adb308c2c1383c0fc6c1150ea6318d150b37fac4f1881a9614d598",
+   "observed": "2026-12-13T09:58:42",
+   "raw_bytes": 61359
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=6vjzN7EAAAAJ",
+   "subjects": [
+    {
+     "name": "Anowarul Kabir",
+     "source_id": "https://dblp.org/pid/252/8441",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:42.902779+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "9b4ea2e7b4420398f3c76ec400db680b7b59564d3c08381bd3201c9ed90f95f3",
+   "observed": "2026-12-13T09:58:43",
+   "raw_bytes": 180110
+  },
+  {
+   "url": "https://www.wikidata.org/entity/Q92439949",
+   "subjects": [
+    {
+     "name": "Biswarup Mukherjee",
+     "source_id": "https://dblp.org/pid/144/2687-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:43.799350+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "3a734c9ac135ebb997cf83f2e487f64d692b8935ca75f44e4f1101db7e970cd0",
+   "observed": "2026-12-13T09:58:43",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/38239047300",
+   "subjects": [
+    {
+     "name": "Biswarup Mukherjee",
+     "source_id": "https://dblp.org/pid/144/2687-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:43.900482+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.wichita.edu/profiles/academics/fairmount_college_of_liberal_arts_and_sciences/Psychology/Psychology_Faculty/Baldwin-Carryl.php",
+   "subjects": [
+    {
+     "name": "Carryl L. Baldwin",
+     "source_id": "https://dblp.org/pid/52/7918",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:44.010879+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a78f18c79a648e1b87c7b82f510519d1b90c04977e329e5c3df49041906bbf9c",
+   "observed": "2026-12-13T09:58:44",
+   "raw_bytes": 35825
+  },
+  {
+   "url": "https://scholar.google.com/citations?user=TyqbsCoAAAAJ",
+   "subjects": [
+    {
+     "name": "Carryl L. Baldwin",
+     "source_id": "https://dblp.org/pid/52/7918",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:58:44.951691+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "10da84a544a26c58c77a3b1aea8cde3df9562117190519c8ccc7ca4d20904e3e",
+   "observed": "2026-12-13T09:58:45",
+   "raw_bytes": 180557
+  },
+  {
+   "url": "http://cpgis.gmu.edu/homepage/",
+   "subjects": [
+    {
+     "name": "Chaowei Phil Yang",
+     "source_id": "https://dblp.org/pid/75/3756",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T14:59:00.369263+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.researcherid.com/rid/A-9881-2017",
+   "subjects": [
+    {
+     "name": "Chaowei Phil Yang",
+     "source_id": "https://dblp.org/pid/75/3756",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:02:00.747993+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://orkg.org/resource/R53441",
+   "subjects": [
+    {
+     "name": "Chaowei Phil Yang",
+     "source_id": "https://dblp.org/pid/75/3756",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:02:00.765454+00:00",
+   "result": 308,
+   "status": 308,
+   "sha256": "aca8ae2134bd9c7e1986dba83c0d51a43aa480301c69af93ed986b32bc1b0926",
+   "observed": "2026-12-13T10:02:02",
+   "raw_bytes": 131
+  },
+  {
+   "url": "https://d-nb.info/gnd/1014000955",
+   "subjects": [
+    {
+     "name": "Chaowei Phil Yang",
+     "source_id": "https://dblp.org/pid/75/3756",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:02:02.838119+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "400369fef1a443a0c30eefb3ebe7933ac8ff5add3293f207c521c4c926aa39ce",
+   "observed": "2026-12-13T10:02:03",
+   "raw_bytes": 140
+  },
+  {
+   "url": "https://mason.gmu.edu/~cwang51/",
+   "subjects": [
+    {
+     "name": "Cong Wang",
+     "source_id": "https://dblp.org/pid/18/2771-6",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:02:03.710780+00:00",
+   "result": 403,
+   "status": 403,
+   "sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3",
+   "observed": "2026-12-13T10:02:03",
+   "raw_bytes": 9
+  },
+  {
+   "url": "http://www.scs.gmu.edu/~dduong/index.html",
+   "subjects": [
+    {
+     "name": "Deborah Duong",
+     "source_id": "https://dblp.org/pid/98/1470",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:03:18.705473+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://blog.singularitynet.io/in-the-first-of-a-series-of-interviews-with-our-team-members-we-speak-to-ai-researcher-dr-32e09d12e21e",
+   "subjects": [
+    {
+     "name": "Deborah Duong",
+     "source_id": "https://dblp.org/pid/98/1470",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:04:19.018319+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://u.osu.edu/mathelab/people/",
+   "subjects": [
+    {
+     "name": "Ewy A. Mathé",
+     "source_id": "https://dblp.org/pid/197/8103",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:05:51.142841+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "0679628dab0db5af2ce1af4a80f268139b6a9fb8b79d3133f9cf9939e08af60b",
+   "observed": "2026-12-13T10:05:52",
+   "raw_bytes": 46511
+  },
+  {
+   "url": "https://www.garymcgraw.com/",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:05:52.395392+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "823e0e520b252a61a9ea249bba5c0d35c14593796f93336b0a9f62fbbab2e5c2",
+   "observed": "2026-12-13T10:05:53",
+   "raw_bytes": 132
+  },
+  {
+   "url": "http://www.cigital.com/gem/",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:05:54.285106+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=194919",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:54.527479+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37268575700",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:54.595186+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://isni.org/isni/0000000109898257",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:54.660544+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://viaf.org/viaf/76495010",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:55.054786+00:00",
+   "result": 307,
+   "status": 307,
+   "sha256": "4a4f468f74d3b0de3d7c08584a3762a5af307f0c2569efcf2432954ac5ad835d",
+   "observed": "2026-12-13T10:06:55",
+   "raw_bytes": 129
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n96092286",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:55.826357+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "188cd83c1dd460bb41415f9c40e2525a7d87fa5b8b0521eba43cf940f3eabe5e",
+   "observed": "2026-12-13T10:06:56",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/128809868",
+   "subjects": [
+    {
+     "name": "Gary McGraw",
+     "source_id": "https://dblp.org/pid/00/5145",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:56.042292+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "adf2e56b67eae0b463391cb985bf332efd3815b2302d268e1cb9539e89ad2035",
+   "observed": "2026-12-13T10:06:56",
+   "raw_bytes": 138
+  },
+  {
+   "url": "http://krasnow.gmu.edu/cn3/ascoli/",
+   "subjects": [
+    {
+     "name": "Giorgio A. Ascoli",
+     "source_id": "https://dblp.org/pid/11/3557",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:06:56.733219+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.ece.ucf.edu/~kamali/",
+   "subjects": [
+    {
+     "name": "Hadi Mardani Kamali",
+     "source_id": "https://dblp.org/pid/182/4036",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:07:56.890022+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "dba4337d47ba10ad1c9abc93e5589750ee9f228d9ba3f3a6ba885b365f3d13df",
+   "observed": "2026-12-13T10:07:59",
+   "raw_bytes": 51375
+  },
+  {
+   "url": "https://github.com/hamdikavak",
+   "subjects": [
+    {
+     "name": "Hamdi Kavak",
+     "source_id": "https://dblp.org/pid/151/0693",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:07:59.671371+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "f1fe6641e223121e4427fcd30159520aea29d659ed407f0903a61dc15b20e957",
+   "observed": "2026-12-13T10:08:00",
+   "raw_bytes": 211127
+  },
+  {
+   "url": "https://ist.gmu.edu/~hpurohit/",
+   "subjects": [
+    {
+     "name": "Hemant Purohit",
+     "source_id": "https://dblp.org/pid/77/3904ohio",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:00.235930+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "a48bdbc109ae99c15582cd8eaede1a75fa7c09a01a84e2014b264b0e1ea71318",
+   "observed": "2026-12-13T10:08:00",
+   "raw_bytes": 27929
+  },
+  {
+   "url": "http://mason.gmu.edu/~hzhang18/",
+   "subjects": [
+    {
+     "name": "Hengrun Zhang",
+     "source_id": "https://dblp.org/pid/161/8209-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:00.628407+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086004520",
+   "subjects": [
+    {
+     "name": "Hengrun Zhang",
+     "source_id": "https://dblp.org/pid/161/8209-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:00.724550+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.femto-st.fr/en/femto-people/jaafargaber",
+   "subjects": [
+    {
+     "name": "Jaafar Gaber",
+     "source_id": "https://dblp.org/pid/93/6675",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:00.807120+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "761698a010a9d9bacd9505e4f6d087bf89a730197c93d9a7b5fa4a0de34afbd1",
+   "observed": "2026-12-13T10:08:03",
+   "raw_bytes": 33101
+  },
+  {
+   "url": "https://www.researcherid.com/rid/B-1642-2010",
+   "subjects": [
+    {
+     "name": "Jaafar Gaber",
+     "source_id": "https://dblp.org/pid/93/6675",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:03.280161+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37281676000",
+   "subjects": [
+    {
+     "name": "Jaafar Gaber",
+     "source_id": "https://dblp.org/pid/93/6675",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:04.076076+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mason.gmu.edu/~jxu13",
+   "subjects": [
+    {
+     "name": "Jie Xu",
+     "source_id": "https://dblp.org/pid/37/5126-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:04.154457+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=143648",
+   "subjects": [
+    {
+     "name": "Jie Xu",
+     "source_id": "https://dblp.org/pid/37/5126-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:04.230372+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://jaymiliu.github.io/JingLiu/",
+   "subjects": [
+    {
+     "name": "Jing Liu",
+     "source_id": "https://dblp.org/pid/72/2590-24",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:04.310997+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "86c448ff870ef04808b4785ffb1f157f2db8a72579b312f4641b67c2d8d3c30b",
+   "observed": "2026-12-13T10:08:05",
+   "raw_bytes": 9161
+  },
+  {
+   "url": "https://business.gmu.edu/profiles/jyang53",
+   "subjects": [
+    {
+     "name": "Jingyuan Yang",
+     "source_id": "https://dblp.org/pid/174/2233-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:05.297980+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37085724793",
+   "subjects": [
+    {
+     "name": "Jingyuan Yang",
+     "source_id": "https://dblp.org/pid/174/2233-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:05.483063+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mason.gmu.edu/~jgero/",
+   "subjects": [
+    {
+     "name": "John S. Gero",
+     "source_id": "https://dblp.org/pid/27/1275",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:05.562137+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://d-nb.info/gnd/172095689",
+   "subjects": [
+    {
+     "name": "John S. Gero",
+     "source_id": "https://dblp.org/pid/27/1275",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:05.641607+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "ebd1224568fc62a2293cb940a288f35f1233c249d87da74b72140f057cfa41a9",
+   "observed": "2026-12-13T10:08:06",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n50016498",
+   "subjects": [
+    {
+     "name": "John S. Gero",
+     "source_id": "https://dblp.org/pid/27/1275",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:06.384034+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "e7b560ae3e61f5e70798991a28f3d31529f5b7c589d3a6cfb53109ced7527de3",
+   "observed": "2026-12-13T10:08:06",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://research.monash.edu/en/persons/jon-whittle",
+   "subjects": [
+    {
+     "name": "Jon Whittle",
+     "source_id": "https://dblp.org/pid/w/JonWhittle",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:06.647081+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://ise.gmu.edu/~jwhittle/",
+   "subjects": [
+    {
+     "name": "Jon Whittle",
+     "source_id": "https://dblp.org/pid/w/JonWhittle",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:06.873374+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "77eab3942749a16bfd55dc96fdb937705f9ef58a5be57648c0902ad3d77858d8",
+   "observed": "2026-12-13T10:08:07",
+   "raw_bytes": 141
+  },
+  {
+   "url": "https://www.joonseok.org/",
+   "subjects": [
+    {
+     "name": "Joon-Seok Kim",
+     "source_id": "https://dblp.org/pid/207/7324-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:07.337524+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "9f8e72c85a0ba321f2b532247bff7d86adaa893954840779d50fc19b5edd446c",
+   "observed": "2026-12-13T10:08:08",
+   "raw_bytes": 90594
+  },
+  {
+   "url": "https://www.researcherid.com/rid/M-3206-2015",
+   "subjects": [
+    {
+     "name": "Joseph J. Pancrazio",
+     "source_id": "https://dblp.org/pid/183/5223",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:08.312460+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://d-nb.info/gnd/1192765516",
+   "subjects": [
+    {
+     "name": "Joseph J. Pancrazio",
+     "source_id": "https://dblp.org/pid/183/5223",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:08.393812+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "bf7a744a0b64a4ad62c903ac28b665ffee6a2cfdb9c7ff43cbce2de168254e40",
+   "observed": "2026-12-13T10:08:09",
+   "raw_bytes": 140
+  },
+  {
+   "url": "http://cfd.gmu.edu/~jcebral/",
+   "subjects": [
+    {
+     "name": "Juan R. Cebral",
+     "source_id": "https://dblp.org/pid/c/JRCebral",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:09.105216+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "3cd00262a89e1408581ae8fe2be1ba12e6dd88655b4d960c7c91a9ae6469edb2",
+   "observed": "2026-12-13T10:08:10",
+   "raw_bytes": 139
+  },
+  {
+   "url": "http://seor.gmu.edu/~klaskey/",
+   "subjects": [
+    {
+     "name": "Kathryn B. Laskey",
+     "source_id": "https://dblp.org/pid/52/3939",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:10.911278+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "34e4b97f741e1390b3d9ce089c96b8d270dbbabe1b37f2460f360c849cd048cf",
+   "observed": "2026-12-13T10:08:11",
+   "raw_bytes": 141
+  },
+  {
+   "url": "https://d-nb.info/gnd/170548058",
+   "subjects": [
+    {
+     "name": "Kathryn B. Laskey",
+     "source_id": "https://dblp.org/pid/52/3939",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:11.223368+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "3862cd5d779de6d8c4a755d0509c91b2b353700afdfd6add01d3f70f219383d7",
+   "observed": "2026-12-13T10:08:11",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/no99086311",
+   "subjects": [
+    {
+     "name": "Kathryn B. Laskey",
+     "source_id": "https://dblp.org/pid/52/3939",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:11.934392+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "aaf1f190fd94e9c73a300adc86d9b6925f65e64b1ac1b7b2aa6cc12e212ce658",
+   "observed": "2026-12-13T10:08:12",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=42485",
+   "subjects": [
+    {
+     "name": "Kathryn B. Laskey",
+     "source_id": "https://dblp.org/pid/52/3939",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:12.172269+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:blackwell.kim-t",
+   "subjects": [
+    {
+     "name": "Kim T. Blackwell",
+     "source_id": "https://dblp.org/pid/158/2636",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:12.260121+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://www.up.ac.za/en/centre-for-geoinformation-science/article/2145250/konrad-wessels-",
+   "subjects": [
+    {
+     "name": "Konrad J. Wessels",
+     "source_id": "https://dblp.org/pid/87/8964",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:12.343527+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "70abd1de81e49df1e7d47c2809193a9c29e6f4485255c494718edcfec02a0697",
+   "observed": "2026-12-13T10:08:15",
+   "raw_bytes": 259
+  },
+  {
+   "url": "http://seor.vse.gmu.edu/faculty/chang.html",
+   "subjects": [
+    {
+     "name": "Kuo-Chu Chang",
+     "source_id": "https://dblp.org/pid/21/1516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:15.811608+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://idia.gmu.edu/faculty-directory/kuo-chu-chang/",
+   "subjects": [
+    {
+     "name": "Kuo-Chu Chang",
+     "source_id": "https://dblp.org/pid/21/1516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:16.004566+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "d8531a1ac331414d357ac014ac8813b93c2c0ea1756542ad8bacb6d352ed4891",
+   "observed": "2026-12-13T10:08:16",
+   "raw_bytes": 60
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37292348700",
+   "subjects": [
+    {
+     "name": "Kuo-Chu Chang",
+     "source_id": "https://dblp.org/pid/21/1516",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:16.748701+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.ics.uci.edu/~leiy17/",
+   "subjects": [
+    {
+     "name": "Lei Yang",
+     "source_id": "https://dblp.org/pid/50/2484-18",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:16.834136+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.llin.org/",
+   "subjects": [
+    {
+     "name": "Li Lin",
+     "source_id": "https://dblp.org/pid/38/4000-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:17.699603+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d68f852ea3b858b819af46590b6bc13743d17829b0551bef7895317585aae4da",
+   "observed": "2026-12-13T10:08:18",
+   "raw_bytes": 5488
+  },
+  {
+   "url": "https://github.com/llin-csiss",
+   "subjects": [
+    {
+     "name": "Li Lin",
+     "source_id": "https://dblp.org/pid/38/4000-2",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:18.383275+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "2b3fe9257c877c387a5671ad0eacd29038624a55b43396250ab9c31f31d0a2cf",
+   "observed": "2026-12-13T10:08:18",
+   "raw_bytes": 155591
+  },
+  {
+   "url": "http://mason.gmu.edu/~lzhang18/",
+   "subjects": [
+    {
+     "name": "Li Zhang",
+     "source_id": "https://dblp.org/pid/89/5992-74",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:18.933119+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://sites.google.com/view/larrytang/",
+   "subjects": [
+    {
+     "name": "Liansheng Larry Tang",
+     "source_id": "https://dblp.org/pid/138/5880",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:19.047483+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "f6e0460b1ceb8532ad1e57b03d8c252d9b7462c40409632eb87538d7928ce316",
+   "observed": "2026-12-13T10:08:19",
+   "raw_bytes": 110420
+  },
+  {
+   "url": "https://sciences.ucf.edu/statistics/person/larry-tang/",
+   "subjects": [
+    {
+     "name": "Liansheng Larry Tang",
+     "source_id": "https://dblp.org/pid/138/5880",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:19.580475+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "911ccd701e468745553d39d9c9cfb151a6c3173c8966c0cda9f33e69e77377b3",
+   "observed": "2026-12-13T10:08:20",
+   "raw_bytes": 185
+  },
+  {
+   "url": "https://www.gmu.edu/profiles/mparsa",
+   "subjects": [
+    {
+     "name": "Maryam Parsa",
+     "source_id": "https://dblp.org/pid/121/0617",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:21.329753+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mason.gmu.edu/~mparsa/",
+   "subjects": [
+    {
+     "name": "Maryam Parsa",
+     "source_id": "https://dblp.org/pid/121/0617",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:21.416461+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://sst.umt.edu.pk/ai/Academics/Faculty/Dr-Muhammad-Shoaib-Farooq.aspx",
+   "subjects": [
+    {
+     "name": "Muhammad Shoaib Farooq",
+     "source_id": "https://dblp.org/pid/181/3017",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:21.500948+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "942b24e43c92792dac3b6f422401639ccef6ad1735858d2cbffc6f84d743a658",
+   "observed": "2026-12-13T10:08:27",
+   "raw_bytes": 178923
+  },
+  {
+   "url": "https://icosst.kics.edu.pk/2025/dr-muhammad-shoaib-farooq/",
+   "subjects": [
+    {
+     "name": "Muhammad Shoaib Farooq",
+     "source_id": "https://dblp.org/pid/181/3017",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:27.379780+00:00",
+   "result": 500,
+   "status": 500,
+   "sha256": "4b9443d1fac58409ab0efe11dba4dbcd7b18b65f8de36412511c5edeaad0332a",
+   "observed": "2026-12-13T10:08:30",
+   "raw_bytes": 2482
+  },
+  {
+   "url": "https://sciprofiles.com/profile/664011",
+   "subjects": [
+    {
+     "name": "Muhammad Shoaib Farooq",
+     "source_id": "https://dblp.org/pid/181/3017",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:30.112272+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "21f3896f2196bf5a66cccdabe918568d3c0abaecd300ca5797026f7ed407b0bc",
+   "observed": "2026-12-13T10:08:41",
+   "raw_bytes": 2208
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37085997492",
+   "subjects": [
+    {
+     "name": "Muhammad Shoaib Farooq",
+     "source_id": "https://dblp.org/pid/181/3017",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:41.118012+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://cse.buffalo.edu/~nasrinak/",
+   "subjects": [
+    {
+     "name": "Nasrin Akhter",
+     "source_id": "https://dblp.org/pid/38/8398-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:41.196506+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "f6a8ad4d0ed04a64564815b451e7ca40dbb4d83bafc2a5c0c3bc1d671bf92b50",
+   "observed": "2026-12-13T10:08:41",
+   "raw_bytes": 30907
+  },
+  {
+   "url": "https://business.gmu.edu/facultyandresearch/faculty/profile/49/61/",
+   "subjects": [
+    {
+     "name": "Nirup M. Menon",
+     "source_id": "https://dblp.org/pid/11/5311",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:41.553837+00:00",
+   "result": 404,
+   "status": 404,
+   "sha256": "d01d3ad3257e3f4a7d43795acb38e198ce59fab6ae3203a3820e05c6d2c3b569",
+   "observed": "2026-12-13T10:08:41",
+   "raw_bytes": 55952
+  },
+  {
+   "url": "https://mason.gmu.edu/~pcosta/",
+   "subjects": [
+    {
+     "name": "Paulo C. G. Costa",
+     "source_id": "https://dblp.org/pid/44/6502",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:41.969036+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://s2.ist.psu.edu/pliu/",
+   "subjects": [
+    {
+     "name": "Peng Liu",
+     "source_id": "https://dblp.org/pid/21/6121-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:42.041297+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "92bfad90ba0e78cfecf32a11fe6f80f969766134cd62976b91c34488aa4842da",
+   "observed": "2026-12-13T10:08:42",
+   "raw_bytes": 64233
+  },
+  {
+   "url": "https://ist.psu.edu/directory/pxl20",
+   "subjects": [
+    {
+     "name": "Peng Liu",
+     "source_id": "https://dblp.org/pid/21/6121-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:42.472935+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "d02ea9c8bbaa1152c44d69c91cfc956e02d628b588b17168c4c392852423b53a",
+   "observed": "2026-12-13T10:08:44",
+   "raw_bytes": 75662
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37276301800",
+   "subjects": [
+    {
+     "name": "Peng Liu",
+     "source_id": "https://dblp.org/pid/21/6121-5",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:44.786157+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://www.cs.umb.edu/~pchen/",
+   "subjects": [
+    {
+     "name": "Ping Chen",
+     "source_id": "https://dblp.org/pid/33/3675-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:44.847039+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "7975666cbe894589bd8e5fb801531b70b8e6780b7a185c96a304020b458dfcab",
+   "observed": "2026-12-13T10:08:46",
+   "raw_bytes": 2389
+  },
+  {
+   "url": "https://www.cs.umb.edu/people/Ping_Chen/",
+   "subjects": [
+    {
+     "name": "Ping Chen",
+     "source_id": "https://dblp.org/pid/33/3675-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:46.964993+00:00",
+   "result": 403,
+   "status": 403,
+   "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+   "observed": "2026-12-13T10:08:49",
+   "raw_bytes": 199
+  },
+  {
+   "url": "https://scholars.ecu.edu/display/F30575664",
+   "subjects": [
+    {
+     "name": "Richard L. Lamb",
+     "source_id": "https://dblp.org/pid/130/6009",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:49.314621+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mason.gmu.edu/~smansur4/",
+   "subjects": [
+    {
+     "name": "S. M. Hasan Mansur",
+     "source_id": "https://dblp.org/pid/295/8531",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:50.724946+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://malek.ics.uci.edu/",
+   "subjects": [
+    {
+     "name": "Sam Malek",
+     "source_id": "https://dblp.org/pid/88/4685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:50.790475+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "15c941bbce5edc3160d915b1ebff0e8847696aa781f604fe26bacd84ab8e59fe",
+   "observed": "2026-12-13T10:08:51",
+   "raw_bytes": 6254
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=179029",
+   "subjects": [
+    {
+     "name": "Sam Malek",
+     "source_id": "https://dblp.org/pid/88/4685",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:51.744802+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://mason.gmu.edu/~srafatir/",
+   "subjects": [
+    {
+     "name": "Setareh Rafatirad",
+     "source_id": "https://dblp.org/pid/99/7115",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:51.829882+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mason.gmu.edu/~swang42/",
+   "subjects": [
+    {
+     "name": "Shuai Wang",
+     "source_id": "https://dblp.org/pid/42/1503-21",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:51.900493+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37086829405",
+   "subjects": [
+    {
+     "name": "Shuai Wang",
+     "source_id": "https://dblp.org/pid/42/1503-21",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:51.976900+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "http://csis.gmu.edu/jajodia/",
+   "subjects": [
+    {
+     "name": "Sushil Jajodia",
+     "source_id": "https://dblp.org/pid/j/SushilJajodia",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:52.051804+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "bcf583effe3cace6ac66d760384acfddaff66f5f377b102f2e671eb72d74ca62",
+   "observed": "2026-12-13T10:08:52",
+   "raw_bytes": 139
+  },
+  {
+   "url": "https://mathscinet.ams.org/mathscinet/MRAuthorID/93060",
+   "subjects": [
+    {
+     "name": "Sushil Jajodia",
+     "source_id": "https://dblp.org/pid/j/SushilJajodia",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:52.352310+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://mathgenealogy.org/id.php?id=12848",
+   "subjects": [
+    {
+     "name": "Sushil Jajodia",
+     "source_id": "https://dblp.org/pid/j/SushilJajodia",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:52.553239+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/nr89003763",
+   "subjects": [
+    {
+     "name": "Sushil Jajodia",
+     "source_id": "https://dblp.org/pid/j/SushilJajodia",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:52.617792+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "5802fb2ef04c29d7683e05582fdb20703a8286e237a8efc21e25531e0cc1d1f6",
+   "observed": "2026-12-13T10:08:52",
+   "raw_bytes": 181
+  },
+  {
+   "url": "https://d-nb.info/gnd/120551683",
+   "subjects": [
+    {
+     "name": "Sushil Jajodia",
+     "source_id": "https://dblp.org/pid/j/SushilJajodia",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:52.833045+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "83ce7bc47d4b5ea764591e216d70ef0c5acfc3227e9d9970b3771c6f50ce382d",
+   "observed": "2026-12-13T10:08:53",
+   "raw_bytes": 138
+  },
+  {
+   "url": "https://science.gmu.edu/directory/taylor-anderson",
+   "subjects": [
+    {
+     "name": "Taylor Anderson",
+     "source_id": "https://dblp.org/pid/172/5934-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:53.512559+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "51ef2cb98b3fc4ffb055d285b2fe7e315f7546c814f212e930253f15d562381f",
+   "observed": "2026-12-13T10:08:53",
+   "raw_bytes": 104089
+  },
+  {
+   "url": "http://math.gmu.edu/faculty_staff/sauer.htm",
+   "subjects": [
+    {
+     "name": "Timothy D. Sauer",
+     "source_id": "https://dblp.org/pid/79/3743",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:53.791315+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "1cf9938c02d62833ce02006d6e98d83659c6ec6da04a158a935cf35044105b54",
+   "observed": "2026-12-13T10:08:54",
+   "raw_bytes": 169
+  },
+  {
+   "url": "http://math.gmu.edu/~tsauer/",
+   "subjects": [
+    {
+     "name": "Timothy D. Sauer",
+     "source_id": "https://dblp.org/pid/79/3743",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:54.077275+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "431dcde8934a60782871702404bc3785673c9d3ad5f1851fc14c5834917e5ea8",
+   "observed": "2026-12-13T10:08:56",
+   "raw_bytes": 139
+  },
+  {
+   "url": "https://zbmath.org/authors/?q=ai:sauer.timothy-d",
+   "subjects": [
+    {
+     "name": "Timothy D. Sauer",
+     "source_id": "https://dblp.org/pid/79/3743",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:56.141683+00:00",
+   "result": "blocked-or-unavailable"
+  },
+  {
+   "url": "https://id.loc.gov/authorities/names/n93123486",
+   "subjects": [
+    {
+     "name": "Timothy D. Sauer",
+     "source_id": "https://dblp.org/pid/79/3743",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:56.909788+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "c884c006b1db44cb83496fc38bb3425ade2c240b65733dd01d77cf668be5347c",
+   "observed": "2026-12-13T10:08:57",
+   "raw_bytes": 179
+  },
+  {
+   "url": "https://d-nb.info/gnd/1015018769",
+   "subjects": [
+    {
+     "name": "Timothy D. Sauer",
+     "source_id": "https://dblp.org/pid/79/3743",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:57.151005+00:00",
+   "result": 303,
+   "status": 303,
+   "sha256": "1f3217247684c6f9e45e823e122f0820bff5f1b83016f70f83f7814d19228014",
+   "observed": "2026-12-13T10:08:57",
+   "raw_bytes": 140
+  },
+  {
+   "url": "https://sites.google.com/view/xinda/",
+   "subjects": [
+    {
+     "name": "Xinda Wang",
+     "source_id": "https://dblp.org/pid/213/2431-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:57.862311+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "a9764f051033183208e951056fc891b67d3f8ef9664debb39857bce624c2c693",
+   "observed": "2026-12-13T10:08:58",
+   "raw_bytes": 287509
+  },
+  {
+   "url": "https://profiles.utdallas.edu/xinda.wang",
+   "subjects": [
+    {
+     "name": "Xinda Wang",
+     "source_id": "https://dblp.org/pid/213/2431-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:58.236400+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "0513ede56632f8a121c0b977bc478416c24fc442001562cdf963fec3283ca45a",
+   "observed": "2026-12-13T10:08:59",
+   "raw_bytes": 20976
+  },
+  {
+   "url": "https://www.ece.rutgers.edu/yao-liu",
+   "subjects": [
+    {
+     "name": "Yao Liu",
+     "source_id": "https://dblp.org/pid/64/424-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:59.281958+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "3ef86e38b6f33cb8c996300613c0aa49c656c635f190ef14ee81e34157f56fc0",
+   "observed": "2026-12-13T10:08:59",
+   "raw_bytes": 148
+  },
+  {
+   "url": "https://yaoliu-yl.github.io/",
+   "subjects": [
+    {
+     "name": "Yao Liu",
+     "source_id": "https://dblp.org/pid/64/424-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:08:59.679827+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "c45b9df9b36520da6cebee02ed78e12766afae02747705510fa97c78b9aa8679",
+   "observed": "2026-12-13T10:09:00",
+   "raw_bytes": 108216
+  },
+  {
+   "url": "http://www.cs.binghamton.edu/~yaoliu/",
+   "subjects": [
+    {
+     "name": "Yao Liu",
+     "source_id": "https://dblp.org/pid/64/424-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:00.629478+00:00",
+   "result": 302,
+   "status": 302,
+   "sha256": "b893684ba4d34edbd56fb6e7899095a95957586765c7c52086b9c31f670784b2",
+   "observed": "2026-12-13T10:09:00",
+   "raw_bytes": 157
+  },
+  {
+   "url": "https://www.binghamton.edu/cs/people/yaoliu.html",
+   "subjects": [
+    {
+     "name": "Yao Liu",
+     "source_id": "https://dblp.org/pid/64/424-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:00.946023+00:00",
+   "result": 301,
+   "status": 301,
+   "sha256": "a938ddbf12b20213702f04638e132141ac44436958c376920914db76c925d081",
+   "observed": "2026-12-13T10:09:01",
+   "raw_bytes": 174
+  },
+  {
+   "url": "https://shengy10.github.io/",
+   "subjects": [
+    {
+     "name": "Yi Sheng",
+     "source_id": "https://dblp.org/pid/305/4829-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:01.437128+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "839be4415d617a176c15a3edfd4362cf5a04379eb162f9a5579dafff6cfa7258",
+   "observed": "2026-12-13T10:09:02",
+   "raw_bytes": 6270
+  },
+  {
+   "url": "https://www.usf.edu/ai-cybersecurity-computing/people/faculty/yi_sheng.aspx",
+   "subjects": [
+    {
+     "name": "Yi Sheng",
+     "source_id": "https://dblp.org/pid/305/4829-1",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:02.340606+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "2989b0baf08dc9e8487424834fe68e59068e7af38f111963715a14d496119c10",
+   "observed": "2026-12-13T10:09:02",
+   "raw_bytes": 60315
+  },
+  {
+   "url": "https://yichez.site/",
+   "subjects": [
+    {
+     "name": "Yicheng Zhang",
+     "source_id": "https://dblp.org/pid/186/7504-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:02.615104+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "99245339511600ba7c9fa071c29783d36d9e416c0f8892a2702d3999bb60f4c7",
+   "observed": "2026-12-13T10:09:03",
+   "raw_bytes": 92076
+  },
+  {
+   "url": "https://github.com/yichez16",
+   "subjects": [
+    {
+     "name": "Yicheng Zhang",
+     "source_id": "https://dblp.org/pid/186/7504-4",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:03.711968+00:00",
+   "result": 200,
+   "status": 200,
+   "sha256": "b025d639328e619745f732166512b691b3cb07e612799f2c5948748938bcdfa6",
+   "observed": "2026-12-13T10:09:04",
+   "raw_bytes": 158649
+  },
+  {
+   "url": "https://ieeexplore.ieee.org/author/37311537700",
+   "subjects": [
+    {
+     "name": "Yue Wang",
+     "source_id": "https://dblp.org/pid/33/4822-19",
+     "discovery": "saved DBLP affiliation header literal URL"
+    }
+   ],
+   "at": "2026-12-13T15:09:04.233866+00:00",
+   "result": "blocked-or-unavailable"
+  }
+ ],
+ "navigation_attempts": [
+  {
+   "url": "https://ece.gmu.edu/people/faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "6d8b7431ff17a249aaca1b2f75bf2a47a2c719b8d9f332eef552b59c88995bd5",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "4327f3c90ca9764e34bbcf9ad331dbdffa5c1e0da656eb44b0c51021060cc133",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "dce98bb28ab4bebb4b09fedf0343dc3998969afe7fbcca7574e364bb71ffdce0",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "41a3198d68db1b797511130d824213b9a776266734d5d1a5f8c799f2fb01e96f",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "b05c9e6bf7a868bcf3c911aabf8428d8aa23a917b1182571e71c53834095d9ac",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://science.gmu.edu/directory",
+   "result": 200,
+   "status": 200,
+   "sha256": "5204a3c57e75e73dbd285a4e9c1dadb64f4b2a4089d9f1e0c7a7e50fc6a364e7",
+   "observed": "2026-12-13T10:09:50"
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty",
+   "result": 200,
+   "status": 200,
+   "sha256": "6c92bc23deb0174d62b0b8576a23de6d7a49d5323dfb646a35392ada33f40d5b",
+   "observed": "2026-12-13T10:09:52"
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "ba25bb1128186b4021c91f28dcab0ca5f4426fd224c416d29fbbb58ad48bd5ca",
+   "observed": "2026-12-13T10:11:10"
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "79d7b2f71ad4c7b3205a8c4734635da479a56ff10af78f4741f39cb4c7e4486d",
+   "observed": "2026-12-13T10:11:12"
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "778a4fe77b40c4b237488eee193fd9cba30e20a1c039100a9e3af224984b70bf",
+   "observed": "2026-12-13T10:11:14"
+  },
+  {
+   "url": "https://ece.gmu.edu/people/faculty?page=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "a38cfd96f7f2eb6118b6610917d1780ec4de6717301a6257eb8a1630a2b91294",
+   "observed": "2026-12-13T10:11:17"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "335ce8e94e008cfe5fe3feb9a7ab591f77743b120d67a061f18541c45949d0c1",
+   "observed": "2026-12-13T10:11:17"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "0210379141a234e65da06445a775aba817da526e25541c252eabbd6477598c51",
+   "observed": "2026-12-13T10:11:19"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "8a9fc24985261d00bbd26f4dc4c6bcc5581537815fb89b234435bdbc9614524b",
+   "observed": "2026-12-13T10:11:21"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "20be5b611462203d479744b854eb6f0a2c6f56c0e9ca2fbfa3e17addb0df13ea",
+   "observed": "2026-12-13T10:11:23"
+  },
+  {
+   "url": "https://ist.gmu.edu/people/faculty?page=4",
+   "result": 200,
+   "status": 200,
+   "sha256": "836329fab2533d6b82cf9d6d2faf0346cc50e4ad49616bdb3fee4313dcff6e2e",
+   "observed": "2026-12-13T10:11:26"
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "d0cccbb5b8a7434d547a746d61112fea301799d37de1f85db6c8706c72f08391",
+   "observed": "2026-12-13T10:11:26"
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/people/faculty?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "a3eda39ea63163514f237fcd230792bd1f9fd05c07f50055fc3c1c4e97f0607c",
+   "observed": "2026-12-13T10:11:28"
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "61ce91dbfe9c10d2ab8b23f0a2edb1ce35be7f941d8f6900ac2ecf070ce47909",
+   "observed": "2026-12-13T10:11:29"
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "a41ff615e8633f3e01588aa25bd5c09da80292933a02d1acf40444ea484186ce",
+   "observed": "2026-12-13T10:11:31"
+  },
+  {
+   "url": "https://statistics.gmu.edu/people/faculty?page=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "375da7d5b2f53f82a926edc5b6d0014f4f5285a5f3591d855e3b5a0a567d86a2",
+   "observed": "2026-12-13T10:11:33"
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "4d4c0cce56f4dd55b427589025c6abd2fb7a16c8dc75389b2ec98ef69248975a",
+   "observed": "2026-12-13T10:11:33"
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "618b44154424da708a947f91cff0be19ada7e1e8c955c509cedc6cdfb75d2a8f",
+   "observed": "2026-12-13T10:11:36"
+  },
+  {
+   "url": "https://cec.gmu.edu/about/meet-our-faculty/systems-engineering-and-operations-research-faculty?page=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "ea853b53d8c7a094adba159d34dbe409fc7f82edeb2d99106a0a0247b5b9c923",
+   "observed": "2026-12-13T10:11:38"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=0",
+   "result": 200,
+   "status": 200,
+   "sha256": "e4e0b6afed1f534cb47bbb6875d432b9412721adb634e3c8205112b881517f53",
+   "observed": "2026-12-13T10:11:38"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=1",
+   "result": 200,
+   "status": 200,
+   "sha256": "3a88bbe213c26ecc6366626fca69de49f9b2a8546481b0a53b09e787b4da7bd7",
+   "observed": "2026-12-13T10:11:40"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=2",
+   "result": 200,
+   "status": 200,
+   "sha256": "c8edbcae4cbd1f8a53c4d6f72bd84a4598bda4b1afed14ae44d008273455e80e",
+   "observed": "2026-12-13T10:11:42"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=3",
+   "result": 200,
+   "status": 200,
+   "sha256": "4b4af437ccf1c299aba7e3103ab792d881262d4a90c46c4ad25558bf881a65dc",
+   "observed": "2026-12-13T10:11:45"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=4",
+   "result": 200,
+   "status": 200,
+   "sha256": "1c91663d195d5ee69afaa383d185bcfc3d1c4b085faf7b43341b918098d95d8c",
+   "observed": "2026-12-13T10:11:47"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=5",
+   "result": 200,
+   "status": 200,
+   "sha256": "fa57efdedec373baab416f7bbf4d8c3592f8876fa81fe94eb8ecfe81ad727ca6",
+   "observed": "2026-12-13T10:11:49"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=6",
+   "result": 200,
+   "status": 200,
+   "sha256": "0925ea471353ee8f544c81d0f622290648df16e11fce5fd81fd6f2983e8e6f58",
+   "observed": "2026-12-13T10:11:51"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=7",
+   "result": 200,
+   "status": 200,
+   "sha256": "7270e1ab2d6db3272deea8dd856a39bb17679a0e97325df36c11ea52f8a2ebdb",
+   "observed": "2026-12-13T10:11:53"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=8",
+   "result": 200,
+   "status": 200,
+   "sha256": "2be71f04903b92d967d9e15e73397719adfd682fcd3e5551d580ebcb47016d9c",
+   "observed": "2026-12-13T10:11:55"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=24",
+   "result": 200,
+   "status": 200,
+   "sha256": "605c4043904d7686cb521c18d188e9ca74acd5ada3822b497b3723b3028784a1",
+   "observed": "2026-12-13T10:11:57"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=9",
+   "result": 200,
+   "status": 200,
+   "sha256": "deb538a67ecf311adc4e327095b42ce5845d2d9690fd2b1ec816225114453225",
+   "observed": "2026-12-13T10:12:00"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=10",
+   "result": 200,
+   "status": 200,
+   "sha256": "b3c30f2bea23d22c430c895c0962674b8a5c23a7e9ce2be9e342ce3e3234db5f",
+   "observed": "2026-12-13T10:12:02"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=11",
+   "result": 200,
+   "status": 200,
+   "sha256": "2e7f0f1a7289aab8bb8b3ba1d059f6f0adce3c977a2a9cc178cfa8579645cb06",
+   "observed": "2026-12-13T10:12:04"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=12",
+   "result": 200,
+   "status": 200,
+   "sha256": "154380a89e810361786f6aed55f70c1e81f9a7ca553d000cbd47a6261cd13cd3",
+   "observed": "2026-12-13T10:12:06"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=23",
+   "result": 200,
+   "status": 200,
+   "sha256": "442fc8191846827dc7782d61f97f5b73194f35f2724a36e065006fdc44c00dd7",
+   "observed": "2026-12-13T10:12:08"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=16",
+   "result": 200,
+   "status": 200,
+   "sha256": "be194366307087f3ed3a228cf4bbf490c081f3ebbe28b0b9f6ec8592607aab95",
+   "observed": "2026-12-13T10:12:10"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=17",
+   "result": 200,
+   "status": 200,
+   "sha256": "48f63b8d5a1e403bc02f88f2a24b1e0898c0cb7d6c319b7d4b9a64d4d1d0109c",
+   "observed": "2026-12-13T10:12:12"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=18",
+   "result": 200,
+   "status": 200,
+   "sha256": "1fa4b8a745822c3b33c110ecc0273f0ae4f6bdf0525635cae0288772bb4c520e",
+   "observed": "2026-12-13T10:12:14"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=19",
+   "result": 200,
+   "status": 200,
+   "sha256": "152c4fcc90ae706b9c21977dca376d4ec87f635e40ecc2643fa1d7818f09c7aa",
+   "observed": "2026-12-13T10:12:18"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=20",
+   "result": 200,
+   "status": 200,
+   "sha256": "0123d7235ecf40b5305c7d0782e7097c93f2f92946b7fd7fac69dc6a51a7b0ca",
+   "observed": "2026-12-13T10:12:21"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=21",
+   "result": 200,
+   "status": 200,
+   "sha256": "aac3174a828dd17755529de25f8647549494ada3415b99aa7b2d18652fc4a1e7",
+   "observed": "2026-12-13T10:12:25"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=22",
+   "result": 200,
+   "status": 200,
+   "sha256": "c085e4ac996befeee143c51b3c5bbb5f752d9620eb786651af298e4c073b06e1",
+   "observed": "2026-12-13T10:12:28"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=13",
+   "result": 200,
+   "status": 200,
+   "sha256": "355eb013aa9eb101133d73cdbf49e135dd1f44ff609da7396cc2431542ad148f",
+   "observed": "2026-12-13T10:12:30"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=14",
+   "result": 200,
+   "status": 200,
+   "sha256": "2e69f529537711511a1e283768bcb7a32a4ac00323a4020e625210b1dbaad38f",
+   "observed": "2026-12-13T10:12:32"
+  },
+  {
+   "url": "https://science.gmu.edu/directory?page=15",
+   "result": 200,
+   "status": 200,
+   "sha256": "22490dd51de0fa3daac8956660f379b28c304ac7b665509997ace83174acfe8f",
+   "observed": "2026-12-13T10:12:34"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/giorgio-ascoli",
+   "result": 200,
+   "status": 200,
+   "sha256": "95ae9e96a73cac8e8e77c0fd96a3495c1f381ee83296cd75d63bff1bf52237fa",
+   "observed": "2026-12-13T10:16:08"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/tyrus-berry",
+   "result": 200,
+   "status": 200,
+   "sha256": "df19db49ff073cc42b0d8918fc5b8527ce3c3befd5d504ccc5c9de547ce253b0",
+   "observed": "2026-12-13T10:16:10"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/juan-cebral",
+   "result": 200,
+   "status": 200,
+   "sha256": "f8659e6534f8f4aa2e5184c74af0388ed4555162ab879a31dbeb4171b90cbc12",
+   "observed": "2026-12-13T10:16:12"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/liping-di",
+   "result": 200,
+   "status": 200,
+   "sha256": "f6df0f7a43b8f7e5edf6a60ab082b56bcec957d8e9410a583462a09537c64a3c",
+   "observed": "2026-12-13T10:16:14"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/olga-gkountouna",
+   "result": 200,
+   "status": 200,
+   "sha256": "f872feceb89fc18c39c1a2849f38ebfd5a5defa4e846607b4d9e3f2ed369ccef",
+   "observed": "2026-12-13T10:16:16"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/dr-igor-griva",
+   "result": 200,
+   "status": 200,
+   "sha256": "52aae06ccbaf277d6ac89dc51be4cf91cd192870b156ab509581f130e25ba75b",
+   "observed": "2026-12-13T10:16:18"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/liying-guo",
+   "result": 200,
+   "status": 200,
+   "sha256": "6d8497dddceb7e99ca576085dfc84052e31b4b1d48c451bd90e9e884c3499673",
+   "observed": "2026-12-13T10:16:20"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/andreas-zuefle",
+   "result": 200,
+   "status": 200,
+   "sha256": "e3157ca0360052d76969ca8bafceb8d0cf9771d6d5aaf907e4af82007200dfc5",
+   "observed": "2026-12-13T10:16:22"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/paul-houser",
+   "result": 200,
+   "status": 200,
+   "sha256": "af629fe232865d9b8ffda492bf3f10d6ab577aca09d0588a719f1e626084a052",
+   "observed": "2026-12-13T10:16:24"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/hamdi-kavak",
+   "result": 200,
+   "status": 200,
+   "sha256": "3bc3008cfd2c4873b4b2dba09c65de521a4a612793b15c98792a2f80dbc3e945",
+   "observed": "2026-12-13T10:16:27"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/william-kennedy",
+   "result": 200,
+   "status": 200,
+   "sha256": "b991425280256adb59c25c56ebe844b9d52064599fdcb917697ec7c5acf8e4cd",
+   "observed": "2026-12-13T10:16:29"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/dmitri-klimov",
+   "result": 200,
+   "status": 200,
+   "sha256": "b0312b912a96500290cecc6f8ef89643e049ea930bec2c98a2dee6121e955f30",
+   "observed": "2026-12-13T10:16:31"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/qian-liu-0",
+   "result": 200,
+   "status": 200,
+   "sha256": "8343c24d81746ae7b41e92af029bca71b7c76b7c306456195de52961413353e8",
+   "observed": "2026-12-13T10:16:33"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/christopher-lockhart",
+   "result": 200,
+   "status": 200,
+   "sha256": "64b73913af3859460e1c57f3bca3f7329dde1743921ffd8d8ca5317627838677",
+   "observed": "2026-12-13T10:16:35"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/ruixin-yang",
+   "result": 200,
+   "status": 200,
+   "sha256": "0158463e5f1729a45725c04abe36d921c963fde9be7a48f5860ad149700839c5",
+   "observed": "2026-12-13T10:16:37"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/eugene-yu",
+   "result": 200,
+   "status": 200,
+   "sha256": "18a997f1ec914b36dc9c6718af320cd218750e3c055a7703c99797d144c834d1",
+   "observed": "2026-12-13T10:16:39"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/chen-zhang",
+   "result": 200,
+   "status": 200,
+   "sha256": "03f872afbdf83086cb82e24785bd05f87135c81197a1a1b3abdb83339fca9654",
+   "observed": "2026-12-13T10:16:41"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/john-qu",
+   "result": 200,
+   "status": 200,
+   "sha256": "9de92389e339d392a6217cd63c05091ddf3805719adeb2d32fe95f8da1d55eb9",
+   "observed": "2026-12-13T10:16:43"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/matthias-renz",
+   "result": 200,
+   "status": 200,
+   "sha256": "394e6818c18689903501c2da6556676ea69f6e8ebf9f86b7e9840a612ee9e0ca",
+   "observed": "2026-12-13T10:16:45"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/timothy-sauer",
+   "result": 200,
+   "status": 200,
+   "sha256": "c483bfa70a4ed21d4fedc366a64abc4db54ac35809eb0af513b7232ab9e25f20",
+   "observed": "2026-12-13T10:16:47"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/donglian-sun",
+   "result": 200,
+   "status": 200,
+   "sha256": "9cdb2265c8379e611dd4a43befa3a93b34bedef0ee0c51a7a47f82532294e5db",
+   "observed": "2026-12-13T10:16:49"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/ziheng-sun",
+   "result": 200,
+   "status": 200,
+   "sha256": "1544b54f8b5afd3fef78cb2ec531cace99bd5534985f59c97bce8db19c024853",
+   "observed": "2026-12-13T10:16:51"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/iosif-vaisman",
+   "result": 200,
+   "status": 200,
+   "sha256": "caece6a75b69bcae6c35fb4e3a8441f9d9ff97f176402d06377dacf243920775",
+   "observed": "2026-12-13T10:16:54"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/thomas-wanner",
+   "result": 200,
+   "status": 200,
+   "sha256": "bd64ed7a84bd66330b8116f2b3d1b664077a926fc3b9a45e4cd529e44a98a158",
+   "observed": "2026-12-13T10:16:56"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/konrad-wessels",
+   "result": 200,
+   "status": 200,
+   "sha256": "c50e22bde231c8d25fd260d19eb54b96e6188402c84ab94fb0a6ec9a4b721264",
+   "observed": "2026-12-13T10:16:58"
+  },
+  {
+   "url": "https://cybersecurity.gmu.edu/profiles/marafin",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://cec.gmu.edu/profiles/kchang",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://cec.gmu.edu/profiles/szaidi2",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://science.gmu.edu/directory/steve-kan",
+   "result": 200,
+   "status": 200,
+   "sha256": "110c292c8e2da47e8d2798d2a636945f619b2aacaaae904d8e9befdadd2f81f5",
+   "observed": "2026-12-13T10:17:00"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/david-wong",
+   "result": 200,
+   "status": 200,
+   "sha256": "66b230962f989c17b96511115ace52fd2aa88c2b23aff1f3083a592a58092563",
+   "observed": "2026-12-13T10:17:03"
+  },
+  {
+   "url": "https://science.gmu.edu/directory/chaowei-yang",
+   "result": 200,
+   "status": 200,
+   "sha256": "9c9c76f8f4f539ad8ba2c0d7f1141f84f3949db9d424fe7773bf2137e8dac729",
+   "observed": "2026-12-13T10:17:05"
+  },
+  {
+   "url": "https://catalog.gmu.edu/about-mason/faculty/",
+   "result": 200,
+   "status": 200,
+   "sha256": "a69b8e8e5979f2743d220474bd4041ac79d3a3825f77d8548f6b9469a1ef6308",
+   "observed": "2026-12-13T10:17:53"
+  },
+  {
+   "url": "https://web.cs.ucdavis.edu/~srafatir/pages/documents/CV.pdf",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://science.gmu.edu/media/curriculum-vita-andreas-zueflepdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "3ac2ebe0ffe823efdc9040d34852f46129301a0fc9c4a0c4551a4edc4da22dcd",
+   "observed": "2026-12-13T10:17:55"
+  },
+  {
+   "url": "https://web.cs.ucdavis.edu/~srafatir/pages/documents/CV.pdf",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://science.gmu.edu/media/cos-academic-units-faculty-staff",
+   "result": 200,
+   "status": 200,
+   "sha256": "d7bc90db7162756af33ba203c8c01d48a49058466ea8f464c7a8bc9572dd6fa9",
+   "observed": "2026-12-13T10:24:59"
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Full-Board-Meeting-Book-October-10-2018-Updated-10-25-18.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "75f1b57678a12177f394391a643b4684785ad5eb35ccc0808fc0b8991ddf7d79",
+   "observed": "2026-12-13T10:25:00"
+  },
+  {
+   "url": "https://cina.gmu.edu/event/cina-distinguished-speaker-series-october/",
+   "result": 200,
+   "status": 200,
+   "sha256": "749ffef7297ae10ec6be8be130b8df38c6a74600846a02862795f1a22093d56d",
+   "observed": "2026-12-13T10:25:07"
+  },
+  {
+   "url": "https://malek.ics.uci.edu/malekCV.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "03d8979bdd5268f749769975ccf4a0a6eb8697d3a6937cbe14c99907df00722a",
+   "observed": "2026-12-13T10:25:08"
+  },
+  {
+   "url": "http://studentsasscholarsgmu.blogspot.com/2016/03/ursp-student-highlights-milos-stevanovic.html",
+   "result": 200,
+   "status": 200,
+   "sha256": "a13de58c8933b7e96b2219dc6f1ad47f33e80bc771be16ec9c2ec7323daac43b",
+   "observed": "2026-12-13T10:27:43"
+  },
+  {
+   "url": "https://science.gmu.edu/assip/prior-assip-research",
+   "result": 200,
+   "status": 200,
+   "sha256": "2892fe1614bb4bbb335ff582211acd4247beadf6e5288f55b1ff552a37be1976",
+   "observed": "2026-12-13T10:27:43"
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/condensed-full-board-meeting-december-12-2019-as-of-11.22.19.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "0d965ef4d7c00b90d0068d87d43634d6c28c77da58b8e2ab8e383162a5be28a8",
+   "observed": "2026-12-13T10:27:43"
+  },
+  {
+   "url": "https://seor.vse.gmu.edu/~khoffman/klhoffman_resume_long_2026.pdf",
+   "result": null,
+   "status": null,
+   "sha256": null,
+   "observed": null
+  },
+  {
+   "url": "https://www.gmu.edu/news/2022-06/look-back-32-years-george-mason",
+   "result": 200,
+   "status": 200,
+   "sha256": "0bcbc5729fcd901ac5a36b29eba5ab0e52e21f8b262b73c70dd045656f88dcd3",
+   "observed": "2026-12-13T10:33:14"
+  },
+  {
+   "url": "https://krasnow1.gmu.edu/CENlab/avrama.html",
+   "result": 200,
+   "status": 200,
+   "sha256": "99438b805a263291b7219cf7b42cdfaf90eb05a607cc8cd4339ad3aa564b5436",
+   "observed": "2026-12-13T10:33:14"
+  },
+  {
+   "url": "https://catalog.gmu.edu/2019-20.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "e6d958d51f342e5277d72b3daf5dd847dbbf84fa6e498c913ad718d9f49c453c",
+   "observed": "2026-12-13T10:33:56"
+  },
+  {
+   "url": "https://cahmp.gmu.edu/affiliate-faculty/",
+   "result": 200,
+   "status": 200,
+   "sha256": "4ba1c08de32448d1a5c85355ff49bb8a69bb8c36ef00863e01a3d1ce3897d289",
+   "observed": "2026-12-13T10:38:05"
+  },
+  {
+   "url": "https://catalog.gmu.edu/colleges-schools/humanities-social-sciences/psychology/",
+   "result": 200,
+   "status": 200,
+   "sha256": "6d821814fe61a073084e92e16e27ede8a0d35840b091303fc86cd7bd5047c5ee",
+   "observed": "2026-12-13T10:38:05"
+  },
+  {
+   "url": "https://wirelesscyber.cec.gmu.edu/SECURIS/",
+   "result": 200,
+   "status": 200,
+   "sha256": "9ad65017533e1f751929627ac69e03c81419e135f9115a565156ac5af89815ce",
+   "observed": "2026-12-13T10:38:06"
+  },
+  {
+   "url": "https://humanfactors.gmu.edu/archives/history",
+   "result": 200,
+   "status": 200,
+   "sha256": "f23d4babbf7488426608df899417a89b5686d43bd97f4bfe752c29541bc3389b",
+   "observed": "2026-12-13T10:38:06"
+  },
+  {
+   "url": "https://ece.gmu.edu/news/2023-12/mason-faculty-part-17-million-ntia-wireless-innovation-fund-project-using-ai-test-o",
+   "result": 200,
+   "status": 200,
+   "sha256": "ff7c5c3453a2fa5aadb5ff3ad8087d070cfce9af6c9cdb09173c20b0b5501549",
+   "observed": "2026-12-13T10:38:07"
+  }
+ ],
+ "post_audit_source_attempts": [
+  {
+   "url": "https://catalog.gmu.edu/2022-23.pdf",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T11:31:31"
+  },
+  {
+   "url": "https://catalog.gmu.edu/2021-22.pdf",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T11:31:34"
+  },
+  {
+   "url": "https://catalog.gmu.edu/2023-24.pdf",
+   "result": 404,
+   "status": 404,
+   "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+   "observed": "2026-12-13T11:31:36"
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Meeting-Book-Full-Board-Meeting-September-30-2021-updt-10-1-21v2.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "4873230b7cd2c9e91678e83953973a2f60055296560fe9aa844c13aee8da006c",
+   "observed": "2026-12-13T11:33:08"
+  },
+  {
+   "url": "https://bov.gmu.edu/wp-content/uploads/Board-of-Visitors-Meeting-Materials-December-2-2021-updt-12-2-2021.pdf",
+   "result": 200,
+   "status": 200,
+   "sha256": "10b078a1e5e01d7ef89555a6e92dda513bad48da72488c782b04cc29594b8c55",
+   "observed": "2026-12-13T11:33:19"
+  }
+ ]
+}

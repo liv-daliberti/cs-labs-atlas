@@ -1,0 +1,7 @@
+George Mason passes private native gates 0–2 after independent review. The initial default-seed 50 audit is preserved:48 pass / 2 fail; Qian Liu and Mohamed I. Ibrahem are independently verified fixed. All76 remaining exclusion fingerprints are unchanged. Final190 dispositions:104 accepted,76 unresolved,10 qualified other-rank.
+
+All170 original core faculty IDs,150 truePI flags,14 original addition IDs and anchors and original source observations are conserved. There are253 native merged PIs. Andreas Züfle/Zuefle is a source-proven physical alias; its reviewed alias file must be committed explicitly. No new global bibliography anchors are admitted.
+
+Qian Liu retains Research Assistant Professor rank with actual dated research-team leadership. Mohamed I. Ibrahem retains the2021 Term Assistant Professor / Term–Instructional qualifier and is other-rank without an unsupported PI basis. Kennedy retains the term/teaching qualifier with separately verified computational research-center co-leadership; the center is a collective rather than a personal lab.
+
+The independent repair verification and exact original sources are in independent-review/independent-repair-verification.json. Coordinator-native-verification.json separately verifies all original candidates, accepted additions, provider anchors and source observations, with zero network or canonical writes. Earlier author manifests describe their dated freezes. Canonical integration remains pending guarded originals import, full validation and fast-forward.
