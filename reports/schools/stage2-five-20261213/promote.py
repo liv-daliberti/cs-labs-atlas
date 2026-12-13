@@ -41,6 +41,7 @@ def main():
     assert set(signoff['schools']) == set(SCHOOLS)
     assert all(signoff['checks'].values())
     checks, writes, snapshots = [], [], {}
+    preserved_website_updates = []
     for key in SCHOOLS:
         item = manifest['schools'][key]
         private = RUN / key / 'overlay'
@@ -59,6 +60,12 @@ def main():
             src = Path(review['source'])
             expected = review.get('proposed_sha256', review['sha256'])
             current = sha(src)
+            if src.name in {'lab-websites.json', 'person-website-review.json'}:
+                # Stage 3 website reviews are never census inputs or batch outputs.
+                # Preserve the current files; record any independent concurrent work.
+                if current != expected:
+                    preserved_website_updates.append(dict(source=str(src), before_sha256=expected, current_sha256=current))
+                continue
             assert current == expected or (not args.apply and current == review['sha256']), (key, 'concurrent reviewed input changed', str(src))
         for source in item['inputs']:
             src = Path(source['source'])
@@ -101,6 +108,7 @@ def main():
                            old_faculty=result['old_faculty'], new_faculty=result['new_faculty'],
                            source_partition=result['source_partition']))
     plan = dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(), school_checks=checks,
+                preserved_concurrent_website_reviews=preserved_website_updates,
                 outputs=[dict(school=k, name=n, target=str(p), before_sha256=sha(p), after_sha256=hashlib.sha256(data).hexdigest())
                          for k, n, p, data in writes], apply=args.apply)
     (RUN / 'promotion-plan.json').write_text(json.dumps(plan, ensure_ascii=False, indent=1) + '\n')
