@@ -92,7 +92,7 @@ def validate(key, entry):
         table_index, header_index, row_index, project_column, pi_column = values
         try:
             table = soup.find_all('table')[table_index]
-            rows = table.find_all('tr', recursive=True)
+            rows = [r for r in table.find_all('tr') if r.find_parent('table') is table]
             headers = rows[header_index].find_all(['td', 'th'], recursive=False)
             cells = rows[row_index].find_all(['td', 'th'], recursive=False)
             header = _flat(headers[pi_column])

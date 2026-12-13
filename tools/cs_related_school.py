@@ -1450,6 +1450,11 @@ def independent_project_basis(key, entry):
     return {k: entry[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')}
 
 
+def current_project_basis(key, entry):
+    import current_project_pi
+    return current_project_pi.validate(key, entry)
+
+
 def reviewed_pi_basis(key):
     """Source-checked own-group/advising reviews; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
@@ -1461,8 +1466,7 @@ def reviewed_pi_basis(key):
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
         elif e['kind'] == 'current_project_pi':
-            import current_project_pi
-            current_project_pi.validate(key, e)
+            current_project_basis(key, e)
         if e['kind'] == 'advises_students':
             supervisees = e.get('research_student_supervision')
             if not isinstance(supervisees, list) or not supervisees:
@@ -1837,12 +1841,17 @@ def review(key):
         group_basis = next((e for name in names for e in group_reviews.get(' '.join(toks(name)), [])
                             if any(f['unit'] == e['unit'] and not f['ladder'] and f.get('appointment_rank') == e['appointment_rank'] for f in fac)), None)
         pi_fac = lad or ([f for f in fac if f['unit'] == group_basis['unit'] and not f['ladder'] and f.get('appointment_rank') == group_basis['appointment_rank']] if group_basis else [])
+        if not lad and group_basis and group_basis['kind'] == 'current_project_pi':
+            role_point = group_basis['faculty_role_evidence']
+            pi_fac = [f for f in pi_fac if all(f.get(k) == role_point.get(k) for k in ('url', 'sha256', 'quote', 'observed'))]
         using_group = not lad and bool(pi_fac)
         basis_label = 'reviewed own-group/advising evidence' if using_group else 'professor rank'
         if using_group:
             comp['pi_basis_review'] = {k: group_basis[k] for k in ('kind', 'url', 'sha256', 'quote', 'unit', 'appointment_rank')}
             if group_basis['kind'] == 'independent_project_pi':
                 comp['pi_basis_review'].update(independent_project_basis(key, group_basis))
+            elif group_basis['kind'] == 'current_project_pi':
+                comp['pi_basis_review'].update(current_project_basis(key, group_basis))
         sh = None
         if SH and pi_fac:
             x = census.get(c['name']) or {}
@@ -1931,7 +1940,7 @@ def review(key):
                              is_pi=True, pi_basis=dict(kind=group_basis['kind'] if using_group else 'ladder_faculty', url=basis['url'], sha256=basis['sha256'], quote=basis['quote'], observed=faculty_observed(basis),
                                                        role=basis_role,
                                                        **(independent_project_basis(key, basis) if using_group and basis['kind'] == 'independent_project_pi' else {}),
-                                                       **(__import__('current_project_pi').validate(key, basis) if using_group and basis['kind'] == 'current_project_pi' else {}),
+                                                       **(current_project_basis(key, basis) if using_group and basis['kind'] == 'current_project_pi' else {}),
                                                        **dated_source_fields(basis),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),
