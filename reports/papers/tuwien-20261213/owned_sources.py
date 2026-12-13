@@ -46,7 +46,7 @@ if (review_root/'owned-profile-originals.json.gz').exists():
         raw=base64.b64decode(originals[record['sha256']]['raw_base64'])
         assert hashlib.sha256(raw).hexdigest()==record['sha256']
         candidates[record['url'].rstrip('/')].append(dict(url=record['url'],final_url=record['capture_url']or record['final_url'],sha256=record['sha256'],raw=raw,fetched_at=record['fetched_at'],store=str(review_root/'owned-profile-originals.json.gz')))
-rows=[];summary=[];sources={} 
+rows=[];nonpapers=[];summary=[];sources={} 
 for pi in pis:
     name=pi['pi'];profile=by_name[name].get('profile_url') or (pi.get('lab')or{}).get('url')
     options=candidates.get((profile or '').rstrip('/'),[])
@@ -84,8 +84,13 @@ for pi in pis:
             links=list(dict.fromkeys(urljoin(source['final_url'],a['href'])for a in item.select('a[href]')))
             if not links: continue
             dois=[u for u in links if 'doi.org/'in u]
-            rows.append(dict(pi=name,year=year,title=title,paper_url=(dois or links)[0],all_urls=links,citation=citation,
-                             source_url=source['final_url'],source_sha256=sha,status='faculty_owned_bibliography_candidate'))
+            row=dict(pi=name,year=year,title=title,paper_url=(dois or links)[0],all_urls=links,citation=citation,
+                     source_url=source['final_url'],source_sha256=sha,status='faculty_owned_bibliography_candidate')
+            if re.search(r'\[(?:Diploma|Master|Bachelor|Doctoral|Ph\.?D|Dissertation)',citation,re.I):
+                row['status']='supervised_thesis_or_dissertation_source_record'
+                nonpapers.append(row)
+                continue
+            rows.append(row)
             n+=1
     summary.append(dict(pi=name,profile_url=profile,source=source,own_heading=own_heading,papers=n,
                         status='owned_publication_list'if section else'owned_profile_without_publication_list'if own_heading else'shared_group_source',
@@ -97,5 +102,8 @@ with(out/'owned-publications.csv').open('w',newline='')as stream:
     fields=['pi','year','title','paper_url','all_urls','citation','source_url','source_sha256','status']
     writer=csv.DictWriter(stream,fieldnames=fields);writer.writeheader()
     for row in rows:writer.writerow({k:json.dumps(v,ensure_ascii=False)if isinstance(v,list)else v for k,v in row.items()})
+with(out/'owned-source-nonpapers.csv').open('w',newline='')as stream:
+    writer=csv.DictWriter(stream,fieldnames=fields);writer.writeheader()
+    for row in nonpapers:writer.writerow({k:json.dumps(v,ensure_ascii=False)if isinstance(v,list)else v for k,v in row.items()})
 (out/'owned-profile-inventory.json').write_text(json.dumps(summary,indent=2,ensure_ascii=False)+'\n')
 print(json.dumps(dict(labs=len(summary),statuses=dict(collections.Counter(r['status']for r in summary)),paper_entries=len(rows),labs_with_papers=len({r['pi']for r in rows}))),flush=True)
