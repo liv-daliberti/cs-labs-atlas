@@ -123,7 +123,7 @@ not_faculty = {}            # {"Name" = "reason"}: owner-decided non-faculty who
 share_test_settles = []      # acceptances the owner sent to the OpenAlex computing-share test (pending_openalex people always go to it)
 
 [site]
-depts = { CS = "Computer Science", ECEE = "Electrical, Computer and Energy Engineering", ATLAS = "ATLAS Institute", ICS = "Information Science", AMATH = "Applied Mathematics" }
+depts = { CS = "Computer Science", ECEE = "Electrical, Computer and Energy Engineering", ATLAS = "ATLAS Institute", ICS = "Information Science", AMATH = "Applied Mathematics", PHYS = "Physics", LING = "Linguistics", MECH = "Mechanical Engineering", APRD = "Advertising, Public Relations and Media Design", LEEDS = "Leeds School of Business" }
 full_codes = ["CS"]
 
 [periods]
@@ -230,6 +230,40 @@ name = "Applied Mathematics"
 url = "https://www.colorado.edu/amath/"
 listings = []
 
+
+# Additional actual faculty units evidenced by complete catalog cards and owned faculty sources.
+# Empty listing arrays do not claim directory coverage; exact dated source points are reviewed separately.
+[[affiliated_units]]
+code = "PHYS"
+name = "Physics"
+url = ""
+listings = []
+
+[[affiliated_units]]
+code = "LING"
+name = "Linguistics"
+url = ""
+listings = []
+
+[[affiliated_units]]
+code = "MECH"
+name = "Mechanical Engineering"
+url = ""
+listings = []
+
+[[affiliated_units]]
+code = "APRD"
+name = "Advertising, Public Relations and Media Design"
+url = ""
+listings = []
+
+[[affiliated_units]]
+code = "LEEDS"
+name = "Leeds School of Business"
+url = "https://experts.colorado.edu/display/deptid_10255"
+listings = []
+
+
 [thesis]
 kind = "none"
 base_url = "https://scholar.colorado.edu/"
@@ -282,3 +316,10 @@ host = "catalog.colorado.edu"
 use = "live"
 purpose = "CU Boulder catalog: Computer Science department faculty list per printed edition (edition-dated Wayback captures for 2025, the current live edition for 2026H2; /archive/ is disallowed for * and never read live). Live robots: one User-agent * group disallowing /archive/ and other paths; archived robots 20190102, 20210428, 20260108 name only *; none names our crawler (D-0141)."
 probe = "https://catalog.colorado.edu/graduate/colleges-schools/engineering-applied-science/programs-study/computer-science/"
+
+# Individual named role source; no historical department roster coverage claim.
+[[affiliated_units]]
+code = "AES"
+name = "Aerospace Engineering Sciences"
+url = "https://www.colorado.edu/aerospace/sites/default/files/attached-files/jade_morton_cvsummary_jun_2021.pdf"
+listings = []
