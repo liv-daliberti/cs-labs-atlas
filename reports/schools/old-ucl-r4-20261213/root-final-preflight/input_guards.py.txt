@@ -1,0 +1,6 @@
+import hashlib,json,os,subprocess
+from pathlib import Path
+import atlas_paths as P
+repo=Path.cwd()
+for k in os.environ['NEXT5_SCHOOLS'].split():
+ p=P.SCRATCH/'stage2-following-five-20261213'/k/'final-promotion-plan.json';plan=json.loads(p.read_text());paths=subprocess.check_output(['git','ls-files','-z','--',P.reviewed_rel(k),str(Path('schools')/(k+'.toml'))],cwd=repo).decode().split('\0');paths=[r for r in paths if r];charter=repo/'schools'/(k+'.toml');assert charter.exists();paths.append(str(charter.relative_to(repo)));paths=sorted(set(paths));plan['reviewed_input_guards']={r:hashlib.sha256((repo/r).read_bytes()).hexdigest()for r in paths};plan['school_input_commit']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo).decode().strip();plan['landing_contract']='Exact school reviewed-input and charter SHA256 equality; permits narrow committed path import with a different branch ancestry. Raw/derived preimage and private-output hashes remain mandatory.';p.write_text(json.dumps(plan,ensure_ascii=False,indent=1)+'\n');print(k,'guarded school files',len(paths))

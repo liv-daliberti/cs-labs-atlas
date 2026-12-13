@@ -1,0 +1,76 @@
+import collections,datetime,gzip,hashlib,json,os,shutil,sqlite3,subprocess,zlib
+from pathlib import Path
+import atlas_paths as P,overlay_root as O,excluded_audit as E
+k=os.environ['NEXT5_SCHOOL'];repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213'/k;out.mkdir(parents=True,exist_ok=True);ov=out/'final-overlay'
+source=Path(os.environ['ANOTHER5_SOURCE_OVERLAY']);assert source.is_absolute() and source.exists()
+def read(p):return json.loads(gzip.decompress(p.read_bytes())if p.suffix=='.gz'else p.read_bytes())
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()if p.exists()else None
+def sp(root,slot):
+ rel=P.data(slot,k).relative_to(P.school_dir(k));return O.out_part(root,k,rel.parts[0],'school').joinpath(*rel.parts[1:])
+slots=['census-faculty.json','census-report.md','collection.json.gz','listings.json','rows.json','cs-related-candidates.json','units-done.json']
+# A changed charter's host modes/probes must travel with their actual cached evidence.
+if sp(source,'hosts.json').exists() and sha(sp(source,'hosts.json'))!=sha(P.data('hosts.json',k)):slots.append('hosts.json')
+files=[]
+for slot in slots:
+ old=P.data(slot,k);private=sp(source,slot);assert private.exists(),private
+ files.append({'slot':slot,'canonical':str(old),'canonical_sha256':sha(old),'private':str(private),'private_sha256':sha(private)})
+old=read(P.data('census-faculty.json',k))['faculty'];new=read(sp(source,'census-faculty.json'))['faculty'];pid=lambda p:p['collection_person_id'];assert {pid(p)for p in old}<={pid(p)for p in new}
+old_by={pid(v):v for v in old};new_by={pid(v):v for v in new}
+native_flag_changes=[{'id':cid,'name':v['name'],'before':v.get('is_pi'),'after':new_by[cid].get('is_pi')}for cid,v in old_by.items()if v.get('is_pi')!=new_by[cid].get('is_pi')]
+if k=='monash':
+ proof_path=repo/'reports/schools/stage2-following-five-20261213/independent-monash/three-native-qualified-role-basis-independent-review.json'
+ proof=read(proof_path);assert proof['rank_alone_does_not_prove_not_PI'] and proof['no_absence_or_zero_roster_claim']
+ expected={v['collection_person_id']:v for v in proof['conclusions']};assert len(expected)==3
+ extra=read(proof_path.with_name('two-supplementary-native-rank-corrections.json'));assert extra['reviewer']==proof['reviewer'] and extra['total_native_objects_changed']==5 and extra['total_PI_flag_changes']==3
+ more={v['collection_person_id']:v for v in extra['two_supplementary_native_rank_reviews']};assert len(more)==2
+ changed={cid for cid,v in old_by.items()if v!=new_by[cid]};assert changed==set(expected)|set(more)
+ for cid,v in more.items():
+  assert old_by[cid]==v['original_canonical_object'] and old_by[cid]['is_pi']is True and new_by[cid]['is_pi']is True
+  actual={f:{'before':old_by[cid].get(f),'after':new_by[cid].get(f)}for f in old_by[cid].keys()|new_by[cid].keys()if old_by[cid].get(f)!=new_by[cid].get(f)}
+  assert actual==v['exact_field_differences']
+ assert sha(sp(source,'census-faculty.json'))==extra['private_native_sha256']
+ assert {v['id']for v in native_flag_changes}==set(expected)and all(v['before']is True and v['after']is False for v in native_flag_changes)
+ for cid,v in expected.items():assert old_by[cid]==v['original_canonical_object']
+ assert sum(bool(v.get('is_pi'))for v in old)==167 and sum(bool(v.get('is_pi'))for v in new)==164
+oldcol=read(P.data('collection.json.gz',k))['people'];newcol=read(sp(source,'collection.json.gz'))['people'];lostcol=[p for p in oldcol if p['id']not in {v['id']for v in newcol}]
+supersessions={}
+if lostcol:
+ if k=='renmin':
+  receipt=read(repo/'reports/schools/stage2-following-five-20261213/independent-renmin/source-bound-person-supersession-verification.json')
+  conservation=receipt['collection_conservation']['inputs']['collection.json.gz']
+  supersessions=conservation['source_proven_bare_ID_supersessions']
+  assert receipt['reviewer']==receipt['collection_conservation']['reviewer'] and receipt['reviewer']
+  expected_count=5
+ elif k=='ucdavis':
+  receipt=read(repo/'reports/schools/stage2-following-five-20261213/independent-davis-native/matthias-koppe-collection-supersession-independently-verified.json')
+  assert receipt['reviewer']=='codex-stage2-five-20261212' and receipt['status']=='independently_verified_single_source_bound_collection_supersession'
+  assert sha(P.data('collection.json.gz',k))==receipt['canonical_collection_sha256'] and receipt['all_original_relationship_fields_preserved']
+  supersessions=receipt['source_proven_bare_ID_supersessions']
+  assert set(supersessions)=={'ucdavis_fac_matthias-koppe'}
+  conservation=dict(sha256=receipt['private_collection_sha256'],lost_ids=list(supersessions),old_bare_ID_relationships_to_rekey=0,old_count=receipt['canonical_people'],new_count=receipt['private_people'])
+  expected_count=1
+ else:raise AssertionError(('Existing collection IDs require exact source-backed conservation', [p['id']for p in lostcol]))
+ assert {p['id']for p in lostcol}==set(supersessions)==set(conservation['lost_ids']) and len(lostcol)==expected_count
+ assert conservation['old_bare_ID_relationships_to_rekey']==0
+ assert sha(sp(source,'collection.json.gz'))==conservation['sha256']
+ newids={p['id']for p in newcol}
+ for person in lostcol:
+  proof=supersessions[person['id']]
+  assert proof['physical_person_and_native_PI_preserved'] and proof['native_collection_person_id']in newids
+  assert not any(person.get(field)for field in ['works','relationships','units','periods'])
+ assert len(oldcol)==conservation['old_count'] and len(newcol)==conservation['new_count']
+sig=lambda r:json.dumps({q:r.get(q)for q in ['capture_url','sha256','dept','name_listed','year','half','observed']},sort_keys=True)
+oldrows=read(P.data('rows.json',k));newrows=read(sp(source,'rows.json'));assert not(collections.Counter(map(sig,oldrows))-collections.Counter(map(sig,newrows)))
+oldc=read(P.data('cs-related-candidates.json',k));newc=read(sp(source,'cs-related-candidates.json'));assert not(collections.Counter(map(E.source_selector,oldc))-collections.Counter(map(E.source_selector,newc)))
+a=read(P.reviewed_path('excluded-unresolved-audit.json',k,code=repo));assert a.get('reviewer') and len(a['verdicts'])==50
+O.build(k,ov,worktree=repo,private=True)
+for f in files:
+ dst=sp(ov,f['slot']);assert dst.resolve().is_relative_to(ov.resolve());shutil.copy2(f['private'],dst);f['private']=str(dst);f['private_sha256']=sha(dst)
+# Coherent private backup of the author's exact original capture store; canonical remains untouched.
+src=sp(source,'school-captures.sqlite');dst=sp(ov,'school-captures.sqlite')
+if dst.is_symlink():dst.unlink()
+with sqlite3.connect(src.resolve().as_uri()+'?mode=ro',uri=True)as s,sqlite3.connect(dst)as d:s.backup(d)
+env=dict(os.environ,CS_ATLAS_CODE=str(ov),CS_ATLAS_SCHOOLS_TREE=str(ov/'school-data'),CS_ATLAS_HIERARCHY=str(ov/'hierarchy'),CS_ATLAS_SCHOOL_CONFIGS=str(repo/'schools'),PYTHONPATH=str(P.TOOLS),NEXT5_REPORT=str(out/'final-private-gates.json'))
+subprocess.run([str(P.PY),'-c',"import json,os;import stage_gate as G;from pathlib import Path;r={s:G.evaluate(os.environ['NEXT5_SCHOOL'],s)for s in ['0','1','2']};Path(os.environ['NEXT5_REPORT']).write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\\n');print({s:(v['gate'],v['open'],v['items'][:3])for s,v in r.items()});assert all(v['gate']=='pass'for v in r.values())"],env=env,check=True)
+plan={'school':k,'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'prepared_not_promoted','branch_commit':os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),'files':files,'source_overlay':str(source),'native_before':len(old),'native_after':len(new),'native_ids_lost':0,'native_flag_changes':native_flag_changes,'collection_before':len(oldcol),'collection_after':len(newcol),'collection_ids_lost':len(lostcol),'source_proven_collection_id_supersessions':supersessions,'unexplained_collection_ids_lost':0,'retained_scope_excluded_person_records':lostcol,'raw_observations_before':len(oldrows),'raw_observations_after':len(newrows),'raw_observations_lost':0,'candidates_before':len(oldc),'candidates_after':len(newc),'source_selectors_lost':0,'audit_seed':a['seed'],'audit_sample':50,'audit_failed':sum(v['verdict']=='fail'for v in a['verdicts']),'audit_reviewer':a['reviewer']}
+(out/'final-promotion-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=1)+'\n');print(json.dumps(plan|{'files':len(files)}),flush=True)
