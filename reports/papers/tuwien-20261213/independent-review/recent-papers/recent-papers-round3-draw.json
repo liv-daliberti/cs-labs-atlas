@@ -1,0 +1,53 @@
+{
+  "round": 3,
+  "worker": "codex-tuwien-1213",
+  "reviewer": "codex-tuwien-paper-review-1213",
+  "candidate_path": "/n/fs/resemble/homogenizing-science/worktrees/tuwien-papers-1213/hierarchy/tuwien/reviewed/post-snapshot-works.json",
+  "candidate_sha256": "04d62204463039edf07b6904517f0a153dadf01659ee74958610b99cda54dec1",
+  "population_size": 59,
+  "seed": "6814443de4daa4d0",
+  "sample_hash": "05ff07263fc89142f2337fb1bf3b174adf3031d856715dee595171947a3dbda2",
+  "n": 20,
+  "sample": [
+    "https://openalex.org/W7221748331|Thomas Eiter",
+    "https://openalex.org/W7221773700|Thomas Eiter",
+    "https://openalex.org/W7222971099|Daniel Müller-Gritschneder",
+    "https://openalex.org/W7223132832|Schahram Dustdar",
+    "https://openalex.org/W7223238982|Katja Hose",
+    "https://openalex.org/W7223672138|Silvia Miksch",
+    "https://openalex.org/W7223755895|Stefan Szeider",
+    "https://openalex.org/W7223795443|Michael Wimmer",
+    "https://openalex.org/W7224830737|Allan Hanbury",
+    "https://openalex.org/W7225126805|Schahram Dustdar",
+    "https://openalex.org/W7225874435|Schahram Dustdar",
+    "https://openalex.org/W7225879652|Dominique Schröder",
+    "https://openalex.org/W7225890836|Matteo Maffei",
+    "https://openalex.org/W7225899240|Matteo Maffei",
+    "https://openalex.org/W7225996300|Daniel Müller-Gritschneder",
+    "https://openalex.org/W7236461421|Daniel Müller-Gritschneder",
+    "https://openalex.org/W7237252763|Katja Hose",
+    "https://openalex.org/W7239478350|Agata Ciabattoni",
+    "https://openalex.org/W7239910013|Ezio Bartocci",
+    "https://openalex.org/W7240043401|Thomas Lukasiewicz"
+  ],
+  "algorithm": "sorted(random.Random(\"tuwien:recent-papers:\" + seed).sample(sorted(keys),20)); sample_hash sha256(json.dumps(sample,ensure_ascii=False))",
+  "previous60_candidate_sha256": "f0de83d1b4959d8853f970b9e58fcf5416647bc11520bf475874cfc3656e8dff",
+  "previous60_preimage": "reconstructed exact bytes from frozen62 by removing exactly round2two findings; announced60SHA independently matches",
+  "removed_since60": [
+    "https://openalex.org/W7225834014|Peter Knees"
+  ],
+  "initial64_candidate_sha256": "f30d5caab13263455aca7045b55272d332ab0f7493d4590f1c4ba7ea47c06776",
+  "removed_from64_to_explicit_unwired_holds": [
+    "https://openalex.org/W7223614376|Martin Nöllenburg",
+    "https://openalex.org/W7223765836|Katja Hose",
+    "https://openalex.org/W7224237694|Allan Hanbury",
+    "https://openalex.org/W7225429667|Martin Nöllenburg",
+    "https://openalex.org/W7225834014|Peter Knees"
+  ],
+  "remaining59entry_objects_unchanged": true,
+  "holds_path": "/n/fs/resemble/homogenizing-science/scratch/tuwien-papers-20261213/report/recent-work-holds.json",
+  "holds_sha256": "82353d1b73b439676af22df39ebf459836528973fff667bb01cdd3accc53035c",
+  "all5hold_original_records_and_hashes_unchanged": true,
+  "drawn_before_round3_verdicts": true,
+  "wholeclass_sourcefacts": "recent-papers-wholeclass-sourcefacts.json"
+}

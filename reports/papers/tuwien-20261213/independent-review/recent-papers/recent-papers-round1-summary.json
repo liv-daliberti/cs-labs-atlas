@@ -1,0 +1,960 @@
+{
+  "worker": "codex-tuwien-1213",
+  "reviewer": "codex-tuwien-paper-review-1213",
+  "candidate_path": "/n/fs/resemble/homogenizing-science/worktrees/tuwien-papers-1213/hierarchy/tuwien/reviewed/post-snapshot-works.json",
+  "candidate_sha256": "f30d5caab13263455aca7045b55272d332ab0f7493d4590f1c4ba7ea47c06776",
+  "population_size": 64,
+  "seed": "196e54c9131f20c5",
+  "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+  "n": 20,
+  "rule": "Wrong metadata counts1, doubtful0.5; at most1error before wiring. All64 will also receive independent source-class checks when possible.",
+  "round": 1,
+  "counts": {
+    "pass": 18,
+    "doubtful": 1,
+    "fail": 1
+  },
+  "error_weight": 1.5,
+  "threshold": 1.0,
+  "result": "class_rework_required",
+  "whole_class_structural_checked": 64,
+  "whole_class_structural_failures": 0,
+  "periods_sha256": "48033a1690e55d37ce8b655998a1793373b129875927d5103ff1cf625490dc25",
+  "identity_candidate_sha256": "2989abbf3bbd0dcfc0a9c5ad9d7e58a66abee9fa50cdecdad00fc111fccb85ec",
+  "rows": [
+    {
+      "key": "https://openalex.org/W7221748331|Thomas Eiter",
+      "pi": "Thomas Eiter",
+      "title": "Bayesian Hyperparameter Optimization with ALASPO",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "ce742dc9d2e34c0dd62b501963aa011b9cd0b52932af758f43c362b5e7c74472",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5082178480",
+          "bound_orcid": "0000-0001-6003-6345",
+          "raw_name": "Thomas Eiter",
+          "raw_school_affiliations": [
+            "Institute of Logic and Computation, TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "first"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Thomas Eiter T. Eiter Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-38320-4_14",
+          "sha256": "a3809cd5aefd9065cd6aae95357a8bc572263b2efa878e65bcdb3183c6d4161f",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-11",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7221773700|Thomas Eiter",
+      "pi": "Thomas Eiter",
+      "title": "Emergency Planning for Norm Violations via ASP-Based Stream Reasoning",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "543ac5834f7c8e2bb7f07ee0d58c709c87b2ce61784db91be3ed4b9cfca1a037",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5082178480",
+          "bound_orcid": "0000-0001-6003-6345",
+          "raw_name": "Thomas Eiter",
+          "raw_school_affiliations": [
+            "Vienna University of Technology, Favoritenstraße 9-11, 1040, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Thomas Eiter T. Eiter Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-38320-4_1",
+          "sha256": "963e331c6933ef141339100ad763906bf234cbccfcf47fa5f48fa3f41e263361",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-11",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7221803043|Martin Nöllenburg",
+      "pi": "Martin Nöllenburg",
+      "title": "On the Parameterized Complexity of Capacitated Stack and Queue Layouts with Colored Edges",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "595981be98fb08623dc899502904532b0fd08ea29dcf6939798270b519687b05",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5071390048",
+          "bound_orcid": "0000-0003-0454-3937",
+          "raw_name": "Nöllenburg, Martin",
+          "raw_school_affiliations": [
+            "TU Wien , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Martin Nöllenburg M. Nöllenburg Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://arxiv.org/pdf/2610.18071",
+          "sha256": "01ede8276d060ccf5616568b8fa8d1902d1ab70f355ce347c14c0f88cda399f6",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-13",
+      "date_precision": "day",
+      "why": "Retained primary arXivPDF names the exact PI and TUW author marker; arXiv submission history agrees with the2026candidate date. The work contains a research contribution. Later conference acceptance/copyright does not turn the2026preprint into an already-published later-year venue edition."
+    },
+    {
+      "key": "https://openalex.org/W7221832416|Thomas Eiter",
+      "pi": "Thomas Eiter",
+      "title": "Brief Temporal Equilibrium Logic",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "535075b7cf31d891ac816c19e5b872a7cb6a50a5882517a7cf9b21d300f1a4f7",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5082178480",
+          "bound_orcid": "0000-0001-6003-6345",
+          "raw_name": "Thomas Eiter",
+          "raw_school_affiliations": [
+            "Institute of Logic and Computation, Technische Universität Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Thomas Eiter T. Eiter Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-38320-4_10",
+          "sha256": "3887f9291e96935656da4c0a4e3fa027b5877760d07be33abb0d557d8fc0f6f2",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-11",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7222824050|Ezio Bartocci",
+      "pi": "Ezio Bartocci",
+      "title": "Towards Robust and Safe Decision-Making Under Uncertainty: A Model-Centric View",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "18bea859db0b15d5b1aac6245286693a6f21bd995f4a23ee4bdcd858978c80eb",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5050836932",
+          "bound_orcid": "0000-0002-8004-6601",
+          "raw_name": "Ezio Bartocci",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "first"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Ezio Bartocci E. Bartocci Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-40121-2_3",
+          "sha256": "ef67a9847094aab4c95dd34c7d5a0be4becd9d5c47892074441a559b4ce8eb84",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-17",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7223238982|Katja Hose",
+      "pi": "Katja Hose",
+      "title": "Evolving FedX: High-Performance SPARQL Federation in the Eclipse RDF4J Ecosystem",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "1a54aa3f881c3e389ab38e19d9322f1aa568ea63b9833ed2adbe2ca45c3a4f62",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5015313855",
+          "bound_orcid": "0000-0001-7025-8099",
+          "raw_name": "Katja Hose",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Katja Hose K. Hose Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-42029-9_13",
+          "sha256": "c94ad13e23b5c5958d71bdc3b64c15c4ec0691f6fb94a1128fad3ead38f2e1b3",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-23",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7223614376|Martin Nöllenburg",
+      "pi": "Martin Nöllenburg",
+      "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+      "verdict": "doubtful",
+      "error_weight": 0.5,
+      "original_work_sha256": "c1222ab8a33d875651a358e892238c0fe72d04be1403f1d0c4cb11129de2dc3b",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5071390048",
+          "bound_orcid": "0000-0003-0454-3937",
+          "raw_name": "Nöllenburg, Martin; orcid:0000-0003-0454-3937",
+          "raw_school_affiliations": [
+            "TU Wien , Vienna , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Martin Nöllenburg M. Nöllenburg Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://repositum.tuwien.at/bitstream/20.500.12708/229110/2/Di%20Bartolomeo-2026-The%20Storyline%20So%20Far%20A%20Survey%20on%20Storyline%20Visualization-vor.pdf",
+          "sha256": "99b5b1bf3baff3feb717c59d30a333ecca5b37a4cbc00d7350fc727452519047",
+          "http_status": 200
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1111/cgf.70499",
+          "sha256": "b525a4c720800e5acf49ad4e4135ca9b422f071697445c2238c46b7aa14aaddb",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-06-08",
+      "date_precision": "day",
+      "why": "Unresolved edition/date metadata: the indexed repository record claims day2026-06-08, conference-paper and noDOI. Its retained actual PDF identifies the CGF45(3) EuroVis STAR journal paper DOI10.1111/cgf.70499; exact publisher deposit gives published-online2026-07-01. The June date may describe the conference or repository event rather than this journal edition. Identity/research/TUW affiliation are correct, but exact edition/date must be reconciled before native wiring.",
+      "publisher_doi": "10.1111/cgf.70499",
+      "publisher_date": "2026-07-01",
+      "previous_indexed_date": "2026-06-08"
+    },
+    {
+      "key": "https://openalex.org/W7223755895|Stefan Szeider",
+      "pi": "Stefan Szeider",
+      "title": "VIPR Certificate Construction from Black-Box ILP Solvers",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "fb3e99da5b5e45983a0bd49d87c90ffa2a27720162818a24734561ec3fe23dbb",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5037092803",
+          "bound_orcid": "0000-0001-8994-1656",
+          "raw_name": "Szeider, Stefan",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "first"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Stefan Szeider S. Szeider Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2026.52",
+          "sha256": "d09ec10dae7ed3dd0be94031ef0a7b0f6e2fd9204c6850b362860718d34c2e8e",
+          "http_status": 200,
+          "quote": "2026-07-13"
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-01-01",
+      "date_precision": "year",
+      "why": "Original publisher confirms StefanSzeider/TUW, a14-page CP2026research contribution and2026-07-13publication. Indexed2026-01-01 explicitly has yearprecision, so it is retained as known2026, not claimed as an exactJanuary1date. Generic OAarticle versus sourceInProceedings is recorded as coarse metadata, not a nonresearch-genre error; no2026arrival-boundary ambiguity exists for this established PI."
+    },
+    {
+      "key": "https://openalex.org/W7223765836|Katja Hose",
+      "pi": "Katja Hose",
+      "title": "How Human-Centric Are Our Graph Data Abstractions?",
+      "verdict": "fail",
+      "error_weight": 1.0,
+      "original_work_sha256": "c0b4d9c24973c9405a52913090f6e58245a208f276c017268f9f0ff06b385c86",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5015313855",
+          "bound_orcid": "0000-0001-7025-8099",
+          "raw_name": "Hose, Katja",
+          "raw_school_affiliations": [
+            "TU Wien, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Katja Hose K. Hose Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://drops.dagstuhl.de/entities/document/10.4230/TGDK.4.2.2",
+          "sha256": "7e892521e1fd4bf80b7c6562eaab55255324bb0f7a68ca1e39ac58dc000e7df1",
+          "http_status": 200,
+          "quote": "2026-09-03"
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-02-27",
+      "date_precision": "day",
+      "why": "Wrong publication-date metadata: the indexed day2026-02-27 is explicitly the submission date in the original primary publisher record; its electronic publication date is2026-09-03. Identity,2026year, research nature and TUW affiliation remain supported. The unchanged indexed original cannot be wired as corrected metadata without an applicable source-bound projection.",
+      "correct_publisher_date": "2026-09-03",
+      "previous_indexed_date": "2026-02-27"
+    },
+    {
+      "key": "https://openalex.org/W7224015615|Katja Hose",
+      "pi": "Katja Hose",
+      "title": "Translating RDF 1.2 Graphs to Property Graphs",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "7cb8f4707717481c47ebdcd6dae5dfcd0ecba2509708832af91d42eee623f679",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5015313855",
+          "bound_orcid": "0000-0001-7025-8099",
+          "raw_name": "Hose, Katja",
+          "raw_school_affiliations": [
+            "TU Wien , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Katja Hose K. Hose Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://arxiv.org/pdf/2610.33499",
+          "sha256": "25f57314eb773318d9c0e398d0312182d57ee92a5d5ccc69160dcf3eb01fc20a",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-24",
+      "date_precision": "day",
+      "why": "Retained primary arXivPDF names the exact PI and TUW author marker; arXiv submission history agrees with the2026candidate date. The work contains a research contribution. Later conference acceptance/copyright does not turn the2026preprint into an already-published later-year venue edition."
+    },
+    {
+      "key": "https://openalex.org/W7224107961|Daniel Müller-Gritschneder",
+      "pi": "Daniel Müller-Gritschneder",
+      "title": "Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "9b5f9e24c23b8815bf1e8aea921805e1fc0374be185f6d8307b30c43e219a56f",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5011419637",
+          "bound_orcid": "0000-0003-0903-631X",
+          "raw_name": "Mueller-Gritschneder, Daniel",
+          "raw_school_affiliations": [
+            "TU Wien , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Daniel Müller-Gritschneder D. Müller-Gritschneder Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://arxiv.org/pdf/2610.36079",
+          "sha256": "40f937a1624a6674585188849459c5ae0cf4c55e37a31de766ae546beaef12e6",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-26",
+      "date_precision": "day",
+      "why": "Retained primary arXivPDF names the exact PI and TUW author marker; arXiv submission history agrees with the2026candidate date. The work contains a research contribution. Later conference acceptance/copyright does not turn the2026preprint into an already-published later-year venue edition."
+    },
+    {
+      "key": "https://openalex.org/W7225899240|Laura Kovacs",
+      "pi": "Laura Kovacs",
+      "title": "Automated Reasoning for Indistinguishability in the CCSA",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "70a42cec9dada3e5027c78e6e3755ab3b88acdab6febfed9a8b74fe86fdeb414",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5071158512",
+          "bound_orcid": "0000-0002-8299-2714",
+          "raw_name": "Laura Kovács",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Laura Kovacs L. Kovacs Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/3830454.3846552",
+          "sha256": "ceeb5dba83aa78c9aa831b172df72d1052bc6feedf47cc0573ace25a47f42410",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-11-14",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7225899240|Matteo Maffei",
+      "pi": "Matteo Maffei",
+      "title": "Automated Reasoning for Indistinguishability in the CCSA",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "70a42cec9dada3e5027c78e6e3755ab3b88acdab6febfed9a8b74fe86fdeb414",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5059351004",
+          "bound_orcid": "0000-0001-8061-1685",
+          "raw_name": "Matteo Maffei",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Matteo Maffei M. Maffei Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/3830454.3846552",
+          "sha256": "ceeb5dba83aa78c9aa831b172df72d1052bc6feedf47cc0573ace25a47f42410",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-11-14",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7225996300|Daniel Müller-Gritschneder",
+      "pi": "Daniel Müller-Gritschneder",
+      "title": "AutoUMA: Accelerated ML Compiler Support for Hardware Accelerators based on Automatic Kernel Library Generation",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "553f78540ea7d35297a862d1d0510c2a111a7d728dbbceb3dec6030132678172",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5011419637",
+          "bound_orcid": "0000-0003-0903-631X",
+          "raw_name": "Daniel Mueller-Gritschneder",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Daniel Müller-Gritschneder D. Müller-Gritschneder Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/3862857",
+          "sha256": "b2a13790a7d6b95dfd9801b823d495da354d75d9b24a05c2b0d3208f3b098f51",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-11-13",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7239357352|Florian Michahelles",
+      "pi": "Florian Michahelles",
+      "title": "IBCmemory: Exploring Interaction through Identity-Bearing Touch",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "5b55d82bee534b7593680cbf2ec3cab3e6ef28177444e91b15b2ed739c99e3aa",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5011192485",
+          "bound_orcid": "0000-0003-1486-0688",
+          "raw_name": "Florian Michahelles",
+          "raw_school_affiliations": [
+            "ACUR, TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Florian Michahelles F. Michahelles Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/3861188.3861260",
+          "sha256": "cf0c07a9582e446a5dde71832941ae486b15e1d01ebde510df1375505bd731f2",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-11-30",
+      "date_precision": "day",
+      "why": "Publisher-deposited original names the exact bound FlorianMichahelles ORCID, TUW ACUR affiliation, title and2026-11-30date. This is a three-page multi-author conference demonstration research contribution. The existing short-invited-abstract rule does not exclude multi-author demonstrations solely by length; the original abstract describes a contributed interaction design/prototype."
+    },
+    {
+      "key": "https://openalex.org/W7239478350|Agata Ciabattoni",
+      "pi": "Agata Ciabattoni",
+      "title": "From Legal Texts to Defeasible Deontic Logic via LLMs: A Study in Automated Semantic Analysis",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "fe72950c1027692d2aaa6d59782746fc63813aa2e804f7bbc6c28b703aba61e6",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5086733054",
+          "bound_orcid": "0000-0001-6947-8772",
+          "raw_name": "Agata Ciabattoni",
+          "raw_school_affiliations": [
+            "TU Wien , Vienna , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Agata Ciabattoni A. Ciabattoni Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://ceur-ws.org/Vol-4174/paper7.pdf",
+          "sha256": "408d8e3d54a2992831e63e34b9009d3dddbb25db7f8151b61370b2bd1346d90a",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-02-25",
+      "date_precision": "day",
+      "why": "Actual18-page CEUR paper has the exact byline, bound AgataCiabattoni ORCID and TUW marker1. The event/copyright year is2025, but the original paper explicitly stamps published2026-02-25; the actual publication date matches the candidate. Research contribution/experiments are present."
+    },
+    {
+      "key": "https://openalex.org/W7239480970|Katja Hose",
+      "pi": "Katja Hose",
+      "title": "On the impact of Compression and Aggregation on Knowledge Graph Embeddings",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "fbd01035c5e585b356563bcf07ae29df491b3ee840684dcb1cd79dcf66d34ea5",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5015313855",
+          "bound_orcid": "0000-0001-7025-8099",
+          "raw_name": "Katja Hose",
+          "raw_school_affiliations": [
+            "TU Wien , Favoritenstrasse 9 , 1040 , Vienna , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Katja Hose K. Hose Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://ceur-ws.org/Vol-4313/kgnesy-paper3.pdf",
+          "sha256": "4f94e400fccb820563c27803709dfa18b3748ed8d252336de75aeef963356c92",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-11-05",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7239674770|Emanuel Sallinger",
+      "pi": "Emanuel Sallinger",
+      "title": "SYNAPSE-KG – Symbolic and Neural Academic & Organizational Platform for Semantic Exploration",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "d2c0231499ee2f1897469472bee7bb616011afe7916366c1e7690d061454c4b2",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5012243761",
+          "bound_orcid": "0000-0001-7441-129X",
+          "raw_name": "Emanuel Sallinger",
+          "raw_school_affiliations": [
+            "TU Wien , Vienna , Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Emanuel Sallinger E. Sallinger Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://ceur-ws.org/Vol-4286/it-paper-6.pdf",
+          "sha256": "d90e0e251a40f8626e0814527a557e3959a945c5e5e006d8065b2fecb88302b6",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-10-07",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7241593686|Dominique Schröder",
+      "pi": "Dominique Schröder",
+      "title": "Fully Adaptive FROST with Identifiable Aborts from AOMDL",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "5fb3fdb0d8add80779e5eb8fc1408da80ab41aa62f3c228f243d989e4ed93697",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5053197848",
+          "bound_orcid": "0000-0001-6943-8914",
+          "raw_name": "Dominique Schröder",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "middle"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Dominique Schröder D. Schröder Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-45142-2_2",
+          "sha256": "d9d98e299a3826bba899d9dc4f07cbfc7e4adcab6ef645ace4a67d65f6fdae94",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-12-01",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    },
+    {
+      "key": "https://openalex.org/W7241643520|Dominique Schröder",
+      "pi": "Dominique Schröder",
+      "title": "Fair Distributed Exchange via Threshold Adaptor Signatures",
+      "verdict": "pass",
+      "error_weight": 0.0,
+      "original_work_sha256": "dbe3dafd4098498d4fd24344c09b951cd4541658c25f4befa2913478c0c2c726",
+      "bound_authorship": [
+        {
+          "author_id": "https://openalex.org/A5053197848",
+          "bound_orcid": "0000-0001-6943-8914",
+          "raw_name": "Dominique Schröder",
+          "raw_school_affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "name_parser_conflict": false,
+          "position": "last"
+        }
+      ],
+      "appointment": {
+        "kind": "exact_native2026listing",
+        "sources": [
+          {
+            "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
+            "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
+            "quote": "Dominique Schröder D. Schröder Full Professor",
+            "kind": "dept_listing:INF",
+            "year": 2026,
+            "rank": "ladder"
+          }
+        ]
+      },
+      "source_items": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-032-45142-2_9",
+          "sha256": "80f6e58897ecf5a88600cfcd7b9181e0ae3924959e0a37ef6a8e7bdce25fc1c9",
+          "http_status": 200
+        }
+      ],
+      "reviewed_by": "codex-tuwien-paper-review-1213",
+      "seed": "196e54c9131f20c5",
+      "sample_hash": "8f9cf6562c70d7a0a02891632ef2077b19d29d32459fbd008c4e50d1d8751060",
+      "publication_date": "2026-12-01",
+      "date_precision": "day",
+      "why": "Exact retained API work hash, bound ORCID byline and literal PI-specific TUW affiliation agree. Independent primary source title/byline/date/genre reading supports an actual research paper; source date precision remains as stated."
+    }
+  ],
+  "required_next_step": "Preserve original64candidate and this fixed20draw. Author explicit source-backed corrections or unwired holds for the metadata class, then freeze the reworked candidate and draw a fresh20round. Do not wire the unchanged64candidate.",
+  "source_scope": "All64 originals/PI identifiers/raw author-affiliations/appointments/genre screen checked; full primary metadata reading completed for sampled20. Two findings are metadata/edition concerns, not wrong-person claims. No canonical or worker files edited."
+}
