@@ -113,7 +113,7 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
     monkeypatch.setattr(C.W, 'con', lambda key: db)
     periods = [dict(start=(historical or {}).get('start', '2010'), end=(historical or {}).get('end', '2021'),
                     datePrecision={4: 'year', 7: 'month', 10: 'day'}[len((historical or {}).get('start', '2010'))], evidence=[dict(url=url, sha256=sha, quote=role['quote'])])]
-    if historical and len(historical['start']) != len(historical['end']):
+    if historical and historical.get('start') and historical.get('end') and len(historical['start']) != len(historical['end']):
         periods[0]['endPrecision'] = {4: 'year', 7: 'month', 10: 'day'}[len(historical['end'])]
     if period_review == 'missing':
         periods = []
