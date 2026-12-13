@@ -52,3 +52,13 @@ def test_alumni_profile_url_does_not_assign_a_students_homepage_to_the_adviser()
     kit = SimpleNamespace(names=SimpleNamespace(match_one=lambda a, b: a == b))
     got = L.profile_outgoing_links(kit, dict(content=body), 'https://nlp.example/people/alumni-jong-hyeok-lee', ['Jong-Hyeok Lee'])
     assert got == [('https://kle.example/professor', 'Homepage')]
+
+
+def test_feedback_and_identity_indices_are_rejected_before_any_fetch():
+    domain = r'smu\.edu\.sg'
+    assert not L.website_candidate('https://www.smu.edu.sg/form/website-feedback?url_page=profile', domain)
+    for host in ['dblp.org', 'dblp.dagstuhl.de', 'dblp.uni-trier.de']:
+        assert not L.website_candidate(f'https://{host}/pid/l/Someone.html', domain)
+    assert not L.website_candidate('https://example.edu/cv.pdf', domain)
+    assert L.website_candidate('https://sites.google.com/view/adas-lab', domain)
+    assert L.website_candidate('https://computing.smu.edu.sg/~ada/', domain)

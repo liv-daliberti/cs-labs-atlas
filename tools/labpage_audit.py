@@ -1722,6 +1722,14 @@ def history_captures(kit, p, pages, add):
 SOURCE_ORDER = ('prior_labpage_pass', 'earlier_homepage_find', 'pi_evidence_url', 'dblp_person_url', 'orcid_researcher_url', 'school_profile_link')
 
 
+def website_candidate(url, domain):
+    """Use the register's same eligibility rule before requesting a candidate."""
+    if urlsplit(url or '').scheme not in ('http', 'https') or social(url) or is_profile(url, domain):
+        return False
+    import lab_websites as W
+    return not W.selection_gaps(url)
+
+
 def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True):
     """Every place checked for one PI lab, the chosen pages and their captures (see the module docstring).
     history: the Wayback history of the people and alumni pages (CDX lookup + 3 spread captures per page) is requested here only when True (the pre-V4a behaviour);
@@ -1739,8 +1747,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
 
     def cand(url, source):
         url = unwayback(unwrap(url))
-        if url and url.startswith('http') and not social(url) and not re.search(r'\.(pdf|jpg|png|docx?)$', url, re.I) \
-                and not is_profile(url, dom):
+        if url and website_candidate(url, dom) and not re.search(r'\.(jpg|png)$', url, re.I):
             cands.setdefault(url, source)
 
     orcid_mark, orcid_deferred = 0, False

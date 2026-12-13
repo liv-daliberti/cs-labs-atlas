@@ -25,7 +25,7 @@ OFFICIAL_LINK_SOURCES = ('school_profile_link', 'department_listing_link', 'offi
 RESEARCH_OUTPUT_PATH = re.compile(r'/(?:publications?|papers?|reports?)(?:/|\.|$)|/(?:news|blog)/[12][0-9]{3}(?:/|$)|/articles?/[^/]+', re.I)   # an article about the PI (vice.com/en/article/..., UW 2026-11-22) is press, not a site
 INSTITUTIONAL_PROFILE_HOST = re.compile(r'(?:^|\.)(?:researchportal|facultyprofiles)\.[a-z0-9.-]*hk$', re.I)
 INSTITUTIONAL_ROOT = re.compile(r'^(?:www\.)?(?:hkust\.edu\.hk|ust\.hk|hkust-gz\.edu\.cn)$', re.I)
-IDENTITY_INDEX_HOST = re.compile(r'(?:^|\.)(?:orcid\.org|dblp\.org|openalex\.org|researchgate\.net|scholar\.google\.[a-z.]+)$', re.I)
+IDENTITY_INDEX_HOST = re.compile(r'(?:^|\.)(?:orcid\.org|dblp\.(?:org|dagstuhl\.de|uni-trier\.de)|openalex\.org|researchgate\.net|scholar\.google\.[a-z.]+)$', re.I)
 LINKED_NOT_FETCHED = 'official_link_not_fetched_robots'   # linked by an official profile; the host's robots.txt gives no permission, so the site is recorded by URL only and never fetched
 ABSENCE_REASONS = {
     'profile_only_no_homepage', 'no_web_presence_found', 'site_dead_no_wayback',
@@ -88,7 +88,7 @@ def selection_gaps(url):
         gaps.append('selected_url_is_research_output')
     if re.search(r'\.(?:pdf|ps|docx?)$', parsed.path, re.I):
         gaps.append('selected_url_is_document')
-    if re.match(r'^(?:webdev|forms?|feedback|survey)\.', parsed.hostname or '', re.I) or re.search(r'/(?:feedback|contact-us|report-a-problem)(?:/|$)', parsed.path, re.I):
+    if re.match(r'^(?:webdev|forms?|feedback|survey)\.', parsed.hostname or '', re.I) or re.search(r'/(?:feedback|website-feedback|contact-us|report-a-problem)(?:/|$)', parsed.path, re.I):
         gaps.append('selected_url_is_feedback_form')   # 2026-11-15: GT Biggs was given webdev.iac.gatech.edu/feedback as her website
     return gaps
 
