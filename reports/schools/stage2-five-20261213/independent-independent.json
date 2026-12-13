@@ -1,0 +1,125 @@
+{
+ "independent_reviewer": "codex-stage2-five-independent-1213",
+ "at": "2026-12-13T20:11:13.715815+00:00",
+ "status": "approve_five_private_stage2_reconciliations",
+ "source_code_commit": "571e4c26eea42e4d20267ae1395b7c2ad9250997",
+ "input_manifest_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/input-manifest.json",
+ "input_manifest_sha256": "e444f89c9148eecd9b77f9920c0216db262995d69a533a71410f22e383c220c3",
+ "schools": [
+  "pku",
+  "usc",
+  "stonybrook",
+  "northwestern",
+  "mbzuai"
+ ],
+ "checks": {
+  "five_private_stages_0_1_2_pass": true,
+  "original_exclusion_decisions_and_signed_audits_byte_identical": true,
+  "original_seeded_samples_and_fixed_failures_valid": true,
+  "existing_collection_people_papers_links_and_all_other_fields_preserved": true,
+  "no_composed_PI_lost": true,
+  "source_partitions_current_and_conserved": true,
+  "PKU_92_unique_existing_person_URL_bindings_verified": true,
+  "PKU_3_new_assistant_professors_original_named_cards_verified": true,
+  "PKU_assistant_researcher_not_promoted_to_PI": true,
+  "USC_Larry_Redekopp_professor_original2017card_verified": true,
+  "USC_research_PI_qualification_and_original_advising_evidence_preserved": true,
+  "StonyBrook13_nonperson_fragments_independently_verified_in6_original_PDFs": true
+ },
+ "receipts": {
+  "stonybrook-non-person-independent-review.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/stonybrook-non-person-independent-review.json",
+   "sha256": "37b1dfa6e4bc918cc787cb37fa49dc26d5136db0bcca4489b3ce0b435f73f256"
+  },
+  "pku-existing-profile-binding-review.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/pku-existing-profile-binding-review.json",
+   "sha256": "dab9a3ce38f0c1894baa9b54725637975b0755b1f72246ea02ccec0925bfa48c"
+  },
+  "source-spotchecks.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/source-spotchecks.json",
+   "sha256": "adaf68695320872d1bf3c9af79676edd0b7da1ab9eb8fc2d6b5487269e262890"
+  },
+  "verification-pku.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/verification-pku.json",
+   "sha256": "de622f275f9ea398b4e290ee69f61f1189c13f9ac8c1fa7f290217543ecea445"
+  },
+  "verification-usc.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/verification-usc.json",
+   "sha256": "6a95abcdab3eb99e50e7c89cff264233647318f9c741f673f828097fe99a6a0a"
+  },
+  "verification-stonybrook.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/verification-stonybrook.json",
+   "sha256": "e5cca293ed80772180fcc7f891a37c242c9e4b3d51ed031b234805d05bd75594"
+  },
+  "verification-northwestern.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/verification-northwestern.json",
+   "sha256": "c30733d948f7ea3c31e4f7cb19f97ff485ed7513e333ad50bfe0729100e64f8b"
+  },
+  "verification-mbzuai.json": {
+   "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-five-1213/independent/verification-mbzuai.json",
+   "sha256": "501e2645488e10fc5d78133b6ac0ce09b00c9c0c8eb9adc6869d395d8b1ea1dc"
+  }
+ },
+ "school_summary": [
+  {
+   "school": "pku",
+   "audit_sample": 50,
+   "fixed_sample_failures": 0,
+   "old_composed_PIs": 179,
+   "new_composed_PIs": 182,
+   "source_observations": 952,
+   "audit_sha256": "e4732a7e4ff2a685c2aa4dd3989247abe55382b1b1b3855e8cdc92be216e505b",
+   "review_sha256": "4d5d3a7570c295d6da7c375cc0998f9f93894729a6d87f396eea5b9b79bb7be2",
+   "private_replay_result_sha256": "8cbc6786680289e9741f6844f7e5a99ee8a1f292929f8e1e8fb6dabe85021e17"
+  },
+  {
+   "school": "usc",
+   "audit_sample": 50,
+   "fixed_sample_failures": 1,
+   "old_composed_PIs": 198,
+   "new_composed_PIs": 199,
+   "source_observations": 3319,
+   "audit_sha256": "40868d659096f650efba8186e1199050a73516af1e36ece50d946578e9c5b361",
+   "review_sha256": "342112804df7036ebcdcab53891184fc9b9821ffa846084d7321661e46a1c061",
+   "private_replay_result_sha256": "28ec8a0391f30d2d5417107c3b5755ba7397fb7700846474eaf2cda644eeff55"
+  },
+  {
+   "school": "stonybrook",
+   "audit_sample": 50,
+   "fixed_sample_failures": 0,
+   "old_composed_PIs": 126,
+   "new_composed_PIs": 126,
+   "source_observations": 1857,
+   "audit_sha256": "bce5ac853e6667708b9935c9367ad96ae685d81dd0f534d511c8fb82ec7072cc",
+   "review_sha256": "c1c101566ef240bc7cfeba5d9a5797913f1ae79379baeaf197f23ec13faa19a7",
+   "private_replay_result_sha256": "c696ba63d5593103c8b96d4dfac154803ca1302268bbc4a7b5e3af4d0d596357"
+  },
+  {
+   "school": "northwestern",
+   "audit_sample": 50,
+   "fixed_sample_failures": 1,
+   "old_composed_PIs": 130,
+   "new_composed_PIs": 130,
+   "source_observations": 1327,
+   "audit_sha256": "65e89244e646b2977e95da537a43e4003e2fa24663921b9cadc72f3bc05483a4",
+   "review_sha256": "eef58572cf6bf919d199abddfb55718c848f31010162f0576a7d7e200e5fef62",
+   "private_replay_result_sha256": "71d3f5e27b296bb5057caaf710355cb8091d907f13e8e9c5e2f4a64af80df548"
+  },
+  {
+   "school": "mbzuai",
+   "audit_sample": 43,
+   "fixed_sample_failures": 0,
+   "old_composed_PIs": 109,
+   "new_composed_PIs": 109,
+   "source_observations": 576,
+   "audit_sha256": "e647436521fa303f12fc38eef89a6338873ba5605048c872979e5514fbc0fa5d",
+   "review_sha256": "974255709a7ec6046a8f18e02349a19c64f84c4f99377ea4b18dc495a2229afe",
+   "private_replay_result_sha256": "0d2dccd72e1f6ed332a42bfb73ab86fb9d70b05d40382852d871894d27304fb8"
+  }
+ ],
+ "limits": [
+  "Approval concerns the exact private outputs and source repairs reviewed; final live promotion must recheck current input hashes and preserve concurrent writes.",
+  "Existing full seeded exclusion reviews were verified for signature, exact population fingerprints, sample coverage and fixed failures; no new independent fifty-row source audit is claimed because exclusions did not change.",
+  "Peking and Northwestern original HTML excerpts differ from printed normalized review quotations only by markup whitespace; exact saved excerpts and byte hashes are retained in source-spotchecks.json."
+ ]
+}
