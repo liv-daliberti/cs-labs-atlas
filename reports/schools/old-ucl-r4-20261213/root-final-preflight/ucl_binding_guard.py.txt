@@ -1,0 +1,25 @@
+import os,json,hashlib,shutil,sqlite3,subprocess
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+repo=Path(os.environ['TASK_REPO']);root=P.SCRATCH/'stage2-following-five-20261213';source=root/'ucl/final-overlay';ov=root/'ucl/binding-omission-guard-overlay';plan=json.loads((root/'ucl/final-promotion-plan.json').read_text());O.build('ucl',ov,worktree=repo,private=True)
+def sp(base,slot):
+ rel=P.data(slot,'ucl').relative_to(P.school_dir('ucl'));return O.out_part(base,'ucl',rel.parts[0],'school').joinpath(*rel.parts[1:])
+for record in plan['files']:
+ dst=sp(ov,record['slot']);assert dst.resolve().is_relative_to(ov.resolve());shutil.copy2(Path(record['private']),dst)
+dst=sp(ov,'school-captures.sqlite')
+if dst.is_symlink():dst.unlink()
+with sqlite3.connect(sp(source,'school-captures.sqlite').resolve().as_uri()+'?mode=ro',uri=True)as src,sqlite3.connect(dst)as target:src.backup(target)
+assert not (repo/'hierarchy/ucl/reviewed/identity-bindings-school.json').exists()
+env=dict(os.environ,CS_ATLAS_CODE=str(ov),CS_ATLAS_HIERARCHY=str(ov/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(ov/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(repo/'schools'),PYTHONPATH=str(P.TOOLS),GUARD_SOURCE=str(source),GUARD_REPORT=str(root/'ucl/global-binding-omission-rebuild-guard.json'))
+code=r'''
+import os,json,gzip,hashlib
+from pathlib import Path
+import atlas_paths as P,census_build as C,stage_gate as G,excluded_audit as E
+source=Path(os.environ['GUARD_SOURCE']);read=lambda p:json.loads(gzip.decompress(p.read_bytes())if p.suffix=='.gz'else p.read_bytes())
+def oldslot(slot):return source/'school-data/ucl'/P.data(slot,'ucl').relative_to(P.school_dir('ucl'))
+old=read(oldslot('census-faculty.json'))['faculty'];cs=P.data('cs-related-review.json','ucl');cs_sha=hashlib.sha256(cs.read_bytes()).hexdigest();pop={k:E.fingerprint(d)for k,d in E.excluded_rows(read(cs)['decisions']).items()};C.main('ucl');new=read(P.data('census-faculty.json','ucl'))['faculty'];assert new==old;assert len(new)==253 and sum(bool(x['is_pi'])for x in new)==129;assert hashlib.sha256(cs.read_bytes()).hexdigest()==cs_sha;assert pop=={k:E.fingerprint(d)for k,d in E.excluded_rows(read(cs)['decisions']).items()};assert len(pop)==365
+oldpeople={x['id']:x for x in read(oldslot('collection.json.gz'))['people']};newpeople={x['id']:x for x in read(P.data('collection.json.gz','ucl'))['people']};assert set(oldpeople)<=set(newpeople)
+changed={i:[f for f in oldpeople[i].keys()|newpeople[i].keys()if oldpeople[i].get(f)!=newpeople[i].get(f)]for i in oldpeople if oldpeople[i]!=newpeople[i]}
+gates={str(i):G.evaluate('ucl',i)for i in range(3)};assert all(g['gate']=='pass'for g in gates.values());Path(os.environ['GUARD_REPORT']).write_text(json.dumps(dict(status='PASS',operative_global_identity_bindings_present=P.data('identity-bindings-school.json','ucl').exists(),all253native_full_objects_and129PI_flags_identical=True,all365negative_fingerprints_identical=True,source_decisions_byte_identical=True,all411physical_collection_IDs_preserved=True,collection_objects_with_field_differences=changed,collection_after=len(newpeople),gates=gates),indent=1)+'\n');print('UCL_BINDING_OMISSION_GUARD',len(old),len(new),len(pop),len(newpeople),changed)
+'''
+subprocess.run([str(P.PY),'-u','-c',code],env=env,check=True)
