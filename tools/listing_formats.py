@@ -5917,12 +5917,22 @@ def tau_researcher_tiles(h):
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for tile in soup.select('.tau-overlay-image-desc'):
-        printed = ' '.join(tile.get_text(' ', strip=True).split())
-        match = re.match(r'^(Prof\.|Dr\.)\s+(.+)$', printed)
+        for br in tile.find_all('br'):
+            br.replace_with('\n')
+        lines = [' '.join(line.split()) for line in tile.get_text(' ', strip=True).splitlines() if line.strip()]
+        if not lines:
+            continue
+        printed = ' '.join(lines)
+        match = re.match(r'^(Prof\.|Dr\.)\s+(.+)$', lines[0])
         if not match:
             continue
+        name = match[2]
+        labels = lines[1:]
+        if name.endswith(' Late'):
+            name = name[:-5].strip()
+            labels = ['Late'] + labels
         link = tile.find_parent('a', href=True)
-        out.append(dict(name_listed=match[2], titles=[match[1]], profile=link['href'] if link else None,
+        out.append(dict(name_listed=name, titles=[match[1]] + labels, profile=link['href'] if link else None,
                         homepage=None, division=None, quote_parts=[printed]))
     return out
 
