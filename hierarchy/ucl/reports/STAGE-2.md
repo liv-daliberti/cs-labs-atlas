@@ -1,0 +1,13 @@
+# UCL — Stage 2, 2026-12-13
+
+Canonical gates 0–2 pass after complete-class source repair, independent review and canonical promotion. Read-only job `32871934`, pinned to main `b5188bb1c`, confirms the current results. The [canonical receipt](../../../reports/schools/stage2-next-five-20261212/canonical-certification-20261213/ucl/final-canonical-promotion.json) and [five-school certification](../../../reports/schools/stage2-next-five-20261212/canonical-certification-20261213/canonical-five-school-certification.json) preserve the exact checks.
+
+The original 366-row class used the default fifty-row draw at seed `b24dbf021c88`. Its independent findings remain **49 PASS and 1 FAIL**. Peter Dayan's omitted historical faculty membership was repaired and independently checked; the other 365 exclusion fingerprints remain unchanged. His printed UCL faculty years are 1998–2018 and unit director years 2002–2017. These establish historical roles, without inventing a current appointment or Professor title. The [original signed audit and bounded repair check](../../../reports/schools/old-ucl-r4-20261213/independent-review/bounded-one-independently-verified.json) retain the actual source evidence and failure history.
+
+All 253 native faculty objects and 129 PI flags, all 306 prior collection objects, 2,956 raw observations and 583 prior canonical candidate forms are preserved. The canonical package contains 411 collection people, 689 candidates and 205 addition rows. Its 365 remaining unresolved selectors retain their source or identity uncertainty.
+
+The source transfer retains 178 primary web originals and three separately typed catalog PDF originals. No HTTP success status was invented for those PDFs. Twelve earlier global identifier proposals and the inherited Nadia Berthouze binding remain archived and nonoperative. Disposable guard job `32871599` verified that omitting the standalone binding preserves every native object, all 411 collection objects and all 365 negative fingerprints. The [source-kind and identifier boundaries](../../../reports/schools/old-ucl-r4-20261213/root-final-preflight/replay-code-and-source-kind-notes.json) retain those distinctions.
+
+Scientific inputs landed through `b5188bb1c`. The coordinator's integration suite, job `32871696`, passed 8,177 tests with 25 skipped and 47 warnings. Canonical promotion job `32871837` completed successfully; its exact gate output is [archived](../../../reports/schools/stage2-next-five-20261212/canonical-certification-20261213/ucl/final-canonical-recorded-gates.jsonl).
+
+UCL completes the older NJU, POSTECH, OSU, UNC and UCL cohort. Stage 2 is a bounded correctness review; later identity, home, appointment, student and paper gates remain separate.

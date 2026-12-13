@@ -1,0 +1,29 @@
+import collections,datetime,gzip,hashlib,json,os,shutil
+from pathlib import Path
+import atlas_paths as P,stage_gate as G
+out=P.SCRATCH/'older-five-docs-cert-1213';out.mkdir(parents=True,exist_ok=True)
+rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text())
+sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+put=lambda p,v:Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=1)+'\n')
+results=[];summaries=[];inputs={};recorded=[]
+for key in ['nju','postech','osu','unc','ucl']:
+ paths={name:P.data(name,key)for name in ['census-faculty.json','collection.json.gz','rows.json','cs-related-candidates.json','cs-related-review.json','census-additions.json','excluded-unresolved-audit.json']}
+ paths['excluded-converted-ledger.json']=P.reviewed_path('excluded-converted-ledger.json',key,code=P.CODE)
+ before={name:sha(path)for name,path in paths.items()if path.is_file()}
+ for stage in range(3):
+  res=G.evaluate(key,stage);results.append(dict(school=key,result=res));assert res['gate']=='pass',(key,stage,res)
+  current=out/'current'/key/f'stage-{stage}-gate.json';current.parent.mkdir(parents=True,exist_ok=True);put(current,res)
+  path=P.school_part(key,'reports')/f'stage-{stage}-gate.json'
+  if not path.is_file():
+   recorded.append(dict(school=key,stage=stage,source=str(path),recorded_file_present=False,receipt_note='Exact coordinator UCL canonical gate-output JSONL is archived separately; this verification writes only private report artifacts.'));print('CANONICAL_GATE',key,stage,res['gate'],'recorded-file-absent',flush=True);continue
+  receipt=rd(path);assert receipt['school']==key and receipt['result']['gate']=='pass'and receipt['result']['stage']==stage
+  dest=out/'recorded'/key/path.name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(path,dest);recorded.append(dict(school=key,stage=stage,source=str(path),archive=str(dest.relative_to(out)),sha256=sha(path),original_recorded_at=receipt.get('at')))
+  print('CANONICAL_GATE',key,stage,res['gate'],flush=True)
+ faculty=rd(paths['census-faculty.json'])['faculty'];collection=rd(paths['collection.json.gz']);candidates=rd(paths['cs-related-candidates.json']);review=rd(paths['cs-related-review.json']);audit=rd(paths['excluded-unresolved-audit.json']);verdicts=audit.get('verdicts')or[];counts=collections.Counter(d['verdict']for d in verdicts)
+ summaries.append(dict(school=key,native_faculty=len(faculty),native_PIs=sum(bool(f['is_pi'])for f in faculty),collection_people=len(collection['people']),raw_rows=len(rd(paths['rows.json'])),candidate_records=len(candidates),addition_rows=len(rd(paths['census-additions.json'])),current_decisions=dict(collections.Counter(d['decision']for d in review['decisions'])),audit_seed=audit['seed'],original_frozen_population=len(audit['population']),actual_sample=len(audit['sample']),reviewer=audit['reviewer'],audit_verdicts=dict(counts),failed_cases=[d for d in verdicts if d['verdict']=='fail'],all_failed_cases_fixed=all(d.get('fixed')is True for d in verdicts if d['verdict']=='fail')))
+ after={name:sha(path)for name,path in paths.items()if path.is_file()};assert before==after,(key,'canonical input changed during read-only certification');inputs[key]={name:dict(path=str(paths[name]),sha256=h)for name,h in before.items()}
+source=P.SCRATCH/'stage2-following-five-20261213/ucl';copied=[]
+for name in ['final-canonical-promotion.json','final-canonical-recorded-gates.jsonl','final-private-gates.json']:
+ src=source/name;dest=out/'ucl'/name;dest.parent.mkdir(exist_ok=True);shutil.copyfile(src,dest);assert sha(src)==sha(dest);copied.append(dict(source=str(src),archive=str(dest.relative_to(out)),sha256=sha(src)))
+proof=dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(),job=os.environ['SLURM_JOB_ID'],code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],canonical_code_root=str(P.CODE),scope='READ_ONLY_CANONICAL_GATES_AND_EXISTING_RECORDED_CHECKS; no source or audit verdict authoring, no canonical writes',cohort=['nju','postech','osu','unc','ucl'],all15_current_gates_pass=True,current_checks=results,individual_school_facts=summaries,canonical_inputs_unchanged_during_check=True,canonical_input_hashes=inputs,existing_recorded_gate_receipts_and_presence=recorded,exact_UCL_promotion_receipts=copied)
+put(out/'canonical-five-school-certification.json',proof);print('OLDER_FIVE_CANONICAL_DONE',json.dumps([{k:s[k]for k in ['school','native_faculty','native_PIs','collection_people','candidate_records','audit_seed','audit_verdicts']}for s in summaries]),flush=True)
