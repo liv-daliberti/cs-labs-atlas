@@ -275,8 +275,8 @@
   {
    "pi": "Pedro Felzenszwalb",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~pff/: listed; department_listing https://engineering.brown.edu/people/faculty: ok; school_profile https://engineering.brown.edu/people/pedro-f-felzenszwalb: ok; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:47:56+00:00",
    "checks": [
     {
@@ -352,6 +352,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/pfelzens/",
      "sha256": "70724b0c49eec018992e6a1d7611308b941cb3ba74b05438f783572307435d06"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.brown.edu/~pff/",
+     "at": "2026-12-13T03:08:26+00:00",
+     "sha256": "18f2089f67fc4ad16045a7c810f339717f8dfc455eada52a07dc4fecb3f0aaf2",
+     "name_quote": "Pedro Felipe Felzenszwalb",
+     "tie_quote": "& Holley 355 Phone: (401) 863-1531 Email: pff (at) brown.edu Office hours: Monday 2-3pm CV Research My main",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~pff/. The live address no longer answers (redirect loop); read from the archived copy https://web.archive.org/web/20180309013114id_/http://cs.brown.edu/~pff/."
     }
    ],
    "places_checked": [
@@ -365,11 +377,38 @@
    "checked_at": "2026-12-12T22:47:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://cs.brown.edu/~pff/",
+   "kind": "pi_homepage",
+   "sha256": "18f2089f67fc4ad16045a7c810f339717f8dfc455eada52a07dc4fecb3f0aaf2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.brown.edu/~pff/",
+     "at": "2026-12-13T03:08:26+00:00",
+     "sha256": "18f2089f67fc4ad16045a7c810f339717f8dfc455eada52a07dc4fecb3f0aaf2",
+     "name_quote": "Pedro Felipe Felzenszwalb",
+     "tie_quote": "& Holley 355 Phone: (401) 863-1531 Email: pff (at) brown.edu Office hours: Monday 2-3pm CV Research My main",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~pff/. The live address no longer answers (redirect loop); read from the archived copy https://web.archive.org/web/20180309013114id_/http://cs.brown.edu/~pff/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~pff/. The live address no longer answers (redirect loop); read from the archived copy https://web.archive.org/web/20180309013114id_/http://cs.brown.edu/~pff/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.brown.edu/~pff/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Benjamin Kimia",
@@ -1121,8 +1160,8 @@
   {
    "pi": "Stefanie Tellex",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~stefie10/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~stefie10/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:17+00:00",
    "checks": [
     {
@@ -1172,6 +1211,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/stellex/",
      "sha256": "acc7ab480b466cb06b37c78b0095bac7cd01133643fc318c7175ca7d4e70559b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/stellex/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "acc7ab480b466cb06b37c78b0095bac7cd01133643fc318c7175ca7d4e70559b",
+     "name_quote": "Stefanie Tellex",
+     "tie_quote": "professor in the Computer Science Department at Brown University. The aim of my research program is to construct",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~stefie10/, which redirects to https://cs.brown.edu/people/stellex/."
     }
    ],
    "places_checked": [
@@ -1183,17 +1234,44 @@
    "checked_at": "2026-12-12T22:48:17+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/stellex/",
+   "kind": "pi_homepage",
+   "sha256": "acc7ab480b466cb06b37c78b0095bac7cd01133643fc318c7175ca7d4e70559b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/stellex/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "acc7ab480b466cb06b37c78b0095bac7cd01133643fc318c7175ca7d4e70559b",
+     "name_quote": "Stefanie Tellex",
+     "tie_quote": "professor in the Computer Science Department at Brown University. The aim of my research program is to construct",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~stefie10/, which redirects to https://cs.brown.edu/people/stellex/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~stefie10/, which redirects to https://cs.brown.edu/people/stellex/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/stellex/",
+    "rejected_url": null
+   },
+   "verification_quote": "ied to human cat communication projects gizmo html stefanie tellex stefie10 at cs dot brown dot edu"
   },
   {
    "pi": "Ugur Cetintemel",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~ugur/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~ugur/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:47:59+00:00",
    "checks": [
     {
@@ -1243,6 +1321,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/ugur/",
      "sha256": "cfe980170d1e66e25c97ba159ecfbe890cf2b04a8b847e3262d6a51ac1aeac66"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "2d3370a40b393adf907ee5ba1775f35218d58a90cc69e402c5a4bae47ab177fe",
+     "name_quote": "Ugur Cetintemel",
+     "tie_quote": "content Skip to navigation Ugur Cetintemel Ugur Brown University Brown CS Ugur Cetintemel Ugur Brown University",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~ugur/, which forwards (meta refresh) to https://sites.google.com/a/brown.edu/ugur-cetintemel/."
     }
    ],
    "places_checked": [
@@ -1254,11 +1344,38 @@
    "checked_at": "2026-12-12T22:47:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+   "kind": "pi_homepage",
+   "sha256": "2d3370a40b393adf907ee5ba1775f35218d58a90cc69e402c5a4bae47ab177fe",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "2d3370a40b393adf907ee5ba1775f35218d58a90cc69e402c5a4bae47ab177fe",
+     "name_quote": "Ugur Cetintemel",
+     "tie_quote": "content Skip to navigation Ugur Cetintemel Ugur Brown University Brown CS Ugur Cetintemel Ugur Brown University",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~ugur/, which forwards (meta refresh) to https://sites.google.com/a/brown.edu/ugur-cetintemel/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~ugur/, which forwards (meta refresh) to https://sites.google.com/a/brown.edu/ugur-cetintemel/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/a/brown.edu/ugur-cetintemel/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Eugene Charniak",
@@ -1313,8 +1430,8 @@
   {
    "pi": "Thomas W Doeppner",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link https://cs.brown.edu/~twd/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site https://cs.brown.edu/~twd/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:05:22+00:00",
    "checks": [
     {
@@ -1364,6 +1481,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/twd/",
      "sha256": "d96104cd5a6f00e033f7e2bcaa42426d80a6f08364a551dde6f36d27f127bba0"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/twd/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "d96104cd5a6f00e033f7e2bcaa42426d80a6f08364a551dde6f36d27f127bba0",
+     "name_quote": "Tom Doeppner",
+     "tie_quote": "Tom Doeppner twd@cs.brown.edu Associate Professor (Research) Emeritus Department",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~twd/, which resolves to https://cs.brown.edu/people/twd/."
     }
    ],
    "places_checked": [
@@ -1375,11 +1504,38 @@
    "checked_at": "2026-12-12T23:05:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/twd/",
+   "kind": "pi_homepage",
+   "sha256": "d96104cd5a6f00e033f7e2bcaa42426d80a6f08364a551dde6f36d27f127bba0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/twd/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "d96104cd5a6f00e033f7e2bcaa42426d80a6f08364a551dde6f36d27f127bba0",
+     "name_quote": "Tom Doeppner",
+     "tie_quote": "Tom Doeppner twd@cs.brown.edu Associate Professor (Research) Emeritus Department",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~twd/, which resolves to https://cs.brown.edu/people/twd/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~twd/, which resolves to https://cs.brown.edu/people/twd/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/twd/",
+    "rejected_url": null
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)"
   },
   {
    "pi": "Rodrigo Fonseca",
@@ -1505,8 +1661,8 @@
   {
    "pi": "Maurice P Herlihy",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~mph/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~mph/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:05+00:00",
    "checks": [
     {
@@ -1556,6 +1712,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/mph/",
      "sha256": "cd1ec11d0b881735fcbd87212e7d51ae4c8f6341e9c353fcba63d793ca8bf7d2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/mph/",
+     "at": "2026-12-13T03:09:31+00:00",
+     "sha256": "cd1ec11d0b881735fcbd87212e7d51ae4c8f6341e9c353fcba63d793ca8bf7d2",
+     "name_quote": "Maurice Herlihy",
+     "tie_quote": "Herlihy An Wang Professor of Computer Science mph@cs.brown.edu CIT 341 Bio Maurice Herlihy has an A.B. in Mathematics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~mph/; the page of that site naming the person is https://cs.brown.edu/people/mph/."
     }
    ],
    "places_checked": [
@@ -1567,11 +1735,38 @@
    "checked_at": "2026-12-12T22:48:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/mph/",
+   "kind": "pi_homepage",
+   "sha256": "cd1ec11d0b881735fcbd87212e7d51ae4c8f6341e9c353fcba63d793ca8bf7d2",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/mph/",
+     "at": "2026-12-13T03:09:31+00:00",
+     "sha256": "cd1ec11d0b881735fcbd87212e7d51ae4c8f6341e9c353fcba63d793ca8bf7d2",
+     "name_quote": "Maurice Herlihy",
+     "tie_quote": "Herlihy An Wang Professor of Computer Science mph@cs.brown.edu CIT 341 Bio Maurice Herlihy has an A.B. in Mathematics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~mph/; the page of that site naming the person is https://cs.brown.edu/people/mph/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~mph/; the page of that site naming the person is https://cs.brown.edu/people/mph/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/mph/",
+    "rejected_url": null
+   },
+   "verification_quote": "e maurice herlihy s personal page mph microsoft 9 33 2015 01 07t14 46 00z 2017 07 28t18 57"
   },
   {
    "pi": "Jeff Huang",
@@ -1634,6 +1829,18 @@
      "result": "ok",
      "on": "https://jeffhuang.com/",
      "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jeffhuang.com/",
+     "at": "2026-12-13T03:09:32+00:00",
+     "sha256": "92fa583261199be65fd05530af82c59627a5dba4831637bdf0496bf87544e0b6",
+     "name_quote": "Jeff Huang",
+     "tie_quote": "Jeff Huang Brown University home@jeffhuang.com Home Research Students HCI@Brown",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://jeffhuang.com/."
     }
    ],
    "places_checked": [
@@ -1651,7 +1858,7 @@
    "people_page": "https://jeffhuang.com/students/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "92fa583261199be65fd05530af82c59627a5dba4831637bdf0496bf87544e0b6",
    "evidence": {
@@ -1662,18 +1869,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://jeffhuang.com/",
-     "at": "2026-12-12T22:48:05+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:09:32+00:00",
+     "sha256": "92fa583261199be65fd05530af82c59627a5dba4831637bdf0496bf87544e0b6",
+     "name_quote": "Jeff Huang",
+     "tie_quote": "Jeff Huang Brown University home@jeffhuang.com Home Research Students HCI@Brown",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://jeffhuang.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://jeffhuang.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jeffhuang.com/",
+    "rejected_url": null
+   },
    "verification_quote": "jeff huang computer science at brown university jeff huang brown university home jeff"
   },
   {
@@ -2173,8 +2391,8 @@
   {
    "pi": "Vasileios Kemerlis",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link https://cs.brown.edu/~vpk: listed; department_listing https://bulletin.brown.edu/archive/2018-19/faculty/: robots_disallowed; candidate_site https://cs.brown.edu/~vpk: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:50:18+00:00",
    "checks": [
     {
@@ -2224,6 +2442,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/vpk/",
      "sha256": "89fe71cb51a75c49c6b6362b461797d4ed85641899738156ee5627b52579a492"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/vpk/",
+     "at": "2026-12-13T03:10:22+00:00",
+     "sha256": "89fe71cb51a75c49c6b6362b461797d4ed85641899738156ee5627b52579a492",
+     "name_quote": "Vasileios P. Kemerlis",
+     "tie_quote": "Vasileios P. Kemerlis Email: echo @cs.brown.edu | sed 's/^/vpk/' Voice: +1 (401) 863-5787 X (Twitter):",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/~vpk; the page of that site naming the person is https://cs.brown.edu/people/vpk/."
     }
    ],
    "places_checked": [
@@ -2235,11 +2465,38 @@
    "checked_at": "2026-12-12T22:50:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/vpk/",
+   "kind": "pi_homepage",
+   "sha256": "89fe71cb51a75c49c6b6362b461797d4ed85641899738156ee5627b52579a492",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/vpk/",
+     "at": "2026-12-13T03:10:22+00:00",
+     "sha256": "89fe71cb51a75c49c6b6362b461797d4ed85641899738156ee5627b52579a492",
+     "name_quote": "Vasileios P. Kemerlis",
+     "tie_quote": "Vasileios P. Kemerlis Email: echo @cs.brown.edu | sed 's/^/vpk/' Voice: +1 (401) 863-5787 X (Twitter):",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/~vpk; the page of that site naming the person is https://cs.brown.edu/people/vpk/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/~vpk; the page of that site naming the person is https://cs.brown.edu/people/vpk/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/vpk/",
+    "rejected_url": null
+   },
+   "verification_quote": "vasileios p kemerlis vasileios p kemerlis email echo cs brown edu sed s vpk voice 1 401 863 "
   },
   {
    "pi": "Philip Klein",
@@ -2303,6 +2560,18 @@
      "result": "ok",
      "on": "https://cs.brown.edu/~klein/",
      "sha256": "06e2836cc327c0c855c449cdc25c242d9e8dd0190c89641f818cf8adb32ab566"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://philipnklein.com",
+     "at": "2026-12-13T03:25:48+00:00",
+     "sha256": "a86b26a4c579fb06774be71b705da4c48b65f89d04ef928f182a281ba803ab14",
+     "name_quote": "Philip N. Klein",
+     "tie_quote": "Philip N. Klein Professor of Computer Science, Brown University Amazon Scholar philip@brown.edu | klein@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~klein/, which redirects via https://cs.brown.edu/people/pklein/ to https://philipnklein.com."
     }
    ],
    "places_checked": [
@@ -2315,12 +2584,12 @@
    "checked_at": "2026-12-12T22:50:25+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://cs.brown.edu/~klein/",
+   "url": "https://philipnklein.com",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://philipnklein.com/publications.html",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "a86b26a4c579fb06774be71b705da4c48b65f89d04ef928f182a281ba803ab14",
    "evidence": {
@@ -2331,25 +2600,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://cs.brown.edu/~klein/",
-     "at": "2026-12-12T22:50:19+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "source": "web_search_reviewed",
+     "url": "https://philipnklein.com",
+     "at": "2026-12-13T03:25:48+00:00",
+     "sha256": "a86b26a4c579fb06774be71b705da4c48b65f89d04ef928f182a281ba803ab14",
+     "name_quote": "Philip N. Klein",
+     "tie_quote": "Philip N. Klein Professor of Computer Science, Brown University Amazon Scholar philip@brown.edu | klein@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~klein/, which redirects via https://cs.brown.edu/people/pklein/ to https://philipnklein.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://cs.brown.edu/~klein/, which redirects via https://cs.brown.edu/people/pklein/ to https://philipnklein.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://philipnklein.com",
+    "rejected_url": null
+   },
    "verification_quote": "philip n klein theoretical computer science philip n klein professor of computer science "
   },
   {
    "pi": "Caroline Klivans",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://appliedmath.brown.edu/people/faculty: ok; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; school_profile https://appliedmath.brown.edu/people/caroline-klivans: ok; school_profile_link http://www.dam.brown.edu/people/cklivans/: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:49:54+00:00",
    "checks": [
     {
@@ -2421,6 +2701,18 @@
      "capture_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit",
      "sha256": "6cb795a3a844e0e4419b8df4360f74d5a16395edb8300360fa7cc13adf456645",
      "final_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.dam.brown.edu/people/cklivans/",
+     "at": "2026-12-13T03:14:07+00:00",
+     "sha256": "4e51cc682b02c66250038f3c593a206d6be752c7d03b6b71a966bfb877dab8c0",
+     "name_quote": "Caroline J Klivans",
+     "tie_quote": "Caroline J Klivans Professor of Applied Mathematics Brown University Deputy Director ICERM Office: Room 104 182 George",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/caroline-klivans (sha 82e1d5d9d7c2) links 'Personal Website' beside this person to http://www.dam.brown.edu/people/cklivans/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260811200147id_/http://www.dam.brown.edu/people/cklivans/."
     }
    ],
    "places_checked": [
@@ -2434,11 +2726,38 @@
    "checked_at": "2026-12-12T22:49:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.dam.brown.edu/people/cklivans/",
+   "kind": "pi_homepage",
+   "sha256": "4e51cc682b02c66250038f3c593a206d6be752c7d03b6b71a966bfb877dab8c0",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.dam.brown.edu/people/cklivans/",
+     "at": "2026-12-13T03:14:07+00:00",
+     "sha256": "4e51cc682b02c66250038f3c593a206d6be752c7d03b6b71a966bfb877dab8c0",
+     "name_quote": "Caroline J Klivans",
+     "tie_quote": "Caroline J Klivans Professor of Applied Mathematics Brown University Deputy Director ICERM Office: Room 104 182 George",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/caroline-klivans (sha 82e1d5d9d7c2) links 'Personal Website' beside this person to http://www.dam.brown.edu/people/cklivans/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260811200147id_/http://www.dam.brown.edu/people/cklivans/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://appliedmath.brown.edu/people/caroline-klivans (sha 82e1d5d9d7c2) links 'Personal Website' beside this person to http://www.dam.brown.edu/people/cklivans/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260811200147id_/http://www.dam.brown.edu/people/cklivans/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.dam.brown.edu/people/cklivans/",
+    "rejected_url": null
+   },
+   "verification_quote": "caroline j klivans home research publications teaching chip firing caroline j klivans profe"
   },
   {
    "pi": "Tim K Kraska",
@@ -2530,8 +2849,8 @@
   {
    "pi": "Shriram Krishnamurthi",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~sk/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~sk/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:14+00:00",
    "checks": [
     {
@@ -2581,6 +2900,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/sk/",
      "sha256": "a59bcb790cb48428cc3390c6a8a5e70c90177d767f1bd7800346d11803d5d192"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/sk/",
+     "at": "2026-12-13T03:14:12+00:00",
+     "sha256": "a59bcb790cb48428cc3390c6a8a5e70c90177d767f1bd7800346d11803d5d192",
+     "name_quote": "Shriram Krishnamurthi",
+     "tie_quote": "CEL || Bootstrap Computer Science Department Brown University Contact (with Calendar) Teaching Papers Talks",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~sk/; the page of that site naming the person is https://cs.brown.edu/people/sk/."
     }
    ],
    "places_checked": [
@@ -2592,17 +2923,44 @@
    "checked_at": "2026-12-12T22:48:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/sk/",
+   "kind": "pi_homepage",
+   "sha256": "a59bcb790cb48428cc3390c6a8a5e70c90177d767f1bd7800346d11803d5d192",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/sk/",
+     "at": "2026-12-13T03:14:12+00:00",
+     "sha256": "a59bcb790cb48428cc3390c6a8a5e70c90177d767f1bd7800346d11803d5d192",
+     "name_quote": "Shriram Krishnamurthi",
+     "tie_quote": "CEL || Bootstrap Computer Science Department Brown University Contact (with Calendar) Teaching Papers Talks",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~sk/; the page of that site naming the person is https://cs.brown.edu/people/sk/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~sk/; the page of that site naming the person is https://cs.brown.edu/people/sk/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/sk/",
+    "rejected_url": null
+   },
+   "verification_quote": "shriram krishnamurthi home page shriram krishnamurthi professor of computer science plt "
   },
   {
    "pi": "David Laidlaw",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~dhl/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~dhl/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:34:56+00:00",
    "checks": [
     {
@@ -2652,6 +3010,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/dhl/",
      "sha256": "2745327f472945527367c1b3a839375498ba837ac20cfcae3d4cd7337eae4ba8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/dhl/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "2745327f472945527367c1b3a839375498ba837ac20cfcae3d4cd7337eae4ba8",
+     "name_quote": "David H. Laidlaw",
+     "tie_quote": "David H. Laidlaw Professor of Computer Science , Brown University. Visualization Research Lab My lab research pages",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~dhl/; the page of that site naming the person is https://cs.brown.edu/people/dhl/."
     }
    ],
    "places_checked": [
@@ -2663,17 +3033,44 @@
    "checked_at": "2026-12-12T23:34:56+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/dhl/",
+   "kind": "pi_homepage",
+   "sha256": "2745327f472945527367c1b3a839375498ba837ac20cfcae3d4cd7337eae4ba8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/dhl/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "2745327f472945527367c1b3a839375498ba837ac20cfcae3d4cd7337eae4ba8",
+     "name_quote": "David H. Laidlaw",
+     "tie_quote": "David H. Laidlaw Professor of Computer Science , Brown University. Visualization Research Lab My lab research pages",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~dhl/; the page of that site naming the person is https://cs.brown.edu/people/dhl/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~dhl/; the page of that site naming the person is https://cs.brown.edu/people/dhl/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/dhl/",
+    "rejected_url": null
+   },
+   "verification_quote": "david h laidlaw s home page david h laidlaw professor of computer science brown universi"
   },
   {
    "pi": "Michael Littman",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~mlittman/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~mlittman/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:03+00:00",
    "checks": [
     {
@@ -2723,6 +3120,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/mlittman/",
      "sha256": "58a9ee1b15ac486acb619c48453a7791b55dd0bfdd045415975e42f7684f818d"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.littmania.com/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "4d9b2ba831738b6b8908cacd618ed741a8235e19f966f103862aee2ddd0e7925",
+     "name_quote": "Michael L. Littman",
+     "tie_quote": "Machine-Learning Researcher, Author Email: mlittman@cs.brown.edu Google scholar I'm a computer science professor",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~mlittman/, which forwards (meta refresh) to https://www.littmania.com/."
     }
    ],
    "places_checked": [
@@ -2734,17 +3143,44 @@
    "checked_at": "2026-12-12T22:48:03+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.littmania.com/",
+   "kind": "pi_homepage",
+   "sha256": "4d9b2ba831738b6b8908cacd618ed741a8235e19f966f103862aee2ddd0e7925",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.littmania.com/",
+     "at": "2026-12-13T03:25:49+00:00",
+     "sha256": "4d9b2ba831738b6b8908cacd618ed741a8235e19f966f103862aee2ddd0e7925",
+     "name_quote": "Michael L. Littman",
+     "tie_quote": "Machine-Learning Researcher, Author Email: mlittman@cs.brown.edu Google scholar I'm a computer science professor",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~mlittman/, which forwards (meta refresh) to https://www.littmania.com/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~mlittman/, which forwards (meta refresh) to https://www.littmania.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.littmania.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Anna Lysyanskaya",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~anna/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~anna/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:05:24+00:00",
    "checks": [
     {
@@ -2794,6 +3230,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/alysyans/",
      "sha256": "799eb6dfc4aa3aa86b9e434934588a8dac9f44ad28e7863ae8be30ae53bb51d3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/alysyans/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "799eb6dfc4aa3aa86b9e434934588a8dac9f44ad28e7863ae8be30ae53bb51d3",
+     "name_quote": "Anna Lysyanskaya",
+     "tie_quote": "Julie N. Brown Professor of Computer Science Brown University Box 1910 Providence, RI 02912 (401) 863-7600",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~anna/, which redirects to https://cs.brown.edu/people/alysyans/."
     }
    ],
    "places_checked": [
@@ -2805,11 +3253,38 @@
    "checked_at": "2026-12-12T23:05:24+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/alysyans/",
+   "kind": "pi_homepage",
+   "sha256": "799eb6dfc4aa3aa86b9e434934588a8dac9f44ad28e7863ae8be30ae53bb51d3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/alysyans/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "799eb6dfc4aa3aa86b9e434934588a8dac9f44ad28e7863ae8be30ae53bb51d3",
+     "name_quote": "Anna Lysyanskaya",
+     "tie_quote": "Julie N. Brown Professor of Computer Science Brown University Box 1910 Providence, RI 02912 (401) 863-7600",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~anna/, which redirects to https://cs.brown.edu/people/alysyans/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~anna/, which redirects to https://cs.brown.edu/people/alysyans/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/alysyans/",
+    "rejected_url": null
+   },
+   "verification_quote": "anna lysyanskaya anna lysyanskaya james a and julie n brown professor of computer sci"
   },
   {
    "pi": "Benjamin J Raphael",
@@ -2866,8 +3341,8 @@
   {
    "pi": "Steven P Reiss",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/~spr/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://cs.brown.edu/~spr/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:08+00:00",
    "checks": [
     {
@@ -2917,6 +3392,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/spr/",
      "sha256": "6c525c16e6275889bafeda8bece72a214ec337e4a38199f4a0945f814764b81b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/spr/",
+     "at": "2026-12-13T03:15:56+00:00",
+     "sha256": "6c525c16e6275889bafeda8bece72a214ec337e4a38199f4a0945f814764b81b",
+     "name_quote": "Steven P. Reiss",
+     "tie_quote": "am a Professor Emeritus of Computer Science at Brown University. My area, broadly, is software engineering, but",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~spr/; the page of that site naming the person is https://cs.brown.edu/people/spr/."
     }
    ],
    "places_checked": [
@@ -2928,11 +3415,38 @@
    "checked_at": "2026-12-12T22:48:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/spr/",
+   "kind": "pi_homepage",
+   "sha256": "6c525c16e6275889bafeda8bece72a214ec337e4a38199f4a0945f814764b81b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/spr/",
+     "at": "2026-12-13T03:15:56+00:00",
+     "sha256": "6c525c16e6275889bafeda8bece72a214ec337e4a38199f4a0945f814764b81b",
+     "name_quote": "Steven P. Reiss",
+     "tie_quote": "am a Professor Emeritus of Computer Science at Brown University. My area, broadly, is software engineering, but",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~spr/; the page of that site naming the person is https://cs.brown.edu/people/spr/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~spr/; the page of that site naming the person is https://cs.brown.edu/people/spr/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/spr/",
+    "rejected_url": null
+   },
+   "verification_quote": "steven p reiss home page home current research software teaching status personal contact "
   },
   {
    "pi": "John E Savage",
@@ -3004,6 +3518,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/jsavage/",
      "sha256": "d31e43d2e83b0988b122d78b76fc40a41b7ea3331d6019bbcf7ad3885a75cad2"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/jsavage/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "d31e43d2e83b0988b122d78b76fc40a41b7ea3331d6019bbcf7ad3885a75cad2",
+     "name_quote": "John Savage",
+     "tie_quote": "Wang Professor Emeritus of Computer Science, Brown University 401-339-0969 Send me email at: john_savage@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~jes/, which redirects to https://cs.brown.edu/people/jsavage/."
     }
    ],
    "places_checked": [
@@ -3016,35 +3542,46 @@
    "checked_at": "2026-12-12T22:39:27+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://sites.google.com/view/peihanmiao/home",
+   "url": "https://cs.brown.edu/people/jsavage/",
    "kind": "pi_homepage",
    "people_page": "https://sites.google.com/view/peihanmiao/home",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "fdf5a2ae7e90c30ce17b46409f114dce3ac33c6713f13a5ad3219442908bf996",
+   "sha256": "d31e43d2e83b0988b122d78b76fc40a41b7ea3331d6019bbcf7ad3885a75cad2",
    "evidence": {
     "url": "https://sites.google.com/view/peihanmiao/home",
-    "sha256": "fdf5a2ae7e90c30ce17b46409f114dce3ac33c6713f13a5ad3219442908bf996",
+    "sha256": "f7039c0dd9cf4b34a53c8fdff8791793f019d852bc1d9ae4170f61c71399d7bc",
     "quote": "content Skip to navigation Peihan Miao 缪沛晗 I am the John E. Savage Assistant Professor in the Department of Computer Science a"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "https://sites.google.com/view/peihanmiao/home",
-     "at": "2026-12-12T22:39:22+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/jsavage/",
+     "at": "2026-12-13T03:25:47+00:00",
+     "sha256": "d31e43d2e83b0988b122d78b76fc40a41b7ea3331d6019bbcf7ad3885a75cad2",
+     "name_quote": "John Savage",
+     "tie_quote": "Wang Professor Emeritus of Computer Science, Brown University 401-339-0969 Send me email at: john_savage@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~jes/, which redirects to https://cs.brown.edu/people/jsavage/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "main content skip to navigation peihan miao i am the john e savage assistant professor in the department of computer science at brown univer"
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/~jes/, which redirects to https://cs.brown.edu/people/jsavage/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/jsavage/",
+    "rejected_url": null
+   },
+   "verification_quote": "john savage s home page john savage an wang professor emeritus of computer science br"
   },
   {
    "pi": "Erik B Sudderth",
@@ -3152,6 +3689,18 @@
      "via": "department_listing_link",
      "sha256": "d316d98642eca3b2f2d93869a8c01678709f941f3045a4bd60cacbdb3cd9f589",
      "final_url": "https://www.tamassia.net/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tamassia.net/",
+     "at": "2026-12-13T03:16:51+00:00",
+     "sha256": "b9055046934deadd943cafb8cecc8f9a9c6664d11db76d1d76855b56b244bfdb",
+     "name_quote": "Roberto Tamassia",
+     "tie_quote": "Science Chair, Department of Computer Science Brown University CV Contact Faculty Affairs Manager: Kate Correia",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://tamassia.net/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260813092507id_/https://tamassia.net/."
     }
    ],
    "places_checked": [
@@ -3168,9 +3717,9 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "d316d98642eca3b2f2d93869a8c01678709f941f3045a4bd60cacbdb3cd9f589",
+   "sha256": "b9055046934deadd943cafb8cecc8f9a9c6664d11db76d1d76855b56b244bfdb",
    "evidence": {
     "url": "https://tamassia.net/",
     "sha256": "d316d98642eca3b2f2d93869a8c01678709f941f3045a4bd60cacbdb3cd9f589",
@@ -3179,18 +3728,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://tamassia.net/",
-     "at": "2026-12-12T22:39:27+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:16:51+00:00",
+     "sha256": "b9055046934deadd943cafb8cecc8f9a9c6664d11db76d1d76855b56b244bfdb",
+     "name_quote": "Roberto Tamassia",
+     "tie_quote": "Science Chair, Department of Computer Science Brown University CV Contact Faculty Affairs Manager: Kate Correia",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://tamassia.net/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260813092507id_/https://tamassia.net/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to https://tamassia.net/. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20260813092507id_/https://tamassia.net/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://tamassia.net/",
+    "rejected_url": null
+   },
    "verification_quote": "roberto tamassia search this site embedded files skip to main content skip to navigation"
   },
   {
@@ -3437,10 +3997,10 @@
    "pubs_page": null,
    "found_via": "department_listing_link",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "9de187eef9c383940dc96e1717f92412dbc5ad5954def85342e0ba252d0f3104",
+   "sha256": "5ee2655f84a7a4656a7d44f9a019ede64fea43c0817b478a39923b83c1cd1733",
    "evidence": {
     "url": "https://andriesvandam.my.canva.site/",
-    "sha256": "9de187eef9c383940dc96e1717f92412dbc5ad5954def85342e0ba252d0f3104",
+    "sha256": "5ee2655f84a7a4656a7d44f9a019ede64fea43c0817b478a39923b83c1cd1733",
     "quote": "Andy Van Dam Site"
    },
    "official_link_status": "recorded",
@@ -3463,8 +4023,8 @@
   {
    "pi": "Kathi Fisler",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://www.cs.brown.edu/~kfisler/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; candidate_site http://www.cs.brown.edu/~kfisler/: redirects_to_school_profile.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:39:36+00:00",
    "checks": [
     {
@@ -3514,6 +4074,18 @@
      "via": "department_listing_link",
      "final_url": "https://cs.brown.edu/people/kfisler/",
      "sha256": "cf40ed2dcb8a02b05fc8ca0ac2b3f22a7e62db094bcb17d7be4c6410f03f800b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/kfisler/",
+     "at": "2026-12-13T03:21:02+00:00",
+     "sha256": "cf40ed2dcb8a02b05fc8ca0ac2b3f22a7e62db094bcb17d7be4c6410f03f800b",
+     "name_quote": "Kathi Fisler",
+     "tie_quote": "Computer Science) CIT 309 | 401-863-7607 | kfisler@brown.edu Research Teaching Outreach Professional Personal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.cs.brown.edu/~kfisler/; the page of that site naming the person is https://cs.brown.edu/people/kfisler/."
     }
    ],
    "places_checked": [
@@ -3525,11 +4097,38 @@
    "checked_at": "2026-12-12T22:39:36+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/kfisler/",
+   "kind": "pi_homepage",
+   "sha256": "cf40ed2dcb8a02b05fc8ca0ac2b3f22a7e62db094bcb17d7be4c6410f03f800b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/kfisler/",
+     "at": "2026-12-13T03:21:02+00:00",
+     "sha256": "cf40ed2dcb8a02b05fc8ca0ac2b3f22a7e62db094bcb17d7be4c6410f03f800b",
+     "name_quote": "Kathi Fisler",
+     "tie_quote": "Computer Science) CIT 309 | 401-863-7607 | kfisler@brown.edu Research Teaching Outreach Professional Personal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.cs.brown.edu/~kfisler/; the page of that site naming the person is https://cs.brown.edu/people/kfisler/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.cs.brown.edu/~kfisler/; the page of that site naming the person is https://cs.brown.edu/people/kfisler/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/kfisler/",
+    "rejected_url": null
+   },
+   "verification_quote": "kathi fisler brown cs kathi fisler research professor computer science director of cs "
   },
   {
    "pi": "Mark Ainsworth",
@@ -3697,6 +4296,18 @@
      "capture_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit",
      "sha256": "6cb795a3a844e0e4419b8df4360f74d5a16395edb8300360fa7cc13adf456645",
      "final_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/brown.edu/johnny-guzman/home",
+     "at": "2026-12-13T03:21:03+00:00",
+     "sha256": "b2b2924f18b49cb834fc7813c7797a8d0f6ef6aa7a8d0c9390a3f8ca7c88ea4a",
+     "name_quote": "Johnny Guzman",
+     "tie_quote": "Editorial Work Recent Activities Photos Johnny Guzman Brown University Professor I am a Professor in the Division of",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/johnny-guzman (sha 2685c1879aec) links 'Personal Website' next to this person to https://sites.google.com/brown.edu/johnny-guzman/home."
     }
    ],
    "places_checked": [
@@ -3715,37 +4326,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://appliedmath.brown.edu/people/johnny-guzman",
-   "sha256": "cbd9f49cc0141d692416565b25cf2e1f1e54eb3d193442d9fc7fdcfad647f41f",
+   "sha256": "b2b2924f18b49cb834fc7813c7797a8d0f6ef6aa7a8d0c9390a3f8ca7c88ea4a",
    "evidence": {
     "url": "https://sites.google.com/brown.edu/johnny-guzman/home",
-    "sha256": "cbd9f49cc0141d692416565b25cf2e1f1e54eb3d193442d9fc7fdcfad647f41f",
+    "sha256": "b2b2924f18b49cb834fc7813c7797a8d0f6ef6aa7a8d0c9390a3f8ca7c88ea4a",
     "quote": "igation Home Editorial Work Recent Activities Photos Johnny Guzman Brown University Professor I am a Professor in the Division"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/brown.edu/johnny-guzman/home",
-     "at": "2026-12-12T22:50:27+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://appliedmath.brown.edu/people/johnny-guzman"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/brown.edu/johnny-guzman/home",
-     "at": "2026-12-12T22:50:27+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://appliedmath.brown.edu/people/johnny-guzman"
+     "at": "2026-12-13T03:21:03+00:00",
+     "sha256": "b2b2924f18b49cb834fc7813c7797a8d0f6ef6aa7a8d0c9390a3f8ca7c88ea4a",
+     "name_quote": "Johnny Guzman",
+     "tie_quote": "Editorial Work Recent Activities Photos Johnny Guzman Brown University Professor I am a Professor in the Division of",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/johnny-guzman (sha 2685c1879aec) links 'Personal Website' next to this person to https://sites.google.com/brown.edu/johnny-guzman/home."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://appliedmath.brown.edu/people/johnny-guzman (sha 2685c1879aec) links 'Personal Website' next to this person to https://sites.google.com/brown.edu/johnny-guzman/home.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/brown.edu/johnny-guzman/home",
+    "rejected_url": null
+   },
    "verification_quote": "igation home editorial work recent activities photos johnny guzman brown university professor i am a professor in the division of applied ma"
   },
   {
@@ -4041,8 +4655,8 @@
   {
    "pi": "Björn Sandstede",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://appliedmath.brown.edu/people/faculty: ok; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; school_profile https://appliedmath.brown.edu/people/bjorn-sandstede: ok; school_profile_link http://www.bjornsandstede.com: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:00+00:00",
    "checks": [
     {
@@ -4115,6 +4729,18 @@
      "capture_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit",
      "sha256": "6cb795a3a844e0e4419b8df4360f74d5a16395edb8300360fa7cc13adf456645",
      "final_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bjornsandstede.com",
+     "at": "2026-12-13T03:21:05+00:00",
+     "sha256": "2d75b6f6fc5ce463508382db2bee0543c836df12ccc87c84f2bce59adcca45f1",
+     "name_quote": "Björn Sandstede",
+     "tie_quote": "Alumni-Alumnae University Professor of Applied Mathematics Division of Applied Mathematics Brown University",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/bjorn-sandstede (sha 6cebf42d93e3) links 'Website' next to this person to http://www.bjornsandstede.com."
     }
    ],
    "places_checked": [
@@ -4128,17 +4754,44 @@
    "checked_at": "2026-12-12T22:48:00+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.bjornsandstede.com",
+   "kind": "pi_homepage",
+   "sha256": "2d75b6f6fc5ce463508382db2bee0543c836df12ccc87c84f2bce59adcca45f1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.bjornsandstede.com",
+     "at": "2026-12-13T03:21:05+00:00",
+     "sha256": "2d75b6f6fc5ce463508382db2bee0543c836df12ccc87c84f2bce59adcca45f1",
+     "name_quote": "Björn Sandstede",
+     "tie_quote": "Alumni-Alumnae University Professor of Applied Mathematics Division of Applied Mathematics Brown University",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/bjorn-sandstede (sha 6cebf42d93e3) links 'Website' next to this person to http://www.bjornsandstede.com."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://appliedmath.brown.edu/people/bjorn-sandstede (sha 6cebf42d93e3) links 'Website' next to this person to http://www.bjornsandstede.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.bjornsandstede.com",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Chi-Wang Shu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://appliedmath.brown.edu/people/faculty: ok; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; school_profile https://appliedmath.brown.edu/people/chi-wang-shu: ok; school_profile_link http://www.dam.brown.edu/people/shu/: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:48:11+00:00",
    "checks": [
     {
@@ -4212,6 +4865,18 @@
      "capture_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit",
      "sha256": "6cb795a3a844e0e4419b8df4360f74d5a16395edb8300360fa7cc13adf456645",
      "final_url": "https://web.archive.org/web/20261209164457id_/https://www.brown.edu/about/visit"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.dam.brown.edu/people/shu/",
+     "at": "2026-12-13T03:22:25+00:00",
+     "sha256": "5afac0300479d5f8fd2fb83a32bd384ce61263f39b1d27178fd82be45ef38206",
+     "name_quote": "Chi-Wang Shu",
+     "tie_quote": "Professor of Applied Mathematics and Chair / Division of Applied Mathematics / Brown University E-mail: Chi-Wang_Shu at brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/chi-wang-shu (sha 9f32c34d2883) links 'homepage.' beside this person to http://www.dam.brown.edu/people/shu/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260508054048id_/http://www.dam.brown.edu/people/shu/."
     }
    ],
    "places_checked": [
@@ -4224,11 +4889,38 @@
    "checked_at": "2026-12-12T22:48:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.dam.brown.edu/people/shu/",
+   "kind": "pi_homepage",
+   "sha256": "5afac0300479d5f8fd2fb83a32bd384ce61263f39b1d27178fd82be45ef38206",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.dam.brown.edu/people/shu/",
+     "at": "2026-12-13T03:22:25+00:00",
+     "sha256": "5afac0300479d5f8fd2fb83a32bd384ce61263f39b1d27178fd82be45ef38206",
+     "name_quote": "Chi-Wang Shu",
+     "tie_quote": "Professor of Applied Mathematics and Chair / Division of Applied Mathematics / Brown University E-mail: Chi-Wang_Shu at brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://appliedmath.brown.edu/people/chi-wang-shu (sha 9f32c34d2883) links 'homepage.' beside this person to http://www.dam.brown.edu/people/shu/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260508054048id_/http://www.dam.brown.edu/people/shu/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://appliedmath.brown.edu/people/chi-wang-shu (sha 9f32c34d2883) links 'homepage.' beside this person to http://www.dam.brown.edu/people/shu/. The live address no longer answers (status -1); read from the archived copy https://web.archive.org/web/20260508054048id_/http://www.dam.brown.edu/people/shu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.dam.brown.edu/people/shu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Guosheng Fu",
@@ -4503,6 +5195,18 @@
      "result": "ok",
      "on": "http://www.jamestompkin.com",
      "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jamestompkin.com/",
+     "at": "2026-12-13T03:22:26+00:00",
+     "sha256": "34919e137fa79f8088f7cde8e05b8129fa6285df46ae17ed981abf550905c900",
+     "name_quote": "James Tompkin",
+     "tie_quote": "Information Technology Room 547 115 Waterman Street Providence, RI, 02912 Acknowledgements My intrepid collaborators",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.jamestompkin.com; the page of that site naming the person is https://jamestompkin.com/."
     }
    ],
    "places_checked": [
@@ -4516,14 +5220,14 @@
    "checked_at": "2026-12-12T22:48:26+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://www.jamestompkin.com",
+   "url": "https://jamestompkin.com/",
    "kind": "pi_homepage",
    "people_page": "https://jamestompkin.com/#lab",
    "alumni_page": null,
    "pubs_page": "https://jamestompkin.com/#pub-tab-allpubs",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "sha256": "34919e137fa79f8088f7cde8e05b8129fa6285df46ae17ed981abf550905c900",
    "evidence": {
     "url": "http://www.jamestompkin.com",
     "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
@@ -4532,19 +5236,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://www.jamestompkin.com",
-     "at": "2026-12-12T22:48:15+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "source": "web_search_reviewed",
+     "url": "https://jamestompkin.com/",
+     "at": "2026-12-13T03:22:26+00:00",
+     "sha256": "34919e137fa79f8088f7cde8e05b8129fa6285df46ae17ed981abf550905c900",
+     "name_quote": "James Tompkin",
+     "tie_quote": "Information Technology Room 547 115 Waterman Street Providence, RI, 02912 Acknowledgements My intrepid collaborators",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.jamestompkin.com; the page of that site naming the person is https://jamestompkin.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "james tompkin visual computing brown university pdf doi bib pptx skip to content would"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://www.jamestompkin.com; the page of that site naming the person is https://jamestompkin.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jamestompkin.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Jerome Darbon",
@@ -4688,6 +5403,18 @@
      "result": "ok",
      "on": "http://cs.brown.edu/~tbn",
      "sha256": "5e1a4c8ee74e21363a80ebcd7437574114039e306348220ac4cc2832e7857db5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://tnelson.github.io/",
+     "at": "2026-12-13T03:22:31+00:00",
+     "sha256": "6db4d2e04b2acd3250fe8cfbf279b8e8cbcdbbc6c6f9a0b5574860407c7e559e",
+     "name_quote": "Tim Nelson",
+     "tie_quote": "Tim Nelson Associate Teaching Professor Brown Computer Science Tim_Nelson@brown.edu · CIT 355 Publications Personal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~tbn; the page of that site naming the person is https://tnelson.github.io/."
     }
    ],
    "places_checked": [
@@ -4700,12 +5427,12 @@
    "checked_at": "2026-12-12T23:22:24+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "http://cs.brown.edu/~tbn",
+   "url": "https://tnelson.github.io/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://tnelson.github.io/publications/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "6db4d2e04b2acd3250fe8cfbf279b8e8cbcdbbc6c6f9a0b5574860407c7e559e",
    "evidence": {
@@ -4716,25 +5443,36 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
-     "url": "http://cs.brown.edu/~tbn",
-     "at": "2026-12-12T23:22:17+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "source": "web_search_reviewed",
+     "url": "https://tnelson.github.io/",
+     "at": "2026-12-13T03:22:31+00:00",
+     "sha256": "6db4d2e04b2acd3250fe8cfbf279b8e8cbcdbbc6c6f9a0b5574860407c7e559e",
+     "name_quote": "Tim Nelson",
+     "tie_quote": "Tim Nelson Associate Teaching Professor Brown Computer Science Tim_Nelson@brown.edu · CIT 355 Publications Personal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~tbn; the page of that site naming the person is https://tnelson.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/~tbn; the page of that site naming the person is https://tnelson.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://tnelson.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "tim nelson s home page tim nelson associate teaching professor brown computer scienc"
   },
   {
    "pi": "Ellie Pavlick",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/people/epavlick/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; school_profile http://cs.brown.edu/people/epavlick/: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T23:34:59+00:00",
    "checks": [
     {
@@ -4782,6 +5520,18 @@
      "url": null,
      "at": "2026-12-12T23:34:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lunar.cs.brown.edu/member/",
+     "at": "2026-12-13T03:26:35+00:00",
+     "sha256": "485b480f07bdf05c2ad08f0de06b4df6894b874aaf3e4b18ee57f880ccc0e11d",
+     "name_quote": "Ellie Pavlick",
+     "tie_quote": "love to stay in touch! Contact us ellie_pavlick@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/people/epavlick/, which forwards (meta refresh) to http://brown-lunar.github.io/, which redirects (HTTP 301) to https://lunar.cs.brown.edu/."
     }
    ],
    "places_checked": [
@@ -4793,11 +5543,38 @@
    "checked_at": "2026-12-12T23:34:59+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lunar.cs.brown.edu/member/",
+   "kind": "lab_site",
+   "sha256": "485b480f07bdf05c2ad08f0de06b4df6894b874aaf3e4b18ee57f880ccc0e11d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lunar.cs.brown.edu/member/",
+     "at": "2026-12-13T03:26:35+00:00",
+     "sha256": "485b480f07bdf05c2ad08f0de06b4df6894b874aaf3e4b18ee57f880ccc0e11d",
+     "name_quote": "Ellie Pavlick",
+     "tie_quote": "love to stay in touch! Contact us ellie_pavlick@brown.edu",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/people/epavlick/, which forwards (meta refresh) to http://brown-lunar.github.io/, which redirects (HTTP 301) to https://lunar.cs.brown.edu/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The department faculty page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' beside this person to http://cs.brown.edu/people/epavlick/, which forwards (meta refresh) to http://brown-lunar.github.io/, which redirects (HTTP 301) to https://lunar.cs.brown.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://lunar.cs.brown.edu/member/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Sohini Ramachandran",
@@ -4905,6 +5682,18 @@
      "via": "department_listing_link",
      "sha256": "8f1fe1f136655b9b2b958a4951e1269b7986f0414489d15e4eec50065835f978",
      "final_url": "https://dritchie.github.io/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dritchie.github.io",
+     "at": "2026-12-13T03:22:35+00:00",
+     "sha256": "8f1fe1f136655b9b2b958a4951e1269b7986f0414489d15e4eec50065835f978",
+     "name_quote": "Daniel Ritchie",
+     "tie_quote": "Daniel Ritchie Affiliations Brown University Computer Science Department Brown Visual Computing",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://dritchie.github.io."
     }
    ],
    "places_checked": [
@@ -4921,7 +5710,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "8f1fe1f136655b9b2b958a4951e1269b7986f0414489d15e4eec50065835f978",
    "evidence": {
@@ -4932,18 +5721,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://dritchie.github.io",
-     "at": "2026-12-12T22:48:11+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:22:35+00:00",
+     "sha256": "8f1fe1f136655b9b2b958a4951e1269b7986f0414489d15e4eec50065835f978",
+     "name_quote": "Daniel Ritchie",
+     "tie_quote": "Daniel Ritchie Affiliations Brown University Computer Science Department Brown Visual Computing",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://dritchie.github.io."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://dritchie.github.io.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://dritchie.github.io",
+    "rejected_url": null
+   },
    "verification_quote": "daniel ritchie daniel ritchie affiliations brown university computer science department"
   },
   {
@@ -5072,8 +5872,8 @@
   {
    "pi": "Stephen Bach",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/people/sbach/: listed; department_listing https://bulletin.brown.edu/archive/2021-22/faculty/: robots_disallowed; school_profile http://cs.brown.edu/people/sbach/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:35:02+00:00",
    "checks": [
     {
@@ -5121,6 +5921,18 @@
      "url": null,
      "at": "2026-12-12T23:35:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/sbach/",
+     "at": "2026-12-13T03:22:38+00:00",
+     "sha256": "d24e9f12fb60e628d9126bc3d125b127b1bc3da71c4f45d74ebd68002e69b9a5",
+     "name_quote": "Stephen Bach",
+     "tie_quote": "Associate Professor Computer Science Department Brown University, Providence, RI sbach@cs.brown.edu CIT 335 Home",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/sbach/; the page of that site naming the person is https://cs.brown.edu/people/sbach/."
     }
    ],
    "places_checked": [
@@ -5132,11 +5944,38 @@
    "checked_at": "2026-12-12T23:35:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/sbach/",
+   "kind": "pi_homepage",
+   "sha256": "d24e9f12fb60e628d9126bc3d125b127b1bc3da71c4f45d74ebd68002e69b9a5",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/sbach/",
+     "at": "2026-12-13T03:22:38+00:00",
+     "sha256": "d24e9f12fb60e628d9126bc3d125b127b1bc3da71c4f45d74ebd68002e69b9a5",
+     "name_quote": "Stephen Bach",
+     "tie_quote": "Associate Professor Computer Science Department Brown University, Providence, RI sbach@cs.brown.edu CIT 335 Home",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/sbach/; the page of that site naming the person is https://cs.brown.edu/people/sbach/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/sbach/; the page of that site naming the person is https://cs.brown.edu/people/sbach/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/sbach/",
+    "rejected_url": null
+   },
+   "verification_quote": "stephen bach stephen bach associate professor computer science department brown universi"
   },
   {
    "pi": "Elizabeth Chen",
@@ -5345,6 +6184,18 @@
      "result": "ok",
      "on": "http://www.math.brown.edu/jpipher/",
      "sha256": "5907e81007c3145fac3e9578072ea01c69c44d9ff0f6ec953afcdf9bf90e620a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.math.brown.edu/jpipher/",
+     "at": "2026-12-13T03:22:38+00:00",
+     "sha256": "84430e5f0169a7f13f472fa1e9bf04236bbd50d94990d25d7e605c4f1f6ce893",
+     "name_quote": "Jill Pipher",
+     "tie_quote": "401.863.3323 Mailing Address: Department of Mathematics Brown University Box 1917 Providence, RI 02912 401.863.2708 401.863.9013",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Personal Website' next to this person to http://www.math.brown.edu/jpipher/."
     }
    ],
    "places_checked": [
@@ -5363,7 +6214,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.math.brown.edu/jpipher/styled-2/",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.brown.edu/initiatives/data-science/people/affiliated-faculty",
    "sha256": "84430e5f0169a7f13f472fa1e9bf04236bbd50d94990d25d7e605c4f1f6ce893",
    "evidence": {
@@ -5374,18 +6225,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://www.math.brown.edu/jpipher/",
-     "at": "2026-12-12T23:00:55+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://www.brown.edu/initiatives/data-science/people/affiliated-faculty"
+     "at": "2026-12-13T03:22:38+00:00",
+     "sha256": "84430e5f0169a7f13f472fa1e9bf04236bbd50d94990d25d7e605c4f1f6ce893",
+     "name_quote": "Jill Pipher",
+     "tie_quote": "401.863.3323 Mailing Address: Department of Mathematics Brown University Box 1917 Providence, RI 02912 401.863.2708 401.863.9013",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Personal Website' next to this person to http://www.math.brown.edu/jpipher/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Personal Website' next to this person to http://www.math.brown.edu/jpipher/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.math.brown.edu/jpipher/",
+    "rejected_url": null
+   },
    "verification_quote": "professor jill pipher home research papers patents teaching schedule cv office kassar house 214"
   },
   {
@@ -5452,6 +6314,18 @@
      "capture_url": "https://web.archive.org/web/20210514183552id_/http://www.stat.brown.edu/zwu/",
      "sha256": "9a05c809cb08a2dadff02a976e8a644645f1f4fd51d56267d9803e9f62d087b4",
      "final_url": "https://web.archive.org/web/20210514183552id_/http://www.stat.brown.edu/zwu/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.stat.brown.edu/zwu",
+     "at": "2026-12-13T03:23:13+00:00",
+     "sha256": "9a05c809cb08a2dadff02a976e8a644645f1f4fd51d56267d9803e9f62d087b4",
+     "name_quote": "Zhijin Wu",
+     "tie_quote": "(Jean) Wu Professor Department of Biostatistics Brown University, Box G-S121 Providence, RI 02912 zwu at stat",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://vivo.brown.edu/display/zjwu (sha 8cd32a210bc6) links 'personal website' beside this person to http://www.stat.brown.edu/zwu. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20210514183552id_/http://www.stat.brown.edu/zwu."
     }
    ],
    "places_checked": [
@@ -5469,7 +6343,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://vivo.brown.edu/display/zjwu",
    "sha256": "9a05c809cb08a2dadff02a976e8a644645f1f4fd51d56267d9803e9f62d087b4",
    "evidence": {
@@ -5481,18 +6355,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://www.stat.brown.edu/zwu",
-     "at": "2026-12-12T23:05:40+00:00",
-     "result": "listed",
-     "anchor": "personal website",
-     "on": "https://vivo.brown.edu/display/zjwu"
+     "at": "2026-12-13T03:23:13+00:00",
+     "sha256": "9a05c809cb08a2dadff02a976e8a644645f1f4fd51d56267d9803e9f62d087b4",
+     "name_quote": "Zhijin Wu",
+     "tie_quote": "(Jean) Wu Professor Department of Biostatistics Brown University, Box G-S121 Providence, RI 02912 zwu at stat",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://vivo.brown.edu/display/zjwu (sha 8cd32a210bc6) links 'personal website' beside this person to http://www.stat.brown.edu/zwu. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20210514183552id_/http://www.stat.brown.edu/zwu."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://vivo.brown.edu/display/zjwu (sha 8cd32a210bc6) links 'personal website' beside this person to http://www.stat.brown.edu/zwu. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20210514183552id_/http://www.stat.brown.edu/zwu.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.stat.brown.edu/zwu",
+    "rejected_url": null
+   },
    "verification_quote": "zhijin wu phd home teaching papers software docs enar2012shortcourse new page php2620 p"
   },
   {
@@ -6070,6 +6955,18 @@
      "via": "school_profile_link",
      "sha256": "898515565e23279cfe1b54e000bdbe29ef5787ea23b44e04eb06e6d5e19c0e44",
      "final_url": "https://www.cl.cam.ac.uk/research/srg/netos/musketeer/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/malte/",
+     "at": "2026-12-13T03:23:17+00:00",
+     "sha256": "752b1120716b9661394ecc86964b2ecc722691309d749f7e6d670cda8c73717e",
+     "name_quote": "Malte Schwarzkopf",
+     "tie_quote": "and Systems Groups Computer Science Department, Brown University malte@cs.brown.edu CIT 525 I'm interested in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/people/malte; the page of that site naming the person is https://cs.brown.edu/people/malte/."
     }
    ],
    "places_checked": [
@@ -6084,14 +6981,14 @@
    "checked_at": "2026-12-12T22:47:40+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "https://pdos.csail.mit.edu/noria",
+   "url": "https://cs.brown.edu/people/malte/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/malte",
-   "sha256": "8377ea6c1b6c2ccaa05c7e45957a44eb7fc398479df9b3aa0cdbab547e24f882",
+   "sha256": "752b1120716b9661394ecc86964b2ecc722691309d749f7e6d670cda8c73717e",
    "evidence": {
     "url": "https://pdos.csail.mit.edu/noria",
     "sha256": "8377ea6c1b6c2ccaa05c7e45957a44eb7fc398479df9b3aa0cdbab547e24f882",
@@ -6100,22 +6997,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://pdos.csail.mit.edu/noria",
-     "at": "2026-12-12T22:47:24+00:00",
-     "result": "listed",
-     "anchor": "website",
-     "on": "https://cs.brown.edu/people/malte"
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/malte/",
+     "at": "2026-12-13T03:23:17+00:00",
+     "sha256": "752b1120716b9661394ecc86964b2ecc722691309d749f7e6d670cda8c73717e",
+     "name_quote": "Malte Schwarzkopf",
+     "tie_quote": "and Systems Groups Computer Science Department, Brown University malte@cs.brown.edu CIT 525 I'm interested in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/people/malte; the page of that site naming the person is https://cs.brown.edu/people/malte/."
     }
    ],
-   "coverage": "pending",
+   "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "redirect_destination_needs_source_review"
-   ],
-   "verified": false,
-   "reason_type": "pending_redirect_review",
-   "unverified_reason": "redirect destination https://github.com/mit-pdos/noria has no verified school tie; source review required"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://cs.brown.edu/people/malte; the page of that site naming the person is https://cs.brown.edu/people/malte/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/malte/",
+    "rejected_url": null
+   },
+   "verification_quote": "malte schwarzkopf malte schwarzkopf associate professor of computer science etos and s"
   },
   {
    "pi": "Ritambhara Singh",
@@ -6171,6 +7076,18 @@
      "via": "department_listing_link",
      "sha256": "75caa41bf547d2111ccf635d927ec5b9efc9109f5ac504991b054001d6acc5b0",
      "final_url": "https://ritambharasingh.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ritambharasingh.com",
+     "at": "2026-12-13T03:23:17+00:00",
+     "sha256": "6b31beaaac0245d345021ebc8ff7476129ce3e8ce4e5be1285726e643b4118ea",
+     "name_quote": "Ritambhara Singh",
+     "tie_quote": "Visiting Associate Professor of Computer Science at Brown University. My research lab develops machine learning methods",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://ritambharasingh.com."
     }
    ],
    "places_checked": [
@@ -6187,29 +7104,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "75caa41bf547d2111ccf635d927ec5b9efc9109f5ac504991b054001d6acc5b0",
+   "sha256": "6b31beaaac0245d345021ebc8ff7476129ce3e8ce4e5be1285726e643b4118ea",
    "evidence": {
     "url": "https://ritambharasingh.com",
-    "sha256": "75caa41bf547d2111ccf635d927ec5b9efc9109f5ac504991b054001d6acc5b0",
+    "sha256": "6b31beaaac0245d345021ebc8ff7476129ce3e8ce4e5be1285726e643b4118ea",
     "quote": "Ritambhara Singh Ritambhara Singh Menu Skip to content Singh Lab @ UIUC Teac"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://ritambharasingh.com",
-     "at": "2026-12-12T22:48:00+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:23:17+00:00",
+     "sha256": "6b31beaaac0245d345021ebc8ff7476129ce3e8ce4e5be1285726e643b4118ea",
+     "name_quote": "Ritambhara Singh",
+     "tie_quote": "Visiting Associate Professor of Computer Science at Brown University. My research lab develops machine learning methods",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://ritambharasingh.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://ritambharasingh.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ritambharasingh.com",
+    "rejected_url": null
+   },
    "verification_quote": "ritambhara singh ritambhara singh menu skip to content singh lab uiuc teaching cv about me "
   },
   {
@@ -6265,6 +7193,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "9fcced9af03046331c622729d56bd40fa243fb7b202fda55685e5afa5890fe7a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://srinathsridhar.com/",
+     "at": "2026-12-13T03:23:18+00:00",
+     "sha256": "cf1e6d37dc0ff406135946d79b6ad0230338ae66c83b464e777c51e7ea2d477d",
+     "name_quote": "Srinath Sridhar",
+     "tie_quote": "Assistant Professor Department of Computer Science, Brown University [email protected] · CIT 407, 115 Waterman Street,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://srinathsridhar.com/."
     }
    ],
    "places_checked": [
@@ -6281,29 +7221,40 @@
    "people_page": "http://srinathsridhar.com/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "9fcced9af03046331c622729d56bd40fa243fb7b202fda55685e5afa5890fe7a",
+   "sha256": "cf1e6d37dc0ff406135946d79b6ad0230338ae66c83b464e777c51e7ea2d477d",
    "evidence": {
     "url": "http://srinathsridhar.com/",
-    "sha256": "9fcced9af03046331c622729d56bd40fa243fb7b202fda55685e5afa5890fe7a",
+    "sha256": "cf1e6d37dc0ff406135946d79b6ad0230338ae66c83b464e777c51e7ea2d477d",
     "quote": "Srinath Sridhar CV Scholar Github Twitter Srinath Sridhar John E. Savage As"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://srinathsridhar.com/",
-     "at": "2026-12-12T23:35:02+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:23:18+00:00",
+     "sha256": "cf1e6d37dc0ff406135946d79b6ad0230338ae66c83b464e777c51e7ea2d477d",
+     "name_quote": "Srinath Sridhar",
+     "tie_quote": "Assistant Professor Department of Computer Science, Brown University [email protected] · CIT 407, 115 Waterman Street,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://srinathsridhar.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://srinathsridhar.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://srinathsridhar.com/",
+    "rejected_url": null
+   },
    "verification_quote": "srinath sridhar cv scholar github twitter srinath sridhar john e savage assistant profes"
   },
   {
@@ -6367,6 +7318,18 @@
      "result": "ok",
      "on": "http://chensun.me/",
      "sha256": "b55f830c6cb0b687386808d751c427f416e796cb8debf9b708d4f290aae75150"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://chensun.me/",
+     "at": "2026-12-13T03:23:24+00:00",
+     "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
+     "name_quote": "Chen Sun",
+     "tie_quote": "Horowitz Assistant Professor of Computer Science at Brown University, where I direct the PALM🌴 research lab on computer",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://chensun.me/."
     }
    ],
    "places_checked": [
@@ -6384,7 +7347,7 @@
    "people_page": "http://chensun.me/",
    "alumni_page": null,
    "pubs_page": "http://chensun.me/publication.html",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
    "evidence": {
@@ -6395,18 +7358,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "http://chensun.me/",
-     "at": "2026-12-12T22:48:04+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:23:24+00:00",
+     "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
+     "name_quote": "Chen Sun",
+     "tie_quote": "Horowitz Assistant Professor of Computer Science at Brown University, where I direct the PALM🌴 research lab on computer",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://chensun.me/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://chensun.me/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://chensun.me/",
+    "rejected_url": null
+   },
    "verification_quote": "home chen sun toggle navigation chen sun home publication misc contact about me i am the e"
   },
   {
@@ -6487,6 +7461,18 @@
      "at": "2026-12-12T23:36:13+00:00",
      "result": "robots_unknown",
      "via": "department_listing_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://alicepaul.github.io/",
+     "at": "2026-12-13T03:24:46+00:00",
+     "sha256": "1bdf2221b228e73a752f1d1be4155d66b09591b649947585172d54f59ebddf89",
+     "name_quote": "Alice Paul",
+     "tie_quote": "Alice Paul Associate Professor of Biostatistics Brown University Home Current Research Health Data Science Using",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://vivo.brown.edu/display/apaul6 (sha 818045d28fdc) links 'Personal Website' next to this person to http://alicepaul.github.io; the page of that site naming the person is https://alicepaul.github.io/."
     }
    ],
    "places_checked": [
@@ -6501,12 +7487,12 @@
    "checked_at": "2026-12-12T23:36:13+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "url": "http://alicepaul.github.io",
+   "url": "https://alicepaul.github.io/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://vivo.brown.edu/display/apaul6",
    "sha256": "1bdf2221b228e73a752f1d1be4155d66b09591b649947585172d54f59ebddf89",
    "evidence": {
@@ -6517,18 +7503,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://alicepaul.github.io",
-     "at": "2026-12-12T23:35:09+00:00",
-     "result": "listed",
-     "anchor": "Personal Website",
-     "on": "https://vivo.brown.edu/display/apaul6"
+     "source": "web_search_reviewed",
+     "url": "https://alicepaul.github.io/",
+     "at": "2026-12-13T03:24:46+00:00",
+     "sha256": "1bdf2221b228e73a752f1d1be4155d66b09591b649947585172d54f59ebddf89",
+     "name_quote": "Alice Paul",
+     "tie_quote": "Alice Paul Associate Professor of Biostatistics Brown University Home Current Research Health Data Science Using",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://vivo.brown.edu/display/apaul6 (sha 818045d28fdc) links 'Personal Website' next to this person to http://alicepaul.github.io; the page of that site naming the person is https://alicepaul.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://vivo.brown.edu/display/apaul6 (sha 818045d28fdc) links 'Personal Website' next to this person to http://alicepaul.github.io; the page of that site naming the person is https://alicepaul.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://alicepaul.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "alice paul alice paul associate professor of biostatistics brown university home curre"
   },
   {
@@ -6819,8 +7816,8 @@
   {
    "pi": "Yu Cheng",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://cs.brown.edu/people/faculty/: ok; department_listing_link http://cs.brown.edu/people/ycheng79/: listed; school_profile http://cs.brown.edu/people/ycheng79/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:36:15+00:00",
    "checks": [
     {
@@ -6862,6 +7859,18 @@
      "url": null,
      "at": "2026-12-12T23:36:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/ycheng79/",
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "dd2d2fe8b4285953b01c1b3dce96eea0f92254180facd62d58539772c498be6b",
+     "name_quote": "Yu Cheng",
+     "tie_quote": "professor in the Department of Computer Science at Brown University, where I am part of the theory group. I received",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/ycheng79/; the page of that site naming the person is https://cs.brown.edu/people/ycheng79/."
     }
    ],
    "places_checked": [
@@ -6872,11 +7881,38 @@
    "checked_at": "2026-12-12T23:36:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cs.brown.edu/people/ycheng79/",
+   "kind": "pi_homepage",
+   "sha256": "dd2d2fe8b4285953b01c1b3dce96eea0f92254180facd62d58539772c498be6b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cs.brown.edu/people/ycheng79/",
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "dd2d2fe8b4285953b01c1b3dce96eea0f92254180facd62d58539772c498be6b",
+     "name_quote": "Yu Cheng",
+     "tie_quote": "professor in the Department of Computer Science at Brown University, where I am part of the theory group. I received",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/ycheng79/; the page of that site naming the person is https://cs.brown.edu/people/ycheng79/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to http://cs.brown.edu/people/ycheng79/; the page of that site naming the person is https://cs.brown.edu/people/ycheng79/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cs.brown.edu/people/ycheng79/",
+    "rejected_url": null
+   },
+   "verification_quote": "yu cheng yu cheng home research misc i am an assistant professor in the department "
   },
   {
    "pi": "Peihan Miao",
@@ -6925,6 +7961,18 @@
      "result": "ok",
      "via": "department_listing_link",
      "sha256": "fdf5a2ae7e90c30ce17b46409f114dce3ac33c6713f13a5ad3219442908bf996"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/peihanmiao/home",
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "f7039c0dd9cf4b34a53c8fdff8791793f019d852bc1d9ae4170f61c71399d7bc",
+     "name_quote": "Peihan Miao",
+     "tie_quote": "Professor in the Department of Computer Science at Brown University. I am honored to be part of Brown's Theory Group.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://sites.google.com/view/peihanmiao/home."
     }
    ],
    "places_checked": [
@@ -6940,29 +7988,40 @@
    "people_page": "https://sites.google.com/view/peihanmiao/home",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "fdf5a2ae7e90c30ce17b46409f114dce3ac33c6713f13a5ad3219442908bf996",
+   "sha256": "f7039c0dd9cf4b34a53c8fdff8791793f019d852bc1d9ae4170f61c71399d7bc",
    "evidence": {
     "url": "https://sites.google.com/view/peihanmiao/home",
-    "sha256": "fdf5a2ae7e90c30ce17b46409f114dce3ac33c6713f13a5ad3219442908bf996",
+    "sha256": "f7039c0dd9cf4b34a53c8fdff8791793f019d852bc1d9ae4170f61c71399d7bc",
     "quote": "bedded Files Skip to main content Skip to navigation Peihan Miao 缪沛晗 I am the John E. Savage Assistant Professor in the Depa"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/view/peihanmiao/home",
-     "at": "2026-12-12T23:22:36+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "f7039c0dd9cf4b34a53c8fdff8791793f019d852bc1d9ae4170f61c71399d7bc",
+     "name_quote": "Peihan Miao",
+     "tie_quote": "Professor in the Department of Computer Science at Brown University. I am honored to be part of Brown's Theory Group.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://sites.google.com/view/peihanmiao/home."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://sites.google.com/view/peihanmiao/home.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/peihanmiao/home",
+    "rejected_url": null
+   },
    "verification_quote": "bedded files skip to main content skip to navigation peihan miao i am the john e savage assistant professor in the department of computer sc"
   },
   {
@@ -7020,6 +8079,18 @@
      "result": "ok",
      "on": "https://nikos.vasilak.is/",
      "sha256": "899ca82e96818835a601db2c153a637f5cbe06779356c93ab9cdaef178a54f49"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nikos.vasilak.is/",
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "b355650e4ff9eb2eadaaf0f75ef3d43065344c4d0a7a3bf3c224bd819b6fb5ec",
+     "name_quote": "Nikos Vasilakis",
+     "tie_quote": "an Assistant Professor of Computer Science at Brown University, affiliated also with the Brown Data Science",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://nikos.vasilak.is/."
     }
    ],
    "places_checked": [
@@ -7036,7 +8107,7 @@
    "people_page": "https://nikos.vasilak.is/",
    "alumni_page": null,
    "pubs_page": "https://nikos.vasilak.is/publications",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "b355650e4ff9eb2eadaaf0f75ef3d43065344c4d0a7a3bf3c224bd819b6fb5ec",
    "evidence": {
@@ -7047,18 +8118,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://nikos.vasilak.is/",
-     "at": "2026-12-12T23:14:52+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:24:49+00:00",
+     "sha256": "b355650e4ff9eb2eadaaf0f75ef3d43065344c4d0a7a3bf3c224bd819b6fb5ec",
+     "name_quote": "Nikos Vasilakis",
+     "tie_quote": "an Assistant Professor of Computer Science at Brown University, affiliated also with the Brown Data Science",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://nikos.vasilak.is/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://nikos.vasilak.is/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://nikos.vasilak.is/",
+    "rejected_url": null
+   },
    "verification_quote": "nikos vasilakis about about publications atlas group nikos vasilakis jump to news stud"
   },
   {
@@ -7239,6 +8321,18 @@
      "result": "ok",
      "on": "https://brendankeith.github.io",
      "sha256": "c420bce67a82f54cafdce709e310d2a3215bed90ff6d6385ccd47465cf033da9"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://brendankeith.github.io/",
+     "at": "2026-12-13T03:24:50+00:00",
+     "sha256": "092f687b38727559e4f4fe0c7624a94e581a3d63ef70df0a051e3958992a384d",
+     "name_quote": "Brendan Keith",
+     "tie_quote": "Optimization, & Scientific Machine Learning Follow Providence, Rhode Island Email LinkedIn Google Scholar ResearchGate arXiv",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Research Website' next to this person to https://brendankeith.github.io/."
     }
    ],
    "places_checked": [
@@ -7254,12 +8348,12 @@
    "checked_at": "2026-12-12T23:36:27+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "https://brendankeith.github.io",
+   "url": "https://brendankeith.github.io/",
    "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://brendankeith.github.io/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://appliedmath.brown.edu/people/brendan-keith",
    "sha256": "092f687b38727559e4f4fe0c7624a94e581a3d63ef70df0a051e3958992a384d",
    "evidence": {
@@ -7270,26 +8364,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://brendankeith.github.io/",
-     "at": "2026-12-12T23:36:16+00:00",
-     "result": "listed",
-     "anchor": "Research Website",
-     "on": "https://www.brown.edu/initiatives/data-science/people/affiliated-faculty"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://brendankeith.github.io",
-     "at": "2026-12-12T23:36:17+00:00",
-     "result": "listed",
-     "anchor": "website",
-     "on": "https://appliedmath.brown.edu/people/brendan-keith"
+     "at": "2026-12-13T03:24:50+00:00",
+     "sha256": "092f687b38727559e4f4fe0c7624a94e581a3d63ef70df0a051e3958992a384d",
+     "name_quote": "Brendan Keith",
+     "tie_quote": "Optimization, & Scientific Machine Learning Follow Providence, Rhode Island Email LinkedIn Google Scholar ResearchGate arXiv",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Research Website' next to this person to https://brendankeith.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://www.brown.edu/initiatives/data-science/people/affiliated-faculty (sha 07ec5003761e) links 'Research Website' next to this person to https://brendankeith.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://brendankeith.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "about brendan keith you are using an outdated browser please upgrade your browser to improve y"
   },
   {
@@ -7542,6 +8639,18 @@
      "result": "ok",
      "on": "https://slbooth.com/",
      "sha256": "393e4afd2ea49f8ab83d5a1f3451bf95ad0eccaab243b10a42cbc4fc1d1aadfd"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://slbooth.com/",
+     "at": "2026-12-13T03:24:51+00:00",
+     "sha256": "393e4afd2ea49f8ab83d5a1f3451bf95ad0eccaab243b10a42cbc4fc1d1aadfd",
+     "name_quote": "Serena Booth",
+     "tie_quote": "Research About Hi! I'm Serena. I'm a CS Prof at Brown University. My office is CIT 427. I was a AAAS AI Policy",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://slbooth.com/."
     }
    ],
    "places_checked": [
@@ -7558,7 +8667,7 @@
    "people_page": "https://slbooth.com/",
    "alumni_page": null,
    "pubs_page": "https://slbooth.com/#publications",
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
    "sha256": "393e4afd2ea49f8ab83d5a1f3451bf95ad0eccaab243b10a42cbc4fc1d1aadfd",
    "evidence": {
@@ -7569,18 +8678,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://slbooth.com/",
-     "at": "2026-12-12T23:01:07+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:24:51+00:00",
+     "sha256": "393e4afd2ea49f8ab83d5a1f3451bf95ad0eccaab243b10a42cbc4fc1d1aadfd",
+     "name_quote": "Serena Booth",
+     "tie_quote": "Research About Hi! I'm Serena. I'm a CS Prof at Brown University. My office is CIT 427. I was a AAAS AI Policy",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://slbooth.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://slbooth.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://slbooth.com/",
+    "rejected_url": null
+   },
    "verification_quote": "serena booth resume publications advocacy media research about hi i m serena i m a cs p"
   },
   {
@@ -7765,6 +8885,18 @@
      "via": "department_listing_link",
      "sha256": "6dd215588c1ab715675a255a10306cf345bde1890a1d399d2652a3259630d0da",
      "final_url": "https://akshayn.xyz/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://akshayn.xyz",
+     "at": "2026-12-13T03:24:52+00:00",
+     "sha256": "7dc696241ce58ba76c3368759dfb34450f68c788050762ab749cd2cbf94e6349",
+     "name_quote": "Akshay Narayan",
+     "tie_quote": "Akshay Narayan I am an assistant professor at Brown University. My research is in computer systems and networking,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://akshayn.xyz."
     }
    ],
    "places_checked": [
@@ -7780,29 +8912,40 @@
    "people_page": "https://akshayn.xyz",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "6dd215588c1ab715675a255a10306cf345bde1890a1d399d2652a3259630d0da",
+   "sha256": "7dc696241ce58ba76c3368759dfb34450f68c788050762ab749cd2cbf94e6349",
    "evidence": {
     "url": "https://akshayn.xyz",
-    "sha256": "6dd215588c1ab715675a255a10306cf345bde1890a1d399d2652a3259630d0da",
+    "sha256": "7dc696241ce58ba76c3368759dfb34450f68c788050762ab749cd2cbf94e6349",
     "quote": "Akshay Narayan Akshay Narayan I am an assistant professor at Brown Univers"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://akshayn.xyz",
-     "at": "2026-12-12T23:36:29+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:24:52+00:00",
+     "sha256": "7dc696241ce58ba76c3368759dfb34450f68c788050762ab749cd2cbf94e6349",
+     "name_quote": "Akshay Narayan",
+     "tie_quote": "Akshay Narayan I am an assistant professor at Brown University. My research is in computer systems and networking,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://akshayn.xyz."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://akshayn.xyz.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://akshayn.xyz",
+    "rejected_url": null
+   },
    "verification_quote": "akshay narayan akshay narayan i am an assistant professor at brown university my resear"
   },
   {
@@ -7853,6 +8996,18 @@
      "via": "department_listing_link",
      "sha256": "39f57630ca50ab6a9e01dab0738b7833c11f94228c76d50459db1379b6902fc7",
      "final_url": "https://deeptir.me/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://deeptir.me",
+     "at": "2026-12-13T03:24:53+00:00",
+     "sha256": "546201e91e3421df0ee32ad913751d6389e9903c7b5676c4f4ee77c47a174f86",
+     "name_quote": "Deepti Raghavan",
+     "tie_quote": "Raghavan Assistant Professor of Computer Science, Brown University deeptir [at] brown [dot] edu Github Resume I",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://deeptir.me."
     }
    ],
    "places_checked": [
@@ -7868,29 +9023,40 @@
    "people_page": "https://deeptir.me",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "department_listing_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://cs.brown.edu/people/faculty/",
-   "sha256": "39f57630ca50ab6a9e01dab0738b7833c11f94228c76d50459db1379b6902fc7",
+   "sha256": "546201e91e3421df0ee32ad913751d6389e9903c7b5676c4f4ee77c47a174f86",
    "evidence": {
     "url": "https://deeptir.me",
-    "sha256": "39f57630ca50ab6a9e01dab0738b7833c11f94228c76d50459db1379b6902fc7",
+    "sha256": "546201e91e3421df0ee32ad913751d6389e9903c7b5676c4f4ee77c47a174f86",
     "quote": "Deepti Raghavan Deepti Raghavan Assistant Professor of Computer Science, Br"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "department_listing_link",
+     "source": "web_search_reviewed",
      "url": "https://deeptir.me",
-     "at": "2026-12-12T23:01:14+00:00",
-     "result": "listed",
-     "anchor": "Home Page",
-     "on": "https://cs.brown.edu/people/faculty/"
+     "at": "2026-12-13T03:24:53+00:00",
+     "sha256": "546201e91e3421df0ee32ad913751d6389e9903c7b5676c4f4ee77c47a174f86",
+     "name_quote": "Deepti Raghavan",
+     "tie_quote": "Raghavan Assistant Professor of Computer Science, Brown University deeptir [at] brown [dot] edu Github Resume I",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://deeptir.me."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://cs.brown.edu/people/faculty/ (sha 29b477b1361c) links 'Home Page' next to this person to https://deeptir.me.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://deeptir.me",
+    "rejected_url": null
+   },
    "verification_quote": "deepti raghavan deepti raghavan assistant professor of computer science brown universit"
   },
   {
