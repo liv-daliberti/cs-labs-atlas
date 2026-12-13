@@ -1,125 +1,140 @@
 {
- "school": "tsinghua",
- "scope": "Explicit reviewed live directories in their actual 2026 observation year; SW 41 and INSC 55 names. No historical year or PI appointment interval inferred. PI:85faculty entries from the complete87-card actual2026JSON response;2engineers remain source facts, excluded by title filter.",
- "sources": [
-  {
-   "dept": "SW",
-   "slot": "SW current2026reviewed source",
-   "format": "tsinghua_sw_names",
-   "complete": true,
-   "expected_entries": 41,
-   "pages": [
+  "school": "tsinghua",
+  "scope": "Explicit reviewed live directories in their actual 2026 observation year; SW 41 and INSC 55 names. No historical year or PI appointment interval inferred. PI:85faculty entries from the complete87-card actual2026JSON response;2engineers remain source facts, excluded by title filter.",
+  "sources": [
     {
-     "url": "https://www.thss.tsinghua.edu.cn/szdw/jsml.htm",
-     "sha256": "466e657ebafb3b0fa7830791d24942dd09314507ee71f370ea9fbc1f531d07c8",
-     "fetched_at": "2026-11-07T15:40:29"
-    }
-   ]
-  },
-  {
-   "dept": "INSC",
-   "slot": "INSC current2026reviewed source",
-   "format": "tsinghua_insc_bands",
-   "complete": true,
-   "expected_entries": 55,
-   "reviewed_by": "codex-tsinghua-finish-1116",
-   "reviewed_on": "2026-11-16",
-   "review_note": "Full official single-page directory; all 55 names and written section titles checked. Includes cross-department and emeritus sections; no rank inferred from an academic-leader or institute label.",
-   "pages": [
+      "dept": "SW",
+      "slot": "SW current2026reviewed source",
+      "format": "tsinghua_sw_names",
+      "complete": true,
+      "expected_entries": 41,
+      "pages": [
+        {
+          "url": "https://www.thss.tsinghua.edu.cn/szdw/jsml.htm",
+          "sha256": "466e657ebafb3b0fa7830791d24942dd09314507ee71f370ea9fbc1f531d07c8",
+          "fetched_at": "2026-11-07T15:40:29"
+        }
+      ]
+    },
     {
-     "url": "https://www.insc.tsinghua.edu.cn/szdw_/jsml.htm",
-     "sha256": "0005a1694ed5782ec45177981e2dc8a906586df82bee4b5ca7f8cdd3c4c2451d",
-     "fetched_at": "2026-12-10T19:16:57"
-    }
-   ]
-  },
-  {
-   "dept": "PI",
-   "slot": "PI current2026reviewed source",
-   "format": "tsinghua_dpi_json",
-   "complete": true,
-   "expected_entries": 86,
-   "pages": [
+      "dept": "INSC",
+      "slot": "INSC current2026reviewed source",
+      "format": "tsinghua_insc_bands",
+      "complete": true,
+      "expected_entries": 55,
+      "reviewed_by": "codex-tsinghua-finish-1116",
+      "reviewed_on": "2026-11-16",
+      "review_note": "Full official single-page directory; all 55 names and written section titles checked. Includes cross-department and emeritus sections; no rank inferred from an academic-leader or institute label.",
+      "pages": [
+        {
+          "url": "https://www.insc.tsinghua.edu.cn/szdw_/jsml.htm",
+          "sha256": "0005a1694ed5782ec45177981e2dc8a906586df82bee4b5ca7f8cdd3c4c2451d",
+          "fetched_at": "2026-12-10T19:16:57"
+        }
+      ]
+    },
     {
-     "url": "https://faculty.dpi.tsinghua.edu.cn/system/resource/tsites/jmyq/advancesearch.jsp?collegeid=1069&disciplineid=0&enrollid=0&pageindex=1&pagesize=100000&rankid=0&degreeid=0&honorid=0&pinyin=&profilelen=100&teacherName=&searchDirection=&categoryid=1022&viewmode=8&viewid=1077542&siteOwner=2147142196&viewUniqueId=1077542&showlang=zh_CN&ispreview=false&basenum=0&ellipsis=...&alignright=false&productType=0&tutorType=",
-     "sha256": "e3174e6c18d4363aeabf79481e73e2486a309c3d6a4ff9d742c4939951a0f5c1",
-     "fetched_at": "2026-12-10T19:17:09"
-    }
-   ],
-   "superseded_page_receipts": [
+      "dept": "PI",
+      "slot": "PI current2026reviewed source",
+      "format": "tsinghua_dpi_json",
+      "complete": true,
+      "expected_entries": 86,
+      "pages": [
+        {
+          "url": "https://faculty.dpi.tsinghua.edu.cn/system/resource/tsites/jmyq/advancesearch.jsp?collegeid=1069&disciplineid=0&enrollid=0&pageindex=1&pagesize=100000&rankid=0&degreeid=0&honorid=0&pinyin=&profilelen=100&teacherName=&searchDirection=&categoryid=1022&viewmode=8&viewid=1077542&siteOwner=2147142196&viewUniqueId=1077542&showlang=zh_CN&ispreview=false&basenum=0&ellipsis=...&alignright=false&productType=0&tutorType=",
+          "sha256": "e3174e6c18d4363aeabf79481e73e2486a309c3d6a4ff9d742c4939951a0f5c1",
+          "fetched_at": "2026-12-10T19:17:09"
+        }
+      ],
+      "superseded_page_receipts": [
+        {
+          "url": "https://faculty.dpi.tsinghua.edu.cn/system/resource/tsites/jmyq/advancesearch.jsp?collegeid=1069&disciplineid=0&enrollid=0&pageindex=1&pagesize=100000&rankid=0&degreeid=0&honorid=0&pinyin=&profilelen=100&teacherName=&searchDirection=&categoryid=1022&viewmode=8&viewid=1077542&siteOwner=2147142196&viewUniqueId=1077542&showlang=zh_CN&ispreview=false&basenum=0&ellipsis=...&alignright=false&productType=0&tutorType=",
+          "sha256": "b7a2e2d51262e068895e1c470db12ba9d27b38597bd696b01736616d3e5aed55",
+          "fetched_at": "2026-11-17T01:07:12"
+        }
+      ],
+      "source_entries_before_title_filter": 88,
+      "entries_outside_charter_title_filter": 2
+    },
     {
-     "url": "https://faculty.dpi.tsinghua.edu.cn/system/resource/tsites/jmyq/advancesearch.jsp?collegeid=1069&disciplineid=0&enrollid=0&pageindex=1&pagesize=100000&rankid=0&degreeid=0&honorid=0&pinyin=&profilelen=100&teacherName=&searchDirection=&categoryid=1022&viewmode=8&viewid=1077542&siteOwner=2147142196&viewUniqueId=1077542&showlang=zh_CN&ispreview=false&basenum=0&ellipsis=...&alignright=false&productType=0&tutorType=",
-     "sha256": "b7a2e2d51262e068895e1c470db12ba9d27b38597bd696b01736616d3e5aed55",
-     "fetched_at": "2026-11-17T01:07:12"
-    }
-   ],
-   "source_entries_before_title_filter": 88,
-   "entries_outside_charter_title_filter": 2
-  },
-  {
-   "dept": "BME",
-   "slot": "BME jyxl current2026",
-   "format": "tsinghua_bme_cards",
-   "complete": true,
-   "expected_entries": 26,
-   "pages": [
+      "dept": "BME",
+      "slot": "BME jyxl current2026",
+      "format": "tsinghua_bme_cards",
+      "complete": true,
+      "expected_entries": 26,
+      "pages": [
+        {
+          "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/jyxl.htm",
+          "sha256": "d906f60d1e1216aa9594e1c42b7468514dd83dccef05e009243f2326517ca164",
+          "fetched_at": "2026-11-18T23:09:53"
+        }
+      ],
+      "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
+    },
     {
-     "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/jyxl.htm",
-     "sha256": "d906f60d1e1216aa9594e1c42b7468514dd83dccef05e009243f2326517ca164",
-     "fetched_at": "2026-11-18T23:09:53"
-    }
-   ],
-   "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
-  },
-  {
-   "dept": "BME",
-   "slot": "BME research series 2025-2026",
-   "format": "tsinghua_bme_cards",
-   "complete": true,
-   "expected_entries": 8,
-   "pages": [
+      "dept": "BME",
+      "slot": "BME research series 2025-2026",
+      "format": "tsinghua_bme_cards",
+      "complete": true,
+      "expected_entries": 8,
+      "pages": [
+        {
+          "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/yjxl.htm",
+          "sha256": "8dc2ffc50c7b9a4a5f6660402a7a43f8fdd540ee47ab7323aa4415f3439ffa74",
+          "fetched_at": "2026-12-12T10:30:45"
+        }
+      ],
+      "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
+    },
     {
-     "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/yjxl.htm",
-     "sha256": "8dc2ffc50c7b9a4a5f6660402a7a43f8fdd540ee47ab7323aa4415f3439ffa74",
-     "fetched_at": "2026-12-12T10:30:45"
-    }
-   ],
-   "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
-  },
-  {
-   "dept": "BME",
-   "slot": "BME teaching series 2025-2026",
-   "format": "tsinghua_bme_cards",
-   "complete": true,
-   "expected_entries": 1,
-   "pages": [
+      "dept": "BME",
+      "slot": "BME teaching series 2025-2026",
+      "format": "tsinghua_bme_cards",
+      "complete": true,
+      "expected_entries": 1,
+      "pages": [
+        {
+          "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/jxxl.htm",
+          "sha256": "3e7e5f64e26f02c63b153d7f5b130dbc1039fa6e3b64d989888a1d136d93fbb6",
+          "fetched_at": "2026-12-12T10:30:55"
+        }
+      ],
+      "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
+    },
     {
-     "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/jxxl.htm",
-     "sha256": "3e7e5f64e26f02c63b153d7f5b130dbc1039fa6e3b64d989888a1d136d93fbb6",
-     "fetched_at": "2026-12-12T10:30:55"
-    }
-   ],
-   "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
-  },
-  {
-   "dept": "BME",
-   "slot": "BME technical series 2025-2026",
-   "format": "tsinghua_bme_cards",
-   "complete": true,
-   "expected_entries": 4,
-   "pages": [
+      "dept": "BME",
+      "slot": "BME technical series 2025-2026",
+      "format": "tsinghua_bme_cards",
+      "complete": true,
+      "expected_entries": 4,
+      "pages": [
+        {
+          "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/syjsxl_.htm",
+          "sha256": "a01750b6321fd2cd75d2565d6380eca9ed271320ea22bf40bb19510495a957c7",
+          "fetched_at": "2026-12-12T10:31:05"
+        }
+      ],
+      "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
+    },
     {
-     "url": "https://bme.tsinghua.edu.cn/ryqk/zzjs/syjsxl_.htm",
-     "sha256": "a01750b6321fd2cd75d2565d6380eca9ed271320ea22bf40bb19510495a957c7",
-     "fetched_at": "2026-12-12T10:31:05"
+      "dept": "EE",
+      "slot": "EE current2026 rendered",
+      "format": "tsinghua_ee_any",
+      "complete": true,
+      "expected_entries": 153,
+      "pages": [
+        {
+          "url": "https://www.ee.tsinghua.edu.cn/ryqk/teacher/xxgdzyjs/js2.htm",
+          "sha256": "387e1a5acd14f2c0c21bf3c49f1acb70739559470b871b8180982486e8340390",
+          "fetched_at": "2026-11-07T15:40:31"
+        }
+      ],
+      "review_note": "Complete source-embedded directory. Each literal name field is bound to its own printed category and institute; broad bands remain as printed, with no professorial rank inferred."
     }
-   ],
-   "review_note": "Complete retained staff-series page; category is printed above the bounded person cards, not inferred as an individual rank. All four series required together."
+  ],
+  "receipt_review": {
+    "reviewed_by": "codex-stage01-20261210",
+    "reviewed_on": "2026-12-10",
+    "basis": "HTTP200 original bytes, sha256, actual stored observation date, explicit format, every source quote, parsed count and no omitted pager pages verified; prior receipts preserved when superseded."
   }
- ],
- "receipt_review": {
-  "reviewed_by": "codex-stage01-20261210",
-  "reviewed_on": "2026-12-10",
-  "basis": "HTTP200 original bytes, sha256, actual stored observation date, explicit format, every source quote, parsed count and no omitted pager pages verified; prior receipts preserved when superseded."
- }
 }
