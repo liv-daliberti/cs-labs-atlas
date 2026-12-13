@@ -1811,7 +1811,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             if key_ in seen_l or len(seen_l) >= 2:
                 continue
             seen_l.add(key_)
-            r = retained_listing_source(ctx['school'], l) or kit.get(lu)
+            r = retained_listing_source(school, l) or kit.get(lu)
             add('department_listing', lu, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'),
                 retained_source=r.get('retained_source'), source_url=l.get('url'))
             if unit_profile_path(lu, names_):
@@ -1845,7 +1845,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
                 profiles.append(u)   # a unit's own short profile address ('/eezhiyao', '/zilim': the unit handle carries a name token of the PI) that the census recorded as the PI's listing page
         for prof in list(dict.fromkeys(profiles))[:3]:
             r = next((saved for l in lst if unwayback(l['url']).replace('http://', 'https://') == prof.replace('http://', 'https://')
-                      if (saved := retained_listing_source(ctx['school'], l))), None) or kit.get(prof)
+                      if (saved := retained_listing_source(school, l))), None) or kit.get(prof)
             add('school_profile', prof, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'),
                 retained_source=r.get('retained_source'))
             if r.get('status') == 200 and r.get('content'):
