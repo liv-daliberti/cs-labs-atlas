@@ -14,7 +14,9 @@ from pi_hierarchy import ndoi,norm_title,toks
 from pihier.papers import not_a_paper
 
 out=Path(os.environ['TU_REPORT']);target=out/'linked-labs';target.mkdir(exist_ok=True)
-pis=json.loads(P.data('pis.json','tuwien').read_text())
+qualified_pis=json.loads(P.data('pis.json','tuwien').read_text())
+qualified_names={p['pi'] for p in qualified_pis}
+pis=json.loads((out/'before-pis.json').read_text()) if os.environ.get('TU_EXPORT_ORIGINAL_FRAME') == '1' else qualified_pis
 bindings=json.loads(P.data('identity-bindings-school.json','tuwien').read_text())
 with gzip.open(P.data('lab_papers.jsonl.gz','tuwien'),'rt')as stream:native=[json.loads(line)for line in stream]
 db=json.load(gzip.open(out/'dblp-persons.json.gz','rt'))['persons']
@@ -28,6 +30,14 @@ def add(name,row,basis,native=False):
     record['native']|=native
     if basis not in record['source_basis']:record['source_basis'].append(basis)
     if native:record['paper_url']=url
+# Retain every previously exported source candidate when the scientific PI
+# cohort changes. Its current native flag is recomputed below, never inherited.
+previous=out/'faculty-bibliography.csv'
+if previous.exists():
+    with previous.open() as stream:
+        for row in csv.DictReader(stream):
+            for basis in row['source_basis'].split('; '):
+                add(row['pi'],row,'earlier_provisional_school_assignment' if basis == 'native_school_lab_assignment' else basis)
 for row in native:add(row['pi'],row,'native_school_lab_assignment',True)
 owned_titles=collections.defaultdict(set);owned_dois=collections.defaultdict(set)
 for pi in pis:
@@ -82,16 +92,17 @@ with(out/'native-lab-papers.csv').open('w',newline='')as stream:
     for row in native:
         doi=ndoi(row.get('doi'))
         writer.writerow(dict(pi=row['pi'],year=row['year'],title=row['title'],doi=doi,paper_url=('https://doi.org/'+doi)if doi else row.get('landing')or row.get('oa'),native=True,source_basis='native_school_lab_assignment'))
-index=['# TU Wien: papers linked to every retained lab','', 'The 2016–2026 source inventory retains all 71 original lab records. Native counts come from the provisional TU Wien package; source-qualified PI-basis and Stage3 review remain explicit. The broader faculty bibliography spans affiliations and includes source-owned publication candidates; it does not certify school/date/edition eligibility or absolute completeness.','', '| Lab | Native paper links | Broader bibliography records |','| --- | ---: | ---: |']
+index=['# TU Wien: papers linked to every retained lab','', f'The 2016–2026 source inventory retains all {len(pis)} original lab records. The current isolated package has {len(qualified_names)} source-qualified PIs; other original records remain visible with an eligibility research hold. Native counts are from that isolated package, pending canonical installation. The broader faculty bibliography spans affiliations and includes source-owned publication candidates; it does not certify school/date/edition eligibility or absolute completeness.','', '| Lab | PI eligibility | Native paper links | Broader bibliography records |','| --- | --- | ---: | ---: |']
 for pi in pis:
     name=pi['pi'];slug=re.sub(r'[^a-z0-9]+','-','-'.join(toks(name))).strip('-');mine=sorted([r for r in rows.values()if r['pi']==name],key=lambda r:(-r['year'],r['title']))
-    content=['# '+name,'',f"Native TU Wien lab–paper links: **{native_count[name]}**. Broader retained bibliography records: **{len(mine)}**.",'', 'Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.','']
+    eligibility='source-qualified' if name in qualified_names else 'research hold; original source record retained'
+    content=['# '+name,'',f'PI eligibility: {eligibility}.',f"Native TU Wien lab–paper links: **{native_count[name]}**. Broader retained bibliography records: **{len(mine)}**.",'', 'Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.','']
     if not mine:content+=['No qualifying 2016–2026 record was identified in the retained sources. The lab and unresolved research remain visible; this is not a claim that the person has no publications.','']
     for row in mine:
         title=row['title'].replace('[','\\[').replace(']','\\]');label='native TU Wien assignment'if row['native']else'broader bibliography / candidate'
         content.append(f"- {row['year']}: [{title}](<{row['paper_url']}>) — {label}")
     (target/(slug+'.md')).write_text('\n'.join(content)+'\n')
-    index.append(f"| [{name}](linked-labs/{slug}.md) | {native_count[name]} | {len(mine)} |")
+    index.append(f"| [{name}](linked-labs/{slug}.md) | {eligibility} | {native_count[name]} | {len(mine)} |")
 (out/'all-labs.md').write_text('\n'.join(index)+'\n')
-summary=dict(labs=len(pis),labs_with_native_papers=len(native_count),native_lab_paper_links=len(native),broader_bibliography_records=len(rows),labs_with_bibliography=sum(any(r['pi']==p['pi']for r in rows.values())for p in pis),bibliography_rows_without_native_assignment=sum(not r['native']for r in rows.values()))
+summary=dict(labs=len(pis),source_qualified_pis=len(qualified_names),labs_with_native_papers=len(native_count),native_lab_paper_links=len(native),broader_bibliography_records=len(rows),labs_with_bibliography=sum(any(r['pi']==p['pi']for r in rows.values())for p in pis),bibliography_rows_without_native_assignment=sum(not r['native']for r in rows.values()))
 (out/'bibliography-export-summary.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps(summary),flush=True)
