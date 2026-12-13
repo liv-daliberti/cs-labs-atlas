@@ -1453,13 +1453,16 @@ def independent_project_basis(key, entry):
 def reviewed_pi_basis(key):
     """Source-checked own-group/advising reviews; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
-               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi') and e.get('stage2_review') is True]
+               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or e.get('appointment_rank') not in NONLADDER_PI_RANKS:
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
+        elif e['kind'] == 'current_project_pi':
+            import current_project_pi
+            current_project_pi.validate(key, e)
         if e['kind'] == 'advises_students':
             supervisees = e.get('research_student_supervision')
             if not isinstance(supervisees, list) or not supervisees:
@@ -1928,6 +1931,7 @@ def review(key):
                              is_pi=True, pi_basis=dict(kind=group_basis['kind'] if using_group else 'ladder_faculty', url=basis['url'], sha256=basis['sha256'], quote=basis['quote'], observed=faculty_observed(basis),
                                                        role=basis_role,
                                                        **(independent_project_basis(key, basis) if using_group and basis['kind'] == 'independent_project_pi' else {}),
+                                                       **(__import__('current_project_pi').validate(key, basis) if using_group and basis['kind'] == 'current_project_pi' else {}),
                                                        **dated_source_fields(basis),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),
