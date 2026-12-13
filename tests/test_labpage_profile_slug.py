@@ -65,3 +65,18 @@ def test_explicit_lab_host_adviser_page_remains_eligible(monkeypatch):
     monkeypatch.setattr(L, 'PROFILE_PAGES', [])
     assert not L.is_profile('https://ics-lab.postech.ac.kr/people/advisor', r'postech\.ac\.kr')
     assert L.is_profile('https://cse.postech.ac.kr/people/advisor', r'postech\.ac\.kr')
+
+
+def test_labelled_plaintext_homepage_is_a_source_lead():
+    content = '<p>个人主页： https://lucassheng.github.io/</p><p>Publications https://example.edu/paper</p>'.encode()
+    assert L.printed_profile_homepages(content) == [('https://lucassheng.github.io/', 'Homepage (printed URL)')]
+    assert L.printed_profile_homepages(b'<p>Student Jane Homepage: https://student.example/</p>') == []
+
+
+def test_native_faculty_basis_cms_profile_does_not_need_name_slug_or_listing():
+    source = dict(url='https://welcom.example.edu/info/1019/7082.htm', sha256='a' * 64, kind='ladder_faculty', quote='Associate Professor, Example University')
+    assert L.faculty_basis_cms_profile(dict(piBasis=source), r'example\.edu') == source['url']
+    assert L.faculty_basis_cms_profile(dict(piBasis=source), r'other\.edu') is None
+    assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, sha256=None)), r'example\.edu') is None
+    assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, url=source['url'] + '?redirect=1')), r'example\.edu') is None
+    assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, kind='unreviewed_name')), r'example\.edu') is None

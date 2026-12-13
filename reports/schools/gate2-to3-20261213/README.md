@@ -18,7 +18,7 @@ Code changes landed and pushed to `dev` at `447471728`: source-bound cached list
 | TAU | 122, no holds | 50/50 pass after repairing the independently found omitted dual appointment | Current native build and websites |
 | UNC | 114, five holds | Entire 15-person merged-school class and bounded joint-role refinement reviewed; fresh 50/50 pass | Five source holds, current 114-PI websites, concurrent canonical package owner |
 | OSU | 37, five holds | Four holds source-resolved; five unsupported categories explicitly held | Five department source gaps, native build, websites; concurrent package owner |
-| UCF | 219, one hold | Full 98-decision source-class repair awaiting independent closeout | One academic-unit hold, current 215-PI websites; two historical original-body gaps retained |
+| UCF | 219, one hold | All 98 source decisions reviewed; fresh 50/50 pass over 218 accepted homes | One academic-unit hold, current 215-PI websites; two historical original-body gaps retained |
 | NJU | Source follow-up in progress | Three source holds resolved; one unsupported part-time primary placed on hold | Two actual-home holds, fresh home review, current 282-PI websites |
 
 Private source repairs and audit passes are not canonical Gate 3 passes. Original failed draws remain preserved. No provider identities, faculty eligibility or appointment periods were changed by these home repairs. Two historical UCF original bodies remain missing; current source evidence does not pretend to verify those historical observations.

@@ -1626,11 +1626,43 @@ def site_links(kit, row, base):
         return []
 
 
+def printed_profile_homepages(content):
+    """Literal labelled homepage URLs in an individual profile, without an anchor."""
+    from bs4 import BeautifulSoup
+    from lab_websites import capture_body_view
+    soup = BeautifulSoup(capture_body_view(content), 'html.parser')
+    label = re.compile(r'^(?:个人主页|个人网站|主页地址|(?:personal\s+|faculty\s+)?(?:home\s*page|web\s*site))\s*[:：]?\s*(https?://[^\s<>，。；、]+)', re.I)
+    out = []
+    for block in soup.find_all(['p', 'li', 'td']):
+        match = label.match(' '.join(block.get_text(' ', strip=True).split()))
+        if match:
+            url = match.group(1).rstrip('.,;')
+            if urlsplit(url).hostname:
+                pair = (url, 'Homepage (printed URL)')
+                if pair not in out:
+                    out.append(pair)
+    return out
+
+
+def faculty_basis_cms_profile(p, domain):
+    """An exact native faculty-basis source is a profile lead, never a website verdict."""
+    source = p.get('piBasis') or {}
+    url = source.get('url') or ''
+    parts = urlsplit(url)
+    if (parts.scheme in ('http', 'https') and not parts.query and not parts.fragment
+            and re.search(r'(?:^|\.)(?:' + domain + r')$', parts.hostname or '')
+            and re.fullmatch(r'/info/\d+/\d+\.html?', parts.path)
+            and source.get('kind') == 'ladder_faculty' and source.get('quote')
+            and re.fullmatch(r'[0-9a-f]{64}', source.get('sha256') or '')):
+        return url
+    return None
+
+
 def profile_outgoing_links(kit, row, base, names):
     """An alumni roster at a name-bearing URL still contains several people."""
     if re.search(r'/(?:people|members)/(?:alumni|former)(?:[-/]|$)', urlsplit(base).path, re.I):
         return card_website_links(kit, row, base, names)
-    return site_links(kit, row, base)
+    return list(dict.fromkeys(site_links(kit, row, base) + printed_profile_homepages(row.get('content') or b'')))
 
 
 def classify_links(lks, site_url, domain_rx):
@@ -1842,7 +1874,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             r = kit.get(lu)
             if r.get('status') == 200 and r.get('content'):
                 handle_cards(lu, r, link_base(r, lu))
-        prof_ = lab_profile_url(p)   # the census profile of a PI the current listing no longer shows (a departed PI's '/people/First.Last')
+        prof_ = lab_profile_url(p) or faculty_basis_cms_profile(p, dom)   # reuse an exact native faculty-basis CMS source even without a lab URL
         if prof_:
             profiles.append(prof_)
         for e in [e for q in p.get('periods') or [] for e in q.get('evidence') or []] + [p.get('piBasis') or {}]:
@@ -1853,7 +1885,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             elif re.search(dom, urlsplit(u).hostname or '') and str(e.get('kind') or '').startswith('unit_listing') and unit_profile_path(u, names_):
                 profiles.append(u)   # a unit's own short profile address ('/eezhiyao', '/zilim': the unit handle carries a name token of the PI) that the census recorded as the PI's listing page
         for prof in list(dict.fromkeys(profiles))[:3]:
-            r = next((saved for l in lst if unwayback(l['url']).replace('http://', 'https://') == prof.replace('http://', 'https://')
+            r = next((saved for l in lst + [p.get('piBasis') or {}] if unwayback(l.get('url') or '').replace('http://', 'https://') == prof.replace('http://', 'https://')
                       if (saved := retained_listing_source(school, l))), None) or kit.get(prof)
             add('school_profile', prof, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'),
                 retained_source=r.get('retained_source'))
