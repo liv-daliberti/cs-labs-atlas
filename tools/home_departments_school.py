@@ -195,6 +195,10 @@ def apply_reviewed_homes(rows, overrides, normalize):
                 raise SystemExit(f"{row['name']}: an unresolved home cannot assert a department, primary or no-department decision")
             if not isinstance(why, str) or not why.strip():
                 raise SystemExit(f"{row['name']}: an unresolved home requires a sourced explanation")
+            declared_also = decision.get('also_home_departments') or []
+            if not isinstance(declared_also, list) or any(not isinstance(u, str) or not u.strip() for u in declared_also):
+                raise SystemExit(f"{row['name']}: unresolved home secondary units must be a list of sourced unit names")
+            row['also'] = list(dict.fromkeys(list(row.get('also') or []) + [normalize(u) for u in declared_also]))
             row['unresolved_prior_home'] = dict(home_department=row.get('home_department'),
                                                 evidence=row.get('evidence'), status=row.get('status'))
             row.update(home_department=None, status='hold', home_basis='reviewed_unresolved',

@@ -55,3 +55,11 @@ def test_home_view_deduplication_keeps_distinct_original_evidence_and_names():
     before = copy.deepcopy(inputs)
     assert H.unique_home_rows(inputs) == [original, other_source, other_native_name]
     assert inputs == before
+
+
+def test_unresolved_primary_retains_a_new_source_stated_secondary():
+    decision = {**hold(), 'also_home_departments': ['Software Institute']}
+    row = H.apply_reviewed_homes(rows(), {'Ada Example': decision}, lambda x: x)[0]
+    assert row['home_department'] is None and row['status'] == 'hold'
+    assert row['also'] == ['Mathematics', 'Software Institute']
+    assert row['unresolved_prior_home']['home_department'] == 'College: Engineering'

@@ -1619,6 +1619,36 @@ def card_website_links(kit, row, base, names):
     return [(h, t) for _, _, h, t in found] if len(extra) == 1 else []
 
 
+def embedded_roster_homepages(content, names):
+    """Read a literal native homepage field from one exactly named JSON card.
+
+    A duplicate printed name stays unresolved. Never execute the source script
+    or borrow the neighbouring person's homepage or top-level javascript URL.
+    """
+    from lab_websites import capture_body_view
+    body = capture_body_view(content)
+    text = body.decode('utf-8', 'replace') if isinstance(body, bytes) else str(body or '')
+    marker = re.search(r'\bvar\s+ret\s*=\s*(\[)', text)
+    if not marker:
+        return []
+    try:
+        records, _ = json.JSONDecoder().raw_decode(text, marker.start(1))
+    except ValueError:
+        return []
+    norm = lambda value: ' '.join(unicodedata.normalize('NFKC', str(value or '')).split())
+    wanted = {norm(name) for name in names}
+    matches = [r for r in records if isinstance(r, dict) and norm(r.get('showTitle')) in wanted]
+    if len(matches) != 1:
+        return []
+    fields = matches[0].get('fields') or {}
+    url = fields.get('grzy') if isinstance(fields, dict) else None
+    if not isinstance(url, str):
+        return []
+    url = url.strip()
+    parts = urlsplit(url)
+    return [(url, 'Homepage (native fields.grzy)')] if parts.scheme in ('http', 'https') and parts.hostname and not re.search(r'\s', url) else []
+
+
 def site_links(kit, row, base):
     try:
         return kit.lpcap.links(row['content'], base)
@@ -1837,7 +1867,7 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
         seen_l = set()
 
         def handle_cards(lu, r, base):
-            for href, txt in card_website_links(kit, r, base, names_):
+            for href, txt in card_website_links(kit, r, base, names_) + embedded_roster_homepages(r.get('content') or b'', names_):
                 href = unwayback(href)
                 if social(href):
                     continue

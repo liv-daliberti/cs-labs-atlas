@@ -80,3 +80,14 @@ def test_native_faculty_basis_cms_profile_does_not_need_name_slug_or_listing():
     assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, sha256=None)), r'example\.edu') is None
     assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, url=source['url'] + '?redirect=1')), r'example\.edu') is None
     assert L.faculty_basis_cms_profile(dict(piBasis=dict(source, kind='unreviewed_name')), r'example\.edu') is None
+
+
+def test_embedded_roster_uses_literal_homepage_field_of_exact_card():
+    import json
+    cards = [dict(showTitle='马帅', url='javascript::', fields=dict(grzy=' https://mashuai-ms.github.io/ ')),
+             dict(showTitle='刘磊', url='javascript::', fields=dict(grzy='https://liulei-sys-inventor.github.io'))]
+    body = ('<script>var ret = ' + json.dumps(cards) + ';</script>').encode()
+    assert L.embedded_roster_homepages(body, ['马帅']) == [('https://mashuai-ms.github.io/', 'Homepage (native fields.grzy)')]
+    assert L.embedded_roster_homepages(body, ['Different Person']) == []
+    ambiguous = ('var ret = ' + json.dumps([cards[0], cards[0]])).encode()
+    assert L.embedded_roster_homepages(ambiguous, ['马帅']) == []

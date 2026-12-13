@@ -23,3 +23,5 @@ Durable migration folder: `/n/fs/resemble/homogenizing-science/archive/migration
 To restore a retired code copy, extract its pinned commit with `git archive` into an empty directory, remove the paths recorded as `missing_git_files` (they were absent in the original copy), then overlay the retained unique-delta archive. Verify against the per-file proof. Content was preserved; older receipts do not promise every filesystem mode or timestamp.
 
 The timeout of the second cleanup job and all producer logs remain recorded. The final six-copy job completed successfully; the closeout verifier checked all 97 copies together.
+
+Two additional clean, merged worktrees (`table-finish-1212` and `gate2-to3-tools-1213`) were removed through Git after confirming that their ignored files contained only disposable bytecode/test caches and that no active producer referenced them. Their commits have protected restoration references and exact restore commands in `finished-worktrees-retirement.json`. This reclaimed an additional estimated **5,169,597,440 allocated bytes (4.81 GiB)**, bringing the cleanup total to **233,481,774,080 bytes (217.45 GiB)**.
