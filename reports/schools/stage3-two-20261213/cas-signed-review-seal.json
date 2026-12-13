@@ -1,0 +1,99 @@
+{
+  "school": "cas",
+  "reviewer": "codex-cas-rutgers-independent-1213",
+  "worker": "codex-table-stage3-20261213",
+  "independent": true,
+  "reviewed_at": "2026-12-13T16:01:44.093615+00:00",
+  "input_sha256": {
+    "lab-websites.json": "fed691984474639e3ec8f42854f344315e46e06292e2e97a92680215df7bb4ca",
+    "person-website-review.json": "b06e87b027e03cbce487b3b2e8c3d00daf83fb4d87c4235106caec557e1784c4"
+  },
+  "author_seal_sha256": "8dd30ea44bc2133a3062d85e23557b91d016ff86e08edf7da036f31afa7a570d",
+  "initial_failed_audit_sha256": "a9cf29e907e7959eae1d129398d34ba73b73d1dda28ede2be8be375d7a217e40",
+  "sample_size": 50,
+  "population_size": 332,
+  "seed": "stage3-cas-websites-20261213-source-binding-r1",
+  "sample_hash": "441f96a323e6297d",
+  "same_original_draw": true,
+  "passes": 48,
+  "failures": 2,
+  "failed_rows_fixed": 2,
+  "changed_population_rows": [
+    "孟国柱 [UCAS profile bdd15a9af318]",
+    "金蓓弘 [UCAS profile 0a345d9c1564]"
+  ],
+  "native_findings": [],
+  "counts": {
+    "audit_websites_rows": 332,
+    "audit_websites_sample": 50,
+    "audit_websites_failed": 2,
+    "audit_websites_seed": "stage3-cas-websites-20261213-source-binding-r1"
+  },
+  "supplemental_changed_rows": [
+    "Haifeng Zhang",
+    "曹亚男 [UCAS profile 3f96960e5529]",
+    "孟国柱 [UCAS profile bdd15a9af318]",
+    "金蓓弘 [UCAS profile 0a345d9c1564]"
+  ],
+  "supplemental_original_tuple_checks": [
+    {
+      "pi": "Haifeng Zhang",
+      "url": "https://pkuzhf.github.io/",
+      "sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
+      "material": "http_response_original",
+      "role": "named_owned_homepage",
+      "original_tuple_verified": true
+    },
+    {
+      "pi": "曹亚男 [UCAS profile 3f96960e5529]",
+      "url": "https://ascii-iie.github.io/",
+      "sha256": "850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1",
+      "material": "rendered_dom",
+      "role": "selected_lab_root",
+      "original_tuple_verified": true,
+      "raw_parent_sha256_verified": "4d349f73b555fb9d3563b069fe52ed59e51ec08f5e16567e2b196fb1329ec9bd"
+    },
+    {
+      "pi": "曹亚男 [UCAS profile 3f96960e5529]",
+      "url": "https://ascii-iie.github.io/Team.html",
+      "sha256": "c05ff4d2a84ba8677bfb5a829c406bd515dbaf03a073b4ceccf8247d7d825d10",
+      "material": "rendered_dom",
+      "role": "named_lab_leader",
+      "original_tuple_verified": true,
+      "raw_parent_sha256_verified": "dd9688361d20a126a8fd0afef9e93481d47cce1e1803bbdab90044e25b323ea3"
+    },
+    {
+      "pi": "孟国柱 [UCAS profile bdd15a9af318]",
+      "url": "https://impillar.github.io/",
+      "sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799",
+      "material": "http_response_original",
+      "role": "named_current_personal_homepage",
+      "original_tuple_verified": true
+    },
+    {
+      "pi": "孟国柱 [UCAS profile bdd15a9af318]",
+      "url": "https://mengguozhu.com/",
+      "sha256": "67971435c0f9d0b62b47a3dd58a249fab954be0802db640c5ac17f1a368a202a",
+      "material": "http_response_original",
+      "role": "historical_named_homepage_and_successor_frame",
+      "original_tuple_verified": true
+    },
+    {
+      "pi": "金蓓弘 [UCAS profile 0a345d9c1564]",
+      "url": "https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
+      "sha256": "24bca77a1fbfb2e6aacdd8313616e6b7ebd18e4d02a2085acfd60ef0975a50e3",
+      "material": "rendered_dom",
+      "role": "explicit_login_wall",
+      "original_tuple_verified": true,
+      "raw_parent_sha256_verified": "fe0b22c62213eb8156b017a1d7dd56206b48e9492ad60feb22d3e0ecf1ce3c40"
+    }
+  ],
+  "matching_reason_class": {
+    "population": 6,
+    "additional_source_contradictions": 0,
+    "readouts": "cas-matching-reason-originals.json"
+  },
+  "scope": "Website ownership and bounded search/access outcomes only; no admissions, memberships, periods, papers or universal archive absence certified. Raw HTTP and renderedDOM hashes distinct. CAS co-reference/faculty scope remains provisional.",
+  "audit_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/independent/native/hierarchy/cas/reviewed/audit-websites.json",
+  "audit_sha256": "0bca14166be96514487433b48aaca1f8c9515ada8525aa0ca5b58689da58e5e7"
+}

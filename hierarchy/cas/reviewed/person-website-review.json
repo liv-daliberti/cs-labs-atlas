@@ -138,12 +138,19 @@
    "reviewed_on": "2026-12-10",
    "at": "2026-12-10T06:25:43+00:00",
    "person": "曹亚男 [UCAS profile 3f96960e5529]",
-   "decision": "website_found",
+   "decision": "superseded",
    "url": "https://ascii-iie.github.io/",
    "sha256": "c05ff4d2a84ba8677bfb5a829c406bd515dbaf03a073b4ceccf8247d7d825d10",
    "name_quote": "曹亚男",
    "tie_quote": "曹亚男，中国科学院信息工程研究所研究员",
-   "reason": "The ASCII lab site at IIE, CAS (ascii-iie.github.io), whose Team page lists them as Team Leader; read from a browser-rendered copy of that page (the site is built by script)."
+   "reason": "The ASCII lab site at IIE, CAS (ascii-iie.github.io), whose Team page lists them as Team Leader; read from a browser-rendered copy of that page (the site is built by script).",
+   "superseded_decision": "website_found",
+   "superseded_by": {
+    "reviewer": "codex-table-stage3-20261213",
+    "reviewed_on": "2026-12-13",
+    "url": "https://ascii-iie.github.io/",
+    "sha256": "850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1"
+   }
   },
   {
    "reviewer": "claude-cohort-stage3-1204",
@@ -218,7 +225,7 @@
    "reviewed_on": "2026-12-10",
    "at": "2026-12-10T06:25:43+00:00",
    "person": "孟国柱 [UCAS profile bdd15a9af318]",
-   "decision": "absence",
+   "decision": "superseded",
    "reason_code": "site_dead_no_wayback",
    "reason": "Their former site mengguozhu.com is now a parked domain (it only forwards to a lander page), and its archived copies print no content of theirs.",
    "url": "https://mengguozhu.com/",
@@ -228,7 +235,14 @@
      "sha256": "8d14de9ba29cac40d817a3357d0bc5daf66ac6ea02ac0fea76243dc1e4587ac3",
      "quote": "孟国柱 研究员、博导 中国科学院信息工程研究所 网络空间安全防御全国重点实验室 体系结构安全研究室副主任 中国科学院岗位教授 中国科学院特聘研究岗位 北京市科技新星 ACM中国科技新星 电子邮件："
     }
-   ]
+   ],
+   "superseded_decision": "absence",
+   "superseded_by": {
+    "reviewer": "codex-table-stage3-20261213",
+    "reviewed_on": "2026-12-13",
+    "url": "https://impillar.github.io/",
+    "sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799"
+   }
   },
   {
    "reviewer": "claude-cohort-stage3-1204",
@@ -330,7 +344,7 @@
    "reviewed_on": "2026-12-10",
    "at": "2026-12-10T06:25:43+00:00",
    "person": "金蓓弘 [UCAS profile 0a345d9c1564]",
-   "decision": "absence",
+   "decision": "superseded",
    "reason_code": "profile_only_no_homepage",
    "reason": "Their official UCAS profile links no personal or lab website of theirs. A personal page on an ISCAS server (work.iscas.ac.cn/index.php/Jinbeihong/...) turned up in search, but it is empty, even when rendered in a browser, so it shows nothing of theirs.",
    "url": "",
@@ -340,7 +354,12 @@
      "sha256": "92ee76a3e2a278078bc4ea023f49b6539319d4e079522ecc8a9f927becc7d42f",
      "quote": "金蓓弘 女 博导 中国科学院软件研究所 电子邮件："
     }
-   ]
+   ],
+   "superseded_decision": "absence",
+   "superseded_by": {
+    "reviewer": "codex-table-stage3-20261213",
+    "reviewed_on": "2026-12-13"
+   }
   },
   {
    "reviewer": "claude-cohort-stage3-1204",
@@ -6180,14 +6199,21 @@
   {
    "person": "Haifeng Zhang",
    "url": "https://pkuzhf.github.io",
-   "decision": "website_found",
+   "decision": "superseded",
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-09",
    "at": "2026-12-10T01:06:46+00:00",
    "sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
    "name_quote": "Haifeng Zhang",
    "tie_quote": "Haifeng Zhang 张海峰 Associate Professor at Institute of Automation, Chinese Academy of Sciences (CASIA) View My",
-   "reason": "Found by web search (search result; page says associate professor at CASIA, leads Collective Decision Intelligence Lab); the site itself prints the person's name and a CAS tie."
+   "reason": "Found by web search (search result; page says associate professor at CASIA, leads Collective Decision Intelligence Lab); the site itself prints the person's name and a CAS tie.",
+   "superseded_decision": "website_found",
+   "superseded_by": {
+    "reviewer": "codex-table-stage3-20261213",
+    "reviewed_on": "2026-12-13",
+    "url": "https://pkuzhf.github.io",
+    "sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59"
+   }
   },
   {
    "person": "林政 [UCAS profile 84f0a3b99e42]",
@@ -6404,6 +6430,812 @@
    "name_quote": "Sa Wang",
    "tie_quote": "Sa Wang 王卅 Associate ProfessorInstitute of Computing Technology Chinese Academy of Sciences",
    "reason": "Their own homepage (sooner.github.io), found by the websites audit r2 reviewer by web search."
+  },
+  {
+   "person": "Haifeng Zhang",
+   "url": "https://pkuzhf.github.io",
+   "sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
+   "decision": "verified",
+   "reviewer": "codex-table-stage3-20261213",
+   "reviewed_on": "2026-12-13",
+   "reason": "Re-read the exact retained homepage original: it explicitly identifies Haifeng Zhang, CASIA and leadership of the Collective Decision Intelligence Lab. The recorded URL and source hash are unchanged.",
+   "primary_source": {
+    "url": "https://pkuzhf.github.io/",
+    "final_url": "https://pkuzhf.github.io/",
+    "capture_url": null,
+    "fetched_at": "2026-12-04T21:27:16+00:00",
+    "status": 200,
+    "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/labpage-audit-captures.sqlite",
+    "source_table": "captures",
+    "source_rowid": 2218,
+    "sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
+    "role": "named_owned_homepage",
+    "quote": "(CASIA) View My GitHub Profile Bio Haifeng Zhang is an associate professor at Institute of Automation, Chinese Academy of Sciences (CASIA), leading the Collective Decision Intelligence Lab . His resear",
+    "material": "http_response_original",
+    "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59.bin",
+    "links": [
+     {
+      "anchor": "Haifeng Zhang 张海峰",
+      "href": "https://pkuzhf.github.io/"
+     },
+     {
+      "anchor": "View My GitHub Profile",
+      "href": "https://github.com/pkuzhf"
+     },
+     {
+      "anchor": "Collective Decision Intelligence Lab",
+      "href": "http://marl.ia.ac.cn"
+     },
+     {
+      "anchor": "AAMAS 2025",
+      "href": "https://arxiv.org/pdf/2404.09324"
+     },
+     {
+      "anchor": "ICLR 2025",
+      "href": "https://arxiv.org/pdf/2410.07927"
+     },
+     {
+      "anchor": "NeurIPS 2024a",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2024/file/f0ebc318e2df08360b2df559e81602e5-Paper-Conference.pdf"
+     },
+     {
+      "anchor": "NeurIPS 2024b",
+      "href": "https://arxiv.org/abs/2405.19946"
+     },
+     {
+      "anchor": "ICML 2024",
+      "href": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24c/zeng24c.pdf"
+     },
+     {
+      "anchor": "Physics of Fluids 2024",
+      "href": "https://pubs.aip.org/aip/pof/article-abstract/36/3/031910/3278049/Enhancing-efficiency-and-propulsion-in-bio-mimetic?redirectedFrom=fulltext"
+     },
+     {
+      "anchor": "AAMAS 2024b",
+      "href": "https://arxiv.org/abs/2309.12951"
+     },
+     {
+      "anchor": "AAMAS 2024a",
+      "href": "https://arxiv.org/abs/2309.16307"
+     },
+     {
+      "anchor": "NeurIPS 2023",
+      "href": "https://openreview.net/pdf?id=6ePsuwXUwf"
+     },
+     {
+      "anchor": "Machine Intelligence Research 2022b",
+      "href": "https://arxiv.org/ftp/arxiv/papers/2305/2305.09458.pdf"
+     },
+     {
+      "anchor": "Machine Intelligence Research 2022a",
+      "href": "https://arxiv.org/abs/2112.02845.pdf"
+     },
+     {
+      "anchor": "NeurIPS 2022",
+      "href": "https://arxiv.org/abs/2112.15400"
+     },
+     {
+      "anchor": "AAMAS 2022",
+      "href": "https://arxiv.org/pdf/2201.06257.pdf"
+     },
+     {
+      "anchor": "AAAI 2022",
+      "href": "https://ojs.aaai.org/index.php/AAAI/article/view/20860"
+     },
+     {
+      "anchor": "arXiv 2021",
+      "href": "https://arxiv.org/pdf/2110.15105.pdf"
+     },
+     {
+      "anchor": "DAI 2021",
+      "href": "https://arxiv.org/pdf/1909.04224.pdf"
+     },
+     {
+      "anchor": "NeurIPS 2021",
+      "href": "https://arxiv.org/pdf/2108.08612.pdf"
+     },
+     {
+      "anchor": "Globecom 2021",
+      "href": "https://ieeexplore.ieee.org/document/9685590"
+     },
+     {
+      "anchor": "ICML 2021",
+      "href": "http://proceedings.mlr.press/v139/du21e/du21e.pdf"
+     },
+     {
+      "anchor": "AAMAS 2021",
+      "href": "http://www.ifaamas.org/Proceedings/aamas2021/pdfs/p456.pdf"
+     },
+     {
+      "anchor": "中国人工智能学会通讯 2020年第7期",
+      "href": "http://www.caai.cn/index.php?s=/home/article/qikandetail/year/2020/month/07.html"
+     },
+     {
+      "anchor": "中国计算机学会通讯 2020年第5期",
+      "href": "https://dl.ccf.org.cn/institude/institudeDetail?id=4926584240883712"
+     },
+     {
+      "anchor": "IJCAI 2020",
+      "href": "https://www.ijcai.org/Proceedings/2020/0219.pdf"
+     },
+     {
+      "anchor": "AAAI 2020",
+      "href": "https://ojs.aaai.org/index.php/AAAI/article/view/6226"
+     },
+     {
+      "anchor": "IEEE Access 2019b",
+      "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8901128"
+     },
+     {
+      "anchor": "IEEE Access 2019a",
+      "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8897592"
+     },
+     {
+      "anchor": "IJCAI 2018",
+      "href": "https://arxiv.org/abs/1707.01310"
+     },
+     {
+      "anchor": "ITiCSE 2018",
+      "href": "https://dl.acm.org/citation.cfm?id=3197099"
+     },
+     {
+      "anchor": "IJCB 2017",
+      "href": "https://arxiv.org/abs/1801.01262"
+     },
+     {
+      "anchor": "WSDM 2017",
+      "href": "https://arxiv.org/abs/1701.02433"
+     },
+     {
+      "anchor": "CIKM 2016",
+      "href": "http://discovery.ucl.ac.uk/1524035/1/wang_p679-ren.pdf"
+     },
+     {
+      "anchor": "软件学报 2016",
+      "href": "http://www.jos.org.cn/jos/ch/reader/view_abstract.aspx?flag=1&file_no=4928&journal_id=jos"
+     },
+     {
+      "anchor": "IJCAI 2015 Workshop on General Game Playing",
+      "href": "http://giga15.ru.is/giga15-paper6.pdf"
+     },
+     {
+      "anchor": "IJCAI 2013 Angry Birds AI Competition",
+      "href": "https://203.124.117.106/2013-Papers/Symposium/julyplayer.pdf"
+     },
+     {
+      "anchor": "FECS 2012",
+      "href": "https://pdfs.semanticscholar.org/f095/78dc3eb459b8e0bba1288dc81ed65830ca63.pdf"
+     },
+     {
+      "anchor": "Jidi",
+      "href": "http://www.jidiai.cn"
+     },
+     {
+      "anchor": "botzone.org",
+      "href": "http://www.botzone.org"
+     },
+     {
+      "anchor": "General Game Player",
+      "href": "https://github.com/pkuzhf/ggpplayer"
+     },
+     {
+      "anchor": "RLChina",
+      "href": "http://rlchina.org"
+     },
+     {
+      "anchor": "DAI 2020 Workshop on Evaluation in Multi-agent Reinforcement Learning",
+      "href": "https://marl-evaluation.github.io/"
+     },
+     {
+      "anchor": "IJCAI 2020 Majhong Competition",
+      "href": "https://botzone.org.cn/static/gamecontest2020a.html"
+     },
+     {
+      "anchor": "orderedlist",
+      "href": "https://github.com/orderedlist"
+     }
+    ],
+    "embedded_urls": []
+   },
+   "ownership_sources": [],
+   "limits": []
+  },
+  {
+   "person": "曹亚男 [UCAS profile 3f96960e5529]",
+   "url": "https://ascii-iie.github.io/",
+   "sha256": "850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1",
+   "decision": "verified",
+   "reviewer": "codex-table-stage3-20261213",
+   "reviewed_on": "2026-12-13",
+   "reason": "Bind the lab root to its own rendered DOM and raw-response parent; retain the separately hashed linked Team page naming Cao Yanan as Team Leader and an IIE/CAS researcher. These are saved browser captures, not new HTTP fetches.",
+   "primary_source": {
+    "url": "https://ascii-iie.github.io/",
+    "fetched_at": "2026-12-09T21:26:21",
+    "status": "ok",
+    "raw_http": 200,
+    "raw_sha256": "4d349f73b555fb9d3563b069fe52ed59e51ec08f5e16567e2b196fb1329ec9bd",
+    "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
+    "source_table": "js_render",
+    "source_rowid": 1,
+    "sha256": "850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1",
+    "role": "selected_lab_root",
+    "quote": " I nformation processing ASCII Lab ASCII Lab, Institute of Information Engineering, Chinese Academy of Sciences. No.19 Shucun Road, Haidian District, Beijing, China (Map) 100085",
+    "material": "rendered_dom",
+    "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1.html",
+    "links": [
+     {
+      "anchor": "",
+      "href": "/index.html"
+     },
+     {
+      "anchor": "Home",
+      "href": "/ASCII.html"
+     },
+     {
+      "anchor": "Team",
+      "href": "/Team.html"
+     },
+     {
+      "anchor": "News",
+      "href": "/News.html"
+     },
+     {
+      "anchor": "Group",
+      "href": "#"
+     },
+     {
+      "anchor": "Large Language Models Safety",
+      "href": "/LLM_Paperlist.html"
+     },
+     {
+      "anchor": "Social Network Analysis, SNA",
+      "href": "/SN_Paperlist.html"
+     },
+     {
+      "anchor": "Natural Language Generation, NLG",
+      "href": "/NLG_Paperlist.html"
+     },
+     {
+      "anchor": "Natural Language Understanding, NLU",
+      "href": "/NLU_Paperlist.html"
+     },
+     {
+      "anchor": "Seminar",
+      "href": "/Seminar_pages/Seminar_5.html"
+     },
+     {
+      "anchor": "A daptive S ocial C omputing\n                and I ntelligent I nformation processing",
+      "href": "ASCII.html"
+     },
+     {
+      "anchor": "(Map)",
+      "href": "https://map.baidu.com/poi/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E4%BF%A1%E6%81%AF%E5%B7%A5%E7%A8%8B%E7%A0%94%E7%A9%B6%E6%89%80/@12947450.025,4841838.03,19z?uid=dcaaf0f6ea39b2f7badf8f48&info_merge=1&isBizPoi=false&ugc_type=3&ugc_ver=1&device_ratio=1&compat=1&pcevaname=pc4.1&querytype=detailConInfo&da_src=shareurl"
+     }
+    ],
+    "embedded_urls": []
+   },
+   "ownership_sources": [
+    {
+     "url": "https://ascii-iie.github.io/Team.html",
+     "fetched_at": "2026-12-09T21:26:31",
+     "status": "ok",
+     "raw_http": 200,
+     "raw_sha256": "dd9688361d20a126a8fd0afef9e93481d47cce1e1803bbdab90044e25b323ea3",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
+     "source_table": "js_render",
+     "source_rowid": 2,
+     "sha256": "c05ff4d2a84ba8677bfb5a829c406bd515dbaf03a073b4ceccf8247d7d825d10",
+     "role": "named_lab_leader",
+     "quote": "e Understanding, NLU Seminar Index Team Leader Leader Teacher Student Name : 曹亚男 Yanan Cao Title : Research Fellow Education : Ph.D. Research Dire",
+     "material": "rendered_dom",
+     "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/c05ff4d2a84ba8677bfb5a829c406bd515dbaf03a073b4ceccf8247d7d825d10.html",
+     "links": [
+      {
+       "anchor": "",
+       "href": "/index.html"
+      },
+      {
+       "anchor": "Home",
+       "href": "/ASCII.html"
+      },
+      {
+       "anchor": "Team",
+       "href": "/Team.html"
+      },
+      {
+       "anchor": "News",
+       "href": "/News.html"
+      },
+      {
+       "anchor": "Group",
+       "href": "#"
+      },
+      {
+       "anchor": "Large Language Models Safety",
+       "href": "/LLM_Paperlist.html"
+      },
+      {
+       "anchor": "Social Network Analysis, SNA",
+       "href": "/SN_Paperlist.html"
+      },
+      {
+       "anchor": "Natural Language Generation, NLG",
+       "href": "/NLG_Paperlist.html"
+      },
+      {
+       "anchor": "Natural Language Understanding, NLU",
+       "href": "/NLU_Paperlist.html"
+      },
+      {
+       "anchor": "Seminar",
+       "href": "/Seminar_pages/Seminar_5.html"
+      },
+      {
+       "anchor": "Index",
+       "href": "/index.html"
+      },
+      {
+       "anchor": "Team",
+       "href": "/Team.html"
+      },
+      {
+       "anchor": "Leader",
+       "href": "Team.html"
+      },
+      {
+       "anchor": "Teacher",
+       "href": "Teacher.html"
+      },
+      {
+       "anchor": "Student",
+       "href": "Student.html"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/10.1145/3795793/"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2026.findings-acl.1558/"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2604.12461"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2604.11686"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2604.11322"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2603.24981"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2512.16182"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2603.14968"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2511.14256"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2511.12113"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://www.arxiv.org/abs/2509.15550"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/liuyudiy/SAT"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/YXNan0110/RANA"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/johnsonwangzs/MGT-Mini"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2505.09924"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2505.09921"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/abs/10.1145/3715876"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://openreview.net/forum?id=stFVHso95H"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://openreview.net/forum?id=qIareorXas#discussion"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://link.springer.com/article/10.1007/s11280-024-01320-0"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/advancer99/WWWJ-KGE"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://link.springer.com/article/10.1007/s11280-024-01261-8"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://openreview.net/pdf?id=xJUhgvM2u8"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/Lilice-r/RIW"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/pdf/10.1145/3616855.3635804"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/liuyudiy/DiffCLR"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://github.com/Lilice-r/DEIE"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/Lilice-r/DEIE"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/hlee-top/event_extract"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2023.findings-emnlp.421/"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://link.springer.com/chapter/10.1007/978-3-031-44696-2_8"
+      },
+      {
+       "anchor": "[code]",
+       "href": "github.com/LazyFyh/NLPCC23"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2305.17371"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/Noen61/MVD"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2023.acl-long.17.pdf"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2306.01657"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/surika/DiffusEmp"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2306.00434"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/qingyue2014/MoE4DST"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/pdf/10.1145/3543507.3583208"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/painful00/MAHGA"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/10.1145/3570501"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/painful00/EHTPP"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/abs/2204.13512"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/jiaruipeng1994/Extractive_Summarization"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/10.1145/3485447.3512195"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/shifengzhao/H2-FDetector"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/pdf/2109.11800.pdf"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/renli1024/SE-GNN"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://ieeexplore.ieee.org/abstract/document/10027781"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/painful00/TRGM"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/10.1007/s11280-021-00987-z"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2022.coling-1.221.pdf"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2022.coling-1.42.pdf"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://ieeexplore.ieee.org/document/9533938"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://ojs.aaai.org/index.php/AAAI/article/view/17552"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/jiaruipeng1994/Extractive_Summarization"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2021.acl-long.31/?ref=https://githubhelp.com"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/jiaruipeng1994/Extractive_Summarization"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://arxiv.org/pdf/1910.14273.pdf"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://aclanthology.org/2020.emnlp-main.295/"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/jiaruipeng1994/Extractive_Summarization"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "ttps://dl.acm.org/doi/10.1145/3340531.3412078"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/jiaruipeng1994/Extractive_Summarization"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://dl.acm.org/doi/abs/10.1145/3366423.3380146"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/fangzheng123/SGEL"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://cdn.aaai.org/ojs/5345/5345-13-8570-1-10-20200508.pdf"
+      },
+      {
+       "anchor": "[code]",
+       "href": "https://github.com/fangzheng123/RLEL_2019"
+      },
+      {
+       "anchor": "[pdf]",
+       "href": "https://link.springer.com/content/pdf/10.1007/978-3-319-99365-2_44.pdf"
+      },
+      {
+       "anchor": "(Map)",
+       "href": "https://map.baidu.com/poi/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E4%BF%A1%E6%81%AF%E5%B7%A5%E7%A8%8B%E7%A0%94%E7%A9%B6%E6%89%80/@12947450.025,4841838.03,19z?uid=dcaaf0f6ea39b2f7badf8f48&info_merge=1&isBizPoi=false&ugc_type=3&ugc_ver=1&device_ratio=1&compat=1&pcevaname=pc4.1&querytype=detailConInfo&da_src=shareurl"
+      }
+     ],
+     "embedded_urls": []
+    }
+   ],
+   "limits": []
+  },
+  {
+   "person": "孟国柱 [UCAS profile bdd15a9af318]",
+   "url": "https://impillar.github.io/",
+   "sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799",
+   "decision": "verified",
+   "reviewer": "codex-table-stage3-20261213",
+   "reviewed_on": "2026-12-13",
+   "reason": "Correct the independently failed no-content/no-archive claim. The named 2021 homepage wrapper literally embeds impillar.github.io, whose retained full original explicitly names Meng Guozhu and his IIE/CAS professorship. Select that owned personal homepage; the later parked-domain capture is not evidence against this retained successor.",
+   "primary_source": {
+    "url": "https://impillar.github.io/",
+    "fetched_at": "2026-12-03T22:27:49",
+    "status": 200,
+    "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
+    "source_table": "live",
+    "source_rowid": 567,
+    "sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799",
+    "role": "named_current_personal_homepage",
+    "quote": "aching Services 中文 DR. MENG GUOZHU Full Professor @ Institute of Information Engineering, Chinese Academy of Sciences/ University of Chinese Academy of Sciences Follow China Email Github G",
+    "material": "http_response_original",
+    "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799.bin",
+    "links": [
+     {
+      "anchor": "DR. MENG GUOZHU's HOMEPAGE",
+      "href": "https://impillar.github.io/"
+     },
+     {
+      "anchor": "Publications",
+      "href": "https://impillar.github.io/publications/"
+     },
+     {
+      "anchor": "Research Team",
+      "href": "https://impillar.github.io/team/"
+     },
+     {
+      "anchor": "Teaching",
+      "href": "https://impillar.github.io/teaching/"
+     },
+     {
+      "anchor": "Services",
+      "href": "https://impillar.github.io/services/"
+     },
+     {
+      "anchor": "中文",
+      "href": "http://people.ucas.ac.cn/~gzmeng"
+     },
+     {
+      "anchor": "Email",
+      "href": "mailto:mengguozhu@iie.ac.cn"
+     },
+     {
+      "anchor": "Github",
+      "href": "https://github.com/impillar"
+     },
+     {
+      "anchor": "Google Scholar",
+      "href": "hhttps://scholar.google.com/citations?user=fpE34K0AAAAJ&hl=en"
+     },
+     {
+      "anchor": "ORCID",
+      "href": "http://orcid.org/0000-0001-6388-2571"
+     },
+     {
+      "anchor": "Liu Yang",
+      "href": "https://personal.ntu.edu.sg/yangliu/index.html"
+     },
+     {
+      "anchor": "Zhang Jie",
+      "href": "https://personal.ntu.edu.sg/zhangj/"
+     },
+     {
+      "anchor": "https://github.com/twelveand0/CarrotsBlender",
+      "href": "https://github.com/twelveand0/CarrotsBlender"
+     },
+     {
+      "anchor": "https://arxiv.org/abs/1911.12562",
+      "href": "https://arxiv.org/abs/1911.12562"
+     },
+     {
+      "anchor": "Sitemap",
+      "href": "/sitemap/"
+     },
+     {
+      "anchor": "GitHub",
+      "href": "http://github.com/impillar"
+     },
+     {
+      "anchor": "Feed",
+      "href": "https://impillar.github.io/feed.xml"
+     },
+     {
+      "anchor": "Jekyll",
+      "href": "http://jekyllrb.com"
+     },
+     {
+      "anchor": "AcademicPages",
+      "href": "https://github.com/academicpages/academicpages.github.io"
+     },
+     {
+      "anchor": "Minimal Mistakes",
+      "href": "https://mademistakes.com/work/minimal-mistakes-jekyll-theme/"
+     }
+    ],
+    "embedded_urls": []
+   },
+   "ownership_sources": [
+    {
+     "final_url": "https://web.archive.org/web/20211212145316id_/https://mengguozhu.com/",
+     "capture_url": "https://web.archive.org/web/20211212145316id_/https://mengguozhu.com/",
+     "fetched_at": "2026-12-09T21:24:05",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "source_rowid": 58,
+     "url": "https://mengguozhu.com/",
+     "sha256": "67971435c0f9d0b62b47a3dd58a249fab954be0802db640c5ac17f1a368a202a",
+     "role": "historical_named_homepage_and_successor_frame",
+     "quote": "DR. MENG GUOZHU's HOMEPAGE",
+     "material": "http_response_original",
+     "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/67971435c0f9d0b62b47a3dd58a249fab954be0802db640c5ac17f1a368a202a.bin",
+     "links": [],
+     "embedded_urls": [
+      "https://impillar.github.io"
+     ]
+    }
+   ],
+   "limits": [
+    "Existing homepage and link evidence only; no new student memberships, papers, PI admissions or appointment facts are added."
+   ]
+  },
+  {
+   "person": "金蓓弘 [UCAS profile 0a345d9c1564]",
+   "url": "https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
+   "decision": "absence",
+   "reason_code": "host_access_blocked",
+   "reason": "The retained ISCAS response and rendered DOM show an explicit login wall (您尚未登录！正在跳转登录页面), not an empty personal page. This is a recorded authentication/access limitation; no login was attempted, and it does not establish that no homepage or archival version exists.",
+   "reviewer": "codex-table-stage3-20261213",
+   "reviewed_on": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://work.iscas.ac.cn/index.php/Jinbeihong/index/beihong.html",
+     "fetched_at": "2026-12-09T21:26:41",
+     "status": "ok",
+     "raw_http": 200,
+     "raw_sha256": "fe0b22c62213eb8156b017a1d7dd56206b48e9492ad60feb22d3e0ecf1ce3c40",
+     "source_database": "/n/fs/resemble/homogenizing-science/schools/cas/raw/school-captures.sqlite",
+     "source_table": "js_render",
+     "source_rowid": 3,
+     "sha256": "24bca77a1fbfb2e6aacdd8313616e6b7ebd18e4d02a2085acfd60ef0975a50e3",
+     "role": "explicit_login_wall",
+     "quote": "跳转提示 所务平台提示信息: :( 您尚未登录！正在跳转登录页面 如果你的浏览器没有自动跳转，请点击这里... 等待时间： 1",
+     "material": "rendered_dom",
+     "original_file": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/candidate/cas-v2/source-originals/24bca77a1fbfb2e6aacdd8313616e6b7ebd18e4d02a2085acfd60ef0975a50e3.html",
+     "links": [
+      {
+       "anchor": "如果你的浏览器没有自动跳转，请点击这里...",
+       "href": "/iscassp/index.php/Home/Login/login2.html"
+      }
+     ],
+     "embedded_urls": []
+    }
+   ]
   }
  ]
 }

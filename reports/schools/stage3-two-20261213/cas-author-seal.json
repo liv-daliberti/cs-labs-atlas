@@ -1,0 +1,44 @@
+{
+  "school": "cas",
+  "worker": "codex-table-stage3-20261213",
+  "authored_at": "2026-12-13T15:59:04.579498+00:00",
+  "changes": [
+    {
+      "pi": "Haifeng Zhang",
+      "before_url": "https://pkuzhf.github.io",
+      "after_url": "https://pkuzhf.github.io",
+      "before_sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
+      "after_sha256": "bece585877657c4bd7b548688ca712fcb0a139aae8af76a8ab3e0b0fc3004c59",
+      "why": "Re-read the exact retained homepage original: it explicitly identifies Haifeng Zhang, CASIA and leadership of the Collective Decision Intelligence Lab. The recorded URL and source hash are unchanged."
+    },
+    {
+      "pi": "曹亚男 [UCAS profile 3f96960e5529]",
+      "before_url": "https://ascii-iie.github.io/",
+      "after_url": "https://ascii-iie.github.io/",
+      "before_sha256": "c05ff4d2a84ba8677bfb5a829c406bd515dbaf03a073b4ceccf8247d7d825d10",
+      "after_sha256": "850ccc6773c2dc08be0b7c5dc9d9e844fb5a6e42c1f930e85cce9dc71db661a1",
+      "why": "Bind the lab root to its own rendered DOM and raw-response parent; retain the separately hashed linked Team page naming Cao Yanan as Team Leader and an IIE/CAS researcher. These are saved browser captures, not new HTTP fetches."
+    },
+    {
+      "pi": "孟国柱 [UCAS profile bdd15a9af318]",
+      "before_url": null,
+      "after_url": "https://impillar.github.io/",
+      "before_sha256": null,
+      "after_sha256": "2abfe04011371108a70618a31db68fe9640a985c2297eea27e0255246fb9a799",
+      "why": "Correct the independently failed no-content/no-archive claim. The named 2021 homepage wrapper literally embeds impillar.github.io, whose retained full original explicitly names Meng Guozhu and his IIE/CAS professorship. Select that owned personal homepage; the later parked-domain capture is not evidence against this retained successor."
+    },
+    {
+      "pi": "金蓓弘 [UCAS profile 0a345d9c1564]",
+      "why": "The retained ISCAS response and rendered DOM show an explicit login wall (您尚未登录！正在跳转登录页面), not an empty personal page. This is a recorded authentication/access limitation; no login was attempted, and it does not establish that no homepage or archival version exists.",
+      "before_reason": "reviewed (claude-cohort-stage3-1204, 2026-12-10): Their official UCAS profile links no personal or lab website of theirs. A personal page on an ISCAS server (work.iscas.ac.cn/index.php/Jinbeihong/...) turned up in search, but it is empty, even when rendered in a browser, so it shows nothing of theirs.",
+      "after_reason": "reviewed (codex-table-stage3-20261213, 2026-12-13): The retained ISCAS response and rendered DOM show an explicit login wall (您尚未登录！正在跳转登录页面), not an empty personal page. This is a recorded authentication/access limitation; no login was attempted, and it does not establish that no homepage or archival version exists."
+    }
+  ],
+  "pi_keys_preserved": true,
+  "unrelated_rows_preserved": true,
+  "native_packages_untouched": true,
+  "artifact_sha256": {
+    "lab-websites.json": "fed691984474639e3ec8f42854f344315e46e06292e2e97a92680215df7bb4ca",
+    "person-website-review.json": "b06e87b027e03cbce487b3b2e8c3d00daf83fb4d87c4235106caec557e1784c4"
+  }
+}
