@@ -26,10 +26,10 @@ def main():
         name = target['name']
         if name not in needed:
             continue
-        urls = list(target['urls'])
         site = registry.get(name, {})
-        if site.get('url'):
-            urls.insert(0, site['url'])
+        # Prefer the reviewed current own site; obsolete directory URLs can each
+        # spend minutes timing out without supplying career dates.
+        urls = [site['url']] if site.get('url') and site.get('coverage') == 'website' else list(target['urls'])[:1]
         queue = list(dict.fromkeys(urls))
         done = set()
         followed = 0
@@ -82,7 +82,7 @@ def main():
                     dest = urllib.parse.urlsplit(link)
                     # An explicitly linked professional biography/CV only, with its own host policy check.
                     if dest.scheme in {'http', 'https'} and link not in done and link not in queue and S.host_use(key, dest.netloc) == 'live':
-                        queue.append(link)
+                        queue.insert(0, link)
                         followed += 1
                         if followed >= 4:
                             break
