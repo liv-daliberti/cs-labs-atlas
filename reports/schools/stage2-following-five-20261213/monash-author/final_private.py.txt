@@ -1,0 +1,74 @@
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+R=P.SCRATCH/'stage2-following-five-20261213/monash-author';F=P.SCRATCH/'monash-class-author-by-tau-75/frozen-final';repo=Path(os.environ['TASK_REPO']);overlay=R/'overlay';O.build('monash',overlay,worktree=repo,private=True);env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),MONASH_OWN_SCRATCH=str(R))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as CS,excluded_audit as E,stage_gate as G
+R=Path(os.environ['MONASH_OWN_SCRATCH']);F=P.SCRATCH/'monash-class-author-by-tau-75/frozen-final';repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/monash-author';rd=lambda p:json.loads(Path(p).read_text());sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();enc=lambda x:json.dumps(x,sort_keys=True,ensure_ascii=False);put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+# Seed immutable donor native context without regeneration; all destinations are private overlay paths.
+for part in ['native','native-support']:
+ for src in (F/part).iterdir():
+  if src.name in {'cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','identity-bindings-school.json','excluded-unresolved-audit.json','excluded-converted-ledger.json'}:continue
+  dst=P.data(src.name,'monash');assert str(dst).startswith(os.environ['CS_ATLAS_CODE']),dst;dst.parent.mkdir(parents=True,exist_ok=True)
+  if dst.is_symlink():dst.unlink()
+  shutil.copy2(src,dst)
+for name in ['school-captures.sqlite','listings-captures.sqlite']:
+ dst=P.data(name,'monash');assert str(dst).startswith(os.environ['CS_ATLAS_CODE']);dst.parent.mkdir(parents=True,exist_ok=True)
+ if dst.exists()or dst.is_symlink():dst.unlink()
+ with sqlite3.connect((F/'originals'/name).resolve().as_uri()+'?mode=ro',uri=True)as src,sqlite3.connect(dst)as dest:src.backup(dest)
+assert not P.data('identity-bindings-school.json','monash').exists();candidate=P.data('cs-related-candidates.json','monash');shutil.copy2(R/'restored-cs-related-candidates.json',candidate)
+# Original source quotes and genuine cached responses, not a synthetic receipt, are validated by stock readers.
+# Replay actual original HTML and refresh only convenience text; frozen raw bodies remain byte-identical.
+import zlib,school_web as W
+from bs4 import BeautifulSoup
+handchecks=[];seen={}
+with sqlite3.connect(P.data('school-captures.sqlite','monash'))as db:
+ for h in rd(P.data('cs-related-hand.json','monash')):
+  key=h['url'],h['sha256']
+  if key not in seen:
+   row=db.execute('select raw_zlib,http_status from captures where capture_url=? and sha256=?',key).fetchone();table='captures';col='capture_url'
+   if not row:row=db.execute('select raw_zlib,status from live where url=? and sha256=?',key).fetchone();table='live';col='url'
+   if not row:
+    for source_name in ['school-captures.sqlite','listings-captures.sqlite']:
+     with sqlite3.connect((F/'originals'/source_name).resolve().as_uri()+'?mode=ro',uri=True)as orig:
+      for tab,kcol,stat in [('captures','capture_url','http_status'),('live','url','status')]:
+       tables={x[0]for x in orig.execute("select name from sqlite_master where type='table'")}
+       if tab not in tables:continue
+       rr=orig.execute('select raw_zlib,'+stat+' from '+tab+' where '+kcol+'=? and sha256=?',key).fetchone()
+       if rr:
+        assert not db.execute('select 1 from '+tab+' where '+kcol+'=?',(key[0],)).fetchone(),('conflicting required response',key)
+        cols=[x[1]for x in orig.execute('pragma table_info('+tab+')')];destcols={x[1]for x in db.execute('pragma table_info('+tab+')')};cols=[x for x in cols if x in destcols];values=orig.execute('select '+','.join(cols)+' from '+tab+' where '+kcol+'=? and sha256=?',key).fetchone();db.execute('insert into '+tab+'('+','.join(cols)+')values('+','.join('?'for _ in cols)+')',values);row=rr;table=tab;col=kcol;break
+     if row:break
+   assert row and row[1]==200,('missing genuine source',key);raw=zlib.decompress(row[0]);assert hashlib.sha256(raw).hexdigest()==key[1];body=raw
+   while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+   soup=BeautifulSoup(body,'html.parser')
+   for t in soup(['script','style','noscript']):t.decompose()
+   text=soup.get_text(' ',strip=True)+'\n'+W.flat(W.extract.blocks(body,'text/html',h['url']));seen[key]=(text,table,col)
+  text,table,col=seen[key];assert ' '.join(h['quote'].split())in' '.join(text.split()),('literal original quote absent',h['name'],key)
+  db.execute('update '+table+' set text=? where '+col+'=? and sha256=?',(text,*key));handchecks.append(dict(name=h['name'],url=h['url'],sha256=h['sha256'],original_raw_rehashed=True,actual_literal_quote_present=True))
+put(ep/'actual-original-hand-source-replay.json',dict(job=os.environ['SLURM_JOB_ID'],distinct_originals=len(seen),literal_hand_quotes=len(handchecks),checks=handchecks,raw_bytes_unchanged=True,only_private_convenience_text_refreshed=True))
+CS.hand_evidence('monash');CS.reviewed_pi_basis('monash');prior_native=rd(F/'native/census-faculty.json')['faculty'];rowsha=sha(P.data('rows.json','monash'));candsha=sha(candidate);C.main('monash');now=rd(P.data('census-faculty.json','monash'))['faculty'];assert now==prior_native,'native person objects differ from source-qualified donor';assert sha(candidate)==candsha and sha(P.data('rows.json','monash'))==rowsha
+canonical=rd(R/'canonical-before-census-faculty.json')['faculty'];assert {x['collection_person_id']for x in canonical}=={x['collection_person_id']for x in now};old={p['collection_person_id']:p for p in canonical};identitykeys=['dblp','orcid','openalex','dblp_basis','dblp_evidence','orcid_basis','orcid_evidence','aliases'];assert all({k:p.get(k)for k in identitykeys}=={k:old[p['collection_person_id']].get(k)for k in identitykeys}for p in now)
+demotions=[p['name']for p in now if old[p['collection_person_id']]['is_pi']and not p['is_pi']];assert set(demotions)=={'Zane Andrews','Peter Bragge','Natasha Brusco'}
+# Rebuilding can omit historical collection stubs/context. Restore all exact original objects; no new identity fact is synthesized.
+colpath=P.data('collection.json.gz','monash');col=json.load(gzip.open(colpath,'rt'));basecol=json.load(gzip.open(R/'canonical-before-collection.json.gz','rt'));donorcol=json.load(gzip.open(F/'native/collection.json.gz','rt'));people={p['id']:p for p in col['people']}
+for p in donorcol['people']:people[p['id']]=copy.deepcopy(p)
+for p in basecol['people']:people[p['id']]=copy.deepcopy(p)
+col['people']=[people[p['id']]for p in donorcol['people']]+[p for k,p in people.items()if k not in {q['id']for q in donorcol['people']}];colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert all(people[p['id']]==p for p in basecol['people']);assert len(col['people'])==458
+# Exact objects and multiplicities, including all four previously suppressed forms.
+cc=rd(R/'canonical-before-cs-related-candidates.json');current=rd(candidate);counter=collections.Counter(map(enc,current));assert not(collections.Counter(map(enc,cc))-counter);assert len(current)==542;oldrows=rd(R/'canonical-before-rows.json');rows=rd(P.data('rows.json','monash'));keys=['capture_url','sha256','dept','name_listed','year','half','observed'];assert collections.Counter(enc({k:q.get(k)for k in keys})for q in rows)==collections.Counter(enc({k:q.get(k)for k in keys})for q in oldrows)
+rev=rd(P.data('cs-related-review.json','monash'));prior=rd(ep/'unreviewed-stage5-provenance/donor-cs-related-review-preimage.json');oldpop={k:E.fingerprint(v)for k,v in E.excluded_rows(prior['decisions']).items()};pop={k:E.fingerprint(v)for k,v in E.excluded_rows(rev['decisions']).items()};assert len(pop)==258 and all(pop.get(k)==v for k,v in oldpop.items());assert len(rev['decisions'])==542
+# Explicitly compute the new default population seed, never reuse the invalid inherited256 seed.
+auditpath=E.audit_path('monash')
+if auditpath.is_symlink():auditpath.unlink()
+seed=hashlib.sha256(json.dumps(pop,sort_keys=True).encode()).hexdigest()[:12];a=E.draw('monash','codex-following5-monash-author-1213',n=50,seed=seed,redraw=True);assert len(a['population'])==258 and len(a['sample'])==50
+# The worktree receives the exact genuinely new draw only after all science and conservation checks.
+shutil.copy2(auditpath,repo/'hierarchy/monash/reviewed/excluded-unresolved-audit.json')
+gates={str(i):G.evaluate('monash',i)for i in range(3)};put(R/'private-gates-diagnostic.json',gates);assert gates['0']['gate']==gates['1']['gate']=='pass',gates;assert gates['2']['items']==['excluded_unresolved audit: no independent reviewer recorded'],gates['2']
+files={n:{'path':str(P.data(n,'monash')),'sha256':sha(P.data(n,'monash'))}for n in ['rows.json','census-faculty.json','census-report.md','listings.json','collection.json.gz','cs-related-candidates.json','units-done.json','hosts.json','cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','excluded-unresolved-audit.json']}
+result=dict(school='monash',job=os.environ['SLURM_JOB_ID'],author='codex-following5-monash-author-1213',code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],overlay=os.environ['CS_ATLAS_CODE'],population=258,seed=seed,sample=50,candidates=542,decisions=542,native_persons=len(now),native_PIs=sum(p['is_pi']for p in now),native_person_objects_exact_donor=True,all397canonical_native_IDs_retained=True,native_provider_and_alias_fields_unchanged=True,source_qualified_three_PI_demotions=demotions,old444collection_objects_exact=True,collection_persons=458,all1410raw_source_observations_conserved=True,all523canonical_candidate_objects_conserved=True,all256old_negative_fingerprints_retained=True,all99physical_addition_rows_retained=True,global_provider_proposals_nonoperative=True,gates=gates,files=files,canonical_mutations=False,independent_final_review_required=True)
+put(R/'private-validation.json',result);put(ep/'private-validation.json',result);put(ep/'frozen-audit.json',a);print('MONASH_READY',len(pop),seed,len(now),len(col['people']),flush=True)
+'''
+subprocess.run([sys.executable,'-u','-c',code],env=env,check=True)

@@ -1,0 +1,1 @@
+These exact donor preimages preserve unreviewed bibliography proposals and prior authoring. They are non-operative provenance. Stage 2 makes source-specific faculty decisions; these files supply no global Stage 5 identifier approval. The unsigned 256 draw is history because newly discovered inventory/identity gaps require a genuinely expanded class.

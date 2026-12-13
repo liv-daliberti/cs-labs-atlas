@@ -1,0 +1,35 @@
+import hashlib,json,os,shutil,sqlite3,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+R=P.SCRATCH/'stage2-following-five-20261213/monash-author';F=P.SCRATCH/'monash-class-author-by-tau-75/frozen-final';repo=Path(os.environ['TASK_REPO']);overlay=R/'omission-guard-overlay';layout=O.layout_of();O.build('monash',overlay,worktree=repo,private=True)
+env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
+# Native preimages are immutable donor bytes. Tracked reviewed inputs remain donor symlinks until the isolated omission below.
+for part in ['native','native-support']:
+ for src in (F/part).iterdir():
+  if src.name.endswith('.json') or src.name.endswith('.json.gz') or src.name=='census-report.md':
+   if src.name in {'cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','identity-bindings-school.json','excluded-unresolved-audit.json','excluded-converted-ledger.json'}:continue
+   dest=O.out_part(overlay,'monash','derived',layout)/('report.md' if src.name=='census-report.md' else src.name)
+   if src.name in {'rows.json','listings.json'}:dest=O.out_part(overlay,'monash','listings',layout)/'derived'/src.name
+   dest.parent.mkdir(parents=True,exist_ok=True)
+   if dest.is_symlink():dest.unlink()
+   shutil.copy2(src,dest)
+for name,part in [('school-captures.sqlite','raw'),('listings-captures.sqlite','listings')]:
+ dest=O.out_part(overlay,'monash',part,layout)/('captures.sqlite' if part=='listings' else name)
+ if part=='listings':dest=O.out_part(overlay,'monash','listings',layout)/'raw'/'captures.sqlite'
+ if dest.exists()or dest.is_symlink():dest.unlink()
+ with sqlite3.connect((F/'originals'/name).resolve().as_uri()+'?mode=ro',uri=True)as src,sqlite3.connect(dest)as dst:src.backup(dst)
+code=r'''
+import hashlib,json,os
+from pathlib import Path
+import atlas_paths as P,census_build as C,excluded_audit as E,stage_gate as G
+r=Path(os.environ['MONASH_OWN_SCRATCH']);rd=lambda n:json.loads(P.data(n,'monash').read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+review=rd('cs-related-review.json');audit=rd('excluded-unresolved-audit.json');pop={k:E.fingerprint(v)for k,v in E.excluded_rows(review['decisions']).items()};assert pop==audit['population']and len(pop)==256
+before={'review':sha(P.data('cs-related-review.json','monash')),'audit':sha(P.data('excluded-unresolved-audit.json','monash')),'candidate':sha(P.data('cs-related-candidates.json','monash')),'gates':{str(i):G.evaluate('monash',i)for i in range(3)}}
+C.main('monash');with_idb=rd('census-faculty.json')['faculty'];idb=P.reviewed_path('monash','identity-bindings-school.json') if False else P.data('identity-bindings-school.json','monash');assert idb.is_symlink();assert sha(idb)=='82a495ba39fdc176fc70f9436df6c07276720b7199324b10f37dc124b060df02';idb.unlink()
+C.main('monash');without_idb=rd('census-faculty.json')['faculty'];assert with_idb==without_idb
+for k,n in [('review','cs-related-review.json'),('audit','excluded-unresolved-audit.json'),('candidate','cs-related-candidates.json')]:assert before[k]==sha(P.data(n,'monash'))
+after={str(i):G.evaluate('monash',i)for i in range(3)};assert before['gates']==after
+result=dict(school='monash',job=os.environ['SLURM_JOB_ID'],native_full_person_objects_identical=len(with_idb),native_provider_identity_fields_unchanged=True,original_population=len(pop),original_seed=audit['seed'],original_sample_unchanged=True,reviewed_positive_and_negative_decisions_byte_identical=True,candidate_bytes_identical=True,gates_before=before['gates'],gates_after=after,operative_binding_removed_only_in_disposable_overlay=True,canonical_mutations=False)
+(r/'binding-omission-disposable-guard.json').write_text(json.dumps(result,indent=1)+'\n');print('OMISSION_GUARD',len(with_idb),[(k,v['gate'])for k,v in after.items()],flush=True)
+'''
+env['MONASH_OWN_SCRATCH']=str(R);subprocess.run([sys.executable,'-u','-c',code],env=env,check=True)

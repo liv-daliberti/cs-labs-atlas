@@ -1,0 +1,54 @@
+import collections,copy,gzip,hashlib,json,os
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E
+R=P.SCRATCH/'stage2-following-five-20261213/monash-author';repo=Path(os.environ['TASK_REPO']);reviewed=repo/'hierarchy/monash/reviewed';ep=repo/'reports/schools/stage2-following-five-20261213/monash-author';F=P.SCRATCH/'monash-class-author-by-tau-75/frozen-final';rd=lambda p:json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');enc=lambda x:json.dumps(x,sort_keys=True,ensure_ascii=False)
+assert rd(R/'binding-omission-disposable-guard.json')['native_full_person_objects_identical']==397
+review=rd(reviewed/'cs-related-review.json');oldreview=copy.deepcopy(review);oldpop={k:E.fingerprint(v)for k,v in E.excluded_rows(review['decisions']).items()};assert len(oldpop)==256
+candidates=rd(F/'native/cs-related-candidates.json');canonical=rd(R/'canonical-before-cs-related-candidates.json');available=collections.Counter(map(enc,candidates));restored=[]
+for c in canonical:
+ key=enc(c)
+ if available[key]:available[key]-=1
+ else:candidates.append(copy.deepcopy(c));restored.append(c)
+assert len(restored)==4 and len(candidates)==542
+put(R/'restored-cs-related-candidates.json',candidates);put(ep/'four-exact-canonical-candidate-objects-restored.json',restored)
+byid={q['source_id']:q for q in review['decisions']};kim=byid['https://dblp.org/pid/m/KimMarriott'];bala=byid['https://dblp.org/pid/90/377-2'];cardid='source-record:6f9150cfc79291526bef4d32cea7d598af6da4dfb8f393286428542b5499df10';card=byid[cardid];kimproof=rd(R/'kim-exact-OA-identity-sourceproof.json');balaproof=rd(R/'bala-positive-role-provider-identity-gap.json');today='2026-12-13';who='codex-following5-monash-author-1213';proofprefix='reports/schools/stage2-following-five-20261213/monash-author/'
+# A separate source-specific decision: explicit original OA ORCID is linked through WWW-owned identity and actual personal email.
+kimid='https://openalex.org/A5085695563';kc=next(c for c in candidates if E.source_selector(c)==kimid);assert kimid not in byid;kq=copy.deepcopy(kim);kq.update(source_id=kimid,source=kc['source'],source_record=copy.deepcopy(kc),name=kc['name'],aliases=copy.deepcopy(kc.get('aliases',[])),decision='census_alias',census_name='Kimbal Marriott',reason='Exact original OA authorship ORCID equals the true DBLP WWW-owned ORCID; its literal owned HTTP homepage and the existing native Professor card publish the same personal email. Separate OA source decision; no global identifier adopted.',reviewed_by=who,reviewed_on=today)
+kq['cs_basis']={'openalex':[kimid],'source_specific_identity_review':{'route':kimproof['route'],'proof':proofprefix+'kim-exact-OA-identity-sourceproof.json','original_raw_authorships_rehashed':83,'owned_WWW_sha256':kimproof['original_WWW']['sha256'],'owned_home_url':kimproof['owned_home']['url'],'owned_home_sha256':kimproof['owned_home']['sha256'],'native_role_url':kimproof['native_role_source']['url'],'native_role_sha256':kimproof['native_role_source']['sha256'],'exact_shared_email':kimproof['exact_shared_email'],'no_global_binding':True},'original_candidate_measurement':copy.deepcopy(kc)}
+review['decisions'].append(kq)
+# Neither Bala provider has an owned-identity bridge in saved primaries. Preserve the professor physically and both complete provider observations.
+balagap='Physical Balasubramaniam Srinivasan is independently admitted from named 2018/2019 Cybersecurity Lab Professor cards. This exact bibliography selector remains unresolved: the true WWW owns no URI/ORCID, OA original credits carry no ORCID, and available primaries establish no personally owned publication/DOI/email edge. Names and institution alone do not bind either provider. Saved refusal/unknown coverage is not evidence of faculty absence.'
+old_bala=copy.deepcopy(bala);bala.update(decision='excluded_unresolved',reason=balagap,reason_code='identity_collision',sources_tried=['actual original DBLP WWW and all15 original publications','all15 exact original OA authorships','actual2018/2019 named academic Professor sourcecards','saved owned-primary corpus; refusal policies retained'],reviewed_by=who,reviewed_on=today,converted_on=today)
+bala['cs_basis']['source_identity_review']={'route':'qualified_source_identity_gap','proof':proofprefix+'bala-positive-role-provider-identity-gap.json','physical_person_admitted_separately':True,'prior_unproved_positive_claim_nonoperative':old_bala['cs_basis'].get('source_identity_review')}
+bala['whole_class_source_repair']['current_identity_reassessment']=proofprefix+'bala-positive-role-provider-identity-gap.json'
+baid='https://openalex.org/A5109937874';bc=next(c for c in candidates if E.source_selector(c)==baid);assert baid not in byid;bq=copy.deepcopy(bala);bq.update(source_id=baid,source=bc['source'],source_record=copy.deepcopy(bc),name=bc['name'],aliases=copy.deepcopy(bc.get('aliases',[])));bq['cs_basis']={'openalex':[baid],'original_candidate_measurement':copy.deepcopy(bc),'source_identity_review':{'route':'qualified_source_identity_gap','proof':proofprefix+'bala-positive-role-provider-identity-gap.json','all15_original_authorships_without_ORCID':True,'physical_person_admitted_separately':True}};review['decisions'].append(bq)
+physical_scope={'route':'literal_named_ordinary_faculty_card_in_computing_unit','unit':'Monash Cybersecurity Lab, Faculty of Information Technology','role':'Professor','observed_source_points':[2018,2019],'primary_role_sources':copy.deepcopy(old_bala['faculty_evidence']),'bibliography_identity_status':'Both associated provider selectors remain qualified identity holds; physical faculty admission is independent.','no_global_identifier_adoption':True}
+card['nonoperative_prior_provider_claims']=copy.deepcopy(card['cs_basis']);card['cs_basis']=copy.deepcopy(physical_scope);card['prior_source_identity_link_nonoperative']=card.pop('source_identity_link',None);card.update(reason='Literal named Professor card in Monash Cybersecurity Lab independently identifies the existing physical faculty person. No bibliography binding is inferred.',reviewed_by=who,reviewed_on=today)
+# Retain every physical addition row and proposal; clear only novel operative top-level provider IDs, all absent from canonical inputs.
+adds=rd(reviewed/'census-additions.json');oldadds=copy.deepcopy(adds);native=rd(R/'canonical-before-census-faculty.json')['faculty'];assert all(not p.get(k)for p in native for k in ['dblp','orcid','openalex']);cleared=[]
+for i,a in enumerate(adds):
+ props={k:copy.deepcopy(a[k])for k in ['dblp','orcid','openalex','dblp_basis','dblp_evidence','orcid_basis','orcid_evidence','openalex_identity_review']if a.get(k)}
+ if not any(props.get(k)for k in ['dblp','orcid','openalex']):continue
+ a['provider_proposals_not_adopted']={'stage':'unreviewed_global_Stage5_provenance','donor_preimage_row_index':i,'original_values':props,'scope':'Retained as evidence/discovery proposals only; no global identifiers adopted in this Stage2 handoff.'}
+ for k in ['dblp','orcid','openalex']:
+  if a.get(k):a[k]=[]
+ for k in ['dblp_basis','dblp_evidence','orcid_basis','orcid_evidence','openalex_identity_review']:
+  if k in props:a.pop(k,None)
+ cleared.append({'row':i,'name':a['name'],'CID':a.get('collection_person_id'),'original_values':props})
+ if a['collection_person_id']=='monash_fac_balasubramaniam-srinivasan':
+  a['pi_basis']['cs_related']={'source_only_computing_faculty':copy.deepcopy(physical_scope),'prior_provider_measurements_not_identity_proof':copy.deepcopy(oldadds[i]['pi_basis']['cs_related'])}
+assert len(adds)==99 and len(cleared)==44
+for old,new in zip(oldadds,adds):
+ for k in ['name','aliases','collection_person_id','rank','title_as_listed','departments','years_listed','sources','is_pi','lab_units']:
+  assert old.get(k)==new.get(k),(old['name'],k)
+hands=rd(reviewed/'cs-related-hand.json')
+for h in hands:
+ if h.get('name')=='Balasubramaniam Srinivasan' and 'https://dblp.org/pid/90/377-2'in h.get('source_candidate_ids',[]):
+  h['prior_unproved_source_candidate_ids_nonoperative']=h['source_candidate_ids'];h['source_candidate_ids']=[cardid];h['identity_note']='Literal physical faculty card only. Neither DBLP nor OA identity is bound; original provider proposals are retained nonoperatively in the author receipt.'
+newpop={k:E.fingerprint(v)for k,v in E.excluded_rows(review['decisions']).items()};assert len(newpop)==258;assert all(newpop.get(k)==v for k,v in oldpop.items());assert len(review['decisions'])==542
+# All candidates need separate exact selectors and matching original records; no name inheritance.
+missing=[c for c in candidates if not any(E.source_selector(c)==q.get('source_id')for q in review['decisions'])];assert not missing;assert all(sum(q.get('source_id')==E.source_selector(c)for q in review['decisions'])==1 for c in candidates)
+review['counts']=dict(collections.Counter(q['decision']for q in review['decisions']));review['reviewed']=today
+put(reviewed/'cs-related-review.json',review);put(reviewed/'census-additions.json',adds);put(reviewed/'cs-related-hand.json',hands)
+receipt={'school':'monash','author':who,'original256fingerprints_unchanged':True,'old_population':256,'genuine_new_population':258,'restored_exact_candidate_objects':restored,'candidate_count':542,'decision_count':542,'new_exact_source_specific_decisions':[kimid,baid],'requalified_prior_unproved_provider':['https://dblp.org/pid/90/377-2'],'physical_Bala_person_retained':True,'all99addition_rows_retained':True,'new_global_provider_arrays_cleared':cleared,'original_native_provider_arrays_empty':True,'no_network_requests':True,'old_unsigned256_audit_archived':True,'fresh_default_seed_draw_required':True}
+put(ep/'inventory-identity-and-provider-proposal-repair.json',receipt);print('MONASH_AUTHORED',len(candidates),len(review['decisions']),len(newpop),len(cleared),flush=True)

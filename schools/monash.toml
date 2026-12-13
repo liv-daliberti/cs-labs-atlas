@@ -88,7 +88,7 @@ legacy_sweep = ""
 computing_departments = ["IT", "ECSE"]
 center_units = []
 home_units = { "Faculty of Information Technology" = 'information\s+technolog|data\s+science|human[-\s]centred\s+computing|software\s+systems|computer\s+science|cybersecurity', "Electrical and Computer Systems Engineering" = 'electrical\s+(?:and|&)\s+computer\s+systems|\becse\b' }
-rank_words = { teaching = '\bteaching[-\s]focused\b|\bteaching\s+associate\b', emeritus = '\bemerit(?:us|a)\b', adjunct = '\b(?:adjunct|honorary)\b', research = '\bresearch\s+(?:fellow|associate)\b', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research\s+fellow|research\s+associate|adjunct|honorary|visiting|teaching\s+associate|teaching[-\s]focused)\b', ladder = '\b(?:professor|associate\s+professor|senior\s+lecturer|lecturer)\b' }
+rank_words = { teaching = '\bteaching[-\s]focused\b|\bteaching\s+associate\b', emeritus = '\bemerit(?:us|a)\b', adjunct = '\b(?:adjunct|honorary)\b', research = '\bresearch\s+(?:fellow|associate)\b|\bprofessor\s*\(\s*research\s*\)', visiting = '\bvisiting\b', not_ladder = '\b(?:emerit\w*|research\s+fellow|research\s+associate|adjunct|honorary|visiting|teaching\s+associate|teaching[-\s]focused)\b|\bprofessor\s*\(\s*research\s*\)', ladder = '\b(?:professor|associate\s+professor|senior\s+lecturer|lecturer)\b' }
 
 [sweep_check]
 exceptions = []
@@ -216,3 +216,31 @@ host = "bridges.monash.edu"
 use = "none"
 purpose = "Monash Bridges thesis repository; initial probe"
 probe = "https://bridges.monash.edu/"
+
+# Stage 2 source-verified unit: Actual Academic Staff href in retained 2022 mathematics staff page; no roster completeness claimed.
+[[affiliated_units]]
+code = "MATH"
+name = "School of Mathematics"
+url = "https://www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2"
+listings = ["www.monash.edu/science/schools/school-of-mathematics/Our-People/academic2"]
+
+# Stage 2 source-verified unit: Unit named by the 2019 Ann Maharaj professor source; no observed roster URL yet. Organization URL is not asserted as a faculty listing.
+[[affiliated_units]]
+code = "EBS"
+name = "Department of Econometrics and Business Statistics"
+url = "https://research.monash.edu/en/organisations/econometrics-business-statistics"
+listings = ["research.monash.edu/en/organisations/econometrics-business-statistics/persons/"]
+
+# Stage 2: original Bernard Chen profile names MAE; actual primary Profiles URL observed before collection.
+[[affiliated_units]]
+code = "MAE"
+name = "Mechanical and Aerospace Engineering"
+url = "https://research.monash.edu/en/organisations/mechanical-aerospace-engineering"
+listings = ["research.monash.edu/en/organisations/mechanical-aerospace-engineering/persons/"]
+
+# Stage 2: original Amrik Sohal profile names Management; actual primary Profiles URL observed before collection.
+[[affiliated_units]]
+code = "MANAGEMENT"
+name = "Department of Management"
+url = "https://research.monash.edu/en/organisations/department-of-management/"
+listings = ["research.monash.edu/en/organisations/department-of-management/persons/"]
