@@ -1,0 +1,174 @@
+# Hannes Kaufmann
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **64**. Broader retained bibliography records: **167**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Challenges and Opportunities for Theory-Grounded Data Visualization in Extended Reality](<https://doi.org/10.1109/mcg.2026.3685140>) — provisional native assignment; metadata batch not accepted
+- 2026: [ChronoFuseGS: Multi-Temporal Gaussian Fusion with Per-Splat Persistence and Change Visualization](<https://doi.org/10.48550/arxiv.2609.31339>) — provisional native assignment; metadata batch not accepted
+- 2026: [Experiential Perception Data Collection Using Augmented Reality](<https://doi.org/10.5220/0014280700004728>) — provisional native assignment; metadata batch not accepted
+- 2026: [Feedback-Driven Iterative VR Prototype Development for Environmental Data Communication to the General Public](<https://doi.org/10.1016/j.cag.2026.104744>) — provisional native assignment; metadata batch not accepted
+- 2026: [Feedback-Driven Iterative VR Prototype Development for Environmental Data Communication to the General Public](<https://doi.org/10.1016/j.cag.2026.104744>) — broader bibliography / candidate
+- 2026: [Filling the Silence: Educating Users During Long-Latency Tasks in Conversational Procedural Generation](<https://doi.org/10.1109/aixvr67263.2026.00025>) — provisional native assignment; metadata batch not accepted
+- 2026: [Filling the Silence: Educating Users During Long-Latency Tasks in Conversational Procedural Generation](<https://doi.org/10.1109/AIxVR67263.2026.00025>) — broader bibliography / candidate
+- 2026: [Mobile Robot Idle Positioning in Large-Scale VR Encountered-Type Haptics Using Deep Reinforcement Learning](<https://doi.org/10.1007/978-3-032-32350-7_18>) — provisional native assignment; metadata batch not accepted
+- 2026: [Mobile Robot Idle Positioning in Large-Scale VR Encountered-Type Haptics Using Deep Reinforcement Learning](<https://doi.org/10.1007/978-3-032-32350-7_18>) — broader bibliography / candidate
+- 2026: [Portals in Impossible VR Spaces: A Taxonomy and Effects on Spatial Memory](<https://doi.org/10.1109/vr67842.2026.00067>) — provisional native assignment; metadata batch not accepted
+- 2026: [Portals in Impossible VR Spaces: A Taxonomy and Effects on Spatial Memory](<https://doi.org/10.34726/13062>) — broader bibliography / candidate
+- 2026: [Projection-based structural element extraction from point clouds](<https://doi.org/10.34726/12182>) — broader bibliography / candidate
+- 2026: [Projection-based structural element extraction from point clouds](<https://doi.org/10.34726/12182>) — broader bibliography / candidate
+- 2026: [Smartphone-based vestibular & gait analysis for remote fall risk assessment](<https://doi.org/10.3389/fdgth.2026.1798559>) — provisional native assignment; metadata batch not accepted
+- 2026: [Unintended Positional Drift in Virtual Reality Jumping and Its Potential Workspace Boundary Risk](<https://doi.org/10.1145/3828647.3857288>) — broader bibliography / candidate
+- 2026: [“Hips don’t lie”: mitigating the perception of rotation gains using the hanger reflex in virtual reality](<https://doi.org/10.3389/frvir.2026.1934101>) — broader bibliography / candidate
+- 2026: [“Hips don’t lie”: mitigating the perception of rotation gains using the hanger reflex in virtual reality](<https://doi.org/10.3389/frvir.2026.1934101>) — broader bibliography / candidate
+- 2025: [AR Monitoring System for User Safety in VR Encountered-Type Haptics](<https://doi.org/10.1109/vrw66409.2025.00074>) — provisional native assignment; metadata batch not accepted
+- 2025: [AR Monitoring System for User Safety in VR Encountered-Type Haptics](<https://doi.org/10.34726/9721>) — broader bibliography / candidate
+- 2025: [Dense Real-Time Capture of Large Indoor Environments for Immersive Visualization and Telepresence](<https://doi.org/10.1109/vrw66409.2025.00096>) — provisional native assignment; metadata batch not accepted
+- 2025: [Exploring Seated Locomotion Techniques in Virtual Reality for People with Limited Mobility](<https://doi.org/10.5220/0013305000003912>) — provisional native assignment; metadata batch not accepted
+- 2025: [Exploring Seated Locomotion Techniques in Virtual Reality for People with Limited Mobility](<https://repositum.tuwien.at/handle/20.500.12708/213932>) — broader bibliography / candidate
+- 2025: [GeoCROW: Immersive Geospatial Data Visualization and Interaction in Virtual Reality](<https://doi.org/10.1109/vrw66409.2025.00094>) — provisional native assignment; metadata batch not accepted
+- 2025: [GeoCROW: Immersive Geospatial Data Visualization and Interaction in Virtual Reality](<https://doi.org/10.1109/VRW66409.2025.00094>) — broader bibliography / candidate
+- 2025: [HeXA: Haptic-enhanced eXtended reality framework for material-informed Architectural design](<https://doi.org/10.1016/j.jobe.2025.112707>) — provisional native assignment; metadata batch not accepted
+- 2025: [HeXA: Haptic-enhanced eXtended reality framework for material-informed Architectural design](<https://doi.org/10.1016/j.jobe.2025.112707>) — broader bibliography / candidate
+- 2025: [Higher Cognitive Load Increases Unintended Positional Drift during Navigation in Virtual Reality](<https://doi.org/10.1145/3756884.3765968>) — provisional native assignment; metadata batch not accepted
+- 2025: [Higher Cognitive Load Increases Unintended Positional Drift during Navigation in Virtual Reality](<https://doi.org/10.1145/3756884.3765968>) — broader bibliography / candidate
+- 2025: [Immersive Analytics as a Support Medium for Data-Driven Monitoring in Hydropower](<https://doi.org/10.1109/tvcg.2025.3549157>) — provisional native assignment; metadata batch not accepted
+- 2025: [Immersive Analytics as a Support Medium for Data-Driven Monitoring in Hydropower](<https://doi.org/10.1109/TVCG.2025.3549157>) — broader bibliography / candidate
+- 2025: [SCENTAUR - An Encountered-Type Olfactory Display for Large-Scale Smell Interaction in Virtual Reality](<https://doi.org/10.2312/egve.20251345>) — broader bibliography / candidate
+- 2025: [SCENTAUR - An Encountered-Type Olfactory Display for Large-Scale Smell Interaction in Virtual Reality](<https://doi.org/10.2312/egve.20251345>) — broader bibliography / candidate
+- 2025: [Safety for mobile encountered-type haptic devices in large-scale virtual reality](<https://doi.org/10.3389/frvir.2025.1648019>) — provisional native assignment; metadata batch not accepted
+- 2025: [Safety for mobile encountered-type haptic devices in large-scale virtual reality](<https://doi.org/10.3389/frvir.2025.1648019>) — broader bibliography / candidate
+- 2025: [Shiftly: A Novel Origami Shape-Shifting Haptic Device for Virtual Reality](<https://doi.org/10.1109/tvcg.2025.3549548>) — provisional native assignment; metadata batch not accepted
+- 2025: [Shiftly: A Novel Origami Shape-Shifting Haptic Device for Virtual Reality](<https://doi.org/10.1109/TVCG.2025.3549548>) — broader bibliography / candidate
+- 2024: [A preliminary study of a co-embodiment approach for welding training](<https://doi.org/10.1109/aict61888.2024.10740441>) — provisional native assignment; metadata batch not accepted
+- 2024: [Analysis of Tennis Forehand Technique using Machine Learning](<https://doi.org/10.2312/egve.20241363>) — broader bibliography / candidate
+- 2024: [Analysis of Tennis Forehand Technique using Machine Learning.](<https://doi.org/10.2312/egve.20241363>) — broader bibliography / candidate
+- 2024: [Assistive AR Glasses for People with Vision Impairments](<https://doi.org/10.1109/ismar-adjunct64951.2024.00102>) — provisional native assignment; metadata batch not accepted
+- 2024: [Conversational Agent for Procedural Building Design in Virtual Reality](<https://doi.org/10.2312/egve.20241378>) — broader bibliography / candidate
+- 2024: [Conversational Agent for Procedural Building Design in Virtual Reality.](<https://doi.org/10.2312/egve.20241378>) — broader bibliography / candidate
+- 2024: [Influence of Virtual Reality Setup on Locomotion Technique Usage during Navigation with Walking, Steering and Teleportation](<https://doi.org/10.2312/egve.20241377>) — broader bibliography / candidate
+- 2024: [Influence of Virtual Reality Setup on Locomotion Technique Usage during Navigation with Walking, Steering and Teleportation.](<https://doi.org/10.2312/egve.20241377>) — broader bibliography / candidate
+- 2024: [ProjectVerse: Making VR Research Visible in VR](<https://doi.org/10.18420/vrar2024_0009>) — broader bibliography / candidate
+- 2024: [RE:Stock Industry: Digital Framework for The Circular Reuse of Existing Structures for Vertical Production](<https://doi.org/10.35490/ec3.2024.322>) — provisional native assignment; metadata batch not accepted
+- 2024: [RE:Stock Industry: Digital Framework for The Circular Reuse of Existing Structures for Vertical Production](<https://doi.org/10.35490/EC3.2024.322>) — broader bibliography / candidate
+- 2024: [Stiffness Simulation with Haptic Feedback Using Robotic Gripper and Paper Origami as End-Effector](<https://doi.org/10.1109/vrw62533.2024.00015>) — provisional native assignment; metadata batch not accepted
+- 2024: [Stiffness simulation with haptic feedback using robotic gripper and paper Origami as end-effector](<https://doi.org/10.34726/6619>) — broader bibliography / candidate
+- 2024: [Supporting Human–Robot Interaction by Projected Augmented Reality and a Brain Interface](<https://doi.org/10.1109/thms.2024.3414208>) — provisional native assignment; metadata batch not accepted
+- 2024: [Supporting Human–Robot Interaction by Projected Augmented Reality and a Brain Interface](<https://doi.org/10.1109/THMS.2024.3414208>) — broader bibliography / candidate
+- 2024: [Towards Environment- and Task-Independent Locomotion Prediction for Haptic VR](<https://doi.org/10.2312/EGVE.20241356>) — broader bibliography / candidate
+- 2024: [Towards Environment- and Task-Independent Locomotion Prediction for Haptic VR.](<https://doi.org/10.2312/egve.20241356>) — broader bibliography / candidate
+- 2023: [A systematic evaluation of an RTK-GPS device for wearable augmented reality](<https://doi.org/10.1007/s10055-023-00863-3>) — provisional native assignment; metadata batch not accepted
+- 2023: [A systematic evaluation of an RTK-GPS device for wearable augmented reality](<https://doi.org/10.1007/s10055-023-00863-3>) — broader bibliography / candidate
+- 2023: [Action-Origami Inspired Haptic Devices for Virtual Reality](<https://doi.org/10.1145/3588037.3595393>) — provisional native assignment; metadata batch not accepted
+- 2023: [Action-Origami Inspired Haptic Devices for Virtual Reality](<https://doi.org/10.34726/5145>) — broader bibliography / candidate
+- 2023: [CoboDeck: A Large-Scale Haptic VR System Using a Collaborative Mobile Robot](<https://doi.org/10.1109/vr55154.2023.00045>) — provisional native assignment; metadata batch not accepted
+- 2023: [CoboDeck: a large-scale haptic VR system using a collaborative mobile robot](<https://doi.org/10.34726/5241>) — broader bibliography / candidate
+- 2023: [Creating Informal Learning and First Responder Training XR Experiences with the ImmersiveDeck](<https://doi.org/10.1109/vrw58643.2023.00016>) — provisional native assignment; metadata batch not accepted
+- 2023: [Creating Informal Learning and First Responder Training XR Experiences with the ImmersiveDeck](<https://doi.org/10.1109/VRW58643.2023.00016>) — broader bibliography / candidate
+- 2023: [Creating Informal Learning and First Responder Training XR Experiences with the ImmersiveDeck.](<https://doi.org/10.48550/arxiv.2303.04438>) — broader bibliography / candidate
+- 2023: [Embodied Conversational Agents with Situation Awareness for Training in Virtual Reality](<https://doi.org/10.2312/egve.20231310>) — broader bibliography / candidate
+- 2023: [Embodied Conversational Agents with Situation Awareness for Training in Virtual Reality.](<https://doi.org/10.2312/egve.20231310>) — broader bibliography / candidate
+- 2023: [Evaluation and improvement of HMD-based and RGB-based hand tracking solutions in VR](<https://doi.org/10.3389/frvir.2023.1169313>) — provisional native assignment; metadata batch not accepted
+- 2023: [Evaluation and improvement of HMD-based and RGB-based hand tracking solutions in VR](<https://doi.org/10.3389/frvir.2023.1169313>) — broader bibliography / candidate
+- 2023: [Evaluation of Virtual Reality for Early-Stage Structure and Production Planning for Industrial Buildings](<https://doi.org/10.1109/ismar-adjunct60411.2023.00040>) — provisional native assignment; metadata batch not accepted
+- 2023: [Evaluation of Virtual Reality for Early-Stage Structure and Production Planning for Industrial Buildings](<https://doi.org/10.1109/ISMAR-Adjunct60411.2023.00040>) — broader bibliography / candidate
+- 2023: [Exploring Locomotion Techniques for Seated Virtual Reality](<https://doi.org/10.1109/vrw58643.2023.00305>) — provisional native assignment; metadata batch not accepted
+- 2023: [MR.Sketch. Immediate 3D Sketching via Mixed Reality Drawing Canvases](<https://doi.org/10.1109/ismar59233.2023.00015>) — provisional native assignment; metadata batch not accepted
+- 2023: [MR.Sketch. Immediate 3D Sketching via Mixed Reality Drawing Canvases](<https://doi.org/10.1109/ISMAR59233.2023.00015>) — broader bibliography / candidate
+- 2023: [Ownership Estimation for Tracked Hands in a Colocated VR Environment](<https://doi.org/10.2312/egve.20231318>) — broader bibliography / candidate
+- 2023: [Ownership Estimation for Tracked Hands in a Colocated VR Environment.](<https://doi.org/10.2312/egve.20231318>) — broader bibliography / candidate
+- 2022: [Advanced Computational Design – digitale Methoden für die frühe Entwurfsphase](<https://doi.org/10.1002/bate.202200057>) — provisional native assignment; metadata batch not accepted
+- 2022: [Advanced Computational Design – digitale Methoden für die frühe Entwurfsphase](<https://doi.org/10.1002/bate.202200057>) — broader bibliography / candidate
+- 2022: [BIMFlexi-VR: A Virtual Reality Framework for Early-Stage Collaboration in Flexible Industrial Building Design](<https://doi.org/10.3389/frvir.2022.782169>) — provisional native assignment; metadata batch not accepted
+- 2022: [BIMFlexi-VR: A Virtual Reality Framework for Early-Stage Collaboration in Flexible Industrial Building Design](<https://doi.org/10.3389/frvir.2022.782169>) — broader bibliography / candidate
+- 2022: [Evaluation of a Real-time Optimization and Decision Making Framework in Virtual Reality for Life Cycle Analysis of Flexible Industrial Building Structures Incoporating Production Processes](<https://repositum.tuwien.at/handle/20.500.12708/142189>) — broader bibliography / candidate
+- 2022: [Evaluation of parametric multi-objective optimization and decision support tool for flexible industrial building design](<https://doi.org/10.35490/ec3.2022.202>) — provisional native assignment; metadata batch not accepted
+- 2022: [Evaluation of parametric multi-objective optimization and decision support tool for flexible industrial building design](<https://doi.org/10.35490/EC3.2022.202>) — broader bibliography / candidate
+- 2022: [Framework for integrated multi-objective optimization of production and industrial building design](<https://doi.org/10.35490/ec3.2022.223>) — provisional native assignment; metadata batch not accepted
+- 2022: [Framework for integrated multi-objective optimization of production and industrial building design](<https://doi.org/10.35490/EC3.2022.223>) — broader bibliography / candidate
+- 2022: [Photogrammabot: An Autonomous ROS-Based Mobile Photography Robot for Precise 3D Reconstruction and Mapping of Large Indoor Spaces for Mixed Reality](<https://doi.org/10.1109/vrw55335.2022.00033>) — provisional native assignment; metadata batch not accepted
+- 2022: [Photogrammabot: An Autonomous ROS-Based Mobile Photography Robot for Precise 3D Reconstruction and Mapping of Large Indoor Spaces for Mixed Reality](<https://doi.org/10.1109/VRW55335.2022.00033>) — broader bibliography / candidate
+- 2022: [Point cloud to BIM registration for robot localization and Augmented Reality](<https://doi.org/10.1109/ismar-adjunct57072.2022.00025>) — provisional native assignment; metadata batch not accepted
+- 2022: [Point cloud to BIM registration for robot localization and Augmented Reality](<https://doi.org/10.1109/ISMAR-Adjunct57072.2022.00025>) — broader bibliography / candidate
+- 2022: [Precomputed fast rejection ray-triangle intersection](<https://doi.org/10.1016/j.gvc.2022.200047>) — provisional native assignment; metadata batch not accepted
+- 2022: [Precomputed fast rejection ray-triangle intersection](<https://doi.org/10.1016/j.gvc.2022.200047>) — broader bibliography / candidate
+- 2021: [AR-AQ-Bau − Einsatz von Augmented Reality zur Abnahme und Qualitätssicherung auf Baustellen](<https://repositum.tuwien.at/handle/20.500.12708/40511>) — broader bibliography / candidate
+- 2021: [Adopting Microservices for Industrial Control Systems: A Five Step Migration Path.](<https://doi.org/10.1109/etfa45728.2021.9613622>) — broader bibliography / candidate
+- 2021: [Automatic object annotation in streamed and remotely explored large 3D reconstructions](<https://doi.org/10.1007/s41095-020-0194-4>) — provisional native assignment; metadata batch not accepted
+- 2021: [Colocation for SLAM-Tracked VR Headsets with Hand Tracking](<https://doi.org/10.3390/computers10050058>) — provisional native assignment; metadata batch not accepted
+- 2021: [Colocation for SLAM-Tracked VR Headsets with Hand Tracking](<https://doi.org/10.3390/computers10050058>) — broader bibliography / candidate
+- 2021: [Effects of Using Vibrotactile Feedback on Sound Localization by Deaf and Hard-of-Hearing People in Virtual Environments](<https://doi.org/10.3390/electronics10222794>) — provisional native assignment; metadata batch not accepted
+- 2021: [Effects of Using Vibrotactile Feedback on Sound Localization by Deaf and Hard-of-Hearing People in Virtual Environments](<https://doi.org/10.3390/electronics10222794>) — broader bibliography / candidate
+- 2021: [Head Up Visualization of Spatial Sound Sources in Virtual Reality for Deaf and Hard-of-Hearing People](<https://doi.org/10.1109/vr50410.2021.00083>) — provisional native assignment; metadata batch not accepted
+- 2021: [Head Up Visualization of Spatial Sound Sources in Virtual Reality for Deaf and Hard-of-Hearing People](<https://doi.org/10.1109/vr50410.2021.00083>) — broader bibliography / candidate
+- 2021: [Immersive training of first responder squad leaders in untethered virtual reality](<https://doi.org/10.1007/s10055-020-00487-x>) — broader bibliography / candidate
+- 2021: [Immersive training of first responder squad leaders in untethered virtual reality.](<https://doi.org/10.1007/s10055-020-00487-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Integrated multi-objective evolutionary optimization of production layout scenarios for parametric structural design of flexible industrial buildings](<https://doi.org/10.1016/j.jobe.2021.103766>) — provisional native assignment; metadata batch not accepted
+- 2021: [Integrated multi-objective evolutionary optimization of production layout scenarios for parametric structural design of flexible industrial buildings](<https://doi.org/10.1016/j.jobe.2021.103766>) — broader bibliography / candidate
+- 2021: [Multi-modal Spatial Object Localization in Virtual Reality for Deaf and Hard-of-Hearing People](<https://doi.org/10.1109/vr50410.2021.00084>) — provisional native assignment; metadata batch not accepted
+- 2021: [Multi-modal Spatial Object Localization in Virtual Reality for Deaf and Hard-of-Hearing People](<https://doi.org/10.1109/vr50410.2021.00084>) — broader bibliography / candidate
+- 2021: [StARboard & TrACTOr: Actuated Tangibles in an Educational TAR Application](<https://doi.org/10.3390/mti5020006>) — provisional native assignment; metadata batch not accepted
+- 2021: [The VRNetzer platform enables interactive network analysis in Virtual Reality](<https://doi.org/10.1038/s41467-021-22570-w>) — provisional native assignment; metadata batch not accepted
+- 2021: [The VRNetzer platform enables interactive network analysis in Virtual Reality](<https://doi.org/10.1038/s41467-021-22570-w>) — broader bibliography / candidate
+- 2020: [EarVR: Using Ear Haptics in Virtual Reality for Deaf and Hard-of-Hearing People](<https://doi.org/10.1109/tvcg.2020.2973441>) — broader bibliography / candidate
+- 2020: [EarVR: Using Ear Haptics in Virtual Reality for Deaf and Hard-of-Hearing People.](<https://doi.org/10.1109/tvcg.2020.2973441>) — broader bibliography / candidate
+- 2020: [Framework Proposal for a BIM-Based Digital Platform for Flexible Design and Optimization of Industrial Buildings for Industry 4.0](<https://doi.org/10.46421/2706-6568.37.2020.paper029>) — broader bibliography / candidate
+- 2020: [Framework Proposal for a BIM-Based Digital Platform for Flexible Design and Optimization of Industrial Buildings for Industry 4.0](<https://doi.org/10.46421/2706-6568.37.2020.paper029>) — broader bibliography / candidate
+- 2020: [Immersive training of first responder squad leaders in untethered virtual reality](<https://doi.org/10.1007/s10055-020-00487-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Lernplattform Raumintelligenzförderung 2.0](<https://uni-salzburg.elsevierpure.com/en/publications/lernplattform-raumintelligenzförderung-20>) — broader bibliography / candidate
+- 2020: [Motion Similarity Modeling - A State of the Art Report.](<https://dblp.org/rec/journals/corr/abs-2008-05872>) — broader bibliography / candidate
+- 2020: [Motion Similarity Modeling -- A State of the Art Report](<https://doi.org/10.48550/arxiv.2008.05872>) — broader bibliography / candidate
+- 2020: [Physical object interaction in first responder mixed reality training](<https://doi.org/10.1117/12.2557396>) — broader bibliography / candidate
+- 2020: [Physical object interaction in first responder mixed reality training](<https://doi.org/10.1117/12.2557396>) — broader bibliography / candidate
+- 2020: [The Influence of Full-Body Representation on Translation and Curvature Gain](<https://doi.org/10.1109/vrw50115.2020.00032>) — broader bibliography / candidate
+- 2020: [The Influence of Full-Body Representation on Translation and Curvature Gain.](<https://doi.org/10.1109/vrw50115.2020.00032>) — broader bibliography / candidate
+- 2020: [VR Bridges: Simulating Smooth Uneven Surfaces in VR](<https://doi.org/10.1109/vr46266.2020.00059>) — broader bibliography / candidate
+- 2020: [VR Bridges: Simulating Smooth Uneven Surfaces in VR](<https://doi.org/10.1109/vr46266.2020.00059>) — broader bibliography / candidate
+- 2020: [VR Bridges: Simulating Smooth Uneven Surfaces in VR.](<https://doi.org/10.1109/vr46266.2020.1581099885115>) — broader bibliography / candidate
+- 2019: [DeepLight: light source estimation for augmented reality using deep learning](<https://doi.org/10.1007/s00371-019-01666-x>) — broader bibliography / candidate
+- 2019: [DeepLight: light source estimation for augmented reality using deep learning.](<https://doi.org/10.1007/s00371-019-01666-x>) — broader bibliography / candidate
+- 2019: [Juggling in VR: Advantages of Immersive Virtual Reality in Juggling Learning](<https://doi.org/10.1145/3359996.3364246>) — provisional native assignment; metadata batch not accepted
+- 2019: [Juggling in VR: Advantages of Immersive Virtual Reality in Juggling Learning](<https://doi.org/10.1145/3359996.3364246>) — broader bibliography / candidate
+- 2019: [Towards Eye-Friendly VR: How Bright Should It Be?](<https://doi.org/10.1109/vr.2019.8797752>) — provisional native assignment; metadata batch not accepted
+- 2019: [Towards Eye-Friendly VR: How Bright Should It Be?](<https://repositum.tuwien.at/handle/20.500.12708/57784>) — broader bibliography / candidate
+- 2019: [Virtual Reality CBRN Defence](<https://repositum.tuwien.at/handle/20.500.12708/57930>) — broader bibliography / candidate
+- 2019: [Virtual vs. Physical Navigation in VR: Study of Gaze and Body Segments Temporal Reorientation Behaviour](<https://doi.org/10.1109/vr.2019.8797721>) — provisional native assignment; metadata batch not accepted
+- 2019: [Virtual vs. Physical Navigation in VR: Study of Gaze and Body Segments Temporal Reorientation Behaviour](<https://repositum.tuwien.at/handle/20.500.12708/57795>) — broader bibliography / candidate
+- 2018: [A Systematic Review of the Efficacy of Weighted Vests and Blankets on People with ASD or ADHD](<https://jdc.jefferson.edu/student_papers/20>) — broader bibliography / candidate
+- 2018: [Automatic Furniture Arrangement Using Greedy Cost Minimization](<https://doi.org/10.1109/vr.2018.8448291>) — provisional native assignment; metadata batch not accepted
+- 2018: [Automatic Furniture Arrangement Using Greedy Cost Minimization](<https://repositum.tuwien.at/handle/20.500.12708/57366>) — broader bibliography / candidate
+- 2018: [Co-presence and proxemics in shared walkable virtual environments with mixed colocation](<https://doi.org/10.1145/3281505.3281523>) — provisional native assignment; metadata batch not accepted
+- 2018: [Co-presence and proxemics in shared walkable virtual environments with mixed colocation](<https://doi.org/10.1145/3281505.3281523>) — broader bibliography / candidate
+- 2018: [DARGS: Dynamic AR Guiding System for Indoor Environments](<https://doi.org/10.3390/computers7010005>) — broader bibliography / candidate
+- 2018: [DARGS: Dynamic AR Guiding System for Indoor Environments.](<https://doi.org/10.3390/computers7010005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Extraction of Structural and Semantic Data from 2D Floor Plans for Interactive and Immersive VR Real Estate Exploration](<https://doi.org/10.3390/technologies6040101>) — provisional native assignment; metadata batch not accepted
+- 2018: [Extraction of Structural and Semantic Data from 2D Floor Plans for Interactive and Immersive VR Real Estate Exploration](<https://doi.org/10.3390/technologies6040101>) — broader bibliography / candidate
+- 2018: [Mutual collision avoidance during walking in real and collaborative virtual environments](<https://doi.org/10.1145/3190834.3190845>) — provisional native assignment; metadata batch not accepted
+- 2018: [Mutual collision avoidance during walking in real and collaborative virtual environments](<https://doi.org/10.1145/3190834.3190845>) — broader bibliography / candidate
+- 2017: [Automated Interior Design Using a Genetic Algorithm](<https://repositum.tuwien.at/handle/20.500.12708/57024>) — broader bibliography / candidate
+- 2017: [Automated interior design using a genetic algorithm](<https://doi.org/10.1145/3139131.3139135>) — provisional native assignment; metadata batch not accepted
+- 2017: [Compressing VR: Fitting Large Virtual Environments within Limited Physical Space](<https://doi.org/10.1109/mcg.2017.3621226>) — provisional native assignment; metadata batch not accepted
+- 2017: [Compressing VR: Fitting Large Virtual Environments within Limited Physical Space](<https://doi.org/10.1109/mcg.2017.3621226>) — broader bibliography / candidate
+- 2017: [DARGS: Dynamic AR Guiding System for Indoor Environments](<https://doi.org/10.3390/computers7010005>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Discovering New Monte Carlo Noise Filters with Genetic Programming](<https://doi.org/10.2312/egsh.20171006>) — provisional native assignment; metadata batch not accepted
+- 2017: [Discovering New Monte Carlo Noise Filters with Genetic Programming](<https://doi.org/10.2312/egsh.20171006>) — broader bibliography / candidate
+- 2017: [Preventing Imminent Collisions between Co-Located Users in HMD-Based VR in Non-Shared Scenarios](<https://repositum.tuwien.at/handle/20.500.12708/57242>) — broader bibliography / candidate
+- 2017: [Teaching Virtual Reality with HTC Vive and Leap Motion](<https://repositum.tuwien.at/handle/20.500.12708/57240>) — broader bibliography / candidate
+- 2017: [Teaching virtual reality with HTC vive and leap motion](<https://doi.org/10.1145/3134368.3139221>) — provisional native assignment; metadata batch not accepted
+- 2017: [Towards efficient spatial compression in self-overlapping virtual environments](<https://doi.org/10.1109/3dui.2017.7893312>) — provisional native assignment; metadata batch not accepted
+- 2017: [Towards efficient spatial compression in self-overlapping virtual environments](<https://doi.org/10.1109/3dui.2017.7893312>) — broader bibliography / candidate
+- 2017: [VROnSite: Towards immersive training of first responder squad leaders in untethered virtual reality](<https://doi.org/10.1109/vr.2017.7892324>) — provisional native assignment; metadata batch not accepted
+- 2017: [VROnSite: Towards immersive training of first responder squad leaders in untethered virtual reality](<https://doi.org/10.1109/vr.2017.7892324>) — broader bibliography / candidate
+- 2017: [VRRobot: Robot actuated props in an infinite virtual environment](<https://doi.org/10.1109/vr.2017.7892233>) — provisional native assignment; metadata batch not accepted
+- 2017: [VRRobot: Robot actuated props in an infinite virtual environment](<https://doi.org/10.1109/vr.2017.7892233>) — broader bibliography / candidate
+- 2016: [A Hybrid Sound Model for 3D Audio Games with Real Walking](<https://doi.org/10.1145/2915926.2915948>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Hybrid Sound Model for 3D Audio Games with Real Walking](<https://doi.org/10.1145/2915926.2915948>) — broader bibliography / candidate
+- 2016: [A Retargeting Approach for Mesopic Vision: Simulation and Compensation](<https://doi.org/10.2352/j.imagingsci.technol.2016.60.1.010410>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Retargeting Approach for Mesopic Vision: Simulation and Compensation](<https://doi.org/10.2352/j.imagingsci.technol.2016.60.1.010410>) — broader bibliography / candidate
+- 2016: [A Retargeting Approach for Mesopic Vision: Simulation and Compensation.](<https://doi.org/10.2352/issn.2470-1173.2016.20.color-323>) — broader bibliography / candidate
+- 2016: [Design of a Health Monitoring Toy for Children](<https://doi.org/10.1145/2930674.2930694>) — provisional native assignment; metadata batch not accepted
+- 2016: [Design of a Health Monitoring Toy for Children](<https://doi.org/10.1145/2930674.2930694>) — broader bibliography / candidate
+- 2016: [HyMoTrack: A Mobile AR Navigation System for Complex Indoor Environments.](<https://doi.org/10.3390/s16010017>) — broader bibliography / candidate
+- 2016: [ImmersiveDeck: A large-scale wireless VR system for multiple users](<https://repositum.tuwien.at/handle/20.500.12708/56489>) — broader bibliography / candidate
+- 2016: [Immersivedeck: a large-scale wireless VR system for multiple users](<https://doi.org/10.1109/searis.2016.7551581>) — provisional native assignment; metadata batch not accepted

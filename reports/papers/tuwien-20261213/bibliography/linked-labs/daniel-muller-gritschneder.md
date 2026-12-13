@@ -1,0 +1,143 @@
+# Daniel Müller-Gritschneder
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **29**. Broader retained bibliography records: **136**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Advancing SVD-based LLM Compression via Layer-Wise Error Model Search](<https://eprints.gla.ac.uk/386246/1/386246.pdf>) — provisional native assignment; metadata batch not accepted
+- 2026: [Advancing SVD-based LLM Compression via Layer-Wise Error Model Search](<https://doi.org/10.48550/arxiv.2610.32878>) — broader bibliography / candidate
+- 2026: [AutoUMA: Accelerated ML Compiler Support for Hardware Accelerators based on Automatic Kernel Library Generation](<https://doi.org/10.1145/3862857>) — provisional native assignment; metadata batch not accepted
+- 2026: [Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving](<https://doi.org/10.48550/arXiv.2610.36079>) — broader bibliography / candidate
+- 2026: [Closed-Loop Aware Planning via Imitation-Free Speed Scoring for End-to-End Autonomous Driving](<https://doi.org/10.48550/arxiv.2610.36079>) — provisional native assignment; metadata batch not accepted
+- 2026: [DRIFT: Detachable Reasoning for Runtime-Flexible and Efficient End-to-End Driving](<https://doi.org/10.48550/arXiv.2611.24719>) — broader bibliography / candidate
+- 2026: [DRIFT: Detachable Reasoning for Runtime-Flexible and Efficient End-to-End Driving](<https://doi.org/10.48550/arxiv.2611.24719>) — provisional native assignment; metadata batch not accepted
+- 2026: [Evaluating the Impact of a Vector Co-Processor on a Memory System through Hybrid Simulation](<https://doi.org/10.1145/3801488.3806235>) — provisional native assignment; metadata batch not accepted
+- 2026: [Evaluating the Impact of a Vector Co-Processor on a Memory System through Hybrid Simulation](<https://doi.org/10.1145/3801488.3806235>) — broader bibliography / candidate
+- 2026: [Hybrid Convolution and Vision Transformer NAS Search Space for TinyML Image Classification](<https://doi.org/10.1007/978-3-032-25308-8_12>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Hybrid Convolution and Vision Transformer NAS Search Space for TinyML Image Classification](<https://repositum.tuwien.at/handle/20.500.12708/230081>) — broader bibliography / candidate
+- 2026: [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](<https://doi.org/10.48550/arxiv.2609.07155>) — provisional native assignment; metadata batch not accepted
+- 2026: [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](<https://doi.org/10.48550/arXiv.2609.07155>) — broader bibliography / candidate
+- 2026: [Mind the Approximation: Fisher-Weighted SVD Compression for Vision Transformers](<https://doi.org/10.5244/c.40.194>) — broader bibliography / candidate
+- 2026: [Supernet NAS for Hybrid TinyML CNN-Vision Transformers with Mixed Precision Quantization](<https://doi.org/10.1109/IJCNN69854.2026.11728848>) — broader bibliography / candidate
+- 2026: [Supernet NAS for Hybrid TinyML CNN-Vision Transformers with Mixed Precision Quantization](<https://doi.org/10.1109/ijcnn69854.2026.11728848>) — provisional native assignment; metadata batch not accepted
+- 2026: [Towards an Automated HLS-Based RISC-V Extension Generation for DSP Kernels](<https://doi.org/10.1109/SOCC71045.2026.11773962>) — broader bibliography / candidate
+- 2026: [Vicuna2.0: A Timing Predictable Platform for Vector Architecture Exploration](<https://doi.org/10.1109/SOCC71045.2026.11773795>) — broader bibliography / candidate
+- 2026: [Vicuna2.0: A Timing Predictable Platform for Vector Architecture Exploration](<https://doi.org/10.1109/socc71045.2026.11773795>) — provisional native assignment; metadata batch not accepted
+- 2025: [A High-Level Compiler Integration Approach for Deep Learning Accelerators Supporting Abstraction and Optimization](<https://doi.org/10.48550/arxiv.2507.04828>) — provisional native assignment; metadata batch not accepted
+- 2025: [A High-Level Compiler Integration Approach for Deep Learning Accelerators Supporting Abstraction and Optimization](<https://doi.org/10.48550/arXiv.2507.04828>) — broader bibliography / candidate
+- 2025: [Automated Graph-level Passes for TinyML Fault Tolerance](<https://doi.org/10.1109/ijcnn64981.2025.11227379>) — provisional native assignment; metadata batch not accepted
+- 2025: [Automated Graph-level Passes for TinyML Fault Tolerance](<https://doi.org/10.1109/IJCNN64981.2025.11227379>) — broader bibliography / candidate
+- 2025: [DRIP: DRop unImportant data Points - Enhancing Machine Learning Efficiency with Grad-CAM-Based Streaming Data Prioritization for On-Device Training](<https://doi.org/10.1109/ijcnn64981.2025.11228149>) — provisional native assignment; metadata batch not accepted
+- 2025: [DRIP: DRop unImportant data Points - Enhancing Machine Learning Efficiency with Grad-CAM-Based Streaming Data Prioritization for On-Device Training](<https://doi.org/10.1109/IJCNN64981.2025.11228149>) — broader bibliography / candidate
+- 2025: [DRIP: DRop unImportant data Points -- Enhancing Machine Learning Efficiency with Grad-CAM-Based Real-Time Data Prioritization for On-Device Training](<https://doi.org/10.48550/arxiv.2504.08364>) — provisional native assignment; metadata batch not accepted
+- 2025: [DRIP: DRop unImportant data Points -- Enhancing Machine Learning Efficiency with Grad-CAM-Based Real-Time Data Prioritization for On-Device Training](<https://doi.org/10.48550/arXiv.2504.08364>) — broader bibliography / candidate
+- 2025: [EGIC: Enhanced Low-Bit-Rate Generative Image Compression Guided by Semantic Segmentation](<https://doi.org/10.1007/978-3-031-72761-0_12>) — broader bibliography / candidate
+- 2025: [Embedding Current Constraints in Reinforcement Learning for Electric Motor Control](<https://doi.org/10.1109/aupec66173.2025.11219467>) — provisional native assignment; metadata batch not accepted
+- 2025: [Embedding Current Constraints in Reinforcement Learning for Electric Motor Control](<https://doi.org/10.1109/AUPEC66173.2025.11219467>) — broader bibliography / candidate
+- 2025: [FLAR-SVD: Fast and Latency-Aware Singular Value Decomposition for Model Compression.](<https://dblp.org/rec/conf/cvpr/ThomaVASMGDVFFM25>) — broader bibliography / candidate
+- 2025: [Flar-SVD: Fast and Latency-Aware Singular Value Decomposition for Model Compression](<https://doi.org/10.1109/cvprw67362.2025.00178>) — provisional native assignment; metadata batch not accepted
+- 2025: [GenIE: Reuse-Oriented Generation of Domain-Specific Instruction Extensions](<https://doi.org/10.1109/norcas66540.2025.11231278>) — provisional native assignment; metadata batch not accepted
+- 2025: [GenIE: Reuse-Oriented Generation of Domain-Specific Instruction Extensions](<https://doi.org/10.1109/NorCAS66540.2025.11231278>) — broader bibliography / candidate
+- 2025: [HiFi-SAGE: High Fidelity GraphSAGE-Based Latency Estimators for DNN Optimization.](<https://doi.org/10.23919/date64628.2025.10992937>) — broader bibliography / candidate
+- 2025: [Hybrid Convolution and Vision Transformer NAS Search Space for TinyML Image Classification.](<https://doi.org/10.48550/arxiv.2511.02992>) — broader bibliography / candidate
+- 2025: [PerCoV2: Improved Ultra-Low Bit-Rate Perceptual Image Compression with Implicit Hierarchical Masked Image Modeling.](<https://doi.org/10.48550/arxiv.2503.09368>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [PerCoV2: Ultra-Low Bit-Rate Perceptual Image Compression via Query-Based 1D Multimodal Image Tokens](<https://doi.org/10.48550/arxiv.2503.09368>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Rapid Fault Injection Simulation by Hash-Based Differential Fault Effect Equivalence Checks](<https://doi.org/10.23919/date64628.2025.10993266>) — provisional native assignment; metadata batch not accepted
+- 2025: [Rapid Fault Injection Simulation by Hash-Based Differential Fault Effect Equivalence Checks](<https://doi.org/10.23919/DATE64628.2025.10993266>) — broader bibliography / candidate
+- 2025: [Sim-to-Real: Tiny Deep Learning Agents on Resource-Constrained Embedded Microcontrollers](<https://doi.org/10.1109/ccta53793.2025.11151414>) — provisional native assignment; metadata batch not accepted
+- 2025: [Sim-to-Real: Tiny Deep Learning Agents on Resource-Constrained Embedded Microcontrollers](<https://doi.org/10.1109/CCTA53793.2025.11151414>) — broader bibliography / candidate
+- 2025: [SuperFast: Fast Supernet Training Using Initial Knowledge](<https://doi.org/10.1109/dac63849.2025.11132779>) — provisional native assignment; metadata batch not accepted
+- 2025: [SuperFast: Fast Supernet Training Using Initial Knowledge](<https://doi.org/10.1109/DAC63849.2025.11132779>) — broader bibliography / candidate
+- 2025: [Uncertainty Aware Training to Improve Uncertainty Active Learning for Semantic Segmentation](<https://doi.org/10.1109/cvprw67362.2025.00425>) — provisional native assignment; metadata batch not accepted
+- 2025: [Uncertainty Aware Training to Improve Uncertainty Active Learning for Semantic Segmentation.](<https://dblp.org/rec/conf/cvpr/ThomaPASMFVFMS25>) — broader bibliography / candidate
+- 2025: [Vicuna2.0: RISC-V Embedded Vector Unit with Half-Precision Floating-Point Support for TinyML](<https://doi.org/10.1109/austrochip67945.2025.11183718>) — provisional native assignment; metadata batch not accepted
+- 2025: [Vicuna2.0: RISC-V Embedded Vector Unit with Half-Precision Floating-Point Support for TinyML](<https://doi.org/10.1109/Austrochip67945.2025.11183718>) — broader bibliography / candidate
+- 2024: [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption.](<https://doi.org/10.1109/icps59941.2024.10639989>) — broader bibliography / candidate
+- 2024: [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption.](<https://doi.org/10.48550/arxiv.2409.07114>) — broader bibliography / candidate
+- 2024: [Advancing On-Device Neural Network Training with TinyPropv2: Dynamic, Sparse, and Efficient Backpropagation.](<https://doi.org/10.1109/ijcnn60899.2024.10650122>) — broader bibliography / candidate
+- 2024: [Advancing On-Device Neural Network Training with TinyPropv2: Dynamic, Sparse, and Efficient Backpropagation.](<https://doi.org/10.48550/arxiv.2409.07109>) — broader bibliography / candidate
+- 2024: [EGIC: Enhanced Low-Bit-Rate Generative Image Compression Guided by Semantic Segmentation](<https://doi.org/10.1007/978-3-031-72761-0_12>) — provisional native assignment; metadata batch not accepted
+- 2024: [Energy-Aware Speed Regulation in Electrical Drives: A Load-Agnostic Motor Control Approach via Reinforcement Learning.](<https://doi.org/10.23919/ecc64448.2024.10591170>) — broader bibliography / candidate
+- 2024: [Flexible Generation of Fast and Accurate Software Performance Simulators From Compact Processor Descriptions](<https://doi.org/10.1109/tcad.2024.3445255>) — provisional native assignment; metadata batch not accepted
+- 2024: [Flexible Generation of Fast and Accurate Software Performance Simulators From Compact Processor Descriptions](<https://doi.org/10.1109/TCAD.2024.3445255>) — broader bibliography / candidate
+- 2024: [Hybrid Convolution and Vision Transformer NAS Search Space for TinyML Image Classification.](<https://doi.org/10.1007/978-3-032-25308-8_12>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [MATAR: Multi-Quantization-Aware Training for Accurate and Fast Hardware Retargeting.](<https://doi.org/10.23919/date58400.2024.10546536>) — broader bibliography / candidate
+- 2024: [MuDSE: GA-ILP-based Framework for Automated Deployment of Multiple DNNs on Heterogeneous Mixed-Criticality Systems](<https://doi.org/10.1109/coins61597.2024.10622135>) — provisional native assignment; metadata batch not accepted
+- 2024: [MuDSE: GA-ILP-based Framework for Automated Deployment of Multiple DNNs on Heterogeneous Mixed-Criticality Systems](<https://doi.org/10.1109/COINS61597.2024.10622135>) — broader bibliography / candidate
+- 2024: [MuNAS: TinyML Network Architecture Search Using Goal Attainment and Reinforcement Learning](<https://doi.org/10.1109/meco62516.2024.10577909>) — provisional native assignment; metadata batch not accepted
+- 2024: [PerCo (SD): Open Perceptual Compression](<https://doi.org/10.48550/arxiv.2409.20255>) — provisional native assignment; metadata batch not accepted
+- 2024: [Seal5: Semi-Automated LLVM Support for RISC-V ISA Extensions Including Autovectorization](<https://doi.org/10.1109/dsd64264.2024.00052>) — provisional native assignment; metadata batch not accepted
+- 2024: [Seal5: Semi-Automated LLVM Support for RISC-V ISA Extensions Including Autovectorization](<https://doi.org/10.1109/DSD64264.2024.00052>) — broader bibliography / candidate
+- 2024: [Wino Vidi Vici: Conquering Numerical Instability of 8-bit Winograd Convolution for Accurate Inference Acceleration on Edge.](<https://doi.org/10.1109/wacv57701.2024.00013>) — broader bibliography / candidate
+- 2024: [muRISCV-NN: Challenging Zve32x Autovectorization with TinyML Inference Library for RISC-V Vector Extension](<https://doi.org/10.1145/3637543.3652878>) — provisional native assignment; metadata batch not accepted
+- 2023: [CompaSeC: A Compiler-Assisted Security Countermeasure to Address Instruction Skip Fault Attacks on RISC-V.](<https://doi.org/10.1145/3566097.3567925>) — broader bibliography / candidate
+- 2023: [EGIC: Enhanced Low-Bit-Rate Generative Image Compression Guided by Semantic Segmentation.](<https://doi.org/10.48550/arxiv.2309.03244>) — broader bibliography / candidate
+- 2023: [Effective Processor Model Generation from Instruction Set Simulator to Hardware Design.](<https://doi.org/10.1109/norcas58970.2023.10305465>) — broader bibliography / candidate
+- 2023: [Efficient Software-Implemented HW Fault Tolerance for TinyML Inference in Safety-critical Applications.](<https://doi.org/10.23919/date56975.2023.10137207>) — broader bibliography / candidate
+- 2023: [Extended Abstract: Monitoring-based Thermal Management for Mixed-Criticality Systems.](<https://doi.org/10.23919/date56975.2023.10137137>) — broader bibliography / candidate
+- 2023: [Fused Depthwise Tiling for Memory Optimization in TinyML Deep Neural Network Inference.](<https://doi.org/10.48550/arxiv.2303.17878>) — broader bibliography / candidate
+- 2023: [Key-Recovery Fault Injection Attack on the Classic McEliece KEM](<https://doi.org/10.1007/978-3-031-29689-5_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [MLonMCU: TinyML Benchmarking with Fast Retargeting.](<https://doi.org/10.1145/3615338.3618128>) — broader bibliography / candidate
+- 2023: [MLonMCU: TinyML Benchmarking with Fast Retargeting.](<https://doi.org/10.48550/arxiv.2306.08951>) — broader bibliography / candidate
+- 2023: [Memory Latency Distribution-Driven Regulation for Temporal Isolation in MPSoCs.](<https://doi.org/10.4230/lipics.ecrts.2023.4>) — broader bibliography / candidate
+- 2023: [MonTM: Monitoring-Based Thermal Management for Mixed-Criticality Systems.](<https://doi.org/10.4230/oasics.parma-ditam.2023.5>) — broader bibliography / candidate
+- 2023: [The Universal Safety Format in Action: Tool Integration and Practical Application.](<https://doi.org/10.1007/s42979-022-01532-z>) — broader bibliography / candidate
+- 2023: [TinyProp - Adaptive Sparse Backpropagation for Efficient TinyML On-device Learning.](<https://doi.org/10.48550/arxiv.2308.09201>) — broader bibliography / candidate
+- 2023: [Towards Rapid Exploration of Heterogeneous TinyML Systems using Virtual Platforms and TVM's UMA.](<https://doi.org/10.1145/3615338.3618121>) — broader bibliography / candidate
+- 2023: [vRTLmod: An LLVM based Open-source Tool to Enable Fault Injection in Verilator RTL Simulations.](<https://doi.org/10.1145/3587135.3591435>) — broader bibliography / candidate
+- 2022: [An FPGA-based Approach to Evaluate Thermal and Resource Management Strategies of Many-core Processors.](<https://doi.org/10.1145/3516825>) — broader bibliography / candidate
+- 2022: [Application-aware aging analysis and mitigation for SRAM Design-for-Relability](<https://doi.org/10.1016/j.microrel.2022.114548>) — broader bibliography / candidate
+- 2022: [COMPAS: Compiler-assisted Software-implemented Hardware Fault Tolerance for RISC-V.](<https://doi.org/10.1109/meco55406.2022.9797144>) — broader bibliography / candidate
+- 2022: [CorePerfDSL: A Flexible Processor Description Language for Software Performance Simulation.](<https://doi.org/10.1109/fdl56239.2022.9925665>) — broader bibliography / candidate
+- 2022: [Key-Recovery Fault Injection Attack on the Classic McEliece KEM.](<https://doi.org/10.1007/978-3-031-29689-5_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Key-Recovery Fault Injection Attack on the Classic McEliece KEM.](<https://dblp.org/rec/journals/iacr/PircherGDMW22>) — broader bibliography / candidate
+- 2022: [Memory Utilization-Based Dynamic Bandwidth Regulation for Temporal Isolation in Multi-Cores.](<https://doi.org/10.1109/rtas54340.2022.00019>) — broader bibliography / candidate
+- 2022: [The Scale4Edge RISC-V Ecosystem.](<https://doi.org/10.23919/date54114.2022.9774593>) — broader bibliography / candidate
+- 2022: [Universal Safety Format: Automated Safety Software Generation.](<https://doi.org/10.5220/0010784200003119>) — broader bibliography / candidate
+- 2021: [A Distributed Hardware Monitoring System for Runtime Verification on Multi-Tile MPSoCs.](<https://doi.org/10.1145/3430699>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Automated HW/SW co-design for edge AI](<https://doi.org/10.1145/3478684.3479261>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Automated HW/SW co-design for edge AI: state, challenges and steps ahead.](<https://doi.org/10.1145/3478684.3479261>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [DeeperThings: Fully Distributed CNN Inference on Resource-Constrained Edge Devices.](<https://doi.org/10.1007/s10766-021-00712-3>) — broader bibliography / candidate
+- 2021: [Exploring the RISC-V Vector Extension for the Classic McEliece Post-Quantum Cryptosystem.](<https://doi.org/10.1109/isqed51717.2021.9424273>) — broader bibliography / candidate
+- 2021: [Learning based Memory Interference Prediction for Co-running Applications on Multi-Cores.](<https://doi.org/10.1109/mlcad52597.2021.9531245>) — broader bibliography / candidate
+- 2021: [REPAIR: Control Flow Protection based on Register Pairing Updates for SW-Implemented HW Fault Tolerance.](<https://doi.org/10.1145/3477001>) — broader bibliography / candidate
+- 2021: [Tiny Generative Image Compression for Bandwidth-Constrained Sensor Applications.](<https://doi.org/10.1109/icmla52953.2021.00094>) — broader bibliography / candidate
+- 2020: [A Distributed Hardware Monitoring System for Runtime Verification on Multi-Tile MPSoCs](<https://doi.org/10.1145/3430699>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Cross-Layer Resilience Against Soft Errors: Key Insights](<https://doi.org/10.1007/978-3-030-52017-5_11>) — broader bibliography / candidate
+- 2020: [Driver Generation for IoT Nodes With Optimization of the Hardware/Software Interface.](<https://doi.org/10.1109/les.2019.2948264>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Investigating the Inherent Soft Error Resilience of Embedded Applications by Full-System Simulation.](<https://doi.org/10.1109/asp-dac47756.2020.9045132>) — broader bibliography / candidate
+- 2020: [ML Training on a Tiny Microcontroller for a Self-adaptive Neural Network-Based DC Motor Speed Controller.](<https://doi.org/10.1007/978-3-030-66770-2_20>) — broader bibliography / candidate
+- 2020: [Machine Learning Approaches for Efficient Design Space Exploration of Application-Specific NoCs.](<https://doi.org/10.1145/3403584>) — broader bibliography / candidate
+- 2020: [RAP Model—Enabling Cross-Layer Analysis and Optimization for System-on-Chip Resilience](<https://doi.org/10.1007/978-3-030-52017-5_1>) — broader bibliography / candidate
+- 2020: [Runtime Monitoring of Inter- and Intra-Thread Requirements on Embedded MPSoCs.](<https://doi.org/10.1109/vlsid49098.2020.00026>) — broader bibliography / candidate
+- 2019: [ACCESS: HW/SW Co-Equivalence Checking for Firmware Optimization.](<https://doi.org/10.1145/3316781.3317756>) — broader bibliography / candidate
+- 2019: [Analysis of Dissipative Losses in Modular Reconfigurable Energy Storage Systems Using SystemC TLM and SystemC-AMS.](<https://doi.org/10.1145/3321387>) — broader bibliography / candidate
+- 2019: [Cross-Layer Resilience: Challenges, Insights, and the Road Ahead.](<https://doi.org/10.1145/3316781.3323474>) — broader bibliography / candidate
+- 2019: [Driver Generation for IoT Nodes With Optimization of the Hardware/Software Interface](<https://doi.org/10.1109/les.2019.2948264>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Fully Distributed Deep Learning Inference on Resource-Constrained Edge Devices.](<https://doi.org/10.1007/978-3-030-27562-4_6>) — broader bibliography / candidate
+- 2019: [Instruction Extension of a RISC-V Processor Modeled with IP-XACT.](<https://doi.org/10.1109/norchip.2019.8906975>) — broader bibliography / candidate
+- 2019: [MAGIC: A Wear-leveling Circuitry to Mitigate Aging Effects in Sense Amplifiers of SRAMs.](<https://doi.org/10.1109/newcas44328.2019.8961241>) — broader bibliography / candidate
+- 2019: [Neural Network-based Vehicle Image Classification for IoT Devices.](<https://doi.org/10.1109/sips47522.2019.9020464>) — broader bibliography / candidate
+- 2019: [SRAM Design Exploration with Integrated Application-Aware Aging Analysis.](<https://doi.org/10.23919/date.2019.8714787>) — broader bibliography / candidate
+- 2019: [SeRoHAL: generation of selectively robust hardware abstraction layers for efficient protection of mixed-criticality systems.](<https://doi.org/10.1145/3287624.3287652>) — broader bibliography / candidate
+- 2019: [Towards Reliable and Secure Post-Quantum Co-Processors based on RISC-V.](<https://doi.org/10.23919/date.2019.8715173>) — broader bibliography / candidate
+- 2018: [Automated Redirection of Hardware Accesses for Host-Compiled Software Simulation.](<https://doi.org/10.1109/fdl.2018.8524038>) — broader bibliography / candidate
+- 2018: [Design and validation of fault-tolerant embedded controllers.](<https://doi.org/10.23919/date.2018.8342212>) — broader bibliography / candidate
+- 2018: [ETISS-ML: A multi-level instruction set simulator with RTL-level fault injection support for the evaluation of cross-layer resiliency techniques.](<https://doi.org/10.23919/date.2018.8342081>) — broader bibliography / candidate
+- 2018: [Efficient Fault Injection for Embedded Systems: As Fast as Possible but as Accurate as Necessary.](<https://doi.org/10.1109/iolts.2018.8474079>) — broader bibliography / candidate
+- 2018: [Emulation of an ASIC Power, Temperature and Aging Monitor System for FPGA Prototyping.](<https://doi.org/10.1109/iolts.2018.8474284>) — broader bibliography / candidate
+- 2018: [Fault Injection for Test-Driven Development of Robust SoC Firmware.](<https://doi.org/10.1145/3092943>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Graph-Grammar-Based IP-Integration (GRIP) - An EDA Tool for Software-Defined SoCs.](<https://doi.org/10.1145/3139381>) — broader bibliography / candidate
+- 2018: [Performance and accuracy in soft-error resilience evaluation using the multi-level processor simulator ETISS-ML.](<https://doi.org/10.1145/3240765.3243490>) — broader bibliography / candidate
+- 2018: [Wavefront-MCTS: multi-objective design space exploration of NoC architectures based on Monte Carlo tree search.](<https://doi.org/10.1145/3240765.3240863>) — broader bibliography / candidate
+- 2017: [Fault Injection for Test-Driven Development of Robust SoC Firmware](<https://doi.org/10.1145/3092943>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Host-Compiled Simulation.](<https://doi.org/10.1007/978-94-017-7267-9_18>) — broader bibliography / candidate
+- 2017: [Model-based framework for networks-on-chip design space exploration.](<https://doi.org/10.1145/3073763.3073769>) — broader bibliography / candidate
+- 2017: [The extendable translating instruction set simulator (ETISS) interlinked with an MDA framework for fast RISC prototyping.](<https://doi.org/10.1145/3130265.3138858>) — broader bibliography / candidate
+- 2016: [Embedded software reliability testing by unit-level fault injection](<https://doi.org/10.1109/aspdac.2016.7428046>) — broader bibliography / candidate
+- 2016: [Fault Injection at Host-Compiled Level with Static Fault Set Reduction for Automotive Firmware Robustness Verification](<https://mediatum.ub.tum.de/1294095>) — broader bibliography / candidate
+- 2016: [Fault injection at host-compiled level with static fault set reduction for SoC firmware robustness testing.](<https://doi.org/10.1145/2968456.2968463>) — broader bibliography / candidate
+- 2016: [Hardware-Accelerated Software Library Drivers Generation for IP-Centric SoC Designs.](<https://doi.org/10.1145/2902961.2903026>) — broader bibliography / candidate
+- 2016: [Host-Compiled Simulation](<https://doi.org/10.1007/978-94-017-7358-4_18-1>) — broader bibliography / candidate
+- 2016: [Safety evaluation based on virtual prototypes: Fault injection with multi-level processor models.](<https://doi.org/10.1109/isicir.2016.7829710>) — broader bibliography / candidate

@@ -1,0 +1,155 @@
+# Agata Ciabattoni
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **60**. Broader retained bibliography records: **148**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Multi-Outcome Result Model](<https://doi.org/10.3233/faia261419>) — provisional native assignment; metadata batch not accepted
+- 2026: [A Simple Doxastic Deontic Logic for Norm-Guided Decision Making](<https://doi.org/10.48550/arxiv.2610.00668>) — provisional native assignment; metadata batch not accepted
+- 2026: [A Simple Doxastic Deontic Logic for Norm-Guided Decision Making](<https://doi.org/10.1007/978-3-032-46902-1_20>) — broader bibliography / candidate
+- 2026: [From Legal Texts to Defeasible Deontic Logic via LLMs: A Study in Automated Semantic Analysis](<https://ceur-ws.org/Vol-4174/paper7.pdf>) — provisional native assignment; metadata batch not accepted
+- 2026: [SMT-Based Deontic Reasoning for Åqvist Logics](<https://doi.org/10.1007/978-3-032-32589-1_27>) — provisional native assignment; metadata batch not accepted
+- 2026: [SMT-Based Deontic Reasoning for Åqvist Logics](<https://doi.org/10.1007/978-3-032-32589-1_27>) — broader bibliography / candidate
+- 2026: [Toward Robust Legal Text Formalization into Defeasible Deontic Logic Using LLMs](<https://doi.org/10.2139/ssrn.6636974>) — provisional native assignment; metadata batch not accepted
+- 2026: [Two Logics, One Trust: A Support-Based Conditional Approach](<https://doi.org/10.2139/ssrn.7284826>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Bayesian View of the Result Model](<https://doi.org/10.1007/978-3-032-11108-1_4>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Bayesian View of the Result Model](<https://doi.org/10.1007/978-3-032-11108-1_4>) — broader bibliography / candidate
+- 2025: [Analytic Proofs for Tense Logic](<https://doi.org/10.1007/978-3-032-06085-3_12>) — provisional native assignment; metadata batch not accepted
+- 2025: [Analytic Proofs for Tense Logic](<https://doi.org/10.1007/978-3-032-06085-3_12>) — broader bibliography / candidate
+- 2025: [Combining MORL with Restraining Bolts to Learn Normative Behaviour](<https://doi.org/10.24963/ijcai.2025/514>) — provisional native assignment; metadata batch not accepted
+- 2025: [Combining MORL with Restraining Bolts to Learn Normative Behaviour](<https://doi.org/10.24963/ijcai.2025/514>) — broader bibliography / candidate
+- 2025: [Deontic Explanations in Åqvist's Systems.](<https://dblp.org/rec/conf/deon/CiabattoniU025>) — broader bibliography / candidate
+- 2025: [Deontic Logic and Normative Systems : 17th International Conference, DEON 2025](<https://repositum.tuwien.at/handle/20.500.12708/223696>) — broader bibliography / candidate
+- 2025: [From Explicit Allowances to Defeasible Deontic Operators: A Modal View](<https://doi.org/10.1007/978-3-032-13562-9_44>) — provisional native assignment; metadata batch not accepted
+- 2025: [From Explicit Allowances to Defeasible Deontic Operators: A Modal View](<https://doi.org/10.1007/978-3-032-13562-9_44>) — broader bibliography / candidate
+- 2025: [From Legal Texts to Defeasible Deontic Logic via LLMs: A Study in Automated Semantic Analysis.](<https://dblp.org/rec/conf/icail/HornerMGC25>) — broader bibliography / candidate
+- 2025: [From Legal Texts to Defeasible Deontic Logic via LLMs: A Study in Automated Semantic Analysis.](<https://doi.org/10.48550/arxiv.2506.08899>) — broader bibliography / candidate
+- 2025: [GL-Based Calculi for PCL and Its Deontic Cousin](<https://doi.org/10.1007/978-3-032-04587-4_11>) — provisional native assignment; metadata batch not accepted
+- 2025: [GL-Based Calculi for PCL and Its Deontic Cousin](<https://doi.org/10.1007/978-3-032-04587-4_11>) — broader bibliography / candidate
+- 2025: [Internal and External Calculi: Ordering the Jungle without Being Lost in Translations](<https://doi.org/10.18778/0138-0680.2025.02>) — provisional native assignment; metadata batch not accepted
+- 2025: [Mīmāṃsā on ‘better-not’ Permissions](<https://doi.org/10.1007/s10992-025-09798-3>) — provisional native assignment; metadata batch not accepted
+- 2025: [Mīmāṃsā on ‘better-not’ Permissions](<https://doi.org/10.1007/s10992-025-09798-3>) — broader bibliography / candidate
+- 2025: [Support + Belief = Decision Trust](<https://doi.org/10.1007/978-3-031-91736-3_1>) — provisional native assignment; metadata batch not accepted
+- 2025: [Support + Belief = Decision Trust](<https://doi.org/10.1007/978-3-031-91736-3_1>) — broader bibliography / candidate
+- 2025: [Tackling Temporal Deontic Challenges with Equilibrium Logic](<https://doi.org/10.65109/dixz2671>) — provisional native assignment; metadata batch not accepted
+- 2025: [Tackling Temporal Deontic Challenges with Equilibrium Logic.](<https://dblp.org/rec/conf/ifaamas/SoldaCCN25>) — broader bibliography / candidate
+- 2025: [The Result Model Under Inconsistent Knowledge: Theory and Experiments](<https://doi.org/10.3233/faia251583>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Result Model under Inconsistent Knowledge: Theory and Experiments](<https://doi.org/10.3233/FAIA251583>) — broader bibliography / candidate
+- 2024: [Advances in Modal Logic](<https://repositum.tuwien.at/handle/20.500.12708/209716>) — broader bibliography / candidate
+- 2024: [Dyadic obligations: proofs and countermodels via hypersequents](<https://doi.org/10.48550/arXiv.2406.09088>) — broader bibliography / candidate
+- 2024: [Dyadic obligations: proofs and countermodels via hypersequents.](<https://doi.org/10.48550/arxiv.2406.09088>) — broader bibliography / candidate
+- 2024: [Norm Compliance in Reinforcement Learning Agents via Restraining Bolts](<https://doi.org/10.3233/faia241239>) — provisional native assignment; metadata batch not accepted
+- 2024: [Norm Compliance in Reinforcement Learning Agents via Restraining Bolts](<https://doi.org/10.3233/FAIA241239>) — broader bibliography / candidate
+- 2024: [Proof Surgeries in Non-Classical Logics](<https://doi.org/10.4204/eptcs.415.2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Proof Surgeries in Non-Classical Logics: Invited Talk at the Eleventh International Conference on Non-Classical Logics. Theory and Applications](<https://doi.org/10.4204/eptcs.415.2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Sequents vs Hypersequents for Aqvist Systems](<https://doi.org/10.1007/978-3-031-63501-4_10>) — broader bibliography / candidate
+- 2024: [Sequents vs Hypersequents for Åqvist Systems](<https://doi.org/10.1007/978-3-031-63501-4_10>) — provisional native assignment; metadata batch not accepted
+- 2024: [Streamlining Input/Output Logics with Sequent Calculi (Extended Abstract)](<https://doi.org/10.24963/ijcai.2024/928>) — provisional native assignment; metadata batch not accepted
+- 2024: [Streamlining Input/Output Logics with Sequent Calculi (Extended Abstract).](<https://dblp.org/rec/conf/ijcai/CiabattoniR24>) — broader bibliography / candidate
+- 2024: [Strongly Analytic Calculi for KLM Logics with SMT-Based Prover](<https://doi.org/10.24963/kr.2024/27>) — provisional native assignment; metadata batch not accepted
+- 2024: [Strongly Analytic Calculi for KLM Logics with SMT-Based Prover](<https://doi.org/10.24963/kr.2024/27>) — broader bibliography / candidate
+- 2024: [Support + Belief = Decision Trust.](<https://doi.org/10.48550/arxiv.2409.00666>) — broader bibliography / candidate
+- 2023: [Analytic Proof Theory for Aqvist's System F](<https://amu.hal.science/hal-04457336v1/document>) — provisional native assignment; metadata batch not accepted
+- 2023: [Cut-Restriction: From Cuts to Analytic Cuts](<https://doi.org/10.1109/lics56636.2023.10175785>) — provisional native assignment; metadata batch not accepted
+- 2023: [Cut-Restriction: From Cuts to Analytic Cuts](<https://doi.org/10.1109/LICS56636.2023.10175785>) — broader bibliography / candidate
+- 2023: [Cut-restriction: from cuts to analytic cuts.](<https://doi.org/10.48550/arxiv.2304.13657>) — broader bibliography / candidate
+- 2023: [Deontic Equilibrium Logic with eXplicit Negation](<https://doi.org/10.1007/978-3-031-43619-2_34>) — provisional native assignment; metadata batch not accepted
+- 2023: [Deontic Equilibrium Logic with eXplicit Negation](<https://doi.org/10.1007/978-3-031-43619-2_34>) — broader bibliography / candidate
+- 2023: [Deontic Paradoxes in ASP with Weak Constraints](<https://doi.org/10.4204/eptcs.385.39>) — provisional native assignment; metadata batch not accepted
+- 2023: [Deontic Paradoxes in ASP with Weak Constraints](<https://repositum.tuwien.at/handle/20.500.12708/191154>) — broader bibliography / candidate
+- 2023: [Deontic Paradoxes in Mīmāṃsā Logics: There and Back Again](<https://doi.org/10.1007/s10849-022-09375-w>) — broader bibliography / candidate
+- 2023: [Deontic Paradoxes in Mīmāṃsā Logics: There and Back Again.](<https://doi.org/10.1007/s10849-022-09375-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Disambiguating Permissions: A Contribution from Mimamsa.](<https://dblp.org/rec/conf/deon/CiabattoniDF23>) — broader bibliography / candidate
+- 2023: [Internal and External Calculi: Ordering the Jungle without Being Lost in Translations.](<https://doi.org/10.48550/arxiv.2312.03426>) — broader bibliography / candidate
+- 2023: [Permission in a Kelsenian Perspective](<https://doi.org/10.3233/faia230953>) — provisional native assignment; metadata batch not accepted
+- 2023: [Streamlining Input/Output Logics with Sequent Calculi](<https://doi.org/10.24963/kr.2023/15>) — provisional native assignment; metadata batch not accepted
+- 2023: [Streamlining Input/Output Logics with Sequent Calculi](<https://doi.org/10.24963/kr.2023/15>) — broader bibliography / candidate
+- 2023: [Streamlining Input/Output Logics with Sequent Calculi.](<https://doi.org/10.48550/arxiv.2306.09496>) — broader bibliography / candidate
+- 2022: [A theory of cut-restriction: first steps](<https://doi.org/10.48550/arxiv.2203.01600>) — provisional native assignment; metadata batch not accepted
+- 2022: [Deontic Paradoxes in Mīmāṃsā Logics: There and Back Again](<https://doi.org/10.1007/s10849-022-09375-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Dyadic Obligations: Proofs and Countermodels via Hypersequents](<https://doi.org/10.1007/978-3-031-21203-1_4>) — provisional native assignment; metadata batch not accepted
+- 2022: [Dyadic Obligations: Proofs and Countermodels via Hypersequents](<https://doi.org/10.1007/978-3-031-21203-1_4>) — broader bibliography / candidate
+- 2022: [Enforcing ethical goals over reinforcement-learning policies](<https://doi.org/10.1007/s10676-022-09665-8>) — provisional native assignment; metadata batch not accepted
+- 2022: [Enforcing ethical goals over reinforcement-learning policies](<https://doi.org/10.1007/s10676-022-09665-8>) — broader bibliography / candidate
+- 2022: [Logic, Language, Information, and Computation : 28th International Workshop, WoLLIC 2022, Iași, Romania, September 20–23, 2022, Proceedings](<https://doi.org/10.1007/978-3-031-15298-6>) — broader bibliography / candidate
+- 2022: [On Normative Reinforcement Learning via Safe Reinforcement Learning](<https://doi.org/10.1007/978-3-031-21203-1_5>) — provisional native assignment; metadata batch not accepted
+- 2022: [On Normative Reinforcement Learning via Safe Reinforcement Learning](<https://doi.org/10.1007/978-3-031-21203-1_5>) — broader bibliography / candidate
+- 2022: [Taming Bounded Depth with Nested Sequents](<https://inria.hal.science/hal-03909534>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Kelsenian Deontic Logic](<https://doi.org/10.3233/faia210330>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Kelsenian Deontic Logic](<https://doi.org/10.3233/faia210330>) — broader bibliography / candidate
+- 2021: [A Normative Supervisor for Reinforcement Learning Agents](<https://doi.org/10.1007/978-3-030-79876-5_32>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Normative Supervisor for Reinforcement Learning Agents](<https://doi.org/10.1007/978-3-030-79876-5_32>) — broader bibliography / candidate
+- 2021: [BOUNDED-ANALYTIC SEQUENT CALCULI AND EMBEDDINGS FOR HYPERSEQUENT LOGICS](<https://doi.org/10.1017/jsl.2021.42>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bilattice CADIAG-II: Theory and Experimental Results](<https://doi.org/10.1007/978-3-030-76620-7_1>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bounded-analytic sequent calculi and embeddings for hypersequent logics.](<https://doi.org/10.1017/jsl.2021.42>) — broader bibliography / candidate
+- 2021: [Display to Labeled Proofs and Back Again for Tense Logics](<https://doi.org/10.1145/3460492>) — provisional native assignment; metadata batch not accepted
+- 2021: [Display to Labeled Proofs and Back Again for Tense Logics](<https://doi.org/10.1145/3460492>) — broader bibliography / candidate
+- 2021: [Mīmāṃsā deontic reasoning using specificity: a proof theoretic approach](<https://doi.org/10.1007/s10506-020-09278-w>) — broader bibliography / candidate
+- 2021: [Mīmāṃsā deontic reasoning using specificity: a proof theoretic approach.](<https://doi.org/10.1007/s10506-020-09278-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Sequent Rules for Reasoning and Conflict Resolution in Conditional Norms.](<https://dblp.org/rec/conf/deon/CiabattoniL21>) — broader bibliography / candidate
+- 2021: [The Gentle Murder Paradox in Sanskrit Philosophy.](<https://dblp.org/rec/conf/deon/0002CFGO21>) — broader bibliography / candidate
+- 2020: [A typed parallel lambda-calculus via 1-depth intermediate proofs](<https://doi.org/10.29007/g15z>) — provisional native assignment; metadata batch not accepted
+- 2020: [A typed parallel lambda-calculus via 1-depth intermediate proofs](<https://doi.org/10.29007/g15z>) — broader bibliography / candidate
+- 2020: [Mīmāṃsā deontic reasoning using specificity: a proof theoretic approach](<https://doi.org/10.1007/s10506-020-09278-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [On the concurrent computational content of intermediate logics](<https://doi.org/10.1016/j.tcs.2020.01.022>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the concurrent computational content of intermediate logics](<https://doi.org/10.1016/j.tcs.2020.01.022>) — broader bibliography / candidate
+- 2020: [Sequent Rules for Reasoning and Conflict Resolution in Conditional Norms](<https://repositum.tuwien.at/handle/20.500.12708/58273>) — broader bibliography / candidate
+- 2019: [A typed parallel $λ$-calculus for graph-based communication.](<https://dblp.org/rec/journals/corr/abs-1902-03882>) — broader bibliography / candidate
+- 2019: [A typed parallel λ-calculus via 1-depth intermediate proofs](<https://doi.org/10.48550/arxiv.1902.03882>) — provisional native assignment; metadata batch not accepted
+- 2019: [Bounded Sequent Calculi for Non-classical Logics via Hypersequents](<https://doi.org/10.1007/978-3-030-29026-9_6>) — provisional native assignment; metadata batch not accepted
+- 2019: [Bounded sequent calculi for non-classical logics via hypersequents](<https://repositum.tuwien.at/handle/20.500.12708/57959>) — broader bibliography / candidate
+- 2019: [Dermtrainer: A Decision Support System for Dermatological Diseases](<https://doi.org/10.48550/arxiv.1907.00635>) — broader bibliography / candidate
+- 2019: [Dermtrainer: A Decision Support System for Dermatological Diseases.](<https://dblp.org/rec/journals/corr/abs-1907-00635>) — broader bibliography / candidate
+- 2019: [Display to Labelled Proofs and Back Again for Tense Logics.](<https://dblp.org/rec/journals/corr/abs-1911-02289>) — broader bibliography / candidate
+- 2019: [Evaluating Networks of Arguments: A Case Study in Mīmāṃsā Dialectics](<https://doi.org/10.1007/978-3-662-60292-8_26>) — provisional native assignment; metadata batch not accepted
+- 2019: [Evaluating Networks of Arguments: A Case Study in Mīmāṃsā Dialectics.](<https://doi.org/10.1007/978-3-662-60292-8_26>) — broader bibliography / candidate
+- 2018: [Bunched Hypersequent Calculi for Distributive Substructural Logics](<https://doi.org/10.29007/ngp3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Classical Proofs as Parallel Programs](<https://doi.org/10.4204/eptcs.277.4>) — provisional native assignment; metadata batch not accepted
+- 2018: [Classical Proofs as Parallel Programs](<https://doi.org/10.4204/eptcs.277.4>) — broader bibliography / candidate
+- 2018: [Deontic Reasoning: From Ancient Texts to Artificial Intelligence : Workshop report](<https://doi.org/10.1145/3292048.3292054>) — broader bibliography / candidate
+- 2018: [Deontic reasoning: from ancient texts to artificial intelligence.](<https://doi.org/10.1145/3292048.3292054>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Deontic reasoning: from ancient texts to artificial intelligence.: workshop report.](<https://doi.org/10.1145/3292048.3292054>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Disjunctive Axioms and Concurrent $λ$-Calculi: a Curry-Howard Approach](<https://doi.org/10.48550/arxiv.1802.00961>) — provisional native assignment; metadata batch not accepted
+- 2018: [Disjunctive Axioms and Concurrent lambda-Calculi: a Curry-Howard Approach](<https://repositum.tuwien.at/handle/20.500.12708/154516>) — broader bibliography / candidate
+- 2018: [Disjunctive Axioms and Concurrent λ-Calculi: a Curry-Howard Approach.](<https://dblp.org/rec/journals/corr/abs-1802-00961>) — broader bibliography / candidate
+- 2018: [From Display to Labelled Calculi for Tense Logics](<https://doi.org/10.1007/978-3-319-72056-2_8>) — broader bibliography / candidate
+- 2018: [From Display to Labelled Proofs for Tense Logics.](<https://doi.org/10.1007/978-3-319-72056-2_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Hypersequents and Systems of Rules](<https://doi.org/10.1145/3180075>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Hypersequents and Systems of Rules: Embeddings and Applications](<https://doi.org/10.48550/arxiv.1805.04852>) — provisional native assignment; metadata batch not accepted
+- 2018: [Hypersequents and Systems of Rules: Embeddings and Applications](<https://doi.org/10.1145/3180075>) — broader bibliography / candidate
+- 2018: [Hypersequents and Systems of Rules: Embeddings and Applications.](<https://doi.org/10.1145/3180075>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Intermediate Logics: From Hypersequents to Concurrent Computation.](<http://www.aiml.net/volumes/volume12/Ciabattoni.pdf>) — provisional native assignment; metadata batch not accepted
+- 2018: [Resolving Conflicting Obligations in M={I}M={A}S={A}: a Sequent-based Approach.](<https://dblp.org/rec/conf/deon/CiabattoniGL18>) — broader bibliography / candidate
+- 2018: [Resolving Conflicting Obligations in Mīmāṃsā: A Sequent-based Approach](<https://repositum.tuwien.at/handle/20.500.12708/57498>) — broader bibliography / candidate
+- 2018: [Substructural logics](<https://doi.org/10.1145/3212019.3212027>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Substructural logics: semantics, proof theory, and applications. Report on the second SYSMICS workshop](<https://doi.org/10.1145/3212019.3212027>) — broader bibliography / candidate
+- 2018: [Substructural logics: semantics, proof theory, and applications. report on the second SYSMICS workshop.](<https://doi.org/10.1145/3212019.3212027>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Algebraic proof theory: Hypersequents and hypercompletions](<https://doi.org/10.1016/j.apal.2016.10.012>) — broader bibliography / candidate
+- 2017: [Algebraic proof theory: Hypersequents and hypercompletions.](<https://doi.org/10.1016/j.apal.2016.10.012>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Bunched Hypersequent Calculi for Distributive Substructural Logics](<https://doi.org/10.29007/ngp3>) — broader bibliography / candidate
+- 2017: [Bunched Hypersequent Calculi for Distributive Substructural Logics.](<https://doi.org/10.29007/ngp3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [From Cut-free Calculi to Automated Deduction: The Case of Bounded Contraction](<https://doi.org/10.1016/j.entcs.2017.04.006>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [From Cut-free Calculi to Automated Deduction: The Case of Bounded Contraction](<https://doi.org/10.1016/j.entcs.2017.04.006>) — broader bibliography / candidate
+- 2017: [From Display to Labelled Proofs for Tense Logics](<https://doi.org/10.1007/978-3-319-72056-2_8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Gödel Logic: From Natural Deduction to Parallel Computation](<https://repositum.tuwien.at/handle/20.500.12708/56981>) — broader bibliography / candidate
+- 2017: [Gödel logic: From natural deduction to parallel computation](<https://doi.org/10.1109/lics.2017.8005076>) — provisional native assignment; metadata batch not accepted
+- 2017: [Mīmā\d{m}sā deontic logic: proof theory and applications.](<https://dblp.org/rec/journals/corr/CiabattoniFGL17>) — broader bibliography / candidate
+- 2017: [Preface](<https://doi.org/10.1093/logcom/exu076>) — broader bibliography / candidate
+- 2017: [Standard Completeness for extensions of IMTL](<https://repositum.tuwien.at/handle/20.500.12708/57207>) — broader bibliography / candidate
+- 2017: [Standard completeness for extensions of IMTL](<https://doi.org/10.1109/fuzz-ieee.2017.8015625>) — provisional native assignment; metadata batch not accepted
+- 2017: [Understanding Prescriptive Texts: Rules and Logic as Elaborated by the Mīmāṃsā School](<https://doi.org/10.2979/jourworlphil.2.1.05>) — provisional native assignment; metadata batch not accepted
+- 2017: [Understanding prescriptive texts: rules and logic elaborated by Mīmāṃsā school](<https://repositum.tuwien.at/handle/20.500.12708/146793>) — broader bibliography / candidate
+- 2016: [Algebraic proof theory: Hypersequents and hypercompletions](<https://doi.org/10.1016/j.apal.2016.10.012>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Analytic Calculi for Non-Classical Logics: Theory and Applications](<https://repositum.tuwien.at/handle/20.500.12708/56799>) — broader bibliography / candidate
+- 2016: [Analytic Calculi for Non-Classical Logics: Theory and Applications.](<https://doi.org/10.4230/lipics.csl.2016.4>) — broader bibliography / candidate
+- 2016: [Curry-Howard Correspondence for Gödel Logic: from Natural Deduction to Parallel Computation.](<https://dblp.org/rec/journals/corr/AschieriCG16>) — broader bibliography / candidate
+- 2016: [Embedding formalisms: hypersequents and two-level systems of rule.](<http://www.aiml.net/volumes/volume11/Ciabattoni-Genco.pdf>) — provisional native assignment; metadata batch not accepted
+- 2016: [Embedding formalisms: hypersequents and two-level systems of rules](<https://repositum.tuwien.at/handle/20.500.12708/56823>) — broader bibliography / candidate
+- 2016: [From Cut-free Calculi to Automated Deduction: The Case of Bounded Contraction.](<https://doi.org/10.1016/j.entcs.2017.04.006>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Power and Limits of Structural Display Rules](<https://doi.org/10.1145/2874775>) — provisional native assignment; metadata batch not accepted
+- 2016: [Power and Limits of Structural Display Rules](<https://doi.org/10.1145/2874775>) — broader bibliography / candidate
+- 2016: [Proof search and Co-NP completeness for many-valued logics](<https://doi.org/10.1016/j.fss.2015.02.016>) — broader bibliography / candidate
+- 2016: [Proof search and Co-NP completeness for many-valued logics.](<https://doi.org/10.1016/j.fss.2015.02.016>) — broader bibliography / candidate
+- 2016: [Proof theory of witnessed Gödel logic: A negative result](<https://doi.org/10.1093/logcom/ext018>) — broader bibliography / candidate
+- 2016: [Proof theory of witnessed Gödel logic: A negative result.](<https://doi.org/10.1093/logcom/ext018>) — broader bibliography / candidate

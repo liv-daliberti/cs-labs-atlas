@@ -1,0 +1,310 @@
+# Katja Hose
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **68**. Broader retained bibliography records: **303**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Community Survey on SHACL and ShEx: Briding Gaps in RDF Validation.](<https://doi.org/10.48550/arxiv.2606.03502>) — broader bibliography / candidate
+- 2026: [A Community Survey on {SHACL} and ShEx: Briding Gaps in RDF Validation](<https://doi.org/10.48550/ARXIV.2606.03502>) — broader bibliography / candidate
+- 2026: [A Graph-Native Approach to Normalization](<https://doi.org/10.48786/edbt.2027.06>) — broader bibliography / candidate
+- 2026: [A Graph-Native Approach to Normalization.](<https://doi.org/10.48550/arxiv.2603.02995>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [A Survey of New Frontiers in Explainability for Large Language Models: From Interpretation to Intervention](<https://doi.org/10.5281/zenodo.23592601>) — broader bibliography / candidate
+- 2026: [Amalgam: Hybrid LLM-PGM Synthesis Algorithm for Accuracy and Realism](<https://doi.org/10.48550/ARXIV.2603.27254>) — broader bibliography / candidate
+- 2026: [Amalgam: Hybrid LLM-PGM Synthesis Algorithm for Accuracy and Realism.](<https://doi.org/10.48550/arxiv.2603.27254>) — broader bibliography / candidate
+- 2026: [An End-To-End Re-Evaluation of Table Entity-Linkers](<https://doi.org/10.1109/icde65706.2026.00130>) — provisional native assignment; metadata batch not accepted
+- 2026: [An End-To-End Re-Evaluation of Table Entity-Linkers](<https://doi.org/10.1109/ICDE65706.2026.00130>) — broader bibliography / candidate
+- 2026: [CUPA: Towards Computer-Using Personal Agents](<https://doi.org/10.1177/22104968261506437>) — broader bibliography / candidate
+- 2026: [Computing Why-Provenance for Property Graph Queries](<https://doi.org/10.14778/3836663.3836708>) — provisional native assignment; metadata batch not accepted
+- 2026: [Computing Why-Provenance for Property Graph Queries](<https://doi.org/10.14778/3836663.3836708>) — broader bibliography / candidate
+- 2026: [DORSET: Decoding How Knowledge Graph Characteristics Shape Embedding Strategies](<https://doi.org/10.34726/13001>) — broader bibliography / candidate
+- 2026: [DORSET: Decoding How Knowledge Graph Characteristics Shape Embedding Strategies](<https://doi.org/10.34726/13001>) — broader bibliography / candidate
+- 2026: [DataKernelBench: Can LLMs Optimize Database Queries on GPUs?](<https://doi.org/10.48550/ARXIV.2608.25061>) — broader bibliography / candidate
+- 2026: [DataKernelBench: Can LLMs Optimize Database Queries on GPUs?](<https://doi.org/10.18653/2026.findings-emnlp.436>) — broader bibliography / candidate
+- 2026: [DataKernelBench: Can LLMs Optimize Database Queries on GPUs?](<https://doi.org/10.48550/arxiv.2608.25061>) — provisional native assignment; metadata batch not accepted
+- 2026: [Evolving FedX: High-Performance SPARQL Federation in the Eclipse RDF4J Ecosystem](<https://doi.org/10.1007/978-3-032-42029-9_13>) — provisional native assignment; metadata batch not accepted
+- 2026: [Example-Based Explainability in Machine Learning](<https://doi.org/10.1007/978-3-032-18765-9_9>) — provisional native assignment; metadata batch not accepted
+- 2026: [Example-Based Explainability in Machine Learning](<https://doi.org/10.1007/978-3-032-18765-9_9>) — broader bibliography / candidate
+- 2026: [Exploring Semantic Table Search in Data Lakes](<https://doi.org/10.48550/arxiv.2611.25691>) — provisional native assignment; metadata batch not accepted
+- 2026: [Exploring the Landscape of Data Fusion](<https://doi.org/10.1007/978-3-032-18765-9_2>) — provisional native assignment; metadata batch not accepted
+- 2026: [Exploring the Landscape of Data Fusion](<https://doi.org/10.1007/978-3-032-18765-9_2>) — broader bibliography / candidate
+- 2026: [Expressive Querying and Scalable Management of Large RDF Archives](<https://doi.org/10.1177/22104968261431405>) — provisional native assignment; metadata batch not accepted
+- 2026: [Expressive Querying and Scalable Management of Large RDF Archives](<https://doi.org/10.1177/22104968261431405>) — broader bibliography / candidate
+- 2026: [Graph-Native Normalization](<https://doi.org/10.48550/arxiv.2603.02995>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Graph-Native Normalization](<https://doi.org/10.48550/arXiv.2603.02995>) — broader bibliography / candidate
+- 2026: [How Human-Centric Are Our Graph Data Abstractions?](<https://doi.org/10.4230/TGDK.4.2.2>) — broader bibliography / candidate
+- 2026: [How Human-Centric Are Our Graph Data Abstractions?](<https://doi.org/10.4230/tgdk.4.2.2>) — broader bibliography / candidate
+- 2026: [Interoperability in Healthcare: A Primer and New Frontiers](<https://doi.org/10.14778/3827998.3828149>) — broader bibliography / candidate
+- 2026: [Interoperability in Healthcare: A Primer and New Frontiers](<https://doi.org/10.14778/3827998.3828149>) — broader bibliography / candidate
+- 2026: [Jazero: A Semantic Table Search System](<https://doi.org/10.1109/icde65706.2026.00314>) — provisional native assignment; metadata batch not accepted
+- 2026: [Jazero: A Semantic Table Search System](<https://doi.org/10.1109/ICDE65706.2026.00314>) — broader bibliography / candidate
+- 2026: [Large Language Model Soundness: A Survey of Knowledge Grounding, Trust Assessment, and Behavioral Control](<https://doi.org/10.5281/zenodo.23686961>) — broader bibliography / candidate
+- 2026: [MEHDIE: the Middle East Heritage Data Integration Endeavor.](<https://doi.org/10.1093/llc/fqaf111>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Mapping the Danish National Health Registries to the OMOP Common Data Model](<https://doi.org/10.2196/preprints.93317>) — broader bibliography / candidate
+- 2026: [Mapping the Danish National Health Registries to the OMOP Common Data Model: Development and Evaluation of a National-Scale Transformation Pipeline (Preprint)](<https://doi.org/10.2196/93317>) — broader bibliography / candidate
+- 2026: [MetriKG: Profiling Static and Evolving Knowledge Graphs](<https://doi.org/10.1145/3774905.3793136>) — provisional native assignment; metadata batch not accepted
+- 2026: [MetriKG: Profiling Static and Evolving Knowledge Graphs](<https://doi.org/10.1145/3774905.3793136>) — broader bibliography / candidate
+- 2026: [MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations](<https://repositum.tuwien.at/handle/20.500.12708/232788>) — broader bibliography / candidate
+- 2026: [MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations](<https://doi.org/10.48550/arxiv.2505.14101>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Native Provenance Computation for Federated and Non-Federated SPARQL Queries](<https://doi.org/10.4230/tgdk.4.1.4>) — provisional native assignment; metadata batch not accepted
+- 2026: [Native Provenance Computation for Federated and Non-Federated SPARQL Queries](<https://doi.org/10.4230/TGDK.4.1.4>) — broader bibliography / candidate
+- 2026: [On the impact of Compression and Aggregation on Knowledge Graph Embeddings](<https://ceur-ws.org/Vol-4313/kgnesy-paper3.pdf>) — provisional native assignment; metadata batch not accepted
+- 2026: [Proceedings of the 2nd International Workshop on Data Management for Knowledge Graphs co-located with the 25th International Semantic Web Conference (ISWC 2026)](<https://doi.org/10.83095/ceurws_04322>) — broader bibliography / candidate
+- 2026: [Quantifying Uncertainty Through Coverage in Latent Semantic Space](<https://doi.org/10.18653/2026.findings-aacl.125>) — broader bibliography / candidate
+- 2026: [Quantifying Uncertainty Through Coverage in Latent Semantic Space](<https://doi.org/10.18653/2026.findings-aacl.125>) — provisional native assignment; metadata batch not accepted
+- 2026: [RDFGraphGen: An RDF Graph Generator Based on SHACL Shapes](<https://doi.org/10.1007/978-981-95-5009-8_8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [RDFGraphGen: An RDF Graph Generator Based on SHACL Shapes](<https://doi.org/10.1007/978-981-95-5009-8_8>) — broader bibliography / candidate
+- 2026: [Reducing LLM Hallucinations with Knowledge Graphs: A Survey](<https://doi.org/10.34726/12684>) — provisional native assignment; metadata batch not accepted
+- 2026: [Reducing LLM Hallucinations with Knowledge Graphs: A Survey](<https://doi.org/10.34726/12684>) — broader bibliography / candidate
+- 2026: [Scalable and Privacy-Aware Relational Data Synthesis](<https://doi.org/10.1007/978-3-032-18765-9_3>) — provisional native assignment; metadata batch not accepted
+- 2026: [Scalable and Privacy-Aware Relational Data Synthesis](<https://doi.org/10.1007/978-3-032-18765-9_3>) — broader bibliography / candidate
+- 2026: [Source Attribution in Retrieval-Augmented Generation](<https://doi.org/10.1007/978-3-032-19099-4_23>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Source Attribution in Retrieval-Augmented Generation](<https://doi.org/10.1007/978-3-032-19099-4_23>) — broader bibliography / candidate
+- 2026: [The Susceptibility of Example-Based Explainability Methods to Class Outliers](<https://doi.org/10.1007/978-3-032-25305-7_2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Towards LLM-KG Symbiosis for Reducing Factual Hallucinations](<https://doi.org/10.5281/zenodo.23063512>) — provisional native assignment; metadata batch not accepted
+- 2026: [Towards LLM-KG Symbiosis for Reducing Factual Hallucinations](<https://doi.org/10.48550/arxiv.2612.01543>) — broader bibliography / candidate
+- 2026: [Towards LLM-KG Symbiosis for Reducing Factual Hallucinations](<https://doi.org/10.34726/12041>) — broader bibliography / candidate
+- 2026: [Towards LLM-KG Symbiosis for Reducing Factual Hallucinations.](<https://dblp.org/rec/conf/edbt/DolciJH26>) — broader bibliography / candidate
+- 2026: [Translating RDF 1.2 Graphs to Property Graphs](<https://doi.org/10.83095/ceurws_04322_011>) — broader bibliography / candidate
+- 2026: [Translating RDF 1.2 Graphs to Property Graphs](<https://doi.org/10.48550/arxiv.2610.33499>) — provisional native assignment; metadata batch not accepted
+- 2026: [Translating RDF 1.2 Graphs to Property Graphs](<https://doi.org/10.83095/ceurws_04322_011>) — broader bibliography / candidate
+- 2026: [Value-Preserving Architectures for Agentic AI Systems](<https://doi.org/10.1145/3843282.3844436>) — provisional native assignment; metadata batch not accepted
+- 2026: [Value-Preserving Architectures for Agentic AI Systems](<https://doi.org/10.1145/3843282.3844436>) — broader bibliography / candidate
+- 2025: [A European network to develop virtual twin technology for personalized stroke management in atrial fibrillation: the TARGET consortium](<https://doi.org/10.1093/eurheartj/ehae673>) — broader bibliography / candidate
+- 2025: [Bridging Gaps in RDF Validation – Insights and Innovation Opportunities in RDF Validation Practices](<https://doi.org/10.3233/ssw250011>) — provisional native assignment; metadata batch not accepted
+- 2025: [Bridging Gaps in RDF Validation – Insights and Innovation Opportunities in RDF Validation Practices](<https://doi.org/10.3233/SSW250011>) — broader bibliography / candidate
+- 2025: [Common Foundations for SHACL, ShEx, and PG-Schema](<https://doi.org/10.1145/3696410.3714694>) — provisional native assignment; metadata batch not accepted
+- 2025: [Common Foundations for SHACL, ShEx, and PG-Schema](<https://doi.org/10.1145/3696410.3714694>) — broader bibliography / candidate
+- 2025: [Common Foundations for SHACL, ShEx, and PG-Schema.](<https://doi.org/10.48550/arxiv.2502.01295>) — broader bibliography / candidate
+- 2025: [Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach](<https://doi.org/10.1007/978-3-032-05281-0_10>) — provisional native assignment; metadata batch not accepted
+- 2025: [Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach](<https://doi.org/10.1007/978-3-032-05281-0_10>) — broader bibliography / candidate
+- 2025: [Exploring Exploratory Querying](<https://doi.org/10.14778/3773731.3773746>) — provisional native assignment; metadata batch not accepted
+- 2025: [Exploring Exploratory Querying.](<https://dblp.org/rec/journals/pvldb/ArenasFHHHKKLMSSTW25>) — broader bibliography / candidate
+- 2025: [FHIR Lens: A Graph-Based Approach to Semantic EHR Exploration](<https://doi.org/10.1109/cbms65348.2025.00133>) — provisional native assignment; metadata batch not accepted
+- 2025: [FHIR Lens: A Graph-Based Approach to Semantic EHR Exploration](<https://doi.org/10.1109/CBMS65348.2025.00133>) — broader bibliography / candidate
+- 2025: [Fantastic Tables and Where to Find Them: Table Search in Semantic Data Lakes](<https://doi.org/10.48786/edbt.2025.32>) — broader bibliography / candidate
+- 2025: [Fantastic Tables and Where to Find Them: Table Search in Semantic Data Lakes.](<https://doi.org/10.48786/edbt.2025.32>) — broader bibliography / candidate
+- 2025: [Handling new users and items: a comparative study of inductive recommenders](<https://doi.org/10.1007/s10618-025-01134-2>) — provisional native assignment; metadata batch not accepted
+- 2025: [Handling new users and items: a comparative study of inductive recommenders](<https://doi.org/10.1007/s10618-025-01134-2>) — broader bibliography / candidate
+- 2025: [Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective](<https://doi.org/10.1016/j.websem.2024.100844>) — broader bibliography / candidate
+- 2025: [Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective.](<https://doi.org/10.1016/j.websem.2024.100844>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [MEHDIE: the Middle East Heritage Data Integration Endeavor](<https://doi.org/10.1093/llc/fqaf111>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [MEHDIE: the Middle East Heritage Data Integration Endeavor](<https://doi.org/10.1093/llc/fqaf111>) — broader bibliography / candidate
+- 2025: [MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations](<https://doi.org/10.48550/arxiv.2505.14101>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluationof LLM Hallucinations](<https://doi.org/10.48550/ARXIV.2505.14101>) — broader bibliography / candidate
+- 2025: [Pasteur: Scaling Privacy-Aware Data Synthesis](<https://doi.org/10.1007/978-3-032-05281-0_11>) — provisional native assignment; metadata batch not accepted
+- 2025: [Pasteur: Scaling Privacy-Aware Data Synthesis](<https://doi.org/10.1007/978-3-032-05281-0_11>) — broader bibliography / candidate
+- 2025: [PlanRGCN: Predicting SPARQL Query Performance](<https://doi.org/10.14778/3725688.3725694>) — provisional native assignment; metadata batch not accepted
+- 2025: [PlanRGCN: Predicting SPARQL Query Performance](<https://doi.org/10.14778/3725688.3725694>) — broader bibliography / candidate
+- 2025: [RDFGraphGen: An RDF Graph Generator Based on SHACL Shapes.](<https://doi.org/10.1007/978-981-95-5009-8_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [RDFGraphGen: An RDF Graph Generator based on SHACL Shapes](<https://doi.org/10.48550/arXiv.2407.17941>) — broader bibliography / candidate
+- 2025: [Smart SPARQL Advisor: Guiding Users in Query Formulation with Performance Prediction](<https://doi.org/10.14778/3750601.3750655>) — provisional native assignment; metadata batch not accepted
+- 2025: [Smart SPARQL Advisor: Guiding Users in Query Formulation with Performance Prediction](<https://doi.org/10.14778/3750601.3750655>) — broader bibliography / candidate
+- 2025: [Source Attribution in Retrieval-Augmented Generation](<https://doi.org/10.48550/ARXIV.2507.04480>) — broader bibliography / candidate
+- 2025: [Source Attribution in Retrieval-Augmented Generation.](<https://doi.org/10.48550/arxiv.2507.04480>) — broader bibliography / candidate
+- 2025: [Source Attribution in Retrieval-Augmented Generation.](<https://doi.org/10.1007/978-3-032-19099-4_23>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Synthesizing Accurate Relational Data under Differential Privacy](<https://doi.org/10.1109/BigData62323.2024.10825515>) — broader bibliography / candidate
+- 2025: [The Limits of Graph Samplers for Training Inductive Recommender Systems](<https://doi.org/10.14778/3742728.3742743>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Limits of Graph Samplers for Training Inductive Recommender Systems](<https://doi.org/10.14778/3742728.3742743>) — broader bibliography / candidate
+- 2025: [The Limits of Graph Samplers for Training Inductive Recommender Systems: Extended results](<https://doi.org/10.48550/ARXIV.2505.14241>) — broader bibliography / candidate
+- 2025: [The Limits of Graph Samplers for Training Inductive Recommender Systems: Extended results.](<https://doi.org/10.48550/arxiv.2505.14241>) — broader bibliography / candidate
+- 2025: [The Semantic Web : 22nd European Semantic Web Conference, ESWC 2025, Portoroz, Slovenia, June 1–5, 2025, Proceedings, Part I](<https://doi.org/10.1007/978-3-031-94575-5>) — broader bibliography / candidate
+- 2025: [The Semantic Web : 22nd European Semantic Web Conference, ESWC 2025, Portoroz, Slovenia, June 1–5, 2025, Proceedings, Part II](<https://doi.org/10.1007/978-3-031-94578-6>) — broader bibliography / candidate
+- 2025: [The Semantic Web: 22nd European Semantic Web Conference Proceedings, Part II](<https://corescholar.libraries.wright.edu/cse/693>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Yelp Collaborative Knowledge Graph](<https://doi.org/10.1145/3746252.3761615>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Yelp Collaborative Knowledge Graph](<https://doi.org/10.1145/3746252.3761615>) — broader bibliography / candidate
+- 2025: [Towards Computer-Using Personal Agents](<https://doi.org/10.48550/ARXIV.2503.15515>) — broader bibliography / candidate
+- 2025: [Towards Computer-Using Personal Agents.](<https://doi.org/10.48550/arxiv.2503.15515>) — broader bibliography / candidate
+- 2025: [Towards Generating Synthetic EHR Knowledge Graphs – a Probabilistic Approach](<https://doi.org/10.5281/zenodo.16572377>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Generating Synthetic EHR Knowledge Graphs – a Probabilistic Approach](<https://doi.org/10.5281/zenodo.16912250>) — broader bibliography / candidate
+- 2025: [Towards Reliable Conversational Data Analytics](<https://doi.org/10.48786/edbt.2025.78>) — broader bibliography / candidate
+- 2025: [Towards Reliable Conversational Data Analytics](<https://doi.org/10.21256/zhaw-32833>) — broader bibliography / candidate
+- 2025: [Towards Reliable Conversational Data Analytics.](<https://doi.org/10.48786/edbt.2025.78>) — broader bibliography / candidate
+- 2025: [Utilizing phonetic similarity for cross-source and cross-language toponym matching: a benchmark and prototype](<https://doi.org/10.1007/s10579-025-09812-9>) — provisional native assignment; metadata batch not accepted
+- 2025: [Utilizing phonetic similarity for cross-source and cross-language toponym matching: a benchmark and prototype](<https://doi.org/10.1007/s10579-025-09812-9>) — broader bibliography / candidate
+- 2024: [A Large Scale Test Corpus for Semantic Table Search](<https://doi.org/10.1145/3626772.3657877>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Large Scale Test Corpus for Semantic Table Search](<https://doi.org/10.1145/3626772.3657877>) — broader bibliography / candidate
+- 2024: [A benchmark and a multi-stage pipeline for classifying underwater videos at scale](<https://doi.org/10.1080/19479832.2024.2416227>) — provisional native assignment; metadata batch not accepted
+- 2024: [A benchmark and a multi-stage pipeline for classifying underwater videos at scale](<https://doi.org/10.1080/19479832.2024.2416227>) — broader bibliography / candidate
+- 2024: [AIDE: Antithetical, Intent-based, and Diverse Example-Based Explanations](<https://doi.org/10.1609/aies.v7i1.31702>) — provisional native assignment; metadata batch not accepted
+- 2024: [AIDE: Antithetical, Intent-based, and Diverse Example-Based Explanations](<https://doi.org/10.34726/8224>) — broader bibliography / candidate
+- 2024: [AIDE: Antithetical, Intent-based, and Diverse Example-Based Explanations.](<https://doi.org/10.48550/arxiv.2407.16010>) — broader bibliography / candidate
+- 2024: [Advancing personalised care in atrial fibrillation and stroke: The potential impact of AI from prevention to rehabilitation](<https://doi.org/10.1016/j.tcm.2024.12.003>) — broader bibliography / candidate
+- 2024: [Artificial intelligence in patients with atrial fibrillation to manage clinical complexity and comorbidities: the ARISTOTELES project](<https://doi.org/10.1093/eurheartj/ehae792>) — broader bibliography / candidate
+- 2024: [Data-driven PC-chair-in-the-loop Formation of Program Committees: An EDBT 2023 Experience](<https://doi.org/10.1145/3685980.3685998>) — provisional native assignment; metadata batch not accepted
+- 2024: [Data-driven PC-chair-in-the-loop Formation of Program Committees: An EDBT 2023 Experience](<https://doi.org/10.1145/3685980.3685998>) — broader bibliography / candidate
+- 2024: [Hypergraphs with Attention on Reviews for Explainable Recommendation](<https://doi.org/10.1007/978-3-031-56027-9_14>) — provisional native assignment; metadata batch not accepted
+- 2024: [Hypergraphs with Attention on Reviews for Explainable Recommendation](<https://doi.org/10.1007/978-3-031-56027-9_14>) — broader bibliography / candidate
+- 2024: [Integrating Multi-Modal Spatial Data using Knowledge Graphs - a Case Study of Microflora Danica.](<https://dblp.org/rec/conf/sewebmeda/CorfixenHSANH24>) — broader bibliography / candidate
+- 2024: [Integrating Multi-Modal Spatial Data using Knowledge Graphs – a Case Study of Microflora Danica](<https://doi.org/10.34726/8099>) — broader bibliography / candidate
+- 2024: [KGLiDS: A Platform for Semantic Abstraction, Linking, and Automation of Data Science](<https://doi.org/10.1109/icde60146.2024.00021>) — provisional native assignment; metadata batch not accepted
+- 2024: [KGLiDS: A Platform for Semantic Abstraction, Linking, and Automation of Data Science](<https://doi.org/10.1109/ICDE60146.2024.00021>) — broader bibliography / candidate
+- 2024: [Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective](<https://doi.org/10.1016/j.websem.2024.100844>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective.](<https://doi.org/10.48550/arxiv.2411.14258>) — broader bibliography / candidate
+- 2024: [Mining Validating Shape for Large Knowledge Graphs via Dynamic Reservoir Sampling.](<https://dblp.org/rec/conf/sebd/LissandriniRH24>) — broader bibliography / candidate
+- 2024: [Mining Validating Shapes for Large Knowledge Graphs via Dynamic Reservoir Sampling](<https://doi.org/10.34726/8213>) — broader bibliography / candidate
+- 2024: [Mining Validating Shapes for Large Knowledge Graphs via Dynamic Reservoir Sampling](<https://doi.org/10.34726/8213>) — broader bibliography / candidate
+- 2024: [Multimodal representation learning for medical analytics - a systematic literature review](<https://doi.org/10.1177/14604582241290474>) — provisional native assignment; metadata batch not accepted
+- 2024: [Multimodal representation learning for medical analytics - a systematic literature review](<https://doi.org/10.1177/14604582241290474>) — broader bibliography / candidate
+- 2024: [NPCS: Native Provenance Computation for SPARQL](<https://doi.org/10.1145/3589334.3645557>) — provisional native assignment; metadata batch not accepted
+- 2024: [NPCS: Native Provenance Computation for SPARQL](<https://doi.org/10.1145/3589334.3645557>) — broader bibliography / candidate
+- 2024: [Nanomotif: Identification and Exploitation of DNA Methylation Motifs in Metagenomes using Oxford Nanopore Sequencing](<https://doi.org/10.34726/8211>) — broader bibliography / candidate
+- 2024: [Nanomotif: Leveraging DNA Methylation Motifs for Genome Recovery and Host Association of Plasmids in Metagenomes from Complex Microbial Communities](<https://doi.org/10.1101/2024.04.29.591623>) — provisional native assignment; metadata batch not accepted
+- 2024: [ORAQL: An Overlap and Reliability Aware Query Processing Layer for Federations of Triple Fragment Interfaces](<https://doi.org/10.3233/ssw240026>) — provisional native assignment; metadata batch not accepted
+- 2024: [ORAQL: An Overlap and Reliability Aware Query Processing Layer for Federations of Triple Fragment Interfaces](<https://doi.org/10.3233/SSW240026>) — broader bibliography / candidate
+- 2024: [Proceedings 26th International Conference on Extending Database Technology (EDBT)](<https://repositum.tuwien.at/handle/20.500.12708/211105>) — broader bibliography / candidate
+- 2024: [Recommending tasks based on search queries and missions.](<https://doi.org/10.1017/s1351324923000219>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Semantic Web: Past, Present, and Future](<https://doi.org/10.4230/tgdk.2.1.3>) — provisional native assignment; metadata batch not accepted
+- 2024: [Semantic Web: Past, Present, and Future](<https://doi.org/10.4230/TGDK.2.1.3>) — broader bibliography / candidate
+- 2024: [Semantic Web: Past, Present, and Future (with Machine Learning on Knowledge Graphs and Language Models on Knowledge Graphs)](<https://doi.org/10.48550/arxiv.2412.17159>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Semantic Web: Past, Present, and Future.](<https://doi.org/10.48550/arxiv.2412.17159>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Synthesizing Accurate Relational Data under Differential Privacy](<https://doi.org/10.1109/bigdata62323.2024.10825515>) — provisional native assignment; metadata batch not accepted
+- 2024: [TARGET: A Major European Project Aiming to Advance the Personalised Management of Atrial Fibrillation-Related Stroke via the Development of Health Virtual Twins Technology and Artificial Intelligence](<https://doi.org/10.1055/a-2438-5671>) — broader bibliography / candidate
+- 2024: [The Semantic Web – ISWC 2024 : 23rd International Semantic Web Conference, Baltimore, MD, USA, November 11–15, 2024, Proceedings, Part I](<https://doi.org/10.1007/978-3-031-77844-5>) — broader bibliography / candidate
+- 2024: [The Semantic Web – ISWC 2024 : 23rd International Semantic Web Conference, Baltimore, MD, USA, November 11–15, 2024, Proceedings, Part II](<https://doi.org/10.1007/978-3-031-77850-6>) — broader bibliography / candidate
+- 2024: [The Semantic Web – ISWC 2024 : 23rd International Semantic Web Conference, Baltimore, MD, USA, November 11–15, 2024, Proceedings, Part III](<https://doi.org/10.1007/978-3-031-77847-6>) — broader bibliography / candidate
+- 2024: [The Susceptibility of Example-Based Explainability Methods to Class Outliers](<https://doi.org/10.48550/arXiv.2407.20678>) — broader bibliography / candidate
+- 2024: [The Susceptibility of Example-Based Explainability Methods to Class Outliers.](<https://doi.org/10.48550/arxiv.2407.20678>) — broader bibliography / candidate
+- 2024: [The Susceptibility of Example-Based Explainability Methods to Class Outliers.](<https://doi.org/10.1007/978-3-032-25305-7_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Transforming RDF Graphs to Property Graphs using Standardized Schemas](<https://doi.org/10.1145/3698817>) — provisional native assignment; metadata batch not accepted
+- 2024: [Transforming RDF Graphs to Property Graphs using Standardized Schemas](<https://doi.org/10.1145/3698817>) — broader bibliography / candidate
+- 2024: [Utilizing Phonetic Similarity for Cross-source and Cross-language Toponym Matching - a Benchmark and Prototype](<https://doi.org/10.34726/7539>) — broader bibliography / candidate
+- 2024: [Utilizing Phonetic Similarity for Cross-source and Cross-language Toponym Matching - a Benchmark and Prototype](<https://doi.org/10.21203/rs.3.rs-4136375/v1>) — broader bibliography / candidate
+- 2024: [moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows](<https://doi.org/10.1145/3643603.3643607>) — provisional native assignment; metadata batch not accepted
+- 2024: [moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows](<https://doi.org/10.1145/3643603.3643607>) — broader bibliography / candidate
+- 2023: [Automated Ontology Evaluation: Evaluating Coverage and Correctness using a Domain Corpus](<https://doi.org/10.1145/3543873.3587617>) — provisional native assignment; metadata batch not accepted
+- 2023: [Automated Ontology Evaluation: Evaluating Coverage and Correctness using a Domain Corpus](<https://doi.org/10.1145/3543873.3587617>) — broader bibliography / candidate
+- 2023: [Diagnosis Prediction over Patient Data using Hierarchical Medical Taxonomies.](<https://dblp.org/rec/conf/edbt/HansenSH23>) — broader bibliography / candidate
+- 2023: [Do bridges dream of water pollutants? Towards DreamsKG, a knowledge graph to make digital access for sustainable environmental assessment come true](<https://doi.org/10.1145/3543873.3587590>) — provisional native assignment; metadata batch not accepted
+- 2023: [Do bridges dream of water pollutants? Towards DreamsKG, a knowledge graph to make digital access for sustainable environmental assessment come true](<https://doi.org/10.1145/3543873.3587590>) — broader bibliography / candidate
+- 2023: [Environmental impact assessment reports in Wikidata and a Wikibase](<https://doi.org/10.34726/5421>) — broader bibliography / candidate
+- 2023: [Environmental impact assessment reports in Wikidata and a Wikibase.](<https://dblp.org/rec/conf/esws/NielsenLGBBHK23>) — broader bibliography / candidate
+- 2023: [Example-Driven Exploratory Analytics over Knowledge Graphs.](<https://doi.org/10.48786/edbt.2023.09>) — broader bibliography / candidate
+- 2023: [Extraction of Validating Shapes from very large Knowledge Graphs.](<https://doi.org/10.14778/3579075.3579078>) — broader bibliography / candidate
+- 2023: [Extraction of validating shapes from very large knowledge graphs](<https://doi.org/10.14778/3579075.3579078>) — broader bibliography / candidate
+- 2023: [GInRec: A Gated Architecture for Inductive Recommendation using Knowledge Graphs](<https://doi.org/10.34726/5395>) — broader bibliography / candidate
+- 2023: [GInRec: A Gated Architecture for Inductive Recommendation using Knowledge Graphs.](<https://dblp.org/rec/conf/kars/JendalLDH23>) — broader bibliography / candidate
+- 2023: [GLENDA: Querying RDF Archives with Full SPARQL](<https://doi.org/10.1007/978-3-031-43458-7_14>) — provisional native assignment; metadata batch not accepted
+- 2023: [GLENDA: Querying RDF Archives with Full SPARQL](<https://doi.org/10.34726/5411>) — broader bibliography / candidate
+- 2023: [Graph Neural Networks for Metagenomic Binning](<https://doi.org/10.34726/5406>) — broader bibliography / candidate
+- 2023: [Graph Neural Networks for Metagenomic Binning](<https://doi.org/10.34726/5406>) — broader bibliography / candidate
+- 2023: [Hospitalization Length of Stay Prediction using Patient Event Sequences](<https://doi.org/10.48550/arxiv.2303.11042>) — provisional native assignment; metadata batch not accepted
+- 2023: [How Does Knowledge Evolve in Open Knowledge Graphs?](<https://doi.org/10.4230/tgdk.1.1.11>) — provisional native assignment; metadata batch not accepted
+- 2023: [How does knowledge evolve in open knowledge graphs?](<https://doi.org/10.4230/TGDK.1.1.11>) — broader bibliography / candidate
+- 2023: [Joint Proceedings of the ESWC 2023 Workshops and Tutorials co-located with 20th European Semantic Web Conference (ESWC 2023)](<https://repositum.tuwien.at/handle/20.500.12708/216198>) — broader bibliography / candidate
+- 2023: [Knowledge Engineering in the Era of Artificial Intelligence](<https://doi.org/10.1007/978-3-031-42914-9_1>) — provisional native assignment; metadata batch not accepted
+- 2023: [Knowledge Engineering in the Era of Artificial Intelligence](<https://doi.org/10.1007/978-3-031-42914-9_1>) — broader bibliography / candidate
+- 2023: [Linked Data Science Powered by Knowledge Graphs.](<https://doi.org/10.48550/arxiv.2303.02204>) — broader bibliography / candidate
+- 2023: [Metagenomic Binning using Connectivity-constrained Variational Autoencoders.](<https://dblp.org/rec/conf/icml/LamuriasTHAN23>) — broader bibliography / candidate
+- 2023: [OntoEval: an Automated Ontology Evaluation System](<https://doi.org/10.1145/3543873.3587318>) — provisional native assignment; metadata batch not accepted
+- 2023: [OntoEval: an Automated Ontology Evaluation System](<https://doi.org/10.1145/3543873.3587318>) — broader bibliography / candidate
+- 2023: [Optimizing SPARQL queries over decentralized knowledge graphs](<https://doi.org/10.3233/sw-233438>) — provisional native assignment; metadata batch not accepted
+- 2023: [Optimizing SPARQL queries over decentralized knowledge graphs](<https://doi.org/10.3233/SW-233438>) — broader bibliography / candidate
+- 2023: [Patient Event Sequences for Predicting Hospitalization Length of Stay](<https://doi.org/10.1007/978-3-031-34344-5_7>) — provisional native assignment; metadata batch not accepted
+- 2023: [Patient Event Sequences for Predicting Hospitalization Length of Stay](<https://doi.org/10.1007/978-3-031-34344-5_7>) — broader bibliography / candidate
+- 2023: [Recommending tasks based on search queries and missions](<https://doi.org/10.1017/S1351324923000219>) — broader bibliography / candidate
+- 2023: [Recommending tasks based on search queries and missions](<https://doi.org/10.1017/s1351324923000219>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [SHACTOR: Improving the Quality of Large-Scale Knowledge Graphs with Validating Shapes](<https://doi.org/10.1145/3555041.3589723>) — provisional native assignment; metadata batch not accepted
+- 2023: [SHACTOR: Improving the Quality of Large-Scale Knowledge Graphs with Validating Shapes](<https://doi.org/10.1145/3555041.3589723>) — broader bibliography / candidate
+- 2023: [Scaling Large RDF Archives To Very Long Histories.](<https://doi.org/10.1109/icsc56153.2023.00013>) — broader bibliography / candidate
+- 2023: [Scientific Data Extraction from Oceanographic Papers](<https://doi.org/10.1145/3543873.3587595>) — provisional native assignment; metadata batch not accepted
+- 2023: [Scientific Data Extraction from Oceanographic Papers](<https://doi.org/10.1145/3543873.3587595>) — broader bibliography / candidate
+- 2023: [StarBench: Benchmarking RDF-star Triplestores.](<https://dblp.org/rec/conf/quweda/AbuodaADKH23>) — broader bibliography / candidate
+- 2023: [The Need for Better RDF Archiving Benchmarks](<https://doi.org/10.34726/5398>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Need for Better RDF Archiving Benchmarks.](<https://dblp.org/rec/conf/quweda/PelgrinTGH23>) — broader bibliography / candidate
+- 2023: [Tunable Query Optimizer for Web APIs and User Preferences](<https://doi.org/10.1145/3587259.3627542>) — provisional native assignment; metadata batch not accepted
+- 2023: [Tunable Query Optimizer for Web APIs and User Preferences](<https://doi.org/10.1145/3587259.3627542>) — broader bibliography / candidate
+- 2023: [Visualizing How-Provenance Explanations for SPARQL Queries](<https://doi.org/10.1145/3543873.3587350>) — provisional native assignment; metadata batch not accepted
+- 2023: [Visualizing How-Provenance Explanations for SPARQL Queries](<https://doi.org/10.1145/3543873.3587350>) — broader bibliography / candidate
+- 2022: [A design space for RDF data representations.](<https://doi.org/10.1007/s00778-021-00725-x>) — broader bibliography / candidate
+- 2022: [Assigning diagnosis codes using medication history.](<https://doi.org/10.1016/j.artmed.2022.102307>) — broader bibliography / candidate
+- 2022: [Federated Data Science to Break Down Silos \[Vision\]](<https://doi.org/10.1145/3516431.3516435>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Graph Neural Networks for Microbial Genome Recovery.](<https://doi.org/10.48550/arxiv.2204.12270>) — broader bibliography / candidate
+- 2022: [High-level ETL for semantic data warehouses.](<https://doi.org/10.3233/sw-210429>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Introduction and transmission of SARS-CoV-2 lineage B.1.1.7, Alpha variant, in Denmark](<https://doi.org/10.1186/s13073-022-01045-7>) — broader bibliography / candidate
+- 2022: [Knowledge Graph Exploration Systems: are we lost?](<https://dblp.org/rec/conf/cidr/LissandriniMHP22>) — broader bibliography / candidate
+- 2022: [Linked Data Management](<https://doi.org/10.1007/978-3-319-63962-8_76-3>) — broader bibliography / candidate
+- 2022: [Metagenomic binning with assembly graph embeddings.](<https://doi.org/10.1093/bioinformatics/btac557>) — broader bibliography / candidate
+- 2022: [Multidimensional enrichment of spatial RDF data for SOLAP.](<https://doi.org/10.3233/sw-210423>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [SHACL and ShEx in the Wild: A Community Survey on Validating Shapes Generation and Adoption.](<https://doi.org/10.1145/3487553.3524253>) — broader bibliography / candidate
+- 2022: [Simple and Powerful Architecture for Inductive Recommendation Using Knowledge Graph Convolutions.](<https://doi.org/10.48550/arxiv.2209.04185>) — broader bibliography / candidate
+- 2022: [The Lothbrok approach for SPARQL Query Optimization over Decentralized Knowledge Graphs.](<https://doi.org/10.48550/arxiv.2208.14692>) — broader bibliography / candidate
+- 2022: [Transforming RDF-star to Property Graphs: A Preliminary Analysis of Transformation Approaches - extended version.](<https://doi.org/10.48550/arxiv.2210.05781>) — broader bibliography / candidate
+- 2022: [Transforming RDF-star to Property Graphs: A Preliminary Analysis of Transformation Approaches.](<https://dblp.org/rec/conf/semweb/AbuodaDKH22>) — broader bibliography / candidate
+- 2022: [Trends in Design, Optimization, Languages, and Analytical Processing of Big Data (DOLAP 2020).](<https://doi.org/10.1016/j.is.2021.101929>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Understanding RDF Data Representations in Triplestores.](<https://dblp.org/rec/conf/sebd/LissandriniSPH22>) — broader bibliography / candidate
+- 2021: [A Demonstration of ColChain: Collaborative Knowledge Chains.](<https://dblp.org/rec/conf/semweb/AebeloeMH21>) — broader bibliography / candidate
+- 2021: [ColChain: Collaborative Linked Data Networks.](<https://doi.org/10.1145/3442381.3450037>) — broader bibliography / candidate
+- 2021: [Computing How-Provenance for SPARQL Queries via Query Rewriting.](<https://doi.org/10.14778/3484224.3484235>) — broader bibliography / candidate
+- 2021: [Federated Data Science to Break Down Silos \[Vision\].](<https://doi.org/10.1145/3516431.3516435>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Federated Data Science to Break Down Silos \[Vision\].](<https://dblp.org/rec/journals/corr/abs-2111-13186>) — broader bibliography / candidate
+- 2021: [High-level ETL for semantic data warehouses](<https://doi.org/10.3233/sw-210429>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Increased transmissibility of SARS-CoV-2 lineage B.1.1.7 by age and viral load](<https://doi.org/10.1038/s41467-021-27202-x>) — broader bibliography / candidate
+- 2021: [Knowledge Graph (R)Evolution and the Web of Data.](<https://dblp.org/rec/conf/semweb/Hose21>) — broader bibliography / candidate
+- 2021: [MindReader: Recommendation over Knowledge Graph Entities with Explicit User Ratings.](<https://dblp.org/rec/journals/corr/abs-2106-04209>) — broader bibliography / candidate
+- 2021: [Multidimensional enrichment of spatial RDF data for SOLAP](<https://doi.org/10.3233/sw-210423>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Optimizing SPARQL Queries using Shape Statistics.](<https://doi.org/10.5441/002/edbt.2021.59>) — broader bibliography / candidate
+- 2021: [The future is big graphs: a community view on graph processing systems.](<https://doi.org/10.1145/3434642>) — broader bibliography / candidate
+- 2021: [Towards fully-fledged archiving for RDF datasets.](<https://doi.org/10.3233/sw-210434>) — broader bibliography / candidate
+- 2021: [Trends in Design, Optimization, Languages, and Analytical Processing of Big Data (DOLAP 2020)](<https://doi.org/10.1016/j.is.2021.101929>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [TrieDF: Efficient In-memory Indexing for Metadata-augmented RDF.](<https://dblp.org/rec/conf/semweb/PelgrinGH21>) — broader bibliography / candidate
+- 2021: [WiseKG: Balanced Access to Web Knowledge Graphs.](<https://doi.org/10.1145/3442381.3449911>) — broader bibliography / candidate
+- 2020: [Efficient Continuous Multi-Query Processing over Graph Streams.](<https://doi.org/10.5441/002/edbt.2020.03>) — broader bibliography / candidate
+- 2020: [High-Level ETL for Semantic Data Warehouses - Full Version.](<https://dblp.org/rec/journals/corr/abs-2006-07180>) — broader bibliography / candidate
+- 2020: [Knowledge graph exploration: where are we and where are we going?](<https://doi.org/10.1145/3409481.3409485>) — broader bibliography / candidate
+- 2020: [MindReader: Recommendation over Knowledge Graph Entities with Explicit User Ratings.](<https://doi.org/10.1145/3340531.3412759>) — broader bibliography / candidate
+- 2020: [Multidimensional Enrichment of Spatial RDF Data for SOLAP - Full Version.](<https://dblp.org/rec/journals/corr/abs-2002-06608>) — broader bibliography / candidate
+- 2020: [SETLBI: An Integrated Platform for Semantic Business Intelligence.](<https://doi.org/10.1145/3366424.3383533>) — broader bibliography / candidate
+- 2020: [Star Pattern Fragments: Accessing Knowledge Graphs through Star Patterns](<https://doi.org/10.48550/arxiv.2002.09172>) — broader bibliography / candidate
+- 2020: [Star Pattern Fragments: Accessing Knowledge Graphs through Star Patterns.](<https://dblp.org/rec/journals/corr/abs-2002-09172>) — broader bibliography / candidate
+- 2020: [The Future is Big Graphs! A Community View on Graph Processing Systems.](<https://dblp.org/rec/journals/corr/abs-2012-06171>) — broader bibliography / candidate
+- 2020: [The Web of Data is partially unavailable, so what?: Extended Abstract.](<https://doi.org/10.1145/3398682.3399160>) — broader bibliography / candidate
+- 2020: [Towards Assigning Diagnosis Codes Using Medication History.](<https://doi.org/10.1007/978-3-030-59137-3_19>) — broader bibliography / candidate
+- 2020: [Transparent Integration and Sharing of Life Cycle Sustainability Data with Provenance.](<https://doi.org/10.1007/978-3-030-62466-8_24>) — broader bibliography / candidate
+- 2019: [A Decentralized Architecture for Sharing and Querying Semantic Data.](<https://doi.org/10.1007/978-3-030-21348-0_1>) — broader bibliography / candidate
+- 2019: [ARDI: Automatic Generation of RDFS Models from Heterogeneous Data Sources.](<https://doi.org/10.1109/edoc.2019.00031>) — broader bibliography / candidate
+- 2019: [An Open Source Dataset and Ontology for Product Footprinting.](<https://doi.org/10.1007/978-3-030-32327-1_15>) — broader bibliography / candidate
+- 2019: [Analysis of the Effect of Query Shapes on Performance over LDF Interfaces.](<https://dblp.org/rec/conf/semweb/MontoyaKH19>) — broader bibliography / candidate
+- 2019: [Decentralized Indexing over a Network of RDF Peers.](<https://doi.org/10.1007/978-3-030-30793-6_1>) — broader bibliography / candidate
+- 2019: [Efficient Continuous Multi-Query Processing over Graph Streams](<https://doi.org/10.48550/arxiv.1902.05134>) — broader bibliography / candidate
+- 2019: [Efficient Continuous Multi-Query Processing over Graph Streams.](<https://dblp.org/rec/journals/corr/abs-1902-05134>) — broader bibliography / candidate
+- 2019: [How Diverse Are Federated Query Execution Plans Really?](<https://doi.org/10.1007/978-3-030-32327-1_21>) — broader bibliography / candidate
+- 2019: [How New is the (RDF) News?](<https://doi.org/10.1145/3308560.3317702>) — broader bibliography / candidate
+- 2019: [Linked Data Management](<https://doi.org/10.1007/978-3-319-77525-8_76>) — broader bibliography / candidate
+- 2019: [Linked Data Management.](<https://doi.org/10.1007/978-3-319-63962-8_76-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Querying Linked Data: An Experimental Evaluation of State-of-the-Art Interfaces](<https://doi.org/10.48550/arxiv.1912.08010>) — broader bibliography / candidate
+- 2019: [Querying Linked Data: An Experimental Evaluation of State-of-the-Art Interfaces.](<https://dblp.org/rec/journals/corr/abs-1912-08010>) — broader bibliography / candidate
+- 2019: [Retrieving Textual Evidence for Knowledge Graph Facts.](<https://doi.org/10.1007/978-3-030-21348-0_4>) — broader bibliography / candidate
+- 2019: [Skyline Queries over Knowledge Graphs.](<https://doi.org/10.1007/978-3-030-30793-6_17>) — broader bibliography / candidate
+- 2018: [A foundation for spatial data warehouses on the Semantic Web.](<https://doi.org/10.3233/sw-170281>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Addressing structural and linguistic heterogeneity in the Web.](<https://doi.org/10.3233/aic-170745>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Advances in Database Technology — EDBT 2018 : 21st International Conference on Extending Database Technology Vienna, Austria, March 26–29, 2018 Proceedings](<https://doi.org/10.5441/002/edbt.2018.01>) — broader bibliography / candidate
+- 2018: [Answering Provenance-Aware Queries on RDF Data Cubes Under Memory Budgets.](<https://doi.org/10.1007/978-3-030-00671-6_32>) — broader bibliography / candidate
+- 2018: [Discovering Diversified Paths in Knowledge Bases.](<https://doi.org/10.14778/3229863.3236245>) — broader bibliography / candidate
+- 2018: [Event2Vec: Neural Embeddings for News Events.](<https://doi.org/10.1145/3209978.3210136>) — broader bibliography / candidate
+- 2018: [Linked Data Management](<https://doi.org/10.1007/978-3-319-63962-8_76-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [RDF Stores.](<https://doi.org/10.1007/978-1-4614-8265-9_80676>) — broader bibliography / candidate
+- 2018: [Top-K Diversification for Path Queries in Knowledge Graphs.](<https://dblp.org/rec/conf/semweb/AebeloeSMH18>) — broader bibliography / candidate
+- 2018: [Towards Efficient Query Processing over Heterogeneous RDF Interfaces.](<https://dblp.org/rec/conf/semweb/MontoyaAH18>) — broader bibliography / candidate
+- 2018: [Towards Efficient Query Processing over Heterogeneous RDF Interfaces.](<https://doi.org/10.3233/978-1-61499-894-5-39>) — broader bibliography / candidate
+- 2017: [A foundation for spatial data warehouses on the Semantic Web](<https://doi.org/10.3233/sw-170281>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Addressing structural and linguistic heterogeneity in the Web1](<https://doi.org/10.3233/aic-170745>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Enabling Completeness-aware Querying in SPARQL.](<https://doi.org/10.1145/3068839.3068843>) — broader bibliography / candidate
+- 2017: [FrameBase: Enabling integration of heterogeneous knowledge.](<https://doi.org/10.3233/sw-170279>) — broader bibliography / candidate
+- 2017: [GeoSemOLAP: Geospatial OLAP on the Semantic Web Made Easy.](<https://doi.org/10.1145/3041021.3054731>) — broader bibliography / candidate
+- 2017: [QBOAirbase: The European Air Quality Database as an RDF Cube.](<https://dblp.org/rec/conf/semweb/GalarragaMH17>) — broader bibliography / candidate
+- 2017: [RDF Stores](<https://doi.org/10.1007/978-1-4899-7993-3_80676-1>) — broader bibliography / candidate
+- 2017: [SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.](<https://doi.org/10.1016/j.is.2017.01.005>) — broader bibliography / candidate
+- 2017: [The Odyssey Approach for Optimizing Federated SPARQL Queries.](<https://doi.org/10.1007/978-3-319-68288-4_28>) — broader bibliography / candidate
+- 2017: [The Odyssey Approach for Optimizing Federated SPARQL Queries.](<https://dblp.org/rec/journals/corr/MontoyaSH17>) — broader bibliography / candidate
+- 2016: [A Frame-Based Approach for Connecting Heterogeneous Knowledge](<https://vbn.aau.dk/en/publications/a-framebased-approach-for-connecting-heterogeneous-knowledge(b86ac6d4-9427-4385-8d0c-d6356afedb19)/export.html>) — broader bibliography / candidate
+- 2016: [Aggregating energy flexibilities under constraints.](<https://doi.org/10.1109/smartgridcomm.2016.7778808>) — broader bibliography / candidate
+- 2016: [Complex Schema Mapping and Linking Data: Beyond Binary Predicates.](<https://dblp.org/rec/conf/www/RoucesMH16>) — broader bibliography / candidate
+- 2016: [Enabling Spatial OLAP Over Environmental and Farming Data with QB4SOLAP.](<https://doi.org/10.1007/978-3-319-50112-3_22>) — broader bibliography / candidate
+- 2016: [Heuristics for Connecting Heterogeneous Knowledge via FrameBase.](<https://doi.org/10.1007/978-3-319-34129-3_2>) — broader bibliography / candidate
+- 2016: [Klint: Assisting Integration of Heterogeneous Knowledge.](<https://dblp.org/rec/conf/ijcai/RoucesMH16>) — broader bibliography / candidate
+- 2016: [Modeling and Querying Spatial Data Warehouses on the Semantic Web](<https://doi.org/10.1007/978-3-319-31676-5_1>) — broader bibliography / candidate
+- 2016: [Optimizing Aggregate SPARQL Queries Using Materialized RDF Views.](<https://doi.org/10.1007/978-3-319-46523-4_21>) — broader bibliography / candidate
+- 2016: [Skyline Queries.](<https://doi.org/10.1007/s13222-016-0229-2>) — broader bibliography / candidate
+- 2016: [Towards Answering Provenance-Enabled SPARQL Queries Over RDF Data Cubes.](<https://doi.org/10.1007/978-3-319-50112-3_14>) — broader bibliography / candidate
+- 2016: [Towards constraint-based aggregation of energy flexibilities.](<https://doi.org/10.1145/2939912.2942351>) — broader bibliography / candidate

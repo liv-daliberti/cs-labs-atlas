@@ -1,0 +1,366 @@
+# Ezio Bartocci
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **137**. Broader retained bibliography records: **359**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Survey on the Verification of Reinforcement Learning Policies](<https://doi.org/10.24963/ijcai.2026/883>) — provisional native assignment; metadata batch not accepted
+- 2026: [A Survey on the Verification of Reinforcement Learning Policies](<https://doi.org/10.24963/ijcai.2026/883>) — broader bibliography / candidate
+- 2026: [A Survey on the Verification of Reinforcement Learning Policies.](<https://doi.org/10.48550/arxiv.2607.16210>) — broader bibliography / candidate
+- 2026: [ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning](<https://doi.org/10.1145/3822455.3838777>) — provisional native assignment; metadata batch not accepted
+- 2026: [ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning](<https://doi.org/10.1145/3822455.3838777>) — broader bibliography / candidate
+- 2026: [At the Limit: Autonomous Vehicle Drifting under Generative Policies](<https://doi.org/10.48550/arxiv.2611.33040>) — provisional native assignment; metadata batch not accepted
+- 2026: [Declarative Scenario-based Testing with RoadLogic](<https://doi.org/10.48550/arxiv.2603.09455>) — provisional native assignment; metadata batch not accepted
+- 2026: [Declarative Scenario-based Testing with RoadLogic](<https://doi.org/10.1145/3801146.3805660>) — broader bibliography / candidate
+- 2026: [Declarative Scenario-based Testing with RoadLogic](<https://doi.org/10.1145/3801146.3805660>) — broader bibliography / candidate
+- 2026: [Differential Zonotopes for Verifying Global Robustness of DNNs](<https://doi.org/10.48550/arxiv.2606.21282>) — provisional native assignment; metadata batch not accepted
+- 2026: [Enumeration-Guided Training of Neural Hamilton-Jacobi Safety Certificates](<https://doi.org/10.48550/arxiv.2610.27870>) — provisional native assignment; metadata batch not accepted
+- 2026: [Evaluating Domain-Shift Generalization of Liquid Neural Networks in Autonomous Driving](<https://repositum.tuwien.at/handle/20.500.12708/227937>) — broader bibliography / candidate
+- 2026: [Fault Injection for Simulink-based CPS Models: Insights and Future Directions](<https://doi.org/10.1109/ASE63991.2025.00326>) — broader bibliography / candidate
+- 2026: [GreenServ: Energy-Efficient Context-Aware Dynamic Routing for Multi-Model LLM Inference](<https://doi.org/10.48550/arxiv.2601.17551>) — provisional native assignment; metadata batch not accepted
+- 2026: [Information-Flow Interfaces and Security Lattices.](<https://doi.org/10.1007/978-3-031-97537-0_15>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Model Checking Probabilistic Operator Precedence Automata](<https://doi.org/10.1145/3822593>) — provisional native assignment; metadata batch not accepted
+- 2026: [Model Checking Probabilistic Operator Precedence Automata](<https://doi.org/10.1145/3822593>) — broader bibliography / candidate
+- 2026: [ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](<https://doi.org/10.48550/arxiv.2607.07235>) — provisional native assignment; metadata batch not accepted
+- 2026: [Polar: An Algebraic Analyzer for (Probabilistic) Loops.](<https://doi.org/10.48550/arxiv.2602.14573>) — broader bibliography / candidate
+- 2026: [Reasoning About Probabilistic Loops, Moment by Moment (Invited Talk)](<https://doi.org/10.4230/LIPIcs.CONCUR.2026.2>) — broader bibliography / candidate
+- 2026: [Reasoning About Probabilistic Loops, Moment by Moment (Invited Talk).](<https://doi.org/10.4230/lipics.concur.2026.2>) — broader bibliography / candidate
+- 2026: [Rule-Guided Explainable Testing and Improvement of Deep Reinforcement Learning Policies](<https://doi.org/10.4204/eptcs.454.0.1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Rule-Guided Explainable Testing and Improvement of Deep Reinforcement Learning Policies: Invited Presentation at the Seventeenth International Symposium on Games, Automata, Logics, and Formal Verification](<https://doi.org/10.4204/eptcs.454.0.1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [STLSat — An Improved Tableau for Satisfiability Checking of Signal Temporal Logic Formulas](<https://repositum.tuwien.at/handle/20.500.12708/232425>) — broader bibliography / candidate
+- 2026: [STLSat---An Improved Tableau for Satisfiability Checking of Signal Temporal Logic Formulas](<https://doi.org/10.48550/arxiv.2607.21081>) — provisional native assignment; metadata batch not accepted
+- 2026: [Safe Approximate Nonlinear Model Predictive Control Without Expert Demonstrations](<https://doi.org/10.48550/arxiv.2603.24503>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Supplementary dataset for paper: "Towards Safe Learning-Based Non-Linear Model Predictive Control through Recurrent Neural Network Modeling"](<https://doi.org/10.5281/zenodo.19242483>) — provisional native assignment; metadata batch not accepted
+- 2026: [TD-interpreter: enhancing the understanding of timing diagrams with visual-language learning](<https://doi.org/10.1007/s00607-026-01737-7>) — provisional native assignment; metadata batch not accepted
+- 2026: [TD-interpreter: enhancing the understanding of timing diagrams with visual-language learning](<https://doi.org/10.1007/s00607-026-01737-7>) — broader bibliography / candidate
+- 2026: [Towards Robust and Safe Decision-Making Under Uncertainty: A Model-Centric View](<https://doi.org/10.1007/978-3-032-40121-2_3>) — broader bibliography / candidate
+- 2026: [Towards Robust and Safe Decision-Making Under Uncertainty: A Model-Centric View](<https://doi.org/10.1007/978-3-032-40121-2_3>) — provisional native assignment; metadata batch not accepted
+- 2026: [Towards Safe Learning-Based Non-Linear Model Predictive Control through Recurrent Neural Network Modeling](<https://doi.org/10.48550/arxiv.2603.24503>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [(Un)Solvable loop analysis.](<https://doi.org/10.1007/s10703-024-00455-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [A Probabilistic Analysis of Simplified Cluedo with Storm: The Birthday Cake Case](<https://doi.org/10.1007/978-3-031-75775-4_4>) — broader bibliography / candidate
+- 2025: [A Tree-Shaped Tableau for Checking the Satisfiability of Signal Temporal Logic with Bounded Temporal Operators](<https://doi.org/10.1145/3759917>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Tree-Shaped Tableau for Checking the Satisfiability of Signal Temporal Logic with Bounded Temporal Operators](<https://doi.org/10.1145/3759917>) — broader bibliography / candidate
+- 2025: [A Tree-Shaped Tableau for Checking the Satisfiability of Signal Temporal Logic with Bounded Temporal Operators.](<https://doi.org/10.48550/arxiv.2507.21598>) — broader bibliography / candidate
+- 2025: [An Adaptive, Provable Correct Simplex Architecture](<https://doi.org/10.1007/s10009-025-00779-0>) — broader bibliography / candidate
+- 2025: [An adaptive, provable correct simplex architecture](<https://doi.org/10.1007/s10009-025-00779-0>) — provisional native assignment; metadata batch not accepted
+- 2025: [Cumulative-Time Signal Temporal Logic](<https://doi.org/10.1145/3763237>) — provisional native assignment; metadata batch not accepted
+- 2025: [Cumulative-Time Signal Temporal Logic](<https://doi.org/10.1145/3763237>) — broader bibliography / candidate
+- 2025: [Cumulative-Time Signal Temporal Logic.](<https://doi.org/10.48550/arxiv.2504.10325>) — broader bibliography / candidate
+- 2025: [Exact Upper and Lower Bounds for the Output Distribution of Neural Networks with Random Inputs.](<https://dblp.org/rec/conf/icml/KofnovKBB25>) — broader bibliography / candidate
+- 2025: [Exact Upper and Lower Bounds for the Output Distribution of Neural Networks with Random Inputs.](<https://doi.org/10.48550/arxiv.2502.11672>) — broader bibliography / candidate
+- 2025: [Fault Injection for Simulink-based CPS Models: Insights and Future Directions](<https://doi.org/10.1109/ase63991.2025.00326>) — provisional native assignment; metadata batch not accepted
+- 2025: [Gray-box runtime enforcement of hyperproperties](<https://doi.org/10.1007/s00236-025-00502-1>) — provisional native assignment; metadata batch not accepted
+- 2025: [Gray-box runtime enforcement of hyperproperties](<https://doi.org/10.1007/s00236-025-00502-1>) — broader bibliography / candidate
+- 2025: [Hypernode automata](<https://doi.org/10.1007/s00236-025-00509-8>) — provisional native assignment; metadata batch not accepted
+- 2025: [Hypernode automata](<https://doi.org/10.1007/s00236-025-00509-8>) — broader bibliography / candidate
+- 2025: [Information-Flow Interfaces and Security Lattices](<https://doi.org/10.1007/978-3-031-97537-0_15>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Information-Flow Interfaces and Security Lattices](<https://doi.org/10.1007/978-3-031-97537-0_15>) — broader bibliography / candidate
+- 2025: [Information-flow interfaces.](<https://doi.org/10.1007/s10703-024-00447-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Mining Specifications for Predictive Safety Monitoring](<https://doi.org/10.1145/3716550.3722021>) — provisional native assignment; metadata batch not accepted
+- 2025: [Mining Specifications for Predictive Safety Monitoring](<https://doi.org/10.1145/3716550.3722021>) — broader bibliography / candidate
+- 2025: [Moment-based Density Elicitation with Applications in Probabilistic Loops](<https://doi.org/10.1145/3728648>) — provisional native assignment; metadata batch not accepted
+- 2025: [Moment-based Density Elicitation with Applications in Probabilistic Loops](<https://doi.org/10.1145/3728648>) — broader bibliography / candidate
+- 2025: [OFTEN-DEEPRL: On-the-Fly Teaching of Ethical Norms to Deep Reinforcement Learning Agents](<https://doi.org/10.3233/faia251200>) — provisional native assignment; metadata batch not accepted
+- 2025: [OFTEN-DEEPRL: On-the-Fly Teaching of Ethical Norms to Deep Reinforcement Learning Agents](<https://doi.org/10.3233/FAIA251200>) — broader bibliography / candidate
+- 2025: [POPACheck: A Model Checker for Probabilistic Pushdown Automata](<https://doi.org/10.1007/978-3-031-98679-6_5>) — provisional native assignment; metadata batch not accepted
+- 2025: [POPACheck: A Model Checker for Probabilistic Pushdown Automata](<https://doi.org/10.1007/978-3-031-98679-6_5>) — broader bibliography / candidate
+- 2025: [POPACheck: a Model Checker for probabilistic Pushdown Automata.](<https://doi.org/10.48550/arxiv.2502.03956>) — broader bibliography / candidate
+- 2025: [Polar: An Algebraic Analyzer for (Probabilistic) Loops](<https://doi.org/10.1007/978-3-031-75783-9_8>) — broader bibliography / candidate
+- 2025: [Quantifying the Satisfaction of Spatio-Temporal Logic Specifications for Multi-Agent Control](<https://doi.org/10.1109/TAC.2025.3538747>) — broader bibliography / candidate
+- 2025: [Quantifying the Satisfaction of Spatio-Temporal Logic Specifications for Multiagent Control](<https://doi.org/10.1109/tac.2025.3538747>) — provisional native assignment; metadata batch not accepted
+- 2025: [Rule-Guided Reinforcement Learning Policy Evaluation and Improvement](<https://doi.org/10.24963/ijcai.2025/696>) — provisional native assignment; metadata batch not accepted
+- 2025: [Rule-Guided Reinforcement Learning Policy Evaluation and Improvement](<https://doi.org/10.24963/ijcai.2025/696>) — broader bibliography / candidate
+- 2025: [Rule-Guided Reinforcement Learning Policy Evaluation and Improvement.](<https://doi.org/10.48550/arxiv.2503.09270>) — broader bibliography / candidate
+- 2025: [Signal Feature Coverage and Testing for CPS Dataflow Models](<https://doi.org/10.1145/3714467>) — provisional native assignment; metadata batch not accepted
+- 2025: [Signal Feature Coverage and Testing for CPS Dataflow Models](<https://doi.org/10.1145/3714467>) — broader bibliography / candidate
+- 2025: [TD-Interpreter: Enhancing the Understanding of Timing Diagrams with Visual-Language Learning.](<https://doi.org/10.48550/arxiv.2507.16844>) — broader bibliography / candidate
+- 2024: [(Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00455-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [(Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00455-0>) — broader bibliography / candidate
+- 2024: [A Comparison of Monitoring Techniques for Deep Neural Networks](<https://doi.org/10.1007/978-3-031-75434-0_13>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Comparison of Monitoring Techniques for Deep Neural Networks](<https://doi.org/10.1007/978-3-031-75434-0_13>) — broader bibliography / candidate
+- 2024: [A Probabilistic Analysis of Simplified Cluedo with Storm: The Birthday Cake Case](<https://doi.org/10.1007/978-3-031-75775-4_4>) — provisional native assignment; metadata batch not accepted
+- 2024: [Adaptable Configuration of Decentralized Monitors](<https://doi.org/10.1007/978-3-031-62645-6_11>) — provisional native assignment; metadata batch not accepted
+- 2024: [Adaptable Configuration of Decentralized Monitors](<https://doi.org/10.1007/978-3-031-62645-6_11>) — broader bibliography / candidate
+- 2024: [Correction: (Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00465-y>) — broader bibliography / candidate
+- 2024: [DeepRIoT: Continuous Integration and Deployment of Robotic-IoT Applications](<https://doi.org/10.1145/3649329.3658250>) — provisional native assignment; metadata batch not accepted
+- 2024: [DeepRIoT: Continuous Integration and Deployment of Robotic-IoT Applications](<https://doi.org/10.1145/3649329.3658250>) — broader bibliography / candidate
+- 2024: [Distillation based Robustness Verification with PAC Guarantees](<https://repositum.tuwien.at/handle/20.500.12708/200890>) — broader bibliography / candidate
+- 2024: [Exact and Approximate Moment Derivation for Probabilistic Loops With Non-Polynomial Assignments](<https://doi.org/10.1145/3641545>) — provisional native assignment; metadata batch not accepted
+- 2024: [Exact and Approximate Moment Derivation for Probabilistic Loops With Non-Polynomial Assignments](<https://doi.org/10.1145/3641545>) — broader bibliography / candidate
+- 2024: [Information-flow Interfaces and Security Lattices.](<https://doi.org/10.48550/arxiv.2406.14374>) — broader bibliography / candidate
+- 2024: [Information-flow interfaces](<https://doi.org/10.1007/s10703-024-00447-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Information-flow interfaces](<https://doi.org/10.1007/s10703-024-00447-0>) — broader bibliography / candidate
+- 2024: [Model Checking Recursive Probabilistic Programs with Conditioning.](<https://doi.org/10.48550/arxiv.2404.03515>) — broader bibliography / candidate
+- 2024: [Polar: An Algebraic Analyzer for (Probabilistic) Loops](<https://doi.org/10.1007/978-3-031-75783-9_8>) — provisional native assignment; metadata batch not accepted
+- 2024: [Probabilistic Loop Synthesis from Sequences of Moments](<https://doi.org/10.1007/978-3-031-68416-6_14>) — provisional native assignment; metadata batch not accepted
+- 2024: [Probabilistic Loop Synthesis from Sequences of Moments](<https://doi.org/10.1007/978-3-031-68416-6_14>) — broader bibliography / candidate
+- 2024: [Quantifying Uncertainty in Probabilistic Loops Without Sampling: A Fully Automated Approach](<https://doi.org/10.1007/978-3-031-72621-7_1>) — provisional native assignment; metadata batch not accepted
+- 2024: [Quantifying Uncertainty in Probabilistic Loops Without Sampling: A Fully Automated Approach](<https://doi.org/10.1007/978-3-031-72621-7_1>) — broader bibliography / candidate
+- 2024: [The PROBING Project: Advancing Automatic Analysis of Probabilistic Loops](<https://doi.org/10.1007/978-3-031-73709-1_10>) — broader bibliography / candidate
+- 2024: [The ProbInG Project: Advancing Automatic Analysis of Probabilistic Loops](<https://doi.org/10.1007/978-3-031-73709-1_10>) — provisional native assignment; metadata batch not accepted
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — provisional native assignment; metadata batch not accepted
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence.](<https://doi.org/10.48550/arxiv.2405.14400>) — broader bibliography / candidate
+- 2023: [(Un)Solvable Loop Analysis.](<https://doi.org/10.48550/arxiv.2306.01597>) — broader bibliography / candidate
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge](<https://doi.org/10.1109/ase56229.2023.00046>) — provisional native assignment; metadata batch not accepted
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge](<https://doi.org/10.1109/ASE56229.2023.00046>) — broader bibliography / candidate
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge.](<https://doi.org/10.48550/arxiv.2309.00022>) — broader bibliography / candidate
+- 2023: [Deductive Controller Synthesis for Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-031-43835-6_20>) — provisional native assignment; metadata batch not accepted
+- 2023: [Deductive Controller Synthesis for Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-031-43835-6_20>) — broader bibliography / candidate
+- 2023: [Deductive Controller Synthesis for Probabilistic Hyperproperties.](<https://doi.org/10.48550/arxiv.2307.04503>) — broader bibliography / candidate
+- 2023: [Density Elicitation with applications in Probabilistic Loops.](<https://doi.org/10.48550/arxiv.2304.09094>) — broader bibliography / candidate
+- 2023: [Exact and Approximate Moment Derivation for Probabilistic Loops With Non-Polynomial Assignments.](<https://doi.org/10.48550/arxiv.2306.07072>) — broader bibliography / candidate
+- 2023: [Hypernode Automata](<https://doi.org/10.4230/LIPIcs.CONCUR.2023.21>) — broader bibliography / candidate
+- 2023: [Hypernode Automata.](<https://doi.org/10.4230/lipics.concur.2023.21>) — broader bibliography / candidate
+- 2023: [Hypernode Automata.](<https://doi.org/10.48550/arxiv.2305.02836>) — broader bibliography / candidate
+- 2023: [Introducing Asynchronicity to Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-031-43835-6_4>) — provisional native assignment; metadata batch not accepted
+- 2023: [Introducing Asynchronicity to Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-031-43835-6_4>) — broader bibliography / candidate
+- 2023: [Introducing Asynchronicity to Probabilistic Hyperproperties.](<https://doi.org/10.48550/arxiv.2307.05282>) — broader bibliography / candidate
+- 2023: [LIPIcs](<https://research-explorer.ista.ac.at/record/14405>) — provisional native assignment; metadata batch not accepted
+- 2023: [Lightweight Verification of Hyperproperties](<https://doi.org/10.1007/978-3-031-45332-8_1>) — provisional native assignment; metadata batch not accepted
+- 2023: [Lightweight Verification of Hyperproperties](<https://doi.org/10.1007/978-3-031-45332-8_1>) — broader bibliography / candidate
+- 2023: [Mining Hyperproperties using Temporal Logics](<https://doi.org/10.1145/3609394>) — provisional native assignment; metadata batch not accepted
+- 2023: [Mining Hyperproperties using Temporal Logics](<https://doi.org/10.1145/3609394>) — broader bibliography / candidate
+- 2023: [Mining Specification Parameters for Multi-class Classification](<https://doi.org/10.1007/978-3-031-44267-4_5>) — provisional native assignment; metadata batch not accepted
+- 2023: [Mining Specification Parameters for Multi-class Classification](<https://doi.org/10.1007/978-3-031-44267-4_5>) — broader bibliography / candidate
+- 2023: [MoonLight: a lightweight tool for monitoring spatio-temporal properties](<https://doi.org/10.1007/s10009-023-00710-5>) — provisional native assignment; metadata batch not accepted
+- 2023: [MoonLight: a lightweight tool for monitoring spatio-temporal properties](<https://doi.org/10.1007/s10009-023-00710-5>) — broader bibliography / candidate
+- 2023: [Progression for Monitoring in Temporal ASP](<https://doi.org/10.3233/faia230513>) — provisional native assignment; metadata batch not accepted
+- 2023: [Progression for Monitoring in Temporal ASP](<https://doi.org/10.3233/FAIA230513>) — broader bibliography / candidate
+- 2023: [Property-Based Mutation Testing](<https://doi.org/10.1109/icst57152.2023.00029>) — provisional native assignment; metadata batch not accepted
+- 2023: [Property-Based Mutation Testing](<https://doi.org/10.1109/ICST57152.2023.00029>) — broader bibliography / candidate
+- 2023: [Property-Based Mutation Testing.](<https://doi.org/10.48550/arxiv.2301.13615>) — broader bibliography / candidate
+- 2023: [Provable Correct and Adaptive Simplex Architecture for Bounded-Liveness Properties](<https://doi.org/10.1007/978-3-031-32157-3_8>) — provisional native assignment; metadata batch not accepted
+- 2023: [Provable Correct and Adaptive Simplex Architecture for Bounded-Liveness Properties](<https://doi.org/10.1007/978-3-031-32157-3_8>) — broader bibliography / candidate
+- 2023: [TD-Magic: From Pictures of Timing Diagrams To Formal Specifications](<https://doi.org/10.1109/dac56929.2023.10247685>) — provisional native assignment; metadata batch not accepted
+- 2023: [TD-Magic: From Pictures of Timing Diagrams To Formal Specifications](<https://doi.org/10.1109/DAC56929.2023.10247685>) — broader bibliography / candidate
+- 2022: [25th ACM International Conference on Hybrid Systems: Computation and Control](<https://doi.org/10.1145/3501710>) — broader bibliography / candidate
+- 2022: [A Logic for Monitoring Dynamic Networks of Spatially-distributed Cyber-Physical Systems](<https://doi.org/10.46298/lmcs-18(1:4)2022>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Logic for Monitoring Dynamic Networks of Spatially-distributed Cyber-Physical Systems](<https://doi.org/10.46298/lmcs-18%281:4%292022>) — broader bibliography / candidate
+- 2022: [Adaptive testing for specification coverage and refinement in CPS models](<https://doi.org/10.1016/j.nahs.2022.101254>) — provisional native assignment; metadata batch not accepted
+- 2022: [Adaptive testing for specification coverage and refinement in CPS models](<https://doi.org/10.1016/j.nahs.2022.101254>) — broader bibliography / candidate
+- 2022: [DeepSTL](<https://doi.org/10.1145/3510003.3510171>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [DeepSTL - From English Requirements to Signal Temporal Logic](<https://doi.org/10.1145/3510003.3510171>) — broader bibliography / candidate
+- 2022: [DeepSTL - From English Requirements to Signal Temporal Logic.](<https://doi.org/10.1145/3510003.3510171>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [DeepSTL -- From English Requirements to Signal Temporal Logic](<https://doi.org/10.48550/arxiv.2109.10294>) — provisional native assignment; metadata batch not accepted
+- 2022: [Distribution Estimation for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-16336-4_2>) — provisional native assignment; metadata batch not accepted
+- 2022: [Distribution Estimation for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-16336-4_2>) — broader bibliography / candidate
+- 2022: [Enforcing ethical goals over reinforcement-learning policies](<https://doi.org/10.1007/s10676-022-09665-8>) — provisional native assignment; metadata batch not accepted
+- 2022: [Enforcing ethical goals over reinforcement-learning policies](<https://doi.org/10.1007/s10676-022-09665-8>) — broader bibliography / candidate
+- 2022: [FIM: fault injection and mutation for Simulink](<https://doi.org/10.1145/3540250.3558932>) — provisional native assignment; metadata batch not accepted
+- 2022: [FIM: fault injection and mutation for Simulink](<https://doi.org/10.1145/3540250.3558932>) — broader bibliography / candidate
+- 2022: [Flavors of Sequential Information Flow](<https://doi.org/10.1007/978-3-030-94583-1_1>) — provisional native assignment; metadata batch not accepted
+- 2022: [Flavors of Sequential Information Flow](<https://doi.org/10.1007/978-3-030-94583-1_1>) — broader bibliography / candidate
+- 2022: [Information-flow Interfaces](<https://doi.org/10.1007/978-3-030-99429-7_1>) — broader bibliography / candidate
+- 2022: [Information-flow Interfaces.](<https://doi.org/10.1007/978-3-030-99429-7_1>) — broader bibliography / candidate
+- 2022: [Model checking hyperproperties for Markov decision processes](<https://doi.org/10.1016/j.ic.2022.104978>) — provisional native assignment; metadata batch not accepted
+- 2022: [Model checking hyperproperties for Markov decision processes](<https://doi.org/10.1016/j.ic.2022.104978>) — broader bibliography / candidate
+- 2022: [Moment-Based Invariants for Probabilistic Loops with Non-polynomial Assignments](<https://doi.org/10.1007/978-3-031-16336-4_1>) — provisional native assignment; metadata batch not accepted
+- 2022: [Moment-Based Invariants for Probabilistic Loops with Non-polynomial Assignments](<https://doi.org/10.1007/978-3-031-16336-4_1>) — broader bibliography / candidate
+- 2022: [Moment-based Invariants for Probabilistic Loops with Non-polynomial Assignments.](<https://doi.org/10.48550/arxiv.2205.02577>) — broader bibliography / candidate
+- 2022: [Moment-based analysis of Bayesian network properties](<https://doi.org/10.1016/j.tcs.2021.12.021>) — broader bibliography / candidate
+- 2022: [Moment-based analysis of Bayesian network properties.](<https://doi.org/10.1016/j.tcs.2021.12.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [On Normative Reinforcement Learning via Safe Reinforcement Learning](<https://doi.org/10.1007/978-3-031-21203-1_5>) — provisional native assignment; metadata batch not accepted
+- 2022: [On Normative Reinforcement Learning via Safe Reinforcement Learning](<https://doi.org/10.1007/978-3-031-21203-1_5>) — broader bibliography / candidate
+- 2022: [Probabilistic Hyperproperties with Rewards](<https://doi.org/10.1007/978-3-031-06773-0_35>) — provisional native assignment; metadata batch not accepted
+- 2022: [Probabilistic Hyperproperties with Rewards](<https://doi.org/10.1007/978-3-031-06773-0_35>) — broader bibliography / candidate
+- 2022: [Search-based Testing for Accurate Fault Localization in CPS](<https://doi.org/10.1109/issre55969.2022.00024>) — provisional native assignment; metadata batch not accepted
+- 2022: [Search-based Testing for Accurate Fault Localization in CPS](<https://doi.org/10.1109/ISSRE55969.2022.00024>) — broader bibliography / candidate
+- 2022: [Solving Invariant Generation for Unsolvable Loops](<https://doi.org/10.1007/978-3-031-22308-2_3>) — provisional native assignment; metadata batch not accepted
+- 2022: [Solving Invariant Generation for Unsolvable Loops](<https://doi.org/10.1007/978-3-031-22308-2_3>) — broader bibliography / candidate
+- 2022: [Solving Invariant Generation for Unsolvable Loops.](<https://doi.org/10.48550/arxiv.2206.06943>) — broader bibliography / candidate
+- 2022: [Survey on mining signal temporal logic specifications](<https://doi.org/10.1016/j.ic.2022.104957>) — provisional native assignment; metadata batch not accepted
+- 2022: [Survey on mining signal temporal logic specifications](<https://doi.org/10.1016/j.ic.2022.104957>) — broader bibliography / candidate
+- 2022: [The probabilistic termination tool amber](<https://doi.org/10.1007/s10703-023-00424-z>) — provisional native assignment; metadata batch not accepted
+- 2022: [The probabilistic termination tool amber](<https://doi.org/10.1007/s10703-023-00424-z>) — broader bibliography / candidate
+- 2022: [This Is the Moment for Probabilistic Loops](<https://doi.org/10.1145/3563341>) — broader bibliography / candidate
+- 2022: [This is the Moment for Probabilistic Loops.](<https://doi.org/10.48550/arxiv.2204.07185>) — broader bibliography / candidate
+- 2022: [This is the moment for probabilistic loops](<https://doi.org/10.1145/3563341>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Logic for Monitoring Dynamic Networks of Spatially-distributed Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/abs-2105-11400>) — broader bibliography / candidate
+- 2021: [A Normative Supervisor for Reinforcement Learning Agents](<https://doi.org/10.1007/978-3-030-79876-5_32>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Normative Supervisor for Reinforcement Learning Agents](<https://doi.org/10.1007/978-3-030-79876-5_32>) — broader bibliography / candidate
+- 2021: [A Novel Spatial-Temporal Specification-Based Monitoring System for Smart Cities.](<https://dblp.org/rec/journals/corr/abs-2104-04904>) — broader bibliography / candidate
+- 2021: [A Novel Spatial–Temporal Specification-Based Monitoring System for Smart Cities](<https://doi.org/10.1109/jiot.2021.3069943>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Perspective on "CCS Expressions, Finite State Processes, and Three Problems of Equivalence"](<https://doi.org/10.1145/3510382.3510394>) — provisional native assignment; metadata batch not accepted
+- 2021: [Adaptive Testing for Specification Coverage in CPS Models](<https://doi.org/10.1016/j.ifacol.2021.08.503>) — provisional native assignment; metadata batch not accepted
+- 2021: [Adaptive Testing for Specification Coverage in CPS Models](<https://doi.org/10.1016/j.ifacol.2021.08.503>) — broader bibliography / candidate
+- 2021: [Automated Termination Analysis of Polynomial Probabilistic Programs](<https://doi.org/10.1007/978-3-030-72019-3_18>) — provisional native assignment; metadata batch not accepted
+- 2021: [Automated Termination Analysis of Polynomial Probabilistic Programs](<https://doi.org/10.1007/978-3-030-72019-3_18>) — broader bibliography / candidate
+- 2021: [CPSDebug: Automatic Failure Explanation in CPS Models](<https://doi.org/10.1007/s10009-020-00599-4>) — broader bibliography / candidate
+- 2021: [CPSDebug: Automatic failure explanation in CPS models](<https://doi.org/10.1007/s10009-020-00599-4>) — provisional native assignment; metadata batch not accepted
+- 2021: [Cardiac Hybrid Cellular Automata Simulation For 2d Cardiac Dynamics](<https://repositum.tuwien.at/handle/20.500.12708/55675>) — broader bibliography / candidate
+- 2021: [Flavours of Sequential Information Flow](<https://doi.org/10.48550/arxiv.2105.02013>) — provisional native assignment; metadata batch not accepted
+- 2021: [Flavours of Sequential Information Flow.](<https://dblp.org/rec/journals/corr/abs-2105-02013>) — broader bibliography / candidate
+- 2021: [From English to Signal Temporal Logic.](<https://arxiv.org/pdf/2109.10294>) — provisional native assignment; metadata batch not accepted
+- 2021: [HyperProb: A Model Checker for Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-030-90870-6_35>) — provisional native assignment; metadata batch not accepted
+- 2021: [HyperProb: A Model Checker for Probabilistic Hyperproperties](<https://doi.org/10.1007/978-3-030-90870-6_35>) — broader bibliography / candidate
+- 2021: [MORA - Automatic Generation of Moment-Based Invariants.](<https://dblp.org/rec/journals/corr/abs-2103-03908>) — broader bibliography / candidate
+- 2021: [Mining Shape Expressions with ShapeIt](<https://doi.org/10.1007/978-3-030-92124-8_7>) — provisional native assignment; metadata batch not accepted
+- 2021: [Mining Shape Expressions with ShapeIt.](<https://dblp.org/rec/journals/corr/abs-2109-11999>) — broader bibliography / candidate
+- 2021: [Modeling and Analysis of Cardiac Hybrid Cellular Automata via GPU-Accelerated Monte Carlo Simulation](<https://doi.org/10.3390/math9020164>) — provisional native assignment; metadata batch not accepted
+- 2021: [Modeling and Analysis of Cardiac Hybrid Cellular Automata via GPU-accelerated Monte Carlo Simulation](<https://doi.org/10.3390/math9020164>) — broader bibliography / candidate
+- 2021: [Moment-based analysis of Bayesian network properties](<https://doi.org/10.1016/j.tcs.2021.12.021>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [MoonLight: A Lightweight Tool for Monitoring Spatio-Temporal Properties.](<https://dblp.org/rec/journals/corr/abs-2104-14333>) — broader bibliography / candidate
+- 2021: [Neural Network-based Control for Multi-Agent Systems from Spatio-Temporal Specifications](<https://doi.org/10.1109/cdc45484.2021.9682921>) — provisional native assignment; metadata batch not accepted
+- 2021: [Neural Network-based Control for Multi-Agent Systems from Spatio-Temporal Specifications.](<https://dblp.org/rec/journals/corr/abs-2104-02737>) — broader bibliography / candidate
+- 2021: [Online Monitoring of Spatio-Temporal Properties for Imprecise Signals.](<https://dblp.org/rec/journals/corr/abs-2109-08081>) — broader bibliography / candidate
+- 2021: [Online monitoring of spatio-temporal properties for imprecise signals](<https://doi.org/10.1145/3487212.3487344>) — provisional native assignment; metadata batch not accepted
+- 2021: [Predictive Monitoring with Logic-Calibrated Uncertainty for Cyber-Physical Systems](<https://doi.org/10.1145/3477032>) — provisional native assignment; metadata batch not accepted
+- 2021: [Predictive Monitoring with Logic-Calibrated Uncertainty for Cyber-Physical Systems](<https://doi.org/10.1145/3477032>) — broader bibliography / candidate
+- 2021: [Preface](<https://repositum.tuwien.at/handle/20.500.12708/55665>) — broader bibliography / candidate
+- 2021: [The Probabilistic Termination Tool Amber.](<https://doi.org/10.1007/978-3-030-90870-6_36>) — broader bibliography / candidate
+- 2021: [The Probabilistic Termination Tool Amber.](<https://dblp.org/rec/journals/corr/abs-2107-13072>) — broader bibliography / candidate
+- 2020: [Adaptive Testing for Specification Coverage](<https://doi.org/10.48550/arxiv.2010.06674>) — provisional native assignment; metadata batch not accepted
+- 2020: [Adaptive Testing for Specification Coverage.](<https://dblp.org/rec/journals/corr/abs-2010-06674>) — broader bibliography / candidate
+- 2020: [Analysis of Bayesian Networks via Prob-Solvable Loops](<https://doi.org/10.1007/978-3-030-64276-1_12>) — provisional native assignment; metadata batch not accepted
+- 2020: [Analysis of Bayesian Networks via Prob-Solvable Loops.](<https://dblp.org/rec/journals/corr/abs-2007-09450>) — broader bibliography / candidate
+- 2020: [Automated Synthesis of Safe Digital Controllers for Sampled-Data Stochastic Nonlinear Systems](<https://doi.org/10.1109/access.2020.3028476>) — provisional native assignment; metadata batch not accepted
+- 2020: [Automated Synthesis of Safe Digital Controllers for Sampled-Data Stochastic Nonlinear Systems](<https://doi.org/10.1109/access.2020.3028476>) — broader bibliography / candidate
+- 2020: [Automated Termination Analysis of Polynomial Probabilistic Programs.](<https://dblp.org/rec/journals/corr/abs-2010-03444>) — broader bibliography / candidate
+- 2020: [CPSDebug: a tool for explanation of failures in cyber-physical systems](<https://doi.org/10.1145/3395363.3404369>) — provisional native assignment; metadata batch not accepted
+- 2020: [CPSDebug: a tool for explanation of failures in cyber-physical systems](<https://doi.org/10.1145/3395363.3404369>) — broader bibliography / candidate
+- 2020: [CityPM: Predictive Monitoring with Logic-Calibrated Uncertainty for Smart Cities.](<https://dblp.org/rec/journals/corr/abs-2011-00384>) — broader bibliography / candidate
+- 2020: [Information-Flow Interfaces.](<https://dblp.org/rec/journals/corr/abs-2002-06465>) — broader bibliography / candidate
+- 2020: [Mining Shape Expressions From Positive Examples](<https://doi.org/10.1109/tcad.2020.3012240>) — provisional native assignment; metadata batch not accepted
+- 2020: [Mining Shape Expressions from Positive Examples](<https://doi.org/10.1109/tcad.2020.3012240>) — broader bibliography / candidate
+- 2020: [Monitoring Spatio-Temporal Properties (Invited Tutorial)](<https://doi.org/10.1007/978-3-030-60508-7_2>) — provisional native assignment; metadata batch not accepted
+- 2020: [Monitoring Spatio-Temporal Properties (Invited Tutorial)](<https://doi.org/10.1007/978-3-030-60508-7_2>) — broader bibliography / candidate
+- 2020: [MoonLight: A Lightweight Tool for Monitoring Spatio-Temporal Properties](<https://doi.org/10.1007/978-3-030-60508-7_23>) — broader bibliography / candidate
+- 2020: [MoonLight: A Lightweight Tool for Monitoring Spatio-Temporal Properties.](<https://doi.org/10.1007/978-3-030-60508-7_23>) — broader bibliography / candidate
+- 2020: [Mora - Automatic Generation of Moment-Based Invariants](<https://doi.org/10.1007/978-3-030-45190-5_28>) — provisional native assignment; metadata batch not accepted
+- 2020: [Mora - Automatic Generation of Moment-Based Invariants](<https://doi.org/10.1007/978-3-030-45190-5_28>) — broader bibliography / candidate
+- 2020: [Parameter Synthesis for Probabilistic Hyperproperties](<https://doi.org/10.29007/37lf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Parameter Synthesis for Probabilistic Hyperproperties](<https://doi.org/10.29007/37lf>) — broader bibliography / candidate
+- 2020: [Predictive monitoring with uncertainty for deep learning enabled smart cities](<https://doi.org/10.1145/3384419.3430445>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Predictive monitoring with uncertainty for deep learning enabled smart cities: poster abstract](<https://doi.org/10.1145/3384419.3430445>) — broader bibliography / candidate
+- 2020: [Predictive monitoring with uncertainty for deep learning enabled smart cities: poster abstract.](<https://doi.org/10.1145/3384419.3430445>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Probabilistic Hyperproperties with Nondeterminism](<https://doi.org/10.1007/978-3-030-59152-6_29>) — provisional native assignment; metadata batch not accepted
+- 2020: [Probabilistic Hyperproperties with Nondeterminism.](<https://dblp.org/rec/journals/corr/abs-2005-06115>) — broader bibliography / candidate
+- 2020: [Runtime Verification of Autonomous Driving Systems in CARLA](<https://doi.org/10.1007/978-3-030-60508-7_9>) — provisional native assignment; metadata batch not accepted
+- 2020: [Runtime Verification of Autonomous Driving Systems in CARLA](<https://doi.org/10.1007/978-3-030-60508-7_9>) — broader bibliography / candidate
+- 2020: [SaSTL: Spatial Aggregation Signal Temporal Logic for Runtime Monitoring in Smart Cities](<https://doi.org/10.1109/iccps48487.2020.00013>) — provisional native assignment; metadata batch not accepted
+- 2020: [SaSTL: Spatial Aggregation Signal Temporal Logic for Runtime Monitoring in Smart Cities](<https://doi.org/10.1109/iccps48487.2020.00013>) — broader bibliography / candidate
+- 2019: [A Roadmap Toward the Resilient Internet of Things for Cyber-Physical Systems](<https://doi.org/10.1109/access.2019.2891969>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Roadmap Toward the Resilient Internet of Things for Cyber-Physical Systems](<https://doi.org/10.1109/access.2019.2891969>) — broader bibliography / candidate
+- 2019: [A survey of challenges for runtime verification from advanced application domains (beyond software)](<https://doi.org/10.1007/s10703-019-00337-w>) — provisional native assignment; metadata batch not accepted
+- 2019: [A survey of challenges for runtime verification from advanced application domains (beyond software)](<https://doi.org/10.1007/s10703-019-00337-w>) — broader bibliography / candidate
+- 2019: [Adaptive Fault Detection Exploiting Redundancy with Uncertainties in Space and Time](<https://doi.org/10.1109/saso.2019.00013>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive Fault Detection exploiting Redundancy with Uncertainties in Space and Time.](<https://dblp.org/rec/journals/corr/abs-1903-04326>) — broader bibliography / candidate
+- 2019: [Automated Synthesis of Safe Digital Controllers for Sampled-Data Stochastic Nonlinear Systems.](<https://dblp.org/rec/journals/corr/abs-1901-03315>) — broader bibliography / candidate
+- 2019: [Automatic Failure Explanation in CPS Models](<https://doi.org/10.1007/978-3-030-30446-1_4>) — provisional native assignment; metadata batch not accepted
+- 2019: [Automatic Failure Explanation in CPS Models.](<https://dblp.org/rec/journals/corr/abs-1903-12468>) — broader bibliography / candidate
+- 2019: [Automatic Generation of Moment-Based Invariants for Prob-Solvable Loops](<https://doi.org/10.1007/978-3-030-31784-3_15>) — provisional native assignment; metadata batch not accepted
+- 2019: [Automatic Generation of Moment-Based Invariants for Prob-Solvable Loops.](<https://dblp.org/rec/journals/corr/abs-1905-02835>) — broader bibliography / candidate
+- 2019: [Capacitive Soil Moisture Sensor Node for IoT in Agriculture and Home](<https://doi.org/10.1109/isce.2019.8901012>) — provisional native assignment; metadata batch not accepted
+- 2019: [Capacitive Soil Moisture Sensor Node for IoT in Agriculture and Home](<https://doi.org/10.1109/isce.2019.8901012>) — broader bibliography / candidate
+- 2019: [Control from Signal Temporal Logic Specifications with Smooth Cumulative Quantitative Semantics](<https://doi.org/10.1109/cdc40024.2019.9029429>) — provisional native assignment; metadata batch not accepted
+- 2019: [Control from Signal Temporal Logic Specifications with Smooth Cumulative Quantitative Semantics.](<https://dblp.org/rec/journals/corr/abs-1904-11611>) — broader bibliography / candidate
+- 2019: [Extending a Hodgkin-Huxley Model for Larval Drosophila Muscle Excitability via Particle Swarm Fitting](<https://doi.org/10.1007/978-3-030-31304-3_7>) — provisional native assignment; metadata batch not accepted
+- 2019: [Extending a Hodgkin-Huxley Model for Larval Drosophila Muscle Excitability via Particle Swarm Fitting](<https://doi.org/10.1007/978-3-030-31304-3_7>) — broader bibliography / candidate
+- 2019: [First international Competition on Runtime Verification: rules, benchmarks, tools, and final results of CRV 2014](<https://doi.org/10.1007/s10009-017-0454-5>) — broader bibliography / candidate
+- 2019: [First international Competition on Runtime Verification: rules, benchmarks, tools, and final results of CRV 2014.](<https://doi.org/10.1007/s10009-017-0454-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [From Reactive Systems to Cyber-Physical Systems - Essays Dedicated to Scott A. Smolka on the Occasion of His 65th Birthday](<https://doi.org/10.1007/978-3-030-31514-6>) — broader bibliography / candidate
+- 2019: [International Competition on Runtime Verification (CRV)](<https://doi.org/10.1007/978-3-030-17502-3_3>) — provisional native assignment; metadata batch not accepted
+- 2019: [International Competition on Runtime Verification (CRV)](<https://doi.org/10.1007/978-3-030-17502-3_3>) — broader bibliography / candidate
+- 2019: [Monitoring Mobile and Spatially Distributed Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/abs-1904-08847>) — broader bibliography / candidate
+- 2019: [Parallel reachability analysis of hybrid systems in XSpeed](<https://doi.org/10.1007/s10009-018-0485-6>) — broader bibliography / candidate
+- 2019: [Parallel reachability analysis of hybrid systems in XSpeed.](<https://doi.org/10.1007/s10009-018-0485-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Piecewise Robust Barrier Tubes for Nonlinear Hybrid Systems with Uncertainty](<https://doi.org/10.1007/978-3-030-29662-9_8>) — provisional native assignment; metadata batch not accepted
+- 2019: [Piecewise Robust Barrier Tubes for Nonlinear Hybrid Systems with Uncertainty.](<https://dblp.org/rec/journals/corr/abs-1907-11514>) — broader bibliography / candidate
+- 2019: [Quantitative Regular Expressions for Arrhythmia Detection](<https://doi.org/10.1109/tcbb.2018.2885274>) — broader bibliography / candidate
+- 2019: [Quantitative Regular Expressions for Arrhythmia Detection.](<https://doi.org/10.1109/tcbb.2018.2885274>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Runtime Monitoring of Real time Safety Requirements in Smart Cities.](<https://dblp.org/rec/journals/corr/abs-1908-02366>) — broader bibliography / candidate
+- 2019: [TOOLympics 2019: An Overview of Competitions in Formal Methods](<https://doi.org/10.1007/978-3-030-17502-3_1>) — provisional native assignment; metadata batch not accepted
+- 2019: [TOOLympics 2019: An Overview of Competitions in Formal Methods](<https://doi.org/10.1007/978-3-030-17502-3_1>) — broader bibliography / candidate
+- 2018: [A Counting Semantics for Monitoring LTL Specifications over Finite Traces](<https://doi.org/10.1007/978-3-319-96145-3_29>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Counting Semantics for Monitoring LTL Specifications over Finite Traces.](<https://dblp.org/rec/journals/corr/abs-1804-03237>) — broader bibliography / candidate
+- 2018: [A Formal Methods Approach to Pattern Recognition and Synthesis in Reaction Diffusion Networks](<https://doi.org/10.1109/tcns.2016.2609138>) — broader bibliography / candidate
+- 2018: [A Formal Methods Approach to Pattern Recognition and Synthesis in Reaction Diffusion Networks.](<https://doi.org/10.1109/tcns.2016.2609138>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [A Roadmap Towards Resilient Internet of Things for Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/abs-1810-06870>) — broader bibliography / candidate
+- 2018: [A Robust Genetic Algorithm for Learning Temporal Specifications from Data](<https://doi.org/10.1007/978-3-319-99154-2_20>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Robust Genetic Algorithm for Learning Temporal Specifications from Data](<https://doi.org/10.1007/978-3-319-99154-2_20>) — broader bibliography / candidate
+- 2018: [A Survey of Challenges for Runtime Verification from Advanced Application Domains (Beyond Software).](<https://dblp.org/rec/journals/corr/abs-1811-06740>) — broader bibliography / candidate
+- 2018: [An Algebraic Framework for Runtime Verification](<https://doi.org/10.1109/tcad.2018.2858460>) — provisional native assignment; metadata batch not accepted
+- 2018: [An Algebraic Framework for Runtime Verification.](<https://dblp.org/rec/journals/corr/abs-1802-03775>) — broader bibliography / candidate
+- 2018: [Bird Migration and Climate Variables](<http://ui.adsabs.harvard.edu/abs/2018EGUGA..2014671N/abstract>) — broader bibliography / candidate
+- 2018: [Introduction to Runtime Verification](<https://doi.org/10.1007/978-3-319-75632-5_1>) — provisional native assignment; metadata batch not accepted
+- 2018: [Introduction to Runtime Verification](<https://doi.org/10.1007/978-3-319-75632-5_1>) — broader bibliography / candidate
+- 2018: [Lectures on Runtime Verification - Introductory and Advanced Topics](<https://doi.org/10.1007/978-3-319-75632-5>) — broader bibliography / candidate
+- 2018: [Lectures on Runtime Verification : Introductory and Advanced Topics](<https://doi.org/10.1007/978-3-319-75632-5>) — broader bibliography / candidate
+- 2018: [Localizing Faults in Simulink/Stateflow Models with STL](<https://doi.org/10.1145/3178126.3178131>) — provisional native assignment; metadata batch not accepted
+- 2018: [Localizing Faults in Simulink/Stateflow Models with {STL}](<https://doi.org/10.1145/3178126.3178131>) — broader bibliography / candidate
+- 2018: [Monitoring, Learning and Control of Cyber-Physical Systems with STL (Tutorial)](<https://doi.org/10.1007/978-3-030-03769-7_4>) — provisional native assignment; metadata batch not accepted
+- 2018: [Monitoring, Learning and Control of Cyber-Physical Systems with STL (Tutorial)](<https://doi.org/10.1007/978-3-030-03769-7_4>) — broader bibliography / candidate
+- 2018: [Parallel reachability analysis of hybrid systems in XSpeed](<https://doi.org/10.1007/s10009-018-0485-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Parameter-Independent Strategies for pMDPs via POMDPs](<https://doi.org/10.1007/978-3-319-99154-2_4>) — provisional native assignment; metadata batch not accepted
+- 2018: [Parameter-Independent Strategies for pMDPs via POMDPs.](<https://dblp.org/rec/journals/corr/abs-1806-05126>) — broader bibliography / candidate
+- 2018: [Quantitative Regular Expressions for Arrhythmia Detection](<https://doi.org/10.1109/tcbb.2018.2885274>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Quantitative monitoring of STL with edit distance](<https://doi.org/10.1007/s10703-018-0319-x>) — provisional native assignment; metadata batch not accepted
+- 2018: [Quantitative monitoring of STL with edit distance](<https://doi.org/10.1007/s10703-018-0319-x>) — broader bibliography / candidate
+- 2018: [RV-TheToP: Runtime Verification from Theory to the Industry Practice (Track Introduction)](<https://doi.org/10.1007/978-3-030-03427-6_1>) — provisional native assignment; metadata batch not accepted
+- 2018: [RV-TheToP: Runtime Verification from Theory to the Industry Practice (Track Introduction)](<https://doi.org/10.1007/978-3-030-03427-6_1>) — broader bibliography / candidate
+- 2018: [Reachable Set Over-Approximation for Nonlinear Systems Using Piecewise Barrier Tubes](<https://doi.org/10.1007/978-3-319-96145-3_24>) — provisional native assignment; metadata batch not accepted
+- 2018: [Reachable Set Over-Approximation for Nonlinear Systems Using Piecewise Barrier Tubes](<https://doi.org/10.1007/978-3-319-96145-3_24>) — broader bibliography / candidate
+- 2018: [Signal Convolution Logic](<https://doi.org/10.1007/978-3-030-01090-4_16>) — provisional native assignment; metadata batch not accepted
+- 2018: [Signal Convolution Logic.](<https://dblp.org/rec/journals/corr/abs-1806-00238>) — broader bibliography / candidate
+- 2018: [Specification-Based Monitoring of Cyber-Physical Systems: A Survey on Theory, Tools and Applications](<https://doi.org/10.1007/978-3-319-75632-5_5>) — provisional native assignment; metadata batch not accepted
+- 2018: [Specification-Based Monitoring of Cyber-Physical Systems: A Survey on Theory, Tools and Applications](<https://doi.org/10.1007/978-3-319-75632-5_5>) — broader bibliography / candidate
+- 2018: [Verifying nonlinear analog and mixed-signal circuits with inputs](<https://doi.org/10.1016/j.ifacol.2018.08.041>) — provisional native assignment; metadata batch not accepted
+- 2018: [Verifying nonlinear analog and mixed-signal circuits with inputs.](<https://dblp.org/rec/journals/corr/abs-1803-02975>) — broader bibliography / candidate
+- 2017: [A Linear Programming-based Iterative Approach to Stabilizing Polynomial Dynamics](<https://doi.org/10.1016/j.ifacol.2017.08.1976>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Linear Programming-based Iterative Approach to Stabilizing Polynomial Dynamics](<https://doi.org/10.1016/j.ifacol.2017.08.1976>) — broader bibliography / candidate
+- 2017: [A Probabilistic Small Model Theorem to Assess Confidentiality of Dispersed Cloud Storage](<https://doi.org/10.1007/978-3-319-66335-7_8>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Probabilistic Small Model Theorem to Assess Confidentiality of Dispersed Cloud Storage](<https://doi.org/10.1007/978-3-319-66335-7_8>) — broader bibliography / candidate
+- 2017: [A Robust Genetic Algorithm for Learning Temporal Specifications from Data.](<https://dblp.org/rec/journals/corr/abs-1711-06202>) — broader bibliography / candidate
+- 2017: [A probabilistic small model theorem to assess confidentiality of dispersed cloud storage (extended abstract)](<http://hdl.handle.net/11566/252391>) — provisional native assignment; metadata batch not accepted
+- 2017: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.1007/978-3-662-54580-5_17>) — provisional native assignment; metadata batch not accepted
+- 2017: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.1007/978-3-662-54580-5_17>) — broader bibliography / candidate
+- 2017: [Automated Synthesis of Safe and Robust PID Controllers for Stochastic Hybrid Systems](<https://doi.org/10.48550/arxiv.1707.05229>) — provisional native assignment; metadata batch not accepted
+- 2017: [Automated Synthesis of Safe and Robust PID Controllers for Stochastic Hybrid Systems.](<https://dblp.org/rec/journals/corr/ShmarovPBLSZ17>) — broader bibliography / candidate
+- 2017: [Computing with Biophysical and Hardware-Efficient Neural Models](<https://doi.org/10.1007/978-3-319-59153-7_46>) — provisional native assignment; metadata batch not accepted
+- 2017: [Computing with Biophysical and Hardware-efficient Neural Models](<https://doi.org/10.1007/978-3-319-59153-7_46>) — broader bibliography / candidate
+- 2017: [First international Competition on Runtime Verification: rules, benchmarks, tools, and final results of CRV 2014](<https://doi.org/10.1007/s10009-017-0454-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Monitoring mobile and spatially distributed cyber-physical systems](<https://doi.org/10.1145/3127041.3127050>) — provisional native assignment; metadata batch not accepted
+- 2017: [Monitoring mobile and spatially distributed cyber-physical systems](<https://doi.org/10.1145/3127041.3127050>) — broader bibliography / candidate
+- 2017: [Policy learning in Continuous-Time Markov Decision Processes using Gaussian Processes](<https://doi.org/10.1016/j.peva.2017.08.007>) — broader bibliography / candidate
+- 2017: [Policy learning in continuous-time Markov decision processes using Gaussian Processes](<https://doi.org/10.1016/j.peva.2017.08.007>) — provisional native assignment; metadata batch not accepted
+- 2017: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.1007/978-3-319-67471-1_2>) — provisional native assignment; metadata batch not accepted
+- 2017: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.1007/978-3-319-67471-1_2>) — broader bibliography / candidate
+- 2017: [Runtime Monitoring with Recovery of the SENT Communication Protocol](<https://doi.org/10.1007/978-3-319-63387-9_17>) — provisional native assignment; metadata batch not accepted
+- 2017: [Runtime Monitoring with Recovery of the SENT Communication Protocol](<https://doi.org/10.1007/978-3-319-63387-9_17>) — broader bibliography / candidate
+- 2017: [SEA-PARAM: Exploring Schedulers in Parametric MDPs](<https://doi.org/10.4204/eptcs.250.3>) — provisional native assignment; metadata batch not accepted
+- 2017: [SEA-PARAM: Exploring Schedulers in Parametric MDPs](<https://doi.org/10.4204/eptcs.250.3>) — broader bibliography / candidate
+- 2017: [SMT-based Synthesis of Safe and Robust PID Controllers for Stochastic Hybrid Systems](<https://doi.org/10.1007/978-3-319-70389-3_9>) — provisional native assignment; metadata batch not accepted
+- 2017: [SMT-based Synthesis of Safe and Robust PID Controllers for Stochastic Hybrid Systems](<https://doi.org/10.1007/978-3-319-70389-3_9>) — broader bibliography / candidate
+- 2017: [Temporal Logic as Filtering](<https://doi.org/10.3233/978-1-61499-810-5-164>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Formal Methods Approach to Pattern Recognition and Synthesis in Reaction Diffusion Networks](<https://doi.org/10.1109/tcns.2016.2609138>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.48550/arxiv.1612.07059>) — broader bibliography / candidate
+- 2016: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans.](<https://dblp.org/rec/journals/corr/LukinaEHBYTSG16>) — broader bibliography / candidate
+- 2016: [Applying High-Level Synthesis for Synthesizing Hardware Runtime STL Monitors of Mission-Critical Properties](<https://repositum.tuwien.at/handle/20.500.12708/56824>) — broader bibliography / candidate
+- 2016: [Applying Runtime Monitoring for Automotive Electronic Development](<https://doi.org/10.1007/978-3-319-46982-9_30>) — broader bibliography / candidate
+- 2016: [Applying Runtime Monitoring for Automotive Electronic Development.](<https://doi.org/10.1007/978-3-319-46982-9_30>) — broader bibliography / candidate
+- 2016: [Computational Methods in Systems Biology](<https://doi.org/10.1007/978-3-319-45177-0>) — broader bibliography / candidate
+- 2016: [Computational Modeling, Formal Analysis, and Tools for Systems Biology.](<https://doi.org/10.1371/journal.pcbi.1004591>) — broader bibliography / candidate
+- 2016: [Computational modeling, formal analysis and tools for systems biology](<https://doi.org/10.1371/journal.pcbi.1004591>) — broader bibliography / candidate
+- 2016: [Discrete Abstraction of Multiaffine Systems](<https://doi.org/10.1007/978-3-319-47151-8_9>) — broader bibliography / candidate
+- 2016: [Discrete Abstraction of Multiaffine Systems.](<https://doi.org/10.1007/978-3-319-47151-8_9>) — broader bibliography / candidate
+- 2016: [Feedback Control for Statistical Model Checking of Cyber-Physical Systems](<https://doi.org/10.1007/978-3-319-47166-2_4>) — broader bibliography / candidate
+- 2016: [Feedback Control for Statistical Model Checking of Cyber-Physical Systems.](<https://doi.org/10.1007/978-3-319-47166-2_4>) — broader bibliography / candidate
+- 2016: [Monitoring of MTL Specifications With IBM’s Spiking-Neuron Model](<https://doi.org/10.3850/9783981537079_0139>) — broader bibliography / candidate
+- 2016: [Monitoring of MTL specifications with IBM's spiking-neuron model.](<https://dblp.org/rec/conf/date/SelyuninNBNG16>) — broader bibliography / candidate
+- 2016: [Parallel Reachability Analysis for Hybrid Systems.](<https://dblp.org/rec/journals/corr/GurungDBBGR16>) — broader bibliography / candidate
+- 2016: [Parallel reachability analysis for hybrid systems.](<https://doi.org/10.1109/memcod.2016.7797741>) — broader bibliography / candidate
+- 2016: [Policy Learning for Time-Bounded Reachability in Continuous-Time Markov Decision Processes via Doubly-Stochastic Gradient Ascent.](<https://doi.org/10.1007/978-3-319-43425-4_17>) — broader bibliography / candidate
+- 2016: [Policy learning for time-bounded reachability in Continuous-Time Markov Decision Processes via doubly-stochastic gradient ascent.](<https://dblp.org/rec/journals/corr/BartocciBBMS16>) — broader bibliography / candidate
+- 2016: [Preface of the special issue on Model Checking of Software : Selected papers of the 20th International SPIN Symposium on Model Checking of Software](<https://doi.org/10.1007/s10009-016-0414-5>) — broader bibliography / candidate
+- 2016: [Quantitative Monitoring of STL with Edit Distance](<https://doi.org/10.1007/978-3-319-46982-9_13>) — broader bibliography / candidate
+- 2016: [Quantitative Monitoring of STL with Edit Distance.](<https://doi.org/10.1007/978-3-319-46982-9_13>) — broader bibliography / candidate
+- 2016: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.48550/arxiv.1612.07770>) — broader bibliography / candidate
+- 2016: [Regular Expressions for Irregular Rhythms.](<https://dblp.org/rec/journals/corr/AbbasRBSG16>) — broader bibliography / candidate
+- 2016: [Runtime Verification and Enforcement, the (Industrial) Application Perspective (Track Introduction)](<https://doi.org/10.1007/978-3-319-47169-3_24>) — broader bibliography / candidate
+- 2016: [Runtime Verification and Enforcement, the (Industrial) Application Perspective (Track Introduction).](<https://doi.org/10.1007/978-3-319-47169-3_24>) — broader bibliography / candidate
+- 2016: [Temporal Logic as Filtering](<https://doi.org/10.1145/2883817.2883839>) — broader bibliography / candidate
+- 2016: [Temporal Logic as Filtering.](<https://doi.org/10.1145/2883817.2883839>) — broader bibliography / candidate
+- 2016: [The HARMONIA Project: Hardware Monitoring for Automotive Systems-of-Systems](<https://doi.org/10.1007/978-3-319-47169-3_28>) — broader bibliography / candidate
+- 2016: [The HARMONIA Project: Hardware Monitoring for Automotive Systems-of-Systems.](<https://doi.org/10.1007/978-3-319-47169-3_28>) — broader bibliography / candidate

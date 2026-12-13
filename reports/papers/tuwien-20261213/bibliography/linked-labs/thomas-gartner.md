@@ -1,0 +1,85 @@
+# Thomas Gärtner
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **9**. Broader retained bibliography records: **78**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Breaking Down the Radon Machine: The Geometry of a Robust Aggregation Scheme](<https://doi.org/10.1007/978-3-032-25314-9_23>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Exact Enumeration of All Connected Maximum](<https://doi.org/10.46793/match.97-2.12126>) — provisional native assignment; metadata batch not accepted
+- 2026: [Exact Enumeration of All Connected Maximum](<https://doi.org/10.46793/match.97-3.12126>) — broader bibliography / candidate
+- 2026: [Is BatchEnsemble a Single Model? On Calibration and Diversity of Efficient Ensembles.](<https://doi.org/10.48550/arxiv.2601.16936>) — broader bibliography / candidate
+- 2026: [On the trade-off between expressivity and privacy in graph representation learning](<https://repositum.tuwien.at/handle/20.500.12708/230390>) — broader bibliography / candidate
+- 2026: [SynCat: molecule-level attention graph neural network for precise reaction classification](<https://doi.org/10.1039/D5DD00367A>) — broader bibliography / candidate
+- 2026: [SynCat: molecule-level attention graph neural network for precise reaction classification](<https://doi.org/10.1039/d5dd00367a>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Graph Product Representations.](<https://doi.org/10.1007/978-3-032-19102-1_36>) — broader bibliography / candidate
+- 2025: [Interactive Knowledge-Based Kernel PCA for Solvent Selection](<https://doi.org/10.1021/acssuschemeng.4c07974>) — broader bibliography / candidate
+- 2025: [Maximally Expressive GNNs for Outerplanar Graphs.](<https://dblp.org/rec/journals/tmlr/BauseJIDPK0WT25>) — broader bibliography / candidate
+- 2025: [On Finding All Connected Maximum-Sized Common Subgraphs in Multiple Labeled Graphs.](<https://doi.org/10.48550/arxiv.2503.22368>) — broader bibliography / candidate
+- 2025: [On the Challenges and Opportunities in Generative AI](<https://repositum.tuwien.at/handle/20.500.12708/225226>) — broader bibliography / candidate
+- 2025: [Prime Implicant Explanations for Reaction Feasibility Prediction](<https://doi.org/10.48550/ARXIV.2510.09226>) — broader bibliography / candidate
+- 2025: [Prime Implicant Explanations for Reaction Feasibility Prediction.](<https://doi.org/10.48550/arxiv.2510.09226>) — broader bibliography / candidate
+- 2025: [Probably Approximately Global Robustness Certification.](<https://dblp.org/rec/conf/icml/BlohmI0M25>) — broader bibliography / candidate
+- 2025: [Probably Approximately Global Robustness Certification.](<https://doi.org/10.48550/arxiv.2511.06495>) — broader bibliography / candidate
+- 2025: [SynCat: molecule-level attention graph neural network for precise reaction classification](<https://doi.org/10.1039/d5dd00367a>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [WILTing Trees: Interpreting the Distance Between MPNN Embeddings.](<https://dblp.org/rec/conf/icml/Negishi0W25>) — broader bibliography / candidate
+- 2025: [WILTing Trees: Interpreting the Distance Between MPNN Embeddings.](<https://doi.org/10.48550/arxiv.2505.24642>) — broader bibliography / candidate
+- 2024: [Breaking Down the Radon Machine: The Geometry of a Robust Aggregation Scheme.](<https://doi.org/10.1007/978-3-032-25314-9_23>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Distillation based Robustness Verification with PAC Guarantees](<https://repositum.tuwien.at/handle/20.500.12708/200890>) — broader bibliography / candidate
+- 2024: [Is Expressivity Essential for the Predictive Performance of Graph Neural Networks?](<https://repositum.tuwien.at/handle/20.500.12708/216592>) — broader bibliography / candidate
+- 2024: [Logical Distillation of Graph Neural Networks](<https://doi.org/10.24963/kr.2024/86>) — provisional native assignment; metadata batch not accepted
+- 2024: [Logical Distillation of Graph Neural Networks](<https://doi.org/10.34726/7099>) — broader bibliography / candidate
+- 2024: [Logical Distillation of Graph Neural Networks.](<https://doi.org/10.48550/arxiv.2406.07126>) — broader bibliography / candidate
+- 2024: [Mitellateinische Philologie. Fritz Peter Knapp (Hg.): Matthaeus Vindocinensis. Ars versificatoria](<https://doi.org/10.13109/ggan-2023-2753-403>) — broader bibliography / candidate
+- 2024: [Reaction rebalancing: a novel approach to curating reaction databases](<https://doi.org/10.1186/s13321-024-00875-4>) — provisional native assignment; metadata batch not accepted
+- 2024: [Reaction rebalancing: a novel approach to curating reaction databases](<https://doi.org/10.1186/s13321-024-00875-4>) — broader bibliography / candidate
+- 2024: [Scalable Interactive Data Visualization](<https://doi.org/10.1007/978-3-031-70371-3_34>) — provisional native assignment; metadata batch not accepted
+- 2024: [Scalable Interactive Data Visualization](<https://doi.org/10.1007/978-3-031-70371-3_34>) — broader bibliography / candidate
+- 2024: [The Expressive Power of Path-Based Graph Neural Networks.](<https://dblp.org/rec/conf/icml/GrazianiDJBS024>) — broader bibliography / candidate
+- 2024: [Towards Foundation Models on Graphs: An Analysis on Cross-Dataset Transfer of Pretrained GNNs.](<https://doi.org/10.48550/arxiv.2412.17609>) — broader bibliography / candidate
+- 2023: [Can stochastic weight averaging improve generalization in private learning?](<https://doi.org/10.34726/5349>) — broader bibliography / candidate
+- 2023: [Expectation-Complete Graph Representations with Homomorphisms.](<https://dblp.org/rec/conf/icml/WelkeTJ023>) — broader bibliography / candidate
+- 2023: [Expectation-Complete Graph Representations with Homomorphisms.](<https://doi.org/10.48550/arxiv.2306.05838>) — broader bibliography / candidate
+- 2023: [Expressivity-Preserving GNN Simulation.](<https://dblp.org/rec/conf/nips/JoglT023>) — broader bibliography / candidate
+- 2023: [Improving Expert Specialization in Mixture of Experts.](<https://doi.org/10.48550/arxiv.2302.14703>) — broader bibliography / candidate
+- 2023: [Krein support vector machine classification of antimicrobial peptides](<https://doi.org/10.1039/D3DD00004D>) — broader bibliography / candidate
+- 2023: [Maximally Expressive GNNs for Outerplanar Graphs](<https://doi.org/10.34726/5433>) — broader bibliography / candidate
+- 2023: [No PAIN no Gain: More Expressive GNNs with Paths](<https://doi.org/10.34726/5429>) — broader bibliography / candidate
+- 2023: [Online Learning of Convex Sets on Graphs](<https://doi.org/10.1007/978-3-031-26412-2_22>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [18. Philological Editor and Protestant Pedagogue: How Lorenz Rhodoman (1545‒1606) Worked on the Posthomerica of Quintus Smyrnaeus](<https://doi.org/10.1515/9781474493604-019>) — broader bibliography / candidate
+- 2022: [Antikisierung und Konfessionalisierung – Petrarcaübersetzungen ins Altgriechische bei Joseph Justus Scaliger und Martin Crusius](<https://doi.org/10.1515/9783110780048-010>) — broader bibliography / candidate
+- 2022: [Das populärphilosophische Motiv des ‚einfachen Lebens‘ in den Chorliedern der Senecatragödien](<https://doi.org/10.5771/9783896659958-183>) — broader bibliography / candidate
+- 2022: [Kernel Methods for Predicting Yields of Chemical Reactions](<https://doi.org/10.1021/acs.jcim.1c00699>) — broader bibliography / candidate
+- 2022: [Kernel Methods for Predicting Yields of Chemical Reactions.](<https://doi.org/10.1021/acs.jcim.1c00699>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Online Learning of Convex Sets on Graphs.](<https://doi.org/10.1007/978-3-031-26412-2_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Online learning of convex sets on graphs](<https://repositum.tuwien.at/handle/20.500.12708/101896>) — broader bibliography / candidate
+- 2022: [Reducing Learning on Cell Complexes to Graphs](<https://doi.org/10.34726/3421>) — broader bibliography / candidate
+- 2022: [Weisfeiler and Leman Return with Graph Transformations](<https://doi.org/10.34726/3829>) — broader bibliography / candidate
+- 2021: [Active Learning Convex Halfspaces on Graphs](<https://doi.org/10.34726/3901>) — broader bibliography / candidate
+- 2021: [Active Learning of Convex Halfspaces on Graphs.](<https://dblp.org/rec/conf/nips/ThiessenG21>) — broader bibliography / candidate
+- 2021: [Das Motiv der Einsamkeit bzw. Verlassenheit in den ovidischen Heroidenbriefen](<https://doi.org/10.1515/9783110758078-020>) — broader bibliography / candidate
+- 2021: [Die Ilias Latina in elegischer Form: Zur Rezeption in der Centonendichtung Troilus des Albert von Stade](<https://doi.org/10.1163/9789004469532_017>) — broader bibliography / candidate
+- 2021: [Kernel Methods for Predicting Yields of Chemical Reactions](<https://doi.org/10.1021/acs.jcim.1c00699>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Lorenz Rhodoman und das Phänomen der literarischen Widmung : Neue Texte und Verbindungen](<https://doi.org/10.19272/202107102008>) — broader bibliography / candidate
+- 2020: [Active Learning on Graphs with Geodesically Convex Classes](<https://doi.org/10.34726/3467>) — broader bibliography / candidate
+- 2020: [Drei kritische Bemerkungen zur ersten Rede des Lysias](<https://doi.org/10.71043/sci.v29i.3145>) — broader bibliography / candidate
+- 2020: [Effective Parallelisation for Machine Learning](<https://doi.org/10.26180/12830996>) — broader bibliography / candidate
+- 2020: [Ethopoiie, Struktur und Mythopoiie in den profanen Epyllien des Nordafrikaners Dracontius](<https://doi.org/10.1515/9783110656893-013>) — broader bibliography / candidate
+- 2020: [Interactive Machine Learning with Structured Data.](<https://dblp.org/rec/conf/lwa/000120>) — broader bibliography / candidate
+- 2020: [Machine Learning for Chemical Synthesis](<https://doi.org/10.1039/9781839160233-00169>) — broader bibliography / candidate
+- 2020: [Textkritische Bemerkungen zu erotischen Epigrammen der Anthologia Palatina](<https://doi.org/10.71043/sci.v26i.3319>) — broader bibliography / candidate
+- 2019: [Catull-Rezeption in den unedierten Gedichten des Ambrogio Novidio Fracco](<https://doi.org/10.1400/273757>) — broader bibliography / candidate
+- 2019: [Scalable Learning in Reproducing Kernel Krein Spaces](<https://doi.org/10.48550/arxiv.1809.02157>) — provisional native assignment; metadata batch not accepted
+- 2019: [Scalable Learning in Reproducing Kernel Krein Spaces.](<https://dblp.org/rec/conf/icml/OglicG19>) — broader bibliography / candidate
+- 2018: [Corresponding Projections for Orphan Screening.](<https://dblp.org/rec/journals/corr/abs-1812-00058>) — broader bibliography / candidate
+- 2018: [Effective Parallelisation for Machine Learning.](<https://dblp.org/rec/journals/corr/abs-1810-03530>) — broader bibliography / candidate
+- 2018: [Large Scale Learning with Kreĭn Kernels.](<https://dblp.org/rec/journals/corr/abs-1809-02157>) — broader bibliography / candidate
+- 2018: [Learning in Reproducing Kernel Krein Spaces.](<https://dblp.org/rec/conf/icml/OglicG18>) — broader bibliography / candidate
+- 2017: [Active Search in Intensionally Specified Structured Spaces.](<https://doi.org/10.1609/aaai.v31i1.10930>) — broader bibliography / candidate
+- 2017: [Co-Regularised Support Vector Regression.](<https://doi.org/10.1007/978-3-319-71246-8_21>) — broader bibliography / candidate
+- 2017: [Die frühen Werke des Münsteraners Bernhardus Mollerus: der Rhenus und die Ecclesias](<https://doi.org/10.1515/9783110400281-006>) — broader bibliography / candidate
+- 2017: [Effective Parallelisation for Machine Learning.](<https://dblp.org/rec/conf/nips/KampBMG17>) — broader bibliography / candidate
+- 2017: [Graph Kernels.](<https://doi.org/10.1007/978-1-4899-7687-1_349>) — broader bibliography / candidate
+- 2017: [Nyström Method with Kernel K-means++ Samples as Landmarks.](<https://dblp.org/rec/conf/icml/OglicG17>) — broader bibliography / candidate
+- 2016: [Greedy Feature Construction.](<https://dblp.org/rec/conf/nips/OglicG16>) — broader bibliography / candidate
+- 2016: [Ligand-Based Virtual Screening with Co-regularised Support Vector Regression.](<https://doi.org/10.1109/icdmw.2016.0044>) — broader bibliography / candidate

@@ -1,0 +1,163 @@
+# Florian Zuleger
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **63**. Broader retained bibliography records: **156**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Cost-Aware Probability Monad for Liquid Haskell](<https://doi.org/10.1145/3830439.3831276>) — provisional native assignment; metadata batch not accepted
+- 2026: [A formalization of Heisenbugs and their causes in terms of hyperproperties](<https://doi.org/10.1007/s10270-025-01345-7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Automated Amortised Analysis of Skew Heaps and Leftist Heaps](<https://doi.org/10.1007/978-3-032-32537-2_5>) — provisional native assignment; metadata batch not accepted
+- 2026: [Automated Amortised Analysis of Skew Heaps and Leftist Heaps (Extended Version)](<https://doi.org/10.48550/arxiv.2605.12091>) — provisional native assignment; metadata batch not accepted
+- 2026: [Characterizations of Monadic Second Order Definable Context-Free Sets of Graphs](<https://doi.org/10.46298/lmcs-22(1:22)2026>) — provisional native assignment; metadata batch not accepted
+- 2026: [Consistency-Based Software Diagnosis: Accuracy, Scalability, and Limitations](<https://doi.org/10.1007/978-3-032-32537-2_10>) — provisional native assignment; metadata batch not accepted
+- 2026: [Consistency-Based Software Diagnosis: Accuracy, Scalability, and Limitations](<https://doi.org/10.1007/978-3-032-32537-2_10>) — broader bibliography / candidate
+- 2026: [Regular Grammars as Effective Representations of Recognizable Sets of Series-Parallel Graphs](<https://doi.org/10.4230/lipics.mfcs.2026.79>) — provisional native assignment; metadata batch not accepted
+- 2026: [Regular Grammars as Effective Representations of Recognizable Sets of Series-Parallel Graphs.](<https://doi.org/10.48550/arxiv.2604.24151>) — broader bibliography / candidate
+- 2025: [Compositional Shape Analysis with Shared Abduction and Biabductive Loop Acceleration](<https://doi.org/10.1007/978-3-031-91121-7_10>) — provisional native assignment; metadata batch not accepted
+- 2025: [Compositional Shape Analysis with Shared Abduction and Biabductive Loop Acceleration](<https://doi.org/10.1007/978-3-031-91121-7_10>) — broader bibliography / candidate
+- 2025: [Compositional Shape Analysis with Shared Abduction and Biabductive Loop Acceleration](<https://doi.org/10.1145/3844730>) — broader bibliography / candidate
+- 2025: [Iterating Non-Aggregative Structure Compositions](<https://doi.org/10.4230/lipics.fsttcs.2025.18>) — provisional native assignment; metadata batch not accepted
+- 2025: [Iterating Non-Aggregative Structure Compositions](<https://doi.org/10.4230/LIPICS.FSTTCS.2025.18>) — broader bibliography / candidate
+- 2025: [Iterating Non-Aggregative Structure Compositions.](<https://doi.org/10.48550/arxiv.2510.06019>) — broader bibliography / candidate
+- 2025: [Parameterized Model-checking of Discrete-Timed Networks and Symmetric-Broadcast Systems](<https://doi.org/10.46298/lmcs-21(2:27)2025>) — provisional native assignment; metadata batch not accepted
+- 2025: [Parameterized Model-checking of Discrete-Timed Networks and Symmetric-Broadcast Systems](<https://doi.org/10.46298/lmcs-21%282:27%292025>) — broader bibliography / candidate
+- 2025: [Regular Grammars for Sets of Graphs of Tree-Width 2](<https://doi.org/10.1109/lics65433.2025.00059>) — provisional native assignment; metadata batch not accepted
+- 2025: [Regular Grammars for Sets of Graphs of Tree-Width 2](<https://doi.org/10.1109/LICS65433.2025.00059>) — broader bibliography / candidate
+- 2025: [To Zip Through the Cost Analysis of Probabilistic Programs](<https://doi.org/10.48550/arxiv.2508.14249>) — provisional native assignment; metadata batch not accepted
+- 2024: [Deciding Boolean Separation Logic via Small Models](<https://doi.org/10.1007/978-3-031-57246-3_11>) — provisional native assignment; metadata batch not accepted
+- 2024: [Deciding Boolean Separation Logic via Small Models](<https://doi.org/10.1007/978-3-031-57246-3_11>) — broader bibliography / candidate
+- 2024: [Deciding Boolean Separation Logic via Small Models (Technical Report)](<https://doi.org/10.48550/arxiv.2403.18999>) — provisional native assignment; metadata batch not accepted
+- 2024: [Effective MSO-Definability for Tree-width Bounded Models of an Inductive Separation Logic of Relations](<https://doi.org/10.48550/arxiv.2402.16150>) — provisional native assignment; metadata batch not accepted
+- 2024: [Modeling Register Pairs in CompCert](<https://doi.org/10.1007/978-3-031-76554-4_8>) — provisional native assignment; metadata batch not accepted
+- 2024: [Modeling Register Pairs in CompCert](<https://doi.org/10.1007/978-3-031-76554-4_8>) — broader bibliography / candidate
+- 2024: [Probabilistic Synthesis and Verification for LTL on Finite Traces](<https://doi.org/10.24963/kr.2024/3>) — provisional native assignment; metadata batch not accepted
+- 2024: [Probabilistic Synthesis and Verification for LTL on Finite Traces](<https://doi.org/10.24963/kr.2024/3>) — broader bibliography / candidate
+- 2024: [Proper Linear-time Specifications of Environment Behaviors in Nondeterministic Planning and Reactive Synthesis](<https://doi.org/10.24963/kr.2024/4>) — provisional native assignment; metadata batch not accepted
+- 2024: [Proper Linear-time Specifications of Environment Behaviors in Nondeterministic Planning and Reactive Synthesis](<https://doi.org/10.24963/kr.2024/4>) — broader bibliography / candidate
+- 2024: [Regular Grammars for Graph Sets of Tree-Width ≤.](<https://doi.org/10.48550/arxiv.2408.01226>) — broader bibliography / candidate
+- 2024: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification](<https://doi.org/10.1007/s10703-023-00439-6>) — broader bibliography / candidate
+- 2024: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification.](<https://doi.org/10.1007/s10703-023-00439-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Tree-Verifiable Graph Grammars](<https://doi.org/10.29007/8l13>) — provisional native assignment; metadata batch not accepted
+- 2024: [Tree-Verifiable Graph Grammars](<https://doi.org/10.29007/8l13>) — broader bibliography / candidate
+- 2024: [Tree-Verifiable Graph Grammars.](<https://doi.org/10.48550/arxiv.2402.17015>) — broader bibliography / candidate
+- 2023: [A Decision Procedure for Guarded Separation Logic Complete Entailment Checking for Separation Logic with Inductive Definitions](<https://doi.org/10.1145/3534927>) — broader bibliography / candidate
+- 2023: [A Decision Procedure for Guarded Separation Logic Complete Entailment Checking for Separation Logic with Inductive Definitions.](<https://doi.org/10.1145/3534927>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [A Formalization of Heisenbugs and Their Causes](<https://doi.org/10.1007/978-3-031-47115-5_16>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Formalization of Heisenbugs and Their Causes](<https://doi.org/10.34726/5381>) — broader bibliography / candidate
+- 2023: [Algorithmenerkennung und Programmreparatur mittels Dynamischer Programmanalyse.](<https://doi.org/10.18420/abp2023-keynote>) — broader bibliography / candidate
+- 2023: [Characterizations of Definable Context-Free Graphs.](<https://doi.org/10.48550/arxiv.2310.04764>) — broader bibliography / candidate
+- 2023: [Compositional Shape Analysis with Shared Abduction and Biabductive Loop Acceleration (Extended Version)](<https://doi.org/10.48550/arxiv.2307.06346>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Embedding Intuitionistic into Classical Logic](<https://doi.org/10.29007/b294>) — provisional native assignment; metadata batch not accepted
+- 2023: [Embedding Intuitionistic into Classical Logic](<https://doi.org/10.29007/b294>) — broader bibliography / candidate
+- 2023: [Expressiveness Results for an Inductive Logic of Separated Relations](<https://doi.org/10.4230/lipics.concur.2023.20>) — provisional native assignment; metadata batch not accepted
+- 2023: [Expressiveness Results for an Inductive Logic of Separated Relations](<https://doi.org/10.4230/LIPIcs.CONCUR.2023.20>) — broader bibliography / candidate
+- 2023: [Expressiveness Results for an Inductive Logic of Separated Relations.](<https://doi.org/10.48550/arxiv.2307.02381>) — broader bibliography / candidate
+- 2023: [Parameterized Model-checking of Discrete-Timed Networks and Symmetric-Broadcast Systems.](<https://doi.org/10.48550/arxiv.2310.02466>) — broader bibliography / candidate
+- 2023: [Sound One-Phase Shape Analysis with Biabduction.](<https://doi.org/10.48550/arxiv.2307.06346>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Stochastic Best-Effort Strategies for Borel Goals](<https://doi.org/10.1109/lics56636.2023.10175747>) — provisional native assignment; metadata batch not accepted
+- 2023: [Stochastic Best-Effort Strategies for Borel Goals](<https://doi.org/10.34726/6219>) — broader bibliography / candidate
+- 2023: [The Treewidth Boundedness Problem for an Inductive Separation Logic of Relations](<https://doi.org/10.48550/arxiv.2310.09542>) — provisional native assignment; metadata batch not accepted
+- 2023: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification](<https://doi.org/10.1007/s10703-023-00439-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [A Decision Procedure for Guarded Separation Logic Complete Entailment Checking for Separation Logic with Inductive Definitions](<https://doi.org/10.1145/3534927>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [ATLAS: Automated Amortised Complexity Analysis of Self-adjusting Data Structures](<https://doi.org/10.1007/978-3-030-81688-9_5>) — broader bibliography / candidate
+- 2022: [Automated Expected Amortised Cost Analysis of Probabilistic Data Structures](<https://doi.org/10.1007/978-3-031-13188-2_4>) — provisional native assignment; metadata batch not accepted
+- 2022: [Automated Expected Amortised Cost Analysis of Probabilistic Data Structures](<https://doi.org/10.1007/978-3-031-13188-2_4>) — broader bibliography / candidate
+- 2022: [Automated Expected Amortised Cost Analysis of Probabilistic Data Structures.](<https://doi.org/10.48550/arxiv.2206.03537>) — broader bibliography / candidate
+- 2022: [Beyond Strong-Cyclic: Doing Your Best in Stochastic Environments](<https://doi.org/10.24963/ijcai.2022/350>) — provisional native assignment; metadata batch not accepted
+- 2022: [Beyond Strong-Cyclic: Doing Your Best in Stochastic Environments](<https://doi.org/10.24963/ijcai.2022/350>) — broader bibliography / candidate
+- 2022: [Low-Level Bi-Abduction](<https://doi.org/10.4230/lipics.ecoop.2022.19>) — provisional native assignment; metadata batch not accepted
+- 2022: [Low-Level Bi-Abduction](<https://doi.org/10.4230/LIPIcs.ECOOP.2022.19>) — broader bibliography / candidate
+- 2022: [Low-Level Bi-Abduction (Artifact).](<https://doi.org/10.4230/darts.8.2.11>) — broader bibliography / candidate
+- 2022: [Low-Level Bi-Abduction.](<https://doi.org/10.48550/arxiv.2205.02590>) — broader bibliography / candidate
+- 2022: [On the Expressiveness of a Logic of Separated Relations](<https://doi.org/10.48550/arxiv.2208.01520>) — provisional native assignment; metadata batch not accepted
+- 2022: [Strong-separation Logic](<https://doi.org/10.1145/3498847>) — provisional native assignment; metadata batch not accepted
+- 2022: [Strong-separation Logic](<https://doi.org/10.1007/978-3-030-72019-3_24>) — broader bibliography / candidate
+- 2022: [Strong-separation Logic (Extended Version)](<https://doi.org/10.1145/3498847>) — broader bibliography / candidate
+- 2022: [Type-based analysis of logarithmic amortised complexity.](<https://doi.org/10.1017/s0960129521000232>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Verification of agent navigation in partially-known environments](<https://doi.org/10.1016/j.artint.2022.103724>) — provisional native assignment; metadata batch not accepted
+- 2022: [Verification of agent navigation in partially-known environments](<https://doi.org/10.1016/j.artint.2022.103724>) — broader bibliography / candidate
+- 2022: [Verifying safety of synchronous fault-tolerant algorithms by bounded model checking](<https://doi.org/10.1007/s10009-021-00637-9>) — broader bibliography / candidate
+- 2022: [Verifying safety of synchronous fault-tolerant algorithms by bounded model checking.](<https://doi.org/10.1007/s10009-021-00637-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [ATLAS: Automated Amortised Complexity Analysis of Self-adjusting Data Structures](<https://doi.org/10.1007/978-3-030-81688-9_5>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bounded Model Checking of Speculative Non-Interference](<https://doi.org/10.1109/iccad51958.2021.9643462>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bounded Model Checking of Speculative Non-Interference](<https://doi.org/10.1109/iccad51958.2021.9643462>) — broader bibliography / candidate
+- 2021: [Eliminating Message Counters in Synchronous Threshold Automata](<https://doi.org/10.1007/978-3-030-67067-2_10>) — provisional native assignment; metadata batch not accepted
+- 2021: [Eliminating Message Counters in Synchronous Threshold Automata](<https://doi.org/10.1007/978-3-030-67067-2_10>) — broader bibliography / candidate
+- 2021: [Rely-guarantee bound analysis of parameterized concurrent shared-memory programs](<https://doi.org/10.1007/s10703-021-00370-8>) — provisional native assignment; metadata batch not accepted
+- 2021: [Rely-guarantee bound analysis of parameterized concurrent shared-memory programs : With an application to proving that non-blocking algorithms are bounded lock-free](<https://doi.org/10.1007/s10703-021-00370-8>) — broader bibliography / candidate
+- 2021: [Strong-Separation Logic](<https://doi.org/10.26226/morressier.604907f41a80aac83ca25d22>) — broader bibliography / candidate
+- 2021: [Strong-Separation Logic.](<https://doi.org/10.1007/978-3-030-72019-3_24>) — broader bibliography / candidate
+- 2021: [Type-Based Analysis of Logarithmic Amortised Complexity.](<https://dblp.org/rec/journals/corr/abs-2101-12029>) — broader bibliography / candidate
+- 2021: [Type-based analysis of logarithmic amortised complexity](<https://doi.org/10.1017/s0960129521000232>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Verifying safety of synchronous fault-tolerant algorithms by bounded model checking](<https://doi.org/10.1007/s10009-021-00637-9>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [A Decision Procedure for Guarded Separation Logic: Complete Entailment Checking for Separation Logic with Inductive Definitions](<https://doi.org/10.48550/arxiv.2002.01202>) — broader bibliography / candidate
+- 2020: [Beyond Symbolic Heaps: Deciding Separation Logic With Inductive Definitions](<https://doi.org/10.29007/vkmj>) — provisional native assignment; metadata batch not accepted
+- 2020: [Beyond Symbolic Heaps: Deciding Separation Logic With Inductive Definitions](<https://doi.org/10.29007/vkmj>) — broader bibliography / candidate
+- 2020: [Complete Entailment Checking for Separation Logic with Inductive Definitions.](<https://dblp.org/rec/journals/corr/abs-2002-01202>) — broader bibliography / candidate
+- 2020: [Eliminating Message Counters in Threshold Automata](<https://doi.org/10.1007/978-3-030-59152-6_11>) — provisional native assignment; metadata batch not accepted
+- 2020: [Eliminating Message Counters in Threshold Automata](<https://doi.org/10.34726/423>) — broader bibliography / candidate
+- 2020: [Multi-linear Strategy Extraction for QBF Expansion Proofs via Local Soundness](<https://doi.org/10.1007/978-3-030-51825-7_30>) — provisional native assignment; metadata batch not accepted
+- 2020: [Multi-linear Strategy Extraction for QBF Expansion Proofs via Local Soundness](<https://doi.org/10.1007/978-3-030-51825-7_30>) — broader bibliography / candidate
+- 2020: [Strong-Separation Logic.](<https://dblp.org/rec/journals/corr/abs-2001-06235>) — broader bibliography / candidate
+- 2020: [The Polynomial Complexity of Vector Addition Systems with States](<https://doi.org/10.1007/978-3-030-45231-5_32>) — provisional native assignment; metadata batch not accepted
+- 2020: [The Polynomial Complexity of Vector Addition Systems with States](<https://doi.org/10.1007/978-3-030-45231-5_32>) — broader bibliography / candidate
+- 2020: [Thread-modular Counter Abstraction for Parameterized Program Safety](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_13>) — provisional native assignment; metadata batch not accepted
+- 2020: [Thread-modular Counter Abstraction for Parameterized Program Safety](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_13>) — broader bibliography / candidate
+- 2019: [Effective Entailment Checking for Separation Logic with Inductive Definitions](<https://doi.org/10.1007/978-3-030-17465-1_18>) — provisional native assignment; metadata batch not accepted
+- 2019: [Effective Entailment Checking for Separation Logic with Inductive Definitions](<https://repositum.tuwien.at/handle/20.500.12708/57482>) — broader bibliography / candidate
+- 2019: [SL-COMP: Competition of Solvers for Separation Logic](<https://doi.org/10.1007/978-3-030-17502-3_8>) — provisional native assignment; metadata batch not accepted
+- 2019: [SL-COMP: Competition of Solvers for Separation Logic](<https://repositum.tuwien.at/handle/20.500.12708/57483>) — broader bibliography / candidate
+- 2019: [The Polynomial Complexity of Vector Addition Systems with States.](<https://dblp.org/rec/journals/corr/abs-1907-01076>) — broader bibliography / candidate
+- 2019: [Verifying Safety of Synchronous Fault-Tolerant Algorithms by Bounded Model Checking](<https://doi.org/10.1007/978-3-030-17465-1_20>) — broader bibliography / candidate
+- 2019: [Verifying Safety of Synchronous Fault-Tolerant Algorithms by Bounded Model Checking.](<https://doi.org/10.1007/978-3-030-17465-1_20>) — broader bibliography / candidate
+- 2018: [Automated clustering and program repair for introductory programming assignments](<https://doi.org/10.1145/3192366.3192387>) — provisional native assignment; metadata batch not accepted
+- 2018: [Automated clustering and program repair for introductory programming assignments](<https://doi.org/10.1145/3192366.3192387>) — broader bibliography / candidate
+- 2018: [Automated clustering and program repair for introductory programming assignments](<https://doi.org/10.1145/3296979.3192387>) — broader bibliography / candidate
+- 2018: [Efficient Algorithms for Asymptotic Bounds on Termination Time in VASS](<https://doi.org/10.1145/3209108.3209191>) — provisional native assignment; metadata batch not accepted
+- 2018: [Efficient Algorithms for Asymptotic Bounds on Termination Time in VASS.](<https://dblp.org/rec/journals/corr/abs-1804-10985>) — broader bibliography / candidate
+- 2018: [From Shapes to Amortized Complexity](<https://doi.org/10.1007/978-3-319-73721-8_10>) — broader bibliography / candidate
+- 2018: [From Shapes to Amortized Complexity.](<https://doi.org/10.1007/978-3-319-73721-8_10>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Harrsh: A Tool for Unied Reasoning about Symbolic-Heap Separation Logic](<https://doi.org/10.29007/qwd8>) — provisional native assignment; metadata batch not accepted
+- 2018: [Inductive Termination Proofs with Transition Invariants and Their Relationship to the Size-Change Abstraction](<https://doi.org/10.1007/978-3-319-99725-4_25>) — provisional native assignment; metadata batch not accepted
+- 2018: [Inductive Termination Proofs with Transition Invariants and Their Relationship to the Size-Change Abstraction](<https://doi.org/10.1007/978-3-319-99725-4_25>) — broader bibliography / candidate
+- 2018: [LOOPUS - A Tool for Computing Loop Bounds for C Programs](<https://doi.org/10.29007/3xxr>) — provisional native assignment; metadata batch not accepted
+- 2018: [Monadic refinements for relational cost analysis](<https://doi.org/10.1145/3158124>) — broader bibliography / candidate
+- 2018: [Monadic refinements for relational cost analysis.](<https://doi.org/10.1145/3158124>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Parameterized Model Checking of Synchronous Distributed Algorithms by Abstraction](<https://doi.org/10.1007/978-3-319-73721-8_1>) — broader bibliography / candidate
+- 2018: [Parameterized Model Checking of Synchronous Distributed Algorithms by Abstraction.](<https://doi.org/10.1007/978-3-319-73721-8_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Rely-Guarantee Reasoning for Automated Bound Analysis of Lock-Free Algorithms](<https://doi.org/10.23919/fmcad.2018.8603020>) — provisional native assignment; metadata batch not accepted
+- 2018: [Rely-Guarantee Reasoning for Automated Bound Analysis of Lock-Free Algorithms](<https://doi.org/10.23919/fmcad.2018.8603020>) — broader bibliography / candidate
+- 2018: [Using Loop Bound Analysis For Invariant Generation](<https://doi.org/10.23919/fmcad.2018.8603005>) — provisional native assignment; metadata batch not accepted
+- 2018: [Using Loop Bound Analysis For Invariant Generation](<https://doi.org/10.23919/fmcad.2018.8603005>) — broader bibliography / candidate
+- 2017: [Automata and Program Analysis](<https://doi.org/10.1007/978-3-662-55751-8_1>) — provisional native assignment; metadata batch not accepted
+- 2017: [Automata and Program Analysis](<https://repositum.tuwien.at/handle/20.500.12708/57151>) — broader bibliography / candidate
+- 2017: [Complexity and Resource Bound Analysis of Imperative Programs Using Difference Constraints](<https://doi.org/10.1007/s10817-016-9402-4>) — provisional native assignment; metadata batch not accepted
+- 2017: [Complexity and Resource Bound Analysis of Imperative Programs Using Difference Constraints](<https://doi.org/10.1007/s10817-016-9402-4>) — broader bibliography / candidate
+- 2017: [Empirical software metrics for benchmarking of verification tools](<https://doi.org/10.1007/s10703-016-0264-5>) — provisional native assignment; metadata batch not accepted
+- 2017: [Empirical software metrics for benchmarking of verification tools](<https://doi.org/10.1007/s10703-016-0264-5>) — broader bibliography / candidate
+- 2017: [From Shapes to Amortized Complexity](<https://doi.org/10.1007/978-3-319-73721-8_10>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Monadic refinements for relational cost analysis](<https://doi.org/10.1145/3158124>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [On the Automated Verification of Web Applications with Embedded SQL](<https://doi.org/10.4230/lipics.icdt.2017.16>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [On the Automated Verification of Web Applications with Embedded SQL](<https://repositum.tuwien.at/handle/20.500.12708/57152>) — broader bibliography / candidate
+- 2017: [Parameterized Model Checking of Synchronous Distributed Algorithms by Abstraction](<https://doi.org/10.1007/978-3-319-73721-8_1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Ranking Functions for Vector Addition Systems](<https://doi.org/10.48550/arxiv.1710.10292>) — provisional native assignment; metadata batch not accepted
+- 2017: [Ranking Functions for Vector Addition Systems.](<https://dblp.org/rec/journals/corr/abs-1710-10292>) — broader bibliography / candidate
+- 2017: [Systematic Predicate Abstraction Using Variable Roles](<https://doi.org/10.1007/978-3-319-57288-8_18>) — provisional native assignment; metadata batch not accepted
+- 2017: [Systematic Predicate Abstraction using Variable Roles](<https://doi.org/10.1007/978-3-319-57288-8_18>) — broader bibliography / candidate
+- 2017: [Unified Reasoning About Robustness Properties of Symbolic-Heap Separation Logic](<https://doi.org/10.1007/978-3-662-54434-1_23>) — provisional native assignment; metadata batch not accepted
+- 2017: [Unified Reasoning About Robustness Properties of Symbolic-Heap Separation Logic](<https://doi.org/10.1007/978-3-662-54434-1_23>) — broader bibliography / candidate
+- 2016: [A simple and scalable static analysis for bound analysis and amortized complexity analysis.](<https://dblp.org/rec/conf/se/SinnZV16>) — broader bibliography / candidate
+- 2016: [Automated Clustering and Program Repair for Introductory Programming Assignments.](<https://dblp.org/rec/journals/corr/GulwaniRZ16>) — broader bibliography / candidate
+- 2016: [Automatic Verification of Multi-Agent Systems in Parameterised Grid-Environments](<https://doi.org/10.65109/huok4653>) — broader bibliography / candidate
+- 2016: [Automatic Verification of Multi-Agent Systems in Parameterised Grid-Environments.](<https://dblp.org/rec/conf/atal/AminofMRZ16>) — broader bibliography / candidate
+- 2016: [Empirical software metrics for benchmarking of verification tools.](<https://dblp.org/rec/conf/se/DemyanovaPVZ16>) — broader bibliography / candidate
+- 2016: [Feedback generation for performance problems in introductory programming assignments.](<https://dblp.org/rec/conf/se/ZulegerRG16>) — broader bibliography / candidate
+- 2016: [Liveness of Parameterized Timed Networks](<https://doi.org/10.48550/arxiv.1609.04176>) — broader bibliography / candidate
+- 2016: [Liveness of Parameterized Timed Networks.](<https://dblp.org/rec/journals/corr/AminofRSZ16>) — broader bibliography / candidate
+- 2016: [Monadic Second Order Finite Satisfiability and Unbounded Tree-Width](<https://repositum.tuwien.at/handle/20.500.12708/56860>) — broader bibliography / candidate
+- 2016: [Monadic Second Order Finite Satisfiability and Unbounded Tree-Width.](<https://doi.org/10.4230/lipics.csl.2016.13>) — broader bibliography / candidate
+- 2016: [On the Automated Verification of Web Applications with Embedded SQL](<https://doi.org/10.4230/lipics.icdt.2017.16>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [On the automated verification of web applications with embedded SQL.](<https://dblp.org/rec/journals/corr/ItzhakyKRSTVZ16>) — broader bibliography / candidate
+- 2016: [Prompt Alternating-Time Epistemic Logics.](<https://dblp.org/rec/conf/kr/AminofMRZ16>) — broader bibliography / candidate
+- 2016: [Unified Reasoning about Robustness Properties of Symbolic-Heap Separation Logic.](<https://dblp.org/rec/journals/corr/JansenKMNZ16>) — broader bibliography / candidate

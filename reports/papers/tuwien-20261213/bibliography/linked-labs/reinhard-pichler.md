@@ -1,0 +1,172 @@
+# Reinhard Pichler
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **53**. Broader retained bibliography records: **165**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Cardinality Estimates for Recursively Defined Relations in Datalog](<https://doi.org/10.83095/ceurws_04302_004>) — broader bibliography / candidate
+- 2026: [Database Theory in Action: Evaluation of Aggregate Queries Without Materialisation](<https://doi.org/10.4230/lipics.icdt.2026.24>) — provisional native assignment; metadata batch not accepted
+- 2026: [Database Theory in Action: Evaluation of Aggregate Queries Without Materialisation](<https://doi.org/10.4230/LIPIcs.ICDT.2026.24>) — broader bibliography / candidate
+- 2026: [Enumeration Theory through the Lens of Database Challenges](<https://doi.org/10.1145/3788852.3805597>) — provisional native assignment; metadata batch not accepted
+- 2026: [Enumeration Theory through the Lens of Database Challenges](<https://doi.org/10.1145/3788852.3805597>) — broader bibliography / candidate
+- 2026: [From FPT Decision to FPT Enumeration](<https://doi.org/10.1007/978-3-032-21540-6_13>) — provisional native assignment; metadata batch not accepted
+- 2026: [From FPT Decision to FPT Enumeration](<https://doi.org/10.1007/978-3-032-21540-6_13>) — broader bibliography / candidate
+- 2026: [Query Answering without Join Computation: An Interactive Exploration of Practical Techniques](<https://doi.org/10.1145/3788853.3801583>) — provisional native assignment; metadata batch not accepted
+- 2026: [Query Answering without Join Computation: An Interactive Exploration of Practical Techniques](<https://doi.org/10.1145/3788853.3801583>) — broader bibliography / candidate
+- 2026: [Query Decompositions and All That](<https://doi.org/10.4230/LIPIcs.ICDT.2026.1>) — broader bibliography / candidate
+- 2026: [Query Decompositions and All That (Invited Talk).](<https://doi.org/10.4230/lipics.icdt.2026.1>) — broader bibliography / candidate
+- 2026: [Rerootable Hypertree Decompositions](<https://doi.org/10.48550/arxiv.2608.17853>) — provisional native assignment; metadata batch not accepted
+- 2026: [Selective Use of Yannakakis' Algorithm for Consistent Performance Gains](<https://doi.org/10.34726/12619>) — broader bibliography / candidate
+- 2026: [Selective Use of Yannakakis' Algorithm for Consistent Performance Gains.](<https://dblp.org/rec/conf/dolap/BohmGLLOPS26>) — broader bibliography / candidate
+- 2026: [Size Bound-Adorned Datalog](<https://doi.org/10.1145/3801893>) — provisional native assignment; metadata batch not accepted
+- 2026: [Size Bound-Adorned Datalog](<https://doi.org/10.1145/3801893>) — broader bibliography / candidate
+- 2026: [Size Bound-Adorned Datalog.](<https://doi.org/10.48550/arxiv.2603.15425>) — broader bibliography / candidate
+- 2026: [Unifying and Extending Strong Simulation of Quantum Circuits](<https://doi.org/10.48550/arxiv.2610.00547>) — provisional native assignment; metadata batch not accepted
+- 2025: [Avoiding Materialisation for Guarded Aggregate Queries](<https://doi.org/10.14778/3718057.3718068>) — provisional native assignment; metadata batch not accepted
+- 2025: [Avoiding Materialisation for Guarded Aggregate Queries](<https://doi.org/10.14778/3718057.3718068>) — broader bibliography / candidate
+- 2025: [Computing the Schulze Method for Large-Scale Preference Data Sets.](<https://doi.org/10.48550/arxiv.2505.12976>) — broader bibliography / candidate
+- 2025: [Diversity of Answers to Conjunctive Queries](<https://doi.org/10.46298/lmcs-21(1:9)2025>) — provisional native assignment; metadata batch not accepted
+- 2025: [Diversity of Answers to Conjunctive Queries](<https://doi.org/10.46298/lmcs-21%281:9%292025>) — broader bibliography / candidate
+- 2025: [Enteignung zu Wohnbauzwecken auf Grundlage des Bodenbeschaffungsgesetzes: Totes Recht oder wertvoller Beitrag zu leistbarem Wohnen in Salzburg?](<https://doi.org/10.34726/hss.2025.121329>) — provisional native assignment; metadata batch not accepted
+- 2025: [From FPT Decision to FPT Enumeration.](<https://doi.org/10.48550/arxiv.2512.24137>) — broader bibliography / candidate
+- 2025: [Minimal solutions of fuzzy relation equations via maximal independent elements](<https://doi.org/10.1016/j.ins.2024.121558>) — broader bibliography / candidate
+- 2025: [Minimal solutions of fuzzy relation equations via maximal independent elements.](<https://doi.org/10.1016/j.ins.2024.121558>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Query Answering Under Volume-Based Diversity Functions](<https://doi.org/10.1145/3767717>) — provisional native assignment; metadata batch not accepted
+- 2025: [Query Answering Under Volume-Based Diversity Functions](<https://doi.org/10.1145/3767717>) — broader bibliography / candidate
+- 2025: [Query Answering under Volume-Based Diversity Functions.](<https://doi.org/10.48550/arxiv.2509.11929>) — broader bibliography / candidate
+- 2025: [Selective Use of Yannakakis' Algorithm to Improve Query Performance: Machine Learning to the Rescue](<https://doi.org/10.48550/arxiv.2502.20233>) — provisional native assignment; metadata batch not accepted
+- 2025: [Soft and Constrained Hypertree Width](<https://doi.org/10.1145/3725251>) — provisional native assignment; metadata batch not accepted
+- 2025: [Soft and Constrained Hypertree Width](<https://doi.org/10.1145/3725251>) — broader bibliography / candidate
+- 2025: [The Space-Time Complexity of Sum-Product Queries](<https://doi.org/10.1145/3767719>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Space-Time Complexity of Sum-Product Queries.](<https://doi.org/10.48550/arxiv.2509.11920>) — broader bibliography / candidate
+- 2025: [The space-time complexity of sum-product queries](<https://doi.org/10.1145/3767719>) — broader bibliography / candidate
+- 2024: [Avoiding Materialisation for Guarded Aggregate Queries.](<https://dblp.org/rec/conf/amw/LanzingerPS24>) — broader bibliography / candidate
+- 2024: [Avoiding Materialisation for Guarded Aggregate Queries.](<https://doi.org/10.48550/arxiv.2406.17076>) — broader bibliography / candidate
+- 2024: [Consistent Query Answering over SHACL Constraints](<https://doi.org/10.24963/kr.2024/1>) — provisional native assignment; metadata batch not accepted
+- 2024: [Consistent Query Answering over SHACL Constraints](<https://doi.org/10.24963/kr.2024/1>) — broader bibliography / candidate
+- 2024: [Consistent Query Answering over SHACL Constraints (Extended Abstract).](<https://dblp.org/rec/conf/amw/AhmetajMP24>) — broader bibliography / candidate
+- 2024: [Consistent Query Answering over SHACL Constraints.](<https://doi.org/10.48550/arxiv.2406.16653>) — broader bibliography / candidate
+- 2024: [Convergence of datalog over (Pre-) Semirings](<https://doi.org/10.1145/3643027>) — provisional native assignment; metadata batch not accepted
+- 2024: [Convergence of datalog over (Pre-) Semirings](<https://doi.org/10.1145/3643027>) — broader bibliography / candidate
+- 2024: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://doi.org/10.1145/3638758>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Fast parallel hypertree decompositions in logarithmic recursion depth](<https://doi.org/10.1145/3638758>) — broader bibliography / candidate
+- 2024: [Minimal solutions of fuzzy relation equations via maximal independent elements](<https://doi.org/10.1016/j.ins.2024.121558>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Soft and Constrained Hypertree Width.](<https://doi.org/10.48550/arxiv.2412.11669>) — broader bibliography / candidate
+- 2024: [Towards Tractability of the Diversity of Query Answers: Ultrametrics to the Rescue](<https://doi.org/10.1145/3695833>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards Tractability of the Diversity of Query Answers: Ultrametrics to the Rescue](<https://doi.org/10.1145/3695833>) — broader bibliography / candidate
+- 2024: [Towards Tractability of the Diversity of Query Answers: Ultrametrics to the Rescue.](<https://doi.org/10.48550/arxiv.2408.01657>) — broader bibliography / candidate
+- 2023: [Convergence of Datalog over (Pre-) Semirings.](<https://doi.org/10.1145/3604437.3604454>) — broader bibliography / candidate
+- 2023: [Convergence of datalog over (pre-)semirings](<https://doi.org/10.1145/3604437.3604454>) — broader bibliography / candidate
+- 2023: [Diversity of Answers to Conjunctive Queries](<https://doi.org/10.4230/LIPICS.ICDT.2023.10>) — broader bibliography / candidate
+- 2023: [Diversity of Answers to Conjunctive Queries (extended Abstract)](<https://doi.org/10.34726/5393>) — broader bibliography / candidate
+- 2023: [Diversity of Answers to Conjunctive Queries (short paper).](<https://dblp.org/rec/conf/amw/MerklPS23>) — broader bibliography / candidate
+- 2023: [Diversity of Answers to Conjunctive Queries.](<https://doi.org/10.4230/lipics.icdt.2023.10>) — broader bibliography / candidate
+- 2023: [Diversity of Answers to Conjunctive Queries.](<https://doi.org/10.48550/arxiv.2301.08848>) — broader bibliography / candidate
+- 2023: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth](<https://doi.org/10.1145/3638758>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Fractional covers of hypergraphs with bounded multi-intersection](<https://doi.org/10.1016/j.tcs.2023.114204>) — provisional native assignment; metadata batch not accepted
+- 2023: [Fractional covers of hypergraphs with bounded multi-intersection](<https://doi.org/10.1016/j.tcs.2023.114204>) — broader bibliography / candidate
+- 2023: [Integration of Skyline Queries into Spark SQL](<https://doi.org/10.48550/arxiv.2210.03718>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Integration of Skyline Queries into Spark SQL](<https://doi.org/10.48786/edbt.2023.27>) — broader bibliography / candidate
+- 2023: [Integration of Skyline Queries into Spark SQL.](<https://doi.org/10.48786/edbt.2023.27>) — broader bibliography / candidate
+- 2023: [Reaching Back to Move Forward: Using Old Ideas to Achieve a New Level of Query Optimization (short paper).](<https://dblp.org/rec/conf/amw/GottlobLLOPS23>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog](<https://doi.org/10.14778/3625054.3625061>) — provisional native assignment; metadata batch not accepted
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog](<https://doi.org/10.14778/3625054.3625061>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog \[Experiment, Analysis and Benchmark\]](<https://doi.org/10.48550/arxiv.2307.06119>) — provisional native assignment; metadata batch not accepted
+- 2023: [Structure-Guided Query Evaluation: Towards Bridging the Gap from Theory to Practice](<https://doi.org/10.48550/arxiv.2303.02723>) — provisional native assignment; metadata batch not accepted
+- 2022: [Convergence of Datalog over (Pre-) Semirings](<https://doi.org/10.1145/3517804.3524140>) — broader bibliography / candidate
+- 2022: [Convergence of Datalog over (Pre-) Semirings.](<https://doi.org/10.1145/3517804.3524140>) — broader bibliography / candidate
+- 2022: [Datalog in Wonderland](<https://doi.org/10.1145/3552490.3552492>) — provisional native assignment; metadata batch not accepted
+- 2022: [Datalog in Wonderland](<https://doi.org/10.1145/3552490.3552492>) — broader bibliography / candidate
+- 2022: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth](<https://doi.org/10.1145/3517804.3524153>) — broader bibliography / candidate
+- 2022: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://doi.org/10.1145/3517804.3524153>) — broader bibliography / candidate
+- 2022: [Fast and parallel decomposition of constraint satisfaction problems](<https://doi.org/10.1007/s10601-022-09332-1>) — provisional native assignment; metadata batch not accepted
+- 2022: [Fast and parallel decomposition of constraint satisfaction problems](<https://doi.org/10.1007/s10601-022-09332-1>) — broader bibliography / candidate
+- 2022: [Integration of Skyline Queries into Spark SQL.](<https://doi.org/10.48550/arxiv.2210.03718>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Novel Techniques in Datalog Optimization](<https://ceur-ws.org/Vol-3203/invited1.pdf>) — broader bibliography / candidate
+- 2022: [Novel Techniques in Datalog Optimization (Abstract).](<https://dblp.org/rec/conf/datalog/Pichler22>) — broader bibliography / candidate
+- 2022: [Optimizing Recursive Queries with Progam Synthesis](<https://doi.org/10.1145/3514221.3517827>) — provisional native assignment; metadata batch not accepted
+- 2022: [Optimizing Recursive Queries with Progam Synthesis](<https://doi.org/10.1145/3514221.3517827>) — broader bibliography / candidate
+- 2022: [Optimizing Recursive Queries with Program Synthesis.](<https://dblp.org/rec/journals/corr/abs-2202-10390>) — broader bibliography / candidate
+- 2021: [Complexity Analysis of Generalized and Fractional Hypertree Decompositions](<https://doi.org/10.1145/3457374>) — provisional native assignment; metadata batch not accepted
+- 2021: [Convergence of Datalog over (Pre-) Semirings.](<https://dblp.org/rec/journals/corr/abs-2105-14435>) — broader bibliography / candidate
+- 2021: [Database Theory Column Report on PODS 2021](<https://doi.org/10.1145/3494656.3494669>) — provisional native assignment; metadata batch not accepted
+- 2021: [Experimental Data for log-k-decomp](<https://doi.org/10.5281/zenodo.5728337>) — provisional native assignment; metadata batch not accepted
+- 2021: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://dblp.org/rec/journals/corr/abs-2104-13793>) — broader bibliography / candidate
+- 2021: [Fast and Parallel Decomposition of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/161>) — broader bibliography / candidate
+- 2021: [HyperBench](<https://doi.org/10.1145/3440015>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings](<https://doi.org/10.1145/3440015>) — broader bibliography / candidate
+- 2021: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://doi.org/10.1145/3440015>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/239>) — broader bibliography / candidate
+- 2020: [Complexity Analysis of General and Fractional Hypertree Decompositions.](<https://dblp.org/rec/journals/corr/abs-2002-05239>) — broader bibliography / candidate
+- 2020: [Fast and Parallel Decomposition of Constraint Satisfaction Problems.](<https://doi.org/10.24963/ijcai.2020/161>) — broader bibliography / candidate
+- 2020: [Fractional Covers of Hypergraphs with Bounded Multi-Intersection.](<https://doi.org/10.4230/lipics.mfcs.2020.41>) — broader bibliography / candidate
+- 2020: [Fractional Covers of Hypergraphs with Bounded Multi-Intersection.](<https://dblp.org/rec/journals/corr/abs-2007-01830>) — broader bibliography / candidate
+- 2020: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/journals/corr/abs-2009-01769>) — broader bibliography / candidate
+- 2020: [On the Language of Nested Tuple Generating Dependencies](<https://doi.org/10.1145/3369554>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the Language of Nested Tuple Generating Dependencies](<https://doi.org/10.1145/3369554>) — broader bibliography / candidate
+- 2020: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/239>) — provisional native assignment; metadata batch not accepted
+- 2020: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems.](<https://dblp.org/rec/journals/corr/abs-2007-14169>) — broader bibliography / candidate
+- 2020: [Technical Perspective: Efficient Logspace Classes for Enumeration, Counting, and Uniform Generation](<https://doi.org/10.1145/3422648.3422660>) — broader bibliography / candidate
+- 2020: [The HyperTrac Project: Recent Progress and Future Research Directions on Hypergraph Decompositions](<https://doi.org/10.1007/978-3-030-58942-4_1>) — provisional native assignment; metadata batch not accepted
+- 2020: [The HyperTrac Project: Recent Progress and Future Research Directions on Hypergraph Decompositions.](<https://dblp.org/rec/journals/corr/abs-2012-14762>) — broader bibliography / candidate
+- 2019: [A complexity theory for hard enumeration problems](<https://doi.org/10.1016/j.dam.2019.02.025>) — provisional native assignment; metadata batch not accepted
+- 2019: [A complexity theory for hard enumeration problems](<https://doi.org/10.1016/j.dam.2019.02.025>) — broader bibliography / candidate
+- 2019: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/lipics.icdt.2019.16>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/LIPIcs.ICDT.2019.16>) — broader bibliography / candidate
+- 2019: [Enumeration in Data Management (Dagstuhl Seminar 19211)](<https://doi.org/10.4230/DagRep.9.5.89>) — broader bibliography / candidate
+- 2019: [Fixed-Parameter Tractable Fragments Of Conjunctive Queries And Constraint Satisfaction Problems](<https://repositum.tuwien.at/handle/20.500.12708/57793>) — broader bibliography / candidate
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings](<https://doi.org/10.48550/arxiv.1811.08181>) — provisional native assignment; metadata batch not accepted
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/conf/amw/FischlGLP19>) — broader bibliography / candidate
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://doi.org/10.1145/3294052.3319683>) — broader bibliography / candidate
+- 2019: [Parallel Computation of Generalized Hypertree Decompositions.](<https://dblp.org/rec/conf/amw/GottlobOP19>) — broader bibliography / candidate
+- 2019: [Semantic Width Revisited (Extended Abstract).](<https://dblp.org/rec/conf/amw/GottlobLP19>) — broader bibliography / candidate
+- 2018: [Advances in Database Technology — EDBT 2018 : 21st International Conference on Extending Database Technology Vienna, Austria, March 26–29, 2018 Proceedings](<https://doi.org/10.5441/002/edbt.2018.01>) — broader bibliography / candidate
+- 2018: [Computing the Schulze Method for Large-Scale Preference Data Sets](<https://doi.org/10.24963/ijcai.2018/25>) — provisional native assignment; metadata batch not accepted
+- 2018: [Computing the Schulze Method for Large-Scale Preference Data Sets](<https://doi.org/10.24963/ijcai.2018/25>) — broader bibliography / candidate
+- 2018: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/lipics.icdt.2019.16>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Datalog: Bag Semantics via Set Semantics.](<https://dblp.org/rec/journals/corr/abs-1803-06445>) — broader bibliography / candidate
+- 2018: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://doi.org/10.23638/lmcs-14(4:10)2018>) — provisional native assignment; metadata batch not accepted
+- 2018: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://doi.org/10.23638/LMCS-14%284:10%292018>) — broader bibliography / candidate
+- 2018: [Efficient Evaluation and Static Analysis for Well-Designed Pattern Trees with Projection](<https://doi.org/10.1145/3233983>) — provisional native assignment; metadata batch not accepted
+- 2018: [Efficient Evaluation and Static Analysis for Well-Designed Pattern Trees with Projection](<https://doi.org/10.1145/3233983>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions](<https://doi.org/10.1145/3196959.3196962>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.48550/arxiv.1611.01090>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.1145/3196959.3196962>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases (extended abstract).](<https://dblp.org/rec/conf/amw/FischlGP18>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases.](<https://doi.org/10.1145/3196959.3196962>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/journals/corr/abs-1811-08181>) — broader bibliography / candidate
+- 2018: [Limits of Schema Mappings](<https://doi.org/10.1007/s00224-017-9812-7>) — broader bibliography / candidate
+- 2018: [Limits of Schema Mappings.](<https://doi.org/10.1007/s00224-017-9812-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Semantic Width of Conjunctive Queries and Constraint Satisfaction Problems](<https://doi.org/10.48550/arxiv.1812.04329>) — provisional native assignment; metadata batch not accepted
+- 2018: [Semantic Width of Conjunctive Queries and Constraint Satisfaction Problems.](<https://dblp.org/rec/journals/corr/abs-1812-04329>) — broader bibliography / candidate
+- 2017: [Computational Social Choice in the Clouds.](<https://dblp.uni-trier.de/db/conf/btw/btw2017w.html#CsarLPS17>) — provisional native assignment; metadata batch not accepted
+- 2017: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://dblp.org/rec/journals/corr/abs-1711-07786>) — broader bibliography / candidate
+- 2017: [Function Symbols in Tuple-Generating Dependencies: Expressive Power and Computability.](<http://ceur-ws.org/Vol-1912/paper31.pdf>) — provisional native assignment; metadata batch not accepted
+- 2017: [Further Tractability Results for Fractional Hypertree Width](<https://vixra.org/pdf/1708.0373v1.pdf>) — broader bibliography / candidate
+- 2017: [Implementing Courcelle's Theorem in a declarative framework for dynamic programming.](<https://doi.org/10.1093/logcom/exv089>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Limits of Schema Mappings](<https://doi.org/10.1007/s00224-017-9812-7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [On the Complexity of Enumerating the Extensions of Abstract Argumentation Frameworks](<https://doi.org/10.24963/ijcai.2017/159>) — provisional native assignment; metadata batch not accepted
+- 2017: [On the Complexity of Enumerating the Extensions of Abstract Argumentation Frameworks](<https://doi.org/10.24963/ijcai.2017/159>) — broader bibliography / candidate
+- 2017: [On the Complexity of Hard Enumeration Problems](<https://doi.org/10.1007/978-3-319-53733-7_13>) — provisional native assignment; metadata batch not accepted
+- 2017: [On the Complexity of Hard Enumeration Problems](<https://repositum.tuwien.at/handle/20.500.12708/57056>) — broader bibliography / candidate
+- 2017: [Winner Determination in Huge Elections with MapReduce](<https://doi.org/10.1609/aaai.v31i1.10606>) — provisional native assignment; metadata batch not accepted
+- 2017: [Winner Determination in Huge Elections with MapReduce. AAAI 2017: 451-458](<https://repositum.tuwien.at/handle/20.500.12708/57076>) — broader bibliography / candidate
+- 2016: [Complexity of Repair Checking and Consistent Query Answering](<https://doi.org/10.4230/lipics.icdt.2016.21>) — provisional native assignment; metadata batch not accepted
+- 2016: [Complexity of Repair Checking and Consistent Query Answering](<https://doi.org/10.4230/LIPIcs.ICDT.2016.21>) — broader bibliography / candidate
+- 2016: [Fuzzy data exchange](<https://doi.org/10.1016/j.fss.2015.12.004>) — broader bibliography / candidate
+- 2016: [Fuzzy data exchange.](<https://doi.org/10.1016/j.fss.2015.12.004>) — broader bibliography / candidate
+- 2016: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.48550/arxiv.1611.01090>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [General and Fractional Hypertree Decompositions: Hard and Easy Cases.](<https://dblp.org/rec/journals/corr/FischlGP16>) — broader bibliography / candidate
+- 2016: [Implementing Courcelle's Theorem in a declarative framework for dynamic programming](<https://doi.org/10.1093/logcom/exv089>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Limits of Schema Mappings](<https://doi.org/10.4230/LIPIcs.ICDT.2016.19>) — broader bibliography / candidate
+- 2016: [Limits of Schema Mappings.](<https://doi.org/10.4230/lipics.icdt.2016.19>) — broader bibliography / candidate
+- 2016: [On the Complexity of Enumerating the Answers to Well-Designed Pattern Trees.](<https://dblp.org/rec/conf/amw/KrollPS16>) — broader bibliography / candidate
+- 2016: [On the Complexity of Enumerating the Answers to Well-designed Pattern Trees](<https://doi.org/10.4230/lipics.icdt.2016.22>) — provisional native assignment; metadata batch not accepted
+- 2016: [On the Complexity of Hard Enumeration Problems.](<https://dblp.org/rec/journals/corr/CreignouKPSV16>) — broader bibliography / candidate
+- 2016: [Proceedings of the 10th Alberto Mendelzon International Workshop on Foundations of Data Management, Panama City, Panama, May 8-10, 2016](<https://repositum.tuwien.at/handle/20.500.12708/24225>) — broader bibliography / candidate
+- 2016: [The Challenge of Optional Matching in SPARQL](<https://doi.org/10.1007/978-3-319-30024-5_10>) — provisional native assignment; metadata batch not accepted
+- 2016: [The Challenge of Optional Matching in SPARQL](<https://doi.org/10.1007/978-3-319-30024-5_10>) — broader bibliography / candidate
+- 2016: [Universities and computer science in the European crisis of refugees](<https://doi.org/10.1145/2893180>) — broader bibliography / candidate
+- 2016: [Universities and computer science in the European crisis of refugees.](<https://doi.org/10.1145/2893180>) — broader bibliography / candidate
+- 2016: [Winner Determination in Huge Elections with MapReduce](<https://repositum.tuwien.at/handle/20.500.12708/56661>) — broader bibliography / candidate

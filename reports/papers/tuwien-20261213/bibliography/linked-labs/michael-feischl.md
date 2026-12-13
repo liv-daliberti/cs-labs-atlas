@@ -1,0 +1,111 @@
+# Michael FEISCHL
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **20**. Broader retained bibliography records: **104**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Ad hoc proof automation via Monte Carlo tree search](<https://doi.org/10.48550/arxiv.2612.03569>) — broader bibliography / candidate
+- 2026: [Ad hoc proof automation via Monte Carlo tree search.](<https://arxiv.org/abs/2612.03569>) — broader bibliography / candidate
+- 2026: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics: Unconditional weak convergence to weak solutions](<https://doi.org/10.1090/mcom/4210>) — broader bibliography / candidate
+- 2026: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics: a-priori error estimates.](<https://doi.org/10.48550/arxiv.2605.05129>) — broader bibliography / candidate
+- 2026: [BDF2-type integrator for Landau–Lifshitz–Gilbert equation in micromagnetics: Unconditional weak convergence to weak solutions.](<https://doi.org/10.1090/mcom/4210>) — broader bibliography / candidate
+- 2026: [BDF2-type integrator for Landau–Lifshitz–Gilbert equation in micromagnetics: a-priori error estimates.](<https://arxiv.org/abs/2605.05129>) — broader bibliography / candidate
+- 2026: [Fast quadrature of neural networks via #SAT](<https://doi.org/10.48550/arxiv.2611.40815>) — broader bibliography / candidate
+- 2026: [Fast quadrature of neural networks via #SAT.](<https://arxiv.org/abs/2611.40815>) — broader bibliography / candidate
+- 2026: [High Probability Derivative Bounds for Random tanh Neural Networks on a Hypercube](<https://doi.org/10.48550/arxiv.2608.26526>) — broader bibliography / candidate
+- 2026: [High Probability Derivative Bounds for Random tanh Neural Networks on a Hypercube.](<https://arxiv.org/abs/2608.26526>) — broader bibliography / candidate
+- 2026: [Instance optimality of a space-time adaptive Radau method](<https://doi.org/10.48550/arxiv.2611.40978>) — provisional native assignment; metadata batch not accepted
+- 2026: [Instance optimality of a space-time adaptive Radau method.](<https://arxiv.org/abs/2611.40978>) — broader bibliography / candidate
+- 2026: [New applications for optimal adaptivity](<https://doi.org/10.48550/arxiv.2611.30398>) — provisional native assignment; metadata batch not accepted
+- 2026: [New applications for optimal adaptivity.](<https://arxiv.org/abs/2611.30398>) — broader bibliography / candidate
+- 2026: [Optimal time-adaptivity for parabolic problems](<https://doi.org/10.1090/mcom/4286>) — broader bibliography / candidate
+- 2026: [Quasi-orthogonality is a geometric property](<https://doi.org/10.48550/arxiv.2611.25919>) — broader bibliography / candidate
+- 2026: [Quasi-orthogonality is a geometric property.](<https://arxiv.org/abs/2611.25919>) — broader bibliography / candidate
+- 2026: [Regularized dynamical parametric approximation](<https://doi.org/10.1007/s00211-026-01551-5>) — provisional native assignment; metadata batch not accepted
+- 2026: [Regularized dynamical parametric approximation.](<https://doi.org/10.1007/s00211-026-01551-5>) — broader bibliography / candidate
+- 2026: [Wavelet compression for sampling deep Gaussian processes](<https://doi.org/10.48550/arxiv.2610.20266>) — broader bibliography / candidate
+- 2026: [Wavelet compression for sampling deep Gaussian processes.](<https://arxiv.org/abs/2610.20266>) — broader bibliography / candidate
+- 2026: [Well-Posedness of Discretizations for Fractional Elasto-Plasticity](<https://doi.org/10.1137/25m1750603>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Reduced Basis Method for the Stochastic Landau-Lifshitz-Gilbert Equation](<https://doi.org/10.48550/arxiv.2509.25909>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Reduced Basis Method for the Stochastic Landau–Lifshitz–Gilbert Equation.](<https://arxiv.org/abs/2509.25909>) — broader bibliography / candidate
+- 2025: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics, part I: unconditional weak convergence to weak solutions.](<https://doi.org/10.48550/arxiv.2511.22000>) — broader bibliography / candidate
+- 2025: [Computational Math with Neural Networks is Hard.](<https://doi.org/10.48550/arxiv.2505.17751>) — broader bibliography / candidate
+- 2025: [Computational Math with Neural Networks is Hard.](<https://arxiv.org/abs/2505.17751>) — broader bibliography / candidate
+- 2025: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver.](<https://doi.org/10.1016/j.camwa.2024.12.013>) — broader bibliography / candidate
+- 2025: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver.](<https://doi.org/10.1016/j.camwa.2024.12.013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Optimal Time-Adaptivity for Parabolic Problems with applications to Model Order Reduction.](<https://doi.org/10.48550/arxiv.2512.05676>) — broader bibliography / candidate
+- 2025: [Optimal Time-Adaptivity for Parabolic Problems.](<https://arxiv.org/abs/2512.05676>) — broader bibliography / candidate
+- 2025: [Optimal adaptive implicit time stepping](<https://doi.org/10.1016/bs.aams.2025.09.001>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimal adaptive implicit time stepping.](<https://doi.org/10.48550/arxiv.2506.18809>) — broader bibliography / candidate
+- 2025: [Optimal adaptive implicit time stepping.](<https://doi.org/10.1016/bs.aams.2025.09.001>) — broader bibliography / candidate
+- 2025: [Sparse Grid Approximation of Nonlinear SPDEs: The Landau–Lifshitz–Gilbert Equation](<https://doi.org/10.1137/24m1646054>) — provisional native assignment; metadata batch not accepted
+- 2025: [Sparse Grid Approximation of Nonlinear SPDEs: The Landau–Lifshitz–Gilbert Equation.](<https://doi.org/10.1137/24M1646054>) — broader bibliography / candidate
+- 2025: [Well-Posedness of Discretizations for Fractional Elasto-Plasticity.](<https://doi.org/10.48550/arxiv.2504.08450>) — broader bibliography / candidate
+- 2025: [Well-Posedness of Discretizations for Fractional Elasto-Plasticity.](<https://arxiv.org/abs/2504.08450>) — broader bibliography / candidate
+- 2024: [Adaptive Image Compression via Optimal Mesh Refinement](<https://doi.org/10.1515/cmam-2023-0097>) — provisional native assignment; metadata batch not accepted
+- 2024: [Adaptive Image Compression via Optimal Mesh Refinement.](<https://doi.org/10.1515/cmam-2023-0097>) — broader bibliography / candidate
+- 2024: [Computational Methods in Applied Mathematics (CMAM 2022 Conference, Part 1)](<https://doi.org/10.1515/cmam-2024-0030>) — provisional native assignment; metadata batch not accepted
+- 2024: [Computational Methods in Applied Mathematics (CMAM 2022 Conference, Part 2)](<https://doi.org/10.1515/cmam-2024-0090>) — provisional native assignment; metadata batch not accepted
+- 2024: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver](<https://doi.org/10.1016/j.camwa.2024.12.013>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Regularized dynamical parametric approximation.](<https://doi.org/10.48550/arxiv.2403.19234>) — broader bibliography / candidate
+- 2024: [Towards optimal hierarchical training of neural networks.](<https://doi.org/10.48550/arxiv.2407.02242>) — broader bibliography / candidate
+- 2024: [Towards optimal hierarchical training of neural networks.](<https://arxiv.org/abs/2407.02242>) — broader bibliography / candidate
+- 2023: [A Space and Time Adaptive Method for the Landau–Lifshitz–Gilbert Equation](<https://doi.org/10.2139/ssrn.4468193>) — provisional native assignment; metadata batch not accepted
+- 2023: [Adaptive Image Compression via Optimal Mesh Refinement.](<https://doi.org/10.48550/arxiv.2304.01640>) — broader bibliography / candidate
+- 2023: [Adaptive mesh refinement for the Landau-Lifshitz-Gilbert equation.](<https://doi.org/10.48550/arxiv.2303.07463>) — broader bibliography / candidate
+- 2023: [Adaptive mesh refinement for the Landau–Lifshitz–Gilbert equation.](<https://arxiv.org/abs/2303.07463>) — broader bibliography / candidate
+- 2023: [FEM-BEM Coupling for the Maxwell-Landau-Lifshitz-Gilbert Equations via Convolution Quadrature: Weak Form and Numerical Approximation.](<https://doi.org/10.1515/cmam-2022-0145>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [FEM-BEM Coupling for the Maxwell–Landau–Lifshitz–Gilbert Equations via Convolution Quadrature: Weak Form and Numerical Approximation.](<https://doi.org/10.1515/cmam-2022-0145>) — broader bibliography / candidate
+- 2023: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver.](<https://doi.org/10.48550/arxiv.2311.15738>) — broader bibliography / candidate
+- 2023: [Sparse grid approximation of the stochastic Landau-Lifshitz-Gilbert equation.](<https://doi.org/10.48550/arxiv.2310.11225>) — broader bibliography / candidate
+- 2022: [FEM-BEM Coupling for the Maxwell–Landau–Lifshitz–Gilbert Equations via Convolution Quadrature: Weak Form and Numerical Approximation](<https://doi.org/10.1515/cmam-2022-0145>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Inf-sup stability implies quasi-orthogonality](<https://doi.org/10.1090/mcom/3748>) — provisional native assignment; metadata batch not accepted
+- 2022: [Inf-sup stability implies quasi-orthogonality.](<https://doi.org/10.1090/mcom/3748>) — broader bibliography / candidate
+- 2022: [Low-entry-barrier point-of-care testing of anti-SARS-CoV-2 IgG in the population of Upper Austria from December 2020 until April 2021 - a feasible surveillance strategy for post-pandemic monitoring?](<https://doi.org/10.1007/s00216-022-03966-z>) — broader bibliography / candidate
+- 2022: [Low-entry-barrier point-of-care testing of anti-SARS-CoV-2 IgG in the population of Upper Austria from December 2020 until April 2021—a feasible surveillance strategy for post-pandemic monitoring?](<https://doi.org/10.1007/s00216-022-03966-z>) — provisional native assignment; metadata batch not accepted
+- 2021: [A quasi-Monte Carlo data compression algorithm for machine learning](<https://doi.org/10.1016/j.jco.2021.101587>) — provisional native assignment; metadata batch not accepted
+- 2021: [A quasi-Monte Carlo data compression algorithm for machine learning.](<https://doi.org/10.1016/j.jco.2021.101587>) — broader bibliography / candidate
+- 2021: [Convergence of adaptive stochastic collocation with finite elements](<https://doi.org/10.1016/j.camwa.2021.07.001>) — provisional native assignment; metadata batch not accepted
+- 2021: [Convergence of adaptive stochastic collocation with finite elements.](<https://doi.org/10.1016/j.camwa.2021.07.001>) — broader bibliography / candidate
+- 2021: [Higher-order linearly implicit full discretization of the Landau-Lifshitz-Gilbert equation.](<https://doi.org/10.1090/mcom/3597>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Higher-order linearly implicit full discretization of the Landau–Lifshitz–Gilbert equation.](<https://doi.org/10.1090/mcom/3597>) — broader bibliography / candidate
+- 2021: [Recurrent neural networks as optimal mesh refinement strategies](<https://doi.org/10.1016/j.camwa.2021.05.018>) — provisional native assignment; metadata batch not accepted
+- 2021: [Recurrent neural networks as optimal mesh refinement strategies.](<https://doi.org/10.1016/j.camwa.2021.05.018>) — broader bibliography / candidate
+- 2020: [A quasi-Monte Carlo data compression algorithm for machine learning.](<https://dblp.org/rec/journals/corr/abs-2004-02491>) — broader bibliography / candidate
+- 2020: [Convergence of adaptive stochastic collocation with finite elements.](<https://dblp.org/rec/journals/corr/abs-2008-12591>) — broader bibliography / candidate
+- 2020: [Exponential convergence in $H^1$ of $hp$-FEM for Gevrey regularity with isotropic singularities.](<https://doi.org/10.1007/s00211-019-01085-z>) — broader bibliography / candidate
+- 2020: [Exponential convergence in \(H^1\) of hp-FEM for Gevrey regularity with isotropic singularities.](<https://doi.org/10.1007/s00211-019-01085-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Higher-order linearly implicit full discretization of the Landau–Lifshitz–Gilbert equation](<https://doi.org/10.1090/mcom/3597>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Inf-sup stability implies quasi-orthogonality.](<https://dblp.org/rec/journals/corr/abs-2008-12198>) — broader bibliography / candidate
+- 2020: [Sparse Compression of Expected Solution Operators.](<https://doi.org/10.1137/20m132571x>) — broader bibliography / candidate
+- 2020: [Sparse compression of expected solution operators.](<https://doi.org/10.1137/20M132571X>) — broader bibliography / candidate
+- 2019: [Exponential convergence in $$H^1$$ of hp-FEM for Gevrey regularity with isotropic singularities](<https://doi.org/10.1007/s00211-019-01085-z>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Improved Efficiency of a Multi-Index FEM for Computational Uncertainty Quantification.](<https://doi.org/10.1137/18m1193700>) — broader bibliography / candidate
+- 2019: [Improved efficiency of a multi-index FEM for computational uncertainty quantification.](<https://doi.org/10.1137/18M1193700>) — broader bibliography / candidate
+- 2019: [Optimality of a Standard Adaptive Finite Element Method for the Stokes Problem.](<https://doi.org/10.1137/17m1153170>) — broader bibliography / candidate
+- 2019: [Optimality of a standard adaptive finite element method for the Stokes problem.](<https://doi.org/10.1137/17M1153170>) — broader bibliography / candidate
+- 2019: [Recurrent Neural Networks as Optimal Mesh Refinement Strategies.](<https://dblp.org/rec/journals/corr/abs-1909-04275>) — broader bibliography / candidate
+- 2018: [Fast random field generation with H-matrices.](<https://doi.org/10.1007/s00211-018-0974-2>) — broader bibliography / candidate
+- 2018: [Fast random field generation with H-matrices.](<https://doi.org/10.1007/s00211-018-0974-2>) — broader bibliography / candidate
+- 2017: [Existence of Regular Solutions of the Landau-Lifshitz-Gilbert Equation in 3D with Natural Boundary Conditions.](<https://doi.org/10.1137/16m1103427>) — broader bibliography / candidate
+- 2017: [Existence of regular solutions of the Landau–Lifshitz–Gilbert equation in 3D with natural boundary conditions.](<https://doi.org/10.1137/16M1103427>) — broader bibliography / candidate
+- 2017: [Local inverse estimates for non-local boundary integral operators.](<https://doi.org/10.1090/mcom/3175>) — broader bibliography / candidate
+- 2017: [Local inverse estimates for non-local boundary integral operators.](<https://doi.org/10.1090/mcom/3175>) — broader bibliography / candidate
+- 2017: [Optimal adaptivity for non-symmetric FEM/BEM coupling](<https://doi.org/10.48550/arxiv.1710.06082>) — broader bibliography / candidate
+- 2017: [Optimal adaptivity for non-symmetric FEM/BEM coupling.](<https://arxiv.org/abs/1710.06082>) — broader bibliography / candidate
+- 2017: [Optimal additive Schwarz preconditioning for hypersingular integral equations on locally refined triangulations.](<https://doi.org/10.1007/s10092-016-0190-3>) — broader bibliography / candidate
+- 2017: [Optimal convergence for adaptive IGA boundary element methods for weakly-singular integral equations.](<https://doi.org/10.1007/s00211-016-0836-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Optimal convergence for adaptive IGA boundary element methods for weakly-singular integral equations.](<https://doi.org/10.1007/s00211-016-0836-8>) — broader bibliography / candidate
+- 2017: [Optimal preconditioning for the symmetric and nonsymmetric coupling of adaptive finite elements and boundary elements.](<https://doi.org/10.1002/num.22025>) — broader bibliography / candidate
+- 2017: [The Eddy Current-LLG Equations: FEM-BEM Coupling and A Priori Error Estimates.](<https://doi.org/10.1137/16m1065161>) — broader bibliography / candidate
+- 2017: [The Eddy Current–LLG Equations: FEM-BEM Coupling and A Priori Error Estimates.](<https://doi.org/10.1137/16M1065161>) — broader bibliography / candidate
+- 2016: [Adaptive 2D IGA boundary element methods.](<https://doi.org/10.1016/j.enganabound.2015.10.003>) — broader bibliography / candidate
+- 2016: [Adaptive boundary element methods for optimal convergence of point errors.](<https://doi.org/10.1007/s00211-015-0727-4>) — broader bibliography / candidate
+- 2016: [Adaptive boundary element methods for optimal convergence of point errors.](<https://doi.org/10.1007/s00211-015-0727-4>) — broader bibliography / candidate
+- 2016: [An Abstract Analysis of Optimal Goal-Oriented Adaptivity.](<https://doi.org/10.1137/15m1021982>) — broader bibliography / candidate
+- 2016: [An abstract analysis of optimal goal-oriented adaptivity.](<https://doi.org/10.1137/15M1021982>) — broader bibliography / candidate
+- 2016: [Efficient numerical computation of direct exchange areas in thermal radiation analysis](<https://doi.org/10.1080/10407790.2016.1173469>) — broader bibliography / candidate
+- 2016: [Efficient numerical computation of direct exchange areas in thermal radiation analysis.](<https://doi.org/10.1080/10407790.2016.1173469>) — broader bibliography / candidate
+- 2016: [Optimal additive Schwarz preconditioning for hypersingular integral equations on locally refined triangulations](<https://doi.org/10.1007/s10092-016-0190-3>) — broader bibliography / candidate
+- 2016: [Optimal convergence for adaptive IGA boundary element methods for weakly-singular integral equations](<https://doi.org/10.1007/s00211-016-0836-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

@@ -1,0 +1,171 @@
+# Jesper Larsson Träff
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **62**. Broader retained bibliography records: **164**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Distributed Memory Parallel Systems and MPI](<https://doi.org/10.1007/978-3-031-86578-7_3>) — provisional native assignment; metadata batch not accepted
+- 2026: [Effective MPI: User-Defined Datatypes and Cartesian Communicators for Zero-Copy All-to-All Communication in Multidimensional Tori](<https://doi.org/10.1007/978-3-032-40777-1_7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori](<https://doi.org/10.34726/12504>) — broader bibliography / candidate
+- 2026: [Effective MPI: User-defined Datatypes and Cartesian Communicators for Zero-copy All-to-all Communication in Multidimensional Tori.](<https://doi.org/10.48550/arxiv.2605.29970>) — broader bibliography / candidate
+- 2026: [Introduction to Parallel Computing: Architectures and Models, Algorithms and Measures](<https://doi.org/10.1007/978-3-031-86578-7_1>) — provisional native assignment; metadata batch not accepted
+- 2026: [Lectures on Parallel Computing](<https://doi.org/10.48550/arxiv.2407.18795>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Lectures on Parallel Computing](<https://doi.org/10.1007/978-3-031-86578-7>) — broader bibliography / candidate
+- 2026: [Lectures on Parallel Computing](<https://doi.org/10.1007/978-3-031-86578-7>) — broader bibliography / candidate
+- 2026: [Shared Memory Parallel Systems and OpenMP](<https://doi.org/10.1007/978-3-031-86578-7_2>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Allgather-Merge Collective Operation: Algorithms, Implementation, Performance](<https://doi.org/10.1007/978-3-032-40777-1_9>) — provisional native assignment; metadata batch not accepted
+- 2026: [Tuned your MPI library? Now check the performance guidelines](<https://doi.org/10.1016/j.parco.2026.103205>) — provisional native assignment; metadata batch not accepted
+- 2026: [Tuned your MPI library? Now check the performance guidelines](<https://doi.org/10.1016/j.parco.2026.103205>) — broader bibliography / candidate
+- 2026: [Two Efficient Message-passing Exclusive Scan Algorithms](<https://doi.org/10.34726/12505>) — broader bibliography / candidate
+- 2026: [Two Efficient Message-passing Exclusive Scan Algorithms.](<https://doi.org/10.48550/arxiv.2604.25667>) — broader bibliography / candidate
+- 2025: [Communication Round and Computation Efficient Exclusive Prefix-Sums Algorithms (for MPI_Exscan)](<https://doi.org/10.34726/10821>) — broader bibliography / candidate
+- 2025: [Communication Round and Computation Efficient Exclusive Prefix-Sums Algorithms (for MPI_Exscan).](<https://doi.org/10.48550/arxiv.2507.04785>) — broader bibliography / candidate
+- 2025: [Mpisee: Communicator‐Centric Profiling of MPI Applications](<https://doi.org/10.1002/cpe.70158>) — provisional native assignment; metadata batch not accepted
+- 2025: [Mpisee: communicator-centric profiling of MPI applications](<https://doi.org/10.1002/cpe.70158>) — broader bibliography / candidate
+- 2025: [Optimal Broadcast Schedules in Logarithmic Time with Applications to Broadcast, Reduction, All-Broadcast and All-Reduction](<https://doi.org/10.1145/3735139>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimal, Non-pipelined Reduce-scatter and Allreduce Algorithms](<https://doi.org/10.34726/10760>) — broader bibliography / candidate
+- 2025: [Optimal, Non-pipelined Reduce-scatter and Allreduce Algorithms with an Application to All-to-all Communication](<https://doi.org/10.1145/3760789>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimal, Non-pipelined Reduce-scatter and Allreduce Algorithms with an Application to All-to-all Communication](<https://doi.org/10.1145/3760789>) — broader bibliography / candidate
+- 2024: [Exploring Mapping Strategies for Co-allocated HPC Applications](<https://doi.org/10.1007/978-3-031-48803-0_31>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Exploring Mapping Strategies for Co-allocated HPC Applications](<https://doi.org/10.1007/978-3-031-48803-0_41>) — broader bibliography / candidate
+- 2024: [Improved Parallel Application Performance and Makespan by Colocation and Topology-aware Process Mapping](<https://doi.org/10.1109/ccgrid59990.2024.00023>) — provisional native assignment; metadata batch not accepted
+- 2024: [Improved Parallel Application Performance and Makespan by Colocation and Topology-aware Process Mapping](<https://doi.org/10.1109/CCGrid59990.2024.00023>) — broader bibliography / candidate
+- 2024: [Lectures on Parallel Computing](<https://doi.org/10.34726/10819>) — broader bibliography / candidate
+- 2024: [Lectures on Parallel Computing](<https://doi.org/10.34726/10819>) — broader bibliography / candidate
+- 2024: [Lectures on Parallel Computing.](<https://doi.org/10.48550/arxiv.2407.18795>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Modes, Persistence and Orthogonality: Blowing MPI Up](<https://doi.org/10.1109/scw63240.2024.00061>) — provisional native assignment; metadata batch not accepted
+- 2024: [Modes, Persistence and Orthogonality: Blowing MPI Up](<https://doi.org/10.1109/SCW63240.2024.00061>) — broader bibliography / candidate
+- 2024: [Optimal Broadcast Schedules in Logarithmic Time with Applications to Broadcast, All-Broadcast, Reduction and All-Reduction](<https://doi.org/10.34726/10820>) — broader bibliography / candidate
+- 2024: [Optimal Broadcast Schedules in Logarithmic Time with Applications to Broadcast, All-Broadcast, Reduction and All-Reduction.](<https://doi.org/10.48550/arxiv.2407.18004>) — broader bibliography / candidate
+- 2024: [Optimal, Non-pipelined Reduce-scatter and Allreduce Algorithms.](<https://doi.org/10.48550/arxiv.2410.14234>) — broader bibliography / candidate
+- 2023: [Effects of Mapping Strategies on Average Duration and Throughput of Colocated HPC Applications](<https://doi.org/10.34726/5330>) — broader bibliography / candidate
+- 2023: [Exploring Mapping Strategies for Co-allocated HPC Applications.](<https://doi.org/10.1007/978-3-031-48803-0_31>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Library Development with MPI: Attributes, Request Objects, Group Communicator Creation, Local Reductions, and Datatypes](<https://doi.org/10.1145/3615318.3615323>) — provisional native assignment; metadata batch not accepted
+- 2023: [Library Development with MPI: Attributes, Request Objects, Group Communicator Creation, Local Reductions, and Datatypes](<https://doi.org/10.1145/3615318.3615323>) — broader bibliography / candidate
+- 2023: [Preliminary Performance and Memory Access Scalability Study of Thick Control Flow Processors](<https://doi.org/10.1109/norcas58970.2023.10305463>) — provisional native assignment; metadata batch not accepted
+- 2023: [Preliminary Performance and Memory Access Scalability Study of Thick Control Flow Processors](<https://doi.org/10.1109/NorCAS58970.2023.10305463>) — broader bibliography / candidate
+- 2023: [Rank Reordering within MPI Communicators to Exploit Deep Hierarchal Architectures of Supercomputers](<https://doi.org/10.34726/5368>) — broader bibliography / candidate
+- 2023: [Realizing multioperations and multiprefixes in Thick Control Flow processors](<https://doi.org/10.1016/j.micpro.2023.104807>) — provisional native assignment; metadata batch not accepted
+- 2023: [Realizing multioperations and multiprefixes in Thick Control Flow processors](<https://doi.org/10.1016/j.micpro.2023.104807>) — broader bibliography / candidate
+- 2023: [Round-optimal $n$-Block Broadcast Schedules in Logarithmic Time](<https://doi.org/10.48550/arxiv.2312.11236>) — provisional native assignment; metadata batch not accepted
+- 2023: [Round-optimal 𝑛-Block Broadcast Schedules in Logarithmic Time](<https://doi.org/10.34726/7320>) — broader bibliography / candidate
+- 2023: [Uniform Algorithms for Reduce-scatter and (most) other Collectives for MPI](<https://doi.org/10.1109/cluster52292.2023.00031>) — provisional native assignment; metadata batch not accepted
+- 2023: [Uniform Algorithms for Reduce-scatter and (most) other Collectives for MPI](<https://doi.org/10.1109/CLUSTER52292.2023.00031>) — broader bibliography / candidate
+- 2023: [Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures](<https://doi.org/10.1145/3624062.3624109>) — provisional native assignment; metadata batch not accepted
+- 2023: [Using Mixed-Radix Decomposition to Enumerate Computational Resources of Deeply Hierarchical Architectures](<https://doi.org/10.1145/3624062.3624109>) — broader bibliography / candidate
+- 2022: [(Poly)Logarithmic Time Construction of Round-optimal $n$-Block Broadcast Schedules for Broadcast and irregular Allgather in MPI](<https://doi.org/10.48550/arxiv.2205.10072>) — provisional native assignment; metadata batch not accepted
+- 2022: [(Poly)Logarithmic Time Construction of Round-optimal n-Block Broadcast Schedules for Broadcast and irregular Allgather in MPI](<https://doi.org/10.48550/arXiv.2205.10072>) — broader bibliography / candidate
+- 2022: [An Overhead Analysis of MPI Profiling and Tracing Tools](<https://doi.org/10.1145/3526063.3535353>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Overhead Analysis of MPI Profiling and Tracing Tools](<https://doi.org/10.1145/3526063.3535353>) — broader bibliography / candidate
+- 2022: [Brief Announcement](<https://doi.org/10.1145/3490148.3538560>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Brief Announcement: Fast(er) Construction of Round-optimal n-Block Broadcast Schedules](<https://doi.org/10.1145/3490148.3538560>) — broader bibliography / candidate
+- 2022: [Brief Announcement: Fast(er) Construction of Round-optimal n-Block Broadcast Schedules.](<https://doi.org/10.1145/3490148.3538560>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Fast(er) Construction of Round-optimal $n$-Block Broadcast Schedules](<https://doi.org/10.1109/cluster51413.2022.00028>) — provisional native assignment; metadata batch not accepted
+- 2022: [Fast(er) Construction of Round-optimal n-Block Broadcast Schedules](<https://doi.org/10.1109/CLUSTER51413.2022.00028>) — broader bibliography / candidate
+- 2022: [MPI Performance Tools under the Microscope: A Thorough Overhead Analysis](<https://repositum.tuwien.at/handle/20.500.12708/55697>) — broader bibliography / candidate
+- 2022: [Performance and programmability comparison of the thick control flow architecture and current multicore processors](<https://doi.org/10.1007/s11227-021-03985-0>) — broader bibliography / candidate
+- 2022: [Performance and programmability comparison of the thick control flow architecture and current multicore processors.](<https://doi.org/10.1007/s11227-021-03985-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [mpisee: MPI Profiling for Communication and Communicator Structure](<https://doi.org/10.1109/ipdpsw55747.2022.00092>) — provisional native assignment; metadata batch not accepted
+- 2022: [mpisee: MPI Profiling for Communication and Communicator Structure](<https://repositum.tuwien.at/handle/20.500.12708/55696>) — broader bibliography / candidate
+- 2021: [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation](<https://doi.org/10.48550/arxiv.2109.12626>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation.](<https://dblp.org/rec/journals/corr/abs-2109-12626>) — broader bibliography / candidate
+- 2021: [A more pragmatic implementation of the lock-free, ordered, linked list](<https://doi.org/10.1145/3437801.3441579>) — provisional native assignment; metadata batch not accepted
+- 2021: [A more pragmatic implementation of the lock-free, ordered, linked list](<https://doi.org/10.1145/3437801.3441579>) — broader bibliography / candidate
+- 2021: [MPI collective communication through a single set of interfaces: A case for orthogonality](<https://doi.org/10.1016/j.parco.2021.102826>) — provisional native assignment; metadata batch not accepted
+- 2021: [MPI collective communication through a single set of interfaces: A case for orthogonality](<https://doi.org/10.1016/j.parco.2021.102826>) — broader bibliography / candidate
+- 2021: [Performance and programmability comparison of the thick control flow architecture and current multicore processors](<https://doi.org/10.1007/s11227-021-03985-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [$k$-ported vs. $k$-lane Broadcast, Scatter, and Alltoall Algorithms](<https://doi.org/10.48550/arxiv.2008.12144>) — provisional native assignment; metadata batch not accepted
+- 2020: [A more Pragmatic Implementation of the Lock-free, Ordered, Linked List.](<https://dblp.org/rec/journals/corr/abs-2010-15755>) — broader bibliography / candidate
+- 2020: [Better Process Mapping and Sparse Quadratic Assignment](<https://doi.org/10.1145/3409667>) — provisional native assignment; metadata batch not accepted
+- 2020: [Better Process Mapping and Sparse Quadratic Assignment](<https://doi.org/10.1145/3409667>) — broader bibliography / candidate
+- 2020: [Classical and pipelined preconditioned conjugate gradient methods with node-failure resilience](<https://repositum.tuwien.at/handle/20.500.12708/58154>) — broader bibliography / candidate
+- 2020: [Collectives and Communicators: A Case for Orthogonality](<https://doi.org/10.1145/3416315.3416319>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Collectives and Communicators: A Case for Orthogonality: (Or: How to get rid of MPI neighbor and enhance Cartesian collectives)](<https://doi.org/10.1145/3416315.3416319>) — broader bibliography / candidate
+- 2020: [Collectives and Communicators: A Case for Orthogonality: (Or: How to get rid of MPI neighbor and enhance Cartesian collectives).](<https://doi.org/10.1145/3416315.3416319>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Decomposing MPI Collectives for Exploiting Multi-lane Communication](<https://doi.org/10.1109/cluster49012.2020.00037>) — provisional native assignment; metadata batch not accepted
+- 2020: [Decomposing MPI Collectives for Exploiting Multi-lane Communication](<https://doi.org/10.1109/cluster49012.2020.00037>) — broader bibliography / candidate
+- 2020: [Efficient Process-to-Node Mapping Algorithms for Stencil Computations](<https://doi.org/10.1109/cluster49012.2020.00011>) — provisional native assignment; metadata batch not accepted
+- 2020: [Efficient Process-to-Node Mapping Algorithms for Stencil Computations.](<https://dblp.org/rec/journals/corr/abs-2005-09521>) — broader bibliography / candidate
+- 2020: [Exploiting Multi-lane Communication in MPI Collectives](<https://repositum.tuwien.at/handle/20.500.12708/58151>) — broader bibliography / candidate
+- 2020: [High-Quality Hierarchical Process Mapping](<https://doi.org/10.4230/lipics.sea.2020.4>) — provisional native assignment; metadata batch not accepted
+- 2020: [High-Quality Hierarchical Process Mapping.](<https://dblp.org/rec/journals/corr/abs-2001-07134>) — broader bibliography / candidate
+- 2020: [Optimizing Memory Access in TCF Processors with Compute-Update Operations](<https://doi.org/10.1109/ipdpsw50202.2020.00100>) — provisional native assignment; metadata batch not accepted
+- 2020: [Optimizing Memory Access in TCF Processors with Compute-Update Operations](<https://doi.org/10.1109/ipdpsw50202.2020.00100>) — broader bibliography / candidate
+- 2020: [Signature Datatypes for Type Correct Collective Operations, Revisited](<https://doi.org/10.1145/3416315.3416324>) — broader bibliography / candidate
+- 2020: [Signature Datatypes for Type Correct Collective Operations, Revisited.](<https://doi.org/10.1145/3416315.3416324>) — broader bibliography / candidate
+- 2020: [Special issue: Selected papers from EuroMPI 2019](<https://doi.org/10.1016/j.parco.2020.102695>) — broader bibliography / candidate
+- 2020: [k-ported vs. k-lane Broadcast, Scatter, and Alltoall Algorithms.](<https://dblp.org/rec/journals/corr/abs-2008-12144>) — broader bibliography / candidate
+- 2019: [Cartesian Collective Communication](<https://doi.org/10.1145/3337821.3337848>) — provisional native assignment; metadata batch not accepted
+- 2019: [Cartesian Collective Communication](<https://doi.org/10.1145/3337821.3337848>) — broader bibliography / candidate
+- 2019: [Decomposing Collectives for Exploiting Multi-lane Communication](<https://doi.org/10.48550/arxiv.1910.13373>) — provisional native assignment; metadata batch not accepted
+- 2019: [Decomposing Collectives for Exploiting Multi-lane Communication.](<https://dblp.org/rec/journals/corr/abs-1910-13373>) — broader bibliography / candidate
+- 2019: [Foreword EuroMPI 2019](<https://doi.org/10.1145/3343211.3343212>) — broader bibliography / candidate
+- 2019: [How to Make the Preconditioned Conjugate Gradient Method Resilient Against Multiple Node Failures](<https://doi.org/10.1145/3337821.3337849>) — provisional native assignment; metadata batch not accepted
+- 2019: [How to Make the Preconditioned Conjugate Gradient Method Resilient Against Multiple Node Failures.](<https://dblp.org/rec/journals/corr/abs-1907-13077>) — broader bibliography / candidate
+- 2019: [More Parallelism in Dijkstra's Single-Source Shortest Path Algorithm](<https://doi.org/10.48550/arxiv.1903.12085>) — provisional native assignment; metadata batch not accepted
+- 2019: [More Parallelism in Dijkstra's Single-Source Shortest Path Algorithm.](<https://dblp.org/rec/journals/corr/abs-1903-12085>) — broader bibliography / candidate
+- 2019: [On Optimal Trees for Irregular Gather and Scatter Collectives](<https://doi.org/10.1109/tpds.2019.2899843>) — provisional native assignment; metadata batch not accepted
+- 2019: [On Optimal Trees for Irregular Gather and Scatter Collectives](<https://doi.org/10.1109/tpds.2019.2899843>) — broader bibliography / candidate
+- 2019: [Scalable Algorithms for MPI Intergroup Allgather and Allgatherv](<https://doi.org/10.1016/j.parco.2019.04.015>) — provisional native assignment; metadata batch not accepted
+- 2019: [Scalable Algorithms for MPI Intergroup Allgather and Allgatherv](<https://doi.org/10.1016/j.parco.2019.04.015>) — broader bibliography / candidate
+- 2018: [Brief Announcement: Stamp-it, a more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model](<https://doi.org/10.1145/3210377.3210661>) — broader bibliography / candidate
+- 2018: [Brief Announcement: Stamp-it, a more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model.](<https://doi.org/10.1145/3210377.3210661>) — broader bibliography / candidate
+- 2018: [Full-Duplex Inter-Group All-to-All Broadcast Algorithms with Optimal Bandwidth](<https://doi.org/10.1145/3236367.3236374>) — provisional native assignment; metadata batch not accepted
+- 2018: [Full-Duplex Inter-Group All-to-All Broadcast Algorithms with Optimal Bandwidth](<https://doi.org/10.1145/3236367.3236374>) — broader bibliography / candidate
+- 2018: [Happy 25th birthday, MPI!](<https://doi.org/10.1145/3231029.3231032>) — provisional native assignment; metadata batch not accepted
+- 2018: [Implementation of Multioperations in Thick Control Flow Processors](<https://doi.org/10.1109/ipdpsw.2018.00121>) — provisional native assignment; metadata batch not accepted
+- 2018: [Implementation of Multioperations in Thick Control Flow Processors](<https://doi.org/10.1109/ipdpsw.2018.00121>) — broader bibliography / candidate
+- 2018: [Memory Models for C/C++ Programmers](<https://doi.org/10.48550/arxiv.1803.04432>) — provisional native assignment; metadata batch not accepted
+- 2018: [Memory Models for C/C++ Programmers.](<https://dblp.org/rec/journals/corr/abs-1803-04432>) — broader bibliography / candidate
+- 2018: [Parallel Quicksort without Pairwise Element Exchange](<https://doi.org/10.48550/arxiv.1804.07494>) — provisional native assignment; metadata batch not accepted
+- 2018: [Parallel Quicksort without Pairwise Element Exchange.](<https://dblp.org/rec/journals/corr/abs-1804-07494>) — broader bibliography / candidate
+- 2018: [Practical, distributed, low overhead algorithms for irregular gather and scatter collectives](<https://doi.org/10.1016/j.parco.2018.04.003>) — provisional native assignment; metadata batch not accepted
+- 2018: [Practical, distributed, low overhead algorithms for irregular gather and scatter collectives](<https://doi.org/10.1016/j.parco.2018.04.003>) — broader bibliography / candidate
+- 2018: [Stamp-it , amortized constant-time memory reclamation in comparison to five other schemes](<https://doi.org/10.1145/3178487.3178532>) — provisional native assignment; metadata batch not accepted
+- 2018: [Stamp-it, amortized constant-time memory reclamation in comparison to five other schemes](<https://doi.org/10.1145/3200691.3178532>) — broader bibliography / candidate
+- 2018: [Stamp-it: A more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model](<https://doi.org/10.48550/arxiv.1805.08639>) — provisional native assignment; metadata batch not accepted
+- 2018: [Stamp-it: A more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model.](<https://dblp.org/rec/journals/corr/abs-1805-08639>) — broader bibliography / candidate
+- 2018: [Supporting concurrent memory access in TCF processor architectures](<https://doi.org/10.1016/j.micpro.2018.09.013>) — provisional native assignment; metadata batch not accepted
+- 2018: [Supporting concurrent memory access in TCF processor architectures](<https://doi.org/10.1016/j.micpro.2018.09.013>) — broader bibliography / candidate
+- 2017: [A new and five older Concurrent Memory Reclamation Schemes in Comparison (Stamp-it)](<https://doi.org/10.48550/arxiv.1712.06134>) — provisional native assignment; metadata batch not accepted
+- 2017: [A new and five older Concurrent Memory Reclamation Schemes in Comparison (Stamp-it).](<https://dblp.org/rec/journals/corr/abs-1712-06134>) — broader bibliography / candidate
+- 2017: [Better Process Mapping and Sparse Quadratic Assignment.](<https://doi.org/10.4230/lipics.sea.2017.4>) — broader bibliography / candidate
+- 2017: [Better Process Mapping and Sparse Quadratic Assignment.](<https://dblp.org/rec/journals/corr/SchulzT17>) — broader bibliography / candidate
+- 2017: [Exploiting Common Neighborhoods to Optimize MPI Neighborhood Collectives](<https://doi.org/10.1109/hipc.2017.00047>) — provisional native assignment; metadata batch not accepted
+- 2017: [Exploiting Common Neighborhoods to Optimize MPI Neighborhood Collectives](<https://doi.org/10.1109/hipc.2017.00047>) — broader bibliography / candidate
+- 2017: [High Performance Expectations for MPI](<https://repositum.tuwien.at/handle/20.500.12708/56920>) — broader bibliography / candidate
+- 2017: [MPI Is 25 Years Old!](<https://repositum.tuwien.at/handle/20.500.12708/146783>) — broader bibliography / candidate
+- 2017: [On Optimal Trees for Irregular Gather and Scatter Collectives.](<https://dblp.org/rec/journals/corr/abs-1711-08731>) — broader bibliography / candidate
+- 2017: [On expected and observed communication performance with MPI derived datatypes](<https://doi.org/10.1016/j.parco.2017.08.006>) — provisional native assignment; metadata batch not accepted
+- 2017: [On expected and observed communication performance with MPI derived datatypes](<https://doi.org/10.1016/j.parco.2017.08.006>) — broader bibliography / candidate
+- 2017: [Peppher: Performance Portability and Programmability for Heterogeneous Many‐Core Architectures](<https://doi.org/10.1002/9781119332015.ch12>) — provisional native assignment; metadata batch not accepted
+- 2017: [Practical, Linear-time, Fully Distributed Algorithms for Irregular Gather and Scatter](<https://doi.org/10.48550/arxiv.1702.05967>) — broader bibliography / candidate
+- 2017: [Practical, Linear-time, Fully Distributed Algorithms for Irregular Gather and Scatter.](<https://dblp.org/rec/journals/corr/Traff17>) — broader bibliography / candidate
+- 2017: [Practical, linear-time, fully distributed algorithms for irregular gather and scatter](<https://doi.org/10.1145/3127024.3127025>) — provisional native assignment; metadata batch not accepted
+- 2017: [Supporting concurrent memory access in TCF-aware processor architectures](<https://doi.org/10.1109/norchip.2017.8124962>) — provisional native assignment; metadata batch not accepted
+- 2017: [Supporting concurrent memory access in TCF-aware processor architectures](<https://doi.org/10.1109/norchip.2017.8124962>) — broader bibliography / candidate
+- 2017: [VieM v1.00 - Vienna Mapping and Sparse Quadratic Assignment User Guide.](<https://dblp.org/rec/journals/corr/SchulzT17a>) — broader bibliography / candidate
+- 2017: [VieM v1.00 -- Vienna Mapping and Sparse Quadratic Assignment User Guide](<https://doi.org/10.48550/arxiv.1703.05509>) — provisional native assignment; metadata batch not accepted
+- 2016: [(Mis)managing parallel computing research through EU project funding.](<https://doi.org/10.1145/2948893>) — broader bibliography / candidate
+- 2016: [A Library for Advanced Datatype Programming](<https://doi.org/10.1145/2966884.2966904>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Library for Advanced Datatype Programming](<https://doi.org/10.1145/2966884.2966904>) — broader bibliography / candidate
+- 2016: [Automatic Verification of Self-consistent MPI Performance Guidelines](<https://doi.org/10.1007/978-3-319-43659-3_32>) — provisional native assignment; metadata batch not accepted
+- 2016: [Automatic Verification of Self-consistent MPI Performance Guidelines](<https://doi.org/10.1007/978-3-319-43659-3_32>) — broader bibliography / candidate
+- 2016: [Benchmarking Concurrent Priority Queues: Performance of k-LSM and Related Data Structures](<https://doi.org/10.48550/arxiv.1603.05047>) — provisional native assignment; metadata batch not accepted
+- 2016: [Benchmarking Concurrent Priority Queues: Performance of k-LSM and Related Data Structures.](<https://dblp.org/rec/journals/corr/GruberT016>) — broader bibliography / candidate
+- 2016: [Brief Announcement: Benchmarking Concurrent Priority Queues.](<https://doi.org/10.1145/2935764.2935803>) — broader bibliography / candidate
+- 2016: [Brief Announcement: Benchmarking Concurrent Priority Queues:](<https://doi.org/10.1145/2935764.2935803>) — broader bibliography / candidate
+- 2016: [Editorial: Special Issue: Euro-Par 2015](<https://repositum.tuwien.at/handle/20.500.12708/148865>) — broader bibliography / candidate
+- 2016: [MPI Derived Datatypes: Performance Expectations and Status Quo.](<https://dblp.org/rec/journals/corr/Carpen-AmarieHT16>) — broader bibliography / candidate
+- 2016: [Message-Combining Algorithms for Isomorphic, Sparse Collective Communication](<https://doi.org/10.48550/arxiv.1606.07676>) — broader bibliography / candidate
+- 2016: [Message-Combining Algorithms for Isomorphic, Sparse Collective Communication.](<https://dblp.org/rec/journals/corr/TraffCHR16>) — broader bibliography / candidate
+- 2016: [On the Expected and Observed Communication Performance with MPI Derived Datatypes](<https://doi.org/10.1145/2966884.2966905>) — provisional native assignment; metadata batch not accepted
+- 2016: [On the Expected and Observed Communication Performance with MPI Derived Datatypes](<https://doi.org/10.1145/2966884.2966905>) — broader bibliography / candidate
+- 2016: [PGMPI: Automatically Verifying Self-Consistent MPI Performance Guidelines.](<https://dblp.org/rec/journals/corr/HunoldCLT16>) — broader bibliography / candidate
+- 2016: [Polynomial-Time Construction of Optimal MPI Derived Datatype Trees](<https://doi.org/10.1109/ipdps.2016.13>) — provisional native assignment; metadata batch not accepted
+- 2016: [Polynomial-Time Construction of Optimal MPI Derived Datatype Trees](<https://doi.org/10.1109/ipdps.2016.13>) — broader bibliography / candidate
+- 2016: [The EPiGRAM Project: Preparing Parallel Programming Models for Exascale](<https://doi.org/10.1007/978-3-319-46079-6_5>) — provisional native assignment; metadata batch not accepted
+- 2016: [The EPiGRAM Project: Preparing Parallel Programming Models for Exascale](<https://doi.org/10.1007/978-3-319-46079-6_5>) — broader bibliography / candidate
+- 2016: [The art of benchmarking MPI libraries](<https://repositum.tuwien.at/handle/20.500.12708/56921>) — broader bibliography / candidate
+- 2016: [Viewpoint: (Mis)Managing Parallel Computing Research through EU Project Funding](<https://doi.org/10.1145/2948893>) — broader bibliography / candidate

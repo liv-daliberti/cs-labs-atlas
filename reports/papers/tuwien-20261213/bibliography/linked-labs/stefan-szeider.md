@@ -1,0 +1,357 @@
+# Stefan Szeider
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **139**. Broader retained bibliography records: **350**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A General Theoretical Framework for Learning Smallest Interpretable Models](<https://doi.org/10.1016/j.artint.2025.104441>) — broader bibliography / candidate
+- 2026: [A General Theoretical Framework for Learning Smallest Interpretable Models.](<https://doi.org/10.1016/j.artint.2025.104441>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [ASP-Bench: From Natural Language to Logic Programs](<https://doi.org/10.1145/3786168.3788402>) — provisional native assignment; metadata batch not accepted
+- 2026: [ASP-Bench: From Natural Language to Logic Programs](<https://doi.org/10.1145/3786168.3788402>) — broader bibliography / candidate
+- 2026: [ASP-Bench: From Natural Language to Logic Programs.](<https://doi.org/10.48550/arxiv.2602.01171>) — broader bibliography / candidate
+- 2026: [Agentic Neurosymbolic Collaboration for Mathematical Discovery: A Case Study in Combinatorial Design](<https://doi.org/10.48550/arxiv.2603.08322>) — provisional native assignment; metadata batch not accepted
+- 2026: [Algorithm Selection with Zero Domain Knowledge via Text Embeddings](<https://doi.org/10.48550/arxiv.2604.19753>) — provisional native assignment; metadata batch not accepted
+- 2026: [Backdoors to satisfaction continued](<https://doi.org/10.1016/j.cosrev.2025.100868>) — broader bibliography / candidate
+- 2026: [Backdoors to satisfaction continued.](<https://doi.org/10.1016/j.cosrev.2025.100868>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Biplanar graphs with independence number two are 9-colorable](<https://doi.org/10.48550/arxiv.2609.28102>) — provisional native assignment; metadata batch not accepted
+- 2026: [CP-Agent: Agentic Constraint Programming](<https://doi.org/10.1145/3786181.3788711>) — provisional native assignment; metadata batch not accepted
+- 2026: [CP-Agent: Agentic Constraint Programming](<https://doi.org/10.1145/3786181.3788711>) — broader bibliography / candidate
+- 2026: [Computing Probabilistic Explanations for ML Models: Fixed-Parameter Algorithms](<https://doi.org/10.1609/aaai.v40i29.39646>) — provisional native assignment; metadata batch not accepted
+- 2026: [Computing Probabilistic Explanations for ML Models: Fixed-Parameter Algorithms](<https://doi.org/10.1609/aaai.v40i29.39646>) — broader bibliography / candidate
+- 2026: [Computing Probabilistic Explanations for ML Models: Fixed-Parameter Algorithms](<https://doi.org/10.48448/k08y-3540>) — broader bibliography / candidate
+- 2026: [ContReAct: A Feedback-Based Architecture for Continuous Agentic Operation](<https://doi.org/10.1145/3786167.3788407>) — provisional native assignment; metadata batch not accepted
+- 2026: [ContReAct: A Feedback-Based Architecture for Continuous Agentic Operation](<https://doi.org/10.1145/3786167.3788407>) — broader bibliography / candidate
+- 2026: [Enumerating Two-Orbit Graphs](<https://doi.org/10.48550/arxiv.2604.00898>) — provisional native assignment; metadata batch not accepted
+- 2026: [Erdős-Gyárfás Balanced Five-Colorings](<https://doi.org/10.48550/arxiv.2610.24484>) — provisional native assignment; metadata batch not accepted
+- 2026: [Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams](<https://doi.org/10.48550/arxiv.2611.10842>) — provisional native assignment; metadata batch not accepted
+- 2026: [Formally Verified Graph Generation with SAT Modulo Symmetries and Lean](<https://doi.org/10.1007/978-3-032-32589-1_8>) — provisional native assignment; metadata batch not accepted
+- 2026: [Formally Verified Graph Generation with SAT Modulo Symmetries and Lean](<https://doi.org/10.1007/978-3-032-32589-1_8>) — broader bibliography / candidate
+- 2026: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem](<https://doi.org/10.1007/s00453-025-01354-4>) — broader bibliography / candidate
+- 2026: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem.](<https://doi.org/10.1007/s00453-025-01354-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Generating Streamlining Constraints with Large Language Models (Abstract Reprint).](<https://doi.org/10.1609/aaai.v40i47.41415>) — broader bibliography / candidate
+- 2026: [Graph Choosability via SAT: Beyond the Nullstellensatz](<https://doi.org/10.1609/aaai.v40i17.38441>) — provisional native assignment; metadata batch not accepted
+- 2026: [Graph Choosability via SAT: Beyond the Nullstellensatz](<https://doi.org/10.1609/aaai.v40i17.38441>) — broader bibliography / candidate
+- 2026: [Improving Constraint Models with LLM Agents](<https://doi.org/10.48550/arxiv.2608.08127>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLM Self-Explanations Fail Semantic Invariance](<https://doi.org/10.48550/arxiv.2603.01254>) — provisional native assignment; metadata batch not accepted
+- 2026: [LRAT-Catcher: Importing SAT Solver Certificates into Lean4 by Reflection.](<https://doi.org/10.48550/arxiv.2607.00815>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [LeanCSP: A Framework for Certifying Constraint Reformulation and Solving in Lean](<https://doi.org/10.48550/arxiv.2607.28459>) — provisional native assignment; metadata batch not accepted
+- 2026: [MaxSAT-Based Compression for Tsetlin Machines](<https://proceedings.mlr.press/v306/szeider26a.html>) — broader bibliography / candidate
+- 2026: [Neurosymbolic Discovery of Algebraic Graph Constructions](<https://doi.org/10.48550/arxiv.2608.08118>) — provisional native assignment; metadata batch not accepted
+- 2026: [OBDDs, SDDs, and circuits of bounded width: Completeness matters](<https://doi.org/10.1016/j.artint.2025.104458>) — broader bibliography / candidate
+- 2026: [OBDDs, SDDs, and circuits of bounded width: Completeness matters.](<https://doi.org/10.1016/j.artint.2025.104458>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [PBLean: Pseudo-Boolean Proof Certificates for Lean 4](<https://doi.org/10.48550/arxiv.2602.08692>) — provisional native assignment; metadata batch not accepted
+- 2026: [Smart Cubing for Graph Search: A Comparative Study](<https://doi.org/10.4230/lipics.cp.2026.33>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Smart Cubing for Graph Search: A Comparative Study](<https://doi.org/10.4230/LIPIcs.CP.2026.33>) — broader bibliography / candidate
+- 2026: [SqueezeBench: Saturation-Resilient Evaluation of Mathematical Capability](<https://doi.org/10.48550/arxiv.2610.13461>) — provisional native assignment; metadata batch not accepted
+- 2026: [Streaming LRAT Certificates into Lean Theorems](<https://doi.org/10.48550/arxiv.2607.00815>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Streamliners for Answer Set Programming](<https://doi.org/10.4204/eptcs.450.19>) — provisional native assignment; metadata batch not accepted
+- 2026: [Streamliners for Answer Set Programming.](<https://doi.org/10.48550/arxiv.2604.19251>) — broader bibliography / candidate
+- 2026: [Synthesizing Feature Extractors: An Agentic Approach for Algorithm Selection](<https://doi.org/10.48550/arxiv.2608.17170>) — provisional native assignment; metadata batch not accepted
+- 2026: [Unmediated AI-Assisted Scholarly Citations.](<https://doi.org/10.48550/arxiv.2602.01686>) — broader bibliography / candidate
+- 2026: [VIPR Certificate Construction from Black-Box ILP Solvers](<https://doi.org/10.4230/LIPIcs.CP.2026.52>) — broader bibliography / candidate
+- 2026: [VIPR Certificate Construction from Black-Box ILP Solvers.](<https://doi.org/10.4230/lipics.cp.2026.52>) — provisional native assignment; metadata batch not accepted
+- 2026: [count-catcher: Lean Theorems from Model Counting Certificates](<https://doi.org/10.48550/arxiv.2610.36196>) — provisional native assignment; metadata batch not accepted
+- 2025: [A General Theoretical Framework for Learning Smallest Interpretable Models](<https://doi.org/10.1016/j.artint.2025.104441>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Analyzing Reformulation Performance in Core-Guided MaxSAT Solving](<https://doi.org/10.4230/lipics.sat.2025.26>) — provisional native assignment; metadata batch not accepted
+- 2025: [Analyzing Reformulation Performance in Core-Guided MaxSAT Solving](<https://doi.org/10.4230/LIPIcs.SAT.2025.26>) — broader bibliography / candidate
+- 2025: [Backdoors to satisfaction continued](<https://doi.org/10.1016/j.cosrev.2025.100868>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Balancing Latin Rectangles with LLM-Generated Streamliners](<https://doi.org/10.4230/lipics.cp.2025.36>) — provisional native assignment; metadata batch not accepted
+- 2025: [Balancing Latin Rectangles with LLM-Generated Streamliners](<https://doi.org/10.4230/LIPIcs.CP.2025.36>) — broader bibliography / candidate
+- 2025: [Breaking Symmetries in Quantified Graph Search: A Comparative Study](<https://doi.org/10.1609/aaai.v39i11.33223>) — provisional native assignment; metadata batch not accepted
+- 2025: [Breaking Symmetries in Quantified Graph Search: A Comparative Study](<https://doi.org/10.1609/aaai.v39i11.33223>) — broader bibliography / candidate
+- 2025: [Breaking Symmetries in Quantified Graph Search: A Comparative Study.](<https://doi.org/10.48550/arxiv.2502.15078>) — broader bibliography / candidate
+- 2025: [Bridging Language Models and Symbolic Solvers via the Model Context Protocol](<https://doi.org/10.4230/LIPIcs.SAT.2025.30>) — broader bibliography / candidate
+- 2025: [Bridging Language Models and Symbolic Solvers via the Model Context Protocol.](<https://doi.org/10.4230/lipics.sat.2025.30>) — broader bibliography / candidate
+- 2025: [CP-Agent: Agentic Constraint Programming.](<https://doi.org/10.48550/arxiv.2508.07468>) — broader bibliography / candidate
+- 2025: [Compilation and Fast Model Counting beyond CNF.](<https://doi.org/10.48550/arxiv.2502.00434>) — broader bibliography / candidate
+- 2025: [Computing and Certifying Twin-Width Using Logic](<https://doi.org/10.1145/3769869>) — provisional native assignment; metadata batch not accepted
+- 2025: [Explaining Decisions in ML Models: a Parameterized Complexity Analysis (Part I).](<https://doi.org/10.48550/arxiv.2511.03545>) — broader bibliography / candidate
+- 2025: [Extracting Problem Structure with LLMs for Optimized SAT Local Search](<https://doi.org/10.1609/socs.v18i1.35999>) — provisional native assignment; metadata batch not accepted
+- 2025: [Extracting Problem Structure with LLMs for Optimized SAT Local Search](<https://doi.org/10.1609/socs.v18i1.35999>) — broader bibliography / candidate
+- 2025: [Extracting Problem Structure with LLMs for Optimized SAT Local Search.](<https://doi.org/10.48550/arxiv.2501.14630>) — broader bibliography / candidate
+- 2025: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem](<https://doi.org/10.1007/s00453-025-01354-4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [From the Finite to the Infinite: Sharper Asymptotic Bounds on Norin's Conjecture via SAT](<https://doi.org/10.48550/arxiv.2511.08386>) — provisional native assignment; metadata batch not accepted
+- 2025: [Generating Streamlining Constraints with Large Language Models](<https://doi.org/10.1613/jair.1.18965>) — broader bibliography / candidate
+- 2025: [Generating Streamlining Constraints with Large Language Models.](<https://doi.org/10.1613/jair.1.18965>) — broader bibliography / candidate
+- 2025: [Large and Parallel Human Sorting Networks](<https://doi.org/10.1007/978-3-031-73257-7_16>) — broader bibliography / candidate
+- 2025: [MCP-Solver: Integrating Language Models with Constraint Programming Systems](<https://doi.org/10.48550/arxiv.2501.00539>) — provisional native assignment; metadata batch not accepted
+- 2025: [OBDDs, SDDs, and circuits of bounded width: Completeness matters](<https://doi.org/10.1016/j.artint.2025.104458>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Optimal Decision Tree Pruning Revisited: Algorithms and Complexity](<https://doi.org/10.48550/arxiv.2503.03576>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimal Decision Tree Pruning Revisited: Algorithms and Complexity.](<https://dblp.org/rec/conf/icml/HarviainenSSS25>) — broader bibliography / candidate
+- 2025: [SAT Modulo Symmetries: A Survey.](<https://dblp.org/rec/conf/scsquare/Szeider25>) — broader bibliography / candidate
+- 2025: [Smart Cubing for Graph Search: A Comparative Study](<https://doi.org/10.4230/lipics.cp.2026.33>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Smart Cubing for Graph Search: A Comparative Study.](<https://doi.org/10.48550/arxiv.2501.17201>) — broader bibliography / candidate
+- 2025: [StreamLLM: Enhancing Constraint Programming with Large Language Model-Generated Streamliners](<https://doi.org/10.1109/nse66660.2025.00010>) — provisional native assignment; metadata batch not accepted
+- 2025: [StreamLLM: Enhancing Constraint Programming with Large Language Model-Generated Streamliners](<https://doi.org/10.1109/NSE66660.2025.00010>) — broader bibliography / candidate
+- 2025: [The 3-Decomposition Conjecture: A SAT-Based Approach with Specialized Propagators](<https://doi.org/10.4230/lipics.cp.2025.39>) — provisional native assignment; metadata batch not accepted
+- 2025: [The 3-Decomposition Conjecture: A SAT-Based Approach with Specialized Propagators](<https://doi.org/10.4230/LIPIcs.CP.2025.39>) — broader bibliography / candidate
+- 2025: [Towards SAT-Based Learning of NNF Networks](<https://doi.org/10.1109/synasc69064.2025.00024>) — provisional native assignment; metadata batch not accepted
+- 2025: [Uncovering and Verifying Optimal Community Structure in Complex Networks: A MaxSAT Approach](<https://doi.org/10.1007/978-3-031-97629-2_3>) — provisional native assignment; metadata batch not accepted
+- 2025: [Uncovering and Verifying Optimal Community Structure in Complex Networks: A MaxSAT Approach](<https://doi.org/10.1007/978-3-031-97629-2_3>) — broader bibliography / candidate
+- 2025: [Unmediated AI-Assisted Scholarly Citations](<https://doi.org/10.52825/ocp.v8i.3161>) — provisional native assignment; metadata batch not accepted
+- 2025: [What Do LLM Agents Do When Left Alone? Evidence of Spontaneous Meta-Cognitive Patterns](<https://doi.org/10.48550/arxiv.2509.21224>) — provisional native assignment; metadata batch not accepted
+- 2024: [A General Theoretical Framework for Learning Smallest Interpretable Models](<https://doi.org/10.1609/aaai.v38i9.28937>) — broader bibliography / candidate
+- 2024: [A General Theoretical Framework for Learning Smallest Interpretable Models.](<https://doi.org/10.1609/aaai.v38i9.28937>) — broader bibliography / candidate
+- 2024: [ASP-QRAT: A Conditionally Optimal Dual Proof System for ASP](<https://doi.org/10.24963/kr.2024/24>) — provisional native assignment; metadata batch not accepted
+- 2024: [ASP-QRAT: A Conditionally Optimal Dual Proof System for ASP](<https://doi.org/10.24963/kr.2024/24>) — broader bibliography / candidate
+- 2024: [Backdoor DNFs](<https://doi.org/10.1016/j.jcss.2024.103547>) — provisional native assignment; metadata batch not accepted
+- 2024: [Backdoor DNFs](<https://doi.org/10.1016/j.jcss.2024.103547>) — broader bibliography / candidate
+- 2024: [Compilation and Fast Model Counting beyond CNF](<https://doi.org/10.24963/ijcai.2024/367>) — provisional native assignment; metadata batch not accepted
+- 2024: [Compilation and Fast Model Counting beyond CNF.](<https://dblp.org/rec/conf/ijcai/ColnetSZ24>) — broader bibliography / candidate
+- 2024: [Computing Small Rainbow Cycle Numbers with SAT Modulo Symmetries](<https://doi.org/10.4230/LIPIcs.CP.2024.37>) — broader bibliography / candidate
+- 2024: [Computing Small Rainbow Cycle Numbers with SAT Modulo Symmetries (Short Paper)](<https://doi.org/10.4230/lipics.cp.2024.37>) — provisional native assignment; metadata batch not accepted
+- 2024: [Explaining Decisions in ML Models: A Parameterized Complexity Analysis](<https://doi.org/10.24963/kr.2024/53>) — provisional native assignment; metadata batch not accepted
+- 2024: [Explaining Decisions in ML Models: A Parameterized Complexity Analysis](<https://doi.org/10.24963/kr.2024/53>) — broader bibliography / candidate
+- 2024: [Explaining Decisions in ML Models: a Parameterized Complexity Analysis.](<https://doi.org/10.48550/arxiv.2407.15780>) — broader bibliography / candidate
+- 2024: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem.](<https://doi.org/10.48550/arxiv.2407.10699>) — broader bibliography / candidate
+- 2024: [Hardness of Random Reordered Encodings of Parity for Resolution and CDCL](<https://doi.org/10.1609/aaai.v38i8.28635>) — provisional native assignment; metadata batch not accepted
+- 2024: [Hardness of Random Reordered Encodings of Parity for Resolution and CDCL](<https://doi.org/10.1609/aaai.v38i8.28635>) — broader bibliography / candidate
+- 2024: [Hardness of Random Reordered Encodings of Parity for Resolution and CDCL.](<https://doi.org/10.48550/arxiv.2402.00542>) — broader bibliography / candidate
+- 2024: [Large and Parallel Human Sorting Networks](<https://doi.org/10.1007/978-3-031-73257-7_16>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning Small Decision Trees for Data of Low Rank-Width](<https://doi.org/10.1609/aaai.v38i9.28916>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning Small Decision Trees for Data of Low Rank-Width](<https://doi.org/10.1609/aaai.v38i9.28916>) — broader bibliography / candidate
+- 2024: [Realtime Generation of Streamliners with Large Language Models.](<https://doi.org/10.48550/arxiv.2408.10268>) — broader bibliography / candidate
+- 2024: [Revisiting Causal Discovery from a Complexity-Theoretic Perspective](<https://doi.org/10.24963/ijcai.2024/374>) — provisional native assignment; metadata batch not accepted
+- 2024: [Revisiting Causal Discovery from a Complexity-Theoretic Perspective.](<https://dblp.org/rec/conf/ijcai/GanianKS24>) — broader bibliography / candidate
+- 2024: [SAT Modulo Symmetries for Graph Generation and Enumeration](<https://doi.org/10.1145/3670405>) — provisional native assignment; metadata batch not accepted
+- 2024: [SAT Modulo Symmetries for Graph Generation and Enumeration](<https://doi.org/10.1145/3670405>) — broader bibliography / candidate
+- 2024: [SAT backdoors: Depth beats size](<https://doi.org/10.1016/j.jcss.2024.103520>) — provisional native assignment; metadata batch not accepted
+- 2024: [SAT backdoors: Depth beats size](<https://doi.org/10.34726/8101>) — broader bibliography / candidate
+- 2024: [SAT-Based Tree Decomposition with Iterative Cascading Policy Selection](<https://doi.org/10.1609/aaai.v38i8.28659>) — provisional native assignment; metadata batch not accepted
+- 2024: [SAT-Based Tree Decomposition with Iterative Cascading Policy Selection](<https://doi.org/10.1609/aaai.v38i8.28659>) — broader bibliography / candidate
+- 2024: [SAT-based Decision Tree Learning for Large Data Sets](<https://doi.org/10.1613/jair.1.15956>) — provisional native assignment; metadata batch not accepted
+- 2024: [SAT-based Decision Tree Learning for Large Data Sets](<https://doi.org/10.1613/jair.1.15956>) — broader bibliography / candidate
+- 2024: [Satisfiability Modulo User Propagators](<https://doi.org/10.1613/jair.1.16163>) — provisional native assignment; metadata batch not accepted
+- 2024: [Satisfiability Modulo User Propagators](<https://doi.org/10.1613/jair.1.16163>) — broader bibliography / candidate
+- 2024: [Small Unsatisfiable k-CNFs with Bounded Literal Occurrence](<https://doi.org/10.4230/lipics.sat.2024.31>) — provisional native assignment; metadata batch not accepted
+- 2024: [Small Unsatisfiable k-CNFs with Bounded Literal Occurrence](<https://doi.org/10.4230/LIPIcs.SAT.2024.31>) — broader bibliography / candidate
+- 2024: [Small unsatisfiable k-CNFs with bounded literal occurrence.](<https://doi.org/10.48550/arxiv.2405.16149>) — broader bibliography / candidate
+- 2024: [Structure-Guided Local Improvement for Maximum Satisfiability](<https://doi.org/10.4230/lipics.cp.2024.26>) — provisional native assignment; metadata batch not accepted
+- 2024: [Structure-Guided Local Improvement for Maximum Satisfiability](<https://doi.org/10.4230/LIPIcs.CP.2024.26>) — broader bibliography / candidate
+- 2024: [The Power of Collaboration: Learning Large Bayesian Networks at Scale](<https://doi.org/10.1109/ictai62512.2024.00061>) — provisional native assignment; metadata batch not accepted
+- 2024: [eSLIM: Circuit Minimization with SAT Based Local Improvement](<https://doi.org/10.4230/lipics.sat.2024.23>) — provisional native assignment; metadata batch not accepted
+- 2024: [eSLIM: Circuit Minimization with SAT Based Local Improvement](<https://doi.org/10.4230/LIPIcs.SAT.2024.23>) — broader bibliography / candidate
+- 2023: [(supplementary files) SAT-Based Tree Decomposition with Iterative Cascading Policy Selection](<https://doi.org/10.5281/zenodo.10407174>) — provisional native assignment; metadata batch not accepted
+- 2023: [A SAT Solver’s Opinion on the Erdős-Faber-Lovász Conjecture](<https://doi.org/10.4230/lipics.sat.2023.13>) — provisional native assignment; metadata batch not accepted
+- 2023: [Are hitting formulas hard for resolution?](<https://doi.org/10.1016/j.dam.2023.05.003>) — provisional native assignment; metadata batch not accepted
+- 2023: [Are hitting formulas hard for resolution?](<https://doi.org/10.1016/j.dam.2023.05.003>) — broader bibliography / candidate
+- 2023: [CSP beyond tractable constraint languages](<https://doi.org/10.1007/s10601-023-09362-3>) — provisional native assignment; metadata batch not accepted
+- 2023: [CSP beyond tractable constraint languages](<https://doi.org/10.1007/s10601-023-09362-3>) — broader bibliography / candidate
+- 2023: [Circuit Minimization with Exact Synthesis: From QBF Back to SAT](<https://repositum.tuwien.at/handle/20.500.12708/192622>) — broader bibliography / candidate
+- 2023: [Circuit Minimization with QBF-Based Exact Synthesis](<https://doi.org/10.1609/aaai.v37i4.25524>) — provisional native assignment; metadata batch not accepted
+- 2023: [Circuit Minimization with QBF-Based Exact Synthesis](<https://doi.org/10.1609/aaai.v37i4.25524>) — broader bibliography / candidate
+- 2023: [Co-Certificate Learning with SAT Modulo Symmetries](<https://doi.org/10.24963/ijcai.2023/216>) — provisional native assignment; metadata batch not accepted
+- 2023: [Co-Certificate Learning with SAT Modulo Symmetries](<https://doi.org/10.24963/ijcai.2023/216>) — broader bibliography / candidate
+- 2023: [Co-Certificate Learning with SAT Modulo Symmetries.](<https://doi.org/10.48550/arxiv.2306.10427>) — broader bibliography / candidate
+- 2023: [Computing Twin-width with SAT and Branch & Bound](<https://doi.org/10.24963/ijcai.2023/224>) — provisional native assignment; metadata batch not accepted
+- 2023: [Computing optimal hypertree decompositions with SAT](<https://doi.org/10.1016/j.artint.2023.104015>) — provisional native assignment; metadata batch not accepted
+- 2023: [Computing optimal hypertree decompositions with SAT](<https://doi.org/10.1016/j.artint.2023.104015>) — broader bibliography / candidate
+- 2023: [Finding a Cluster in Incomplete Data.](<https://doi.org/10.48550/arxiv.2312.07628>) — broader bibliography / candidate
+- 2023: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem](<https://doi.org/10.4230/LIPIcs.IPEC.2023.16>) — broader bibliography / candidate
+- 2023: [From Data Completion to Problems on Hypercubes: A Parameterized Analysis of the Independent Set Problem.](<https://doi.org/10.4230/lipics.ipec.2023.16>) — broader bibliography / candidate
+- 2023: [IPASIR-UP: User Propagators for CDCL](<https://doi.org/10.4230/lipics.sat.2023.8>) — provisional native assignment; metadata batch not accepted
+- 2023: [IPASIR-UP: User Propagators for CDCL](<https://doi.org/10.4230/LIPIcs.SAT.2023.8>) — broader bibliography / candidate
+- 2023: [Inconsistent Cores for ASP: The Perks and Perils of Non-monotonicity](<https://doi.org/10.1609/aaai.v37i5.25783>) — provisional native assignment; metadata batch not accepted
+- 2023: [Learning Small Decision Trees with Large Domain](<https://doi.org/10.24963/ijcai.2023/355>) — provisional native assignment; metadata batch not accepted
+- 2023: [Learning Small Decision Trees with Large Domain](<https://doi.org/10.24963/ijcai.2023/355>) — broader bibliography / candidate
+- 2023: [On the parameterized complexity of clustering problems for incomplete data](<https://doi.org/10.1016/j.jcss.2022.12.001>) — provisional native assignment; metadata batch not accepted
+- 2023: [On the parameterized complexity of clustering problems for incomplete data](<https://doi.org/10.1016/j.jcss.2022.12.001>) — broader bibliography / candidate
+- 2023: [Proven Optimally-Balanced Latin Rectangles with SAT](<https://doi.org/10.4230/LIPIcs.CP.2023.48>) — broader bibliography / candidate
+- 2023: [Proven Optimally-Balanced Latin Rectangles with SAT (Short Paper)](<https://doi.org/10.4230/lipics.cp.2023.48>) — provisional native assignment; metadata batch not accepted
+- 2023: [SAT-Based Generation of Planar Graphs](<https://doi.org/10.4230/lipics.sat.2023.14>) — provisional native assignment; metadata batch not accepted
+- 2023: [SAT-Based Generation of Planar Graphs](<https://doi.org/10.4230/LIPIcs.SAT.2023.14>) — broader bibliography / candidate
+- 2023: [SAT-boosted Tabu Search for Coloring Massive Graphs](<https://doi.org/10.1145/3603112>) — provisional native assignment; metadata batch not accepted
+- 2023: [SAT-boosted tabu search for coloring massive graphs](<https://doi.org/10.1145/3603112>) — broader bibliography / candidate
+- 2023: [Searching for Smallest Universal Graphs and Tournaments with SAT](<https://doi.org/10.4230/lipics.cp.2023.39>) — provisional native assignment; metadata batch not accepted
+- 2023: [Searching for Smallest Universal Graphs and Tournaments with SAT](<https://doi.org/10.4230/LIPIcs.CP.2023.39>) — broader bibliography / candidate
+- 2023: [The Computational Complexity of Concise Hypersphere Classification](<https://doi.org/10.48550/arxiv.2312.07103>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Computational Complexity of Concise Hypersphere Classification.](<https://dblp.org/rec/conf/icml/EibenGKOS23>) — broader bibliography / candidate
+- 2023: [The Parameterized Complexity of Finding Concise Local Explanations](<https://doi.org/10.24963/ijcai.2023/369>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Parameterized Complexity of Finding Concise Local Explanations](<https://doi.org/10.24963/ijcai.2023/369>) — broader bibliography / candidate
+- 2023: [The Silent (R)evolution of SAT](<https://doi.org/10.1145/3560469>) — provisional native assignment; metadata batch not accepted
+- 2023: [The silent (r)evolution of SAT](<https://doi.org/10.1145/3560469>) — broader bibliography / candidate
+- 2022: [47th International Symposium on Mathematical Foundations of Computer Science (MFCS 2022)](<https://doi.org/10.4230/LIPIcs.MFCS.2022.0>) — broader bibliography / candidate
+- 2022: [A SAT Approach to Twin-Width](<https://doi.org/10.48550/arxiv.2110.06146>) — provisional native assignment; metadata batch not accepted
+- 2022: [A SAT Approach to Twin-Width](<https://doi.org/10.1137/1.9781611977042.6>) — broader bibliography / candidate
+- 2022: [A SAT Approach to Twin-Width.](<https://doi.org/10.1137/1.9781611977042.6>) — broader bibliography / candidate
+- 2022: [A SAT Attack on Rota’s Basis Conjecture](<https://doi.org/10.4230/lipics.sat.2022.4>) — provisional native assignment; metadata batch not accepted
+- 2022: [A SAT Attack on Rota’s Basis Conjecture](<https://doi.org/10.4230/LIPIcs.SAT.2022.4>) — broader bibliography / candidate
+- 2022: [Algorithmic Applications of Tree-Cut Width.](<https://doi.org/10.1137/20m137478x>) — broader bibliography / candidate
+- 2022: [Algorithmic Applications of Tree-Cut Width.](<https://doi.org/10.48550/arxiv.2206.00752>) — broader bibliography / candidate
+- 2022: [Algorithmic applications of tree-cut width](<https://doi.org/10.1137/20M137478X>) — broader bibliography / candidate
+- 2022: [Are Hitting Formulas Hard for Resolution?](<https://doi.org/10.48550/arxiv.2206.15225>) — broader bibliography / candidate
+- 2022: [CSP Beyond Tractable Constraint Languages](<https://doi.org/10.4230/LIPIcs.CP.2022.20>) — broader bibliography / candidate
+- 2022: [CSP Beyond Tractable Constraint Languages.](<https://doi.org/10.4230/lipics.cp.2022.20>) — broader bibliography / candidate
+- 2022: [Finding a Cluster in Incomplete Data](<https://doi.org/10.4230/lipics.esa.2022.47>) — provisional native assignment; metadata batch not accepted
+- 2022: [Finding a Cluster in Incomplete Data](<https://doi.org/10.4230/LIPIcs.ESA.2022.47>) — broader bibliography / candidate
+- 2022: [Learning Fast-Inference Bayesian Networks](<https://doi.org/10.34726/4023>) — broader bibliography / candidate
+- 2022: [Learning large Bayesian networks with expert constraints.](<https://dblp.org/rec/conf/uai/RamaswamyS22>) — broader bibliography / candidate
+- 2022: [Preface: Ninth workshop on graph classes, optimization, and Width Parameters, Vienna, Austria](<https://doi.org/10.1016/j.dam.2022.02.009>) — broader bibliography / candidate
+- 2022: [SAT Backdoors: Depth Beats Size.](<https://doi.org/10.4230/lipics.esa.2022.46>) — broader bibliography / candidate
+- 2022: [SAT Backdoors: Depth Beats Size.](<https://dblp.org/rec/journals/corr/abs-2202-08326>) — broader bibliography / candidate
+- 2022: [Sum-of-Products with Default Values: Algorithms and Complexity Results](<https://doi.org/10.1613/jair.1.12370>) — provisional native assignment; metadata batch not accepted
+- 2022: [Sum-of-Products with Default Values: Algorithms and Complexity Results](<https://doi.org/10.1613/JAIR.1.12370>) — broader bibliography / candidate
+- 2022: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.1613/jair.1.13661>) — provisional native assignment; metadata batch not accepted
+- 2022: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.1613/JAIR.1.13661>) — broader bibliography / candidate
+- 2022: [Threshold Treewidth and Hypertree Width.](<https://doi.org/10.48550/arxiv.2210.07040>) — broader bibliography / candidate
+- 2022: [Tractable Abstract Argumentation via Backdoor-Treewidth](<https://doi.org/10.1609/aaai.v36i5.20501>) — provisional native assignment; metadata batch not accepted
+- 2022: [Tractable Abstract Argumentation via Backdoor-Treewidth](<https://doi.org/10.1609/aaai.v36i5.20501>) — broader bibliography / candidate
+- 2022: [Weighted Model Counting with Twin-Width](<https://doi.org/10.4230/lipics.sat.2022.15>) — provisional native assignment; metadata batch not accepted
+- 2022: [Weighted Model Counting with Twin-Width](<https://doi.org/10.4230/LIPIcs.SAT.2022.15>) — broader bibliography / candidate
+- 2022: [Weighted Model Counting with Twin-Width.](<https://doi.org/10.48550/arxiv.2206.01706>) — broader bibliography / candidate
+- 2021: [A SAT Approach to Twin-Width.](<https://dblp.org/rec/journals/corr/abs-2110-06146>) — broader bibliography / candidate
+- 2021: [Backdoor DNFs.](<https://doi.org/10.24963/ijcai.2021/194>) — broader bibliography / candidate
+- 2021: [Certified DQBF Solving by Definition Extraction](<https://doi.org/10.1007/978-3-030-80223-3_34>) — provisional native assignment; metadata batch not accepted
+- 2021: [Certified DQBF Solving by Definition Extraction.](<https://dblp.org/rec/journals/corr/abs-2106-02550>) — broader bibliography / candidate
+- 2021: [Chapter 17. Fixed-Parameter Tractability](<https://doi.org/10.3233/faia201000>) — broader bibliography / candidate
+- 2021: [Computing Optimal Hypertree Decompositions with SAT](<https://doi.org/10.24963/ijcai.2021/196>) — broader bibliography / candidate
+- 2021: [Computing Optimal Hypertree Decompositions with SAT.](<https://doi.org/10.24963/ijcai.2021/196>) — broader bibliography / candidate
+- 2021: [Don't Be Strict in Local Search!](<https://doi.org/10.1609/aaai.v26i1.8128>) — provisional native assignment; metadata batch not accepted
+- 2021: [Finding the Hardest Formulas for Resolution](<https://doi.org/10.1613/jair.1.12589>) — provisional native assignment; metadata batch not accepted
+- 2021: [Finding the Hardest Formulas for Resolution (Extended Abstract)](<https://doi.org/10.24963/ijcai.2021/657>) — provisional native assignment; metadata batch not accepted
+- 2021: [Finding the Hardest Formulas for Resolution (Extended Abstract)](<https://doi.org/10.24963/ijcai.2021/657>) — broader bibliography / candidate
+- 2021: [Fixed-Parameter Tractability.](<https://doi.org/10.3233/faia201000>) — broader bibliography / candidate
+- 2021: [Formalizing Graph Trail Properties in Isabelle/HOL.](<https://dblp.org/rec/journals/corr/abs-2103-03607>) — broader bibliography / candidate
+- 2021: [Learning Fast-Inference Bayesian Networks.](<https://dblp.org/rec/conf/nips/RamaswamyS21>) — broader bibliography / candidate
+- 2021: [New width parameters for SAT and #SAT](<https://doi.org/10.1016/j.artint.2021.103460>) — provisional native assignment; metadata batch not accepted
+- 2021: [New width parameters for SAT and #SAT](<https://doi.org/10.1016/j.artint.2021.103460>) — broader bibliography / candidate
+- 2021: [On Finding Optimal Polytrees](<https://doi.org/10.1609/aaai.v26i1.8217>) — provisional native assignment; metadata batch not accepted
+- 2021: [Parameterized Complexity of Small Decision Tree Learning](<https://doi.org/10.1609/aaai.v35i7.16800>) — provisional native assignment; metadata batch not accepted
+- 2021: [Parameterized Complexity of Small Decision Tree Learning](<https://doi.org/10.1609/aaai.v35i7.16800>) — broader bibliography / candidate
+- 2021: [SAT Modulo Symmetries for Graph Generation](<https://doi.org/10.4230/lipics.cp.2021.34>) — provisional native assignment; metadata batch not accepted
+- 2021: [SAT Modulo Symmetries for Graph Generation](<https://doi.org/10.4230/LIPIcs.CP.2021.34>) — broader bibliography / candidate
+- 2021: [SAT-based Decision Tree Learning for Large Data Sets](<https://doi.org/10.1609/aaai.v35i5.16509>) — broader bibliography / candidate
+- 2021: [SAT-based Decision Tree Learning for Large Data Sets.](<https://doi.org/10.1609/aaai.v35i5.16509>) — broader bibliography / candidate
+- 2021: [The Complexity of Planning Revisited — A Parameterized Analysis](<https://doi.org/10.1609/aaai.v26i1.8361>) — provisional native assignment; metadata batch not accepted
+- 2021: [The Parameterized Complexity of Clustering Incomplete Data](<https://doi.org/10.1609/aaai.v35i8.16896>) — provisional native assignment; metadata batch not accepted
+- 2021: [The Parameterized Complexity of Clustering Incomplete Data](<https://repositum.tuwien.at/handle/20.500.12708/58587>) — broader bibliography / candidate
+- 2021: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.24963/ijcai.2020/263>) — broader bibliography / candidate
+- 2021: [Turbocharging Treewidth-Bounded Bayesian Network Structure Learning](<https://doi.org/10.1609/aaai.v35i5.16508>) — provisional native assignment; metadata batch not accepted
+- 2021: [Turbocharging Treewidth-Bounded Bayesian Network Structure Learning](<https://doi.org/10.1609/aaai.v35i5.16508>) — broader bibliography / candidate
+- 2020: [2020 Proceedings of the Twenty-Second Workshop on Algorithm Engineering and Experiments (ALENEX)](<https://doi.org/10.1137/1.9781611976007>) — broader bibliography / candidate
+- 2020: [A Faster Algorithm for Propositional Model Counting Parameterized by Incidence Treewidth](<https://doi.org/10.1007/978-3-030-51825-7_19>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Faster Algorithm for Propositional Model Counting Parameterized by Incidence Treewidth](<https://doi.org/10.1007/978-3-030-51825-7_19>) — broader bibliography / candidate
+- 2020: [A Time Leap Challenge for SAT Solving.](<https://dblp.org/rec/journals/corr/abs-2008-02215>) — broader bibliography / candidate
+- 2020: [A Time Leap Challenge for SAT-Solving](<https://doi.org/10.1007/978-3-030-58475-7_16>) — provisional native assignment; metadata batch not accepted
+- 2020: [Breaking Symmetries with RootClique and LexTopSort](<https://doi.org/10.1007/978-3-030-58475-7_17>) — provisional native assignment; metadata batch not accepted
+- 2020: [Breaking Symmetries with RootClique and LexTopSort](<https://doi.org/10.1007/978-3-030-58475-7_17>) — broader bibliography / candidate
+- 2020: [Computing Optimal Hypertree Decompositions](<https://doi.org/10.1137/1.9781611976007.1>) — broader bibliography / candidate
+- 2020: [Computing Optimal Hypertree Decompositions.](<https://doi.org/10.1137/1.9781611976007.1>) — broader bibliography / candidate
+- 2020: [Finding the Hardest Formulas for Resolution](<https://doi.org/10.1007/978-3-030-58475-7_30>) — broader bibliography / candidate
+- 2020: [Finding the Hardest Formulas for Resolution.](<https://doi.org/10.1007/978-3-030-58475-7_30>) — broader bibliography / candidate
+- 2020: [Fixed-Parameter Tractability of Dependency QBF with Structural Parameters](<https://doi.org/10.24963/kr.2020/40>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fixed-Parameter Tractability of Dependency QBF with Structural Parameters](<https://doi.org/10.24963/kr.2020/40>) — broader bibliography / candidate
+- 2020: [Formalizing Graph Trail Properties in Isabelle/HOL](<https://doi.org/10.1007/978-3-030-53518-6_12>) — provisional native assignment; metadata batch not accepted
+- 2020: [Formalizing Graph Trail Properties in Isabelle/HOL](<https://doi.org/10.1007/978-3-030-53518-6_12>) — broader bibliography / candidate
+- 2020: [MaxSAT-Based Postprocessing for Treedepth](<https://doi.org/10.1007/978-3-030-58475-7_28>) — provisional native assignment; metadata batch not accepted
+- 2020: [MaxSAT-Based Postprocessing for Treedepth](<https://doi.org/10.1007/978-3-030-58475-7_28>) — broader bibliography / candidate
+- 2020: [On Existential MSO and Its Relation to ETH](<https://doi.org/10.1145/3417759>) — provisional native assignment; metadata batch not accepted
+- 2020: [On Existential MSO and Its Relation to ETH](<https://doi.org/10.1145/3417759>) — broader bibliography / candidate
+- 2020: [On the Parameterized Complexity of Clustering Incomplete Data into Subspaces of Small Rank](<https://doi.org/10.1609/aaai.v34i04.5804>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the Parameterized Complexity of Clustering Incomplete Data into Subspaces of Small Rank](<https://doi.org/10.1609/aaai.v34i04.5804>) — broader bibliography / candidate
+- 2020: [Short Q-Resolution Proofs with Homomorphisms](<https://doi.org/10.1007/978-3-030-51825-7_29>) — provisional native assignment; metadata batch not accepted
+- 2020: [Short Q-Resolution Proofs with Homomorphisms](<https://doi.org/10.1007/978-3-030-51825-7_29>) — broader bibliography / candidate
+- 2020: [Threshold Treewidth and Hypertree Width.](<https://doi.org/10.24963/ijcai.2020/263>) — broader bibliography / candidate
+- 2020: [Turbocharging Treewidth-Bounded Bayesian Network Structure Learning](<https://doi.org/10.48550/arxiv.2006.13843>) — broader bibliography / candidate
+- 2020: [Turbocharging Treewidth-Bounded Bayesian Network Structure Learning.](<https://dblp.org/rec/journals/corr/abs-2006-13843>) — broader bibliography / candidate
+- 2019: [A Compendium of Parameterized Problems at Higher Levels of the Polynomial Hierarchy](<https://doi.org/10.3390/a12090188>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Compendium of Parameterized Problems at Higher Levels of the Polynomial Hierarchy](<https://doi.org/10.3390/a12090188>) — broader bibliography / candidate
+- 2019: [A Join-Based Hybrid Parameter for Constraint Satisfaction](<https://doi.org/10.1007/978-3-030-30048-7_12>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Join-Based Hybrid Parameter for Constraint Satisfaction.](<https://dblp.org/rec/journals/corr/abs-1907-12335>) — broader bibliography / candidate
+- 2019: [A SAT Approach to Branchwidth](<https://doi.org/10.1145/3326159>) — provisional native assignment; metadata batch not accepted
+- 2019: [A SAT Approach to Branchwidth](<https://doi.org/10.1145/3326159>) — broader bibliography / candidate
+- 2019: [Combining Resolution-Path Dependencies with Dependency Learning](<https://doi.org/10.1007/978-3-030-24258-9_22>) — provisional native assignment; metadata batch not accepted
+- 2019: [Combining Resolution-Path Dependencies with Dependency Learning](<https://doi.org/10.1007/978-3-030-24258-9_22>) — broader bibliography / candidate
+- 2019: [Dependency Learning for QBF](<https://doi.org/10.1613/jair.1.11529>) — broader bibliography / candidate
+- 2019: [Dependency Learning for QBF.](<https://doi.org/10.1613/jair.1.11529>) — broader bibliography / candidate
+- 2019: [Long-Distance Q-Resolution with Dependency Schemes](<https://doi.org/10.1007/s10817-018-9467-3>) — broader bibliography / candidate
+- 2019: [Long-Distance Q-Resolution with Dependency Schemes.](<https://doi.org/10.1007/s10817-018-9467-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [On Clustering Incomplete Data.](<https://dblp.org/rec/journals/corr/abs-1911-01465>) — broader bibliography / candidate
+- 2019: [On the parameterized complexity of (k, s)-SAT](<https://doi.org/10.1016/j.ipl.2018.11.005>) — broader bibliography / candidate
+- 2019: [On the parameterized complexity of (k, s)-SAT.](<https://doi.org/10.1016/j.ipl.2018.11.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Proof Complexity of Fragments of Long-Distance Q-Resolution](<https://doi.org/10.1007/978-3-030-24258-9_23>) — provisional native assignment; metadata batch not accepted
+- 2019: [Proof Complexity of Fragments of Long-Distance Q-Resolution](<https://doi.org/10.1007/978-3-030-24258-9_23>) — broader bibliography / candidate
+- 2019: [Qute in the QBF Evaluation 2018](<https://doi.org/10.3233/sat190124>) — provisional native assignment; metadata batch not accepted
+- 2019: [SAT-Encodings for Treecut Width and Treedepth](<https://doi.org/10.1137/1.9781611975499.10>) — provisional native assignment; metadata batch not accepted
+- 2019: [SAT-Encodings for Treecut Width and Treedepth.](<https://dblp.org/rec/journals/corr/abs-1911-12995>) — broader bibliography / candidate
+- 2019: [The Parameterized Complexity of Cascading Portfolio Scheduling](<https://papers.nips.cc/paper/8983-the-parameterized-complexity-of-cascading-portfolio-scheduling.pdf>) — provisional native assignment; metadata batch not accepted
+- 2018: [An SMT Approach to Fractional Hypertree Width](<https://doi.org/10.1007/978-3-319-98334-9_8>) — provisional native assignment; metadata batch not accepted
+- 2018: [An SMT Approach to Fractional Hypertree Width](<https://doi.org/10.1007/978-3-319-98334-9_8>) — broader bibliography / candidate
+- 2018: [Long-Distance Q-Resolution with Dependency Schemes](<https://doi.org/10.1007/s10817-018-9467-3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Meta-kernelization using well-structured modulators](<https://doi.org/10.1016/j.dam.2017.09.018>) — broader bibliography / candidate
+- 2018: [Meta-kernelization using well-structured modulators.](<https://doi.org/10.1016/j.dam.2017.09.018>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [On the parameterized complexity of (k,s)-SAT](<https://doi.org/10.1016/j.ipl.2018.11.005>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Parameterized Algorithms for the Matrix Completion Problem](<https://doi.org/10.48550/arxiv.1804.03423>) — provisional native assignment; metadata batch not accepted
+- 2018: [Parameterized Algorithms for the Matrix Completion Problem.](<https://dblp.org/rec/conf/icml/GanianKOS18>) — broader bibliography / candidate
+- 2018: [Polynomial-Time Validation of QCDCL Certificates](<https://doi.org/10.1007/978-3-319-94144-8_16>) — provisional native assignment; metadata batch not accepted
+- 2018: [Polynomial-Time Validation of QCDCL Certificates](<https://doi.org/10.1007/978-3-319-94144-8_16>) — broader bibliography / candidate
+- 2018: [Portfolio-Based Algorithm Selection for Circuit QBFs](<https://doi.org/10.1007/978-3-319-98334-9_13>) — provisional native assignment; metadata batch not accepted
+- 2018: [Portfolio-Based Algorithm Selection for Circuit QBFs](<https://doi.org/10.1007/978-3-319-98334-9_13>) — broader bibliography / candidate
+- 2018: [Solving Problems on Graphs of High Rank-Width.](<https://doi.org/10.1007/s00453-017-0290-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Sum-of-Products with Default Values: Algorithms and Complexity Results.](<https://doi.org/10.1109/ictai.2018.00115>) — broader bibliography / candidate
+- 2017: [A SAT Approach to Branchwidth](<https://repositum.tuwien.at/handle/20.500.12708/57272>) — broader bibliography / candidate
+- 2017: [A SAT Approach to Branchwidth.](<https://doi.org/10.24963/ijcai.2017/689>) — broader bibliography / candidate
+- 2017: [Backdoor Sets for CSP.](<https://doi.org/10.4230/dfu.vol7.15301.5>) — broader bibliography / candidate
+- 2017: [Backdoor Trees for Answer Set Programming.](<https://dblp.org/rec/conf/lpnmr/FichteS17>) — broader bibliography / candidate
+- 2017: [Backdoor Treewidth for SAT](<https://doi.org/10.1007/978-3-319-66263-3_2>) — provisional native assignment; metadata batch not accepted
+- 2017: [Backdoor Treewidth for SAT](<https://doi.org/10.1007/978-3-319-66263-3_2>) — broader bibliography / candidate
+- 2017: [Backdoors into heterogeneous classes of SAT and CSP](<https://doi.org/10.1016/j.jcss.2016.10.007>) — broader bibliography / candidate
+- 2017: [Backdoors into heterogeneous classes of SAT and CSP.](<https://doi.org/10.1016/j.jcss.2016.10.007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Circuit Treewidth, Sentential Decision, and Query Compilation](<https://doi.org/10.1145/3034786.3034787>) — provisional native assignment; metadata batch not accepted
+- 2017: [Circuit Treewidth, Sentential Decision, and Query Compilation](<https://doi.org/10.48550/arxiv.1701.04626>) — broader bibliography / candidate
+- 2017: [Circuit Treewidth, Sentential Decision, and Query Compilation.](<https://dblp.org/rec/journals/corr/BovaS17>) — broader bibliography / candidate
+- 2017: [Combining Treewidth and Backdoors for CSP](<https://doi.org/10.4230/lipics.stacs.2017.36>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Combining Treewidth and Backdoors for CSP](<https://doi.org/10.4230/LIPIcs.STACS.2017.36>) — broader bibliography / candidate
+- 2017: [Dependency Learning for QBF](<https://doi.org/10.1007/978-3-319-66263-3_19>) — provisional native assignment; metadata batch not accepted
+- 2017: [Dependency Learning for QBF](<https://doi.org/10.1007/978-3-319-66263-3_19>) — broader bibliography / candidate
+- 2017: [Discovering Archipelagos of Tractability for Constraint Satisfaction and Counting](<https://doi.org/10.1145/3014587>) — provisional native assignment; metadata batch not accepted
+- 2017: [Discovering Archipelagos of Tractability for Constraint Satisfaction and Counting](<https://doi.org/10.1145/3014587>) — broader bibliography / candidate
+- 2017: [Meta-kernelization using well-structured modulators](<https://doi.org/10.1016/j.dam.2017.09.018>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [New Width Parameters for Model Counting](<https://doi.org/10.1007/978-3-319-66263-3_3>) — provisional native assignment; metadata batch not accepted
+- 2017: [New Width Parameters for Model Counting](<https://doi.org/10.1007/978-3-319-66263-3_3>) — broader bibliography / candidate
+- 2017: [On the Parameterized Complexity of Finding Small Unsatisfiable Subsets of CNF Formulas and CSP Instances](<https://doi.org/10.1145/3091528>) — provisional native assignment; metadata batch not accepted
+- 2017: [On the Parameterized Complexity of Finding Small Unsatisfiable Subsets of CNF Formulas and CSP Instances](<https://doi.org/10.1145/3091528>) — broader bibliography / candidate
+- 2017: [Parameterized complexity classes beyond para-NP](<https://doi.org/10.1016/j.jcss.2017.02.002>) — provisional native assignment; metadata batch not accepted
+- 2017: [Parameterized complexity classes beyond para-NP](<https://doi.org/10.1016/j.jcss.2017.02.002>) — broader bibliography / candidate
+- 2017: [Rigging Nearly Acyclic Tournaments Is Fixed-Parameter Tractable](<https://doi.org/10.1609/aaai.v31i1.11132>) — provisional native assignment; metadata batch not accepted
+- 2017: [Rigging Nearly Acyclic Tournaments Is Fixed-Parameter Tractable](<https://repositum.tuwien.at/handle/20.500.12708/57271>) — broader bibliography / candidate
+- 2017: [SAT-Based Local Improvement for Finding Tree Decompositions of Small Width](<https://doi.org/10.1007/978-3-319-66263-3_25>) — provisional native assignment; metadata batch not accepted
+- 2017: [SAT-Based Local Improvement for Finding Tree Decompositions of Small Width](<https://doi.org/10.1007/978-3-319-66263-3_25>) — broader bibliography / candidate
+- 2017: [SAT-Encodings for Special Treewidth and Pathwidth](<https://doi.org/10.1007/978-3-319-66263-3_27>) — provisional native assignment; metadata batch not accepted
+- 2017: [SAT-Encodings for Special Treewidth and Pathwidth](<https://doi.org/10.1007/978-3-319-66263-3_27>) — broader bibliography / candidate
+- 2017: [Solving Problems on Graphs of High Rank-Width](<https://doi.org/10.1007/s00453-017-0290-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Solving Problems on Graphs of High Rank-Width](<https://doi.org/10.1007/s00453-017-0290-8>) — broader bibliography / candidate
+- 2017: [The Constraint Satisfaction Problem: Complexity and Approximability](<https://repositum.tuwien.at/handle/20.500.12708/29616>) — broader bibliography / candidate
+- 2017: [The Treewidth of Proofs](<https://repositum.tuwien.at/handle/20.500.12708/147673>) — broader bibliography / candidate
+- 2017: [The treewidth of proofs](<https://doi.org/10.1016/j.ic.2017.05.005>) — provisional native assignment; metadata batch not accepted
+- 2016: [A SAT Approach to Branchwidth](<https://repositum.tuwien.at/handle/20.500.12708/56670>) — broader bibliography / candidate
+- 2016: [A SAT Approach to Branchwidth.](<https://doi.org/10.1007/978-3-319-40970-2_12>) — broader bibliography / candidate
+- 2016: [Backdoor Trees for Answer Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/39079>) — broader bibliography / candidate
+- 2016: [Backdoors into heterogeneous classes of SAT and CSP](<https://doi.org/10.1016/j.jcss.2016.10.007>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Backdoors to Tractable Valued CSP](<https://doi.org/10.1007/978-3-319-44953-1_16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Backdoors to Tractable Valued CSP.](<https://dblp.org/rec/journals/corr/GanianRS16a>) — broader bibliography / candidate
+- 2016: [Backdoors to q-Horn](<https://doi.org/10.1007/s00453-014-9958-5>) — broader bibliography / candidate
+- 2016: [Backdoors to q-Horn.](<https://doi.org/10.1007/s00453-014-9958-5>) — broader bibliography / candidate
+- 2016: [Combining Treewidth and Backdoors for CSP](<https://doi.org/10.4230/lipics.stacs.2017.36>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Combining Treewidth and Backdoors for CSP.](<https://dblp.org/rec/journals/corr/GanianRS16>) — broader bibliography / candidate
+- 2016: [Discovering Archipelagos of Tractability for Constraint Satisfaction and Counting](<https://doi.org/10.1137/1.9781611974331.ch114>) — broader bibliography / candidate
+- 2016: [Discovering Archipelagos of Tractability for Constraint Satisfaction and Counting.](<https://doi.org/10.1137/1.9781611974331.ch114>) — broader bibliography / candidate
+- 2016: [Long Distance Q-Resolution with Dependency Schemes](<https://doi.org/10.1007/978-3-319-40970-2_31>) — broader bibliography / candidate
+- 2016: [Long Distance Q-Resolution with Dependency Schemes.](<https://doi.org/10.1007/978-3-319-40970-2_31>) — broader bibliography / candidate
+- 2016: [Meta-kernelization with structural parameters](<https://doi.org/10.1016/j.jcss.2015.08.003>) — broader bibliography / candidate
+- 2016: [Meta-kernelization with structural parameters.](<https://doi.org/10.1016/j.jcss.2015.08.003>) — broader bibliography / candidate
+- 2016: [Model Checking Existential Logic on Partially Ordered Sets.](<https://doi.org/10.1145/2814937>) — broader bibliography / candidate
+- 2016: [Model Counting for CNF Formulas of Bounded Modular Treewidth.](<https://doi.org/10.1007/s00453-015-0030-x>) — broader bibliography / candidate
+- 2016: [On Existential MSO and its Relation to ETH](<https://repositum.tuwien.at/handle/20.500.12708/56669>) — broader bibliography / candidate
+- 2016: [On Existential MSO and its Relation to ETH.](<https://doi.org/10.4230/lipics.mfcs.2016.42>) — broader bibliography / candidate
+- 2016: [Parameterized SAT.](<https://doi.org/10.1007/978-1-4939-2864-4_283>) — broader bibliography / candidate
+- 2016: [Parameterized complexity results for symbolic model checking of temporal logics](<https://dblp.uni-trier.de/db/conf/kr/kr2016.html#HaanS16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Polynomial-Time Construction of Optimal MPI Derived Datatype Trees](<https://doi.org/10.1109/ipdps.2016.13>) — provisional native assignment; metadata batch not accepted
+- 2016: [Polynomial-Time Construction of Optimal MPI Derived Datatype Trees](<https://doi.org/10.1109/ipdps.2016.13>) — broader bibliography / candidate
+- 2016: [Positive and Negative Results for Parameterized Compilability](<https://www.ac.tuwien.ac.at/files/tr/ac-tr-16-003.pdf>) — broader bibliography / candidate
+- 2016: [Quantified conjunctive queries on partially ordered sets](<https://doi.org/10.1016/j.tcs.2016.01.010>) — provisional native assignment; metadata batch not accepted
+- 2016: [Quantified conjunctive queries on partially ordered sets](<https://doi.org/10.1016/j.tcs.2016.01.010>) — broader bibliography / candidate
+- 2016: [Quantifier Reordering for QBF.](<https://doi.org/10.1007/s10817-015-9353-1>) — broader bibliography / candidate
+- 2016: [Soundness of Q-resolution with dependency schemes](<https://doi.org/10.1016/j.tcs.2015.10.020>) — broader bibliography / candidate
+- 2016: [Soundness of Q-resolution with dependency schemes.](<https://doi.org/10.1016/j.tcs.2015.10.020>) — broader bibliography / candidate

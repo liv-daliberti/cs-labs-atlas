@@ -1,0 +1,344 @@
+# Michael Wimmer
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **113**. Broader retained bibliography records: **337**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Coherent parity oscillations in coupled minimal Kitaev chains](<https://doi.org/10.1038/s41586-026-11309-6>) — broader bibliography / candidate
+- 2026: [Continuous Verification for Incremental Migration of HPC Climate Models to Single-GPU Workstation](<https://doi.org/10.1109/escience70237.2026.00183>) — provisional native assignment; metadata batch not accepted
+- 2026: [CuLAZ: GPU-Accelerated LAZ Decoding](<https://doi.org/10.2312/gch.20261044>) — provisional native assignment; metadata batch not accepted
+- 2026: [CuRast: Cuda-Based Software Rasterization for Billions of Triangles.](<https://doi.org/10.48550/arxiv.2604.21749>) — broader bibliography / candidate
+- 2026: [CuRast: Cuda‐Based Software Rasterization for Billions of Triangles](<https://doi.org/10.1111/cgf.70538>) — provisional native assignment; metadata batch not accepted
+- 2026: [Deep learning with upstream-aware terrain representations and rainfall adapter for generalizable pluvial flood prediction](<https://doi.org/10.1016/j.jhydrol.2026.136500>) — provisional native assignment; metadata batch not accepted
+- 2026: [Deep learning with upstream-aware terrain representations and rainfall adapter for generalizable pluvial flood prediction](<https://doi.org/10.1016/j.jhydrol.2026.136500>) — broader bibliography / candidate
+- 2026: [High-Performance Real-Time Implicit Strand-Based Hair Rendering via Software Rasterization](<https://doi.org/10.1145/3820015>) — provisional native assignment; metadata batch not accepted
+- 2026: [High-Performance Real-Time Implicit Strand-Based Hair Rendering via Software Rasterization](<https://doi.org/10.1145/3820015>) — broader bibliography / candidate
+- 2026: [High-Performance Real-Time Implicit Strand-Based Hair Rendering via Software Rasterization.](<https://doi.org/10.48550/arxiv.2607.04230>) — broader bibliography / candidate
+- 2026: [Metalog Materials](<https://doi.org/10.1145/3842563>) — broader bibliography / candidate
+- 2026: [Metalog Materials](<https://doi.org/10.1145/3842563>) — provisional native assignment; metadata batch not accepted
+- 2026: [NAADF: Globally Illuminated Voxel Worlds Accelerated with Nested Axis‐Aligned Distance Fields](<https://doi.org/10.1111/cgf.70413>) — provisional native assignment; metadata batch not accepted
+- 2026: [NAADF: Globally Illuminated Voxel Worlds Accelerated with Nested Axis‐Aligned Distance Fields](<https://doi.org/10.1111/cgf.70413>) — broader bibliography / candidate
+- 2026: [Predicting Deformation Fields on 3D Stroke Clouds](<https://doi.org/10.2312/ceig.20261012>) — broader bibliography / candidate
+- 2026: [Predicting Deformation Fields on 3D Stroke Clouds](<https://doi.org/10.2312/10.2312/ceig.20261012>) — broader bibliography / candidate
+- 2026: [Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs.](<https://doi.org/10.1109/tvcg.2025.3638697>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Real-Time Rendering Methods with Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs](<https://doi.org/10.1109/TVCG.2025.3638697>) — broader bibliography / candidate
+- 2026: [SIGnificant Outlier Removal](<https://doi.org/10.1007/978-3-032-07623-6_4>) — provisional native assignment; metadata batch not accepted
+- 2026: [SIGnificant Outlier Removal](<https://doi.org/10.34726/12023>) — broader bibliography / candidate
+- 2026: [SIGnificant Outlier Removal](<https://doi.org/10.34726/12023>) — broader bibliography / candidate
+- 2026: [Strokes2Deform: Physics-informed learning of deformation fields on 3D stroke clouds](<https://doi.org/10.1016/j.cag.2026.104629>) — provisional native assignment; metadata batch not accepted
+- 2026: [Strokes2Deform: Physics-informed learning of deformation fields on 3D stroke clouds](<https://doi.org/10.1016/j.cag.2026.104629>) — broader bibliography / candidate
+- 2026: [Variable‐Rate Texture Compression: Real‐Time Rendering with JPEG](<https://doi.org/10.1111/cgf.70338>) — provisional native assignment; metadata batch not accepted
+- 2026: [Variable‐Rate Texture Compression: Real‐Time Rendering with JPEG](<https://doi.org/10.1111/cgf.70338>) — broader bibliography / candidate
+- 2025: [AI-Driven 3D House Generation: Voxel-based multi-resolution ideation for architectural modelling](<https://doi.org/10.52842/conf.caadria.2025.1.101>) — broader bibliography / candidate
+- 2025: [ArchComplete: Autoregressive 3D architectural design generation with hierarchical diffusion-based upsampling](<https://doi.org/10.1016/j.cag.2025.104477>) — provisional native assignment; metadata batch not accepted
+- 2025: [ArchComplete: Autoregressive 3D architectural design generation with hierarchical diffusion-based upsampling](<https://doi.org/10.1016/j.cag.2025.104477>) — broader bibliography / candidate
+- 2025: [Automated Prioritization for Context-Aware Re-rendering in Editing](<https://doi.org/10.1007/s42979-025-03863-z>) — provisional native assignment; metadata batch not accepted
+- 2025: [Automated Prioritization for Context-Aware Re-rendering in Editing](<https://doi.org/10.1007/s42979-025-03863-z>) — broader bibliography / candidate
+- 2025: [Design and Evaluation of a Modern Controller Working Position Using High-Fidelity Mock-Ups](<https://doi.org/10.1109/dasc66011.2025.11257389>) — broader bibliography / candidate
+- 2025: [Does 3D Gaussian Splatting Need Accurate Volumetric Rendering?](<https://doi.org/10.1111/cgf.70032>) — provisional native assignment; metadata batch not accepted
+- 2025: [Does 3D Gaussian Splatting Need Accurate Volumetric Rendering?](<https://doi.org/10.48550/arxiv.2502.19318>) — broader bibliography / candidate
+- 2025: [Does 3D Gaussian Splatting Need Accurate Volumetric Rendering?](<https://doi.org/10.1111/cgf.70032>) — broader bibliography / candidate
+- 2025: [Inverse Simulation of Radiative Thermal Transport](<https://doi.org/10.1111/cgf.70048>) — provisional native assignment; metadata batch not accepted
+- 2025: [Inverse Simulation of Radiative Thermal Transport](<https://doi.org/10.1111/cgf.70048>) — broader bibliography / candidate
+- 2025: [LidarScout: Direct Out-of-Core Rendering of Massive Point Clouds](<https://doi.org/10.2312/hpg.20251170>) — provisional native assignment; metadata batch not accepted
+- 2025: [LidarScout: Direct Out-of-Core Rendering of Massive Point Clouds](<https://doi.org/10.2312/hpg.20251170>) — broader bibliography / candidate
+- 2025: [LidarScout: Direct Out-of-Core Rendering of Massive Point Clouds.](<https://doi.org/10.48550/arxiv.2509.20198>) — broader bibliography / candidate
+- 2025: [New Approaches for the Use of Extended Mock-Ups for the Development of Air Traffic Controller Working Positions](<https://doi.org/10.3390/aerospace12020114>) — broader bibliography / candidate
+- 2025: [RSVP for VPSA : A Meta Design Study on Rapid Suggestive Visualization Prototyping for Visual Parameter Space Analysis.](<https://doi.org/10.1109/tvcg.2024.3431930>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs](<https://doi.org/10.1109/tvcg.2025.3638697>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Revisiting Analog Stereoscopic Film](<https://doi.org/10.2312/exw.20251061>) — provisional native assignment; metadata batch not accepted
+- 2025: [Revisiting Analog Stereoscopic Film](<https://doi.org/10.2312/exw.20251061>) — broader bibliography / candidate
+- 2025: [Single-Exemplar Lighting Style Transfer via Emissive Texture Synthesis and Optimization](<https://doi.org/10.5220/0013193900003912>) — provisional native assignment; metadata batch not accepted
+- 2025: [Single-Exemplar Lighting Style Transfer via Emissive Texture Synthesis and Optimization](<https://doi.org/10.5220/0013193900003912>) — broader bibliography / candidate
+- 2025: [Splatshop: Efficiently Editing Large Gaussian Splat Models](<https://doi.org/10.1111/cgf.70214>) — provisional native assignment; metadata batch not accepted
+- 2025: [Splatshop: Efficiently Editing Large Gaussian Splat Models](<https://doi.org/10.1111/cgf.70214>) — broader bibliography / candidate
+- 2025: [Statistical Error Reduction for Monte Carlo Rendering](<https://doi.org/10.1145/3757377.3763995>) — provisional native assignment; metadata batch not accepted
+- 2025: [Statistical Error Reduction for Monte Carlo Rendering](<https://doi.org/10.1145/3757377.3763995>) — broader bibliography / candidate
+- 2025: [Variable-Rate Texture Compression: Real-Time Rendering with JPEG.](<https://doi.org/10.48550/arxiv.2510.08166>) — broader bibliography / candidate
+- 2024: [A Hierarchical 3D Gaussian Representation for Real-Time Rendering of Very Large Datasets](<https://doi.org/10.1145/3658160>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Hierarchical 3D Gaussian Representation for Real-Time Rendering of Very Large Datasets](<https://doi.org/10.1145/3658160>) — broader bibliography / candidate
+- 2024: [A Hierarchical 3D Gaussian Representation for Real-Time Rendering of Very Large Datasets.](<https://doi.org/10.48550/arxiv.2406.12080>) — broader bibliography / candidate
+- 2024: [A Statistical Approach to Monte Carlo Denoising](<https://doi.org/10.1145/3680528.3687591>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Statistical Approach to Monte Carlo Denoising](<https://doi.org/10.1145/3680528.3687591>) — broader bibliography / candidate
+- 2024: [ArchComplete: Autoregressive 3D Architectural Design Generation with Hierarchical Diffusion-Based Upsampling.](<https://doi.org/10.48550/arxiv.2412.17957>) — broader bibliography / candidate
+- 2024: [Distributed Surface Reconstruction](<https://doi.org/10.2312/egp.20241037>) — provisional native assignment; metadata batch not accepted
+- 2024: [Distributed Surface Reconstruction](<https://doi.org/10.2312/egp.20241037>) — broader bibliography / candidate
+- 2024: [Fast Rendering of Parametric Objects on Modern GPUs](<https://doi.org/10.2312/pgv.20241129>) — provisional native assignment; metadata batch not accepted
+- 2024: [Fast Rendering of Parametric Objects on Modern GPUs](<https://doi.org/10.2312/pgv.20241129>) — broader bibliography / candidate
+- 2024: [Grenzerosionen – Auf der Suche nach einer neuen Sprache](<https://doi.org/10.1007/978-3-658-43206-5_4>) — broader bibliography / candidate
+- 2024: [Hyper-resolution flood hazard mapping at the national scale](<https://doi.org/10.5194/nhess-24-2071-2024>) — provisional native assignment; metadata batch not accepted
+- 2024: [Long-term monitoring (1953–2019) of geomorphologically active sections of Little Ice Age lateral moraines in the context of changing meteorological conditions](<https://doi.org/10.5194/esurf-12-399-2024>) — provisional native assignment; metadata batch not accepted
+- 2024: [Micromechanics stiffness upscaling of plant fiber-reinforced composites](<https://doi.org/10.1016/j.compositesb.2024.111571>) — provisional native assignment; metadata batch not accepted
+- 2024: [Micromechanics stiffness upscaling of plant fiber-reinforced composites](<https://doi.org/10.1016/j.compositesb.2024.111571>) — broader bibliography / candidate
+- 2024: [PPSURF: Combining Patches and Point Convolutions for Detailed Surface Reconstruction.](<https://doi.org/10.48550/arxiv.2401.08518>) — broader bibliography / candidate
+- 2024: [PPSurf : Combining Patches and Point Convolutions for Detailed Surface Reconstruction](<https://doi.org/10.1111/cgf.15000>) — provisional native assignment; metadata batch not accepted
+- 2024: [PPSurf: combining patches and point convolutions for detailed surface reconstruction](<https://doi.org/10.1111/cgf.15000>) — broader bibliography / candidate
+- 2024: [Parameter-Free Connectivity for Point Clouds](<https://doi.org/10.5220/0012394900003660>) — provisional native assignment; metadata batch not accepted
+- 2024: [Parameter-free connectivity for point clouds](<https://doi.org/10.34726/6100>) — broader bibliography / candidate
+- 2024: [Proceedings of the 28th Central European Seminar on Computer Graphics : CESCG 2024](<https://doi.org/10.34726/8401>) — broader bibliography / candidate
+- 2024: [RSVP for VPSA : A Meta Design Study on Rapid Suggestive Visualization Prototyping for Visual Parameter Space Analysis](<https://doi.org/10.1109/tvcg.2024.3431930>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [RSVP for VPSA : A Meta Design Study on Rapid Suggestive Visualization Prototyping for Visual Parameter Space Analysis](<https://doi.org/10.34726/8321>) — broader bibliography / candidate
+- 2024: [RSVP for VPSA : A Meta Design Study on Rapid Suggestive Visualization Prototyping for Visual Parameter Space Analysis.](<https://doi.org/10.48550/arxiv.2409.07105>) — broader bibliography / candidate
+- 2024: [Re: Draw - Context Aware Translation as a Controllable Method for Artistic Production.](<https://dblp.org/rec/conf/ijcai/CardosoBC024>) — broader bibliography / candidate
+- 2024: [Re: Draw - Context Aware Translation as a Controllable Method for Artistic Production.](<https://doi.org/10.48550/arxiv.2401.03499>) — broader bibliography / candidate
+- 2024: [Re:Draw - Context Aware Translation as a Controllable Method for Artistic Production](<https://doi.org/10.24963/ijcai.2024/842>) — provisional native assignment; metadata batch not accepted
+- 2024: [Real-Time Editing of Path-Traced Scenes with Prioritized Re-Rendering](<https://doi.org/10.5220/0012324600003660>) — provisional native assignment; metadata batch not accepted
+- 2024: [Real-Time Editing of Path-Traced Scenes with Prioritized Re-Rendering](<https://doi.org/10.5220/0012324600003660>) — broader bibliography / candidate
+- 2024: [Reconstructing Curves from Sparse Samples on Riemannian Manifolds](<https://doi.org/10.1111/cgf.15136>) — provisional native assignment; metadata batch not accepted
+- 2024: [Reconstructing Curves from Sparse Samples on Riemannian Manifolds](<https://doi.org/10.1111/cgf.15136>) — broader bibliography / candidate
+- 2024: [Reconstructing Curves from Sparse Samples on Riemannian Manifolds.](<https://doi.org/10.48550/arxiv.2404.09661>) — broader bibliography / candidate
+- 2024: [SING: Stability-Incorporated Neighborhood Graph](<https://doi.org/10.1145/3680528.3687674>) — provisional native assignment; metadata batch not accepted
+- 2024: [SING: Stability-Incorporated Neighborhood Graph](<https://doi.org/10.1145/3680528.3687674>) — broader bibliography / candidate
+- 2024: [SimLOD: Simultaneous LOD Generation and Rendering for Point Clouds](<https://doi.org/10.1145/3651287>) — provisional native assignment; metadata batch not accepted
+- 2024: [SimLOD: Simultaneous LOD Generation and Rendering for Point Clouds](<https://doi.org/10.1145/3651287>) — broader bibliography / candidate
+- 2024: [Strokes2Surface: Recovering Curve Networks From 4D Architectural Design Sketches](<https://doi.org/10.1111/cgf.15054>) — provisional native assignment; metadata batch not accepted
+- 2024: [Strokes2Surface: Recovering Curve Networks From 4D Architectural Design Sketches](<https://doi.org/10.1111/cgf.15054>) — broader bibliography / candidate
+- 2024: [View-Independent Adjoint Light Tracing for Lighting Design Optimization](<https://doi.org/10.1145/3662180>) — provisional native assignment; metadata batch not accepted
+- 2024: [View-Independent Adjoint Light Tracing for Lighting Design Optimization](<https://doi.org/10.1145/3662180>) — broader bibliography / candidate
+- 2023: [A Novel Integrative Design Framework Combining 4D Sketching, Geometry Reconstruction, Micromechanics Material Modelling, and Structural Analysis](<https://doi.org/10.1016/j.aei.2023.102074>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Novel Integrative Design Framework Combining 4D Sketching, Geometry Reconstruction, Micromechanics Material Modelling, and Structural Analysis](<https://doi.org/10.1016/j.aei.2023.102074>) — broader bibliography / candidate
+- 2023: [Der unbedingte Mensch. Die Zukunft der Perfektionierung und die Perfektionierung der Zukunft](<https://doi.org/10.1007/978-3-658-30384-6_12>) — broader bibliography / candidate
+- 2023: [Exploiting Light Polarization for Deep HDR Imaging from a Single Exposure](<https://doi.org/10.3390/s23125370>) — provisional native assignment; metadata batch not accepted
+- 2023: [Exploiting Light Polarization for Deep HDR Imaging from a Single Exposure](<https://doi.org/10.3390/s23125370>) — broader bibliography / candidate
+- 2023: [GPU-Accelerated LOD Generation for Point Clouds.](<https://doi.org/10.48550/arxiv.2302.14801>) — broader bibliography / candidate
+- 2023: [GPU‐Accelerated LOD Generation for Point Clouds](<https://doi.org/10.1111/cgf.14877>) — provisional native assignment; metadata batch not accepted
+- 2023: [GPU‐Accelerated LOD Generation for Point Clouds](<https://doi.org/10.1111/cgf.14877>) — broader bibliography / candidate
+- 2023: [Integrating AEC Domain-Specific Multidisciplinary Knowledge for Informed and Interactive Feedback in Early Design Stages](<https://doi.org/10.1007/978-3-031-32515-1_12>) — provisional native assignment; metadata batch not accepted
+- 2023: [Integrating AEC Domain-Specific Multidisciplinary Knowledge for Informed and Interactive Feedback in Early Design Stages](<https://doi.org/10.1007/978-3-031-32515-1_12>) — broader bibliography / candidate
+- 2023: [Parameter-Free and Improved Connectivity for Point Clouds](<https://doi.org/10.2312/egp.20231023>) — provisional native assignment; metadata batch not accepted
+- 2023: [Parameter-Free and Improved Connectivity for Point Clouds](<https://doi.org/10.2312/egp.20231023>) — broader bibliography / candidate
+- 2023: [Precomputed Radiative Heat Transport for Efficient Thermal Simulation](<https://doi.org/10.1111/cgf.14957>) — provisional native assignment; metadata batch not accepted
+- 2023: [Precomputed radiative heat transport for efficient thermal simulation](<https://doi.org/10.1111/cgf.14957>) — broader bibliography / candidate
+- 2023: [Proceedings of the 27th Central European Seminar on Computer Graphics : CESCG 2023](<https://doi.org/10.34726/5245>) — broader bibliography / candidate
+- 2023: [Sampling-Distribution-Based Evaluation for Monte Carlo Rendering](<https://doi.org/10.5220/0011886300003417>) — provisional native assignment; metadata batch not accepted
+- 2023: [Sampling-Distribution-Based Evaluation for Monte Carlo Rendering](<https://doi.org/10.34726/3841>) — broader bibliography / candidate
+- 2023: [SimLOD: Simultaneous LOD Generation and Rendering](<https://doi.org/10.48550/arxiv.2310.03567>) — provisional native assignment; metadata batch not accepted
+- 2023: [Soziokultur](<https://doi.org/10.14361/9783839462614-056>) — broader bibliography / candidate
+- 2023: [Strokes2Surface: Recovering Curve Networks From 4D Architectural Design Sketches.](<https://doi.org/10.48550/arxiv.2306.07220>) — broader bibliography / candidate
+- 2023: [THE THEATRE METAPHOR FOR SPATIAL COMPUTING IN ARCHITECTURAL DESIGN](<https://doi.org/10.3311/ccc2023-087>) — provisional native assignment; metadata batch not accepted
+- 2023: [The theatre metaphor for spatial computing in architectural design](<https://doi.org/10.3311/CCC2023-087>) — broader bibliography / candidate
+- 2023: [Training and Predicting Visual Error for Real-Time Applications.](<https://doi.org/10.48550/arxiv.2310.09125>) — broader bibliography / candidate
+- 2023: [View-Independent Adjoint Light Tracing for Lighting Design Optimization.](<https://doi.org/10.48550/arxiv.2310.02043>) — broader bibliography / candidate
+- 2023: [Vulkan all the way: Transitioning to a modern low-level graphics API in academia](<https://doi.org/10.1016/j.cag.2023.02.001>) — broader bibliography / candidate
+- 2023: [Vulkan all the way: Transitioning to a modern low-level graphics API in academia.](<https://doi.org/10.1016/j.cag.2023.02.001>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Advanced Computational Design – digitale Methoden für die frühe Entwurfsphase](<https://doi.org/10.1002/bate.202200057>) — broader bibliography / candidate
+- 2022: [Advanced Computational Design – digitale Methoden für die frühe Entwurfsphase](<https://doi.org/10.1002/bate.202200057>) — broader bibliography / candidate
+- 2022: [An Improved Triangle Encoding Scheme for Cached Tessellation](<https://doi.org/10.2312/egs.20221031>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Improved Triangle Encoding Scheme for Cached Tessellation](<https://doi.org/10.2312/egs.20221031>) — broader bibliography / candidate
+- 2022: [Assesment of material layers in building walls using GeoRadar.](<https://doi.org/10.48550/arxiv.2208.12064>) — broader bibliography / candidate
+- 2022: [Assessment of Material Layers in Building Walls Using GeoRadar](<https://doi.org/10.3390/rs14195038>) — provisional native assignment; metadata batch not accepted
+- 2022: [Assessment of Material Layers in Building Walls Using GeoRadar](<https://doi.org/10.3390/rs14195038>) — broader bibliography / candidate
+- 2022: [Damit zusammenwächst, was zusammengehört?!](<https://doi.org/10.1515/9783110791723-019>) — broader bibliography / candidate
+- 2022: [Der Raum und die Kultur](<https://doi.org/10.1515/9783110791723-024>) — broader bibliography / candidate
+- 2022: [Dialogveranstaltungen](<https://doi.org/10.1515/9783110791723-049>) — broader bibliography / candidate
+- 2022: [Die Kunst im Wohlfühltaumel](<https://doi.org/10.1515/9783110791723-006>) — broader bibliography / candidate
+- 2022: [Ein Kulturbetrieb für die Kunst oder für die Menschen](<https://doi.org/10.1515/9783110791723-028>) — broader bibliography / candidate
+- 2022: [Erste Lockenhauser Kulturgespräche](<https://doi.org/10.1515/9783110791723-034>) — broader bibliography / candidate
+- 2022: [Gaussian Mixture Convolution Networks](<https://doi.org/10.34726/4801>) — provisional native assignment; metadata batch not accepted
+- 2022: [Gaussian Mixture Convolution Networks.](<https://dblp.org/rec/conf/iclr/CelarekHKR022>) — broader bibliography / candidate
+- 2022: [Geschlechterparität](<https://doi.org/10.1515/9783110791723-036>) — broader bibliography / candidate
+- 2022: [Ich bin’s, dein*e Nicht- Besucher*in](<https://doi.org/10.1515/9783110791723-026>) — broader bibliography / candidate
+- 2022: [Kultur IST Vermittlung](<https://doi.org/10.1515/9783110791723-021>) — broader bibliography / candidate
+- 2022: [Kulturentwicklungspläne](<https://doi.org/10.1515/9783110791723-041>) — broader bibliography / candidate
+- 2022: [Kunst und Gemeinwohl](<https://doi.org/10.1515/9783110791723-048>) — broader bibliography / candidate
+- 2022: [Kunst zeigt Wirkung](<https://doi.org/10.1515/9783110791723-015>) — broader bibliography / candidate
+- 2022: [Kunst-, Kulturund Wissenschaftsvermittlung für Kinder](<https://doi.org/10.1515/9783110791723-022>) — broader bibliography / candidate
+- 2022: [Lasst sie mitreden!](<https://doi.org/10.1515/9783110791723-044>) — broader bibliography / candidate
+- 2022: [Nachhaltigkeit zwischen zu viel und zu wenig: Der österreichische Kulturbetrieb im Spannungsfeld zwischen Autonomie und Relevanz](<https://doi.org/10.14361/9783839461730-051>) — broader bibliography / candidate
+- 2022: [Qualität im Kunstfeld](<https://doi.org/10.1515/9783110791723-018>) — broader bibliography / candidate
+- 2022: [SIG-based Curve Reconstruction](<https://doi.org/10.2312/egp.20221013>) — provisional native assignment; metadata batch not accepted
+- 2022: [SIG-based Curve Reconstruction](<https://doi.org/10.2312/egp.20221013>) — broader bibliography / candidate
+- 2022: [SIGDT: 2D Curve Reconstruction](<https://doi.org/10.1111/cgf.14654>) — provisional native assignment; metadata batch not accepted
+- 2022: [SIGDT: 2D Curve Reconstruction](<https://doi.org/10.1111/cgf.14654>) — broader bibliography / candidate
+- 2022: [Software Rasterization of 2 Billion Points in Real Time](<https://doi.org/10.1145/3543863>) — provisional native assignment; metadata batch not accepted
+- 2022: [Software Rasterization of 2 Billion Points in Real Time.](<https://doi.org/10.48550/arxiv.2204.01287>) — broader bibliography / candidate
+- 2022: [Software rasterization of 2 billion points in real time](<https://doi.org/10.1145/3543863>) — broader bibliography / candidate
+- 2022: [Solidarität – ein schwacher Begriff mit viel Potenzial](<https://doi.org/10.1515/9783110791723-010>) — broader bibliography / candidate
+- 2022: [Technologie macht Kultur](<https://doi.org/10.1515/9783110791723-009>) — broader bibliography / candidate
+- 2022: [The Road to Vulkan: Teaching Modern Low-Level APIs in Introductory Graphics Courses](<https://doi.org/10.2312/eged.20221043>) — provisional native assignment; metadata batch not accepted
+- 2022: [The Road to Vulkan: Teaching Modern Low-Level APIs in Introductory Graphics Courses](<https://doi.org/10.2312/eged.20221043>) — broader bibliography / candidate
+- 2022: [Training and Predicting Visual Error for Real-Time Applications](<https://doi.org/10.1145/3522625>) — provisional native assignment; metadata batch not accepted
+- 2022: [Training and Predicting Visual Error for Real-Time Applications](<https://doi.org/10.1145/3522625>) — broader bibliography / candidate
+- 2022: [Von wegen Integration](<https://doi.org/10.1515/9783110791723-038>) — broader bibliography / candidate
+- 2022: [Von wegen frei](<https://doi.org/10.1515/9783110791723-033>) — broader bibliography / candidate
+- 2022: [Vorwort](<https://doi.org/10.1515/9783110791723-001>) — broader bibliography / candidate
+- 2022: [Vulkan All the Way: Transitioning to a Modern Low-Level Graphics Api in Academia](<https://doi.org/10.1016/j.cag.2023.02.001>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Wer ist ein*e Künstler*in?](<https://doi.org/10.1515/9783110791723-016>) — broader bibliography / candidate
+- 2022: [Wozu eigentlich Kunst?](<https://doi.org/10.1515/9783110791723-013>) — broader bibliography / candidate
+- 2022: [Über den Wert der Kunst](<https://doi.org/10.1515/9783110791723-030>) — broader bibliography / candidate
+- 2022: [”Wir beherrschen das 19. Jahrhundert noch nicht; es beherrscht zum großen Teil uns“](<https://doi.org/10.1515/9783110791723-020>) — broader bibliography / candidate
+- 2021: [Conservative Meshlet Bounds for Robust Culling of Skinned Meshes](<https://doi.org/10.1111/cgf.14401>) — provisional native assignment; metadata batch not accepted
+- 2021: [Conservative Meshlet Bounds for Robust Culling of Skinned Meshes](<https://doi.org/10.1111/cgf.14401>) — broader bibliography / candidate
+- 2021: [Cost Volume Refinement for Depth Prediction](<https://doi.org/10.1109/icpr48806.2021.9412730>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Fast occlusion-based point cloud exploration](<https://doi.org/10.1007/s00371-021-02243-x>) — provisional native assignment; metadata batch not accepted
+- 2021: [Fast occlusion-based point cloud exploration](<https://doi.org/10.1007/s00371-021-02243-x>) — broader bibliography / candidate
+- 2021: [Guided Visibility Sampling++](<https://doi.org/10.1145/3451266>) — provisional native assignment; metadata batch not accepted
+- 2021: [Guided Visibility Sampling++](<https://doi.org/10.1145/3451266>) — broader bibliography / candidate
+- 2021: [Museen nach der Pandemie: Mit den Erfahrungen einer weltweiten Gesundheitskrise den Kulturbetrieb neu denken - Denkanstöße für Museen aus einer wünschenswerten Zukunft](<https://doi.org/10.14361/9783839448960-002>) — broader bibliography / candidate
+- 2021: [Myopia in Head-Worn Virtual Reality](<https://doi.org/10.1109/vrw52623.2021.00197>) — provisional native assignment; metadata batch not accepted
+- 2021: [Myopia in Head-Worn Virtual Reality](<https://doi.org/10.1109/vrw52623.2021.00197>) — broader bibliography / candidate
+- 2021: [On Provisioning Procedural Geometry Workloads on Edge Architectures](<https://doi.org/10.5220/0010687800003058>) — provisional native assignment; metadata batch not accepted
+- 2021: [On Provisioning Procedural Geometry Workloads on Edge Architectures](<https://doi.org/10.5220/0010687800003058>) — broader bibliography / candidate
+- 2021: [Processing of nationwide topographic data for ensuring consistent river network representation](<https://doi.org/10.1016/j.hydroa.2021.100106>) — provisional native assignment; metadata batch not accepted
+- 2021: [Rendering Point Clouds with Compute Shaders and Vertex Order Optimization](<https://doi.org/10.1111/cgf.14345>) — provisional native assignment; metadata batch not accepted
+- 2021: [Rendering Point Clouds with Compute Shaders and Vertex Order Optimization.](<https://dblp.org/rec/journals/corr/abs-2104-07526>) — broader bibliography / candidate
+- 2021: [SCI_BIM Scanning and data capturing for Integrated Resources and Energy Assessment using Building Information Modelling](<https://repositum.tuwien.at/handle/20.500.12708/40378>) — broader bibliography / candidate
+- 2021: [Temporal-scope grammars for polyphonic music generation](<https://doi.org/10.1145/3471872.3472971>) — provisional native assignment; metadata batch not accepted
+- 2021: [Temporal-scope grammars for polyphonic music generation](<https://doi.org/10.1145/3471872.3472971>) — broader bibliography / candidate
+- 2021: [Temporally Stable Content-Adaptive and Spatio-Temporal Shading Rate Assignment for Real-Time Applications](<https://doi.org/10.2312/pg.20211391>) — broader bibliography / candidate
+- 2021: [Temporally Stable Content-Adaptive and Spatio-Temporal Shading Rate Assignment for Real-Time Applications.](<https://doi.org/10.2312/pg.20211391>) — broader bibliography / candidate
+- 2021: [View-Dependent Impostors for Architectural Shape Grammars](<https://doi.org/10.2312/pg.20211390>) — broader bibliography / candidate
+- 2021: [View-Dependent Impostors for Architectural Shape Grammars.](<https://doi.org/10.2312/pg.20211390>) — broader bibliography / candidate
+- 2020: [CatARact: Simulating Cataracts in Augmented Reality](<https://doi.org/10.1109/ismar50242.2020.00098>) — provisional native assignment; metadata batch not accepted
+- 2020: [CatARact: Simulating Cataracts in Augmented Reality](<https://doi.org/10.1109/ismar50242.2020.00098>) — broader bibliography / candidate
+- 2020: [Cost Volume Refinement for Depth Prediction.](<https://doi.org/10.1109/icpr48806.2021.9412730>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Cost volume refinement for depth prediction](<https://doi.org/10.34726/2164>) — broader bibliography / candidate
+- 2020: [EFFICIENT LOADING AND VISUALIZATION OF MASSIVE FEATURE-RICH POINT CLOUDS WITHOUT HIERARCHICAL ACCELERATION STRUCTURES](<https://doi.org/10.5194/isprs-archives-xliii-b2-2020-293-2020>) — provisional native assignment; metadata batch not accepted
+- 2020: [Efficient Collision Detection While Rendering Dynamic Point Clouds](<https://doi.org/10.1201/9781003059325-4>) — broader bibliography / candidate
+- 2020: [Fast Multi-View Rendering for Real-Time Applications](<https://doi.org/10.2312/pgv.20201071>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fast Multi-View Rendering for Real-Time Applications](<https://doi.org/10.2312/pgv.20201071>) — broader bibliography / candidate
+- 2020: [Fast Out‐of‐Core Octree Generation for Massive Point Clouds](<https://doi.org/10.1111/cgf.14134>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fast Out‐of‐Core Octree Generation for Massive Point Clouds](<https://doi.org/10.1111/cgf.14134>) — broader bibliography / candidate
+- 2020: [Gaze-Dependent Simulation of Light Perception in Virtual Reality](<https://doi.org/10.1109/tvcg.2020.3023604>) — provisional native assignment; metadata batch not accepted
+- 2020: [Gaze-Dependent Simulation of Light Perception in Virtual Reality](<https://doi.org/10.1109/tvcg.2020.3023604>) — broader bibliography / candidate
+- 2020: [Photorealistic Material Editing Through Direct Image Manipulation](<https://doi.org/10.1111/cgf.14057>) — provisional native assignment; metadata batch not accepted
+- 2020: [Photorealistic Material Editing Through Direct Image Manipulation](<https://doi.org/10.1111/cgf.14057>) — broader bibliography / candidate
+- 2020: [Points2Surf Learning Implicit Surfaces from Point Clouds](<https://doi.org/10.1007/978-3-030-58558-7_7>) — provisional native assignment; metadata batch not accepted
+- 2020: [Points2Surf Learning Implicit Surfaces from Point Clouds](<https://doi.org/10.1007/978-3-030-58558-7_7>) — broader bibliography / candidate
+- 2020: [Points2Surf: Learning Implicit Surfaces from Point Cloud Patches.](<https://dblp.org/rec/journals/corr/abs-2007-10453>) — broader bibliography / candidate
+- 2020: [Progressive Real‐Time Rendering of One Billion Points Without Hierarchical Acceleration Structures](<https://doi.org/10.1111/cgf.13911>) — provisional native assignment; metadata batch not accepted
+- 2020: [Progressive Real‐Time Rendering of One Billion Points Without Hierarchical Acceleration Structures](<https://doi.org/10.1111/cgf.13911>) — broader bibliography / candidate
+- 2020: [Real-time Approximation of Photometric Polygonal Lights](<https://doi.org/10.1145/3384537>) — provisional native assignment; metadata batch not accepted
+- 2020: [Real-time Approximation of Photometric Polygonal Lights](<https://doi.org/10.1145/3384537>) — broader bibliography / candidate
+- 2020: [Scan to BIM for the Semi-Automated Generation of a Material Passport for an Existing Building](<https://doi.org/10.46421/2706-6568.37.2020.paper024>) — provisional native assignment; metadata batch not accepted
+- 2020: [Scan to BIM for the Semi-Automated Generation of a Material Passport for an Existing Building](<https://doi.org/10.46421/2706-6568.37.2020.paper024>) — broader bibliography / candidate
+- 2020: [Shrinking city layouts](<https://doi.org/10.1016/j.cag.2019.11.004>) — broader bibliography / candidate
+- 2020: [Shrinking city layouts.](<https://doi.org/10.1016/j.cag.2019.11.004>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Test Scene Design for Physically Based Rendering](<https://doi.org/10.48550/arxiv.2008.11657>) — provisional native assignment; metadata batch not accepted
+- 2020: [Test Scene Design for Physically Based Rendering.](<https://dblp.org/rec/journals/corr/abs-2008-11657>) — broader bibliography / candidate
+- 2020: [Vorwort](<https://doi.org/10.1515/9783110682823-001>) — broader bibliography / candidate
+- 2020: [XREye: Simulating Visual Impairments in Eye-Tracked XR](<https://doi.org/10.1109/vrw50115.2020.00266>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive pointcloud segmentation for assisted interactions](<https://doi.org/10.1145/3306131.3317023>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive pointcloud segmentation for assisted interactions](<https://doi.org/10.1145/3306131.3317023>) — broader bibliography / candidate
+- 2019: [Antihumanismus, Transhumanismus, Posthumanismus: Die Enden des Menschen und seiner humanistischen Bildung](<https://doi.org/10.30965/9783657786152_013>) — broader bibliography / candidate
+- 2019: [Automatic positional Correction of River Axes based on High Resolution Digital Terrain Models](<http://ui.adsabs.harvard.edu/abs/2019EGUGA..2116194W/abstract>) — broader bibliography / candidate
+- 2019: [Der gesprochene Körper: Zur Authentizität von Körpererfahrungen in Körpertherapien](<https://doi.org/10.30965/9783657786152_004>) — broader bibliography / candidate
+- 2019: [Die Frage des Anderen](<https://doi.org/10.30965/9783657786152_008>) — broader bibliography / candidate
+- 2019: [Die performative Kraft von Paradoxien: Theoriebildung in posttheoretischen Zeiten](<https://doi.org/10.30965/9783657786152_015>) — broader bibliography / candidate
+- 2019: [FitConnect: Connecting Noisy 2D Samples by Fitted Neighbourhoods.](<https://doi.org/10.1111/cgf.13395>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Fremde und Fremdheit als Problem](<https://doi.org/10.30965/9783657786152_009>) — broader bibliography / candidate
+- 2019: [Gaussian-product subdivision surfaces](<https://doi.org/10.1145/3306346.3323026>) — provisional native assignment; metadata batch not accepted
+- 2019: [Gaussian-product subdivision surfaces](<https://doi.org/10.1145/3306346.3323026>) — broader bibliography / candidate
+- 2019: [Generative Differenz, Generationsdifferenz, Kulturdifferenz](<https://doi.org/10.30965/9783657786152_011>) — broader bibliography / candidate
+- 2019: [ICthroughVR: Illuminating Cataracts through Virtual Reality](<https://doi.org/10.1109/vr.2019.8798239>) — provisional native assignment; metadata batch not accepted
+- 2019: [ICthroughVR: Illuminating Cataracts through Virtual Reality](<https://doi.org/10.1109/vr.2019.8798239>) — broader bibliography / candidate
+- 2019: [Incrementally baked global illumination](<https://doi.org/10.1145/3306131.3317015>) — provisional native assignment; metadata batch not accepted
+- 2019: [Incrementally baked global illumination](<https://doi.org/10.1145/3306131.3317015>) — broader bibliography / candidate
+- 2019: [Installation Space and Temperature Reduction for the USB Customer Interface in Vehicles](<https://doi.org/10.1007/s38314-019-0079-4>) — broader bibliography / candidate
+- 2019: [Interactive Visualization of Flood and Heavy Rain Simulations](<https://doi.org/10.1111/cgf.13669>) — provisional native assignment; metadata batch not accepted
+- 2019: [Interactive Visualization of Flood and Heavy Rain Simulations](<https://repositum.tuwien.at/handle/20.500.12708/57909>) — broader bibliography / candidate
+- 2019: [Kehrseiten des Menschen: Probleme, Fragen und Wege der Historischen anthropologie](<https://doi.org/10.30965/9783657786152_006>) — broader bibliography / candidate
+- 2019: [Live Coding of a VR Render Engine in VR](<https://doi.org/10.1109/vr.2019.8797760>) — provisional native assignment; metadata batch not accepted
+- 2019: [Live Coding of a VR Render Engine in VR](<https://doi.org/10.1109/vr.2019.8797760>) — broader bibliography / candidate
+- 2019: [METHODOLOGY FOR A MODEL-BASED CONTROL OF THE BOUNDARY ZONE PROPERTIES DURING MILLING OF TI-6AL-4V](<https://doi.org/10.17973/mmsj.2019_11_2019073>) — broader bibliography / candidate
+- 2019: [Perfektionierung des Unverbesserlichen: unvermeidbar und unmöglich](<https://doi.org/10.30965/9783657786152_014>) — broader bibliography / candidate
+- 2019: [Photorealistic Material Editing Through Direct Image Manipulation.](<https://dblp.org/rec/journals/corr/abs-1909-11622>) — broader bibliography / candidate
+- 2019: [Posthumanistische Pädagogik: Unterwegs zu einer poststrukturalistischen Erziehungswissenschaft](<https://doi.org/10.30965/9783657786152>) — broader bibliography / candidate
+- 2019: [Progressive Real-Time Rendering of One Billion Points Without Hierarchical Acceleration Structures](<https://repositum.tuwien.at/handle/20.500.12708/39813>) — broader bibliography / candidate
+- 2019: [Quantifying the Error of Light Transport Algorithms](<https://doi.org/10.1111/cgf.13775>) — provisional native assignment; metadata batch not accepted
+- 2019: [Quantifying the Error of Light Transport Algorithms](<https://doi.org/10.1111/cgf.13775>) — broader bibliography / candidate
+- 2019: [Ray Traced Shadows: Maintaining Real-Time Frame Rates](<https://doi.org/10.1007/978-1-4842-4427-2_13>) — provisional native assignment; metadata batch not accepted
+- 2019: [Ray Traced Shadows: Maintaining Real-Time Frame Rates](<https://doi.org/10.1007/978-1-4842-4427-2_13>) — broader bibliography / candidate
+- 2019: [Real-Time Continuous Level of Detail Rendering of Point Clouds](<https://doi.org/10.1109/vr.2019.8798284>) — provisional native assignment; metadata batch not accepted
+- 2019: [Real-Time Continuous Level of Detail Rendering of Point Clouds](<https://doi.org/10.1109/vr.2019.8798284>) — broader bibliography / candidate
+- 2019: [Reduzierung von Bauraum und Temperatur bei USB-Schnittstellen in Fahrzeugen](<https://doi.org/10.1007/s35658-019-0077-6>) — broader bibliography / candidate
+- 2019: [Rendering Point Clouds with Compute Shaders](<https://doi.org/10.1145/3355056.3364554>) — provisional native assignment; metadata batch not accepted
+- 2019: [Rendering Point Clouds with Compute Shaders.](<https://dblp.org/rec/journals/corr/abs-1908-02681>) — broader bibliography / candidate
+- 2019: [Sabrina: Modeling and Visualization of Economy Data with Incremental Domain Knowledge](<https://doi.org/10.48550/arxiv.1908.07479>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sabrina: Modeling and Visualization of Economy Data with Incremental Domain Knowledge.](<https://dblp.org/rec/journals/corr/abs-1908-07479>) — broader bibliography / candidate
+- 2019: [Sabrina: Modeling and Visualization of Financial Data over Time with Incremental Domain Knowledge](<https://doi.org/10.1109/visual.2019.8933598>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sabrina: Modeling and Visualization of Financial Data over Time with Incremental Domain Knowledge](<https://doi.org/10.1109/visual.2019.8933598>) — broader bibliography / candidate
+- 2019: [Shrinking city layouts](<https://doi.org/10.1016/j.cag.2019.11.004>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Textnachweise](<https://doi.org/10.30965/9783657786152_016>) — broader bibliography / candidate
+- 2019: [Virtual Archaeoastronomy: Stellarium for Research and Outreach](<https://doi.org/10.1007/978-3-319-97007-3_12>) — provisional native assignment; metadata batch not accepted
+- 2019: [Virtual Archaeoastronomy: Stellarium for Research and Outreach](<https://repositum.tuwien.at/handle/20.500.12708/57071>) — broader bibliography / candidate
+- 2019: [Wendungen zum Anderen](<https://doi.org/10.30965/9783657786152_007>) — broader bibliography / candidate
+- 2019: [Zwischen Widerfahrnis und Responsivität: Die Frage des Fremden](<https://doi.org/10.30965/9783657786152_010>) — broader bibliography / candidate
+- 2018: [A VR-based user study on the effects of vision impairments on recognition distances of escape-route signs in buildings](<https://doi.org/10.1007/s00371-018-1517-7>) — provisional native assignment; metadata batch not accepted
+- 2018: [A VR-based user study on the effects of vision impairments on recognition distances of escape-route signs in buildings](<https://doi.org/10.1007/s00371-018-1517-7>) — broader bibliography / candidate
+- 2018: [BEYOND 3D MODELS: SIMULATION OF TEMPORALLY EVOLVING MODELS IN STELLARIUM](<https://doi.org/10.5281/zenodo.1477971>) — provisional native assignment; metadata batch not accepted
+- 2018: [Distinctive Approaches to Computer Graphics Education.](<https://doi.org/10.1111/cgf.13305>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Dynamic Path Exploration on Mobile Devices.](<https://doi.org/10.1109/tvcg.2017.2690294>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Efficient Online Visibility for Shadow Maps](<https://doi.org/10.1201/9781351208352-10>) — broader bibliography / candidate
+- 2018: [Eurographics Workshop on Graphics and Cultural Heritage: GCH 2018](<https://graz.pure.elsevier.com/de/publications/eurographics-workshop-on-graphics-and-cultural-heritage-gch-2018>) — provisional native assignment; metadata batch not accepted
+- 2018: [FitConnect: Connecting Noisy 2D Samples by Fitted Neighborhoods](<https://repositum.tuwien.at/handle/20.500.12708/57356>) — broader bibliography / candidate
+- 2018: [FitConnect: Connecting Noisy 2D Samples by Fitted Neighbourhoods](<https://doi.org/10.1111/cgf.13395>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Frontmatter: Eurographics Workshop on Graphics and Cultural Heritage](<https://doi.org/10.2312/gch.20182025>) — broader bibliography / candidate
+- 2018: [GCH 2018 - Eurographics Workshop on Graphics and Cultural Heritage](<https://doi.org/10.2312/gch.20182025>) — broader bibliography / candidate
+- 2018: [Gaussian Material Synthesis.](<https://dblp.org/rec/journals/corr/abs-1804-08369>) — broader bibliography / candidate
+- 2018: [Gaussian material synthesis](<https://doi.org/10.1145/3197517.3201307>) — provisional native assignment; metadata batch not accepted
+- 2018: [How Do Users Map Points Between Dissimilar Shapes?](<https://doi.org/10.1109/tvcg.2017.2730877>) — broader bibliography / candidate
+- 2018: [How Do Users Map Points Between Dissimilar Shapes?](<https://doi.org/10.1109/tvcg.2017.2730877>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Optimization and Evaluation of a High-Performance Open-Source Map-Matching Implementation](<https://doi.org/10.1007/978-3-319-78208-9_13>) — broader bibliography / candidate
+- 2018: [Progressive real-time rendering of unprocessed point clouds](<https://doi.org/10.1145/3230744.3230816>) — provisional native assignment; metadata batch not accepted
+- 2018: [Progressive real-time rendering of unprocessed point clouds](<https://doi.org/10.1145/3230744.3230816>) — broader bibliography / candidate
+- 2018: [StretchDenoise: Parametric Curve Reconstruction with Guarantees by Separating Connectivity from Residual Uncertainty of Samples.](<https://doi.org/10.2312/pg.20181266>) — broader bibliography / candidate
+- 2018: [StretchDenoise: Parametric Curve Reconstruction with Guarantees by Separating Connectivity from Residual Uncertainty of Samples.](<https://dblp.org/rec/journals/corr/abs-1808-07778>) — broader bibliography / candidate
+- 2018: [The virtual schoolyard](<https://doi.org/10.1145/3230744.3230817>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [The virtual schoolyard: attention training in virtual reality for children with attentional disorders](<https://doi.org/10.1145/3230744.3230817>) — broader bibliography / candidate
+- 2018: [The virtual schoolyard: attention training in virtual reality for children with attentional disorders.](<https://doi.org/10.1145/3230744.3230817>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Beyond 3D Models: Simulation of Phased Models in Stellarium](<https://repositum.tuwien.at/handle/20.500.12708/56991>) — broader bibliography / candidate
+- 2017: [Cut and Paint: Occlusion-Aware Subset Selection for Surface Processing](<https://doi.org/10.20380/gi2017.11>) — provisional native assignment; metadata batch not accepted
+- 2017: [Cut, Drag, Paint: Occlusion-Aware Surface Processing](<https://doi.org/10.20380/GI2017.11>) — broader bibliography / candidate
+- 2017: [Die Sache(n) der Bildung](<https://doi.org/10.30965/9783657785940>) — broader bibliography / candidate
+- 2017: [Distinctive Approaches to Computer Graphics Education](<https://doi.org/10.1111/cgf.13305>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Distinctive Approaches to Computer Graphics Education](<https://repositum.tuwien.at/handle/20.500.12708/146983>) — broader bibliography / candidate
+- 2017: [Dynamic Path Exploration on Mobile Devices](<https://doi.org/10.1109/tvcg.2017.2690294>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Dynamic Path Exploration on Mobile Devices](<https://doi.org/10.1109/tvcg.2017.2690294>) — broader bibliography / candidate
+- 2017: [Efficient Tree Modeling from Airborne LiDAR Point Clouds](<https://doi.org/10.1016/j.cag.2017.04.004>) — broader bibliography / candidate
+- 2017: [Efficient tree modeling from airborne LiDAR point clouds](<https://doi.org/10.1016/j.cag.2017.04.004>) — provisional native assignment; metadata batch not accepted
+- 2017: [Forced Random Sampling: fast generation of importance-guided blue-noise samples](<https://doi.org/10.1007/s00371-017-1392-7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Forced Random Sampling: fast generation of importance-guided blue-noise samples](<https://doi.org/10.1007/s00371-017-1392-7>) — broader bibliography / candidate
+- 2017: [How Do Users Map Points Between Dissimilar Shapes?](<https://doi.org/10.1109/tvcg.2017.2730877>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Integrated Structural-Architectural Design for Interactive Planning.](<https://doi.org/10.1111/cgf.12996>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [LiteMaker: Interactive Luminaire Development using Progressive Photon Tracing and Multi-Resolution Upsampling](<https://doi.org/10.2312/vmv.20171253>) — provisional native assignment; metadata batch not accepted
+- 2017: [LiteMaker: Interactive Luminaire Development using Progressive Photon Tracing and Multi-Resolution Upsampling](<https://doi.org/10.2312/vmv.20171253>) — broader bibliography / candidate
+- 2017: [Relation-Based Parametrization and Exploration of Shape Collections](<https://doi.org/10.1016/j.cag.2017.07.001>) — broader bibliography / candidate
+- 2017: [Relation-based parametrization and exploration of shape collections](<https://doi.org/10.1016/j.cag.2017.07.001>) — provisional native assignment; metadata batch not accepted
+- 2017: [Responsive real-time grass rendering for general 3D scenes](<https://doi.org/10.1145/3023368.3023380>) — provisional native assignment; metadata batch not accepted
+- 2017: [Responsive real-time grass rendering for general 3D scenes](<https://doi.org/10.1145/3023368.3023380>) — broader bibliography / candidate
+- 2017: [Sketch-based guided modeling of 3D buildings from oriented photos](<https://doi.org/10.1145/3023368.3023374>) — provisional native assignment; metadata batch not accepted
+- 2017: [Sketch-based guided modeling of 3D buildings from oriented photos](<https://doi.org/10.1145/3023368.3023374>) — broader bibliography / candidate
+- 2017: [Workflow for Creating and Rendering Huge Point Models](<https://repositum.tuwien.at/handle/20.500.12708/29452>) — broader bibliography / candidate
+- 2017: [Zwischenwelten der Pädagogik](<https://doi.org/10.30965/9783657786442>) — broader bibliography / candidate
+- 2016: [20 Years of the Central European Seminar on Computer Graphics](<https://doi.org/10.2312/eged.20161022>) — provisional native assignment; metadata batch not accepted
+- 2016: [20 Years of the Central European Seminar on Computer Graphics](<https://doi.org/10.2312/eged.20161022>) — broader bibliography / candidate
+- 2016: [Ansätze zu einer Paradoxographie](<https://doi.org/10.30965/9783657780976_005>) — broader bibliography / candidate
+- 2016: [Collaborative Modeling with Symbolic Shape Grammars](<https://repositum.tuwien.at/handle/20.500.12708/56576>) — broader bibliography / candidate
+- 2016: [Curve Reconstruction with Many Fewer Samples](<https://doi.org/10.1111/cgf.12973>) — provisional native assignment; metadata batch not accepted
+- 2016: [Curve Reconstruction with Many Fewer Samples](<https://repositum.tuwien.at/handle/20.500.12708/56616>) — broader bibliography / candidate
+- 2016: [Das Paradoxieproblem in der Pädagogik](<https://doi.org/10.30965/9783657780976_004>) — broader bibliography / candidate
+- 2016: [Das Pädagogische und das Politische: Zu einem Topos der Erziehungs- und Bildungsphilosophie](<https://doi.org/10.30965/9783657782680>) — broader bibliography / candidate
+- 2016: [Dekonstruktion und Erziehung: Studien zum Paradoxieproblem in der Pädagogik](<https://doi.org/10.30965/9783657780976>) — broader bibliography / candidate
+- 2016: [Der Einsatz der Dekonstruktion](<https://doi.org/10.30965/9783657780976_008>) — broader bibliography / candidate
+- 2016: [Die Sozialität der Individualisierung](<https://doi.org/10.30965/9783657783762>) — broader bibliography / candidate
+- 2016: [Einleitung](<https://doi.org/10.30965/9783657780976_003>) — broader bibliography / candidate
+- 2016: [Filtered Hard Shadows](<https://content.taylorfrancis.com/books/download?dac=C2010-0-49021-2&isbn=9780429104695&doi=10.1201/b11030-8&format=pdf>) — broader bibliography / candidate
+- 2016: [Harvesting Dynamic 3D Worlds from Commodity Sensor Clouds](<https://doi.org/10.2312/gch.20161378>) — provisional native assignment; metadata batch not accepted
+- 2016: [Integrated Structural-Architectural Design for Interactive Planning](<https://repositum.tuwien.at/handle/20.500.12708/149277>) — broader bibliography / candidate
+- 2016: [Integrated Structural–Architectural Design for Interactive Planning](<https://doi.org/10.1111/cgf.12996>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Liste der Abkürzungen](<https://doi.org/10.30965/9783657780976_010>) — broader bibliography / candidate
+- 2016: [Literatur](<https://doi.org/10.30965/9783657780976_011>) — broader bibliography / candidate
+- 2016: [MPM4CPS: Multi-paradigm modelling for cyber-physical systems](<https://rfos.fon.bg.ac.rs/handle/123456789/1599>) — provisional native assignment; metadata batch not accepted
+- 2016: [Multi-Depth-Map Raytracing for Efficient Large-Scene Reconstruction.](<https://doi.org/10.1109/tvcg.2015.2430333>) — broader bibliography / candidate
+- 2016: [Nachwort: Die Insistenz des Paradoxieproblems in aktuellen Diskursen](<https://doi.org/10.30965/9783657780976_009>) — broader bibliography / candidate
+- 2016: [Non-linear shape optimization using local subspace projections](<https://doi.org/10.1145/2897824.2925886>) — provisional native assignment; metadata batch not accepted
+- 2016: [Non-linear shape optimization using local subspace projections](<https://doi.org/10.1145/2897824.2925886>) — broader bibliography / candidate
+- 2016: [Paradoxien als Antwort des Denkens auf die Erfahrung des Anderen](<https://doi.org/10.30965/9783657780976_006>) — broader bibliography / candidate
+- 2016: [Paradoxien als Modalitäten des Daseins](<https://doi.org/10.30965/9783657780976_007>) — broader bibliography / candidate
+- 2016: [Real-Time Shadows](<https://doi.org/10.1201/b11030>) — broader bibliography / candidate
+- 2016: [Relation-based parametrization and exploration of shape collections](<https://doi.org/10.1145/2945078.2945112>) — broader bibliography / candidate
+- 2016: [Relation-based parametrization and exploration of shape collections.](<https://doi.org/10.1145/2945078.2945112>) — broader bibliography / candidate
+- 2016: [Shadow-Map Sampling](<https://www.taylorfrancis.com/chapters/shadow-map-sampling-elmar-eisemann-michael-schwarz-ulf-assarsson-michael-wimmer/10.1201/b11030-7>) — broader bibliography / candidate
+- 2016: [Vorbemerkung zur 2. Auflage](<https://doi.org/10.30965/9783657780976_002>) — broader bibliography / candidate

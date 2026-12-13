@@ -1,0 +1,163 @@
+# Manuel Sorge
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **156**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Exact and Approximate Algorithms for Polytree Learning](<https://repositum.tuwien.at/handle/20.500.12708/230859>) — broader bibliography / candidate
+- 2026: [Exact and Approximate Algorithms for Polytree Learning.](<https://doi.org/10.48550/arxiv.2605.03622>) — broader bibliography / candidate
+- 2026: [How Hard Is It to Explain Preferences Using Few Boolean Attributes?](<https://doi.org/10.1609/aaai.v40i20.38705>) — broader bibliography / candidate
+- 2026: [How Hard Is It to Explain Preferences Using Few Boolean Attributes?](<https://doi.org/10.1609/aaai.v40i20.38705>) — broader bibliography / candidate
+- 2026: [On the Complexity of Establishing Hereditary Graph Properties via Vertex Splitting](<https://doi.org/10.1145/3831678>) — broader bibliography / candidate
+- 2026: [Tractability via Low Dimensionality: The Parameterized Complexity of Training Quantized Neural Networks](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/bf1b3f86d67feecdc22c1abea2c6127c-Abstract-Conference.html>) — broader bibliography / candidate
+- 2025: [How Hard is it to Explain Preferences Using Few Boolean Attributes?](<https://doi.org/10.48550/arxiv.2511.13445>) — broader bibliography / candidate
+- 2025: [Improving Decision Trees through the Lens of Parameterized Local Search](<https://doi.org/10.52202/085713-3308>) — broader bibliography / candidate
+- 2025: [Improving Decision Trees through the Lens of Parameterized Local Search.](<https://dblp.org/rec/conf/nips/HarviainenSS25>) — broader bibliography / candidate
+- 2025: [Improving Decision Trees through the Lens of Parameterized Local Search.](<https://doi.org/10.48550/arxiv.2510.12726>) — broader bibliography / candidate
+- 2025: [Learning Minimum-Size BDDs: Towards Efficient Exact Algorithms.](<https://dblp.org/rec/conf/icml/KomusiewiczSSSS25>) — broader bibliography / candidate
+- 2025: [Optimal Decision Tree Pruning Revisited: Algorithms and Complexity.](<https://dblp.org/rec/conf/icml/HarviainenSSS25>) — broader bibliography / candidate
+- 2025: [Optimal Decision Tree Pruning Revisited: Algorithms and Complexity.](<https://doi.org/10.48550/arxiv.2503.03576>) — broader bibliography / candidate
+- 2025: [Planarizing graphs and their drawings by vertex splitting](<https://doi.org/10.20382/jocg.v16i1a10>) — broader bibliography / candidate
+- 2025: [Planarizing graphs and their drawings by vertex splitting.](<https://doi.org/10.20382/jocg.v16i1a10>) — broader bibliography / candidate
+- 2025: [The complexity of cluster vertex splitting and company](<https://doi.org/10.1016/j.dam.2025.01.012>) — broader bibliography / candidate
+- 2025: [The complexity of cluster vertex splitting and company.](<https://doi.org/10.1016/j.dam.2025.01.012>) — broader bibliography / candidate
+- 2025: [The influence of dimensions on the complexity of computing decision trees](<https://doi.org/10.1016/j.artint.2025.104322>) — broader bibliography / candidate
+- 2025: [The influence of dimensions on the complexity of computing decision trees.](<https://doi.org/10.1016/j.artint.2025.104322>) — broader bibliography / candidate
+- 2025: [Witty: An Efficient Solver for Computing Minimum-Size Decision Trees](<https://doi.org/10.1609/aaai.v39i19.34268>) — broader bibliography / candidate
+- 2025: [Witty: An Efficient Solver for Computing Minimum-Size Decision Trees.](<https://doi.org/10.1609/aaai.v39i19.34268>) — broader bibliography / candidate
+- 2024: [A note on clustering aggregation for binary clusterings](<https://doi.org/10.1016/j.orl.2023.11.005>) — broader bibliography / candidate
+- 2024: [A note on clustering aggregation for binary clusterings.](<https://doi.org/10.1016/j.orl.2023.11.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Cluster Editing Parameterized above Modification-disjoint P3-packings.](<https://doi.org/10.1145/3626526>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Cluster Editing Parameterized above Modification-disjoint P₃-packings](<https://doi.org/10.1145/3626526>) — broader bibliography / candidate
+- 2024: [Cluster Editing for Multi-Layer and Temporal Graphs](<https://doi.org/10.1007/s00224-024-10174-y>) — broader bibliography / candidate
+- 2024: [Cluster Editing for Multi-Layer and Temporal Graphs.](<https://doi.org/10.1007/s00224-024-10174-y>) — broader bibliography / candidate
+- 2024: [On the Complexity of Establishing Hereditary Graph Properties via Vertex Splitting](<https://doi.org/10.4230/LIPIcs.ISAAC.2024.30>) — broader bibliography / candidate
+- 2024: [On the Complexity of Establishing Hereditary Graph Properties via Vertex Splitting.](<https://doi.org/10.4230/lipics.isaac.2024.30>) — broader bibliography / candidate
+- 2024: [On the Complexity of Establishing Hereditary Graph Properties via Vertex Splitting.](<https://doi.org/10.48550/arxiv.2401.16296>) — broader bibliography / candidate
+- 2024: [The Complexity of Cluster Vertex Splitting and Company](<https://doi.org/10.1007/978-3-031-52113-3_16>) — broader bibliography / candidate
+- 2024: [The Complexity of Cluster Vertex Splitting and Company.](<https://doi.org/10.1007/978-3-031-52113-3_16>) — broader bibliography / candidate
+- 2024: [The role of twins in computing planar supports of hypergraphs.](<https://doi.org/10.7155/jgaa.v28i1.2927>) — broader bibliography / candidate
+- 2024: [Witty: An Efficient Solver for Computing Minimum-Size Decision Trees.](<https://doi.org/10.48550/arxiv.2412.11954>) — broader bibliography / candidate
+- 2023: [A note on clustering aggregation for binary clusterings](<https://doi.org/10.1016/j.orl.2023.11.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Cluster Editing Parameterized above Modification-disjoint P 3 -packings](<https://doi.org/10.1145/3626526>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Fixed-parameter tractability of DIRECTED MULTICUT with three terminal pairs parameterized by the size of the cutset: twin-width meets flow-augmentation](<https://doi.org/10.1137/1.9781611977554.ch123>) — broader bibliography / candidate
+- 2023: [Fixed-parameter tractability of DIRECTED MULTICUT with three terminal pairs parameterized by the size of the cutset: twin-width meets flow-augmentation.](<https://doi.org/10.1137/1.9781611977554.ch123>) — broader bibliography / candidate
+- 2023: [Game Implementation: What Are the Obstructions?](<https://doi.org/10.1609/aaai.v37i5.25690>) — broader bibliography / candidate
+- 2023: [Game Implementation: What Are the Obstructions?](<https://doi.org/10.34726/5365>) — broader bibliography / candidate
+- 2023: [On Computing Optimal Tree Ensembles.](<https://dblp.org/rec/conf/icml/KomusiewiczKSS23>) — broader bibliography / candidate
+- 2023: [On Computing Optimal Tree Ensembles.](<https://doi.org/10.48550/arxiv.2306.04423>) — broader bibliography / candidate
+- 2023: [Planarizing Graphs and Their Drawings by Vertex Splitting](<https://doi.org/10.1007/978-3-031-22203-0_17>) — broader bibliography / candidate
+- 2023: [Planarizing Graphs and Their Drawings by Vertex Splitting](<https://doi.org/10.1007/978-3-031-22203-0_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [The Complexity of Cluster Vertex Splitting and Company.](<https://doi.org/10.48550/arxiv.2309.00504>) — broader bibliography / candidate
+- 2023: [The Complexity of Routing Problems in Forbidden-Transition Graphs and Edge-Colored Graphs.](<https://doi.org/10.1007/s00453-022-01064-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [The Influence of Dimensions on the Complexity of Computing Decision Trees](<https://doi.org/10.1609/aaai.v37i7.26006>) — broader bibliography / candidate
+- 2023: [The Influence of Dimensions on the Complexity of Computing Decision Trees.](<https://doi.org/10.1609/aaai.v37i7.26006>) — broader bibliography / candidate
+- 2022: [Constant Congestion Brambles](<https://doi.org/10.46298/dmtcs.6699>) — broader bibliography / candidate
+- 2022: [Constant Congestion Brambles in Directed Graphs](<https://doi.org/10.1137/21m1417661>) — broader bibliography / candidate
+- 2022: [Constant Congestion Brambles in Directed Graphs](<https://doi.org/10.1137/21M1417661>) — broader bibliography / candidate
+- 2022: [Constant Congestion Brambles.](<https://doi.org/10.46298/dmtcs.6699>) — broader bibliography / candidate
+- 2022: [Fixed-parameter tractability of Directed Multicut with three terminal pairs parameterized by the size of the cutset: twin-width meets flow-augmentation.](<https://doi.org/10.48550/arxiv.2207.07425>) — broader bibliography / candidate
+- 2022: [Game Implementation: What Are the Obstructions?](<https://doi.org/10.48550/arxiv.2212.00699>) — broader bibliography / candidate
+- 2022: [Packing Directed Cycles Quarter- and Half-Integrally.](<https://doi.org/10.1007/s00493-021-4743-y>) — broader bibliography / candidate
+- 2022: [Planarizing Graphs and Their Drawings by Vertex Splitting.](<https://doi.org/10.1007/978-3-031-22203-0_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Planarizing Graphs and their Drawings by Vertex Splitting](<https://doi.org/10.48550/arxiv.2202.12293>) — broader bibliography / candidate
+- 2022: [Planarizing Graphs and their Drawings by Vertex Splitting.](<https://dblp.org/rec/journals/corr/abs-2202-12293>) — broader bibliography / candidate
+- 2022: [The Complexity of Routing Problems in Forbidden-Transition Graphs and Edge-Colored Graphs](<https://doi.org/10.1007/s00453-022-01064-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [The Influence of Dimensions on the Complexity of Computing Decision Trees.](<https://doi.org/10.48550/arxiv.2205.07756>) — broader bibliography / candidate
+- 2022: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.1613/jair.1.13661>) — broader bibliography / candidate
+- 2022: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.1613/JAIR.1.13661>) — broader bibliography / candidate
+- 2022: [Threshold Treewidth and Hypertree Width.](<https://doi.org/10.48550/arxiv.2210.07040>) — broader bibliography / candidate
+- 2022: [Turbocharging Heuristics for Weak Coloring Numbers](<https://doi.org/10.4230/lipics.esa.2022.44>) — broader bibliography / candidate
+- 2022: [Turbocharging Heuristics for Weak Coloring Numbers](<https://doi.org/10.4230/LIPIcs.ESA.2022.44>) — broader bibliography / candidate
+- 2022: [Turbocharging Heuristics for Weak Coloring Numbers.](<https://doi.org/10.48550/arxiv.2203.03358>) — broader bibliography / candidate
+- 2021: [Cluster Editing Parameterized Above Modification-Disjoint P3-Packings](<https://doi.org/10.4230/LIPIcs.STACS.2021.49>) — broader bibliography / candidate
+- 2021: [Cluster Editing Parameterized Above Modification-Disjoint P₃-Packings](<https://doi.org/10.4230/lipics.stacs.2021.49>) — broader bibliography / candidate
+- 2021: [Constant Congestion Brambles in Directed Graphs](<https://doi.org/10.1007/978-3-030-83823-2_50>) — broader bibliography / candidate
+- 2021: [Constant congestion brambles in directed graphs.](<https://dblp.org/rec/journals/corr/abs-2103-08445>) — broader bibliography / candidate
+- 2021: [Efficient fully dynamic elimination forests with applications to detecting long paths and cycles](<https://doi.org/10.1137/1.9781611976465.50>) — broader bibliography / candidate
+- 2021: [Efficient fully dynamic elimination forests with applications to detecting long paths and cycles.](<https://doi.org/10.1137/1.9781611976465.50>) — broader bibliography / candidate
+- 2021: [Fractional Matchings under Preferences: Stability and Optimality](<https://doi.org/10.24963/ijcai.2021/13>) — broader bibliography / candidate
+- 2021: [Fractional Matchings under Preferences: Stability and Optimality](<https://doi.org/10.24963/ijcai.2021/13>) — broader bibliography / candidate
+- 2021: [Matchings under Preferences: Strength of Stability and Tradeoffs](<https://doi.org/10.1145/3485000>) — broader bibliography / candidate
+- 2021: [Matchings under Preferences: Strength of Stability and Tradeoffs](<https://doi.org/10.1145/3485000>) — broader bibliography / candidate
+- 2021: [On (Coalitional) Exchange-Stable Matching](<https://doi.org/10.1007/978-3-030-85947-3_14>) — broader bibliography / candidate
+- 2021: [On (Coalitional) Exchange-Stable Matching.](<https://dblp.org/rec/journals/corr/abs-2105-05725>) — broader bibliography / candidate
+- 2021: [Optimal Discretization is Fixed-parameter Tractable](<https://doi.org/10.1137/1.9781611976465.103>) — broader bibliography / candidate
+- 2021: [Optimal Discretization is Fixed-parameter Tractable.](<https://doi.org/10.1137/1.9781611976465.103>) — broader bibliography / candidate
+- 2021: [Threshold Treewidth and Hypertree Width](<https://doi.org/10.24963/ijcai.2020/263>) — broader bibliography / candidate
+- 2021: [Your rugby mates don't need to know your colleagues: Triadic closure with edge colors.](<https://doi.org/10.1016/j.jcss.2021.03.001>) — broader bibliography / candidate
+- 2020: [A Double Exponential Lower Bound for the Distinct Vectors Problem.](<https://doi.org/10.23638/dmtcs-22-4-7>) — broader bibliography / candidate
+- 2020: [A Double Exponential Lower Bound for the Distinct Vectors Problem.](<https://dblp.org/rec/journals/corr/abs-2002-01293>) — broader bibliography / candidate
+- 2020: [Constant Congestion Brambles.](<https://dblp.org/rec/journals/corr/abs-2008-02133>) — broader bibliography / candidate
+- 2020: [Efficient algorithms for measuring the funnel-likeness of DAGs.](<https://doi.org/10.1007/s10878-019-00464-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Fractional Matchings under Preferences: Stability and Optimality.](<https://dblp.org/rec/journals/corr/abs-2011-12259>) — broader bibliography / candidate
+- 2020: [On Dynamic Parameterized k-Path.](<https://dblp.org/rec/journals/corr/abs-2006-00571>) — broader bibliography / candidate
+- 2020: [Optimal Discretization is Fixed-parameter Tractable.](<https://dblp.org/rec/journals/corr/abs-2003-02475>) — broader bibliography / candidate
+- 2020: [Solving Partition Problems Almost Always Requires Pushing Many Vertices Around.](<https://doi.org/10.1137/19m1239362>) — broader bibliography / candidate
+- 2020: [The Complexity of Connectivity Problems in Forbidden-Transition Graphs And Edge-Colored Graphs.](<https://doi.org/10.4230/lipics.isaac.2020.59>) — broader bibliography / candidate
+- 2020: [The Complexity of Connectivity Problems in Forbidden-Transition Graphs and Edge-Colored Graphs.](<https://dblp.org/rec/journals/corr/abs-2009-12892>) — broader bibliography / candidate
+- 2020: [The PACE 2020 Parameterized Algorithms and Computational Experiments Challenge: Treedepth.](<https://doi.org/10.4230/lipics.ipec.2020.37>) — broader bibliography / candidate
+- 2020: [Threshold Treewidth and Hypertree Width.](<https://doi.org/10.24963/ijcai.2020/263>) — broader bibliography / candidate
+- 2020: [h-Index manipulation by undoing merges.](<https://doi.org/10.1162/qss_a_00093>) — broader bibliography / candidate
+- 2019: [Assessing the computational complexity of multilayer subgraph detection.](<https://doi.org/10.1017/nws.2019.13>) — broader bibliography / candidate
+- 2019: [Cluster Editing parameterized above the size of a modification-disjoint P3 packing is para-NP-hard.](<https://dblp.org/rec/journals/corr/abs-1910-08517>) — broader bibliography / candidate
+- 2019: [Computational complexity aspects of point visibility graphs.](<https://doi.org/10.1016/j.dam.2018.06.016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Efficient algorithms for measuring the funnel-likeness of DAGs](<https://doi.org/10.1007/s10878-019-00464-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Matchings under Preferences: Strength of Stability and Trade-Offs.](<https://doi.org/10.1145/3328526.3329555>) — broader bibliography / candidate
+- 2019: [Matchings under Preferences: Strength of Stability and Trade-offs.](<https://dblp.org/rec/journals/corr/abs-1902-10535>) — broader bibliography / candidate
+- 2019: [On Computing Centroids According to the p-Norms of Hamming Distance Vectors.](<https://doi.org/10.4230/lipics.esa.2019.28>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Packing Directed Circuits Quarter-Integrally.](<https://doi.org/10.4230/lipics.esa.2019.72>) — broader bibliography / candidate
+- 2019: [Packing directed circuits quarter-integrally.](<https://dblp.org/rec/journals/corr/abs-1907-02494>) — broader bibliography / candidate
+- 2019: [The Minimum Feasible Tileset Problem.](<https://doi.org/10.1007/s00453-018-0460-3>) — broader bibliography / candidate
+- 2019: [The complexity of routing with collision avoidance.](<https://doi.org/10.1016/j.jcss.2019.01.001>) — broader bibliography / candidate
+- 2019: [The parameterized complexity of the minimum shared edges problem.](<https://doi.org/10.1016/j.jcss.2018.12.002>) — broader bibliography / candidate
+- 2019: [Your Rugby Mates Don't Need to Know Your Colleagues: Triadic Closure with Edge Colors.](<https://doi.org/10.1007/978-3-030-17402-6_9>) — broader bibliography / candidate
+- 2018: [A Note on Clustering Aggregation.](<https://dblp.org/rec/journals/corr/abs-1807-08949>) — broader bibliography / candidate
+- 2018: [Cluster Editing in Multi-Layer and Temporal Graphs.](<https://doi.org/10.4230/lipics.isaac.2018.24>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Computational complexity aspects of point visibility graphs](<https://doi.org/10.1016/j.dam.2018.06.016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Efficient Algorithms for Measuring the Funnel-Likeness of DAGs.](<https://doi.org/10.1007/978-3-319-96151-4_16>) — broader bibliography / candidate
+- 2018: [Efficient Algorithms for Measuring the Funnel-likeness of DAGs.](<https://dblp.org/rec/journals/corr/abs-1801-10401>) — broader bibliography / candidate
+- 2018: [How Hard Is It to Satisfy (Almost) All Roommates?.](<https://doi.org/10.4230/lipics.icalp.2018.35>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Matching algorithms for assigning orthologs after genome duplication events.](<https://doi.org/10.1016/j.compbiolchem.2018.03.015>) — broader bibliography / candidate
+- 2018: [On Computing Centroids According to the $p$-Norms of Hamming Distance Vectors](<https://doi.org/10.4230/lipics.esa.2019.28>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [On Computing Centroids According to the p-Norms of Hamming Distance Vectors.](<https://dblp.org/rec/journals/corr/abs-1807-06469>) — broader bibliography / candidate
+- 2018: [Parameterized algorithms for recognizing monopolar and 2-subcolorable graphs.](<https://doi.org/10.1016/j.jcss.2017.08.002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Solving Partition Problems Almost Always Requires Pushing Many Vertices Around.](<https://doi.org/10.4230/lipics.esa.2018.51>) — broader bibliography / candidate
+- 2018: [Solving Partition Problems Almost Always Requires Pushing Many Vertices Around.](<https://dblp.org/rec/journals/corr/abs-1808-08772>) — broader bibliography / candidate
+- 2018: [The Parameterized Complexity of Centrality Improvement in Networks.](<https://doi.org/10.1007/978-3-319-73117-9_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [The parameterized complexity of finding secluded solutions to some classical optimization problems on graphs.](<https://doi.org/10.1016/j.disopt.2018.05.002>) — broader bibliography / candidate
+- 2018: [Your Rugby Mates Don't Need to Know your Colleagues: Triadic Closure with Edge Colors.](<https://dblp.org/rec/journals/corr/abs-1811-09411>) — broader bibliography / candidate
+- 2017: [A Parameterized View on Multi-Layer Cluster Editing.](<https://dblp.org/rec/journals/corr/abs-1709-09100>) — broader bibliography / candidate
+- 2017: [A parameterized approximation algorithm for the mixed and windy capacitated arc routing problem: Theory and experiments.](<https://doi.org/10.1002/net.21742>) — broader bibliography / candidate
+- 2017: [Adapting the Bron-Kerbosch algorithm for enumerating maximal cliques in temporal graphs.](<https://doi.org/10.1007/s13278-017-0455-0>) — broader bibliography / candidate
+- 2017: [Algorithmic Aspects of Point Visibility Graphs.](<https://dblp.org/rec/journals/corr/abs-1711-01811>) — broader bibliography / candidate
+- 2017: [Assessing the Computational Complexity of Multi-layer Subgraph Detection.](<https://doi.org/10.1007/978-3-319-57586-5_12>) — broader bibliography / candidate
+- 2017: [Cluster Editing for Multi-Layer and Temporal Graphs](<https://doi.org/10.4230/lipics.isaac.2018.24>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Finding Secluded Places of Special Interest in Graphs](<https://doi.org/10.4230/lipics.ipec.2016.5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [How Hard Is It to Satisfy (Almost) All Roommates?](<https://doi.org/10.4230/lipics.icalp.2018.35>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [How hard is it to satisfy (almost) all roommates?](<https://dblp.org/rec/journals/corr/ChenHSY17>) — broader bibliography / candidate
+- 2017: [On Kernelization and Approximation for the Vector Connectivity Problem.](<https://doi.org/10.1007/s00453-016-0231-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Parameterized Algorithms for Recognizing Monopolar and 2-Subcolorable Graphs.](<https://dblp.org/rec/journals/corr/KanjKSL17>) — broader bibliography / candidate
+- 2017: [Parameterized algorithms for recognizing monopolar and 2-subcolorable graphs](<https://doi.org/10.1016/j.jcss.2017.08.002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [The Complexity of Routing with Few Collisions](<https://doi.org/10.48550/arxiv.1705.03673>) — broader bibliography / candidate
+- 2017: [The Complexity of Routing with Few Collisions.](<https://doi.org/10.1007/978-3-662-55751-8_21>) — broader bibliography / candidate
+- 2017: [The Complexity of Routing with Few Collisions.](<https://dblp.org/rec/journals/corr/FluschnikMS17>) — broader bibliography / candidate
+- 2017: [The Parameterized Complexity of Centrality Improvement in Networks](<https://doi.org/10.48550/arxiv.1710.01576>) — broader bibliography / candidate
+- 2017: [The Parameterized Complexity of Centrality Improvement in Networks](<https://doi.org/10.1007/978-3-319-73117-9_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [The Parameterized Complexity of Centrality Improvement in Networks.](<https://dblp.org/rec/journals/corr/abs-1710-01576>) — broader bibliography / candidate
+- 2016: [Assessing the Computational Complexity of Multi-Layer Subgraph Detection.](<https://dblp.org/rec/journals/corr/BredereckKKMNS16>) — broader bibliography / candidate
+- 2016: [Enumerating Maximal Cliques in Temporal Graphs.](<https://dblp.org/rec/journals/corr/HimmelMNS16>) — broader bibliography / candidate
+- 2016: [Enumerating maximal cliques in temporal graphs.](<https://doi.org/10.1109/asonam.2016.7752255>) — broader bibliography / candidate
+- 2016: [Exploiting hidden structure in selecting dimensions that distinguish vectors.](<https://doi.org/10.1016/j.jcss.2015.11.011>) — broader bibliography / candidate
+- 2016: [Finding Secluded Places of Special Interest in Graphs.](<https://doi.org/10.4230/lipics.ipec.2016.5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Finding Secluded Places of Special Interest in Graphs.](<https://dblp.org/rec/journals/corr/BevernFMMSS16>) — broader bibliography / candidate
+- 2016: [H-index manipulation by merging articles: Models, theory, and experiments.](<https://doi.org/10.1016/j.artint.2016.08.001>) — broader bibliography / candidate
+- 2016: [On Kernelization and Approximation for the Vector Connectivity Problem](<https://doi.org/10.1007/s00453-016-0231-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Parameterized Algorithms for Recognizing Monopolar and 2-Subcolorable Graphs.](<https://doi.org/10.4230/lipics.swat.2016.14>) — broader bibliography / candidate
+- 2016: [The Minimum Shared Edges Problem on Planar Graphs](<https://doi.org/10.48550/arxiv.1602.01385>) — broader bibliography / candidate
+- 2016: [The Minimum Shared Edges Problem on Planar Graphs.](<https://dblp.org/rec/journals/corr/FluschnikS16>) — broader bibliography / candidate
+- 2016: [The Parameterized Complexity of the Minimum Shared Edges Problem.](<https://dblp.org/rec/journals/corr/FluschnikKNS16>) — broader bibliography / candidate
+- 2016: [Twins in Subdivision Drawings of Hypergraphs.](<https://doi.org/10.1007/978-3-319-50106-2_6>) — broader bibliography / candidate
+- 2016: [h-Index Manipulation by Undoing Merges.](<https://doi.org/10.3233/978-1-61499-672-9-895>) — broader bibliography / candidate
+- 2016: [h-Index Manipulation by Undoing Merges.](<https://dblp.org/rec/journals/corr/BevernKMNSW16>) — broader bibliography / candidate

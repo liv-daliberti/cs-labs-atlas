@@ -1,0 +1,190 @@
+# Geraldine Fitzpatrick
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **71**. Broader retained bibliography records: **183**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Artificially Intelligent Technology for the Margins: Reflecting on Challenges and Opportunities](<https://doi.org/10.1017/9781108872225.017>) — broader bibliography / candidate
+- 2026: [Human-Centered Machine Learning](<https://doi.org/10.1017/9781108872225>) — broader bibliography / candidate
+- 2025: [Bringing a Coaching Mindset to Supervision and Leadership.](<https://doi.org/10.1145/3706599.3706645>) — broader bibliography / candidate
+- 2025: [Designing for Community Care: Reimagining Support for Equity & Well-being in Academia](<https://doi.org/10.1145/3715668.3734177>) — provisional native assignment; metadata batch not accepted
+- 2025: [Designing for Community Care: Reimagining Support for Equity & Well-being in Academia.](<https://doi.org/10.48550/arxiv.2507.01690>) — broader bibliography / candidate
+- 2025: [Fit for People, Fit for Purpose: Designing Tech that Matters](<https://doi.org/10.1145/3708470>) — broader bibliography / candidate
+- 2025: [Fit for People, Fit for Purpose: Designing Tech that Matters.](<https://doi.org/10.1145/3708470>) — broader bibliography / candidate
+- 2023: [Bringing a Coaching Mindset to Supervision & Management: Achieving more by doing less.](<https://doi.org/10.1145/3544549.3574162>) — broader bibliography / candidate
+- 2023: [Living Through a Crisis: How COVID-19 Has Transformed the Way We Work, Live, and Research.](<https://doi.org/10.1007/s10606-022-09452-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Video connecting families and social robots: from ideas to practices putting technology to work.](<https://doi.org/10.1007/s10209-022-00901-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: ["The support needs to be part of the system”: designing inclusive eHealth applications for older adults with low eHealth literacy](<https://doi.org/10.22323/1.418.0083>) — broader bibliography / candidate
+- 2022: [Care Workers Making Use of Robots: Results of a Three-Month Study on Human-Robot Interaction within a Care Home](<https://doi.org/10.1145/3491102.3517435>) — provisional native assignment; metadata batch not accepted
+- 2022: [Care Workers Making Use of Robots: Results of a Three-Month Study on Human-Robot Interaction within a Care Home](<https://doi.org/10.1145/3491102.3517435>) — broader bibliography / candidate
+- 2022: [Living Through a Crisis: How COVID-19 Has Transformed the Way We Work, Live, and Research](<https://doi.org/10.1007/s10606-022-09452-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [The support needs to be part of the system”: designing inclusive eHealth applications for older adults with low eHealth literacy](<https://doi.org/10.22323/1.418.0083>) — provisional native assignment; metadata batch not accepted
+- 2022: [Video connecting families and social robots: from ideas to practices putting technology to work](<https://doi.org/10.1007/s10209-022-00901-y>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Video connecting families and social robots: from ideas to practices putting technology to work](<https://doi.org/10.1007/s10209-022-00901-y>) — broader bibliography / candidate
+- 2021: [Artificially Intelligent Technology for the Margins: A Multidisciplinary Design Agenda](<https://doi.org/10.1145/3411763.3441333>) — provisional native assignment; metadata batch not accepted
+- 2021: [Artificially Intelligent Technology for the Margins: A Multidisciplinary Design Agenda](<https://doi.org/10.1145/3411763.3441333>) — broader bibliography / candidate
+- 2021: [Complex Contexts and Subtle Actions: Design and Evaluation of a Virtual Coach for Utilitarian Cycling](<https://doi.org/10.1007/978-3-030-85607-6_9>) — provisional native assignment; metadata batch not accepted
+- 2021: [Complex Contexts and Subtle Actions: Design and Evaluation of a Virtual Coach for Utilitarian Cycling](<https://doi.org/10.1007/978-3-030-85607-6_9>) — broader bibliography / candidate
+- 2021: [Designing to support People Working, Connecting and Living Well in Mobile Work Environments](<https://repositum.tuwien.at/handle/20.500.12708/24936>) — broader bibliography / candidate
+- 2021: [Ethical Future Environments: Smart Thinking about Smart Cities means engaging with its Most Vulnerable](<https://doi.org/10.1145/3461564.3468165>) — provisional native assignment; metadata batch not accepted
+- 2021: [Ethical Future Environments: Smart Thinking about Smart Cities means engaging with its Most Vulnerable](<https://doi.org/10.1145/3461564.3468165>) — broader bibliography / candidate
+- 2021: [Future Digital Challenges: Social-Emotional Skills as Critical Enablers for Good Technical Design Work](<https://doi.org/10.1007/978-3-030-85623-6_4>) — provisional native assignment; metadata batch not accepted
+- 2021: [Future Digital Challenges: Social-Emotional Skills as Critical Enablers for Good Technical Design Work](<https://doi.org/10.1007/978-3-030-85623-6_4>) — broader bibliography / candidate
+- 2021: [Leaving the Field: Designing a Socio-Material Toolkit for Teachers to Continue to Design Technology with Children](<https://doi.org/10.1145/3411764.3445462>) — provisional native assignment; metadata batch not accepted
+- 2021: [Leaving the Field: Designing a Socio-Material Toolkit for Teachers to Continue to Design Technology with Children](<https://doi.org/10.1145/3411764.3445462>) — broader bibliography / candidate
+- 2021: [The Matter of Tools](<https://doi.org/10.1145/3426776>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [The Matter of Tools: Designing, Using and Reflecting on New Tools for Emerging eTextile Craft Practices.](<https://doi.org/10.1145/3426776>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Unaccompanied Migrant Youth and Mental Health Technologies: A Social-Ecological Approach to Understanding and Designing](<https://doi.org/10.1145/3411764.3445470>) — provisional native assignment; metadata batch not accepted
+- 2021: [Unaccompanied Migrant Youth and Mental Health Technologies: A Social-Ecological Approach to Understanding and Designing](<https://doi.org/10.1145/3411764.3445470>) — broader bibliography / candidate
+- 2021: [What Do You Mean by Trust? Establishing Shared Meaning in Interdisciplinary Design for Assistive Technology](<https://doi.org/10.1007/s12369-020-00742-w>) — provisional native assignment; metadata batch not accepted
+- 2020: [An evaluation of the effectiveness and acceptability of a new technology system to support psychotherapy helping skills training](<https://doi.org/10.1002/capr.12275>) — broader bibliography / candidate
+- 2020: [In the details: the micro-ethics of negotiations and in-situ judgements in participatory design with marginalised children](<https://doi.org/10.1080/15710882.2020.1722174>) — provisional native assignment; metadata batch not accepted
+- 2020: [Involving Students in the Co-Creation of a Complex, Evolving Learning Environment](<https://repositum.tuwien.at/handle/20.500.12708/141788>) — broader bibliography / candidate
+- 2020: [Supporting the Supporters of Unaccompanied Migrant Youth](<https://doi.org/10.1145/3313831.3376458>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Supporting the Supporters of Unaccompanied Migrant Youth: Designing for Social-ecological Resilience.](<https://dblp.org/rec/journals/corr/abs-2003-04799>) — broader bibliography / candidate
+- 2020: [Supporting the Supporters of Unaccompanied Migrant Youth: Designing for Social-ecological Resilience.](<https://doi.org/10.1145/3313831.3376458>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [The Matter of Tools: Designing, Using and Reflecting on New Tools for Emerging eTextile Craft Practices](<https://doi.org/10.1145/3426776>) — broader bibliography / candidate
+- 2020: [Unpacking Forms of Relatedness around Older People and Telecare](<https://doi.org/10.1145/3393914.3395867>) — provisional native assignment; metadata batch not accepted
+- 2020: [Unpacking Forms of Relatedness around Older People and Telecare](<https://doi.org/10.1145/3393914.3395867>) — broader bibliography / candidate
+- 2020: [Young People’s Attitude Toward Positive Psychology Interventions: Thematic Analysis](<https://doi.org/10.2196/21145>) — provisional native assignment; metadata batch not accepted
+- 2019: [A review of youth mental health promotion apps towards their fit with youth media preferences](<https://doi.org/10.4108/eai.13-7-2018.161419>) — provisional native assignment; metadata batch not accepted
+- 2019: [A review of youth mental health promotion apps towards their fit with youth media preferences](<https://doi.org/10.4108/eai.13-7-2018.161419>) — broader bibliography / candidate
+- 2019: [Agency of Autistic Children in Technology Research-A Critical Literature Review](<https://doi.org/10.1145/3344919>) — broader bibliography / candidate
+- 2019: [Agency of Autistic Children in Technology Research—A Critical Literature Review](<https://doi.org/10.1145/3344919>) — provisional native assignment; metadata batch not accepted
+- 2019: [An Autonomy-Perspective on the Design of Assistive Technology Experiences of People with Multiple Sclerosis](<https://doi.org/10.1145/3290605.3300357>) — provisional native assignment; metadata batch not accepted
+- 2019: [An Autonomy-Perspective on the Design of Assistive Technology Experiences of People with Multiple Sclerosis](<https://doi.org/10.1145/3290605.3300357>) — broader bibliography / candidate
+- 2019: [An evaluation of the effectiveness and acceptability of a new technology system to support psychotherapy helping skills training](<https://doi.org/10.1002/capr.12275>) — provisional native assignment; metadata batch not accepted
+- 2019: [An explorative review of youth mental health apps for prevention and promotion](<https://doi.org/10.4108/eai.20-5-2019.2283578>) — provisional native assignment; metadata batch not accepted
+- 2019: [Assembling the Case](<https://doi.org/10.1145/3361125>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Assembling the Case: Citizens' Strategies for Exercising Authority and Personal Autonomy in Social Welfare.](<https://doi.org/10.1145/3361125>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [CHI '19: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems](<https://people.eng.unimelb.edu.au/vkostakos/files/papers/chi19toc.pdf>) — broader bibliography / candidate
+- 2019: [Effects of Participatory Evaluation - A Critical Actor-Network Analysis](<https://doi.org/10.1145/3290607.3299049>) — provisional native assignment; metadata batch not accepted
+- 2019: [Effects of Participatory Evaluation - A Critical Actor-Network Analysis](<https://doi.org/10.1145/3290607.3299049>) — broader bibliography / candidate
+- 2019: [Emotion Work in Experience-Centered Design](<https://doi.org/10.1145/3290605.3300832>) — provisional native assignment; metadata batch not accepted
+- 2019: [Emotion Work in Experience-Centered Design](<https://doi.org/10.1145/3290605.3300832>) — broader bibliography / candidate
+- 2019: [Exploring Care Networks with Senior Citizens in Vienna](<https://repositum.tuwien.at/handle/20.500.12708/57977>) — broader bibliography / candidate
+- 2019: [Exploring Trust in Human-Agent Collaboration](<https://doi.org/10.18420/ecscw2019_ep08>) — broader bibliography / candidate
+- 2019: [Exploring Trust in Human-Agent Collaboration.](<https://doi.org/10.18420/ecscw2019_ep08>) — broader bibliography / candidate
+- 2019: [Involving Students in the Co-Creation of a Complex, Evolving Learning Environment](<https://doi.org/10.55612/s-5002-042-004>) — provisional native assignment; metadata batch not accepted
+- 2019: [Involving Students in the Co-Creation of a Complex, Evolving Learning Environment.](<https://dblp.org/rec/journals/ixda/LucknerPF19>) — broader bibliography / candidate
+- 2019: [Learning about Deadlines from a Community of Learners](<https://doi.org/10.1145/3328320.3328379>) — provisional native assignment; metadata batch not accepted
+- 2019: [Learning about Deadlines from a Community of Learners](<https://repositum.tuwien.at/handle/20.500.12708/58429>) — broader bibliography / candidate
+- 2019: [TMAP Design Cards for Technology-Mediated Audience Participation in Live Music](<https://doi.org/10.1007/978-3-319-92069-6_3>) — provisional native assignment; metadata batch not accepted
+- 2019: [TMAP Design Cards for Technology-Mediated Audience Participation in Live Music](<https://doi.org/10.1007/978-3-319-92069-6_3>) — broader bibliography / candidate
+- 2019: [The agency of patients and carers in medical care and self-care technologies for interacting with doctors.](<https://doi.org/10.1177/1460458217712054>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Values in Computing](<https://doi.org/10.4230/DagRep.9.7.40>) — broader bibliography / candidate
+- 2019: [eTextiles](<https://doi.org/10.1145/3341163.3347738>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [eTextiles: reviewing a practice through its tool/kits.](<https://doi.org/10.1145/3341163.3347738>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [3rd Early Career Development Symposium](<https://doi.org/10.1145/3170427.3173461>) — provisional native assignment; metadata batch not accepted
+- 2018: [3rd Early Career Development Symposium](<https://doi.org/10.1145/3170427.3173461>) — broader bibliography / candidate
+- 2018: [A Schnittmuster for Crafting Context-Sensitive Toolkits](<https://doi.org/10.1145/3173574.3173725>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Schnittmuster for Crafting Context-Sensitive Toolkits](<https://doi.org/10.1145/3173574.3173725>) — broader bibliography / candidate
+- 2018: [A Short History of Human Computer Interaction: A People-Centred Perspective.](<https://doi.org/10.1145/3235715.3242569>) — broader bibliography / candidate
+- 2018: [Building bridges: Technology-Enabled Mental Health and Wellbeing](<https://repositum.tuwien.at/handle/20.500.12708/57655>) — broader bibliography / candidate
+- 2018: [Daring to Change](<https://doi.org/10.1145/3170427.3186322>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Daring to Change: Creating a Slower More Sustainable Academic Life](<https://doi.org/10.1145/3170427.3186322>) — broader bibliography / candidate
+- 2018: [Daring to Change: Creating a Slower More Sustainable Academic Life.](<https://doi.org/10.1145/3170427.3186322>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Design considerations towards long-term engagement in games for health](<https://doi.org/10.1145/3235765.3235789>) — provisional native assignment; metadata batch not accepted
+- 2018: [Design considerations towards long-term engagement in games for health](<https://doi.org/10.1145/3235765.3235789>) — broader bibliography / candidate
+- 2018: [Designing For Intelligence](<https://doi.org/10.1145/3205946.3205961>) — provisional native assignment; metadata batch not accepted
+- 2018: [Designing For Intelligence: Intelligence For Designing](<https://doi.org/10.1145/3205946.3205961>) — broader bibliography / candidate
+- 2018: [Harnessing the Power of Patient-Generated Data](<https://doi.org/10.1109/mprv.2018.022511243>) — provisional native assignment; metadata batch not accepted
+- 2018: [Harnessing the Power of Patient-Generated Data](<https://doi.org/10.1109/mprv.2018.022511243>) — broader bibliography / candidate
+- 2018: [Increasing Peer Review Quality in Online Learning Systems](<https://doi.org/10.4995/head18.2018.7987>) — provisional native assignment; metadata batch not accepted
+- 2018: [Increasing Peer Review Quality in Online Learning Systems](<https://doi.org/10.4995/head18.2018.7987>) — broader bibliography / candidate
+- 2018: [Integrating Textile Materials with Electronic Making](<https://doi.org/10.1145/3173225.3173255>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Integrating Textile Materials with Electronic Making: Creating New Tools and Practices](<https://doi.org/10.1145/3173225.3173255>) — broader bibliography / candidate
+- 2018: [Integrating Textile Materials with Electronic Making: Creating New Tools and Practices.](<https://doi.org/10.1145/3173225.3173255>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Intersectionality as a Lens to Promote Equity and Inclusivity within SIGCHI](<https://doi.org/10.1145/3170427.3186324>) — provisional native assignment; metadata batch not accepted
+- 2018: [Intersectionality as a Lens to Promote Equity and Inclusivity within SIGCHI](<https://doi.org/10.1145/3170427.3186324>) — broader bibliography / candidate
+- 2018: [Key factors in the engineering process for systems for aging in place contributing to low usability and success](<https://doi.org/10.1108/jet-12-2017-0053>) — provisional native assignment; metadata batch not accepted
+- 2018: [Key factors in the engineering process for systems for aging in place contributing to low usability and success](<https://doi.org/10.1108/JET-12-2017-0053>) — broader bibliography / candidate
+- 2018: [Mediating Conflicts in Minecraft](<https://doi.org/10.1145/3173574.3174169>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Mediating Conflicts in Minecraft: Empowering Learning in Online Multiplayer Games](<https://doi.org/10.1145/3173574.3174169>) — broader bibliography / candidate
+- 2018: [Mediating Conflicts in Minecraft: Empowering Learning in Online Multiplayer Games.](<https://doi.org/10.1145/3173574.3174169>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Micro-ethics for participatory design with marginalised children](<https://doi.org/10.1145/3210586.3210603>) — provisional native assignment; metadata batch not accepted
+- 2018: [Micro-ethics for participatory design with marginalised children](<https://doi.org/10.1145/3210586.3210603>) — broader bibliography / candidate
+- 2018: [Mind the gap: Modelling the human in human-centric computing.](<https://doi.org/10.1109/vlhcc.2018.8506554>) — broader bibliography / candidate
+- 2018: [On scale, dialectics, and affect](<https://doi.org/10.1145/3210586.3210591>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [On scale, dialectics, and affect : pathways for proliferating participatory design](<https://doi.org/10.1145/3210586.3210591>) — broader bibliography / candidate
+- 2018: [On scale, dialectics, and affect: pathways for proliferating participatory design.](<https://doi.org/10.1145/3210586.3210591>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Proceedings of the ACM on Human-Computer Interaction](<http://www.diva-portal.org/smash/record.jsf?pid=diva2:1271966>) — broader bibliography / candidate
+- 2018: [Quadruple helix model organisation and tensions in participatory design teams](<https://doi.org/10.1145/3240167.3240191>) — provisional native assignment; metadata batch not accepted
+- 2018: [Quadruple helix model organisation and tensions in participatory design teams](<https://doi.org/10.1145/3240167.3240191>) — broader bibliography / candidate
+- 2018: [Reflecting on Challenges of Conducting Design-Based Research in Large University Courses](<https://www.learntechlib.org/primary/p/184282/>) — provisional native assignment; metadata batch not accepted
+- 2018: [Understanding the Mundane Nature of Self-care](<https://doi.org/10.1145/3173574.3173976>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Understanding the Mundane Nature of Self-care: Ethnographic Accounts of People Living with Parkinson's.](<https://doi.org/10.1145/3173574.3173976>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Aging, HCI, & Personal Perceptions of Time](<https://doi.org/10.1145/3027063.3053079>) — provisional native assignment; metadata batch not accepted
+- 2017: [CHI 2017 Stories Overview](<https://doi.org/10.1145/3027063.3051134>) — provisional native assignment; metadata batch not accepted
+- 2017: [CHI 2017 Stories Overview](<https://doi.org/10.1145/3027063.3051134>) — broader bibliography / candidate
+- 2017: [Creating Community Fountains by (Re-)Designing the Digital Layer of Way-finding Pillars](<https://repositum.tuwien.at/handle/20.500.12708/56931>) — broader bibliography / candidate
+- 2017: [Creating community fountains by (re-)designing the digital layer of way-finding pillars](<https://doi.org/10.1145/3098279.3122135>) — provisional native assignment; metadata batch not accepted
+- 2017: [Design Implications for Technology-Mediated Audience Participation in Live Music](<https://repositum.tuwien.at/handle/20.500.12708/57092>) — broader bibliography / candidate
+- 2017: [Developing technology to enhance learning interpersonal skills in counsellor education](<https://doi.org/10.1080/03069885.2017.1377337>) — provisional native assignment; metadata batch not accepted
+- 2017: [Developing technology to enhance learning interpersonal skills in counselor education](<https://doi.org/10.1080/03069885.2017.1377337>) — broader bibliography / candidate
+- 2017: [Experiences of Autistic Children with Technologies](<https://doi.org/10.1016/j.ijcci.2016.10.007>) — broader bibliography / candidate
+- 2017: [Experiences of autistic children with technologies.](<https://doi.org/10.1016/j.ijcci.2016.10.007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [How to Look at Two-sided Photos? - Exploring Novel Perspectives on Digital Images](<https://repositum.tuwien.at/handle/20.500.12708/55710>) — broader bibliography / candidate
+- 2017: [How to look at two-sided photos?](<https://doi.org/10.1145/3098279.3122134>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [How to look at two-sided photos?: exploring novel perspectives on digital images.](<https://doi.org/10.1145/3098279.3122134>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [In-Action Ethics](<https://doi.org/10.1093/iwc/iww024>) — broader bibliography / candidate
+- 2017: [In-Action Ethics.](<https://doi.org/10.1093/iwc/iww024>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Issues in the Development of AAL Systems](<https://doi.org/10.1145/3056540.3056554>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Issues in the Development of AAL Systems : What experts think](<https://doi.org/10.1145/3056540.3056554>) — broader bibliography / candidate
+- 2017: [Issues in the Development of AAL Systems: What experts think.](<https://doi.org/10.1145/3056540.3056554>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Playful Technology-Mediated Audience Participation in a Live Music Event](<https://doi.org/10.1145/3130859.3131293>) — provisional native assignment; metadata batch not accepted
+- 2017: [Playful Technology-Mediated Audience Participation in a Live Music Event](<https://doi.org/10.1145/3130859.3131293>) — broader bibliography / candidate
+- 2017: [Proceedings of the ACM on Human-Computer Interaction Volume 1 Issue EICS](<https://dl.acm.org/citation.cfm?id=3233739>) — provisional native assignment; metadata batch not accepted
+- 2017: [Reflect, Re-claim, Reconnect](<https://doi.org/10.1145/3027063.3027113>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Reflect, Re-claim, Reconnect : Learning to Say Yes Wisely and Strategically](<https://doi.org/10.1145/3027063.3027113>) — broader bibliography / candidate
+- 2017: [Reflect, Re-claim, Reconnect: Learning to Say Yes Wisely and Strategically.](<https://doi.org/10.1145/3027063.3027113>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Reflective Practicum](<https://doi.org/10.1145/3025453.3025516>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Reflective Practicum : A Framework of Sensitising Concepts to Design for Transformative Reflection](<https://doi.org/10.1145/3025453.3025516>) — broader bibliography / candidate
+- 2017: [Reflective Practicum: A Framework of Sensitising Concepts to Design for Transformative Reflection.](<https://doi.org/10.1145/3025453.3025516>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [The Development of Assistive Systems to Support Older People: Issues that Affect Success in Practice](<https://doi.org/10.3390/technologies6010002>) — provisional native assignment; metadata batch not accepted
+- 2017: [The Development of Assistive Systems to Support Older People: Issues that Affect Success in Practice](<https://doi.org/10.3390/technologies6010002>) — broader bibliography / candidate
+- 2017: [The agency of patients and carers in medical care and self-care technologies for interacting with doctors](<https://doi.org/10.1177/1460458217712054>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [The agency of patients and carers in medical care and self-care technologies for interacting with doctors](<https://doi.org/10.1177/1460458217712054>) — broader bibliography / candidate
+- 2017: [Understanding Interactive Surfaces and Spaces in Everyday Life](<https://doi.org/10.1145/3132272.3135070>) — broader bibliography / candidate
+- 2017: [Understanding Interactive Surfaces and Spaces in Everyday Life.](<https://doi.org/10.1145/3132272.3135070>) — broader bibliography / candidate
+- 2017: [Urban Knitters on Interweaving Craft, Technologies and Urban Participation](<https://doi.org/10.1145/3083671.3083674>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Urban Knitters on Interweaving Craft, Technologies and Urban Participation](<https://doi.org/10.1145/3083671.3083674>) — broader bibliography / candidate
+- 2017: [Urban Knitters on Interweaving Craft, Technologies and Urban Participation: Full paper.](<https://doi.org/10.1145/3083671.3083674>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Values in Computing](<https://doi.org/10.1145/3027063.3027067>) — provisional native assignment; metadata batch not accepted
+- 2017: [Values in Computing](<https://doi.org/10.1145/3027063.3027067>) — broader bibliography / candidate
+- 2017: [When Empathy Is Not Enough](<https://doi.org/10.1145/3025453.3025785>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [When Empathy Is Not Enough : Assessing the Experiences of Autistic Children with Technologies](<https://doi.org/10.1145/3025453.3025785>) — broader bibliography / candidate
+- 2017: [When Empathy Is Not Enough: Assessing the Experiences of Autistic Children with Technologies.](<https://doi.org/10.1145/3025453.3025785>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Why do few assistive technology systems make it to market? The case of the HandyHelper project.](<https://doi.org/10.1007/s10209-016-0499-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [2016 Proceedings of the 10th International Conference on Pervasive Computing Technologies for Healthcare](<https://repositum.tuwien.at/handle/20.500.12708/24244>) — broader bibliography / candidate
+- 2016: [A critical incident from an AAL project: Choosing the services to include.](<https://repositum.tuwien.at/handle/20.500.12708/56849>) — broader bibliography / candidate
+- 2016: [Challenges of building and sustaining living labs for designing services and products](<https://pure.itu.dk/portal/da/publications/d1de9132-637b-4e8b-85f6-ffbe0c734eeb>) — provisional native assignment; metadata batch not accepted
+- 2016: [Experiences of autistic children with technologies](<https://doi.org/10.1016/j.ijcci.2016.10.007>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Handle the Way](<https://doi.org/10.1145/2908805.2909403>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Handle the Way: Enhancing Web Accessibility for People with Disability](<https://repositum.tuwien.at/handle/20.500.12708/56788>) — broader bibliography / candidate
+- 2016: [Handle the Way: Enhancing Web Accessibility for People with Disability.](<https://doi.org/10.1145/2908805.2909403>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [In-Action Ethics: Table 1.](<https://doi.org/10.1093/iwc/iww024>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [IoT](<https://doi.org/10.1145/2908805.2913019>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [IoT: Designing for Human Values](<https://doi.org/10.1145/2908805.2913019>) — broader bibliography / candidate
+- 2016: [IoT: Designing for Human Values.](<https://doi.org/10.1145/2908805.2913019>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Making Space to Engage](<https://doi.org/10.4018/ijmhci.2016040101>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Making Space to Engage: An Open-Ended Exploration of Technology Design with Older Adults](<https://doi.org/10.4018/ijmhci.2016040101>) — broader bibliography / candidate
+- 2016: [Making Space to Engage: An Open-Ended Exploration of Technology Design with Older Adults.](<https://doi.org/10.4018/ijmhci.2016040101>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [MarkAirs](<https://doi.org/10.1145/2851581.2892486>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [MarkAirs: Around-Device Interactions with Tablets Using Fiducial Markers - An Evaluation of Precision Tasks](<https://repositum.tuwien.at/handle/20.500.12708/56774>) — broader bibliography / candidate
+- 2016: [MarkAirs: Around-Device Interactions with Tablets Using Fiducial Markers - An Evaluation of Precision Tasks.](<https://doi.org/10.1145/2851581.2892486>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Migration of a sharing platform from Copenhagen to Aarhus](<https://doi.org/10.1145/2948076.2948098>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Migration of a sharing platform from Copenhagen to Aarhus: a live exploration of how social innovations may travel.](<https://doi.org/10.1145/2948076.2948098>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Practice-based CSCW Research](<https://doi.org/10.1145/2818052.2893365>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Practice-based CSCW Research: ECSCW bridging across the Atlantic](<https://doi.org/10.1145/2818052.2893365>) — broader bibliography / candidate
+- 2016: [Practice-based CSCW Research: ECSCW bridging across the Atlantic.](<https://doi.org/10.1145/2818052.2893365>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Scaffolding the scaffolding](<https://doi.org/10.1145/2818048.2820007>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Scaffolding the scaffolding: Supporting children¿s social-emotional learning at home.](<https://doi.org/10.1145/2818048.2820007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Smart, Digital, Tinderland, Urban](<https://repositum.tuwien.at/handle/20.500.12708/24280>) — broader bibliography / candidate
+- 2016: [TMAP Design Cards for Technology-Mediated Audience Participation](<https://repositum.tuwien.at/handle/20.500.12708/56497>) — broader bibliography / candidate
+- 2016: [The immersive effect of adaptive architecture](<https://doi.org/10.1016/j.pmcj.2014.11.006>) — broader bibliography / candidate
+- 2016: [The immersive effect of adaptive architecture.](<https://doi.org/10.1016/j.pmcj.2014.11.006>) — broader bibliography / candidate
+- 2016: [Why do few assistive technology systems make it to market? The case of the HandyHelper project](<https://doi.org/10.1007/s10209-016-0499-3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Why do few assistive technology systems make it to market? The case of the HandyHelper project](<https://doi.org/10.1007/s10209-016-0499-3>) — broader bibliography / candidate
+- 2016: [Workshop Methodological Approach](<https://repositum.tuwien.at/handle/20.500.12708/64658>) — broader bibliography / candidate

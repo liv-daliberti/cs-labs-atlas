@@ -1,0 +1,230 @@
+# Paweł W. Woźniak
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **41**. Broader retained bibliography records: **223**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [GymBuddy: Embedding Motivational Theories in Conversational AI Fitness Coaches](<https://doi.org/10.1145/3797993.3798020>) — provisional native assignment; metadata batch not accepted
+- 2026: [GymBuddy: Embedding Motivational Theories in Conversational AI Fitness Coaches](<https://doi.org/10.1145/3797993.3798020>) — broader bibliography / candidate
+- 2026: [InkStack: A Programmable E-Paper Card System for Board Games](<https://doi.org/10.1145/3772318.3791715>) — provisional native assignment; metadata batch not accepted
+- 2026: [InkStack: A Programmable E-Paper Card System for Board Games](<https://doi.org/10.1145/3772318.3791715>) — broader bibliography / candidate
+- 2026: [KineSenseAR: The Effects of Agent Verbal Behavior and Motion Awareness on User Experience in Augmented Reality Fitness Coaching](<https://doi.org/10.1145/3821657>) — broader bibliography / candidate
+- 2026: [KineSenseAR: The Effects of Agent Verbal Behavior and Motion Awareness on User Experience in Augmented Reality Fitness Coaching](<https://doi.org/10.1145/3821657>) — provisional native assignment; metadata batch not accepted
+- 2026: [Nudging vs. Reflection in Fitness Wearables: Evaluating the Benefits and Drawbacks of Design Strategies for Wellbeing Technologies](<https://doi.org/10.1145/3772318.3791546>) — provisional native assignment; metadata batch not accepted
+- 2026: [Nudging vs. Reflection in Fitness Wearables: Evaluating the Benefits and Drawbacks of Design Strategies for Wellbeing Technologies](<https://doi.org/10.1145/3772318.3791546>) — broader bibliography / candidate
+- 2026: [Rhythm Is a Dancer: Designing Interactive Rhythm Feedback for Beginner Dancers](<https://doi.org/10.48550/arxiv.2609.37641>) — provisional native assignment; metadata batch not accepted
+- 2026: [Sense, Show, Act: Placement-Aware Sensing, Visualization, and Interaction on Interactive Surfaces](<https://doi.org/10.1145/3845796.3856992>) — provisional native assignment; metadata batch not accepted
+- 2026: [StrikeGuide: Modulating Foot Strikes During Running Using Ambient Auditory Feedback](<https://doi.org/10.1145/3820253.3820264>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Global Impact of Generative AI on the HCI Landscape: International Perspectives on HCI Education, Industry Dynamics, and Funding Considerations](<https://doi.org/10.1145/3772363.3790107>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Global Impact of Generative AI on the HCI Landscape: International Perspectives on HCI Education, Industry Dynamics, and Funding Considerations](<https://doi.org/10.1145/3772363.3790107>) — broader bibliography / candidate
+- 2026: [The Many Facets of Eudaimonia: Bridging the Gap Between Theory and Design Perspectives](<https://doi.org/10.1145/3821402.3830193>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Misalignment of Technology, Democracy, and Design: A Scoping Review](<https://doi.org/10.1145/3800645.3813042>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Misalignment of Technology, Democracy, and Design: A Scoping Review](<https://doi.org/10.1145/3800645.3813042>) — broader bibliography / candidate
+- 2026: [The Nuances of Creepiness: A Systematic Literature Review of Creepy Technology](<https://doi.org/10.1145/3772318.3791030>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Nuances of Creepiness: A Systematic Literature Review of Creepy Technology](<https://doi.org/10.1145/3772318.3791030>) — broader bibliography / candidate
+- 2026: [What HCI Can Really Do for Aging Well.](<https://dblp.org/rec/conf/ict4ageingwell/Wozniak26>) — broader bibliography / candidate
+- 2026: [What Makes Technology Feel `Alive': The Precursors of Perceived Consciousness in Interactive Systems Scale](<https://doi.org/10.1145/3800645.3812982>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Comparative Study of How People With and Without ADHD Recognise and Avoid Dark Patterns on Social Media](<https://doi.org/10.1145/3706598.3713776>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Comparative Study of How People With and Without ADHD Recognise and Avoid Dark Patterns on Social Media](<https://doi.org/10.1145/3706598.3713776>) — broader bibliography / candidate
+- 2025: [A Comparative Study of How People With and Without ADHD Recognise and Avoid Dark Patterns on Social Media.](<https://doi.org/10.48550/arxiv.2503.05263>) — broader bibliography / candidate
+- 2025: [A design space for reconfigurable interactive desktop environments (RIDEs)](<https://doi.org/10.1080/0144929x.2024.2447920>) — provisional native assignment; metadata batch not accepted
+- 2025: [A design space for reconfigurable interactive desktop environments (RIDEs)](<https://doi.org/10.1080/0144929X.2024.2447920>) — broader bibliography / candidate
+- 2025: [Beyond Quantitative Goals: Design for Qualitative Goals and their Quantitative Subgoals](<https://doi.org/10.14236/ewic/bcshci2025.5>) — provisional native assignment; metadata batch not accepted
+- 2025: [Beyond Quantitative Goals: Design for Qualitative Goals and their Quantitative Subgoals](<https://doi.org/10.14236/ewic/BCSHCI2025.5>) — broader bibliography / candidate
+- 2025: [Building CHI Capacity in Central Europe: Summer School and Mentoring Workshop in Łódź](<https://doi.org/10.1145/3778111.3778118>) — provisional native assignment; metadata batch not accepted
+- 2025: [CharmInk: Interactive Personalisable Charms Based on E-ink Displays](<https://doi.org/10.1145/3715668.3735612>) — provisional native assignment; metadata batch not accepted
+- 2025: [CharmInk: Interactive Personalisable Charms Based on E-ink Displays](<https://doi.org/10.1145/3715668.3735612>) — broader bibliography / candidate
+- 2025: [Give and Take: Perceptions of a Conversational Coach Agent in Fitness Trackers MHCI014](<https://doi.org/10.1145/3743718>) — provisional native assignment; metadata batch not accepted
+- 2025: [Give and Take: Perceptions of a Conversational Coach Agent in Fitness Trackers MHCI014](<https://doi.org/10.1145/3743718>) — broader bibliography / candidate
+- 2025: [How I Use My Body: The Bodily Feedback Quality Scale](<https://doi.org/10.1145/3770657>) — provisional native assignment; metadata batch not accepted
+- 2025: [How I Use My Body: The Bodily Feedback Quality Scale](<https://doi.org/10.1145/3770657>) — broader bibliography / candidate
+- 2025: [PromptMap: An Alternative Interaction Style for AI-Based Image Generation](<https://doi.org/10.1145/3708359.3712150>) — provisional native assignment; metadata batch not accepted
+- 2025: [PromptMap: An Alternative Interaction Style for AI-Based Image Generation](<https://doi.org/10.1145/3708359.3712150>) — broader bibliography / candidate
+- 2025: [PromptMap: An Alternative Interaction Style for AI-Based Image Generation.](<https://doi.org/10.48550/arxiv.2503.09436>) — broader bibliography / candidate
+- 2025: [PuppetVR: Towards Supporting Pretend Play through VR Storytelling for Neurodivergent Children](<https://doi.org/10.1145/3713043.3731502>) — provisional native assignment; metadata batch not accepted
+- 2025: [PuppetVR: Towards Supporting Pretend Play through VR Storytelling for Neurodivergent Children](<https://doi.org/10.1145/3713043.3731502>) — broader bibliography / candidate
+- 2025: [Quantifying Web Agents - A Survey on Web Agent Performance and Efficiency](<https://doi.org/10.31219/osf.io/vhn2c_v2>) — broader bibliography / candidate
+- 2025: [Situated Artifacts Amplify Engagement in Physical Activity](<https://doi.org/10.1145/3715336.3735690>) — provisional native assignment; metadata batch not accepted
+- 2025: [Situated Artifacts Amplify Engagement in Physical Activity](<https://doi.org/10.1145/3715336.3735690>) — broader bibliography / candidate
+- 2025: [Supporting Communication and Well-being with a Multi-Stakeholder Mobile App: Lessons Learned from a Field Study with ADHD Children and their Caregivers](<https://doi.org/10.1145/3711075>) — provisional native assignment; metadata batch not accepted
+- 2025: [Supporting Communication and Well-being with a Multi-Stakeholder Mobile App: Lessons Learned from a Field Study with ADHD Children and their Caregivers](<https://doi.org/10.1145/3711075>) — broader bibliography / candidate
+- 2025: [The Dual Model for Everyday Stress Technology: Understanding the Lived Experience of Data-Driven Stress](<https://doi.org/10.1145/3706598.3713174>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Dual Model for Everyday Stress Technology: Understanding the Lived Experience of Data-Driven Stress](<https://doi.org/10.1145/3706598.3713174>) — broader bibliography / candidate
+- 2025: [The Framework of the Lived Experience of Metrics: Understanding the Purposes and Activities of Self-Tracking Metrics](<https://doi.org/10.1145/3706598.3713650>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Framework of the Lived Experience of Metrics: Understanding the Purposes and Activities of Self-Tracking Metrics](<https://doi.org/10.1145/3706598.3713650>) — broader bibliography / candidate
+- 2025: [The Office Awakens: Building a Mobile Desk for an Adaptive Workspace with RolliDesk](<https://doi.org/10.1145/3715336.3735799>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Office Awakens: Building a Mobile Desk for an Adaptive Workspace with RolliDesk](<https://doi.org/10.1145/3715336.3735799>) — broader bibliography / candidate
+- 2025: [TogetherReflect: Supporting Emotional Expression in Couples Through a Collaborative Virtual Reality Experience](<https://doi.org/10.1145/3706598.3713642>) — provisional native assignment; metadata batch not accepted
+- 2025: [TogetherReflect: Supporting Emotional Expression in Couples Through a Collaborative Virtual Reality Experience](<https://doi.org/10.1145/3706598.3713642>) — broader bibliography / candidate
+- 2025: [Towards a Research Agenda for Including Children and their Care Ecosystems in HCI](<https://doi.org/10.1145/3713043.3734465>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards a Research Agenda for Including Children and their Care Ecosystems in HCI](<https://doi.org/10.1145/3713043.3734465>) — broader bibliography / candidate
+- 2024: [AMoRE: Four Perspectives on Talking About and Experiencing Robots](<https://doi.org/10.1145/3679318.3685342>) — provisional native assignment; metadata batch not accepted
+- 2024: [AMoRE: Four Perspectives on Talking About and Experiencing Robots](<https://doi.org/10.1145/3679318.3685342>) — broader bibliography / candidate
+- 2024: [Assessing User Apprehensions About Mixed Reality Artifacts and Applications: The Mixed Reality Concerns (MRC) Questionnaire](<https://doi.org/10.1145/3613904.3642631>) — provisional native assignment; metadata batch not accepted
+- 2024: [Assessing User Apprehensions About Mixed Reality Artifacts and Applications: The Mixed Reality Concerns (MRC) Questionnaire.](<https://doi.org/10.48550/arxiv.2403.05855>) — broader bibliography / candidate
+- 2024: [Broadening the mind: how emerging neurotechnology is reshaping HCI and interactive system design.](<https://doi.org/10.1515/icom-2024-0007>) — broader bibliography / candidate
+- 2024: [Exploring User Expectations and Perceived Creepiness in AI: A Study on Furhat and ChatGPT](<https://doi.org/10.1145/3677045.3685428>) — provisional native assignment; metadata batch not accepted
+- 2024: [Exploring User Expectations and Perceived Creepiness in AI: A Study on Furhat and ChatGPT](<https://doi.org/10.1145/3677045.3685428>) — broader bibliography / candidate
+- 2024: [Light Me Up! Ambient Light Increases Heart Rate and Perceived Exertion during High-Intensity Virtual Reality Exergaming](<https://doi.org/10.1145/3677045.3685427>) — provisional native assignment; metadata batch not accepted
+- 2024: [Light Me Up! Ambient Light Increases Heart Rate and Perceived Exertion during High-Intensity Virtual Reality Exergaming](<https://doi.org/10.1145/3677045.3685427>) — broader bibliography / candidate
+- 2024: [MoodGems: Designing for the Well-being of Children with ADHD and their Families at Home](<https://doi.org/10.1145/3628516.3655795>) — provisional native assignment; metadata batch not accepted
+- 2024: [MoodGems: Designing for the Well-being of Children with ADHD and their Families at Home](<https://doi.org/10.1145/3628516.3655795>) — broader bibliography / candidate
+- 2024: [MoodShaper: A Virtual Reality Experience to Support Managing Negative Emotions](<https://doi.org/10.1145/3643834.3661570>) — provisional native assignment; metadata batch not accepted
+- 2024: [MoodShaper: A Virtual Reality Experience to Support Managing Negative Emotions](<https://doi.org/10.1145/3643834.3661570>) — broader bibliography / candidate
+- 2024: [Narrating Fitness: Leveraging Large Language Models for Reflective Fitness Tracker Data Interpretation](<https://doi.org/10.1145/3613904.3642032>) — provisional native assignment; metadata batch not accepted
+- 2024: [Narrating Fitness: Leveraging Large Language Models for Reflective Fitness Tracker Data Interpretation](<https://doi.org/10.1145/3613904.3642032>) — broader bibliography / candidate
+- 2024: [Office Wellbeing by Design: Don't Stand for Anything Less.](<https://doi.org/10.1145/3613905.3636284>) — broader bibliography / candidate
+- 2024: [ProtoBricks: A Research Toolkit for Tangible Prototyping & Data Physicalization](<https://doi.org/10.1145/3643834.3661573>) — provisional native assignment; metadata batch not accepted
+- 2024: [Requirements and Attitudes towards Explainable AI in Law Enforcement](<https://doi.org/10.1145/3643834.3661629>) — provisional native assignment; metadata batch not accepted
+- 2024: [Requirements and Attitudes towards Explainable AI in Law Enforcement](<https://doi.org/10.1145/3643834.3661629>) — broader bibliography / candidate
+- 2024: [Screenless Interactive Tabletop Gaming with Capacitive Surface Sensing](<https://doi.org/10.1145/3613904.3642654>) — provisional native assignment; metadata batch not accepted
+- 2024: [Screenless Interactive Tabletop Gaming with Capacitive Surface Sensing](<https://doi.org/10.1145/3613904.3642654>) — broader bibliography / candidate
+- 2024: [Technology which Makes You Think](<https://doi.org/10.1145/3659615>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Technology which Makes You Think: The Reflection, Rumination and Thought in Technology Scale](<https://doi.org/10.1145/3659615>) — broader bibliography / candidate
+- 2024: [Technology which Makes You Think: The Reflection, Rumination and Thought in Technology Scale.](<https://doi.org/10.1145/3659615>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [TeenWorlds: Supporting Emotional Expression for Teenagers with their Parents and Peers through a Collaborative VR Experience](<https://doi.org/10.1145/3641825.3687754>) — provisional native assignment; metadata batch not accepted
+- 2024: [TeenWorlds: Supporting Emotional Expression for Teenagers with their Parents and Peers through a Collaborative VR Experience](<https://doi.org/10.1145/3641825.3687754>) — broader bibliography / candidate
+- 2024: [Zooming In: A Review of Designing for Photo Taking in Human-Computer Interaction and Future Prospects](<https://doi.org/10.1145/3698150>) — provisional native assignment; metadata batch not accepted
+- 2024: [Zooming In: A Review of Designing for Photo Taking in Human-Computer Interaction and Future Prospects](<https://doi.org/10.1145/3698150>) — broader bibliography / candidate
+- 2023: ['That's when I put it on': stakeholder perspectives in large-scale remote health monitoring for older adults.](<https://doi.org/10.1007/s00779-023-01753-w>) — broader bibliography / candidate
+- 2023: [A Survey on Measuring Cognitive Workload in Human-Computer Interaction.](<https://doi.org/10.1145/3582272>) — broader bibliography / candidate
+- 2023: [Designing Data Visualisations for Self-Compassion in Personal Informatics.](<https://doi.org/10.1145/3631448>) — broader bibliography / candidate
+- 2023: [Do You Mind? User Perceptions of Machine Consciousness.](<https://doi.org/10.1145/3544548.3581296>) — broader bibliography / candidate
+- 2023: [EyePiano: Leveraging Gaze For Reflective Piano Learning.](<https://doi.org/10.1145/3563657.3596065>) — broader bibliography / candidate
+- 2023: [How Instructional Data Physicalisation Fosters Reflection in Personal Informatics.](<https://doi.org/10.1145/3544548.3581198>) — broader bibliography / candidate
+- 2023: [I (Don't) Know What You Did Last Summer: A Framework for Ubiquitous Research Preservation.](<https://doi.org/10.1145/3544549.3585754>) — broader bibliography / candidate
+- 2023: [Literature Reviews in HCI: A Review of Reviews.](<https://doi.org/10.1145/3544548.3581332>) — broader bibliography / candidate
+- 2023: [MagiBricks: Fostering Intergenerational Connectedness in Distributed Play with Smart Toy Bricks.](<https://doi.org/10.1145/3585088.3589390>) — broader bibliography / candidate
+- 2023: [Quantifying Meaningful Interaction: Developing the Eudaimonic Technology Experience Scale.](<https://doi.org/10.1145/3563657.3596063>) — broader bibliography / candidate
+- 2023: [The Walking Talking Stick: Understanding Automated Note-Taking in Walking Meetings.](<https://doi.org/10.1145/3544548.3580986>) — broader bibliography / candidate
+- 2023: [The Walking Talking Stick: Understanding Automated Note-Taking in Walking Meetings.](<https://doi.org/10.48550/arxiv.2302.09864>) — broader bibliography / candidate
+- 2023: [VR-Hiking: Physical Exertion Benefits Mindfulness and Positive Emotions in Virtual Reality.](<https://doi.org/10.1145/3604263>) — broader bibliography / candidate
+- 2023: [VeatherReflect: Employing Weather as Qualitative Representation of Stress Data in Virtual Reality.](<https://doi.org/10.1145/3563657.3596125>) — broader bibliography / candidate
+- 2023: [Your Text Is Hard to Read: Facilitating Readability Awareness to Support Writing Proficiency in Text Production.](<https://doi.org/10.1145/3563657.3596052>) — broader bibliography / candidate
+- 2023: [\[Don't\] Let The Bodies HIIT The Floor: Fostering Body Awareness in Fast-Paced Physical Activity Using Body-Worn Sensors.](<https://doi.org/10.1145/3604250>) — broader bibliography / candidate
+- 2022: ['It Is Not Always Discovery Time': Four Pragmatic Approaches in Designing AI Systems.](<https://doi.org/10.1145/3491102.3501943>) — broader bibliography / candidate
+- 2022: [Designing Reflective Derived Metrics for Fitness Trackers.](<https://doi.org/10.1145/3569475>) — broader bibliography / candidate
+- 2022: [EMStriker: Potentials of Enhancing the Training Process of Racket-based Sports via Electrical Muscle Stimulation.](<https://doi.org/10.1145/3490149.3505578>) — broader bibliography / candidate
+- 2022: [Engagement, not Dependence: Ethically Designing Assistive Systems for Users with Cognitive Impairments.](<https://doi.org/10.1145/3546155.3546662>) — broader bibliography / candidate
+- 2022: [Gapeau: Enhancing the Sense of Distance to Others with a Head-Mounted Sensor.](<https://doi.org/10.1145/3490149.3501323>) — broader bibliography / candidate
+- 2022: [Imprecise but Fun: Playful Interaction Using Electromyography.](<https://doi.org/10.1145/3546725>) — broader bibliography / candidate
+- 2022: [Intelligent Music Interfaces: When Interactive Assistance and Augmentation Meet Musical Instruments.](<https://doi.org/10.1145/3491101.3503743>) — broader bibliography / candidate
+- 2022: [NTSPORT 2022 - Proceedings of the New Trends in HCI and Sports Workshop, co-located with the ACM International Conference on Mobile Human-Computer Interaction, MobileHCI 2022](<https://hdl.handle.net/2318/1885283>) — broader bibliography / candidate
+- 2022: [New Trends in HCI and Sports.](<https://doi.org/10.1145/3528575.3551426>) — broader bibliography / candidate
+- 2022: [Reproducibility: A Researcher-Centered Definition.](<https://doi.org/10.3390/mti6020017>) — broader bibliography / candidate
+- 2022: [Revisiting Reflection in HCI: Four Design Resources for Technologies that Support Reflection.](<https://doi.org/10.1145/3517233>) — broader bibliography / candidate
+- 2022: [Tailor My Zwift: How to Design for Amateur Sports in the Virtual World.](<https://doi.org/10.1145/3546751>) — broader bibliography / candidate
+- 2022: [There Is No First- or Third-Person View in Virtual Reality: Understanding the Perspective Continuum.](<https://doi.org/10.1145/3491102.3517447>) — broader bibliography / candidate
+- 2021: ['I Don't Need a Goal': Attitudes and Practices in Fitness Tracking beyond WEIRD User Groups.](<https://doi.org/10.1145/3447526.3472062>) — broader bibliography / candidate
+- 2021: ['I would have Preferred an Ankle Tag': The Lived Experience of a Nationwide Quarantine App.](<https://doi.org/10.1145/3447526.3472063>) — broader bibliography / candidate
+- 2021: [Advantage and Misuse of Vision Augmentation - Exploring User Perceptions and Attitudes using a Zoom Prototype.](<https://doi.org/10.1145/3458709.3458984>) — broader bibliography / candidate
+- 2021: [Charting the Path: Requirements and Constraints for Technology-Supported Walking Meetings.](<https://doi.org/10.1145/3476088>) — broader bibliography / candidate
+- 2021: [Creepy Technology: What Is It and How Do You Measure It?](<https://doi.org/10.1145/3411764.3445299>) — broader bibliography / candidate
+- 2021: [Creepy Technology: What Is It and How Do You Measure It?](<https://dblp.org/rec/journals/corr/abs-2102-07470>) — broader bibliography / candidate
+- 2021: [Cycling@CHI: Towards a Research Agenda for HCI in the Bike Lane](<https://doi.org/10.1145/3411763.3441316>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [EMBody: A Data-Centric Toolkit for EMG-Based Interface Prototyping and Experimentation.](<https://doi.org/10.1145/3457142>) — broader bibliography / candidate
+- 2021: [EMPiano: Electromyographic Pitch Control on the Piano Keyboard.](<https://doi.org/10.1145/3411763.3451556>) — broader bibliography / candidate
+- 2021: [Facilitating Bodily Insights Using Electromyography-Based Biofeedback during Physical Activity.](<https://doi.org/10.1145/3447526.3472027>) — broader bibliography / candidate
+- 2021: [MTBalance: Assisting Novice Mountain Bikers with Real-Time Proprioceptive Feedback.](<https://doi.org/10.1145/3488551>) — broader bibliography / candidate
+- 2021: [Making Sense of Complex Running Metrics Using a Modified Running Shoe.](<https://doi.org/10.1145/3411764.3445506>) — broader bibliography / candidate
+- 2021: [Mirror, Mirror on the Wall: Exploring Ubiquitous Artifacts for Health Tracking.](<https://doi.org/10.1145/3490632.3490671>) — broader bibliography / candidate
+- 2021: [Physiological and Perceptual Responses to Athletic Avatars while Cycling in Virtual Reality.](<https://doi.org/10.1145/3411764.3445160>) — broader bibliography / candidate
+- 2021: [Prisoner of Words: Lessons Learnt from Mobile Gamification of Lab Memory Experiments.](<https://doi.org/10.1145/3450337.3483502>) — broader bibliography / candidate
+- 2021: [Proficiency-aware systems: Designing for user reflection in context-aware systems.](<https://doi.org/10.1515/itit-2020-0039>) — broader bibliography / candidate
+- 2021: [Tailored Science Badges: Enabling New Forms of Research Interaction.](<https://doi.org/10.1145/3461778.3462067>) — broader bibliography / candidate
+- 2021: [The Attention Kitchen: Comparing Modalities for Smart Home Notifications in a Cooking Scenario.](<https://doi.org/10.1145/3490632.3490660>) — broader bibliography / candidate
+- 2021: [The Development and Validation of the Technology-Supported Reflection Inventory.](<https://doi.org/10.1145/3411764.3445673>) — broader bibliography / candidate
+- 2021: [The Development and Validation of the Technology-Supported Reflection Inventory.](<https://dblp.org/rec/journals/corr/abs-2103-16399>) — broader bibliography / candidate
+- 2021: [The Technology-Mediated Reflection Model: Barriers and Assistance in Data-Driven Reflection.](<https://doi.org/10.1145/3411764.3445505>) — broader bibliography / candidate
+- 2021: [\[email protected\]: Towards a Research Agenda for HCI in the Bike Lane.](<https://doi.org/10.1145/3411763.3441316>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: ['It's not a romantic relationship': Stories of Adoption and Abandonment of Smart Speakers at Home.](<https://doi.org/10.1145/3428361.3428469>) — broader bibliography / candidate
+- 2020: ['Yes, I comply!': Motivations and Practices around Research Data Management and Reuse across Scientific Fields.](<https://doi.org/10.1145/3415212>) — broader bibliography / candidate
+- 2020: [Brotate and Tribike: Designing Smartphone Control for Cycling.](<https://doi.org/10.1145/3379503.3405660>) — broader bibliography / candidate
+- 2020: [Brotate and Tribike: Designing Smartphone Control for Cycling.](<https://dblp.org/rec/journals/corr/abs-2009-04192>) — broader bibliography / candidate
+- 2020: [Challenges in Designing Interfaces for Large Displays: the Practitioners' Point of View.](<https://doi.org/10.1145/3419249.3421240>) — broader bibliography / candidate
+- 2020: [Considering Wake Gestures for Smart Assistant Use.](<https://doi.org/10.1145/3334480.3383089>) — broader bibliography / candidate
+- 2020: [Embracing Companion Technologies.](<https://doi.org/10.1145/3419249.3420134>) — broader bibliography / candidate
+- 2020: [Embracing Companion Technologies.](<https://dblp.org/rec/journals/corr/abs-2004-07198>) — broader bibliography / candidate
+- 2020: [Enhancing Social Experiences with Shared Drones.](<https://dblp.org/rec/conf/chi/MayerLDRWL20>) — broader bibliography / candidate
+- 2020: [Exploring Fitness Tracker Visualisations to Avoid Rumination.](<https://doi.org/10.1145/3379503.3405662>) — broader bibliography / candidate
+- 2020: [Exploring Non-Urgent Smart Home Notifications using a Smart Plant System.](<https://doi.org/10.1145/3428361.3428466>) — broader bibliography / candidate
+- 2020: [Exploring Understandable Algorithms to Suggest Fitness Tracker Goals that Foster Commitment.](<https://doi.org/10.1145/3419249.3420131>) — broader bibliography / candidate
+- 2020: [Hit the Thumb Jack! Using Electromyography to Augment the Piano Keyboard.](<https://doi.org/10.1145/3357236.3395500>) — broader bibliography / candidate
+- 2020: [MaDrone: Using Drones to Facilitate Connectedness Across Geographic Boundaries.](<https://dblp.org/rec/conf/chi/WozniakFHKSKHWN20>) — broader bibliography / candidate
+- 2020: [No Hidden Catch, No Strings Attached: Twelve Steps to Cross-Disciplinary Conversations about Technology.](<https://doi.org/10.1145/3334480.3381816>) — broader bibliography / candidate
+- 2020: [POST: A Machine Learning Based Paper Organization and Scheduling Tool.](<https://doi.org/10.1145/3323994.3369892>) — broader bibliography / candidate
+- 2020: [Persuasive Feedback for Fitness Apps: Effects of Construal Level and Communication Style.](<https://doi.org/10.1007/978-3-030-45712-9_8>) — broader bibliography / candidate
+- 2020: [SAFER: Development and Evaluation of an IoT Device Risk Assessment Framework in a Multinational Organization.](<https://doi.org/10.1145/3414173>) — broader bibliography / candidate
+- 2020: [SAFER: Development and Evaluation of an IoT Device Risk Assessment Framework in a Multinational Organization.](<https://dblp.org/rec/journals/corr/abs-2007-14724>) — broader bibliography / candidate
+- 2020: [Subtletee: Augmenting Posture Awareness for Beginner Golfers.](<https://doi.org/10.1145/3427332>) — broader bibliography / candidate
+- 2020: [Technologies for Enhancing Collocated Social Interaction: Review of Design Solutions and Approaches.](<https://doi.org/10.1007/s10606-019-09345-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Ubiquitous Research Preservation: Transforming Knowledge Preservation in Computational Science](<https://doi.org/10.31222/osf.io/qmkc9>) — broader bibliography / candidate
+- 2020: [Understanding Decline in Medical Video Consultation: A User-Centred Approach.](<https://doi.org/10.1145/3406324.3410719>) — broader bibliography / candidate
+- 2020: [VRsneaky: Stepping into an Audible Virtual World with Gait-Aware Auditory Feedback.](<https://doi.org/10.1145/3334480.3383168>) — broader bibliography / candidate
+- 2020: [VUM: Understanding Requirements for a Virtual Ubiquitous Microscope.](<https://doi.org/10.1145/3428361.3428386>) — broader bibliography / candidate
+- 2019: [Clairbuoyance: Improving Directional Perception for Swimmers.](<https://doi.org/10.1145/3290605.3300467>) — broader bibliography / candidate
+- 2019: [Designing for Reproducibility: A Qualitative Study of Challenges and Opportunities in High Energy Physics.](<https://doi.org/10.1145/3290605.3300685>) — broader bibliography / candidate
+- 2019: [Designing for Reproducibility: A Qualitative Study of Challenges and Opportunities in High Energy Physics.](<https://dblp.org/rec/journals/corr/abs-1903-05875>) — broader bibliography / candidate
+- 2019: [DigiMetaplan: supporting facilitated brainstorming for distributed business teams.](<https://doi.org/10.1145/3365610.3365637>) — broader bibliography / candidate
+- 2019: [Exploring the Potential of Augmented Reality in Domestic Environments.](<https://doi.org/10.1145/3338286.3340142>) — broader bibliography / candidate
+- 2019: [Exploring the domestication of thermal imaging.](<https://doi.org/10.1145/3365610.3365648>) — broader bibliography / candidate
+- 2019: [Gamification in Science: A Study of Requirements in the Context of Reproducible Research.](<https://doi.org/10.1145/3290605.3300690>) — broader bibliography / candidate
+- 2019: [Gamification in Science: A Study of Requirements in the Context of Reproducible Research.](<https://dblp.org/rec/journals/corr/abs-1903-02446>) — broader bibliography / candidate
+- 2019: [Health, fun, and engagement: Computing technologies that support physical activity.](<https://doi.org/10.1145/3331014>) — broader bibliography / candidate
+- 2019: [SpiderHand: towards quasi-direct interaction with unpleasant creatures using muscle-controlled robotic arm.](<https://doi.org/10.1145/3341162.3343832>) — broader bibliography / candidate
+- 2019: [Technologies for Enhancing Collocated Social Interaction: Review of Design Solutions and Approaches](<https://doi.org/10.1007/s10606-019-09345-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [The Role of HCI in Reproducible Science: Understanding, Supporting and Motivating Core Practices.](<https://doi.org/10.1145/3290607.3312905>) — broader bibliography / candidate
+- 2019: [Understanding pointing for workspace tasks on large high-resolution displays.](<https://doi.org/10.1145/3365610.3365636>) — broader bibliography / candidate
+- 2019: [VRsneaky: Increasing Presence in VR Through Gait-Aware Auditory Feedback.](<https://doi.org/10.1145/3290605.3300776>) — broader bibliography / candidate
+- 2019: [WindowWall: Towards Adaptive Buildings with Interactive Windows as Ubiquitous Displays.](<https://doi.org/10.1145/3310275>) — broader bibliography / candidate
+- 2018: [Bringing the SIGCHI community to Poland: the Łódź Summer School.](<https://doi.org/10.1145/3281762>) — broader bibliography / candidate
+- 2018: [EMGuitar: Assisting Guitar Playing with Electromyography.](<https://doi.org/10.1145/3196709.3196803>) — broader bibliography / candidate
+- 2018: [Evaluating the Disruptiveness of Mobile Interactions: A Mixed-Method Approach.](<https://doi.org/10.1145/3173574.3173980>) — broader bibliography / candidate
+- 2018: [Experiencing VOS: a visual orientation system.](<https://doi.org/10.1145/3240167.3240230>) — broader bibliography / candidate
+- 2018: [Exploration of Alternative Vision Modes Using Depth and Thermal Cameras.](<https://doi.org/10.1145/3282894.3282920>) — broader bibliography / candidate
+- 2018: [I Know What You Want: Using Gaze Metrics to Predict Personal Interest.](<https://doi.org/10.1145/3266037.3266116>) — broader bibliography / candidate
+- 2018: [Just Not The Usual Workplace: Meaningful Gamification in Science.](<https://doi.org/10.18420/muc2018-ws03-0366>) — broader bibliography / candidate
+- 2018: [Large displays and tablets: data exploration and its effects on data collection.](<https://doi.org/10.1145/3240167.3240192>) — broader bibliography / candidate
+- 2018: [Pac-Many: Movement Behavior when Playing Collaborative and Competitive Games on Large Displays.](<https://doi.org/10.1145/3173574.3174113>) — broader bibliography / candidate
+- 2018: [Reading on Smart Glasses: The Effect of Text Position, Presentation Type and Walking.](<https://doi.org/10.1145/3173574.3173619>) — broader bibliography / candidate
+- 2018: [S5: selective sensing of single sound sources.](<https://doi.org/10.1145/3236112.3236118>) — broader bibliography / candidate
+- 2018: [Shoe integrated displays: a prototype sports shoe display and design space.](<https://doi.org/10.1145/3240167.3240216>) — broader bibliography / candidate
+- 2018: [Skim-reading Strategies in Sighted and Visually-Impaired Individuals: A Comparative Study.](<https://doi.org/10.1145/3197768.3201535>) — broader bibliography / candidate
+- 2018: [Smart Kitchens for People with Cognitive Impairments: A Qualitative Study of Design Requirements.](<https://doi.org/10.1145/3173574.3173845>) — broader bibliography / candidate
+- 2018: [Supporting Meaningful Personal Fitness: the Tracker Goal Evolution Model.](<https://doi.org/10.1145/3173574.3173745>) — broader bibliography / candidate
+- 2018: [Towards Increasing Bodily Awareness During Sports with Wearable Displays.](<https://doi.org/10.1145/3267305.3267703>) — broader bibliography / candidate
+- 2018: [Understanding Large Display Environments: Contextual Inquiry in a Control Room.](<https://doi.org/10.1145/3170427.3188621>) — broader bibliography / candidate
+- 2018: [Understanding grassroots sports gamification in the wild.](<https://doi.org/10.1145/3240167.3240220>) — broader bibliography / candidate
+- 2018: [VOS - Designing a Visual Orientation System.](<https://doi.org/10.1145/3170427.3188673>) — broader bibliography / candidate
+- 2018: [Your Eyes Tell: Leveraging Smooth Pursuit for Assessing Cognitive Workload.](<https://doi.org/10.1145/3173574.3174010>) — broader bibliography / candidate
+- 2017: [Challenges and Opportunities in Designing Experiences for Advanced Amateur Sportsmen.](<https://doi.org/10.1515/icom-2017-0017>) — broader bibliography / candidate
+- 2017: [Chances and Challenges of Using Assistive Systems in Education.](<https://doi.org/10.18420/muc2017-ws08-0343>) — broader bibliography / candidate
+- 2017: [Detecting uncertain input using physiological sensing and behavioral measurements.](<https://doi.org/10.1145/3152832.3152859>) — broader bibliography / candidate
+- 2017: [HeartChat: Heart Rate Augmented Mobile Chat to Support Empathy and Awareness.](<https://doi.org/10.1145/3025453.3025758>) — broader bibliography / candidate
+- 2017: [Interaction techniques for window management on large high-resolution displays.](<https://doi.org/10.1145/3152832.3152852>) — broader bibliography / candidate
+- 2017: [Robust Gaze Features for Enabling Language Proficiency Awareness.](<https://doi.org/10.1145/3025453.3025601>) — broader bibliography / candidate
+- 2017: [RunMerge: Towards Enhanced Proprioception for Advanced Amateur Runners.](<https://doi.org/10.1145/3064857.3079144>) — broader bibliography / candidate
+- 2017: [See through the fire: evaluating the augmentation of visual perception of firefighters using depth and thermal cameras.](<https://doi.org/10.1145/3123024.3129269>) — broader bibliography / candidate
+- 2017: [Sensing Mobile Device Orientation Through ECT Reconstructed Image Processing](<https://doi.org/10.1515/ipc-2017-0017>) — broader bibliography / candidate
+- 2017: [Soil, Rock, and Snow: On Designing for Information Sharing in Outdoor Sports.](<https://doi.org/10.1145/3064663.3064741>) — broader bibliography / candidate
+- 2017: [Towards Interaction Techniques for Social Media Data Exploration on Large High-Resolution Displays.](<https://doi.org/10.1145/3027063.3053229>) — broader bibliography / candidate
+- 2017: [Towards Supporting Remote Cheering during Running Races with Drone Technology.](<https://doi.org/10.1145/3027063.3053218>) — broader bibliography / candidate
+- 2017: [Transforming books and the reading experience through interactive technologies](<https://doi.org/10.55612/s-5002-032-001pfs>) — broader bibliography / candidate
+- 2017: [Understanding Work in Public Transport Management Control Rooms.](<https://doi.org/10.1145/3022198.3026341>) — broader bibliography / candidate
+- 2017: [Understanding the ergonomic constraints in designing for touch surfaces.](<https://doi.org/10.1145/3098279.3098537>) — broader bibliography / candidate
+- 2017: [Using Variable Movement Resistance Sliders for Remote Discrete Input.](<https://doi.org/10.1145/3132272.3134135>) — broader bibliography / candidate
+- 2016: [A fuzzy data-based model for Human-Robot Proxemics.](<https://doi.org/10.1109/roman.2016.7745152>) — broader bibliography / candidate
+- 2016: [APEOW: A Personal Persuasive Avatar for Encouraging Breaks in Office Work.](<https://doi.org/10.15439/2016f491>) — broader bibliography / candidate
+- 2016: [Beyond Gadgetry: Reflections on Tech- and User-Driven Research in Human-Computer Interaction](<https://research.chalmers.se/en/publication/233694>) — broader bibliography / candidate
+- 2016: [HaptiColor: Interpolating Color Information as Haptic Feedback to Assist the Colorblind.](<https://doi.org/10.1145/2858036.2858220>) — broader bibliography / candidate
+- 2016: [RAMPARTS: Supporting Sensemaking with Spatially-Aware Mobile Interactions.](<https://doi.org/10.1145/2858036.2858491>) — broader bibliography / candidate
+- 2016: [The Future of Books and Reading in HCI.](<https://doi.org/10.1145/2971485.2987684>) — broader bibliography / candidate
+- 2016: [TickTockRun: Towards Enhancing Communication in Runner Families.](<https://doi.org/10.1145/2818052.2869114>) — broader bibliography / candidate
+- 2016: [Towards Leaning Aware Interaction with Multitouch Tabletops.](<https://doi.org/10.1145/2971485.2971553>) — broader bibliography / candidate
+- 2016: [Towards Using Gaze Properties to Detect Language Proficiency.](<https://doi.org/10.1145/2971485.2996753>) — broader bibliography / candidate
+- 2016: [Towards understanding digital sharing practices in outdoor sports.](<https://doi.org/10.1145/2968219.2968537>) — broader bibliography / candidate
+- 2016: [Understanding Design for Automated Image Analysis in Digital Pathology.](<https://doi.org/10.1145/2971485.2971561>) — broader bibliography / candidate
+- 2016: [Using Crowdsourcing for Scientific Analysis of Industrial Tomographic Images.](<https://doi.org/10.1145/2897370>) — broader bibliography / candidate
+- 2016: [WAVI: improving motion capture calibration using haptic and visual feedback.](<https://doi.org/10.1145/2935334.2935374>) — broader bibliography / candidate
+- 2016: [Workshopband Urban und Digital - Gemeinsam auf interaktiven Wegen.](<https://doi.org/10.18420/muc2016-ws14-0000>) — broader bibliography / candidate

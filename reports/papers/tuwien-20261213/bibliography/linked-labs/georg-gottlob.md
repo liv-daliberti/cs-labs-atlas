@@ -1,0 +1,170 @@
+# Georg Gottlob
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **28**. Broader retained bibliography records: **163**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Embedding Safe AI Assistants into Web Apps with LLMASP](<https://ceur-ws.org/Vol-4244/paper11.pdf>) — broader bibliography / candidate
+- 2026: [Embedding Safe AI Assistants into Web Apps with LLMASP: An Experimental Evaluation](<https://doi.org/10.83095/ceurws_04302_010>) — broader bibliography / candidate
+- 2026: [First-Order Rewritability of Rule-Based Ontology Mediated Queries with Negation.](<https://doi.org/10.4230/lipics.icdt.2026.21>) — broader bibliography / candidate
+- 2026: [GaV: Guess and Verification of Column Semantics.](<https://doi.org/10.1109/icde65706.2026.00297>) — broader bibliography / candidate
+- 2026: [Integrating Answer Set Programming and Large Language Models for Reliable Structured Knowledge Extraction](<https://doi.org/10.1613/jair.1.21678>) — broader bibliography / candidate
+- 2026: [Selective Use of Yannakakis' Algorithm for Consistent Performance Gains](<https://doi.org/10.34726/12619>) — broader bibliography / candidate
+- 2026: [Selective Use of Yannakakis' Algorithm for Consistent Performance Gains.](<https://dblp.org/rec/conf/dolap/BohmGLLOPS26>) — broader bibliography / candidate
+- 2025: [A Preliminary Evaluation of Open-Source LLMs for Datalog-Based Semantic Parsing in the ASVIN Project.](<https://dblp.org/rec/conf/iclp/AlvianoCGKSP25>) — broader bibliography / candidate
+- 2025: [Selective Forgetting: Advancing Machine Unlearning Techniques and Evaluation in Language Models.](<https://doi.org/10.1609/aaai.v39i1.32068>) — broader bibliography / candidate
+- 2025: [Selective Use of Yannakakis' Algorithm to Improve Query Performance: Machine Learning to the Rescue.](<https://doi.org/10.48550/arxiv.2502.20233>) — broader bibliography / candidate
+- 2025: [Soft and Constrained Hypertree Width](<https://doi.org/10.1145/3725251>) — broader bibliography / candidate
+- 2025: [Soft and Constrained Hypertree Width.](<https://doi.org/10.1145/3725251>) — broader bibliography / candidate
+- 2024: [Artificial Intelligence and Artificial Ignorance (Invited Talk).](<https://doi.org/10.4230/lipics.csl.2024.3>) — broader bibliography / candidate
+- 2024: [Dyadic Existential Rules.](<https://doi.org/10.1017/s1471068423000327>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Enhancing Data Precision with Large Language Models: Analyzing Failures and Innovating Database Curation.](<https://dblp.org/rec/conf/sebd/Gottlob24>) — broader bibliography / candidate
+- 2024: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://doi.org/10.1145/3638758>) — broader bibliography / candidate
+- 2024: [Fast parallel hypertree decompositions in logarithmic recursion depth](<https://doi.org/10.1145/3638758>) — broader bibliography / candidate
+- 2024: [Fuzzy Datalog∃ over Arbitrary t-Norms](<https://doi.org/10.29007/cngw>) — broader bibliography / candidate
+- 2024: [Fuzzy Datalog∃ over Arbitrary t-Norms.](<https://doi.org/10.29007/cngw>) — broader bibliography / candidate
+- 2024: [Fuzzy Datalog∃ over Arbitrary t-Norms.](<https://doi.org/10.48550/arxiv.2403.02933>) — broader bibliography / candidate
+- 2024: [Selective Forgetting: Advancing Machine Unlearning Techniques and Evaluation in Language Models.](<https://doi.org/10.48550/arxiv.2402.05813>) — broader bibliography / candidate
+- 2024: [Soft and Constrained Hypertree Width.](<https://doi.org/10.48550/arxiv.2412.11669>) — broader bibliography / candidate
+- 2023: [Adventures with Datalog: Walking the Thin Line Between Theory and Practice](<https://doi.org/10.1007/978-3-031-27181-6_34>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Dyadic Existential Rules](<https://doi.org/10.1017/s1471068423000327>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Dyadic Existential Rules.](<https://doi.org/10.48550/arxiv.2307.12051>) — broader bibliography / candidate
+- 2023: [Fractional covers of hypergraphs with bounded multi-intersection](<https://doi.org/10.1016/j.tcs.2023.114204>) — broader bibliography / candidate
+- 2023: [Fractional covers of hypergraphs with bounded multi-intersection.](<https://doi.org/10.1016/j.tcs.2023.114204>) — broader bibliography / candidate
+- 2023: [MV-Datalog+/-: Effective Rule-based Reasoning with Uncertain Observations (Extended Abstract).](<https://doi.org/10.24963/ijcai.2023/718>) — broader bibliography / candidate
+- 2023: [Polynomial combined first-order rewritings for linear and guarded existential rules.](<https://doi.org/10.1016/j.artint.2023.103936>) — broader bibliography / candidate
+- 2023: [Reaching Back to Move Forward: Using Old Ideas to Achieve a New Level of Query Optimization (short paper).](<https://dblp.org/rec/conf/amw/GottlobLLOPS23>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog](<https://doi.org/10.14778/3625054.3625061>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog \[Experiment, Analysis and Benchmark\].](<https://doi.org/10.48550/arxiv.2307.06119>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog.](<https://doi.org/10.14778/3625054.3625061>) — broader bibliography / candidate
+- 2023: [Structure-Guided Query Evaluation: Towards Bridging the Gap from Theory to Practice.](<https://doi.org/10.48550/arxiv.2303.02723>) — broader bibliography / candidate
+- 2023: [When Automatic Filtering Comes to the Rescue: Pre-Computing Company Competitor Pairs in Owler.](<https://doi.org/10.1145/3589787>) — broader bibliography / candidate
+- 2022: [Adventures with Datalog: Walking the Thin Line Between Theory and Practice.](<https://doi.org/10.1007/978-3-031-27181-6_34>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [CompeGen: Computing Company Competitor Pairs By Knowledge Based Inference Combined With Empirical Validation.](<https://dblp.org/rec/conf/datalog/GottlobGJKRSAS22>) — broader bibliography / candidate
+- 2022: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice](<https://doi.org/10.1016/j.future.2021.10.021>) — broader bibliography / candidate
+- 2022: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice.](<https://doi.org/10.1016/j.future.2021.10.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Democratizing Financial Knowledge Graph Construction by Mining Massive Brokerage Research Reports.](<https://dblp.org/rec/conf/edbt/ChengWLSG22>) — broader bibliography / candidate
+- 2022: [Dyadic Existential Rules.](<https://dblp.org/rec/conf/datalog/GottlobMM22>) — broader bibliography / candidate
+- 2022: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth](<https://doi.org/10.1145/3517804.3524153>) — broader bibliography / candidate
+- 2022: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://doi.org/10.1145/3517804.3524153>) — broader bibliography / candidate
+- 2022: [Fast and parallel decomposition of constraint satisfaction problems](<https://doi.org/10.1007/s10601-022-09332-1>) — broader bibliography / candidate
+- 2022: [Fast and parallel decomposition of constraint satisfaction problems.](<https://doi.org/10.1007/s10601-022-09332-1>) — broader bibliography / candidate
+- 2022: [Incremental Updates of Generalized Hypertree Decompositions.](<https://doi.org/10.1145/3578266>) — broader bibliography / candidate
+- 2022: [Incremental Updates of Generalized Hypertree Decompositions.](<https://doi.org/10.48550/arxiv.2209.10375>) — broader bibliography / candidate
+- 2022: [MV-Datalog+-: Effective Rule-based Reasoning with Uncertain Observations.](<https://doi.org/10.1017/s1471068422000199>) — broader bibliography / candidate
+- 2022: [MV-Datalog+-: Effective Rule-based Reasoning with Uncertain Observations.](<https://dblp.org/rec/journals/corr/abs-2202-01718>) — broader bibliography / candidate
+- 2022: [New Perspectives for Fuzzy Datalog](<https://ceur-ws.org/Vol-3203/short1.pdf>) — broader bibliography / candidate
+- 2022: [New Perspectives for Fuzzy Datalog (Extended Abstract).](<https://dblp.org/rec/conf/datalog/LanzingerSG22>) — broader bibliography / candidate
+- 2022: [Non-Uniformly Terminating Chase: Size and Complexity](<https://doi.org/10.1145/3517804.3524146>) — provisional native assignment; metadata batch not accepted
+- 2022: [Non-Uniformly Terminating Chase: Size and Complexity.](<https://doi.org/10.48550/arxiv.2204.10584>) — broader bibliography / candidate
+- 2022: [On the Complexity of Inductively Learning Guarded Clauses.](<https://doi.org/10.1609/aaai.v36i5.20500>) — broader bibliography / candidate
+- 2022: [Rule Learning over Knowledge Graphs with Genetic Logic Programming](<https://doi.org/10.1109/icde53745.2022.00318>) — provisional native assignment; metadata batch not accepted
+- 2022: [The Space-Efficient Core of Vadalog](<https://doi.org/10.1145/3488720>) — provisional native assignment; metadata batch not accepted
+- 2022: [Vadalog: A modern architecture for automated reasoning with large knowledge graphs.](<https://doi.org/10.1016/j.is.2020.101528>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Complexity Analysis of Generalized and Fractional Hypertree Decompositions](<https://doi.org/10.1145/3457374>) — provisional native assignment; metadata batch not accepted
+- 2021: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice](<https://doi.org/10.1016/j.future.2021.10.021>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Distributed Company Control in Company Shareholding Graphs](<https://doi.org/10.1109/icde51399.2021.00294>) — provisional native assignment; metadata batch not accepted
+- 2021: [Distributed Company Control in Company Shareholding Graphs](<https://doi.org/10.1109/icde51399.2021.00294>) — broader bibliography / candidate
+- 2021: [Equality-Friendly Well-Founded Semantics and Applications to Description Logics](<https://doi.org/10.1609/aaai.v26i1.8227>) — broader bibliography / candidate
+- 2021: [Fast Parallel Hypertree Decompositions in Logarithmic Recursion Depth.](<https://dblp.org/rec/journals/corr/abs-2104-13793>) — broader bibliography / candidate
+- 2021: [Fast and Parallel Decomposition of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/161>) — broader bibliography / candidate
+- 2021: [Guarded Ontology-Mediated Queries](<https://doi.org/10.1007/978-3-030-64187-0_2>) — provisional native assignment; metadata batch not accepted
+- 2021: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings](<https://doi.org/10.1145/3440015>) — broader bibliography / candidate
+- 2021: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://doi.org/10.1145/3440015>) — broader bibliography / candidate
+- 2021: [On the Complexity of Inductively Learning Guarded Rules.](<https://dblp.org/rec/journals/corr/abs-2110-03624>) — broader bibliography / candidate
+- 2021: [Panel on "Past and Future of Computer Science Theory" (Discussion Paper).](<https://dblp.org/rec/conf/sebd/FaginGPVALSPS21>) — broader bibliography / candidate
+- 2021: [Panel on ''Past and Future of Computer Science Theory''](<https://ceur-ws.org/Vol-2994/panel.pdf>) — broader bibliography / candidate
+- 2021: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/239>) — broader bibliography / candidate
+- 2021: [Stable Model Semantics for Guarded Existential Rules and Description Logics: Decidability and Complexity.](<https://doi.org/10.1145/3447508>) — broader bibliography / candidate
+- 2020: [An Evolutionary Algorithm for Rule Learning over Knowledge Graphs.](<https://dblp.org/rec/conf/ecai/WuSSVG20>) — broader bibliography / candidate
+- 2020: [Complexity Analysis of General and Fractional Hypertree Decompositions.](<https://dblp.org/rec/journals/corr/abs-2002-05239>) — broader bibliography / candidate
+- 2020: [Fast and Parallel Decomposition of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/161>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fractional Covers of Hypergraphs with Bounded Multi-Intersection](<https://doi.org/10.4230/lipics.mfcs.2020.41>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fractional Covers of Hypergraphs with Bounded Multi-Intersection.](<https://dblp.org/rec/journals/corr/abs-2007-01830>) — broader bibliography / candidate
+- 2020: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/journals/corr/abs-2009-01769>) — broader bibliography / candidate
+- 2020: [Monadic Datalog, Tree Validity, and Limited Access Containment.](<https://doi.org/10.1145/3344514>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Multi-head Guarded Existential Rules Over Fixed Signatures.](<https://doi.org/10.24963/kr.2020/45>) — broader bibliography / candidate
+- 2020: [Querying the Semantic Web via Rules](<https://doi.org/10.3233/ssw200044>) — provisional native assignment; metadata batch not accepted
+- 2020: [Semantic Optimization of Conjunctive Queries.](<https://doi.org/10.1145/3424908>) — broader bibliography / candidate
+- 2020: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems](<https://doi.org/10.24963/ijcai.2020/239>) — provisional native assignment; metadata batch not accepted
+- 2020: [Semantic Width and the Fixed-Parameter Tractability of Constraint Satisfaction Problems.](<https://dblp.org/rec/journals/corr/abs-2007-14169>) — broader bibliography / candidate
+- 2020: [The HyperTrac Project: Recent Progress and Future Research Directions on Hypergraph Decompositions.](<https://doi.org/10.1007/978-3-030-58942-4_1>) — broader bibliography / candidate
+- 2020: [The HyperTrac Project: Recent Progress and Future Research Directions on Hypergraph Decompositions.](<https://dblp.org/rec/journals/corr/abs-2012-14762>) — broader bibliography / candidate
+- 2020: [Vadalog: A modern architecture for automated reasoning with large knowledge graphs](<https://doi.org/10.1016/j.is.2020.101528>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Datalog-based Reasoning for Knowledge Graphs.](<https://dblp.org/rec/conf/amw/BellomariniGS19>) — broader bibliography / candidate
+- 2019: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/lipics.icdt.2019.16>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/LIPIcs.ICDT.2019.16>) — broader bibliography / candidate
+- 2019: [Feature Engineering and Explainability with Vadalog: A Recommender Systems Application.](<https://dblp.org/rec/conf/datalog/ClearmanFGNRSS19>) — broader bibliography / candidate
+- 2019: [Fixed-Parameter Tractable Fragments Of Conjunctive Queries And Constraint Satisfaction Problems](<https://repositum.tuwien.at/handle/20.500.12708/57793>) — broader bibliography / candidate
+- 2019: [HyperBench](<https://doi.org/10.1145/3294052.3319683>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings](<https://doi.org/10.48550/arxiv.1811.08181>) — provisional native assignment; metadata batch not accepted
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/conf/amw/FischlGLP19>) — broader bibliography / candidate
+- 2019: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://doi.org/10.1145/3294052.3319683>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Knowledge Graphs and Enterprise AI: The Promise of an Enabling Technology](<https://doi.org/10.1109/icde.2019.00011>) — provisional native assignment; metadata batch not accepted
+- 2019: [Monadic Datalog, Tree Validity, and Limited Access Containment](<https://doi.org/10.1145/3344514>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Parallel Computation of Generalized Hypertree Decompositions.](<https://dblp.org/rec/conf/amw/GottlobOP19>) — broader bibliography / candidate
+- 2019: [RED: Redundancy-Driven Data Extraction from Result Pages?](<https://doi.org/10.1145/3308558.3313529>) — provisional native assignment; metadata batch not accepted
+- 2019: [Semantic Width Revisited (Extended Abstract).](<https://dblp.org/rec/conf/amw/GottlobLP19>) — broader bibliography / candidate
+- 2019: [The Space-Efficient Core of Vadalog](<https://doi.org/10.1145/3294052.3319688>) — broader bibliography / candidate
+- 2019: [The Space-Efficient Core of Vadalog.](<https://doi.org/10.1145/3294052.3319688>) — broader bibliography / candidate
+- 2019: [VADA: an architecture for end user informed data preparation](<https://doi.org/10.1186/s40537-019-0237-9>) — broader bibliography / candidate
+- 2019: [VADA: an architecture for end user informed data preparation.](<https://doi.org/10.1186/s40537-019-0237-9>) — broader bibliography / candidate
+- 2019: [Vadalog: Recent Advances and Applications](<https://doi.org/10.1007/978-3-030-19570-0_2>) — provisional native assignment; metadata batch not accepted
+- 2019: [Vadalog: Recent Advances and Applications](<https://doi.org/10.1007/978-3-030-19570-0_2>) — broader bibliography / candidate
+- 2018: [Achieving New Upper Bounds for the Hypergraph Duality Problem through Logic.](<https://doi.org/10.1137/15m1027267>) — broader bibliography / candidate
+- 2018: [Browserless Web Data Extraction](<https://doi.org/10.1145/3178876.3186008>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Browserless Web Data Extraction: Challenges and Opportunities.](<https://doi.org/10.1145/3178876.3186008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Data Science with Vadalog: Bridging Machine Learning and Reasoning](<https://doi.org/10.1007/978-3-030-00856-7_1>) — provisional native assignment; metadata batch not accepted
+- 2018: [Data Science with Vadalog: Bridging Machine Learning and Reasoning.](<https://dblp.org/rec/journals/corr/abs-1807-08712>) — broader bibliography / candidate
+- 2018: [Datalog: Bag Semantics via Set Semantics](<https://doi.org/10.4230/lipics.icdt.2019.16>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Datalog: Bag Semantics via Set Semantics.](<https://dblp.org/rec/journals/corr/abs-1803-06445>) — broader bibliography / candidate
+- 2018: [Expressive Languages for Querying the Semantic Web.](<https://doi.org/10.1145/3238304>) — broader bibliography / candidate
+- 2018: [Finite Model Reasoning in Hybrid Classes of Existential Rules.](<https://doi.org/10.24963/ijcai.2018/253>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions](<https://doi.org/10.1145/3196959.3196962>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.48550/arxiv.1611.01090>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.1145/3196959.3196962>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases (extended abstract).](<https://dblp.org/rec/conf/amw/FischlGP18>) — broader bibliography / candidate
+- 2018: [General and Fractional Hypertree Decompositions: Hard and Easy Cases.](<https://doi.org/10.1145/3196959.3196962>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [HyperBench: A Benchmark and Tool for Hypergraphs and Empirical Findings.](<https://dblp.org/rec/journals/corr/abs-1811-08181>) — broader bibliography / candidate
+- 2018: [Semantic Width of Conjunctive Queries and Constraint Satisfaction Problems](<https://doi.org/10.48550/arxiv.1812.04329>) — provisional native assignment; metadata batch not accepted
+- 2018: [Semantic Width of Conjunctive Queries and Constraint Satisfaction Problems.](<https://dblp.org/rec/journals/corr/abs-1812-04329>) — broader bibliography / candidate
+- 2018: [Swift Logic for Big Data and Knowledge Graphs - Overview of Requirements, Language, and System.](<https://doi.org/10.1007/978-3-319-73117-9_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [The Impact of Active Domain Predicates on Guarded Existential Rules](<https://doi.org/10.3233/fi-2018-1660>) — broader bibliography / candidate
+- 2018: [The Impact of Active Domain Predicates on Guarded Existential Rules.](<https://doi.org/10.3233/fi-2018-1660>) — broader bibliography / candidate
+- 2018: [The Space-Efficient Core of Vadalog.](<https://dblp.org/rec/journals/corr/abs-1809-05951>) — broader bibliography / candidate
+- 2018: [The Vadalog System: Datalog-based Reasoning for Knowledge Graphs.](<https://dblp.org/rec/journals/corr/abs-1807-08709>) — broader bibliography / candidate
+- 2018: [The Vadalog System: Datalog-based Reasoning for Knowledge Graphs.](<https://doi.org/10.14778/3213880.3213888>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [The Vadalog System: Swift Logic for Big Data and Enterprise Knowledge Graphs.](<https://dblp.org/rec/conf/amw/BellomariniGPS18>) — broader bibliography / candidate
+- 2018: [The Vadalog system](<https://doi.org/10.14778/3213880.3213888>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Tree projections and constraint optimization problems: Fixed-parameter tractability and parallel algorithms.](<https://doi.org/10.1016/j.jcss.2017.11.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Vadalog: A Language and System for Knowledge Graphs](<https://doi.org/10.1007/978-3-319-99906-7_1>) — provisional native assignment; metadata batch not accepted
+- 2018: [Web Data Extraction System.](<https://doi.org/10.1007/978-1-4614-8265-9_1154>) — broader bibliography / candidate
+- 2018: [Wrapper Stability.](<https://doi.org/10.1007/978-1-4614-8265-9_1169>) — broader bibliography / candidate
+- 2017: [Function Symbols in Tuple-Generating Dependencies: Expressive Power and Computability.](<https://dblp.org/rec/conf/amw/GottlobPS17>) — broader bibliography / candidate
+- 2017: [Further Tractability Results for Fractional Hypertree Width](<https://vixra.org/pdf/1708.0373v1.pdf>) — broader bibliography / candidate
+- 2017: [Logic, Languages, and Rules for Web Data Extraction and Reasoning over Data.](<https://doi.org/10.1007/978-3-319-53733-7_2>) — broader bibliography / candidate
+- 2017: [Mining for New Knowledge in Big Data](<https://doi.org/10.1093/itnow/bwx078>) — broader bibliography / candidate
+- 2017: [Preface of the Special Issue in Memoriam Helmut Veith](<https://doi.org/10.1007/s10703-017-0307-6>) — broader bibliography / candidate
+- 2017: [Swift Logic for Big Data and Knowledge Graphs](<https://doi.org/10.1007/978-3-319-73117-9_1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Swift Logic for Big Data and Knowledge Graphs](<https://doi.org/10.24963/ijcai.2017/1>) — broader bibliography / candidate
+- 2017: [Swift Logic for Big Data and Knowledge Graphs.](<https://doi.org/10.24963/ijcai.2017/1>) — broader bibliography / candidate
+- 2017: [The VADA Architecture for Cost-Effective Data Wrangling.](<https://doi.org/10.1145/3035918.3058730>) — broader bibliography / candidate
+- 2017: [Tree Projections and Constraint Optimization Problems: Fixed-Parameter Tractability and Parallel Algorithms.](<https://dblp.org/rec/journals/corr/abs-1711-05216>) — broader bibliography / candidate
+- 2017: [Tree projections and constraint optimization problems: Fixed-parameter tractability and parallel algorithms](<https://doi.org/10.1016/j.jcss.2017.11.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [A Datalog-Based Language for Querying RDF Graphs.](<https://dblp.org/rec/conf/amw/ArenasGP16>) — broader bibliography / candidate
+- 2016: [Combining decidability paradigms for existential rules. Theory and Practice of Logic Programming - Corrigendum.](<https://doi.org/10.1017/s1471068415000034>) — broader bibliography / candidate
+- 2016: [Data Wrangling for Big Data: Challenges and Opportunities.](<https://doi.org/10.5441/002/edbt.2016.44>) — broader bibliography / candidate
+- 2016: [Data Wrangling for Big Data: Towards a Lingua Franca for Data Wrangling.](<https://dblp.org/rec/conf/amw/FurcheGNS16>) — broader bibliography / candidate
+- 2016: [General and Fractional Hypertree Decompositions: Hard and Easy Cases](<https://doi.org/10.48550/arxiv.1611.01090>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [General and Fractional Hypertree Decompositions: Hard and Easy Cases.](<https://dblp.org/rec/journals/corr/FischlGP16>) — broader bibliography / candidate
+- 2016: [Hypertree Decompositions: Questions and Answers.](<https://doi.org/10.1145/2902251.2902309>) — broader bibliography / candidate
+- 2016: [Semantic Acyclicity Under Constraints](<https://doi.org/10.48550/arxiv.1602.01366>) — provisional native assignment; metadata batch not accepted
+- 2016: [Semantic Acyclicity Under Constraints.](<https://dblp.org/rec/conf/amw/BarceloGP16>) — broader bibliography / candidate
+- 2016: [Semantic Acyclicity Under Constraints.](<https://doi.org/10.1145/2902251.2902302>) — broader bibliography / candidate
+- 2016: [The ICDT 2016 Test of Time Award Announcement.](<https://doi.org/10.4230/lipics.icdt.2016.1>) — broader bibliography / candidate
+- 2016: [The Impact of Active Domain Predicates on Guarded Existential Rules](<https://doi.org/10.1007/978-3-319-45276-0_8>) — broader bibliography / candidate
+- 2016: [The Impact of Active Domain Predicates on Guarded Existential Rules.](<https://doi.org/10.1007/978-3-319-45276-0_8>) — broader bibliography / candidate
+- 2016: [Tractability frontiers of the partner units configuration problem.](<https://doi.org/10.1016/j.jcss.2015.12.004>) — broader bibliography / candidate
+- 2016: [Web Data Extraction System](<https://doi.org/10.1007/978-1-4899-7993-3_1154-2>) — broader bibliography / candidate
+- 2016: [Wrapper Stability](<https://doi.org/10.1007/978-1-4899-7993-3_1169-2>) — broader bibliography / candidate

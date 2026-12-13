@@ -1,0 +1,177 @@
+# Matteo Maffei
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **45**. Broader retained bibliography records: **170**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Composable Game-Theoretic Framework for Blockchains](<https://doi.org/10.1109/csf68417.2026.00034>) — provisional native assignment; metadata batch not accepted
+- 2026: [A Composable Game-Theoretic Framework for Blockchains](<https://doi.org/10.1109/CSF68417.2026.00034>) — broader bibliography / candidate
+- 2026: [Ark: Offchain Transaction Batching in Bitcoin](<https://doi.org/10.48550/arxiv.2605.20952>) — provisional native assignment; metadata batch not accepted
+- 2026: [Ark: Offchain Transaction Batching in Bitcoin](<https://doi.org/10.1145/3830454.3846570>) — broader bibliography / candidate
+- 2026: [Automated Reasoning for Indistinguishability in the CCSA](<https://doi.org/10.1145/3830454.3846552>) — provisional native assignment; metadata batch not accepted
+- 2026: [BitVM3: Efficient Bitcoin Bridges via Garbled Circuits](<https://doi.org/10.1145/3830454.3846664>) — provisional native assignment; metadata batch not accepted
+- 2026: [BitVM3: Efficient Bitcoin Bridges via Garbled Circuits.](<https://dblp.org/rec/journals/iacr/WollAAAMT26>) — broader bibliography / candidate
+- 2026: [BitVM: Quasi-Turing Complete Computation on Bitcoin](<https://doi.org/10.4230/lipics.aft.2026.1>) — provisional native assignment; metadata batch not accepted
+- 2026: [BitVM: Quasi-Turing Complete Computation on Bitcoin](<https://doi.org/10.4230/LIPIcs.AFT.2026.1>) — broader bibliography / candidate
+- 2026: [Blink: An Optimal Proof of Proof-of-Work](<https://doi.org/10.1007/978-3-032-07035-7_11>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Blink: An Optimal Proof of Proof-of-Work](<https://doi.org/10.1007/978-3-032-07035-7_11>) — broader bibliography / candidate
+- 2026: [Bridging Bitcoin to Second Layers via BitVM2](<https://doi.org/10.34726/12785>) — provisional native assignment; metadata batch not accepted
+- 2026: [Bridging Bitcoin to Second Layers via BitVM2](<https://doi.org/10.34726/12785>) — broader bibliography / candidate
+- 2026: [Differential Zonotopes for Verifying Global Robustness of DNNs](<https://doi.org/10.48550/arxiv.2606.21282>) — provisional native assignment; metadata batch not accepted
+- 2026: [Fetch Me If You Can: A Comprehensive Analysis of Fetch Metadata](<https://doi.org/10.48550/arxiv.2610.15541>) — provisional native assignment; metadata batch not accepted
+- 2026: [From Syntactic Matching to Taint Tracking and Back: A Comparative Study of Web Tracking Detection Techniques](<https://doi.org/10.56553/popets-2026-0122>) — provisional native assignment; metadata batch not accepted
+- 2026: [From Syntactic Matching to Taint Tracking and Back: A Comparative Study of Web Tracking Detection Techniques](<https://doi.org/10.56553/popets-2026-0122>) — broader bibliography / candidate
+- 2026: [LeanDY: Type-Based and Trace-Based Symbolic Protocol Verification in Lean](<https://doi.org/10.48550/arxiv.2607.03406>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Composable Game-Theoretic Framework for Blockchains.](<https://doi.org/10.48550/arxiv.2504.18214>) — broader bibliography / candidate
+- 2025: [A Security Framework for General Blockchain Layer 2 Protocols](<https://doi.org/10.48550/arxiv.2504.14965>) — provisional native assignment; metadata batch not accepted
+- 2025: [Alba: The Dawn of Scalable Bridges for Blockchains](<https://doi.org/10.14722/ndss.2025.241286>) — provisional native assignment; metadata batch not accepted
+- 2025: [Alba: The Dawn of Scalable Bridges for Blockchains.](<https://dblp.org/rec/conf/ndss/ScaffinoABAM25>) — broader bibliography / candidate
+- 2025: [BitPriv: A Privacy-Preserving Protocol for DeFi Applications on Bitcoin.](<https://dblp.org/rec/journals/iacr/AlexopoulosAGMS25>) — broader bibliography / candidate
+- 2025: [Blink: An Optimal Proof of Proof-of-Work.](<https://doi.org/10.1007/978-3-032-07035-7_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Bridging Bitcoin to Second Layers via BitVM2.](<https://dblp.org/rec/journals/iacr/LinusAAMPLSTZ25>) — broader bibliography / candidate
+- 2025: [Calyx: Privacy-Preserving Multi-Token Optimistic-Rollup Protocol](<https://doi.org/10.48550/arxiv.2510.00164>) — provisional native assignment; metadata batch not accepted
+- 2025: [Let's Move2EVM.](<https://dblp.org/rec/conf/uss/BenetolloLMS25>) — broader bibliography / candidate
+- 2025: [Optimizing virtual payment channel establishment in the face of on-path adversaries](<https://doi.org/10.1016/j.comcom.2025.108155>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimizing virtual payment channel establishment in the face of on-path adversaries](<https://doi.org/10.1016/j.comcom.2025.108155>) — broader bibliography / candidate
+- 2025: [Wanilla: Sound Noninterference Analysis for WebAssembly](<https://doi.org/10.1145/3719027.3765156>) — provisional native assignment; metadata batch not accepted
+- 2025: [Wanilla: Sound Noninterference Analysis for WebAssembly](<https://doi.org/10.1145/3719027.3765156>) — broader bibliography / candidate
+- 2025: [Wanilla: Sound Noninterference Analysis for WebAssembly.](<https://doi.org/10.48550/arxiv.2509.08758>) — broader bibliography / candidate
+- 2024: [Alba: The Dawn of Scalable Bridges for Blockchains.](<https://dblp.org/rec/journals/iacr/ScaffinoABAM24>) — broader bibliography / candidate
+- 2024: [BitVM: Quasi-Turing Complete Computation on Bitcoin.](<https://dblp.org/rec/journals/iacr/AumayrALMPSZ24>) — broader bibliography / candidate
+- 2024: [Blink: An Optimal Proof of Proof-of-Work.](<https://dblp.org/rec/journals/iacr/AumayrAMSZ24>) — broader bibliography / candidate
+- 2024: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model](<https://doi.org/10.1109/sp54263.2024.00246>) — provisional native assignment; metadata batch not accepted
+- 2024: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model.](<https://dblp.org/rec/journals/iacr/JeanteurKMR24>) — broader bibliography / candidate
+- 2024: [Distillation based Robustness Verification with PAC Guarantees](<https://repositum.tuwien.at/handle/20.500.12708/200890>) — broader bibliography / candidate
+- 2024: [Message from General Chairs; EuroSP 2024](<https://doi.org/10.1109/EuroSPW61312.2024.00005>) — broader bibliography / candidate
+- 2024: [Message from General Chairs; EuroSP 2024.](<https://doi.org/10.1109/eurosp60621.2024.00055>) — broader bibliography / candidate
+- 2024: [Message from General Chairs; EuroSP 2024.](<https://doi.org/10.1109/eurospw61312.2024.00005>) — broader bibliography / candidate
+- 2024: [Optimizing Virtual Payment Channel Establishment in the Face of On-Path Adversaries](<https://doi.org/10.23919/IFIPNetworking62109.2024.10619889>) — broader bibliography / candidate
+- 2024: [Optimizing Virtual Payment Channel Establishment in the Face of On-Path Adversaries.](<https://doi.org/10.23919/ifipnetworking62109.2024.10619889>) — broader bibliography / candidate
+- 2024: [Securing Lightning Channels against Rational Miners](<https://doi.org/10.1145/3658644.3670373>) — provisional native assignment; metadata batch not accepted
+- 2024: [Securing Lightning Channels against Rational Miners.](<https://dblp.org/rec/journals/iacr/AumayrAMM24>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — provisional native assignment; metadata batch not accepted
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence.](<https://doi.org/10.48550/arxiv.2405.14400>) — broader bibliography / candidate
+- 2024: [Wappler: Sound Reachability Analysis for WebAssembly](<https://doi.org/10.1109/csf61375.2024.00025>) — provisional native assignment; metadata batch not accepted
+- 2024: [Wappler: Sound Reachability Analysis for WebAssembly](<https://doi.org/10.1109/CSF61375.2024.00025>) — broader bibliography / candidate
+- 2024: [Web Platform Threats: Automated Detection of Web Security Issues With WPT.](<https://dblp.org/rec/conf/uss/BernardoVVCSAM24>) — broader bibliography / candidate
+- 2023: [Breaking and Fixing Virtual Channels: Domino Attack and Donner](<https://doi.org/10.14722/ndss.2023.24370>) — provisional native assignment; metadata batch not accepted
+- 2023: [Breaking and Fixing Virtual Channels: Domino Attack and Donner.](<https://dblp.org/rec/conf/ndss/AumayrMKM23>) — broader bibliography / candidate
+- 2023: [Cookie Crumbles: Breaking and Fixing Web Session Integrity](<https://doi.org/10.34726/5329>) — broader bibliography / candidate
+- 2023: [Cookie Crumbles: Breaking and Fixing Web Session Integrity.](<https://dblp.org/rec/conf/uss/SquarcinaAVM23>) — broader bibliography / candidate
+- 2023: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model.](<https://doi.org/10.48550/arxiv.2305.12173>) — broader bibliography / candidate
+- 2023: [Glimpse:On-demand PoW light client with constant-size storage for DeFi](<https://www.research.ed.ac.uk/en/publications/ea6225f0-05db-493d-87d0-c71f58781cb5>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols](<https://doi.org/10.1109/csf57540.2023.00003>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols](<https://doi.org/10.1109/CSF57540.2023.00003>) — broader bibliography / candidate
+- 2023: [WebSpec: Towards Machine-Checked Analysis of Browser Security Mechanisms](<https://doi.org/10.1109/sp46215.2023.10179465>) — provisional native assignment; metadata batch not accepted
+- 2023: [WebSpec: Towards Machine-Checked Analysis of Browser Security Mechanisms](<https://doi.org/10.1109/SP46215.2023.10179465>) — broader bibliography / candidate
+- 2022: [Adoption and Actual Privacy of Decentralized CoinJoin Implementations in Bitcoin](<https://doi.org/10.1145/3558535.3559782>) — provisional native assignment; metadata batch not accepted
+- 2022: [Foundations of Coin Mixing Services](<https://doi.org/10.1145/3548606.3560637>) — provisional native assignment; metadata batch not accepted
+- 2022: [Foundations of Coin Mixing Services.](<https://dblp.org/rec/journals/iacr/GlaeserMMMTT22>) — broader bibliography / candidate
+- 2022: [Glimpse: On-Demand, Cross-Chain Communication for Efficient DeFi Applications on Bitcoin-based Blockchains.](<https://dblp.org/rec/journals/iacr/ScaffinoAAM22>) — broader bibliography / candidate
+- 2022: [Rigorous Methods for Smart Contracts](<https://doi.org/10.4230/DagRep.11.9.80>) — broader bibliography / candidate
+- 2022: [Sleepy Channels](<https://doi.org/10.1145/3548606.3559370>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Sleepy Channels: Bi-directional Payment Channels without Watchtowers](<https://doi.org/10.1145/3548606.3559370>) — broader bibliography / candidate
+- 2022: [Sleepy Channels: Bi-directional Payment Channels without Watchtowers.](<https://doi.org/10.1145/3548606.3559370>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Thora](<https://doi.org/10.1145/3548606.3560556>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Thora: Atomic And Privacy-Preserving Multi-Channel Updates.](<https://dblp.org/rec/journals/iacr/AumayrAM22>) — broader bibliography / candidate
+- 2022: [Thora: Atomic and Privacy-Preserving Multi-Channel Updates.](<https://doi.org/10.1145/3548606.3560556>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [WebSpec: Towards Machine-Checked Analysis of Browser Security Mechanisms.](<https://dblp.org/rec/journals/corr/abs-2201-01649>) — broader bibliography / candidate
+- 2021: [A2L: Anonymous Atomic Locks for Scalability in Payment Channel Hubs](<https://doi.org/10.1109/sp40001.2021.00111>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bitcoin-Compatible Virtual Channels](<https://doi.org/10.1109/sp40001.2021.00097>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bitcoin-Compatible Virtual Channels](<https://doi.org/10.1109/sp40001.2021.00097>) — broader bibliography / candidate
+- 2021: [Blitz: Secure Multi-Hop Payments Without Two-Phase Commits.](<https://www.usenix.org/system/files/sec21fall-aumayr.pdf>) — provisional native assignment; metadata batch not accepted
+- 2021: [Can I Take Your Subdomain? Exploring Same-Site Attacks in the Modern Web.](<https://www.usenix.org/system/files/sec21-squarcina.pdf>) — provisional native assignment; metadata batch not accepted
+- 2021: [Cross-Layer Deanonymization Methods in the Lightning Protocol](<https://doi.org/10.1007/978-3-662-64322-8_9>) — provisional native assignment; metadata batch not accepted
+- 2021: [Cross-Layer Deanonymization Methods in the Lightning Protocol](<https://doi.org/10.1007/978-3-662-64322-8_9>) — broader bibliography / candidate
+- 2021: [Donner: UTXO-Based Virtual Channels Across Multiple Hops.](<https://dblp.org/rec/journals/iacr/AumayrMKM21a>) — broader bibliography / candidate
+- 2021: [Formal Methods for the Security Analysis of Smart Contracts](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_3>) — broader bibliography / candidate
+- 2021: [Formal Methods for the Security Analysis of Smart Contracts.](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_3>) — broader bibliography / candidate
+- 2021: [Generalized Channels from Limited Blockchain Scripts and Adaptor Signatures](<https://doi.org/10.1007/978-3-030-92075-3_22>) — provisional native assignment; metadata batch not accepted
+- 2021: [Generalized Channels from Limited Blockchain Scripts and Adaptor Signatures](<https://doi.org/10.1007/978-3-030-92075-3_22>) — broader bibliography / candidate
+- 2021: [Pinpointing and Measuring Wasabi and Samourai CoinJoins in the Bitcoin Ecosystem.](<https://dblp.org/rec/journals/corr/abs-2109-10229>) — broader bibliography / candidate
+- 2021: [Post-Quantum Adaptor Signature for Privacy-Preserving Off-Chain Payments](<https://doi.org/10.1007/978-3-662-64331-0_7>) — provisional native assignment; metadata batch not accepted
+- 2021: [Post-Quantum Adaptor Signature for Privacy-Preserving Off-Chain Payments](<https://doi.org/10.1007/978-3-662-64331-0_7>) — broader bibliography / candidate
+- 2021: [Practical and Provably Sound Static Analysis of Ethereum Smart Contracts.](<https://dblp.org/rec/conf/icissp/Maffei21>) — broader bibliography / candidate
+- 2021: [Sleepy Channels: Bitcoin-Compatible Bi-directional Payment Channels without Watchtowers.](<https://dblp.org/rec/journals/iacr/AumayrTMMM21>) — broader bibliography / candidate
+- 2021: [The Good, the Bad and the Ugly: Pitfalls and Best Practices in Automated Sound Static Analysis of Ethereum Smart Contracts.](<https://dblp.org/rec/journals/corr/abs-2101-05735>) — broader bibliography / candidate
+- 2021: [The Remote on the Local: Exacerbating Web Attacks Via Service Workers Caches](<https://doi.org/10.1109/spw53761.2021.00062>) — provisional native assignment; metadata batch not accepted
+- 2021: [The Remote on the Local: Exacerbating Web Attacks Via Service Workers Caches](<https://doi.org/10.1109/spw53761.2021.00062>) — broader bibliography / candidate
+- 2021: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols.](<https://dblp.org/rec/journals/corr/abs-2109-07429>) — broader bibliography / candidate
+- 2020: [A Quantitative Analysis of Security, Anonymity and Scalability for the Lightning Network](<https://doi.org/10.1109/eurospw51379.2020.00059>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Quantitative Analysis of Security, Anonymity and Scalability for the Lightning Network.](<https://dblp.org/rec/journals/iacr/TikhomirovMM20>) — broader bibliography / candidate
+- 2020: [Bitcoin-Compatible Virtual Channels.](<https://dblp.org/rec/journals/iacr/AumayrEEFHMMR20a>) — broader bibliography / candidate
+- 2020: [Can I Take Your Subdomain? Exploring Related-Domain Attacks in the Modern Web](<https://doi.org/10.48550/arxiv.2012.01946>) — provisional native assignment; metadata batch not accepted
+- 2020: [Can I Take Your Subdomain? Exploring Related-Domain Attacks in the Modern Web.](<https://dblp.org/rec/journals/corr/abs-2012-01946>) — broader bibliography / candidate
+- 2020: [Cross-Layer Deanonymization Methods in the Lightning Protocol.](<https://dblp.org/rec/journals/corr/abs-2007-00764>) — broader bibliography / candidate
+- 2020: [Demand-Aware Payment Channel Networks.](<https://dblp.org/rec/journals/corr/abs-2011-14341>) — broader bibliography / candidate
+- 2020: [Generalized Bitcoin-Compatible Channels.](<https://dblp.org/rec/journals/iacr/AumayrEEFHMMR20>) — broader bibliography / candidate
+- 2020: [Language-Based Web Session Integrity](<https://doi.org/10.1109/csf49147.2020.00016>) — provisional native assignment; metadata batch not accepted
+- 2020: [Language-Based Web Session Integrity.](<https://dblp.org/rec/journals/corr/abs-2001-10405>) — broader bibliography / candidate
+- 2020: [Post-Quantum Adaptor Signature for Privacy-Preserving Off-Chain Payments.](<https://dblp.org/rec/journals/iacr/TairiMM20>) — broader bibliography / candidate
+- 2020: [The Good, The Bad and The Ugly: Pitfalls and Best Practices in Automated Sound Static Analysis of Ethereum Smart Contracts](<https://doi.org/10.1007/978-3-030-61467-6_14>) — provisional native assignment; metadata batch not accepted
+- 2020: [The Good, The Bad and The Ugly: Pitfalls and Best Practices in Automated Sound Static Analysis of Ethereum Smart Contracts](<https://doi.org/10.1007/978-3-030-61467-6_14>) — broader bibliography / candidate
+- 2020: [eThor: Practical and Provably Sound Static Analysis of Ethereum Smart Contracts](<https://doi.org/10.1145/3372297.3417250>) — provisional native assignment; metadata batch not accepted
+- 2020: [eThor: Practical and Provably Sound Static Analysis of Ethereum Smart Contracts.](<https://dblp.org/rec/journals/corr/abs-2005-06227>) — broader bibliography / candidate
+- 2019: [A2L: Anonymous Atomic Locks for Scalability and Interoperability in Payment Channel Hubs.](<https://dblp.org/rec/journals/iacr/TairiMM19>) — broader bibliography / candidate
+- 2019: [Anonymous Multi-Hop Locks for Blockchain Scalability and Interoperability](<https://doi.org/10.14722/ndss.2019.23330>) — provisional native assignment; metadata batch not accepted
+- 2019: [Anonymous Multi-Hop Locks for Blockchain Scalability and Interoperability.](<https://dblp.org/rec/conf/ndss/MalavoltaMSKM19>) — broader bibliography / candidate
+- 2019: [Atomic Multi-Channel Updates with Constant Collateral in Bitcoin-Compatible Payment-Channel Networks](<https://doi.org/10.1145/3319535.3345666>) — provisional native assignment; metadata batch not accepted
+- 2019: [Atomic Multi-Channel Updates with Constant Collateral in Bitcoin-Compatible Payment-Channel Networks.](<https://dblp.org/rec/journals/iacr/0001MM19>) — broader bibliography / candidate
+- 2019: [Concurrency and Privacy with Payment-Channel Networks](<https://doi.org/10.48550/arxiv.1911.09148>) — broader bibliography / candidate
+- 2019: [Concurrency and Privacy with Payment-Channel Networks.](<https://dblp.org/rec/journals/corr/abs-1911-09148>) — broader bibliography / candidate
+- 2019: [Foundations and Techniques for the Static Analysis of Ethereum Smart Contracts](<https://doi.org/10.4204/eptcs.296.1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Foundations and Techniques for the Static Analysis of Ethereum Smart Contracts: Invited Talk at the Sixth Workshop on Horn Clauses for Verification and Synthesis and Third Workshop on Program Equivalence and Relational Reasoning](<https://doi.org/10.4204/eptcs.296.1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Group ORAM for Privacy and AccessControl in Outsourced Personal Records](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate
+- 2019: [Group ORAM for privacy and access control in outsourced personal records.](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Verifying Relational Properties using Trace Logic](<https://doi.org/10.23919/fmcad.2019.8894277>) — provisional native assignment; metadata batch not accepted
+- 2019: [Verifying Relational Properties using Trace Logic.](<https://dblp.org/rec/journals/corr/abs-1906-09899>) — broader bibliography / candidate
+- 2018: [A Semantic Framework for the Security Analysis of Ethereum Smart Contracts.](<https://doi.org/10.1007/978-3-319-89722-6_10>) — broader bibliography / candidate
+- 2018: [A Semantic Framework for the Security Analysis of Ethereum smart contracts.](<https://dblp.org/rec/journals/corr/abs-1802-08660>) — broader bibliography / candidate
+- 2018: [A monadic framework for relational verification: applied to information security, program equivalence, and optimizations](<https://doi.org/10.1145/3167090>) — broader bibliography / candidate
+- 2018: [A monadic framework for relational verification: applied to information security, program equivalence, and optimizations.](<https://doi.org/10.1145/3167090>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Anonymous Multi-Hop Locks for Blockchain Scalability and Interoperability](<https://eprint.iacr.org/2018/472.pdf>) — broader bibliography / candidate
+- 2018: [Equivalence Properties by Typing in Cryptographic Branching Protocols](<https://doi.org/10.1007/978-3-319-89722-6_7>) — broader bibliography / candidate
+- 2018: [Equivalence Properties by Typing in Cryptographic Branching Protocols.](<https://doi.org/10.1007/978-3-319-89722-6_7>) — broader bibliography / candidate
+- 2018: [Foundations and Tools for the Static Analysis of Ethereum Smart Contracts](<https://doi.org/10.1007/978-3-319-96145-3_4>) — broader bibliography / candidate
+- 2018: [Foundations and Tools for the Static Analysis of Ethereum Smart Contracts.](<https://doi.org/10.1007/978-3-319-96145-3_4>) — broader bibliography / candidate
+- 2018: [Functional Credentials](<https://repositum.tuwien.at/handle/20.500.12708/57361>) — broader bibliography / candidate
+- 2018: [Functional Credentials.](<https://doi.org/10.1515/popets-2018-0013>) — broader bibliography / candidate
+- 2018: [Group ORAM for privacy and access control in outsourced personal records](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Multi-Hop Locks for Secure, Privacy-Preserving and Interoperable Payment-Channel Networks.](<https://dblp.org/rec/journals/iacr/MalavoltaMSKM18>) — broader bibliography / candidate
+- 2018: [On the Security of Frequency-Hiding Order-Preserving Encryption](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Security & privacy column.](<https://doi.org/10.1145/3242953.3242959>) — broader bibliography / candidate
+- 2018: [Simple Password-Hardened Encryption Services.](<https://dblp.org/rec/conf/uss/Lai0RCMS18>) — broader bibliography / candidate
+- 2018: [Subset Predicate Encryption and Its Applications](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate
+- 2018: [Subset Predicate Encryption and Its Applications](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [UniTraX: Protecting Data Privacy with Discoverable Biases](<https://doi.org/10.1007/978-3-319-89722-6_12>) — broader bibliography / candidate
+- 2018: [UniTraX: Protecting Data Privacy with Discoverable Biases.](<https://doi.org/10.1007/978-3-319-89722-6_12>) — broader bibliography / candidate
+- 2018: [WPSE: Fortifying Web Protocols via Browser-Side Security Monitoring](<https://doi.org/10.48550/arxiv.1806.09111>) — broader bibliography / candidate
+- 2018: [WPSE: Fortifying Web Protocols via Browser-Side Security Monitoring.](<https://dblp.org/rec/conf/uss/CalzavaraFMSST18>) — broader bibliography / candidate
+- 2017: [A Monadic Framework for Relational Verification (Functional Pearl).](<https://dblp.org/rec/journals/corr/GrimmMFHMPRSB17>) — broader bibliography / candidate
+- 2017: [A Sound Flow-Sensitive Heap Abstraction for the Static Analysis of Android Applications.](<https://doi.org/10.1109/csf.2017.19>) — broader bibliography / candidate
+- 2017: [A Sound Flow-Sensitive Heap Abstraction for the Static Analysis of Android Applications.](<https://dblp.org/rec/journals/corr/CalzavaraGKM17>) — broader bibliography / candidate
+- 2017: [A Type System for Privacy Properties](<https://doi.org/10.1145/3133956.3133998>) — broader bibliography / candidate
+- 2017: [A Type System for Privacy Properties (Technical Report).](<https://dblp.org/rec/journals/corr/abs-1708-08340>) — broader bibliography / candidate
+- 2017: [A Type System for Privacy Properties.](<https://doi.org/10.1145/3133956.3133998>) — broader bibliography / candidate
+- 2017: [A monadic framework for relational verification: applied to information security, program equivalence, and optimizations](<https://doi.org/10.1145/3167090>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Concurrency and Privacy with Payment-Channel Networks.](<https://doi.org/10.1145/3133956.3134096>) — broader bibliography / candidate
+- 2017: [Concurrency and Privacy with Payment-Channel Networks.](<https://dblp.org/rec/journals/iacr/MalavoltaMKMR17>) — broader bibliography / candidate
+- 2017: [HornDroid: Practical and Sound Static Analysis of Android Applications by SMT Solving](<https://doi.org/10.48550/arxiv.1707.07866>) — broader bibliography / candidate
+- 2017: [HornDroid: Practical and Sound Static Analysis of Android Applications by SMT Solving.](<https://dblp.org/rec/journals/corr/CalzavaraGM17>) — broader bibliography / candidate
+- 2017: [Maliciously Secure Multi-Client ORAM.](<https://doi.org/10.1007/978-3-319-61204-1_32>) — broader bibliography / candidate
+- 2017: [Maliciously Secure Multi-Client ORAM.](<https://dblp.org/rec/journals/iacr/MaffeiMRS17>) — broader bibliography / candidate
+- 2017: [On the Security of Frequency-Hiding Order-Preserving Encryption](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate
+- 2017: [On the Security of Frequency-Hiding Order-Preserving Encryption.](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Principles of Security and Trust : 6th International Conference, POST 2017, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2017, Uppsala, Sweden, April 22-29, 2017, Proceedings](<https://doi.org/10.1007/978-3-662-54455-6>) — broader bibliography / candidate
+- 2017: [Security & privacy column.](<https://doi.org/10.1145/3157831.3157834>) — broader bibliography / candidate
+- 2017: [Security & privacy column.](<https://doi.org/10.1145/3051528.3051530>) — broader bibliography / candidate
+- 2017: [SilentWhispers: Enforcing Security and Privacy in Decentralized Credit Networks](<https://doi.org/10.14722/ndss.2017.23448>) — broader bibliography / candidate
+- 2017: [SilentWhispers: Enforcing Security and Privacy in Decentralized Credit Networks.](<https://dblp.org/rec/conf/ndss/MalavoltaMKM17>) — broader bibliography / candidate
+- 2017: [Subset Predicate Encryption and Its Applications.](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [HornDroid: Practical and Sound Static Analysis of Android Applications by SMT Solving.](<https://doi.org/10.1109/eurosp.2016.16>) — broader bibliography / candidate
+- 2016: [Micro-policies for Web Session Security.](<https://doi.org/10.1109/csf.2016.20>) — broader bibliography / candidate
+- 2016: [Security & privacy column.](<https://doi.org/10.1145/2893582.2893590>) — broader bibliography / candidate
+- 2016: [Session details: Security & privacy](<https://doi.org/10.1145/3263220>) — broader bibliography / candidate
+- 2016: [SilentWhispers: Enforcing Security and Privacy in Decentralized Credit Networks.](<https://dblp.org/rec/journals/iacr/MalavoltaMKM16>) — broader bibliography / candidate

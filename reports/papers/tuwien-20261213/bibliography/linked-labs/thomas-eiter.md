@@ -1,0 +1,346 @@
+# Thomas Eiter
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **123**. Broader retained bibliography records: **339**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [ASP-Based Probabilistic Policy Fixing for Norm Compliant RL](<https://doi.org/10.24963/ijcai.2026/419>) — provisional native assignment; metadata batch not accepted
+- 2026: [ASP-Based Probabilistic Policy Fixing for Norm Compliant RL](<https://repositum.tuwien.at/handle/20.500.12708/231188>) — broader bibliography / candidate
+- 2026: [An XAI View on Explainable ASP: Methods, Systems, and Perspectives](<https://doi.org/10.24963/ijcai.2026/870>) — provisional native assignment; metadata batch not accepted
+- 2026: [An XAI View on Explainable ASP: Methods, Systems, and Perspectives](<https://doi.org/10.24963/ijcai.2026/870>) — broader bibliography / candidate
+- 2026: [An XAI View on Explainable ASP: Methods, Systems, and Perspectives.](<https://doi.org/10.48550/arxiv.2601.14764>) — broader bibliography / candidate
+- 2026: [Answer-Set-Programming-Based Abstractions for Reinforcement Learning](<https://doi.org/10.1017/s1471068426100544>) — provisional native assignment; metadata batch not accepted
+- 2026: [Answer-Set-Programming-based Abstractions for Reinforcement Learning.](<https://doi.org/10.48550/arxiv.2605.31444>) — broader bibliography / candidate
+- 2026: [Approximation of time-periodic flow past a translating body by flows in bounded domains](<https://doi.org/10.1007/s10231-026-01747-4>) — broader bibliography / candidate
+- 2026: [Bayesian Hyperparameter Optimization with ALASPO](<https://doi.org/10.34726/12859>) — broader bibliography / candidate
+- 2026: [Bayesian Hyperparameter Optimization with ALASPO](<https://doi.org/10.1007/978-3-032-38320-4_14>) — provisional native assignment; metadata batch not accepted
+- 2026: [Brief Temporal Equilibrium Logic](<https://doi.org/10.1007/978-3-032-38320-4_10>) — provisional native assignment; metadata batch not accepted
+- 2026: [Convergence analysis for a finite-volume scheme for the Euler- and Navier--Stokes--Korteweg system via energy-variational solutions](<https://doi.org/10.20347/wias.preprint.3272>) — broader bibliography / candidate
+- 2026: [Convergence analysis for a finite-volume scheme for the Euler- and Navier-Stokes-Korteweg system via energy-variational solutions.](<https://doi.org/10.48550/arxiv.2603.29880>) — broader bibliography / candidate
+- 2026: [Distilling Answer-Set Programming Rules from LLMs for Neurosymbolic Visual Question Answering](<https://doi.org/10.1017/s1471068426100684>) — provisional native assignment; metadata batch not accepted
+- 2026: [Distilling Answer-Set Programming Rules from LLMs for Neurosymbolic Visual Question Answering.](<https://doi.org/10.48550/arxiv.2606.03269>) — broader bibliography / candidate
+- 2026: [Emergency Planning for Norm Violations via ASP-Based Stream Reasoning](<https://doi.org/10.1007/978-3-032-38320-4_1>) — provisional native assignment; metadata batch not accepted
+- 2026: [Extending Structured Declarative Language with Constraint Programming via MiniZinc](<https://doi.org/10.34726/12690>) — broader bibliography / candidate
+- 2026: [Extending Structured Declarative Language with Constraint Programming via MiniZinc](<https://doi.org/10.34726/12690>) — broader bibliography / candidate
+- 2026: [Instance-Aware AMOSUM Propagator Selection in ASP](<https://doi.org/10.34726/13059>) — broader bibliography / candidate
+- 2026: [Instance-Aware AMOSUM Propagator Selection in ASP](<https://doi.org/10.34726/13059>) — broader bibliography / candidate
+- 2026: [Leveraging Neurosymbolic AI for Slice Discovery](<https://doi.org/10.1177/29498732261419315>) — provisional native assignment; metadata batch not accepted
+- 2026: [Leveraging Neurosymbolic AI for Slice Discovery](<https://doi.org/10.1177/29498732261419315>) — broader bibliography / candidate
+- 2026: [Neural Decision-Propagation for Answer Set Programming](<https://doi.org/10.24963/ijcai.2026/425>) — provisional native assignment; metadata batch not accepted
+- 2026: [Neural Decision-Propagation for Answer Set Programming.](<https://doi.org/10.48550/arxiv.2605.01797>) — broader bibliography / candidate
+- 2026: [Neural Decision–Propagation for Answer Set Programming (Extended Abstract)](<https://doi.org/10.83095/ceurws_04311_014>) — broader bibliography / candidate
+- 2026: [ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](<https://doi.org/10.48550/arxiv.2607.07235>) — provisional native assignment; metadata batch not accepted
+- 2026: [On the Complexity of Model Checking for Temporal Equilibrium Logic](<https://doi.org/10.1007/978-3-032-38320-4_5>) — provisional native assignment; metadata batch not accepted
+- 2026: [Post-Pruning vs. Early Stopping: Which Works Better for Link Prediction with AnyBurl?](<https://doi.org/10.48550/arxiv.2610.29287>) — provisional native assignment; metadata batch not accepted
+- 2026: [Refining Gelfond’s Rationality Principle: Towards More Comprehensive Foundational Principles for Answer Set Semantics](<https://doi.org/10.1145/3840299>) — provisional native assignment; metadata batch not accepted
+- 2026: [SAT Modulo Well-Founded Semantics](<https://doi.org/10.4230/lipics.sat.2026.15>) — provisional native assignment; metadata batch not accepted
+- 2026: [SAT Modulo Well-Founded Semantics](<https://doi.org/10.4230/LIPIcs.SAT.2026.15>) — broader bibliography / candidate
+- 2026: [Time-asymptotic self-similarity of the damped compressible Euler equations in parabolic scaling variables](<https://doi.org/10.1016/j.na.2026.114124>) — broader bibliography / candidate
+- 2026: [Visual Perceptual to Conceptual First-Order Rule Learning Networks](<https://doi.org/10.48550/arxiv.2604.07897>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Sequent Calculus for Answer Set Entailment](<https://doi.org/10.24963/ijcai.2025/497>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Sequent Calculus for Answer Set Entailment](<https://doi.org/10.24963/ijcai.2025/497>) — broader bibliography / candidate
+- 2025: [ASP-Driven Emergency Planning for Norm Violations in Reinforcement Learning](<https://doi.org/10.1609/aaai.v39i14.33619>) — provisional native assignment; metadata batch not accepted
+- 2025: [ASP-Driven Emergency Planning for Norm Violations in Reinforcement Learning](<https://doi.org/10.1609/aaai.v39i14.33619>) — broader bibliography / candidate
+- 2025: [ASP-FZN: A Translation-Based Constraint Answer Set Solver](<https://doi.org/10.1017/s1471068425100264>) — provisional native assignment; metadata batch not accepted
+- 2025: [ASP-FZN: A Translation-based Constraint Answer Set Solver.](<https://doi.org/10.48550/arxiv.2507.22774>) — broader bibliography / candidate
+- 2025: [ASP-FZN: a translation-based constraint answer set solver](<https://doi.org/10.1017/S1471068425100264>) — broader bibliography / candidate
+- 2025: [An Argumentation Calculus for Equilibrium Logic](<https://repositum.tuwien.at/handle/20.500.12708/223668>) — broader bibliography / candidate
+- 2025: [Bayesian Hyperparameter Optimization with ALASPO (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/223782>) — broader bibliography / candidate
+- 2025: [Epistemic Logic Programs: Non-Ground and Counting Complexity.](<https://doi.org/10.48550/arxiv.2503.04731>) — broader bibliography / candidate
+- 2025: [Explainable Zero-Shot Visual Question Answering Logic-Based Reasoning (Extended Abstract).](<https://dblp.org/rec/conf/i-semantics/EiterHHLOSS25>) — broader bibliography / candidate
+- 2025: [Explainable Zero-Shot Visual Question Answering via Logic-Based Reasoning.](<https://dblp.org/rec/conf/nesy/EiterHRLOSS25>) — broader bibliography / candidate
+- 2025: [Fagin's Theorem for Semiring Turing Machines](<https://doi.org/10.48550/arxiv.2507.18375>) — provisional native assignment; metadata batch not accepted
+- 2025: [OFTEN-DEEPRL: On-the-Fly Teaching of Ethical Norms to Deep Reinforcement Learning Agents](<https://doi.org/10.3233/faia251200>) — provisional native assignment; metadata batch not accepted
+- 2025: [OFTEN-DEEPRL: On-the-Fly Teaching of Ethical Norms to Deep Reinforcement Learning Agents](<https://doi.org/10.3233/FAIA251200>) — broader bibliography / candidate
+- 2025: [On Temporal ASP with Eager Unfoldable Operators](<https://doi.org/10.24963/ijcai.2025/498>) — provisional native assignment; metadata batch not accepted
+- 2025: [On Temporal ASP with Eager Unfoldable Operators](<https://doi.org/10.24963/ijcai.2025/498>) — broader bibliography / candidate
+- 2025: [Refining Gelfond Rationality Principle: Towards More Comprehensive Foundational Principles for Answer Set Semantics](<https://doi.org/10.48550/arxiv.2507.01833>) — provisional native assignment; metadata batch not accepted
+- 2025: [Representation formulas and far-field behavior of time-periodic incompressible viscous flow around a translating rigid body](<https://doi.org/10.1007/s00030-025-01039-5>) — broader bibliography / candidate
+- 2025: [T-norm Selection for Object Detection in Autonomous Driving with Logical Constraints](<https://doi.org/10.52202/085713-2907>) — provisional native assignment; metadata batch not accepted
+- 2025: [T-norm Selection for Object Detection in Autonomous Driving with Logical Constraints.](<https://dblp.org/rec/conf/nips/EiterIHM25>) — broader bibliography / candidate
+- 2025: [Visual Graph Question Answering with ASP and LLMs for Language Parsing](<https://doi.org/10.4204/eptcs.416.2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Witnesses for Answer Sets of Basic Logic Programs](<https://doi.org/10.24963/ijcai.2025/523>) — provisional native assignment; metadata batch not accepted
+- 2025: [deon-$$\mathcal {B}$$: A Language for Well-Founded Deontic Planning](<https://doi.org/10.1007/978-3-032-04587-4_12>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [deon-B: A Language for Well-Founded Deontic Planning.](<https://doi.org/10.1007/978-3-032-04587-4_12>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Adaptive large-neighbourhood search for optimisation in answer-set programming](<https://doi.org/10.1016/j.artint.2024.104230>) — provisional native assignment; metadata batch not accepted
+- 2024: [Adaptive large-neighbourhood search for optimisation in answer-set programming](<https://doi.org/10.1016/j.artint.2024.104230>) — broader bibliography / candidate
+- 2024: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling - ADDENDUM](<https://doi.org/10.1017/s1471068424000061>) — provisional native assignment; metadata batch not accepted
+- 2024: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling - ADDENDUM](<https://doi.org/10.1017/S1471068424000061>) — broader bibliography / candidate
+- 2024: [Computational Aspects of Progression for Temporal Equilibrium Logic](<https://doi.org/10.24963/ijcai.2024/370>) — provisional native assignment; metadata batch not accepted
+- 2024: [Computational Aspects of Progression for Temporal Equilibrium Logic.](<https://dblp.org/rec/conf/ijcai/EiterS24>) — broader bibliography / candidate
+- 2024: [Contracted Temporal Equilibrium Logic](<https://doi.org/10.24963/kr.2024/21>) — provisional native assignment; metadata batch not accepted
+- 2024: [Contracted Temporal Equilibrium Logic](<https://doi.org/10.24963/kr.2024/21>) — broader bibliography / candidate
+- 2024: [Declarative Knowledge Distillation from Large Language Models for Visual Question Answering Datasets](<https://doi.org/10.48550/arxiv.2410.09428>) — provisional native assignment; metadata batch not accepted
+- 2024: [Declarative Knowledge Distillation from Large Language Models forVisual Question Answering Datasets](<https://doi.org/10.48550/ARXIV.2410.09428>) — broader bibliography / candidate
+- 2024: [Epistemic Logic Programs: Non-Ground and Counting Complexity](<https://doi.org/10.24963/ijcai.2024/369>) — provisional native assignment; metadata batch not accepted
+- 2024: [Epistemic Logic Programs: Non-Ground and Counting Complexity.](<https://dblp.org/rec/conf/ijcai/EiterFHW24>) — broader bibliography / candidate
+- 2024: [Existence of energy-variational solutions to hyperbolic conservation laws](<https://doi.org/10.1007/s00526-024-02713-9>) — broader bibliography / candidate
+- 2024: [Grounding Stream Reasoning Research](<https://doi.org/10.4230/tgdk.2.1.2>) — provisional native assignment; metadata batch not accepted
+- 2024: [Grounding stream reasoning research](<https://doi.org/10.4230/TGDK.2.1.2>) — broader bibliography / candidate
+- 2024: [Leveraging Neurosymbolic AI for Slice Discovery](<https://doi.org/10.1007/978-3-031-71167-1_22>) — broader bibliography / candidate
+- 2024: [Leveraging Neurosymbolic AI for Slice Discovery.](<https://doi.org/10.1007/978-3-031-71167-1_22>) — broader bibliography / candidate
+- 2024: [Viscous flow past a translating body with oscillating boundary](<https://doi.org/10.2969/jmsj/91649164>) — broader bibliography / candidate
+- 2024: [Visual Graph Question Answering with ASP and LLMs for Language Parsing.](<https://doi.org/10.4204/eptcs.416.2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [aspmc: New frontiers of algebraic answer set counting](<https://doi.org/10.1016/j.artint.2024.104109>) — provisional native assignment; metadata batch not accepted
+- 2024: [aspmc: New frontiers of algebraic answer set counting](<https://doi.org/10.1016/j.artint.2024.104109>) — broader bibliography / candidate
+- 2023: [A Logic-based Approach to Contrastive Explainability for Neurosymbolic Visual Question Answering](<https://doi.org/10.24963/ijcai.2023/408>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Logic-based Approach to Contrastive Explainability for Neurosymbolic Visual Question Answering](<https://doi.org/10.24963/ijcai.2023/408>) — broader bibliography / candidate
+- 2023: [A Modular Neurosymbolic Approach for Visual Graph Question Answering.](<https://dblp.org/rec/conf/nesy/EiterRO23>) — broader bibliography / candidate
+- 2023: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling](<https://doi.org/10.1017/s1471068423000017>) — provisional native assignment; metadata batch not accepted
+- 2023: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling](<https://doi.org/10.1017/S1471068423000017>) — broader bibliography / candidate
+- 2023: [Contextual Reasoning for Scene Generation (Technical Report)](<https://doi.org/10.48550/arxiv.2305.02255>) — provisional native assignment; metadata batch not accepted
+- 2023: [Contextual Reasoning for Scene Generation. Technical Report](<https://doi.org/10.48550/arXiv.2305.02255>) — broader bibliography / candidate
+- 2023: [Contrastive Explanations for Answer-Set Programs](<https://doi.org/10.1007/978-3-031-43619-2_6>) — provisional native assignment; metadata batch not accepted
+- 2023: [Contrastive Explanations for Answer-Set Programs](<https://doi.org/10.1007/978-3-031-43619-2_6>) — broader bibliography / candidate
+- 2023: [Deontic Paradoxes in ASP with Weak Constraints](<https://doi.org/10.4204/eptcs.385.39>) — provisional native assignment; metadata batch not accepted
+- 2023: [Deontic Paradoxes in ASP with Weak Constraints](<https://repositum.tuwien.at/handle/20.500.12708/191154>) — broader bibliography / candidate
+- 2023: [Explaining Answer-Set Programs with Abstract Constraint Atoms](<https://doi.org/10.24963/ijcai.2023/356>) — provisional native assignment; metadata batch not accepted
+- 2023: [Explaining Answer-Set Programs with Abstract Constraint Atoms](<https://doi.org/10.24963/ijcai.2023/356>) — broader bibliography / candidate
+- 2023: [Explaining Answer-Set Programs with Abstract Constraint Atoms (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/192766>) — broader bibliography / candidate
+- 2023: [Falling Drop in an Unbounded Liquid Reservoir: Steady-state Solutions](<https://doi.org/10.1007/s00021-023-00777-9>) — broader bibliography / candidate
+- 2023: [Knowledge Compilation and More with SharpSAT-TD](<https://doi.org/10.24963/kr.2023/40>) — provisional native assignment; metadata batch not accepted
+- 2023: [Knowledge Compilation and More with SharpSAT-TD](<https://doi.org/10.24963/kr.2023/40>) — broader bibliography / candidate
+- 2023: [Periodic $\mathrm{L}_{p}$ Estimates by ℛ-Boundedness: Applications to the Navier-Stokes Equations](<https://doi.org/10.1007/s10440-023-00612-3>) — broader bibliography / candidate
+- 2023: [Progression for Monitoring in Temporal ASP](<https://doi.org/10.3233/faia230513>) — provisional native assignment; metadata batch not accepted
+- 2023: [Progression for Monitoring in Temporal ASP](<https://doi.org/10.3233/FAIA230513>) — broader bibliography / candidate
+- 2023: [Prolog: The Next 50 Years](<https://doi.org/10.1007/978-3-031-35254-6>) — broader bibliography / candidate
+- 2023: [Prolog: The Next 50 Years](<https://doi.org/10.1007/978-3-031-35254-6>) — broader bibliography / candidate
+- 2023: [Semantically Guided Scene Generation via Contextual Reasoning and Algebraic Measures.](<https://dblp.org/rec/conf/iclp/BozzatoEK023>) — broader bibliography / candidate
+- 2023: [Semiring Reasoning Frameworks in AI and Their Computational Complexity](<https://doi.org/10.1613/jair.1.13970>) — provisional native assignment; metadata batch not accepted
+- 2023: [Semiring Reasoning Frameworks in AI and Their Computational Complexity](<https://doi.org/10.1613/jair.1.13970>) — broader bibliography / candidate
+- 2023: [The Collection of Papers Celebrating the 20th Anniversary of TPLP, Part II](<https://doi.org/10.1017/S1471068422000394>) — broader bibliography / candidate
+- 2023: [The Collection of Papers Celebrating the 20th Anniversary of TPLP, Part II.](<https://doi.org/10.1017/s1471068422000394>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Witnesses for Answer Sets of Logic Programs](<https://doi.org/10.1145/3568955>) — broader bibliography / candidate
+- 2023: [Witnesses for Answer Sets of Logic Programs.](<https://doi.org/10.1145/3568955>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [A Neuro-Symbolic ASP Pipeline for Visual Question Answering](<https://doi.org/10.1017/s1471068422000229>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Neuro-Symbolic ASP Pipeline for Visual Question Answering](<https://doi.org/10.1017/S1471068422000229>) — broader bibliography / candidate
+- 2022: [A Neuro-Symbolic ASP Pipeline for Visual Question Answering.](<https://doi.org/10.48550/arxiv.2205.07548>) — broader bibliography / candidate
+- 2022: [A Qualitative Temporal Extension of Here-and-There Logic](<https://doi.org/10.1007/978-3-031-15707-3_13>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Qualitative Temporal Extension of Here-and-There Logic](<https://doi.org/10.1007/978-3-031-15707-3>) — broader bibliography / candidate
+- 2022: [ALASPO: An Adaptive Large-Neighbourhood ASP Optimiser](<https://doi.org/10.24963/kr.2022/58>) — provisional native assignment; metadata batch not accepted
+- 2022: [ALASPO: An Adaptive Large-Neighbourhood ASP Optimiser (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/139760>) — broader bibliography / candidate
+- 2022: [ALASPO: An Adaptive Large-Neighbourhood ASP Optimiser.](<https://dblp.org/rec/conf/kr/EiterGRMO022>) — broader bibliography / candidate
+- 2022: [Abstraction for Non-Ground Answer Set Programs (Extended Abstract)](<https://doi.org/10.24963/ijcai.2022/807>) — provisional native assignment; metadata batch not accepted
+- 2022: [Abstraction for Non-Ground Answer Set Programs (Extended Abstract)](<https://doi.org/10.24963/ijcai.2022/807>) — broader bibliography / candidate
+- 2022: [An Open Challenge for Exact Job Scheduling with Reticle Batching in Photolithography](<https://repositum.tuwien.at/handle/20.500.12708/139763>) — broader bibliography / candidate
+- 2022: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling.](<https://doi.org/10.48550/arxiv.2212.09077>) — broader bibliography / candidate
+- 2022: [CQELS 2.0: Towards A Unified Framework for Semantic Stream Fusion](<https://doi.org/10.48550/arxiv.2202.13958>) — provisional native assignment; metadata batch not accepted
+- 2022: [CQELS 2.0: Towards A Unified Framework for Semantic Stream Fusion.](<https://dblp.org/rec/journals/corr/abs-2202-13958>) — broader bibliography / candidate
+- 2022: [Chasing Streams with Existential Rules](<https://doi.org/10.24963/kr.2022/43>) — provisional native assignment; metadata batch not accepted
+- 2022: [Chasing Streams with Existential Rules.](<https://dblp.org/rec/conf/kr/UrbaniKE22>) — broader bibliography / candidate
+- 2022: [Chasing Streams with Existential Rules.](<https://doi.org/10.48550/arxiv.2205.02220>) — broader bibliography / candidate
+- 2022: [Considering Constraint Monotonicity and Foundedness in Answer Set Programming](<https://doi.org/10.24963/ijcai.2022/380>) — provisional native assignment; metadata batch not accepted
+- 2022: [Hybrid Answer Set Programming: Opportunities and Challenges (Joint DL+NMR Invited Talk Abstract).](<https://dblp.org/rec/conf/dlog/Eiter22>) — broader bibliography / candidate
+- 2022: [Hybrid Answer Set Programming: Opportunities and Challenges.](<https://dblp.org/rec/conf/nmr/Eiter22>) — broader bibliography / candidate
+- 2022: [Introduction to the Collection of Papers Celebrating the 20th Anniversary of TPLP](<https://doi.org/10.1017/s1471068422000345>) — provisional native assignment; metadata batch not accepted
+- 2022: [Introduction to the Collection of Papers Celebrating the 20th Anniversary of TPLP](<https://doi.org/10.1017/S1471068422000345>) — broader bibliography / candidate
+- 2022: [Large-Neighbourhood Search for Optimisation in Answer-Set Solving](<https://doi.org/10.1609/aaai.v36i5.20502>) — provisional native assignment; metadata batch not accepted
+- 2022: [Large-Neighbourhood Search for Optimisation in Answer-Set Solving](<https://doi.org/10.1609/aaai.v36i5.20502>) — broader bibliography / candidate
+- 2022: [Large-Neighbourhood Search for Optimisation in Answer-Set Solving (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/139851>) — broader bibliography / candidate
+- 2022: [On the Oseen-Type Resolvent Problem Associated with Time-Periodic Flow past a Rotating Body](<https://doi.org/10.1137/21m1456728>) — broader bibliography / candidate
+- 2022: [On the Regularity of Weak Solutions to Time-Periodic Navier–Stokes Equations in Exterior Domains](<https://doi.org/10.3390/math11010141>) — broader bibliography / candidate
+- 2022: [On the Stokes-Type Resolvent Problem Associated with Time-Periodic Flow Around a Rotating Obstacle](<https://doi.org/10.1007/s00021-021-00654-3>) — broader bibliography / candidate
+- 2022: [On the Stokes-Type Resolvent Problem Associated with Time-Periodic Flow Around a Rotating Obstacle](<https://doi.org/10.1007/978-3-031-19252-4_4>) — broader bibliography / candidate
+- 2022: [Reasoning on DL-LiteR with Defeasibility in ASP](<https://doi.org/10.1017/s1471068421000132>) — broader bibliography / candidate
+- 2022: [Reasoning on Multi-Relational Contextual Hierarchies via Answer Set Programming with Algebraic Measures (Extended Abstract).](<https://dblp.org/rec/conf/dlog/BozzatoEK22>) — broader bibliography / candidate
+- 2022: [Reasoning on with Defeasibility in ASP.](<https://doi.org/10.1017/s1471068421000132>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [The Collection of Papers Celebrating the 20th Anniversary of TPLP, Part II](<https://doi.org/10.1017/s1471068422000394>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Weak-strong uniqueness and energy-variational solutions for a class of viscoelastoplastic fluid models](<https://doi.org/10.1515/anona-2022-0274>) — broader bibliography / candidate
+- 2022: [Witnesses for Answer Sets of Logic Programs](<https://doi.org/10.1145/3568955>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [A Scalable Reasoning and Learning Approach for Neural-Symbolic Stream Fusion](<https://doi.org/10.1609/aaai.v35i6.16633>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Scalable Reasoning and Learning Approach for Neural-Symbolic Stream Fusion](<https://doi.org/10.1609/aaai.v35i6.16633>) — broader bibliography / candidate
+- 2021: [Abstraction for non-ground answer set programs](<https://doi.org/10.1016/j.artint.2021.103563>) — broader bibliography / candidate
+- 2021: [Abstraction for non-ground answer set programs.](<https://doi.org/10.1016/j.artint.2021.103563>) — broader bibliography / candidate
+- 2021: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling](<https://doi.org/10.24963/kr.2021/27>) — broader bibliography / candidate
+- 2021: [Answer-Set Programming for Lexicographical Makespan Optimisation in Parallel Machine Scheduling.](<https://doi.org/10.24963/kr.2021/27>) — broader bibliography / candidate
+- 2021: [CQELS 2.0: Towards A Unified Framework for Semantic Stream Fusion](<https://repositum.tuwien.at/handle/20.500.12708/58752>) — broader bibliography / candidate
+- 2021: [Dagstuhl Seminar on the Foundations of Composite Event Recognition](<https://doi.org/10.1145/3456859.3456865>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Dagstuhl Seminar on the Foundations of Composite Event Recognition](<https://doi.org/10.1145/3456859.3456865>) — broader bibliography / candidate
+- 2021: [Deploying Spatial-Stream Query Answering in C-ITS Scenarios](<https://doi.org/10.3233/sw-200408>) — broader bibliography / candidate
+- 2021: [Deploying spatial-stream query answering in C-ITS scenarios.](<https://doi.org/10.3233/sw-200408>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Determining Inference Semantics for Disjunctive Logic Programs (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/55568>) — broader bibliography / candidate
+- 2021: [How Hard to Tell? Complexity of Belief Manipulation Through Propositional Announcements](<https://doi.org/10.24963/ijcai.2021/257>) — provisional native assignment; metadata batch not accepted
+- 2021: [How Hard to Tell? Complexity of Belief Manipulation Through Propositional Announcements](<https://doi.org/10.24963/ijcai.2021/257>) — broader bibliography / candidate
+- 2021: [Leray–Hopf solutions to a viscoelastoplastic fluid model with nonsmooth stress–strain relation](<https://doi.org/10.1016/j.nonrwa.2021.103491>) — broader bibliography / candidate
+- 2021: [Omission-Based Abstraction for Answer Set Programs - ERRATUM](<https://doi.org/10.1017/s1471068420000125>) — broader bibliography / candidate
+- 2021: [Omission-Based Abstraction for Answer Set Programs.](<https://doi.org/10.1017/s1471068420000095>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Omission-based Abstraction for Answer Set Programs - ERRATUM.](<https://doi.org/10.1017/s1471068420000125>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [On the Complexity of Sum-of-Products Problems over Semirings](<https://doi.org/10.1609/aaai.v35i7.16783>) — provisional native assignment; metadata batch not accepted
+- 2021: [On the Complexity of Sum-of-Products Problems over Semirings.](<https://repositum.tuwien.at/handle/20.500.12708/55669>) — broader bibliography / candidate
+- 2021: [On the spatially asymptotic structure of time-periodic solutions to the Navier–Stokes equations](<https://doi.org/10.1090/proc/15482>) — broader bibliography / candidate
+- 2021: [Pruning external minimality checking for answer set programs using semantic dependencies](<https://doi.org/10.1016/j.artint.2020.103402>) — broader bibliography / candidate
+- 2021: [Pruning external minimality checking for answer set programs using semantic dependencies.](<https://doi.org/10.1016/j.artint.2020.103402>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Query Rewriting for Horn-SHIQ Plus Rules](<https://doi.org/10.1609/aaai.v26i1.8219>) — provisional native assignment; metadata batch not accepted
+- 2021: [Reasoning on DL-LiteR with Defeasibility in ASP.](<https://dblp.org/rec/journals/corr/abs-2106-14801>) — broader bibliography / candidate
+- 2021: [Reasoning on Multi-Relational Contextual Hierarchies via Answer Set Programming with Algebraic Measures.](<https://dblp.org/rec/journals/corr/abs-2108-03100>) — broader bibliography / candidate
+- 2021: [Reasoning on Multirelational Contextual Hierarchies via Answer Set Programming with Algebraic Measures](<https://doi.org/10.1017/s1471068421000284>) — provisional native assignment; metadata batch not accepted
+- 2021: [Reasoning on with Defeasibility in ASP](<https://doi.org/10.1017/s1471068421000132>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Spatial Decay of the Vorticity Field of Time-Periodic Viscous Flow Past a Body](<https://doi.org/10.1007/s00205-021-01690-z>) — broader bibliography / candidate
+- 2021: [Treewidth-Aware Cycle Breaking for Algebraic Answer Set Counting](<https://doi.org/10.24963/kr.2021/26>) — provisional native assignment; metadata batch not accepted
+- 2021: [Treewidth-Aware Cycle Breaking for Algebraic Answer Set Counting](<https://repositum.tuwien.at/handle/20.500.12708/58728>) — broader bibliography / candidate
+- 2021: [Viscous Flow Around a Rigid Body Performing a Time-periodic Motion](<https://doi.org/10.1007/s00021-021-00556-4>) — broader bibliography / candidate
+- 2021: [aspmc: An Algebraic Answer Set Counter.](<http://ceur-ws.org/Vol-2970/plppaper1.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Semantic Perspective on Omission Abstraction in ASP](<https://doi.org/10.24963/kr.2020/75>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Semantic Perspective on Omission Abstraction in ASP](<https://doi.org/10.24963/kr.2020/75>) — broader bibliography / candidate
+- 2020: [ASP (): Answer Set Programming with Algebraic Constraints](<https://doi.org/10.1017/s1471068420000393>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [ASP(AC): Answer Set Programming with Algebraic Constraints](<https://doi.org/10.48550/arxiv.2008.04008>) — provisional native assignment; metadata batch not accepted
+- 2020: [ASP(AC): Answer Set Programming with Algebraic Constraints.](<https://dblp.org/rec/journals/corr/abs-2008-04008>) — broader bibliography / candidate
+- 2020: [ASP(𝓐𝒞): Answer Set Programming with Algebraic Constraints.](<https://doi.org/10.1017/s1471068420000393>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [ASP-Based Signal Plan Adjustments for Traffic Flow Optimization](<https://doi.org/10.3233/faia200478>) — provisional native assignment; metadata batch not accepted
+- 2020: [ASP-Based Signal Plan Adjustments for Traffic Flow Optimization](<https://repositum.tuwien.at/handle/20.500.12708/58244>) — broader bibliography / candidate
+- 2020: [An Adaptive Semantic Stream Reasoning Framework for Deep Neural Networks.](<http://ceur-ws.org/Vol-2699/paper09.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Considering Constraint Monotonicity and Foundedness in Answer Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/58255>) — broader bibliography / candidate
+- 2020: [Constraint Monotonicity, Epistemic Splitting and Foundedness Are Too Strong in Answer Set Programming.](<https://dblp.org/rec/journals/corr/abs-2010-00191>) — broader bibliography / candidate
+- 2020: [Constraint Monotonicity, Epistemic Splitting and Foundedness Could in General Be Too Strong in Answer Set Programming](<https://doi.org/10.48550/arxiv.2010.00191>) — provisional native assignment; metadata batch not accepted
+- 2020: [Dagstuhl Seminar on the Foundations of Composite Event Recognition.](<https://doi.org/10.1145/3456859.3456865>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Deploying spatial-stream query answering in C-ITS scenarios1](<https://doi.org/10.3233/sw-200408>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Determining Inference Semantics for Disjunctive Logic Programs (Extended Abstract)](<https://doi.org/10.24963/ijcai.2020/703>) — provisional native assignment; metadata batch not accepted
+- 2020: [Foundations of Composite Event Recognition (Dagstuhl Seminar 20071)](<https://doi.org/10.4230/DagRep.10.2.19>) — broader bibliography / candidate
+- 2020: [Managing caching strategies for stream reasoning with reinforcement learning](<https://doi.org/10.1017/s147106842000037x>) — provisional native assignment; metadata batch not accepted
+- 2020: [Managing caching strategies for stream reasoning with reinforcement learning.](<https://dblp.org/rec/journals/corr/abs-2008-03212>) — broader bibliography / candidate
+- 2020: [Omission-Based Abstraction for Answer Set Programs](<https://doi.org/10.1017/s1471068420000095>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Omission-based Abstraction for Answer Set Programs – ERRATUM](<https://doi.org/10.1017/s1471068420000125>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Omission-based Abstraction for Answer Set Programs.](<https://dblp.org/rec/journals/corr/abs-2004-01410>) — broader bibliography / candidate
+- 2020: [On periodic solutions for one-phase and two-phase problems of the Navier–Stokes equations](<https://doi.org/10.1007/s00028-020-00619-5>) — broader bibliography / candidate
+- 2020: [Preface: Special issue of the 25th RCRA International Workshop on Experimental Evaluation of Algorithms for Solving Problems with Combinatorial Explosion](<https://doi.org/10.3233/FI-2020-1939>) — broader bibliography / candidate
+- 2020: [Pruning external minimality checking for answer set programs using semantic dependencies](<https://doi.org/10.1016/j.artint.2020.103402>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Reasoning with Justifiable Exceptions in Contextual Hierarchies](<https://doi.org/10.3233/faia200438>) — provisional native assignment; metadata batch not accepted
+- 2020: [Reasoning with Justifiable Exceptions in Contextual Hierarchies](<https://repositum.tuwien.at/handle/20.500.12708/55569>) — broader bibliography / candidate
+- 2020: [Weighted LARS for Quantitative Stream Reasoning](<https://doi.org/10.3233/faia200160>) — provisional native assignment; metadata batch not accepted
+- 2020: [Weighted LARS for Quantitative Stream Reasoning](<https://repositum.tuwien.at/handle/20.500.12708/58341>) — broader bibliography / candidate
+- 2020: [Österreichische AI Strategie aus Sicht der Wissenschaft](<https://repositum.tuwien.at/handle/20.500.12708/141528>) — broader bibliography / candidate
+- 2019: [A Brief Survey on Forgetting from a Knowledge Representation and Reasoning Perspective](<https://doi.org/10.1007/s13218-018-0564-6>) — broader bibliography / candidate
+- 2019: [A Brief Survey on Forgetting from a Knowledge Representation and Reasoning Perspective.](<https://doi.org/10.1007/s13218-018-0564-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A Datalog Translation for Reasoning on DL-Lite_R with Defeasibility.](<https://dblp.org/rec/conf/dlog/BozzatoES19>) — broader bibliography / candidate
+- 2019: [A Distributed Approach to LARS Stream Reasoning (System paper)](<https://doi.org/10.1017/s1471068419000309>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Distributed Approach to LARS Stream Reasoning (System paper).](<https://dblp.org/rec/journals/corr/abs-1907-12344>) — broader bibliography / candidate
+- 2019: [A Note on Reasoning on $\textit{DL-Lite}_{\cal R}$ with Defeasibility](<https://doi.org/10.48550/arxiv.1905.09221>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Note on Reasoning on DL-LiteR with Defeasibility.](<https://dblp.org/rec/journals/corr/abs-1905-09221>) — broader bibliography / candidate
+- 2019: [Abstraction for Non-Ground Answer Set Programs](<https://repositum.tuwien.at/handle/20.500.12708/39887>) — broader bibliography / candidate
+- 2019: [Abstraction for Non-ground Answer Set Programs](<https://doi.org/10.1007/978-3-030-19570-0_38>) — provisional native assignment; metadata batch not accepted
+- 2019: [Abstraction for Zooming-In to Unsolvability Reasons of Grid-Cell Problems](<https://doi.org/10.48550/arxiv.1909.04998>) — provisional native assignment; metadata batch not accepted
+- 2019: [Abstraction for Zooming-In to Unsolvability Reasons of Grid-Cell Problems (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/58339>) — broader bibliography / candidate
+- 2019: [Abstraction for Zooming-In to Unsolvability Reasons of Grid-Cell Problems.](<https://dblp.org/rec/journals/corr/abs-1909-04998>) — broader bibliography / candidate
+- 2019: [Determining Inference Semantics for Disjunctive Logic Programs](<https://doi.org/10.1016/j.artint.2019.103165>) — broader bibliography / candidate
+- 2019: [Determining Inference Semantics for Disjunctive Logic Programs (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/58334>) — broader bibliography / candidate
+- 2019: [Determining inference semantics for disjunctive logic programs](<https://doi.org/10.1016/j.artint.2019.103165>) — provisional native assignment; metadata batch not accepted
+- 2019: [Distributed Stream Reasoning with LARS and ASP](<https://repositum.tuwien.at/handle/20.500.12708/55725>) — broader bibliography / candidate
+- 2019: [Justifiable Exceptions in General Contextual Hierarchies](<https://doi.org/10.1007/978-3-030-34974-5_3>) — provisional native assignment; metadata batch not accepted
+- 2019: [Justifiable Exceptions in General Contextual Hierarchies](<https://doi.org/10.1007/978-3-030-34974-5_3>) — broader bibliography / candidate
+- 2019: [Meta-Interpretive Learning Using HEX-Programs](<https://doi.org/10.24963/ijcai.2019/860>) — provisional native assignment; metadata batch not accepted
+- 2019: [Meta-Interpretive Learning Using HEX-Programs](<https://doi.org/10.24963/ijcai.2019/860>) — broader bibliography / candidate
+- 2019: [Pruning External Minimality Checking for ASP Using Semantic Dependencies](<https://doi.org/10.1007/978-3-030-20528-7_24>) — provisional native assignment; metadata batch not accepted
+- 2019: [Pruning External Minimality Checking for ASP Using Semantic Dependencies](<https://doi.org/10.34726/721>) — broader bibliography / candidate
+- 2019: [Reasoning on $$\textit{DL-Lite}_\mathcal{R}$$ with Defeasibility in ASP](<https://doi.org/10.1007/978-3-030-31095-0_2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Reasoning on $$\textit{DL-Lite}_\mathcal{R}$$ with Defeasibility in ASP](<https://doi.org/10.1007/978-3-030-31095-0_2>) — broader bibliography / candidate
+- 2019: [Reasoning on \textitDL-Lite_ℛ with Defeasibility in ASP.](<https://dblp.uni-trier.de/db/conf/ruleml/ruleml2019.html#BozzatoES19>) — provisional native assignment; metadata batch not accepted
+- 2019: [Reasoning on \textitDL-Lite_ℛ with Defeasibility in ASP.](<https://doi.org/10.1007/978-3-030-31095-0_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Reasoning with Justifiable Exceptions in $$\mathcal{E}\mathcal{L}_\bot $$ Contextualized Knowledge Repositories](<https://doi.org/10.1007/978-3-030-22102-7_5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Reasoning with Justifiable Exceptions in $$\mathcal{E}\mathcal{L}_\bot $$ Contextualized Knowledge Repositories](<https://doi.org/10.1007/978-3-030-22102-7_5>) — broader bibliography / candidate
+- 2019: [Reasoning with Justifiable Exceptions in Eℒ_\bot Contextualized Knowledge Repositories.](<https://doi.org/10.1007/978-3-030-22102-7_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Special issue on stream reasoning](<https://doi.org/10.3233/sw-190351>) — broader bibliography / candidate
+- 2019: [The Alpha Solver for Lazy-GroundingAnswer-Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/144033>) — broader bibliography / candidate
+- 2019: [Towards a Semantically Enriched Local Dynamic Map](<https://doi.org/10.1007/s13177-018-0154-x>) — broader bibliography / candidate
+- 2019: [Towards a Semantically Enriched Local Dynamic Map.](<https://doi.org/10.1007/s13177-018-0154-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [A Brief Survey on Forgetting from a Knowledge Representation and Reasoning Perspective](<https://doi.org/10.1007/s13218-018-0564-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Abstraction for Non-Ground Answer Set Programs](<https://repositum.tuwien.at/handle/20.500.12708/57536>) — broader bibliography / candidate
+- 2018: [Alonzo Church Award 2018 - Call for Nominations.](<https://dblp.org/rec/journals/eatcs/EiterEPPS18>) — broader bibliography / candidate
+- 2018: [Answer Set Programming in a Nutshell](<https://doi.org/10.29007/tmt3>) — broader bibliography / candidate
+- 2018: [Deploying Spatial-Stream Query Answering in C-ITS Scenarios](<https://doi.org/10.1007/978-3-030-03667-6_25>) — provisional native assignment; metadata batch not accepted
+- 2018: [Deploying Spatial-Stream Query Answering in C-ITS Scenarios](<https://doi.org/10.1007/978-3-030-03667-6_25>) — broader bibliography / candidate
+- 2018: [Enhancing Context Knowledge Repositories with Justifiable Exceptions (Extended Abstract)](<https://doi.org/10.24963/ijcai.2018/786>) — provisional native assignment; metadata batch not accepted
+- 2018: [Enhancing Context Knowledge Repositories with Justifiable Exceptions (Extended Abstract)](<https://doi.org/10.24963/ijcai.2018/786>) — broader bibliography / candidate
+- 2018: [Enhancing Contextualized Knowledge Repositories with Justifiable Exceptions](<https://doi.org/10.1016/j.artint.2017.12.005>) — broader bibliography / candidate
+- 2018: [Enhancing context knowledge repositories with justifiable exceptions](<https://doi.org/10.1016/j.artint.2017.12.005>) — provisional native assignment; metadata batch not accepted
+- 2018: [Exploiting Answer Set Programming with External Sources for Meta-Interpretive Learning](<https://doi.org/10.29007/drn9>) — provisional native assignment; metadata batch not accepted
+- 2018: [Exploiting Answer Set Programming with External Sources for Meta-Interpretive Learning.](<https://doi.org/10.1017/s1471068418000261>) — broader bibliography / candidate
+- 2018: [Exploiting Answer Set Programming with External Sources for Meta-Interpretive Learning.](<https://dblp.org/rec/journals/corr/abs-1805-00068>) — broader bibliography / candidate
+- 2018: [Exploiting Partial Assignments for Efficient Evaluation of Answer Set Programs with External Source Access](<https://doi.org/10.1613/jair.1.11221>) — provisional native assignment; metadata batch not accepted
+- 2018: [Exploiting Partial Assignments for Efficient Evaluation of Answer Set Programs with External Source Access](<https://doi.org/10.1613/jair.1.11221>) — broader bibliography / candidate
+- 2018: [Intentional Forgetting in Artificial Intelligence Systems: Perspectives and Challenges](<https://doi.org/10.1007/978-3-030-00111-7_30>) — provisional native assignment; metadata batch not accepted
+- 2018: [Intentional Forgetting in Artificial Intelligence Systems: Perspectives and Challenges](<https://doi.org/10.1007/978-3-030-00111-7_30>) — broader bibliography / candidate
+- 2018: [LARS: A Logic-Based Framework for Analytic Reasoning over Streams](<https://doi.org/10.1007/978-3-319-73117-9_6>) — broader bibliography / candidate
+- 2018: [LARS: A Logic-Based Framework for Analytic Reasoning over Streams - (Extended Abstract).](<https://doi.org/10.1007/978-3-319-73117-9_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [LARS: A Logic-based framework for Analytic Reasoning over Streams](<https://doi.org/10.1016/j.artint.2018.04.003>) — provisional native assignment; metadata batch not accepted
+- 2018: [Lazy Grounding for Dynamic Configuration](<https://doi.org/10.1007/s13218-018-0536-x>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Lazy Grounding for Dynamic Configuration - Efficient Large-Scale (Re)Configuration of Cyber-Physical Systems with ASP](<https://doi.org/10.1007/s13218-018-0536-x>) — broader bibliography / candidate
+- 2018: [Lazy Grounding for Dynamic Configuration - Efficient Large-Scale (Re)Configuration of Cyber-Physical Systems with ASP.](<https://doi.org/10.1007/s13218-018-0536-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Omission-Based Abstraction for Answer Set Programs.](<https://dblp.org/rec/conf/kr/SaribaturE18>) — broader bibliography / candidate
+- 2018: [Preference-Based Inconsistency Management in Multi-Context Systems (Extended Abstract)](<https://doi.org/10.24963/ijcai.2018/791>) — provisional native assignment; metadata batch not accepted
+- 2018: [Preference-Based Inconsistency Management in Multi-Context Systems (Extended Abstract)](<https://doi.org/10.24963/ijcai.2018/791>) — broader bibliography / candidate
+- 2018: [Reasoning with Justifiable Exceptions in Contextual Hierarchies (Appendix).](<https://dblp.org/rec/journals/corr/abs-1808-01874>) — broader bibliography / candidate
+- 2018: [Reasoning with Justifiable Exceptions in Contextual Hierarchies.](<https://dblp.org/rec/conf/kr/BozzatoSE18>) — broader bibliography / candidate
+- 2018: [Stream Reasoning with LARS](<https://doi.org/10.1007/s13218-018-0537-9>) — provisional native assignment; metadata batch not accepted
+- 2018: [Stream Reasoning with LARS](<https://doi.org/10.1007/s13218-018-0537-9>) — broader bibliography / candidate
+- 2018: [Stream Reasoning.](<https://doi.org/10.1007/978-1-4614-8265-9_80715>) — broader bibliography / candidate
+- 2018: [The DLVHEX System](<https://doi.org/10.1007/s13218-018-0535-y>) — provisional native assignment; metadata batch not accepted
+- 2018: [The DLVHEX System](<https://doi.org/10.1007/s13218-018-0535-y>) — broader bibliography / candidate
+- 2018: [Towards Abstraction in ASP with an Application on Reasoning about Agent Policies](<https://doi.org/10.48550/arxiv.1809.06638>) — provisional native assignment; metadata batch not accepted
+- 2018: [Towards Abstraction in ASP with an Application on Reasoning about Agent Policies.](<https://dblp.org/rec/journals/corr/abs-1809-06638>) — broader bibliography / candidate
+- 2018: [Towards a Semantically Enriched Local Dynamic Map](<https://doi.org/10.1007/s13177-018-0154-x>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [A Benchmarking Framework for Stream Processors](<https://doi.org/10.1007/978-3-319-58694-6_21>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Answer Set Programming with External Source Access](<https://doi.org/10.1007/978-3-319-61033-7_7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Answer Set Programming with External Source Access](<https://doi.org/10.1007/978-3-319-61033-7_7>) — broader bibliography / candidate
+- 2017: [Detecting Mobility Patterns using Spatial Query Answering over Streams.](<https://dblp.org/rec/conf/semweb/EiterPS17>) — broader bibliography / candidate
+- 2017: [Evaluating Epistemic Negation in Answer Set Programming (Extended Abstract)](<https://doi.org/10.24963/ijcai.2017/722>) — provisional native assignment; metadata batch not accepted
+- 2017: [Evaluating Epistemic Negation in Answer Set Programming (Extended Abstract)](<https://doi.org/10.24963/ijcai.2017/722>) — broader bibliography / candidate
+- 2017: [IWIL@LPAR 2017 Workshop and LPAR-21 Short Presentations, Maun, Botswana, May 7-12, 2017. Kalpa Publications in Computing, Volume 1](<https://repositum.tuwien.at/handle/20.500.12708/24392>) — broader bibliography / candidate
+- 2017: [Joint Proceedings of the Web Stream Processing workshop (WSP 2017) and the 2nd International Workshop on Ontology Modularity, Contextuality, and Evolution (WOMoCoE 2017)](<http://hdl.handle.net/11567/1054604>) — broader bibliography / candidate
+- 2017: [Joint Proceedings of the Web Stream Processing workshop (WSP 2017) and the 2nd International Workshop on Ontology Modularity, Contextuality, and Evolution (WOMoCoE 2017) co-located with 16th International Semantic Web Conference (ISWC 2017), Vienna, Austria, October 22nd, 2017](<https://repositum.tuwien.at/handle/20.500.12708/24394>) — broader bibliography / candidate
+- 2017: [LARS: A Logic-Based Framework for Analytic Reasoning over Streams](<https://doi.org/10.1007/978-3-319-73117-9_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [LPAR-21, 21st International Conference on Logic for Programming, Artificial Intelligence and Reasoning, Maun, Botswana, May 7-12, 2017. EPiC Series in Computing 46](<https://repositum.tuwien.at/handle/20.500.12708/24393>) — broader bibliography / candidate
+- 2017: [Lazy-Grounding for Answer Set Programs with External Source Access](<https://doi.org/10.24963/ijcai.2017/141>) — provisional native assignment; metadata batch not accepted
+- 2017: [Lazy-Grounding for Answer Set Programs with External Source Access](<https://doi.org/10.24963/ijcai.2017/141>) — broader bibliography / candidate
+- 2017: [Preference-Based Inconsistency Management in Multi-Context Systems](<https://doi.org/10.1613/jair.5416>) — provisional native assignment; metadata batch not accepted
+- 2017: [Preference-Based Inconsistency Management in Multi-Context Systems](<https://doi.org/10.1613/jair.5416>) — broader bibliography / candidate
+- 2017: [Reactive Maintenance Policies over Equalized States in Dynamic Environments](<https://doi.org/10.1007/978-3-319-65340-2_58>) — provisional native assignment; metadata batch not accepted
+- 2017: [Reactive Maintenance Policies over Equalized States in Dynamic Environments](<https://doi.org/10.1007/978-3-319-65340-2_58>) — broader bibliography / candidate
+- 2017: [Spatial Ontology-Mediated Query Answering over Mobility Streams](<https://doi.org/10.1007/978-3-319-58068-5_14>) — provisional native assignment; metadata batch not accepted
+- 2017: [Spatial Ontology-Mediated Query Answering over Mobility Streams](<https://doi.org/10.1007/978-3-319-58068-5_14>) — broader bibliography / candidate
+- 2017: [Stream Reasoning](<https://doi.org/10.1007/978-1-4899-7993-3_80715-1>) — broader bibliography / candidate
+- 2017: [Stream Reasoning](<https://doi.org/10.1007/978-1-4899-7993-3_80715-1>) — broader bibliography / candidate
+- 2017: [Stream reasoning-based control of caching strategies in CCN routers](<https://doi.org/10.1109/icc.2017.7996762>) — provisional native assignment; metadata batch not accepted
+- 2017: [Stream reasoning-based control of caching strategies in CCN routers](<https://doi.org/10.1109/icc.2017.7996762>) — broader bibliography / candidate
+- 2017: [Streaming Multi-Context Systems](<https://doi.org/10.24963/ijcai.2017/139>) — provisional native assignment; metadata batch not accepted
+- 2017: [Streaming Multi-Context Systems](<https://doi.org/10.24963/ijcai.2017/139>) — broader bibliography / candidate
+- 2017: [Ticker: A System for Incremental ASP-based Stream Reasoning.](<https://dblp.org/rec/journals/corr/BeckEB17>) — broader bibliography / candidate
+- 2017: [Ticker: A system for incremental ASP-based stream reasoning](<https://doi.org/10.1017/s1471068417000370>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Benchmarking Framework for Stream Processors.](<https://doi.org/10.1007/978-3-319-58694-6_21>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [A model building framework for answer set programming with external computations](<https://doi.org/10.1017/s1471068415000113>) — broader bibliography / candidate
+- 2016: [A model building framework for answer set programming with external computations.](<https://doi.org/10.1017/s1471068415000113>) — broader bibliography / candidate
+- 2016: [Answer Set Programming: An Introduction to the Special Issue](<https://doi.org/10.1609/aimag.v37i3.2669>) — provisional native assignment; metadata batch not accepted
+- 2016: [Answer Set Programming: An Introduction to the Special Issue](<https://repositum.tuwien.at/handle/20.500.12708/149779>) — broader bibliography / candidate
+- 2016: [Artificial intelligence at the gates of dawn?](<https://dblp.org/rec/conf/gi/Eiter16>) — broader bibliography / candidate
+- 2016: [Computing Repairs of Inconsistent DL-Programs over EL Ontologies](<https://doi.org/10.1613/jair.5047>) — provisional native assignment; metadata batch not accepted
+- 2016: [Computing Repairs of Inconsistent DL-Programs over EL Ontologies](<https://repositum.tuwien.at/handle/20.500.12708/149778>) — broader bibliography / candidate
+- 2016: [Contrasting RDF Stream Processing Semantics](<https://doi.org/10.1007/978-3-319-31676-5_21>) — provisional native assignment; metadata batch not accepted
+- 2016: [Data repair of inconsistent nonmonotonic description logic programs](<https://doi.org/10.1016/j.artint.2016.06.003>) — provisional native assignment; metadata batch not accepted
+- 2016: [Data repair of inconsistent nonmonotonic description logic programs](<https://repositum.tuwien.at/handle/20.500.12708/149773>) — broader bibliography / candidate
+- 2016: [Domain Expansion for ASP-Programs with External Sources](<https://repositum.tuwien.at/handle/20.500.12708/148290>) — broader bibliography / candidate
+- 2016: [Domain expansion for ASP-programs with external sources](<https://doi.org/10.1016/j.artint.2016.01.003>) — provisional native assignment; metadata batch not accepted
+- 2016: [Equivalent stream reasoning programs](<http://dblp.uni-trier.de/db/conf/ijcai/ijcai2016.html#BeckDE16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Evaluating epistemic negation in answer set programming](<https://doi.org/10.1016/j.artint.2016.04.004>) — provisional native assignment; metadata batch not accepted
+- 2016: [Evaluating epistemic negation in answer set programming](<https://repositum.tuwien.at/handle/20.500.12708/149772>) — broader bibliography / candidate
+- 2016: [Exploiting Contextual Knowledge for Hybrid Classification of Visual Objects](<https://doi.org/10.1007/978-3-319-48758-8_15>) — provisional native assignment; metadata batch not accepted
+- 2016: [Exploiting Contextual Knowledge for Hybrid Classification of Visual Objects](<https://doi.org/10.1007/978-3-319-48758-8_15>) — broader bibliography / candidate
+- 2016: [Exploiting Partial Assignments for Efficient Evaluation of Answer Set Programs with External Source Access.](<https://dblp.org/rec/conf/ijcai/EiterKRW16>) — broader bibliography / candidate
+- 2016: [Generalized consistent query answering under existential rules](<https://dblp.uni-trier.de/db/conf/kr/kr2016.html#EiterLP16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Helmut Veith (1971-2016).](<https://dblp.org/rec/journals/eatcs/EiterZ16>) — broader bibliography / candidate
+- 2016: [Joint Proceedings of the 3rd Stream Reasoning (SR 2016) and the 1st Semantic Web Technologies for the Internet of Things (SWIT 2016) workshops co-located with 15th International Semantic Web Conference (ISWC 2016)](<https://repositum.tuwien.at/handle/20.500.12708/24275>) — broader bibliography / candidate
+- 2016: [Obituary Helmut Veith (1971-2016)](<https://repositum.tuwien.at/handle/20.500.12708/150129>) — broader bibliography / candidate
+- 2016: [Obituary Peter Lucas](<https://repositum.tuwien.at/handle/20.500.12708/150131>) — broader bibliography / candidate
+- 2016: [Problem Solving Using the HEX Family.](<https://dblp.org/rec/conf/birthday/EiterRS16>) — broader bibliography / candidate
+- 2016: [Reactive Policies with Planning for Action Languages](<https://doi.org/10.1007/978-3-319-48758-8_30>) — provisional native assignment; metadata batch not accepted
+- 2016: [Reactive Policies with Planning for Action Languages](<https://doi.org/10.48550/arxiv.1603.09495>) — broader bibliography / candidate
+- 2016: [Reactive Policies with Planning for Action Languages.](<https://dblp.org/rec/journals/corr/SaribaturE16>) — broader bibliography / candidate
+- 2016: [Rule-based Stream Reasoning for Intelligent Administration of Content-Centric Networks](<https://doi.org/10.1007/978-3-319-48758-8_34>) — provisional native assignment; metadata batch not accepted
+- 2016: [Rule-based Stream Reasoning for Intelligent Administration of Content-Centric Networks](<https://doi.org/10.1007/978-3-319-48758-8_34>) — broader bibliography / candidate
+- 2016: [Semantically Enriched Multi-Modal Routing](<https://doi.org/10.1007/s13177-014-0098-8>) — broader bibliography / candidate
+- 2016: [Semantically Enriched Multi-Modal Routing.](<https://doi.org/10.1007/s13177-014-0098-8>) — broader bibliography / candidate
+- 2016: [Semi-equilibrium models for paracoherent answer set programs](<https://doi.org/10.1016/j.artint.2016.01.011>) — provisional native assignment; metadata batch not accepted
+- 2016: [Semi-equilibrium models for paracoherent answer set programs](<https://repositum.tuwien.at/handle/20.500.12708/149771>) — broader bibliography / candidate
+- 2016: [Stream Reasoning-Based Control of Caching Strategies in CCN Routers](<https://doi.org/10.48550/arxiv.1610.04005>) — broader bibliography / candidate
+- 2016: [Stream Reasoning-Based Control of Caching Strategies in CCN Routers.](<https://dblp.org/rec/journals/corr/BeckBDEHS16>) — broader bibliography / candidate
+- 2016: [Towards Spatial Ontology-Mediated Query Answering over Mobility Streams.](<https://dblp.org/rec/conf/semweb/EiterPS16>) — broader bibliography / candidate
+- 2016: [Towards a Semantically Enriched Local Dynamic Map](<https://repositum.tuwien.at/handle/20.500.12708/56863>) — broader bibliography / candidate

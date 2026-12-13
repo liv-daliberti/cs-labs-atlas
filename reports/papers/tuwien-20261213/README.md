@@ -2,11 +2,17 @@
 
 The requested recovery retains all 71 original lab records and all 242 census
 faculty records. The full linked bibliography is in
-`scratch/tuwien-papers-20261213/report/all-labs.md` under the project data root;
-`faculty-bibliography.csv` provides the same source inventory as a table.
+[the 71-lab index](bibliography/all-labs.md);
+`bibliography/faculty-bibliography.csv` provides the same source inventory as a table.
 Every lab has an individual linked bibliography, including explicit research
 holds when no in-window entry has been identified. A broader bibliography
 spans affiliations and is distinct from an eligible TU Wien lab assignment.
+The current inventory has 13,247 source records across all 71 original labs.
+Exact title/year variants sharing a DOI remain separately visible with conflict
+flags; this number is not a count of distinct verified papers. Three additional
+publisher chapter records close the two bibliography gaps. Steinhardt's faculty
+attribution is explicitly inferred from primary conference biography and publisher
+provenance; no provider binding or native assignment follows from that inference.
 
 The original package had 20 lab–paper links for one lab. Recovery used the
 institution sweep, source-owned publication sections, independently bound
@@ -59,14 +65,39 @@ and seven through independently verified doctoral advising. Ten original
 records remain in the broader bibliography with an eligibility research hold;
 they are not asserted to have no lab, identity or publications. Stage 4 passes
 for all 61, using 53 contiguous listing spans and eight explicit periods.
+Preserving the other Stage 3 branch's committed namesake separation produces
+243 census records, including the separately identified ETIT Ulrich Schmid;
+all original faculty observations remain accounted for. The accepted PI set
+and the audited home-department fingerprints remain unchanged. Stage 2 also passes.
 
-Stage 3 requires a complete corrected homepage register and fresh independent
+Stage 3 passes with a complete corrected homepage register and fresh independent
 audits. The earlier website register selected 34 publication, project,
 conference or redirect-stub pages; these cannot establish a lab homepage.
 Actual homepage destinations, explicit Contact links and scoped access
-outcomes are being reviewed in the isolated candidate. The new 61-person home
-sample passed independently, 50/50. Shared unit sites preserve collective
+outcomes are independently reviewed: 50 captured sites and 11 official Contact
+URLs retained without fetching under their recorded access-policy outcomes.
+The new 61-person home and website samples each passed independently, 50/50.
+The earlier 49/50 website round remains preserved; Werthner's frameset shell was
+replaced by its literal named content page before the fresh passing draw.
+Shared unit sites preserve collective
 ownership; a named coauthor citation is not evidence of site ownership.
+
+## Paper-batch acceptance remains open
+
+The frozen replay has 3,874 provisional native links across 60 of the 61
+qualified PIs. All 20 original rows are exactly unchanged. The independent full
+native sample found 15 passes, four metadata failures and one doubtful row:
+weighted error 4.5 exceeds the allowed one. There were no sampled faculty
+identity, school-affiliation, appointment-year or paper-genre errors.
+
+The four definite metadata errors concern three publication days and one coauthor
+spelling. A separate source-disagreement screen found 816 work IDs with differing
+sweep/current-provider dates, including 36 year differences; these are research
+leads, not 816 proven errors or authorized replacements. Four same-PI/same-DOI
+collision groups also require edition/title reconciliation. Original sources and
+the frozen failed sample are retained. `labpage-acceptance.json` explicitly holds
+the new paper batch; Stage 7 is not certified. Paper links remain visible in the
+broader inventory with provisional and conflict labels.
 
 ## Reproduction and integration
 
@@ -83,7 +114,7 @@ source candidates remain visible and native flags are recomputed from the
 current package. The bibliography is a recovered source inventory, not a claim
 of absolute completeness.
 
-The canonical reviewed directory currently points to the separate live
-`agent/tuwien-s3` owner's worktree. Its files and symlink have not been
-overwritten. Canonical activation, the final Stage 3 audit and the refreshed
-school status row must follow coordinated adoption of the reviewed candidate.
+Integration task `TUWIEN-INTEGRATE-1213` is separately claimed for the audited
+source adoption. The prior `agent/tuwien-s3` source files and committed proposal
+inputs are preserved. Canonical activation follows the required full tests and
+landing lock; the paper hold remains in force throughout integration.

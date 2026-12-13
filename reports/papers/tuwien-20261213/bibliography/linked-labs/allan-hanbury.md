@@ -1,0 +1,318 @@
+# Allan Hanbury
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **130**. Broader retained bibliography records: **311**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Automatic Reference Scanner and Explainer: Don't Get Caught with Dirty References](<https://doi.org/10.1145/3799682.3840278>) — provisional native assignment; metadata batch not accepted
+- 2026: [Domain-specific information retrieval](<https://doi.org/10.1108/FTINR-09-2025-0088>) — broader bibliography / candidate
+- 2026: [Domain-specific information retrieval](<https://doi.org/10.1108/ftinr-09-2025-0088>) — provisional native assignment; metadata batch not accepted
+- 2026: [Left-Branching Transformers Excel at Right-Branching Languages: Data Shapes Word Order Preferences in Language Models](<https://doi.org/10.48550/arxiv.2608.15129>) — provisional native assignment; metadata batch not accepted
+- 2026: [Left-Branching Transformers Excel at Right-Branching Languages: Data Shapes Word Order Preferences in Language Models](<https://doi.org/10.18653/2026.emnlp-main.2476>) — broader bibliography / candidate
+- 2026: [Singing from the Same ANTHEM: An Enriched ACL Anthology for Scholarly Comparison](<https://doi.org/10.18653/2026.findings-emnlp.2363>) — broader bibliography / candidate
+- 2026: [The LLM Effect on IR Benchmarks: A Meta-Analysis of Effectiveness, Baselines, and Contamination](<https://doi.org/10.1145/3805712.3809901>) — provisional native assignment; metadata batch not accepted
+- 2026: [The LLM Effect on IR Benchmarks: A Meta-Analysis of Effectiveness, Baselines, and Contamination](<https://doi.org/10.1145/3805712.3809901>) — broader bibliography / candidate
+- 2026: [The LLM Effect on IR Benchmarks: A Meta-Analysis of Effectiveness, Baselines, and Contamination.](<https://doi.org/10.48550/arxiv.2604.05766>) — broader bibliography / candidate
+- 2026: [Towards Fair AI Systems: An Insurance Case Study to Identify and Mitigate Discrimination](<https://doi.org/10.1007/978-3-032-11108-1_5>) — broader bibliography / candidate
+- 2025: [6th Workshop on Patent Text Mining and Semantic Technologies (PatentSemTech2025)](<https://doi.org/10.1145/3726302.3730360>) — broader bibliography / candidate
+- 2025: [A Disaggregated Dataset on English Offensiveness Containing Spans](<https://doi.org/10.18653/v1/2025.nlperspectives-1.1>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Disaggregated Dataset on English Offensiveness Containing Spans](<https://doi.org/10.18653/v1/2025.nlperspectives-1.1>) — broader bibliography / candidate
+- 2025: [ATOM at CheckThat! 2025: Retrieve the Implicit - Scientific Evidence Retrieval.](<https://dblp.org/rec/conf/clef/StaudingerEKPH25>) — broader bibliography / candidate
+- 2025: [BRISE-plandok: a German legal corpus of building regulations.](<https://doi.org/10.1007/s10579-024-09747-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Compare: A Framework for Scientific Comparisons](<https://doi.org/10.1145/3746252.3761493>) — provisional native assignment; metadata batch not accepted
+- 2025: [Compare: A Framework for Scientific Comparisons](<https://doi.org/10.1145/3746252.3761493>) — broader bibliography / candidate
+- 2025: [Compare: A Framework for Scientific Comparisons.](<https://doi.org/10.48550/arxiv.2509.06412>) — broader bibliography / candidate
+- 2025: [Human or Not? Light-Weight and Interpretable Detection of AI-Generated Text.](<https://dblp.org/rec/conf/clef/SeeligerSSH25>) — broader bibliography / candidate
+- 2025: [Ranking to Learn: Human Experts, Search Engines, or LLMs for Learning Guidance](<https://doi.org/10.1007/978-3-032-06136-2_16>) — provisional native assignment; metadata batch not accepted
+- 2025: [Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE](<https://doi.org/10.18653/v1/2025.ijcnlp-long.81>) — provisional native assignment; metadata batch not accepted
+- 2025: [Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE](<https://doi.org/10.18653/v1/2025.ijcnlp-long.81>) — broader bibliography / candidate
+- 2025: [Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE](<https://doi.org/10.48448/431f-y729>) — broader bibliography / candidate
+- 2025: [Relation Extraction or Pattern Matching? Unravelling the Generalisation Limits of Language Models for Biographical RE.](<https://doi.org/10.48550/arxiv.2505.12533>) — broader bibliography / candidate
+- 2025: [TimIR: Time-Traveling Through IR History](<https://doi.org/10.1007/978-3-031-88717-8_34>) — provisional native assignment; metadata batch not accepted
+- 2025: [TimIR: Time-Traveling Through IR History](<https://doi.org/10.1007/978-3-031-88717-8_34>) — broader bibliography / candidate
+- 2025: [Towards Fair AI Systems: An Insurance Case Study to Identify and Mitigate Discrimination](<https://doi.org/10.1007/978-3-032-11108-1_5>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards a new paradigm for patent experimentation: WPI+](<https://doi.org/10.1016/j.wpi.2025.102389>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards a new paradigm for patent experimentation: WPI+](<https://doi.org/10.1016/j.wpi.2025.102389>) — broader bibliography / candidate
+- 2025: [Validating Semantic Artifacts with Large Language Models](<https://doi.org/10.1007/978-3-031-78952-6_9>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [ipezoTU at SemEval-2025 Task 7: Hybrid Ensemble Retrieval for Multilingual Fact-Checking.](<https://dblp.org/rec/conf/semeval/PezoHS25>) — broader bibliography / candidate
+- 2024: [5th Workshop on Patent Text Mining and Semantic Technologies (PatentSemTech2024)](<https://doi.org/10.1145/3626772.3657986>) — broader bibliography / candidate
+- 2024: [A Reproducibility and Generalizability Study of Large Language Models for Query Generation](<https://doi.org/10.1145/3673791.3698432>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Reproducibility and Generalizability Study of Large Language Models for Query Generation](<https://doi.org/10.1145/3673791.3698432>) — broader bibliography / candidate
+- 2024: [A Reproducibility and Generalizability Study of Large Language Models for Query Generation.](<https://doi.org/10.48550/arxiv.2411.14914>) — broader bibliography / candidate
+- 2024: [AMATU@Simpletext2024: Are LLMs Any Good for Scientific Leaderboard Extraction?](<https://dblp.org/rec/conf/clef/StaudingerENPH24>) — broader bibliography / candidate
+- 2024: [AMATU@Simpletext2024: Are LLMs Any Good for Scientific Leaderboard Extraction? : Notebook for the SimpleText Lab at CLEF 2024](<https://repositum.tuwien.at/handle/20.500.12708/210207>) — broader bibliography / candidate
+- 2024: [An Analysis of Tasks and Datasets in Peer Reviewing](<https://doi.org/10.18653/v1/2024.sdp-1.24>) — provisional native assignment; metadata batch not accepted
+- 2024: [An Analysis of Tasks and Datasets in Peer Reviewing.](<https://dblp.org/rec/conf/sdp/StaudingerKPH24>) — broader bibliography / candidate
+- 2024: [AustroTox: A Dataset for Target-Based Austrian German Offensive Language Detection](<https://doi.org/10.18653/v1/2024.findings-acl.713>) — provisional native assignment; metadata batch not accepted
+- 2024: [AustroTox: A Dataset for Target-Based Austrian German Offensive Language Detection](<https://doi.org/10.18653/v1/2024.findings-acl.713>) — broader bibliography / candidate
+- 2024: [AustroTox: A Dataset for Target-Based Austrian German Offensive Language Detection.](<https://doi.org/10.48550/arxiv.2406.08080>) — broader bibliography / candidate
+- 2024: [AuthEv-LKolb at CheckThat! 2024: A Two-Stage Approach To Evidence-Based Social Media Claim Verification.](<https://dblp.org/rec/conf/clef/KolbH24>) — broader bibliography / candidate
+- 2024: [BRISE-plandok: a German legal corpus of building regulations](<https://doi.org/10.1007/s10579-024-09747-7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [BRISE-plandok: a German legal corpus of building regulations](<https://doi.org/10.1007/s10579-024-09747-7>) — broader bibliography / candidate
+- 2024: [Beyond the Numbers: Transparency in Relation Extraction Benchmark Creation and Leaderboards](<https://doi.org/10.18653/v1/2024.genbench-1.8>) — provisional native assignment; metadata batch not accepted
+- 2024: [Beyond the Numbers: Transparency in Relation Extraction Benchmark Creation and Leaderboards](<https://doi.org/10.18653/v1/2024.genbench-1.8>) — broader bibliography / candidate
+- 2024: [Beyond the Numbers: Transparency in Relation Extraction Benchmark Creation and Leaderboards.](<https://doi.org/10.48550/arxiv.2411.05224>) — broader bibliography / candidate
+- 2024: [Chapter 19 Implementation and Impact of AI for the Interpretation of Lung Diseases in Chest CTs](<https://doi.org/10.1561/9781638282372.ch19>) — broader bibliography / candidate
+- 2024: [Cross-Linguistic Disease and Drug Detection in Cardiology Clinical Texts: Methods and Outcomes.](<https://dblp.org/rec/conf/clef/StyllLKH24>) — broader bibliography / candidate
+- 2024: [Enhancing Clinical Data Capture: Developing a Natural Language Processing Pipeline for Converting Free Text Admission Notes to Structured EHR Data.](<https://dblp.org/rec/conf/nl4ai/StyllKH24>) — broader bibliography / candidate
+- 2024: [Improving Laypeople Familiarity with Medical Terms by Informal Medical Entity Linking](<https://doi.org/10.1007/978-3-031-71736-9_6>) — provisional native assignment; metadata batch not accepted
+- 2024: [Improving Laypeople Familiarity with Medical Terms by Informal Medical Entity Linking](<https://doi.org/10.1007/978-3-031-71736-9_6>) — broader bibliography / candidate
+- 2024: [Learning to match patients to clinical trials using large language models](<https://doi.org/10.1016/j.jbi.2024.104734>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning to match patients to clinical trials using large language models](<https://doi.org/10.1016/j.jbi.2024.104734>) — broader bibliography / candidate
+- 2024: [Leveraging Cochrane Systematic Literature Reviews for Prospective Evaluation of Large Language Models.](<https://dblp.org/rec/conf/altars/KusaSSH24>) — broader bibliography / candidate
+- 2024: [Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning and Information Retrieval Research](<https://doi.org/10.1109/e-science62913.2024.10678657>) — provisional native assignment; metadata batch not accepted
+- 2024: [Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning and Information Retrieval Research](<https://doi.org/10.1109/e-Science62913.2024.10678657>) — broader bibliography / candidate
+- 2024: [Normalised Precision at Fixed Recall for Evaluating TAR](<https://doi.org/10.1145/3664190.3672532>) — provisional native assignment; metadata batch not accepted
+- 2024: [Normalised Precision at Fixed Recall for Evaluating TAR](<https://doi.org/10.1145/3664190.3672532>) — broader bibliography / candidate
+- 2024: [Validating Semantic Artifacts with Large Language Models.](<https://doi.org/10.1007/978-3-031-78952-6_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [An analysis of work saved over sampling in the evaluation of automated citation screening in systematic literature reviews](<https://doi.org/10.1016/j.iswa.2023.200193>) — provisional native assignment; metadata batch not accepted
+- 2023: [An analysis of work saved over sampling in the evaluation of automated citation screening in systematic literature reviews](<https://doi.org/10.1016/j.iswa.2023.200193>) — broader bibliography / candidate
+- 2023: [Annotating Data for Fine-Tuning a Neural Ranker? Current Active Learning Strategies are not Better than Random Selection](<https://doi.org/10.1145/3624918.3625333>) — provisional native assignment; metadata batch not accepted
+- 2023: [Annotating Data for Fine-Tuning a Neural Ranker? Current Active Learning Strategies are not Better than Random Selection](<https://doi.org/10.1145/3624918.3625333>) — broader bibliography / candidate
+- 2023: [Annotating Data for Fine-Tuning a Neural Ranker? Current Active Learning Strategies are not Better than Random Selection.](<https://doi.org/10.48550/arxiv.2309.06131>) — broader bibliography / candidate
+- 2023: [CRUISE-Screening: Living Literature Reviews Toolbox](<https://doi.org/10.1145/3583780.3614736>) — provisional native assignment; metadata batch not accepted
+- 2023: [CRUISE-Screening: Living Literature Reviews Toolbox](<https://doi.org/10.1145/3583780.3614736>) — broader bibliography / candidate
+- 2023: [CRUISE-Screening: Living Literature Reviews Toolbox.](<https://doi.org/10.48550/arxiv.2309.01684>) — broader bibliography / candidate
+- 2023: [CSMeD: Bridging the Dataset Gap in Automated Citation Screening for Systematic Literature Reviews](<https://doi.org/10.48550/arxiv.2311.12474>) — provisional native assignment; metadata batch not accepted
+- 2023: [CSMeD: Bridging the Dataset Gap in Automated Citation Screening for Systematic Literature Reviews](<https://doi.org/10.52202/075280-1017>) — broader bibliography / candidate
+- 2023: [CSMeD: Bridging the Dataset Gap in Automated Citation Screening for Systematic Literature Reviews.](<https://dblp.org/rec/conf/nips/KusaMSKH23>) — broader bibliography / candidate
+- 2023: [DoSSIER at TREC 2023 Clinical Trials Track.](<https://dblp.org/rec/conf/trec/KusaSSMH23>) — broader bibliography / candidate
+- 2023: [Effective Matching of Patients to Clinical Trials using Entity Extraction and Neural Re-ranking.](<https://doi.org/10.48550/arxiv.2307.00381>) — broader bibliography / candidate
+- 2023: [Effective matching of patients to clinical trials using entity extraction and neural re-ranking](<https://doi.org/10.1016/j.jbi.2023.104444>) — provisional native assignment; metadata batch not accepted
+- 2023: [Effective matching of patients to clinical trials using entity extraction and neural re-ranking](<https://doi.org/10.1016/j.jbi.2023.104444>) — broader bibliography / candidate
+- 2023: [HEVS-TUW at SemEval-2023 Task 8: Ensemble of Language Models and Rule-based Classifiers for Claims Identification and PICO Extraction](<https://doi.org/10.18653/v1/2023.semeval-1.246>) — provisional native assignment; metadata batch not accepted
+- 2023: [HEVS-TUW at SemEval-2023 Task 8: Ensemble of Language Models and Rule-based Classifiers for Claims Identification and PICO Extraction](<https://doi.org/10.18653/v1/2023.semeval-1.246>) — broader bibliography / candidate
+- 2023: [Outcome-based Evaluation of Systematic Review Automation](<https://doi.org/10.1145/3578337.3605135>) — provisional native assignment; metadata batch not accepted
+- 2023: [Outcome-based Evaluation of Systematic Review Automation.](<https://doi.org/10.48550/arxiv.2306.17614>) — broader bibliography / candidate
+- 2023: [Outcome-based evaluation of systematic review automation](<https://doi.org/10.1145/3578337.3605135>) — broader bibliography / candidate
+- 2023: [Ranking for Learning: Studying Users’ Perceptions of Relevance, Understandability, and Engagement](<https://doi.org/10.1007/978-3-031-43849-3_25>) — provisional native assignment; metadata batch not accepted
+- 2023: [Ranking for Learning: Studying Users’ Perceptions of Relevance, Understandability, and Engagement](<https://doi.org/10.1007/978-3-031-43849-3_25>) — broader bibliography / candidate
+- 2023: [Readability Measures as Predictors of Understandability and Engagement in Searching to Learn](<https://doi.org/10.1007/978-3-031-43849-3_15>) — provisional native assignment; metadata batch not accepted
+- 2023: [Readability Measures as Predictors of Understandability and Engagement in Searching to Learn](<https://doi.org/10.1007/978-3-031-43849-3_15>) — broader bibliography / candidate
+- 2023: [Reality Check – Conducting Real World Studies](<https://vbn.aau.dk/da/publications/5d1512ec-a43a-4874-b8ab-e09f356790a3>) — provisional native assignment; metadata batch not accepted
+- 2023: [SCI-3000: A Dataset for Figure, Table and Caption Extraction from Scientific PDFs](<https://doi.org/10.1007/978-3-031-41676-7_14>) — provisional native assignment; metadata batch not accepted
+- 2023: [SCI-3000: A Dataset for Figure, Table and Caption Extraction from Scientific PDFs](<https://doi.org/10.1007/978-3-031-41676-7_14>) — broader bibliography / candidate
+- 2023: [Search in Archival Facsimile Documents for Digital History](<https://doi.org/10.1109/e-science58273.2023.10254826>) — provisional native assignment; metadata batch not accepted
+- 2023: [Search in Archival Facsimile Documents for Digital History](<https://doi.org/10.1109/e-Science58273.2023.10254826>) — broader bibliography / candidate
+- 2023: [Statute-enhanced lexical retrieval of court cases for COLIEE 2022](<https://doi.org/10.48550/arxiv.2304.08188>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Impact of COVID-19 on Relative Changes in Aggregated Mobility Using Mobile-phone Data](<https://doi.org/10.17713/ajs.v52i4.1510>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Impact of COVID-19 on Relative Changes in Aggregated Mobility Using Mobile-phone Data](<https://doi.org/10.17713/ajs.v52i4.1510>) — broader bibliography / candidate
+- 2023: [Toward Disambiguating the Definitions of Abusive, Offensive, Toxic, and Uncivil Comments](<https://doi.org/10.18653/v1/2023.c3nlp-1.11>) — provisional native assignment; metadata batch not accepted
+- 2023: [Toward Disambiguating the Definitions of Abusive, Offensive, Toxic, and Uncivil Comments](<https://doi.org/10.18653/v1/2023.c3nlp-1.11>) — broader bibliography / candidate
+- 2023: [VoMBaT: A Tool for Visualising Evaluation Measure Behaviour in High-Recall Search Tasks](<https://doi.org/10.1145/3539618.3591802>) — provisional native assignment; metadata batch not accepted
+- 2023: [VoMBaT: a tool for visualising evaluation measure behaviour in high-recall search tasks](<https://doi.org/10.1145/3539618.3591802>) — broader bibliography / candidate
+- 2022: [3rd Workshop on Patent Text Mining and Semantic Technologies (PatentSemTech2022)](<https://doi.org/10.1145/3477495.3531702>) — broader bibliography / candidate
+- 2022: [A Time-Optimized Content Creation Workflow for Remote Teaching](<https://doi.org/10.1145/3478431.3499421>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Time-Optimized Content Creation Workflow for Remote Teaching](<https://doi.org/10.1145/3478431.3499421>) — broader bibliography / candidate
+- 2022: [Are We There Yet? A Decision Framework for Replacing Term Based Retrieval with Dense Retrieval Systems](<https://doi.org/10.48550/arxiv.2206.12993>) — provisional native assignment; metadata batch not accepted
+- 2022: [Automation of Citation Screening for Systematic Literature Reviews Using Neural Networks: A Replicability Study](<https://doi.org/10.1007/978-3-030-99736-6_39>) — provisional native assignment; metadata batch not accepted
+- 2022: [Automation of Citation Screening for Systematic Literature Reviews Using Neural Networks: A Replicability Study](<https://doi.org/10.34726/4261>) — broader bibliography / candidate
+- 2022: [Automation of Citation Screening for Systematic Literature Reviews using Neural Networks: A Replicability Study.](<https://dblp.org/rec/journals/corr/abs-2201-07534>) — broader bibliography / candidate
+- 2022: [Benchmark for Research Theme Classification of Scholarly Documents.](<https://dblp.org/rec/conf/coling/MendozaKEWPKHPP22>) — broader bibliography / candidate
+- 2022: [DoSSIER at MedVidQA 2022: Text-based Approaches to Medical Video Answer Localization Problem](<https://doi.org/10.18653/v1/2022.bionlp-1.43>) — provisional native assignment; metadata batch not accepted
+- 2022: [DoSSIER at MedVidQA 2022: Text-based Approaches to Medical Video Answer Localization Problem](<https://doi.org/10.18653/v1/2022.bionlp-1.43>) — broader bibliography / candidate
+- 2022: [Establishing Strong Baselines For TripClick Health Retrieval](<https://doi.org/10.1007/978-3-030-99739-7_17>) — provisional native assignment; metadata batch not accepted
+- 2022: [Establishing Strong Baselines for TripClick Health Retrieval.](<https://dblp.org/rec/journals/corr/abs-2201-00365>) — broader bibliography / candidate
+- 2022: [Identifying the root cause of cable network problems with machine learning.](<https://doi.org/10.48550/arxiv.2203.06989>) — broader bibliography / candidate
+- 2022: [Introducing Neural Bag of Whole-Words with ColBERTer](<https://doi.org/10.1145/3511808.3557367>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Introducing Neural Bag of Whole-Words with ColBERTer: Contextualized Late Interactions using Enhanced Reduction](<https://doi.org/10.48550/arxiv.2203.13088>) — provisional native assignment; metadata batch not accepted
+- 2022: [Introducing Neural Bag of Whole-Words with ColBERTer: Contextualized Late Interactions using Enhanced Reduction](<https://doi.org/10.1145/3511808.3557367>) — broader bibliography / candidate
+- 2022: [Introducing Neural Bag of Whole-Words with ColBERTer: Contextualized Late Interactions using Enhanced Reduction.](<https://doi.org/10.1145/3511808.3557367>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Leveraging Wikipedia Knowledge for Distant Supervision in Medical Concept Normalization](<https://doi.org/10.1007/978-3-031-13643-6_3>) — provisional native assignment; metadata batch not accepted
+- 2022: [Leveraging Wikipedia Knowledge for Distant Supervision in Medical Concept Normalization](<https://doi.org/10.1007/978-3-031-13643-6_3>) — broader bibliography / candidate
+- 2022: [PARM: A Paragraph Aggregation Retrieval Model for Dense Document-to-Document Retrieval](<https://doi.org/10.1007/978-3-030-99736-6_2>) — provisional native assignment; metadata batch not accepted
+- 2022: [PARM: A Paragraph Aggregation Retrieval Model for Dense Document-to-Document Retrieval.](<https://dblp.org/rec/journals/corr/abs-2201-01614>) — broader bibliography / candidate
+- 2022: [Proceedings of the 3rd Workshop on Patent Text Mining and Semantic Technologies](<https://doi.org/10.34726/3550>) — broader bibliography / candidate
+- 2022: [Report on the 1st Training School on Domain Specific Systems for Information Extraction and Retrieval (DoSSIER 2022)](<https://doi.org/10.1145/3582900.3582920>) — provisional native assignment; metadata batch not accepted
+- 2022: [TripJudge](<https://doi.org/10.1145/3511808.3557714>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [TripJudge: A Relevance Judgement Test Collection for TripClick Health Retrieval](<https://doi.org/10.1145/3511808.3557714>) — broader bibliography / candidate
+- 2022: [TripJudge: A Relevance Judgement Test Collection for TripClick Health Retrieval.](<https://doi.org/10.48550/arxiv.2208.06936>) — broader bibliography / candidate
+- 2022: [TripJudge: A Relevance Judgement Test Collection for TripClick Health Retrieval.](<https://doi.org/10.1145/3511808.3557714>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [2nd Workshop on Patent Text Mining and Semantic Technologies (PatentSemTech2021)](<https://doi.org/10.1145/3404835.3462816>) — broader bibliography / candidate
+- 2021: [A Time-Optimized Content Creation Workflow for Remote Teaching.](<https://dblp.org/rec/journals/corr/abs-2110-05601>) — broader bibliography / candidate
+- 2021: [Behavioral gender differences are reinforced during the COVID-19 crisis](<https://doi.org/10.1038/s41598-021-97394-1>) — provisional native assignment; metadata batch not accepted
+- 2021: [Behavioral gender differences are reinforced during the COVID-19 crisis](<https://doi.org/10.1038/s41598-021-97394-1>) — broader bibliography / candidate
+- 2021: [Cross-Domain Retrieval in the Legal and Patent Domains: A Reproducibility Study](<https://doi.org/10.1007/978-3-030-72240-1_1>) — provisional native assignment; metadata batch not accepted
+- 2021: [Cross-Domain Retrieval in the Legal and Patent Domains: A Reproducibility Study](<https://doi.org/10.1007/978-3-030-72240-1_1>) — broader bibliography / candidate
+- 2021: [Data Augmentation for Layperson’s Medical Entity Linking Task](<https://doi.org/10.1145/3503162.3503172>) — provisional native assignment; metadata batch not accepted
+- 2021: [Data Augmentation for Layperson’s Medical Entity Linking Task](<https://doi.org/10.1145/3503162.3503172>) — broader bibliography / candidate
+- 2021: [Detecting Multi Word Terms in patents the same way as entities](<https://doi.org/10.1016/j.wpi.2021.102078>) — provisional native assignment; metadata batch not accepted
+- 2021: [Detecting Multi Word Terms in patents the same way as entities](<https://doi.org/10.1016/j.wpi.2021.102078>) — broader bibliography / candidate
+- 2021: [Developing a fully automated evidence synthesis tool for identifying, assessing and collating the evidence](<https://doi.org/10.1136/bmjebm-2018-111126>) — broader bibliography / candidate
+- 2021: [DoSSIER@COLIEE 2021: Leveraging dense retrieval and summarization-based re-ranking for case law retrieval](<https://doi.org/10.48550/arxiv.2108.03937>) — provisional native assignment; metadata batch not accepted
+- 2021: [DoSSIER@COLIEE 2021: Leveraging dense retrieval and summarization-based re-ranking for case law retrieval.](<https://dblp.org/rec/journals/corr/abs-2108-03937>) — broader bibliography / candidate
+- 2021: [DreamDrug - A crowdsourced NER dataset for detecting drugs in darknet markets](<https://doi.org/10.18653/v1/2021.wnut-1.17>) — provisional native assignment; metadata batch not accepted
+- 2021: [DreamDrug - A crowdsourced NER dataset for detecting drugs in darknet markets](<https://doi.org/10.18653/v1/2021.wnut-1.17>) — broader bibliography / candidate
+- 2021: [Efficiently Teaching an Effective Dense Retriever with Balanced Topic Aware Sampling](<https://doi.org/10.1145/3404835.3462891>) — provisional native assignment; metadata batch not accepted
+- 2021: [Efficiently Teaching an Effective Dense Retriever with Balanced Topic Aware Sampling.](<https://dblp.org/rec/journals/corr/abs-2104-06967>) — broader bibliography / candidate
+- 2021: [Evaluation of Deep Learning Architectures for Complex Immunofluorescence Nuclear Image Segmentation](<https://doi.org/10.1109/tmi.2021.3069558>) — provisional native assignment; metadata batch not accepted
+- 2021: [Evaluation of Deep Learning architectures for complex immunoﬂuorescence nuclear image segmentation](<https://doi.org/10.1109/tmi.2021.3069558>) — broader bibliography / candidate
+- 2021: [Explainable Rule Extraction via Semantic Graphs.](<https://dblp.org/rec/conf/icail/RecskiLKH21>) — broader bibliography / candidate
+- 2021: [Information Retrieval Evaluation in Knowledge Acquisition Tasks.](<https://dblp.org/rec/conf/chiir/GhafourianKH21>) — broader bibliography / candidate
+- 2021: [Intra-Document Cascading](<https://doi.org/10.1145/3404835.3462889>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Intra-Document Cascading: Learning to Select Passages for Neural Document Ranking](<https://doi.org/10.48550/arxiv.2105.09816>) — provisional native assignment; metadata batch not accepted
+- 2021: [Intra-Document Cascading: Learning to Select Passages for Neural Document Ranking.](<https://dblp.org/rec/journals/corr/abs-2105-09816>) — broader bibliography / candidate
+- 2021: [Intra-Document Cascading: Learning to Select Passages for Neural Document Ranking.](<https://doi.org/10.1145/3404835.3462889>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Linguistically Informed Masking for Representation Learning in the Patent Domain](<https://doi.org/10.48550/arxiv.2106.05768>) — provisional native assignment; metadata batch not accepted
+- 2021: [Linguistically Informed Masking for Representation Learning in the Patent Domain.](<https://dblp.org/rec/journals/corr/abs-2106-05768>) — broader bibliography / candidate
+- 2021: [Measuring Societal Biases from Text Corpora with Smoothed First-Order Co-occurrence](<https://doi.org/10.1609/icwsm.v15i1.18083>) — provisional native assignment; metadata batch not accepted
+- 2021: [Measuring Societal Biases from Text Corpora with Smoothed First-Order Co-occurrence.](<https://dblp.org/rec/conf/icwsm/Rekabsaz0HH21>) — broader bibliography / candidate
+- 2021: [Mitigating the Position Bias of Transformer Models in Passage Re-Ranking.](<https://dblp.org/rec/journals/corr/abs-2101-06980>) — broader bibliography / candidate
+- 2021: [Mitigating the Position Bias of Transformer Models in Passage Re-ranking](<https://doi.org/10.1007/978-3-030-72113-8_16>) — provisional native assignment; metadata batch not accepted
+- 2021: [Similarity Clustering for Representative Sets of Inorganic Solids for Density Functional Testing](<https://doi.org/10.1021/acs.jctc.1c00536>) — provisional native assignment; metadata batch not accepted
+- 2021: [TU Wien at TREC DL and Podcast 2021: Simple Compression for Dense Retrieval.](<https://dblp.org/rec/conf/trec/HofstatterSH21>) — broader bibliography / candidate
+- 2021: [TUW-IFS at TREC NEWS 2020 Wikification Task](<https://repositum.tuwien.at/handle/20.500.12708/58735>) — broader bibliography / candidate
+- 2020: [An annotated fluorescence image dataset for training nuclear image segmentation methods](<https://doi.org/10.1038/s41597-020-00608-w>) — broader bibliography / candidate
+- 2020: [An annotated fluorescence image dataset for training nuclear segmentation methods](<https://doi.org/10.1038/s41597-020-00608-w>) — provisional native assignment; metadata batch not accepted
+- 2020: [BIAS: Transparent reporting of biomedical image analysis challenges](<https://doi.org/10.1016/j.media.2020.101796>) — broader bibliography / candidate
+- 2020: [BIAS: Transparent reporting of biomedical image analysis challenges.](<https://doi.org/10.1016/j.media.2020.101796>) — broader bibliography / candidate
+- 2020: [Behavioural gender differences are increased by lock-down measures.](<https://repositum.tuwien.at/handle/20.500.12708/141682>) — broader bibliography / candidate
+- 2020: [Comparing Implementation Variants Of Distributed Spatial Join on Spark](<https://repositum.tuwien.at/handle/20.500.12708/58397>) — broader bibliography / candidate
+- 2020: [Country-wide Mobility Changes Observed Using Mobile Phone Data During COVID-19 Pandemic](<https://doi.org/10.1109/bigdata50022.2020.9378374>) — provisional native assignment; metadata batch not accepted
+- 2020: [Country-wide mobility changes observed using mobile phone data during COVID-19 pandemic.](<https://dblp.org/rec/journals/corr/abs-2008-10064>) — broader bibliography / candidate
+- 2020: [Cross-domain Retrieval in the Legal and Patent Domains: a Reproducability Study.](<https://dblp.org/rec/journals/corr/abs-2012-11405>) — broader bibliography / candidate
+- 2020: [DEXA: Supporting Non-Expert Annotators with Dynamic Examples from Experts](<https://doi.org/10.1145/3397271.3401334>) — provisional native assignment; metadata batch not accepted
+- 2020: [DEXA: Supporting Non-Expert Annotators with Dynamic Examples from Experts.](<https://dblp.org/rec/journals/corr/abs-2005-08367>) — broader bibliography / candidate
+- 2020: [DSR: A Collection for the Evaluation of Graded Disease-Symptom Relations](<https://doi.org/10.1007/978-3-030-45442-5_54>) — provisional native assignment; metadata batch not accepted
+- 2020: [DSR: A Collection for the Evaluation of Graded Disease-Symptom Relations.](<https://dblp.org/rec/journals/corr/abs-2001-05357>) — broader bibliography / candidate
+- 2020: [Effective Crowd-Annotation of Participants, Interventions, and Outcomes in the Text of Clinical Trial Reports](<https://doi.org/10.18653/v1/2020.findings-emnlp.274>) — provisional native assignment; metadata batch not accepted
+- 2020: [Effective Crowd-Annotation of Participants, Interventions, and Outcomes in the Text of Clinical Trial Reports](<https://doi.org/10.18653/v1/2020.findings-emnlp.274>) — broader bibliography / candidate
+- 2020: [Evaluating Transformer-Kernel Models at TREC Deep Learning 2020.](<https://trec.nist.gov/pubs/trec29/papers/TU_Vienna.DL.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Eﬀective Crowd-Annotation of Participants, Interventions, and Outcomes in the Text of Clinical Trial Reports. Empirical Methods in Natural Language Processing,](<https://research.wu.ac.at/de/publications/515dbe83-98df-4b0e-bf88-8b82d8bb2579>) — provisional native assignment; metadata batch not accepted
+- 2020: [FIRE2020 AILA Track: Legal domain search with minimal domain knowledge.](<https://dblp.org/rec/conf/fire/FinkRH20>) — broader bibliography / candidate
+- 2020: [Fine-Grained Relevance Annotations for Multi-Task Document Ranking and Question Answering](<https://doi.org/10.1145/3340531.3412878>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fine-Grained Relevance Annotations for Multi-Task Document Ranking and Question Answering.](<https://dblp.org/rec/journals/corr/abs-2008-05363>) — broader bibliography / candidate
+- 2020: [Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation](<https://doi.org/10.48550/arxiv.2010.02666>) — provisional native assignment; metadata batch not accepted
+- 2020: [Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation.](<https://dblp.org/rec/journals/corr/abs-2010-02666>) — broader bibliography / candidate
+- 2020: [Interpretable & Time-Budget-Constrained Contextualization for Re-Ranking](<https://arxiv.org/pdf/2002.01854.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Interpretable & Time-Budget-Constrained Contextualization for Re-Ranking.](<https://doi.org/10.3233/faia200133>) — broader bibliography / candidate
+- 2020: [Learning to Re-Rank with Contextualized Stopwords](<https://doi.org/10.1145/3340531.3412079>) — provisional native assignment; metadata batch not accepted
+- 2020: [Learning to Re-Rank with Contextualized Stopwords](<https://doi.org/10.1145/3340531.3412079>) — broader bibliography / candidate
+- 2020: [Local Self-Attention over Long Text for Efficient Document Retrieval](<https://doi.org/10.1145/3397271.3401224>) — provisional native assignment; metadata batch not accepted
+- 2020: [Local Self-Attention over Long Text for Efficient Document Retrieval.](<https://dblp.org/rec/journals/corr/abs-2005-04908>) — broader bibliography / candidate
+- 2020: [Neural-IR-Explorer: A Content-Focused Tool to Explore Neural Re-ranking Results](<https://doi.org/10.1007/978-3-030-45442-5_58>) — provisional native assignment; metadata batch not accepted
+- 2020: [Neural-IR-Explorer: A Content-Focused Tool to Explore Neural Re-ranking Results](<https://doi.org/10.1007/978-3-030-45442-5_58>) — broader bibliography / candidate
+- 2020: [TUW-IFS at TREC NEWS 2020 : Wikification Task.](<https://trec.nist.gov/pubs/trec29/papers/TUW-IFS.N.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [The impact of COVID-19 on relative changes in aggregated mobility using mobile-phone data](<https://doi.org/10.48550/arXiv.2009.03798>) — broader bibliography / candidate
+- 2019: [An in-depth evaluation framework for spatio-temporal features](<https://doi.org/10.1007/s11042-018-7032-z>) — provisional native assignment; metadata batch not accepted
+- 2019: [BIAS: Transparent reporting of biomedical image analysis challenges.](<https://dblp.org/rec/journals/corr/abs-1910-04071>) — broader bibliography / candidate
+- 2019: [Comparing Implementation Variants Of Distributed Spatial Join on Spark](<https://doi.org/10.1109/bigdata47090.2019.9006524>) — provisional native assignment; metadata batch not accepted
+- 2019: [Consumer Health Search on the Web: Study of Web Page Understandability and Its Integration in Ranking Algorithms](<https://doi.org/10.2196/10986>) — broader bibliography / candidate
+- 2019: [Consumer Health Search on the Web: Study of Web Page Understandability and Its Integration in Ranking Algorithms](<https://doi.org/10.2196/10986>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Deep Learning architectures for generalized immunofluorescence based nuclear image segmentation](<https://doi.org/10.48550/arxiv.1907.12975>) — broader bibliography / candidate
+- 2019: [Deep Learning architectures for generalized immunofluorescence based nuclear image segmentation.](<https://dblp.org/rec/journals/corr/abs-1907-12975>) — broader bibliography / candidate
+- 2019: [Detecting Multi Word Terms in Patents the same way as Named Entities.](<https://dblp.org/rec/conf/patentsemtech/FinkAH19>) — broader bibliography / candidate
+- 2019: [Developing a fully automated evidence synthesis tool for identifying, assessing and collating the evidence](<https://doi.org/10.1136/bmjebm-2018-111126>) — provisional native assignment; metadata batch not accepted
+- 2019: [EaaS: Evaluation-as-a-Service and Experiences from the VISCERAL Project](<https://doi.org/10.1007/978-3-030-22948-1_6>) — provisional native assignment; metadata batch not accepted
+- 2019: [EaaS: Evaluation-as-a-Service and Experiences from the VISCERAL Project](<https://doi.org/10.1007/978-3-030-22948-1_6>) — broader bibliography / candidate
+- 2019: [Efficient Answer-Annotation for Frequent Questions](<https://doi.org/10.1007/978-3-030-28577-7_8>) — provisional native assignment; metadata batch not accepted
+- 2019: [Efficient Answer-Annotation for Frequent Questions](<https://doi.org/10.1007/978-3-030-28577-7_8>) — broader bibliography / candidate
+- 2019: [Enriching Word Embeddings for Patent Retrieval with Global Context](<https://doi.org/10.1007/978-3-030-15712-8_57>) — provisional native assignment; metadata batch not accepted
+- 2019: [Enriching Word Embeddings for Patent Retrieval with Global Context](<https://doi.org/10.1007/978-3-030-15712-8_57>) — broader bibliography / candidate
+- 2019: [Let's measure run time! Extending the IR replicability infrastructure to include performance aspects](<https://doi.org/10.48550/arxiv.1907.04614>) — provisional native assignment; metadata batch not accepted
+- 2019: [Let's measure run time! Extending the IR replicability infrastructure to include performance aspects.](<https://dblp.org/rec/conf/sigir/HofstatterH19>) — broader bibliography / candidate
+- 2019: [Multilingual Patent Text Retrieval Evaluation: CLEF–IP](<https://doi.org/10.1007/978-3-030-22948-1_15>) — provisional native assignment; metadata batch not accepted
+- 2019: [Multilingual Patent Text Retrieval Evaluation: CLEF–IP](<https://doi.org/10.1007/978-3-030-22948-1_15>) — broader bibliography / candidate
+- 2019: [Neural-IR-Explorer: A Content-Focused Tool to Explore Neural Re-Ranking Results.](<https://dblp.org/rec/journals/corr/abs-1912-04713>) — broader bibliography / candidate
+- 2019: [On the Effect of Low-Frequency Terms on Neural-IR Models](<https://doi.org/10.1145/3331184.3331344>) — provisional native assignment; metadata batch not accepted
+- 2019: [On the Effect of Low-Frequency Terms on Neural-IR Models.](<https://dblp.org/rec/journals/corr/abs-1904-12683>) — broader bibliography / candidate
+- 2019: [Proceedings of the 1st Workshop on on Patent Text Mining and Semantic Technologies : PatentSemTech2019](<https://doi.org/10.34726/pst2019>) — broader bibliography / candidate
+- 2019: [TU Wien @ TREC Deep Learning '19 - Simple Contextualization for Re-ranking.](<https://dblp.org/rec/conf/trec/HofstatterZH19>) — broader bibliography / candidate
+- 2019: [TU Wien @ TREC Deep Learning '19 -- Simple Contextualization for Re-ranking](<https://doi.org/10.48550/arxiv.1912.01385>) — provisional native assignment; metadata batch not accepted
+- 2018: [A New Framework for Multidimensional Evaluation of Search Engines](<https://repositum.tuwien.at/handle/20.500.12708/57730>) — broader bibliography / candidate
+- 2018: [A systematic approach to normalization in probabilistic models](<https://doi.org/10.1007/s10791-018-9334-1>) — broader bibliography / candidate
+- 2018: [A systematic approach to normalization in probabilistic models.](<https://doi.org/10.1007/s10791-018-9334-1>) — broader bibliography / candidate
+- 2018: [An Unbiased Approach to Quantification of Gender Inclination using Interpretable Word Representations.](<https://dblp.org/rec/journals/corr/abs-1812-10424>) — broader bibliography / candidate
+- 2018: [Consumer Health Search on the Web: Study of Web Page Understandability and Its Integration in Ranking Algorithms](<https://doi.org/10.2196/10986>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Contextual local primitives for binary patent image retrieval](<https://doi.org/10.1007/s11042-017-4808-5>) — broader bibliography / candidate
+- 2018: [Contextual local primitives for binary patent image retrieval.](<https://doi.org/10.1007/s11042-017-4808-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Data Market Austria](<https://phaidra.univie.ac.at/o:907445>) — broader bibliography / candidate
+- 2018: [Evaluation-as-a-Service for the Computational Sciences](<https://doi.org/10.1145/3239570>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Evaluation-as-a-Service for the Computational Sciences: Overview and Outlook](<https://doi.org/10.1145/3239570>) — broader bibliography / candidate
+- 2018: [Evaluation-as-a-Service for the Computational Sciences: Overview and Outlook.](<https://doi.org/10.1145/3239570>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Extracting the Population, Intervention, Comparison and Sentiment from Randomized Controlled Trials](<https://doi.org/10.3233/978-1-61499-852-5-146>) — provisional native assignment; metadata batch not accepted
+- 2018: [Is the winner really the best? A critical analysis of common research practice in biomedical image analysis competitions.](<https://dblp.org/rec/journals/corr/abs-1806-02051>) — broader bibliography / candidate
+- 2018: [MM](<https://doi.org/10.1145/3269206.3269261>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [MM: A new Framework for Multidimensional Evaluation of Search Engines.](<https://doi.org/10.1145/3269206.3269261>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Medical Entity Corpus with PICO elements and Sentiment Analysis](<https://doi.org/10.63317/5myonnfuk3u3>) — provisional native assignment; metadata batch not accepted
+- 2018: [Medical Entity Corpus with PICO elements and Sentiment Analysis.](<https://dblp.org/rec/conf/lrec/ZlabingerAHAQB18>) — broader bibliography / candidate
+- 2018: [Replicating an Experiment in Cross-lingual Information Retrieval with Explicit Semantic Analysis.](<https://dblp.org/rec/conf/clef/JungwirthH18>) — broader bibliography / candidate
+- 2018: [Why rankings of biomedical image analysis competitions should be interpreted with care](<https://doi.org/10.1038/s41467-018-07619-7>) — provisional native assignment; metadata batch not accepted
+- 2018: [Why rankings of biomedical image analysis competitions should be interpreted with care](<https://doi.org/10.1038/s41467-018-07619-7>) — broader bibliography / candidate
+- 2017: [Accessing Reliable Health Information on the Web: A Review of the HON Approach.](<https://pubmed.ncbi.nlm.nih.gov/29295252>) — provisional native assignment; metadata batch not accepted
+- 2017: [Accessing Reliable Health Information on the Web: A Review of the HON Approach.](<https://doi.org/10.3233/978-1-61499-830-3-1004>) — broader bibliography / candidate
+- 2017: [Accessing reliable health information on the Web](<http://hesso.tind.io/record/2169/files/Gaudinat_2017_accessing_reliable_health_information.pdf>) — provisional native assignment; metadata batch not accepted
+- 2017: [Addressing Cross-Lingual Word Sense Disambiguation on Low-Density Languages: Application to Persian](<https://doi.org/10.48550/arxiv.1711.06196>) — provisional native assignment; metadata batch not accepted
+- 2017: [Addressing Cross-Lingual Word Sense Disambiguation on Low-Density Languages: Application to Persian.](<https://dblp.org/rec/journals/corr/abs-1711-06196>) — broader bibliography / candidate
+- 2017: [Automatic query expansion for patent passage retrieval using paradigmatic and syntagmatic information](<https://repositum.tuwien.at/handle/20.500.12708/57020>) — broader bibliography / candidate
+- 2017: [CLEF 2017 Task Overview: The IR Task at the eHealth Evaluation Lab - Evaluating Retrieval Methods for Consumer Health Search](<https://eprints.qut.edu.au/128813/1/invited_paper_17.pdf>) — provisional native assignment; metadata batch not accepted
+- 2017: [Clef 2017 task overview: The IR task at the ehealth evaluation lab](<https://hal.science/hal-01922011>) — provisional native assignment; metadata batch not accepted
+- 2017: [Cloud-Based Benchmarking of Medical Image Analysis](<https://doi.org/10.1007/978-3-319-49644-3>) — broader bibliography / candidate
+- 2017: [Cloud-Based Benchmarking of Medical Image Analysis](<https://repositum.tuwien.at/handle/20.500.12708/24397>) — broader bibliography / candidate
+- 2017: [Contextual local primitives for binary patent image retrieval](<https://doi.org/10.1007/s11042-017-4808-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Does Online Evaluation Correspond to Offline Evaluation in Query Auto Completion?](<https://doi.org/10.1007/978-3-319-56608-5_70>) — provisional native assignment; metadata batch not accepted
+- 2017: [Does Online Evaluation Correspond to Offline Evaluation in Query Auto Completion?](<https://repositum.tuwien.at/handle/20.500.12708/56925>) — broader bibliography / candidate
+- 2017: [Evaluating Information Retrieval Systems on European Patent Data: The CLEF-IP Campaign](<https://doi.org/10.1007/978-3-662-53817-3_4>) — provisional native assignment; metadata batch not accepted
+- 2017: [Evaluation Metrics for Medical Organ Segmentation and Lesion Detection](<https://doi.org/10.1007/978-3-319-49644-3_6>) — provisional native assignment; metadata batch not accepted
+- 2017: [Exploration of a Threshold for Similarity Based on Uncertainty in Word Embedding](<https://doi.org/10.1007/978-3-319-56608-5_31>) — provisional native assignment; metadata batch not accepted
+- 2017: [Exploration of a Threshold for Similarity Based on Uncertainty in Word Embedding](<https://doi.org/10.1007/978-3-319-56608-5_31>) — broader bibliography / candidate
+- 2017: [Extracting the Population, Intervention, Comparison and Sentiment from Randomized Controlled Trials.](<https://doi.org/10.3233/978-1-61499-852-5-146>) — broader bibliography / candidate
+- 2017: [Finding duplicate images in biology papers](<https://doi.org/10.1145/3019612.3019875>) — provisional native assignment; metadata batch not accepted
+- 2017: [Finding duplicate images in biology papers](<https://doi.org/10.1145/3019612.3019875>) — broader bibliography / candidate
+- 2017: [Fixed budget pooling strategies based on fusion methods](<https://doi.org/10.1145/3019612.3019692>) — provisional native assignment; metadata batch not accepted
+- 2017: [Fixed budget pooling strategies based on fusion methods](<https://doi.org/10.1145/3019612.3019692>) — broader bibliography / candidate
+- 2017: [Fixed-Cost Pooling Strategies Based on IR Evaluation Measures](<https://doi.org/10.1007/978-3-319-56608-5_28>) — provisional native assignment; metadata batch not accepted
+- 2017: [Fixed-Cost Pooling Strategies Based on IR Evaluation Measures](<https://doi.org/10.1007/978-3-319-56608-5_28>) — broader bibliography / candidate
+- 2017: [How to sort trustworthy health online information? Improvements of the automated detection of HONcode criteria](<https://doi.org/10.1016/j.procs.2017.11.122>) — provisional native assignment; metadata batch not accepted
+- 2017: [Message ranking in a factory setting using context and user preference](<https://doi.org/10.1109/etfa.2017.8247708>) — provisional native assignment; metadata batch not accepted
+- 2017: [Message ranking in a factory setting using context and user preference](<https://doi.org/10.1109/etfa.2017.8247708>) — broader bibliography / candidate
+- 2017: [Retrieval of Medical Cases for Diagnostic Decisions: VISCERAL Retrieval Benchmark](<https://doi.org/10.1007/978-3-319-49644-3_8>) — provisional native assignment; metadata batch not accepted
+- 2017: [The Portability of Three Types of Text Mining Techniques into the Patent Text Genre](<https://doi.org/10.1007/978-3-662-53817-3_9>) — provisional native assignment; metadata batch not accepted
+- 2017: [The Portability of Three Types of Text Mining Techniques into the Patent Text Genre](<https://repositum.tuwien.at/handle/20.500.12708/24332>) — broader bibliography / candidate
+- 2017: [Toward Incorporation of Relevant Documents in word2vec](<https://doi.org/10.48550/arxiv.1707.06598>) — provisional native assignment; metadata batch not accepted
+- 2017: [Toward Incorporation of Relevant Documents in word2vec.](<https://dblp.org/rec/journals/corr/RekabsazMLH17>) — broader bibliography / candidate
+- 2017: [Toward Optimized Multimodal Concept Indexing](<https://doi.org/10.1007/978-3-319-59268-8_7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Toward Optimized Multimodal Concept Indexing](<https://doi.org/10.1007/978-3-319-59268-8_7>) — broader bibliography / candidate
+- 2017: [VISCERAL: Evaluation-as-a-Service for Medical Imaging](<https://doi.org/10.1007/978-3-319-49644-3_1>) — provisional native assignment; metadata batch not accepted
+- 2017: [Visual Pool](<https://doi.org/10.1145/3077136.3084146>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Visual Pool : A Tool to Visualize and Interact with the Pooling Method](<https://doi.org/10.1145/3077136.3084146>) — broader bibliography / candidate
+- 2017: [Visual Pool: A Tool to Visualize and Interact with the Pooling Method.](<https://doi.org/10.1145/3077136.3084146>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Volatility Prediction using Financial Disclosures Sentiments with Word Embedding-based IR Models.](<https://doi.org/10.18653/v1/p17-1157>) — broader bibliography / candidate
+- 2017: [Volatility Prediction using Financial Disclosures Sentiments with Word Embedding-based IR Models.](<https://dblp.org/rec/journals/corr/RekabsazLBHDA17>) — broader bibliography / candidate
+- 2017: [Word Embedding Causes Topic Shifting; Exploit Global Context!](<https://doi.org/10.1145/3077136.3080733>) — provisional native assignment; metadata batch not accepted
+- 2017: [Word Embedding Causes Topic Shifting; Exploit Global Context!](<https://doi.org/10.1145/3077136.3080733>) — broader bibliography / candidate
+- 2016: [Assessors Agreement: A Case Study Across Assessor Type, Payment Levels, Query Variations and Relevance Dimensions](<https://doi.org/10.1007/978-3-319-44564-9_4>) — provisional native assignment; metadata batch not accepted
+- 2016: [Assessors Agreement: A Case Study Across Assessor Type, Payment Levels, Query Variations and Relevance Dimensions](<https://doi.org/10.1007/978-3-319-44564-9_4>) — broader bibliography / candidate
+- 2016: [Cloud-Based Evaluation of Anatomical Structure Segmentation and Landmark Detection Algorithms: VISCERAL Anatomy Benchmarks](<https://doi.org/10.1109/tmi.2016.2578680>) — provisional native assignment; metadata batch not accepted
+- 2016: [Cloud-Based Evaluation of Anatomical Structure Segmentation and Landmark Detection Algorithms: VISCERAL Anatomy Benchmarks](<https://doi.org/10.1109/tmi.2016.2578680>) — broader bibliography / candidate
+- 2016: [Creating a Large-Scale Silver Corpus from Multiple Algorithmic Segmentations](<https://doi.org/10.1007/978-3-319-42016-5_10>) — provisional native assignment; metadata batch not accepted
+- 2016: [ECIR 2015](<https://doi.org/10.1145/2888422.2888427>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [ECIR 2015: 37th European Conference on Information Retrieval](<https://doi.org/10.1145/2888422.2888427>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Generalizing Translation Models in the Probabilistic Relevance Framework](<https://doi.org/10.1145/2983323.2983833>) — provisional native assignment; metadata batch not accepted
+- 2016: [Generalizing Translation Models in the Probabilistic Relevance Framework](<https://doi.org/10.1145/2983323.2983833>) — broader bibliography / candidate
+- 2016: [How users search and what they search for in the medical domain - Understanding laypeople and experts through query logs.](<https://doi.org/10.1007/s10791-015-9269-8>) — broader bibliography / candidate
+- 2016: [Interactive exploration of healthcare queries](<https://doi.org/10.1109/cbmi.2016.7500275>) — provisional native assignment; metadata batch not accepted
+- 2016: [Interactive exploration of healthcare queries](<https://doi.org/10.1109/cbmi.2016.7500275>) — broader bibliography / candidate
+- 2016: [Machine Learning Framework incorporating Expert Knowledge in Tissue Image Annotation](<https://repositum.tuwien.at/handle/20.500.12708/56894>) — broader bibliography / candidate
+- 2016: [Machine learning framework incorporating expert knowledge in tissue image annotation](<https://doi.org/10.1109/icpr.2016.7899657>) — provisional native assignment; metadata batch not accepted
+- 2016: [Making sense of big data in health research : towards an EU action plan (vol 8, pg 71, 2016)](<http://hdl.handle.net/1887/113125>) — broader bibliography / candidate
+- 2016: [Making sense of big data in health research: Towards an EU action plan](<https://doi.org/10.1186/s13073-016-0323-y>) — provisional native assignment; metadata batch not accepted
+- 2016: [Making sense of big data in health research: Towards an EU action plan](<https://doi.org/10.1186/s13073-016-0323-y>) — broader bibliography / candidate
+- 2016: [Query Variations and their Effect on Comparing Information Retrieval Systems](<https://doi.org/10.1145/2983323.2983723>) — provisional native assignment; metadata batch not accepted
+- 2016: [Query Variations and their Effect on Comparing Information Retrieval Systems](<https://doi.org/10.1145/2983323.2983723>) — broader bibliography / candidate
+- 2016: [Ranking Health Web Pages with Relevance and Understandability](<https://doi.org/10.1145/2911451.2914741>) — provisional native assignment; metadata batch not accepted
+- 2016: [Ranking Health Web Pages with Relevance and Understandability](<https://doi.org/10.1145/2911451.2914741>) — broader bibliography / candidate
+- 2016: [Standard Test Collection for English-Persian Cross-Lingual Word Sense Disambiguation](<https://doi.org/10.63317/2mzapd4ee2m8>) — provisional native assignment; metadata batch not accepted
+- 2016: [Standard Test Collection for English-Persian Cross-Lingual Word Sense Disambiguation.](<https://dblp.org/rec/conf/lrec/RekabsazSLAH16>) — broader bibliography / candidate
+- 2016: [The Curious Incidence of Bias Corrections in the Pool](<https://doi.org/10.1007/978-3-319-30671-1_20>) — provisional native assignment; metadata batch not accepted
+- 2016: [The Curious Incidence of Bias Corrections in the Pool](<https://doi.org/10.1007/978-3-319-30671-1_20>) — broader bibliography / candidate
+- 2016: [The Impact of Fixed-Cost Pooling Strategies on Test Collection Bias](<https://doi.org/10.1145/2970398.2970429>) — provisional native assignment; metadata batch not accepted
+- 2016: [The Impact of Fixed-Cost Pooling Strategies on Test Collection Bias](<https://repositum.tuwien.at/handle/20.500.12708/56639>) — broader bibliography / candidate
+- 2016: [The Solitude of Relevant Documents in the Pool](<https://doi.org/10.1145/2983323.2983891>) — provisional native assignment; metadata batch not accepted
+- 2016: [The Solitude of Relevant Documents in the Pool](<https://repositum.tuwien.at/handle/20.500.12708/56640>) — broader bibliography / candidate
+- 2016: [Tools to Retrieve Reliable Health Information on the Internet - Improvements of the Automated Detection of HONcode Criteria for Mass Health Online Content](<https://doi.org/10.5220/0007903800560071>) — provisional native assignment; metadata batch not accepted
+- 2016: [Toward Incorporation of Relevant Documents in word2vec](<https://repositum.tuwien.at/handle/20.500.12708/57150>) — broader bibliography / candidate
+- 2016: [Uncertainty in Neural Network Word Embedding: Exploration of Threshold for Similarity.](<https://dblp.org/rec/journals/corr/RekabsazLH16>) — broader bibliography / candidate
+- 2016: [When is the Time Ripe for Natural Language Processing for Patent Passage Retrieval?](<https://doi.org/10.1145/2983323.2983858>) — provisional native assignment; metadata batch not accepted
+- 2016: [When is the Time Ripe for Natural Language Processing for Patent Passage Retrieval?](<https://doi.org/10.1145/2983323.2983858>) — broader bibliography / candidate

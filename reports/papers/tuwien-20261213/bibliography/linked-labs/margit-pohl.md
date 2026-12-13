@@ -1,0 +1,110 @@
+# Margit Pohl
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **40**. Broader retained bibliography records: **103**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Discriminability of node colors in node-link diagrams and the influence of link colors.](<https://doi.org/10.1016/j.visinf.2025.100288>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Discriminability of node colors in node-link diagrams and the influence of link colors](<https://doi.org/10.1016/j.visinf.2025.100288>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Inconspicuous Guides: A Qualitative Study to Understand the Degree of Intrusiveness in Visualization Onboarding](<https://doi.org/10.5220/0013135900003912>) — broader bibliography / candidate
+- 2025: [Inconspicuous Guides: A Qualitative Study to Understand the Degree of Intrusiveness in Visualization Onboarding.](<https://doi.org/10.5220/0013135900003912>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Realizing Collaborative Systems to Enable Telework in Part Manufacturing](<https://doi.org/10.1007/978-3-031-91760-8_13>) — broader bibliography / candidate
+- 2025: [Towards Realizing Collaborative Systems to Enable Telework in Part Manufacturing](<https://doi.org/10.1007/978-3-031-91760-8_13>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [A Shape Change Enhancing Hierarchical Layout for the Pairwise Comparison of Directed Acyclic Graphs](<https://doi.org/10.48550/arxiv.2406.05560>) — provisional native assignment; metadata batch not accepted
+- 2024: [GuidelineExplorer -- Navigating through the Forrest of Actionable Guidelines on Node-Link Graph Visualization](<https://doi.org/10.48550/arxiv.2406.05558>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning Human Detected Differences in Directed Acyclic Graphs](<https://doi.org/10.48550/arxiv.2406.05561>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards Realizing Collaborative Systems to Enable Telework in Part Manufacturing.](<https://doi.org/10.1007/978-3-031-91760-8_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Towards sustaining human-centered part manufacturing under workforce restrictions](<https://doi.org/10.1145/3673805.3673841>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards sustaining human-centered part manufacturing under workforce restrictions](<https://doi.org/10.1145/3673805.3673841>) — broader bibliography / candidate
+- 2023: [Analysis of Sensemaking Strategies: Psychological Theories in Practice](<https://doi.org/10.1007/978-3-031-34738-2_15>) — provisional native assignment; metadata batch not accepted
+- 2023: [Analysis of Sensemaking Strategies: Psychological Theories in Practice](<https://doi.org/10.1007/978-3-031-34738-2_15>) — broader bibliography / candidate
+- 2023: [Design Actions for the Design of Visualization Onboarding Methods](<https://doi.org/10.1109/eduvis60792.2023.00007>) — provisional native assignment; metadata batch not accepted
+- 2023: [Design Actions for the Design of Visualization Onboarding Methods](<https://doi.org/10.1109/EduVis60792.2023.00007>) — broader bibliography / candidate
+- 2023: [Factors Influencing Visual Comparison of Colored Directed Acyclic Graphs](<https://repositum.tuwien.at/handle/20.500.12708/226970>) — broader bibliography / candidate
+- 2023: [Factors Influencing Visual Comparison of Colored Directed Acyclic Graphs.](<https://doi.org/10.2312/vmv.20231232>) — broader bibliography / candidate
+- 2023: [VISUALIZATION ONBOARDING DESIGNED BY USERS: AN EMPIRICAL STUDY](<https://doi.org/10.33965/celda2023_202306l001>) — broader bibliography / candidate
+- 2023: [Visualization Literacy](<https://doi.org/10.21240/mpaed/55/2023.10.05.x>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Visualization Literacy : Über das Entziffern visueller Botschaften](<https://doi.org/10.21240/mpaed/55/2023.10.05.X>) — broader bibliography / candidate
+- 2023: [Visualization Literacy: Über das Entziffern visueller Botschaften](<https://doi.org/10.21240/mpaed/55/2023.10.05.x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Visualization Onboarding Designed by Users: An Empirical Study](<https://repositum.tuwien.at/handle/20.500.12708/226971>) — broader bibliography / candidate
+- 2023: [Visualization Onboarding Grounded in Educational Theories](<https://doi.org/10.1007/978-3-031-34738-2_6>) — provisional native assignment; metadata batch not accepted
+- 2023: [Visualization Onboarding Grounded in Educational Theories](<https://doi.org/10.1007/978-3-031-34738-2_6>) — broader bibliography / candidate
+- 2022: [Comparative Evaluations of Visualization Onboarding Methods.](<https://doi.org/10.48550/arxiv.2203.15418>) — broader bibliography / candidate
+- 2022: [Comparative evaluations of visualization onboarding methods](<https://doi.org/10.1016/j.visinf.2022.07.001>) — provisional native assignment; metadata batch not accepted
+- 2022: [Comparative evaluations of visualization onboarding methods](<https://doi.org/10.1016/j.visinf.2022.07.001>) — broader bibliography / candidate
+- 2022: [Visualization Onboarding Grounded in Educational Theories.](<https://doi.org/10.48550/arxiv.2203.11134>) — broader bibliography / candidate
+- 2021: [Attribute Visualization and Multilayer Networks](<https://doi.org/10.1007/978-3-031-02608-9_7>) — broader bibliography / candidate
+- 2021: [Conclusions](<https://doi.org/10.1007/978-3-031-02608-9_9>) — broader bibliography / candidate
+- 2021: [Evaluation of Multilayer Network Visualization Systems and Techniques](<https://doi.org/10.1007/978-3-031-02608-9_8>) — broader bibliography / candidate
+- 2021: [Interacting with and Analyzing Multilayer Networks](<https://doi.org/10.1007/978-3-031-02608-9_6>) — broader bibliography / candidate
+- 2021: [Introduction and Overview](<https://doi.org/10.1007/978-3-031-02608-9_1>) — broader bibliography / candidate
+- 2021: [Multilayer Networks Across Domains](<https://doi.org/10.1007/978-3-031-02608-9_2>) — broader bibliography / candidate
+- 2021: [Strategies for Detecting Difference in Map Line-Up Tasks](<https://doi.org/10.1007/978-3-030-85613-7_36>) — provisional native assignment; metadata batch not accepted
+- 2021: [Strategies for Detecting Difference in Map Line-Up Tasks](<https://doi.org/10.1007/978-3-030-85613-7_36>) — broader bibliography / candidate
+- 2021: [Task Taxonomy for Multilayer Networks](<https://doi.org/10.1007/978-3-031-02608-9_4>) — broader bibliography / candidate
+- 2021: [The Layer as an Entity](<https://doi.org/10.1007/978-3-031-02608-9_3>) — broader bibliography / candidate
+- 2021: [Toward Flexible Visual Analytics Augmented through Smooth Display Transitions](<https://doi.org/10.1016/j.visinf.2021.06.004>) — broader bibliography / candidate
+- 2021: [Toward flexible visual analytics augmented through smooth display transitions](<https://doi.org/10.1016/j.visinf.2021.06.004>) — provisional native assignment; metadata batch not accepted
+- 2021: [Visual Analysis of Multilayer Networks](<https://doi.org/10.1007/978-3-031-02608-9>) — provisional native assignment; metadata batch not accepted
+- 2021: [Visual Analysis of Multilayer Networks](<https://doi.org/10.2200/s01094ed1v01y202104vis012>) — broader bibliography / candidate
+- 2021: [Visual Analysis of Multilayer Networks](<https://doi.org/10.2200/s01094ed1v01y202104vis012>) — broader bibliography / candidate
+- 2021: [Visualization of Nodes and Relationships Across Layers](<https://doi.org/10.1007/978-3-031-02608-9_5>) — broader bibliography / candidate
+- 2021: [Who talks to whom: an evaluation of a call log visualization](<https://doi.org/10.1007/s12650-020-00696-1>) — broader bibliography / candidate
+- 2021: [Who talks to whom: an evaluation of a call log visualization.](<https://doi.org/10.1007/s12650-020-00696-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Influence of Shape, Density, and Edge Crossings on the Perception of Graph Differences](<https://doi.org/10.1007/978-3-030-54249-8_27>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Influence of Shape, Density, and Edge Crossings on the Perception of Graph Differences](<https://doi.org/10.1007/978-3-030-54249-8_27>) — broader bibliography / candidate
+- 2020: [Influence of Shape, Density, and Edge Crossings on the Perception of Graph Differences - An Investigation Under Time Constraints.](<https://doi.org/10.1007/978-3-030-54249-8_27>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Who talks to whom: an evaluation of a call log visualization](<https://doi.org/10.1007/s12650-020-00696-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Evaluation of a novel visualization for dynamic social networks](<https://doi.org/10.1145/3356422.3356426>) — provisional native assignment; metadata batch not accepted
+- 2019: [Evaluation of a novel visualization for dynamic social networks](<https://doi.org/10.1145/3356422.3356426>) — broader bibliography / candidate
+- 2019: [Human Factors and Multilayer Networks](<https://repositum.tuwien.at/handle/20.500.12708/58092>) — broader bibliography / candidate
+- 2019: [Perception of Differences in Directed Acyclic Graphs: Influence Factors & Cognitive Strategies](<https://doi.org/10.1145/3335082.3335083>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sense-making strategies in explorative intelligence analysis of network evolutions.](<https://doi.org/10.1080/0144929x.2018.1519036>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Visualization Onboarding: Learning How to Read and Use Visualizations](<https://doi.org/10.31219/osf.io/c38ab>) — provisional native assignment; metadata batch not accepted
+- 2019: [Visualization Onboarding: Learning How to Read and Use Visualizations](<https://doi.org/10.31219/osf.io/c38ab>) — broader bibliography / candidate
+- 2018: [Cognitive Biases in Visual Analytics - A Critical Reflection](<https://doi.org/10.1007/978-3-319-95831-6_13>) — broader bibliography / candidate
+- 2018: [Cognitive Biases in Visual Analytics—A Critical Reflection](<https://doi.org/10.1007/978-3-319-95831-6_13>) — provisional native assignment; metadata batch not accepted
+- 2018: [Computer Networking and Interdisciplinary Research](<https://doi.org/10.4324/9780429453847-6>) — broader bibliography / candidate
+- 2018: [EVA: Visual Analytics to Identify Fraudulent Events](<https://doi.org/10.1109/tvcg.2017.2744758>) — broader bibliography / candidate
+- 2018: [EVA: Visual Analytics to Identify Fraudulent Events.](<https://doi.org/10.1109/tvcg.2017.2744758>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [How Users Transform Node-Link Diagrams to Matrices and Vice Versa](<https://doi.org/10.1007/978-3-319-91376-6_48>) — provisional native assignment; metadata batch not accepted
+- 2018: [How Users Transform Node-Link Diagrams to Matrices and Vice Versa](<https://doi.org/10.1007/978-3-319-91376-6_48>) — broader bibliography / candidate
+- 2018: [Life at risk - an empirical investigation of the design of workplaces in control rooms](<https://doi.org/10.33965/ijcsis_2018130105>) — broader bibliography / candidate
+- 2018: [Life at risk – an empirical investigation of the design of workplaces in control rooms](<https://doi.org/10.33965/ijcsis_2018130105>) — provisional native assignment; metadata batch not accepted
+- 2018: [Sense-making Strategies in Explorative Intelligence Analysis of Network Evolutions](<https://doi.org/10.1080/0144929x.2018.1519036>) — broader bibliography / candidate
+- 2018: [Sense-making strategies in explorative intelligence analysis of network evolutions](<https://doi.org/10.1080/0144929x.2018.1519036>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Visual Interactive Creation, Customization, and Analysis of Data Quality Metrics](<https://doi.org/10.1145/3190578>) — provisional native assignment; metadata batch not accepted
+- 2018: [Visual Interactive Creation, Customization, and Analysis of Data Quality Metrics](<https://doi.org/10.1145/3190578>) — broader bibliography / candidate
+- 2018: [Visual Similarity Perception of Directed Acyclic Graphs: A Study on Influencing Factors](<https://doi.org/10.1007/978-3-319-73915-1_20>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Visual Similarity Perception of Directed Acyclic Graphs: A Study on Influencing Factors and Similarity Judgment Strategies](<https://doi.org/10.7155/jgaa.00467>) — provisional native assignment; metadata batch not accepted
+- 2018: [Visual Similarity Perception of Directed Acyclic Graphs: A Study on Influencing Factors and Similarity Judgment Strategies](<https://doi.org/10.7155/jgaa.00467>) — broader bibliography / candidate
+- 2018: [What Moves Players?](<https://doi.org/10.1145/3173574.3174134>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [What Moves Players?: Visual Data Exploration of Twitter and Gameplay Data.](<https://doi.org/10.1145/3173574.3174134>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [What moves players?:visual data exploration of Twitter and gameplay data](<http://library.tue.nl/csp/dare/LinkToRepository.csp?recordnumber=908738>) — provisional native assignment; metadata batch not accepted
+- 2017: [A location-based educational game for understanding the traveling salesman problem](<https://doi.org/10.1145/3098279.3122130>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [A location-based educational game for understanding the traveling salesman problem : a case study](<https://doi.org/10.1145/3098279.3122130>) — broader bibliography / candidate
+- 2017: [A location-based educational game for understanding the traveling salesman problem: a case study.](<https://doi.org/10.1145/3098279.3122130>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Designing Cooling Stations for Food Sharing in Public Spaces](<https://repositum.tuwien.at/handle/20.500.12708/57268>) — broader bibliography / candidate
+- 2017: [Designing Workplaces For Control Rooms: A Study Using Focus Groups And Stakeholder Interviews](<https://repositum.tuwien.at/handle/20.500.12708/57247>) — broader bibliography / candidate
+- 2017: [Designing cooling stations for food sharing in public spaces](<https://doi.org/10.23919/sustainit.2017.8379793>) — provisional native assignment; metadata batch not accepted
+- 2017: [EVA: Visual Analytics to Identify Fraudulent Events](<https://doi.org/10.1109/tvcg.2017.2744758>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [How Analysts Think: Sense-making Strategies in the Analysis of Temporal Evolution and Criminal Network Structures and Activities](<https://doi.org/10.1177/1541931213601532>) — provisional native assignment; metadata batch not accepted
+- 2017: [How Analysts Think: Sense-making Strategies in the Analysis of Temporal Evolution and Criminal Network Structures and Activities](<https://repositum.tuwien.at/handle/20.500.12708/57267>) — broader bibliography / candidate
+- 2017: [Investigating Graph Similarity Perception: A Preliminary Study and Methodological Challenges](<https://doi.org/10.5220/0006137202410250>) — provisional native assignment; metadata batch not accepted
+- 2017: [Investigating Graph Similarity Perception: A Preliminary Study and Methodological Challenges](<https://doi.org/10.5220/0006137202410250>) — broader bibliography / candidate
+- 2017: [Sense-making Strategies for the Interpretation of Visualizations-Bridging the Gap between Theory and Empirical Research](<https://doi.org/10.3390/mti1030016>) — broader bibliography / candidate
+- 2017: [Sense-making Strategies for the Interpretation of Visualizations—Bridging the Gap between Theory and Empirical Research](<https://doi.org/10.3390/mti1030016>) — provisional native assignment; metadata batch not accepted
+- 2017: [Visual Similarity Perception of Directed Acyclic Graphs: A Study on Influencing Factors.](<https://dblp.org/rec/journals/corr/abs-1709-01007>) — broader bibliography / candidate
+- 2017: [Visual Similarity Perception of Directed Acyclic Graphs: A Study on Influencing Factors.](<https://doi.org/10.1007/978-3-319-73915-1_20>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Animated Scatterplot - Analysis of Time-Oriented Data of Diabetes Patients.](<https://pubmed.ncbi.nlm.nih.gov/27139403>) — provisional native assignment; metadata batch not accepted
+- 2016: [Animated Scatterplot - Analysis of Time-Oriented Data of Diabetes Patients.](<https://doi.org/10.3233/978-1-61499-645-3-191>) — broader bibliography / candidate
+- 2016: [Design for Intelligence Analysis of Complex Systems: Evolution of Criminal Networks](<https://doi.org/10.1109/eisic.2016.036>) — provisional native assignment; metadata batch not accepted
+- 2016: [Design for Intelligence Analysis of Complex Systems: Evolution of Criminal Networks](<https://repositum.tuwien.at/handle/20.500.12708/56600>) — broader bibliography / candidate
+- 2016: [Proceedings of EmoVis 2016, ACM IUI 2016 Workshop on Emotion and Visualization, Sonoma, CA, USA, March 10, 2016](<https://doi.org/10.3384/ecp103>) — broader bibliography / candidate
+- 2016: [Using lag-sequential analysis for understanding interaction sequences in visualizations](<https://doi.org/10.1016/j.ijhcs.2016.07.006>) — provisional native assignment; metadata batch not accepted
+- 2016: [Using lag-sequential analysis for understanding interaction sequences in visualizations](<https://doi.org/10.1016/j.ijhcs.2016.07.006>) — broader bibliography / candidate
+- 2016: [Visual Analytics in Process Mining: Classification of Process Mining Techniques](<https://doi.org/10.2312/eurova.20161123>) — provisional native assignment; metadata batch not accepted
+- 2016: [Visual Analytics in Process Mining: Classification of Process Mining Techniques](<https://doi.org/10.2312/eurova.20161123>) — broader bibliography / candidate
+- 2016: [Who, Where, When and with Whom? Evaluation of Group Meeting Visualizations](<https://doi.org/10.1007/978-3-319-42333-3_19>) — provisional native assignment; metadata batch not accepted
+- 2016: [Who, Where, When and with Whom? Evaluation of Group Meeting Visualizations](<https://doi.org/10.1007/978-3-319-42333-3_19>) — broader bibliography / candidate

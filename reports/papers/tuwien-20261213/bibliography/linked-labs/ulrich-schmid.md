@@ -1,0 +1,378 @@
+# Ulrich Schmid
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **90**. Broader retained bibliography records: **371**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A topological characterization of stabilizing consensus](<https://doi.org/10.1007/s00446-026-00508-z>) — provisional native assignment; metadata batch not accepted
+- 2026: [AI Denoising für kardiale Photon-Counting-CT: Bildqualitätsgewinne bei diagnostischer Äquivalenz](<https://doi.org/10.1055/s-0046-1817461>) — broader bibliography / candidate
+- 2026: [Accurate closed-form delay formulas for interconnected CMOS gates based on first-order thresholded hybrid systems.](<https://doi.org/10.1016/j.vlsi.2026.102701>) — broader bibliography / candidate
+- 2026: [Drafting and Multi-Input Switching in Digital Dynamic Timing Simulation for Multi-Input Gates](<https://doi.org/10.23919/date69613.2026.11539718>) — provisional native assignment; metadata batch not accepted
+- 2026: [Low-damage gas cluster ion beam polishing of the C-face of 4H-SiC](<https://doi.org/10.1117/12.3090190>) — broader bibliography / candidate
+- 2026: [Mechano-mechanical parametric coupling in MEMS between GHz and kHz frequency regimes at room temperature](<https://doi.org/10.1038/s41378-025-01111-1>) — broader bibliography / candidate
+- 2025: [AI Denoising verbessert die Patientenversorgung in der Herz-CT durch optimierte Bildqualität und Arbeitsabläufe](<https://doi.org/10.1055/s-0045-1802737>) — broader bibliography / candidate
+- 2025: [D6.3 - DC Voltage Induced Parametric Potential Energy Modulation in Bistable Piezoelectric MEMS Membranes](<https://doi.org/10.5162/smsi2025/d6.3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [DC Voltage Induced Parametric Potential Energy Modulation in Bistable Piezoelectric MEMS Membranes](<https://doi.org/10.5162/smsi2025/d6.3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Deep Learning Denoising ermöglicht hochqualitative, voll diagnostische neuroradiologische Trauma-CTs bei 25% Strahlendosis](<https://doi.org/10.1055/s-0045-1802814>) — broader bibliography / candidate
+- 2025: [Der Euromaidan, der russische Krieg gegen die Ukraine und die Literatur](<https://doi.org/10.1007/978-3-662-70637-4_18>) — broader bibliography / candidate
+- 2025: [Die Kunst der Vielfalt: Breite Forschung, klare Sprache und Academic Citizenship](<https://doi.org/10.25162/bdi-2025-0017>) — broader bibliography / candidate
+- 2025: [Die ukrainischen Realisten zwischen Selbsterfindung und Camouflage](<https://doi.org/10.1007/978-3-662-70637-4_10>) — broader bibliography / candidate
+- 2025: [Drafting and Multi-Input Switching in Digital Dynamic Timing Simulation for Multi-Input Gates.](<https://doi.org/10.48550/arxiv.2512.01309>) — broader bibliography / candidate
+- 2025: [Faithful dynamic timing analysis of digital circuits using continuous thresholded mode-switched ODEs](<https://doi.org/10.1016/j.nahs.2024.101572>) — provisional native assignment; metadata batch not accepted
+- 2025: [Faithful dynamic timing analysis of digital circuits using continuous thresholded mode-switched ODEs](<https://doi.org/10.1016/j.nahs.2024.101572>) — broader bibliography / candidate
+- 2025: [High Aspect Ratio, Superconducting Vacuum Gap Capacitor NEMS with Plate Distances Down to 32 nm](<https://doi.org/10.1002/admt.202401909>) — broader bibliography / candidate
+- 2025: [Literarische Paradoxien des Aufbaus einer sozialistischen ukrainischen Nation](<https://doi.org/10.1007/978-3-662-70637-4_13>) — broader bibliography / candidate
+- 2025: [Lower Bounds for $k$-Set Agreement in Fault-Prone Networks](<https://doi.org/10.4230/lipics.disc.2025.31>) — provisional native assignment; metadata batch not accepted
+- 2025: [Lower Bounds for k-Set Agreement in Fault-Prone Networks](<https://doi.org/https://doi.org/10.4230/LIPIcs.DISC.2025.31>) — broader bibliography / candidate
+- 2025: [Lower Bounds for k-Set Agreement in Fault-Prone Networks.](<https://doi.org/10.48550/arxiv.2508.15562>) — broader bibliography / candidate
+- 2025: [M3.3.3 - Capacitive Excitation of Out-of-Plane Modes in MEMS Resonators with a Planar Electrode Design](<https://doi.org/10.5162/eurosensors2025/m3.3.3>) — broader bibliography / candidate
+- 2025: [Network Abstractions for Characterizing Communication Requirements in Asynchronous Distributed Systems](<https://doi.org/10.2139/ssrn.5139232>) — broader bibliography / candidate
+- 2025: [Noise in Piezoelectric MEMS: Modeling and Experimental Characterization](<https://doi.org/10.5162/smsi2025/d6.2>) — broader bibliography / candidate
+- 2025: [Optimierung der Low-Dose-CT-Bildgebung bei akutem Abdomen](<https://doi.org/10.1055/s-0045-1802710>) — broader bibliography / candidate
+- 2025: [P(VDF-TrFE) nanocomposite thin films with cellulose nanofibers and dopamine-modified BaTiO 3 nanoparticles for enhanced energy storage](<https://doi.org/10.1080/20550324.2025.2479392>) — broader bibliography / candidate
+- 2025: [Signal Prediction for Digital Circuits by Sigmoidal Approximations Using Neural Networks](<https://doi.org/10.23919/date64628.2025.10992811>) — provisional native assignment; metadata batch not accepted
+- 2025: [Signal Prediction for Digital Circuits by Sigmoidal Approximations Using Neural Networks](<https://doi.org/10.23919/DATE64628.2025.10992811>) — broader bibliography / candidate
+- 2025: [Simultaneous Analysis of Local Device Layer Thickness and Film Stress on Cantilevered MEMS Structures](<https://doi.org/10.5162/smsi2025/b2.3>) — broader bibliography / candidate
+- 2025: [Stress optimization in DC magnetron sputtered AlN layers for fully clamped bistable piezoelectric plate devices](<https://doi.org/10.1016/j.mne.2025.100345>) — broader bibliography / candidate
+- 2025: [Structural Information and Communication Complexity : 32nd International Colloquium, SIROCCO 2025, Delphi, Greece, June 2–4, 2025, Proceedings](<https://doi.org/10.1007/978-3-031-91736-3>) — broader bibliography / candidate
+- 2025: [Structural Investigations of Pore Nucleation after Electrochemical Porosification of 4H-SiC for MEMS](<https://doi.org/10.5162/smsi2025/b2.1>) — broader bibliography / candidate
+- 2025: [Symbolic Timing Analysis of Digital Circuits Using Analytic Delay Functions](<https://doi.org/10.48550/arxiv.2510.15907>) — provisional native assignment; metadata batch not accepted
+- 2025: [TP33 - Snap-through Mode Shape Reconstruction of Bistable PiezoMEMS Membranes through Parametric Exploration](<https://doi.org/10.5162/eurosensors2025/tp33>) — provisional native assignment; metadata batch not accepted
+- 2025: [Tailored measurement setup for the contactless characterization of MEMS resonators at the wafer level](<https://doi.org/10.5194/jsss-14-89-2025>) — broader bibliography / candidate
+- 2025: [Ukrainische Literatur als Herausforderung der russischen imperialen Kultur](<https://doi.org/10.1007/978-3-662-70637-4_7>) — broader bibliography / candidate
+- 2025: [Ukrainische Literatur im Polen der Zwischenkriegszeit](<https://doi.org/10.1007/978-3-662-70637-4_14>) — broader bibliography / candidate
+- 2025: [„Ferne Länder, über die wir wenig wissen“: Politisierte Rezeption osteuropäischer Literatur, 1946–1989. The Politicized Reception of East European Literature, 1946–1989](<https://doi.org/10.35998/oe-2025-016>) — broader bibliography / candidate
+- 2024: [A Hybrid Delay Model for Interconnected Multi-Input Gates](<https://doi.org/10.1109/DSD60849.2023.00060>) — broader bibliography / candidate
+- 2024: [A Hybrid Delay Model for Interconnected Multi-Input Gates.](<https://doi.org/10.48550/arxiv.2403.10540>) — broader bibliography / candidate
+- 2024: [A Logic for Repair and State Recovery in Byzantine Fault-Tolerant Multi-agent Systems](<https://doi.org/10.1007/978-3-031-63501-4_7>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Logic for Repair and State Recovery in Byzantine Fault-Tolerant Multi-agent Systems](<https://doi.org/10.1007/978-3-031-63501-4_7>) — broader bibliography / candidate
+- 2024: [A Logic for Repair and State Recovery in Byzantine Fault-tolerant Multi-agent Systems.](<https://doi.org/10.48550/arxiv.2401.06451>) — broader bibliography / candidate
+- 2024: [Chemo-mechanical Toolbox](<https://doi.org/10.48436/j3ype-bxs77>) — provisional native assignment; metadata batch not accepted
+- 2024: [Chemo-mechanische Toolbox](<https://doi.org/10.48436/dpqxd-ncr55>) — provisional native assignment; metadata batch not accepted
+- 2024: [Compressive stress reduction in sputter-deposited yttrium aluminum nitride (Y0.2Al0.8N) thin films for BAW resonators with high electromechanical coupling](<https://doi.org/10.1016/j.sna.2024.115638>) — broader bibliography / candidate
+- 2024: [Design Considerations for GHz SAW Resonators in High Strain Sensing](<https://doi.org/10.5162/eurosensorsxxxvi/ot4.72>) — broader bibliography / candidate
+- 2024: [Faithful Dynamic Timing Analysis of Digital Circuits Using Continuous Thresholded Mode-Switched ODEs.](<https://doi.org/10.48550/arxiv.2403.03235>) — broader bibliography / candidate
+- 2024: [Impact of Excess Carbon at the 3C-SiC/SiO2 Interface Using LPCVD-Based Alternating Supply Deposition](<https://doi.org/10.1109/mems58180.2024.10439413>) — provisional native assignment; metadata batch not accepted
+- 2024: [Network Abstractions for Characterizing Communication Requirements in Asynchronous Distributed Systems](<https://doi.org/10.1007/978-3-031-60603-8_29>) — provisional native assignment; metadata batch not accepted
+- 2024: [Network Abstractions for Characterizing Communication Requirements in Asynchronous Distributed Systems](<https://doi.org/10.1007/978-3-031-60603-8_29>) — broader bibliography / candidate
+- 2024: [Signal Prediction for Digital Circuits by Sigmoidal Approximations using Neural Networks.](<https://doi.org/10.48550/arxiv.2412.05877>) — broader bibliography / candidate
+- 2024: [The Time Complexity of Consensus Under Oblivious Message Adversaries](<https://doi.org/10.1007/s00453-024-01209-4>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Time Complexity of Consensus Under Oblivious Message Adversaries](<https://doi.org/10.1007/s00453-024-01209-4>) — broader bibliography / candidate
+- 2024: [Topological Characterization of Consensus in Distributed Systems](<https://doi.org/10.1145/3687302>) — provisional native assignment; metadata batch not accepted
+- 2024: [Topological Characterization of Consensus in Distributed Systems](<https://doi.org/10.1145/3687302>) — broader bibliography / candidate
+- 2024: [Topological Characterization of Stabilizing Consensus.](<https://doi.org/10.48550/arxiv.2411.07106>) — broader bibliography / candidate
+- 2024: [Vereinnahmungsversuche – Gottfried Keller, Georg Lukács und der sozialistische Realismus](<https://doi.org/10.1007/978-3-476-05983-3_11>) — broader bibliography / candidate
+- 2023: [A Digital Delay Model Supporting Large Adversarial Delay Variations](<https://doi.org/10.1109/ddecs57882.2023.10139680>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Digital Delay Model Supporting Large Adversarial Delay Variations](<https://doi.org/10.1109/DDECS57882.2023.10139680>) — broader bibliography / candidate
+- 2023: [A Digital Delay Model Supporting Large Adversarial Delay Variations.](<https://doi.org/10.48550/arxiv.2301.09588>) — broader bibliography / candidate
+- 2023: [A Hybrid Delay Model for Interconnected Multi-Input Gates](<https://doi.org/10.1109/dsd60849.2023.00060>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems](<https://doi.org/10.4204/eptcs.379.37>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Sufficient Condition for Gaining Belief in Byzantine Fault-Tolerant Distributed Systems](<https://doi.org/10.4204/EPTCS.379.37>) — broader bibliography / candidate
+- 2023: [Accurate Hybrid Delay Models for Dynamic Timing Analysis](<https://doi.org/10.1109/iccad57390.2023.10323646>) — provisional native assignment; metadata batch not accepted
+- 2023: [Accurate Hybrid Delay Models for Dynamic Timing Analysis](<https://doi.org/10.1109/ICCAD57390.2023.10323646>) — broader bibliography / candidate
+- 2023: [Advanced mid-infrared plasmonic waveguides for on-chip integrated photonics](<https://doi.org/10.1364/prj.495729>) — provisional native assignment; metadata batch not accepted
+- 2023: [Continuity of Thresholded Mode-Switched ODEs and Digital Circuit Delay Models](<https://doi.org/10.1145/3575870.3587125>) — provisional native assignment; metadata batch not accepted
+- 2023: [Continuity of Thresholded Mode-Switched ODEs and Digital Circuit Delay Models](<https://doi.org/10.1145/3575870.3587125>) — broader bibliography / candidate
+- 2023: [Continuity of Thresholded Mode-Switched ODEs and Digital Circuit Delay Models.](<https://doi.org/10.48550/arxiv.2303.14048>) — broader bibliography / candidate
+- 2023: [Ein Gespenst geht um ... Russlands Ukrainekrieg als Afghanistan 2.0. Russia’s War against Ukraine as Afghanistan 2.0](<https://doi.org/10.35998/oe-2023-018>) — broader bibliography / candidate
+- 2023: [Electrical Characterization of the SiO2/4H-SiC Interface](<https://doi.org/10.5162/smsi2023/d5.3>) — broader bibliography / candidate
+- 2023: [Enhancement of Piezoelectric Response in Yttrium Aluminum Nitride (YxAl1‐xN) Thin Films](<https://doi.org/10.1002/adem.202300940>) — provisional native assignment; metadata batch not accepted
+- 2023: [Latin Gospel Harmonies](<https://doi.org/10.1093/oxfordhb/9780190886097.013.8>) — broader bibliography / candidate
+- 2023: [Logic of Communication Interpretation: How to Not Get Lost in Translation](<https://doi.org/10.1007/978-3-031-43369-6_7>) — provisional native assignment; metadata batch not accepted
+- 2023: [Logic of Communication Interpretation: How to Not Get Lost in Translation](<https://doi.org/10.1007/978-3-031-43369-6_7>) — broader bibliography / candidate
+- 2023: [On-chip liquid sensing using mid-IR plasmonics](<https://doi.org/10.1364/es.2023.ew3e.3>) — provisional native assignment; metadata batch not accepted
+- 2023: [Postkolonialismus und kein Ende? Die Ukraine als Testfall für theoretische Alternativen. Ukraine as a Test Case for Theoretical Alternatives](<https://doi.org/10.35998/oe-2023-085>) — broader bibliography / candidate
+- 2023: [The Role of A Priori Belief in the Design and Analysis of Fault-Tolerant Distributed Systems](<https://doi.org/10.1007/s11023-023-09631-3>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Role of A Priori Belief in the Design and Analysis of Fault-Tolerant Distributed Systems](<https://doi.org/10.1007/s11023-023-09631-3>) — broader bibliography / candidate
+- 2023: [The Time Complexity of Consensus Under Oblivious Message Adversaries](<https://doi.org/10.4230/LIPIcs.ITCS.2023.100>) — broader bibliography / candidate
+- 2023: [The Time Complexity of Consensus Under Oblivious Message Adversaries.](<https://doi.org/10.4230/lipics.itcs.2023.100>) — broader bibliography / candidate
+- 2023: [Topological Characterization of Consensus Solvability in Directed Dynamic Networks](<https://doi.org/10.48550/arxiv.2304.02316>) — provisional native assignment; metadata batch not accepted
+- 2022: [2 What did “Russian” mean in the Early Twentieth Century?](<https://doi.org/10.7788/9783412525668.21>) — broader bibliography / candidate
+- 2022: [A Simple Hybrid Model for Accurate Delay Modeling of a Multi-Input Gate](<https://doi.org/10.23919/date54114.2022.9774547>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Simple Hybrid Model for Accurate Delay Modeling of a Multi-Input Gate](<https://doi.org/10.23919/DATE54114.2022.9774547>) — broader bibliography / candidate
+- 2022: [AI Denoising Improves Image Quality and Radiological Workflows in Pediatric Ultra-Low-Dose Thorax Computed Tomography Scans](<https://doi.org/10.3390/tomography8040140>) — broader bibliography / candidate
+- 2022: [An Accurate Hybrid Delay Model for Multi-Input Gates](<https://doi.org/10.34726/2942>) — broader bibliography / candidate
+- 2022: [An Accurate Hybrid Delay Model for Multi-Input Gates.](<https://doi.org/10.48550/arxiv.2211.10628>) — broader bibliography / candidate
+- 2022: [Chapter 4. The Norwegian Constitution and the Rhetoric of Political Poetry](<https://doi.org/10.1515/9781782385059-008>) — broader bibliography / candidate
+- 2022: [Continuous Tasks and the Asynchronous Computability Theorem](<https://doi.org/10.4230/lipics.itcs.2022.73>) — provisional native assignment; metadata batch not accepted
+- 2022: [Continuous Tasks and the Asynchronous Computability Theorem](<https://doi.org/10.4230/LIPIcs.ITCS.2022.73>) — broader bibliography / candidate
+- 2022: [Im Spiegelkabinett des Krieges: Zelens’kyjs und Putins politische Rhetorik. Zelens’kyi’s and Putin’s Political Rhetoric](<https://doi.org/10.35998/oe-2022-213>) — broader bibliography / candidate
+- 2022: [Kleine Geschichte einer großen Literatur: Grundrisse des literarischen Prozesses in der Ukraine. Basic Outlines of the Literary Process in Ukraine](<https://doi.org/10.35998/oe-2022-0139>) — broader bibliography / candidate
+- 2022: [Moor erleben - mehr als einen Besuch wert: Die neue Ausstellung im Naturschutzzentrum Wilhelmsdorf](<https://doi.org/10.53458/sh.v64i2.2720>) — broader bibliography / candidate
+- 2022: [On Specifications and Proofs of Timed Circuits](<https://doi.org/10.1007/978-3-031-22337-2_6>) — provisional native assignment; metadata batch not accepted
+- 2022: [On Specifications and Proofs of Timed Circuits](<https://doi.org/10.1007/978-3-031-22337-2>) — broader bibliography / candidate
+- 2022: [On Specifications and Proofs of Timed Circuits.](<https://doi.org/10.48550/arxiv.2208.08147>) — broader bibliography / candidate
+- 2022: [Sammler aus Leidenschaft: Ferdinand von Krauss, Ferdinand von Müller und das Stuttgarter Naturalienkabinett](<https://doi.org/10.53458/sh.v68i3.1612>) — broader bibliography / candidate
+- 2022: [Schwäbische Charakterköpfe: Saurier – Erfolgsmodelle der Evolution](<https://doi.org/10.53458/sh.v58i1.3790>) — broader bibliography / candidate
+- 2022: [Stierlitz und seine Enkel: Russlands Geheimdienste in Literatur und Film. Russia’s Intelligence Services in Literature and Film](<https://doi.org/10.35998/oe-2022-203>) — broader bibliography / candidate
+- 2022: [Stress analysis of circular membrane-type MEMS microphones with piezoelectric read-out](<https://doi.org/10.1016/j.sna.2022.114003>) — provisional native assignment; metadata batch not accepted
+- 2022: [Structure and mid-infrared optical properties of spin-coated polyethylene films developed for integrated photonics applications](<https://doi.org/10.1364/ome.458667>) — provisional native assignment; metadata batch not accepted
+- 2022: [Time Complexity of Consensus in Dynamic Networks Under Oblivious Message Adversaries](<https://doi.org/10.48550/arxiv.2202.12397>) — provisional native assignment; metadata batch not accepted
+- 2022: [Time Complexity of Consensus in Dynamic Networks Under Oblivious Message Adversaries.](<https://dblp.org/rec/journals/corr/abs-2202-12397>) — broader bibliography / candidate
+- 2022: [Zweierlei Spiegelungen. Putins und Selenskyjs rhetorische Strategien](<https://doi.org/10.31205/ua.266.01>) — broader bibliography / candidate
+- 2022: [Zwischenresümee: Postsozialistische Revolutionen, europäische Ambivalenzen, imperiale Phantomschmerzen und Geschichtskriege](<https://doi.org/10.3790/978-3-88640-434-6.2022.701>) — broader bibliography / candidate
+- 2021: [A Composable Glitch-Aware Delay Model](<https://doi.org/10.1145/3453688.3461519>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Composable Glitch-Aware Delay Model.](<https://dblp.org/rec/journals/corr/abs-2104-10966>) — broader bibliography / candidate
+- 2021: [A Simple Hybrid Model for Accurate Delay Modeling of a Multi-Input Gate.](<https://dblp.org/rec/journals/corr/abs-2111-11182>) — broader bibliography / candidate
+- 2021: [Anatomie einer Diskreditierung: Russlands Staatsmedien und Memorial. Russia’s State Media and Memorial](<https://doi.org/10.35998/oe-2021-0073>) — broader bibliography / candidate
+- 2021: [Barrier height tuning by inverse sputter etching at poly-Si/4H-SiC heterojunction diodes](<https://doi.org/10.1088/1361-6641/abf29b>) — provisional native assignment; metadata batch not accepted
+- 2021: [Continuous Tasks and the Chromatic Simplicial Approximation Theorem](<https://doi.org/10.48550/arxiv.2109.01439>) — provisional native assignment; metadata batch not accepted
+- 2021: [Continuous Tasks and the Chromatic Simplicial Approximation Theorem.](<https://dblp.org/rec/journals/corr/abs-2109-01439>) — broader bibliography / candidate
+- 2021: [Der Einzelne gegen den Staatskoloss. Alexei Nawalny stellt sich mit seinen Aktionen mutig gegen die Obrigkeit. Das hat in Russland Tradition](<https://www.alexandria.unisg.ch/handle/20.500.14171/110555>) — broader bibliography / candidate
+- 2021: [Der grosse Kremlpalast](<http://www.alexandria.unisg.ch/263406/>) — broader bibliography / candidate
+- 2021: [Er nannte Stalin «Seelenverderber». Der sowjetische Terror zeigt sich im Spiegel der Biografie des Dichters Ossip Mandelstam](<https://www.alexandria.unisg.ch/handle/20.500.14171/110700>) — broader bibliography / candidate
+- 2021: [Fire!](<https://doi.org/10.4204/eptcs.335.13>) — provisional native assignment; metadata batch not accepted
+- 2021: [Fire!](<https://doi.org/10.4204/eptcs.335.13>) — broader bibliography / candidate
+- 2021: [Growth and characterization of low pressure chemical vapor deposited Si on Si-face 4H–SiC](<https://doi.org/10.1016/j.mssp.2021.105888>) — provisional native assignment; metadata batch not accepted
+- 2021: [Insektensterben](<https://doi.org/10.53458/sh.v71i3.1207>) — broader bibliography / candidate
+- 2021: [NATO-Russland Beziehungen](<http://www.alexandria.unisg.ch/263393/1/NATORussland.pdf>) — broader bibliography / candidate
+- 2021: [Optimal strategies for selecting coordinators](<https://doi.org/10.1016/j.dam.2020.10.022>) — broader bibliography / candidate
+- 2021: [Optimal strategies for selecting coordinators.](<https://doi.org/10.1016/j.dam.2020.10.022>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Poetry after the Gulag: Do Solzhenitsyn and Shalamov Have a Lyric Mindset?](<https://doi.org/10.1163/9789004468481_004>) — broader bibliography / candidate
+- 2021: [Robust Pressure Sensor in SOI Technology with Butterfly Wiring for Airfoil Integration](<https://doi.org/10.3390/s21186140>) — provisional native assignment; metadata batch not accepted
+- 2021: [Round-Oblivious Stabilizing Consensus in Dynamic Networks](<https://doi.org/10.1007/978-3-030-91081-5_11>) — provisional native assignment; metadata batch not accepted
+- 2021: [Round-Oblivious Stabilizing Consensus in Dynamic Networks](<https://doi.org/10.1007/978-3-030-91081-5_11>) — broader bibliography / candidate
+- 2021: [Russland](<https://doi.org/10.1007/978-3-476-05798-3_58>) — broader bibliography / candidate
+- 2021: [Seine Stärke lag in seiner Schwäche. Eine Biographie über Michail Gorbatschow – den Leninisten und Reformer](<https://www.alexandria.unisg.ch/handle/20.500.14171/110600>) — broader bibliography / candidate
+- 2021: [The Involution Tool for Accurate Digital Timing and Power Analysis.](<https://doi.org/10.1016/j.vlsi.2020.09.007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [The Persistence of False Memory: Brain in a Vat Despite Perfect Clocks](<https://doi.org/10.1007/978-3-030-69322-0_30>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Ti/4H-SiC schottky barrier modulation by ultrathin a-SiC:H interface layer](<https://doi.org/10.1016/j.tsf.2021.138539>) — provisional native assignment; metadata batch not accepted
+- 2021: [Valency-Based Consensus Under Message Adversaries Without Limit-Closure](<https://doi.org/10.1007/978-3-030-86593-1_32>) — provisional native assignment; metadata batch not accepted
+- 2021: [Valency-Based Consensus Under Message Adversaries Without Limit-Closure](<https://doi.org/10.1007/978-3-030-86593-1_32>) — broader bibliography / candidate
+- 2021: [Verheißungen, Visionen und Realität. Aktuelle Situation und Trends der EdTech-Branche](<https://www.die-bonn.de/id/39615/about/html>) — broader bibliography / candidate
+- 2021: [«Wenn ich noch irgendwo die Saat unddie Idee der Zukunft sehe, so nur bei uns»](<https://www.alexandria.unisg.ch/handle/20.500.14171/110706>) — broader bibliography / candidate
+- 2020: [A Characterization of Consensus Solvability for Closed Message Adversaries](<https://doi.org/10.4230/lipics.opodis.2019.17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [A Faithful Binary Circuit Model](<https://doi.org/10.1109/tcad.2019.2937748>) — broader bibliography / candidate
+- 2020: [A Faithful Binary Circuit Model with Adversarial Noise](<https://doi.org/10.48550/arxiv.2006.08485>) — broader bibliography / candidate
+- 2020: [A Faithful Binary Circuit Model with Adversarial Noise.](<https://dblp.org/rec/journals/corr/abs-2006-08485>) — broader bibliography / candidate
+- 2020: [A Faithful Binary Circuit Model.](<https://doi.org/10.1109/tcad.2019.2937748>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Bismarck, eine Karriere](<https://www.alexandria.unisg.ch/handle/20.500.14171/112462>) — broader bibliography / candidate
+- 2020: [Contact Zone vs. Postcolonial Condition: On the Relevance of a Concept from Latin American Studies for Research on Ukraine](<https://doi.org/10.2307/j.ctv1zjg9jq.40>) — broader bibliography / candidate
+- 2020: [Der Abgeordnete des russischen Waldes: Leonid Leonovs Engagement für den Umweltschutz. Leonid Leonov’s early commitment to environmental protection](<https://doi.org/10.35998/oe-2020-0049>) — broader bibliography / candidate
+- 2020: [Die Ahnengalerie der Tyrannen](<https://www.alexandria.unisg.ch/handle/20.500.14171/113081>) — broader bibliography / candidate
+- 2020: [Die Universität braucht den Jungbrunnen leibhaftiger Begegnung](<https://www.alexandria.unisg.ch/handle/20.500.14171/112024>) — broader bibliography / candidate
+- 2020: [Heidegger in Russland - Rezeptionslinien und Aktualisierungen](<http://www.alexandria.unisg.ch/260210/1/Heidegger%20in%20Russland_Osteuropa.pdf>) — broader bibliography / candidate
+- 2020: [In Russland ist eine Verfassung mehr als eine Verfassung](<https://www.alexandria.unisg.ch/handle/20.500.14171/112142>) — broader bibliography / candidate
+- 2020: [Iwan Bunins einmaliger Sound](<https://www.alexandria.unisg.ch/handle/20.500.14171/111529>) — broader bibliography / candidate
+- 2020: [Lebedev, Sergej](<https://doi.org/10.1007/978-3-476-05728-0_9123-1>) — broader bibliography / candidate
+- 2020: [Lebedev, Sergej: Gus' Fric](<https://doi.org/10.1007/978-3-476-05728-0_9124-1>) — broader bibliography / candidate
+- 2020: [Low-temperature epitaxial Si on 4H-SiC using metal-induced crystallization](<https://doi.org/10.1016/j.mlblux.2020.100040>) — provisional native assignment; metadata batch not accepted
+- 2020: [Optimal strategies for selecting coordinators](<https://doi.org/10.1016/j.dam.2020.10.022>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Precedence-Aware Automated Competitive Analysis of Real-Time Scheduling](<https://doi.org/10.1109/tcad.2020.3012803>) — provisional native assignment; metadata batch not accepted
+- 2020: [Precedence-Aware Automated Competitive Analysis of Real-Time Scheduling](<https://doi.org/10.1109/tcad.2020.3012803>) — broader bibliography / candidate
+- 2020: [Romantik und Politik: Stanisław Srokowski und das patriotische Narrativ der PiS. Stanisław Srokowski and the patriotic narrative of the PiS](<https://doi.org/10.35998/oe-2020-0024>) — broader bibliography / candidate
+- 2020: [Rytchëu, Jurij](<https://doi.org/10.1007/978-3-476-05728-0_19781-1>) — broader bibliography / candidate
+- 2020: [Rytchëu, Jurij: Das erzählerische Werk](<https://doi.org/10.1007/978-3-476-05728-0_19782-1>) — broader bibliography / candidate
+- 2020: [The Involution Tool for Accurate Digital Timing and Power Analysis](<https://doi.org/10.1016/j.vlsi.2020.09.007>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [The Persistence of False Memory: Brain in a Vat Despite Perfect Clocks.](<https://dblp.org/rec/journals/corr/abs-2011-01057>) — broader bibliography / candidate
+- 2020: [The Persistence of False Memory: Brain in a Vat Despite Perfect Clocks.](<https://doi.org/10.1007/978-3-030-69322-0_30>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [The involution tool for accurate digital timing and power analysis](<https://doi.org/10.1016/j.vlsi.2020.09.007>) — broader bibliography / candidate
+- 2020: [Theoretical and experimental investigations of barrier height inhomogeneities in poly-Si/4H-SiC heterojunction diodes](<https://doi.org/10.1088/1361-6641/abae8d>) — provisional native assignment; metadata batch not accepted
+- 2020: [Upper and Lower Bounds for the Synchronizer Performance in Systems with Probabilistic Message Loss](<https://doi.org/10.1007/s11009-020-09792-z>) — provisional native assignment; metadata batch not accepted
+- 2020: [Upper and Lower Bounds for the Synchronizer Performance in Systems with Probabilistic Message Loss](<https://doi.org/10.1007/s11009-020-09792-z>) — broader bibliography / candidate
+- 2020: [Vorbild oder Schreckbild? Die Russische Revolution in der Wahrnehmung der italienischen Faschisten und der deutschen Nationalsozialisten](<https://doi.org/10.30965/9783846764749_006>) — broader bibliography / candidate
+- 2020: [Wet chemical porosification with phosphate buffer solutions for permittivity reduction of LTCC substrates](<https://doi.org/10.1016/j.jallcom.2020.158059>) — provisional native assignment; metadata batch not accepted
+- 2020: [„Verfassungsidentität“ und „öffentliche Macht“ in Russland](<http://www.alexandria.unisg.ch/260648/1/SchmidVerfassungsidentit%C3%A4t.pdf>) — broader bibliography / candidate
+- 2019: [2019 Principles of Distributed Computing Doctoral Dissertation Award](<https://doi.org/10.1145/3293611.3341565>) — broader bibliography / candidate
+- 2019: [5. Literary Mediascapes in Ukraine](<https://doi.org/10.1515/9789633863114-009>) — broader bibliography / candidate
+- 2019: [A Characterization of Consensus Solvability for Closed Message Adversaries](<https://doi.org/10.4230/lipics.opodis.2019.17>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [A Characterization of Consensus Solvability for Closed Message Adversaries](<https://doi.org/10.4230/LIPIcs.OPODIS.2019.17>) — broader bibliography / candidate
+- 2019: [A Faithful Binary Circuit Model](<https://doi.org/10.1109/tcad.2019.2937748>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [A Topological View of Partitioning Arguments: Reducing k-Set Agreement to Consensus](<https://doi.org/10.1007/978-3-030-34992-9_25>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Topological View of Partitioning Arguments: Reducing 𝑘-Set Agreement to Consensus](<https://doi.org/10.1007/978-3-030-34992-9_25>) — broader bibliography / candidate
+- 2019: [Als Suhrkamp über die slawische Literatur wachte](<https://www.alexandria.unisg.ch/handle/20.500.14171/98212>) — broader bibliography / candidate
+- 2019: [An Overview of Recent Results for Consensus in Directed Dynamic Networks.](<https://dblp.org/rec/journals/eatcs/WinklerS19>) — broader bibliography / candidate
+- 2019: [Argon Bombardment of 4H Silicon Carbide Substrates for Tailored Schottky Diode Barrier Heights](<https://doi.org/10.4028/www.scientific.net/msf.963.506>) — provisional native assignment; metadata batch not accepted
+- 2019: [Auf beiden Seiten der Front stehen Verwandte.](<https://www.alexandria.unisg.ch/handle/20.500.14171/98891>) — broader bibliography / candidate
+- 2019: [Before and After](<https://doi.org/10.5040/9780567679901.ch-008>) — broader bibliography / candidate
+- 2019: [Bewegte Geschichtsbilder: Filmische Modellierung von Historizität in Russland, der Ukraine und Polen](<https://doi.org/10.7788/9783412151751>) — broader bibliography / candidate
+- 2019: [Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems](<https://doi.org/10.4204/eptcs.297.19>) — provisional native assignment; metadata batch not accepted
+- 2019: [Causality and Epistemic Reasoning in Byzantine Multi-Agent Systems](<https://doi.org/10.4204/eptcs.297.19>) — broader bibliography / candidate
+- 2019: [Consensus in rooted dynamic networks with short-lived stability](<https://doi.org/10.1007/s00446-019-00348-0>) — provisional native assignment; metadata batch not accepted
+- 2019: [Consensus in rooted dynamic networks with short-lived stability](<https://doi.org/10.1007/s00446-019-00348-0>) — broader bibliography / candidate
+- 2019: [Der dramaturgische Kern der rumänischen »Telerevolution « von 1989](<https://doi.org/10.7788/9783412517199.213>) — broader bibliography / candidate
+- 2019: [Design and Implementation of the Bachelor with Honors Program at TU Wien](<https://doi.org/10.31378/jehc.113>) — provisional native assignment; metadata batch not accepted
+- 2019: [Design and Implementation of the Bachelor with Honors Program at TU Wien](<https://doi.org/10.31378/jehc.3.2>) — broader bibliography / candidate
+- 2019: [Die Tugend der alten Schule. Eine Analyse Russlands unter Präsident Wladimir Putin mit mehreren blinden Flecken](<https://www.alexandria.unisg.ch/handle/20.500.14171/98541>) — broader bibliography / candidate
+- 2019: [Ein «toller» Besuch bei Ernst Jünger](<https://www.alexandria.unisg.ch/handle/20.500.14171/98638>) — broader bibliography / candidate
+- 2019: [Eine neue Sprache für den Roman](<https://www.alexandria.unisg.ch/handle/20.500.14171/98129>) — broader bibliography / candidate
+- 2019: [Epistemic Reasoning with Byzantine-Faulty Agents](<https://doi.org/10.1007/978-3-030-29007-8_15>) — provisional native assignment; metadata batch not accepted
+- 2019: [Epistemic Reasoning with Byzantine-Faulty Agents](<https://doi.org/10.1007/978-3-030-29007-8_15>) — broader bibliography / candidate
+- 2019: [Filmische Modellierung von Historizität in Russland, der Ukraine und Polen](<https://doi.org/10.7788/9783412151751.13>) — broader bibliography / candidate
+- 2019: [Forschungen eines Antipolitikers](<https://www.alexandria.unisg.ch/handle/20.500.14171/98222>) — broader bibliography / candidate
+- 2019: [German and Jewish Conspiracies: The October Revolution from the Perspective of the Italian Fascists and the German National Socialists](<https://doi.org/10.1007/978-3-030-14237-7_8>) — broader bibliography / candidate
+- 2019: [Heidegger in Russland](<https://doi.org/10.35998/oe-2020-0005>) — broader bibliography / candidate
+- 2019: [Hier ist alles anders](<https://www.alexandria.unisg.ch/handle/20.500.14171/98964>) — broader bibliography / candidate
+- 2019: [History wars over the tragedies of the Soviet era](<https://doi.org/10.4324/9780429244506-7>) — broader bibliography / candidate
+- 2019: [Hitler, Stalin und die Toten von Leningrad](<https://www.alexandria.unisg.ch/handle/20.500.14171/98329>) — broader bibliography / candidate
+- 2019: [How many Ukraines are there?](<https://doi.org/10.4324/9780429244506-2>) — broader bibliography / candidate
+- 2019: [Ist Polanski ein Roman?Das ich als Pianist, Oliver Twist und Mathieu Amalric](<http://www.alexandria.unisg.ch/256667/1/Schmid_2019_Ist%20Pola%C5%84ski%20ein%20Roman.pdf>) — broader bibliography / candidate
+- 2019: [Jedes Land ist auf seine Weise unglücklich](<https://www.alexandria.unisg.ch/handle/20.500.14171/98982>) — broader bibliography / candidate
+- 2019: [Kandor, Kobra, Kalligaro: György Konráds Autobiographien. György Konrád’s autobiographies](<https://doi.org/10.35998/oe-2019-0041>) — broader bibliography / candidate
+- 2019: [Knowledge in Byzantine Message-Passing Systems I: Framework and the Causal Cone](<https://repositum.tuwien.at/handle/20.500.12708/39204>) — broader bibliography / candidate
+- 2019: [Kulturtransfer um 1900](<https://doi.org/10.30965/9783846764664>) — broader bibliography / candidate
+- 2019: [Mapping Ukrainian Regionalism: Opportunities and Challenges of Cartographic Representations](<http://www.alexandria.unisg.ch/258971/1/Mapping%20Ukrainian%20Regionalism.pdf>) — broader bibliography / candidate
+- 2019: [Modelling the distribution of BaTiO3 nanoparticles in a P(VDF70-TrFE30) polymer matrix for permittivity calculation](<https://doi.org/10.1016/j.polymer.2019.121682>) — provisional native assignment; metadata batch not accepted
+- 2019: [National independence and regional differences](<https://doi.org/10.4324/9780429244506-6>) — broader bibliography / candidate
+- 2019: [Nonenzymatic Electrochemical Determination of Paraoxon Ethyl in Water and Fruits by Graphene-Based NiFe Bimetallic Phosphosulfide Nanocomposite as a Superior Sensing Layer](<https://doi.org/10.1007/s12161-019-01486-8>) — provisional native assignment; metadata batch not accepted
+- 2019: [On Linear-Time Data Dissemination in Dynamic Rooted Trees](<https://doi.org/10.1016/j.dam.2018.08.015>) — broader bibliography / candidate
+- 2019: [On linear-time data dissemination in dynamic rooted trees.](<https://doi.org/10.1016/j.dam.2018.08.015>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Optimization of Cryogenic Deep Reactive Ion Etching Process for On-Chip Energy Storage](<https://doi.org/10.1109/isse.2019.8810293>) — provisional native assignment; metadata batch not accepted
+- 2019: [Poland as friend and foe](<https://doi.org/10.4324/9780429244506-5>) — broader bibliography / candidate
+- 2019: [Quo vadis, Ukraine?](<https://doi.org/10.4324/9780429244506-12>) — broader bibliography / candidate
+- 2019: [Regionalism without RegionsReconceptualizing Ukraine's Heterogeneity](<https://muse.jhu.edu/pub/234/edited_volume/book/71610>) — broader bibliography / candidate
+- 2019: [Rilkes und Tolstojs nicht-christliche Kunstreligionen](<https://doi.org/10.30965/9783846764664_012>) — broader bibliography / candidate
+- 2019: [Russische Kultur (Literatur, Film, Musik)](<http://www.alexandria.unisg.ch/256421/1/Kultur_BPB.pdf>) — broader bibliography / candidate
+- 2019: [Russische Revolutionen 1917: Kulturtransfer im europäischen Raum](<https://doi.org/10.30965/9783846764749>) — broader bibliography / candidate
+- 2019: [Staat und Kultur in Russland](<http://www.alexandria.unisg.ch/256420/1/StaatKultur_BPB.pdf>) — broader bibliography / candidate
+- 2019: [Tailored and deep porosification of LTCC substrates with phosphoric acid](<https://doi.org/10.1016/j.jeurceramsoc.2019.04.026>) — provisional native assignment; metadata batch not accepted
+- 2019: [The European Union as unwilling protector of Ukraine](<https://doi.org/10.4324/9780429244506-10>) — broader bibliography / candidate
+- 2019: [The Involution Tool for Accurate Digital Timingand Power Analysis.](<https://doi.org/10.1109/patmos.2019.8862165>) — broader bibliography / candidate
+- 2019: [The Russian Revolution as Ideal and Practice](<https://doi.org/10.1007/978-3-030-14237-7>) — broader bibliography / candidate
+- 2019: [The Russian perspective](<https://doi.org/10.4324/9780429244506-3>) — broader bibliography / candidate
+- 2019: [The Ukraine crisis](<https://doi.org/10.4324/9780429244506-8>) — broader bibliography / candidate
+- 2019: [The Ukrainian economy](<https://doi.org/10.4324/9780429244506-9>) — broader bibliography / candidate
+- 2019: [The complicated relationship with the USA and NATO](<https://doi.org/10.4324/9780429244506-11>) — broader bibliography / candidate
+- 2019: [The cultivation of the Habsburg myth in Galicia and Bukovina](<https://doi.org/10.4324/9780429244506-4>) — broader bibliography / candidate
+- 2019: [The involution tool for accurate digital timing and power analysis](<https://doi.org/10.1109/PATMOS.2019.8862165>) — broader bibliography / candidate
+- 2019: [Topological Characterization of Consensus under General Message Adversaries](<https://doi.org/10.1145/3293611.3331624>) — provisional native assignment; metadata batch not accepted
+- 2019: [Topological Characterization of Consensus under General Message Adversaries.](<https://dblp.org/rec/journals/corr/abs-1905-09590>) — broader bibliography / candidate
+- 2019: [Transistor-Level Analysis of Dynamic Delay Models](<https://doi.org/10.1109/async.2019.00019>) — provisional native assignment; metadata batch not accepted
+- 2019: [Transistor-Level Analysis of Dynamic Delay Models](<https://doi.org/10.1109/ASYNC.2019.00019>) — broader bibliography / candidate
+- 2019: [Ukraine: Contested Nationhood in a European Context](<https://doi.org/10.4324/9780429244506>) — broader bibliography / candidate
+- 2019: [Verfassungen des Populismus](<https://www.alexandria.unisg.ch/handle/20.500.14171/99596>) — broader bibliography / candidate
+- 2019: [Volodymyr Vynnyčenko as Diarist, Historian and Writer. Literary Narratives of the “Ukrainian Revolution”](<https://doi.org/10.13128/studi_slavis-22777>) — broader bibliography / candidate
+- 2019: [Von Hirn zu Hirn für alle Ewigkeit](<https://www.alexandria.unisg.ch/handle/20.500.14171/98306>) — broader bibliography / candidate
+- 2019: [Warum fragen Sie nicht nach dem Tod](<https://www.alexandria.unisg.ch/handle/20.500.14171/97923>) — broader bibliography / candidate
+- 2019: [Wet-chemical porosification of LTCC substrates: Dissolution mechanism and mechanical properties](<https://doi.org/10.1016/j.micromeso.2019.109593>) — provisional native assignment; metadata batch not accepted
+- 2019: [Where is Ukraine?](<https://doi.org/10.4324/9780429244506-1>) — broader bibliography / candidate
+- 2018: ["Un suisse humilié et désespéré": Bakunin entrerépublicanisme (Zurich), terrorisme (Genève) etérémitisme (Locarno)](<http://www.alexandria.unisg.ch/254525/1/2018_Schmid_Bakunin.pdf>) — broader bibliography / candidate
+- 2018: [2018 Edsger W. Dijkstra Prize in Distributed Computing](<https://doi.org/10.1145/3212734.3232540>) — broader bibliography / candidate
+- 2018: [32nd International Symposium on Distributed Computing : DISC 2018, October 15–19, New Orleans, Louisiana, USA](<https://doi.org/10.4230/LIPIcs.DISC.2018.0>) — broader bibliography / candidate
+- 2018: [A Faithful Binary Circuit Model with Adversarial Noise](<https://doi.org/10.23919/DATE.2018.8342219>) — broader bibliography / candidate
+- 2018: [A faithful binary circuit model with adversarial noise](<https://doi.org/10.23919/date.2018.8342219>) — provisional native assignment; metadata batch not accepted
+- 2018: [Abschied von den Zwangsgebühren - «No Billag» ist kein liberales Projekt](<https://www.alexandria.unisg.ch/handle/20.500.14171/100774>) — broader bibliography / candidate
+- 2018: [Ausprägungen des Piłsudski-Mythos in der patriotischen Kultur Polens](<http://www.alexandria.unisg.ch/253881/1/2018-Ulrich%20Schmid-Auspr%C3%A4gungen%20des%20Pi%C5%82sudski-Mythos%20in%20der%20patriotischen%20Kultur%20Polens.pdf>) — broader bibliography / candidate
+- 2018: [Automated Competitive Analysis of Real-time Scheduling with Graph Games](<https://doi.org/10.1007/s11241-017-9293-4>) — broader bibliography / candidate
+- 2018: [Automated competitive analysis of real-time scheduling with graph games.](<https://doi.org/10.1007/s11241-017-9293-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Bei Jelzins auf dem Sofa](<https://www.alexandria.unisg.ch/handle/20.500.14171/99947>) — broader bibliography / candidate
+- 2018: [Bis zur allerletzten Zeile stark schreiben](<https://www.alexandria.unisg.ch/handle/20.500.14171/100175>) — broader bibliography / candidate
+- 2018: [Die Spionin, die wir liebten](<https://www.alexandria.unisg.ch/handle/20.500.14171/100640>) — broader bibliography / candidate
+- 2018: [Ein eigener Ton Svetlana Aleksievič, das Belarussische und die russische Kultur](<http://www.alexandria.unisg.ch/254164/1/2018-Schmid-Ein%20eigener%20Ton.pdf>) — broader bibliography / candidate
+- 2018: [Ein neuer Bilderstreit führt zu Handgreiflichkeiten](<https://www.alexandria.unisg.ch/handle/20.500.14171/100440>) — broader bibliography / candidate
+- 2018: [FWF-Proposal DMAC: Digital Modeling of Asynchronous Integrated Circuits](<https://repositum.tuwien.at/handle/20.500.12708/39717>) — broader bibliography / candidate
+- 2018: [Fedor Sologub: Žalo smerti – Der Stachel des Todes](<https://doi.org/10.7788/9783412506599.385>) — broader bibliography / candidate
+- 2018: [Fürsten und Warlords, Dealer und Loser](<https://www.alexandria.unisg.ch/handle/20.500.14171/100005>) — broader bibliography / candidate
+- 2018: [Genie des Masses](<https://www.alexandria.unisg.ch/handle/20.500.14171/99868>) — broader bibliography / candidate
+- 2018: [Gracefully degrading consensus and k -set agreement in directed dynamic networks](<https://doi.org/10.1016/j.tcs.2018.02.019>) — provisional native assignment; metadata batch not accepted
+- 2018: [Gracefully degrading consensus and k-set agreement in directed dynamic networks](<https://doi.org/10.1016/j.tcs.2018.02.019>) — broader bibliography / candidate
+- 2018: [II: 69 Russian Perspectives](<https://doi.org/10.1515/9783110431360-105>) — broader bibliography / candidate
+- 2018: [Im Schatten des russischen Imperiums](<https://www.alexandria.unisg.ch/handle/20.500.14171/99964>) — broader bibliography / candidate
+- 2018: [Kohlsuppe und Retortenstädte](<https://www.alexandria.unisg.ch/handle/20.500.14171/100803>) — broader bibliography / candidate
+- 2018: [Leben in windigem Wetter](<https://www.alexandria.unisg.ch/handle/20.500.14171/99788>) — broader bibliography / candidate
+- 2018: [Lebt nicht mit der Lüge](<https://www.alexandria.unisg.ch/handle/20.500.14171/99780>) — broader bibliography / candidate
+- 2018: [Mit dem Blick des Arztes](<https://www.alexandria.unisg.ch/handle/20.500.14171/100221>) — broader bibliography / candidate
+- 2018: [Musikalisch und philosophisch leben](<https://www.alexandria.unisg.ch/handle/20.500.14171/100018>) — broader bibliography / candidate
+- 2018: [Nach dem Kommunismus. Herberts politische Interventionen in der dritten Republik.](<http://www.alexandria.unisg.ch/256152/1/Schmid_2018_Herbert.NACH%20DEM%20KOMMUNISMUS.pdf>) — broader bibliography / candidate
+- 2018: [Newski-Kutusow-Schukow](<https://www.alexandria.unisg.ch/handle/20.500.14171/100023>) — broader bibliography / candidate
+- 2018: [On Knowledge and Communication Complexity in Distributed Systems](<https://doi.org/10.1007/978-3-030-01325-7_27>) — provisional native assignment; metadata batch not accepted
+- 2018: [On Knowledge and Communication Complexity in Distributed Systems](<https://repositum.tuwien.at/handle/20.500.12708/39457>) — broader bibliography / candidate
+- 2018: [On linear-time data dissemination in dynamic rooted trees](<https://doi.org/10.1016/j.dam.2018.08.015>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [On linear-time data dissemination in dynamic trees](<https://repositum.tuwien.at/handle/20.500.12708/57537>) — broader bibliography / candidate
+- 2018: [On the Strongest Message Adversary for Consensus in Directed Dynamic Networks](<https://doi.org/10.1007/978-3-030-01325-7_13>) — provisional native assignment; metadata batch not accepted
+- 2018: [On the Strongest Message Adversary for Consensus in Directed Dynamic Networks](<https://repositum.tuwien.at/handle/20.500.12708/39450>) — broader bibliography / candidate
+- 2018: [On the porosification of LTCC substrates with sodium hydroxide](<https://doi.org/10.1016/j.compositesb.2018.08.071>) — provisional native assignment; metadata batch not accepted
+- 2018: [Polens Geschichtspolitik ist kontraproduktiv](<https://www.alexandria.unisg.ch/handle/20.500.14171/100763>) — broader bibliography / candidate
+- 2018: [Politischer Horror und private Melancholie](<https://www.alexandria.unisg.ch/handle/20.500.14171/100601>) — broader bibliography / candidate
+- 2018: [Porosification behaviour of LTCC substrates with potassium hydroxide](<https://doi.org/10.1016/j.jeurceramsoc.2018.01.017>) — provisional native assignment; metadata batch not accepted
+- 2018: [Porösizierte Glaskeramik-Substrate für die Radarsensorik](<https://doi.org/10.1007/978-3-662-56310-6_3>) — broader bibliography / candidate
+- 2018: [Putins Philosoph aus Zollikon](<https://www.alexandria.unisg.ch/handle/20.500.14171/100471>) — broader bibliography / candidate
+- 2018: [Russland baut auf die Verstaatlichung der Zeit](<https://www.alexandria.unisg.ch/handle/20.500.14171/100818>) — broader bibliography / candidate
+- 2018: [Russland und Europa](<http://www.alexandria.unisg.ch/254477/1/Schmid_RusslandEuropa2018.pdf>) — broader bibliography / candidate
+- 2018: [Self-Stabilizing High-Speed Communication in Multi-Synchronous GALS Architectures](<https://doi.org/10.1109/iolts.2018.8474221>) — provisional native assignment; metadata batch not accepted
+- 2018: [Self-Stabilizing High-Speed Communication in Multi-Synchronous GALS Architectures](<https://repositum.tuwien.at/handle/20.500.12708/39426>) — broader bibliography / candidate
+- 2018: [Sprachliche Virtuosität beginnt mit genauer Beobachtung](<https://www.alexandria.unisg.ch/handle/20.500.14171/100232>) — broader bibliography / candidate
+- 2018: [The Normanist debate in Russia and its contemporary repercussions](<http://www.alexandria.unisg.ch/256154/>) — broader bibliography / candidate
+- 2018: [Verifying nonlinear analog and mixed-signal circuits with inputs](<https://doi.org/10.1016/j.ifacol.2018.08.041>) — provisional native assignment; metadata batch not accepted
+- 2018: [Verifying nonlinear analog and mixed-signal circuits with inputs.](<https://dblp.org/rec/journals/corr/abs-1803-02975>) — broader bibliography / candidate
+- 2018: [Versuch über die Heimat](<https://www.alexandria.unisg.ch/handle/20.500.14171/100681>) — broader bibliography / candidate
+- 2018: [Volkspolen oder russisches Imperium? Ryszard Kapuscinskis Dritte Welt als Geschichtsallegorie](<http://www.alexandria.unisg.ch/256350/1/Schmid_2018_Volkspolen%20oder%20russisches%20Imperium.pdf>) — broader bibliography / candidate
+- 2018: [Was ist Russland? Föderalismus, Polittechnologien und Kulturpolitik als Garanten der Staatlichkeit](<http://www.alexandria.unisg.ch/254175/1/Schmid_F%C3%B6deralismus.pdf>) — broader bibliography / candidate
+- 2018: [Zwischen Prag und Hollywood](<https://www.alexandria.unisg.ch/handle/20.500.14171/100574>) — broader bibliography / candidate
+- 2017: [A versatile architecture for long-term monitoring of single-event transient durations](<https://doi.org/10.1016/j.micpro.2017.07.007>) — provisional native assignment; metadata batch not accepted
+- 2017: [A versatile architecture for long-term monitoring of single-event transient durations](<https://doi.org/10.1016/j.micpro.2017.07.007>) — broader bibliography / candidate
+- 2017: [Anpassung und Widerstand. Der populärste Lyriker der Tauwetter-Generation – zum Tod des russischen Dichters Jewgeni Jewtuschenko](<https://www.alexandria.unisg.ch/handle/20.500.14171/102483>) — broader bibliography / candidate
+- 2017: [Automated competitive analysis of real-time scheduling with graph games](<https://doi.org/10.1007/s11241-017-9293-4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Da ist er wieder, der rotzfreche Aufwiegler](<https://www.alexandria.unisg.ch/handle/20.500.14171/102704>) — broader bibliography / candidate
+- 2017: [Das Ende von links und rechts](<https://www.alexandria.unisg.ch/handle/20.500.14171/102718>) — broader bibliography / candidate
+- 2017: [Das Kostümfest verwandelt sich in blutige Wirklichkeit](<https://www.alexandria.unisg.ch/handle/20.500.14171/102441>) — broader bibliography / candidate
+- 2017: [Das marcionitische Evangelium und die (Text-)Überlieferung der Evangelien](<https://doi.org/10.1515/zac-2017-0006>) — broader bibliography / candidate
+- 2017: [De profundis : vom Scheitern der russischen Revolution](<https://www.alexandria.unisg.ch/252763/6/med_img.jpg>) — broader bibliography / candidate
+- 2017: [Den Diktator überleben](<https://www.alexandria.unisg.ch/handle/20.500.14171/102618>) — broader bibliography / candidate
+- 2017: [Die höchste Wahrheit ist nicht für alle da](<https://www.alexandria.unisg.ch/handle/20.500.14171/101860>) — broader bibliography / candidate
+- 2017: [Die russische Kulturpolitik im Dienst der Schließung der Gesellschaft](<https://doi.org/10.31205/ra.342.01>) — broader bibliography / candidate
+- 2017: [Eine russische Tragödie in drei Jahrhunderten](<https://www.alexandria.unisg.ch/handle/20.500.14171/102161>) — broader bibliography / candidate
+- 2017: [FT-IR analysis of high temperature annealing effects in a-SiC:H thin films](<https://doi.org/10.1117/12.2266844>) — provisional native assignment; metadata batch not accepted
+- 2017: [Galoppieren wie Puschkin : Der Schriftsteller als Offizier – Zakhar Prilepin kämpft für die Donezker Volksrepublik](<https://www.alexandria.unisg.ch/handle/20.500.14171/102548>) — broader bibliography / candidate
+- 2017: [Interwencje Polityczne Herberta w latach III RP](<http://www.alexandria.unisg.ch/253865/1/2018-Schmid-odra-%20Interwencje%20Polityczne%20Herberta.pdf>) — broader bibliography / candidate
+- 2017: [Kommunismus als Wille und Wahn](<https://www.alexandria.unisg.ch/handle/20.500.14171/102084>) — broader bibliography / candidate
+- 2017: [Kunst ist immer ein Hilfeschrei](<https://www.alexandria.unisg.ch/handle/20.500.14171/102729>) — broader bibliography / candidate
+- 2017: [Linear-Time Data Dissemination in Dynamic Networks](<https://doi.org/10.48550/arxiv.1701.06800>) — provisional native assignment; metadata batch not accepted
+- 2017: [Linear-Time Data Dissemination in Dynamic Networks.](<https://dblp.org/rec/journals/corr/SchwarzZS17>) — broader bibliography / candidate
+- 2017: [Metal assisted photochemical etching of 4H silicon carbide](<https://doi.org/10.1088/1361-6463/aa8942>) — provisional native assignment; metadata batch not accepted
+- 2017: [Mit Angst lässt sich politisch arbeiten](<https://www.alexandria.unisg.ch/handle/20.500.14171/102485>) — broader bibliography / candidate
+- 2017: [Mit der Polizei kommt die Kunst](<https://www.alexandria.unisg.ch/handle/20.500.14171/102715>) — broader bibliography / candidate
+- 2017: [Nun gehen die Besten](<https://www.alexandria.unisg.ch/handle/20.500.14171/102719>) — broader bibliography / candidate
+- 2017: [Old Testament and New Testament Versions of the Mosaic Law: The Intersection of Oral and Written Tradition](<https://doi.org/10.2307/j.ctt46n464.46>) — broader bibliography / candidate
+- 2017: [On Linear-Time Data Dissemination in Dynamic Rooted Trees](<https://repositum.tuwien.at/handle/20.500.12708/57124>) — broader bibliography / candidate
+- 2017: [Piezoelectric Microsystems: Material Aspects, Devices and Applications](<https://doi.org/10.3390/ecsa-4-04934>) — broader bibliography / candidate
+- 2017: [Russland : das große Lesebuch](<https://www.alexandria.unisg.ch/252762/6/med_img.jpg>) — broader bibliography / candidate
+- 2017: [Russlands verstossene Meister](<https://www.alexandria.unisg.ch/handle/20.500.14171/101810>) — broader bibliography / candidate
+- 2017: [Sie denken noch? Wir sehen fern](<https://www.alexandria.unisg.ch/handle/20.500.14171/102559>) — broader bibliography / candidate
+- 2017: [Von der politischen Verantwortung der Intellektuellen. Eine russische Debatte](<http://www.alexandria.unisg.ch/253130/1/med_img.jpg>) — broader bibliography / candidate
+- 2017: [Wenn Feuerkunst provoziert](<https://www.alexandria.unisg.ch/handle/20.500.14171/101689>) — broader bibliography / candidate
+- 2017: [Wie dada ist Lenin? Revolutionäre Kunstkonzepte und Gesellschaftsutopien in der russischen Avantgarde](<http://www.alexandria.unisg.ch/250934/1/2017-Schmid-Wie%20dada%20ist%20Lenin.pdf>) — broader bibliography / candidate
+- 2016: [A Framework for Connectivity Monitoring in Wireless Sensor Networks](<https://www.thinkmind.org/download.php?articleid=sensorcomm_2016_3_10_10013>) — provisional native assignment; metadata batch not accepted
+- 2016: [Als auch Dichter Genugtuung forderten](<https://www.alexandria.unisg.ch/handle/20.500.14171/104219>) — broader bibliography / candidate
+- 2016: [An Apparatus of the Greek Manuscripts for the Editio Critica Maior of the Gospel of John](<http://epapers.bham.ac.uk/3277/1/index.html>) — broader bibliography / candidate
+- 2016: [Annäherung an einen abwesenden Helden](<https://www.alexandria.unisg.ch/handle/20.500.14171/104190>) — broader bibliography / candidate
+- 2016: [Concentration and temperature dependent selectivity of the LTCC porosification process with phosphoric acid](<https://doi.org/10.1016/j.ceramint.2016.09.218>) — provisional native assignment; metadata batch not accepted
+- 2016: [Consensus in Directed Dynamic Networks with Short-Lived Stability.](<https://dblp.org/rec/journals/corr/WinklerSS16>) — broader bibliography / candidate
+- 2016: [Der Bankrott eines Systems. Vor einem Vierteljahrhundert löste sich die Sowjetunion auf](<https://www.alexandria.unisg.ch/handle/20.500.14171/103580>) — broader bibliography / candidate
+- 2016: [Der Riss durch das Ich](<https://www.alexandria.unisg.ch/handle/20.500.14171/104455>) — broader bibliography / candidate
+- 2016: [Der Schnurrbart des Tyrannen](<https://www.alexandria.unisg.ch/handle/20.500.14171/103627>) — broader bibliography / candidate
+- 2016: [Der letzte Romantiker](<https://www.alexandria.unisg.ch/handle/20.500.14171/103805>) — broader bibliography / candidate
+- 2016: [Die Gegenwart des Mittelalters](<https://www.alexandria.unisg.ch/handle/20.500.14171/104417>) — broader bibliography / candidate
+- 2016: [Die Herrschaftstechnik eines Diktators](<https://www.alexandria.unisg.ch/handle/20.500.14171/104739>) — broader bibliography / candidate
+- 2016: [Die Welt als Rausch und Wahnsinn](<https://www.alexandria.unisg.ch/handle/20.500.14171/103687>) — broader bibliography / candidate
+- 2016: [Ein Kino-Meisterwerk oder polnische Propaganda?](<https://www.alexandria.unisg.ch/handle/20.500.14171/103717>) — broader bibliography / candidate
+- 2016: [FWF-Proposal SPRG: Structural Properties of Random Graphs](<https://repositum.tuwien.at/handle/20.500.12708/39096>) — broader bibliography / candidate
+- 2016: [Fast consensus under eventually stabilizing message adversaries](<https://doi.org/10.1145/2833312.2833323>) — provisional native assignment; metadata batch not accepted
+- 2016: [Fast consensus under eventually stabilizing message adversaries](<https://doi.org/10.1145/2833312.2833323>) — broader bibliography / candidate
+- 2016: [Fracture Analysis of a-SiC:H Membranes after Thermal Annealing](<https://doi.org/10.1016/j.proeng.2016.11.392>) — provisional native assignment; metadata batch not accepted
+- 2016: [Geist trifft Materie](<https://www.alexandria.unisg.ch/handle/20.500.14171/104674>) — broader bibliography / candidate
+- 2016: [Gracefully Degrading Consensus and k-Set Agreement in Directed Dynamic Networks](<https://repositum.tuwien.at/handle/20.500.12708/39151>) — broader bibliography / candidate
+- 2016: [HEX: Scaling Honeycombs is Easier than Scaling Clock Trees](<https://doi.org/10.1016/j.jcss.2016.03.001>) — broader bibliography / candidate
+- 2016: [HEX: Scaling honeycombs is easier than scaling clock trees](<https://doi.org/10.1016/j.jcss.2016.03.001>) — provisional native assignment; metadata batch not accepted
+- 2016: [High temperature annealing effects on the chemical and mechanical properties of inductively-coupled plasma-enhanced chemical vapor deposited a-SiC:H thin films](<https://doi.org/10.1016/j.tsf.2016.05.001>) — provisional native assignment; metadata batch not accepted
+- 2016: [Im Auge des Sturms](<https://www.alexandria.unisg.ch/handle/20.500.14171/104720>) — broader bibliography / candidate
+- 2016: [Impact of layer and substrate properties on the surface acoustic wave velocity in scandium doped aluminum nitride based SAW devices on sapphire](<https://doi.org/10.1063/1.4953259>) — provisional native assignment; metadata batch not accepted
+- 2016: [Inductively-coupled plasma-enhanced chemical vapour deposition of hydrogenated amorphous silicon carbide thin films for MEMS](<https://doi.org/10.1016/j.sna.2016.05.042>) — provisional native assignment; metadata batch not accepted
+- 2016: [Low temperature deposition of a-SiC:H thin films applying a dual plasma source process](<https://doi.org/10.1016/j.tsf.2016.07.030>) — provisional native assignment; metadata batch not accepted
+- 2016: [Mechanical and electrical properties of RF magnetron sputter deposited amorphous silicon-rich silicon nitride thin films](<https://doi.org/10.1016/j.tsf.2016.03.029>) — provisional native assignment; metadata batch not accepted
+- 2016: [Müdigkeit und Kreativität bei Ivan Gončarov](<http://www.alexandria.unisg.ch/250125/1/2016_Schmid_Goncharov.pdf>) — broader bibliography / candidate
+- 2016: [Ossip Mandelstam in Heidelberg](<https://www.alexandria.unisg.ch/handle/20.500.14171/104128>) — broader bibliography / candidate
+- 2016: [Permittivity reduction and surface modification by porosification of LTCC](<https://doi.org/10.1016/j.ceramint.2016.02.149>) — provisional native assignment; metadata batch not accepted
+- 2016: [Polnische Opfergeschichten. Die Filme Miasto 44, Smoleńsk und Wołyń](<http://www.alexandria.unisg.ch/250566/1/2016-Schmid-Polnische%20Opfergeschichten.pdf>) — broader bibliography / candidate
+- 2016: [Pulse plated silver metallization on porosified LTCC substrates for high frequency applications](<https://doi.org/10.1016/j.microrel.2016.02.010>) — provisional native assignment; metadata batch not accepted
+- 2016: [Revolutionsjubiläum ohne Held](<https://www.alexandria.unisg.ch/handle/20.500.14171/103723>) — broader bibliography / candidate
+- 2016: [Scherz, Satire, Ironie und tiefere Bedeutung. Platonovs schwierige Rezeption im In- und Ausland](<http://www.alexandria.unisg.ch/249861/1/2016-Schmid-Scherz%2C%20Satire%2C%20Ironie%20und%20tiefere%20Bedeutung.pdf>) — broader bibliography / candidate
+- 2016: [Schreiben am Nerv der Zeit](<https://www.alexandria.unisg.ch/handle/20.500.14171/104752>) — broader bibliography / candidate
+- 2016: [Socialist Realism in a Capitalist Context: Marketing Strategies in the Russian Book Market](<https://doi.org/10.14361/9783839423189-005>) — broader bibliography / candidate
+- 2016: [Tragödie oder Verbrechen](<https://www.alexandria.unisg.ch/handle/20.500.14171/104002>) — broader bibliography / candidate
+- 2016: [Unfaithful Glitch Propagation in Existing Binary Circuit Models](<https://doi.org/10.1109/tc.2015.2435791>) — broader bibliography / candidate
+- 2016: [Unfaithful Glitch Propagation in Existing Binary Circuit Models.](<https://doi.org/10.1109/tc.2015.2435791>) — broader bibliography / candidate
+- 2016: [Verwische die Spuren](<https://www.alexandria.unisg.ch/handle/20.500.14171/104041>) — broader bibliography / candidate
+- 2016: [Wer waren Stalins Schergen](<https://www.alexandria.unisg.ch/handle/20.500.14171/103602>) — broader bibliography / candidate
+- 2016: [Wie tot ist der Faschismus](<https://www.alexandria.unisg.ch/handle/20.500.14171/104444>) — broader bibliography / candidate

@@ -1,0 +1,89 @@
+# Jessica Cauchard
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **12**. Broader retained bibliography records: **82**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [ENtry, Occupancy, EXit (NOX): A Model of Human-Robot Territorial Dynamics](<https://doi.org/10.1145/3772318.3791257>) — provisional native assignment; metadata batch not accepted
+- 2026: [ENtry, Occupancy, EXit (NOX): A Model of Human-Robot Territorial Dynamics](<https://doi.org/10.1145/3772318.3791257>) — broader bibliography / candidate
+- 2026: [Everything Is a Robot (and Nothing Is)](<https://doi.org/10.1145/3772363.3778719>) — provisional native assignment; metadata batch not accepted
+- 2026: [Everything Is a Robot (and Nothing Is)](<https://doi.org/10.1145/3772363.3778719>) — broader bibliography / candidate
+- 2026: [FireFly: a Mini Drone Teammate in Firefighting](<https://doi.org/10.1145/3821696>) — provisional native assignment; metadata batch not accepted
+- 2026: [Human–Drone Interaction Across Modalities: Insights Into Voice and Mobile Touchscreen Control in Collocated and Remote Settings](<https://doi.org/10.1109/ro-man72286.2026.11714929>) — provisional native assignment; metadata batch not accepted
+- 2026: [Mapping Emotions to Gestures: Affective Haptics in Human Drone Interaction.](<https://doi.org/10.1080/10447318.2025.2537801>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Roger That: Firefighters’ Perspectives on Integrating Drones in Radio Communication](<https://doi.org/10.1145/3772318.3790478>) — provisional native assignment; metadata batch not accepted
+- 2026: [Roger That: Firefighters’ Perspectives on Integrating Drones in Radio Communication](<https://doi.org/10.1145/3772318.3790478>) — broader bibliography / candidate
+- 2025: [Animations sur Drone pour la Lutte Contre les Incendies](<https://hal.science/hal-05299599>) — provisional native assignment; metadata batch not accepted
+- 2025: [Enhancing emotional support in human-robot interaction: Implementing emotion regulation mechanisms in a personal drone.](<https://doi.org/10.1016/j.chbah.2025.100146>) — broader bibliography / candidate
+- 2025: [Exploring the Design Space of Emotional Support Drones](<https://doi.org/10.1007/978-981-96-3522-1_33>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Exploring the Effects of Emotion Appropriateness on User Perception: A Delivery Drone Case Study](<https://doi.org/10.1109/hri61500.2025.10974116>) — provisional native assignment; metadata batch not accepted
+- 2025: [Exploring the Effects of Emotion Appropriateness on User Perception: A Delivery Drone Case Study](<https://doi.org/10.1109/HRI61500.2025.10974116>) — broader bibliography / candidate
+- 2025: [Firefighting with Drone Assistance: User Needs and Design Considerations for Thailand](<https://doi.org/10.1145/3706598.3714172>) — provisional native assignment; metadata batch not accepted
+- 2025: [Firefighting with Drone Assistance: User Needs and Design Considerations for Thailand](<https://doi.org/10.1145/3706598.3714172>) — broader bibliography / candidate
+- 2025: [Mapping Emotions to Gestures: Affective Haptics in Human Drone Interaction](<https://doi.org/10.1080/10447318.2025.2537801>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Mapping Emotions to Gestures: Affective Haptics in Human Drone Interaction](<https://doi.org/10.1080/10447318.2025.2537801>) — broader bibliography / candidate
+- 2025: [Navigating Partial Automation in Firefighting with Drones: Trust, Take-Over, and Human-Drone Teaming](<https://hal.science/hal-05039610>) — provisional native assignment; metadata batch not accepted
+- 2025: [Unbound Human-Machine Interfaces for Interaction in Weightless Environments](<https://doi.org/10.4230/oasics.spacechi.2025.7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Unbound Human-Machine Interfaces for Interaction in Weightless Environments](<https://doi.org/10.4230/OASIcs.SpaceCHI.2025.7>) — broader bibliography / candidate
+- 2025: [“I Have a Package For Mr. and Mrs. Smith, Can You Point Me to Their House?”—Co-Designing Bystanders’ Interaction with Autonomous Delivery Vehicles](<https://doi.org/10.1145/3724131>) — provisional native assignment; metadata batch not accepted
+- 2025: [“I Have a Package For Mr. and Mrs. Smith, Can You Point Me to Their House?”—Co-Designing Bystanders’ Interaction with Autonomous Delivery Vehicles](<https://doi.org/10.1145/3724131>) — broader bibliography / candidate
+- 2024: [Affective Computing for Mobile Technologies.](<https://doi.org/10.1145/3640471.3680459>) — broader bibliography / candidate
+- 2024: [Anthropomorphism and Affective Perception: Dimensions, Measurements, and Interdependencies in Aerial Robotics.](<https://doi.org/10.1109/taffc.2024.3349858>) — broader bibliography / candidate
+- 2024: [Considerations for Handover and Co-working with Drones.](<https://doi.org/10.1145/3610978.3640590>) — broader bibliography / candidate
+- 2024: [Crafting for Emotion Appropriateness in Affective Robotics: Examining the Practicality of the OCC Model.](<https://doi.org/10.1145/3676493>) — broader bibliography / candidate
+- 2024: [Drones in Wonderland - Disentangling Collocated Interaction Using Radical Form.](<https://doi.org/10.1109/lra.2021.3103653>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Emotion Appropriateness in Human-Drone Interaction.](<https://doi.org/10.1007/s12369-023-01094-x>) — broader bibliography / candidate
+- 2024: [Expanding the Interaction Repertoire of a Social Drone: Physically Expressive Possibilities of a Perched BiRDe.](<https://doi.org/10.1007/s12369-023-01079-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Exploring the Design Space of Emotional Support Drones.](<https://doi.org/10.1007/978-981-96-3522-1_33>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [At First Light: Expressive Lights in Support of Drone-Initiated Communication.](<https://doi.org/10.1145/3544548.3581062>) — broader bibliography / candidate
+- 2023: [Designing and Prototyping Drones for Emotional Support.](<https://doi.org/10.1145/3568294.3580079>) — broader bibliography / candidate
+- 2023: [Expanding the Interaction Repertoire of a Social Drone: Physically Expressive Possibilities of a Perched BiRDe](<https://doi.org/10.1007/s12369-023-01079-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Above and Beyond: A Scoping Review of Domains and Applications for Human-Drone Interaction.](<https://doi.org/10.1145/3491102.3501881>) — broader bibliography / candidate
+- 2022: [Generating Alerts from Breathing Pattern Outliers.](<https://doi.org/10.3390/s22166306>) — broader bibliography / candidate
+- 2022: [Generative Adversarial Networks and Data Clustering for Likable Drone Design.](<https://doi.org/10.3390/s22176433>) — broader bibliography / candidate
+- 2022: [Integrating drones in response to public health emergencies: A combined framework to explore technology acceptance](<https://doi.org/10.3389/fpubh.2022.1019626>) — broader bibliography / candidate
+- 2022: [Welcome.](<https://doi.org/10.1145/3514188>) — broader bibliography / candidate
+- 2021: [Drone in Love: Emotional Perception of Facial Expressions on Flying Robots.](<https://doi.org/10.1145/3411764.3445495>) — broader bibliography / candidate
+- 2021: [Drones in Firefighting: A User-Centered Design Perspective.](<https://doi.org/10.1145/3447526.3472030>) — broader bibliography / candidate
+- 2021: [Drones in Wonderland – Disentangling Collocated Interaction Using Radical Form](<https://doi.org/10.1109/lra.2021.3103653>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [First Step toward Gestural Recognition in Harsh Environments.](<https://doi.org/10.3390/s21123997>) — broader bibliography / candidate
+- 2021: [Naturally Together: A Systematic Approach for Multi-User Interaction With Natural Interfaces.](<https://doi.org/10.1145/3476090>) — broader bibliography / candidate
+- 2021: [Public Drone: Attitude Towards Drone Capabilities in Various Contexts.](<https://doi.org/10.1145/3447526.3472053>) — broader bibliography / candidate
+- 2021: [Toward a roadmap for human-drone interaction.](<https://doi.org/10.1145/3447889>) — broader bibliography / candidate
+- 2021: [Understanding Drone Landing on the Human Body.](<https://doi.org/10.1145/3447526.3472031>) — broader bibliography / candidate
+- 2020: [Be Mine: Contextualization of Ownership Research in HCI.](<https://doi.org/10.1145/3334480.3383058>) — broader bibliography / candidate
+- 2020: [Chasing Lions: Co-Designing Human-Drone Interaction in Sub-Saharan Africa.](<https://doi.org/10.1145/3357236.3395481>) — broader bibliography / candidate
+- 2020: [Chasing Lions: Co-Designing Human-Drone Interaction in Sub-Saharan Africa.](<https://dblp.org/rec/journals/corr/abs-2005-02022>) — broader bibliography / candidate
+- 2020: [Designing Safety Critical Interactions: Hunting Down Human Error.](<https://doi.org/10.1145/3334480.3375148>) — broader bibliography / candidate
+- 2020: [Exploring Human-Drone Interaction.](<https://doi.org/10.1145/3334480.3375053>) — broader bibliography / candidate
+- 2020: [Gender-Inclusive HCI Research and Design: A Conceptual Review.](<https://doi.org/10.1561/1100000056>) — broader bibliography / candidate
+- 2020: [Habituation to Pseudo-Ambient Vibrotactile Patterns for Remote Awareness.](<https://doi.org/10.1109/haptics45997.2020.ras.hap20.153.550dbcba>) — broader bibliography / candidate
+- 2020: [How We Own Drones: On the Sense of Ownership in the Drone Design.](<https://dblp.org/rec/conf/chi/KuzminykhC20a>) — broader bibliography / candidate
+- 2020: [Multi-Cultural Human-Drone Interaction Workshop.](<https://doi.org/10.1145/3384772.3385161>) — broader bibliography / candidate
+- 2020: [Physiologically Driven Storytelling: Concept and Software Tool.](<https://doi.org/10.1145/3313831.3376643>) — broader bibliography / candidate
+- 2020: [Physiologically Driven Storytelling: Concept and Software Tool.](<https://dblp.org/rec/journals/corr/abs-2003-09333>) — broader bibliography / candidate
+- 2020: [ProxyDrone: Autonomous Drone Landing on the Human Body.](<https://dblp.org/rec/conf/chi/AudaWCS20>) — broader bibliography / candidate
+- 2019: [Collocated Human-Drone Interaction: Methodology and Approach Strategy.](<https://doi.org/10.1109/hri.2019.8673127>) — broader bibliography / candidate
+- 2019: [Designing Drones: Factors and Characteristics Influencing the Perception of Flying Robots.](<https://doi.org/10.1145/3351269>) — broader bibliography / candidate
+- 2019: [Drone.io: A Gestural and Visual Interface for Human-Drone Interaction.](<https://doi.org/10.1109/hri.2019.8673011>) — broader bibliography / candidate
+- 2019: [Interactive Narrative in Virtual Reality.](<https://dblp.org/rec/journals/corr/abs-1901-02198>) — broader bibliography / candidate
+- 2019: [The Challenges of Working on Social Robots that Collaborate with People.](<https://doi.org/10.1145/3290607.3299022>) — broader bibliography / candidate
+- 2019: [The Positive Impact of Push vs Pull Progress Feedback: A 6-week Activity Tracking Study in the Wild.](<https://doi.org/10.1145/3351234>) — broader bibliography / candidate
+- 2019: [iHDI: International Workshop on Human-Drone Interaction.](<https://doi.org/10.1145/3290607.3299001>) — broader bibliography / candidate
+- 2018: [Breeze: Sharing Biofeedback Through Wearable Technologies.](<https://dblp.org/rec/journals/corr/abs-1802-04995>) — broader bibliography / candidate
+- 2018: [Breeze: Sharing Biofeedback through Wearable Technologies.](<https://doi.org/10.1145/3173574.3174219>) — broader bibliography / candidate
+- 2018: [Dišimo: Anchoring Our Breath.](<https://doi.org/10.1145/3170427.3186517>) — broader bibliography / candidate
+- 2018: [Dišimo: Anchoring Our Breath.](<https://dblp.org/rec/journals/corr/abs-1803-00296>) — broader bibliography / candidate
+- 2018: [FlyMap: Interacting with Maps Projected from a Drone.](<https://doi.org/10.1145/3205873.3205877>) — broader bibliography / candidate
+- 2018: [Interactive Narrative in Virtual Reality.](<https://doi.org/10.1145/3282894.3289740>) — broader bibliography / candidate
+- 2018: [Multi-User Control for Domestic Robots with Natural Interfaces.](<https://doi.org/10.1145/3282894.3289736>) — broader bibliography / candidate
+- 2018: [Multi-cultural human-robot interaction workshop.](<https://doi.org/10.1145/3283458.3283518>) — broader bibliography / candidate
+- 2018: [Pseudo-Ambience: Filling the Gap Between Notifications and Continuous Information Displays.](<https://doi.org/10.1145/3267305.3274111>) — broader bibliography / candidate
+- 2018: [Remote Biofeedback Sharing, Opportunities and Challenges.](<https://doi.org/10.1145/3267305.3267701>) — broader bibliography / candidate
+- 2018: [Remote Biofeedback Sharing, Opportunities and Challenges.](<https://dblp.org/rec/journals/corr/abs-1808-08713>) — broader bibliography / candidate
+- 2017: [BrushTouch: Exploring an Alternative Tactile Method for Wearable Haptics.](<https://doi.org/10.1145/3025453.3025759>) — broader bibliography / candidate
+- 2017: [Drone & Wo: Cultural Influences on Human-Drone Interaction Techniques.](<https://doi.org/10.1145/3025453.3025755>) — broader bibliography / candidate
+- 2016: [ActiVibe: Design and Evaluation of Vibrations for Progress Monitoring](<https://doi.org/10.1145/2858036.2858046>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [AmbiVibe: Design and Evaluation of Vibrations for Progress Monitoring.](<https://doi.org/10.1145/2858036.2858046>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Emotion Encoding in Human-Drone Interaction.](<https://doi.org/10.1109/hri.2016.7451761>) — broader bibliography / candidate

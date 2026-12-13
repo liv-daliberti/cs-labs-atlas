@@ -1,0 +1,409 @@
+# Radu Grosu
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **167**. Broader retained bibliography records: **402**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](<https://doi.org/10.48550/arxiv.2602.02236>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [At the Limit: Autonomous Vehicle Drifting under Generative Policies](<https://doi.org/10.48550/arxiv.2611.33040>) — provisional native assignment; metadata batch not accepted
+- 2026: [Evaluating Domain-Shift Generalization of Liquid Neural Networks in Autonomous Driving](<https://repositum.tuwien.at/handle/20.500.12708/227937>) — broader bibliography / candidate
+- 2026: [Learning Robust Medical Image Segmentation with Inductive Bias](<https://repositum.tuwien.at/handle/20.500.12708/230079>) — broader bibliography / candidate
+- 2026: [Liquid Resistance Liquid Capacitance Networks](<https://doi.org/10.1007/978-3-032-16855-9_11>) — provisional native assignment; metadata batch not accepted
+- 2026: [Looped SSMs: Depth-Recurrence and Input Reshaping for Time Series Classification.](<https://doi.org/10.48550/arxiv.2605.16048>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Multi-structure segmentation in CBCT volumes: The ToothFairy2 challenge](<https://doi.org/10.1016/j.media.2026.104095>) — provisional native assignment; metadata batch not accepted
+- 2026: [Online Fine-Tuning of Carbon Emission Predictions using Real-Time Recurrent Learning for State Space Models](<https://doi.org/10.34726/12240>) — broader bibliography / candidate
+- 2026: [Online Fine-Tuning of Pretrained Controllers for Autonomous Driving via Real-Time Recurrent RL](<https://repositum.tuwien.at/handle/20.500.12708/227938>) — broader bibliography / candidate
+- 2026: [Online Fine-Tuning of Pretrained Controllers for Autonomous Driving via Real-Time Recurrent RL.](<https://doi.org/10.48550/arxiv.2602.02236>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Relative Entropy Pathwise Policy Optimization](<https://repositum.tuwien.at/handle/20.500.12708/229372>) — broader bibliography / candidate
+- 2026: [Relative Entropy Pathwise Policy Optimization](<https://doi.org/10.48550/arxiv.2507.11019>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [ResNets, NeuralODEs and CT-RNNs are Particular Neural Regulatory Networks](<https://doi.org/10.1007/978-3-031-97537-0_17>) — broader bibliography / candidate
+- 2026: [ResNets, NeuralODEs and CT-RNNs are Particular Neural Regulatory Networks.](<https://doi.org/10.1007/978-3-031-97537-0_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Reshape and Recur: Improving SSMs with Input Reshaping and Depth Recurrence](<https://doi.org/10.48550/arxiv.2605.16048>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Safe Approximate Nonlinear Model Predictive Control Without Expert Demonstrations](<https://doi.org/10.48550/arxiv.2603.24503>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Self-Repairing Recurrent Ensembles for Real-Time Recovery from Distribution Shift](<https://doi.org/10.48550/arxiv.2610.03249>) — provisional native assignment; metadata batch not accepted
+- 2026: [Single molecule localization microscopy challenge: a biologically inspired benchmark for long-sequence modeling](<https://doi.org/10.48550/arxiv.2603.11296>) — provisional native assignment; metadata batch not accepted
+- 2026: [Supplementary dataset for paper: "Towards Safe Learning-Based Non-Linear Model Predictive Control through Recurrent Neural Network Modeling"](<https://doi.org/10.5281/zenodo.19242483>) — provisional native assignment; metadata batch not accepted
+- 2026: [Synaptic Activation and Dual Liquid Dynamics for Interpretable Bio-Inspired Models](<https://doi.org/10.48550/arxiv.2602.13017>) — provisional native assignment; metadata batch not accepted
+- 2026: [TD-interpreter: enhancing the understanding of timing diagrams with visual-language learning](<https://doi.org/10.1007/s00607-026-01737-7>) — provisional native assignment; metadata batch not accepted
+- 2026: [TD-interpreter: enhancing the understanding of timing diagrams with visual-language learning](<https://doi.org/10.1007/s00607-026-01737-7>) — broader bibliography / candidate
+- 2026: [Towards Safe Learning-Based Non-Linear Model Predictive Control through Recurrent Neural Network Modeling](<https://doi.org/10.48550/arxiv.2603.24503>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Applying Neural Network to Health Estimation and Lifetime Prediction of Lithium-Ion Batteries](<https://doi.org/10.1109/TTE.2024.3457621>) — broader bibliography / candidate
+- 2025: [Deep Learning for Automating the Immunophenotyping Assessment in Childhood Acute Leukemia Diagnosis](<https://repositum.tuwien.at/handle/20.500.12708/222457>) — broader bibliography / candidate
+- 2025: [Depth Matters: Multimodal RGB-D Perception for Robust Autonomous Agents](<https://doi.org/10.48550/arxiv.2503.16711>) — provisional native assignment; metadata batch not accepted
+- 2025: [Differential Gated Self-Attention](<https://doi.org/10.48550/arxiv.2505.24054>) — provisional native assignment; metadata batch not accepted
+- 2025: [HPRS: hierarchical potential-based reward shaping from task specifications](<https://doi.org/10.3389/frobt.2024.1444188>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [HPRS: hierarchical potential-based reward shaping from task specifications](<https://doi.org/10.3389/frobt.2024.1444188>) — broader bibliography / candidate
+- 2025: [Improving the Resolution of Single-Molecule Localization Microscopy by Leveraging Spatiotemporal Information](<https://doi.org/10.34726/9799>) — broader bibliography / candidate
+- 2025: [Liquid Capacitance-Extended Neural Circuits: Synaptic Activation and Dual Liquid Dynamics for Interpretable Bio-Inspired Models](<https://repositum.tuwien.at/handle/20.500.12708/222456>) — broader bibliography / candidate
+- 2025: [Neural Programs: Linking Probabilistic and Differential Programming](<https://doi.org/10.1007/978-3-031-75783-9_12>) — broader bibliography / candidate
+- 2025: [Neuromorphic IoT Architecture for Efficient Water Management](<https://doi.org/10.1201/9788743808862-17>) — provisional native assignment; metadata batch not accepted
+- 2025: [Online Fine-Tuning of Carbon Emission Predictions using Real-Time Recurrent Learning for State Space Models](<https://doi.org/10.1109/smc58881.2025.11342456>) — provisional native assignment; metadata batch not accepted
+- 2025: [Online Fine-Tuning of Carbon Emission Predictions using Real-Time Recurrent Learning for State Space Models.](<https://doi.org/10.48550/arxiv.2508.00804>) — broader bibliography / candidate
+- 2025: [Parallelization of Non-linear State-Space Models: Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling](<https://doi.org/10.52202/085713-5633>) — provisional native assignment; metadata batch not accepted
+- 2025: [Parallelization of Non-linear State-Space Models: Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling.](<https://dblp.org/rec/conf/nips/FarsangG25>) — broader bibliography / candidate
+- 2025: [Real-Time Recurrent Reinforcement Learning](<https://doi.org/10.1609/aaai.v39i17.34001>) — provisional native assignment; metadata batch not accepted
+- 2025: [Real-Time Recurrent Reinforcement Learning](<https://doi.org/10.1609/aaai.v39i17.34001>) — broader bibliography / candidate
+- 2025: [Relative Entropy Pathwise Policy Optimization](<https://doi.org/10.48550/arxiv.2507.11019>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [ResNets, NeuralODEs and CT-RNNs are Particular Neural Regulatory Networks](<https://doi.org/10.1007/978-3-031-97537-0_17>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Scalable Offline Reinforcement Learning for Mean Field Games](<https://doi.org/10.65109/aeyg6154>) — provisional native assignment; metadata batch not accepted
+- 2025: [Scalable Offline Reinforcement Learning for Mean Field Games.](<https://dblp.org/rec/conf/ifaamas/BrunnbauerLBNG25>) — broader bibliography / candidate
+- 2025: [Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling](<https://repositum.tuwien.at/handle/20.500.12708/223745>) — broader bibliography / candidate
+- 2025: [Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling.](<https://doi.org/10.48550/arxiv.2505.21717>) — broader bibliography / candidate
+- 2025: [Scenario-Based Curriculum Generation for Multi-Agent Driving](<https://doi.org/10.1109/icra55743.2025.11128162>) — provisional native assignment; metadata batch not accepted
+- 2025: [Scenario-Based Curriculum Generation for Multi-Agent Driving](<https://doi.org/10.1109/ICRA55743.2025.11128162>) — broader bibliography / candidate
+- 2025: [TD-Interpreter: Enhancing the Understanding of Timing Diagrams with Visual-Language Learning.](<https://doi.org/10.48550/arxiv.2507.16844>) — broader bibliography / candidate
+- 2025: [The Master Key Filters Hypothesis: Deep Filters Are General](<https://doi.org/10.1609/aaai.v39i2.32175>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Master Key Filters Hypothesis: Deep Filters Are General](<https://doi.org/10.1609/aaai.v39i2.32175>) — broader bibliography / candidate
+- 2025: [The Quest for Universal Master Key Filters in DS-CNNs](<https://doi.org/10.52202/085713-2172>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Quest for Universal Master Key Filters in DS-CNNs.](<https://dblp.org/rec/conf/nips/BabaieeKRG25>) — broader bibliography / candidate
+- 2025: [The Quest for Universal Master Key Filters in DS-CNNs.](<https://doi.org/10.48550/arxiv.2509.11711>) — broader bibliography / candidate
+- 2025: [TubeDAgger: Reducing the Number of Expert Interventions with Stochastic Reach-Tubes.](<https://doi.org/10.48550/arxiv.2510.00906>) — broader bibliography / candidate
+- 2025: [Visual Graph Arena: Evaluating Visual Conceptualization of Vision and Multimodal Large Language Models](<https://doi.org/10.48550/arxiv.2506.06242>) — provisional native assignment; metadata batch not accepted
+- 2025: [Visual Graph Arena: Evaluating Visual Conceptualization of Vision and Multimodal Large Language Models.](<https://dblp.org/rec/conf/icml/BabaieeKRG25>) — broader bibliography / candidate
+- 2024: [A quantum-classical reinforcement learning model to play Atari games](<https://doi.org/10.48550/arxiv.2412.08725>) — provisional native assignment; metadata batch not accepted
+- 2024: [Applying Neural Network to Health Estimation and Lifetime Prediction of Lithium-Ion Batteries](<https://doi.org/10.1109/tte.2024.3457621>) — provisional native assignment; metadata batch not accepted
+- 2024: [Automated Immunophenotyping Assessment for Diagnosing Childhood Acute Leukemia using Set-Transformers](<https://doi.org/10.1109/embc53108.2024.10781595>) — provisional native assignment; metadata batch not accepted
+- 2024: [Automated Immunophenotyping Assessment for Diagnosing Childhood Acute Leukemia using Set-Transformers](<https://doi.org/10.1109/EMBC53108.2024.10781595>) — broader bibliography / candidate
+- 2024: [Automated Immunophenotyping Assessment for Diagnosing Childhood Acute Leukemia using Set-Transformers.](<https://doi.org/10.48550/arxiv.2406.18309>) — broader bibliography / candidate
+- 2024: [DeepRIoT: Continuous Integration and Deployment of Robotic-IoT Applications](<https://doi.org/10.1145/3649329.3658250>) — provisional native assignment; metadata batch not accepted
+- 2024: [DeepRIoT: Continuous Integration and Deployment of Robotic-IoT Applications](<https://doi.org/10.1145/3649329.3658250>) — broader bibliography / candidate
+- 2024: [Flock-Formation Control of Multi-Agent Systems using Imperfect Relative Distance Measurements](<https://doi.org/10.1109/icra57147.2024.10610147>) — provisional native assignment; metadata batch not accepted
+- 2024: [Flock-Formation Control of Multi-Agent Systems using Imperfect Relative Distance Measurements](<https://doi.org/10.1109/ICRA57147.2024.10610147>) — broader bibliography / candidate
+- 2024: [Gated Chemical Units.](<https://doi.org/10.48550/arxiv.2403.08791>) — broader bibliography / candidate
+- 2024: [HPRS: hierarchical potential-based reward shaping from task specifications.](<https://doi.org/10.3389/frobt.2024.1444188>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Learning Adaptive Safety for Multi-Agent Systems](<https://doi.org/10.1109/icra57147.2024.10611037>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning Adaptive Safety for Multi-Agent Systems](<https://doi.org/10.1109/ICRA57147.2024.10611037>) — broader bibliography / candidate
+- 2024: [Learning with Chemical versus Electrical Synapses - Does it Make a Difference?](<https://doi.org/10.48550/arxiv.2401.08602>) — broader bibliography / candidate
+- 2024: [Learning with Chemical versus Electrical Synapses Does it Make a Difference?](<https://doi.org/10.1109/icra57147.2024.10611016>) — provisional native assignment; metadata batch not accepted
+- 2024: [Learning with Chemical versus Electrical Synapses Does it Make a Difference?](<https://doi.org/10.1109/ICRA57147.2024.10611016>) — broader bibliography / candidate
+- 2024: [MMDVS-LF: A Multi-Modal Dynamic-Vision-Sensor Line Following Dataset.](<https://doi.org/10.48550/arxiv.2409.18038>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [MMDVS-LF: Multi-Modal Dynamic Vision Sensor and Eye-Tracking Dataset for Line Following](<https://doi.org/10.48550/arxiv.2409.18038>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Neural Echos: Depthwise Convolutional Filters Replicate Biological Receptive Fields](<https://doi.org/10.1109/wacv57701.2024.00803>) — provisional native assignment; metadata batch not accepted
+- 2024: [Neural Echos: Depthwise Convolutional Filters Replicate Biological Receptive Fields](<https://doi.org/10.1109/WACV57701.2024.00803>) — broader bibliography / candidate
+- 2024: [Neural Echos: Depthwise Convolutional Filters Replicate Biological Receptive Fields.](<https://doi.org/10.48550/arxiv.2401.10178>) — broader bibliography / candidate
+- 2024: [Neural Programs: Linking Probabilistic and Differential Programming](<https://doi.org/10.1007/978-3-031-75783-9_12>) — provisional native assignment; metadata batch not accepted
+- 2024: [Neuromorphic IoT Architecture for Efficient Water Management: A Smart Village Case Study](<https://doi.org/10.48550/arxiv.2410.19562>) — provisional native assignment; metadata batch not accepted
+- 2024: [Prediction of Tourism Flow with Sparse Geolocation Data](<https://doi.org/10.1007/978-3-031-42171-6_6>) — provisional native assignment; metadata batch not accepted
+- 2024: [Prediction of Tourism Flow with Sparse Geolocation Data](<https://doi.org/10.1007/978-3-031-42171-6_6>) — broader bibliography / candidate
+- 2024: [Responsible Data Science in Action: Introducing the Salzburg Tourism Dataset (SalT)](<https://doi.org/10.2139/ssrn.4773585>) — provisional native assignment; metadata batch not accepted
+- 2024: [Scalable Offline Reinforcement Learning for Mean Field Games.](<https://doi.org/10.48550/arxiv.2410.17898>) — broader bibliography / candidate
+- 2024: [Scenario-Based Curriculum Generation for Multi-Agent Autonomous Driving.](<https://doi.org/10.48550/arxiv.2403.17805>) — broader bibliography / candidate
+- 2024: [Segmentation of Prostate Tumour Volumes from PET Images is a Different Ball Game](<https://doi.org/10.48550/arxiv.2407.10537>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Master Key Filters Hypothesis: Deep Filters Are General in DS-CNNs.](<https://doi.org/10.48550/arxiv.2412.16751>) — broader bibliography / candidate
+- 2024: [The impact of multicentric datasets for the automated tumor delineation in primary prostate cancer using convolutional neural networks on 18F-PSMA-1007 PET](<https://doi.org/10.1186/s13014-024-02491-w>) — provisional native assignment; metadata batch not accepted
+- 2024: [Unveiling the Unseen: Identifiable Clusters in Trained Depthwise Convolutional Kernels](<https://doi.org/10.48550/arxiv.2401.14469>) — provisional native assignment; metadata batch not accepted
+- 2024: [Unveiling the Unseen: Identifiable Clusters in Trained Depthwise Convolutional Kernels.](<https://dblp.org/rec/conf/iclr/BabaieeKRG24>) — broader bibliography / candidate
+- 2024: [We Need Far Fewer Unique Filters Than We Thought](<https://repositum.tuwien.at/handle/20.500.12708/219266>) — broader bibliography / candidate
+- 2023: [A distributed simplex architecture for multi-agent systems.](<https://doi.org/10.1016/j.sysarc.2022.102784>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Algorithmic Minimization of Uncertain Continuous-Time Markov Chains](<https://doi.org/10.1109/tac.2023.3244093>) — provisional native assignment; metadata batch not accepted
+- 2023: [Algorithmic Minimization of Uncertain Continuous-Time Markov Chains](<https://doi.org/10.1109/TAC.2023.3244093>) — broader bibliography / candidate
+- 2023: [Deep learning based automated delineation of the intraprostatic gross tumour volume in PSMA-PET for patients with primary prostate cancer](<https://doi.org/10.1016/j.radonc.2023.109774>) — provisional native assignment; metadata batch not accepted
+- 2023: [Deep learning based automated delineation of the intraprostatic gross tumour volume in PSMA-PET for patients with primary prostate cancer](<https://doi.org/10.1016/j.radonc.2023.109774>) — broader bibliography / candidate
+- 2023: [DynGATT: A dynamic GATT-based data synchronization protocol for BLE networks](<https://doi.org/10.1016/j.comnet.2023.109560>) — provisional native assignment; metadata batch not accepted
+- 2023: [DynGATT: A dynamic GATT-based data synchronization protocol for BLE networks](<https://doi.org/10.1016/j.comnet.2023.109560>) — broader bibliography / candidate
+- 2023: [Enhancing Robot Learning through Learned Human-Attention Feature Maps](<https://doi.org/10.48550/arxiv.2308.15327>) — provisional native assignment; metadata batch not accepted
+- 2023: [Intraprostatic GTV delineation in 18F-PSMA-PET Images for Patients with Primary PCa using a CNN](<https://doi.org/10.1016/s0167-8140(23)08348-2>) — broader bibliography / candidate
+- 2023: [Investigation and benchmarking of U-Nets on prostate segmentation tasks](<https://doi.org/10.1016/j.compmedimag.2023.102241>) — provisional native assignment; metadata batch not accepted
+- 2023: [Investigation and benchmarking of U-Nets on prostate segmentation tasks](<https://doi.org/10.1016/j.compmedimag.2023.102241>) — broader bibliography / candidate
+- 2023: [Learning Adaptive Safety for Multi-Agent Systems.](<https://doi.org/10.48550/arxiv.2309.10657>) — broader bibliography / candidate
+- 2023: [Multi-Agent Spatial Predictive Control with Application to Drone Flocking](<https://doi.org/10.1109/icra48891.2023.10160617>) — provisional native assignment; metadata batch not accepted
+- 2023: [Multi-Agent Spatial Predictive Control with Application to Drone Flocking](<https://doi.org/10.1109/ICRA48891.2023.10160617>) — broader bibliography / candidate
+- 2023: [NimbleAI: Towards Neuromorphic Sensing-Processing 3D-integrated Chips](<https://doi.org/10.23919/date56975.2023.10136952>) — provisional native assignment; metadata batch not accepted
+- 2023: [NimbleAI: Towards Neuromorphic Sensing-Processing 3D-integrated Chips](<https://doi.org/10.23919/DATE56975.2023.10136952>) — broader bibliography / candidate
+- 2023: [On the Benefits of Biophysical Synapses](<https://doi.org/10.48550/arxiv.2303.04944>) — provisional native assignment; metadata batch not accepted
+- 2023: [Prediction of Tourism Flow with Sparse Geolocation Data.](<https://doi.org/10.48550/arxiv.2308.14516>) — broader bibliography / candidate
+- 2023: [Real-Time Recurrent Reinforcement Learning.](<https://doi.org/10.48550/arxiv.2311.04830>) — broader bibliography / candidate
+- 2023: [Robustness Analysis of Continuous-Depth Models with Lagrangian Techniques.](<https://doi.org/10.48550/arxiv.2308.12192>) — broader bibliography / candidate
+- 2023: [TD-Magic: From Pictures of Timing Diagrams To Formal Specifications](<https://doi.org/10.1109/dac56929.2023.10247685>) — provisional native assignment; metadata batch not accepted
+- 2023: [TD-Magic: From Pictures of Timing Diagrams To Formal Specifications](<https://doi.org/10.1109/DAC56929.2023.10247685>) — broader bibliography / candidate
+- 2022: [A distributed simplex architecture for multi-agent systems](<https://doi.org/10.1016/j.sysarc.2022.102784>) — broader bibliography / candidate
+- 2022: [A distributed simplex architecture for multi-agent systems](<https://doi.org/10.1016/j.sysarc.2022.102784>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [An end-to-end neural network framework for state-of-health estimation and remaining useful life prediction of electric vehicle lithium batteries](<https://doi.org/10.1016/j.rser.2021.111843>) — broader bibliography / candidate
+- 2022: [Deep-Learning vs Regression: Prediction of Tourism Flow with Limited Data](<https://doi.org/10.48550/arxiv.2206.13274>) — provisional native assignment; metadata batch not accepted
+- 2022: [Deep-Learning vs Regression: Prediction of Tourism Flow with Limited Data](<https://doi.org/10.34726/4262>) — broader bibliography / candidate
+- 2022: [DeepSTL](<https://doi.org/10.1145/3510003.3510171>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [DeepSTL - From English Requirements to Signal Temporal Logic](<https://doi.org/10.1145/3510003.3510171>) — broader bibliography / candidate
+- 2022: [DeepSTL - From English Requirements to Signal Temporal Logic.](<https://doi.org/10.1145/3510003.3510171>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [DeepSTL -- From English Requirements to Signal Temporal Logic](<https://doi.org/10.48550/arxiv.2109.10294>) — provisional native assignment; metadata batch not accepted
+- 2022: [DeepWafer: A Generative Wafermap Model with Deep Adversarial Networks](<https://doi.org/10.1109/icmla55696.2022.00025>) — provisional native assignment; metadata batch not accepted
+- 2022: [DeepWafer: A Generative Wafermap Model with Deep Adversarial Networks](<https://doi.org/10.1109/ICMLA55696.2022.00025>) — broader bibliography / candidate
+- 2022: [Driver Distraction Detection Using Octave-Like Convolutional Neural Network](<https://doi.org/10.1109/TITS.2021.3086411>) — broader bibliography / candidate
+- 2022: [Driver Distraction Detection Using Octave-Like Convolutional Neural Network.](<https://doi.org/10.1109/tits.2021.3086411>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [End-to-End Sensitivity-Based Filter Pruning.](<https://doi.org/10.48550/arxiv.2204.07412>) — broader bibliography / candidate
+- 2022: [Entangled Residual Mappings](<https://doi.org/10.48550/arxiv.2206.01261>) — provisional native assignment; metadata batch not accepted
+- 2022: [GoTube: Scalable Statistical Verification of Continuous-Depth Models](<https://doi.org/10.1609/aaai.v36i6.20631>) — provisional native assignment; metadata batch not accepted
+- 2022: [GoTube: Scalable Statistical Verification of Continuous-Depth Models](<https://doi.org/10.1609/aaai.v36i6.20631>) — broader bibliography / candidate
+- 2022: [IB-U-Nets: Improving medical image segmentation tasks with 3D Inductive Biased kernels](<https://doi.org/10.48550/arxiv.2210.15949>) — provisional native assignment; metadata batch not accepted
+- 2022: [Introduction to the Special Issue on Intelligent Models for Security and Resilience in Cyber Physical Systems](<https://doi.org/10.32604/cmes.2022.020646>) — broader bibliography / candidate
+- 2022: [Introduction to the Special Issue on Internet-of-Medical-Things](<https://doi.org/10.1145/3547656>) — broader bibliography / candidate
+- 2022: [Keynote Lecture Towards Neuro-Symbolic AI.](<https://doi.org/10.1109/iccp56966.2022.10053958>) — broader bibliography / candidate
+- 2022: [Latent Imagination Facilitates Zero-Shot Transfer in Autonomous Racing](<https://doi.org/10.1109/icra46639.2022.9811650>) — provisional native assignment; metadata batch not accepted
+- 2022: [Latent Imagination Facilitates Zero-Shot Transfer in Autonomous Racing](<https://doi.org/10.1109/ICRA46639.2022.9811650>) — broader bibliography / candidate
+- 2022: [Multi-Agent Spatial Predictive Control with Application to Drone Flocking (Extended Version).](<https://doi.org/10.48550/arxiv.2203.16960>) — broader bibliography / candidate
+- 2022: [Pruning by Active Attention Manipulation](<https://doi.org/10.48550/arxiv.2210.11114>) — provisional native assignment; metadata batch not accepted
+- 2022: [Robustness Analysis of Continuous-Depth Models with Lagrangian Techniques](<https://doi.org/10.1007/978-3-031-22337-2_30>) — provisional native assignment; metadata batch not accepted
+- 2022: [Robustness Analysis of Continuous-Depth Models with Lagrangian Techniques](<https://doi.org/10.1007/978-3-031-22337-2_30>) — broader bibliography / candidate
+- 2022: [Safe Policy Improvement in Constrained Markov Decision Processes](<https://doi.org/10.1007/978-3-031-19849-6_21>) — provisional native assignment; metadata batch not accepted
+- 2022: [Safe Policy Improvement in Constrained Markov Decision Processes](<https://doi.org/10.1007/978-3-031-19849-6_21>) — broader bibliography / candidate
+- 2022: [Safe Policy Improvement in Constrained Markov Decision Processes.](<https://doi.org/10.48550/arxiv.2210.11259>) — broader bibliography / candidate
+- 2022: [Towards Drone Flocking Using Relative Distance Measurements](<https://doi.org/10.1007/978-3-031-19759-8_7>) — provisional native assignment; metadata batch not accepted
+- 2022: [Towards Drone Flocking Using Relative Distance Measurements](<https://doi.org/10.1007/978-3-031-19759-8_7>) — broader bibliography / candidate
+- 2021: [3D-OOCS: Learning Prostate Segmentation with Inductive Bias](<https://doi.org/10.48550/arxiv.2110.15664>) — provisional native assignment; metadata batch not accepted
+- 2021: [3D-OOCS: Learning Prostate Segmentation with Inductive Bias.](<https://dblp.org/rec/journals/corr/abs-2110-15664>) — broader bibliography / candidate
+- 2021: [A Distributed Simplex Architecture for Multi-agent Systems](<https://doi.org/10.1007/978-3-030-91265-9_13>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Distributed Simplex Architecture for Multi-agent Systems](<https://doi.org/10.1007/978-3-030-91265-9_13>) — broader bibliography / candidate
+- 2021: [Adaptive Signal Filtering Platform for a CPS/IoT Ecosystem](<https://doi.org/10.1109/icit46573.2021.9453496>) — provisional native assignment; metadata batch not accepted
+- 2021: [Adaptive Signal Filtering Platform for a CPS/IoT Ecosystem](<https://doi.org/10.1109/icit46573.2021.9453496>) — broader bibliography / candidate
+- 2021: [Adversarial Training is Not Ready for Robot Learning.](<https://doi.org/10.1109/icra48506.2021.9561036>) — broader bibliography / candidate
+- 2021: [Adversarial Training is Not Ready for Robot Learning.](<https://dblp.org/rec/journals/corr/abs-2103-08187>) — broader bibliography / candidate
+- 2021: [An Energy Sustainable CPS/IoT Ecosystem](<https://doi.org/10.1007/978-3-030-76063-2_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [An end-to-end neural network framework for state-of-health estimation and remaining useful life prediction of electric vehicle lithium batteries](<https://doi.org/10.1016/j.rser.2021.111843>) — provisional native assignment; metadata batch not accepted
+- 2021: [Can Artificial Intelligence Improve Our Health?](<https://doi.org/10.1007/978-3-030-74458-8_17>) — provisional native assignment; metadata batch not accepted
+- 2021: [Collision-Free 3D Flocking Using the Distributed Simplex Architecture](<https://doi.org/10.1007/978-3-030-87348-6_9>) — provisional native assignment; metadata batch not accepted
+- 2021: [Collision-Free 3D Flocking Using the Distributed Simplex Architecture](<https://doi.org/10.1007/978-3-030-87348-6_9>) — broader bibliography / candidate
+- 2021: [Distributed Control for Flocking Maneuvers via Acceleration-Weighted Neighborhooding](<https://doi.org/10.23919/acc50511.2021.9483155>) — provisional native assignment; metadata batch not accepted
+- 2021: [Distributed Control for Flocking Maneuvers via Acceleration-Weighted Neighborhooding](<https://doi.org/10.23919/acc50511.2021.9483155>) — broader bibliography / candidate
+- 2021: [Driver Distraction Detection Using Octave-Like Convolutional Neural Network](<https://doi.org/10.1109/tits.2021.3086411>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [From English to Signal Temporal Logic.](<https://arxiv.org/pdf/2109.10294>) — provisional native assignment; metadata batch not accepted
+- 2021: [From STL Rulebooks to Rewards.](<https://dblp.org/rec/journals/corr/abs-2110-02792>) — broader bibliography / candidate
+- 2021: [GoTube: Scalable Stochastic Verification of Continuous-Depth Models](<https://doi.org/10.48550/arxiv.2107.08467>) — provisional native assignment; metadata batch not accepted
+- 2021: [GoTube: Scalable Stochastic Verification of Continuous-Depth Models.](<https://dblp.org/rec/journals/corr/abs-2107-08467>) — broader bibliography / candidate
+- 2021: [Keynote Lecture : Neural circuit policies.](<https://doi.org/10.1109/ispdc52870.2021.9521636>) — broader bibliography / candidate
+- 2021: [Liquid Time-Constant Networks](<https://repositum.tuwien.at/handle/20.500.12708/55647>) — broader bibliography / candidate
+- 2021: [Liquid Time-constant Networks](<https://doi.org/10.1609/aaai.v35i9.16936>) — provisional native assignment; metadata batch not accepted
+- 2021: [Lumpability for Uncertain Continuous-Time Markov Chains](<https://doi.org/10.1007/978-3-030-85172-9_21>) — provisional native assignment; metadata batch not accepted
+- 2021: [Lumpability for Uncertain Continuous-Time Markov Chains](<https://doi.org/10.1007/978-3-030-85172-9_21>) — broader bibliography / candidate
+- 2021: [Model-based versus Model-free Deep Reinforcement Learning for Autonomous Racing Cars.](<https://dblp.org/rec/journals/corr/abs-2103-04909>) — broader bibliography / candidate
+- 2021: [On The Verification of Neural ODEs with Stochastic Guarantees](<https://repositum.tuwien.at/handle/20.500.12708/58537>) — broader bibliography / candidate
+- 2021: [On the Verification of Neural ODEs with Stochastic Guarantees](<https://doi.org/10.1609/aaai.v35i13.17372>) — provisional native assignment; metadata batch not accepted
+- 2021: [On-Off Center-Surround Receptive Fields for Accurate and Robust Image Classification](<https://doi.org/10.48550/arxiv.2106.07091>) — provisional native assignment; metadata batch not accepted
+- 2021: [On-Off Center-Surround Receptive Fields for Accurate and Robust Image Classification.](<https://dblp.org/rec/conf/icml/BabaieeHLRG21>) — broader bibliography / candidate
+- 2021: [QoS for Dynamic Deployment of IoT Services](<https://doi.org/10.1109/icit46573.2021.9453670>) — provisional native assignment; metadata batch not accepted
+- 2021: [QoS for Dynamic Deployment of IoT Services](<https://doi.org/10.1109/icit46573.2021.9453670>) — broader bibliography / candidate
+- 2021: [Radiomics in prostate cancer imaging for a personalized treatment approach - current aspects of methodology and a systematic review on validated studies](<https://doi.org/10.7150/thno.61207>) — provisional native assignment; metadata batch not accepted
+- 2021: [Radiomics in prostate cancer imaging for a personalized treatment approach - current aspects of methodology and a systematic review on validated studies](<https://doi.org/10.7150/THNO.61207>) — broader bibliography / candidate
+- 2020: [A Distributed Simplex Architecture for Multi-Agent Systems.](<https://dblp.org/rec/journals/corr/abs-2012-10153>) — broader bibliography / candidate
+- 2020: [A Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits.](<https://dblp.org/rec/conf/icml/HasaniLARG20>) — broader bibliography / candidate
+- 2020: [An Energy Sustainable CPS/IoT Ecosystem](<https://doi.org/10.1007/978-3-030-76063-2_22>) — broader bibliography / candidate
+- 2020: [An Energy Sustainable CPS/IoT Ecosystem.](<https://doi.org/10.1007/978-3-030-76063-2_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Gershgorin Loss Stabilizes the Recurrent Neural Network Compartment of an End-to-end Robot Learning Scheme](<https://doi.org/10.1109/icra40945.2020.9196608>) — provisional native assignment; metadata batch not accepted
+- 2020: [Gershgorin Loss Stabilizes the Recurrent Neural Network Compartment of an End-to-end Robot Learning Scheme](<https://doi.org/10.34726/242>) — broader bibliography / candidate
+- 2020: [Intelligent Sea States Identification Based on Maximum Likelihood Evidential Reasoning Rule](<https://doi.org/10.3390/e22070770>) — provisional native assignment; metadata batch not accepted
+- 2020: [Intelligent Sea States Identification Based on Maximum Likelihood Evidential Reasoning Rule](<https://doi.org/10.3390/e22070770>) — broader bibliography / candidate
+- 2020: [Lagrangian Reachtubes: The Next Generation](<https://doi.org/10.1109/cdc42340.2020.9304042>) — provisional native assignment; metadata batch not accepted
+- 2020: [Lagrangian Reachtubes: The Next Generation.](<https://dblp.org/rec/journals/corr/abs-2012-07458>) — broader bibliography / candidate
+- 2020: [Learning Distributed Controllers for V-Formation](<https://doi.org/10.1109/acsos49614.2020.00033>) — provisional native assignment; metadata batch not accepted
+- 2020: [Learning Distributed Controllers for V-Formation.](<https://dblp.org/rec/journals/corr/abs-2006-00680>) — broader bibliography / candidate
+- 2020: [Liquid Time-constant Networks.](<https://dblp.org/rec/journals/corr/abs-2006-04439>) — broader bibliography / candidate
+- 2020: [Neural Circuit Policies Enabling Auditable Autonomy](<https://doi.org/10.1038/s42256-020-00237-3>) — broader bibliography / candidate
+- 2020: [Neural Flocking: MPC-Based Supervised Learning of Flocking Controllers](<https://doi.org/10.1007/978-3-030-45231-5_1>) — provisional native assignment; metadata batch not accepted
+- 2020: [Neural Flocking: MPC-Based Supervised Learning of Flocking Controllers](<https://doi.org/10.1007/978-3-030-45231-5_1>) — broader bibliography / candidate
+- 2020: [Neural Simplex Architecture](<https://doi.org/10.1007/978-3-030-55754-6_6>) — provisional native assignment; metadata batch not accepted
+- 2020: [Neural circuit policies enabling auditable autonomy](<https://doi.org/10.1038/s42256-020-00237-3>) — provisional native assignment; metadata batch not accepted
+- 2020: [Neural simplex architecture](<https://repositum.tuwien.at/handle/20.500.12708/58180>) — broader bibliography / candidate
+- 2020: [On The Verification of Neural ODEs with Stochastic Guarantees](<https://doi.org/10.48550/arxiv.2012.08863>) — broader bibliography / candidate
+- 2020: [On The Verification of Neural ODEs with Stochastic Guarantees.](<https://dblp.org/rec/journals/corr/abs-2012-08863>) — broader bibliography / candidate
+- 2020: [ResNets, NeuralODEs and CT-RNNs are Particular Neural Regulatory Networks.](<https://dblp.org/rec/journals/corr/abs-2002-12776>) — broader bibliography / candidate
+- 2020: [The Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits](<https://doi.org/10.34726/241>) — provisional native assignment; metadata batch not accepted
+- 2020: [The Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits](<https://doi.org/10.34726/241>) — broader bibliography / candidate
+- 2020: [V-Formation via Model Predictive Control](<https://doi.org/10.48550/arxiv.2002.08955>) — provisional native assignment; metadata batch not accepted
+- 2020: [V-Formation via Model Predictive Control.](<https://dblp.org/rec/journals/corr/abs-2002-08955>) — broader bibliography / candidate
+- 2019: [A Machine Learning Suite for Machine Components’ Health-Monitoring](<https://doi.org/10.1609/aaai.v33i01.33019472>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Nonparametric Bayesian Model for Sparse Dynamic Multigraphs](<https://doi.org/10.48550/arxiv.1910.05098>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Nonparametric Bayesian Model for Sparse Temporal Multigraphs.](<https://dblp.org/rec/journals/corr/abs-1910-05098>) — broader bibliography / candidate
+- 2019: [A Roadmap Toward the Resilient Internet of Things for Cyber-Physical Systems](<https://doi.org/10.1109/access.2019.2891969>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Roadmap Toward the Resilient Internet of Things for Cyber-Physical Systems](<https://doi.org/10.1109/access.2019.2891969>) — broader bibliography / candidate
+- 2019: [A generative neural network model for the quality prediction of work in progress products](<https://doi.org/10.1016/j.asoc.2019.105683>) — provisional native assignment; metadata batch not accepted
+- 2019: [A generative neural network model for the quality prediction of work in progress products](<https://doi.org/10.1016/j.asoc.2019.105683>) — broader bibliography / candidate
+- 2019: [Adaptive Fault Detection Exploiting Redundancy with Uncertainties in Space and Time](<https://doi.org/10.1109/saso.2019.00013>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive Fault Detection exploiting Redundancy with Uncertainties in Space and Time.](<https://dblp.org/rec/journals/corr/abs-1903-04326>) — broader bibliography / candidate
+- 2019: [CPS/IoT Ecosystem: A Platform for Research and Education](<https://doi.org/10.1007/978-3-030-23703-5_12>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [CPS/IoT Ecosystem: A Platform for Research and Education](<https://doi.org/10.1007/978-3-030-23703-5_12>) — broader bibliography / candidate
+- 2019: [CPS/IoT Ecosystem: Indoor Vertical Farming System](<https://doi.org/10.1109/isce.2019.8900974>) — provisional native assignment; metadata batch not accepted
+- 2019: [CPS/IoT Ecosystem: Indoor Vertical Farming System](<https://doi.org/10.1109/isce.2019.8900974>) — broader bibliography / candidate
+- 2019: [Capacitive Soil Moisture Sensor Node for IoT in Agriculture and Home](<https://doi.org/10.1109/isce.2019.8901012>) — provisional native assignment; metadata batch not accepted
+- 2019: [Capacitive Soil Moisture Sensor Node for IoT in Agriculture and Home](<https://doi.org/10.1109/isce.2019.8901012>) — broader bibliography / candidate
+- 2019: [Designing Worm-inspired Neural Networks for Interpretable Robotic Control](<https://doi.org/10.1109/icra.2019.8793840>) — provisional native assignment; metadata batch not accepted
+- 2019: [Designing Worm-inspired Neural Networks for Interpretable Robotic Control](<https://repositum.tuwien.at/handle/20.500.12708/58142>) — broader bibliography / candidate
+- 2019: [Distributed adaptive-neighborhood control for stochastic reachability in multi-agent systems](<https://doi.org/10.1145/3297280.3297370>) — provisional native assignment; metadata batch not accepted
+- 2019: [Distributed adaptive-neighborhood control for stochastic reachability in multi-agent systems](<https://doi.org/10.1145/3297280.3297370>) — broader bibliography / candidate
+- 2019: [Dynamic Nonparametric Edge-Clustering Model for Time-Evolving Sparse Networks.](<https://dblp.org/rec/journals/corr/abs-1905-11724>) — broader bibliography / candidate
+- 2019: [From Reactive Systems to Cyber-Physical Systems - Essays Dedicated to Scott A. Smolka on the Occasion of His 65th Birthday](<https://doi.org/10.1007/978-3-030-31514-6>) — broader bibliography / candidate
+- 2019: [Neural Flocking: MPC-based Supervised Learning of Flocking Controllers.](<https://dblp.org/rec/journals/corr/abs-1908-09813>) — broader bibliography / candidate
+- 2019: [Neural Simplex Architecture.](<https://dblp.org/rec/journals/corr/abs-1908-00528>) — broader bibliography / candidate
+- 2019: [Neural state classification for hybrid systems](<https://doi.org/10.1145/3313149.3313372>) — provisional native assignment; metadata batch not accepted
+- 2019: [Parallel reachability analysis of hybrid systems in XSpeed](<https://doi.org/10.1007/s10009-018-0485-6>) — broader bibliography / candidate
+- 2019: [Parallel reachability analysis of hybrid systems in XSpeed.](<https://doi.org/10.1007/s10009-018-0485-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Probabilistic reachability for multi-parameter bifurcation analysis of cardiac alternans](<https://doi.org/10.1016/j.tcs.2018.02.005>) — broader bibliography / candidate
+- 2019: [Probabilistic reachability for multi-parameter bifurcation analysis of cardiac alternans.](<https://doi.org/10.1016/j.tcs.2018.02.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Quantitative Regular Expressions for Arrhythmia Detection](<https://doi.org/10.1109/tcbb.2018.2885274>) — broader bibliography / candidate
+- 2019: [Quantitative Regular Expressions for Arrhythmia Detection.](<https://doi.org/10.1109/tcbb.2018.2885274>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Response Characterization for Auditing Cell Dynamics in Long Short-term Memory Networks](<https://doi.org/10.1109/ijcnn.2019.8851954>) — provisional native assignment; metadata batch not accepted
+- 2019: [Response Characterization for Auditing Cell Dynamics in Long Short-term Memory Networks](<https://doi.org/10.1109/ijcnn.2019.8851954>) — broader bibliography / candidate
+- 2019: [Sensyml: Simulation Environment for large-scale IoT Applications](<https://doi.org/10.1109/iecon.2019.8927756>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sensyml: Simulation Environment for large-scale IoT Applications](<https://doi.org/10.1109/iecon.2019.8927756>) — broader bibliography / candidate
+- 2019: [Sequential Edge Clustering in Temporal Multigraphs](<https://doi.org/10.48550/arxiv.1905.11724>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sequential Edge Clustering in Temporal Multigraphs](<https://doi.org/10.48550/arXiv.1905.11724>) — broader bibliography / candidate
+- 2019: [Statistical Model Checking](<https://doi.org/10.1007/978-3-319-91908-9_23>) — provisional native assignment; metadata batch not accepted
+- 2019: [Statistical model checking](<https://repositum.tuwien.at/handle/20.500.12708/30240>) — broader bibliography / candidate
+- 2019: [Under the Hood of a Stand-Alone Lagrangian Reachability Tool](<https://doi.org/10.29007/ns8p>) — provisional native assignment; metadata batch not accepted
+- 2019: [Under the Hood of a Stand-Alone Lagrangian Reachability Tool](<https://doi.org/10.29007/ns8p>) — broader bibliography / candidate
+- 2018: [A Compressive Sensing Framework for Distributed Detection of High Closeness Centrality Nodes in Networks](<https://doi.org/10.1007/978-3-030-05414-4_8>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Compressive Sensing Framework for Distributed Detection of High Closeness Centrality Nodes in Networks](<https://doi.org/10.1007/978-3-030-05414-4_8>) — broader bibliography / candidate
+- 2018: [A Deep Variational Autoencoder for Spatial Patterns Clustering in Wafemap Measurement Data](<https://openreview.net/pdf?id=rJem5kTwsm>) — broader bibliography / candidate
+- 2018: [A Mixed-Criticality Integration in Cyber-Physical Systems : A Heterogeneous Time-Triggered Architecture on a Hybrid SoC Platform](<https://doi.org/10.4018/978-1-5225-2845-6.ch007>) — broader bibliography / candidate
+- 2018: [A Roadmap Towards Resilient Internet of Things for Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/abs-1810-06870>) — broader bibliography / candidate
+- 2018: [A multi-bias recurrent neural network for modeling milling sensory data](<https://doi.org/10.1109/icphys.2018.8387640>) — provisional native assignment; metadata batch not accepted
+- 2018: [A multi-bias recurrent neural network for modeling milling sensory data](<https://doi.org/10.1109/icphys.2018.8387640>) — broader bibliography / candidate
+- 2018: [Adaptive Neighborhood Resizing for Stochastic Reachability in Multi-Agent Systems](<https://doi.org/10.48550/arxiv.1805.07929>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive Neighborhood Resizing for Stochastic Reachability in Multi-Agent Systems.](<https://dblp.org/rec/journals/corr/abs-1805-07929>) — broader bibliography / candidate
+- 2018: [An Algebraic Framework for Runtime Verification](<https://doi.org/10.1109/tcad.2018.2858460>) — provisional native assignment; metadata batch not accepted
+- 2018: [An Algebraic Framework for Runtime Verification.](<https://dblp.org/rec/journals/corr/abs-1802-03775>) — broader bibliography / candidate
+- 2018: [Artificial Intelligence Solutions for Verification of Analog and Mixed-Signal Smart Power Systems](<https://repositum.tuwien.at/handle/20.500.12708/57636>) — broader bibliography / candidate
+- 2018: [CPS/IoT Ecosystem: A Platform for Research and Education.](<https://doi.org/10.1007/978-3-030-23703-5_12>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Compressed Sensing in Cyber Physical Social Systems](<https://doi.org/10.1007/978-3-319-95246-8_17>) — provisional native assignment; metadata batch not accepted
+- 2018: [Compressive sensing of high betweenness centrality nodes in networks](<https://doi.org/10.1016/j.physa.2017.12.145>) — provisional native assignment; metadata batch not accepted
+- 2018: [Declarative vs rule-based control for flocking dynamics](<https://doi.org/10.1145/3167132.3167222>) — provisional native assignment; metadata batch not accepted
+- 2018: [Declarative vs rule-based control for flocking dynamics](<https://doi.org/10.1145/3167132.3167222>) — broader bibliography / candidate
+- 2018: [Dynamic Network Model from Partial Observations](<https://doi.org/10.48550/arxiv.1805.10616>) — provisional native assignment; metadata batch not accepted
+- 2018: [Dynamic Network Model from Partial Observations.](<https://dblp.org/rec/conf/nips/GhalebiMGL18>) — broader bibliography / candidate
+- 2018: [Formation Control and Persistent Monitoring in the OpenUAV Swarm Simulator on the NSF CPS-VO](<https://doi.org/10.1109/iccps.2018.00050>) — provisional native assignment; metadata batch not accepted
+- 2018: [Formation Control and Persistent Monitoring in the OpenUAV Swarm Simulator on the NSF CPS-VO](<https://doi.org/10.1109/iccps.2018.00050>) — broader bibliography / candidate
+- 2018: [Generative Adversarial Networks for Clustering Semiconductor Wafer Maps](<https://repositum.tuwien.at/handle/20.500.12708/57650>) — broader bibliography / candidate
+- 2018: [Identifying central nodes for information flow in social networks using compressive sensing](<https://doi.org/10.1007/s13278-018-0506-1>) — provisional native assignment; metadata batch not accepted
+- 2018: [Identifying central nodes for information flow in social networks using compressive sensing](<https://doi.org/10.1007/s13278-018-0506-1>) — broader bibliography / candidate
+- 2018: [Interpretable Neuronal Circuit Policies for Reinforcement Learning Environments](<https://repositum.tuwien.at/handle/20.500.12708/57634>) — broader bibliography / candidate
+- 2018: [Liquid Time-constant Recurrent Neural Networks as Universal Approximators](<https://doi.org/10.48550/arxiv.1811.00321>) — provisional native assignment; metadata batch not accepted
+- 2018: [Liquid Time-constant Recurrent Neural Networks as Universal Approximators.](<https://dblp.org/rec/journals/corr/abs-1811-00321>) — broader bibliography / candidate
+- 2018: [Neural State Classification for Hybrid Systems.](<https://doi.org/10.1007/978-3-030-01090-4_25>) — broader bibliography / candidate
+- 2018: [Neural State Classification for Hybrid Systems.](<https://dblp.org/rec/journals/corr/abs-1807-09901>) — broader bibliography / candidate
+- 2018: [Neuronal Circuit Policies](<https://doi.org/10.48550/arxiv.1803.08554>) — provisional native assignment; metadata batch not accepted
+- 2018: [Neuronal Circuit Policies.](<https://dblp.org/rec/journals/corr/abs-1803-08554>) — broader bibliography / candidate
+- 2018: [OpenUAV: A UAV Testbed for the CPS and Robotics Community](<https://doi.org/10.1109/iccps.2018.00021>) — provisional native assignment; metadata batch not accepted
+- 2018: [OpenUAV: a UAV testbed for the CPS and robotics community.](<https://dblp.org/rec/conf/iccps/SchmittleLVDBRS18>) — broader bibliography / candidate
+- 2018: [Parallel reachability analysis of hybrid systems in XSpeed](<https://doi.org/10.1007/s10009-018-0485-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Probabilistic reachability for multi-parameter bifurcation analysis of cardiac alternans](<https://doi.org/10.1016/j.tcs.2018.02.005>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Production Tests Coverage Analysis in the Simulation Environment](<https://doi.org/10.1109/test.2018.8624870>) — broader bibliography / candidate
+- 2018: [Production Tests Coverage Analysis in the Simulation Environment.](<https://doi.org/10.1109/test.2018.8624870>) — broader bibliography / candidate
+- 2018: [Quantitative Regular Expressions for Arrhythmia Detection](<https://doi.org/10.1109/tcbb.2018.2885274>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Quantitative monitoring of STL with edit distance](<https://doi.org/10.1007/s10703-018-0319-x>) — provisional native assignment; metadata batch not accepted
+- 2018: [Quantitative monitoring of STL with edit distance](<https://doi.org/10.1007/s10703-018-0319-x>) — broader bibliography / candidate
+- 2018: [Re-purposing Compact Neuronal Circuit Policies to Govern Reinforcement Learning Tasks.](<https://dblp.org/rec/journals/corr/abs-1809-04423>) — broader bibliography / candidate
+- 2018: [Resilient Control and Safety for Cyber-Physical Systems](<https://doi.org/10.1109/mt-cps.2018.00015>) — broader bibliography / candidate
+- 2018: [Resilient Control and Safety for Cyber-Physical Systems.](<https://doi.org/10.1109/mt-cps.2018.00015>) — broader bibliography / candidate
+- 2018: [Response Characterization for Auditing Cell Dynamics in Long Short-term Memory Networks.](<https://dblp.org/rec/journals/corr/abs-1809-03864>) — broader bibliography / candidate
+- 2018: [Self-healing by property-guided structural adaptation](<https://doi.org/10.1109/icphys.2018.8387659>) — provisional native assignment; metadata batch not accepted
+- 2018: [Self-healing by property-guided structural adaptation](<https://doi.org/10.1109/icphys.2018.8387659>) — broader bibliography / candidate
+- 2018: [Tight Continuous-Time Reachtubes for Lagrangian Reachability](<https://doi.org/10.1109/cdc.2018.8619647>) — provisional native assignment; metadata batch not accepted
+- 2018: [Tight Continuous-Time Reachtubes for Lagrangian Reachability](<https://doi.org/10.48550/arxiv.1809.07450>) — broader bibliography / candidate
+- 2018: [Tight Continuous-Time Reachtubes for Lagrangian Reachability.](<https://dblp.org/rec/journals/corr/abs-1809-07450>) — broader bibliography / candidate
+- 2018: [Unsupervised Wafermap Patterns Clustering via Variational Autoencoders](<https://doi.org/10.1109/ijcnn.2018.8489422>) — provisional native assignment; metadata batch not accepted
+- 2018: [Unsupervised Wafermap Patterns Clustering via Variational Autoencoders](<https://doi.org/10.1109/ijcnn.2018.8489422>) — broader bibliography / candidate
+- 2018: [c302: a multiscale framework for modelling the nervous system of Caenorhabditis elegans](<https://doi.org/10.1098/rstb.2017.0379>) — provisional native assignment; metadata batch not accepted
+- 2018: [c302: a multiscale framework for modelling the nervous system of Caenorhabditis elegans](<https://doi.org/10.1098/rstb.2017.0379>) — broader bibliography / candidate
+- 2017: [A Component-Based Simplex Architecture for High-Assurance Cyber-Physical Systems](<https://doi.org/10.1109/acsd.2017.23>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Component-Based Simplex Architecture for High-Assurance Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/PhanYCGSSS17>) — broader bibliography / candidate
+- 2017: [A Mixed-Criticality Integration in Cyber-Physical Systems](<https://doi.org/10.4018/978-1-5225-2845-6.ch007>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [A Mixed-Criticality Integration in Cyber-Physical Systems: A Heterogeneous Time-Triggered Architecture on a Hybrid SoC Platform](<https://doi.org/10.4018/978-1-5225-3923-0.ch046>) — broader bibliography / candidate
+- 2017: [A Mixed-Criticality Integration in Cyber-Physical Systems: A Heterogeneous Time-Triggered Architecture on a Hybrid SoC Platform](<https://doi.org/10.4018/978-1-5225-2845-6.ch007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [A Multi-Sensor Data Fusion Approach for Atrial Hypertrophy Disease Diagnosis Based on Characterized Support Vector Hyperspheres](<https://doi.org/10.3390/s17092049>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Multi-Sensor Data Fusion Approach for Atrial Hypertrophy Disease Diagnosis Based on Characterized Support Vector Hyperspheres](<https://doi.org/10.3390/s17092049>) — broader bibliography / candidate
+- 2017: [A Self-Healing Framework for Building Resilient Cyber-Physical Systems](<https://doi.org/10.1109/isorc.2017.7>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Self-Healing Framework for Building Resilient Cyber-Physical Systems](<https://doi.org/10.1109/isorc.2017.7>) — broader bibliography / candidate
+- 2017: [A Survey of Hardware Technologies for Mixed-Critical Integration Explored in the Project $$EMC^2$$](<https://doi.org/10.1007/978-3-319-66284-8_12>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Survey of Hardware Technologies for Mixed-Critical Integration Explored in the Project EMC²](<https://doi.org/10.1007/978-3-319-66284-8_12>) — broader bibliography / candidate
+- 2017: [A novel Bayesian network-based fault prognostic method for semiconductor manufacturing process](<https://doi.org/10.1109/icit.2017.7915579>) — provisional native assignment; metadata batch not accepted
+- 2017: [A novel Bayesian network-based fault prognostic method for semiconductor manufacturing process](<https://doi.org/10.1109/icit.2017.7915579>) — broader bibliography / candidate
+- 2017: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.1007/978-3-662-54580-5_17>) — provisional native assignment; metadata batch not accepted
+- 2017: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.1007/978-3-662-54580-5_17>) — broader bibliography / candidate
+- 2017: [An Automated Auto-encoder Correlation-based Health-Monitoring and Prognostic Method for Machine Bearings](<https://doi.org/10.48550/arxiv.1703.06272>) — provisional native assignment; metadata batch not accepted
+- 2017: [An Automated Auto-encoder Correlation-based Health-Monitoring and Prognostic Method for Machine Bearings.](<https://dblp.org/rec/journals/corr/HasaniWG17>) — broader bibliography / candidate
+- 2017: [Attacking the V: On the Resiliency of Adaptive-Horizon MPC](<https://doi.org/10.1007/978-3-319-68167-2_29>) — provisional native assignment; metadata batch not accepted
+- 2017: [Attacking the V: On the Resiliency of Adaptive-Horizon MPC](<https://doi.org/10.48550/arxiv.1702.00290>) — broader bibliography / candidate
+- 2017: [Attacking the V: On the Resiliency of Adaptive-Horizon MPC.](<https://dblp.org/rec/journals/corr/SmolkaTELYG17>) — broader bibliography / candidate
+- 2017: [Centrality-based Group Formation in Group Recommender Systems](<https://doi.org/10.1145/3041021.3055363>) — provisional native assignment; metadata batch not accepted
+- 2017: [Centrality-based Group Formation in Group Recommender Systems](<http://dl.acm.org/ft_gateway.cfm?id=3055363&type=pdf>) — broader bibliography / candidate
+- 2017: [Collision Avoidance for Mobile Robots with Limited Sensing and Limited Information about Moving Obstacles](<https://doi.org/10.1007/s10703-016-0265-4>) — broader bibliography / candidate
+- 2017: [Collision avoidance for mobile robots with limited sensing and limited information about moving obstacles](<https://doi.org/10.1007/s10703-016-0265-4>) — provisional native assignment; metadata batch not accepted
+- 2017: [Compositional neural-network modeling of complex analog circuits](<https://doi.org/10.1109/ijcnn.2017.7966126>) — provisional native assignment; metadata batch not accepted
+- 2017: [Compositional neural-network modeling of complex analog circuits](<https://doi.org/10.1109/ijcnn.2017.7966126>) — broader bibliography / candidate
+- 2017: [Computing compositional proofs of Input-to-Output Stability using SOS optimization and δ-decidability](<https://doi.org/10.1016/j.nahs.2016.03.008>) — broader bibliography / candidate
+- 2017: [Computing with Biophysical and Hardware-Efficient Neural Models](<https://doi.org/10.1007/978-3-319-59153-7_46>) — provisional native assignment; metadata batch not accepted
+- 2017: [Computing with Biophysical and Hardware-efficient Neural Models](<https://doi.org/10.1007/978-3-319-59153-7_46>) — broader bibliography / candidate
+- 2017: [Declarative vs Rule-based Control for Flocking Dynamics.](<https://dblp.org/rec/journals/corr/abs-1710-10013>) — broader bibliography / candidate
+- 2017: [Extracting Implicit Social Relation for Social Recommendation Techniques in User Rating Prediction](<https://doi.org/10.1145/3041021.3051153>) — provisional native assignment; metadata batch not accepted
+- 2017: [Gaussian convex evidence theory for ordered and fuzzy evidence fusion](<https://doi.org/10.3233/jifs-169333>) — provisional native assignment; metadata batch not accepted
+- 2017: [Gaussian convex evidence theory for ordered and fuzzy evidence fusion](<https://repositum.tuwien.at/handle/20.500.12708/148019>) — broader bibliography / candidate
+- 2017: [HellRank: a Hellinger-based centrality measure for bipartite social networks](<https://doi.org/10.1007/s13278-017-0440-7>) — provisional native assignment; metadata batch not accepted
+- 2017: [HellRank: a Hellinger-based centrality measure for bipartite social networks](<https://doi.org/10.1007/s13278-017-0440-7>) — broader bibliography / candidate
+- 2017: [How to Learn a Model Checker](<https://doi.org/10.48550/arxiv.1712.01935>) — provisional native assignment; metadata batch not accepted
+- 2017: [How to Learn a Model Checker.](<https://dblp.org/rec/journals/corr/abs-1712-01935>) — broader bibliography / candidate
+- 2017: [Lagrangian Reachabililty](<https://doi.org/10.1007/978-3-319-63387-9_19>) — provisional native assignment; metadata batch not accepted
+- 2017: [Lagrangian Reachabililty.](<https://dblp.org/rec/journals/corr/CyrankaIBJSG17>) — broader bibliography / candidate
+- 2017: [Milling-tool wear-condition prediction with statistic analysis and echo-state networks](<https://doi.org/10.1201/9781315198101-27>) — broader bibliography / candidate
+- 2017: [Model Checking Cyber-Physical Systems using Particle Swarm Optimization](<https://doi.org/10.48550/arxiv.1703.01257>) — provisional native assignment; metadata batch not accepted
+- 2017: [Model Checking Cyber-Physical Systems using Particle Swarm Optimization.](<https://dblp.org/rec/journals/corr/PhanSGMSY17>) — broader bibliography / candidate
+- 2017: [Modeling a Simple Non-Associative Learning Mechanism in the Brain of Caenorhabditis elegans](<https://repositum.tuwien.at/handle/20.500.12708/57238>) — broader bibliography / candidate
+- 2017: [Non-Associative Learning Representation in the Nervous System of the Nematode Caenorhabditis elegans](<https://doi.org/10.48550/arxiv.1703.06264>) — provisional native assignment; metadata batch not accepted
+- 2017: [Non-Associative Learning Representation in the Nervous System of the Nematode Caenorhabditis elegans.](<https://dblp.org/rec/journals/corr/HasaniFBG17>) — broader bibliography / candidate
+- 2017: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.1007/978-3-319-67471-1_2>) — provisional native assignment; metadata batch not accepted
+- 2017: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.1007/978-3-319-67471-1_2>) — broader bibliography / candidate
+- 2017: [Runtime Monitoring with Recovery of the SENT Communication Protocol](<https://doi.org/10.1007/978-3-319-63387-9_17>) — provisional native assignment; metadata batch not accepted
+- 2017: [Runtime Monitoring with Recovery of the SENT Communication Protocol](<https://doi.org/10.1007/978-3-319-63387-9_17>) — broader bibliography / candidate
+- 2017: [Runtime Safety Assurance for Adaptive Cyber-Physical Systems](<https://doi.org/10.4018/978-1-5225-2845-6.ch006>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Runtime Safety Assurance for Adaptive Cyber-Physical Systems : ConSerts M and Ontology-Based Runtime Reconfiguration Applied to an Automotive Case Study](<https://doi.org/10.4018/978-1-5225-2845-6.ch006>) — broader bibliography / candidate
+- 2017: [Runtime Safety Assurance for Adaptive Cyber-Physical Systems: ConSerts M and Ontology-Based Runtime Reconfiguration Applied to an Automotive Case Study](<https://doi.org/10.4018/978-1-5225-2845-6.ch006>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [SIM-CE: An Advanced Simulation Platform for Studying the brain of Caenorhabditis elegans](<https://repositum.tuwien.at/handle/20.500.12708/57237>) — broader bibliography / candidate
+- 2017: [SIM-CE: An Advanced Simulink Platform for Studying the Brain of Caenorhabditis elegans](<https://doi.org/10.48550/arxiv.1703.06270>) — broader bibliography / candidate
+- 2017: [SIM-CE: An Advanced Simulink Platform for Studying the Brain of Caenorhabditis elegans.](<https://dblp.org/rec/journals/corr/HasaniBFLG17>) — broader bibliography / candidate
+- 2017: [Searching for Biophysically Realistic Parameters for Dynamic Neuron Models by Genetic Algorithms from Calcium Imaging Recording](<https://doi.org/10.48550/arxiv.1711.01436>) — provisional native assignment; metadata batch not accepted
+- 2017: [Searching for Biophysically Realistic Parameters for Dynamic Neuron Models by Genetic Algorithms from Calcium Imaging Recording.](<https://dblp.org/rec/journals/corr/abs-1711-01436>) — broader bibliography / candidate
+- 2017: [Temporal Logic as Filtering](<https://doi.org/10.3233/978-1-61499-810-5-164>) — provisional native assignment; metadata batch not accepted
+- 2017: [Towards Deterministic and Stochastic Computations with the Izhikevich Spiking-Neuron Model](<https://doi.org/10.1007/978-3-319-59147-6_34>) — provisional native assignment; metadata batch not accepted
+- 2017: [Towards Deterministic and Stochastic Computations with the Izhikevich Spiking-Neuron Model](<https://doi.org/10.1007/978-3-319-59147-6_34>) — broader bibliography / candidate
+- 2017: [Worm-level Control through Search-based Reinforcement Learning](<https://doi.org/10.48550/arxiv.1711.03467>) — provisional native assignment; metadata batch not accepted
+- 2017: [Worm-level Control through Search-based Reinforcement Learning.](<https://dblp.org/rec/journals/corr/abs-1711-03467>) — broader bibliography / candidate
+- 2017: [ZIZO: A Novel Zoom-In-Zoom-Out Search Algorithm for the Global Parameters of Echo-State Networks](<https://doi.org/10.1109/cjece.2017.2703093>) — broader bibliography / candidate
+- 2017: [ZIZO: A Novel Zoom-In–Zoom-Out Search Algorithm for the Global Parameters of Echo-State Networks](<https://doi.org/10.1109/cjece.2017.2703093>) — provisional native assignment; metadata batch not accepted
+- 2016: [A heterogeneous time-triggered architecture on a hybrid system-on-a-chip platform](<https://doi.org/10.1109/isie.2016.7744897>) — provisional native assignment; metadata batch not accepted
+- 2016: [A heterogeneous time-triggered architecture on a hybrid system-on-a-chip platform](<https://doi.org/10.1109/isie.2016.7744897>) — broader bibliography / candidate
+- 2016: [A simulation framework for IEEE 1588](<https://doi.org/10.1109/ispcs.2016.7579516>) — provisional native assignment; metadata batch not accepted
+- 2016: [A simulation framework for IEEE 1588](<https://doi.org/10.1109/ispcs.2016.7579516>) — broader bibliography / candidate
+- 2016: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans](<https://doi.org/10.48550/arxiv.1612.07059>) — broader bibliography / candidate
+- 2016: [ARES: Adaptive Receding-Horizon Synthesis of Optimal Plans.](<https://dblp.org/rec/journals/corr/LukinaEHBYTSG16>) — broader bibliography / candidate
+- 2016: [Applying High-Level Synthesis for Synthesizing Hardware Runtime STL Monitors of Mission-Critical Properties](<https://repositum.tuwien.at/handle/20.500.12708/56824>) — broader bibliography / candidate
+- 2016: [Applying Runtime Monitoring for Automotive Electronic Development](<https://doi.org/10.1007/978-3-319-46982-9_30>) — provisional native assignment; metadata batch not accepted
+- 2016: [Applying Runtime Monitoring for Automotive Electronic Development](<https://doi.org/10.1007/978-3-319-46982-9_30>) — broader bibliography / candidate
+- 2016: [Bifurcation Analysis of Cardiac Alternans Using $$\delta $$ -Decidability](<https://doi.org/10.1007/978-3-319-45177-0_9>) — provisional native assignment; metadata batch not accepted
+- 2016: [Bifurcation Analysis of Cardiac Alternans Using $$\delta $$ -Decidability](<https://doi.org/10.1007/978-3-319-45177-0_9>) — broader bibliography / candidate
+- 2016: [Computing compositional proofs of Input-to-Output Stability using SOS optimization and δ -decidability](<https://doi.org/10.1016/j.nahs.2016.03.008>) — provisional native assignment; metadata batch not accepted
+- 2016: [Cyber-physical systems : challenge of the 21st century](<https://doi.org/10.1007/s00502-016-0426-6>) — broader bibliography / candidate
+- 2016: [Cyber-physical systems: challenge of the 21st century](<https://doi.org/10.1007/s00502-016-0426-6>) — provisional native assignment; metadata batch not accepted
+- 2016: [CyberCardia project: Modeling, verification and validation of implantable cardiac devices](<https://doi.org/10.1109/bibm.2016.7822737>) — provisional native assignment; metadata batch not accepted
+- 2016: [CyberCardia project: Modeling, verification and validation of implantable cardiac devices](<http://jglobal.jst.go.jp/en/public/20090422/201702220746734471>) — broader bibliography / candidate
+- 2016: [Discrete Abstraction of Multiaffine Systems](<https://doi.org/10.1007/978-3-319-47151-8_9>) — provisional native assignment; metadata batch not accepted
+- 2016: [Discrete Abstraction of Multiaffine Systems](<https://doi.org/10.1007/978-3-319-47151-8_9>) — broader bibliography / candidate
+- 2016: [Efficient modeling of complex Analog integrated circuits using neural networks](<https://doi.org/10.1109/prime.2016.7519486>) — provisional native assignment; metadata batch not accepted
+- 2016: [Efficient modeling of complex Analog integrated circuits using neural networks](<https://doi.org/10.1109/prime.2016.7519486>) — broader bibliography / candidate
+- 2016: [Feedback Control for Statistical Model Checking of Cyber-Physical Systems](<https://doi.org/10.1007/978-3-319-47166-2_4>) — provisional native assignment; metadata batch not accepted
+- 2016: [Feedback Control for Statistical Model Checking of Cyber-Physical Systems](<https://doi.org/10.1007/978-3-319-47166-2_4>) — broader bibliography / candidate
+- 2016: [Guided search for hybrid systems based on coarse-grained space abstractions.](<https://doi.org/10.1007/s10009-015-0393-y>) — broader bibliography / candidate
+- 2016: [Love Thy Neighbor: V-Formation as a Problem of Model Predictive Control (Invited Paper)](<https://doi.org/10.4230/lipics.concur.2016.4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Love Thy Neighbor: V-Formation as a Problem of Model Predictive Control.](<https://dblp.uni-trier.de/db/conf/concur/concur2016.html#YangGST16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Love Thy Neighbor: V-Formation as a Problem of Model Predictive Control.](<https://doi.org/10.4230/lipics.concur.2016.4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Milling-Tool Wear-Condition Prediction with Statistic Analysis and Echo-State Networks](<https://repositum.tuwien.at/handle/20.500.12708/56839>) — broader bibliography / candidate
+- 2016: [Monitoring of MTL Specifications With IBM’s Spiking-Neuron Model](<https://doi.org/10.3850/9783981537079_0139>) — provisional native assignment; metadata batch not accepted
+- 2016: [Monitoring of MTL specifications with IBM's spiking-neuron model.](<https://dblp.org/rec/conf/date/SelyuninNBNG16>) — broader bibliography / candidate
+- 2016: [Parallel Reachability Analysis for Hybrid Systems.](<https://dblp.org/rec/journals/corr/GurungDBBGR16>) — broader bibliography / candidate
+- 2016: [Parallel reachability analysis for hybrid systems](<https://doi.org/10.1109/memcod.2016.7797741>) — provisional native assignment; metadata batch not accepted
+- 2016: [Probabilistic reachability analysis of the tap withdrawal circuit in caenorhabditis elegans](<https://doi.org/10.1109/hldvt.2016.7748272>) — provisional native assignment; metadata batch not accepted
+- 2016: [Probabilistic reachability analysis of the tap withdrawal circuit in caenorhabditis elegans](<https://doi.org/10.1109/hldvt.2016.7748272>) — broader bibliography / candidate
+- 2016: [Quantitative Monitoring of STL with Edit Distance](<https://doi.org/10.1007/978-3-319-46982-9_13>) — broader bibliography / candidate
+- 2016: [Quantitative Monitoring of STL with Edit Distance.](<https://doi.org/10.1007/978-3-319-46982-9_13>) — broader bibliography / candidate
+- 2016: [Quantitative Regular Expressions for Arrhythmia Detection Algorithms](<https://doi.org/10.48550/arxiv.1612.07770>) — broader bibliography / candidate
+- 2016: [Regular Expressions for Irregular Rhythms.](<https://dblp.org/rec/journals/corr/AbbasRBSG16>) — broader bibliography / candidate
+- 2016: [Temporal Logic as Filtering](<https://doi.org/10.1145/2883817.2883839>) — broader bibliography / candidate
+- 2016: [Temporal Logic as Filtering.](<https://doi.org/10.1145/2883817.2883839>) — broader bibliography / candidate
+- 2016: [The HARMONIA Project: Hardware Monitoring for Automotive Systems-of-Systems](<https://doi.org/10.1007/978-3-319-47169-3_28>) — provisional native assignment; metadata batch not accepted
+- 2016: [The HARMONIA Project: Hardware Monitoring for Automotive Systems-of-Systems](<https://doi.org/10.1007/978-3-319-47169-3_28>) — broader bibliography / candidate

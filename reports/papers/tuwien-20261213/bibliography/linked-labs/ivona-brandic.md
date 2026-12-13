@@ -1,0 +1,185 @@
+# Ivona Brandic
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **73**. Broader retained bibliography records: **178**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Decentralized and Self-Adaptive Approach for Monitoring Volatile Edge Environments.](<https://doi.org/10.1145/3736726>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [An Online Approach for Entanglement Verification Using Classical Shadows](<https://doi.org/10.48550/arxiv.2603.26602>) — provisional native assignment; metadata batch not accepted
+- 2026: [Characterizing LLM Inference Energy-Performance Tradeoffs Across Workloads and GPU Scaling](<https://doi.org/10.1109/ccgrid68966.2026.00013>) — provisional native assignment; metadata batch not accepted
+- 2026: [DySCo: Dynamic Sharding for Collaborative Edge-Cloud LLM Inference with Depth-Synchronized Batching](<https://doi.org/10.48550/arxiv.2610.08268>) — provisional native assignment; metadata batch not accepted
+- 2026: [GreenServ: Energy-Efficient Context-Aware Dynamic Routing for Multi-Model LLM Inference](<https://doi.org/10.48550/arxiv.2601.17551>) — provisional native assignment; metadata batch not accepted
+- 2026: [INAR-VL: Input-Aware Routing for Edge-Cloud Vision-Language Inference.](<https://doi.org/10.48550/arxiv.2605.18853>) — broader bibliography / candidate
+- 2026: [INAR-VL: Input-Aware Routing for Edge–Cloud Vision–Language Inference](<https://doi.org/10.1145/3812836.3814782>) — provisional native assignment; metadata batch not accepted
+- 2026: [INAR-VL: Input-Aware Routing for Edge–Cloud Vision–Language Inference](<https://doi.org/10.1145/3812836.3814782>) — broader bibliography / candidate
+- 2026: [On-Device Federated Learning for Remote Alpine Livestock Monitoring](<https://doi.org/10.1007/978-3-031-99857-7_26>) — broader bibliography / candidate
+- 2025: [A Decentralized and Self-Adaptive Approach for Monitoring Volatile Edge Environments](<https://doi.org/10.1145/3736726>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [A Decentralized and Self-Adaptive Approach for Monitoring Volatile Edge Environments](<https://doi.org/10.1145/3736726>) — broader bibliography / candidate
+- 2025: [Breaking Down Quantum Compilation: Profiling and Identifying Costly Passes](<https://doi.org/10.1109/isvlsi65124.2025.11130327>) — provisional native assignment; metadata batch not accepted
+- 2025: [Breaking Down Quantum Compilation: Profiling and Identifying Costly Passes](<https://doi.org/10.1109/ISVLSI65124.2025.11130327>) — broader bibliography / candidate
+- 2025: [Breaking Down Quantum Compilation: Profiling and Identifying Costly Passes.](<https://doi.org/10.48550/arxiv.2504.15141>) — broader bibliography / candidate
+- 2025: [Clustered Federated Learning with Hierarchical Knowledge Distillation.](<https://doi.org/10.48550/arxiv.2512.10443>) — broader bibliography / candidate
+- 2025: [Exploring Channel Distinguishability in Local Neighborhoods of the Model Space in Quantum Neural Networks](<https://doi.org/10.48550/arxiv.2410.09470>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Exploring channel distinguishability in local neighborhoods of the model space in quantum neural networks.](<https://dblp.org/rec/conf/iclr/HerbstCMB25>) — broader bibliography / candidate
+- 2025: [FRESCO: Fast and Reliable Edge Offloading With Reputation-Based Hybrid Smart Contracts](<https://doi.org/10.1109/tsc.2025.3609833>) — provisional native assignment; metadata batch not accepted
+- 2025: [GREEN-CODE: Learning to Optimize Energy Efficiency in LLM-based Code Generation](<https://doi.org/10.48550/arXiv.2501.11006>) — broader bibliography / candidate
+- 2025: [GREEN-CODE: Optimizing Energy Efficiency in Large Language Models for Code Generation.](<https://doi.org/10.48550/arxiv.2501.11006>) — broader bibliography / candidate
+- 2025: [Green-Code: Learning to Optimize Energy Efficiency in Llm-Based Code Generation](<https://doi.org/10.1109/ccgrid64434.2025.00068>) — provisional native assignment; metadata batch not accepted
+- 2025: [Investigating Energy Efficiency and Performance Trade-offs in LLM Inference Across Tasks and DVFS Settings](<https://doi.org/10.48550/arXiv.2501.08219>) — broader bibliography / candidate
+- 2025: [Investigating Energy Efficiency and Performance Trade-offs in LLM Inference Across Tasks and DVFS Settings.](<https://doi.org/10.48550/arxiv.2501.08219>) — broader bibliography / candidate
+- 2025: [Limits of quantum generative models with classical sampling hardness](<https://doi.org/10.48550/arxiv.2512.24801>) — provisional native assignment; metadata batch not accepted
+- 2025: [On-Device Federated Learning for Remote Alpine Livestock Monitoring](<https://doi.org/10.1007/978-3-031-99857-7_26>) — provisional native assignment; metadata batch not accepted
+- 2025: [Qubit-Efficient QUBO Formulation for Constrained Optimization Problems](<https://doi.org/10.48550/arxiv.2509.08080>) — provisional native assignment; metadata batch not accepted
+- 2025: [Qubit-Efficient QUBO Formulation for Constrained Optimization Problems](<https://doi.org/10.48550/arXiv.2509.08080>) — broader bibliography / candidate
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](<https://doi.org/10.1145/3696630.3731623>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](<https://doi.org/10.1145/3696630.3731623>) — broader bibliography / candidate
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software.](<https://doi.org/10.48550/arxiv.2503.11450>) — broader bibliography / candidate
+- 2025: [Towards Energy-Efficient Split Computing: A Hardware-Software Co-Design Perspective](<https://doi.org/10.5281/zenodo.15100584>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Decentralized and Self-Adaptive Approach for Monitoring Volatile Edge Environments.](<https://doi.org/10.48550/arxiv.2405.07806>) — broader bibliography / candidate
+- 2024: [ABBA-VSM: Time Series Classification Using Symbolic Representation on the Edge](<https://doi.org/10.1007/978-981-96-0805-8_3>) — provisional native assignment; metadata batch not accepted
+- 2024: [ABBA-VSM: Time Series Classification using Symbolic Representation on the Edge](<https://doi.org/10.48550/arXiv.2410.10285>) — broader bibliography / candidate
+- 2024: [ABBA-VSM: Time Series Classification using Symbolic Representation on the Edge.](<https://doi.org/10.48550/arxiv.2410.10285>) — broader bibliography / candidate
+- 2024: [DynaSplit: A Hardware-Software Co-Design Framework for Energy-Aware Inference on Edge](<https://doi.org/10.48550/arxiv.2410.23881>) — provisional native assignment; metadata batch not accepted
+- 2024: [DynaSplit: A Hardware-Software Co-Design Framework for Energy-Aware Inference on Edge](<https://doi.org/10.48550/arXiv.2410.23881>) — broader bibliography / candidate
+- 2024: [Exploring Channel Distinguishability in Local Neighborhoods of the Model Space in Quantum Neural Networks](<https://doi.org/10.48550/arXiv.2410.09470>) — broader bibliography / candidate
+- 2024: [Exploring Channel Distinguishability in Local Neighborhoods of the Model Space in Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2410.09470>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [FLIGAN](<https://doi.org/10.1145/3642968.3654813>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [FLIGAN: Enhancing Federated Learning with Incomplete Data using GAN](<https://doi.org/10.48550/arxiv.2403.16930>) — provisional native assignment; metadata batch not accepted
+- 2024: [FLIGAN: Enhancing Federated Learning with Incomplete Data using GAN](<https://doi.org/10.1145/3642968.3654813>) — broader bibliography / candidate
+- 2024: [FLIGAN: Enhancing Federated Learning with Incomplete Data using GAN.](<https://doi.org/10.1145/3642968.3654813>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [FRESCO: Fast and Reliable Edge Offloading with Reputation-based Hybrid Smart Contracts](<https://doi.org/10.48550/arXiv.2410.06715>) — broader bibliography / candidate
+- 2024: [FRESCO: Fast and Reliable Edge Offloading with Reputation-based Hybrid Smart Contracts.](<https://doi.org/10.48550/arxiv.2410.06715>) — broader bibliography / candidate
+- 2024: [Generic and ML Workloads in an HPC Datacenter: Node Energy, Job Failures, and Node-Job Analysis](<https://doi.org/10.1109/icpads63350.2024.00097>) — provisional native assignment; metadata batch not accepted
+- 2024: [Generic and ML Workloads in an HPC Datacenter: Node Energy, Job Failures, and Node-Job Analysis](<https://doi.org/10.48550/arXiv.2409.08949>) — broader bibliography / candidate
+- 2024: [Generic and ML Workloads in an HPC Datacenter: Node Energy, Job Failures, and Node-Job Analysis.](<https://doi.org/10.48550/arxiv.2409.08949>) — broader bibliography / candidate
+- 2024: [Machine Learning Workflows in the Computing Continuum for Environmental Monitoring](<https://doi.org/10.1007/978-3-031-63775-9_27>) — provisional native assignment; metadata batch not accepted
+- 2024: [Machine Learning Workflows in the Computing Continuum for Environmental Monitoring](<https://doi.org/10.1007/978-3-031-63775-9_27>) — broader bibliography / candidate
+- 2024: [On Optimizing Hyperparameters for Quantum Neural Networks](<https://doi.org/10.1109/qce60285.2024.00174>) — provisional native assignment; metadata batch not accepted
+- 2024: [On Optimizing Hyperparameters for Quantum Neural Networks](<https://doi.org/10.48550/arXiv.2403.18579>) — broader bibliography / candidate
+- 2024: [On Optimizing Hyperparameters for Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2403.18579>) — broader bibliography / candidate
+- 2024: [Paving the Way to Hybrid Quantum-Classical Scientific Workflows](<https://doi.org/10.48550/arXiv.2404.10389>) — broader bibliography / candidate
+- 2024: [Paving the Way to Hybrid Quantum-Classical Scientific Workflows.](<https://doi.org/10.48550/arxiv.2404.10389>) — broader bibliography / candidate
+- 2024: [Paving the way to hybrid quantum–classical scientific workflows](<https://doi.org/10.1016/j.future.2024.04.030>) — provisional native assignment; metadata batch not accepted
+- 2024: [Proteus: Towards Intent-driven Automated Resource Management Framework for Edge Sensor Nodes](<https://doi.org/10.1145/3659995.3660037>) — provisional native assignment; metadata batch not accepted
+- 2024: [Proteus: Towards Intent-driven Automated Resource Management Framework for Edge Sensor Nodes](<https://doi.org/10.1145/3659995.3660037>) — broader bibliography / candidate
+- 2024: [RIGOLETTO: A Workflow Definition Language for Hybrid Quantum-Classical Scientific Applications](<https://doi.org/10.1109/cbi62504.2024.00015>) — provisional native assignment; metadata batch not accepted
+- 2024: [RIGOLETTO: A Workflow Definition Language for Hybrid Quantum-Classical Scientific Applications](<https://doi.org/10.1109/CBI62504.2024.00015>) — broader bibliography / candidate
+- 2024: [Streaming IoT Data and the Quantum Edge: A Classic/Quantum Machine Learning Use Case](<https://doi.org/10.1007/978-3-031-50684-0_14>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Streaming IoT Data and the Quantum Edge: A Classic/Quantum Machine Learning Use Case](<https://doi.org/10.1007/978-3-031-50684-0_14>) — broader bibliography / candidate
+- 2024: [Streaming IoT Data and the Quantum Edge: A Classic/Quantum Machine Learning Use Case.](<https://doi.org/10.48550/arxiv.2402.15542>) — broader bibliography / candidate
+- 2024: [The computing continuum: From IoT to the cloud](<https://doi.org/10.1016/j.iot.2024.101272>) — provisional native assignment; metadata batch not accepted
+- 2024: [The computing continuum: From IoT to the cloud](<https://doi.org/10.1016/j.iot.2024.101272>) — broader bibliography / candidate
+- 2024: [Training Computer Scientists for the Challenges of Hybrid Quantum-Classical Computing](<https://doi.org/10.1109/ccgrid59990.2024.00075>) — provisional native assignment; metadata batch not accepted
+- 2024: [Training Computer Scientists for the Challenges of Hybrid Quantum-Classical Computing](<https://doi.org/10.48550/arXiv.2403.00885>) — broader bibliography / candidate
+- 2024: [Training Computer Scientists for the Challenges of Hybrid Quantum-Classical Computing.](<https://doi.org/10.48550/arxiv.2403.00885>) — broader bibliography / candidate
+- 2023: [A Data-driven Analysis of a Cloud Data Center: Statistical Characterization of Workload, Energy and Temperature](<https://doi.org/10.1145/3603166.3632137>) — provisional native assignment; metadata batch not accepted
+- 2023: [Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case](<https://doi.org/10.1007/978-3-031-40843-4_11>) — provisional native assignment; metadata batch not accepted
+- 2023: [Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case](<https://doi.org/10.1007/978-3-031-40843-4_11>) — broader bibliography / candidate
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge](<https://doi.org/10.1109/ase56229.2023.00046>) — provisional native assignment; metadata batch not accepted
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge](<https://doi.org/10.1109/ASE56229.2023.00046>) — broader bibliography / candidate
+- 2023: [An Energy-Aware Approach to Design Self-Adaptive AI-based Applications on the Edge.](<https://doi.org/10.48550/arxiv.2309.00022>) — broader bibliography / candidate
+- 2023: [Cost-Aware Neural Network Splitting and Dynamic Rescheduling for Edge Intelligence](<https://doi.org/10.1145/3578354.3592871>) — provisional native assignment; metadata batch not accepted
+- 2023: [Cost-Aware Neural Network Splitting and Dynamic Rescheduling for Edge Intelligence](<https://doi.org/10.1145/3578354.3592871>) — broader bibliography / candidate
+- 2023: [Data-centric Edge-AI: A Symbolic Representation Use Case](<https://doi.org/10.1109/edge60047.2023.00052>) — provisional native assignment; metadata batch not accepted
+- 2023: [Data-centric Edge-AI: A Symbolic Representation Use Case](<https://doi.org/10.1109/EDGE60047.2023.00052>) — broader bibliography / candidate
+- 2023: [International Conference on High Performance Computing](<https://doi.org/10.1007/978-3-031-40843-4>) — broader bibliography / candidate
+- 2023: [Streaming IoT Data and the Quantum Edge: A Classic/Quantum Machine Learning Use Case.](<https://doi.org/10.1007/978-3-031-50684-0_14>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Sustainable Environmental Monitoring via Energy and Information Efficient Multi-Node Placement](<https://doi.org/10.1109/JIOT.2023.3303124>) — broader bibliography / candidate
+- 2023: [Sustainable Environmental Monitoring via Energy and Information Efficient Multinode Placement](<https://doi.org/10.1109/jiot.2023.3303124>) — provisional native assignment; metadata batch not accepted
+- 2023: [SymED: Adaptive and Online Symbolic Representation of Data on the Edge](<https://doi.org/10.1007/978-3-031-39698-4_28>) — provisional native assignment; metadata batch not accepted
+- 2023: [SymED: Adaptive and Online Symbolic Representation of Data on the Edge](<https://doi.org/10.1007/978-3-031-39698-4_28>) — broader bibliography / candidate
+- 2023: [SymED: Adaptive and Online Symbolic Representation of Data on the Edge.](<https://doi.org/10.48550/arxiv.2309.03014>) — broader bibliography / candidate
+- 2023: [TAROT: Spatio-Temporal Function Placement for Serverless Smart City Applications](<https://doi.org/10.1109/UCC56403.2022.00013>) — broader bibliography / candidate
+- 2022: [A Roadmap To Post-Moore Era for Distributed Systems](<https://doi.org/10.1145/3524053.3542747>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Roadmap To Post-Moore Era for Distributed Systems](<https://doi.org/10.1145/3524053.3542747>) — broader bibliography / candidate
+- 2022: [AI for Next Generation Computing: Emerging Trends and Future Directions.](<https://doi.org/10.48550/arxiv.2203.04159>) — broader bibliography / candidate
+- 2022: [AI for next generation computing: Emerging trends and future directions](<https://doi.org/10.1016/j.iot.2022.100514>) — provisional native assignment; metadata batch not accepted
+- 2022: [ARES: Reliable and Sustainable Edge Provisioning for Wireless Sensor Networks.](<https://doi.org/10.1109/tsusc.2021.3049850>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [DEMon: Decentralized Monitoring for Highly Volatile Edge Environments](<https://doi.org/10.1109/ucc56403.2022.00026>) — provisional native assignment; metadata batch not accepted
+- 2022: [Data Science Driven Methods for Sustainable and Failure Tolerant Edge Systems.](<https://doi.org/10.1145/3489525.3511694>) — broader bibliography / candidate
+- 2022: [Edge Workload Trace Gathering and Analysis for Benchmarking](<https://doi.org/10.1109/icfec54809.2022.00012>) — provisional native assignment; metadata batch not accepted
+- 2022: [Edge Workload Trace Gathering and Analysis for Benchmarking](<https://doi.org/10.1109/ICFEC54809.2022.00012>) — broader bibliography / candidate
+- 2022: [Edge offloading for microservice architectures](<https://doi.org/10.1145/3517206.3526266>) — provisional native assignment; metadata batch not accepted
+- 2022: [Edge offloading for microservice architectures](<https://doi.org/10.1145/3517206.3526266>) — broader bibliography / candidate
+- 2022: [Molecular Dynamics Workflow Decomposition for Hybrid Classic/Quantum Systems](<https://doi.org/10.1109/escience55777.2022.00048>) — provisional native assignment; metadata batch not accepted
+- 2022: [Molecular Dynamics Workflow Decomposition for Hybrid Classic/Quantum Systems](<https://doi.org/10.1109/eScience55777.2022.00048>) — broader bibliography / candidate
+- 2022: [Multiagent Bayesian Deep Reinforcement Learning for Microgrid Energy Management Under Communication Failures.](<https://doi.org/10.1109/jiot.2021.3131719>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [SEA-LEAP: Self-Adaptive and Locality-Aware Edge Analytics Placement.](<https://doi.org/10.1109/tsc.2021.3104458>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [TAROT: Spatio-Temporal Function Placement for Serverless Smart City Applications](<https://doi.org/10.1109/ucc56403.2022.00013>) — provisional native assignment; metadata batch not accepted
+- 2021: [ARES: Reliable and Sustainable Edge Provisioning for Wireless Sensor Networks](<https://doi.org/10.1109/tsusc.2021.3049850>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [ARES: Reliable and Sustainable Edge Provisioning for Wireless Sensor Networks](<https://doi.org/10.1109/tsusc.2021.3049850>) — broader bibliography / candidate
+- 2021: [Increasing Traffic Safety with Real-Time Edge Analytics and 5G](<https://doi.org/10.1145/3434770.3459732>) — provisional native assignment; metadata batch not accepted
+- 2021: [Increasing Traffic Safety with Real-Time Edge Analytics and 5G](<https://doi.org/10.1145/3434770.3459732>) — broader bibliography / candidate
+- 2021: [Learning Spatiotemporal Failure Dependencies for Resilient Edge Computing Services.](<https://doi.org/10.1109/tpds.2020.3046188>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Multi-agent Bayesian Deep Reinforcement Learning for Microgrid Energy Management under Communication Failures.](<https://dblp.org/rec/journals/corr/abs-2111-11868>) — broader bibliography / candidate
+- 2021: [Multiagent Bayesian Deep Reinforcement Learning for Microgrid Energy Management Under Communication Failures](<https://doi.org/10.1109/jiot.2021.3131719>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [On the Future of Cloud Engineering](<https://doi.org/10.1109/ic2e52221.2021.00044>) — provisional native assignment; metadata batch not accepted
+- 2021: [On the Future of Cloud Engineering.](<https://dblp.org/rec/journals/corr/abs-2108-08685>) — broader bibliography / candidate
+- 2021: [SEA-LEAP: Self-Adaptive and Locality-Aware Edge Analytics Placement](<https://doi.org/10.1109/tsc.2021.3104458>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [SEA-LEAP: Self-adaptive and Locality-aware Edge Analytics Placement](<https://doi.org/10.1109/tsc.2021.3104458>) — broader bibliography / candidate
+- 2021: [Sustainable Data Centers](<https://repositum.tuwien.at/handle/20.500.12708/30741>) — broader bibliography / candidate
+- 2021: [Sustainable and Trustworthy Edge Machine Learning](<https://doi.org/10.1109/mic.2021.3104383>) — provisional native assignment; metadata batch not accepted
+- 2021: [Sustainable and Trustworthy Edge Machine Learning.](<https://doi.org/10.1109/mic.2021.3104383>) — broader bibliography / candidate
+- 2020: [ACM SIGMETRICS International Workshop on Distributed Cloud Computing (DCC)](<https://doi.org/10.1145/3439602.3439617>) — provisional native assignment; metadata batch not accepted
+- 2020: [Learning Spatiotemporal Failure Dependencies for Resilient Edge Computing Services](<https://doi.org/10.1109/tpds.2020.3046188>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Learning Spatiotemporal Failure Dependencies for Resilient Edge Computing Services](<https://doi.org/10.1109/tpds.2020.3046188>) — broader bibliography / candidate
+- 2020: [Performance-Based Pricing in Multi-Core Geo-Distributed Cloud Computing](<https://doi.org/10.1109/tcc.2016.2628368>) — broader bibliography / candidate
+- 2020: [Performance-Based Pricing in Multi-Core Geo-Distributed Cloud Computing.](<https://doi.org/10.1109/tcc.2016.2628368>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Reliability Management for Blockchain-Based Decentralized Multi-Cloud](<https://doi.org/10.1109/ccgrid49817.2020.00-91>) — provisional native assignment; metadata batch not accepted
+- 2020: [Reliability Management for Blockchain-Based Decentralized Multi-Cloud](<https://doi.org/10.1109/ccgrid49817.2020.00-91>) — broader bibliography / candidate
+- 2020: [Resilient Edge Data Management Framework](<https://doi.org/10.1109/tsc.2019.2962016>) — broader bibliography / candidate
+- 2020: [Resilient Edge Data Management Framework.](<https://doi.org/10.1109/tsc.2019.2962016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Staleness Control for Edge Data Analytics](<https://doi.org/10.1145/3393691.3394219>) — provisional native assignment; metadata batch not accepted
+- 2020: [Staleness Control for Edge Data Analytics](<https://doi.org/10.1145/3392156>) — broader bibliography / candidate
+- 2020: [Staleness Control for Edge Data Analytics](<https://doi.org/10.1145/3410048.3410060>) — broader bibliography / candidate
+- 2020: [Staleness Control for Edge Data Analytics.](<https://doi.org/10.1145/3392156>) — broader bibliography / candidate
+- 2020: [Towards an Integrated Platform for Big Data Analysis.](<https://dblp.org/rec/journals/corr/abs-2004-13021>) — broader bibliography / candidate
+- 2019: [Addressing Application Latency Requirements through Edge Scheduling](<https://doi.org/10.1007/s10723-019-09493-z>) — provisional native assignment; metadata batch not accepted
+- 2019: [Addressing Application Latency Requirements through Edge Scheduling](<https://doi.org/10.1007/s10723-019-09493-z>) — broader bibliography / candidate
+- 2019: [EFPO](<https://doi.org/10.1145/3344341.3368818>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [EFPO: Energy Efficient and Failure Predictive Edge Offloading](<https://doi.org/10.1145/3344341.3368818>) — broader bibliography / candidate
+- 2019: [EFPO: Energy Efficient and Failure Predictive Edge Offloading.](<https://doi.org/10.1145/3344341.3368818>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Energy and Profit-Aware Proof-of-Stake Offloading in Blockchain-based VANETs](<https://doi.org/10.1145/3344341.3368797>) — provisional native assignment; metadata batch not accepted
+- 2019: [Energy and Profit-Aware Proof-of-Stake Offloading in Blockchain-based VANETs](<https://doi.org/10.1145/3344341.3368797>) — broader bibliography / candidate
+- 2019: [Facilitating Near Real Time Analytics on the Edge](<https://repositum.tuwien.at/handle/20.500.12708/57696>) — broader bibliography / candidate
+- 2019: [Facilitating Near Real Time Analytics on the Edge.](<https://doi.org/10.1109/meco.2019.8760130>) — broader bibliography / candidate
+- 2019: [Fuzzy Handoff Control in Edge Offloading](<https://doi.org/10.1109/icfc.2019.00020>) — provisional native assignment; metadata batch not accepted
+- 2019: [Fuzzy Handoff Control in Edge Offloading](<https://doi.org/10.1109/icfc.2019.00020>) — broader bibliography / candidate
+- 2019: [Multi-Objective Mobile Edge Provisioning in Small Cell Clouds](<https://doi.org/10.1145/3297663.3310301>) — provisional native assignment; metadata batch not accepted
+- 2019: [Resilient Edge Data Management Framework](<https://doi.org/10.1109/tsc.2019.2962016>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Towards Edge Benchmarking: A Methodology for Characterizing Edge Workloads](<https://doi.org/10.1109/fas-w.2019.00030>) — provisional native assignment; metadata batch not accepted
+- 2019: [Towards Edge Benchmarking: A Methodology for Characterizing Edge Workloads](<https://doi.org/10.1109/fas-w.2019.00030>) — broader bibliography / candidate
+- 2019: [Using meta-heuristics and machine learning for software optimization of parallel computing systems: a systematic literature review.](<https://doi.org/10.1007/s00607-018-0614-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [A Cloud Controller for Performance-Based Pricing.](<https://dblp.org/rec/journals/corr/abs-1809-05840>) — broader bibliography / candidate
+- 2018: [A Review of Machine Learning and Meta-heuristic Methods for Scheduling Parallel Computing Systems](<https://doi.org/10.1145/3230905.3230906>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive Recovery of Incomplete Datasets for Edge Analytics](<https://doi.org/10.1109/cfec.2018.8358726>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive Recovery of Incomplete Datasets for Edge Analytics](<https://doi.org/10.1109/cfec.2018.8358726>) — broader bibliography / candidate
+- 2018: [Consistency of the Fittest: Towards Dynamic Staleness Control for Edge Data Analytics](<https://doi.org/10.1007/978-3-030-10549-5_4>) — provisional native assignment; metadata batch not accepted
+- 2018: [Consistency of the Fittest: Towards Dynamic Staleness Control for Edge Data Analytics](<https://doi.org/10.1007/978-3-030-10549-5_4>) — broader bibliography / candidate
+- 2018: [Dependency Mining for Service Resilience at the Edge](<https://doi.org/10.1109/sec.2018.00024>) — provisional native assignment; metadata batch not accepted
+- 2018: [Dependency Mining for Service Resilience at the Edge](<https://doi.org/10.1109/sec.2018.00024>) — broader bibliography / candidate
+- 2018: [Energy monitoring as an essential building block towards sustainable ultrascale systems.](<https://doi.org/10.1016/j.suscom.2017.10.013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [First Hop Mobile Offloading of DAG Computations](<https://doi.org/10.1109/ccgrid.2018.00023>) — provisional native assignment; metadata batch not accepted
+- 2018: [First-Hop Mobile Offloading of DAG Computations](<https://repositum.tuwien.at/handle/20.500.12708/57367>) — broader bibliography / candidate
+- 2018: [Multi-Objective Mobile Edge Provisioning in Small Cell Clouds](<https://doi.org/10.1145/3297663.3310301>) — broader bibliography / candidate
+- 2018: [Performance-Based Pricing in Multi-Core Geo-Distributed Cloud Computing.](<https://dblp.org/rec/journals/corr/abs-1809-05842>) — broader bibliography / candidate
+- 2018: [Pervasive Cloud Controller for Geotemporal Inputs.](<https://dblp.org/rec/journals/corr/abs-1809-05838>) — broader bibliography / candidate
+- 2018: [Scheduling Latency-Sensitive Applications in Edge Computing](<https://doi.org/10.5220/0006706201580168>) — provisional native assignment; metadata batch not accepted
+- 2018: [Scheduling Latency-Sensitive Applications in Edge Computing](<https://doi.org/10.5220/0006706201580168>) — broader bibliography / candidate
+- 2018: [Using Meta-heuristics and Machine Learning for Software Optimization of Parallel Computing Systems: A Systematic Literature Review.](<https://dblp.org/rec/journals/corr/abs-1801-09444>) — broader bibliography / candidate
+- 2018: [Using meta-heuristics and machine learning for software optimization of parallel computing systems: a systematic literature review](<https://doi.org/10.1007/s00607-018-0614-9>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Efficient Edge Storage Management Based on Near Real-Time Forecasts](<https://doi.org/10.1109/icfec.2017.9>) — provisional native assignment; metadata batch not accepted
+- 2017: [Efficient Edge Storage Management Based on Near Real-Time Forecasts](<https://doi.org/10.1109/icfec.2017.9>) — broader bibliography / candidate
+- 2017: [Energy monitoring as an essential building block towards sustainable ultrascale systems](<https://doi.org/10.1016/j.suscom.2017.10.013>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Energy monitoring as an essential building block towards sustainable ultrascale systems](<https://doi.org/10.1016/j.suscom.2017.10.013>) — broader bibliography / candidate
+- 2017: [Quality of Service Channelling for Latency Sensitive Edge Applications](<https://doi.org/10.1109/ieee.edge.2017.30>) — provisional native assignment; metadata batch not accepted
+- 2017: [Quality of Service Channelling for Latency Sensitive Edge Applications](<https://doi.org/10.1109/ieee.edge.2017.30>) — broader bibliography / candidate
+- 2016: [A hybrid cloud controller for vertical memory elasticity: A control-theoretic approach](<https://doi.org/10.1016/j.future.2016.05.028>) — provisional native assignment; metadata batch not accepted
+- 2016: [A hybrid cloud controller for vertical memory elasticity: A control-theoretic approach](<https://repositum.tuwien.at/handle/20.500.12708/149888>) — broader bibliography / candidate
+- 2016: [Challenges in geo-temporal control of multi-clouds](<https://repositum.tuwien.at/handle/20.500.12708/56866>) — broader bibliography / candidate
+- 2016: [Cost-Aware VM Placement Across Distributed DCs Using Bayesian Networks](<https://doi.org/10.1007/978-3-319-43177-2_3>) — provisional native assignment; metadata batch not accepted
+- 2016: [Performance-Based Pricing in Multi-Core Geo-Distributed Cloud Computing](<https://doi.org/10.1109/tcc.2016.2628368>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Pervasive Cloud Controller for Geotemporal Inputs.](<https://doi.org/10.1109/tcc.2015.2464794>) — broader bibliography / candidate
+- 2016: [Towards uniform management of multi-layered cloud services by applying model-driven development](<https://doi.org/10.1016/j.jss.2016.01.001>) — provisional native assignment; metadata batch not accepted
+- 2016: [Towards uniform management of multi-layered cloud services by applying model-driven development](<https://doi.org/10.1016/j.jss.2016.01.001>) — broader bibliography / candidate

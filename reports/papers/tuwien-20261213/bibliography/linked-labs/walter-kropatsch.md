@@ -1,0 +1,102 @@
+# Walter Kropatsch
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **39**. Broader retained bibliography records: **95**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Climbing the Contrast Pyramid](<https://doi.org/10.21203/rs.3.rs-8789176/v1>) — provisional native assignment; metadata batch not accepted
+- 2026: [Geometry-Based Approach to Find the Egg-Shape Parameters](<https://doi.org/10.1007/978-3-032-31397-3_6>) — provisional native assignment; metadata batch not accepted
+- 2025: [Adapting a total vertex order to the geometry of a connected component.](<https://doi.org/10.1016/j.patrec.2025.01.030>) — broader bibliography / candidate
+- 2025: [Discrete Spiral and Max-Link, Complementary Tools for Vision](<https://doi.org/10.1007/978-3-032-09544-2_18>) — provisional native assignment; metadata batch not accepted
+- 2025: [Lifting Some Secrets About Contrast Pyramids](<https://doi.org/10.1007/978-3-031-94139-9_22>) — provisional native assignment; metadata batch not accepted
+- 2024: [Controlling Topology Preserving Graph Pyramids](<https://doi.org/10.1142/9789811289125_0002>) — provisional native assignment; metadata batch not accepted
+- 2024: [Distance Transform in Images and Connected Plane Graphs](<https://doi.org/10.1007/978-3-031-54726-3_2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Distance transform in images and connected plane graphs](<https://doi.org/10.1007/978-3-031-54726-3_2>) — broader bibliography / candidate
+- 2024: [Fitting Egg-Shapes to Discretized Object Boundaries](<https://doi.org/10.1007/978-3-031-57793-2_9>) — provisional native assignment; metadata batch not accepted
+- 2023: [Distance Transform in Images and Connected Plane Graphs.](<https://doi.org/10.1007/978-3-031-54726-3_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Distance Transform in Parallel Logarithmic Complexity](<https://doi.org/10.5220/0011681500003411>) — provisional native assignment; metadata batch not accepted
+- 2023: [Distance Transform in Parallel Logarithmic Complexity](<https://doi.org/10.5220/0011681500003411>) — broader bibliography / candidate
+- 2023: [JEI Updates Research Topic Categories.](<https://doi.org/10.1117/1.jei.32.6.060101>) — broader bibliography / candidate
+- 2023: [Reducing the Computational Complexity of the Eccentricity Transform of a Tree](<https://doi.org/10.1007/978-3-031-42795-4_15>) — provisional native assignment; metadata batch not accepted
+- 2023: [Reducing the Computational Complexity of the Eccentricity Transform of a Tree](<https://doi.org/10.1007/978-3-031-42795-4_15>) — broader bibliography / candidate
+- 2022: [A Step Towards Learning Contraction Kernels for Irregular Image Pyramid](<https://doi.org/10.5220/0010840900003122>) — provisional native assignment; metadata batch not accepted
+- 2022: [Characterizing slope regions.](<https://doi.org/10.1007/s10878-021-00783-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Fast Distance Transforms in Graphs and in Gmaps](<https://doi.org/10.1007/978-3-031-23028-8_20>) — provisional native assignment; metadata batch not accepted
+- 2022: [Fast Distance Transforms in Graphs and in Gmaps](<https://doi.org/10.1007/978-3-031-23028-8_20>) — broader bibliography / candidate
+- 2022: [Fast Labeled Spanning Tree in Binary Irregular Graph Pyramids](<https://doi.org/10.55708/js0110009>) — provisional native assignment; metadata batch not accepted
+- 2022: [Fast Labeled Spanning Tree in Binary Irregular Graph Pyramids](<https://doi.org/10.55708/js0110009>) — broader bibliography / candidate
+- 2022: [Implicit Encoding and Simplification/Reduction of nGmaps](<https://doi.org/10.1007/978-3-031-19897-7_10>) — provisional native assignment; metadata batch not accepted
+- 2022: [Implicit Encoding and Simplification/Reduction of nGmaps](<https://doi.org/10.1007/978-3-031-19897-7_10>) — broader bibliography / candidate
+- 2022: [Parallel $$\mathcal{O}(log(n))$$ Computation of the Adjacency of Connected Components](<https://doi.org/10.1007/978-3-031-09282-4_9>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Parallel O(log(n)) Computation of the Adjacency of Connected Components](<https://doi.org/10.1007/978-3-031-09282-4_9>) — broader bibliography / candidate
+- 2022: [Parallel 풪(log(n)) Computation of the Adjacency of Connected Components.](<https://doi.org/10.1007/978-3-031-09282-4_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Removing Redundancies in Binary Images](<https://doi.org/10.1007/978-3-031-08277-1_19>) — provisional native assignment; metadata batch not accepted
+- 2022: [Removing Redundancies in Binary Images](<https://doi.org/10.1007/978-3-031-08277-1_19>) — broader bibliography / candidate
+- 2021: [Characterizing slope regions](<https://doi.org/10.1007/s10878-021-00783-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Generalized Conics with the Sharp Corners](<https://doi.org/10.1007/978-3-030-93420-0_39>) — provisional native assignment; metadata batch not accepted
+- 2021: [Generalized Conics: Properties and applications](<https://doi.org/10.1109/icpr48806.2021.9412312>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Image = Structure + Few Colors](<https://doi.org/10.1007/978-3-030-73973-7_35>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Pyramidal Connected Component Labeling by Irregular Graph Pyramid](<https://doi.org/10.1109/ipria53572.2021.9483533>) — provisional native assignment; metadata batch not accepted
+- 2021: [Pyramidal Connected Component Labeling by Irregular Graph Pyramid](<https://doi.org/10.1109/ipria53572.2021.9483533>) — broader bibliography / candidate
+- 2020: [Border Propagation: A Novel Approach to Determine Slope Region Decompositions](<https://doi.org/10.3217/978-3-85125-752-6-31>) — broader bibliography / candidate
+- 2020: [Generalized Conics: Properties and applications.](<https://doi.org/10.1109/icpr48806.2021.9412312>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Image = Structure + Few Colors.](<https://doi.org/10.1007/978-3-030-73973-7_35>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [The Difficulties of Detecting Deformable Objects Using Deep Neural Networks](<https://doi.org/10.3217/978-3-85125-752-6-30>) — broader bibliography / candidate
+- 2019: [Computing and Reducing Slope Complexes](<https://doi.org/10.1007/978-3-030-10828-1_2>) — broader bibliography / candidate
+- 2019: [Computing and Reducing Slope Complexes.](<https://doi.org/10.1007/978-3-030-10828-1_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Congratulations! Dual Graphs Are Now Orientated!](<https://doi.org/10.1007/978-3-030-20081-7_13>) — provisional native assignment; metadata batch not accepted
+- 2019: [Congratulations! Dual Graphs Are Now Orientated!](<https://doi.org/10.1007/978-3-030-20081-7_13>) — broader bibliography / candidate
+- 2019: [Counting Slope Regions in the Surface Graphs](<https://repositum.tuwien.at/handle/20.500.12708/57863>) — broader bibliography / candidate
+- 2019: [Counting slope regions in the surface graphs](<https://doi.org/10.3217/978-3-85125-652-9-05>) — broader bibliography / candidate
+- 2019: [Interactive segmentation and contour extractionfor automatic phenotyping of Lipizzaner horses](<https://repositum.tuwien.at/handle/20.500.12708/39793>) — broader bibliography / candidate
+- 2019: [Non-centered Voronoi Skeletons](<https://doi.org/10.1007/978-3-030-14085-4_28>) — provisional native assignment; metadata batch not accepted
+- 2019: [Non-centered Voronoi Skeletons](<https://doi.org/10.1007/978-3-030-14085-4_28>) — broader bibliography / candidate
+- 2019: [On the Space Between Critical Points](<https://doi.org/10.1007/978-3-030-14085-4_10>) — provisional native assignment; metadata batch not accepted
+- 2019: [On the Space Between Critical Points](<https://doi.org/10.1007/978-3-030-14085-4_10>) — broader bibliography / candidate
+- 2019: [Partitioning 2D Images into Prototypes of Slope Region](<https://doi.org/10.1007/978-3-030-29888-3_29>) — provisional native assignment; metadata batch not accepted
+- 2019: [Partitioning 2D Images into Prototypes of Slope Region](<https://doi.org/10.1007/978-3-030-29888-3_29>) — broader bibliography / candidate
+- 2019: [ThermalGAN: Multimodal Color-to-Thermal Image Translation for Person Re-identification in Multispectral Dataset](<https://doi.org/10.1007/978-3-030-11024-6_46>) — broader bibliography / candidate
+- 2019: [ThermalGAN: Multimodal Color-to-Thermal Image Translation for Person Re-identification in Multispectral Dataset](<https://doi.org/10.1007/978-3-030-11024-6_46>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Computing and Reducing Slope Complexes](<https://doi.org/10.1007/978-3-030-10828-1_2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Confocal Ellipse-based Distance and Confocal Elliptical Field for Polygonal Shapes.](<https://repositum.tuwien.at/handle/20.500.12708/57535>) — broader bibliography / candidate
+- 2018: [Confocal Ellipse-based Distance and Confocal Elliptical Field for polygonal shapes](<https://doi.org/10.1109/icpr.2018.8546138>) — provisional native assignment; metadata batch not accepted
+- 2018: [Line Voronoi Diagrams Using Elliptical Distances](<https://doi.org/10.1007/978-3-319-97785-0_25>) — provisional native assignment; metadata batch not accepted
+- 2018: [Line voronoi diagrams using elliptical distances](<https://doi.org/10.1007/978-3-319-97785-0_25>) — broader bibliography / candidate
+- 2018: [Segmentation Edit Distance](<https://doi.org/10.1109/icpr.2018.8545613>) — provisional native assignment; metadata batch not accepted
+- 2018: [Segmentation Edit Distance](<https://repositum.tuwien.at/handle/20.500.12708/57534>) — broader bibliography / candidate
+- 2018: [ThermalGAN: Multimodal Color-to-Thermal Image Translation for Person Re-identification in Multispectral Dataset.](<https://doi.org/10.1007/978-3-030-11024-6_46>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Analysis and Calibration of a Mirror Setup producing Mirror-reflected, Multi-view Videos](<https://repositum.tuwien.at/handle/20.500.12708/57087>) — broader bibliography / candidate
+- 2017: [Discrete Geometry for Computer Imagery : 20th IAPR International Conference, DGCI 2017, Vienna, Austria, September 19 – 21, 2017, Proceedings](<https://doi.org/10.1007/978-3-319-66272-5>) — broader bibliography / candidate
+- 2017: [Euclidean and Geodesic Distance Profiles](<https://doi.org/10.1007/978-3-319-66272-5_25>) — provisional native assignment; metadata batch not accepted
+- 2017: [Euclidean and Geodesic Distance Profiles](<https://repositum.tuwien.at/handle/20.500.12708/57088>) — broader bibliography / candidate
+- 2017: [From trajectories to behaviors: an algorithm to track and describe dancing birds](<https://repositum.tuwien.at/handle/20.500.12708/57086>) — broader bibliography / candidate
+- 2017: [Head motion invariance in three-dimensional video analysis system for the analysis of facial movement](<https://doi.org/10.15761/srj.1000110>) — provisional native assignment; metadata batch not accepted
+- 2017: [Hierarchical Graph Encodings](<https://doi.org/10.1201/b12281-11>) — broader bibliography / candidate
+- 2017: [LBP Scale Space Origins for Shape Classification](<https://repositum.tuwien.at/handle/20.500.12708/57084>) — broader bibliography / candidate
+- 2017: [Proceedings of the 22nd Computer Vision Winter Workshop 2017](<https://repositum.tuwien.at/handle/20.500.12708/24354>) — broader bibliography / candidate
+- 2016: [2d tracking of platynereis dumerilii worms during spawning](<https://repositum.tuwien.at/handle/20.500.12708/56596>) — broader bibliography / candidate
+- 2016: [A Novel Concept for Smart Camera Image Stitching](<https://repositum.tuwien.at/handle/20.500.12708/56597>) — broader bibliography / candidate
+- 2016: [A concept for shape representation with linked local coordinate systems](<https://repositum.tuwien.at/handle/20.500.12708/54450>) — broader bibliography / candidate
+- 2016: [A framework for the extraction of quantitative traits from 2D images of mature Arabidopsis thaliana.](<https://doi.org/10.1007/s00138-015-0720-z>) — broader bibliography / candidate
+- 2016: [A framework for the extraction of quantitative traits from 2d images of mature Arabidopsis thaliana](<https://doi.org/10.1007/s00138-015-0720-z>) — broader bibliography / candidate
+- 2016: [A real-time algorithm for train position monitoring using optical time-domain reflectometry](<https://doi.org/10.1109/icirt.2016.7588715>) — provisional native assignment; metadata batch not accepted
+- 2016: [A real-time algorithm for train position monitoring using optical time-domain reflectometry](<https://doi.org/10.1109/icirt.2016.7588715>) — broader bibliography / candidate
+- 2016: [Detecting Ellipses in Elongated Shapes Using the Thickness Profile](<https://doi.org/10.1007/978-3-319-49055-7_37>) — provisional native assignment; metadata batch not accepted
+- 2016: [Detecting Ellipses in Elongated Shapes Using the Thickness Profile](<https://doi.org/10.1007/978-3-319-49055-7_37>) — broader bibliography / candidate
+- 2016: [Noise Robustness of Irregular Graph Pyramids using LBP and Combinatorial Maps](<https://repositum.tuwien.at/handle/20.500.12708/56605>) — broader bibliography / candidate
+- 2016: [Pattern mining and fault detection via COPtherm-based profiling with correlation analysis of circuit variables in chiller systems.](<https://doi.org/10.1007/s00450-014-0277-5>) — broader bibliography / candidate
+- 2016: [Persistence Based on LBP Scale Space](<https://doi.org/10.1007/978-3-319-39441-1_22>) — provisional native assignment; metadata batch not accepted
+- 2016: [Persistence Based on LBP Scale Space](<https://doi.org/10.1007/978-3-319-39441-1_22>) — broader bibliography / candidate
+- 2016: [Robustness Diagram with Loop and Time Controls For System Modelling and Scenario Extraction with Energy System Applications](<https://doi.org/10.1016/j.egypro.2016.06.075>) — broader bibliography / candidate
+- 2016: [Robustness Diagram with Loop and Time Controls for System Modelling and Scenario Extraction with Energy System Applications](<https://doi.org/10.1016/j.egypro.2016.06.075>) — provisional native assignment; metadata batch not accepted
+- 2016: [Shape Classification According to LBP Persistence of Critical Points](<https://doi.org/10.1007/978-3-319-32360-2_13>) — provisional native assignment; metadata batch not accepted
+- 2016: [Shape Classification according to LBP Persistence of Critical Points](<https://repositum.tuwien.at/handle/20.500.12708/56599>) — broader bibliography / candidate
+- 2016: [Shape Normalizing and Tracking Dancing Worms](<https://doi.org/10.1007/978-3-319-49055-7_35>) — provisional native assignment; metadata batch not accepted
+- 2016: [Shape Normalizing and Tracking Dancing Worms](<https://doi.org/10.1007/978-3-319-49055-7_35>) — broader bibliography / candidate
+- 2016: [Topological Attribute Patterns for texture recognition](<https://doi.org/10.1016/j.patrec.2016.06.003>) — provisional native assignment; metadata batch not accepted
+- 2016: [Topological Attribute Patterns for texture recognition](<https://doi.org/10.1016/j.patrec.2016.06.003>) — broader bibliography / candidate
+- 2016: [Topology-based image segmentation using LBP pyramids](<https://doi.org/10.1007/s00138-016-0795-1>) — provisional native assignment; metadata batch not accepted
+- 2016: [Topology-based image segmentation using LBP pyramids](<https://doi.org/10.1007/s00138-016-0795-1>) — broader bibliography / candidate
+- 2016: [Train Detection and Tracking in Optical Time Domain Reflectometry (OTDR) Signals](<https://doi.org/10.1007/978-3-319-45886-1_26>) — provisional native assignment; metadata batch not accepted
+- 2016: [Train Detection and Tracking in Optical Time Domain Reflectometry (OTDR) Signals](<https://doi.org/10.1007/978-3-319-45886-1_26>) — broader bibliography / candidate

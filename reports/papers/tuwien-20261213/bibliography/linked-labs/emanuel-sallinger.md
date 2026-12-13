@@ -1,0 +1,235 @@
+# Emanuel Sallinger
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **69**. Broader retained bibliography records: **228**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [BoxLitE: A Faithful Knowledge Base Embedding Based on Convex Optimization](<https://doi.org/10.24963/kr.2026/94>) — provisional native assignment; metadata batch not accepted
+- 2026: [BoxLitE: A Faithful Knowledge Base Embedding Based on Convex Optimization (Extended Abstract).](<https://dblp.org/rec/conf/dlog/LourencoMOPS26>) — broader bibliography / candidate
+- 2026: [BoxLitE: A Faithful Knowledge Base Embedding Based on Convex Optimization.](<https://doi.org/10.48550/arxiv.2605.23937>) — broader bibliography / candidate
+- 2026: [DORSET: Decoding How Knowledge Graph Characteristics Shape Embedding Strategies](<https://doi.org/10.34726/13001>) — broader bibliography / candidate
+- 2026: [DORSET: Decoding How Knowledge Graph Characteristics Shape Embedding Strategies](<https://doi.org/10.34726/13001>) — broader bibliography / candidate
+- 2026: [Linear-Time and Constant-Memory Text Embeddings Based on Recurrent Language Models](<https://doi.org/10.18653/v1/2026.acl-long.1923>) — provisional native assignment; metadata batch not accepted
+- 2026: [Linear-Time and Constant-Memory Text Embeddings Based on Recurrent Language Models](<https://doi.org/10.48448/nnz0-jg35>) — broader bibliography / candidate
+- 2026: [Linear-Time and Constant-Memory Text Embeddings Based on Recurrent Language Models.](<https://doi.org/10.48550/arxiv.2604.18199>) — broader bibliography / candidate
+- 2026: [Modeling State Causality in Energy Centred Cyber-Physical-Human Systems With OntoUML](<https://doi.org/10.1109/access.2026.3683445>) — provisional native assignment; metadata batch not accepted
+- 2026: [Modeling State Causality in Energy Centred Cyber-Physical-Human Systems With OntoUML](<https://doi.org/10.1109/ACCESS.2026.3683445>) — broader bibliography / candidate
+- 2026: [SYNAPSE-KG – Symbolic and Neural Academic & Organizational Platform for Semantic Exploration](<https://ceur-ws.org/Vol-4286/it-paper-6.pdf>) — provisional native assignment; metadata batch not accepted
+- 2026: [Semantic-aware query answering with Large Language Models](<https://doi.org/10.1016/j.datak.2025.102494>) — broader bibliography / candidate
+- 2026: [Semantic-aware query answering with Large Language Models.](<https://doi.org/10.1016/j.datak.2025.102494>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Temporal Datalog in Academia and Industry: The Temporal Vadalog System](<https://doi.org/10.83095/ceurws_04302_003>) — broader bibliography / candidate
+- 2026: [The extended EA ModelSet - a FAIR dataset for researching and reasoning enterprise architecture modeling practices.](<https://doi.org/10.1007/s10270-025-01278-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Unifying and Extending Strong Simulation of Quantum Circuits](<https://doi.org/10.48550/arxiv.2610.00547>) — provisional native assignment; metadata batch not accepted
+- 2026: [Using ontologies to facilitate healthcare process mining and analysis.](<https://doi.org/10.1007/s10844-025-00942-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [VADAOrchestra: Neurosymbolic Orchestration of Adaptive Reasoning Workflows](<https://doi.org/10.24963/kr.2026/77>) — provisional native assignment; metadata batch not accepted
+- 2026: [VADAOrchestra: Neurosymbolic Orchestration of Adaptive Reasoning Workflows.](<https://doi.org/10.48550/arxiv.2606.22485>) — broader bibliography / candidate
+- 2026: [Value-Preserving Architectures for Agentic AI Systems](<https://doi.org/10.1145/3843282.3844436>) — provisional native assignment; metadata batch not accepted
+- 2026: [Value-Preserving Architectures for Agentic AI Systems](<https://doi.org/10.1145/3843282.3844436>) — broader bibliography / candidate
+- 2025: [A Datalog Rewriting Algorithm for Warded Ontologies](<https://doi.org/10.24963/ijcai.2025/485>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Datalog Rewriting Algorithm for Warded Ontologies](<https://doi.org/10.24963/ijcai.2025/485>) — broader bibliography / candidate
+- 2025: [Datalog-based Reasoning for Banking Supervision: Is This All a Fantasy?](<https://dblp.org/rec/conf/rulemlrr/BellomariniBBCL25>) — broader bibliography / candidate
+- 2025: [Faithful Differentiable Reasoning with Reshuffled Region-based Embeddings](<https://doi.org/10.24963/kr.2025/48>) — provisional native assignment; metadata batch not accepted
+- 2025: [Fine-Tuning Large Language Models for Financial Markets via Ontological Reasoning](<https://doi.org/10.2139/ssrn.5274196>) — provisional native assignment; metadata batch not accepted
+- 2025: [Knowledge Graph-Based Reasoning in Large Language Models](<https://doi.org/10.3233/faia250219>) — provisional native assignment; metadata batch not accepted
+- 2025: [Knowledge Graph-Based Reasoning in Large Language Models](<https://doi.org/10.3233/FAIA250219>) — broader bibliography / candidate
+- 2025: [Proceedings of the 16th Alberto Mendelzon International Workshop on Foundations of Data Management (AMW 2024)](<https://repositum.tuwien.at/handle/20.500.12708/221432>) — broader bibliography / candidate
+- 2025: [Raising the Efficiency of Knowledge Graph Embeddings While Respecting Logical Rules](<https://ceur-ws.org/Vol-3954/paper3573.pdf>) — broader bibliography / candidate
+- 2025: [Reasoning in the financial space with the vadalog system.](<https://dblp.org/rec/conf/ital-ia/BaldazziBS25>) — broader bibliography / candidate
+- 2025: [Semantic-aware query answering with Large Language Models](<https://doi.org/10.1016/j.datak.2025.102494>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [SpaceKG: Towards exploiting Knowledge Graphs in space systems](<https://doi.org/10.1016/j.actaastro.2025.07.007>) — provisional native assignment; metadata batch not accepted
+- 2025: [SpaceKG: Towards exploiting Knowledge Graphs in space systems](<https://doi.org/10.1016/j.actaastro.2025.07.007>) — broader bibliography / candidate
+- 2025: [Template-based Explainable Inference over High-Stakes Financial Knowledge Graphs.](<https://doi.org/10.48786/edbt.2025.40>) — broader bibliography / candidate
+- 2025: [The Joint Knowledge Graph Labs: Neuro-Symbolic Reasoning in Action.](<https://dblp.org/rec/conf/rulemlrr/BellomariniB0LL25>) — broader bibliography / candidate
+- 2025: [The Joint Knowledge Graph Labs: Neuro-symbolic Reasoning in Action](<https://doi.org/10.34726/12522>) — broader bibliography / candidate
+- 2025: [The Temporal Vadalog System](<https://doi.org/10.4230/LIPICS.TIME.2025.15>) — broader bibliography / candidate
+- 2025: [The Temporal Vadalog System (Short Paper)](<https://doi.org/10.4230/lipics.time.2025.15>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Temporal Vadalog System: Temporal Datalog-Based Reasoning](<https://doi.org/10.1017/s1471068425000018>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Temporal Vadalog System: Temporal Datalog-Based Reasoning](<https://doi.org/10.1017/S1471068425000018>) — broader bibliography / candidate
+- 2025: [The Vadalog Parallel System: Distributed Reasoning with Datalog+/- (extended abstract).](<https://dblp.org/rec/conf/sebd/BellomariniBBSV25>) — broader bibliography / candidate
+- 2025: [The extended EA ModelSet—a FAIR dataset for researching and reasoning enterprise architecture modeling practices](<https://doi.org/10.1007/s10270-025-01278-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [The extended EA ModelSet—a FAIR dataset for researching and reasoning enterprise architecture modeling practices](<https://doi.org/10.1007/s10270-025-01278-1>) — broader bibliography / candidate
+- 2025: [Towards FATEful Smart Contracts](<https://doi.org/10.34726/12523>) — broader bibliography / candidate
+- 2025: [Using ontologies to facilitate healthcare process mining and analysis](<https://doi.org/10.1007/s10844-025-00942-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Using ontologies to facilitate healthcare process mining and analysis](<https://doi.org/10.1007/s10844-025-00942-8>) — broader bibliography / candidate
+- 2025: [Vadacode: A Logician-Friendly IDE for Datalog ±](<https://doi.org/10.14778/3750601.3750684>) — provisional native assignment; metadata batch not accepted
+- 2025: [Vadacode: A Logician-Friendly IDE for Datalog±](<https://doi.org/10.14778/3750601.3750684>) — broader bibliography / candidate
+- 2024: ["Please, Vadalog, tell me why": Interactive Explanation of Datalog-based Reasoning.](<https://doi.org/10.48786/edbt.2024.82>) — broader bibliography / candidate
+- 2024: [Care records and healthcare processes: adding context to clinical codes](<https://doi.org/10.24251/hicss.2024.446>) — broader bibliography / candidate
+- 2024: [Care records and healthcare processes: adding context to clinical codes.](<https://dblp.org/rec/conf/hicss/ChammasDSDM24>) — broader bibliography / candidate
+- 2024: [Differentiable Reasoning about Knowledge Graphs with Region-based Graph Neural Networks.](<https://doi.org/10.48550/arxiv.2406.09529>) — broader bibliography / candidate
+- 2024: [Explaining Enterprise Knowledge Graphs with Large Language Models and Ontological Reasoning.](<https://doi.org/10.4230/oasics.tannen.1>) — broader bibliography / candidate
+- 2024: [Investigating an Ontology-Informed Approach to Event Log Generation in Healthcare](<https://doi.org/10.1007/978-3-031-56107-8_18>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [LLM-based DatalogMTL Modelling of MiCAR-compliant Crypto-Assets Markets.](<https://dblp.org/rec/conf/datalog/ColomboBBGS24>) — broader bibliography / candidate
+- 2024: [Ontological Reasoning over Shy and Warded Datalog+/- for Streaming-Based Architectures.](<https://doi.org/10.1007/978-3-031-52038-9_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Raising the Efficiency of Knowledge Graph Embeddings While Respecting Logical Rules.](<https://dblp.org/rec/conf/amw/0002S24>) — broader bibliography / candidate
+- 2024: [Softening Ontological Reasoning with Large Language Models.](<https://dblp.org/rec/conf/rulemlrr/BaldazziBBSV24>) — broader bibliography / candidate
+- 2024: [SpeedE: Euclidean Geometric Knowledge Graph Embedding Strikes Back](<https://doi.org/10.18653/v1/2024.findings-naacl.6>) — provisional native assignment; metadata batch not accepted
+- 2024: [SpeedE: Euclidean Geometric Knowledge Graph Embedding Strikes Back](<https://doi.org/10.18653/v1/2024.findings-naacl.6>) — broader bibliography / candidate
+- 2024: [Template-based Explainable Inference over High-Stakes Financial Knowledge Graphs](<https://doi.org/10.48786/edbt.2025.40>) — broader bibliography / candidate
+- 2024: [The Temporal Vadalog System: Temporal Datalog-based Reasoning.](<https://doi.org/10.48550/arxiv.2412.13019>) — broader bibliography / candidate
+- 2024: [The Vadalog Parallel System: Distributed Reasoning with Datalog+/-](<https://doi.org/10.14778/3704965.3704970>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards FATEful Smart Contracts.](<https://dblp.org/rec/conf/dlt2/BellomariniFLNS24>) — broader bibliography / candidate
+- 2024: [“Please, Vadalog, tell me why”: Interactive Explanation of Datalog-based Reasoning](<https://doi.org/10.48786/edbt.2024.82>) — broader bibliography / candidate
+- 2023: [A Framework for Probabilistic Reasoning on Knowledge Graphs](<https://doi.org/10.1007/978-3-031-15509-3_7>) — broader bibliography / candidate
+- 2023: [Building Bridges: Knowledge Graph Embeddings Respecting Logical Rules](<https://ceur-ws.org/Vol-3409/paper9.pdf>) — broader bibliography / candidate
+- 2023: [Building Bridges: Knowledge Graph Embeddings Respecting Logical Rules (short paper).](<https://dblp.org/rec/conf/amw/0002S23>) — broader bibliography / candidate
+- 2023: [EA ModelSet – A FAIR Dataset for Machine Learning in Enterprise Modeling](<https://doi.org/10.1007/978-3-031-48583-1_2>) — provisional native assignment; metadata batch not accepted
+- 2023: [EA ModelSet – A FAIR Dataset for Machine Learning in Enterprise Modeling](<https://doi.org/10.1007/978-3-031-48583-1_2>) — broader bibliography / candidate
+- 2023: [Exploring Enterprise Architecture Knowledge Graphs in Archi: The EAKG Toolkit](<https://doi.org/10.1007/978-3-031-26886-1_21>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Exploring Enterprise Architecture Knowledge Graphs in Archi: The EAKG Toolkit](<https://doi.org/10.1007/978-3-031-26886-1_21>) — broader bibliography / candidate
+- 2023: [ExpressivE: A Spatio-Functional Embedding For Knowledge Graph Completion](<https://doi.org/10.48550/arxiv.2206.04192>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [ExpressivE: A Spatio-Functional Embedding For Knowledge Graph Completion](<https://doi.org/10.34726/5422>) — broader bibliography / candidate
+- 2023: [ExpressivE: A Spatio-Functional Embedding For Knowledge Graph Completion.](<https://dblp.org/rec/conf/iclr/0002S23>) — broader bibliography / candidate
+- 2023: [Fine-Tuning Large Enterprise Language Models via Ontological Reasoning](<https://doi.org/10.1007/978-3-031-45072-3_6>) — provisional native assignment; metadata batch not accepted
+- 2023: [Fine-tuning Large Enterprise Language Models via Ontological Reasoning.](<https://doi.org/10.48550/arxiv.2306.10723>) — broader bibliography / candidate
+- 2023: [Investigating an Ontology-Informed Approach to Event Log Generation in Healthcare.](<https://doi.org/10.1007/978-3-031-56107-8_18>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [KG-Roar: Interactive Datalog-Based Reasoning on Virtual Knowledge Graphs](<https://doi.org/10.14778/3611540.3611609>) — provisional native assignment; metadata batch not accepted
+- 2023: [Knowledge Graphs in Action: from Theory to Systems and Real-world Applications](<https://ceur-ws.org/Vol-3409/keynote02.pdf>) — broader bibliography / candidate
+- 2023: [Knowledge Graphs in Action: from Theory to Systems and Real-world Applications (Abstract).](<https://dblp.org/rec/conf/amw/Sallinger23>) — broader bibliography / candidate
+- 2023: [Model-Based Construction of Enterprise Architecture Knowledge Graphs (extended abstract).](<https://dblp.org/rec/conf/emisa/GlaserASB23>) — broader bibliography / candidate
+- 2023: [Model-Independent Design of Knowledge Graphs](<https://doi.org/10.34726/5426>) — broader bibliography / candidate
+- 2023: [Model-Independent Design of Knowledge Graphs (short paper).](<https://dblp.org/rec/conf/amw/BellomariniGLS23>) — broader bibliography / candidate
+- 2023: [Ontological Reasoning over Shy and Warded Datalog$+/-$ for Streaming-based Architectures (technical report)](<https://doi.org/10.48550/arxiv.2311.12236>) — provisional native assignment; metadata batch not accepted
+- 2023: [Ontological Reasoning over Shy and Warded Datalog+/– for Streaming-Based Architectures](<https://doi.org/10.1007/978-3-031-52038-9_11>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Picking out the Right Language to Automate FINST Reasoning Tasks](<https://drive.google.com/file/d/1_3D3h9dxCgbIHklzwW8x6otp1Wp3CqCp/view>) — broader bibliography / candidate
+- 2023: [Reasoning over Financial Scenarios with the Vadalog System](<https://doi.org/10.48786/edbt.2023.66>) — broader bibliography / candidate
+- 2023: [Reasoning over Financial Scenarios with the Vadalog System.](<https://doi.org/10.48786/edbt.2023.66>) — broader bibliography / candidate
+- 2023: [Reasoning over Health Records with Vadalog: a Rule-based Approach to Patient Pathways.](<https://dblp.org/rec/conf/ruleml/DwyerBDSV23>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog](<https://doi.org/10.14778/3625054.3625061>) — provisional native assignment; metadata batch not accepted
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog](<https://doi.org/10.14778/3625054.3625061>) — broader bibliography / candidate
+- 2023: [SparqLog: A System for Efficient Evaluation of SPARQL 1.1 Queries via Datalog \[Experiment, Analysis and Benchmark\]](<https://doi.org/10.48550/arxiv.2307.06119>) — provisional native assignment; metadata batch not accepted
+- 2023: [Swift Markov Logic for Probabilistic Reasoning on Knowledge Graphs](<https://doi.org/10.1017/S1471068422000412>) — broader bibliography / candidate
+- 2023: [Swift Markov Logic for Probabilistic Reasoning on Knowledge Graphs.](<https://doi.org/10.1017/s1471068422000412>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Temporal Datalog with Existential Quantification](<https://doi.org/10.24963/ijcai.2023/365>) — provisional native assignment; metadata batch not accepted
+- 2023: [Temporal Datalog with Existential Quantification](<https://doi.org/10.24963/ijcai.2023/365>) — broader bibliography / candidate
+- 2023: [Towards Efficient Annotation Databases](<https://doi.org/10.34726/5427>) — broader bibliography / candidate
+- 2023: [Towards Efficient Annotation Databases (short paper).](<https://dblp.org/rec/conf/amw/HeinzlNS23>) — broader bibliography / candidate
+- 2023: [Vadalog: Overview, Extensions and Business Applications](<https://doi.org/10.1007/978-3-031-31414-8_5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [A Framework for Probabilistic Reasoning on Knowledge Graphs](<https://doi.org/10.1007/978-3-031-15509-3_7>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Overview of Vadalog: a System for Reasoning over Large Knowledge Graphs.](<https://dblp.org/rec/conf/sebd/BellomariniBS22>) — broader bibliography / candidate
+- 2022: [Complexity of Arithmetic in Warded Datalog+-](<https://doi.org/10.48550/arxiv.2202.05086>) — provisional native assignment; metadata batch not accepted
+- 2022: [Complexity of Arithmetic in Warded Datalog+-.](<https://dblp.org/rec/journals/corr/abs-2202-05086>) — broader bibliography / candidate
+- 2022: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice](<https://doi.org/10.1016/j.future.2021.10.021>) — broader bibliography / candidate
+- 2022: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice.](<https://doi.org/10.1016/j.future.2021.10.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Datalog-based Reasoning with Heuristics over Knowledge Graphs](<https://ceur-ws.org/Vol-3203/paper7.pdf>) — provisional native assignment; metadata batch not accepted
+- 2022: [Democratizing Financial Knowledge Graph Construction by Mining Massive Brokerage Research Reports.](<https://dblp.org/rec/conf/edbt/ChengWLSG22>) — broader bibliography / candidate
+- 2022: [Exploiting the Power of Equality-Generating Dependencies in Ontological Reasoning](<https://doi.org/10.14778/3565838.3565850>) — provisional native assignment; metadata batch not accepted
+- 2022: [Exploring Enterprise Architecture Knowledge Graphs in Archi: The EAKG Toolkit.](<https://doi.org/10.1007/978-3-031-26886-1_21>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [ExpressivE: A Spatio-Functional Embedding For Knowledge Graph Completion.](<https://doi.org/10.48550/arxiv.2206.04192>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Heuristic-based Reasoning on Financial Knowledge Graphs](<https://ceur-ws.org/Vol-3135/EcoFinKG_2022_paper9.pdf>) — broader bibliography / candidate
+- 2022: [Model-Based Construction of Enterprise Architecture Knowledge Graphs](<https://doi.org/10.1007/978-3-031-17604-3_4>) — provisional native assignment; metadata batch not accepted
+- 2022: [Model-Based Construction of Enterprise Architecture Knowledge Graphs](<https://doi.org/10.34726/3068>) — broader bibliography / candidate
+- 2022: [Model-Independent Design of Knowledge Graphs - Lessons Learnt From Complex Financial Graphs.](<https://doi.org/10.48786/edbt.2022.46>) — broader bibliography / candidate
+- 2022: [Modelling Smart Contracts with DatalogMTL.](<https://dblp.org/rec/conf/edbt/NisslS22>) — broader bibliography / candidate
+- 2022: [On the Relationship between Shy and Warded Datalog+/-](<https://doi.org/10.24963/kr.2022/39>) — provisional native assignment; metadata batch not accepted
+- 2022: [On the Relationship between Shy and Warded Datalog+/-.](<https://dblp.org/rec/conf/kr/BaldazziBFS22>) — broader bibliography / candidate
+- 2022: [Reasoning in Warded Datalog+/- with Harmful Joins](<https://ceur-ws.org/Vol-3194/paper35.pdf>) — provisional native assignment; metadata batch not accepted
+- 2022: [Reasoning on company takeovers: From tactic to strategy](<https://doi.org/10.1016/j.datak.2022.102073>) — provisional native assignment; metadata batch not accepted
+- 2022: [Rule Learning over Knowledge Graphs with Genetic Logic Programming](<https://doi.org/10.1109/icde53745.2022.00318>) — provisional native assignment; metadata batch not accepted
+- 2022: [Swift Markov Logic for Probabilistic Reasoning on Knowledge Graphs](<https://doi.org/10.1017/s1471068422000412>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Swift Markov Logic for Probabilistic Reasoning on Knowledge Graphs.](<https://doi.org/10.48550/arxiv.2210.00283>) — broader bibliography / candidate
+- 2022: [The Space-Efficient Core of Vadalog](<https://doi.org/10.1145/3488720>) — provisional native assignment; metadata batch not accepted
+- 2022: [The Temporal Vadalog System](<https://doi.org/10.1007/978-3-031-21541-4_9>) — provisional native assignment; metadata batch not accepted
+- 2022: [Towards Bridging Traditional and Smart Contracts with Datalog-based Languages.](<https://dblp.org/rec/conf/datalog/NisslS22>) — broader bibliography / candidate
+- 2022: [Towards Hybrid Logic-based and Embedding-based Reasoning on Financial Knowledge Graphs.](<https://dblp.org/rec/conf/edbt/VladVNBS22>) — broader bibliography / candidate
+- 2022: [Vadalog: A modern architecture for automated reasoning with large knowledge graphs.](<https://doi.org/10.1016/j.is.2020.101528>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Vadalog: Overview, Extensions and Business Applications.](<https://doi.org/10.1007/978-3-031-31414-8_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [iTemporal: An Extensible Generator of Temporal Benchmarks](<https://doi.org/10.1109/icde53745.2022.00197>) — provisional native assignment; metadata batch not accepted
+- 2022: [iWarded: A Versatile Generator to Benchmark Warded Datalog+/– Reasoning](<https://doi.org/10.1007/978-3-031-21541-4_8>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Big Data Learning Platform for the West Balkans and Beyond](<https://doi.org/10.1145/3456565.3460026>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Big Data Learning Platform for the West Balkans and Beyond](<https://doi.org/10.1145/3456565.3460026>) — broader bibliography / candidate
+- 2021: [A Reasoning Approach to Financial Data Exchange with Statistical Confidentiality](<https://doi.org/10.1007/978-3-030-93733-1_16>) — provisional native assignment; metadata batch not accepted
+- 2021: [Data science with Vadalog: Knowledge Graphs with machine learning and reasoning in practice](<https://doi.org/10.1016/j.future.2021.10.021>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Deploying a Strategy to Unlock Big Data Research and Teaching Activities in the West Balkan Region](<https://doi.org/10.1145/3430665.3456325>) — provisional native assignment; metadata batch not accepted
+- 2021: [Deploying a Strategy to Unlock Big Data Research and Teaching Activities in the West Balkan Region](<https://doi.org/10.1145/3430665.3456325>) — broader bibliography / candidate
+- 2021: [Distributed Company Control in Company Shareholding Graphs](<https://doi.org/10.1109/icde51399.2021.00294>) — provisional native assignment; metadata batch not accepted
+- 2021: [Distributed Company Control in Company Shareholding Graphs](<https://doi.org/10.1109/icde51399.2021.00294>) — broader bibliography / candidate
+- 2021: [Eliminating Harmful Joins in Warded Datalog+/−](<https://doi.org/10.1007/978-3-030-91167-6_18>) — provisional native assignment; metadata batch not accepted
+- 2021: [Eliminating Harmful Joins in Warded Datalog+/−](<https://doi.org/10.1007/978-3-030-91167-6_18>) — broader bibliography / candidate
+- 2021: [Financial Data Exchange with Statistical Confidentiality: A Reasoning-based Approach](<https://doi.org/10.5441/002/edbt.2021.66>) — broader bibliography / candidate
+- 2021: [Financial Data Exchange with Statistical Confidentiality: A Reasoning-based Approach.](<https://doi.org/10.5441/002/edbt.2021.66>) — broader bibliography / candidate
+- 2021: [Harmless but Useful: Beyond Separable Equality Constraints in Datalog+/-](<https://doi.org/10.48550/arxiv.2105.11147>) — provisional native assignment; metadata batch not accepted
+- 2021: [Harmless but Useful: Beyond Separable Equality Constraints in Datalog+/-.](<https://dblp.org/rec/journals/corr/abs-2105-11147>) — broader bibliography / candidate
+- 2021: [Knowledge Graph Modularization for Cyber-Physical Production Systems](<https://doi.org/10.5281/zenodo.7447273>) — provisional native assignment; metadata batch not accepted
+- 2021: [Knowledge Graph Modularization for Cyber-Physical Production Systems.](<https://dblp.org/rec/conf/semweb/BachhofnerKKSW21>) — broader bibliography / candidate
+- 2021: [Monotonic Aggregation for Temporal Datalog.](<http://ceur-ws.org/Vol-2956/paper30.pdf>) — provisional native assignment; metadata batch not accepted
+- 2021: [Neither in the Programs Nor in the Data: Mining the Hidden Financial Knowledge with Knowledge Graphs and Reasoning](<https://doi.org/10.1007/978-3-030-66981-2_10>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Pattern-Aware and Noise-Resilient Embedding Models](<https://doi.org/10.1007/978-3-030-72113-8_32>) — provisional native assignment; metadata batch not accepted
+- 2021: [Pattern-Aware and Noise-Resilient Embedding Models](<https://doi.org/10.1007/978-3-030-72113-8_32>) — broader bibliography / candidate
+- 2021: [Query Evaluation in DatalogMTL - Taming Infinite Query Results.](<https://dblp.org/rec/journals/corr/abs-2109-10691>) — broader bibliography / candidate
+- 2021: [Query Evaluation in DatalogMTL -- Taming Infinite Query Results](<https://doi.org/10.48550/arxiv.2109.10691>) — provisional native assignment; metadata batch not accepted
+- 2021: [Rule-based Blockchain Knowledge Graphs: Declarative AI for Solving Industrial Blockchain Challenges.](<http://ceur-ws.org/Vol-2956/paper60.pdf>) — provisional native assignment; metadata batch not accepted
+- 2021: [Sleeping Beauties of Coronavirus Research](<https://doi.org/10.1109/access.2021.3052918>) — provisional native assignment; metadata batch not accepted
+- 2021: [Sleeping Beauties of Coronavirus Research](<https://doi.org/10.1109/access.2021.3052918>) — broader bibliography / candidate
+- 2021: [Towards Cross-Blockchain Smart Contracts](<https://doi.org/10.1109/dapps52256.2021.00015>) — provisional native assignment; metadata batch not accepted
+- 2021: [Towards Cross-Blockchain Smart Contracts](<https://doi.org/10.1109/dapps52256.2021.00015>) — broader bibliography / candidate
+- 2021: [iWarded: A System for Benchmarking Datalog+/- Reasoning (technical report)](<https://doi.org/10.48550/arxiv.2103.08588>) — provisional native assignment; metadata batch not accepted
+- 2021: [iWarded: A System for Benchmarking Datalog+/- Reasoning (technical report).](<https://dblp.org/rec/journals/corr/abs-2103-08588>) — broader bibliography / candidate
+- 2020: [An Evolutionary Algorithm for Rule Learning over Knowledge Graphs.](<https://dblp.org/rec/conf/ecai/WuSSVG20>) — broader bibliography / candidate
+- 2020: [Augmenting Logic-based Knowledge Graphs: The Case of Company Graphs.](<https://dblp.org/rec/conf/ecai/AtzeniBISV20>) — broader bibliography / candidate
+- 2020: [Blockchains as Knowledge Graphs - Blockchains for Knowledge Graphs (Vision Paper).](<https://dblp.org/rec/conf/ecai/BellomariniNS20>) — broader bibliography / candidate
+- 2020: [COVID-19 and Company Knowledge Graphs: Assessing Golden Powers and Economic Impact of Selective Lockdown via AI Reasoning](<https://doi.org/10.48550/arxiv.2004.10119>) — provisional native assignment; metadata batch not accepted
+- 2020: [COVID-19 and Company Knowledge Graphs: Assessing Golden Powers and Economic Impact of Selective Lockdown via AI Reasoning.](<https://dblp.org/rec/journals/corr/abs-2004-10119>) — broader bibliography / candidate
+- 2020: [Chapter 2 Knowledge Graphs: The Layered Perspective](<https://doi.org/10.1007/978-3-030-53199-7_2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Chapter 2 Knowledge Graphs: The Layered Perspective](<https://doi.org/10.1007/978-3-030-53199-7_2>) — broader bibliography / candidate
+- 2020: [Chapter 6 Reasoning in Knowledge Graphs: An Embeddings Spotlight](<https://doi.org/10.1007/978-3-030-53199-7_6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Chapter 6 Reasoning in Knowledge Graphs: An Embeddings Spotlight](<https://doi.org/10.1007/978-3-030-53199-7_6>) — broader bibliography / candidate
+- 2020: [Fantastic Knowledge Graph Embeddings and How to Find the Right Space for Them](<https://doi.org/10.1007/978-3-030-62419-4_25>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fantastic Knowledge Graph Embeddings and How to Find the Right Space for Them](<https://doi.org/10.1007/978-3-030-62419-4_25>) — broader bibliography / candidate
+- 2020: [Knowledge Graphs and Big Data Processing](<https://doi.org/10.1007/978-3-030-53199-7>) — broader bibliography / candidate
+- 2020: [Knowledge Graphs: Meeting Point of Knowledge Representation and Representation Learning.](<https://dblp.org/rec/conf/ecai/Sallinger20>) — broader bibliography / candidate
+- 2020: [Knowledge Graphs: The Layered Perspective.](<https://doi.org/10.1007/978-3-030-53199-7_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Neither in the Programs Nor in the Data: Mining the Hidden Financial Knowledge with Knowledge Graphs and Reasoning.](<https://doi.org/10.1007/978-3-030-66981-2_10>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [On the Language of Nested Tuple Generating Dependencies](<https://doi.org/10.1145/3369554>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the Language of Nested Tuple Generating Dependencies](<https://doi.org/10.1145/3369554>) — broader bibliography / candidate
+- 2020: [Reasoning Under Uncertainty in Knowledge Graphs](<https://doi.org/10.1007/978-3-030-57977-7_9>) — provisional native assignment; metadata batch not accepted
+- 2020: [Reasoning Under Uncertainty in Knowledge Graphs](<https://doi.org/10.1007/978-3-030-57977-7_9>) — broader bibliography / candidate
+- 2020: [Reasoning in Knowledge Graphs: An Embeddings Spotlight.](<https://doi.org/10.1007/978-3-030-53199-7_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Reasoning on Company Takeovers during the COVID-19 Crisis with Knowledge Graphs.](<https://dblp.org/rec/conf/ruleml/BellomariniBCGL20>) — broader bibliography / candidate
+- 2020: [Rule-based Anti-Money Laundering in Financial Intelligence Units: Experience and Vision.](<https://dblp.org/rec/conf/ruleml/BellomariniLS20>) — broader bibliography / candidate
+- 2020: [Towards Cross-Blockchain Smart Contracts.](<https://dblp.org/rec/journals/corr/abs-2010-07352>) — broader bibliography / candidate
+- 2020: [Traversing Knowledge Graphs with Good Old (and New) Joins.](<https://dblp.org/rec/conf/ecai/AtzeniBBS20>) — broader bibliography / candidate
+- 2020: [Vadalog: A modern architecture for automated reasoning with large knowledge graphs](<https://doi.org/10.1016/j.is.2020.101528>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Weaving Enterprise Knowledge Graphs: The Case of Company Ownership Graphs](<https://repositum.tuwien.at/handle/20.500.12708/55580>) — broader bibliography / candidate
+- 2020: [Weaving Enterprise Knowledge Graphs: The Case of Company Ownership Graphs.](<https://doi.org/10.5441/002/edbt.2020.66>) — broader bibliography / candidate
+- 2019: [Datalog-based Reasoning for Knowledge Graphs.](<https://dblp.org/rec/conf/amw/BellomariniGS19>) — broader bibliography / candidate
+- 2019: [Feature Engineering and Explainability with Vadalog: A Recommender Systems Application.](<https://dblp.org/rec/conf/datalog/ClearmanFGNRSS19>) — broader bibliography / candidate
+- 2019: [Knowledge Graphs and Enterprise AI: The Promise of an Enabling Technology.](<https://doi.org/10.1109/icde.2019.00011>) — broader bibliography / candidate
+- 2019: [The Space-Efficient Core of Vadalog](<https://doi.org/10.1145/3294052.3319688>) — broader bibliography / candidate
+- 2019: [The Space-Efficient Core of Vadalog.](<https://doi.org/10.1145/3294052.3319688>) — broader bibliography / candidate
+- 2019: [VADA: an architecture for end user informed data preparation](<https://doi.org/10.1186/s40537-019-0237-9>) — broader bibliography / candidate
+- 2019: [VADA: an architecture for end user informed data preparation.](<https://doi.org/10.1186/s40537-019-0237-9>) — broader bibliography / candidate
+- 2019: [Vadalog: Recent Advances and Applications](<https://doi.org/10.1007/978-3-030-19570-0_2>) — broader bibliography / candidate
+- 2019: [Vadalog: Recent Advances and Applications.](<https://doi.org/10.1007/978-3-030-19570-0_2>) — broader bibliography / candidate
+- 2018: [Browserless Web Data Extraction: Challenges and Opportunities.](<https://doi.org/10.1145/3178876.3186008>) — broader bibliography / candidate
+- 2018: [Data Science with Vadalog: Bridging Machine Learning and Reasoning.](<https://doi.org/10.1007/978-3-030-00856-7_1>) — broader bibliography / candidate
+- 2018: [Data Science with Vadalog: Bridging Machine Learning and Reasoning.](<https://dblp.org/rec/journals/corr/abs-1807-08712>) — broader bibliography / candidate
+- 2018: [Limits of Schema Mappings](<https://doi.org/10.1007/s00224-017-9812-7>) — broader bibliography / candidate
+- 2018: [Limits of Schema Mappings.](<https://doi.org/10.1007/s00224-017-9812-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Rule Module Inheritance with Modification Restrictions](<https://doi.org/10.48550/arxiv.1808.08634>) — broader bibliography / candidate
+- 2018: [Rule Module Inheritance with Modification Restrictions.](<https://doi.org/10.1007/978-3-030-02671-4_25>) — broader bibliography / candidate
+- 2018: [Rule Module Inheritance with Modification Restrictions.](<https://dblp.org/rec/journals/corr/abs-1808-08634>) — broader bibliography / candidate
+- 2018: [Swift Logic for Big Data and Knowledge Graphs - Overview of Requirements, Language, and System.](<https://doi.org/10.1007/978-3-319-73117-9_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [The Space-Efficient Core of Vadalog.](<https://dblp.org/rec/journals/corr/abs-1809-05951>) — broader bibliography / candidate
+- 2018: [The Vadalog System: Datalog-based Reasoning for Knowledge Graphs.](<https://doi.org/10.14778/3213880.3213888>) — broader bibliography / candidate
+- 2018: [The Vadalog System: Datalog-based Reasoning for Knowledge Graphs.](<https://dblp.org/rec/journals/corr/abs-1807-08709>) — broader bibliography / candidate
+- 2018: [The Vadalog System: Swift Logic for Big Data and Enterprise Knowledge Graphs.](<https://dblp.org/rec/conf/amw/BellomariniGPS18>) — broader bibliography / candidate
+- 2018: [Vadalog: A Language and System for Knowledge Graphs.](<https://doi.org/10.1007/978-3-319-99906-7_1>) — broader bibliography / candidate
+- 2018: [Web Page Representations and Data Extraction with BERyL.](<https://doi.org/10.1007/978-3-030-03056-8_3>) — broader bibliography / candidate
+- 2017: [Computational Social Choice in the Clouds.](<https://dblp.org/rec/conf/btw/CsarLPS17>) — broader bibliography / candidate
+- 2017: [Function Symbols in Tuple-Generating Dependencies: Expressive Power and Computability.](<https://dblp.org/rec/conf/amw/GottlobPS17>) — broader bibliography / candidate
+- 2017: [Limits of Schema Mappings](<https://doi.org/10.1007/s00224-017-9812-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [OXPath-Based Data Acquisition for dblp.](<https://doi.org/10.1109/jcdl.2017.7991609>) — broader bibliography / candidate
+- 2017: [Swift Logic for Big Data and Knowledge Graphs](<https://doi.org/10.24963/ijcai.2017/1>) — broader bibliography / candidate
+- 2017: [Swift Logic for Big Data and Knowledge Graphs](<https://doi.org/10.1007/978-3-319-73117-9_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Swift Logic for Big Data and Knowledge Graphs.](<https://doi.org/10.24963/ijcai.2017/1>) — broader bibliography / candidate
+- 2017: [The VADA Architecture for Cost-Effective Data Wrangling.](<https://doi.org/10.1145/3035918.3058730>) — broader bibliography / candidate
+- 2017: [Winner Determination in Huge Elections with MapReduce.](<https://doi.org/10.1609/aaai.v31i1.10606>) — broader bibliography / candidate
+- 2017: [Winner Determination in Huge Elections with MapReduce. AAAI 2017: 451-458](<https://repositum.tuwien.at/handle/20.500.12708/57076>) — broader bibliography / candidate
+- 2016: [Complexity of Repair Checking and Consistent Query Answering](<https://doi.org/10.4230/LIPIcs.ICDT.2016.21>) — broader bibliography / candidate
+- 2016: [Complexity of Repair Checking and Consistent Query Answering.](<https://doi.org/10.4230/lipics.icdt.2016.21>) — broader bibliography / candidate
+- 2016: [Data Wrangling for Big Data: Towards a Lingua Franca for Data Wrangling.](<https://dblp.org/rec/conf/amw/FurcheGNS16>) — broader bibliography / candidate
+- 2016: [Limits of Schema Mappings](<https://doi.org/10.4230/LIPIcs.ICDT.2016.19>) — broader bibliography / candidate
+- 2016: [Limits of Schema Mappings.](<https://doi.org/10.4230/lipics.icdt.2016.19>) — broader bibliography / candidate
+- 2016: [Winner Determination in Huge Elections with MapReduce](<https://repositum.tuwien.at/handle/20.500.12708/56661>) — broader bibliography / candidate

@@ -1,0 +1,109 @@
+# Maria Christakis
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **21**. Broader retained bibliography records: **102**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Arguzz: Testing zkVMs for Soundness and Completeness Bugs](<https://doi.org/10.48550/arxiv.2509.10819>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Arguzz: Testing zkVMs for Soundness and Completeness Bugs](<https://repositum.tuwien.at/handle/20.500.12708/231627>) — broader bibliography / candidate
+- 2026: [Cost-Effective Testing of MPC Compilers](<https://doi.org/10.1145/3808206>) — provisional native assignment; metadata batch not accepted
+- 2026: [Cost-Effective Testing of MPC Compilers](<https://doi.org/10.1145/3808206>) — broader bibliography / candidate
+- 2026: [Interrogation Testing of CHC Solvers](<https://doi.org/10.1145/3797104>) — provisional native assignment; metadata batch not accepted
+- 2026: [Interrogation Testing of CHC Solvers](<https://doi.org/10.1145/3797104>) — broader bibliography / candidate
+- 2026: [Lie to Me: Finding Bugs in ZK DSL Toolchains with Adversarial Witness Injection](<https://doi.org/10.48550/arxiv.2608.30648>) — provisional native assignment; metadata batch not accepted
+- 2026: [Systematic Testing for Complex Systems in the Absence of Oracles](<https://doi.org/10.18420/se2026_66>) — broader bibliography / candidate
+- 2026: [Systematic Testing for Complex Systems in the Absence of Oracles](<https://doi.org/10.18420/se2026_66>) — broader bibliography / candidate
+- 2026: [Testing Program Analyzers and Verifiers](<https://doi.org/10.4230/DagRep.15.6.69>) — broader bibliography / candidate
+- 2026: [Testing Static Taint Analyzers with Equivalence Modulo Taint](<https://doi.org/10.1145/3832231>) — provisional native assignment; metadata batch not accepted
+- 2026: [Testing Static Taint Analyzers with Equivalence Modulo Taint](<https://doi.org/10.1145/3832231>) — broader bibliography / candidate
+- 2025: [Arguzz: Testing zkVMs for Soundness and Completeness Bugs.](<https://doi.org/10.48550/arxiv.2509.10819>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Fuzzing Processing Pipelines for Zero-Knowledge Circuits](<https://doi.org/10.1145/3719027.3744791>) — provisional native assignment; metadata batch not accepted
+- 2025: [Fuzzing Processing Pipelines for Zero-Knowledge Circuits](<https://doi.org/10.1145/3719027.3744791>) — broader bibliography / candidate
+- 2025: [Lazy Testing of Machine-Learning Models](<https://doi.org/10.24963/ijcai.2025/826>) — provisional native assignment; metadata batch not accepted
+- 2025: [Lazy Testing of Machine-Learning Models](<https://doi.org/10.24963/ijcai.2025/826>) — broader bibliography / candidate
+- 2025: [Using Action-Policy Testing in RL to Reduce the Number of Bugs](<https://doi.org/10.1609/socs.v18i1.35990>) — provisional native assignment; metadata batch not accepted
+- 2025: [Using Action-Policy Testing in RL to Reduce the Number of Bugs](<https://repositum.tuwien.at/handle/20.500.12708/226143>) — broader bibliography / candidate
+- 2024: [Automatically Testing Functional Properties of Code Translation Models](<https://doi.org/10.1609/aaai.v38i19.30097>) — provisional native assignment; metadata batch not accepted
+- 2024: [Automatically Testing Functional Properties of Code Translation Models](<https://doi.org/10.1609/aaai.v38i19.30097>) — broader bibliography / candidate
+- 2024: [Constraint-Based Test Oracles for Program Analyzers](<https://doi.org/10.1145/3691620.3695035>) — provisional native assignment; metadata batch not accepted
+- 2024: [Constraint-Based Test Oracles for Program Analyzers](<https://doi.org/10.1145/3691620.3695035>) — broader bibliography / candidate
+- 2024: [Fuzzing Processing Pipelines for Zero-Knowledge Circuits](<https://doi.org/10.48550/arXiv.2411.02077>) — broader bibliography / candidate
+- 2024: [Fuzzing Processing Pipelines for Zero-Knowledge Circuits.](<https://doi.org/10.48550/arxiv.2411.02077>) — broader bibliography / candidate
+- 2024: [ISSTA 2024: Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis](<https://doi.org/10.1145/3650212>) — broader bibliography / candidate
+- 2024: [Inductive Predicate Synthesis Modulo Programs](<https://doi.org/10.4230/lipics.ecoop.2024.43>) — provisional native assignment; metadata batch not accepted
+- 2024: [Inductive Predicate Synthesis Modulo Programs](<https://doi.org/10.4230/LIPIcs.ECOOP.2024.43>) — broader bibliography / candidate
+- 2024: [Inductive Predicate Synthesis Modulo Programs (Extended)](<https://doi.org/10.34726/7020>) — broader bibliography / candidate
+- 2024: [Inductive Predicate Synthesis Modulo Programs (Extended).](<https://doi.org/10.48550/arxiv.2407.08455>) — broader bibliography / candidate
+- 2024: [Interrogation Testing of Program Analyzers for Soundness and Precision Issues](<https://doi.org/10.1145/3691620.3695034>) — provisional native assignment; metadata batch not accepted
+- 2024: [Interrogation Testing of Program Analyzers for Soundness and Precision Issues](<https://doi.org/10.1145/3691620.3695034>) — broader bibliography / candidate
+- 2024: [New Fuzzing Biases for Action Policy Testing](<https://doi.org/10.1609/icaps.v34i1.31472>) — provisional native assignment; metadata batch not accepted
+- 2024: [New fuzzing biases for action policy testing](<https://repositum.tuwien.at/handle/20.500.12708/200060>) — broader bibliography / candidate
+- 2024: [Olympia: Fuzzer Benchmarking for Solidity](<https://doi.org/10.1145/3691620.3695352>) — provisional native assignment; metadata batch not accepted
+- 2024: [Olympia: Fuzzer Benchmarking for Solidity](<https://doi.org/10.1145/3691620.3695352>) — broader bibliography / candidate
+- 2024: [Synthesizing a Progression of Subtasks for Block-Based Visual Programming Tasks](<https://doi.org/10.48550/arxiv.2305.17518>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Towards Translating Real-World Code with LLMs: A Study of Translating to Rust](<https://doi.org/10.48550/arxiv.2405.11514>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards Translating Real-World Code with LLMs: A Study of Translating to Rust](<https://doi.org/10.48550/arXiv.2405.11514>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — provisional native assignment; metadata batch not accepted
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence.](<https://doi.org/10.48550/arxiv.2405.14400>) — broader bibliography / candidate
+- 2023: [Automatic Metamorphic Test Oracles for Action-Policy Testing](<https://doi.org/10.1609/icaps.v33i1.27185>) — provisional native assignment; metadata batch not accepted
+- 2023: [Automatic Metamorphic Test Oracles for Action-Policy Testing](<https://doi.org/10.1609/icaps.v33i1.27185>) — broader bibliography / candidate
+- 2023: [Automatically Testing Functional Properties of Code Translation Models.](<https://doi.org/10.48550/arxiv.2309.12813>) — broader bibliography / candidate
+- 2023: [Dependency-Aware Metamorphic Testing of Datalog Engines](<https://doi.org/10.1145/3597926.3598052>) — provisional native assignment; metadata batch not accepted
+- 2023: [Dependency-Aware Metamorphic Testing of Datalog Engines](<https://doi.org/10.1145/3597926.3598052>) — broader bibliography / candidate
+- 2023: [Green Fuzzer Benchmarking](<https://doi.org/10.1145/3597926.3598144>) — provisional native assignment; metadata batch not accepted
+- 2023: [Green Fuzzer Benchmarking](<https://doi.org/10.1145/3597926.3598144>) — broader bibliography / candidate
+- 2023: [Specifying and Testing k-Safety Properties for Machine-Learning Models](<https://doi.org/10.24963/ijcai.2023/528>) — provisional native assignment; metadata batch not accepted
+- 2023: [Synthesizing a Progression of Subtasks for Block-Based Visual Programming Tasks.](<https://doi.org/10.48550/arxiv.2305.17518>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Debugging a Policy: Automatic Action-Policy Testing in AI Planning](<https://doi.org/10.1609/icaps.v32i1.19820>) — broader bibliography / candidate
+- 2022: [Debugging a Policy: Automatic Action-Policy Testing in AI Planning.](<https://dblp.org/rec/conf/aips/SteinmetzFEFGHH22>) — broader bibliography / candidate
+- 2022: [Input splitting for cloud-based static application security testing platforms.](<https://doi.org/10.1145/3540250.3558944>) — broader bibliography / candidate
+- 2022: [Metamorphic relations via relaxations: an approach to obtain oracles for action-policy testing.](<https://doi.org/10.1145/3533767.3534392>) — broader bibliography / candidate
+- 2022: [Report from Dagstuhl Seminar 21442: Ensuring the Reliability and Robustness of Database Management Systems.](<https://doi.org/10.1007/s13222-022-00423-0>) — broader bibliography / candidate
+- 2022: [Rigorous Methods for Smart Contracts](<https://doi.org/10.4230/DagRep.11.9.80>) — broader bibliography / candidate
+- 2022: [Specifying and Testing k-Safety Properties for Machine-Learning Models.](<https://doi.org/10.48550/arxiv.2206.06054>) — broader bibliography / candidate
+- 2022: [Verifying Solidity Smart Contracts via Communication Abstraction in SmartACE.](<https://doi.org/10.1007/978-3-030-94583-1_21>) — broader bibliography / candidate
+- 2021: [A Two-Phase Approach for Conditional Floating-Point Verification.](<https://doi.org/10.1007/978-3-030-72013-1_3>) — broader bibliography / candidate
+- 2021: [Automated Safety Verification of Programs Invoking Neural Networks.](<https://doi.org/10.1007/978-3-030-81685-8_9>) — broader bibliography / candidate
+- 2021: [Automatically Tailoring Abstract Interpretation to Custom Usage Scenarios.](<https://doi.org/10.1007/978-3-030-81688-9_36>) — broader bibliography / candidate
+- 2021: [Compositional Verification of Smart Contracts Through Communication Abstraction (Extended).](<https://dblp.org/rec/journals/corr/abs-2107-08583>) — broader bibliography / candidate
+- 2021: [Compositional Verification of Smart Contracts Through Communication Abstraction.](<https://doi.org/10.1007/978-3-030-88806-0_21>) — broader bibliography / candidate
+- 2021: [Lab Conditions for Research on Explainable Automated Decisions](<https://doi.org/10.1007/978-3-030-73959-1_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Metamorphic testing of Datalog engines.](<https://doi.org/10.1145/3468264.3468573>) — broader bibliography / candidate
+- 2020: [Automatically Tailoring Static Analysis to Custom Usage Scenarios.](<https://dblp.org/rec/journals/corr/abs-2009-13860>) — broader bibliography / candidate
+- 2020: [DeepSearch: a simple and effective blackbox attack for deep neural networks.](<https://doi.org/10.1145/3368089.3409750>) — broader bibliography / candidate
+- 2020: [Detecting Critical Bugs in SMT Solvers Using Blackbox Mutational Fuzzing.](<https://dblp.org/rec/journals/corr/abs-2004-05934>) — broader bibliography / candidate
+- 2020: [Detecting critical bugs in SMT solvers using blackbox mutational fuzzing.](<https://doi.org/10.1145/3368089.3409763>) — broader bibliography / candidate
+- 2020: [Harvey: a greybox fuzzer for smart contracts.](<https://doi.org/10.1145/3368089.3417064>) — broader bibliography / candidate
+- 2020: [Lab Conditions for Research on Explainable Automated Decisions.](<https://doi.org/10.1007/978-3-030-73959-1_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Perfectly parallel fairness certification of neural networks.](<https://doi.org/10.1145/3428253>) — broader bibliography / candidate
+- 2020: [RAID: Randomized Adversarial-Input Detection for Neural Networks](<https://doi.org/10.48550/arxiv.2002.02776>) — broader bibliography / candidate
+- 2020: [RAID: Randomized Adversarial-Input Detection for Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2002-02776>) — broader bibliography / candidate
+- 2020: [Synthesizing Tasks for Block-based Programming](<https://doi.org/10.48550/arxiv.2006.16913>) — broader bibliography / candidate
+- 2020: [Synthesizing Tasks for Block-based Programming.](<https://dblp.org/rec/conf/nips/AhmedCEFGRS20>) — broader bibliography / candidate
+- 2020: [Targeted greybox fuzzing with static lookahead analysis.](<https://doi.org/10.1145/3377811.3380388>) — broader bibliography / candidate
+- 2019: [DeepSearch: Simple and Effective Blackbox Fuzzing of Deep Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1910-06296>) — broader bibliography / candidate
+- 2019: [Differentially testing soundness and precision of program analyzers.](<https://doi.org/10.1145/3293882.3330553>) — broader bibliography / candidate
+- 2019: [Front Matter - ECOOP 2019 Artifacts, Table of Contents, Preface, Artifact Evaluation Committee.](<https://doi.org/10.4230/darts.5.2.0>) — broader bibliography / candidate
+- 2019: [Harvey: A Greybox Fuzzer for Smart Contracts.](<https://dblp.org/rec/journals/corr/abs-1905-06944>) — broader bibliography / candidate
+- 2019: [Perfectly Parallel Fairness Certification of Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1912-02499>) — broader bibliography / candidate
+- 2019: [Semantic Fault Localization and Suspiciousness Ranking.](<https://doi.org/10.1007/978-3-030-17462-0_13>) — broader bibliography / candidate
+- 2019: [Targeted Greybox Fuzzing with Static Lookahead Analysis.](<https://dblp.org/rec/journals/corr/abs-1905-07147>) — broader bibliography / candidate
+- 2018: [Automatically testing implementations of numerical abstract domains.](<https://doi.org/10.1145/3238147.3240464>) — broader bibliography / candidate
+- 2018: [CFar: A Tool to Increase Communication, Productivity, and Review Quality in Collaborative Code Reviews.](<https://doi.org/10.1145/3173574.3173731>) — broader bibliography / candidate
+- 2018: [Differentially Testing Soundness and Precision of Program Analyzers.](<https://dblp.org/rec/journals/corr/abs-1812-05033>) — broader bibliography / candidate
+- 2018: [Front Matter - ECOOP 2018 Artifacts, Table of Contents, Preface, Artifact Evaluation Committee.](<https://doi.org/10.4230/darts.4.3.0>) — broader bibliography / candidate
+- 2018: [Learning Inputs in Greybox Fuzzing](<https://doi.org/10.48550/arxiv.1807.07875>) — broader bibliography / candidate
+- 2018: [Learning Inputs in Greybox Fuzzing.](<https://dblp.org/rec/journals/corr/abs-1807-07875>) — broader bibliography / candidate
+- 2018: [Specification Mining for Smart Contracts with Automatic Abstraction Tuning](<https://doi.org/10.48550/arxiv.1807.07822>) — broader bibliography / candidate
+- 2018: [Specification Mining for Smart Contracts with Automatic Abstraction Tuning.](<https://dblp.org/rec/journals/corr/abs-1807-07822>) — broader bibliography / candidate
+- 2017: [A general framework for dynamic stub injection.](<https://doi.org/10.1109/icse.2017.60>) — broader bibliography / candidate
+- 2017: [Failure-Directed Program Trimming (Extended Version)](<https://doi.org/10.48550/arxiv.1706.04468>) — broader bibliography / candidate
+- 2017: [Failure-Directed Program Trimming (Extended Version).](<https://dblp.org/rec/journals/corr/FerlesWCD17>) — broader bibliography / candidate
+- 2017: [Failure-directed program trimming.](<https://doi.org/10.1145/3106237.3106249>) — broader bibliography / candidate
+- 2017: [On narrowing the gap between verification and systematic testing.](<https://doi.org/10.1515/itit-2017-0001>) — broader bibliography / candidate
+- 2016: [Bounded Abstract Interpretation.](<https://doi.org/10.1007/978-3-662-53413-7_6>) — broader bibliography / candidate
+- 2016: [Guiding dynamic symbolic execution toward unverified program executions.](<https://doi.org/10.1145/2884781.2884843>) — broader bibliography / candidate
+- 2016: [Integrated Environment for Diagnosing Verification Errors.](<https://doi.org/10.1007/978-3-662-49674-9_25>) — broader bibliography / candidate
+- 2016: [What developers want and need from program analysis: an empirical study.](<https://doi.org/10.1145/2970276.2970347>) — broader bibliography / candidate

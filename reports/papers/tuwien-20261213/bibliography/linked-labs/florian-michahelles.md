@@ -1,0 +1,154 @@
+# Florian Michahelles
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **52**. Broader retained bibliography records: **147**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Adaptive Constructive Friction: A Design Principle for Mitigating AI Sycophancy](<https://doi.org/10.1007/978-3-032-34044-3_6>) — provisional native assignment; metadata batch not accepted
+- 2026: [Automation of Thought: Creative Machines, Compliant Humans?](<https://doi.org/10.1007/978-3-032-34044-3_12>) — provisional native assignment; metadata batch not accepted
+- 2026: [Automation of Thought: Creative Machines, Compliant Humans?](<https://doi.org/10.1007/978-3-032-34044-3_12>) — broader bibliography / candidate
+- 2026: [Bear-ing the Burden: Impact of Affective Eco-Feedback on Sustainable LLM Use](<https://doi.org/10.1145/3829807.3829859>) — provisional native assignment; metadata batch not accepted
+- 2026: [Bear-ing the Burden: Impact of Affective Eco-Feedback on Sustainable LLM Use](<https://doi.org/10.1145/3829807.3829859>) — broader bibliography / candidate
+- 2026: [Broken time, stable models? Evaluating desynchronization robustness in wearable human activity recognition](<https://doi.org/10.3389/fcomp.2026.1873283>) — provisional native assignment; metadata batch not accepted
+- 2026: [Broken time, stable models? Evaluating desynchronization robustness in wearable human activity recognition](<https://doi.org/10.3389/fcomp.2026.1873283>) — broader bibliography / candidate
+- 2026: [Deploying Privacy-Preserving Local LLMs: A Comparative Study Under Realistic Hardware Constraints](<https://doi.org/10.1007/978-3-032-34044-3_9>) — provisional native assignment; metadata batch not accepted
+- 2026: [Deploying Privacy-Preserving Local LLMs: A Comparative Study Under Realistic Hardware Constraints](<https://doi.org/10.1007/978-3-032-34044-3_9>) — broader bibliography / candidate
+- 2026: [Detecting AI-Generated Content on Social Media: Insights from User Interactions](<https://doi.org/10.1007/978-3-032-34044-3_2>) — provisional native assignment; metadata batch not accepted
+- 2026: [Digital Detox by Design: Evaluating a Lockable Box for Mindful Technology Use](<https://doi.org/10.1109/MPRV.2025.3638152>) — broader bibliography / candidate
+- 2026: [Digital Detox by Design: Evaluating a Lockable Box for Mindful Technology Use.](<https://doi.org/10.1109/mprv.2025.3638152>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Glow in the Dark: User Perceptions of PPG Sampling and the Purkinje Effect in Mesopic Low-Light Environments](<https://doi.org/10.1145/3830727.3834825>) — provisional native assignment; metadata batch not accepted
+- 2026: [Glow in the Dark: User Perceptions of PPG Sampling and the Purkinje Effect in Mesopic Low-Light Environments](<https://doi.org/10.1145/3830727.3834825>) — broader bibliography / candidate
+- 2026: [IBC2Experience: An Open-Source and Easy-to-Build Intra-Body Communication Demonstrator for Hands-on User-Centric Research](<https://doi.org/10.1145/3861188.3861269>) — provisional native assignment; metadata batch not accepted
+- 2026: [IBCmemory: Exploring Interaction through Identity-Bearing Touch](<https://doi.org/10.1145/3861188.3861260>) — provisional native assignment; metadata batch not accepted
+- 2026: [Investigation of the combined tilt and pitch function for downhill cycling in motion-based VR bicycle simulators](<https://doi.org/10.1007/s00779-026-01856-0>) — provisional native assignment; metadata batch not accepted
+- 2026: [Investigation of the combined tilt and pitch function for downhill cycling in motion-based VR bicycle simulators](<https://doi.org/10.1007/s00779-026-01856-0>) — broader bibliography / candidate
+- 2026: [Making Climate Consequences Clear: Explainable AI for Policy Simulation](<https://doi.org/10.1007/978-3-032-34044-3_8>) — provisional native assignment; metadata batch not accepted
+- 2026: [Making Climate Consequences Clear: Explainable AI for Policy Simulation](<https://doi.org/10.1007/978-3-032-34044-3_8>) — broader bibliography / candidate
+- 2026: [Negotiating Autonomy: Designing for Self-Determined Engagement in Pervasive Computing](<https://doi.org/10.1109/MPRV.2026.3666576>) — broader bibliography / candidate
+- 2026: [Negotiating Autonomy: Designing for Self-Determined Engagement in Pervasive Computing.](<https://doi.org/10.1109/mprv.2026.3666576>) — broader bibliography / candidate
+- 2026: [Prompting the Future: AI-Guided Episodic Thinking to Support Long-Term Goals](<https://doi.org/10.1145/3780045.3780058>) — provisional native assignment; metadata batch not accepted
+- 2026: [Prompting the Future: AI-Guided Episodic Thinking to Support Long-Term Goals](<https://doi.org/10.1145/3780045.3780058>) — broader bibliography / candidate
+- 2026: [Reconciling Efficiency and Scientific Integrity Through Human-Centered LLM Integration](<https://doi.org/10.1007/978-3-032-34044-3_7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Wearable sensors reveal the reality gap: a full-body motion dataset for validating VR cycling simulators](<https://doi.org/10.3389/fcomp.2026.1853976>) — provisional native assignment; metadata batch not accepted
+- 2026: [Wearable sensors reveal the reality gap: a full-body motion dataset for validating VR cycling simulators](<https://doi.org/10.3389/fcomp.2026.1853976>) — broader bibliography / candidate
+- 2026: [sqid: A Multipurpose Virtualization Tool, Streamlining Setups for UbiComp Research.](<https://doi.org/10.1109/mprv.2025.3627401>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Bridging Emotional and Rational Dimensions: Developing A Process for Art-Based Education on Water](<https://doi.org/10.18420/muc2025-mci-wip-283>) — broader bibliography / candidate
+- 2025: [Designing Intent Communication for Agent-Human Collaboration](<https://doi.org/10.1145/3771882.3771894>) — provisional native assignment; metadata batch not accepted
+- 2025: [Designing Intent Communication for Agent-Human Collaboration](<https://doi.org/10.1145/3771882.3771894>) — broader bibliography / candidate
+- 2025: [Designing Intent Communication for Agent-Human Collaboration.](<https://doi.org/10.48550/arxiv.2510.20409>) — broader bibliography / candidate
+- 2025: [Designing Intent: A Multimodal Framework for Human-Robot Cooperation in Industrial Workspaces](<https://doi.org/10.48550/arxiv.2506.15293>) — provisional native assignment; metadata batch not accepted
+- 2025: [Designing Intent: A Multimodal Framework for Human-Robot Cooperation in Industrial Workspaces](<https://doi.org/10.48550/arXiv.2506.15293>) — broader bibliography / candidate
+- 2025: [Digital Detox by Design: Evaluating a Lockable Box for Mindful Technology Use](<https://doi.org/10.1109/mprv.2025.3638152>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Embroidered Driven Shields for Robust Textile Touch Interfaces](<https://doi.org/10.1109/jflex.2025.3571382>) — provisional native assignment; metadata batch not accepted
+- 2025: [Embroidered Driven Shields for Robust Textile Touch Interfaces](<https://doi.org/10.1109/JFLEX.2025.3571382>) — broader bibliography / candidate
+- 2025: [From Street to Simulator: Assessing Cyclist Movement Consistency Between Virtual and Real-World Environments](<https://doi.org/10.1145/3715071.3750432>) — provisional native assignment; metadata batch not accepted
+- 2025: [From Street to Simulator: Assessing Cyclist Movement Consistency Between Virtual and Real-World Environments](<https://doi.org/10.1145/3715071.3750432>) — broader bibliography / candidate
+- 2025: [GenAI Integration into UX Design](<https://doi.org/10.18420/muc2025-mci-ws09-171>) — broader bibliography / candidate
+- 2025: [Impact of Time Discrepancies on Machine Learning Performance for Multi-Wearable Human Activity Recognition](<https://doi.org/10.1145/3715071.3750419>) — provisional native assignment; metadata batch not accepted
+- 2025: [Impact of Time Discrepancies on Machine Learning Performance for Multi-Wearable Human Activity Recognition](<https://doi.org/10.1145/3715071.3750419>) — broader bibliography / candidate
+- 2025: [Integrating AI Assistants to Advance GIS Application Usability](<https://doi.org/10.1145/3770501.3770502>) — provisional native assignment; metadata batch not accepted
+- 2025: [Proceedings of the 15th International Conference on the Internet of Things 2025](<https://doi.org/10.1145/3770501>) — broader bibliography / candidate
+- 2025: [RoboTeach: How Student Robots' Preexisting Proficiency and Learning Rate Affect Human Teachers Demonstrating Object Placement](<https://doi.org/10.1145/3706598.3713113>) — provisional native assignment; metadata batch not accepted
+- 2025: [Smart Trash Can: Image Classification and Segmentation for Waste Quality Management in the Home](<https://doi.org/10.1145/3703790.3703798>) — broader bibliography / candidate
+- 2025: [The Power Play: AI Agents, Digital Twins, and the Energy Hustle](<https://doi.org/10.1109/MPRV.2025.3555053>) — broader bibliography / candidate
+- 2025: [The Power Play: AI Agents, Digital Twins, and the Energy Hustle.](<https://doi.org/10.1109/mprv.2025.3555053>) — broader bibliography / candidate
+- 2025: [sqid: A Multipurpose Virtualization Tool, Streamlining Setups for UbiComp Research](<https://doi.org/10.1109/mprv.2025.3627401>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [sqid: A Multipurpose Virtualization Tool, Streamlining Setups for UbiComp Research](<https://doi.org/10.1109/MPRV.2025.3627401>) — broader bibliography / candidate
+- 2024: [Beyond Screen Time: Exploring Smartwatch Interventions for Digital Well-Being](<https://doi.org/10.1145/3670653.3670674>) — provisional native assignment; metadata batch not accepted
+- 2024: [Beyond Screen Time: Exploring Smartwatch Interventions for Digital Well-Being](<https://doi.org/10.1145/3670653.3670674>) — broader bibliography / candidate
+- 2024: [Bridging the Energy Literacy Gap.](<https://doi.org/10.18420/muc2024-mci-ws08-181>) — broader bibliography / candidate
+- 2024: [Building Intelligent Environments with Smart-Its](<https://resolver.tudelft.nl/54a0d0c1-780b-40fb-a5a9-c0bfc75e84d8>) — broader bibliography / candidate
+- 2024: [Carbon Rebellion: Empowerment Using Data-Driven Narratives](<https://doi.org/10.1145/3677324>) — provisional native assignment; metadata batch not accepted
+- 2024: [Carbon Rebellion: Empowerment using Data-Driven Narratives](<https://doi.org/10.1145/3677324>) — broader bibliography / candidate
+- 2024: [Development and Evaluation of Advanced Cyclist Assistance Systems on a Bicycle Simulator](<https://doi.org/10.1145/3640792.3675721>) — provisional native assignment; metadata batch not accepted
+- 2024: [Development and Evaluation of Advanced Cyclist Assistance Systems on a Bicycle Simulator](<https://doi.org/10.1145/3640792.3675721>) — broader bibliography / candidate
+- 2024: [Introduction to Pervasive AI.](<https://doi.org/10.1109/mprv.2024.3421028>) — broader bibliography / candidate
+- 2024: [JumpMetric: Assessment of Fiducial Positions for Vertical Jump Height Estimation from Depth Cameras and Wearable Sensors](<https://doi.org/10.1145/3701571.3701607>) — provisional native assignment; metadata batch not accepted
+- 2024: [JumpMetric: Assessment of Fiducial Positions for Vertical Jump Height Estimation from Depth Cameras and Wearable Sensors](<https://doi.org/10.1145/3701571.3701607>) — broader bibliography / candidate
+- 2024: [Push Me: Evaluating Usability and User Experience in Nudge-based Human-Robot Interaction through Embedded Force and Torque Sensors](<https://doi.org/10.1145/3670653.3677487>) — provisional native assignment; metadata batch not accepted
+- 2024: [Push Me: Evaluating Usability and User Experience in Nudge-based Human-Robot Interaction through Embedded Force and Torque Sensors](<https://doi.org/10.1145/3670653.3677487>) — broader bibliography / candidate
+- 2024: [Smart Trash Can: Image Classification and Segmentation for Waste Quality Management in the Home](<https://doi.org/10.1145/3703790.3703798>) — provisional native assignment; metadata batch not accepted
+- 2024: [TipTopTyping: A Thumb-to-Finger Text Input Method and Character Layout Optimized for Mobile Spatial Computing](<https://doi.org/10.1145/3670653.3670669>) — provisional native assignment; metadata batch not accepted
+- 2024: [TipTopTyping: A Thumb-to-Finger Text Input Method and Character Layout Optimized for Mobile Spatial Computing](<https://doi.org/10.1145/3670653.3670669>) — broader bibliography / candidate
+- 2024: [Urban-Engage: Pioneering Urban Planning with Citizen-Driven 15-Minute City Solutions](<https://doi.org/10.18420/muc2024-mci-ws16-393>) — broader bibliography / candidate
+- 2024: [Urban-Engage: Pioneering Urban Planning with Citizen-Driven 15-Minute City Solutions We propose an innovative approach to empo.](<https://doi.org/10.18420/muc2024-mci-ws16-393>) — broader bibliography / candidate
+- 2023: [BikeSimWS: Workshop on Simulators, Scenarios, and Test Standard for Bicycle Research](<https://doi.org/10.1145/3626705.3626707>) — provisional native assignment; metadata batch not accepted
+- 2023: [Build-A-Bot: Developing A Software Platform For A Modular Mobile Robot](<https://doi.org/10.1145/3627050.3627054>) — provisional native assignment; metadata batch not accepted
+- 2023: [Build-A-Bot: Developing A Software Platform For A Modular Mobile Robot](<https://doi.org/10.1145/3627050.3627054>) — broader bibliography / candidate
+- 2023: [Electrifying Obstacle Avoidance: Enhancing Teleoperation of Robots with EMS-Assisted Obstacle Avoidance](<https://doi.org/10.3233/faia230086>) — provisional native assignment; metadata batch not accepted
+- 2023: [Electrifying Obstacle Avoidance: Enhancing Teleoperation of Robots with EMS-Assisted Obstacle Avoidance](<https://doi.org/10.3233/FAIA230086>) — broader bibliography / candidate
+- 2023: [Enhancing Professional Training with Single-User Virtual Reality: Unveiling Challenges, Opportunities, and Design Guidelines](<https://doi.org/10.1145/3626705.3627791>) — provisional native assignment; metadata batch not accepted
+- 2023: [Enhancing Professional Training with Single-User Virtual Reality: Unveiling Challenges, Opportunities, and Design Guidelines](<https://doi.org/10.1145/3626705.3627791>) — broader bibliography / candidate
+- 2023: [Enhancing the Supervision of Out-of-View Robots: A Study on Multimodal Feedback and Monitoring Screens](<https://doi.org/10.1145/3603555.3608550>) — provisional native assignment; metadata batch not accepted
+- 2023: [Enhancing the Supervision of Out-of-View Robots: A Study on Multimodal Feedback and Monitoring Screens](<https://doi.org/10.1145/3603555.3608550>) — broader bibliography / candidate
+- 2023: [Et Machina: Exploring the Use of Conversational Agents Such as ChatGPT in Scientific Writing.](<https://dblp.org/rec/conf/chitaly/KassemM23>) — broader bibliography / candidate
+- 2023: [Explainable Federated Learning: A Lifecycle Dashboard for Industrial Settings](<https://doi.org/10.1109/mprv.2022.3229166>) — provisional native assignment; metadata batch not accepted
+- 2023: [Explainable Federated Learning: A Lifecycle Dashboard for Industrial Settings](<https://doi.org/10.1109/MPRV.2022.3229166>) — broader bibliography / candidate
+- 2023: [Human-Centered AI](<https://doi.org/10.1109/MPRV.2023.3244009>) — broader bibliography / candidate
+- 2023: [Human-Centered AI.](<https://doi.org/10.1109/mprv.2023.3244009>) — broader bibliography / candidate
+- 2023: [Investigation of a Pitch Function for Motion-Based VR Bicycle Simulators](<https://doi.org/10.1145/3544549.3585623>) — provisional native assignment; metadata batch not accepted
+- 2023: [Investigation of a Pitch Function for Motion-Based VR Bicycle Simulators](<https://doi.org/10.1145/3544549.3585623>) — broader bibliography / candidate
+- 2023: [Lenssembly: Authoring Assembly Instructions in Augmented Reality Using Programming-by-Demonstration](<https://doi.org/10.1007/978-3-030-99235-4_8>) — broader bibliography / candidate
+- 2023: [Let us Break the Time Barrier - Anytime Computing.](<https://doi.org/10.1109/mprv.2023.3291830>) — broader bibliography / candidate
+- 2023: [Let us Break the Time Barrier—Anytime Computing](<https://doi.org/10.34726/5559>) — broader bibliography / candidate
+- 2023: [Robots for Public and Social Spaces - Design for Intent Communication, Collaboration and Acceptance.](<https://doi.org/10.18420/muc2023-mci-ws17-204>) — broader bibliography / candidate
+- 2023: [Skillab - A Multimodal Augmented Reality Environment for Learning Manual Tasks](<https://doi.org/10.1007/978-3-031-42286-7_33>) — provisional native assignment; metadata batch not accepted
+- 2023: [Skillab - A Multimodal Augmented Reality Environment for Learning Manual Tasks](<https://doi.org/10.1007/978-3-031-42286-7_33>) — broader bibliography / candidate
+- 2023: [Smart Trash Can: Easy Collection of Photos of Organic Waste in the Home](<https://doi.org/10.1145/3626705.3631881>) — provisional native assignment; metadata batch not accepted
+- 2023: [Smart Trash Can: Easy Collection of Photos of Organic Waste in the Home](<https://doi.org/10.1145/3626705.3631881>) — broader bibliography / candidate
+- 2023: [The unwritten manual of becoming a professor of HCI](<https://doi.org/10.1145/3544549.3574192>) — provisional native assignment; metadata batch not accepted
+- 2023: [The unwritten manual of becoming a professor of HCI](<https://doi.org/10.1145/3544549.3574192>) — broader bibliography / candidate
+- 2022: [Artificial Intelligence for Attention Management in Human-Machine Cooperation.](<https://dblp.org/rec/conf/wi/WintersbergerM22>) — broader bibliography / candidate
+- 2022: [Designing for Continuous Interaction with Artificial Intelligence Systems](<https://doi.org/10.1145/3491101.3516409>) — provisional native assignment; metadata batch not accepted
+- 2022: [Designing for Continuous Interaction with Artificial Intelligence Systems](<https://doi.org/10.1145/3491101.3516409>) — broader bibliography / candidate
+- 2022: [Development and Evaluation of a Motion-based VR Bicycle Simulator](<https://doi.org/10.1145/3546745>) — provisional native assignment; metadata batch not accepted
+- 2022: [Development and Evaluation of a Motion-based VR Bicycle Simulator](<https://doi.org/10.1145/3546745>) — broader bibliography / candidate
+- 2022: [Exploring Human-robot Interaction by Simulating Robots.](<https://doi.org/10.18420/muc2022-mci-ws13-453>) — broader bibliography / candidate
+- 2022: [Exploring Human-robot Interaction by Simulating Robots.](<https://doi.org/10.48550/arxiv.2209.09787>) — broader bibliography / candidate
+- 2022: [IoT Applications — Value Creation for Industry](<https://doi.org/10.1201/9781003338659-3>) — broader bibliography / candidate
+- 2022: [Lenssembly: Authoring Assembly Instructions in Augmented Reality Using Programming-by-Demonstration](<https://doi.org/10.1007/978-3-030-99235-4_8>) — provisional native assignment; metadata batch not accepted
+- 2022: [Nudgit - Reducing Online News Consumption by Digital Nudges](<https://doi.org/10.1145/3528575.3551447>) — provisional native assignment; metadata batch not accepted
+- 2022: [Nudgit - Reducing Online News Consumption by Digital Nudges](<https://doi.org/10.1145/3528575.3551447>) — broader bibliography / candidate
+- 2022: [Scenario-based Investigation of Acceptance of Electric Muscle Stimulation](<https://doi.org/10.1145/3519391.3519416>) — provisional native assignment; metadata batch not accepted
+- 2022: [Scenario-based Investigation of Acceptance of Electric Muscle Stimulation](<https://doi.org/10.1145/3519391.3519416>) — broader bibliography / candidate
+- 2022: [Self-Balancing Bicycles: Qualitative Assessment and Gaze Behavior Evaluation](<https://doi.org/10.1145/3568444.3568451>) — provisional native assignment; metadata batch not accepted
+- 2022: [Self-Balancing Bicycles: Qualitative Assessment and Gaze Behavior Evaluation](<https://doi.org/10.1145/3568444.3568451>) — broader bibliography / candidate
+- 2022: [What Is Happening Behind The Wall?](<https://doi.org/10.1145/3546731>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [What Is Happening Behind The Wall?: Towards a Better Understanding of a Hidden Robot's Intent By Multimodal Cues.](<https://doi.org/10.1145/3546731>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Would Users Accept Electric Muscle Stimulation Controlling their Body? Insights from a Scenario-based Investigation](<https://doi.org/10.1145/3491101.3519693>) — provisional native assignment; metadata batch not accepted
+- 2022: [Would Users Accept Electric Muscle Stimulation Controlling their Body? Insights from a Scenario-based Investigation](<https://doi.org/10.1145/3491101.3519693>) — broader bibliography / candidate
+- 2021: [Back-end semantics for multimodal dialog on XR devices](<https://doi.org/10.1145/3397482.3450719>) — provisional native assignment; metadata batch not accepted
+- 2021: [Back-end semantics for multimodal dialog on XR devices](<https://doi.org/10.1145/3397482.3450719>) — broader bibliography / candidate
+- 2021: [Gear Up for Safety:Development and Evaluation of an Assisted Bicycle](<https://doi.org/10.1145/3473682.3480258>) — provisional native assignment; metadata batch not accepted
+- 2021: [Gear Up for Safety:Development and Evaluation of an Assisted Bicycle](<https://doi.org/10.1145/3473682.3480258>) — broader bibliography / candidate
+- 2021: [Human-machine collaboration on data annotation of images by semi-automatic labeling](<https://doi.org/10.1145/3473856.3473993>) — provisional native assignment; metadata batch not accepted
+- 2021: [Human-machine collaboration on data annotation of images by semi-automatic labeling](<https://doi.org/10.1145/3473856.3473993>) — broader bibliography / candidate
+- 2021: [Personal Fabrication: Patrick Baudisch and Stefanie Mueller Talk About Physical Natives](<https://doi.org/10.1109/mprv.2020.3045822>) — provisional native assignment; metadata batch not accepted
+- 2021: [Personal Fabrication: Patrick Baudisch and Stefanie Mueller Talk About Physical Natives](<https://doi.org/10.1109/mprv.2020.3045822>) — broader bibliography / candidate
+- 2021: [Pervasive Fabrication: Making Anything, Anywhere](<https://doi.org/10.1109/mprv.2021.3061864>) — broader bibliography / candidate
+- 2021: [Pervasive Fabrication: Making Anything, Anywhere.](<https://doi.org/10.1109/mprv.2021.3061864>) — broader bibliography / candidate
+- 2020: [A Digital Companion for Air Travelers.](<https://doi.org/10.1145/3406324.3410544>) — broader bibliography / candidate
+- 2019: [Digital Companion for Industry.](<https://doi.org/10.1145/3308560.3316510>) — broader bibliography / candidate
+- 2019: [LookUnlock: Using Spatial-Targets for User-Authentication on HMDs.](<https://doi.org/10.1145/3290607.3312959>) — broader bibliography / candidate
+- 2019: [Turn-by-Wire: Computationally Mediated Physical Fabrication.](<https://doi.org/10.1145/3332165.3347918>) — broader bibliography / candidate
+- 2018: [Beyond Testbeds: Real-World IoT Deployments.](<https://doi.org/10.1109/mprv.2018.2877789>) — broader bibliography / candidate
+- 2018: [Industry 4.0: Repurposing Manufacturing Lines on the fly with Multi-agent Systems for the Web of Things](<https://graz.pure.elsevier.com/en/publications/industry-40-repurposing-manufacturing-lines-on-the-fly-with-multi>) — broader bibliography / candidate
+- 2018: [IoT-Enhanced Human Experience.](<https://doi.org/10.1109/mic.2018.112102451>) — broader bibliography / candidate
+- 2018: [Repurposing Manufacturing Lines on the Fly with Multi-agent Systems for the Web of Things](<https://doi.org/10.65109/lkqg2705>) — broader bibliography / candidate
+- 2018: [Repurposing Manufacturing Lines on the Fly with Multi-agent Systems for the Web of Things.](<https://dblp.org/rec/conf/atal/CiorteaMM18>) — broader bibliography / candidate
+- 2017: [An Open Semantic Framework for the Industrial Internet of Things.](<https://doi.org/10.1109/mis.2017.9>) — broader bibliography / candidate
+- 2017: [Combining semantics and augmented reality to support the human mind.](<https://doi.org/10.1145/3123024.3129270>) — broader bibliography / candidate
+- 2017: [HoloCollab: a shared virtual platform for physical assembly training using spatially-aware head-mounted displays.](<https://doi.org/10.1145/3131542.3131559>) — broader bibliography / candidate
+- 2017: [HoloInteractions: visualizing interactions between autonomous cognitive machines.](<https://doi.org/10.1145/3131542.3140278>) — broader bibliography / candidate
+- 2017: [HoloLens is more than air Tap: natural and intuitive interaction with holograms.](<https://doi.org/10.1145/3131542.3140267>) — broader bibliography / candidate
+- 2017: [Internet of Things Reality Check.](<https://doi.org/10.1109/mprv.2017.39>) — broader bibliography / candidate
+- 2017: [Intuitive interaction with semantics using augmented reality: a case study of workforce management in an industrial setting.](<https://doi.org/10.1145/3131542.3131550>) — broader bibliography / candidate
+- 2017: [IoT 2016.](<https://doi.org/10.1109/mprv.2017.25>) — broader bibliography / candidate
+- 2017: [Making Sense of the Internet of Things.](<https://doi.org/10.1109/mprv.2017.12>) — broader bibliography / candidate
+- 2017: [Programming the World.](<https://doi.org/10.1109/mc.2017.4041361>) — broader bibliography / candidate
+- 2017: [The virtual twin: controlling smart factories using a spatially-correct augmented reality representation.](<https://doi.org/10.1145/3131542.3140274>) — broader bibliography / candidate
+- 2016: [RemoteBob: Support of On-site Workers via a Telepresence Remote Expert System](<https://doi.org/10.1145/2991561.2991571>) — broader bibliography / candidate
+- 2016: [RemoteBob: Support of On-site Workers via a Telepresence Remote Expert System.](<https://dblp.org/rec/conf/iot/KritzlerMM16>) — broader bibliography / candidate
+- 2016: [UberManufacturing: A Goal-Driven Collaborative Industrial Manufacturing Marketplace](<https://doi.org/10.1145/2991561.2991569>) — broader bibliography / candidate
+- 2016: [UberManufacturing: A Goal-Driven Collaborative Industrial Manufacturing Marketplace.](<https://dblp.org/rec/conf/iot/MayerPMR16>) — broader bibliography / candidate

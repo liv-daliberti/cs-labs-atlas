@@ -1,0 +1,377 @@
+# Stefan Woltran
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **127**. Broader retained bibliography records: **370**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [ASPaeroFlow: Decomposition Heuristics for Joint Air Traffic Flow & Capacity Management](<https://doi.org/10.4230/oasics.atmos.2026.10>) — provisional native assignment; metadata batch not accepted
+- 2026: [Body-decoupled grounding via reduction: A novel approach on the Asp bottleneck](<https://doi.org/10.1016/j.artint.2026.104600>) — provisional native assignment; metadata batch not accepted
+- 2026: [Body-decoupled grounding via reduction: a novel approach on the Asp bottleneck](<https://doi.org/10.34726/13060>) — broader bibliography / candidate
+- 2026: [Denial Integrity Constraints in Assumption-Based Argumentation](<https://doi.org/10.3233/faia260833>) — provisional native assignment; metadata batch not accepted
+- 2026: [Joint Air Traffic Flow and Capacity Management via Answer Set Programming](<https://doi.org/10.48550/arxiv.2606.22978>) — provisional native assignment; metadata batch not accepted
+- 2026: [Joint Air Traffic Flow and Capacity Management via Answer Set Programming](<https://doi.org/10.1007/978-3-032-38320-4_7>) — broader bibliography / candidate
+- 2026: [Model-Theoretic Characterization of Programs Under Specific Inputs](<https://doi.org/10.1007/978-3-032-38320-4_32>) — provisional native assignment; metadata batch not accepted
+- 2026: [On Strong Equivalence Notions in Logic Programming and Abstract Argumentation](<https://doi.org/10.1007/978-3-032-38320-4_9>) — broader bibliography / candidate
+- 2026: [On Strong Equivalence Notions in Logic Programming and Abstract Argumentation.](<https://doi.org/10.48550/arxiv.2605.14721>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Representation Results for Belief Update in Closed Fragments of Propositional Logic](<https://doi.org/10.1613/jair.1.20040>) — provisional native assignment; metadata batch not accepted
+- 2026: [Representation results for belief update in closed fragments of propositional logic](<https://doi.org/10.1613/jair.1.20040>) — broader bibliography / candidate
+- 2026: [Sets attacking sets in abstract argumentation – redefining ABA+ semantics via hyper argumentation frameworks](<https://doi.org/10.1016/j.artint.2026.104558>) — provisional native assignment; metadata batch not accepted
+- 2026: [Sets attacking sets in abstract argumentation – redefining ABA+ semantics via hyper argumentation frameworks](<https://doi.org/10.1016/j.artint.2026.104558>) — broader bibliography / candidate
+- 2026: [Simple Guess-and-Check Programs: Strong and Uniform Equivalence Meet Again](<https://doi.org/10.24963/kr.2026/27>) — provisional native assignment; metadata batch not accepted
+- 2026: [Simple Guess-and-Check Programs: Strong and Uniform Equivalence Meet Again](<https://doi.org/10.24963/kr.2026/27>) — broader bibliography / candidate
+- 2026: [Splitting Assumption-Based Argumentation Frameworks](<https://doi.org/10.65109/lpca5015>) — provisional native assignment; metadata batch not accepted
+- 2026: [Splitting Assumption-Based Argumentation Frameworks](<https://doi.org/10.65109/LPCA5015>) — broader bibliography / candidate
+- 2026: [Splitting Assumption-Based Argumentation Frameworks.](<https://doi.org/10.24963/kr.2026/21>) — broader bibliography / candidate
+- 2026: [Splitting Assumption-Based Argumentation Frameworks.](<https://doi.org/10.48550/arxiv.2604.27964>) — broader bibliography / candidate
+- 2025: [A Novel Equivalence Notion to Compare Answer-Set Programs over Multi-Layered Inputs](<https://doi.org/10.3233/faia250977>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Novel Equivalence Notion to Compare Answer-Set Programs over Multi-Layered Inputs](<https://doi.org/10.3233/FAIA250977>) — broader bibliography / candidate
+- 2025: [Automated Hybrid Grounding Using Structural and Data-Driven Heuristics](<https://doi.org/10.1017/s1471068425100173>) — provisional native assignment; metadata batch not accepted
+- 2025: [Automated Hybrid Grounding Using Structural and Data-Driven Heuristics](<https://doi.org/10.1017/S1471068425100173>) — broader bibliography / candidate
+- 2025: [Automated Hybrid Grounding Using Structural and Data-Driven Heuristics.](<https://doi.org/10.48550/arxiv.2507.17493>) — broader bibliography / candidate
+- 2025: [Digital Humanism : First Interdisciplinary Science and Research Conference, DIGHUM 2025, Vienna, Austria, November 20–21, 2025, Proceedings](<https://doi.org/10.1007/978-3-032-11108-1>) — broader bibliography / candidate
+- 2025: [Epistemic Logic Programs: Non-Ground and Counting Complexity.](<https://doi.org/10.48550/arxiv.2503.04731>) — broader bibliography / candidate
+- 2025: [FastFound: Easing the ASP Bottleneck via Predicate-Decoupled Grounding](<https://doi.org/10.24963/kr.2025/10>) — provisional native assignment; metadata batch not accepted
+- 2025: [FastFound: Easing the ASP Bottleneck via Predicate-Decoupled Grounding](<https://doi.org/10.24963/kr.2025/10>) — broader bibliography / candidate
+- 2025: [On Strong Equivalence Notions in Logic Programming and Abstract Argumentation](<https://doi.org/10.48550/arxiv.2605.14721>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [On Strong Equivalence Notions in Logic Programming and Abstract Argumentation.](<https://dblp.org/rec/conf/nmr/BuraglioDW25>) — broader bibliography / candidate
+- 2025: [Parameterized complexity of abstract argumentation with collective attacks](<https://doi.org/10.1177/19462174251319186>) — provisional native assignment; metadata batch not accepted
+- 2025: [Parameterized complexity of abstract argumentation with collective attacks](<https://doi.org/10.1177/19462174251319186>) — broader bibliography / candidate
+- 2025: [Simple Guess-and-Check Programs: Strong and Uniform Equivalence Meet Again](<https://repositum.tuwien.at/handle/20.500.12708/223665>) — broader bibliography / candidate
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery](<https://doi.org/10.18653/v1/2025.l2m2-1.7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery](<https://doi.org/10.48550/ARXIV.2506.21588>) — broader bibliography / candidate
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery.](<https://doi.org/10.48550/arxiv.2506.21588>) — broader bibliography / candidate
+- 2024: [A Short Introduction to Artificial Intelligence: Methods, Success Stories, and Current Limitations](<https://doi.org/10.1007/978-3-031-45304-5_9>) — broader bibliography / candidate
+- 2024: [A Unified View on Forgetting and Strong Equivalence Notions in Answer Set Programming](<https://doi.org/10.1609/aaai.v38i9.28940>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Unified View on Forgetting and Strong Equivalence Notions in Answer Set Programming](<https://doi.org/10.1609/aaai.v38i9.28940>) — broader bibliography / candidate
+- 2024: [Abstract argumentation with conditional preferences.](<https://doi.org/10.3233/aac-230001>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Bypassing the ASP Bottleneck: Hybrid Grounding by Splitting and Rewriting](<https://doi.org/10.24963/ijcai.2024/360>) — provisional native assignment; metadata batch not accepted
+- 2024: [Bypassing the ASP Bottleneck: Hybrid Grounding by Splitting and Rewriting.](<https://dblp.org/rec/conf/ijcai/BeiserHUW24>) — broader bibliography / candidate
+- 2024: [Combining Voting and Abstract Argumentation to Understand Online Discussions](<https://doi.org/10.65109/qfxu4669>) — provisional native assignment; metadata batch not accepted
+- 2024: [Combining Voting and Abstract Argumentation to Understand Online Discussions.](<https://dblp.org/rec/conf/atal/Bernreiter0NW24>) — broader bibliography / candidate
+- 2024: [Combining Voting and Abstract Argumentation to Understand Online Discussions.](<https://doi.org/10.48550/arxiv.2402.05895>) — broader bibliography / candidate
+- 2024: [Constrained Derivation in Assumption-Based Argumentation](<https://doi.org/10.1007/978-3-031-56940-1_19>) — provisional native assignment; metadata batch not accepted
+- 2024: [Constrained Derivation in Assumption-Based Argumentation](<https://doi.org/10.1007/978-3-031-56940-1_19>) — broader bibliography / candidate
+- 2024: [Epistemic Logic Programs: Non-Ground and Counting Complexity](<https://doi.org/10.24963/ijcai.2024/369>) — provisional native assignment; metadata batch not accepted
+- 2024: [Epistemic Logic Programs: Non-Ground and Counting Complexity.](<https://dblp.org/rec/conf/ijcai/EiterFHW24>) — broader bibliography / candidate
+- 2024: [Equipping Abstract Argumentation Solvers for Verifying Negative Results](<https://doi.org/10.1145/3605098.3636073>) — provisional native assignment; metadata batch not accepted
+- 2024: [Equipping Abstract Argumentation Solvers for Verifying Negative Results](<https://doi.org/10.1145/3605098.3636073>) — broader bibliography / candidate
+- 2024: [Principles and their Computational Consequences for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1613/jair.1.14879>) — provisional native assignment; metadata batch not accepted
+- 2024: [Principles and their Computational Consequences for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1613/jair.1.14879>) — broader bibliography / candidate
+- 2024: [Redefining ABA+ Semantics via Abstract Set-to-Set Attacks](<https://doi.org/10.1609/aaai.v38i9.28918>) — provisional native assignment; metadata batch not accepted
+- 2024: [Redefining ABA+ semantics via abstract set-to-set attacks](<https://doi.org/10.1609/aaai.v38i9.28918>) — broader bibliography / candidate
+- 2024: [Sequent Calculi for Choice Logics](<https://doi.org/10.1007/s10817-024-09695-5>) — provisional native assignment; metadata batch not accepted
+- 2024: [Sequent Calculi for Choice Logics](<https://doi.org/10.1007/s10817-024-09695-5>) — broader bibliography / candidate
+- 2024: [Splitting Argumentation Frameworks with Collective Attacks.](<https://dblp.org/rec/conf/comma/BuraglioD0W24>) — broader bibliography / candidate
+- 2024: [The Effect of Preferences in Abstract Argumentation under a Claim-Centric View](<https://doi.org/10.1613/jair.1.15932>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Effect of Preferences in Abstract Argumentation under a Claim-Centric View](<https://doi.org/10.1613/JAIR.1.15932>) — broader bibliography / candidate
+- 2024: [The GSAF Solver and Verifier](<https://doi.org/10.3233/faia240336>) — provisional native assignment; metadata batch not accepted
+- 2024: [The GSAF Solver and Verifier](<https://doi.org/10.3233/FAIA240336>) — broader bibliography / candidate
+- 2024: [Visualizing Extensions of Argumentation Frameworks as Layered Graphs](<https://doi.org/10.48550/arxiv.2409.05457>) — provisional native assignment; metadata batch not accepted
+- 2024: [Visualizing Extensions of Argumentation Frameworks as Layered Graphs](<https://doi.org/10.48550/arXiv.2409.05457>) — broader bibliography / candidate
+- 2023: [A Short Introduction to Artificial Intelligence: Methods, Success Stories, and Current Limitations](<https://doi.org/10.1007/978-3-031-45304-5_9>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Unified View on Forgetting and Strong Equivalence Notions in Answer Set Programming.](<https://doi.org/10.48550/arxiv.2312.07993>) — broader bibliography / candidate
+- 2023: [A claim-centric perspective on abstract argumentation semantics: Claim-defeat, principles, and expressiveness](<https://doi.org/10.1016/j.artint.2023.104011>) — provisional native assignment; metadata batch not accepted
+- 2023: [A claim-centric perspective on abstract argumentation semantics: Claim-defeat, principles, and expressiveness](<https://doi.org/10.1016/j.artint.2023.104011>) — broader bibliography / candidate
+- 2023: [Abstract argumentation with conditional preferences](<https://doi.org/10.3233/aac-230001>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Abstract argumentation with conditional preferences](<https://doi.org/10.34726/5479>) — broader bibliography / candidate
+- 2023: [Constrained Derivation in Assumption-Based Argumentation.](<https://dblp.org/rec/conf/ai3/BuraglioDRW23>) — broader bibliography / candidate
+- 2023: [Digital Humanism and Norms in Recommender Systems.](<https://dblp.org/rec/conf/normalize/PremNKWW23>) — broader bibliography / candidate
+- 2023: [Expressiveness of SETAFs and support-free ADFs under 3-valued semantics](<https://doi.org/10.1080/11663081.2023.2244361>) — provisional native assignment; metadata batch not accepted
+- 2023: [Expressiveness of SETAFs and support-free ADFs under 3-valued semantics](<https://doi.org/10.1080/11663081.2023.2244361>) — broader bibliography / candidate
+- 2023: [Foundations for Projecting Away the Irrelevant in ASP Programs](<https://doi.org/10.24963/kr.2023/60>) — provisional native assignment; metadata batch not accepted
+- 2023: [Foundations for Projecting Away the Irrelevant in ASP Programs](<https://doi.org/10.24963/kr.2023/60>) — broader bibliography / candidate
+- 2023: [Grounding Planning Tasks Using Tree Decompositions and Iterated Solving](<https://doi.org/10.1609/icaps.v33i1.27184>) — provisional native assignment; metadata batch not accepted
+- 2023: [Grounding Planning Tasks Using Tree Decompositions and Iterated Solving](<https://doi.org/10.1609/icaps.v33i1.27184>) — broader bibliography / candidate
+- 2023: [On the Structural Complexity of Grounding - Tackling the ASP Grounding Bottleneck via Epistemic Programs and Treewidth](<https://doi.org/10.3233/FAIA230277>) — broader bibliography / candidate
+- 2023: [On the Structural Complexity of Grounding – Tackling the ASP Grounding Bottleneck via Epistemic Programs and Treewidth](<https://doi.org/10.3233/faia230277>) — provisional native assignment; metadata batch not accepted
+- 2023: [Sets Attacking Sets in Abstract Argumentation.](<https://dblp.org/rec/conf/nmr/DimopoulosD0R0W23>) — broader bibliography / candidate
+- 2023: [Solving Projected Model Counting by Utilizing Treewidth and its Limits](<https://doi.org/10.1016/j.artint.2022.103810>) — broader bibliography / candidate
+- 2023: [Solving Projected Model Counting by Utilizing Treewidth and its Limits.](<https://doi.org/10.48550/arxiv.2305.19212>) — broader bibliography / candidate
+- 2023: [Solving Projected Model Counting by Utilizing Treewidth and its Limits.](<https://doi.org/10.1016/j.artint.2022.103810>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [The Effect of Preferences in Abstract Argumentation under a Claim-Centric View](<https://doi.org/10.1609/AAAI.V37I5.25770>) — broader bibliography / candidate
+- 2023: [The Effect of Preferences in Abstract Argumentation under a Claim-Centric View.](<https://doi.org/10.1609/aaai.v37i5.25770>) — broader bibliography / candidate
+- 2023: [The complexity landscape of claim-augmented argumentation frameworks](<https://doi.org/10.1016/j.artint.2023.103873>) — provisional native assignment; metadata batch not accepted
+- 2023: [The complexity landscape of claim-augmented argumentation frameworks](<https://doi.org/10.1016/j.artint.2023.103873>) — broader bibliography / candidate
+- 2022: [Abstract Argumentation with Conditional Preferences](<https://doi.org/10.3233/FAIA220144>) — broader bibliography / candidate
+- 2022: [Abstract Argumentation with Conditional Preferences.](<https://doi.org/10.3233/faia220144>) — broader bibliography / candidate
+- 2022: [Advanced algorithms for abstract dialectical frameworks based on complexity analysis of subclasses and SAT solving](<https://doi.org/10.1016/j.artint.2022.103697>) — provisional native assignment; metadata batch not accepted
+- 2022: [Advanced algorithms for abstract dialectical frameworks based on complexity analysis of subclasses and SAT solving](<https://doi.org/10.1016/j.artint.2022.103697>) — broader bibliography / candidate
+- 2022: [Body-Decoupled Grounding via Solving: A Novel Approach on the ASP Bottleneck](<https://doi.org/10.24963/ijcai.2022/353>) — provisional native assignment; metadata batch not accepted
+- 2022: [Body-Decoupled Grounding via Solving: A Novel Approach on the ASP Bottleneck](<https://doi.org/10.24963/ijcai.2022/353>) — broader bibliography / candidate
+- 2022: [Choice logics and their computational properties](<https://doi.org/10.1016/j.artint.2022.103755>) — provisional native assignment; metadata batch not accepted
+- 2022: [Choice logics and their computational properties](<https://doi.org/10.1016/j.artint.2022.103755>) — broader bibliography / candidate
+- 2022: [Comparing the Reasoning Capabilities of Equilibrium Theories and Answer Set Programs](<https://doi.org/10.3390/a15060201>) — provisional native assignment; metadata batch not accepted
+- 2022: [Comparing the Reasoning Capabilities of Equilibrium Theories and Answer Set Programs](<https://doi.org/10.3390/a15060201>) — broader bibliography / candidate
+- 2022: [Deletion-Backdoors for Argumentation Frameworks with Collective Attacks.](<https://dblp.org/rec/conf/comma/Dvorak0W22a>) — broader bibliography / candidate
+- 2022: [Exploiting Database Management Systems and Treewidth for Counting.](<https://doi.org/10.1017/s147106842100003x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [It Is Simple, It Is Complicated.](<https://doi.org/10.1007/978-3-030-86144-5_46>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [It Is Simple, It Is Complicated. Perspectives on Digital Humanism.](<https://repositum.tuwien.at/handle/20.500.12708/30705>) — broader bibliography / candidate
+- 2022: [Non-Admissibility in Abstract Argumentation](<https://doi.org/10.3233/faia220147>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Non-Admissibility in Abstract Argumentation](<https://doi.org/10.3233/FAIA220147>) — broader bibliography / candidate
+- 2022: [Non-Admissibility in Abstract Argumentation: New Loop Semantics, Overview, Complexity Analysis](<https://doi.org/10.3233/faia220147>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Recursion in Abstract Argumentation is Hard - On the Complexity of Semantics Based on Weak Admissibility](<https://doi.org/10.1613/jair.1.13603>) — broader bibliography / candidate
+- 2022: [Recursion in Abstract Argumentation is Hard --- On the Complexity of Semantics Based on Weak Admissibility](<https://doi.org/10.1613/jair.1.13603>) — provisional native assignment; metadata batch not accepted
+- 2022: [Rediscovering Argumentation Principles Utilizing Collective Attacks](<https://doi.org/10.24963/kr.2022/13>) — provisional native assignment; metadata batch not accepted
+- 2022: [Rediscovering Argumentation Principles Utilizing Collective Attacks.](<https://dblp.org/rec/conf/kr/Dvorak00W22>) — broader bibliography / candidate
+- 2022: [Rediscovering Argumentation Principles Utilizing Collective Attacks.](<https://doi.org/10.48550/arxiv.2205.03151>) — broader bibliography / candidate
+- 2022: [Sequent Calculi for Choice Logics](<https://doi.org/10.1007/978-3-031-10769-6_20>) — broader bibliography / candidate
+- 2022: [Sequent Calculi for Choice Logics.](<https://doi.org/10.1007/978-3-031-10769-6_20>) — broader bibliography / candidate
+- 2022: [Solving Projected Model Counting by Utilizing Treewidth and its Limits](<https://doi.org/10.1016/j.artint.2022.103810>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [The Effect of Preferences in Abstract Argumentation Under a Claim-Centric View.](<https://dblp.org/rec/conf/nmr/BernreiterDRW22>) — broader bibliography / candidate
+- 2022: [The Effect of Preferences in Abstract Argumentation Under a Claim-Centric View.](<https://doi.org/10.48550/arxiv.2204.13305>) — broader bibliography / candidate
+- 2022: [Tractable Abstract Argumentation via Backdoor-Treewidth](<https://doi.org/10.1609/aaai.v36i5.20501>) — provisional native assignment; metadata batch not accepted
+- 2022: [Tractable Abstract Argumentation via Backdoor-Treewidth](<https://doi.org/10.1609/aaai.v36i5.20501>) — broader bibliography / candidate
+- 2022: [Treewidth for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.3233/faia220148>) — provisional native assignment; metadata batch not accepted
+- 2022: [Treewidth for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.34726/3422>) — broader bibliography / candidate
+- 2022: [Utilizing Treewidth for Quantitative Reasoning on Epistemic Logic Programs (Extended Abstract)](<https://doi.org/10.24963/ijcai.2022/732>) — provisional native assignment; metadata batch not accepted
+- 2021: [Aspartix-V21](<https://doi.org/10.48550/arxiv.2109.03166>) — provisional native assignment; metadata batch not accepted
+- 2021: [Aspartix-V21.](<https://dblp.org/rec/journals/corr/abs-2109-03166>) — broader bibliography / candidate
+- 2021: [Beyond Uniform Equivalence between Answer-set Programs](<https://doi.org/10.1145/3422361>) — broader bibliography / candidate
+- 2021: [Beyond Uniform Equivalence between Answer-set Programs.](<https://doi.org/10.1145/3422361>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Choice Logics and Their Computational Properties.](<https://doi.org/10.24963/ijcai.2021/247>) — broader bibliography / candidate
+- 2021: [Choice Logics and Their Computational Properties.](<https://dblp.org/rec/journals/corr/abs-2106-05052>) — broader bibliography / candidate
+- 2021: [DynASP2.5](<https://doi.org/10.3390/a14030081>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [DynASP2.5: Dynamic Programming on Tree Decompositions in Action](<https://doi.org/10.3390/a14030081>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [DynASP2.5: Dynamic Programming on Tree Decompositions in Action](<https://doi.org/10.3390/a14030081>) — broader bibliography / candidate
+- 2021: [Exploiting Database Management Systems and Treewidth for Counting](<https://doi.org/10.1017/s147106842100003x>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Exploiting Database Management Systems and Treewidth for Counting](<https://doi.org/10.1017/s147106842100003x>) — broader bibliography / candidate
+- 2021: [Graph-Classes of Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1007/978-3-030-75775-5_1>) — provisional native assignment; metadata batch not accepted
+- 2021: [Graph-Classes of Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1007/978-3-030-75775-5_1>) — broader bibliography / candidate
+- 2021: [It Is Simple, It Is Complicated](<https://doi.org/10.1007/978-3-030-86144-5_46>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [On the Complexity of Preferred Semantics in Argumentation Frameworks with Bounded Cycle Length](<https://doi.org/10.24963/kr.2021/67>) — provisional native assignment; metadata batch not accepted
+- 2021: [On the Complexity of Preferred Semantics in Argumentation Frameworks with Bounded Cycle Length](<https://doi.org/10.24963/kr.2021/67>) — broader bibliography / candidate
+- 2021: [Preface](<https://doi.org/10.1017/s1471068420000484>) — broader bibliography / candidate
+- 2021: [Recursion in Abstract Argumentation is Hard - On the Complexity of Semantics Based on Weak Admissibility.](<https://doi.org/10.1609/aaai.v35i7.16781>) — broader bibliography / candidate
+- 2021: [Recursion in Abstract Argumentation is Hard --- On the Complexity of Semantics Based on Weak Admissibility](<https://repositum.tuwien.at/handle/20.500.12708/58530>) — broader bibliography / candidate
+- 2021: [The Complexity Landscape of Claim-Augmented Argumentation Frameworks](<https://repositum.tuwien.at/handle/20.500.12708/58525>) — broader bibliography / candidate
+- 2021: [The Complexity Landscape of Claim-Augmented Argumentation Frameworks.](<https://doi.org/10.1609/aaai.v35i7.16782>) — broader bibliography / candidate
+- 2021: [Utilizing Treewidth for Quantitative Reasoning on Epistemic Logic Programs](<https://doi.org/10.1017/s1471068421000399>) — provisional native assignment; metadata batch not accepted
+- 2021: [Utilizing Treewidth for Quantitative Reasoning on Epistemic Logic Programs.](<https://dblp.org/rec/journals/corr/abs-2108-03022>) — broader bibliography / candidate
+- 2020: [ASPARTIX-V19 - An Answer-Set Programming Based System for Abstract Argumentation](<https://doi.org/10.1007/978-3-030-39951-1_5>) — provisional native assignment; metadata batch not accepted
+- 2020: [ASPARTIX-V19 - An Answer-set Programming based System for Abstract Argumentation](<https://doi.org/10.34726/1821>) — broader bibliography / candidate
+- 2020: [Argumentation Semantics under a Claim-centric View: Properties, Expressiveness and Relation to SETAFs](<https://doi.org/10.24963/kr.2020/35>) — provisional native assignment; metadata batch not accepted
+- 2020: [Argumentation Semantics under a Claim-centric View: Properties, Expressiveness and Relation to SETAFs](<https://doi.org/10.24963/kr.2020/35>) — broader bibliography / candidate
+- 2020: [Beyond Uniform Equivalence between Answer-set Programs](<https://doi.org/10.1145/3422361>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Complexity of abstract argumentation under a claim-centric view](<https://doi.org/10.1016/j.artint.2020.103290>) — provisional native assignment; metadata batch not accepted
+- 2020: [Complexity of abstract argumentation under a claim-centric view](<https://doi.org/10.1016/j.artint.2020.103290>) — broader bibliography / candidate
+- 2020: [Computational Argumentation - Formal Models and Complexity Results](<https://repositum.tuwien.at/handle/20.500.12708/55556>) — broader bibliography / candidate
+- 2020: [Computational Argumentation - Formal Models and Complexity Results (invited talk).](<https://dblp.org/rec/conf/cilc/Woltran20>) — broader bibliography / candidate
+- 2020: [Computing Secure Sets in Graphs using Answer Set Programming](<https://doi.org/10.1093/logcom/exv060>) — broader bibliography / candidate
+- 2020: [Computing secure sets in graphs using answer set programming.](<https://doi.org/10.1093/logcom/exv060>) — broader bibliography / candidate
+- 2020: [Design and results of the Second International Competition on Computational Models of Argumentation](<https://doi.org/10.1016/j.artint.2019.103193>) — broader bibliography / candidate
+- 2020: [Design and results of the Second International Competition on Computational Models of Argumentation.](<https://doi.org/10.1016/j.artint.2019.103193>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Encoding Choice Logics in ASP.](<http://ceur-ws.org/Vol-2678/paper1.pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Explaining Non-Acceptability in Abstract Argumentation](<https://doi.org/10.3233/faia200179>) — provisional native assignment; metadata batch not accepted
+- 2020: [Explaining Non-Acceptability in Abstract Argumentation](<https://repositum.tuwien.at/handle/20.500.12708/58147>) — broader bibliography / candidate
+- 2020: [Exploiting Database Management Systems and Treewidth for Counting.](<https://doi.org/10.1007/978-3-030-39197-3_10>) — broader bibliography / candidate
+- 2020: [Exploiting Database Management Systems and Treewidth for Counting.](<https://dblp.org/rec/journals/corr/abs-2001-04191>) — broader bibliography / candidate
+- 2020: [Expressiveness of SETAFs and Support-Free ADFs Under 3-Valued Semantics.](<https://doi.org/10.3233/faia200504>) — broader bibliography / candidate
+- 2020: [Expressiveness of SETAFs and Support-Free ADFs under 3-valued Semantics.](<https://dblp.org/rec/journals/corr/abs-2007-03581>) — broader bibliography / candidate
+- 2020: [Forgetting in Modular Answer Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/58278>) — broader bibliography / candidate
+- 2020: [Investigating subclasses of abstract dialectical frameworks](<https://doi.org/10.3233/aac-190481>) — provisional native assignment; metadata batch not accepted
+- 2020: [Investigating subclasses of abstract dialectical frameworks](<https://doi.org/10.3233/aac-190481>) — broader bibliography / candidate
+- 2020: [On the Relation Between Claim-Augmented Argumentation Frameworks and Collective Attacks](<https://doi.org/10.3233/faia200159>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the different types of collective attacks in abstract argumentation: equivalence results for SETAFs](<https://doi.org/10.1093/logcom/exaa033>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the different types of collective attacks in abstract argumentation: equivalence results for SETAFs](<https://doi.org/10.1093/logcom/exaa033>) — broader bibliography / candidate
+- 2020: [On the limits of forgetting in Answer Set Programming](<https://doi.org/10.1016/j.artint.2020.103307>) — provisional native assignment; metadata batch not accepted
+- 2020: [On the limits of forgetting in Answer Set Programming](<https://doi.org/10.1016/j.artint.2020.103307>) — broader bibliography / candidate
+- 2020: [Ranking-Based Semantics from the Perspective of Claims](<https://doi.org/10.3233/faia200497>) — provisional native assignment; metadata batch not accepted
+- 2020: [Ranking-Based Semantics from the Perspective of Claims](<https://repositum.tuwien.at/handle/20.500.12708/58261>) — broader bibliography / candidate
+- 2020: [Solving Advanced Argumentation Problems with Answer Set Programming](<https://doi.org/10.1017/s1471068419000474>) — provisional native assignment; metadata batch not accepted
+- 2020: [Solving Advanced Argumentation Problems with Answer Set Programming](<https://doi.org/10.1017/s1471068419000474>) — broader bibliography / candidate
+- 2020: [Strong Equivalence for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.3233/FAIA200159>) — broader bibliography / candidate
+- 2020: [Structural Decompositions of Epistemic Logic Programs](<https://doi.org/10.1609/aaai.v34i03.5672>) — provisional native assignment; metadata batch not accepted
+- 2020: [Structural Decompositions of Epistemic Logic Programs](<https://doi.org/10.48550/arxiv.2001.04219>) — broader bibliography / candidate
+- 2020: [Structural Decompositions of Epistemic Logic Programs.](<https://dblp.org/rec/conf/iclp/HecherMW20>) — broader bibliography / candidate
+- 2020: [Taming High Treewidth with Abstraction, Nested Dynamic Programming, and Database Technology](<https://doi.org/10.1007/978-3-030-51825-7_25>) — provisional native assignment; metadata batch not accepted
+- 2020: [Taming High Treewidth with Abstraction, Nested Dynamic Programming, and Database Technology](<https://doi.org/10.1007/978-3-030-51825-7_25>) — broader bibliography / candidate
+- 2020: [The ASPARTIX System Suite.](<https://dblp.uni-trier.de/db/conf/comma/comma2020.html#DvorakGRWW20>) — provisional native assignment; metadata batch not accepted
+- 2020: [The ASPARTIX System Suite.](<https://doi.org/10.3233/faia200534>) — broader bibliography / candidate
+- 2020: [The Impact of Treewidth on Grounding and Solving of Answer Set Programs](<https://doi.org/10.1613/jair.1.11515>) — provisional native assignment; metadata batch not accepted
+- 2020: [The Impact of Treewidth on Grounding and Solving of Answer Set Programs](<https://doi.org/10.1613/jair.1.11515>) — broader bibliography / candidate
+- 2020: [Weak Admissibility is PSPACE-complete](<https://repositum.tuwien.at/handle/20.500.12708/58277>) — broader bibliography / candidate
+- 2020: [lpopt: A Rule Optimization Tool for Answer Set Programming](<https://doi.org/10.3233/fi-2020-1990>) — broader bibliography / candidate
+- 2020: [lpopt: A Rule Optimization Tool for Answer Set Programming.](<https://doi.org/10.3233/fi-2020-1990>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [selp: A Single-Shot Epistemic Logic Program Solver](<https://doi.org/10.1017/s1471068420000022>) — provisional native assignment; metadata batch not accepted
+- 2020: [selp: A Single-Shot Epistemic Logic Program Solver.](<https://dblp.org/rec/journals/corr/abs-2001-01089>) — broader bibliography / candidate
+- 2020: [Österreichische AI Strategie aus Sicht der Wissenschaft](<https://repositum.tuwien.at/handle/20.500.12708/141528>) — broader bibliography / candidate
+- 2019: [A Multiparametric View on Answer Set Programming](<https://doi.org/10.1007/s10472-019-09633-x>) — broader bibliography / candidate
+- 2019: [A general notion of equivalence for abstract argumentation](<https://doi.org/10.1016/j.artint.2019.06.006>) — provisional native assignment; metadata batch not accepted
+- 2019: [A general notion of equivalence for abstract argumentation](<https://doi.org/10.1016/j.artint.2019.06.006>) — broader bibliography / candidate
+- 2019: [A multiparametric view on answer set programming](<https://doi.org/10.1007/s10472-019-09633-x>) — provisional native assignment; metadata batch not accepted
+- 2019: [Aggregating Expert Opinions in Support of Medical Diagnostic Decision-Making](<https://repositum.tuwien.at/handle/20.500.12708/57907>) — broader bibliography / candidate
+- 2019: [Belief Revision Operators with Varying Attitudes Towards Initial Beliefs](<https://doi.org/10.24963/ijcai.2019/239>) — provisional native assignment; metadata batch not accepted
+- 2019: [Belief Revision Operators with Varying Attitudes Towards Initial Beliefs](<https://doi.org/10.24963/ijcai.2019/239>) — broader bibliography / candidate
+- 2019: [Complexity of Abstract Argumentation under a Claim-Centric View](<https://doi.org/10.1609/aaai.v33i01.33012801>) — broader bibliography / candidate
+- 2019: [Complexity of Abstract Argumentation under a Claim-Centric View.](<https://doi.org/10.1609/aaai.v33i01.33012801>) — broader bibliography / candidate
+- 2019: [Design and Results of the Second International Competition on Computational Models of Argumentation.](<https://dblp.org/rec/journals/corr/abs-1909-00621>) — broader bibliography / candidate
+- 2019: [Design and results of the Second International Competition on Computational Models of Argumentation](<https://doi.org/10.1016/j.artint.2019.103193>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Expansion-based QBF Solving on Tree Decompositions](<https://doi.org/10.3233/fi-2019-1810>) — broader bibliography / candidate
+- 2019: [Expansion-based QBF Solving on Tree Decompositions*](<https://doi.org/10.3233/fi-2019-1810>) — provisional native assignment; metadata batch not accepted
+- 2019: [Forgetting in Modular Answer Set Programming](<https://doi.org/10.1609/aaai.v33i01.33012843>) — provisional native assignment; metadata batch not accepted
+- 2019: [Forgetting in Modular Answer Set Programming](<https://doi.org/10.1609/aaai.v33i01.33012843>) — broader bibliography / candidate
+- 2019: [Logic Programming and Nonmonotonic Reasoning](<https://doi.org/10.1007/978-3-030-20528-7>) — broader bibliography / candidate
+- 2019: [Multi-valued GRAPPA](<https://doi.org/10.1007/978-3-030-19570-0_6>) — provisional native assignment; metadata batch not accepted
+- 2019: [Multi-valued GRAPPA](<https://doi.org/10.1007/978-3-030-19570-0_6>) — broader bibliography / candidate
+- 2019: [On Uniform Equivalence of Epistemic Logic Programs](<https://doi.org/10.1017/s1471068419000218>) — provisional native assignment; metadata batch not accepted
+- 2019: [On Uniform Equivalence of Epistemic Logic Programs.](<https://dblp.org/rec/journals/corr/abs-1907-10925>) — broader bibliography / candidate
+- 2019: [On the expressive power of collective attacks](<https://doi.org/10.3233/aac-190457>) — provisional native assignment; metadata batch not accepted
+- 2019: [On the expressive power of collective attacks](<https://doi.org/10.3233/aac-190457>) — broader bibliography / candidate
+- 2019: [Preface](<https://doi.org/10.1007/s10472-019-09667-1>) — broader bibliography / candidate
+- 2019: [Preference Orders on Families of Sets - When Can Impossibility Results Be Avoided?](<https://doi.org/10.1613/jair.1.11879>) — provisional native assignment; metadata batch not accepted
+- 2019: [Preference Orders on Families of Sets - When Can Impossibility Results Be Avoided?](<https://doi.org/10.1613/jair.1.11879>) — broader bibliography / candidate
+- 2019: [Preprocessing Argumentation Frameworks via Replacement Patterns](<https://doi.org/10.1007/978-3-030-19570-0_8>) — provisional native assignment; metadata batch not accepted
+- 2019: [Preprocessing Argumentation Frameworks via Replacement Patterns](<https://doi.org/10.1007/978-3-030-19570-0_8>) — broader bibliography / candidate
+- 2019: [Solving Advanced Argumentation Problems with Answer Set Programming.](<https://dblp.org/rec/journals/corr/abs-1912-02734>) — broader bibliography / candidate
+- 2019: [Strong Equivalence for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1007/978-3-030-30179-8_11>) — provisional native assignment; metadata batch not accepted
+- 2019: [Strong Equivalence for Argumentation Frameworks with Collective Attacks](<https://doi.org/10.1007/978-3-030-30179-8_11>) — broader bibliography / candidate
+- 2019: [Strong Equivalence for Epistemic Logic Programs Made Easy](<https://doi.org/10.1609/aaai.v33i01.33012809>) — provisional native assignment; metadata batch not accepted
+- 2019: [Strong Equivalence for Epistemic Logic Programs Made Easy](<https://doi.org/10.1609/aaai.v33i01.33012809>) — broader bibliography / candidate
+- 2019: [Structural Decompositions of Epistemic Logic Programs](<https://repositum.tuwien.at/handle/20.500.12708/58008>) — broader bibliography / candidate
+- 2018: [A New Logic for Jointly Representing Hard and Soft Constraints.](<https://dblp.org/rec/conf/cade/MalyW18>) — broader bibliography / candidate
+- 2018: [A Single-Shot Epistemic Logic Program Solver](<https://repositum.tuwien.at/handle/20.500.12708/57441>) — broader bibliography / candidate
+- 2018: [Abstract Dialectical Frameworks](<https://repositum.tuwien.at/handle/20.500.12708/29406>) — broader bibliography / candidate
+- 2018: [Abstract solvers for Dung’s argumentation frameworks](<https://doi.org/10.3233/aac-170031>) — provisional native assignment; metadata batch not accepted
+- 2018: [An extension-based approach to belief revision in abstract argumentation](<https://doi.org/10.1016/j.ijar.2017.11.013>) — broader bibliography / candidate
+- 2018: [An extension-based approach to belief revision in abstract argumentation.](<https://doi.org/10.1016/j.ijar.2017.11.013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Answer set programming unleashed!](<https://doi.org/10.1007/s13218-018-0550-z>) — provisional native assignment; metadata batch not accepted
+- 2018: [Answer set programming unleashed!](<https://doi.org/10.1007/s13218-018-0550-z>) — broader bibliography / candidate
+- 2018: [Application of ASP in formal argumentation](<https://repositum.tuwien.at/handle/20.500.12708/57477>) — broader bibliography / candidate
+- 2018: [Belief Revision Operators with Varying Attitudes Towards Initial Beliefs](<https://repositum.tuwien.at/handle/20.500.12708/57504>) — broader bibliography / candidate
+- 2018: [Belief Update in the Horn Fragment](<https://doi.org/10.24963/ijcai.2018/246>) — provisional native assignment; metadata batch not accepted
+- 2018: [Belief Update in the Horn Fragment](<https://doi.org/10.24963/ijcai.2018/246>) — broader bibliography / candidate
+- 2018: [Complexity of Secure Sets](<https://doi.org/10.1007/s00453-017-0358-5>) — broader bibliography / candidate
+- 2018: [Complexity of Secure Sets.](<https://doi.org/10.1007/s00453-017-0358-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Defensive alliances in graphs of bounded treewidth](<https://doi.org/10.1016/j.dam.2018.04.001>) — provisional native assignment; metadata batch not accepted
+- 2018: [Defensive alliances in graphs of bounded treewidth](<https://doi.org/10.1016/j.dam.2018.04.001>) — broader bibliography / candidate
+- 2018: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://doi.org/10.23638/lmcs-14(4:10)2018>) — provisional native assignment; metadata batch not accepted
+- 2018: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://doi.org/10.23638/LMCS-14%284:10%292018>) — broader bibliography / candidate
+- 2018: [Dynamic Programming on Tree Decompositions with D-FLAT](<https://doi.org/10.1007/s13218-018-0531-2>) — provisional native assignment; metadata batch not accepted
+- 2018: [Dynamic Programming on Tree Decompositions with {D-FLAT}](<https://doi.org/10.1007/s13218-018-0531-2>) — broader bibliography / candidate
+- 2018: [Equivalence between answer-set programs under (partially) fixed input](<https://doi.org/10.1007/s10472-017-9567-5>) — broader bibliography / candidate
+- 2018: [Equivalence between answer-set programs under (partially) fixed input.](<https://doi.org/10.1007/s10472-017-9567-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Evaluating SETAFs via Answer-Set Programming](<https://dblp.org/rec/conf/comma/DvorakGW18>) — broader bibliography / candidate
+- 2018: [Exploiting Treewidth for Projected Model Counting and Its Limits](<https://doi.org/10.1007/978-3-319-94144-8_11>) — provisional native assignment; metadata batch not accepted
+- 2018: [Exploiting Treewidth for Projected Model Counting and its Limits.](<https://dblp.org/rec/journals/corr/abs-1805-05445>) — broader bibliography / candidate
+- 2018: [Foundations of Information and Knowledge Systems : 10th International Symposium, FoIKS 2018, Budapest, Hungary, May 14–18, 2018, Proceedings](<https://doi.org/10.1007/978-3-319-90050-6>) — broader bibliography / candidate
+- 2018: [General Belief Revision](<https://doi.org/10.1145/3203409>) — provisional native assignment; metadata batch not accepted
+- 2018: [General Belief Revision](<https://doi.org/10.1145/3203409>) — broader bibliography / candidate
+- 2018: [Investigating Subclasses of Abstract Dialectical Frameworks](<https://repositum.tuwien.at/handle/20.500.12708/57561>) — broader bibliography / candidate
+- 2018: [Investigating Subclasses of Abstract Dialectical Frameworks.](<https://doi.org/10.3233/978-1-61499-906-5-61>) — broader bibliography / candidate
+- 2018: [Novel Algorithms for Abstract Dialectical Frameworks based on Complexity Analysis of Subclasses and SAT Solving](<https://doi.org/10.24963/ijcai.2018/263>) — provisional native assignment; metadata batch not accepted
+- 2018: [Novel Algorithms for Abstract Dialectical Frameworks based on Complexity Analysis of Subclasses and SAT Solving](<https://doi.org/10.24963/ijcai.2018/263>) — broader bibliography / candidate
+- 2018: [On the Expressive Power of Collective Attacks](<https://repositum.tuwien.at/handle/20.500.12708/57485>) — broader bibliography / candidate
+- 2018: [On the Expressive Power of Collective Attacks.](<https://doi.org/10.3233/978-1-61499-906-5-49>) — broader bibliography / candidate
+- 2018: [On the functional completeness of argumentation semantics](<https://zbmath.org/7238903>) — broader bibliography / candidate
+- 2018: [Preference Orders on Families of Sets - When Can Impossibility Results Be Avoided?](<https://doi.org/10.24963/ijcai.2018/60>) — broader bibliography / candidate
+- 2018: [Preference Orders on Families of Sets - When Can Impossibility Results Be Avoided?](<https://doi.org/10.24963/ijcai.2018/60>) — broader bibliography / candidate
+- 2018: [Single-Shot Epistemic Logic Program Solving](<https://doi.org/10.24963/ijcai.2018/237>) — provisional native assignment; metadata batch not accepted
+- 2018: [Single-Shot Epistemic Logic Program Solving](<https://doi.org/10.24963/ijcai.2018/237>) — broader bibliography / candidate
+- 2018: [Special Issue on Answer Set Programming](<https://doi.org/10.1007/s13218-018-0554-8>) — broader bibliography / candidate
+- 2018: [Special Issue on Computational Logic in Multi-Agent Systems (CLIMA XIV)](<https://doi.org/10.1093/logcom/exv005>) — broader bibliography / candidate
+- 2018: [Strong Equivalence for Epistemic Logic Programs Made Easy (Extended Version).](<https://dblp.org/rec/journals/corr/abs-1811-04800>) — broader bibliography / candidate
+- 2018: [Summary Report of the Second International Competition on Computational Models of Argumentation](<https://doi.org/10.1609/aimag.v39i4.2795>) — provisional native assignment; metadata batch not accepted
+- 2018: [Summary Report of the Second International Competition on Computational Models of Argumentation](<https://doi.org/10.1609/aimag.v39i4.2781>) — broader bibliography / candidate
+- 2018: [Summary Report of the Second International Competition on Computational Models of Argumentation.](<https://doi.org/10.1609/aimag.v39i4.2781>) — broader bibliography / candidate
+- 2018: [Two Sides of the Same Coin: Belief Revision and Enforcing Arguments](<https://doi.org/10.24963/ijcai.2018/256>) — provisional native assignment; metadata batch not accepted
+- 2018: [Two sides of the same coin: Belief revision and enforcing arguments](<https://doi.org/10.24963/ijcai.2018/256>) — broader bibliography / candidate
+- 2018: [Variable Elimination for DLP-Functions](<https://dblp.uni-trier.de/db/conf/kr/kr2018.html#0001JKLW18>) — provisional native assignment; metadata batch not accepted
+- 2018: [Weighted Abstract Dialectical Frameworks](<https://doi.org/10.1609/aaai.v32i1.11545>) — provisional native assignment; metadata batch not accepted
+- 2018: [Weighted Abstract Dialectical Frameworks](<https://repositum.tuwien.at/handle/20.500.12708/57336>) — broader bibliography / candidate
+- 2018: [Weighted Abstract Dialectical Frameworks: Extended and Revised Report](<https://doi.org/10.48550/arxiv.1806.07717>) — provisional native assignment; metadata batch not accepted
+- 2018: [Weighted Abstract Dialectical Frameworks: Extended and Revised Report.](<https://dblp.org/rec/journals/corr/abs-1806-07717>) — broader bibliography / candidate
+- 2018: [Weighted Model Counting on the GPU by Exploiting Small Treewidth](<https://doi.org/10.4230/lipics.esa.2018.28>) — provisional native assignment; metadata batch not accepted
+- 2018: [Weighted Model Counting on the GPU by Exploiting Small Treewidth](<https://doi.org/10.4230/LIPIcs.ESA.2018.28>) — broader bibliography / candidate
+- 2017: [A General Notion of Equivalence for Abstract Argumentation](<https://doi.org/10.24963/ijcai.2017/111>) — broader bibliography / candidate
+- 2017: [A General Notion of Equivalence for Abstract Argumentation.](<https://doi.org/10.24963/ijcai.2017/111>) — broader bibliography / candidate
+- 2017: [A Multiparametric View on Answer Set Programming.](<https://dblp.org/rec/conf/lpnmr/FichteKW17>) — broader bibliography / candidate
+- 2017: [Abstract Dialectical Frameworks. An Overview.](<https://dblp.org/rec/journals/flap/BrewkaESWW17>) — broader bibliography / candidate
+- 2017: [An extension-based approach to belief revision in abstract argumentation](<https://doi.org/10.1016/j.ijar.2017.11.013>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Answer Set Solving with Bounded Treewidth Revisited](<https://doi.org/10.1007/978-3-319-61660-5_13>) — provisional native assignment; metadata batch not accepted
+- 2017: [Answer Set Solving with Bounded Treewidth Revisited](<https://doi.org/10.48550/arxiv.1702.02890>) — broader bibliography / candidate
+- 2017: [Answer Set Solving with Bounded Treewidth Revisited.](<https://dblp.org/rec/journals/corr/FichteHMW17>) — broader bibliography / candidate
+- 2017: [Defensive Alliances in Graphs of Bounded Treewidth.](<https://dblp.org/rec/journals/corr/BliemW17>) — broader bibliography / candidate
+- 2017: [Deviation in Belief Change on Fragments of Propositional Logic.](<https://dblp.org/rec/conf/ki/HaretW17>) — broader bibliography / candidate
+- 2017: [Do Hard SAT-Related Reasoning Tasks Become Easier in the Krom Fragment?](<https://dblp.org/rec/journals/corr/abs-1711-07786>) — broader bibliography / candidate
+- 2017: [DynASP2.5: Dynamic Programming on Tree Decompositions in Action.](<https://doi.org/10.4230/lipics.ipec.2017.17>) — broader bibliography / candidate
+- 2017: [DynASP2.5: Dynamic Programming on Tree Decompositions in Action.](<https://dblp.org/rec/journals/corr/FichteHMW17a>) — broader bibliography / candidate
+- 2017: [Equivalence between answer-set programs under (partially) fixed input](<https://doi.org/10.1007/s10472-017-9567-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Expansion-based QBF Solving on Tree Decompositions.](<https://dblp.org/rec/conf/aiia/CharwatW17>) — broader bibliography / candidate
+- 2017: [Implementing Courcelle's Theorem in a declarative framework for dynamic programming.](<https://doi.org/10.1093/logcom/exv089>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Improving the Efficiency of Dynamic Programming on Tree Decompositions via Machine Learning](<https://doi.org/10.1613/jair.5312>) — provisional native assignment; metadata batch not accepted
+- 2017: [Improving the Efficiency of Dynamic Programming on Tree Decompositions via Machine Learning](<https://doi.org/10.1613/jair.5312>) — broader bibliography / candidate
+- 2017: [Merging in the Horn Fragment](<https://doi.org/10.1145/3043700>) — provisional native assignment; metadata batch not accepted
+- 2017: [Merging in the Horn Fragment](<https://doi.org/10.1145/3043700>) — broader bibliography / candidate
+- 2017: [On the Complexity of Enumerating the Extensions of Abstract Argumentation Frameworks](<https://doi.org/10.24963/ijcai.2017/159>) — provisional native assignment; metadata batch not accepted
+- 2017: [On the Complexity of Enumerating the Extensions of Abstract Argumentation Frameworks](<https://doi.org/10.24963/ijcai.2017/159>) — broader bibliography / candidate
+- 2017: [Ranking Specific Sets of Objects](<https://doi.org/10.1007/s13222-017-0264-7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Ranking Specific Sets of Objects.](<https://dblp.org/rec/conf/btw/MalyW17>) — broader bibliography / candidate
+- 2017: [Solving Advanced Argumentation Problems with Answer-Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/55706>) — broader bibliography / candidate
+- 2017: [Solving Advanced Argumentation Problems with Answer-Set Programming.](<https://doi.org/10.1609/aaai.v31i1.10682>) — broader bibliography / candidate
+- 2017: [The Impact of Treewidth on ASP Grounding and Solving](<https://doi.org/10.24963/ijcai.2017/118>) — provisional native assignment; metadata batch not accepted
+- 2017: [The Impact of Treewidth on {ASP} Grounding and Solving](<https://repositum.tuwien.at/handle/20.500.12708/57064>) — broader bibliography / candidate
+- 2017: [Towards Preprocessing for Abstract Argumentation Frameworks](<https://repositum.tuwien.at/handle/20.500.12708/57058>) — broader bibliography / candidate
+- 2017: [When You Must Forget: beyond strong persistence when forgetting in answer set programming.](<https://dblp.org/rec/journals/corr/0001KLW17>) — broader bibliography / candidate
+- 2017: [When you must forget: Beyond strong persistence when forgetting in answer set programming](<https://doi.org/10.1017/s1471068417000382>) — provisional native assignment; metadata batch not accepted
+- 2017: [htd - A Free, Open-Source Framework for (Customized) Tree Decompositions and Beyond](<https://doi.org/10.1007/978-3-319-59776-8_30>) — broader bibliography / candidate
+- 2017: [htd – A Free, Open-Source Framework for (Customized) Tree Decompositions and Beyond](<https://doi.org/10.1007/978-3-319-59776-8_30>) — provisional native assignment; metadata batch not accepted
+- 2017: [lpopt: A Rule Optimization Tool for Answer Set Programming](<https://doi.org/10.1007/978-3-319-63139-4_7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [lpopt: A Rule Optimization Tool for Answer Set Programming](<https://doi.org/10.1007/978-3-319-63139-4_7>) — broader bibliography / candidate
+- 2017: [lpopt: A Rule Optimization Tool for Answer Set Programming](<https://doi.org/10.3233/fi-2020-1990>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [ASP for Anytime Dynamic Programming on Tree Decompositions (Extended Abstract)](<https://repositum.tuwien.at/handle/20.500.12708/56694>) — broader bibliography / candidate
+- 2016: [ASP for anytime dynamic programming on tree decompositions](<http://dblp.uni-trier.de/db/conf/ijcai/ijcai2016.html#BliemKSW16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Answer Set Solving using Tree Decompositions and Dynamic Programming -- The DynASP2 System](<https://repositum.tuwien.at/handle/20.500.12708/39081>) — broader bibliography / candidate
+- 2016: [BDD-based Dynamic Programming on Tree Decompositions](<https://repositum.tuwien.at/handle/20.500.12708/39076>) — broader bibliography / candidate
+- 2016: [Belief Merging within Fragments of Propositional Logic](<https://doi.org/10.1145/2898436>) — provisional native assignment; metadata batch not accepted
+- 2016: [Belief Merging within Fragments of Propositional Logic](<https://doi.org/10.1145/2898436>) — broader bibliography / candidate
+- 2016: [Beyond IC Postulates: Classification Criteria for Merging Operators](<https://repositum.tuwien.at/handle/20.500.12708/56666>) — broader bibliography / candidate
+- 2016: [Beyond IC Postulates: Classification Criteria for Merging Operators.](<https://doi.org/10.3233/978-1-61499-672-9-372>) — broader bibliography / candidate
+- 2016: [Clique-Width and Directed Width Measures for Answer-Set Programming.](<https://doi.org/10.3233/978-1-61499-672-9-1105>) — broader bibliography / candidate
+- 2016: [Clique-Width and Directed Width Measures for Answer-Set Programming.](<https://dblp.org/rec/journals/corr/BliemOW16>) — broader bibliography / candidate
+- 2016: [Complexity of Secure Sets](<https://doi.org/10.1007/978-3-662-53174-7_5>) — provisional native assignment; metadata batch not accepted
+- 2016: [Complexity of Secure Sets](<https://doi.org/10.1007/978-3-662-53174-7_5>) — broader bibliography / candidate
+- 2016: [Complexity of Secure Sets](<https://doi.org/10.1007/s00453-017-0358-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Counting Answer Sets via Dynamic Programming](<https://doi.org/10.48550/arxiv.1612.07601>) — provisional native assignment; metadata batch not accepted
+- 2016: [Counting Answer Sets via Dynamic Programming.](<https://dblp.org/rec/journals/corr/FichteHMW16>) — broader bibliography / candidate
+- 2016: [D-FLAT^2: Subset Minimization in Dynamic Programming on Tree Decompositions Made Easy](<https://doi.org/10.3233/fi-2016-1397>) — provisional native assignment; metadata batch not accepted
+- 2016: [D-FLAT^2: Subset Minimization in Dynamic Programming on Tree Decompositions Made Easy](<https://repositum.tuwien.at/handle/20.500.12708/149519>) — broader bibliography / candidate
+- 2016: [Distributing Knowledge into Simple Bases](<https://doi.org/10.48550/arxiv.1603.09511>) — provisional native assignment; metadata batch not accepted
+- 2016: [Distributing Knowledge into Simple Bases.](<https://dblp.org/rec/conf/ijcai/HaretMW16>) — broader bibliography / candidate
+- 2016: [Dynamic Programming-based QBF Solving.](<https://dblp.org/rec/conf/sat/CharwatW16>) — broader bibliography / candidate
+- 2016: [Equivalence Between Answer-Set Programs Under (Partially) Fixed Input](<https://doi.org/10.1007/978-3-319-30024-5_6>) — broader bibliography / candidate
+- 2016: [Equivalence Between Answer-Set Programs Under (Partially) Fixed Input.](<https://doi.org/10.1007/978-3-319-30024-5_6>) — broader bibliography / candidate
+- 2016: [GrappaVis - A System for Advanced Graph-Based Argumentation.](<https://dblp.uni-trier.de/db/conf/comma/comma2016.html#HeissenbergerW16>) — provisional native assignment; metadata batch not accepted
+- 2016: [GrappaVis - A System for Advanced Graph-Based Argumentation.](<https://doi.org/10.3233/978-1-61499-686-6-473>) — broader bibliography / candidate
+- 2016: [Implementing Courcelle's Theorem in a declarative framework for dynamic programming](<https://doi.org/10.1093/logcom/exv089>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Improving the Efficiency of Dynamic Programming on Tree Decompositions via Machine Learning](<https://repositum.tuwien.at/handle/20.500.12708/39075>) — broader bibliography / candidate
+- 2016: [Introducing the Second International Competition on Computational Models of Argumentation.](<https://dblp.org/rec/conf/comma/GagglLMW16>) — broader bibliography / candidate
+- 2016: [Investigating the relationship between argumentation semantics via signature](<https://repositum.tuwien.at/handle/20.500.12708/56771>) — broader bibliography / candidate
+- 2016: [Investigating the relationship between argumentation semantics via signatures](<http://dblp.uni-trier.de/db/conf/ijcai/ijcai2016.html#DunneSLW16>) — provisional native assignment; metadata batch not accepted
+- 2016: [Investigating the relationship between argumentation semantics via signatures](<https://doi.org/10.5555/3060621.3060767>) — broader bibliography / candidate
+- 2016: [Merging of Abstract Argumentation Frameworks](<https://hal.science/hal-01936995>) — provisional native assignment; metadata batch not accepted
+- 2016: [Multiparametric View on Answer Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/39080>) — broader bibliography / candidate
+- 2016: [On Efficiently Enumerating Semi-Stable Extensions via Dynamic Programming on Tree Decompositions](<https://repositum.tuwien.at/handle/20.500.12708/56690>) — broader bibliography / candidate
+- 2016: [On Efficiently Enumerating Semi-Stable Extensions via Dynamic Programming on Tree Decompositions.](<https://doi.org/10.3233/978-1-61499-686-6-107>) — broader bibliography / candidate
+- 2016: [On rejected arguments and implicit conflicts: The hidden power of argumentation semantics](<https://doi.org/10.1016/j.artint.2016.09.004>) — provisional native assignment; metadata batch not accepted
+- 2016: [On rejected arguments and implicit conflicts: The hidden power of argumentation semantics](<https://doi.org/10.1016/j.artint.2016.09.004>) — broader bibliography / candidate
+- 2016: [On the Functional Completeness of Argumentation Semantics.](<https://dblp.org/rec/conf/kr/GiacominLW16>) — broader bibliography / candidate
+- 2016: [Providing Built-In Counters in a Declarative Dynamic Programming Environment](<https://doi.org/10.1007/978-3-319-46073-4_1>) — provisional native assignment; metadata batch not accepted
+- 2016: [Providing Built-In Counters in a Declarative Dynamic Programming Environment](<https://doi.org/10.1007/978-3-319-46073-4_1>) — broader bibliography / candidate
+- 2016: [Revision of abstract dialectical frameworks: Preliminary report](<https://repositum.tuwien.at/handle/20.500.12708/56770>) — broader bibliography / candidate
+- 2016: [Shift Design with Answer Set Programming](<https://repositum.tuwien.at/handle/20.500.12708/149520>) — broader bibliography / candidate
+- 2016: [Shift Design with Answer Set Programming*](<https://doi.org/10.3233/fi-2016-1396>) — provisional native assignment; metadata batch not accepted
+- 2016: [Subset Minimization in Dynamic Programming on Tree Decompositions.](<https://dblp.uni-trier.de/db/conf/aaai/np2016.html#BliemCHW16>) — provisional native assignment; metadata batch not accepted
+- 2016: [The Power of Non-Ground Rules in Answer Set Programming.](<https://dblp.org/rec/journals/corr/BichlerMW16>) — broader bibliography / candidate
+- 2016: [The power of non-ground rules in Answer Set Programming](<https://doi.org/10.1017/s1471068416000338>) — provisional native assignment; metadata batch not accepted
+- 2016: [The role of self-attacking arguments in characterizations of equivalence notions](<https://doi.org/10.1093/logcom/exu010>) — broader bibliography / candidate
+- 2016: [The role of self-attacking arguments in characterizations of equivalence notions.](<https://doi.org/10.1093/logcom/exu010>) — broader bibliography / candidate
+- 2016: [Towards Advanced Systems for Abstract Argumentation.](<https://dblp.org/rec/conf/comma/Woltran16>) — broader bibliography / candidate
+- 2016: [Translation-Based Revision and Merging for Minimal Horn Reasoning](<https://repositum.tuwien.at/handle/20.500.12708/56775>) — broader bibliography / candidate
+- 2016: [Translation-Based Revision and Merging for Minimal Horn Reasoning.](<https://doi.org/10.3233/978-1-61499-672-9-734>) — broader bibliography / candidate
+- 2016: [Treewidth-Preserving Modeling in ASP](<https://repositum.tuwien.at/handle/20.500.12708/39078>) — broader bibliography / candidate
+- 2016: [Verifiability of Argumentation Semantics](<https://doi.org/10.3233/978-1-61499-686-6-83>) — provisional native assignment; metadata batch not accepted
+- 2016: [Verifiability of Argumentation Semantics.](<https://dblp.org/rec/journals/corr/BaumannLW16>) — broader bibliography / candidate
+- 2016: [htd -- A Free, Open-Source Framework for Tree Decompositions and Beyond](<https://repositum.tuwien.at/handle/20.500.12708/39077>) — broader bibliography / candidate
+- 2016: [lpopt: A Rule Optimization Tool for Answer Set Programming.](<https://dblp.org/rec/journals/corr/BichlerMW16a>) — broader bibliography / candidate
+- 2016: [lpopt: A Rule Optimization Tool for Answer Set Programming.](<https://doi.org/10.1007/978-3-319-63139-4_7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

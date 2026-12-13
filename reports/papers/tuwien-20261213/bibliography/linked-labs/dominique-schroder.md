@@ -1,0 +1,105 @@
+# Dominique Schröder
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **10**. Broader retained bibliography records: **98**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Adaptive Distributed Key Generation for Discrete-Log Cryptosystems.](<https://dblp.org/rec/journals/iacr/BaeckerGJNRS26>) — broader bibliography / candidate
+- 2026: [Fair Distributed Exchange via Threshold Adaptor Signatures](<https://doi.org/10.1007/978-3-032-45142-2_9>) — provisional native assignment; metadata batch not accepted
+- 2026: [Fully Adaptive FROST with Identifiable Aborts from AOMDL](<https://doi.org/10.1007/978-3-032-45142-2_2>) — provisional native assignment; metadata batch not accepted
+- 2026: [Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH](<https://doi.org/10.1007/978-3-032-25317-0_9>) — provisional native assignment; metadata batch not accepted
+- 2026: [Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH](<https://doi.org/10.1007/978-3-032-25317-0_9>) — broader bibliography / candidate
+- 2026: [Universally Composable Adaptor Signatures](<https://doi.org/10.1145/3830454.3832721>) — provisional native assignment; metadata batch not accepted
+- 2025: [1-Adaptive Weak Pseudorandom Functions.](<https://dblp.org/rec/journals/iacr/CalsiST25>) — broader bibliography / candidate
+- 2025: [A Fully-Adaptive Threshold Partially-Oblivious PRF](<https://doi.org/10.1007/978-3-032-01901-1_18>) — provisional native assignment; metadata batch not accepted
+- 2025: [A Fully-Adaptive Threshold Partially-Oblivious PRF.](<https://dblp.org/rec/journals/iacr/BaeckerGRS25>) — broader bibliography / candidate
+- 2025: [Automated Analysis and Synthesis of Message Authentication Codes](<https://doi.org/10.1109/csf64896.2025.00015>) — provisional native assignment; metadata batch not accepted
+- 2025: [Automated Analysis and Synthesis of Message Authentication Codes.](<https://dblp.org/rec/journals/iacr/MiliusPSST25>) — broader bibliography / candidate
+- 2025: [BitPriv: A Privacy-Preserving Protocol for DeFi Applications on Bitcoin.](<https://dblp.org/rec/journals/iacr/AlexopoulosAGMS25>) — broader bibliography / candidate
+- 2025: [Bounded-Equivocable Pseudorandom Functions.](<https://dblp.org/rec/journals/iacr/GerhartCRS25a>) — broader bibliography / candidate
+- 2025: [Fair Exchange for Decentralized Autonomous Organizations via Threshold Adaptor Signatures.](<https://dblp.org/rec/journals/iacr/BaeckerGKS25>) — broader bibliography / candidate
+- 2025: [Fully Adaptive FROST in the Algebraic Group Model From Falsifiable Assumptions.](<https://dblp.org/rec/journals/iacr/BaeckerGCRSY25>) — broader bibliography / candidate
+- 2025: [Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH.](<https://dblp.org/rec/journals/iacr/GerhartCRS25>) — broader bibliography / candidate
+- 2025: [Increasing the Resilience of Secure Multiparty Computation Using Security Modules.](<https://doi.org/10.1109/tdsc.2025.3552670>) — broader bibliography / candidate
+- 2025: [Password-Hardened Encryption Revisited](<https://doi.org/10.1007/978-981-95-5119-4_7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Password-Hardened Encryption Revisited.](<https://dblp.org/rec/journals/iacr/BaeckerGS25>) — broader bibliography / candidate
+- 2025: [SoK: Descriptive Statistics Under Local Differential Privacy](<https://doi.org/10.56553/popets-2025-0008>) — broader bibliography / candidate
+- 2025: [SoK: Descriptive Statistics Under Local Differential Privacy.](<https://doi.org/10.56553/popets-2025-0008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Universally Composable Adaptor Signatures.](<https://dblp.org/rec/journals/iacr/GerhartRS25>) — broader bibliography / candidate
+- 2025: [Universally Composable Password-Hardened Encryption](<https://doi.org/10.1007/978-981-95-5119-4_8>) — provisional native assignment; metadata batch not accepted
+- 2025: [Universally Composable Password-Hardened Encryption.](<https://dblp.org/rec/journals/iacr/AbdolmalekiBGGKRS25>) — broader bibliography / candidate
+- 2024: [Foundations of Adaptor Signatures.](<https://doi.org/10.1007/978-3-031-58723-8_6>) — broader bibliography / candidate
+- 2024: [Foundations of Adaptor Signatures.](<https://dblp.org/rec/journals/iacr/GerhartSST24>) — broader bibliography / candidate
+- 2024: [Measuring Conditional Anonymity - A Global Study](<https://doi.org/10.56553/popets-2024-0150>) — provisional native assignment; metadata batch not accepted
+- 2024: [Measuring Conditional Anonymity - A Global Study.](<https://dblp.org/rec/journals/iacr/BerrangGS24>) — broader bibliography / candidate
+- 2024: [SoK: Descriptive Statistics Under Local Differential Privacy](<https://doi.org/10.56553/popets-2025-0008>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [SoK: Descriptive Statistics Under Local Differential Privacy.](<https://dblp.org/rec/journals/iacr/RaabBGS24>) — broader bibliography / candidate
+- 2023: [Practical Schnorr Threshold Signatures Without the Algebraic Group Model.](<https://doi.org/10.1007/978-3-031-38557-5_24>) — broader bibliography / candidate
+- 2023: [Practical Schnorr Threshold Signatures Without the Algebraic Group Model.](<https://dblp.org/rec/journals/iacr/ChuGRS23>) — broader bibliography / candidate
+- 2022: [Everlasting UC Commitments from Fully Malicious PUFs.](<https://doi.org/10.1007/s00145-022-09432-4>) — broader bibliography / candidate
+- 2022: [Inner Product Functional Commitments with Constant-Size Public Parameters and Openings.](<https://doi.org/10.1007/978-3-031-14791-3_28>) — broader bibliography / candidate
+- 2022: [Inner Product Functional Commitments with Constant-Size Public Parameters and Openings.](<https://dblp.org/rec/journals/iacr/ChuFKS22>) — broader bibliography / candidate
+- 2022: [ROAST: Robust Asynchronous Schnorr Threshold Signatures.](<https://doi.org/10.1145/3548606.3560583>) — broader bibliography / candidate
+- 2022: [ROAST: Robust Asynchronous Schnorr Threshold Signatures.](<https://dblp.org/rec/journals/iacr/RuffingRJSS22>) — broader bibliography / candidate
+- 2022: [Verifiable Timed Linkable Ring Signatures for Scalable Payments for Monero.](<https://doi.org/10.1007/978-3-031-17146-8_23>) — broader bibliography / candidate
+- 2021: [A Security Framework for Distributed Ledgers.](<https://doi.org/10.1145/3460120.3485362>) — broader bibliography / candidate
+- 2021: [A Security Framework for Distributed Ledgers.](<https://dblp.org/rec/journals/iacr/EggerGKRRS21>) — broader bibliography / candidate
+- 2021: [CoinJoin in the Wild - An Empirical Analysis in Dash.](<https://doi.org/10.1007/978-3-030-88428-4_23>) — broader bibliography / candidate
+- 2021: [Controlling my genome with my smartphone: first clinical experiences of the PROMISE system](<https://doi.org/10.1007/s00392-021-01942-8>) — broader bibliography / candidate
+- 2021: [Everlasting UC Commitments from Fully Malicious PUFs.](<https://dblp.org/rec/journals/iacr/MagriMSU21>) — broader bibliography / candidate
+- 2021: [Foundations of Ring Sampling.](<https://doi.org/10.2478/popets-2021-0047>) — broader bibliography / candidate
+- 2021: [OpenSquare: Decentralized Repeated Modular Squaring Service.](<https://doi.org/10.1145/3460120.3484809>) — broader bibliography / candidate
+- 2021: [OpenSquare: Decentralized Repeated Modular Squaring Service.](<https://dblp.org/rec/journals/iacr/ThyagarajanGBKS21>) — broader bibliography / candidate
+- 2020: [Feasibility and Infeasibility of Secure Computation with Malicious PUFs.](<https://doi.org/10.1007/s00145-019-09329-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Foundations of Ring Sampling.](<https://dblp.org/rec/journals/iacr/RongeELSY20>) — broader bibliography / candidate
+- 2020: [PayMo: Payment Channels For Monero.](<https://dblp.org/rec/journals/iacr/ThyagarajanMSS20>) — broader bibliography / candidate
+- 2020: [The Patient as Genomic Data Manager - Evaluation of the PROMISE App.](<https://doi.org/10.3233/shti200324>) — broader bibliography / candidate
+- 2020: [Threshold Password-Hardened Encryption Services.](<https://doi.org/10.1145/3372297.3417266>) — broader bibliography / candidate
+- 2020: [Threshold Password-Hardened Encryption Services.](<https://dblp.org/rec/journals/iacr/BrostELSSZ20>) — broader bibliography / candidate
+- 2020: [Verifiable Timed Signatures Made Practical.](<https://doi.org/10.1145/3372297.3417263>) — broader bibliography / candidate
+- 2020: [Verifiable Timed Signatures Made Practical.](<https://dblp.org/rec/journals/iacr/ThyagarajanBMDK20>) — broader bibliography / candidate
+- 2019: [(Efficient) Universally Composable Oblivious Transfer Using a Minimal Number of Stateless Tokens.](<https://doi.org/10.1007/s00145-018-9288-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Arithmetic Garbling from Bilinear Maps.](<https://doi.org/10.1007/978-3-030-29962-0_9>) — broader bibliography / candidate
+- 2019: [Arithmetic Garbling from Bilinear Maps.](<https://dblp.org/rec/journals/iacr/FleischhackerMS19>) — broader bibliography / candidate
+- 2019: [Efficient Invisible and Unlinkable Sanitizable Signatures.](<https://doi.org/10.1007/978-3-030-17253-4_6>) — broader bibliography / candidate
+- 2019: [Efficient Invisible and Unlinkable Sanitizable Signatures.](<https://dblp.org/rec/journals/iacr/Bultel0LMST19>) — broader bibliography / candidate
+- 2019: [Feasibility and Infeasibility of Secure Computation with Malicious PUFs](<https://doi.org/10.1007/s00145-019-09329-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Group ORAM for Privacy and AccessControl in Outsourced Personal Records](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate
+- 2019: [Group ORAM for privacy and access control in outsourced personal records.](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [My Genome Belongs to Me: Controlling Third Party Computation on Genomic Data.](<https://doi.org/10.2478/popets-2019-0007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Omniring: Scaling Private Payments Without Trusted Setup.](<https://doi.org/10.1145/3319535.3345655>) — broader bibliography / candidate
+- 2019: [Omniring: Scaling Up Private Payments Without Trusted Setup - Formal Foundations and Constructions of Ring Confidential Transactions with Log-size Proofs.](<https://dblp.org/rec/journals/iacr/LaiRRSTW19>) — broader bibliography / candidate
+- 2019: [On Tight Security Proofs for Schnorr Signatures.](<https://doi.org/10.1007/s00145-019-09311-5>) — broader bibliography / candidate
+- 2018: [(Efficient) Universally Composable Oblivious Transfer Using a Minimal Number of Stateless Tokens](<https://doi.org/10.1007/s00145-018-9288-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [(Short Paper) Burning Zerocoins for Fun and for Profit - A Cryptographic Denial-of-Spending Attack on the Zerocoin Protocol.](<https://doi.org/10.1109/cvcbt.2018.00023>) — broader bibliography / candidate
+- 2018: [Burning Zerocoins for Fun and for Profit: A Cryptographic Denial-of-Spending Attack on the Zerocoin Protocol.](<https://dblp.org/rec/journals/iacr/RuffingTRS18>) — broader bibliography / candidate
+- 2018: [Delegatable functional signatures.](<https://doi.org/10.1049/iet-ifs.2017.0082>) — broader bibliography / candidate
+- 2018: [Efficient unlinkable sanitizable signatures from signatures with re-randomizable keys.](<https://doi.org/10.1049/iet-ifs.2017.0041>) — broader bibliography / candidate
+- 2018: [Functional Credentials](<https://repositum.tuwien.at/handle/20.500.12708/57361>) — broader bibliography / candidate
+- 2018: [Functional Credentials.](<https://doi.org/10.1515/popets-2018-0013>) — broader bibliography / candidate
+- 2018: [Group ORAM for privacy and access control in outsourced personal records](<https://doi.org/10.3233/jcs-171030>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Homomorphic Secret Sharing for Low Degree Polynomials.](<https://doi.org/10.1007/978-3-030-03332-3_11>) — broader bibliography / candidate
+- 2018: [Homomorphic Secret Sharing for Low Degree Polynomials.](<https://dblp.org/rec/journals/iacr/LaiMS18>) — broader bibliography / candidate
+- 2018: [My Genome Belongs to Me: Controlling Third Party Computation on Genomic Data](<https://doi.org/10.2478/popets-2019-0007>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [On the Security of Frequency-Hiding Order-Preserving Encryption](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Simple Password-Hardened Encryption Services.](<https://dblp.org/rec/conf/uss/Lai0RCMS18>) — broader bibliography / candidate
+- 2018: [Subset Predicate Encryption and Its Applications](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate
+- 2018: [Subset Predicate Encryption and Its Applications](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Efficient Ring Signatures in the Standard Model.](<https://doi.org/10.1007/978-3-319-70697-9_5>) — broader bibliography / candidate
+- 2017: [Efficient Sanitizable Signatures without Random Oracles.](<https://dblp.org/rec/journals/iacr/LaiZCS17>) — broader bibliography / candidate
+- 2017: [Maliciously Secure Multi-Client ORAM.](<https://doi.org/10.1007/978-3-319-61204-1_32>) — broader bibliography / candidate
+- 2017: [Maliciously Secure Multi-Client ORAM.](<https://dblp.org/rec/journals/iacr/MaffeiMRS17>) — broader bibliography / candidate
+- 2017: [On the Security of Frequency-Hiding Order-Preserving Encryption](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate
+- 2017: [On the Security of Frequency-Hiding Order-Preserving Encryption.](<https://doi.org/10.1007/978-3-030-02641-7_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Phoenix: Rebirth of a Cryptographic Password-Hardening Service.](<https://dblp.org/rec/conf/uss/Lai0SC17>) — broader bibliography / candidate
+- 2017: [Security of Blind Signatures Revisited.](<https://doi.org/10.1007/s00145-015-9225-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Subset Predicate Encryption and Its Applications.](<https://doi.org/10.1007/978-3-030-02641-7_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](<https://dblp.org/rec/journals/iacr/DottlingFKS17>) — broader bibliography / candidate
+- 2016: [Delegatable Functional Signatures.](<https://doi.org/10.1007/978-3-662-49384-7_14>) — broader bibliography / candidate
+- 2016: [Efficient Cryptographic Password Hardening Services from Partially Oblivious Commitments.](<https://doi.org/10.1145/2976749.2978375>) — broader bibliography / candidate
+- 2016: [Efficient Sanitizable Signatures Without Random Oracles.](<https://doi.org/10.1007/978-3-319-45744-4_18>) — broader bibliography / candidate
+- 2016: [Efficient Unlinkable Sanitizable Signatures from Signatures with Re-randomizable Keys.](<https://doi.org/10.1007/978-3-662-49384-7_12>) — broader bibliography / candidate
+- 2016: [Nearly Optimal Verifiable Data Streaming.](<https://doi.org/10.1007/978-3-662-49384-7_16>) — broader bibliography / candidate
+- 2016: [Security of Blind Signatures Revisited](<https://doi.org/10.1007/s00145-015-9225-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](<https://doi.org/10.1007/978-3-662-53015-3_22>) — broader bibliography / candidate

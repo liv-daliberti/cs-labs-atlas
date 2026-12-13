@@ -1,0 +1,148 @@
+# Rudolf Freund
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **141**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A theoretical biology framework for exploring the behavioral extensibility of reaction systems](<https://doi.org/10.1007/s11047-026-10077-6>) — broader bibliography / candidate
+- 2025: [An overview on simple P systems with specific variants of derivation modes](<https://doi.org/10.1007/s41965-025-00198-9>) — broader bibliography / candidate
+- 2025: [Prescribed teams of insertion and deletion rules working on different objects](<https://doi.org/10.1007/s11047-025-10019-8>) — broader bibliography / candidate
+- 2025: [The busy beaver game for reaction systems](<https://doi.org/10.1007/s11047-025-10037-6>) — broader bibliography / candidate
+- 2025: [Universality of Turing Tumble of Finite Size](<https://doi.org/10.1007/978-3-031-81202-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Variants of Tissue P Systems with Prescribed Teams of Channel Rules](<https://doi.org/10.1007/978-3-031-97274-4_10>) — broader bibliography / candidate
+- 2025: [Wireless spiking neural P systems](<https://doi.org/10.1007/s41965-025-00199-8>) — broader bibliography / candidate
+- 2024: [In the memory of Yurii Rogozhin (November 13, 1949 – March 10, 2014)](<https://doi.org/10.56415/csjm.v32.16>) — broader bibliography / candidate
+- 2024: [On the spectrum between reaction systems and string rewriting](<https://doi.org/10.1007/s11047-024-09986-1>) — broader bibliography / candidate
+- 2024: [On the spectrum between reaction systems and string rewriting](<https://doi.org/10.1007/s11047-024-09986-1>) — broader bibliography / candidate
+- 2024: [P systems with reactive membranes](<https://doi.org/10.1007/s41965-024-00144-1>) — broader bibliography / candidate
+- 2024: [P systems with reactive membranes](<https://doi.org/10.1007/s41965-024-00144-1>) — broader bibliography / candidate
+- 2024: [Universality of Turing Tumble of Finite Size.](<https://doi.org/10.1007/978-3-031-81202-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [A P Systems Variant for Reasoning about Sequential Controllability of Boolean Networks.](<https://doi.org/10.48550/arxiv.2303.00110>) — broader bibliography / candidate
+- 2023: [A P systems variant for reasoning about sequential controllability of Boolean networks](<https://doi.org/10.1016/j.tcs.2023.114056>) — broader bibliography / candidate
+- 2023: [A P systems variant for reasoning about sequential controllability of Boolean networks](<https://doi.org/10.1016/j.tcs.2023.114056>) — broader bibliography / candidate
+- 2023: [Numerical networks of cells](<https://doi.org/10.1016/j.tcs.2023.113873>) — broader bibliography / candidate
+- 2023: [Numerical networks of cells](<https://doi.org/10.1016/j.tcs.2023.113873>) — broader bibliography / candidate
+- 2023: [Proceedings of the 13th International Workshop on Non-Classical Models of Automata and Applications](<https://doi.org/10.4204/EPTCS.388>) — broader bibliography / candidate
+- 2022: [P versus B: P Systems as a Formal Framework for Controllability of Boolean Networks](<https://doi.org/10.4204/eptcs.367.3>) — broader bibliography / candidate
+- 2022: [P versus B: P Systems as a Formal Framework for Controllability of Boolean Networks](<https://doi.org/10.48550/arXiv.2208.14723>) — broader bibliography / candidate
+- 2022: [Prescribed Teams of Rules Working in Parallel on Different Objects](<https://repositum.tuwien.at/handle/20.500.12708/136178>) — broader bibliography / candidate
+- 2022: [Prescribed Teams of Rules Working on Several Objects](<https://doi.org/10.1007/978-3-031-13502-6_6>) — broader bibliography / candidate
+- 2022: [Prescribed Teams of Rules Working on Several Objects](<https://doi.org/10.1007/978-3-031-13502-6_6>) — broader bibliography / candidate
+- 2022: [Regulated Insertion-Deletion Systems](<https://doi.org/10.25596/jalc-2022-015>) — broader bibliography / candidate
+- 2022: [Regulated Insertion-Deletion Systems](<https://doi.org/10.25596/jalc-2022-015>) — broader bibliography / candidate
+- 2022: [Tissue P Systems with Vesicles of Multisets](<https://doi.org/10.1142/s0129054122410015>) — broader bibliography / candidate
+- 2022: [Tissue P Systems with Vesicles of Multisets](<https://doi.org/10.1142/S0129054122410015>) — broader bibliography / candidate
+- 2022: [Variants of derivation modes for which purely catalytic P systems are computationally complete](<https://doi.org/10.1016/j.tcs.2022.03.007>) — broader bibliography / candidate
+- 2022: [Variants of derivation modes for which purely catalytic {P} systemsare computationally complete](<https://doi.org/10.1016/j.tcs.2022.03.007>) — broader bibliography / candidate
+- 2021: [Membrane Computing : 21st International Conference, CMC 2020, Virtual Event, September 14–18, 2020, Revised Selected Papers](<https://doi.org/10.1007/978-3-030-77102-7>) — broader bibliography / candidate
+- 2021: [P systems with limited number of objects](<https://doi.org/10.1007/s41965-020-00068-6>) — broader bibliography / candidate
+- 2021: [P systems with limited number of objects](<https://doi.org/10.1007/s41965-020-00068-6>) — broader bibliography / candidate
+- 2021: [Preface](<https://doi.org/10.1007/s11047-021-09872-0>) — broader bibliography / candidate
+- 2021: [Relations between Control Mechanisms for Sequential Grammars](<https://doi.org/10.3233/fi-2021-2058>) — broader bibliography / candidate
+- 2021: [Relations between Control Mechanisms for Sequential Grammars.](<https://doi.org/10.3233/fi-2021-2058>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Relations between Control Mechanisms for Sequential Grammars1](<https://doi.org/10.3233/fi-2021-2058>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [The Power of Parallelism in Membrane Computing.](<https://dblp.org/rec/conf/itat/Freund21>) — broader bibliography / candidate
+- 2021: [Variants of derivation modes for which catalytic P systems with one catalyst are computationally complete](<https://doi.org/10.1007/s41965-021-00085-z>) — broader bibliography / candidate
+- 2021: [Variants of derivation modes for which catalytic P systems with one catalyst are computationally complete](<https://doi.org/10.1007/s41965-021-00085-z>) — broader bibliography / candidate
+- 2021: [When catalytic P systems with one catalyst can be computationally complete](<https://doi.org/10.1007/s41965-021-00079-x>) — broader bibliography / candidate
+- 2021: [When catalytic P systems with one catalyst can be computationally complete.](<https://doi.org/10.1007/s41965-021-00079-x>) — broader bibliography / candidate
+- 2020: [A formal framework for spiking neural P systems](<https://doi.org/10.1007/s41965-020-00050-2>) — broader bibliography / candidate
+- 2020: [Catalytic P Systems with Weak Priority of Catalytic Over Non-catalytic Rules](<https://ibn.idsi.md/vizualizare_articol/129254>) — broader bibliography / candidate
+- 2020: [How derivation modes and halting conditions may influence the computational power of P systems](<https://doi.org/10.1007/s41965-019-00028-9>) — broader bibliography / candidate
+- 2020: [How derivation modes and halting conditions may influence the computational power of P systems.](<https://doi.org/10.1007/s41965-019-00028-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [P Systems with Limited Capacity](<https://ibn.idsi.md/vizualizare_articol/129255>) — broader bibliography / candidate
+- 2020: [P systems with randomized right-hand sides of rules](<https://doi.org/10.1016/j.tcs.2018.07.016>) — broader bibliography / candidate
+- 2020: [P systems with randomized right-hand sides of rules.](<https://doi.org/10.1016/j.tcs.2018.07.016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Time-freeness and clock-freeness and related concepts in P systems.](<https://doi.org/10.1016/j.tcs.2018.09.009>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Time-freeness and clock-freeness and related concepts in {P} systems](<https://doi.org/10.1016/j.tcs.2018.09.009>) — broader bibliography / candidate
+- 2019: [(Tissue) P Systems with Anti-Membranes](<https://repositum.tuwien.at/handle/20.500.12708/58037>) — broader bibliography / candidate
+- 2019: [A Formal Framework for Spiking Neural P Systems](<https://repositum.tuwien.at/handle/20.500.12708/58052>) — broader bibliography / candidate
+- 2019: [A General Framework for Sequential Grammars with Control Mechanisms](<https://doi.org/10.1007/978-3-030-23247-4_1>) — broader bibliography / candidate
+- 2019: [A General Framework for Sequential Grammars with Control Mechanisms](<https://doi.org/10.1007/978-3-030-23247-4_1>) — broader bibliography / candidate
+- 2019: [Beyond Generalized Multiplicities: Register Machines over Groups](<https://repositum.tuwien.at/handle/20.500.12708/57762>) — broader bibliography / candidate
+- 2019: [Eleventh Workshop on Non-Classical Models of Automata and Applications, NCMA 2019, Valencia, Spain, July 2-3, 2019](<https://repositum.tuwien.at/handle/20.500.12708/24632>) — broader bibliography / candidate
+- 2019: [How derivation modes and halting conditions may influence the computational power of P systems](<https://doi.org/10.1007/s41965-019-00028-9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [P Systems with Anti-Membranes](<https://repositum.tuwien.at/handle/20.500.12708/57855>) — broader bibliography / candidate
+- 2019: [P Systems: from Anti-Matter to Anti-Rules](<https://repositum.tuwien.at/handle/20.500.12708/58038>) — broader bibliography / candidate
+- 2019: [Playing with Derivation Modes](<https://repositum.tuwien.at/handle/20.500.12708/58051>) — broader bibliography / candidate
+- 2019: [Playing with Derivation Modes and Halting Conditions](<https://repositum.tuwien.at/handle/20.500.12708/58039>) — broader bibliography / candidate
+- 2019: [Register machines over groups.](<https://dblp.org/rec/conf/ncma/AlhazovF019>) — broader bibliography / candidate
+- 2019: [Tissue P Systems with Point Mutation Rules](<https://doi.org/10.1007/978-3-030-12797-8_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Tissue P Systems with Point Mutation Rules](<https://repositum.tuwien.at/handle/20.500.12708/58027>) — broader bibliography / candidate
+- 2019: [Turing machines with activations of transitions.](<https://dblp.org/rec/conf/ncma/FreundS19>) — broader bibliography / candidate
+- 2019: [Variants of Networks of Evolutionary Processors with Polarizations and a Small Number of Processors](<https://doi.org/10.1142/s0129054119400264>) — broader bibliography / candidate
+- 2019: [Variants of Networks of Evolutionary Processors with Polarizations and a Small Number of Processors](<https://doi.org/10.1142/s0129054119400264>) — broader bibliography / candidate
+- 2019: [Variants of P systems with activation and blocking of rules](<https://doi.org/10.1007/s11047-019-09747-5>) — broader bibliography / candidate
+- 2019: [Variants of P systems with activation and blocking of rules](<https://doi.org/10.1007/s11047-019-09747-5>) — broader bibliography / candidate
+- 2018: [Chocolate P Automata](<https://doi.org/10.1007/978-3-030-00265-7_1>) — broader bibliography / candidate
+- 2018: [Chocolate P Automata.](<https://doi.org/10.1007/978-3-030-00265-7_1>) — broader bibliography / candidate
+- 2018: [Control Mechanisms for Array Grammars on Cayley Grids](<https://repositum.tuwien.at/handle/20.500.12708/55493>) — broader bibliography / candidate
+- 2018: [Control Mechanisms for Array Grammars on Cayley Grids.](<https://doi.org/10.1007/978-3-319-92402-1_1>) — broader bibliography / candidate
+- 2018: [Extended spiking neural P systems with white hole rules and their red-green variants.](<https://doi.org/10.1007/s11047-017-9649-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Extended spiking neural P systems with white hole rules and their red–green variants](<https://doi.org/10.1007/s11047-017-9649-7>) — broader bibliography / candidate
+- 2018: [Hierarchical P systems with randomized right-hand sides of rules.](<https://repositum.tuwien.at/handle/20.500.12708/57656>) — broader bibliography / candidate
+- 2018: [Input-Driven Tissue P Automata](<https://repositum.tuwien.at/handle/20.500.12708/57661>) — broader bibliography / candidate
+- 2018: [Introducing the Concept of Activation and Blocking of Rules in the General Framework for Regulated Rewriting in Sequential Grammars.](<https://repositum.tuwien.at/handle/20.500.12708/57659>) — broader bibliography / candidate
+- 2018: [One-Membrane P Systems with Activation and Blocking of Rules.](<https://repositum.tuwien.at/handle/20.500.12708/57660>) — broader bibliography / candidate
+- 2018: [P Systems with Activation and Blocking of Rules](<https://repositum.tuwien.at/handle/20.500.12708/57417>) — broader bibliography / candidate
+- 2018: [P Systems with Activation and Blocking of Rules.](<https://doi.org/10.1007/978-3-319-92435-9_1>) — broader bibliography / candidate
+- 2018: [P systems with randomized right-hand sides of rules](<https://doi.org/10.1016/j.tcs.2018.07.016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Proceedings of the Tenth Workshop on Non-Classical Models of Automata and Applications, (NCMA)](<https://repositum.tuwien.at/handle/20.500.12708/24454>) — broader bibliography / candidate
+- 2018: [Proceedings of the Workshop on Membrane Computing at UCNC 2018.](<https://repositum.tuwien.at/handle/20.500.12708/24536>) — broader bibliography / candidate
+- 2018: [Sequential Grammars with Activation and Blocking of Rules](<https://repositum.tuwien.at/handle/20.500.12708/57416>) — broader bibliography / candidate
+- 2018: [Sequential Grammars with Activation and Blocking of Rules.](<https://doi.org/10.1007/978-3-319-92402-1_3>) — broader bibliography / candidate
+- 2018: [Small Universal Reversible Counter Machines](<https://repositum.tuwien.at/handle/20.500.12708/29939>) — broader bibliography / candidate
+- 2018: [Small Universal Reversible Counter Machines.](<https://doi.org/10.1007/978-3-319-73216-9_20>) — broader bibliography / candidate
+- 2018: [Time-freeness and clock-freeness and related concepts in P systems](<https://doi.org/10.1016/j.tcs.2018.09.009>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Tissue P Systems with Point Mutation Rules](<https://repositum.tuwien.at/handle/20.500.12708/57419>) — broader bibliography / candidate
+- 2018: [Tissue P Systems with Point Mutation Rules.](<https://doi.org/10.1007/978-3-030-12797-8_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Unfair P Systems](<https://repositum.tuwien.at/handle/20.500.12708/57095>) — broader bibliography / candidate
+- 2017: [(Tissue) P Systems with Vesicles of Multisets](<https://doi.org/10.4204/eptcs.252.6>) — broader bibliography / candidate
+- 2017: [(Tissue) P Systems with Vesicles of Multisets.](<https://doi.org/10.4204/eptcs.252.6>) — broader bibliography / candidate
+- 2017: [Computational Completeness of Networks of Evolutionary Processors with Elementary Polarizations and a Small Number of Processors](<https://repositum.tuwien.at/handle/20.500.12708/56982>) — broader bibliography / candidate
+- 2017: [Computational Completeness of Networks of Evolutionary Processors with Elementary Polarizations and a Small Number of Processors.](<https://doi.org/10.1007/978-3-319-60252-3_11>) — broader bibliography / candidate
+- 2017: [Contextual array grammars with matrix control, regular control languages, and tissue P systems control](<https://doi.org/10.1016/j.tcs.2017.03.012>) — broader bibliography / candidate
+- 2017: [Contextual array grammars with matrix control, regular control languages, and tissue P systems control.](<https://doi.org/10.1016/j.tcs.2017.03.012>) — broader bibliography / candidate
+- 2017: [Extended spiking neural P systems with white hole rules and their red–green variants](<https://doi.org/10.1007/s11047-017-9649-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Hierarchical P Systems with Randomized Right-Hand Sides of Rules.](<https://doi.org/10.1007/978-3-319-73359-3_2>) — broader bibliography / candidate
+- 2017: [Ninth Workshop on Non-Classical Models of Automata and Applications, {NCMA} 2017, Prague, Czech Republic](<https://repositum.tuwien.at/handle/20.500.12708/176089>) — broader bibliography / candidate
+- 2017: [Non-Isometric Contextual Array Grammars and the Role of Regular Control and Local Selectors](<https://repositum.tuwien.at/handle/20.500.12708/147176>) — broader bibliography / candidate
+- 2017: [Non-Isometric Contextual Array Grammars and the Role of Regular Control and Local Selectors.](<https://doi.org/10.3233/fi-2017-1582>) — broader bibliography / candidate
+- 2017: [P Systems Working in Maximal Variants of the Set Derivation Mode](<https://repositum.tuwien.at/handle/20.500.12708/57081>) — broader bibliography / candidate
+- 2017: [P Systems Working in Maximal Variants of the Set Derivation Mode](<https://doi.org/10.1007/978-3-319-54072-6_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [P Systems and the Concept of Fairness](<https://repositum.tuwien.at/handle/20.500.12708/57101>) — broader bibliography / candidate
+- 2017: [P Systems with Random RHS Exchange](<https://repositum.tuwien.at/handle/20.500.12708/57102>) — broader bibliography / candidate
+- 2017: [P Systems with Randomized Right-hand Sides of Rules](<https://repositum.tuwien.at/handle/20.500.12708/57183>) — broader bibliography / candidate
+- 2017: [Purely Catalytic P Systems over Integers and Their Generative Power](<https://repositum.tuwien.at/handle/20.500.12708/57080>) — broader bibliography / candidate
+- 2017: [Purely Catalytic P Systems over Integers and Their Generative Power](<https://doi.org/10.1007/978-3-319-54072-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Sequential Polarized Tissue P Systems with Vesicles of Multisets](<https://repositum.tuwien.at/handle/20.500.12708/57185>) — broader bibliography / candidate
+- 2017: [Simulating R Systems by P Systems](<https://repositum.tuwien.at/handle/20.500.12708/57079>) — broader bibliography / candidate
+- 2017: [Simulating R Systems by P Systems](<https://doi.org/10.1007/978-3-319-54072-6_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Time-freeness and Clock-freeness and Related Concepts in P Systems.](<https://repositum.tuwien.at/handle/20.500.12708/57184>) — broader bibliography / candidate
+- 2017: [Transitional P Systems with Randomized Rule Right-hand Sides.](<https://repositum.tuwien.at/handle/20.500.12708/57083>) — broader bibliography / candidate
+- 2017: [Unfair P Systems](<https://repositum.tuwien.at/handle/20.500.12708/57182>) — broader bibliography / candidate
+- 2017: [Variants of Spiking Neural P Systems with Energy Control](<https://doi.org/10.5954/icarob.2017.os17-4>) — broader bibliography / candidate
+- 2017: [Watson-Crick T0L Systems and Red-Green Register Machines.](<https://doi.org/10.3233/fi-2017-1578>) — broader bibliography / candidate
+- 2017: [Watson-Crick {T0L} Systems and Red-Green Register Machines](<https://repositum.tuwien.at/handle/20.500.12708/147175>) — broader bibliography / candidate
+- 2016: [Complexity of Simulating R Systems by P Systems](<http://hdl.handle.net/11441/49265>) — broader bibliography / candidate
+- 2016: [Computational completeness of complete, star-like, and linear hybrid networks of evolutionary processors with a small number of processors](<https://doi.org/10.1007/s11047-015-9534-1>) — broader bibliography / candidate
+- 2016: [Computational completeness of complete, star-like, and linear hybrid networks of evolutionary processors with a small number of processors.](<https://doi.org/10.1007/s11047-015-9534-1>) — broader bibliography / candidate
+- 2016: [Contextual Array Grammars with Matrix and Regular Control](<https://doi.org/10.1007/978-3-319-41114-9_8>) — broader bibliography / candidate
+- 2016: [Contextual Array Grammars with Matrix and Regular Control.](<https://doi.org/10.1007/978-3-319-41114-9_8>) — broader bibliography / candidate
+- 2016: [Eighth Workshop on Non-Classical Models of Automata and Applications (NCMA 2016)](<https://repositum.tuwien.at/handle/20.500.12708/176086>) — broader bibliography / candidate
+- 2016: [Extended SNP Systems with States](<http://hdl.handle.net/11441/49280>) — broader bibliography / candidate
+- 2016: [Extended Spiking Neural P Systems with States](<https://repositum.tuwien.at/handle/20.500.12708/56907>) — broader bibliography / candidate
+- 2016: [Going Beyond Turing with P Automata: Regular Observer ω-Languages and Partial Adult Halting.](<https://dblp.org/rec/journals/ijuc/FreundIS16>) — broader bibliography / candidate
+- 2016: [Going Beyond Turing with {P} Automata: Regular Observer {\(\omega\)}-Languages and Partial Adult Halting](<https://repositum.tuwien.at/handle/20.500.12708/148979>) — broader bibliography / candidate
+- 2016: [Maximal Variants of the Set Derivation Mode](<https://repositum.tuwien.at/handle/20.500.12708/56910>) — broader bibliography / candidate
+- 2016: [P Automata: New ideas and results.](<https://dblp.org/rec/conf/ncma/Freund16>) — broader bibliography / candidate
+- 2016: [P Systems Working in Maximal Variants of the Set Derivation Mode.](<https://doi.org/10.1007/978-3-319-54072-6_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [P Systems Working in Set Modes](<https://repositum.tuwien.at/handle/20.500.12708/56906>) — broader bibliography / candidate
+- 2016: [Polymorphic P Systems](<https://repositum.tuwien.at/handle/20.500.12708/158093>) — broader bibliography / candidate
+- 2016: [Preface](<https://repositum.tuwien.at/handle/20.500.12708/149938>) — broader bibliography / candidate
+- 2016: [Purely Catalytic P Systems over Integers and Their Generative Power](<https://repositum.tuwien.at/handle/20.500.12708/56908>) — broader bibliography / candidate
+- 2016: [Purely Catalytic P Systems over Integers and Their Generative Power.](<https://doi.org/10.1007/978-3-319-54072-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Semilinear Sets, Register Machines, and Integer Vector Addition (P) Systems](<https://repositum.tuwien.at/handle/20.500.12708/56909>) — broader bibliography / candidate
+- 2016: [Simulating R Systems by P Systems](<https://repositum.tuwien.at/handle/20.500.12708/56911>) — broader bibliography / candidate
+- 2016: [Simulating R Systems by P Systems.](<https://doi.org/10.1007/978-3-319-54072-6_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

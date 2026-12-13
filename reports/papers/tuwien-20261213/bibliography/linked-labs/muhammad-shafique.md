@@ -1,0 +1,845 @@
+# Muhammad Shafique
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **130**. Broader retained bibliography records: **838**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A PennyLane-Centric Dataset to Enhance LLM-based Quantum Code Generation using RAG](<https://doi.org/10.1109/ijcnn69854.2026.11729647>) — broader bibliography / candidate
+- 2026: [A Survey of Adversarial Defenses in Vision-Based Systems: Categorization, Methods, and Challenges.](<https://doi.org/10.1109/access.2026.3687144>) — broader bibliography / candidate
+- 2026: [A2QTGN: Adaptive Amplitude Quantum-Integrated Temporal Graph Network for Dynamic Link Prediction.](<https://doi.org/10.48550/arxiv.2605.21916>) — broader bibliography / candidate
+- 2026: [AI In Cybersecurity Education - Scalable Agentic CTF Design Principles and Educational Outcomes.](<https://doi.org/10.48550/arxiv.2603.21551>) — broader bibliography / candidate
+- 2026: [AQ4SViT: An Automated Quantization Framework with Search Gating Policy for Compressing Spiking Vision Transformers.](<https://doi.org/10.48550/arxiv.2606.15523>) — broader bibliography / candidate
+- 2026: [Challenges for launching battery- and fuel cell-electric heavy-duty vehicles in Germany](<https://doi.org/10.2139/ssrn.7529195>) — broader bibliography / candidate
+- 2026: [Closing the Loop: Hybrid NAS Guided by Analytical and Hardware-Calibrated Quantum Cost Modeling](<https://doi.org/10.1145/3770743.3803996>) — broader bibliography / candidate
+- 2026: [Co-Design Framework for Hybrid Quantum Neural Networks](<https://doi.org/10.1109/cases67668.2026.00063>) — broader bibliography / candidate
+- 2026: [Code for All: Educational Applications of the "Vibe Coding" Hackathon in Programming Education across All Skill Levels.](<https://doi.org/10.48550/arxiv.2604.22747>) — broader bibliography / candidate
+- 2026: [CodeFORGE: Framework for Orchestrated Rare Programming Language Generation and Evaluation](<https://doi.org/10.1109/ijcnn69854.2026.11729522>) — broader bibliography / candidate
+- 2026: [Comparative performance analysis of quantum machine learning architectures for credit card fraud detection.](<https://doi.org/10.1007/s10489-026-07110-7>) — broader bibliography / candidate
+- 2026: [Configuration Over Selection: Hyperparameter Sensitivity Exceeds Model Differences in Open-Source LLMs for RTL Generation](<https://doi.org/10.1109/iclad71857.2026.00007>) — broader bibliography / candidate
+- 2026: [Configuration Over Selection: Hyperparameter Sensitivity Exceeds Model Differences in Open-Source LLMs for RTL Generation.](<https://doi.org/10.48550/arxiv.2604.17102>) — broader bibliography / candidate
+- 2026: [Continual Learning-Guided Adaptive Approximate Computing for Real-Time MEA Spike Detection.](<https://doi.org/10.1109/tcsii.2025.3643314>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [CyberExplorer: Benchmarking LLM Offensive Security Capabilities in a Real-World Attacking Simulation Environment.](<https://doi.org/10.48550/arxiv.2602.08023>) — broader bibliography / candidate
+- 2026: [DRIFT: Divergent Response in Filtered Transformations for Robust Adversarial Defense](<https://doi.org/10.48550/arxiv.2509.24359>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Design Space Exploration of Hybrid Quantum Neural Networks for Chronic Kidney Disease](<https://doi.org/10.1109/ijcnn69854.2026.11729143>) — broader bibliography / candidate
+- 2026: [Design Space Exploration of Hybrid Quantum Neural Networks for Chronic Kidney Disease.](<https://doi.org/10.48550/arxiv.2604.13608>) — broader bibliography / candidate
+- 2026: [Do Not Leave a Gap: Hallucination-Free Object Concealment in Vision-Language Models.](<https://doi.org/10.48550/arxiv.2603.15940>) — broader bibliography / candidate
+- 2026: [EFaaS: A Quantum-Classical Serverless Entangled Scheduler for Hybrid Variational Algorithms.](<https://doi.org/10.48550/arxiv.2605.27540>) — broader bibliography / candidate
+- 2026: [Engineering Self‐Driving Labs for Accelerating Reticular Materials Discovery](<https://doi.org/10.1002/adfm.79874>) — broader bibliography / candidate
+- 2026: [Enhancing Blood Cells Classification using Hybrid Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2605.23324>) — broader bibliography / candidate
+- 2026: [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm.](<https://doi.org/10.23919/date69613.2026.11539209>) — broader bibliography / candidate
+- 2026: [Focus Session: Hardware and Software Techniques for Accelerating Multimodal Foundation Models.](<https://doi.org/10.23919/date69613.2026.11539480>) — broader bibliography / candidate
+- 2026: [Focus Session: Hardware and Software Techniques for Accelerating Multimodal Foundation Models.](<https://doi.org/10.48550/arxiv.2604.21952>) — broader bibliography / candidate
+- 2026: [From Natural Language to Silicon: The Representation Bottleneck in LLM Hardware Design.](<https://doi.org/10.48550/arxiv.2604.17097>) — broader bibliography / candidate
+- 2026: [From Trace to Line: An Empirical Study of What Drives LLM-Based OSS Vulnerability Localization.](<https://doi.org/10.1109/access.2026.3721377>) — broader bibliography / candidate
+- 2026: [GAT-QNN: Genetic Algorithm-Based Training of Hybrid Quantum Neural Networks](<https://doi.org/10.1109/ijcnn69854.2026.11729438>) — broader bibliography / candidate
+- 2026: [GestLite: Lightweight Gesture Detection for Edge AI via Event-Driven Model and Input Adaptations.](<https://doi.org/10.1109/access.2026.3688531>) — broader bibliography / candidate
+- 2026: [GroundCount: Grounding Vision-Language Models with Object Detection for Mitigating Counting Hallucinations.](<https://doi.org/10.48550/arxiv.2603.10978>) — broader bibliography / candidate
+- 2026: [HQNN-FSP: A hybrid classical-quantum neural network for regression-based financial stock market prediction.](<https://doi.org/10.1007/s42484-026-00390-9>) — broader bibliography / candidate
+- 2026: [HarmChip: Evaluating Hardware Security Centric LLM Safety via Jailbreak Benchmarking.](<https://doi.org/10.48550/arxiv.2604.17093>) — broader bibliography / candidate
+- 2026: [How Embeddings Shape Graph Neural Networks: Classical vs Quantum-Oriented Node Representations](<https://doi.org/10.1109/ijcnn69854.2026.11728756>) — broader bibliography / candidate
+- 2026: [How Embeddings Shape Graph Neural Networks: Classical vs Quantum-Oriented Node Representations.](<https://doi.org/10.48550/arxiv.2604.15273>) — broader bibliography / candidate
+- 2026: [Hybrid Quantum-Classical Neural Architecture Search.](<https://doi.org/10.48550/arxiv.2605.18345>) — broader bibliography / candidate
+- 2026: [HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization](<https://doi.org/10.18653/2026.findings-emnlp.1038>) — broader bibliography / candidate
+- 2026: [IQNN-CS: Interpretable Quantum Neural Network for Credit Scoring](<https://doi.org/10.1007/978-3-032-13855-2_8>) — broader bibliography / candidate
+- 2026: [KASPER: Kolmogorov Arnold Networks for Stock Prediction and Explainable Regimes](<https://doi.org/10.48550/arxiv.2507.18983>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [KASPER: Kolmogorov Arnold Networks for Stock Prediction and Explainable Regimes.](<https://dblp.org/rec/journals/tmlr/OadPIDS26>) — broader bibliography / candidate
+- 2026: [Late Breaking Results: Hardware-Aware Compilation Reshapes Trainability in Variational Quantum Circuits](<https://doi.org/10.1145/3770743.3807703>) — broader bibliography / candidate
+- 2026: [Late Breaking Results: Hardware-Efficient Quantum Reservoir Computing via Quantized Readout](<https://doi.org/10.1145/3770743.3807724>) — broader bibliography / candidate
+- 2026: [Late Breaking Results: Hardware-Efficient Quantum Reservoir Computing via Quantized Readout.](<https://doi.org/10.48550/arxiv.2604.06075>) — broader bibliography / candidate
+- 2026: [MARS: A Multi-Agent RTL Synthesis Framework](<https://doi.org/10.1109/ijcnn69854.2026.11729709>) — broader bibliography / candidate
+- 2026: [MDQEC-QAS: Meta-Decoding for Quantum Error Correction with Hardware-Aware VQC Search and Confidence-Gated Recovery.](<https://doi.org/10.48550/arxiv.2607.10707>) — broader bibliography / candidate
+- 2026: [MVB-Grasp: Minimum-Volume-Box Filtering of Diffusion-based Grasps for Frontal Manipulation.](<https://doi.org/10.48550/arxiv.2605.09672>) — broader bibliography / candidate
+- 2026: [Meta-Quantum Ensemble Framework for Robust Network Intrusion Detection.](<https://doi.org/10.48550/arxiv.2605.28879>) — broader bibliography / candidate
+- 2026: [MetaCipher: A Time-Persistent and Universal Multi-Agent Framework for Cipher-Based Jailbreak Attacks for LLMs.](<https://doi.org/10.1609/aaai.v40i44.41058>) — broader bibliography / candidate
+- 2026: [NeuroVisionArm: Gaze-EEG Hybrid Control for Assistive Robotic Prosthetics](<https://doi.org/10.1109/access.2026.3728376>) — broader bibliography / candidate
+- 2026: [PN-QNN: Harnessing Physical Noise as a Native Regularizer in Photonic Hybrid Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2607.20045>) — broader bibliography / candidate
+- 2026: [PSViT: A Methodology for Structurally Pruning Spiking Vision Transformers.](<https://doi.org/10.48550/arxiv.2606.03257>) — broader bibliography / candidate
+- 2026: [PatchBlock: A Lightweight Defense Against Adversarial Patches for Embedded EdgeAI Devices.](<https://doi.org/10.23919/date69613.2026.11539297>) — broader bibliography / candidate
+- 2026: [PatchBlock: A Lightweight Defense Against Adversarial Patches for Embedded EdgeAI Devices.](<https://doi.org/10.48550/arxiv.2601.00367>) — broader bibliography / candidate
+- 2026: [PennySynth: RAG-Driven Data Synthesis for Automated Quantum Code Generation.](<https://doi.org/10.48550/arxiv.2605.25572>) — broader bibliography / candidate
+- 2026: [PrimeSVT: An Automated Memory-aware Pruning Framework with Prioritized Compression Policy for Spiking Vision Transformers.](<https://doi.org/10.48550/arxiv.2606.03428>) — broader bibliography / candidate
+- 2026: [Q-PORT: Quantum Portfolio Optimization with Resource-Efficient Encoding and Scalability Analysis](<https://doi.org/10.1007/978-3-032-13852-1_34>) — broader bibliography / candidate
+- 2026: [Q-PhotoNAS: Hybrid Quantum Neural Architecture Search Framework on Photonic Devices.](<https://doi.org/10.48550/arxiv.2605.22097>) — broader bibliography / candidate
+- 2026: [Q-SYNTH: Hybrid Quantum-Classical Adversarial Augmentation for Imbalanced Fraud Detection.](<https://doi.org/10.48550/arxiv.2605.21164>) — broader bibliography / candidate
+- 2026: [Q-SpiRL: Quantum Spiking Reinforcement Learning for Adaptive Robot Navigation.](<https://doi.org/10.48550/arxiv.2605.20801>) — broader bibliography / candidate
+- 2026: [QLIF-CAST: Quantum Leaky-Integrate-and-Fire for Time-Series Weather Forecasting.](<https://doi.org/10.48550/arxiv.2605.18333>) — broader bibliography / candidate
+- 2026: [QNAS: A Neural Architecture Search Framework for Accurate and Efficient Quantum Neural Networks](<https://doi.org/10.1109/ijcnn69854.2026.11729739>) — broader bibliography / candidate
+- 2026: [QNAS: A Neural Architecture Search Framework for Accurate and Efficient Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2604.07013>) — broader bibliography / candidate
+- 2026: [QPredSGG: Hybrid Quantum Predicate Learning for Long-Tailed Scene Graph Generation.](<https://doi.org/10.48550/arxiv.2606.04689>) — broader bibliography / candidate
+- 2026: [QSLM: A Performance- and Memory-aware Quantization Framework with Tiered Search Strategy for Spike-driven Language Models.](<https://doi.org/10.23919/date69613.2026.11539443>) — broader bibliography / candidate
+- 2026: [QSLM: A Performance- and Memory-aware Quantization Framework with Tiered Search Strategy for Spike-driven Language Models.](<https://doi.org/10.48550/arxiv.2601.00679>) — broader bibliography / candidate
+- 2026: [QUIET-SR: Quantum Image Enhancement Transformer for Single-Image Super-Resolution](<https://doi.org/10.1109/access.2026.3754617>) — broader bibliography / candidate
+- 2026: [QuBLAST: A Framework for Quantizing Large Language Models with Block-Level Compression Approach and Activation Scaling Strategy.](<https://doi.org/10.48550/arxiv.2606.04620>) — broader bibliography / candidate
+- 2026: [Quantum Amplitude Estimation in Practice: A Case Study in Option Pricing](<https://doi.org/10.1007/978-3-032-13852-1_35>) — broader bibliography / candidate
+- 2026: [Quantum Neural Networks Under Threat: Modeling Security Risks and Attack Vectors](<https://doi.org/10.1007/978-3-032-13855-2_12>) — broader bibliography / candidate
+- 2026: [Quantum Reservoir Computing for Short-Term Power Load Forecasting in Resource-Constrained Energy Systems.](<https://doi.org/10.48550/arxiv.2606.12806>) — broader bibliography / candidate
+- 2026: [Quantum vs. Classical Machine Learning: A Benchmark Study for Financial Prediction.](<https://doi.org/10.48550/arxiv.2601.03802>) — broader bibliography / candidate
+- 2026: [RAVEN: Retrieval-Augmented Vulnerability Exploration Network for Memory Corruption Analysis in User Code and Binary Programs](<https://doi.org/10.1109/ijcnn69854.2026.11728977>) — broader bibliography / candidate
+- 2026: [RAVEN: Retrieval-Augmented Vulnerability Exploration Network for Memory Corruption Analysis in User Code and Binary Programs.](<https://doi.org/10.48550/arxiv.2604.17948>) — broader bibliography / candidate
+- 2026: [Representing Neural Network Layers as Linear Operations via Koopman Operator Theory](<https://proceedings.mlr.press/v322/aswani26a.html>) — broader bibliography / candidate
+- 2026: [Rethinking Evaluation of Multiple Sclerosis (MS) Lesion Segmentation Models.](<https://doi.org/10.48550/arxiv.2605.09666>) — broader bibliography / candidate
+- 2026: [SIREN: Multiobjective Game-Theoretic Scheduler Based on Memory-Driven Gray Wolf Optimization in Fog-Cloud Computing.](<https://doi.org/10.1109/jiot.2026.3666558>) — broader bibliography / candidate
+- 2026: [SPATE: Spiking-Phase Adaptive Temporal Encoding for Quantum Machine Learning](<https://doi.org/10.1109/ijcnn69854.2026.11729380>) — broader bibliography / candidate
+- 2026: [Scalable Multi-Task Learning through Spiking Neural Networks with Adaptive Task-Switching Policy for Intelligent Autonomous Agents](<https://doi.org/10.1145/3770743.3804386>) — broader bibliography / candidate
+- 2026: [Scale-Gest: Scalable Model-Space Synthesis and Runtime Selection for On-Device Gesture Detection](<https://doi.org/10.1145/3770743.3804419>) — broader bibliography / candidate
+- 2026: [Scale-Gest: Scalable Model-Space Synthesis and Runtime Selection for On-Device Gesture Detection.](<https://doi.org/10.48550/arxiv.2605.12506>) — broader bibliography / candidate
+- 2026: [Scaling Laws for Hybrid Quantum Neural Networks: Depth, Width, and Quantum-Centric Diagnostics](<https://doi.org/10.1109/ijcnn69854.2026.11729919>) — broader bibliography / candidate
+- 2026: [SpikeNAS: A Fast Memory-Aware Neural Architecture Search Framework for Spiking Neural Network-Based Embedded AI Systems.](<https://doi.org/10.1109/tai.2025.3586238>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Synthesis-in-the-Loop Evaluation of LLMs for RTL Generation: Quality, Reliability, and Failure Modes.](<https://doi.org/10.1145/3787109.3815245>) — broader bibliography / candidate
+- 2026: [Synthesis-in-the-Loop Evaluation of LLMs for RTL Generation: Quality, Reliability, and Failure Modes.](<https://doi.org/10.48550/arxiv.2603.11287>) — broader bibliography / candidate
+- 2026: [TORE-NET: A Task Replication and Offloading Strategy in Reliable and Energy-Efficient Mobile Edge Computing Networks](<https://doi.org/10.1109/jiot.2026.3722657>) — broader bibliography / candidate
+- 2026: [TRAPTI: Time-Resolved Analysis for SRAM Banking and Power Gating Optimization in Embedded Transformer Inference](<https://doi.org/10.1109/ijcnn69854.2026.11728616>) — broader bibliography / candidate
+- 2026: [TRAPTI: Time-Resolved Analysis for SRAM Banking and Power Gating Optimization in Embedded Transformer Inference.](<https://doi.org/10.48550/arxiv.2604.06955>) — broader bibliography / candidate
+- 2026: [Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark.](<https://doi.org/10.1609/aaai.v40i35.40210>) — broader bibliography / candidate
+- 2026: [TriQDef: Disrupting Semantic and Gradient Alignment to Prevent Adversarial Patch Transferability in Quantized Neural Networks](<https://doi.org/10.48550/arxiv.2508.12132>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [TrojanGYM: A Detector-in-the-Loop LLM for Adaptive RTL Hardware Trojan Insertion.](<https://doi.org/10.48550/arxiv.2601.17178>) — broader bibliography / candidate
+- 2026: [Trustworthy Neuromorphic and Quantum Machine Learning: Challenges and Emerging Directions.](<https://doi.org/10.1109/iolts69666.2026.11633693>) — broader bibliography / candidate
+- 2026: [VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation.](<https://doi.org/10.48550/arxiv.2606.13735>) — broader bibliography / candidate
+- 2026: [VQCSim: When Does Compile-Once Statevector Simulation Beat Generic Quantum Frameworks?](<https://doi.org/10.48550/arxiv.2607.11985>) — broader bibliography / candidate
+- 2026: [ViT-EBoT: Vision Transformer for Encrypted Botnet Detection in Resource-Constrained Edge Devices.](<https://doi.org/10.1109/jiot.2026.3688803>) — broader bibliography / candidate
+- 2026: [VulScan-LT: A Lightweight Transformer-Based Software Vulnerability Scanning Tool for Resource-Constrained Edge Devices](<https://doi.org/10.1007/978-3-032-16342-4_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [scaleTRIM: Scalable TRuncation-Based Integer Approximate Multiplier With Linearization and Compensation.](<https://doi.org/10.1109/access.2026.3678440>) — broader bibliography / candidate
+- 2025: [A Comparative Analysis of Hybrid-Quantum Classical Neural Networks](<https://doi.org/10.1007/978-3-031-85884-0_9>) — broader bibliography / candidate
+- 2025: [A Privacy-Preserving Federated Framework with Hybrid Quantum-Enhanced Learning for Financial Fraud Detection.](<https://doi.org/10.1109/qce65121.2025.00175>) — broader bibliography / candidate
+- 2025: [A Privacy-Preserving Federated Framework with Hybrid Quantum-Enhanced Learning for Financial Fraud Detection.](<https://doi.org/10.48550/arxiv.2507.22908>) — broader bibliography / candidate
+- 2025: [A Survey of Adversarial Defenses in Vision-based Systems: Categorization, Methods and Challenges.](<https://doi.org/10.48550/arxiv.2503.00384>) — broader bibliography / candidate
+- 2025: [A comparative analysis and noise robustness evaluation in quantum neural networks](<https://doi.org/10.1038/s41598-025-17769-6>) — broader bibliography / candidate
+- 2025: [ADVeRL-ELF: ADVersarial ELF Malware Generation using Reinforcement Learning.](<https://doi.org/10.1109/dac63849.2025.11132466>) — broader bibliography / candidate
+- 2025: [Adversarial and Backdoor Threats in Autonomous-Vehicle and Embodied-AI Systems.](<https://doi.org/10.1109/socc66126.2025.11235443>) — broader bibliography / candidate
+- 2025: [Approximate Computing Survey, Part I: Terminology and Software & Hardware Approximation Techniques.](<https://doi.org/10.1145/3716845>) — broader bibliography / candidate
+- 2025: [Approximate Computing Survey, Part II: Application-Specific & Architectural Approximation Techniques and Applications.](<https://doi.org/10.1145/3711683>) — broader bibliography / candidate
+- 2025: [AudioScene: Integrating Object-Event Audio into 3D Scenes.](<https://doi.org/10.48550/arxiv.2512.07845>) — broader bibliography / candidate
+- 2025: [BRAVE: Brain-Controlled Prosthetic Arm with Voice Integration and Embodied Learning for Enhanced Mobility.](<https://doi.org/10.1109/ijcnn64981.2025.11228729>) — broader bibliography / candidate
+- 2025: [BRAVE: Brain-Controlled Prosthetic Arm with Voice Integration and Embodied Learning for Enhanced Mobility.](<https://doi.org/10.48550/arxiv.2506.18749>) — broader bibliography / candidate
+- 2025: [Benchmarking VQE Configurations: Architectures, Initializations, and Optimizers for Silicon Ground State Energy.](<https://doi.org/10.48550/arxiv.2510.23171>) — broader bibliography / candidate
+- 2025: [Breaking the Limits of Quantization-Aware Defenses: QADT-R for Robustness Against Patch-Based Adversarial Attacks in QNNs.](<https://doi.org/10.48550/arxiv.2503.07058>) — broader bibliography / candidate
+- 2025: [CA-U-Net: Context Aware U-Net For Brain Tumor Segmentation.](<https://doi.org/10.1109/ijcnn64981.2025.11228675>) — broader bibliography / candidate
+- 2025: [CRAKEN: Cybersecurity LLM Agent with Knowledge-Based Execution.](<https://doi.org/10.48550/arxiv.2505.17107>) — broader bibliography / candidate
+- 2025: [CapsBeam: Accelerating Capsule Network based Beamformer for Ultrasound Non-Steered Plane Wave Imaging on Field Programmable Gate Array.](<https://doi.org/10.48550/arxiv.2509.03201>) — broader bibliography / candidate
+- 2025: [CapsBeam: Accelerating Capsule Network-Based Beamformer for Ultrasound Nonsteered Plane-Wave Imaging on Field-Programmable Gate Array.](<https://doi.org/10.1109/tvlsi.2025.3559403>) — broader bibliography / candidate
+- 2025: [CircuitHunt: Automated Quantum Circuit Screening for Superior Credit-Card Fraud Detection](<https://doi.org/10.1109/qai63978.2025.00073>) — broader bibliography / candidate
+- 2025: [CognitiveArm: Enabling Real-Time EEG-Controlled Prosthetic Arm Using Embodied Machine Learning.](<https://doi.org/10.1109/dac63849.2025.11132917>) — broader bibliography / candidate
+- 2025: [CognitiveArm: Enabling Real-Time EEG-Controlled Prosthetic Arm Using Embodied Machine Learning.](<https://doi.org/10.48550/arxiv.2508.07731>) — broader bibliography / candidate
+- 2025: [Computational Advantage in Hybrid Quantum Neural Networks: Myth or Reality?](<https://doi.org/10.1109/dac63849.2025.11132906>) — broader bibliography / candidate
+- 2025: [Continual Learning With Neuromorphic Computing: Foundations, Methods, and Emerging Applications.](<https://doi.org/10.1109/access.2025.3588665>) — broader bibliography / candidate
+- 2025: [Continual Learning-Guided Adaptive Approximate Computing for Real-Time MEA Spike Detection](<https://doi.org/10.1109/tcsii.2025.3643314>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Cutting is All You Need: Execution of Large-Scale Quantum Neural Networks on Limited-Qubit Devices](<https://doi.org/10.1109/qai63978.2025.00058>) — broader bibliography / candidate
+- 2025: [D-CIPHER: Dynamic Collaborative Intelligent Agents with Planning and Heterogeneous Execution for Enhanced Reasoning in Offensive Security.](<https://doi.org/10.48550/arxiv.2502.10931>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [D-CIPHER: Dynamic Collaborative Intelligent Multi-Agent System with Planner and Heterogeneous Executors for Offensive Security](<https://doi.org/10.48550/arxiv.2502.10931>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [DRIFT: Divergent Response in Filtered Transformations for Robust Adversarial Defense.](<https://doi.org/10.48550/arxiv.2509.24359>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Deep quanvolutional neural networks with enhanced trainability and gradient propagation](<https://doi.org/10.1038/s41598-025-06035-4>) — broader bibliography / candidate
+- 2025: [Designing Robust Quantum Neural Networks via Optimized Circuit Metrics](<https://doi.org/10.1002/qute.202400601>) — broader bibliography / candidate
+- 2025: [ESM: A Framework for Building Effective Surrogate Models for Hardware-Aware Neural Architecture Search.](<https://doi.org/10.1109/dac63849.2025.11132572>) — broader bibliography / candidate
+- 2025: [ESM: A Framework for Building Effective Surrogate Models for Hardware-Aware Neural Architecture Search.](<https://doi.org/10.48550/arxiv.2508.01505>) — broader bibliography / candidate
+- 2025: [EVDO: An Enhanced Framework for Deepfake Detection in Videos Through Optical Flow and Temporal-Spatial Analysis.](<https://doi.org/10.1109/access.2025.3614455>) — broader bibliography / candidate
+- 2025: [Embedded-ViT: A Framework for Embedded Deployment of Vision-Transformer in Medical Applications](<https://doi.org/10.1007/978-3-031-77389-1_29>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities](<https://doi.org/10.48550/arxiv.2409.16165>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities.](<https://dblp.org/rec/conf/icml/AbramovichUSLXM25>) — broader bibliography / candidate
+- 2025: [Enabling Efficient Processing of Spiking Neural Networks with On-Chip Learning on Commodity Neuromorphic Processors for Edge AI Systems.](<https://doi.org/10.1109/ijcnn64981.2025.11228298>) — broader bibliography / candidate
+- 2025: [Enabling Efficient Processing of Spiking Neural Networks with On-Chip Learning on Commodity Neuromorphic Processors for Edge AI Systems.](<https://doi.org/10.48550/arxiv.2504.00957>) — broader bibliography / candidate
+- 2025: [Evaluating Quantum Amplitude Estimation for Pricing Multi-Asset Basket Options](<https://doi.org/10.1109/qai63978.2025.00076>) — broader bibliography / candidate
+- 2025: [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm.](<https://doi.org/10.48550/arxiv.2511.10062>) — broader bibliography / candidate
+- 2025: [FL-QDSNNs: Federated Learning with Quantum Dynamic Spiking Neural Networks](<https://doi.org/10.1109/qai63978.2025.00025>) — broader bibliography / candidate
+- 2025: [FastCaps: A Design Methodology for Accelerating Capsule Network on Field Programmable Gate Arrays.](<https://doi.org/10.48550/arxiv.2509.03103>) — broader bibliography / candidate
+- 2025: [FeatuReBeam: Efficient Beamforming for High-Frame Ultrasound Imaging Using Adaptive Feature Reuse With (m,k)-Guarantee.](<https://doi.org/10.1109/access.2025.3604479>) — broader bibliography / candidate
+- 2025: [From Trace to Line: LLM Agent for Real-World OSS Vulnerability Localization.](<https://doi.org/10.48550/arxiv.2510.02389>) — broader bibliography / candidate
+- 2025: [Graph-Based Bayesian Optimization for Quantum Circuit Architecture Search with Uncertainty Calibrated Surrogates.](<https://doi.org/10.48550/arxiv.2512.09586>) — broader bibliography / candidate
+- 2025: [Greywater Recycling at the Household Level to Mitigate Water Scarcity Issues in Pakistan](<https://doi.org/10.1201/9781003610069-23>) — broader bibliography / candidate
+- 2025: [HQNET: Harnessing Quantum Noise for Effective Training of Quantum Neural Networks in NISQ Era](<https://doi.org/10.1109/qai63978.2025.00066>) — broader bibliography / candidate
+- 2025: [HQNN-FSP: A Hybrid Classical-Quantum Neural Network for Regression-Based Financial Stock Market Prediction.](<https://doi.org/10.48550/arxiv.2503.15403>) — broader bibliography / candidate
+- 2025: [Hy-Deft: A Hybrid Defense Technique for Vision Transformers against Adversarial Attacks in Medical Imaging.](<https://doi.org/10.1109/ijcnn64981.2025.11228077>) — broader bibliography / candidate
+- 2025: [IQNN-CS: Interpretable Quantum Neural Network for Credit Scoring.](<https://doi.org/10.48550/arxiv.2510.15044>) — broader bibliography / candidate
+- 2025: [Impact of Bio-Fertilizer and Gypsum on Growth, Yield and Quality of Sugar Cane](<https://doi.org/10.70670/sra.v3i2.689>) — broader bibliography / candidate
+- 2025: [J-Net: A Low-Resolution Lightweight Neural Network for Semantic Segmentation in the Medical Field for Embedded Deployment](<https://doi.org/10.1007/978-3-031-77392-1_36>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [KASPER: Kolmogorov Arnold Networks for Stock Prediction and Explainable Regimes.](<https://doi.org/10.48550/arxiv.2507.18983>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [LEP-QNN: Loan Eligibility Prediction Using Quantum Neural Networks.](<https://doi.org/10.1109/qce65121.2025.00204>) — broader bibliography / candidate
+- 2025: [LPCR: Information-Theory-Based Low-Power Code Reordering for Serial Links in Network-on-Chip.](<https://doi.org/10.1109/tcad.2025.3560223>) — broader bibliography / candidate
+- 2025: [MQFL-FHE: Multimodal Quantum Federated Learning Framework with Fully Homomorphic Encryption.](<https://doi.org/10.1109/ijcnn64981.2025.11228914>) — broader bibliography / candidate
+- 2025: [MetaCipher: A General and Extensible Reinforcement Learning Framework for Obfuscation-Based Jailbreak Attacks on Black-Box LLMs.](<https://doi.org/10.48550/arxiv.2506.22557>) — broader bibliography / candidate
+- 2025: [MoENAS: Mixture-of-Expert based Neural Architecture Search for jointly Accurate, Fair, and Robust Edge Deep Neural Networks.](<https://doi.org/10.48550/arxiv.2502.07422>) — broader bibliography / candidate
+- 2025: [Model Cascading for Code: A Cascaded Black-Box Multi-Model Framework for Cost-Efficient Code Completion with Self-Testing.](<https://doi.org/10.1109/ijcnn64981.2025.11227916>) — broader bibliography / candidate
+- 2025: [NRQNN: The Role of Observable Selection in Noise-Resilient Quantum Neural Networks](<https://doi.org/10.1007/978-3-031-85884-0_10>) — broader bibliography / candidate
+- 2025: [Net zero carbon buildings: A review on recent advances, knowledge gaps and research directions](<https://doi.org/10.1016/j.cscm.2024.e04200>) — broader bibliography / candidate
+- 2025: [NetDeTox: Adversarial and Efficient Evasion of Hardware-Security GNNs via RL-LLM Orchestration.](<https://doi.org/10.48550/arxiv.2512.00119>) — broader bibliography / candidate
+- 2025: [Neuromorphic Computing for Embodied Intelligence in Autonomous Systems: Current Trends, Challenges, and Future Directions.](<https://doi.org/10.1109/iolts65288.2025.11116950>) — broader bibliography / candidate
+- 2025: [Neuromorphic Computing for Embodied Intelligence in Autonomous Systems: Current Trends, Challenges, and Future Directions.](<https://doi.org/10.48550/arxiv.2507.18139>) — broader bibliography / candidate
+- 2025: [Next leap in the sustainable transport revolution: Identifying gaps and proposing solutions for hydrogen mobility](<https://doi.org/10.1016/j.commtr.2025.100180>) — broader bibliography / candidate
+- 2025: [Next-Generation Quantum Neural Networks: Enhancing Efficiency, Security, and Privacy.](<https://doi.org/10.1109/iolts65288.2025.11116981>) — broader bibliography / candidate
+- 2025: [Noisy HQNNs: A Comprehensive Analysis of Noise Robustness in Hybrid Quantum Neural Networks.](<https://doi.org/10.1109/ijcnn64981.2025.11229153>) — broader bibliography / candidate
+- 2025: [ODDR: Outlier Detection & Dimension Reduction Based Defense Against Adversarial Patches.](<https://doi.org/10.1109/iccv51701.2025.02135>) — broader bibliography / candidate
+- 2025: [PennyCoder: Efficient Domain-Specific LLMs for PennyLane-Based Quantum Code Generation.](<https://doi.org/10.1109/qce65121.2025.10324>) — broader bibliography / candidate
+- 2025: [PennyCoder: Efficient Domain-Specific LLMs for PennyLane-Based Quantum Code Generation.](<https://doi.org/10.48550/arxiv.2507.19562>) — broader bibliography / candidate
+- 2025: [PennyLang: Pioneering LLM-Based Quantum Code Generation with a Novel PennyLane-Centric Dataset.](<https://doi.org/10.48550/arxiv.2503.02497>) — broader bibliography / candidate
+- 2025: [Phytoremediation of Lead-Contaminated Soil by using Ornamental Plants](<https://doi.org/10.56810/jkjagri.005.02.0270>) — broader bibliography / candidate
+- 2025: [Position Paper: Quantum Neural Networks - A Paradigm Shift in AI or a Theoretical Promise?](<https://doi.org/10.1109/ijcnn64981.2025.11227994>) — broader bibliography / candidate
+- 2025: [QAS-QTNs: Curriculum Reinforcement Learning-Driven Quantum Architecture Search for Quantum Tensor Networks.](<https://doi.org/10.1109/qce65121.2025.00191>) — broader bibliography / candidate
+- 2025: [QFAL: Quantum Federated Adversarial Learning.](<https://doi.org/10.48550/arxiv.2502.21171>) — broader bibliography / candidate
+- 2025: [QFNN-FFD: Quantum Federated Neural Network for Financial Fraud Detection.](<https://doi.org/10.1109/qsw67625.2025.00015>) — broader bibliography / candidate
+- 2025: [QHackBench: Benchmarking Large Language Models for Quantum Code Generation Using PennyLane Hackathon Challenges](<https://doi.org/10.1109/qai63978.2025.00056>) — broader bibliography / candidate
+- 2025: [QHackBench: Benchmarking Large Language Models for Quantum Code Generation Using PennyLane Hackathon Challenges.](<https://doi.org/10.48550/arxiv.2506.20008>) — broader bibliography / candidate
+- 2025: [QSViT: A Methodology for Quantizing Spiking Vision Transformers.](<https://doi.org/10.1109/ijcnn64981.2025.11228251>) — broader bibliography / candidate
+- 2025: [QSViT: A Methodology for Quantizing Spiking Vision Transformers.](<https://doi.org/10.48550/arxiv.2504.00948>) — broader bibliography / candidate
+- 2025: [QUAV: Quantum-Assisted Path Planning and Optimization for UAV Navigation with Obstacle Avoidance](<https://doi.org/10.1109/qai63978.2025.00040>) — broader bibliography / candidate
+- 2025: [QUIET-SR: Quantum Image Enhancement Transformer for Single Image Super-Resolution.](<https://doi.org/10.48550/arxiv.2503.08759>) — broader bibliography / candidate
+- 2025: [Quantum Bayesian Networks for Machine Learning in Oil-Spill Detection.](<https://doi.org/10.1109/ijcnn64981.2025.11228312>) — broader bibliography / candidate
+- 2025: [Quantum Computing Research in the Arab World.](<https://doi.org/10.1145/3737448>) — broader bibliography / candidate
+- 2025: [Quantum Portfolio Optimization with Expert Analysis Evaluation.](<https://doi.org/10.1109/qce65121.2025.10344>) — broader bibliography / candidate
+- 2025: [RL-TIME: Reinforcement Learning-based Task Replication in Multicore Embedded Systems.](<https://doi.org/10.48550/arxiv.2503.12677>) — broader bibliography / candidate
+- 2025: [ROVER: Autonomous Open-Vocabulary Object Searching in Unexplored Environments Using VLM-Driven Scene Understanding.](<https://doi.org/10.1109/ijcnn64981.2025.11228732>) — broader bibliography / candidate
+- 2025: [Replay4NCL: An Efficient Memory Replay-based Methodology for Neuromorphic Continual Learning in Embedded AI Systems.](<https://doi.org/10.1109/dac63849.2025.11132839>) — broader bibliography / candidate
+- 2025: [Replay4NCL: An Efficient Memory Replay-based Methodology for Neuromorphic Continual Learning in Embedded AI Systems.](<https://doi.org/10.48550/arxiv.2503.17061>) — broader bibliography / candidate
+- 2025: [ResQGRNN: Quantum-Compatible Residual Learning for Graph Recurrent Neural Networks](<https://doi.org/10.1109/qai63978.2025.00026>) — broader bibliography / candidate
+- 2025: [RobQFL: Robust Quantum Federated Learning in Adversarial Environment](<https://doi.org/10.1109/qai63978.2025.00027>) — broader bibliography / candidate
+- 2025: [RobQFL: Robust Quantum Federated Learning in Adversarial Environment.](<https://doi.org/10.48550/arxiv.2509.04914>) — broader bibliography / candidate
+- 2025: [SALAD: Systematic Assessment of Machine Unlearing on LLM-Aided Hardware Design.](<https://doi.org/10.48550/arxiv.2506.02089>) — broader bibliography / candidate
+- 2025: [SALAD: Systematic Assessment of Machine Unlearning on LLM-Aided Hardware Design.](<https://doi.org/10.1109/mlcad65511.2025.11189152>) — broader bibliography / candidate
+- 2025: [ShrinkBox: Backdoor Attack on Object Detection to Disrupt Collision Avoidance in Machine Learning-based Advanced Driver Assistance Systems.](<https://doi.org/10.1109/ijcnn64981.2025.11228721>) — broader bibliography / candidate
+- 2025: [ShrinkBox: Backdoor Attack on Object Detection to Disrupt Collision Avoidance in Machine Learning-based Advanced Driver Assistance Systems.](<https://doi.org/10.48550/arxiv.2507.18656>) — broader bibliography / candidate
+- 2025: [SpiKernel: A Kernel Size Exploration Methodology for Improving Accuracy of the Embedded Spiking Neural Network Systems.](<https://doi.org/10.1109/les.2024.3510197>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [SpikeNAS: A Fast Memory-Aware Neural Architecture Search Framework for Spiking Neural Network-Based Embedded AI Systems](<https://doi.org/10.1109/tai.2025.3586238>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [SpikeVox: Towards Energy-Efficient Speech Therapy Framework with Spike-driven Generative Language Models](<https://doi.org/10.1109/biocas67066.2025.00028>) — broader bibliography / candidate
+- 2025: [SpikeVox: Towards Energy-Efficient Speech Therapy Framework with Spike-driven Generative Language Models.](<https://doi.org/10.48550/arxiv.2510.15566>) — broader bibliography / candidate
+- 2025: [SpyKing—Privacy-preserving framework for Spiking Neural Networks](<https://doi.org/10.3389/fnins.2025.1551143>) — broader bibliography / candidate
+- 2025: [Statins as an alternative therapy to improve the cardiac chronotropic dysfunction in cirrhotic cardiomyopathy in cirrhotic rats](<https://doi.org/10.1016/s0168-8278(25)00644-0>) — broader bibliography / candidate
+- 2025: [Studying the Impact of Quantum-Specific Hyperparameters on Hybrid Quantum-Classical Neural Networks](<https://doi.org/10.1007/978-3-031-85884-0_11>) — broader bibliography / candidate
+- 2025: [Survey on Backdoor Attacks on Deep Learning: Current Trends, Categorization, Applications, Research Challenges, and Future Prospects.](<https://doi.org/10.1109/access.2025.3571995>) — broader bibliography / candidate
+- 2025: [SwitchMT: An Adaptive Context Switching Methodology for Scalable Multi-Task Learning in Intelligent Autonomous Agents.](<https://doi.org/10.48550/arxiv.2504.13541>) — broader bibliography / candidate
+- 2025: [TESSER: Transfer-Enhancing Adversarial Attacks from Vision Transformers via Spectral and Semantic Regularization.](<https://doi.org/10.48550/arxiv.2505.19613>) — broader bibliography / candidate
+- 2025: [TinyCL: An Efficient Hardware Architecture for Continual Learning on Autonomous Systems.](<https://doi.org/10.1109/ijcnn64981.2025.11228478>) — broader bibliography / candidate
+- 2025: [Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark.](<https://doi.org/10.48550/arxiv.2508.05674>) — broader bibliography / candidate
+- 2025: [TransInferSim: Toward Fast and Accurate Evaluation of Embedded Hardware Accelerators for Transformer Networks.](<https://doi.org/10.1109/access.2025.3621062>) — broader bibliography / candidate
+- 2025: [TriQDef: Disrupting Semantic and Gradient Alignment to Prevent Adversarial Patch Transferability in Quantized Neural Networks.](<https://doi.org/10.48550/arxiv.2508.12132>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [TrojanLoC: LLM-based Framework for RTL Trojan Localization.](<https://doi.org/10.48550/arxiv.2512.00591>) — broader bibliography / candidate
+- 2025: [VeriContaminated: Assessing LLM-Driven Verilog Coding for Data Contamination.](<https://doi.org/10.48550/arxiv.2503.13572>) — broader bibliography / candidate
+- 2025: [VeriDispatcher: Multi-Model Dispatching through Pre-Inference Difficulty Prediction for RTL Generation Optimization.](<https://doi.org/10.48550/arxiv.2511.22749>) — broader bibliography / candidate
+- 2025: [VeriLeaky: Navigating IP Protection vs Utility in Fine-Tuning for LLM-Driven Verilog Coding.](<https://doi.org/10.48550/arxiv.2503.13116>) — broader bibliography / candidate
+- 2025: [VulScan-LT: A Lightweight Transformer-Based Software Vulnerability Scanning Tool for Resource-Constrained Edge Devices.](<https://doi.org/10.1007/978-3-032-16342-4_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [A Comprehensive Survey of Convolutions in Deep Learning: Applications, Challenges, and Future Trends.](<https://doi.org/10.1109/access.2024.3376441>) — broader bibliography / candidate
+- 2024: [A Comprehensive Survey of Convolutions in Deep Learning: Applications, Challenges, and Future Trends.](<https://doi.org/10.48550/arxiv.2402.15490>) — broader bibliography / candidate
+- 2024: [A Methodology for Improving Accuracy of Embedded Spiking Neural Networks through Kernel Size Scaling.](<https://doi.org/10.48550/arxiv.2404.01685>) — broader bibliography / candidate
+- 2024: [A Methodology to Study the Impact of Spiking Neural Network Parameters Considering Event-Based Automotive Data.](<https://doi.org/10.1109/icarcv63323.2024.10821503>) — broader bibliography / candidate
+- 2024: [A Methodology to Study the Impact of Spiking Neural Network Parameters considering Event-Based Automotive Data.](<https://doi.org/10.48550/arxiv.2404.03493>) — broader bibliography / candidate
+- 2024: [A Novel Weakly Supervised Semantic Segmentation Ensemble Framework for Medical Imaging.](<https://doi.org/10.1109/ijcnn60899.2024.10650217>) — broader bibliography / candidate
+- 2024: [A Quality-Aware Voltage Overscaling Framework to Improve the Energy Efficiency and Lifetime of TPUs Based on Statistical Error Modeling.](<https://doi.org/10.1109/access.2024.3422012>) — broader bibliography / candidate
+- 2024: [A Quality-Aware Voltage Overscaling Framework to Improve the Energy Efficiency and Lifetime of TPUs based on Statistical Error Modeling.](<https://doi.org/10.48550/arxiv.2407.12029>) — broader bibliography / candidate
+- 2024: [A Subspace Projective Clustering Approach for Backdoor Attack Detection and Mitigation in Deep Neural Networks.](<https://doi.org/10.1109/tai.2024.3373720>) — broader bibliography / candidate
+- 2024: [A Two-Level Thermal Cycling-Aware Task Mapping Technique for Reliability Management in Manycore Systems.](<https://doi.org/10.1109/access.2024.3443539>) — broader bibliography / candidate
+- 2024: [A Two-Level Thermal Cycling-aware Task Mapping Technique for Reliability Management in Manycore Systems.](<https://doi.org/10.48550/arxiv.2403.06134>) — broader bibliography / candidate
+- 2024: [AQ-PINNs: Attention-Enhanced Quantum Physics-Informed Neural Networks for Carbon-Efficient Climate Modeling.](<https://doi.org/10.48550/arxiv.2409.01626>) — broader bibliography / candidate
+- 2024: [AdvART: Adversarial Art for Camouflaged Object Detection Attacks.](<https://doi.org/10.1109/icip51287.2024.10648014>) — broader bibliography / candidate
+- 2024: [AdvQuNN: A Methodology for Analyzing the Adversarial Robustness of Quanvolutional Neural Networks.](<https://doi.org/10.1109/qsw62656.2024.00033>) — broader bibliography / candidate
+- 2024: [Advancing Healthcare in Low-Resource Environments Through an Optimization and Deployment Framework for Medical Multimodal Large Language Models.](<https://doi.org/10.1109/bhi62660.2024.10913565>) — broader bibliography / candidate
+- 2024: [Adversarial Security Threats for DNNs and CapsNets](<https://doi.org/10.1201/9781003530459-4>) — broader bibliography / candidate
+- 2024: [Alleviating Barren Plateaus in Parameterized Quantum Machine Learning Circuits: Investigating Advanced Parameter Initialization Strategies](<https://doi.org/10.23919/date58400.2024.10546644>) — broader bibliography / candidate
+- 2024: [An Edge-Based WiFi Fingerprinting Indoor Localization Using Convolutional Neural Network and Convolutional Auto-Encoder.](<https://doi.org/10.1109/access.2024.3412676>) — broader bibliography / candidate
+- 2024: [An Empirical Evaluation of LLMs for Solving Offensive Security Challenges.](<https://doi.org/10.48550/arxiv.2402.11814>) — broader bibliography / candidate
+- 2024: [An Off-Chip Memory Access Optimization for Embedded Deep Learning Systems.](<https://doi.org/10.1007/978-3-031-19568-6_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Anomaly Unveiled: Securing Image Classification against Adversarial Patch Attacks.](<https://doi.org/10.1109/icip51287.2024.10648223>) — broader bibliography / candidate
+- 2024: [Anomaly Unveiled: Securing Image Classification against Adversarial Patch Attacks.](<https://doi.org/10.48550/arxiv.2402.06249>) — broader bibliography / candidate
+- 2024: [Approximate Computing Architectures](<https://doi.org/10.1007/978-981-97-9314-3_27>) — broader bibliography / candidate
+- 2024: [Architectures for Multimedia Processing: A Cross-Layer Perspective](<https://doi.org/10.1007/978-981-97-9314-3_7>) — broader bibliography / candidate
+- 2024: [Background and Related Work](<https://doi.org/10.1201/9781003530459-2>) — broader bibliography / candidate
+- 2024: [CNN-FEET: Efficient CNN in Federated Learning for Energy-Efficiency in Emerging Fault-Tolerant Fog-Edge Environments](<https://doi.org/10.36227/techrxiv.172253954.41859276/v1>) — broader bibliography / candidate
+- 2024: [Camo-DNN: Layer Camouflaging to Protect DNNs against Timing Side-Channel Attacks.](<https://doi.org/10.1109/iolts60994.2024.10616065>) — broader bibliography / candidate
+- 2024: [Comparative Performance Analysis of Quantum Machine Learning Architectures for Credit Card Fraud Detection.](<https://doi.org/10.48550/arxiv.2412.19441>) — broader bibliography / candidate
+- 2024: [Conclusion and Outlook](<https://doi.org/10.1201/9781003530459-8>) — broader bibliography / candidate
+- 2024: [Continual Learning with Neuromorphic Computing: Theories, Methods, and Applications.](<https://doi.org/10.48550/arxiv.2410.09218>) — broader bibliography / candidate
+- 2024: [CuriousRL: Curiosity-Driven Reinforcement Learning for Adaptive Locomotion in Quadruped Robots.](<https://doi.org/10.1109/ijcnn60899.2024.10650715>) — broader bibliography / candidate
+- 2024: [Cutting is All You Need: Execution of Large-Scale Quantum Neural Networks on Limited-Qubit Devices.](<https://doi.org/10.48550/arxiv.2412.04844>) — broader bibliography / candidate
+- 2024: [D-23 | Outcomes of Impella Use in Acute Myocardial Infarction Complicated by Cardiogenic Shock](<https://doi.org/10.1016/j.jscai.2024.101717>) — broader bibliography / candidate
+- 2024: [DAP: A Dynamic Adversarial Patch for Evading Person Detectors.](<https://doi.org/10.1109/cvpr52733.2024.02322>) — broader bibliography / candidate
+- 2024: [DECADE: Towards Designing Efficient-yet-Accurate Distance Estimation Modules for Collision Avoidance in Mobile Advanced Driver Assistance Systems.](<https://doi.org/10.1109/iros58592.2024.10801667>) — broader bibliography / candidate
+- 2024: [DECADE: Towards Designing Efficient-yet-Accurate Distance Estimation Modules for Collision Avoidance in Mobile Advanced Driver Assistance Systems.](<https://doi.org/10.48550/arxiv.2410.19336>) — broader bibliography / candidate
+- 2024: [DREAMx: A Data-Driven Error Estimation Methodology for Adders Composed of Cascaded Approximate Units.](<https://doi.org/10.1109/tcad.2024.3447209>) — broader bibliography / candidate
+- 2024: [Defending against Adversarial Patches using Dimensionality Reduction.](<https://doi.org/10.1145/3649329.3656501>) — broader bibliography / candidate
+- 2024: [Democratizing MLLMs in Healthcare: TinyLLaVA-Med for Efficient Healthcare Diagnostics in Resource-Constrained Settings](<https://doi.org/10.1109/icipcw64161.2024.10769172>) — broader bibliography / candidate
+- 2024: [Democratizing MLLMs in Healthcare: TinyLLaVA-Med for Efficient Healthcare Diagnostics in Resource-Constrained Settings.](<https://doi.org/10.48550/arxiv.2409.12184>) — broader bibliography / candidate
+- 2024: [Dynamic lifecycle emissions of electric and hydrogen fuel cell vehicles in a multi-regional perspective](<https://doi.org/10.1016/j.eiar.2024.107695>) — broader bibliography / candidate
+- 2024: [E-28 | Outcomes of Transcatheter Aortic Valve Replacement in Asthma](<https://doi.org/10.1016/j.jscai.2024.101784>) — broader bibliography / candidate
+- 2024: [EISFINN: On the Role of Efficient Importance Sampling in Fault Injection Campaigns for Neural Network Robustness Analysis.](<https://doi.org/10.1109/iolts60994.2024.10616075>) — broader bibliography / candidate
+- 2024: [Efficient Method of Road Outlier Recognition Using Deep Learning Coupled with Data Augmentation Approach](<https://doi.org/10.33317/ssurj.627>) — broader bibliography / candidate
+- 2024: [Efficient Optimizations for Spiking Neural Networks on Neuromorphic Hardware](<https://doi.org/10.1201/9781003530459-6>) — broader bibliography / candidate
+- 2024: [Embedded Deployment of Semantic Segmentation in Medicine through Low-Resolution Inputs.](<https://doi.org/10.48550/arxiv.2403.05340>) — broader bibliography / candidate
+- 2024: [Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing: Hardware Architectures](<https://doi.org/10.1007/978-3-031-19568-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Embedded-ViT: A Framework for Embedded Deployment of Vision-Transformer in Medical Applications.](<https://doi.org/10.1007/978-3-031-77389-1_29>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Embodied Neuromorphic Artificial Intelligence for Robotics: Perspectives, Challenges, and Research Development Stack.](<https://doi.org/10.1109/icarcv63323.2024.10821619>) — broader bibliography / candidate
+- 2024: [Embodied Neuromorphic Artificial Intelligence for Robotics: Perspectives, Challenges, and Research Development Stack.](<https://doi.org/10.48550/arxiv.2404.03325>) — broader bibliography / candidate
+- 2024: [EnIGMA: Enhanced Interactive Generative Model Agent for CTF Challenges.](<https://doi.org/10.48550/arxiv.2409.16165>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Enabling Energy-Efficient Simultaneous Multi-Task Reinforcement Learning through Spiking Neural Networks with Active Dendrites for Bio-inspired Generalist Agents](<https://doi.org/10.48550/arxiv.2412.04847>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Energy Efficiency and Robustness of Advanced Machine Learning Architectures: A Cross-Layer Approach](<https://doi.org/10.1201/9781003530459>) — broader bibliography / candidate
+- 2024: [Evaluating ASTER data and field spectrometry for lithological discrimination in semi-arid region, Northeast Kohat Plateau, Pakistan](<https://doi.org/10.1007/s12665-024-11546-w>) — broader bibliography / candidate
+- 2024: [Examining Changes in Internal Representations of Continual Learning Models Through Tensor Decomposition.](<https://doi.org/10.48550/arxiv.2405.03244>) — broader bibliography / candidate
+- 2024: [Exploring the Interplay of Interpretability and Robustness in Deep Neural Networks: A Saliency-Guided Approach](<https://doi.org/10.1109/icipcw64161.2024.10769124>) — broader bibliography / candidate
+- 2024: [Exploring the Interplay of Interpretability and Robustness in Deep Neural Networks: A Saliency-guided Approach.](<https://doi.org/10.48550/arxiv.2405.06278>) — broader bibliography / candidate
+- 2024: [Exploring the Robustness and Transferability of Patch-Based Adversarial Attacks in Quantized Neural Networks.](<https://doi.org/10.48550/arxiv.2411.15246>) — broader bibliography / candidate
+- 2024: [FL-QDSNNs: Federated Learning with Quantum Dynamic Spiking Neural Networks.](<https://doi.org/10.48550/arxiv.2412.02293>) — broader bibliography / candidate
+- 2024: [FRNet: A Feature-Rich CNN Architecture to Defend Against Adversarial Attacks.](<https://doi.org/10.1109/access.2024.3364818>) — broader bibliography / candidate
+- 2024: [FastSpiker: Enabling Fast Training for Spiking Neural Networks on Event-based Data Through Learning Rate Enhancements for Autonomous Embedded Systems.](<https://doi.org/10.1109/icarcv63323.2024.10821701>) — broader bibliography / candidate
+- 2024: [FastSpiker: Enabling Fast Training for Spiking Neural Networks on Event-based Data through Learning Rate Enhancements for Autonomous Embedded Systems.](<https://doi.org/10.48550/arxiv.2407.05262>) — broader bibliography / candidate
+- 2024: [FedQNN: Federated Learning using Quantum Neural Networks.](<https://doi.org/10.1109/ijcnn60899.2024.10651123>) — broader bibliography / candidate
+- 2024: [FedQNN: Federated Learning using Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2403.10861>) — broader bibliography / candidate
+- 2024: [Federated Learning with Quantum Computing and Fully Homomorphic Encryption: A Novel Computing Paradigm Shift in Privacy-Preserving ML.](<https://doi.org/10.48550/arxiv.2409.11430>) — broader bibliography / candidate
+- 2024: [GAP: Game Theory-Based Approach for Reliability and Power Management in Emerging Fog Computing.](<https://doi.org/10.48550/arxiv.2412.11310>) — broader bibliography / candidate
+- 2024: [HASNAS: A Hardware-Aware Spiking Neural Architecture Search Framework for Neuromorphic Compute-in-Memory Systems.](<https://doi.org/10.48550/arxiv.2407.00641>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Hardware and Software Optimizations for Capsule Networks](<https://doi.org/10.1201/9781003530459-3>) — broader bibliography / candidate
+- 2024: [Integration of Multiple Design Objectives into NAS Frameworks for CapsNets and DNNs](<https://doi.org/10.1201/9781003530459-5>) — broader bibliography / candidate
+- 2024: [Introduction](<https://doi.org/10.1201/9781003530459-1>) — broader bibliography / candidate
+- 2024: [Investigating the Effect of Noise on the Training Performance of Hybrid Quantum Neural Networks.](<https://doi.org/10.1109/ijcnn60899.2024.10651363>) — broader bibliography / candidate
+- 2024: [J-Net: A Low-Resolution Lightweight Neural Network for Semantic Segmentation in the Medical Field for Embedded Deployment.](<https://doi.org/10.1007/978-3-031-77392-1_36>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [LEP-QNN: Loan Eligibility Prediction Using Quantum Neural Networks.](<https://doi.org/10.48550/arxiv.2412.03158>) — broader bibliography / candidate
+- 2024: [MQFL-FHE: Multimodal Quantum Federated Learning Framework with Fully Homomorphic Encryption.](<https://doi.org/10.48550/arxiv.2412.01858>) — broader bibliography / candidate
+- 2024: [MTSpark: Enabling Multi-Task Learning with Spiking Neural Networks for Generalist Agents.](<https://doi.org/10.48550/arxiv.2412.04847>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Massively Parallel Neural Processing Array (MPNA): A CNN Accelerator for Embedded Systems.](<https://doi.org/10.1007/978-3-031-19568-6_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [MedAide: Leveraging Large Language Models for On-Premise Medical Assistance on Edge Devices.](<https://doi.org/10.48550/arxiv.2403.00830>) — broader bibliography / candidate
+- 2024: [MindArm: Mechanized Intelligent Non-Invasive Neuro-Driven Prosthetic Arm System.](<https://doi.org/10.1109/icarcv63323.2024.10821508>) — broader bibliography / candidate
+- 2024: [MindArm: Mechanized Intelligent Non-Invasive Neuro-Driven Prosthetic Arm System.](<https://doi.org/10.48550/arxiv.2403.19992>) — broader bibliography / candidate
+- 2024: [Model Cascading for Code: Reducing Inference Costs with Model Cascading for LLM Based Code Generation.](<https://doi.org/10.48550/arxiv.2405.15842>) — broader bibliography / candidate
+- 2024: [NYU CTF Bench: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security.](<https://dblp.org/rec/conf/nips/ShaoJUDxM0YGKKK24>) — broader bibliography / candidate
+- 2024: [NYU CTF Dataset: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security.](<https://doi.org/10.48550/arxiv.2406.05590>) — broader bibliography / candidate
+- 2024: [Navigating Threats: A Survey of Physical Adversarial Attacks on LiDAR Perception Systems in Autonomous Vehicles.](<https://doi.org/10.48550/arxiv.2409.20426>) — broader bibliography / candidate
+- 2024: [NeuroNAS: Enhancing Efficiency of Neuromorphic In-Memory Computing for Intelligent Mobile Agents through Hardware-Aware Spiking Neural Architecture Search](<https://doi.org/10.48550/arxiv.2407.00641>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [PENDRAM: Enabling High-Performance and Energy-Efficient Processing of Deep Neural Networks through a Generalized DRAM Data Mapping Policy.](<https://doi.org/10.48550/arxiv.2408.02412>) — broader bibliography / candidate
+- 2024: [PHARMACOLOGICAL AND BIOLOGICAL EVALUATION OF METHANOL EXTRACTS OF SELECTED CHOLISTANI PLANTS](<https://doi.org/10.36899/japs.2024.3.0743>) — broader bibliography / candidate
+- 2024: [PO-QA: A Framework for Portfolio Optimization using Quantum Algorithms.](<https://doi.org/10.1109/qce60285.2024.00166>) — broader bibliography / candidate
+- 2024: [QADQN: Quantum Attention Deep Q-Network for Financial Market Prediction.](<https://doi.org/10.1109/qce60285.2024.10303>) — broader bibliography / candidate
+- 2024: [QADQN: Quantum Attention Deep Q-Network for Financial Market Prediction.](<https://doi.org/10.48550/arxiv.2408.03088>) — broader bibliography / candidate
+- 2024: [QFNN-FFD: Quantum Federated Neural Network for Financial Fraud Detection.](<https://doi.org/10.48550/arxiv.2404.02595>) — broader bibliography / candidate
+- 2024: [Quantifying delayed climate mitigation benefits in electric and hydrogen fuel cell vehicle deployment for sustainable mobility](<https://doi.org/10.1016/j.spc.2024.06.001>) — broader bibliography / candidate
+- 2024: [Quantum Clustering for Cybersecurity.](<https://doi.org/10.1109/qce60285.2024.10243>) — broader bibliography / candidate
+- 2024: [Quantum Clustering for Cybersecurity.](<https://doi.org/10.48550/arxiv.2408.02314>) — broader bibliography / candidate
+- 2024: [Representing Neural Network Layers as Linear Operations via Koopman Operator Theory.](<https://doi.org/10.48550/arxiv.2409.01308>) — broader bibliography / candidate
+- 2024: [ResQuNNs: Towards Enabling Deep Learning in Quantum Convolution Neural Networks.](<https://doi.org/10.48550/arxiv.2402.09146>) — broader bibliography / candidate
+- 2024: [RobQuNNs: A Methodology for Robust Quanvolutional Neural Networks against Adversarial Attacks](<https://doi.org/10.1109/icipcw64161.2024.10769105>) — broader bibliography / candidate
+- 2024: [RoboMed: On-Premise Medical Assistance Leveraging Large Language Models in Robotics.](<https://doi.org/10.1109/icarcv63323.2024.10821547>) — broader bibliography / candidate
+- 2024: [Robust ADAS: Enhancing Robustness Of Machine Learning-Based Advanced Driver Assistance Systems For Adverse Weather](<https://doi.org/10.1109/icipcw64161.2024.10769117>) — broader bibliography / candidate
+- 2024: [Robust ADAS: Enhancing Robustness of Machine Learning-based Advanced Driver Assistance Systems for Adverse Weather.](<https://doi.org/10.48550/arxiv.2407.02581>) — broader bibliography / candidate
+- 2024: [S-E Pipeline: A Vision Transformer (ViT) based Resilient Classification Pipeline for Medical Imaging Against Adversarial Attacks.](<https://doi.org/10.1109/ijcnn60899.2024.10650591>) — broader bibliography / candidate
+- 2024: [S-E Pipeline: A Vision Transformer (ViT) based Resilient Classification Pipeline for Medical Imaging Against Adversarial Attacks.](<https://doi.org/10.48550/arxiv.2407.17587>) — broader bibliography / candidate
+- 2024: [SAAM: Stealthy Adversarial Attack on Monocular Depth Estimation.](<https://doi.org/10.1109/access.2024.3353042>) — broader bibliography / candidate
+- 2024: [SBanTEM: A Novel Methodology for Sparse Band Tensors as Soft-Error Mitigation in Sparse Convolutional Neural Networks.](<https://doi.org/10.1109/iolts60994.2024.10616070>) — broader bibliography / candidate
+- 2024: [SNN4Agents: A Framework for Developing Energy-Efficient Embodied Spiking Neural Networks for Autonomous Agents.](<https://doi.org/10.48550/arxiv.2404.09331>) — broader bibliography / candidate
+- 2024: [SNN4Agents: a framework for developing energy-efficient embodied spiking neural networks for autonomous agents.](<https://doi.org/10.3389/frobt.2024.1401677>) — broader bibliography / candidate
+- 2024: [SPAQ-DL-SLAM: Towards Optimizing Deep Learning-Based SLAM for Resource-Constrained Embedded Platforms.](<https://doi.org/10.1109/icarcv63323.2024.10821641>) — broader bibliography / candidate
+- 2024: [SPAQ-DL-SLAM: Towards Optimizing Deep Learning-based SLAM for Resource-Constrained Embedded Platforms.](<https://doi.org/10.48550/arxiv.2409.14515>) — broader bibliography / candidate
+- 2024: [SSAP: A Shape-Sensitive Adversarial Patch for Comprehensive Disruption of Monocular Depth Estimation in Autonomous Navigation Applications.](<https://doi.org/10.1109/iros58592.2024.10802252>) — broader bibliography / candidate
+- 2024: [SSAP: A Shape-Sensitive Adversarial Patch for Comprehensive Disruption of Monocular Depth Estimation in Autonomous Navigation Applications.](<https://doi.org/10.48550/arxiv.2403.11515>) — broader bibliography / candidate
+- 2024: [Security Threats for SNNs on Discrete and Event-Based Data](<https://doi.org/10.1201/9781003530459-7>) — broader bibliography / candidate
+- 2024: [SoC-GANs: Energy-Efficient Memory Management for System-on-Chip Generative Adversarial Networks.](<https://doi.org/10.1007/978-3-031-19568-6_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [SpiKernel: A Kernel Size Exploration Methodology for Improving Accuracy of the Embedded Spiking Neural Network Systems](<https://doi.org/10.1109/les.2024.3510197>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [SpikeNAS: A Fast Memory-Aware Neural Architecture Search Framework for Spiking Neural Network Systems.](<https://doi.org/10.48550/arxiv.2402.11322>) — broader bibliography / candidate
+- 2024: [Survey of Different Large Language Model Architectures: Trends, Benchmarks, and Challenges.](<https://doi.org/10.1109/access.2024.3482107>) — broader bibliography / candidate
+- 2024: [Survey of different Large Language Model Architectures: Trends, Benchmarks, and Challenges.](<https://doi.org/10.48550/arxiv.2412.03220>) — broader bibliography / candidate
+- 2024: [The Dilemma of Random Parameter Initialization and Barren Plateaus in Variational Quantum Algorithms.](<https://doi.org/10.1109/icrc64395.2024.10937003>) — broader bibliography / candidate
+- 2024: [The Effects of Chiropractic Spinal Adjustment on EEG in Adults with Alzheimer's and Parkinson's Disease: A Pilot Randomised Cross-over Trial](<https://doi.org/10.31083/j.jin2305098>) — broader bibliography / candidate
+- 2024: [The Fe-MAN Challenge: Ferrates–Microkinetic Assessment of Numerical Quantum Chemistry](<https://doi.org/10.1021/acs.jpca.4c01361>) — broader bibliography / candidate
+- 2024: [Tiny- VBF: Resource-Efficient Vision Transformer based Lightweight Beamformer for Ultrasound Single-Angle Plane Wave Imaging.](<https://doi.org/10.23919/date58400.2024.10546642>) — broader bibliography / candidate
+- 2024: [TinyCL: An Efficient Hardware Architecture for Continual Learning on Autonomous Systems.](<https://doi.org/10.48550/arxiv.2402.09780>) — broader bibliography / candidate
+- 2024: [UnbiasedNets: a dataset diversification framework for robustness bias alleviation in neural networks.](<https://doi.org/10.1007/s10994-023-06314-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Unveiling the determinants of battery electric vehicle performance: A systematic review and meta-analysis](<https://doi.org/10.1016/j.commtr.2024.100148>) — broader bibliography / candidate
+- 2024: [Zero-shot Object Navigation with Vision-Language Foundation Models Reasoning.](<https://doi.org/10.1109/icara60736.2024.10553173>) — broader bibliography / candidate
+- 2024: [tinyDigiClones: A Multi-Modal LLM-Based Framework for Edge-optimized Personalized Avatars.](<https://doi.org/10.1109/ijcnn60899.2024.10649909>) — broader bibliography / candidate
+- 2023: [$\tt{PoisonedGNN}$: Backdoor Attack on Graph Neural Networks-Based Hardware Security Systems.](<https://doi.org/10.1109/tc.2023.3271126>) — broader bibliography / candidate
+- 2023: [A Case of Perforated Duodenal Diverticular Stone](<https://doi.org/10.7759/cureus.38468>) — broader bibliography / candidate
+- 2023: [A Design Methodology for Energy-Efficient Embedded Spiking Neural Networks](<https://doi.org/10.1007/978-3-031-39932-9_2>) — broader bibliography / candidate
+- 2023: [A Framework for Open World Object Detection](<https://doi.org/10.37256/aie.4220233058>) — broader bibliography / candidate
+- 2023: [A Homomorphic Encryption Framework for Privacy-Preserving Spiking Neural Networks.](<https://doi.org/10.3390/info14100537>) — broader bibliography / candidate
+- 2023: [A Homomorphic Encryption Framework for Privacy-Preserving Spiking Neural Networks.](<https://doi.org/10.48550/arxiv.2308.05636>) — broader bibliography / candidate
+- 2023: [A Survey on Quantum Machine Learning: Current Trends, Challenges, Opportunities, and the Road Ahead.](<https://doi.org/10.48550/arxiv.2310.10315>) — broader bibliography / candidate
+- 2023: [A systematic review towards integrative energy management of smart grids and urban energy systems](<https://doi.org/10.1016/j.rser.2023.114023>) — broader bibliography / candidate
+- 2023: [APARATE: Adaptive Adversarial Patch for CNN-based Monocular Depth Estimation for Autonomous Navigation.](<https://doi.org/10.48550/arxiv.2303.01351>) — broader bibliography / candidate
+- 2023: [ATLAS: Aging-Aware Task Replication for Multicore Safety-Critical Systems.](<https://doi.org/10.1109/rtas58335.2023.00025>) — broader bibliography / candidate
+- 2023: [AdvART: Adversarial Art for Camouflaged Object Detection Attacks.](<https://doi.org/10.48550/arxiv.2303.01734>) — broader bibliography / candidate
+- 2023: [AdvRain: Adversarial Raindrops to Attack Camera-Based Smart Vision Systems.](<https://doi.org/10.3390/info14120634>) — broader bibliography / candidate
+- 2023: [AdvRain: Adversarial Raindrops to Attack Camera-based Smart Vision Systems.](<https://doi.org/10.48550/arxiv.2303.01338>) — broader bibliography / candidate
+- 2023: [Adversarial ML for DNNs, CapsNets, and SNNs at the Edge](<https://doi.org/10.1007/978-3-031-40677-5_18>) — broader bibliography / candidate
+- 2023: [An End-to-End Embedded Neural Architecture Search and Model Compression Framework for Healthcare Applications and Use-Cases](<https://doi.org/10.1007/978-3-031-40677-5_2>) — broader bibliography / candidate
+- 2023: [An Energy-Efficient Generic Accuracy Configurable Multiplier Based on Block-Level Voltage Overscaling.](<https://doi.org/10.1109/tetc.2023.3279419>) — broader bibliography / candidate
+- 2023: [An Energy-Efficient Generic Accuracy Configurable Multiplier Based on Block-Level Voltage Overscaling.](<https://doi.org/10.48550/arxiv.2306.09032>) — broader bibliography / candidate
+- 2023: [An Off-Chip Memory Access Optimization for Embedded Deep Learning Systems](<https://doi.org/10.1007/978-3-031-19568-6_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Antioxidant Potential and Phytochemical Study of Withania coagulans Dunal; Investigating the Herbal Medicine of Pakistan](<https://doi.org/10.17582/journal.jis/2023/9.1.111.119>) — broader bibliography / candidate
+- 2023: [Approximate Computing Survey, Part I: Terminology and Software & Hardware Approximation Techniques.](<https://doi.org/10.48550/arxiv.2307.11124>) — broader bibliography / candidate
+- 2023: [Approximate Computing Survey, Part II: Application-Specific & Architectural Approximation Techniques and Applications.](<https://doi.org/10.48550/arxiv.2307.11128>) — broader bibliography / candidate
+- 2023: [AutoEnsemble: Automated Ensemble Search Framework for Semantic Segmentation Using Image Labels.](<https://doi.org/10.48550/arxiv.2303.07898>) — broader bibliography / candidate
+- 2023: [BoundaryCAM: A Boundary-based Refinement Framework for Weakly Supervised Semantic Segmentation of Medical Images.](<https://doi.org/10.48550/arxiv.2303.07853>) — broader bibliography / candidate
+- 2023: [CAE-CNNLoc: An Edge-based WiFi Fingerprinting Indoor Localization Using Convolutional Neural Network and Convolutional Auto-Encoder.](<https://doi.org/10.48550/arxiv.2303.03699>) — broader bibliography / candidate
+- 2023: [Considering the Impact of Noise on Machine Learning Accuracy](<https://doi.org/10.1007/978-3-031-40677-5_15>) — broader bibliography / candidate
+- 2023: [Cross-Layer Approximations for System-Level Optimizations: Challenges and Opportunities.](<https://doi.org/10.1109/dsn-w58399.2023.00046>) — broader bibliography / candidate
+- 2023: [Cross-Layer Optimizations for Efficient Deep Learning Inference at the Edge](<https://doi.org/10.1007/978-3-031-39932-9_9>) — broader bibliography / candidate
+- 2023: [DAEM: A Data- and Application-Aware Error Analysis Methodology for Approximate Adders.](<https://doi.org/10.3390/info14100570>) — broader bibliography / candidate
+- 2023: [DAP: A Dynamic Adversarial Patch for Evading Person Detectors.](<https://doi.org/10.48550/arxiv.2305.11618>) — broader bibliography / candidate
+- 2023: [DNN-Alias: Deep Neural Network Protection Against Side-Channel Attacks via Layer Balancing.](<https://doi.org/10.48550/arxiv.2303.06746>) — broader bibliography / candidate
+- 2023: [Deep Learning Reliability: Towards Mitigating Reliability Threats in Deep Learning Systems by Exploiting Intrinsic Characteristics of DNNs](<https://doi.org/10.1007/978-3-031-40677-5_21>) — broader bibliography / candidate
+- 2023: [DefensiveDR: Defending against Adversarial Patches using Dimensionality Reduction.](<https://doi.org/10.48550/arxiv.2311.12211>) — broader bibliography / candidate
+- 2023: [Delay Prediction for ASIC HLS: Comparing Graph-Based and Nongraph-Based Learning Models.](<https://doi.org/10.1109/tcad.2022.3197977>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Design and Analysis of High Performance Heterogeneous Block-based Approximate Adders.](<https://doi.org/10.1145/3625686>) — broader bibliography / candidate
+- 2023: [Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing: Hardware Architectures](<https://doi.org/10.1007/978-3-031-19568-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing: Software Optimizations and Hardware/Software Codesign](<https://doi.org/10.1007/978-3-031-39932-9>) — broader bibliography / candidate
+- 2023: [Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing: Use Cases and Emerging Challenges](<https://doi.org/10.1007/978-3-031-40677-5>) — broader bibliography / candidate
+- 2023: [Embedded Neuromorphic Using Intel’s Loihi Processor](<https://doi.org/10.1007/978-3-031-39932-9_6>) — broader bibliography / candidate
+- 2023: [Emerging Trends in Multi-Accelerator and Distributed System for ML: Devices, Architectures, Tools and Applications.](<https://doi.org/10.1109/dac56929.2023.10247935>) — broader bibliography / candidate
+- 2023: [EnforceSNN: Enabling Resilient and Energy-Efficient Spiking Neural Network Inference considering Approximate DRAMs for Embedded Systems.](<https://doi.org/10.48550/arxiv.2304.04039>) — broader bibliography / candidate
+- 2023: [Examining Changes in Internal Representations of Continual Learning Models Through Tensor Decomposition.](<https://dblp.org/rec/conf/continualai/AswaniGHS23>) — broader bibliography / candidate
+- 2023: [Exploring Machine Learning Privacy/Utility Trade-Off from a Hyperparameters Lens.](<https://doi.org/10.1109/ijcnn54540.2023.10191743>) — broader bibliography / candidate
+- 2023: [Exploring Machine Learning Privacy/Utility trade-off from a hyperparameters Lens.](<https://doi.org/10.48550/arxiv.2303.01819>) — broader bibliography / candidate
+- 2023: [Exploring Weakly Supervised Semantic Segmentation Ensembles for Medical Imaging Systems.](<https://doi.org/10.48550/arxiv.2303.07896>) — broader bibliography / candidate
+- 2023: [FAQ: Mitigating the Impact of Faults in the Weight Memory of DNN Accelerators through Fault-Aware Quantization.](<https://doi.org/10.1109/ijcnn54540.2023.10191377>) — broader bibliography / candidate
+- 2023: [FAQ: Mitigating the Impact of Faults in the Weight Memory of DNN Accelerators through Fault-Aware Quantization.](<https://doi.org/10.48550/arxiv.2305.12590>) — broader bibliography / candidate
+- 2023: [FPGA-Patch: Mitigating Remote Side-Channel Attacks on FPGAs using Dynamic Patch Generation.](<https://doi.org/10.1109/islped58423.2023.10244526>) — broader bibliography / candidate
+- 2023: [FPGA-Patch: Mitigating Remote Side-Channel Attacks on FPGAs using Dynamic Patch Generation.](<https://doi.org/10.48550/arxiv.2304.02510>) — broader bibliography / candidate
+- 2023: [FPUS23: An Ultrasound Fetus Phantom Dataset With Deep Neural Network Evaluations for Fetus Orientations, Fetal Planes, and Anatomical Features.](<https://doi.org/10.1109/access.2023.3284315>) — broader bibliography / candidate
+- 2023: [FPUS23: An Ultrasound Fetus Phantom Dataset with Deep Neural Network Evaluations for Fetus Orientations, Fetal Planes, and Anatomical Features.](<https://doi.org/10.48550/arxiv.2303.07852>) — broader bibliography / candidate
+- 2023: [FastCaps: A Design Methodology for Accelerating Capsule Network on Field Programmable Gate Arrays.](<https://doi.org/10.1109/ijcnn54540.2023.10191653>) — broader bibliography / candidate
+- 2023: [Hardware and Software Optimizations for Capsule Networks](<https://doi.org/10.1007/978-3-031-39932-9_12>) — broader bibliography / candidate
+- 2023: [ISLE: A Framework for Image Level Semantic Segmentation Ensemble.](<https://doi.org/10.1007/978-3-031-47966-3_4>) — broader bibliography / candidate
+- 2023: [ISMatch: A real-time hardware accelerator for inexact string matching of DNA sequences on FPGA.](<https://doi.org/10.1016/j.micpro.2023.104763>) — broader bibliography / candidate
+- 2023: [ISimDL: Importance Sampling-Driven Acceleration of Fault Injection Simulations for Evaluating the Robustness of Deep Learning.](<https://doi.org/10.48550/arxiv.2303.08035>) — broader bibliography / candidate
+- 2023: [Image Label based Semantic Segmentation Framework using Object Perimeters.](<https://doi.org/10.48550/arxiv.2303.07892>) — broader bibliography / candidate
+- 2023: [Mantis: Enabling Energy-Efficient Autonomous Mobile Agents with Spiking Neural Networks.](<https://doi.org/10.1109/icara56516.2023.10125781>) — broader bibliography / candidate
+- 2023: [Massively Parallel Neural Processing Array (MPNA): A CNN Accelerator for Embedded Systems](<https://doi.org/10.1007/978-3-031-19568-6_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [ODDR: Outlier Detection & Dimension Reduction Based Defense Against Adversarial Patches.](<https://doi.org/10.48550/arxiv.2311.12084>) — broader bibliography / candidate
+- 2023: [On the Application of Efficient Neural Mapping to Real-Time Indoor Localisation for Unmanned Ground Vehicles](<https://doi.org/10.1109/raai59955.2023.10601279>) — broader bibliography / candidate
+- 2023: [Physical Adversarial Attacks For Camera-based Smart Systems: Current Trends, Categorization, Applications, Research Challenges, and Future Outlook.](<https://doi.org/10.48550/arxiv.2308.06173>) — broader bibliography / candidate
+- 2023: [Physical Adversarial Attacks for Camera-Based Smart Systems: Current Trends, Categorization, Applications, Research Challenges, and Future Outlook.](<https://doi.org/10.1109/access.2023.3321118>) — broader bibliography / candidate
+- 2023: [Physical Backdoor Trigger Activation of Autonomous Vehicle Using Reachability Analysis.](<https://doi.org/10.1109/cdc49753.2023.10383622>) — broader bibliography / candidate
+- 2023: [Physical Backdoor Trigger Activation of Autonomous Vehicle using Reachability Analysis.](<https://doi.org/10.48550/arxiv.2303.13992>) — broader bibliography / candidate
+- 2023: [PoisonedGNN: Backdoor Attack on Graph Neural Networks-based Hardware Security Systems.](<https://doi.org/10.48550/arxiv.2303.14009>) — broader bibliography / candidate
+- 2023: [Poster: Link between Bias, Node Sensitivity and Long-Tail Distribution in trained DNNs.](<https://doi.org/10.1109/icst57152.2023.00054>) — broader bibliography / candidate
+- 2023: [Poster: Link between Bias, Node Sensitivity and Long-Tail Distribution in trained DNNs.](<https://doi.org/10.48550/arxiv.2303.16589>) — broader bibliography / candidate
+- 2023: [QuanDA: GPU Accelerated Quantitative Deep Neural Network Analysis.](<https://doi.org/10.1145/3611671>) — broader bibliography / candidate
+- 2023: [ReFit: A Framework for Refinement of Weakly Supervised Semantic Segmentation Using Object Border Fitting for Medical Images.](<https://doi.org/10.1007/978-3-031-47969-4_4>) — broader bibliography / candidate
+- 2023: [ReLIEF: A Reinforcement-Learning-Based Real-Time Task Assignment Strategy in Emerging Fault-Tolerant Fog Computing.](<https://doi.org/10.1109/jiot.2023.3240007>) — broader bibliography / candidate
+- 2023: [Reduce: A Framework for Reducing the Overheads of Fault-Aware Retraining.](<https://doi.org/10.23919/date56975.2023.10137268>) — broader bibliography / candidate
+- 2023: [Reduce: A Framework for Reducing the Overheads of Fault-Aware Retraining.](<https://doi.org/10.48550/arxiv.2305.12595>) — broader bibliography / candidate
+- 2023: [RescueSNN: Enabling Reliable Executions on Spiking Neural Network Accelerators under Permanent Faults.](<https://doi.org/10.48550/arxiv.2304.04041>) — broader bibliography / candidate
+- 2023: [RescueSNN: enabling reliable executions on spiking neural network accelerators under permanent faults](<https://doi.org/10.3389/fnins.2023.1159440>) — broader bibliography / candidate
+- 2023: [RobCaps: Evaluating the Robustness of Capsule Networks against Affine Transformations and Adversarial Attacks.](<https://doi.org/10.1109/ijcnn54540.2023.10190994>) — broader bibliography / candidate
+- 2023: [RobCaps: Evaluating the Robustness of Capsule Networks against Affine Transformations and Adversarial Attacks.](<https://doi.org/10.48550/arxiv.2304.03973>) — broader bibliography / candidate
+- 2023: [SAAM: Stealthy Adversarial Attack on Monoculor Depth Estimation.](<https://doi.org/10.48550/arxiv.2308.03108>) — broader bibliography / candidate
+- 2023: [SHIELD: An Adaptive and Lightweight Defense against the Remote Power Side-Channel Attacks on Multi-tenant FPGAs.](<https://doi.org/10.48550/arxiv.2303.06486>) — broader bibliography / candidate
+- 2023: [SILOP: An Automated Framework for Semantic Segmentation Using Image Labels Based on Object Perimeters.](<https://doi.org/10.1109/ijcnn54540.2023.10191935>) — broader bibliography / candidate
+- 2023: [Scaling Model Checking for DNN Analysis via State-Space Reduction and Input Segmentation (Extended Version).](<https://doi.org/10.48550/arxiv.2306.17323>) — broader bibliography / candidate
+- 2023: [Scaling Model Checking for Neural Network Analysis via State-Space Reduction and Input Segmentation.](<https://doi.org/10.29007/7r6j>) — broader bibliography / candidate
+- 2023: [SeVuc: A study on the Security Vulnerabilities of Capsule Networks against adversarial attacks.](<https://doi.org/10.1016/j.micpro.2022.104738>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [ShapeShifter: Protecting FPGAs from Side-Channel Attacks with Isofunctional Heterogeneous Modules.](<https://doi.org/10.1109/iolts59296.2023.10224883>) — broader bibliography / candidate
+- 2023: [Shield: An Adaptive and Lightweight Defense Against the Remote Power Side-Channel Attacks on Multi-Tenant Fpgas](<https://doi.org/10.2139/ssrn.4459334>) — broader bibliography / candidate
+- 2023: [SoC-GANs: Energy-Efficient Memory Management for System-on-Chip Generative Adversarial Networks](<https://doi.org/10.1007/978-3-031-19568-6_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers.](<https://doi.org/10.1109/ijcnn54540.2023.10191521>) — broader bibliography / candidate
+- 2023: [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers.](<https://doi.org/10.48550/arxiv.2304.03986>) — broader bibliography / candidate
+- 2023: [Tiny-VBF: Resource-Efficient Vision Transformer based Lightweight Beamformer for Ultrasound Single-Angle Plane Wave Imaging.](<https://doi.org/10.48550/arxiv.2311.12082>) — broader bibliography / candidate
+- 2023: [TopSpark: A Timestep Optimization Methodology for Energy-Efficient Spiking Neural Networks on Autonomous Mobile Agents.](<https://doi.org/10.1109/iros55552.2023.10342499>) — broader bibliography / candidate
+- 2023: [TopSpark: A Timestep Optimization Methodology for Energy-Efficient Spiking Neural Networks on Autonomous Mobile Agents.](<https://doi.org/10.48550/arxiv.2303.01826>) — broader bibliography / candidate
+- 2023: [UnbiasedNets: A Dataset Diversification Framework for Robustness Bias Alleviation in Neural Networks.](<https://doi.org/10.48550/arxiv.2302.12538>) — broader bibliography / candidate
+- 2023: [UnbiasedNets: a dataset diversification framework for robustness bias alleviation in neural networks](<https://doi.org/10.1007/s10994-023-06314-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [ViT4Mal: Lightweight Vision Transformer for Malware Detection on Edge Devices.](<https://doi.org/10.1145/3609112>) — broader bibliography / candidate
+- 2023: [X-Rel: Energy-Efficient and Low-Overhead Approximate Reliability Framework for Error-Tolerant Applications Deployed in Critical Systems.](<https://doi.org/10.1109/tvlsi.2023.3272226>) — broader bibliography / candidate
+- 2023: [X-Rel: Energy-Efficient and Low-Overhead Approximate Reliability Framework for Error-Tolerant Applications Deployed in Critical Systems.](<https://doi.org/10.48550/arxiv.2306.09037>) — broader bibliography / candidate
+- 2023: [Xel-FPGAs: An End-to-End Automated Exploration Framework for Approximate Accelerators in FPGA-Based Systems.](<https://doi.org/10.1109/iccad57390.2023.10323678>) — broader bibliography / candidate
+- 2023: [autoXFPGAs: An End-to-End Automated Exploration Framework for Approximate Accelerators in FPGA-Based Systems.](<https://doi.org/10.48550/arxiv.2303.04734>) — broader bibliography / candidate
+- 2023: [eFAT: Improving the Effectiveness of Fault-Aware Training for Mitigating Permanent Faults in DNN Hardware Accelerators.](<https://doi.org/10.48550/arxiv.2304.12949>) — broader bibliography / candidate
+- 2023: [scaleTRIM: Scalable TRuncation-Based Integer Approximate Multiplier with Linearization and Compensation.](<https://doi.org/10.48550/arxiv.2303.02495>) — broader bibliography / candidate
+- 2022: [A cross-layer approach towards developing efficient embedded Deep Learning systems.](<https://doi.org/10.1016/j.micpro.2020.103609>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [A formal approach to identifying the impact of noise on neural networks.](<https://doi.org/10.1145/3550492>) — broader bibliography / candidate
+- 2022: [ATLAS: An IoT Architecture and Secure Open-source Networking Stack for Anonymous Localization and Tracking Using Smartphones and Bluetooth Beacons.](<https://doi.org/10.48550/arxiv.2212.10289>) — broader bibliography / candidate
+- 2022: [AccelAT: A Framework for Accelerating the Adversarial Training of Deep Neural Networks Through Accuracy Gradient.](<https://doi.org/10.1109/access.2022.3213734>) — broader bibliography / candidate
+- 2022: [AccelAT: A Framework for Accelerating the Adversarial Training of Deep Neural Networks through Accuracy Gradient.](<https://doi.org/10.48550/arxiv.2210.06888>) — broader bibliography / candidate
+- 2022: [Approximate Computing Architectures](<https://doi.org/10.1007/978-981-15-6401-7_27-1>) — broader bibliography / candidate
+- 2022: [Architectures for Multimedia Processing: A Cross-Layer Perspective](<https://doi.org/10.1007/978-981-15-6401-7_7-1>) — broader bibliography / candidate
+- 2022: [Building Resilience to Out-of-Distribution Visual Data via Input Optimization and Model Finetuning.](<https://doi.org/10.48550/arxiv.2211.16228>) — broader bibliography / candidate
+- 2022: [Chiropractic Spinal Adjustment Increases the Cortical Drive to the Lower Limb Muscle in Chronic Stroke Patients](<https://doi.org/10.3389/fneur.2021.747261>) — broader bibliography / candidate
+- 2022: [CoNLoCNN: Exploiting Correlation and Non-Uniform Quantization for Energy-Efficient Low-precision Deep Convolutional Neural Networks.](<https://doi.org/10.1109/ijcnn55064.2022.9892902>) — broader bibliography / candidate
+- 2022: [CoNLoCNN: Exploiting Correlation and Non-Uniform Quantization for Energy-Efficient Low-precision Deep Convolutional Neural Networks.](<https://doi.org/10.48550/arxiv.2208.00331>) — broader bibliography / candidate
+- 2022: [Continual Learning for Real-World Autonomous Systems: Algorithms, Challenges and Frameworks.](<https://doi.org/10.1007/s10846-022-01603-6>) — broader bibliography / candidate
+- 2022: [Deep Stacked Sparse Autoencoders – A Breast Cancer Classifier](<https://doi.org/10.22581/muet1982.2201.05>) — broader bibliography / candidate
+- 2022: [Delay Prediction for ASIC HLS: Comparing Graph-Based and Nongraph-Based Learning Models](<https://doi.org/10.1109/tcad.2022.3197977>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [EDAML 2022 Invited Speaker 8: Machine Learning for Cross-Layer Reliability and Security.](<https://doi.org/10.1109/ipdpsw55747.2022.00201>) — broader bibliography / candidate
+- 2022: [Efficient Neural Mapping for Localisation of Unmanned Ground Vehicles.](<https://doi.org/10.48550/arxiv.2211.04718>) — broader bibliography / candidate
+- 2022: [Embracing Graph Neural Networks for Hardware Security (Invited Paper).](<https://doi.org/10.48550/arxiv.2208.08554>) — broader bibliography / candidate
+- 2022: [Embracing Graph Neural Networks for Hardware Security.](<https://doi.org/10.1145/3508352.3561096>) — broader bibliography / candidate
+- 2022: [Enabling Capsule Networks at the Edge through Approximate Softmax and Squash Operations.](<https://doi.org/10.1145/3531437.3539717>) — broader bibliography / candidate
+- 2022: [Enabling Capsule Networks at the Edge through Approximate Softmax and Squash Operations.](<https://doi.org/10.48550/arxiv.2206.10200>) — broader bibliography / candidate
+- 2022: [EnforceSNN: Enabling resilient and energy-efficient spiking neural network inference considering approximate DRAMs for embedded systems](<https://doi.org/10.3389/fnins.2022.937782>) — broader bibliography / candidate
+- 2022: [ForASec: Formal Analysis of Hardware Trojan-Based Security Vulnerabilities in Sequential Circuits.](<https://doi.org/10.1109/tcad.2021.3061524>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Frequency, Distribution and Determinants of Obesity](<https://doi.org/10.53350/pjmhs22169557>) — broader bibliography / candidate
+- 2022: [GNNUnlock+: A Systematic Methodology for Designing Graph Neural Networks-Based Oracle-Less Unlocking Schemes for Provably Secure Logic Locking.](<https://doi.org/10.1109/tetc.2021.3108487>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [High-Performance Accurate and Approximate Multipliers for FPGA-Based Hardware Accelerators.](<https://doi.org/10.1109/tcad.2021.3056337>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [LaneSNNs: Spiking Neural Networks for Lane Detection on the Loihi Neuromorphic Processor.](<https://doi.org/10.1109/iros47612.2022.9981034>) — broader bibliography / candidate
+- 2022: [LaneSNNs: Spiking Neural Networks for Lane Detection on the Loihi Neuromorphic Processor.](<https://doi.org/10.48550/arxiv.2208.02253>) — broader bibliography / candidate
+- 2022: [Mantis: Enabling Energy-Efficient Autonomous Mobile Agents with Spiking Neural Networks.](<https://doi.org/10.48550/arxiv.2212.12620>) — broader bibliography / candidate
+- 2022: [MuxLink: Circumventing Learning-Resilient MUX-Locking Using Graph Neural Network-based Link Prediction.](<https://doi.org/10.23919/date54114.2022.9774603>) — broader bibliography / candidate
+- 2022: [Natural Preservatives for Improvement of Shelf Life](<https://doi.org/10.1201/9781003091677-13>) — broader bibliography / candidate
+- 2022: [NeuroUnlock: Unlocking the Architecture of Obfuscated Deep Neural Networks.](<https://doi.org/10.1109/ijcnn55064.2022.9892545>) — broader bibliography / candidate
+- 2022: [NeuroUnlock: Unlocking the Architecture of Obfuscated Deep Neural Networks.](<https://doi.org/10.48550/arxiv.2206.00402>) — broader bibliography / candidate
+- 2022: [OMLA: An Oracle-Less Machine Learning-Based Attack on Logic Locking.](<https://doi.org/10.1109/tcsii.2021.3113035>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [On Efficient Real-Time Semantic Segmentation: A Survey.](<https://doi.org/10.48550/arxiv.2206.08605>) — broader bibliography / candidate
+- 2022: [Physicochemical and Pharmacokinetic Evaluation of Praziquantel Co-Crystals by Varying the Spacer Group of Co-Crystal Formers](<https://doi.org/10.17576/jsm-2022-5110-13>) — broader bibliography / candidate
+- 2022: [PiDAn: A Coherence Optimization Approach for Backdoor Attack Detection and Mitigation in Deep Neural Networks.](<https://doi.org/10.48550/arxiv.2203.09289>) — broader bibliography / candidate
+- 2022: [RoHNAS: A Neural Architecture Search Framework With Conjoint Optimization for Adversarial Robustness and Hardware Efficiency of Convolutional and Capsule Networks.](<https://doi.org/10.1109/access.2022.3214312>) — broader bibliography / candidate
+- 2022: [RoHNAS: A Neural Architecture Search Framework with Conjoint Optimization for Adversarial Robustness and Hardware Efficiency of Convolutional and Capsule Networks.](<https://doi.org/10.48550/arxiv.2210.05276>) — broader bibliography / candidate
+- 2022: [SeVuc: A study on the Security Vulnerabilities of Capsule Networks against adversarial attacks](<https://doi.org/10.1016/j.micpro.2022.104738>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [SoftSNN: Low-Cost Fault Tolerance for Spiking Neural Network Accelerators under Soft Errors.](<https://doi.org/10.48550/arxiv.2203.05523>) — broader bibliography / candidate
+- 2022: [SoftSNN: low-cost fault tolerance for spiking neural network accelerators under soft errors.](<https://doi.org/10.1145/3489517.3530657>) — broader bibliography / candidate
+- 2022: [Special Session: Towards an Agile Design Methodology for Efficient, Reliable, and Secure ML Systems.](<https://doi.org/10.1109/vts52500.2021.9794253>) — broader bibliography / candidate
+- 2022: [Special Session: Towards an Agile Design Methodology for Efficient, Reliable, and Secure ML Systems.](<https://doi.org/10.48550/arxiv.2204.09514>) — broader bibliography / candidate
+- 2022: [Team of Tiny ANNs: A Way Towards Cost-Efficient Scalable Deep Learning.](<https://doi.org/10.1109/icai55435.2022.9773451>) — broader bibliography / candidate
+- 2022: [Thermal-Aware Standby-Sparing Technique on Heterogeneous Real-Time Embedded Systems.](<https://doi.org/10.1109/tetc.2021.3120084>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [enpheeph: A Fault Injection Framework for Spiking and Compressed Deep Neural Networks.](<https://doi.org/10.1109/iros47612.2022.9982181>) — broader bibliography / candidate
+- 2022: [enpheeph: A Fault Injection Framework for Spiking and Compressed Deep Neural Networks.](<https://doi.org/10.48550/arxiv.2208.00328>) — broader bibliography / candidate
+- 2022: [fakeWeather: Adversarial Attacks for Deep Neural Networks Emulating Weather Conditions on the Camera Lens of Autonomous Systems.](<https://doi.org/10.1109/ijcnn55064.2022.9892612>) — broader bibliography / candidate
+- 2022: [fakeWeather: Adversarial Attacks for Deep Neural Networks Emulating Weather Conditions on the Camera Lens of Autonomous Systems.](<https://doi.org/10.48550/arxiv.2205.13807>) — broader bibliography / candidate
+- 2022: [lpSpikeCon: Enabling Low-Precision Spiking Neural Network Processing for Efficient Unsupervised Continual Learning on Autonomous Agents.](<https://doi.org/10.1109/ijcnn55064.2022.9892948>) — broader bibliography / candidate
+- 2022: [lpSpikeCon: Enabling Low-Precision Spiking Neural Network Processing for Efficient Unsupervised Continual Learning on Autonomous Agents.](<https://doi.org/10.48550/arxiv.2205.12295>) — broader bibliography / candidate
+- 2022: [tinySNN: Towards Memory- and Energy-Efficient Spiking Neural Networks.](<https://doi.org/10.48550/arxiv.2206.08656>) — broader bibliography / candidate
+- 2021: [A cross-layer approach towards developing efficient embedded Deep Learning systems](<https://doi.org/10.1016/j.micpro.2020.103609>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [A survey of hardware architectures for generative adversarial networks.](<https://doi.org/10.1016/j.sysarc.2021.102227>) — broader bibliography / candidate
+- 2021: [An approximate-computing empowered green 6G downlink.](<https://doi.org/10.1016/j.phycom.2021.101444>) — broader bibliography / candidate
+- 2021: [Analyzing the interaction of hybrid base liquid C2H6O2-H2O with hybrid nano-material Ag-MoS2 for unsteady rotational flow referred to an elongated surface using modified Buongiorno's model: FEM simulation.](<https://doi.org/10.1016/j.matcom.2021.05.012>) — broader bibliography / candidate
+- 2021: [Antibacterial activities of gold nanoparticles synthesized by Citrus limonum fruit extract](<https://doi.org/10.30848/pjb2021-6(36)>) — broader bibliography / candidate
+- 2021: [Automated HW/SW co-design for edge AI](<https://doi.org/10.1145/3478684.3479261>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Automated HW/SW co-design for edge AI: state, challenges and steps ahead.](<https://doi.org/10.1145/3478684.3479261>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [AxLS: A Framework for Approximate Logic Synthesis Based on Netlist Transformations.](<https://doi.org/10.1109/tcsii.2021.3068757>) — broader bibliography / candidate
+- 2021: [BioNetExplorer: Architecture-Space Exploration of Bio-Signal Processing Deep Neural Networks for Wearables.](<https://dblp.org/rec/journals/corr/abs-2109-02909>) — broader bibliography / candidate
+- 2021: [BioNetExplorer: Architecture-Space Exploration of Biosignal Processing Deep Neural Networks for Wearables.](<https://doi.org/10.1109/jiot.2021.3065815>) — broader bibliography / candidate
+- 2021: [CARiMoL: A Configurable Hardware Accelerator for Ringand Module Lattice-Based Post-Quantum Cryptography.](<https://dblp.org/rec/journals/iacr/IshtiaqSH21>) — broader bibliography / candidate
+- 2021: [CarSNN: An Efficient Spiking Neural Network for Event-Based Autonomous Cars on the Loihi Neuromorphic Research Processor.](<https://doi.org/10.1109/ijcnn52387.2021.9533738>) — broader bibliography / candidate
+- 2021: [CarSNN: An Efficient Spiking Neural Network for Event-Based Autonomous Cars on the Loihi Neuromorphic Research Processor.](<https://dblp.org/rec/journals/corr/abs-2107-00401>) — broader bibliography / candidate
+- 2021: [Continual Learning for Real-World Autonomous Systems: Algorithms, Challenges and Frameworks.](<https://dblp.org/rec/journals/corr/abs-2105-12374>) — broader bibliography / candidate
+- 2021: [DESCNet: Developing Efficient Scratchpad Memories for Capsule Network Hardware.](<https://doi.org/10.1109/tcad.2020.3030610>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [DNN-Life: An Energy-Efficient Aging Mitigation Framework for Improving the Lifetime of On-Chip Weight Memories in Deep Neural Network Hardware Architectures.](<https://doi.org/10.23919/date51398.2021.9473943>) — broader bibliography / candidate
+- 2021: [DNN-Life: An Energy-Efficient Aging Mitigation Framework for Improving the Lifetime of On-Chip Weight Memories in Deep Neural Network Hardware Architectures.](<https://dblp.org/rec/journals/corr/abs-2101-12351>) — broader bibliography / candidate
+- 2021: [DVS-Attacks: Adversarial Attacks on Dynamic Vision Sensors for Spiking Neural Networks.](<https://doi.org/10.1109/ijcnn52387.2021.9534364>) — broader bibliography / candidate
+- 2021: [DVS-Attacks: Adversarial Attacks on Dynamic Vision Sensors for Spiking Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2107-00415>) — broader bibliography / candidate
+- 2021: [Efficient Uncertainty Estimation in Semantic Segmentation via Distillation.](<https://doi.org/10.1109/iccvw54120.2021.00343>) — broader bibliography / candidate
+- 2021: [Emerging Computing Devices: Challenges and Opportunities for Test and Reliability*.](<https://doi.org/10.1109/ets50041.2021.9465409>) — broader bibliography / candidate
+- 2021: [Energy Efficiency and Security for Embedded AI: Challenges and Opportunitissses](<https://www.hilarispublisher.com/open-access/Energy Efficiency and Security for Embedded AI Challenges and Opportunity..pdf>) — broader bibliography / candidate
+- 2021: [Exploiting Vulnerabilities in Deep Neural Networks: Adversarial and Fault-Injection Attacks](<https://doi.org/10.48550/arxiv.2105.03251>) — broader bibliography / candidate
+- 2021: [Exploiting Vulnerabilities in Deep Neural Networks: Adversarial and Fault-Injection Attacks.](<https://dblp.org/rec/journals/corr/abs-2105-03251>) — broader bibliography / candidate
+- 2021: [FEECA: Design Space Exploration for Low-Latency and Energy-Efficient Capsule Network Accelerators.](<https://doi.org/10.1109/tvlsi.2021.3059518>) — broader bibliography / candidate
+- 2021: [ForASec: Formal Analysis of Hardware Trojan-Based Security Vulnerabilities in Sequential Circuits](<https://doi.org/10.1109/tcad.2021.3061524>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [GNNUnlock+: A Systematic Methodology for Designing Graph Neural Networks-Based Oracle-Less Unlocking Schemes for Provably Secure Logic Locking](<https://doi.org/10.1109/tetc.2021.3108487>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [GNNUnlock: Graph Neural Networks-based Oracle-less Unlocking Scheme for Provably Secure Logic Locking.](<https://doi.org/10.23919/date51398.2021.9474039>) — broader bibliography / candidate
+- 2021: [Guest Editors' Words](<https://doi.org/10.29292/jics.v16i2.519>) — broader bibliography / candidate
+- 2021: [High Performance and Optimal Configuration of Accurate Heterogeneous Block-Based Approximate Adder.](<https://dblp.org/rec/journals/corr/abs-2106-08800>) — broader bibliography / candidate
+- 2021: [High-Performance Accurate and Approximate Multipliers for FPGA-Based Hardware Accelerators](<https://doi.org/10.1109/tcad.2021.3056337>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Longevity Framework: Leveraging Online Integrated Aging-Aware Hierarchical Mapping and VF-Selection for Lifetime Reliability Optimization in Manycore Processors.](<https://doi.org/10.1109/tc.2020.3006571>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [MLComp: A Methodology for Machine Learning-based Performance Estimation and Adaptive Selection of Pareto-Optimal Compiler Optimization Sequences.](<https://doi.org/10.23919/date51398.2021.9474158>) — broader bibliography / candidate
+- 2021: [Multi-Target Adaptive Reconfigurable Acceleration for Low-Power IoT Processing.](<https://doi.org/10.1109/tc.2020.2984736>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [MuxLink: Circumventing Learning-Resilient MUX-Locking Using Graph Neural Network-based Link Prediction.](<https://dblp.org/rec/journals/corr/abs-2112-07178>) — broader bibliography / candidate
+- 2021: [OMLA: An Oracle-Less Machine Learning-Based Attack on Logic Locking](<https://doi.org/10.1109/tcsii.2021.3113035>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Q-SpiNN: A Framework for Quantizing Spiking Neural Networks.](<https://doi.org/10.1109/ijcnn52387.2021.9534087>) — broader bibliography / candidate
+- 2021: [Q-SpiNN: A Framework for Quantizing Spiking Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2107-01807>) — broader bibliography / candidate
+- 2021: [R-SNN: An Analysis and Design Methodology for Robustifying Spiking Neural Networks against Adversarial Attacks through Noise Filters for Dynamic Vision Sensors.](<https://doi.org/10.1109/iros51168.2021.9636718>) — broader bibliography / candidate
+- 2021: [R-SNN: An Analysis and Design Methodology for Robustifying Spiking Neural Networks against Adversarial Attacks through Noise Filters for Dynamic Vision Sensors.](<https://dblp.org/rec/journals/corr/abs-2109-00533>) — broader bibliography / candidate
+- 2021: [ROMANet: Fine-Grained Reuse-Driven Off-Chip Memory Access Management and Data Organization for Deep Neural Network Accelerators.](<https://doi.org/10.1109/tvlsi.2021.3060509>) — broader bibliography / candidate
+- 2021: [ReSpawn: Energy-Efficient Fault-Tolerance for Spiking Neural Networks considering Unreliable Memories.](<https://doi.org/10.1109/iccad51958.2021.9643524>) — broader bibliography / candidate
+- 2021: [ReSpawn: Energy-Efficient Fault-Tolerance for Spiking Neural Networks considering Unreliable Memories.](<https://dblp.org/rec/journals/corr/abs-2108-10271>) — broader bibliography / candidate
+- 2021: [Robust Machine Learning Systems: Challenges, Current Trends, Perspectives, and the Road Ahead.](<https://dblp.org/rec/journals/corr/abs-2101-02559>) — broader bibliography / candidate
+- 2021: [Securing Deep Spiking Neural Networks against Adversarial Attacks through Inherent Structural Parameters.](<https://doi.org/10.23919/date51398.2021.9473981>) — broader bibliography / candidate
+- 2021: [Side-Channel Attacks on RISC-V Processors: Current Progress, Challenges, and Opportunities](<https://doi.org/10.48550/arxiv.2106.08877>) — broader bibliography / candidate
+- 2021: [Side-Channel Attacks on RISC-V Processors: Current Progress, Challenges, and Opportunities.](<https://dblp.org/rec/journals/corr/abs-2106-08877>) — broader bibliography / candidate
+- 2021: [SparkXD: A Framework for Resilient and Energy-Efficient Spiking Neural Network Inference using Approximate DRAM.](<https://doi.org/10.1109/dac18074.2021.9586332>) — broader bibliography / candidate
+- 2021: [SparkXD: A Framework for Resilient and Energy-Efficient Spiking Neural Network Inference using Approximate DRAM.](<https://dblp.org/rec/journals/corr/abs-2103-00421>) — broader bibliography / candidate
+- 2021: [SpikeDyn: A Framework for Energy-Efficient Spiking Neural Networks with Continual and Unsupervised Learning Capabilities in Dynamic Environments.](<https://doi.org/10.1109/dac18074.2021.9586281>) — broader bibliography / candidate
+- 2021: [SpikeDyn: A Framework for Energy-Efficient Spiking Neural Networks with Continual and Unsupervised Learning Capabilities in Dynamic Environments.](<https://dblp.org/rec/journals/corr/abs-2103-00424>) — broader bibliography / candidate
+- 2021: [TRe-Map: Towards Reducing the Overheads of Fault-Aware Retraining of Deep Neural Networks by Merging Fault Maps.](<https://doi.org/10.1109/dsd53832.2021.00072>) — broader bibliography / candidate
+- 2021: [TailoredCore: Generating Application-Specific RISC-V-based Cores.](<https://doi.org/10.1109/lascas51355.2021.9459152>) — broader bibliography / candidate
+- 2021: [Thermal-Aware Standby-Sparing Technique on Heterogeneous Real-Time Embedded Systems](<https://doi.org/10.1109/tetc.2021.3120084>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [TiQSA: Workload Minimization in Convolutional Neural Networks Using Tile Quantization and Symmetry Approximation.](<https://doi.org/10.1109/access.2021.3069906>) — broader bibliography / candidate
+- 2021: [TinyML: Current Progress, Research Challenges, and Future Roadmap.](<https://doi.org/10.1109/dac18074.2021.9586232>) — broader bibliography / candidate
+- 2021: [Towards Energy-Efficient and Secure Edge AI: A Cross-Layer Framework ICCAD Special Session Paper.](<https://doi.org/10.1109/iccad51958.2021.9643539>) — broader bibliography / candidate
+- 2021: [Towards Energy-Efficient and Secure Edge AI: A Cross-Layer Framework.](<https://dblp.org/rec/journals/corr/abs-2109-09829>) — broader bibliography / candidate
+- 2021: [UNTANGLE: Unlocking Routing and Logic Obfuscation Using Graph Neural Networks-based Link Prediction.](<https://doi.org/10.1109/iccad51958.2021.9643476>) — broader bibliography / candidate
+- 2021: [UNTANGLE: Unlocking Routing and Logic Obfuscation Using Graph Neural Networks-based Link Prediction.](<https://dblp.org/rec/journals/corr/abs-2111-07062>) — broader bibliography / candidate
+- 2021: [Weight Quantization Retraining for Sparse and Compressed Spatial Domain Correlation Filters](<https://doi.org/10.3390/electronics10030351>) — broader bibliography / candidate
+- 2020: [A Fast Design Space Exploration Framework for the Deep Learning Accelerators: Work-in-Progress](<https://doi.org/10.1109/codesisss51650.2020.9244038>) — provisional native assignment; metadata batch not accepted
+- 2020: [APNAS: Accuracy-and-Performance-Aware Neural Architecture Search for Neural Hardware Accelerators.](<https://doi.org/10.1109/access.2020.3022327>) — broader bibliography / candidate
+- 2020: [AUGER: A Tool for Generating Approximate Arithmetic Circuits](<https://doi.org/10.1109/lascas45839.2020.9069045>) — provisional native assignment; metadata batch not accepted
+- 2020: [An Efficient Spiking Neural Network for Recognizing Gestures with a DVS Camera on the Loihi Neuromorphic Processor](<https://doi.org/10.1109/ijcnn48605.2020.9207109>) — provisional native assignment; metadata batch not accepted
+- 2020: [An Efficient Spiking Neural Network for Recognizing Gestures with a DVS Camera on the Loihi Neuromorphic Processor.](<https://dblp.org/rec/journals/corr/abs-2006-09985>) — broader bibliography / candidate
+- 2020: [An Updated Survey of Efficient Hardware Architectures for Accelerating Deep Convolutional Neural Networks](<https://doi.org/10.3390/fi12070113>) — provisional native assignment; metadata batch not accepted
+- 2020: [ApproxFPGAs: Embracing ASIC-Based Approximate Arithmetic Components for FPGA-Based Systems](<https://doi.org/10.1109/dac18072.2020.9218533>) — provisional native assignment; metadata batch not accepted
+- 2020: [ApproxFPGAs: Embracing ASIC-Based Approximate Arithmetic Components for FPGA-Based Systems.](<https://dblp.org/rec/journals/corr/abs-2004-10502>) — broader bibliography / candidate
+- 2020: [Approximate Acceleration for CNN-based Applications on IoT Edge Devices](<https://doi.org/10.1109/lascas45839.2020.9069040>) — provisional native assignment; metadata batch not accepted
+- 2020: [AxHLS: Design Space Exploration and High-Level Synthesis of Approximate Accelerators using Approximate Functional Units and Analytical Models.](<https://doi.org/10.1145/3400302.3415732>) — broader bibliography / candidate
+- 2020: [CAxCNN: Towards the Use of Canonic Sign Digit Based Approximation for Hardware-Friendly Convolutional Neural Networks](<https://doi.org/10.1109/access.2020.3008256>) — provisional native assignment; metadata batch not accepted
+- 2020: [Combinatorial Auctions for Temperature-Constrained Resource Management in Manycores](<https://doi.org/10.1109/tpds.2020.2965523>) — provisional native assignment; metadata batch not accepted
+- 2020: [Cross-layer approaches for improving the dependability of deep learning systems](<https://doi.org/10.1145/3378678.3391884>) — provisional native assignment; metadata batch not accepted
+- 2020: [DESCNet: Developing Efficient Scratchpad Memories for Capsule Network Hardware](<https://doi.org/10.1109/tcad.2020.3030610>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [DESCNet: Developing Efficient Scratchpad Memories for Capsule Network Hardware.](<https://dblp.org/rec/journals/corr/abs-2010-05754>) — broader bibliography / candidate
+- 2020: [DRMap: A Generic DRAM Data Mapping Policy for Energy-Efficient Processing of Convolutional Neural Networks](<https://doi.org/10.1109/dac18072.2020.9218672>) — provisional native assignment; metadata batch not accepted
+- 2020: [DRMap: A Generic DRAM Data Mapping Policy for Energy-Efficient Processing of Convolutional Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2004-10341>) — broader bibliography / candidate
+- 2020: [Dependable Deep Learning: Towards Cost-Efficient Resilience of Deep Neural Network Accelerators against Soft Errors and Permanent Faults](<https://doi.org/10.1109/iolts50870.2020.9159734>) — provisional native assignment; metadata batch not accepted
+- 2020: [Dependable Software Generation and Execution on Embedded Systems](<https://doi.org/10.1007/978-3-030-52017-5_6>) — broader bibliography / candidate
+- 2020: [EMAP: A Cloud-Edge Hybrid Framework for EEG Monitoring and Cross-Correlation Based Real-time Anomaly Prediction](<https://doi.org/10.1109/dac18072.2020.9218713>) — provisional native assignment; metadata batch not accepted
+- 2020: [EMAP: A Cloud-Edge Hybrid Framework for EEG Monitoring and Cross-Correlation Based Real-time Anomaly Prediction.](<https://dblp.org/rec/journals/corr/abs-2004-10491>) — broader bibliography / candidate
+- 2020: [FANNet: Formal Analysis of Noise Tolerance, Training Bias and Input Sensitivity in Neural Networks](<https://doi.org/10.23919/date48585.2020.9116247>) — provisional native assignment; metadata batch not accepted
+- 2020: [FSpiNN: An Optimization Framework for Memory- and Energy-Efficient Spiking Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2007-08860>) — broader bibliography / candidate
+- 2020: [FSpiNN: An Optimization Framework for Memory-Efficient and Energy-Efficient Spiking Neural Networks](<https://doi.org/10.1109/tcad.2020.3013049>) — provisional native assignment; metadata batch not accepted
+- 2020: [FT-ClipAct: Resilience Analysis of Deep Neural Networks and Improving their Fault Tolerance using Clipped Activation](<https://doi.org/10.23919/date48585.2020.9116571>) — provisional native assignment; metadata batch not accepted
+- 2020: [FaDec: A Fast Decision-based Attack for Adversarial Machine Learning](<https://doi.org/10.1109/ijcnn48605.2020.9207635>) — provisional native assignment; metadata batch not accepted
+- 2020: [FasTrCaps: An Integrated Framework for Fast yet Accurate Training of Capsule Networks](<https://doi.org/10.1109/ijcnn48605.2020.9207533>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fault-Tolerant Computing with Heterogeneous Hardening Modes](<https://doi.org/10.1007/978-3-030-52017-5_7>) — broader bibliography / candidate
+- 2020: [GNNUnlock: Graph Neural Networks-based Oracle-less Unlocking Scheme for Provably Secure Logic Locking.](<https://dblp.org/rec/journals/corr/abs-2012-05948>) — broader bibliography / candidate
+- 2020: [Hardware and Software Optimizations for Accelerating Deep Neural Networks: Survey of Current Trends, Challenges, and the Road Ahead.](<https://doi.org/10.1109/access.2020.3039858>) — broader bibliography / candidate
+- 2020: [Hardware and Software Optimizations for Accelerating Deep Neural Networks: Survey of Current Trends, Challenges, and the Road Ahead.](<https://dblp.org/rec/journals/corr/abs-2012-11233>) — broader bibliography / candidate
+- 2020: [Is Spiking Secure? A Comparative Study on the Security Vulnerabilities of Spiking and Deep Neural Networks](<https://doi.org/10.1109/ijcnn48605.2020.9207297>) — provisional native assignment; metadata batch not accepted
+- 2020: [Longevity Framework: Leveraging Online Integrated Aging-Aware Hierarchical Mapping and VF-Selection for Lifetime Reliability Optimization in Manycore Processors](<https://doi.org/10.1109/tc.2020.3006571>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [MLComp: A Methodology for Machine Learning-based Performance Estimation and Adaptive Selection of Pareto-Optimal Compiler Optimization Sequences.](<https://dblp.org/rec/journals/corr/abs-2012-05270>) — broader bibliography / candidate
+- 2020: [MacLeR: Machine Learning-Based Runtime Hardware Trojan Detection in Resource-Constrained IoT Edge Devices](<https://doi.org/10.1109/tcad.2020.3012236>) — provisional native assignment; metadata batch not accepted
+- 2020: [MacLeR: Machine Learning-based Run-Time Hardware Trojan Detection in Resource-Constrained IoT Edge Devices.](<https://dblp.org/rec/journals/corr/abs-2011-11632>) — broader bibliography / candidate
+- 2020: [Multi-Target Adaptive Reconfigurable Acceleration for Low-Power IoT Processing](<https://doi.org/10.1109/tc.2020.2984736>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [NASCaps](<https://doi.org/10.1145/3400302.3415731>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [NASCaps: A Framework for Neural Architecture Search to Optimize the Accuracy and Hardware Efficiency of Convolutional Capsule Networks.](<https://dblp.org/rec/journals/corr/abs-2008-08476>) — broader bibliography / candidate
+- 2020: [NASCaps: A Framework for Neural Architecture Search to Optimize the Accuracy and Hardware Efficiency of Convolutional Capsule Networks.](<https://doi.org/10.1145/3400302.3415731>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [NeuroAttack: Undermining Spiking Neural Networks Security through Externally Triggered Bit-Flips](<https://doi.org/10.1109/ijcnn48605.2020.9207351>) — provisional native assignment; metadata batch not accepted
+- 2020: [NeuroAttack: Undermining Spiking Neural Networks Security through Externally Triggered Bit-Flips.](<https://dblp.org/rec/journals/corr/abs-2005-08041>) — broader bibliography / candidate
+- 2020: [Overview of Security for Smart Cyber-Physical Systems](<https://doi.org/10.1007/978-3-030-45541-5_2>) — provisional native assignment; metadata batch not accepted
+- 2020: [PEAL](<https://doi.org/10.1145/3405430>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [PEAL: Probabilistic Error Analysis Methodology for Low-power Approximate Adders.](<https://doi.org/10.1145/3405430>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [PEMACx: A Probabilistic Error Analysis Methodology for Adders with Cascaded Approximate Units](<https://doi.org/10.1109/dac18072.2020.9218678>) — provisional native assignment; metadata batch not accepted
+- 2020: [Peak-Power-Aware Primary-Backup Technique for Efficient Fault-Tolerance in Multicore Embedded Systems](<https://doi.org/10.1109/access.2020.3013721>) — provisional native assignment; metadata batch not accepted
+- 2020: [Power-Aware Fault-Tolerance for Embedded Systems](<https://doi.org/10.1007/978-3-030-52017-5_24>) — provisional native assignment; metadata batch not accepted
+- 2020: [Proactive Aging Mitigation in CGRAs through Utilization-Aware Allocation](<https://doi.org/10.1109/dac18072.2020.9218586>) — provisional native assignment; metadata batch not accepted
+- 2020: [Proactive Aging Mitigation in CGRAs through Utilization-Aware Allocation.](<https://dblp.org/rec/journals/corr/abs-2004-10470>) — broader bibliography / candidate
+- 2020: [Probabilistic Analysis of Targeted Attacks Using Transform-Domain Adversarial Examples](<https://doi.org/10.1109/access.2020.2974525>) — provisional native assignment; metadata batch not accepted
+- 2020: [Q-CapsNets: A Specialized Framework for Quantizing Capsule Networks](<https://doi.org/10.1109/dac18072.2020.9218746>) — provisional native assignment; metadata batch not accepted
+- 2020: [Q-CapsNets: A Specialized Framework for Quantizing Capsule Networks.](<https://dblp.org/rec/journals/corr/abs-2004-07116>) — broader bibliography / candidate
+- 2020: [RAP Model—Enabling Cross-Layer Analysis and Optimization for System-on-Chip Resilience](<https://doi.org/10.1007/978-3-030-52017-5_1>) — broader bibliography / candidate
+- 2020: [ReD-CaNe: A Systematic Methodology for Resilience Analysis and Design of Capsule Networks under Approximations](<https://doi.org/10.23919/date48585.2020.9116393>) — provisional native assignment; metadata batch not accepted
+- 2020: [Resistive Crossbar-Aware Neural Network Design and Optimization.](<https://doi.org/10.1109/access.2020.3045071>) — broader bibliography / candidate
+- 2020: [Robust Computing for Machine Learning-Based Systems](<https://doi.org/10.1007/978-3-030-52017-5_20>) — broader bibliography / candidate
+- 2020: [Robust Machine Learning Systems: Challenges, Current Trends, Perspectives, and the Road Ahead.](<https://doi.org/10.1109/mdat.2020.2971217>) — broader bibliography / candidate
+- 2020: [SIMCom: Statistical sniffing of inter-module communications for runtime hardware trojan detection](<https://doi.org/10.1016/j.micpro.2020.103122>) — provisional native assignment; metadata batch not accepted
+- 2020: [Securing Deep Spiking Neural Networks against Adversarial Attacks through Inherent Structural Parameters.](<https://dblp.org/rec/journals/corr/abs-2012-05321>) — broader bibliography / candidate
+- 2020: [Socket NILM: A Socket-Level Non-Intrusive Load Monitoring Method for Home Appliance Usages Recognition](<https://doi.org/10.46855/energy-proceedings-5345>) — broader bibliography / candidate
+- 2020: [Steganographic universal adversarial perturbations.](<https://doi.org/10.1016/j.patrec.2020.04.025>) — broader bibliography / candidate
+- 2020: [SuperSlash: A Unified Design Space Exploration and Model Compression Methodology for Design of Deep Learning Accelerators With Reduced Off-Chip Memory Access Volume](<https://doi.org/10.1109/tcad.2020.3012865>) — provisional native assignment; metadata batch not accepted
+- 2020: [Toward Model Checking-Driven Fair Comparison of Dynamic Thermal Management Techniques Under Multithreaded Workloads.](<https://doi.org/10.1109/tcad.2019.2921313>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Towards Quality-Driven Approximate Software Generation for Accurate Hardware: Work-in-Progress](<https://doi.org/10.1109/cases51649.2020.9243814>) — provisional native assignment; metadata batch not accepted
+- 2020: [Transferability of object-based image analysis approaches for landslide detection in the Himalaya Mountains of northern Pakistan](<https://doi.org/10.1080/01431161.2019.1701725>) — broader bibliography / candidate
+- 2020: [X-CGRA: An Energy-Efficient Approximate Coarse-Grained Reconfigurable Architecture.](<https://doi.org/10.1109/tcad.2019.2937738>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [xUAVs: Towards Efficient Approximate Computing for UAVs—Low Power Approximate Adders With Single LUT Delay for FPGA-Based Aerial Imaging Optimization](<https://doi.org/10.1109/access.2020.2998957>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Fine-Grained Soft Error Resilient Architecture under Power Considerations](<https://doi.org/10.23919/date.2019.8714797>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Roadmap Toward the Resilient Internet of Things for Cyber-Physical Systems](<https://doi.org/10.1109/access.2019.2891969>) — provisional native assignment; metadata batch not accepted
+- 2019: [ALWANN: Automatic Layer-Wise Approximation of Deep Neural Network Accelerators without Retraining.](<https://doi.org/10.1109/iccad45719.2019.8942068>) — broader bibliography / candidate
+- 2019: [ALWANN: Automatic Layer-Wise Approximation of Deep Neural Network Accelerators without Retraining.](<https://dblp.org/rec/journals/corr/abs-1907-07229>) — broader bibliography / candidate
+- 2019: [An Optimized Partial-Distortion-Elimination Based Sum-of-Absolute-Differences Architecture for High-Efficiency-Video-Coding](<https://doi.org/10.1007/978-3-030-11973-7_28>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Application and Thermal-reliability-aware Reinforcement Learning Based Multi-core Power Management](<https://doi.org/10.1145/3323055>) — provisional native assignment; metadata batch not accepted
+- 2019: [Approximate Circuits, Methodologies and CAD.](<https://doi.org/10.1007/978-3-319-99322-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Approximate Multi-Accelerator Tiled Architecture for Energy-Efficient Motion Estimation.](<https://doi.org/10.1007/978-3-319-99322-5_12>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Approximate computing across the hardware and software stacks](<https://doi.org/10.1049/pbpc022e_ch20>) — provisional native assignment; metadata batch not accepted
+- 2019: [Architectural-Space Exploration of Heterogeneous Reliability and Checkpointing Modes for Out-of-Order Superscalar Processors](<https://doi.org/10.1109/access.2019.2945622>) — provisional native assignment; metadata batch not accepted
+- 2019: [Building Robust Machine Learning Systems](<https://doi.org/10.1145/3316781.3323472>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Building Robust Machine Learning Systems: Current Progress, Research Challenges, and Opportunities.](<https://doi.org/10.1145/3316781.3323472>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [CANN](<https://doi.org/10.1145/3316781.3317787>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [CANN: Curable Approximations for High-Performance Deep Neural Network Accelerators.](<https://doi.org/10.1145/3316781.3317787>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [CapStore: Energy-Efficient Design and Management of the On-Chip Memory for CapsuleNet Inference Accelerators](<https://doi.org/10.48550/arxiv.1902.01151>) — provisional native assignment; metadata batch not accepted
+- 2019: [CapStore: Energy-Efficient Design and Management of the On-Chip Memory for CapsuleNet Inference Accelerators.](<https://dblp.org/rec/journals/corr/abs-1902-01151>) — broader bibliography / candidate
+- 2019: [CapsAcc: An Efficient Hardware Accelerator for CapsuleNets with Data Reuse](<https://doi.org/10.23919/date.2019.8714922>) — provisional native assignment; metadata batch not accepted
+- 2019: [CapsAttacks: Robust and Imperceptible Adversarial Attacks on Capsule Networks](<https://doi.org/10.48550/arxiv.1901.09878>) — provisional native assignment; metadata batch not accepted
+- 2019: [CapsAttacks: Robust and Imperceptible Adversarial Attacks on Capsule Networks.](<https://dblp.org/rec/journals/corr/abs-1901-09878>) — broader bibliography / candidate
+- 2019: [Comparative Study on Does Energy Drink Effect on the Reaction Time?](<https://doi.org/10.17706/ijbbb.2019.9.1.59-64>) — broader bibliography / candidate
+- 2019: [Computer-aided Arrhythmia Diagnosis with Bio-signal Processing](<https://doi.org/10.1145/3297711>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Computer-aided Arrhythmia Diagnosis with Bio-signal Processing: A Survey of Trends and Techniques.](<https://doi.org/10.1145/3297711>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Configurable Models and Design Space Exploration for Low-Latency Approximate Adders.](<https://doi.org/10.1007/978-3-319-99322-5_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Deep Learning for Edge Computing: Current Trends, Cross-Layer Optimizations, and Open Research Challenges](<https://doi.org/10.1109/isvlsi.2019.00105>) — provisional native assignment; metadata batch not accepted
+- 2019: [ECAx](<https://doi.org/10.1145/3358179>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [ECAx: Balancing Error Correction Costs in Approximate Accelerators.](<https://doi.org/10.1145/3358179>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Energy-Efficient Design of Advanced Machine Learning Hardware](<https://doi.org/10.1007/978-3-030-04666-8_21>) — provisional native assignment; metadata batch not accepted
+- 2019: [FANNet: Formal Analysis of Noise Tolerance, Training Bias and Input Sensitivity in Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1912-01978>) — broader bibliography / candidate
+- 2019: [FAdeML: Understanding the Impact of Pre-Processing Noise Filtering on Adversarial Machine Learning](<https://doi.org/10.23919/date.2019.8715141>) — provisional native assignment; metadata batch not accepted
+- 2019: [FT-ClipAct: Resilience Analysis of Deep Neural Networks and Improving their Fault Tolerance using Clipped Activation.](<https://dblp.org/rec/journals/corr/abs-1912-00941>) — broader bibliography / candidate
+- 2019: [Hardware-Software Approximations for Deep Neural Networks.](<https://doi.org/10.1007/978-3-319-99322-5_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Heterogeneous Approximate Multipliers: Architectures and Design Methodologies.](<https://doi.org/10.1007/978-3-319-99322-5_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Hybrid Scratchpad Video Memory Architecture for Energy-Efficient Parallel HEVC.](<https://doi.org/10.1109/tcsvt.2018.2870825>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [LifeGuard](<https://doi.org/10.1145/3316781.3317849>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [LifeGuard: A Reinforcement Learning-Based Task Mapping Strategy for Performance-Centric Aging Management.](<https://doi.org/10.1145/3316781.3317849>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [MACISH: Designing Approximate MAC Accelerators With Internal-Self-Healing](<https://doi.org/10.1109/access.2019.2920335>) — provisional native assignment; metadata batch not accepted
+- 2019: [MemGANs: Memory Management for Energy-Efficient Acceleration of Complex Computations in Hardware Architectures for Generative Adversarial Networks](<https://doi.org/10.1109/islped.2019.8824833>) — provisional native assignment; metadata batch not accepted
+- 2019: [On the Effect of Approximate-Computing in Motion Estimation](<https://doi.org/10.1166/jolpe.2019.1592>) — provisional native assignment; metadata batch not accepted
+- 2019: [Probabilistic Error Analysis of Approximate Adders and Multipliers.](<https://doi.org/10.1007/978-3-319-99322-5_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [QuSecNets: Quantization-based Defense Mechanism for Securing Deep Neural Network against Adversarial Attacks](<https://doi.org/10.1109/iolts.2019.8854377>) — provisional native assignment; metadata batch not accepted
+- 2019: [RED-Attack: Resource Efficient Decision based Attack for Machine Learning](<https://doi.org/10.48550/arxiv.1901.10258>) — provisional native assignment; metadata batch not accepted
+- 2019: [RED-Attack: Resource Efficient Decision based Attack for Machine Learning.](<https://dblp.org/rec/journals/corr/abs-1901-10258>) — broader bibliography / candidate
+- 2019: [ROMANet: Fine-Grained Reuse-Driven Data Organization and Off-Chip Memory Access Management for Deep Neural Network Accelerators.](<https://dblp.org/rec/journals/corr/abs-1902-10222>) — broader bibliography / candidate
+- 2019: [ReD-CaNe: A Systematic Methodology for Resilience Analysis and Design of Capsule Networks under Approximations.](<https://dblp.org/rec/journals/corr/abs-1912-00700>) — broader bibliography / candidate
+- 2019: [SIMCom: Statistical Sniffing of Inter-Module Communications for Run-time Hardware Trojan Detection.](<https://dblp.org/rec/journals/corr/abs-1901-07299>) — broader bibliography / candidate
+- 2019: [SNN under Attack: are Spiking Deep Belief Networks vulnerable to Adversarial Examples?](<https://dblp.org/rec/journals/corr/abs-1902-01147>) — broader bibliography / candidate
+- 2019: [SalvageDNN: salvaging deep neural network accelerators with permanent faults through saliency-driven fault-aware mapping](<https://doi.org/10.1098/rsta.2019.0164>) — provisional native assignment; metadata batch not accepted
+- 2019: [Self-compensating accelerators for efficient approximate computing](<https://doi.org/10.1016/j.mejo.2019.03.008>) — provisional native assignment; metadata batch not accepted
+- 2019: [Studying Aging and Soft Error Mitigation Jointly under Constrained Scenarios in Multi-Cores](<https://doi.org/10.1109/iolts.2019.8854444>) — provisional native assignment; metadata batch not accepted
+- 2019: [Systimator: A Design Space Exploration Methodology for Systolic Array based CNNs Acceleration on the FPGA-based Edge Nodes](<https://doi.org/10.48550/arxiv.1901.04986>) — provisional native assignment; metadata batch not accepted
+- 2019: [Systimator: A Design Space Exploration Methodology for Systolic Array based CNNs Acceleration on the FPGA-based Edge Nodes.](<https://dblp.org/rec/journals/corr/abs-1901-04986>) — broader bibliography / candidate
+- 2019: [Thermal-Awareness in a Soft Error Tolerant Architecture](<https://doi.org/10.23919/date.2019.8715105>) — provisional native assignment; metadata batch not accepted
+- 2019: [Toward Model Checking-Driven Fair Comparison of Dynamic Thermal Management Techniques Under Multithreaded Workloads](<https://doi.org/10.1109/tcad.2019.2921313>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Towards Scalable Lifetime Reliability Management for Dark Silicon Manycore Systems](<https://doi.org/10.1109/iolts.2019.8854454>) — provisional native assignment; metadata batch not accepted
+- 2019: [TrISec: Training Data-Unaware Imperceptible Security Attacks on Deep Neural Networks](<https://doi.org/10.1109/iolts.2019.8854425>) — provisional native assignment; metadata batch not accepted
+- 2019: [TransRec: Improving Adaptability in Single-ISA Heterogeneous Systems with Transparent and Reconfigurable Acceleration](<https://doi.org/10.23919/date.2019.8715121>) — provisional native assignment; metadata batch not accepted
+- 2019: [TrojanZero: Switching Activity-Aware Design of Undetectable Hardware Trojans with Zero Power and Area Footprint](<https://doi.org/10.23919/date.2019.8714829>) — provisional native assignment; metadata batch not accepted
+- 2019: [X-CGRA: An Energy-Efficient Approximate Coarse-Grained Reconfigurable Architecture](<https://doi.org/10.1109/tcad.2019.2937738>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [X-TrainCaps: Accelerated Training of Capsule Nets through Lightweight Software Optimizations.](<https://dblp.org/rec/journals/corr/abs-1905-10142>) — broader bibliography / candidate
+- 2019: [XBioSiP](<https://doi.org/10.1145/3316781.3317933>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [XBioSiP: A Methodology for Approximate Bio-Signal Processing at the Edge.](<https://doi.org/10.1145/3316781.3317933>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [autoAx](<https://doi.org/10.1145/3316781.3317781>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [autoAx: An Automatic Design Space Exploration and Circuit Building Methodology utilizing Libraries of Approximate Components.](<https://dblp.org/rec/journals/corr/abs-1902-10807>) — broader bibliography / candidate
+- 2019: [autoAx: An Automatic Design Space Exploration and Circuit Building Methodology utilizing Libraries of Approximate Components.](<https://doi.org/10.1145/3316781.3317781>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [m-SAAC: Multi-stage adaptive approximation control to select approximate computing modes for vision applications](<https://doi.org/10.1016/j.mejo.2019.07.010>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Methodology for Automatic Selection of Activation Functions to Design Hybrid Deep Neural Networks](<https://doi.org/10.48550/arxiv.1811.03980>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Methodology for Automatic Selection of Activation Functions to Design Hybrid Deep Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1811-03980>) — broader bibliography / candidate
+- 2018: [A Roadmap Towards Resilient Internet of Things for Cyber-Physical Systems.](<https://dblp.org/rec/journals/corr/abs-1810-06870>) — broader bibliography / candidate
+- 2018: [AdAM: Adaptive approximation management for the non-volatile memory hierarchies](<https://doi.org/10.23919/date.2018.8342113>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive Approximate Computing in Arithmetic Datapaths.](<https://doi.org/10.1109/mdat.2017.2772874>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Advanced Techniques for Power, Energy, and Thermal Management for Clustered Manycores](<https://doi.org/10.1007/978-3-319-77479-4>) — provisional native assignment; metadata batch not accepted
+- 2018: [Aging-Aware Workload Management on Embedded GPU Under Process Variation](<https://doi.org/10.1109/tc.2018.2789904>) — provisional native assignment; metadata batch not accepted
+- 2018: [An Optimized Partial-Distortion-Elimination Based Sum-of-Absolute-Differences Architecture for High-Efficiency-Video-Coding.](<https://doi.org/10.1007/978-3-030-11973-7_28>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [An overview of next-generation architectures for machine learning: Roadmap, opportunities and challenges in the IoT era](<https://doi.org/10.23919/date.2018.8342120>) — provisional native assignment; metadata batch not accepted
+- 2018: [ApproxCS: Near-Sensor Approximate Compressed Sensing for IoT-Healthcare Systems](<https://doi.org/10.48550/arxiv.1811.07330>) — provisional native assignment; metadata batch not accepted
+- 2018: [ApproxCT: Approximate Clustering Techniques for Energy Efficient Computer Vision in Cyber-Physical Systems](<https://doi.org/10.1109/icosst.2018.8632191>) — provisional native assignment; metadata batch not accepted
+- 2018: [Approximate Circuits: Methodologies and CAD](<https://doi.org/10.1007/978-3-319-99322-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Approximate Multi-Accelerator Tiled Architecture for Energy-Efficient Motion Estimation](<https://doi.org/10.1007/978-3-319-99322-5_12>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Approximate On-The-Fly Coarse-Grained Reconfigurable Acceleration for General-Purpose Applications](<https://doi.org/10.1109/dac.2018.8465930>) — provisional native assignment; metadata batch not accepted
+- 2018: [Approximate-Computing Architectures for Motion Estimation in HEVC](<https://doi.org/10.1109/ngcas.2018.8572080>) — provisional native assignment; metadata batch not accepted
+- 2018: [Area-Optimized Low-Latency Approximate Multipliers for FPGA-based Hardware Accelerators](<https://doi.org/10.1109/dac.2018.8465781>) — provisional native assignment; metadata batch not accepted
+- 2018: [Background and Related Work](<https://doi.org/10.1007/978-3-319-77479-4_2>) — broader bibliography / candidate
+- 2018: [CapsAcc: An Efficient Hardware Accelerator for CapsuleNets with Data Reuse.](<https://dblp.org/rec/journals/corr/abs-1811-08932>) — broader bibliography / candidate
+- 2018: [Chapter Four - Dark Silicon Aware Resource Management for Many-Core Systems.](<https://doi.org/10.1016/bs.adcom.2018.03.002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Comparative Study of Sense Amplifiers for SRAM](<https://www.ijert.org/research/comparative-study-of-sense-amplifiers-for-sram-IJERTCONV4IS32019.pdf>) — broader bibliography / candidate
+- 2018: [Compiler-driven error analysis for designing approximate accelerators](<https://doi.org/10.23919/date.2018.8342163>) — provisional native assignment; metadata batch not accepted
+- 2018: [Conclusions](<https://doi.org/10.1007/978-3-319-77479-4_11>) — broader bibliography / candidate
+- 2018: [Configurable Models and Design Space Exploration for Low-Latency Approximate Adders](<https://doi.org/10.1007/978-3-319-99322-5_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Dark Silicon Aware Resource Management for Many-Core Systems](<https://doi.org/10.1016/bs.adcom.2018.03.002>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [DeMAS: An efficient design methodology for building approximate adders for FPGA-based systems](<https://doi.org/10.23919/date.2018.8342140>) — provisional native assignment; metadata batch not accepted
+- 2018: [Energy and Peak Power Efficiency Analysis for Simple Approximation Schemes](<https://doi.org/10.1007/978-3-319-77479-4_8>) — broader bibliography / candidate
+- 2018: [Energy-Efficient Task-to-Core Assignment for Heterogeneous Clustered Manycores](<https://doi.org/10.1007/978-3-319-77479-4_10>) — broader bibliography / candidate
+- 2018: [Error resilience analysis for systematically employing approximate computing in convolutional neural networks](<https://doi.org/10.23919/date.2018.8342139>) — provisional native assignment; metadata batch not accepted
+- 2018: [Experimental Framework](<https://doi.org/10.1007/978-3-319-77479-4_4>) — broader bibliography / candidate
+- 2018: [FAdeML: Understanding the Impact of Pre-Processing Noise Filtering on Adversarial Machine Learning.](<https://dblp.org/rec/journals/corr/abs-1811-01444>) — broader bibliography / candidate
+- 2018: [FPGA-Based Convolutional Neural Network Architecture with Reduced Parameter Requirements](<https://doi.org/10.1109/iscas.2018.8351283>) — provisional native assignment; metadata batch not accepted
+- 2018: [ForASec: Formal Analysis of Security Vulnerabilities in Sequential Circuits](<https://doi.org/10.48550/arxiv.1812.05446>) — provisional native assignment; metadata batch not accepted
+- 2018: [ForASec: Formal Analysis of Security Vulnerabilities in Sequential Circuits.](<https://dblp.org/rec/journals/corr/abs-1812-05446>) — broader bibliography / candidate
+- 2018: [HW/SW co-design and co-optimizations for deep learning](<https://doi.org/10.1145/3285017.3285022>) — provisional native assignment; metadata batch not accepted
+- 2018: [Hardware and Software Techniques for Heterogeneous Fault-Tolerance](<https://doi.org/10.1109/iolts.2018.8474219>) — provisional native assignment; metadata batch not accepted
+- 2018: [Hardware–Software Approximations for Deep Neural Networks](<https://doi.org/10.1007/978-3-319-99322-5_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Heterogeneous Approximate Multipliers: Architectures and Design Methodologies](<https://doi.org/10.1007/978-3-319-99322-5_3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Heterogeneous Reliability Modes with Efficient State Compression for Out-of-Order Superscalar Processors.](<https://dblp.org/rec/journals/corr/abs-1811-07612>) — broader bibliography / candidate
+- 2018: [HiMap: A hierarchical mapping approach for enhancing lifetime reliability of dark silicon manycore systems.](<https://doi.org/10.23919/date.2018.8342153>) — broader bibliography / candidate
+- 2018: [Hybrid Scratchpad Video Memory Architecture for Energy-Efficient Parallel HEVC](<https://doi.org/10.1109/tcsvt.2018.2870825>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [ISA4ML: Training Data-Unaware Imperceptible Security Attacks on Machine Learning Modules of Autonomous Vehicles.](<https://dblp.org/rec/journals/corr/abs-1811-01031>) — broader bibliography / candidate
+- 2018: [Intelligent Security Measures for Smart Cyber Physical Systems](<https://doi.org/10.1109/dsd.2018.00058>) — provisional native assignment; metadata batch not accepted
+- 2018: [Introduction](<https://doi.org/10.1007/978-3-319-77479-4_1>) — broader bibliography / candidate
+- 2018: [Low Power Digital Clock Multipliers for Battery-Operated Internet of Things (IoT) Devices](<https://doi.org/10.1109/iscas.2018.8351102>) — provisional native assignment; metadata batch not accepted
+- 2018: [MPNA: A Massively-Parallel Neural Array Accelerator with Dataflow Optimization for Convolutional Neural Networks](<https://doi.org/10.48550/arxiv.1810.12910>) — provisional native assignment; metadata batch not accepted
+- 2018: [MPNA: A Massively-Parallel Neural Array Accelerator with Dataflow Optimization for Convolutional Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1810-12910>) — broader bibliography / candidate
+- 2018: [McSeVIC: A Model Checking Based Framework for Security Vulnerability Analysis of Integrated Circuits](<https://doi.org/10.1109/access.2018.2846583>) — provisional native assignment; metadata batch not accepted
+- 2018: [PX-CGRA: Polymorphic approximate coarse-grained reconfigurable architecture](<https://doi.org/10.23919/date.2018.8342045>) — provisional native assignment; metadata batch not accepted
+- 2018: [Probabilistic Error Analysis of Approximate Adders and Multipliers](<https://doi.org/10.1007/978-3-319-99322-5_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [PruNet: Class-Blind Pruning Method For Deep Neural Networks](<https://doi.org/10.1109/ijcnn.2018.8489764>) — provisional native assignment; metadata batch not accepted
+- 2018: [QoS-Aware Stochastic Power Management for Many-Cores](<https://doi.org/10.1109/dac.2018.8465916>) — provisional native assignment; metadata batch not accepted
+- 2018: [QuSecNets: Quantization-based Defense Mechanism for Securing Deep Neural Network against Adversarial Attacks.](<https://dblp.org/rec/journals/corr/abs-1811-01437>) — broader bibliography / candidate
+- 2018: [Robust Machine Learning Systems: Reliability and Security for Deep Neural Networks](<https://doi.org/10.1109/iolts.2018.8474192>) — provisional native assignment; metadata batch not accepted
+- 2018: [Robustness for Smart Cyber Physical Systems and Internet-of-Things: From Adaptive Robustness Methods to Reliability and Security for Machine Learning](<https://doi.org/10.1109/isvlsi.2018.00111>) — provisional native assignment; metadata batch not accepted
+- 2018: [Run-Time Adaptive Power-Aware Reliability Management for Manycores.](<https://doi.org/10.1109/mdat.2017.2775738>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [SSCNets: A Selective Sobel Convolution-based Technique to Enhance the Robustness of Deep Neural Networks against Security Attacks.](<https://dblp.org/rec/journals/corr/abs-1811-01443>) — broader bibliography / candidate
+- 2018: [Scalable Dynamic Task Scheduling on Adaptive Many-Core](<https://doi.org/10.1109/mcsoc2018.2018.00037>) — provisional native assignment; metadata batch not accepted
+- 2018: [Security for Machine Learning-Based Systems: Attacks and Challenges During Training and Inference](<https://doi.org/10.1109/fit.2018.00064>) — provisional native assignment; metadata batch not accepted
+- 2018: [Security for Machine Learning-based Systems: Attacks and Challenges during Training and Inference.](<https://dblp.org/rec/journals/corr/abs-1811-01463>) — broader bibliography / candidate
+- 2018: [Selective Boosting for Multicore Systems (seBoost)](<https://doi.org/10.1007/978-3-319-77479-4_7>) — broader bibliography / candidate
+- 2018: [SmartDPM: Machine Learning-Based Dynamic Power Management for Multi-Core Microprocessors](<https://doi.org/10.1166/jolpe.2018.1576>) — provisional native assignment; metadata batch not accepted
+- 2018: [SquASH: Approximate Square-Accumulate With Self-Healing](<https://doi.org/10.1109/access.2018.2868036>) — provisional native assignment; metadata batch not accepted
+- 2018: [System Model](<https://doi.org/10.1007/978-3-319-77479-4_3>) — broader bibliography / candidate
+- 2018: [Thermal Safe Power (TSP)](<https://doi.org/10.1007/978-3-319-77479-4_5>) — broader bibliography / candidate
+- 2018: [Toward Approximate Computing for Coarse-Grained Reconfigurable Architectures](<https://doi.org/10.1109/mm.2018.2873951>) — provisional native assignment; metadata batch not accepted
+- 2018: [Transient and Peak Temperature Computation Based on Matrix Exponentials (MatEx)](<https://doi.org/10.1007/978-3-319-77479-4_6>) — broader bibliography / candidate
+- 2018: [TrojanZero: Switching Activity-Aware Design of Undetectable Hardware Trojans with Zero Power and Area Footprint.](<https://dblp.org/rec/journals/corr/abs-1812-02770>) — broader bibliography / candidate
+- 2018: [X-DNNs: Systematic Cross-Layer Approximations for Energy-Efficient Deep Neural Networks](<https://doi.org/10.1166/jolpe.2018.1575>) — provisional native assignment; metadata batch not accepted
+- 2018: [adBoost: Thermal Aware Performance Boosting Through Dark Silicon Patterning](<https://doi.org/10.1109/tc.2018.2805683>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Self-Healing Framework for Building Resilient Cyber-Physical Systems](<https://doi.org/10.1109/isorc.2017.7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Adaptive Approximate Computing in Arithmetic Datapaths](<https://doi.org/10.1109/mdat.2017.2772874>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Adaptive and Energy-Efficient Architectures for Machine Learning: Challenges, Opportunities, and Research Roadmap](<https://doi.org/10.1109/isvlsi.2017.124>) — provisional native assignment; metadata batch not accepted
+- 2017: [Adroit Use of Dark Silicon for Power, Performance and Reliability Optimisation of NoCs](<https://doi.org/10.1007/978-3-319-31596-6_11>) — broader bibliography / candidate
+- 2017: [Application-Guided Power-Efficient Fault Tolerance for H.264 Context Adaptive Variable Length Coding.](<https://doi.org/10.1109/tc.2016.2616313>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Approximate Networking for Universal Internet Access](<https://doi.org/10.3390/fi9040094>) — provisional native assignment; metadata batch not accepted
+- 2017: [Background and Related Work](<https://doi.org/10.1007/978-3-319-61455-7_2>) — broader bibliography / candidate
+- 2017: [CAnDy-TM: Comparative analysis of dynamic thermal management in many-cores using model checking](<https://doi.org/10.23919/date.2017.7927191>) — provisional native assignment; metadata batch not accepted
+- 2017: [Complexity control of HEVC encoders targeting real-time constraints.](<https://doi.org/10.1007/s11554-016-0602-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Computing in the Dark Silicon Era: Current Trends and Research Challenges.](<https://doi.org/10.1109/mdat.2016.2633408>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Conclusion and Future Outlook](<https://doi.org/10.1007/978-3-319-61455-7_7>) — broader bibliography / candidate
+- 2017: [Defragmentation of Tasks in Many-Core Architecture](<https://doi.org/10.1145/3050437>) — provisional native assignment; metadata batch not accepted
+- 2017: [Design Space Exploration and Run-Time Adaptation for Multicore Resource Management Under Performance and Power Constraints.](<https://doi.org/10.1007/978-94-017-7267-9_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Embracing approximate computing for energy-efficient motion estimation in high efficiency video coding](<https://doi.org/10.23919/date.2017.7927209>) — provisional native assignment; metadata batch not accepted
+- 2017: [Energy Efficiency for Clustered Heterogeneous Multicores.](<https://doi.org/10.1109/tpds.2016.2623616>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Energy Efficient Embedded Video Processing Systems](<https://doi.org/10.1007/978-3-319-61455-7>) — provisional native assignment; metadata batch not accepted
+- 2017: [Energy Efficient Embedded Video Processing Systems : A Hardware-Software Collaborative Approach](<https://nyuscholars.nyu.edu/en/publications/energy-efficient-embedded-video-processing-systems-a-hardware-sof>) — provisional native assignment; metadata batch not accepted
+- 2017: [Energy-Efficient Hardware Design for Video Systems](<https://doi.org/10.1007/978-3-319-61455-7_5>) — broader bibliography / candidate
+- 2017: [Energy-Efficient Software Design for Video Systems](<https://doi.org/10.1007/978-3-319-61455-7_4>) — broader bibliography / candidate
+- 2017: [Experimental Evaluations and Discussion](<https://doi.org/10.1007/978-3-319-61455-7_6>) — broader bibliography / candidate
+- 2017: [FAMe-TM: Formal analysis methodology for task migration algorithms in Many-Core systems.](<https://doi.org/10.1016/j.scico.2016.06.004>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Fine-Grained Checkpoint Recovery for Application-Specific Instruction-Set Processors.](<https://doi.org/10.1109/tc.2016.2606378>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Introduction](<https://doi.org/10.1007/978-3-319-61455-7_1>) — broader bibliography / candidate
+- 2017: [Low-overhead Aging-aware Resource Management on Embedded GPUs](<https://doi.org/10.1145/3061639.3062277>) — provisional native assignment; metadata batch not accepted
+- 2017: [Optimal Greedy Algorithm for Many-Core Scheduling.](<https://doi.org/10.1109/tcad.2016.2618880>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Power Density-Aware Resource Management for Heterogeneous Tiled Multicores.](<https://doi.org/10.1109/tc.2016.2595560>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Power-Efficient Video System Design](<https://doi.org/10.1007/978-3-319-61455-7_3>) — broader bibliography / candidate
+- 2017: [Probabilistic Error Analysis of Approximate Recursive Multipliers](<https://doi.org/10.1109/tc.2017.2709542>) — provisional native assignment; metadata batch not accepted
+- 2017: [Probabilistic Error Modeling for Approximate Adders.](<https://doi.org/10.1109/tc.2016.2605382>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [QuAd](<https://doi.org/10.1145/3061639.3062306>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [QuAd: Design and Analysis of Quality-Area Optimal Low-Latency Approximate Adders.](<https://doi.org/10.1145/3061639.3062306>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Run-Time Adaptive Power-Aware Reliability Management for Manycores](<https://doi.org/10.1109/mdat.2017.2775738>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Scalable probabilistic power budgeting for many-cores](<https://doi.org/10.23919/date.2017.7927108>) — provisional native assignment; metadata batch not accepted
+- 2017: [Secure Cyber-Physical Systems: Current trends, tools and open research problems](<https://doi.org/10.23919/date.2017.7927154>) — provisional native assignment; metadata batch not accepted
+- 2017: [Soft error-aware architectural exploration for designing reliability adaptive cache hierarchies in multi-cores](<https://doi.org/10.23919/date.2017.7926955>) — provisional native assignment; metadata batch not accepted
+- 2017: [Statistical Error Analysis for Low Power Approximate Adders](<https://doi.org/10.1145/3061639.3062319>) — provisional native assignment; metadata batch not accepted
+- 2017: [Theorem proving based Formal Verification of Distributed Dynamic Thermal Management schemes.](<https://doi.org/10.1016/j.jpdc.2016.06.011>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Thermal Safe Power (TSP): Efficient Power Budgeting for Heterogeneous Manycore Systems in Dark Silicon.](<https://doi.org/10.1109/tc.2016.2564969>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Thermal Safe Power: Efficient Thermal-Aware Power Budgeting for Manycore Systems in Dark Silicon](<https://doi.org/10.1007/978-3-319-31596-6_5>) — broader bibliography / candidate
+- 2016: [An area-efficient consolidated configurable error correction for approximate hardware accelerators.](<https://doi.org/10.1145/2897937.2897981>) — broader bibliography / candidate
+- 2016: [Analysis and Mapping for Thermal and Energy Efficiency of 3-D Video Processing on 3-D Multicore Processors.](<https://doi.org/10.1109/tvlsi.2016.2517025>) — broader bibliography / candidate
+- 2016: [Application-Guided Power-Efficient Fault Tolerance for H.264 Context Adaptive Variable Length Coding](<https://doi.org/10.1109/tc.2016.2616313>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Architectural-space exploration of approximate multipliers](<https://doi.org/10.1145/2966986.2967005>) — provisional native assignment; metadata batch not accepted
+- 2016: [Background and Related Work](<https://doi.org/10.1007/978-3-319-25772-3_2>) — broader bibliography / candidate
+- 2016: [Complexity control of HEVC encoders targeting real-time constraints](<https://doi.org/10.1007/s11554-016-0602-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Computing in the Dark Silicon Era: Current Trends and Research Challenges](<https://doi.org/10.1109/mdat.2016.2633408>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Content-Aware Low-Power Configurable Aging Mitigation for SRAM Memories.](<https://doi.org/10.1109/tc.2016.2553025>) — broader bibliography / candidate
+- 2016: [Cross-Layer Reliability Analysis, Modeling, and Optimization](<https://doi.org/10.1007/978-3-319-25772-3_3>) — broader bibliography / candidate
+- 2016: [Cross-Layer Reliability Modeling and Optimization: Compiler and Run-Time System Interactions.](<https://doi.org/10.1145/2906363.2911171>) — broader bibliography / candidate
+- 2016: [Cross-Layer Software Dependability on Unreliable Hardware.](<https://doi.org/10.1109/tc.2015.2417554>) — broader bibliography / candidate
+- 2016: [Dependable Code Execution Using Reliability-Driven System Software](<https://doi.org/10.1007/978-3-319-25772-3_6>) — broader bibliography / candidate
+- 2016: [Design Space Exploration and Run-Time Adaptation for Multi-core Resource Management Under Performance and Power Constraints](<https://doi.org/10.1007/978-94-017-7267-9_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Distributed Fair Scheduling for Many-Cores](<https://doi.org/10.3850/9783981537079_0286>) — broader bibliography / candidate
+- 2016: [Distributed fair scheduling for many-cores.](<https://dblp.org/rec/conf/date/PathaniaVSMH16>) — broader bibliography / candidate
+- 2016: [Distributed scheduling for many-cores using cooperative game theory.](<https://doi.org/10.1145/2897937.2898009>) — broader bibliography / candidate
+- 2016: [Energy Efficiency for Clustered Heterogeneous Multicores](<https://doi.org/10.1109/tpds.2016.2623616>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [FAMe-TM: Formal analysis methodology for task migration algorithms in Many-Core systems](<https://doi.org/10.1016/j.scico.2016.06.004>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Fine-Grained Checkpoint Recovery for Application-Specific Instruction-Set Processors](<https://doi.org/10.1109/tc.2016.2606378>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Formal Probabilistic Analysis of Distributed Resource Management Schemes in On-Chip Systems](<https://doi.org/10.3850/9783981537079_0857>) — broader bibliography / candidate
+- 2016: [Formal probabilistic analysis of distributed resource management schemes in on-chip systems.](<https://dblp.org/rec/conf/date/IqtedarHSH16>) — broader bibliography / candidate
+- 2016: [Improving mobile gaming performance through cooperative CPU-GPU thermal management.](<https://doi.org/10.1145/2897937.2898031>) — broader bibliography / candidate
+- 2016: [Introduction](<https://doi.org/10.1007/978-3-319-25772-3_1>) — broader bibliography / candidate
+- 2016: [Invited - Cross-layer approximate computing: from logic to architectures.](<https://doi.org/10.1145/2897937.2906199>) — broader bibliography / candidate
+- 2016: [Optimal Greedy Algorithm for Many-Core Scheduling](<https://doi.org/10.1109/tcad.2016.2618880>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Power Density-Aware Resource Management for Heterogeneous Tiled Multicores](<https://doi.org/10.1109/tc.2016.2595560>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Power and thermal management in massive multicore chips](<https://doi.org/10.1145/2968455.2974013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Power and thermal management in massive multicore chips: theoretical foundation meets architectural innovation and resource allocation.](<https://doi.org/10.1145/2968455.2974013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Power-Efficient Load-Balancing on Heterogeneous Computing Platforms](<https://doi.org/10.3850/9783981537079_0898>) — broader bibliography / candidate
+- 2016: [Power-Efficient Workload Balancing for Video Applications.](<https://doi.org/10.1109/tvlsi.2015.2504415>) — broader bibliography / candidate
+- 2016: [Power-efficient load-balancing on heterogeneous computing platforms.](<https://dblp.org/rec/conf/date/KhanSGSH16>) — broader bibliography / candidate
+- 2016: [Probabilistic Error Modeling for Approximate Adders](<https://doi.org/10.1109/tc.2016.2605382>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Reliability-Aware Adaptations for Shared Last-Level Caches in Multi-Cores.](<https://doi.org/10.1145/2961059>) — broader bibliography / candidate
+- 2016: [Reliable Software for Unreliable Hardware](<https://doi.org/10.1007/978-3-319-25772-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Reliable Software for Unreliable Hardware - A Cross Layer Perspective.](<https://doi.org/10.1007/978-3-319-25772-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Resource and Throughput Aware Execution Trace Analysis for Efficient Run-Time Mapping on MPSoCs.](<https://doi.org/10.1109/tcad.2015.2446938>) — broader bibliography / candidate
+- 2016: [Results and Discussion](<https://doi.org/10.1007/978-3-319-25772-3_7>) — broader bibliography / candidate
+- 2016: [Scalable Power Management for On-Chip Systems with Malleable Applications.](<https://doi.org/10.1109/tc.2016.2540631>) — broader bibliography / candidate
+- 2016: [Software Program-Level Reliability Modeling and Estimation](<https://doi.org/10.1007/978-3-319-25772-3_4>) — broader bibliography / candidate
+- 2016: [Software Program-Level Reliability Optimization for Dependable Code Generation](<https://doi.org/10.1007/978-3-319-25772-3_5>) — broader bibliography / candidate
+- 2016: [Summary and Conclusions](<https://doi.org/10.1007/978-3-319-25772-3_8>) — broader bibliography / candidate
+- 2016: [Task Mapping for Redundant Multithreading in Multi-Cores with Reliability and Performance Heterogeneity.](<https://doi.org/10.1109/tc.2016.2532862>) — broader bibliography / candidate
+- 2016: [Theorem proving based Formal Verification of Distributed Dynamic Thermal Management schemes](<https://doi.org/10.1016/j.jpdc.2016.06.011>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Thermal Optimization using Adaptive Approximate Computing for Video Coding](<https://doi.org/10.3850/9783981537079_0786>) — broader bibliography / candidate
+- 2016: [Thermal Safe Power (TSP): Efficient Power Budgeting for Heterogeneous Manycore Systems in Dark Silicon](<https://doi.org/10.1109/tc.2016.2564969>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Thermal optimization using adaptive approximate computing for video coding.](<https://dblp.org/rec/conf/date/PalominoSSH16>) — broader bibliography / candidate
+- 2016: [Towards Performance and Reliability-Efficient Computing in the Dark Silicon Era](<https://doi.org/10.3850/9783981537079_0979>) — broader bibliography / candidate
+- 2016: [Towards performance and reliability-efficient computing in the dark silicon era.](<https://dblp.org/rec/conf/date/HenkelPKKRS16>) — broader bibliography / candidate
+- 2016: [Two-State Checkpointing for Energy-Efficient Fault Tolerance in Hard Real-Time Systems.](<https://doi.org/10.1109/tvlsi.2015.2512839>) — broader bibliography / candidate
+- 2016: [Variability and Reliability Awareness in the Age of Dark Silicon.](<https://doi.org/10.1109/mdat.2015.2439640>) — broader bibliography / candidate
+- 2016: [ageOpt-RMT: compiler-driven variation-aware aging optimization for redundant multithreading.](<https://doi.org/10.1145/2897937.2897980>) — broader bibliography / candidate

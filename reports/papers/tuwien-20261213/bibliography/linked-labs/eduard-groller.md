@@ -1,0 +1,228 @@
+# Eduard Gröller
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **89**. Broader retained bibliography records: **221**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: ["Hey Dashboard!": Supporting Voice, Text, and Pointing Modalities in Dashboard Onboarding using Large Language Models](<https://doi.org/10.1145/3772318.3791766>) — provisional native assignment; metadata batch not accepted
+- 2026: [Análisis visual jerárquico para el manejo y gestión de incertidumbre aplicado a datos multidimensionales](<http://sedici.unlp.edu.ar/handle/10915/195914>) — provisional native assignment; metadata batch not accepted
+- 2026: [GraphHeatY: Graph‐Centered Visual Analysis for Building Design](<https://doi.org/10.1111/cgf.70480>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLUVIA: A Level-of-Detail Approach to Uncertainty-Aware Visual Analytics for Geosciences.](<https://doi.org/10.2312/evpd.20261002>) — broader bibliography / candidate
+- 2026: [Living Dashboards: Automatically Self-Updating Visualization Dashboards](<https://doi.org/10.48550/arxiv.2610.08393>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Future of Visualization Dashboards in the Age of Generative AI](<https://doi.org/10.48550/arxiv.2609.35170>) — provisional native assignment; metadata batch not accepted
+- 2026: [VisEPS: a visual explorer of parameter spaces for networked models.](<https://doi.org/10.1007/s12650-025-01093-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [VisQI: A Visual Analysis Tool for the Debugging of Quantum Image Processing Algorithms](<https://doi.org/10.1111/cgf.70651>) — provisional native assignment; metadata batch not accepted
+- 2026: [VisQI: A Visual Analysis Tool for the Debugging of Quantum Image Processing Algorithms](<https://doi.org/10.1111/cgf.70651>) — broader bibliography / candidate
+- 2025: [ArtEvoViewer: A System for Visualizing Interpersonal Influence Among Painters](<https://doi.org/10.1109/iv68685.2025.00041>) — provisional native assignment; metadata batch not accepted
+- 2025: [ArtEvoViewer: A System for Visualizing Interpersonal Influence Among Painters](<https://doi.org/10.1109/IV68685.2025.00041>) — broader bibliography / candidate
+- 2025: [BEMTrace: Visualization-Driven Approach for Deriving Building Energy Models from BIM.](<https://doi.org/10.1109/tvcg.2024.3456315>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [BEMTrace: Visualization-driven approach for deriving Building Energy Models from BIM](<https://doi.org/10.1109/TVCG.2024.3456315>) — broader bibliography / candidate
+- 2025: [D-Tour: Semi-Automatic Generation of Interactive Guided Tours for Visualization Dashboard Onboarding.](<https://doi.org/10.1109/tvcg.2024.3456347>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [D-Tour: semi-automatic generation of interactive guided tours for visualization dashboard onboarding](<https://doi.org/10.1109/TVCG.2024.3456347>) — broader bibliography / candidate
+- 2025: [Hey Dashboard!: Supporting Voice, Text, and Pointing Modalities in Dashboard Onboarding.](<https://doi.org/10.48550/arxiv.2510.12386>) — broader bibliography / candidate
+- 2025: [Leveraging Popular Board Games to Teach Data Visualization](<https://doi.org/10.2312/visgames.20251165>) — broader bibliography / candidate
+- 2025: [MARV: Multiview Augmented Reality Visualisation for Exploring Rich Material Data](<https://doi.org/10.1111/cgf.70150>) — provisional native assignment; metadata batch not accepted
+- 2025: [MARV: Multiview Augmented Reality Visualisation for Exploring Rich Material Data](<https://doi.org/10.1111/cgf.70150>) — broader bibliography / candidate
+- 2025: [Quantum Image Visualizer: Visual Debugging of Quantum Image Processing Circuits.](<https://doi.org/10.48550/arxiv.2504.09902>) — broader bibliography / candidate
+- 2025: [TacMedVR: Immersive VR Training for Tactical Medicine—Evaluating Interaction and Stress Response](<https://doi.org/10.1109/icvr66534.2025.11172647>) — provisional native assignment; metadata batch not accepted
+- 2025: [TacMedVR: Immersive VR Training for Tactical Medicine—Evaluating Interaction and Stress Response](<https://doi.org/10.1109/ICVR66534.2025.11172647>) — broader bibliography / candidate
+- 2025: [VisEPS: a visual explorer of parameter spaces for networked models](<https://doi.org/10.1007/s12650-025-01093-2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [VisEPS: a visual explorer of parameter spaces for networked models](<https://doi.org/10.1007/s12650-025-01093-2>) — broader bibliography / candidate
+- 2024: [AccuStripes: Visual exploration and comparison of univariate data distributions using color and binning](<https://doi.org/10.1016/j.cag.2024.103906>) — provisional native assignment; metadata batch not accepted
+- 2024: [AccuStripes: Visual exploration and comparison of univariate data distributions using color and binning](<https://doi.org/10.1016/j.cag.2024.103906>) — broader bibliography / candidate
+- 2024: [BEMTrace: Visualization-Driven Approach for Deriving Building Energy Models from BIM](<https://doi.org/10.1109/tvcg.2024.3456315>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [BEMTrace: Visualization-driven approach for deriving Building Energy Models from BIM.](<https://doi.org/10.48550/arxiv.2407.19464>) — broader bibliography / candidate
+- 2024: [BioMedical Visualization](<https://doi.org/10.1007/978-3-031-66789-3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [BioMedical Visualization : Past Work, Current Trends, and Open Challenges](<https://doi.org/10.1007/978-3-031-66789-3>) — broader bibliography / candidate
+- 2024: [BioMedical Visualization: Past Work, Current Trends, and Open Challenges](<https://doi.org/10.1007/978-3-031-66789-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [D-Tour: Semi-Automatic Generation of Interactive Guided Tours for Visualization Dashboard Onboarding](<https://doi.org/10.1109/tvcg.2024.3456347>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [HORA 3D: Personalized Flood Risk Visualization as an Interactive Web Service](<https://doi.org/10.1111/cgf.15110>) — provisional native assignment; metadata batch not accepted
+- 2024: [HORA 3D: Personalized Flood Risk Visualization as an Interactive Web Service](<https://doi.org/10.1111/cgf.15110>) — broader bibliography / candidate
+- 2024: [MDD-Glyphs: Immersive Insights Through Multidimensional Distribution Glyphs.](<https://doi.org/10.48550/arxiv.2404.14814>) — broader bibliography / candidate
+- 2024: [Residency Octree: A Hybrid Approach for Scalable Web-Based Multi-Volume Rendering.](<https://doi.org/10.1109/tvcg.2023.3327193>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Residency Octree: a hybrid approach for scalable web-based multi-volume rendering](<https://doi.org/10.34726/5408>) — broader bibliography / candidate
+- 2024: [Show Me the GIFference! Using data-GIFs as Educational Tools](<https://doi.org/10.24132/csrn.3401.7>) — provisional native assignment; metadata batch not accepted
+- 2024: [Show Me the GIFference! Using data-GIFs as Educational Tools](<https://doi.org/10.24132/CSRN.3401.7>) — broader bibliography / candidate
+- 2024: [Visualization of Relationships between Precipitation and River Water Levels](<https://doi.org/10.1109/iv64223.2024.00020>) — provisional native assignment; metadata batch not accepted
+- 2024: [Visualization of Relationships between Precipitation and River Water Levels](<https://doi.org/10.1109/IV64223.2024.00020>) — broader bibliography / candidate
+- 2023: [ErgoExplorer: Interactive Ergonomic Risk Assessment from Video Collections.](<https://doi.org/10.1109/tvcg.2022.3209432>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing](<https://doi.org/10.1016/j.cag.2023.02.004>) — broader bibliography / candidate
+- 2023: [Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing.](<https://doi.org/10.48550/arxiv.2304.05109>) — broader bibliography / candidate
+- 2023: [Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing.](<https://doi.org/10.1016/j.cag.2023.02.004>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations.](<https://doi.org/10.1109/tvcg.2021.3119212>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Molecumentary: Adaptable Narrated Documentaries Using Molecular Visualization.](<https://doi.org/10.1109/tvcg.2021.3130670>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Nanotilus: Generator of Immersive Guided-Tours in Crowded 3D Environments.](<https://doi.org/10.1109/tvcg.2021.3133592>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Residency Octree: A Hybrid Approach for Scalable Web-Based Multi-Volume Rendering](<https://doi.org/10.1109/tvcg.2023.3327193>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Residency Octree: A Hybrid Approach for Scalable Web-Based Multi-Volume Rendering.](<https://doi.org/10.48550/arxiv.2309.04393>) — broader bibliography / candidate
+- 2023: [Uncertainty guidance in proton therapy planning visualization](<https://doi.org/10.1016/j.cag.2023.02.002>) — provisional native assignment; metadata batch not accepted
+- 2023: [Uncertainty guidance in proton therapy planning visualization](<https://doi.org/10.1016/j.cag.2023.02.002>) — broader bibliography / candidate
+- 2023: [Watertight Incremental Heightfield Tessellation.](<https://doi.org/10.1109/tvcg.2022.3173081>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [A Process Model for Dashboard Onboarding](<https://doi.org/10.1111/cgf.14558>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Process Model for Dashboard Onboarding](<https://doi.org/10.1111/cgf.14558>) — broader bibliography / candidate
+- 2022: [AccuStripes: Adaptive Binning for the Visual Comparison of Univariate Data Distributions.](<https://doi.org/10.48550/arxiv.2207.13663>) — broader bibliography / candidate
+- 2022: [Barrio: Customizable Spatial Neighborhood Analysis and Comparison for Nanoscale Brain Structures](<https://doi.org/10.1111/cgf.14532>) — provisional native assignment; metadata batch not accepted
+- 2022: [Barrio: Customizable Spatial Neighborhood Analysis and Comparison for Nanoscale Brain Structures](<https://doi.org/10.1111/cgf.14532>) — broader bibliography / candidate
+- 2022: [Concept splatters: Exploration of latent spaces based on human interpretable concepts](<https://doi.org/10.1016/j.cag.2022.04.013>) — provisional native assignment; metadata batch not accepted
+- 2022: [Concept splatters: Exploration of latent spaces based on human interpretable concepts](<https://doi.org/10.1016/j.cag.2022.04.013>) — broader bibliography / candidate
+- 2022: [ErgoExplorer: Interactive Ergonomic Risk Assessment from Video Collections](<https://doi.org/10.1109/tvcg.2022.3209432>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [ErgoExplorer: Interactive Ergonomic Risk Assessment from Video Collections](<https://doi.org/10.1109/TVCG.2022.3209432>) — broader bibliography / candidate
+- 2022: [ErgoExplorer: Interactive Ergonomic Risk Assessment from Video Collections.](<https://doi.org/10.48550/arxiv.2209.05252>) — broader bibliography / candidate
+- 2022: [Feature-Assisted Interactive Geometry Reconstruction in 3d Point Clouds Using Incremental Region Growing](<https://doi.org/10.1016/j.cag.2023.02.004>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [MuSIC: Multi-Sequential Interactive Co-Registration for Cancer Imaging Data based on Segmentation Masks](<https://doi.org/10.2312/vcbm.20221190>) — provisional native assignment; metadata batch not accepted
+- 2022: [MuSIC: Multi-sequential interactive co-registration for cancer imaging data based on segmentation masks](<https://doi.org/10.2312/vcbm.20221190>) — broader bibliography / candidate
+- 2022: [Multiscale Unfolding: Illustratively Visualizing the Whole Genome at a Glance](<https://doi.org/10.1109/tvcg.2021.3065443>) — broader bibliography / candidate
+- 2022: [Multiscale Unfolding: Illustratively Visualizing the Whole Genome at a Glance.](<https://doi.org/10.1109/tvcg.2021.3065443>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Preface](<https://doi.org/10.1109/TVCG.2021.3114891>) — broader bibliography / candidate
+- 2022: [Watertight Incremental Heightfield Tessellation](<https://doi.org/10.1109/tvcg.2022.3173081>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Análisis visual de datos multidimensionales](<http://hdl.handle.net/11336/189061>) — broader bibliography / candidate
+- 2021: [CoSi: Visual Comparison of Similarities in High-Dimensional Data Ensembles](<https://repositum.tuwien.at/handle/20.500.12708/138542>) — broader bibliography / candidate
+- 2021: [CoSi: Visual Comparison of Similarities in High-Dimensional Data Ensembles.](<https://doi.org/10.2312/vmv.20211378>) — broader bibliography / candidate
+- 2021: [Context-Responsive Labeling in Augmented Reality](<https://doi.org/10.1109/pacificvis52677.2021.00020>) — provisional native assignment; metadata batch not accepted
+- 2021: [Context-Responsive Labeling in Augmented Reality.](<https://dblp.org/rec/journals/corr/abs-2102-07735>) — broader bibliography / candidate
+- 2021: [Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations](<https://doi.org/10.1109/tvcg.2021.3119212>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Hornero: Thunderstorms Characterization using Visual Analytics](<https://doi.org/10.1111/cgf.14308>) — provisional native assignment; metadata batch not accepted
+- 2021: [Hornero: Thunderstorms Characterization using Visual Analytics](<https://doi.org/10.1111/cgf.14308>) — broader bibliography / candidate
+- 2021: [HyperLabels: Browsing of Dense and Hierarchical Molecular 3D Models.](<https://doi.org/10.1109/tvcg.2020.2975583>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [ImNDT: Immersive Workspace for the Analysis of Multidimensional Material Data From Non-Destructive Testing](<https://doi.org/10.1145/3489849.3489851>) — provisional native assignment; metadata batch not accepted
+- 2021: [ImNDT: Immersive Workspace for the Analysis of Multidimensional Material Data From Non-Destructive Testing](<https://doi.org/10.1145/3489849.3489851>) — broader bibliography / candidate
+- 2021: [InCorr: Interactive Data-Driven Correlation Panels for Digital Outcrop Analysis.](<https://doi.org/10.1109/tvcg.2020.3030409>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Molecumentary: Adaptable Narrated Documentaries Using Molecular Visualization](<https://doi.org/10.1109/tvcg.2021.3130670>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Multiscale Unfolding: Illustratively Visualizing the Whole Genome at a Glance](<https://doi.org/10.1109/tvcg.2021.3065443>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Nanotilus: Generator of Immersive Guided-Tours in Crowded 3D Environments](<https://doi.org/10.1109/tvcg.2021.3133592>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Semi-automatic vessel detection for challenging cases of peripheral arterial disease](<https://doi.org/10.1016/j.compbiomed.2021.104344>) — provisional native assignment; metadata batch not accepted
+- 2021: [Semi-automatic vessel detection for challenging cases of peripheral arterial disease](<https://doi.org/10.1016/j.compbiomed.2021.104344>) — broader bibliography / candidate
+- 2021: [Spinel web: an interactive web application for visualizing the chemical composition of spinel group minerals.](<https://doi.org/10.1007/s12145-020-00542-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Ten Open Challenges in Medical Visualization](<https://doi.org/10.1109/mcg.2021.3094858>) — provisional native assignment; metadata batch not accepted
+- 2021: [Ten Open Challenges in Medical Visualization](<https://doi.org/10.1109/mcg.2021.3094858>) — broader bibliography / candidate
+- 2021: [Visualization Working Group at TU Wien](<https://doi.org/10.1016/j.visinf.2021.02.003>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Visualization Working Group at TU Wien: Visible Facimus Quod Ceteri Non Possunt.](<https://doi.org/10.1016/j.visinf.2021.02.003>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Visualization working group at TU Wien: Visibile Facimus Quod Ceteri Non Possunt](<https://doi.org/10.1016/j.visinf.2021.02.003>) — broader bibliography / candidate
+- 2020: [HyperLabels: Browsing of Dense and Hierarchical Molecular 3D Models](<https://doi.org/10.1109/tvcg.2020.2975583>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [InCorr: Interactive Data-Driven Correlation Panels for Digital Outcrop Analysis](<https://doi.org/10.1109/tvcg.2020.3030409>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [InCorr: Interactive Data-Driven Correlation Panels for Digital Outcrop Analysis.](<https://dblp.org/rec/journals/corr/abs-2007-11512>) — broader bibliography / candidate
+- 2020: [Interactive exploration of large time-dependent bipartite graphs](<https://doi.org/10.1016/j.cola.2020.100959>) — provisional native assignment; metadata batch not accepted
+- 2020: [Interactive exploration of large time-dependent bipartite graphs](<https://doi.org/10.1016/j.cola.2020.100959>) — broader bibliography / candidate
+- 2020: [Lessons Learnt from Developing Visual Analytics Applications for Adaptive Prostate Cancer Radiotherapy](<https://doi.org/10.2312/visgap.20201110>) — provisional native assignment; metadata batch not accepted
+- 2020: [Lessons Learnt from Developing Visual Analytics Applications for Adaptive Prostate Cancer Radiotherapy](<https://doi.org/10.2312/visgap.20201110>) — broader bibliography / candidate
+- 2020: [Molecumentary: Scalable Narrated Documentaries Using Molecular Visualization](<https://doi.org/10.48550/arxiv.2011.02418>) — provisional native assignment; metadata batch not accepted
+- 2020: [Molecumentary: Scalable Narrated Documentaries Using Molecular Visualization.](<https://dblp.org/rec/journals/corr/abs-2011-02418>) — broader bibliography / candidate
+- 2020: [Multi-Scale Procedural Animations of Microtubule Dynamics Based on Measured Data](<https://doi.org/10.1109/tvcg.2019.2934612>) — broader bibliography / candidate
+- 2020: [Multi-Scale Procedural Animations of Microtubule Dynamics Based on Measured Data.](<https://doi.org/10.1109/tvcg.2019.2934612>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Scale Trotter: Illustrative Visual Travels Across Negative Scales.](<https://doi.org/10.1109/tvcg.2019.2934334>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [ScaleTrotter: Illustrative Visual Travels Across Negative Scales](<https://doi.org/10.1109/tvcg.2019.2934334>) — broader bibliography / candidate
+- 2020: [Simulated Annealing to Unfold 3D Meshes and Assign Glue Tabs](<https://doi.org/10.24132/jwscg.2020.28.6>) — provisional native assignment; metadata batch not accepted
+- 2020: [Simulated Annealing to Unfold 3D Meshes and Assign Glue Tabs](<https://doi.org/10.24132/jwscg.2020.28.6>) — broader bibliography / candidate
+- 2020: [Slice and Dice: A Physicalization Workflow for Anatomical Edutainment](<https://doi.org/10.1111/cgf.14173>) — provisional native assignment; metadata batch not accepted
+- 2020: [Slice and Dice: A Physicalization Workflow for Anatomical Edutainment.](<https://dblp.org/rec/journals/corr/abs-2011-05689>) — broader bibliography / candidate
+- 2020: [Spinel web: an interactive web application for visualizing the chemical composition of spinel group minerals](<https://doi.org/10.1007/s12145-020-00542-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Spinel web: an interactive web application for visualizing the chemical composition of spinel group minerals](<https://doi.org/10.1007/s12145-020-00542-w>) — broader bibliography / candidate
+- 2020: [The moving target of visualization software for an increasingly complex world](<https://doi.org/10.1016/j.cag.2020.01.005>) — provisional native assignment; metadata batch not accepted
+- 2020: [The moving target of visualization software for an increasingly complex world](<https://doi.org/10.1016/j.cag.2020.01.005>) — broader bibliography / candidate
+- 2020: [VAPOR: Visual Analytics for the Exploration of Pelvic Organ Variability in Radiotherapy](<https://doi.org/10.1016/j.cag.2020.07.001>) — provisional native assignment; metadata batch not accepted
+- 2020: [VAPOR: Visual Analytics for the Exploration of Pelvic Organ Variability in Radiotherapy](<https://doi.org/10.1016/j.cag.2020.07.001>) — broader bibliography / candidate
+- 2020: [Visual Analytics in Dental Aesthetics](<https://doi.org/10.1111/cgf.14174>) — provisional native assignment; metadata batch not accepted
+- 2020: [WITHDRAWN: VAPOR: Visual Analytics for the Exploration of Pelvic Organ Variability in Radiotherapy](<https://doi.org/10.1016/j.gvc.2020.200014>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Novel Approach for Immediate, Interactive CT Data Visualization and Evaluation using GPU-based Segmentation and Visual Analysis](<https://doi.org/10.58286/23672>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Novel Approach for Immediate, Interactive CT Data Visualization andEvaluation using GPU-based Segmentation and Visual Analysis](<https://repositum.tuwien.at/handle/20.500.12708/57925>) — broader bibliography / candidate
+- 2019: [An Interactive Visual Comparison Tool for 3D Volume Datasets represented by Nonlinearly Scaled 1D Line Plots through Space-filling Curves](<https://doi.org/10.58286/23675>) — provisional native assignment; metadata batch not accepted
+- 2019: [Cuttlefish: Color Mapping for Dynamic Multi‐Scale Visualizations](<https://doi.org/10.1111/cgf.13611>) — provisional native assignment; metadata batch not accepted
+- 2019: [Cuttlefish: Color Mapping for Dynamic Multi‐Scale Visualizations](<https://doi.org/10.1111/cgf.13611>) — broader bibliography / candidate
+- 2019: [Dynamic Volume Lines: Visual Comparison of 3D Volumes through Space-filling Curves](<https://doi.org/10.1109/tvcg.2018.2864510>) — broader bibliography / candidate
+- 2019: [Dynamic Volume Lines: Visual Comparison of 3D Volumes through Space-filling Curves.](<https://doi.org/10.1109/tvcg.2018.2864510>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Interactive Exploded Views for Molecular Structures](<https://repositum.tuwien.at/handle/20.500.12708/57906>) — broader bibliography / candidate
+- 2019: [Interactive Exploded Views for Molecular Structures.](<https://doi.org/10.2312/vcbm.20191237>) — broader bibliography / candidate
+- 2019: [Labels on Levels: Labeling of Multi-Scale Multi-Instance and Crowded 3D Biological Environments.](<https://doi.org/10.1109/tvcg.2018.2864491>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [ManyLands: A Journey Across 4D Phase Space of Trajectories](<https://doi.org/10.1111/cgf.13828>) — provisional native assignment; metadata batch not accepted
+- 2019: [ManyLands: A Journey Across 4D Phase Space of Trajectories](<https://repositum.tuwien.at/handle/20.500.12708/57902>) — broader bibliography / candidate
+- 2019: [Multi-Scale Procedural Animations of Microtubule Dynamics Based on Measured Data](<https://doi.org/10.1109/tvcg.2019.2934612>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Multiscale Molecular Visualization](<https://doi.org/10.1016/j.jmb.2018.09.004>) — broader bibliography / candidate
+- 2019: [Parallel Generation and Visualization of Bacterial Genome Structures](<https://doi.org/10.1111/cgf.13816>) — provisional native assignment; metadata batch not accepted
+- 2019: [Parallel Generation and Visualization of Bacterial Genome Structures](<https://repositum.tuwien.at/handle/20.500.12708/57948>) — broader bibliography / candidate
+- 2019: [Pelvis Runner: Visualizing Pelvic Organ Variability in a Cohort of Radiotherapy Patients](<https://doi.org/10.2312/vcbm.20191233>) — provisional native assignment; metadata batch not accepted
+- 2019: [Pelvis Runner: Visualizing Pelvic Organ Variability in a Cohort of Radiotherapy Patients](<https://doi.org/10.2312/vcbm.20191233>) — broader bibliography / candidate
+- 2019: [Proceedings of the Doctoral School of Computer Science and Information Technologies](<https://dtk.tankonyvtar.hu/xmlui/handle/123456789/4271>) — broader bibliography / candidate
+- 2019: [Relaxing Dense Scatter Plots with Pixel-Based Mappings](<https://doi.org/10.1109/tvcg.2019.2903956>) — provisional native assignment; metadata batch not accepted
+- 2019: [Relaxing Dense Scatter Plots with Pixel-Based Mappings](<https://doi.org/10.1109/tvcg.2019.2903956>) — broader bibliography / candidate
+- 2019: [Scale Trotter: Illustrative Visual Travels Across Negative Scales](<https://doi.org/10.1109/tvcg.2019.2934334>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [ScaleTrotter: Illustrative Visual Travels Across Negative Scales.](<https://dblp.org/rec/journals/corr/abs-1907-12352>) — broader bibliography / candidate
+- 2019: [Tools for the Analysis of Datasets from X-Ray Computed Tomography based on Talbot-Lau Grating Interferometry](<https://doi.org/10.58286/23685>) — provisional native assignment; metadata batch not accepted
+- 2019: [preha: Establishing Precision Rehabilitation with Visual Analytics](<https://repositum.tuwien.at/handle/20.500.12708/57950>) — broader bibliography / candidate
+- 2019: [preha: Establishing Precision Rehabilitation with Visual Analytics.](<https://doi.org/10.2312/vcbm.20191234>) — broader bibliography / candidate
+- 2018: [A Preview to Adenita: Modeling and Visualization of DNA Nanostructures](<https://inria.hal.science/hal-01813901v1/file/DeLlano_2018_PAM.pdf>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Preview to Adenita: Visualization and Modeling of DNA Nanostructures](<https://repositum.tuwien.at/handle/20.500.12708/57353>) — broader bibliography / candidate
+- 2018: [Bladder Runner: Visual Analytics for the Exploration of RT-Induced Bladder Toxicity in a Cohort Study](<https://repositum.tuwien.at/handle/20.500.12708/57381>) — broader bibliography / candidate
+- 2018: [Bladder Runner: Visual Analytics for the Exploration of RT‐Induced Bladder Toxicity in a Cohort Study](<https://doi.org/10.1111/cgf.13413>) — provisional native assignment; metadata batch not accepted
+- 2018: [COZOID: contact zone identifier for visual analysis of protein-protein interactions](<https://doi.org/10.1186/s12859-018-2113-6>) — provisional native assignment; metadata batch not accepted
+- 2018: [Casual Visual Exploration of Large Bipartite Graphs Using Hierarchical Aggregation and Filtering](<https://doi.org/10.1109/bdva.2018.8533894>) — provisional native assignment; metadata batch not accepted
+- 2018: [Casual Visual Exploration of Large Bipartite Graphs Using Hierarchical Aggregation and Filtering](<https://doi.org/10.1109/bdva.2018.8533894>) — broader bibliography / candidate
+- 2018: [ChemoExplorer: A Dashboard for the Visual Analysis of Chemotherapy Response in Breast Cancer Patients.](<https://doi.org/10.2312/eurovisshort.20181077>) — broader bibliography / candidate
+- 2018: [ChemoExplorer: A Dashboard for the Visual Analysis of ChemotherapyResponse in Breast Cancer Patients](<https://doi.org/10.2312/eurovisshort.20181077>) — broader bibliography / candidate
+- 2018: [Comparative Visual Analysis of Pelvic Organ Segmentations](<https://doi.org/10.2312/eurovisshort.20181075>) — provisional native assignment; metadata batch not accepted
+- 2018: [Comparative Visual Analysis of Pelvic Organ Segmentations](<https://doi.org/10.2312/eurovisshort.20181075>) — broader bibliography / candidate
+- 2018: [DimSUM: Dimension and Scale Unifying Map for Visual Abstraction of DNA Origami Structures](<https://doi.org/10.1111/cgf.13429>) — provisional native assignment; metadata batch not accepted
+- 2018: [DimSUM: Dimension and Scale Unifying Maps for Visual Abstraction of DNA Origami Structures](<https://repositum.tuwien.at/handle/20.500.12708/57379>) — broader bibliography / candidate
+- 2018: [Dynamic Volume Lines: Visual Comparison of 3D Volumes through Space-filling Curves](<https://doi.org/10.1109/tvcg.2018.2864510>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Instant Construction and Visualization of Crowded Biological Environments](<https://doi.org/10.1109/tvcg.2017.2744258>) — broader bibliography / candidate
+- 2018: [Instant Construction and Visualization of Crowded Biological Environments.](<https://doi.org/10.1109/tvcg.2017.2744258>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Labels on Levels: Labeling of Multi-Scale Multi-Instance and Crowded 3D Biological Environments](<https://doi.org/10.1109/tvcg.2018.2864491>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Labels on Levels: Labeling of Multi-Scale Multi-Instance and Crowded 3D Biological Environments](<https://doi.org/10.1109/tvcg.2018.2864491>) — broader bibliography / candidate
+- 2018: [Multiscale Molecular Visualization](<https://doi.org/10.1016/j.jmb.2018.09.004>) — provisional native assignment; metadata batch not accepted
+- 2018: [Multiscale Visualization and Scale-Adaptive Modification of DNA Nanostructures](<https://doi.org/10.1109/tvcg.2017.2743981>) — broader bibliography / candidate
+- 2018: [Multiscale Visualization and Scale-Adaptive Modification of DNA Nanostructures.](<https://doi.org/10.1109/tvcg.2017.2743981>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [VisualFlatter - Visual Analysis of Distortions in the Projection of Biomedical Structures](<https://doi.org/10.2312/vcbm.20181242>) — broader bibliography / candidate
+- 2018: [VisualFlatter - Visual Analysis of Distortions in the Projection of Biomedical Structures.](<https://doi.org/10.2312/vcbm.20181242>) — broader bibliography / candidate
+- 2018: [Visualization Multi-Pipeline for Communicating Biology](<https://doi.org/10.1109/tvcg.2017.2744518>) — broader bibliography / candidate
+- 2018: [Visualization Multi-Pipeline for Communicating Biology.](<https://doi.org/10.1109/tvcg.2017.2744518>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [WithTeeth: Denture Preview in Augmented Reality](<https://doi.org/10.2312/vmv.20181250>) — provisional native assignment; metadata batch not accepted
+- 2017: [Albero: A Visual Analytics Approach for Probabilistic Weather Forecasting](<https://doi.org/10.1111/cgf.13279>) — provisional native assignment; metadata batch not accepted
+- 2017: [Albero: A Visual Analytics Approach for Probabilistic Weather Forecasting](<https://repositum.tuwien.at/handle/20.500.12708/55472>) — broader bibliography / candidate
+- 2017: [AnimoAminoMiner: exploration of protein tunnels and their properties in molecular dynamics](<https://doi.org/10.7490/f1000research.1114621.1>) — broader bibliography / candidate
+- 2017: [Comparison of Final Fracture Extraction Techniques for Interrupted In situ Tensile Tests of Glass Fiber Reinforced Polymers](<https://repositum.tuwien.at/handle/20.500.12708/57004>) — broader bibliography / candidate
+- 2017: [Data-sensitive visual navigation](<https://doi.org/10.1016/j.cag.2017.05.012>) — provisional native assignment; metadata batch not accepted
+- 2017: [Data-sensitive visual navigation](<https://doi.org/10.1016/j.cag.2017.05.012>) — broader bibliography / candidate
+- 2017: [Data-sensitive visual navigation.](<https://doi.org/10.1145/3154353.3154361>) — broader bibliography / candidate
+- 2017: [Exploring visual prominence of multi-channel highlighting in visualizations](<https://doi.org/10.1145/3154353.3154369>) — provisional native assignment; metadata batch not accepted
+- 2017: [Exploring visual prominence of multi-channel highlighting in visualizations](<https://doi.org/10.1145/3154353.3154369>) — broader bibliography / candidate
+- 2017: [Instant Construction and Visualization of Crowded Biological Environments](<https://doi.org/10.1109/tvcg.2017.2744258>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Interactive visual categorization of spinel-group minerals](<https://doi.org/10.1145/3154353.3154359>) — provisional native assignment; metadata batch not accepted
+- 2017: [Interactive visual categorization of spinel-group minerals](<https://doi.org/10.1145/3154353.3154359>) — broader bibliography / candidate
+- 2017: [Metamorphers](<https://doi.org/10.1145/3154353.3154364>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Metamorphers: storytelling templates for illustrative animated transitions in molecular visualization](<https://doi.org/10.1145/3154353.3154364>) — broader bibliography / candidate
+- 2017: [Metamorphers: storytelling templates for illustrative animated transitions in molecular visualization.](<https://doi.org/10.1145/3154353.3154364>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Multipath Curved Planar Reformations of Peripheral CT Angiography: Diagnostic Accuracy and Time Efficiency](<https://doi.org/10.1007/s00270-017-1846-3>) — provisional native assignment; metadata batch not accepted
+- 2017: [Multipath Curved Planar Reformations of Peripheral CT Angiography: Diagnostic Accuracy and Time Efficiency](<https://doi.org/10.1007/s00270-017-1846-3>) — broader bibliography / candidate
+- 2017: [Multiscale Visualization and Scale-Adaptive Modification of DNA Nanostructures](<https://doi.org/10.1109/tvcg.2017.2743981>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Placenta Maps: In Utero Placental Health Assessment of the Human Fetus](<https://doi.org/10.1109/tvcg.2017.2674938>) — provisional native assignment; metadata batch not accepted
+- 2017: [Placenta Maps: In Utero Placental Health Assessment of the Human Fetus](<https://doi.org/10.1109/tvcg.2017.2674938>) — broader bibliography / candidate
+- 2017: [Vis-A-Ware: Integrating Spatial and Non-Spatial Visualization for Visibility-Aware Urban Planning](<https://doi.org/10.1109/tvcg.2016.2520920>) — broader bibliography / candidate
+- 2017: [Vis-A-Ware: Integrating Spatial and Non-Spatial Visualization for Visibility-Aware Urban Planning.](<https://doi.org/10.1109/tvcg.2016.2520920>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Visual Quantification of the Circle of Willis: An Automated Identification and Standardized Representation.](<https://doi.org/10.1111/cgf.12988>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Visualización y Realidad Aumentada en el Campo de las Ciencias Geológicas](<https://repositum.tuwien.at/handle/20.500.12708/57258>) — broader bibliography / candidate
+- 2017: [Visualization Multi-Pipeline for Communicating Biology](<https://doi.org/10.1109/tvcg.2017.2744518>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Watergate: Visual Exploration of Water Trajectories in Protein Dynamics](<https://doi.org/10.2312/vcbm.20171235>) — broader bibliography / candidate
+- 2017: [Watergate: Visual Exploration of Water Trajectories in Protein Dynamics.](<https://doi.org/10.2312/vcbm.20171235>) — broader bibliography / candidate
+- 2016: [AnimoAminoMiner: Exploration of Protein Tunnels and their Properties in Molecular Dynamics.](<https://doi.org/10.1109/tvcg.2015.2467434>) — broader bibliography / candidate
+- 2016: [Chameleon - Dynamic Color Mapping for Multi-Scale Structural Biology Models](<https://doi.org/10.2312/vcbm.20161266>) — provisional native assignment; metadata batch not accepted
+- 2016: [Chameleon Dynamic Color Mapping for Multi-Scale Structural Biology Models](<https://doi.org/10.2312/vcbm.20161266>) — broader bibliography / candidate
+- 2016: [Depth functions as a quality measure and for steering multidimensional projections](<https://doi.org/10.1016/j.cag.2016.08.008>) — provisional native assignment; metadata batch not accepted
+- 2016: [Depth functions as a quality measure and for steering multidimensional projections](<https://doi.org/10.1016/j.cag.2016.08.008>) — broader bibliography / candidate
+- 2016: [JiTTree: A Just-in-Time Compiled Sparse GPU Volume Data Structure.](<https://doi.org/10.1109/tvcg.2015.2467331>) — broader bibliography / candidate
+- 2016: [LiteVis: Integrated Visualization for Simulation-Based Decision Support in Lighting Design](<https://doi.org/10.1109/tvcg.2015.2468011>) — broader bibliography / candidate
+- 2016: [LiteVis: Integrated Visualization for Simulation-Based Decision Support in Lighting Design.](<https://doi.org/10.1109/tvcg.2015.2468011>) — broader bibliography / candidate
+- 2016: [PorosityAnalyzer: Visual Analysis and Evaluation of Segmentation Pipelines to Determine the Porosity in Fiber-Reinforced Polymers](<https://repositum.tuwien.at/handle/20.500.12708/56903>) — broader bibliography / candidate
+- 2016: [PorosityAnalyzer: Visual analysis and evaluation of segmentation pipelines to determine the porosity in fiber-reinforced polymers](<https://doi.org/10.1109/vast.2016.7883516>) — provisional native assignment; metadata batch not accepted
+- 2016: [State of the Art in Transfer Functions for Direct Volume Rendering](<https://doi.org/10.1111/cgf.12934>) — provisional native assignment; metadata batch not accepted
+- 2016: [State of the Art in Transfer Functions for Direct Volume Rendering](<https://repositum.tuwien.at/handle/20.500.12708/56598>) — broader bibliography / candidate
+- 2016: [Towards Interactive Visual Exploration of Parallel Programs using a Domain-Specific Language](<https://doi.org/10.1145/2909437.2909459>) — provisional native assignment; metadata batch not accepted
+- 2016: [Towards Quantitative Visual Analytics with Structured Brushing and Linked Statistics](<https://doi.org/10.1111/cgf.12901>) — provisional native assignment; metadata batch not accepted
+- 2016: [Towards Quantitative Visual Analytics with Structured Brushing and Linked Statistics](<https://repositum.tuwien.at/handle/20.500.12708/56630>) — broader bibliography / candidate
+- 2016: [Vis-A-Ware: Integrating Spatial and Non-Spatial Visualization for Visibility-Aware Urban Planning](<https://doi.org/10.1109/tvcg.2016.2520920>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Visual Analysis of Defects in Glass Fiber Reinforced Polymers for 4DCT Interrupted In situ Tests](<https://repositum.tuwien.at/handle/20.500.12708/56628>) — broader bibliography / candidate
+- 2016: [Visual Analysis of Defects in Glass Fiber Reinforced Polymers for 4DCT InterruptedIn situTests](<https://doi.org/10.1111/cgf.12896>) — provisional native assignment; metadata batch not accepted
+- 2016: [Visual Analytics for the Exploration and Assessment of Segmentation Errors](<https://doi.org/10.2312/vcbm.20161287>) — provisional native assignment; metadata batch not accepted
+- 2016: [Visual Analytics for the Exploration and Assessment of Segmentation Errors](<https://doi.org/10.2312/vcbm.20161287>) — broader bibliography / candidate
+- 2016: [Visual Quantification of the Circle of Willis: An Automated Identification and Standardized Representation](<https://doi.org/10.1111/cgf.12988>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Visual Quantification of the Circle of Willis: An Automated Identification and Standardized Representation](<https://repositum.tuwien.at/handle/20.500.12708/149279>) — broader bibliography / candidate
+- 2016: [Visual analytics and rendering for tunnel crack analysis](<https://doi.org/10.1007/s00371-016-1257-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Visual analytics and rendering for tunnel crack analysis - A methodological approach for integrating geometric and attribute data.](<https://doi.org/10.1007/s00371-016-1257-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

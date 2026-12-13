@@ -1,0 +1,287 @@
+# Laura Kovacs
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **96**. Broader retained bibliography records: **280**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Modern View on MCSat](<https://doi.org/10.48550/arxiv.2607.03777>) — provisional native assignment; metadata batch not accepted
+- 2026: [A proof-carrying architecture for synthetic genetic logic circuits under stochastic temporal contracts](<https://doi.org/10.48550/arxiv.2609.38218>) — provisional native assignment; metadata batch not accepted
+- 2026: [Automated Reasoning for Indistinguishability in the CCSA](<https://doi.org/10.1145/3830454.3846552>) — provisional native assignment; metadata batch not accepted
+- 2026: [Certificate-Aware Property-Directed Reachability](<https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_46>) — broader bibliography / candidate
+- 2026: [Certificate-Aware Property-Directed Reachability](<https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_46>) — broader bibliography / candidate
+- 2026: [Completeness of Synthesis Under Realizability Assumptions Using Superposition](<https://doi.org/10.1007/978-3-032-32589-1_2>) — provisional native assignment; metadata batch not accepted
+- 2026: [Completeness of Synthesis Under Realizability Assumptions Using Superposition](<https://doi.org/10.1007/978-3-032-32589-1_2>) — broader bibliography / candidate
+- 2026: [Completeness of Synthesis under Realizability Assumptions using Superposition.](<https://doi.org/10.48550/arxiv.2605.19683>) — broader bibliography / candidate
+- 2026: [Constraint Learning for Non-confluent Proof Search](<https://doi.org/10.1007/978-3-032-06085-3_6>) — broader bibliography / candidate
+- 2026: [Constraint Learning for Non-confluent Proof Search.](<https://doi.org/10.48550/arxiv.2603.05258>) — broader bibliography / candidate
+- 2026: [Finding Connections via Satisfiability Solving.](<https://doi.org/10.48550/arxiv.2603.06345>) — broader bibliography / candidate
+- 2026: [Generalizing CDCL with Graph Backtracking](<https://doi.org/10.4230/lipics.sat.2026.14>) — provisional native assignment; metadata batch not accepted
+- 2026: [Generalizing CDCL with Graph Backtracking](<https://doi.org/10.4230/LIPIcs.SAT.2026.14>) — broader bibliography / candidate
+- 2026: [Generalizing CDCL with Graph Backtracking.](<https://doi.org/10.48550/arxiv.2605.28220>) — broader bibliography / candidate
+- 2026: [Hammering with Vampire in Lean](<https://doi.org/10.48550/arxiv.2610.40310>) — provisional native assignment; metadata batch not accepted
+- 2026: [Introduction to the Special Collection on iFM 2024](<https://doi.org/10.1145/3816002>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLMs and fuzzing in tandem: a new approach to automatically generating weakest preconditions](<https://doi.org/10.1007/s10009-026-00844-2>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLMs and fuzzing in tandem: a new approach to automatically generating weakest preconditions](<https://doi.org/10.1007/s10009-026-00844-2>) — broader bibliography / candidate
+- 2026: [Lean on Vampire Proofs (Short Paper)](<https://doi.org/10.4230/lipics.itp.2026.36>) — provisional native assignment; metadata batch not accepted
+- 2026: [Lean on Vampire Proofs (Short Paper).](<https://doi.org/10.48550/arxiv.2603.26342>) — broader bibliography / candidate
+- 2026: [Moments in Time: Algebraic Analysis for Solvable Loops](<https://doi.org/10.4230/LIPIcs.STACS.2026.2>) — broader bibliography / candidate
+- 2026: [Moments in Time: Algebraic Analysis for Solvable Loops (Invited Talk).](<https://doi.org/10.4230/lipics.stacs.2026.2>) — broader bibliography / candidate
+- 2026: [On Solving String Equations via Powers and Parikh Images](<https://doi.org/10.1007/978-3-032-06085-3_7>) — broader bibliography / candidate
+- 2026: [On Solving String Equations via Powers and Parikh Images.](<https://doi.org/10.48550/arxiv.2603.05273>) — broader bibliography / candidate
+- 2026: [Polar: An Algebraic Analyzer for (Probabilistic) Loops.](<https://doi.org/10.48550/arxiv.2602.14573>) — broader bibliography / candidate
+- 2026: [Polynomial Invariants for Probabilistic Transition Systems with Unbounded Support](<https://doi.org/10.48550/arxiv.2609.02446>) — provisional native assignment; metadata batch not accepted
+- 2026: [Randomized Satisfiability Checking for Non-Linear Arithmetic over Finite Fields](<https://hal.science/hal-05708451v1>) — provisional native assignment; metadata batch not accepted
+- 2026: [Randomized Satisfiability Checking for Non-Linear Arithmetic over Finite Fields](<https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_14>) — broader bibliography / candidate
+- 2026: [Reasoning About Hyperproperties with Automated Theorem Provers](<https://repositum.tuwien.at/handle/20.500.12708/232552>) — broader bibliography / candidate
+- 2026: [SAT in Saturation: A Satisfied Match](<https://doi.org/10.4230/LIPICS.SAT.2026.1>) — broader bibliography / candidate
+- 2026: [SAT in Saturation: A Satisfied Match (Invited Talk).](<https://doi.org/10.4230/lipics.sat.2026.1>) — broader bibliography / candidate
+- 2026: [Saturation-Guided Inductive Synthesis](<https://doi.org/10.4230/LIPIcs.FSCD.2026.2>) — broader bibliography / candidate
+- 2026: [Saturation-Guided Inductive Synthesis (Invited Talk).](<https://doi.org/10.4230/lipics.fscd.2026.2>) — broader bibliography / candidate
+- 2026: [The Vampire Diary](<https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_4>) — broader bibliography / candidate
+- 2026: [The Vampire Diary](<https://doi.org/10.34727/2026/isbn.978-3-85448-093-8_4>) — broader bibliography / candidate
+- 2026: [Vampire Guide: An Interactive Playground for First-Order Theorem Proving and Vampire](<https://doi.org/10.1007/978-3-032-38214-6_22>) — provisional native assignment; metadata batch not accepted
+- 2026: [Vampire Guide: An Interactive Playground for First-Order Theorem Proving and Vampire](<https://doi.org/10.1007/978-3-032-38214-6_22>) — broader bibliography / candidate
+- 2025: [(Un)Solvable loop analysis.](<https://doi.org/10.1007/s10703-024-00455-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [A Neurosymbolic Approach to Loop Invariant Generation via Weakest Precondition Reasoning](<https://doi.org/10.48550/arxiv.2512.15816>) — provisional native assignment; metadata batch not accepted
+- 2025: [Constraint Learning for Non-confluent Proof Search](<https://doi.org/10.1007/978-3-032-06085-3_6>) — provisional native assignment; metadata batch not accepted
+- 2025: [Divide and Conquer: A Compositional Approach to Game-Theoretic Security](<https://doi.org/10.1145/3763120>) — provisional native assignment; metadata batch not accepted
+- 2025: [Divide and Conquer: A Compositional Approach to Game-Theoretic Security](<https://doi.org/10.1145/3763120>) — broader bibliography / candidate
+- 2025: [Finding Connections via Satisfiability Solving](<https://doi.org/10.1007/978-3-032-06085-3_5>) — provisional native assignment; metadata batch not accepted
+- 2025: [FuzzFeed: An Automatic Approach to Weakest Precondition Generation using LLMs and Fuzzing.](<https://doi.org/10.48550/arxiv.2507.05272>) — broader bibliography / candidate
+- 2025: [Game Modeling of Blockchain Protocols](<https://doi.org/10.1007/978-3-032-10794-7_18>) — provisional native assignment; metadata batch not accepted
+- 2025: [Game Modeling of Blockchain Protocols](<https://doi.org/10.1007/978-3-032-10794-7_18>) — broader bibliography / candidate
+- 2025: [LLM-based Generation of Weakest Preconditions and Precise Array Invariants](<https://doi.org/10.1109/FORMALISE66629.2025.00016>) — broader bibliography / candidate
+- 2025: [Lazy Reimplication in Chronological Backtracking.](<https://doi.org/10.48550/arxiv.2501.07457>) — broader bibliography / candidate
+- 2025: [Llm-Based Generation of Weakest Preconditions and Precise Array Invariants](<https://doi.org/10.1109/formalise66629.2025.00016>) — provisional native assignment; metadata batch not accepted
+- 2025: [On Solving String Equations via Powers and Parikh Images](<https://doi.org/10.1007/978-3-032-06085-3_7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Partial Redundancy in Saturation](<https://doi.org/10.1007/978-3-031-99984-0_28>) — provisional native assignment; metadata batch not accepted
+- 2025: [Partial Redundancy in Saturation](<https://doi.org/10.1007/978-3-031-99984-0_28>) — broader bibliography / candidate
+- 2025: [Partial Redundancy in Saturation.](<https://doi.org/10.48550/arxiv.2505.22213>) — broader bibliography / candidate
+- 2025: [Polar: An Algebraic Analyzer for (Probabilistic) Loops](<https://doi.org/10.1007/978-3-031-75783-9_8>) — broader bibliography / candidate
+- 2025: [PolySAT: Word-level Bit-vector Reasoning in Z3](<https://doi.org/10.1007/978-3-031-86695-1_4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [PolySAT: Word-level Bit-vector Reasoning in Z3](<https://doi.org/10.1007/978-3-031-86695-1_4>) — broader bibliography / candidate
+- 2025: [Positive Almost-Sure Termination of Polynomial Random Walks](<https://doi.org/10.1007/978-3-032-05792-1_15>) — provisional native assignment; metadata batch not accepted
+- 2025: [Positive Almost-Sure Termination of Polynomial Random Walks](<https://doi.org/10.1007/978-3-032-05792-1_15>) — broader bibliography / candidate
+- 2025: [Positive Almost-Sure Termination of Polynomial Random Walks.](<https://doi.org/10.48550/arxiv.2504.19575>) — broader bibliography / candidate
+- 2025: [SAT solving for variants of first-order subsumption.](<https://doi.org/10.1007/s10703-024-00454-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Synthesis Benchmarks for Automated Reasoning](<https://doi.org/10.1007/978-3-032-07021-0_2>) — provisional native assignment; metadata batch not accepted
+- 2025: [Synthesis Benchmarks for Automated Reasoning](<https://doi.org/10.1007/978-3-032-07021-0_2>) — broader bibliography / candidate
+- 2025: [Synthesis Benchmarks for Automated Reasoning.](<https://doi.org/10.48550/arxiv.2507.19827>) — broader bibliography / candidate
+- 2025: [Term Ordering Diagrams](<https://doi.org/10.1007/978-3-031-99984-0_29>) — provisional native assignment; metadata batch not accepted
+- 2025: [Term Ordering Diagrams](<https://doi.org/10.1007/978-3-031-99984-0_29>) — broader bibliography / candidate
+- 2025: [Term Ordering Diagrams.](<https://doi.org/10.48550/arxiv.2505.22181>) — broader bibliography / candidate
+- 2025: [The Vampire Diary](<https://doi.org/10.1007/978-3-031-98682-6_4>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Vampire Diary](<https://doi.org/10.1007/978-3-031-98682-6_4>) — broader bibliography / candidate
+- 2025: [The Vampire Diary.](<https://doi.org/10.48550/arxiv.2506.03030>) — broader bibliography / candidate
+- 2024: [(Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00455-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [(Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00455-0>) — broader bibliography / candidate
+- 2024: [Correction: (Un)Solvable loop analysis](<https://doi.org/10.1007/s10703-024-00465-y>) — broader bibliography / candidate
+- 2024: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model](<https://doi.org/10.1109/sp54263.2024.00246>) — provisional native assignment; metadata batch not accepted
+- 2024: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model.](<https://dblp.org/rec/journals/iacr/JeanteurKMR24>) — broader bibliography / candidate
+- 2024: [Embedding the Connection Calculus in Satisfiability Modulo Theories](<https://doi.org/10.34726/5394>) — broader bibliography / candidate
+- 2024: [Getting Saturated with Induction.](<https://doi.org/10.48550/arxiv.2402.18954>) — broader bibliography / candidate
+- 2024: [Induction in Saturation](<https://doi.org/10.1007/978-3-031-63498-7_2>) — provisional native assignment; metadata batch not accepted
+- 2024: [Induction in Saturation](<https://doi.org/10.1007/978-3-031-63498-7_2>) — broader bibliography / candidate
+- 2024: [Lazy Reimplication in Chronological Backtracking](<https://doi.org/10.4230/lipics.sat.2024.9>) — provisional native assignment; metadata batch not accepted
+- 2024: [Lazy Reimplication in Chronological Backtracking](<https://doi.org/10.4230/LIPIcs.SAT.2024.9>) — broader bibliography / candidate
+- 2024: [Linear Loop Synthesis for Quadratic Invariants](<https://doi.org/10.48550/arxiv.2310.05120>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Linear Loop Synthesis for Quadratic Invariants](<https://doi.org/10.4230/LIPIcs.STACS.2024.41>) — broader bibliography / candidate
+- 2024: [Linear Loop Synthesis for Quadratic Invariants.](<https://doi.org/10.4230/lipics.stacs.2024.41>) — broader bibliography / candidate
+- 2024: [MCSat-Based Finite Field Reasoning in the Yices2 SMT Solver (Short Paper)](<https://doi.org/10.1007/978-3-031-63498-7_23>) — provisional native assignment; metadata batch not accepted
+- 2024: [MCSat-Based Finite Field Reasoning in the Yices2 SMT Solver (Short Paper)](<https://doi.org/10.1007/978-3-031-63498-7_23>) — broader bibliography / candidate
+- 2024: [MCSat-based Finite Field Reasoning in the Yices2 SMT Solver.](<https://doi.org/10.48550/arxiv.2402.17927>) — broader bibliography / candidate
+- 2024: [Polar: An Algebraic Analyzer for (Probabilistic) Loops](<https://doi.org/10.1007/978-3-031-75783-9_8>) — provisional native assignment; metadata batch not accepted
+- 2024: [PolySAT: Word-level Bit-vector Reasoning in Z3.](<https://doi.org/10.48550/arxiv.2406.04696>) — broader bibliography / candidate
+- 2024: [PolySAT: Word-level Bit-vector Reasoning in Z3.](<https://doi.org/10.1007/978-3-031-86695-1_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Program Synthesis in Saturation.](<https://doi.org/10.48550/arxiv.2402.18962>) — broader bibliography / candidate
+- 2024: [Reducibility Constraints in Superposition](<https://doi.org/10.1007/978-3-031-63498-7_8>) — provisional native assignment; metadata batch not accepted
+- 2024: [Reducibility Constraints in Superposition](<https://doi.org/10.1007/978-3-031-63498-7_8>) — broader bibliography / candidate
+- 2024: [Rewriting and Inductive Reasoning](<https://doi.org/10.29007/vbfp>) — provisional native assignment; metadata batch not accepted
+- 2024: [Rewriting and Inductive Reasoning](<https://doi.org/10.29007/vbfp>) — broader bibliography / candidate
+- 2024: [Rewriting and Inductive Reasoning.](<https://doi.org/10.48550/arxiv.2402.19199>) — broader bibliography / candidate
+- 2024: [SAT Solving for Variants of First-Order Subsumption.](<https://doi.org/10.48550/arxiv.2412.16058>) — broader bibliography / candidate
+- 2024: [SAT solving for variants of first-order subsumption](<https://doi.org/10.1007/s10703-024-00454-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [SAT solving for variants of first-order subsumption](<https://doi.org/10.1007/s10703-024-00454-1>) — broader bibliography / candidate
+- 2024: [SAT-Based Subsumption Resolution.](<https://doi.org/10.48550/arxiv.2401.17832>) — broader bibliography / candidate
+- 2024: [Saturating Sorting without Sorts](<https://doi.org/10.29007/rg9z>) — provisional native assignment; metadata batch not accepted
+- 2024: [Saturating Sorting without Sorts](<https://doi.org/10.29007/rg9z>) — broader bibliography / candidate
+- 2024: [Saturating Sorting without Sorts.](<https://doi.org/10.48550/arxiv.2403.03712>) — broader bibliography / candidate
+- 2024: [Scaling CheckMate for Game-Theoretic Security](<https://doi.org/10.29007/llnq>) — provisional native assignment; metadata batch not accepted
+- 2024: [Scaling CheckMate for Game-Theoretic Security](<https://doi.org/10.29007/llnq>) — broader bibliography / candidate
+- 2024: [Scaling Game-Theoretic Security Reasoning.](<https://doi.org/10.48550/arxiv.2403.10310>) — broader bibliography / candidate
+- 2024: [Spanning Matrices via Satisfiability Solving.](<https://doi.org/10.48550/arxiv.2402.10610>) — broader bibliography / candidate
+- 2024: [Strong Invariants Are Hard: On the Hardness of Strongest Polynomial Invariants for (Probabilistic) Programs](<https://doi.org/10.1145/3632872>) — provisional native assignment; metadata batch not accepted
+- 2024: [Strong Invariants Are Hard: On the Hardness of Strongest Polynomial Invariants for (Probabilistic) Programs](<https://doi.org/10.1145/3632872>) — broader bibliography / candidate
+- 2024: [Synthesis of Recursive Programs in Saturation](<https://doi.org/10.1007/978-3-031-63498-7_10>) — provisional native assignment; metadata batch not accepted
+- 2024: [Synthesis of Recursive Programs in Saturation](<https://doi.org/10.1007/978-3-031-63498-7_10>) — broader bibliography / candidate
+- 2024: [VIRAS: Conflict-Driven Quantifier Elimination for Integer-Real Arithmetic](<https://doi.org/10.29007/kg4v>) — provisional native assignment; metadata batch not accepted
+- 2024: [VIRAS: Conflict-Driven Quantifier Elimination for Integer-Real Arithmetic](<https://doi.org/10.29007/kg4v>) — broader bibliography / candidate
+- 2023: [(Un)Solvable Loop Analysis.](<https://doi.org/10.48550/arxiv.2306.01597>) — broader bibliography / candidate
+- 2023: [ALASCA: Reasoning in Quantified Linear Arithmetic](<https://doi.org/10.1007/978-3-031-30823-9_33>) — provisional native assignment; metadata batch not accepted
+- 2023: [ALASCA: Reasoning in Quantified Linear Arithmetic](<https://doi.org/10.1007/978-3-031-30823-9_33>) — broader bibliography / candidate
+- 2023: [Algebra-Based Loop Analysis](<https://doi.org/10.1145/3597066.3597150>) — broader bibliography / candidate
+- 2023: [Algebra-Based Loop Analysis.](<https://doi.org/10.1145/3597066.3597150>) — broader bibliography / candidate
+- 2023: [Algebraic Reasoning for (Un)Solvable Loops (Invited Talk)](<https://doi.org/10.4230/LIPICS.MFCS.2023.4>) — broader bibliography / candidate
+- 2023: [Algebraic Reasoning for (Un)Solvable Loops (Invited Talk).](<https://doi.org/10.4230/lipics.mfcs.2023.4>) — broader bibliography / candidate
+- 2023: [Automated Sensitivity Analysis for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-47705-8_2>) — provisional native assignment; metadata batch not accepted
+- 2023: [Automated Sensitivity Analysis for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-47705-8_2>) — broader bibliography / candidate
+- 2023: [Automated Sensitivity Analysis for Probabilistic Loops.](<https://doi.org/10.48550/arxiv.2305.15259>) — broader bibliography / candidate
+- 2023: [CheckMate: Automated Game-Theoretic Security Reasoning](<https://doi.org/10.1145/3576915.3623183>) — provisional native assignment; metadata batch not accepted
+- 2023: [CheckMate: Automated Game-Theoretic Security Reasoning](<https://doi.org/10.1145/3576915.3623183>) — broader bibliography / candidate
+- 2023: [CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model.](<https://doi.org/10.48550/arxiv.2305.12173>) — broader bibliography / candidate
+- 2023: [Embedding the Connection Calculus in Satisfiability Modulo Theories.](<https://dblp.org/rec/conf/arecca/EisenhoferK023>) — broader bibliography / candidate
+- 2023: [From Polynomial Invariants to Linear Loops](<https://doi.org/10.1145/3597066.3597109>) — provisional native assignment; metadata batch not accepted
+- 2023: [From Polynomial Invariants to Linear Loops](<https://doi.org/10.1145/3597066.3597109>) — broader bibliography / candidate
+- 2023: [From Polynomial Invariants to Linear Loops.](<https://doi.org/10.48550/arxiv.2302.06323>) — broader bibliography / candidate
+- 2023: [Linear Loop Synthesis for Quadratic Invariants.](<https://doi.org/10.48550/arxiv.2310.05120>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Lonely Points in Simplices.](<https://doi.org/10.1007/s00454-022-00428-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Non-Classical Logics in Satisfiability Modulo Theories](<https://doi.org/10.1007/978-3-031-43513-3_2>) — provisional native assignment; metadata batch not accepted
+- 2023: [Non-Classical Logics in Satisfiability Modulo Theories](<https://doi.org/10.1007/978-3-031-43513-3_2>) — broader bibliography / candidate
+- 2023: [Program Synthesis in Saturation](<https://doi.org/10.1007/978-3-031-38499-8_18>) — provisional native assignment; metadata batch not accepted
+- 2023: [Program Synthesis in Saturation](<https://doi.org/10.1007/978-3-031-38499-8_18>) — broader bibliography / candidate
+- 2023: [Refining Unification with Abstraction](<https://doi.org/10.29007/h65j>) — provisional native assignment; metadata batch not accepted
+- 2023: [Refining Unification with Abstraction](<https://doi.org/10.29007/h65j>) — broader bibliography / candidate
+- 2023: [Reshaping Unplugged Computer Science Workshops for Primary School Education](<https://doi.org/10.1007/978-3-031-44900-0_11>) — provisional native assignment; metadata batch not accepted
+- 2023: [Reshaping Unplugged Computer Science Workshops for Primary School Education](<https://doi.org/10.1007/978-3-031-44900-0_11>) — broader bibliography / candidate
+- 2023: [SAT-Based Subsumption Resolution](<https://doi.org/10.1007/978-3-031-38499-8_11>) — provisional native assignment; metadata batch not accepted
+- 2023: [SAT-Based Subsumption Resolution](<https://doi.org/10.1007/978-3-031-38499-8_11>) — broader bibliography / candidate
+- 2023: [SMT Solving over Finite Field Arithmetic](<https://doi.org/10.29007/4n6w>) — provisional native assignment; metadata batch not accepted
+- 2023: [SMT Solving over Finite Field Arithmetic](<https://doi.org/10.29007/4n6w>) — broader bibliography / candidate
+- 2023: [SMT Solving over Finite Field Arithmetic.](<https://doi.org/10.48550/arxiv.2305.00028>) — broader bibliography / candidate
+- 2023: [Satisfiability Modulo Custom Theories in Z3](<https://doi.org/10.1007/978-3-031-24950-1_5>) — provisional native assignment; metadata batch not accepted
+- 2023: [Satisfiability Modulo Custom Theories in Z3](<https://doi.org/10.1007/978-3-031-24950-1_5>) — broader bibliography / candidate
+- 2023: [Strong Invariants Are Hard: On the Hardness of Strongest Polynomial Invariants for (Probabilistic) Programs.](<https://doi.org/10.48550/arxiv.2307.10902>) — broader bibliography / candidate
+- 2023: [Symbolic Computation in Automated Program Reasoning](<https://doi.org/10.1007/978-3-031-27481-7_1>) — provisional native assignment; metadata batch not accepted
+- 2023: [Symbolic Computation in Automated Program Reasoning](<https://doi.org/10.1007/978-3-031-27481-7_1>) — broader bibliography / candidate
+- 2023: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols](<https://doi.org/10.1109/csf57540.2023.00003>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols](<https://doi.org/10.1109/CSF57540.2023.00003>) — broader bibliography / candidate
+- 2023: [What Else is Undecidable About Loops?](<https://doi.org/10.1007/978-3-031-28083-2_11>) — provisional native assignment; metadata batch not accepted
+- 2023: [What Else is Undecidable About Loops?](<https://doi.org/10.1007/978-3-031-28083-2_11>) — broader bibliography / candidate
+- 2022: [Algebra-Based Reasoning for Loop Synthesis](<https://doi.org/10.1145/3527458>) — provisional native assignment; metadata batch not accepted
+- 2022: [Algebra-Based Reasoning for Loop Synthesis](<https://doi.org/10.1145/3527458>) — broader bibliography / candidate
+- 2022: [Algebra-Based Reasoning for Loop Synthesis.](<https://doi.org/10.48550/arxiv.2206.11495>) — broader bibliography / candidate
+- 2022: [An SMT Approach for Solving Polynomials over Finite Fields.](<https://dblp.org/rec/conf/smt/HaderK22>) — broader bibliography / candidate
+- 2022: [Automated Reasoning: 11th International Joint Conference (IJCAR 2022)](<https://doi.org/10.1007/978-3-031-10769-6>) — broader bibliography / candidate
+- 2022: [Distribution Estimation for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-16336-4_2>) — provisional native assignment; metadata batch not accepted
+- 2022: [Distribution Estimation for Probabilistic Loops](<https://doi.org/10.1007/978-3-031-16336-4_2>) — broader bibliography / candidate
+- 2022: [First-Order Subsumption via SAT Solving](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_22>) — broader bibliography / candidate
+- 2022: [First-Order Subsumption via SAT Solving.](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_22>) — broader bibliography / candidate
+- 2022: [Getting Saturated with Induction](<https://doi.org/10.1007/978-3-031-22337-2_15>) — provisional native assignment; metadata batch not accepted
+- 2022: [Getting Saturated with Induction](<https://doi.org/10.1007/978-3-031-22337-2_15>) — broader bibliography / candidate
+- 2022: [Lemmaless Induction in Trace Logic](<https://doi.org/10.1007/978-3-031-16681-5_14>) — provisional native assignment; metadata batch not accepted
+- 2022: [Lemmaless Induction in Trace Logic](<https://doi.org/10.34726/5860>) — broader bibliography / candidate
+- 2022: [Lonely Points in Simplices](<https://doi.org/10.1007/s00454-022-00428-2>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Lonely Points in Simplices](<https://doi.org/10.1007/s00454-022-00428-2>) — broader bibliography / candidate
+- 2022: [Moment-based analysis of Bayesian network properties](<https://doi.org/10.1016/j.tcs.2021.12.021>) — broader bibliography / candidate
+- 2022: [Moment-based analysis of Bayesian network properties.](<https://doi.org/10.1016/j.tcs.2021.12.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Solving Invariant Generation for Unsolvable Loops](<https://doi.org/10.1007/978-3-031-22308-2_3>) — provisional native assignment; metadata batch not accepted
+- 2022: [Solving Invariant Generation for Unsolvable Loops](<https://doi.org/10.1007/978-3-031-22308-2_3>) — broader bibliography / candidate
+- 2022: [Solving Invariant Generation for Unsolvable Loops.](<https://doi.org/10.48550/arxiv.2206.06943>) — broader bibliography / candidate
+- 2022: [Tests and Proofs](<https://doi.org/10.1007/978-3-031-09827-7>) — broader bibliography / candidate
+- 2022: [The RAPID Software Verification Framework](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_32>) — broader bibliography / candidate
+- 2022: [The Rapid Software Verification Framework.](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_32>) — broader bibliography / candidate
+- 2022: [The Vampire Approach to Induction (short paper).](<https://dblp.org/rec/conf/paar/HajduKRV22>) — broader bibliography / candidate
+- 2022: [The probabilistic termination tool amber](<https://doi.org/10.1007/s10703-023-00424-z>) — provisional native assignment; metadata batch not accepted
+- 2022: [The probabilistic termination tool amber](<https://doi.org/10.1007/s10703-023-00424-z>) — broader bibliography / candidate
+- 2022: [This Is the Moment for Probabilistic Loops](<https://doi.org/10.1145/3563341>) — broader bibliography / candidate
+- 2022: [This is the Moment for Probabilistic Loops.](<https://doi.org/10.48550/arxiv.2204.07185>) — broader bibliography / candidate
+- 2022: [This is the moment for probabilistic loops](<https://doi.org/10.1145/3563341>) — provisional native assignment; metadata batch not accepted
+- 2022: [User-Propagation for Custom Theories in SMT Solving](<https://doi.org/10.34726/4104>) — broader bibliography / candidate
+- 2022: [User-Propagators for Custom Theories in SMT Solving.](<https://dblp.org/rec/conf/smt/BjornerEK22>) — broader bibliography / candidate
+- 2021: [Algebra-Based Synthesis of Loops and Their Invariants (Invited Paper)](<https://doi.org/10.1007/978-3-030-67067-2_2>) — provisional native assignment; metadata batch not accepted
+- 2021: [Algebra-based Synthesis of Loops and their Invariants](<https://easychair.org/publications/preprint_open/Vt9t>) — broader bibliography / candidate
+- 2021: [Algebra-based Synthesis of Loops and their Invariants (Invited Paper).](<https://dblp.org/rec/journals/corr/abs-2103-03599>) — broader bibliography / candidate
+- 2021: [Automated Generation of Exam Sheets for Automated Deduction](<https://doi.org/10.1007/978-3-030-81097-9_15>) — provisional native assignment; metadata batch not accepted
+- 2021: [Automated Generation of Exam Sheets for Automated Deduction](<https://doi.org/10.34726/1562>) — broader bibliography / candidate
+- 2021: [Automated Termination Analysis of Polynomial Probabilistic Programs](<https://doi.org/10.1007/978-3-030-72019-3_18>) — provisional native assignment; metadata batch not accepted
+- 2021: [Automated Termination Analysis of Polynomial Probabilistic Programs](<https://doi.org/10.1007/978-3-030-72019-3_18>) — broader bibliography / candidate
+- 2021: [Automating Induction by Reflection](<https://doi.org/10.4204/eptcs.337.4>) — provisional native assignment; metadata batch not accepted
+- 2021: [Automating Induction by Reflection.](<https://dblp.org/rec/journals/corr/abs-2106-05066>) — broader bibliography / candidate
+- 2021: [Formalizing Graph Trail Properties in Isabelle/HOL.](<https://dblp.org/rec/journals/corr/abs-2103-03607>) — broader bibliography / candidate
+- 2021: [Induction with Recursive Definitions in Superposition](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_34>) — broader bibliography / candidate
+- 2021: [Induction with Recursive Definitions in Superposition.](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_34>) — broader bibliography / candidate
+- 2021: [Inductive Benchmarks for Automated Reasoning](<https://doi.org/10.1007/978-3-030-81097-9_9>) — provisional native assignment; metadata batch not accepted
+- 2021: [Inductive Benchmarks for Automated Reasoning](<https://doi.org/10.34726/1563>) — broader bibliography / candidate
+- 2021: [Integer Induction in Saturation](<https://doi.org/10.1007/978-3-030-79876-5_21>) — provisional native assignment; metadata batch not accepted
+- 2021: [Integer Induction in Saturation](<https://doi.org/10.34726/1561>) — broader bibliography / candidate
+- 2021: [MORA - Automatic Generation of Moment-Based Invariants.](<https://dblp.org/rec/journals/corr/abs-2103-03908>) — broader bibliography / candidate
+- 2021: [Moment-based analysis of Bayesian network properties](<https://doi.org/10.1016/j.tcs.2021.12.021>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Summing Up Smart Transitions.](<https://dblp.org/rec/journals/corr/abs-2105-07663>) — broader bibliography / candidate
+- 2021: [Summing up Smart Transitions](<https://doi.org/10.1007/978-3-030-81685-8_15>) — provisional native assignment; metadata batch not accepted
+- 2021: [The Probabilistic Termination Tool Amber.](<https://doi.org/10.1007/978-3-030-90870-6_36>) — broader bibliography / candidate
+- 2021: [The Probabilistic Termination Tool Amber.](<https://dblp.org/rec/journals/corr/abs-2107-13072>) — broader bibliography / candidate
+- 2021: [Towards a Game-Theoretic Security Analysis of Off-Chain Protocols.](<https://dblp.org/rec/journals/corr/abs-2109-07429>) — broader bibliography / candidate
+- 2020: [Algebra-Based Loop Synthesis](<https://doi.org/10.1007/978-3-030-63461-2_24>) — provisional native assignment; metadata batch not accepted
+- 2020: [Algebra-based Loop Synthesis.](<https://dblp.org/rec/journals/corr/abs-2004-11787>) — broader bibliography / candidate
+- 2020: [Analysis of Bayesian Networks via Prob-Solvable Loops](<https://doi.org/10.1007/978-3-030-64276-1_12>) — provisional native assignment; metadata batch not accepted
+- 2020: [Analysis of Bayesian Networks via Prob-Solvable Loops.](<https://dblp.org/rec/journals/corr/abs-2007-09450>) — broader bibliography / candidate
+- 2020: [Automated Termination Analysis of Polynomial Probabilistic Programs.](<https://dblp.org/rec/journals/corr/abs-2010-03444>) — broader bibliography / candidate
+- 2020: [Formalizing Graph Trail Properties in Isabelle/HOL](<https://doi.org/10.1007/978-3-030-53518-6_12>) — provisional native assignment; metadata batch not accepted
+- 2020: [Formalizing Graph Trail Properties in Isabelle/HOL](<https://doi.org/10.1007/978-3-030-53518-6_12>) — broader bibliography / candidate
+- 2020: [Induction with Generalization in Superposition Reasoning](<https://doi.org/10.1007/978-3-030-53518-6_8>) — provisional native assignment; metadata batch not accepted
+- 2020: [Induction with Generalization in Superposition Reasoning](<https://doi.org/10.34726/961>) — broader bibliography / candidate
+- 2020: [Interactive Visualization of Saturation Attempts in Vampire.](<https://dblp.org/rec/journals/corr/abs-2001-04100>) — broader bibliography / candidate
+- 2020: [Mora - Automatic Generation of Moment-Based Invariants](<https://doi.org/10.1007/978-3-030-45190-5_28>) — provisional native assignment; metadata batch not accepted
+- 2020: [Mora - Automatic Generation of Moment-Based Invariants](<https://doi.org/10.1007/978-3-030-45190-5_28>) — broader bibliography / candidate
+- 2020: [Portfolio SAT and SMT Solving of Cardinality Constraints in Sensor Network Optimization](<https://doi.org/10.34726/341>) — broader bibliography / candidate
+- 2020: [Proceedings of the 23rd International Conference on Logic for Programming, Artificial Intelligence and Reasoning (LPAR-23)](<https://repositum.tuwien.at/handle/20.500.12708/24792>) — broader bibliography / candidate
+- 2020: [Proceedings of the 31st International Conference on Concurrency Theory (CONCUR)](<https://repositum.tuwien.at/handle/20.500.12708/24793>) — broader bibliography / candidate
+- 2020: [Subsumption Demodulation in First-Order Theorem Proving](<https://doi.org/10.1007/978-3-030-51074-9_17>) — provisional native assignment; metadata batch not accepted
+- 2020: [Subsumption Demodulation in First-Order Theorem Proving.](<https://dblp.org/rec/journals/corr/abs-2001-10213>) — broader bibliography / candidate
+- 2020: [Superposition Reasoning about Quantified Bitvector Formulas](<https://doi.org/10.34726/342>) — broader bibliography / candidate
+- 2020: [Trace Logic for Inductive Loop Reasoning](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_33>) — provisional native assignment; metadata batch not accepted
+- 2020: [Trace Logic for Inductive Loop Reasoning.](<https://dblp.org/rec/journals/corr/abs-2008-01387>) — broader bibliography / candidate
+- 2019: [Automatic Generation of Moment-Based Invariants for Prob-Solvable Loops](<https://doi.org/10.1007/978-3-030-31784-3_15>) — provisional native assignment; metadata batch not accepted
+- 2019: [Automatic Generation of Moment-Based Invariants for Prob-Solvable Loops.](<https://dblp.org/rec/journals/corr/abs-1905-02835>) — broader bibliography / candidate
+- 2019: [Foreword](<https://doi.org/10.1007/s11786-019-00411-w>) — broader bibliography / candidate
+- 2019: [Foreword : Formalization of geometry, automated and interactive geometric reasoning](<https://doi.org/10.1007/s10472-019-9617-2>) — broader bibliography / candidate
+- 2019: [Interactive Visualization of Saturation Attempts in Vampire](<https://doi.org/10.1007/978-3-030-34968-4_28>) — provisional native assignment; metadata batch not accepted
+- 2019: [Interactive Visualization of Saturation Attempts in Vampire](<https://doi.org/10.1007/978-3-030-34968-4_28>) — broader bibliography / candidate
+- 2019: [Lonely Points in Simplices.](<https://dblp.org/rec/journals/corr/abs-1905-08747>) — broader bibliography / candidate
+- 2019: [Portfolio SAT and SMT Solving of Cardinality Constraints in Sensor Network Optimization](<https://doi.org/10.1109/synasc49474.2019.00021>) — provisional native assignment; metadata batch not accepted
+- 2019: [Superposition Reasoning about Quantified Bitvector Formulas](<https://doi.org/10.1109/synasc49474.2019.00022>) — provisional native assignment; metadata batch not accepted
+- 2019: [Verifying Relational Properties using Trace Logic](<https://doi.org/10.23919/fmcad.2019.8894277>) — provisional native assignment; metadata batch not accepted
+- 2019: [Verifying Relational Properties using Trace Logic.](<https://dblp.org/rec/journals/corr/abs-1906-09899>) — broader bibliography / candidate
+- 2018: [A Clausal Normal Form Translation for FOOL](<https://doi.org/10.29007/ltkk>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [A FOOLish Encoding of the Next State Relations of Imperative Programs](<https://doi.org/10.1007/978-3-319-94205-6_27>) — provisional native assignment; metadata batch not accepted
+- 2018: [A FOOLish Encoding of the Next State Relations of Imperative Programs](<https://doi.org/10.1007/978-3-319-94205-6_27>) — broader bibliography / candidate
+- 2018: [Aligator.jl - A Julia Package for Loop Invariant Generation.](<https://dblp.org/rec/journals/corr/abs-1808-05394>) — broader bibliography / candidate
+- 2018: [Aligator.jl – A Julia Package for Loop Invariant Generation](<https://doi.org/10.1007/978-3-319-96812-4_10>) — provisional native assignment; metadata batch not accepted
+- 2018: [Automated Reasoning for Systems Engineering](<https://repositum.tuwien.at/handle/20.500.12708/57375>) — broader bibliography / candidate
+- 2018: [First-Order Interpolation and Interpolating Proof Systems](<https://doi.org/10.29007/1qb8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Invariant Generation for Multi-Path Loops with Polynomial Assignments.](<https://dblp.org/rec/journals/corr/abs-1801-03967>) — broader bibliography / candidate
+- 2018: [Invariant Generation for Multi-Path Loops with Polynomial Assignments.](<https://doi.org/10.1007/978-3-319-73721-8_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Loop Analysis by Quantification over Iterations](<https://doi.org/10.29007/269p>) — provisional native assignment; metadata batch not accepted
+- 2018: [Loop Analysis by Quantification over Iterations](<https://doi.org/10.29007/269p>) — broader bibliography / candidate
+- 2018: [Low-order recombinations of C-Finite sequences](<https://dialnet.unirioja.es/servlet/articulo?codigo=7335094>) — broader bibliography / candidate
+- 2018: [Reasoning About Loops Using Vampire](<https://doi.org/10.29007/tcvj>) — broader bibliography / candidate
+- 2018: [SAT solving experiments in Vampire](<https://doi.org/10.29007/5l47>) — provisional native assignment; metadata batch not accepted
+- 2018: [Theory-Specific Reasoning about Loops with Arrays using Vampire](<https://doi.org/10.29007/qk21>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Vampire 2017. Proceedings of the 4th Vampire Workshop](<https://repositum.tuwien.at/handle/20.500.12708/24544>) — broader bibliography / candidate
+- 2017: [A Supervisory Control Algorithm Based on Property-Directed Reachability](<https://doi.org/10.1007/978-3-319-70389-3_8>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Supervisory Control Algorithm Based on Property-Directed Reachability.](<https://dblp.org/rec/journals/corr/abs-1711-06501>) — broader bibliography / candidate
+- 2017: [Automated Generation of Non-Linear Loop Invariants Utilizing Hypergeometric Sequences](<https://doi.org/10.1145/3087604.3087623>) — provisional native assignment; metadata batch not accepted
+- 2017: [Automated Generation of Non-Linear Loop Invariants Utilizing Hypergeometric Sequences.](<https://dblp.org/rec/journals/corr/HumenbergerJK17>) — broader bibliography / candidate
+- 2017: [Coming to Terms with Quantified Reasoning](<https://doi.org/10.1145/3009837>) — broader bibliography / candidate
+- 2017: [Coming to terms with quantified reasoning](<https://doi.org/10.1145/3093333.3009887>) — provisional native assignment; metadata batch not accepted
+- 2017: [Coming to terms with quantified reasoning.](<https://doi.org/10.1145/3009837.3009887>) — broader bibliography / candidate
+- 2017: [First-Order Interpolation and Grey Areas of Proofs (Invited Talk)](<https://doi.org/10.4230/LIPIcs.CSL.2017.3>) — broader bibliography / candidate
+- 2017: [First-Order Interpolation and Grey Areas of Proofs (Invited Talk).](<https://doi.org/10.4230/lipics.csl.2017.3>) — broader bibliography / candidate
+- 2017: [First-Order Interpolation and Interpolating Proof Systems](<https://repositum.tuwien.at/handle/20.500.12708/57308>) — broader bibliography / candidate
+- 2017: [First-Order Interpolation and Interpolating Proof Systems.](<https://doi.org/10.29007/1qb8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Invariant Generation for Multi-Path Loops with Polynomial Assignments](<https://doi.org/10.1007/978-3-319-73721-8_11>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Replacing Conjectures by Positive Knowledge: Inferring Proven Precise Worst-Case Execution Time Bounds Using Symbolic Execution](<https://doi.org/10.1016/j.jsc.2016.07.023>) — broader bibliography / candidate
+- 2017: [Replacing conjectures by positive knowledge: Inferring proven precise worst-case execution time bounds using symbolic execution.](<https://doi.org/10.1016/j.jsc.2016.07.023>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Splitting Proofs for Interpolation](<https://doi.org/10.1007/978-3-319-63046-5_18>) — provisional native assignment; metadata batch not accepted
+- 2017: [Splitting Proofs for Interpolation.](<https://dblp.org/rec/journals/corr/abs-1711-02503>) — broader bibliography / candidate
+- 2017: [Symbolic Computation and Automated Reasoning for Program Analysis.](<https://dblp.org/rec/journals/corr/Kovacs17>) — broader bibliography / candidate
+- 2016: [A Clausal Normal Form Translation for FOOL](<https://repositum.tuwien.at/handle/20.500.12708/56716>) — broader bibliography / candidate
+- 2016: [A Clausal Normal Form Translation for FOOL.](<https://doi.org/10.29007/ltkk>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Coming to Terms with Quantified Reasoning.](<https://dblp.org/rec/journals/corr/KovacsRV16>) — broader bibliography / candidate
+- 2016: [Replacing conjectures by positive knowledge: Inferring proven precise worst-case execution time bounds using symbolic execution](<https://doi.org/10.1016/j.jsc.2016.07.023>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Symbolic Computation and Automated Reasoning for Program Analysis](<https://doi.org/10.1007/978-3-319-33693-0_2>) — provisional native assignment; metadata batch not accepted
+- 2016: [Symbolic Computation and Automated Reasoning for Program Analysis](<https://doi.org/10.1007/978-3-319-33693-0_2>) — broader bibliography / candidate
+- 2016: [The vampire and the FOOL](<https://doi.org/10.1145/2854065.2854071>) — broader bibliography / candidate
+- 2016: [The vampire and the FOOL.](<https://doi.org/10.1145/2854065.2854071>) — broader bibliography / candidate
+- 2016: [Theory-Specific Reasoning about Loops with Arrays using Vampire.](<https://doi.org/10.29007/qk21>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

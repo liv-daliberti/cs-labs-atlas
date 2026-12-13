@@ -1,0 +1,142 @@
+# Magdalena Ortiz
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **13**. Broader retained bibliography records: **135**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Horn Extension of DL-Lite with NL data complexity.](<https://dblp.org/rec/conf/dlog/ArpasiBO26>) — broader bibliography / candidate
+- 2026: [A Horn extension of DL-Lite with NL data complexity](<https://doi.org/10.48550/arxiv.2605.13367>) — provisional native assignment; metadata batch not accepted
+- 2026: [Reaching for the Stars in EL* Concept Learning](<https://doi.org/10.34726/12720>) — broader bibliography / candidate
+- 2026: [Reaching for the Stars in ℰℒ Concept Learning.](<https://dblp.org/rec/conf/dlog/GortworstOOT26>) — broader bibliography / candidate
+- 2026: [Rewriting Ontology-Mediated Property Graph Queries into GQL](<https://doi.org/10.48550/arxiv.2608.20092>) — provisional native assignment; metadata batch not accepted
+- 2026: [Rewriting Ontology-Mediated Property Graph Queries into GQL](<https://doi.org/10.1145/3799682.3841030>) — broader bibliography / candidate
+- 2026: [SHACL validation in the presence of ontologies: Semantics and rewriting techniques](<https://doi.org/10.1016/j.artint.2026.104483>) — provisional native assignment; metadata batch not accepted
+- 2026: [SHACL validation in the presence of ontologies: Semantics and rewriting techniques](<https://doi.org/10.1016/j.artint.2026.104483>) — broader bibliography / candidate
+- 2026: [Shapes from Examples: Foundations of Shape Learning in Recursive SHACL](<https://doi.org/10.1007/978-3-032-42015-2_19>) — provisional native assignment; metadata batch not accepted
+- 2026: [Shapes from Examples: Foundations of Shape Learning in Recursive SHACL](<https://doi.org/10.34726/12721>) — broader bibliography / candidate
+- 2026: [Shapes from Examples: Foundations of Shape Learning in Recursive SHACL.](<https://doi.org/10.48550/arxiv.2607.27934>) — broader bibliography / candidate
+- 2026: [Static Analysis of Recursive SHACL](<https://doi.org/10.24963/kr.2026/50>) — provisional native assignment; metadata batch not accepted
+- 2026: [Static Analysis of Recursive SHACL](<https://doi.org/10.24963/kr.2026/50>) — broader bibliography / candidate
+- 2026: [Static Analysis of Recursive SHACL.](<https://doi.org/10.48550/arxiv.2605.02787>) — broader bibliography / candidate
+- 2025: [Expressive Description Logics with Rich Yet Affordable Numeric Constraints](<https://doi.org/10.24963/kr.2025/66>) — provisional native assignment; metadata batch not accepted
+- 2025: [Expressive Description Logics with Rich Yet Affordable Numeric Constraints](<https://doi.org/10.24963/kr.2025/66>) — broader bibliography / candidate
+- 2025: [Graph Learning via Logic-Based Weisfeiler-Leman Variants and Tabularization](<https://doi.org/10.48550/arxiv.2508.10651>) — provisional native assignment; metadata batch not accepted
+- 2025: [Minimal Model Reasoning in Description Logics: Don't Try This at Home!](<https://doi.org/10.48550/arxiv.2508.05350>) — broader bibliography / candidate
+- 2025: [Minimal Model Reasoning in Description Logics: Don't Try This at Home! (Extended Abstract).](<https://dblp.org/rec/conf/dlog/StefanoMOS25>) — broader bibliography / candidate
+- 2025: [Minimal Model Reasoning in Description Logics: Don’t Try This at Home!](<https://doi.org/10.24963/kr.2025/27>) — provisional native assignment; metadata batch not accepted
+- 2025: [Minimal Model Reasoning in Description Logics: Don’t Try This at Home!](<https://doi.org/10.24963/kr.2025/27>) — broader bibliography / candidate
+- 2025: [Proceedings of the 22nd International Conference on Principles of Knowledge Representation and Reasoning](<https://doi.org/10.24963/kr.2025>) — broader bibliography / candidate
+- 2025: [Query Rewriting for Nested Navigational Queries over Property Graphs.](<https://dblp.org/rec/conf/dlog/LohnertAOO25>) — broader bibliography / candidate
+- 2025: [SHACL Validation Under Graph Updates](<https://doi.org/10.1007/978-3-032-09527-5_8>) — provisional native assignment; metadata batch not accepted
+- 2025: [SHACL Validation Under Graph Updates](<https://doi.org/10.1007/978-3-032-09527-5_8>) — broader bibliography / candidate
+- 2025: [SHACL Validation in the Presence of Ontologies: Semantics and Rewriting Techniques.](<https://doi.org/10.48550/arxiv.2507.12286>) — broader bibliography / candidate
+- 2025: [SHACL Validation under Graph Updates (Extended Paper)](<https://doi.org/10.48550/arxiv.2508.00137>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Practicable Algorithms for Rewriting Graph Queries Beyond DL-Lite](<https://doi.org/10.1007/978-3-031-94575-5_19>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Practicable Algorithms for Rewriting Graph Queries Beyond DL-Lite](<https://doi.org/10.1007/978-3-031-94575-5_19>) — broader bibliography / candidate
+- 2025: [Towards Practicable Defeasible Reasoning for ABoxes](<https://doi.org/10.1007/978-3-032-04587-4_14>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Practicable Defeasible Reasoning for ABoxes](<https://doi.org/10.1007/978-3-032-04587-4_14>) — broader bibliography / candidate
+- 2025: [Towards Practicable Defeasible Reasoning for ABoxes (Extended Abstract).](<https://dblp.org/rec/conf/dlog/HaldimannOS25>) — broader bibliography / candidate
+- 2025: [Towards SHACL Validation of Evolving Graphs](<https://ceur-ws.org/Vol-3954/paper1130.pdf>) — broader bibliography / candidate
+- 2025: [Very Expressive Description Logics with Rich yet Affordable Numeric Constraints](<https://ceur-ws.org/Vol-4091/paper35.pdf>) — broader bibliography / candidate
+- 2025: [Very Expressive Description Logics with Rich yet Affordable Numeric Constraints (Extended Abstract).](<https://dblp.org/rec/conf/dlog/StefanoLOS25>) — broader bibliography / candidate
+- 2024: [Datalog rewritability and data complexity of ALCHOIQ with closed predicates](<https://doi.org/10.1016/j.artint.2024.104099>) — provisional native assignment; metadata batch not accepted
+- 2024: [Datalog rewritability and data complexity of ALCHOIQ with closed predicates](<https://doi.org/10.1016/j.artint.2024.104099>) — broader bibliography / candidate
+- 2024: [Foundations of Information and Knowledge Systems : 13th International Symposium, FoIKS 2024, Sheffield, UK, April 8–11, 2024, Proceedings](<https://doi.org/10.1007/978-3-031-56940-1>) — broader bibliography / candidate
+- 2024: [Proceedings of the 21st International Conference on Principles of Knowledge Representation and Reasoning](<https://doi.org/10.24963/kr.2024>) — broader bibliography / candidate
+- 2024: [Reasoning with the Core Chase: the Case of SHACL Validation over ELHI Knowledge Bases.](<https://dblp.org/rec/conf/dlog/Oudshoorn0S24>) — broader bibliography / candidate
+- 2024: [Towards Practicable Algorithms for Rewriting Graph Queries beyond DL-Lite (Extended Abstract).](<https://dblp.org/rec/conf/dlog/LohnertAOO24>) — broader bibliography / candidate
+- 2024: [Towards Practicable Algorithms for Rewriting Graph Queries beyond DL-Lite.](<https://doi.org/10.48550/arxiv.2405.18181>) — broader bibliography / candidate
+- 2024: [Towards SHACL Validation of Evolving Graphs.](<https://dblp.org/rec/conf/amw/Ahmetaj0S24>) — broader bibliography / candidate
+- 2023: [A Short Introduction to SHACL for Logicians.](<https://doi.org/10.1007/978-3-031-39784-4_2>) — broader bibliography / candidate
+- 2023: [Circumscription in DL-Lite: Progress Report.](<https://dblp.org/rec/conf/dlog/BonattiS0S23>) — broader bibliography / candidate
+- 2023: [Description Logics with Pointwise Circumscription](<https://doi.org/10.24963/ijcai.2023/353>) — broader bibliography / candidate
+- 2023: [Description Logics with Pointwise Circumscription.](<https://doi.org/10.24963/ijcai.2023/353>) — broader bibliography / candidate
+- 2023: [On the Expressive Power of Ontology-Mediated Queries: Capturing coNP.](<https://dblp.org/rec/conf/dlog/Lukumbuzya0S23>) — broader bibliography / candidate
+- 2023: [On the Way to Temporal OBDA Systems (short paper).](<https://dblp.org/rec/conf/amw/CalvaneseO0S23>) — broader bibliography / candidate
+- 2023: [Reconciling SHACL and Ontologies: Semantics and Validation via Rewriting (Extended Abstract).](<https://dblp.org/rec/conf/dlog/Ahmetaj0OS23>) — broader bibliography / candidate
+- 2023: [Reconciling SHACL and Ontologies: Semantics and Validation via Rewriting.](<https://dblp.org/rec/conf/semweb/OudshoornA0S23>) — broader bibliography / candidate
+- 2023: [Reconciling SHACL and Ontologies: Semantics and Validation via Rewriting.](<https://doi.org/10.3233/faia230250>) — broader bibliography / candidate
+- 2023: [Rewriting Ontology-Mediated Navigational Queries into Cypher.](<https://dblp.org/rec/conf/dlog/DragovicO023>) — broader bibliography / candidate
+- 2022: [Actions over Core-Closed Knowledge Bases.](<https://doi.org/10.1007/978-3-031-10769-6_17>) — broader bibliography / candidate
+- 2022: [Actions over Core-closed Knowledge Bases](<https://doi.org/10.48550/arxiv.2202.12592>) — broader bibliography / candidate
+- 2022: [Actions over Core-closed Knowledge Bases.](<https://dblp.org/rec/journals/corr/abs-2202-12592>) — broader bibliography / candidate
+- 2022: [Magic Shapes for SHACL Validation](<https://doi.org/10.14778/3547305.3547329>) — broader bibliography / candidate
+- 2022: [Magic Shapes for SHACL Validation.](<https://doi.org/10.14778/3547305.3547329>) — broader bibliography / candidate
+- 2022: [Pointwise Circumscription in Description Logics.](<https://dblp.org/rec/conf/dlog/Stefano0S22>) — broader bibliography / candidate
+- 2021: [Closed- and Open-world Reasoning in DL-Lite for Cloud Infrastructure Security](<https://doi.org/10.24963/kr.2021/17>) — broader bibliography / candidate
+- 2021: [Closed- and Open-world Reasoning in DL-Lite for Cloud Infrastructure Security (Extended Abstract).](<https://dblp.org/rec/conf/dlog/CauliOP21>) — broader bibliography / candidate
+- 2021: [Closed- and Open-world Reasoning in DL-Lite for Cloud Infrastructure Security.](<https://doi.org/10.24963/kr.2021/17>) — broader bibliography / candidate
+- 2021: [Explanations for Non-validation in SHACL.](<https://dblp.org/rec/conf/semweb/AhmetajDOPSS21>) — broader bibliography / candidate
+- 2021: [Magic Shapes for Validation in SHACL.](<https://dblp.org/rec/conf/semweb/AhmetajLOS21>) — broader bibliography / candidate
+- 2021: [Ontologies for On-Demand Designof Data-Centric Systems](<https://repositum.tuwien.at/handle/20.500.12708/55671>) — broader bibliography / candidate
+- 2021: [Query Rewriting for Horn-SHIQ Plus Rules](<https://doi.org/10.1609/aaai.v26i1.8219>) — broader bibliography / candidate
+- 2021: [Reasoning about Explanations for Non-validation in SHACL](<https://doi.org/10.24963/kr.2021/2>) — broader bibliography / candidate
+- 2021: [Reasoning about Explanations for Non-validation in SHACL (Extended Abstract).](<https://dblp.org/rec/conf/dlog/AhmetajDOPSS21>) — broader bibliography / candidate
+- 2021: [Reasoning about Explanations for Non-validation in SHACL.](<https://doi.org/10.24963/kr.2021/2>) — broader bibliography / candidate
+- 2020: [A Framework for Exploratory Query Answering with Ontologies.](<https://dblp.org/rec/conf/dlog/AndreselIO20>) — broader bibliography / candidate
+- 2020: [An ExpTime Upper Bound for $\mathcal{ALC}$ with Integers (Extended Version)](<https://doi.org/10.48550/arxiv.2006.02078>) — broader bibliography / candidate
+- 2020: [An ExpTime Upper Bound for ALC with Integers](<https://doi.org/10.24963/kr.2020/61>) — broader bibliography / candidate
+- 2020: [An ExpTime Upper Bound for ALC with Integers (Extended Version).](<https://dblp.org/rec/journals/corr/abs-2006-02078>) — broader bibliography / candidate
+- 2020: [An ExpTime Upper Bound for ALC with Integers.](<https://doi.org/10.24963/kr.2020/61>) — broader bibliography / candidate
+- 2020: [Datalog Rewritability and Data Complexity of ALCHOIF with Closed Predicates](<https://doi.org/10.24963/kr.2020/44>) — broader bibliography / candidate
+- 2020: [Datalog Rewritability and Data Complexity of ALCHOIF with Closed Predicates.](<https://doi.org/10.24963/kr.2020/44>) — broader bibliography / candidate
+- 2020: [Ontology Focusing: Knowledge-Enriched Databases on Demand](<https://repositum.tuwien.at/handle/20.500.12708/55576>) — broader bibliography / candidate
+- 2020: [Ontology Focusing: Knowledge-Enriched Databases on Demand.](<https://doi.org/10.3233/faia200162>) — broader bibliography / candidate
+- 2020: [Pebble-Intervals Automata and FO2 with Two Orders.](<https://doi.org/10.1007/978-3-030-40608-0_14>) — broader bibliography / candidate
+- 2020: [Pebble-Intervals Automata and FO² with Two Orders](<https://doi.org/10.1007/978-3-030-40608-0_14>) — broader bibliography / candidate
+- 2020: [Polynomial rewritings from expressive Description Logics with closed predicates to variants of Datalog](<https://doi.org/10.1016/j.artint.2019.103220>) — broader bibliography / candidate
+- 2020: [Polynomial rewritings from expressive Description Logics with closed predicates to variants of Datalog.](<https://doi.org/10.1016/j.artint.2019.103220>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Query Rewriting for Ontology-Mediated Conditional Answers](<https://doi.org/10.1609/aaai.v34i03.5660>) — broader bibliography / candidate
+- 2020: [Query Rewriting for Ontology-Mediated Conditional Answers.](<https://doi.org/10.1609/aaai.v34i03.5660>) — broader bibliography / candidate
+- 2020: [Resilient Logic Programs: Answer Set Programs Challenged by Ontologies](<https://doi.org/10.1609/aaai.v34i03.5683>) — broader bibliography / candidate
+- 2020: [Resilient Logic Programs: Answer Set Programs Challenged by Ontologies.](<https://doi.org/10.1609/aaai.v34i03.5683>) — broader bibliography / candidate
+- 2020: [Rewritability Results for OMQs with Closed Predicates.](<https://dblp.org/rec/conf/dlog/Ortiz20>) — broader bibliography / candidate
+- 2020: [Stable Model Semantics for Recursive SHACL](<https://doi.org/10.1145/3366423.3380229>) — broader bibliography / candidate
+- 2020: [Stable Model Semantics for Recursive SHACL.](<https://doi.org/10.1145/3366423.3380229>) — broader bibliography / candidate
+- 2019: [Answer Set Programs Challenged by Ontologies.](<https://dblp.org/rec/conf/dlog/OrtizPS19>) — broader bibliography / candidate
+- 2019: [From Complete to Incomplete Data and Back in Ontology-Enriched Databases.](<https://dblp.org/rec/conf/amw/Ortiz19>) — broader bibliography / candidate
+- 2019: [Ontology Focusing: Knowledge-enriched Databases on Demand.](<https://dblp.org/rec/journals/corr/abs-1904-00195>) — broader bibliography / candidate
+- 2019: [Ontology-Mediated Queries from Examples: a Glimpse at the DL-Lite Case](<https://doi.org/10.29007/jhtz>) — broader bibliography / candidate
+- 2019: [Ontology-Mediated Queries from Examples: a Glimpse at the DL-Lite Case.](<https://doi.org/10.29007/jhtz>) — broader bibliography / candidate
+- 2019: [Optimizing Horn- SHIQ Reasoning for OBDA.](<https://doi.org/10.1007/978-3-030-30793-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Optimizing Horn-$$\mathcal {SHIQ}$$ Reasoning for OBDA](<https://doi.org/10.1007/978-3-030-30793-6_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Optimizing Horn-SHIQ Reasoning for OBDA](<https://doi.org/10.1007/978-3-030-30793-6_5>) — broader bibliography / candidate
+- 2019: [Pebble-Intervals Automata and FO2 with Two Orders (Extended Version)](<https://doi.org/10.48550/arxiv.1912.00171>) — broader bibliography / candidate
+- 2019: [Pebble-Intervals Automata and FO2 with Two Orders (Extended Version).](<https://dblp.org/rec/journals/corr/abs-1912-00171>) — broader bibliography / candidate
+- 2019: [Polynomial Rewritings from Expressive Description Logics with Closed Predicates to Variants of Datalog.](<https://dblp.org/rec/journals/corr/abs-1912-07475>) — broader bibliography / candidate
+- 2019: [Polynomial rewritings from expressive Description Logics with closed predicates to variants of Datalog](<https://doi.org/10.1016/j.artint.2019.103220>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Relaxing and Restraining Queries for OBDA](<https://doi.org/10.1609/aaai.v33i01.33012654>) — broader bibliography / candidate
+- 2019: [Relaxing and Restraining Queries for OBDA.](<https://doi.org/10.1609/aaai.v33i01.33012654>) — broader bibliography / candidate
+- 2018: [A Tool for Building Topic-specific Ontologies Using a Knowledge Graph.](<https://dblp.org/rec/conf/dlog/BohmO18>) — broader bibliography / candidate
+- 2018: [Combining Rules and Ontologies into Clopen Knowledge Bases](<https://repositum.tuwien.at/handle/20.500.12708/57703>) — broader bibliography / candidate
+- 2018: [Combining Rules and Ontologies into Clopen Knowledge Bases.](<https://doi.org/10.1609/aaai.v32i1.11565>) — broader bibliography / candidate
+- 2018: [Compiling Model Representations for Querying Large ABoxes in Expressive DLs](<https://doi.org/10.24963/ijcai.2018/234>) — broader bibliography / candidate
+- 2018: [Compiling Model Representations for Querying Large ABoxes in Expressive DLs.](<https://doi.org/10.24963/ijcai.2018/234>) — broader bibliography / candidate
+- 2018: [Improving Data Management using Domain Knowledge](<https://doi.org/10.24963/ijcai.2018/814>) — broader bibliography / candidate
+- 2018: [Improving Data Management using Domain Knowledge.](<https://doi.org/10.24963/ijcai.2018/814>) — broader bibliography / candidate
+- 2018: [Proceedings of the 31st International Workshop on Description Logics co-located with 16th International Conference on Principles of Knowledge Representation and Reasoning (KR 2018), Tempe, Arizona, US, October 27-29, 2018.](<https://repositum.tuwien.at/handle/20.500.12708/24559>) — broader bibliography / candidate
+- 2018: [Relaxing and Restraining Queries for OBDA - Extended Abstract.](<https://dblp.org/rec/conf/kr/AndreselIOS18>) — broader bibliography / candidate
+- 2018: [Relaxing and Restraining Queries for OBDA.](<https://dblp.org/rec/journals/corr/abs-1808-02850>) — broader bibliography / candidate
+- 2018: [Research Directions for Principles of Data Management (Dagstuhl Perspectives Workshop 16151)](<https://doi.org/10.4230/DagMan.7.1.1>) — broader bibliography / candidate
+- 2018: [Rewriting Guarded Existential Rules into Small Datalog Programs](<https://doi.org/10.4230/LIPIcs.ICDT.2018.4>) — broader bibliography / candidate
+- 2018: [Rewriting Guarded Existential Rules into Small Datalog Programs.](<https://doi.org/10.4230/lipics.icdt.2018.4>) — broader bibliography / candidate
+- 2018: [Taming Complex Role Inclusions for DL-Lite.](<https://dblp.org/rec/conf/dlog/AndreselIOS18>) — broader bibliography / candidate
+- 2017: [Clopen Knowledge Bases: Combining Description Logics and Answer Set Programming.](<https://dblp.org/rec/conf/dlog/BajraktariOS17>) — broader bibliography / candidate
+- 2017: [Constructive Satisfiability Procedure for ALCP(Z) (Preliminary Report).](<https://dblp.org/rec/conf/dlog/LabaiHO17>) — broader bibliography / candidate
+- 2017: [Managing Change in Graph-Structured Data Using Description Logics](<https://doi.org/10.1145/3143803>) — broader bibliography / candidate
+- 2017: [Managing Change in Graph-Structured Data Using Description Logics.](<https://doi.org/10.1145/3143803>) — broader bibliography / candidate
+- 2017: [Querying with Vague Quantifiers Using Probabilistic Semantics](<https://doi.org/10.1007/978-3-319-59692-1_2>) — broader bibliography / candidate
+- 2017: [Querying with Vague Quantifiers Using Probabilistic Semantics.](<https://doi.org/10.1007/978-3-319-59692-1_2>) — broader bibliography / candidate
+- 2017: [Research Directions for Principles of Data Management (Abridged)](<https://doi.org/10.1145/3092931.3092933>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Research Directions for Principles of Data Management (Dagstuhl Perspectives Workshop 16151).](<https://dblp.org/rec/journals/corr/AbiteboulABBCDH17>) — broader bibliography / candidate
+- 2016: [A Compilation Technique for Interactive Ontology-mediated Data Exploration.](<https://dblp.org/rec/conf/dlog/AndreselOS16>) — broader bibliography / candidate
+- 2016: [Closed Predicates in Description Logics: Results on Combined Complexity.](<https://dblp.org/rec/conf/amw/NgoOS16>) — broader bibliography / candidate
+- 2016: [Polynomial Datalog Rewritings for Expressive Description Logics with Closed Predicates.](<https://dblp.org/rec/conf/ijcai/AhmetajOS16>) — broader bibliography / candidate
+- 2016: [Polynomial Datalog Rewritings for Ontology Mediated Queries with Closed Predicates.](<https://dblp.org/rec/conf/amw/AhmetajOS16>) — broader bibliography / candidate
+- 2016: [Polynomial Disjunctive Datalog Rewritings of Instance Queries in Expressive Description Logics.](<https://dblp.org/rec/conf/dlog/AhmetajOS16>) — broader bibliography / candidate
+- 2016: [Research Directions for Principles of Data Management (Abridged)](<https://doi.org/10.1145/3092931.3092933>) — broader bibliography / candidate
+- 2016: [Research Directions for Principles of Data Management (Abridged).](<https://doi.org/10.1145/3092931.3092933>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Verification of Evolving Graph-structured Data under Expressive Path Constraints](<https://doi.org/10.4230/LIPIcs.ICDT.2016.15>) — broader bibliography / candidate
+- 2016: [Verification of Evolving Graph-structured Data under Expressive Path Constraints.](<https://doi.org/10.4230/lipics.icdt.2016.15>) — broader bibliography / candidate
+- 2016: [Web Reasoning and Rule Systems](<https://doi.org/10.1007/978-3-319-45276-0>) — broader bibliography / candidate

@@ -1,0 +1,164 @@
+# Dirk PRAETORIUS
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **86**. Broader retained bibliography records: **157**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Adaptive finite element methods with optimally preconditioned GMRES guarantee optimal complexity.](<https://doi.org/10.48550/arxiv.2604.17947>) — broader bibliography / candidate
+- 2026: [An unconditionally convergent BDF2-type finite element integrator for the inertial Landau-Lifshitz-Gilbert equation](<https://doi.org/10.48550/arxiv.2610.35382>) — provisional native assignment; metadata batch not accepted
+- 2026: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics: Unconditional weak convergence to weak solutions](<https://doi.org/10.1090/mcom/4210>) — broader bibliography / candidate
+- 2026: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics: a-priori error estimates.](<https://doi.org/10.48550/arxiv.2605.05129>) — broader bibliography / candidate
+- 2026: [Convergence of adaptive boundary element methods driven by functional a posteriori error estimates](<https://doi.org/10.1007/s00211-026-01580-0>) — provisional native assignment; metadata batch not accepted
+- 2026: [Generalized preconditioned conjugate gradients for adaptive FEM with optimal complexity.](<https://doi.org/10.48550/arxiv.2601.14911>) — broader bibliography / candidate
+- 2026: [Global Convergence of Adaptive Least-Squares Finite Element Methods for Nonlinear PDEs](<https://doi.org/10.1137/25m1796746>) — provisional native assignment; metadata batch not accepted
+- 2026: [Goal-Oriented Adaptivity for Multilevel Stochastic Galerkin FEM with Nonlinear Goal Functionals](<https://doi.org/10.1137/23m1597678>) — provisional native assignment; metadata batch not accepted
+- 2026: [Minimum residual discretization of a semilinear elliptic problem](<https://doi.org/10.48550/arxiv.2603.29863>) — provisional native assignment; metadata batch not accepted
+- 2026: [Minimum residual discretization of a semilinear elliptic problem](<https://doi.org/10.1016/j.camwa.2026.10.041>) — broader bibliography / candidate
+- 2026: [Multigoal-oriented adaptive finite element method with convergence rates.](<https://doi.org/10.48550/arxiv.2601.01965>) — broader bibliography / candidate
+- 2026: [Multigoal-oriented adaptive finite element methods with convergence rates](<https://doi.org/10.1007/s00211-026-01576-w>) — provisional native assignment; metadata batch not accepted
+- 2026: [New a posteriori error estimates for full-space transmission problems.](<https://doi.org/10.48550/arxiv.2602.14588>) — broader bibliography / candidate
+- 2026: [Optimal complexity of adaptive FEM for second-order linear elliptic PDEs driven by non-residual estimators, Part I: Symmetric PDEs.](<https://doi.org/10.48550/arxiv.2607.14820>) — broader bibliography / candidate
+- 2026: [Quasi-optimal complexity of iterative Galerkin methods driven by an elliptic reconstruction error estimator](<https://doi.org/10.1016/j.apnum.2026.10.016>) — provisional native assignment; metadata batch not accepted
+- 2026: [Quasi-optimal complexity of iterative Galerkin methods driven by an elliptic reconstruction error estimator.](<https://doi.org/10.48550/arxiv.2605.20057>) — broader bibliography / candidate
+- 2026: [Unconditional full linear convergence and quasi-optimal complexity of smoothed adaptive finite element methods.](<https://doi.org/10.48550/arxiv.2601.20677>) — broader bibliography / candidate
+- 2025: [BDF2-type integrator for Landau-Lifshitz-Gilbert equation in micromagnetics, part I: unconditional weak convergence to weak solutions.](<https://doi.org/10.48550/arxiv.2511.22000>) — broader bibliography / candidate
+- 2025: [Convergence of adaptive boundary element methods driven by functional a posteriori error estimates.](<https://doi.org/10.48550/arxiv.2506.10499>) — broader bibliography / candidate
+- 2025: [Cost-Optimal Adaptive FEM for Semilinear Elliptic PDEs](<https://doi.org/10.1007/978-3-031-86173-4_21>) — provisional native assignment; metadata batch not accepted
+- 2025: [Cost-optimal adaptive FEM with linearization and algebraic solver for semilinear elliptic PDEs](<https://doi.org/10.1007/s00211-025-01455-w>) — provisional native assignment; metadata batch not accepted
+- 2025: [Energy minimization for skyrmions on planar thin films.](<https://doi.org/10.48550/arxiv.2509.23495>) — broader bibliography / candidate
+- 2025: [Global convergence of adaptive least-squares finite element methods for nonlinear PDEs.](<https://doi.org/10.48550/arxiv.2509.01531>) — broader bibliography / candidate
+- 2025: [Goal-Oriented Error Estimation and Adaptivity for Stochastic Collocation FEM](<https://doi.org/10.1137/24m1673280>) — provisional native assignment; metadata batch not accepted
+- 2025: [Newton's method in adaptive iteratively linearized FEM.](<https://doi.org/10.48550/arxiv.2512.19357>) — broader bibliography / candidate
+- 2025: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver.](<https://doi.org/10.1016/j.camwa.2024.12.013>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Optimal Cost of (Goal-Oriented) Adaptive FEM for General Second-Order Linear Elliptic PDEs](<https://doi.org/10.1007/978-3-031-86173-4_20>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimal complexity of goal-oriented adaptive FEM for nonsymmetric linear elliptic PDEs.](<https://doi.org/10.1515/jnma-2023-0150>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Unconditional full linear convergence and optimal complexity of adaptive iteratively linearized FEM for nonlinear PDEs](<https://doi.org/10.1090/mcom/4135>) — provisional native assignment; metadata batch not accepted
+- 2024: [-Robust multigrid solver on locally refined meshes for FEM discretizations of symmetric elliptic PDEs](<https://doi.org/10.1051/m2an/2023104/pdf>) — provisional native assignment; metadata batch not accepted
+- 2024: [Computational Methods in Applied Mathematics (CMAM 2022 Conference, Part 1)](<https://doi.org/10.1515/cmam-2024-0030>) — provisional native assignment; metadata batch not accepted
+- 2024: [Computational Methods in Applied Mathematics (CMAM 2022 Conference, Part 2)](<https://doi.org/10.1515/cmam-2024-0090>) — provisional native assignment; metadata batch not accepted
+- 2024: [Cost-optimal adaptive FEM with linearization and algebraic solver for semilinear elliptic PDEs.](<https://doi.org/10.48550/arxiv.2401.06486>) — broader bibliography / candidate
+- 2024: [Goal-Oriented Error Estimation and Adaptivity for Stochastic Collocation FEM.](<https://doi.org/10.48550/arxiv.2406.05028>) — broader bibliography / candidate
+- 2024: [Iterative solvers in adaptive FEM.](<https://doi.org/10.48550/arxiv.2404.07126>) — broader bibliography / candidate
+- 2024: [Iterative solvers in adaptive FEM: Adaptivity yields quasi-optimal computational runtime](<https://doi.org/10.1016/bs.aams.2024.08.002>) — provisional native assignment; metadata batch not accepted
+- 2024: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver](<https://doi.org/10.1016/j.camwa.2024.12.013>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Optimal complexity of goal-oriented adaptive FEM for nonsymmetric linear elliptic PDEs](<https://doi.org/10.1515/jnma-2023-0150>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Parameter-robust full linear convergence and optimal complexity of adaptive iteratively linearized FEM for nonlinear PDEs.](<https://doi.org/10.48550/arxiv.2401.17778>) — broader bibliography / candidate
+- 2024: [hp-Robust multigrid solver on locally refined meshes for FEM discretizations of symmetric elliptic PDEs](<https://doi.org/10.1051/m2an/2023104>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Adaptive FEM with quasi-optimal overall cost for nonsymmetric linear elliptic PDEs](<https://doi.org/10.1093/imanum/drad039>) — provisional native assignment; metadata batch not accepted
+- 2023: [Cost-optimal adaptive iterative linearized FEM for semilinear elliptic PDEs](<https://doi.org/10.1051/m2an/2023036>) — provisional native assignment; metadata batch not accepted
+- 2023: [Goal-oriented adaptive finite element methods with optimal computational complexity.](<https://doi.org/10.1007/s00211-022-01334-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [MooAFEM: An object oriented Matlab code for higher-order adaptive FEM for (nonlinear) elliptic PDEs.](<https://doi.org/10.1016/j.amc.2022.127731>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [On full linear convergence and optimal complexity of adaptive FEM with inexact solver.](<https://doi.org/10.48550/arxiv.2311.15738>) — broader bibliography / candidate
+- 2023: [Optimal complexity of goal-oriented adaptive FEM for nonsymmetric linear elliptic PDEs.](<https://doi.org/10.48550/arxiv.2312.00489>) — broader bibliography / candidate
+- 2023: [Plain convergence of goal-oriented adaptive FEM](<https://doi.org/10.1016/j.camwa.2023.07.022>) — provisional native assignment; metadata batch not accepted
+- 2023: [The Mass-Lumped Midpoint Scheme for Computational Micromagnetics: Newton Linearization and Application to Magnetic Skyrmion Dynamics.](<https://doi.org/10.1515/cmam-2022-0060>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [hp-Robust multigrid solver on locally refined meshes for FEM discretizations of symmetric elliptic PDEs](<https://doi.org/10.1051/m2an/2023104>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Adaptive BEM for elliptic PDE systems, part II: Isogeometric analysis with hierarchical B-splines for weakly-singular integral equations](<https://doi.org/10.1016/j.camwa.2022.04.006>) — provisional native assignment; metadata batch not accepted
+- 2022: [Adaptive FEM for Parameter-Errors in Elliptic Linear-Quadratic Parameter Estimation Problems.](<https://doi.org/10.1137/21m1458077>) — broader bibliography / candidate
+- 2022: [Adaptive FEM with quasi-optimal overall cost for nonsymmetric linear elliptic PDEs.](<https://doi.org/10.48550/arxiv.2212.00353>) — broader bibliography / candidate
+- 2022: [Benchmark computations for the polarization tensor characterization of small conducting objects](<https://doi.org/10.1016/j.apm.2022.06.024>) — provisional native assignment; metadata batch not accepted
+- 2022: [Cost-optimal adaptive iterative linearized FEM for semilinear elliptic PDEs.](<https://doi.org/10.48550/arxiv.2211.04123>) — broader bibliography / candidate
+- 2022: [Full-spin-wave-scaled stochastic micromagnetism for mesh-independent simulations of ferromagnetic resonance and reversal](<https://doi.org/10.1038/s41524-022-00719-5>) — provisional native assignment; metadata batch not accepted
+- 2022: [Goal-oriented adaptive finite element methods with optimal computational complexity](<https://doi.org/10.1007/s00211-022-01334-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Goal-oriented adaptive multilevel stochastic Galerkin FEM.](<https://doi.org/10.48550/arxiv.2208.09388>) — broader bibliography / candidate
+- 2022: [Magnetostatics and micromagnetics with physics informed neural networks](<https://doi.org/10.1016/j.jmmm.2021.168951>) — provisional native assignment; metadata batch not accepted
+- 2022: [Mathematical Foundations of Adaptive Isogeometric Analysis](<https://doi.org/10.1007/s11831-022-09752-5>) — provisional native assignment; metadata batch not accepted
+- 2022: [Micromagnetics of thin films in the presence of Dzyaloshinskii–Moriya interaction](<https://doi.org/10.1142/s0218202522500208>) — provisional native assignment; metadata batch not accepted
+- 2022: [MooAFEM: An object oriented Matlab code for higher-order (nonlinear) adaptive FEM.](<https://doi.org/10.48550/arxiv.2203.01845>) — broader bibliography / candidate
+- 2022: [MooAFEM: An object oriented Matlab code for higher-order adaptive FEM for (nonlinear) elliptic PDEs](<https://doi.org/10.1016/j.amc.2022.127731>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Optimal computational costs of AFEM with optimal local hp-robust multigrid solver.](<https://doi.org/10.48550/arxiv.2210.10415>) — broader bibliography / candidate
+- 2022: [Plain convergence of goal-oriented adaptive FEM.](<https://doi.org/10.48550/arxiv.2208.10143>) — broader bibliography / candidate
+- 2022: [Rate-optimal goal-oriented adaptive FEM for semilinear elliptic PDEs](<https://doi.org/10.1016/j.camwa.2022.05.008>) — provisional native assignment; metadata batch not accepted
+- 2022: [Spin-diffusion model for micromagnetics in the limit of long times](<https://doi.org/10.1016/j.jde.2022.10.012>) — provisional native assignment; metadata batch not accepted
+- 2022: [Stable Implementation of Adaptive IGABEM in 2D in MATLAB](<https://doi.org/10.1515/cmam-2022-0050>) — provisional native assignment; metadata batch not accepted
+- 2022: [Stable implementation of adaptive IGABEM in 2D in MATLAB.](<https://doi.org/10.48550/arxiv.2203.00394>) — broader bibliography / candidate
+- 2022: [The Mass-Lumped Midpoint Scheme for Computational Micromagnetics: Newton Linearization and Application to Magnetic Skyrmion Dynamics](<https://doi.org/10.1515/cmam-2022-0060>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [The mass-lumped midpoint scheme for computational micromagnetics: Newton linearization and application to magnetic skyrmion dynamics.](<https://doi.org/10.48550/arxiv.2203.06445>) — broader bibliography / candidate
+- 2022: [Unconditional well-posedness and IMEX improvement of a family of predictor-corrector methods in micromagnetics](<https://doi.org/10.1016/j.apnum.2022.05.008>) — provisional native assignment; metadata batch not accepted
+- 2021: [Accurate Benchmark Computations of the Polarizability Tensor for Characterising Small Conducting Inclusions.](<https://dblp.org/rec/journals/corr/abs-2106-15157>) — broader bibliography / candidate
+- 2021: [Adaptive BEM for elliptic PDE systems, part II: Isogeometric analysis with hierarchical B-splines for weakly-singular integral equations.](<https://dblp.org/rec/journals/corr/abs-2107-06613>) — broader bibliography / candidate
+- 2021: [Adaptive FEM for parameter-errors in elliptic linear-quadratic parameter estimation problems.](<https://dblp.org/rec/journals/corr/abs-2111-03627>) — broader bibliography / candidate
+- 2021: [Benchmark computations for the polarization tensor of small conducting objects](<https://doi.org/10.48550/arxiv.2106.15157>) — provisional native assignment; metadata batch not accepted
+- 2021: [Convergence and quasi-optimal cost of adaptive algorithms for nonlinear operators including iterative linearization and algebraic solver](<https://doi.org/10.1007/s00211-021-01176-w>) — provisional native assignment; metadata batch not accepted
+- 2021: [Convergence and rate optimality of adaptive multilevel stochastic Galerkin FEM](<https://doi.org/10.1093/imanum/drab036>) — provisional native assignment; metadata batch not accepted
+- 2021: [Data set for the article "Accurate Benchmark Polarizability Tensor Characterisations of Small Conducting Inclusions"](<https://doi.org/10.5281/zenodo.5591093>) — provisional native assignment; metadata batch not accepted
+- 2021: [Energy Contraction and Optimal Convergence of Adaptive Iterative Linearized Finite Element Methods](<https://doi.org/10.1515/cmam-2021-0025>) — provisional native assignment; metadata batch not accepted
+- 2021: [Functional a posteriori error estimates for boundary element methods](<https://doi.org/10.1007/s00211-021-01188-6>) — provisional native assignment; metadata batch not accepted
+- 2021: [Goal-oriented adaptive finite element method for semilinear elliptic PDEs.](<https://dblp.org/rec/journals/corr/abs-2112-06687>) — broader bibliography / candidate
+- 2021: [Goal-oriented adaptive finite element methods with optimal computational complexity.](<https://dblp.org/rec/journals/corr/abs-2101-11407>) — broader bibliography / candidate
+- 2021: [Instance-Optimal Goal-Oriented Adaptivity.](<https://doi.org/10.1515/cmam-2019-0115>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Mathematical foundations of adaptive isogeometric analysis.](<https://dblp.org/rec/journals/corr/abs-2107-02023>) — broader bibliography / candidate
+- 2021: [Optimal Convergence Rates for Goal-Oriented FEM with Quadratic Goal Functional.](<https://doi.org/10.1515/cmam-2020-0044>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Plain convergence of adaptive algorithms without exploiting reliability and efficiency](<https://doi.org/10.1093/imanum/drab010>) — provisional native assignment; metadata batch not accepted
+- 2021: [Quasi-optimal convergence rate for an adaptive method for the integral fractional Laplacian.](<https://doi.org/10.1090/mcom/3603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Rate optimality of adaptive finite element methods with respect to overall computational costs](<https://doi.org/10.1090/mcom/3654>) — provisional native assignment; metadata batch not accepted
+- 2021: [Reliable Methods of Mathematical Modeling](<https://doi.org/10.1515/cmam-2021-0028>) — provisional native assignment; metadata batch not accepted
+- 2021: [Two-Level a Posteriori Error Estimation for Adaptive Multilevel Stochastic Galerkin Finite Element Method](<https://doi.org/10.1137/20m1342586>) — provisional native assignment; metadata batch not accepted
+- 2021: [Unconditional well-posedness and IMEX improvement of a family of predictor-corrector methods in micromagnetics.](<https://dblp.org/rec/journals/corr/abs-2112-00451>) — broader bibliography / candidate
+- 2020: [A note on energy contraction and optimal convergence of adaptive iterative linearized finite element methods.](<https://dblp.org/rec/journals/corr/abs-2007-10750>) — broader bibliography / candidate
+- 2020: [A short note on plain convergence of adaptive least-squares finite element methods](<https://doi.org/10.1016/j.camwa.2020.07.022>) — provisional native assignment; metadata batch not accepted
+- 2020: [A short note on plain convergence of adaptive least-squares finite element methods.](<https://dblp.org/rec/journals/corr/abs-2005-11015>) — broader bibliography / candidate
+- 2020: [Adaptive BEM for elliptic PDE systems, Part I: Abstract framework for weakly-singular integral equations.](<https://dblp.org/rec/journals/corr/abs-2004-07762>) — broader bibliography / candidate
+- 2020: [Adaptive BEM for elliptic PDE systems, part I: abstract framework, for weakly-singular integral equations](<https://doi.org/10.1080/00036811.2020.1800651>) — provisional native assignment; metadata batch not accepted
+- 2020: [Adaptive IGAFEM with optimal convergence rates: T-splines](<https://doi.org/10.1016/j.cagd.2020.101906>) — provisional native assignment; metadata batch not accepted
+- 2020: [Adaptive isogeometric boundary element methods with local smoothness control](<https://doi.org/10.1142/s0218202520500074>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Computational micromagnetics with Commics.](<https://doi.org/10.1016/j.cpc.2019.106965>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Convergence and quasi-optimal cost of adaptive algorithms for nonlinear operators including iterative linearization and algebraic solver.](<https://dblp.org/rec/journals/corr/abs-2004-13137>) — broader bibliography / candidate
+- 2020: [Dörfler marking with minimal cardinality is a linear complexity problem](<https://doi.org/10.1090/mcom/3553>) — provisional native assignment; metadata batch not accepted
+- 2020: [Instance-Optimal Goal-Oriented Adaptivity](<https://doi.org/10.1515/cmam-2019-0115>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Micromagnetics of thin films in the presence of Dzyaloshinskii-Moriya interaction.](<https://dblp.org/rec/journals/corr/abs-2010-15541>) — broader bibliography / candidate
+- 2020: [Optimal Convergence Rates for Goal-Oriented FEM with Quadratic Goal Functional](<https://doi.org/10.1515/cmam-2020-0044>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Optimal convergence behavior of adaptive FEM driven by simple (h-h∕2)-type error estimators.](<https://doi.org/10.1016/j.camwa.2019.07.014>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Optimal convergence rates for goal-oriented FEM with quadratic goal functional.](<https://dblp.org/rec/journals/corr/abs-2003-13270>) — broader bibliography / candidate
+- 2020: [Plain convergence of adaptive algorithms without exploiting reliability and efficiency.](<https://dblp.org/rec/journals/corr/abs-2009-01349>) — broader bibliography / candidate
+- 2020: [Quasi-optimal convergence rate for an adaptive method for the integral fractional Laplacian](<https://doi.org/10.1090/mcom/3603>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Rate optimality of adaptive finite element methods with respect to the overall computational costs.](<https://dblp.org/rec/journals/corr/abs-2003-10785>) — broader bibliography / candidate
+- 2020: [The saturation assumption yields optimal convergence of two-level adaptive BEM](<https://doi.org/10.1016/j.apnum.2020.01.014>) — provisional native assignment; metadata batch not accepted
+- 2020: [Two-level a posteriori error estimation for adaptive multilevel stochastic Galerkin FEM.](<https://dblp.org/rec/journals/corr/abs-2006-02255>) — broader bibliography / candidate
+- 2020: [Weak–strong uniqueness for the Landau–Lifshitz–Gilbert equation in micromagnetics](<https://doi.org/10.1016/j.nonrwa.2020.103122>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive BEM with inexact PCG solver yields almost optimal computational costs.](<https://doi.org/10.1007/s00211-018-1011-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Adaptive IGAFEM with optimal convergence rates: T-splines.](<https://dblp.org/rec/journals/corr/abs-1910-01311>) — broader bibliography / candidate
+- 2019: [Adaptive Uzawa algorithm for the Stokes equation](<https://doi.org/10.1051/m2an/2019039>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive boundary element methods for the computation of the electrostatic capacity on complex polyhedra](<https://doi.org/10.1016/j.jcp.2019.07.036>) — provisional native assignment; metadata batch not accepted
+- 2019: [Adaptive isogeometric boundary element methods with local smoothness control](<https://doi.org/10.1142/s0218202520500074>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Adaptive isogeometric boundary element methods with local smoothness control.](<https://dblp.org/rec/journals/corr/abs-1903-01830>) — broader bibliography / candidate
+- 2019: [Computational micromagnetics with Commics](<https://doi.org/10.1016/j.cpc.2019.106965>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Convergence of Adaptive Stochastic Galerkin FEM](<https://doi.org/10.1137/18m1229560>) — provisional native assignment; metadata batch not accepted
+- 2019: [Convergent tangent plane integrators for the simulation of chiral magnetic skyrmion dynamics](<https://doi.org/10.1007/s10444-019-09667-z>) — provisional native assignment; metadata batch not accepted
+- 2019: [Dörfler marking with minimal cardinality is a linear complexity problem.](<https://dblp.org/rec/journals/corr/abs-1907-13078>) — broader bibliography / candidate
+- 2019: [Functional a posteriori error estimates for boundary element methods.](<https://dblp.org/rec/journals/corr/abs-1912-05789>) — broader bibliography / candidate
+- 2019: [Instance-optimal goal-oriented adaptivity.](<https://dblp.org/rec/journals/corr/abs-1907-13035>) — broader bibliography / candidate
+- 2019: [Iterative solution and preconditioning for the tangent plane scheme in computational micromagnetics](<https://doi.org/10.1016/j.jcp.2019.108866>) — provisional native assignment; metadata batch not accepted
+- 2019: [Linear second-order IMEX-type integrator for the (eddy current) Landau–Lifshitz–Gilbert equation](<https://doi.org/10.1093/imanum/drz046>) — provisional native assignment; metadata batch not accepted
+- 2019: [Optimal adaptivity for the SUPG finite element method](<https://doi.org/10.1016/j.cma.2019.05.028>) — provisional native assignment; metadata batch not accepted
+- 2019: [Optimal additive Schwarz preconditioning for adaptive 2D IGA boundary element methods](<https://doi.org/10.1016/j.cma.2019.03.038>) — provisional native assignment; metadata batch not accepted
+- 2019: [Optimal convergence behavior of adaptive FEM driven by simple (h−h∕2) -type error estimators](<https://doi.org/10.1016/j.camwa.2019.07.014>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [The saturation assumption yields optimal convergence of two-level adaptive BEM.](<https://dblp.org/rec/journals/corr/abs-1907-06612>) — broader bibliography / candidate
+- 2019: [Weak-strong uniqueness for the Landau-Lifshitz-Gilbert equation in micromagnetics.](<https://dblp.org/rec/journals/corr/abs-1910-04630>) — broader bibliography / candidate
+- 2018: [A linear Uzawa-type FEM–BEM solver for nonlinear transmission problems](<https://doi.org/10.1016/j.camwa.2017.12.035>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive BEM with inexact PCG solver yields almost optimal computational costs](<https://doi.org/10.1007/s00211-018-1011-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Adaptive BEM with optimal convergence rates for the Helmholtz equation](<https://doi.org/10.1016/j.cma.2018.12.006>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive vertex-centered finite volume methods for general second-order linear elliptic partial differential equations](<https://doi.org/10.1093/imanum/dry006>) — provisional native assignment; metadata batch not accepted
+- 2018: [Convergence of an implicit-explicit midpoint scheme for computational micromagnetics.](<https://doi.org/10.1016/j.camwa.2017.11.028>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Goal-oriented error estimation and adaptivity for elliptic PDEs with parametric or uncertain inputs](<https://doi.org/10.1016/j.cma.2018.10.041>) — provisional native assignment; metadata batch not accepted
+- 2017: [Adaptive IGAFEM with optimal convergence rates: Hierarchical B-splines](<https://doi.org/10.1142/s0218202517500543>) — provisional native assignment; metadata batch not accepted
+- 2017: [Convergence of an implicit–explicit midpoint scheme for computational micromagnetics](<https://doi.org/10.1016/j.camwa.2017.11.028>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Céa-Type Quasi-Optimality and Convergence Rates for (Adaptive) Vertex-Centered FVM](<https://doi.org/10.1007/978-3-319-57397-7_14>) — provisional native assignment; metadata batch not accepted
+- 2017: [Local inverse estimates for non-local boundary integral operators](<https://doi.org/10.1090/mcom/3175>) — provisional native assignment; metadata batch not accepted
+- 2017: [Optimal convergence for adaptive IGA boundary element methods for weakly-singular integral equations.](<https://doi.org/10.1007/s00211-016-0836-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Rate optimal adaptive FEM with inexact solver for nonlinear operators](<https://doi.org/10.1093/imanum/drx050>) — provisional native assignment; metadata batch not accepted
+- 2016: [A self-consistent spin-diffusion model for micromagnetics](<https://doi.org/10.1038/s41598-016-0019-y>) — provisional native assignment; metadata batch not accepted
+- 2016: [Adaptive FEM with coarse initial mesh guarantees optimal convergence rates for compactly perturbed elliptic problems](<https://doi.org/10.1016/j.cma.2016.12.014>) — provisional native assignment; metadata batch not accepted
+- 2016: [Adaptive Vertex-Centered Finite Volume Methods with Convergence Rates](<https://doi.org/10.1137/15m1036701>) — provisional native assignment; metadata batch not accepted
+- 2016: [Adaptive boundary element methods for optimal convergence of point errors.](<https://doi.org/10.1007/s00211-015-0727-4>) — broader bibliography / candidate
+- 2016: [An Abstract Analysis of Optimal Goal-Oriented Adaptivity.](<https://doi.org/10.1137/15m1021982>) — broader bibliography / candidate
+- 2016: [Areal density optimizations for heat-assisted magnetic recording of high-density media](<https://doi.org/10.1063/1.4953390>) — provisional native assignment; metadata batch not accepted
+- 2016: [Basic noise mechanisms of heat-assisted-magnetic recording](<https://doi.org/10.1063/1.4964949>) — provisional native assignment; metadata batch not accepted
+- 2016: [Efficient numerical computation of direct exchange areas in thermal radiation analysis](<https://doi.org/10.1080/10407790.2016.1173469>) — provisional native assignment; metadata batch not accepted
+- 2016: [Existence of $\mathscr{H}$-matrix approximants to the inverse of BEM matrices: the hyper-singular integral operator](<https://doi.org/10.1093/imanum/drw024>) — provisional native assignment; metadata batch not accepted
+- 2016: [Existence of ℋ-matrix approximants to the inverses of BEM matrices: The simple-layer operator.](<https://doi.org/10.1090/mcom/2990>) — broader bibliography / candidate
+- 2016: [Heat-assisted magnetic recording of bit-patterned media beyond 10 Tb/in2](<https://doi.org/10.1063/1.4943629>) — provisional native assignment; metadata batch not accepted
+- 2016: [Influence of grain size and exchange interaction on the LLB modeling procedure](<https://doi.org/10.1063/1.4971195>) — provisional native assignment; metadata batch not accepted
+- 2016: [Optimal additive Schwarz preconditioning for hypersingular integral equations on locally refined triangulations](<https://doi.org/10.1007/s10092-016-0190-3>) — provisional native assignment; metadata batch not accepted
+- 2016: [Optimal convergence for adaptive IGA boundary element methods for weakly-singular integral equations](<https://doi.org/10.1007/s00211-016-0836-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation

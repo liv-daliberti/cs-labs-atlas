@@ -1,0 +1,418 @@
+# Martin Nöllenburg
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **124**. Broader retained bibliography records: **411**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [ARCOL: Aspect Ratio Constrained Orthogonal Layout](<https://doi.org/10.1111/cgf.70437>) — provisional native assignment; metadata batch not accepted
+- 2026: [ARCOL: Aspect Ratio Constrained Orthogonal Layout](<https://doi.org/10.1111/cgf.70437>) — broader bibliography / candidate
+- 2026: [ARCOL: Aspect Ratio Constrained Orthogonal Layout.](<https://doi.org/10.48550/arxiv.2603.29618>) — broader bibliography / candidate
+- 2026: [Block Crossings in One-Sided Tanglegrams](<https://doi.org/10.1007/s00453-025-01363-3>) — provisional native assignment; metadata batch not accepted
+- 2026: [Block Crossings in One-Sided Tanglegrams](<https://doi.org/10.1007/s00453-025-01363-3>) — broader bibliography / candidate
+- 2026: [Clarity and Computational Efficiency of Orbital Boundary Labeling](<https://doi.org/10.1109/pacificvis68791.2026.00005>) — provisional native assignment; metadata batch not accepted
+- 2026: [Clarity and Computational Efficiency of Orbital Boundary Labeling](<https://doi.org/10.1109/PacificVis68791.2026.00005>) — broader bibliography / candidate
+- 2026: [Clarity and Computational Efficiency of Orbital Boundary Labeling.](<https://doi.org/10.48550/arxiv.2603.08657>) — broader bibliography / candidate
+- 2026: [Combined Network and Set Visualization with Hoop and Linear Diagrams](<https://doi.org/10.1007/978-3-032-34178-5_35>) — provisional native assignment; metadata batch not accepted
+- 2026: [Content-Adaptive Lens for Hierarchical Network Exploration](<https://doi.org/10.2139/ssrn.7564925>) — broader bibliography / candidate
+- 2026: [F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness.](<https://doi.org/10.1109/tvcg.2025.3634228>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time.](<https://doi.org/10.1007/s00454-025-00793-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [F²Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness](<https://doi.org/10.1109/TVCG.2025.3634228>) — broader bibliography / candidate
+- 2026: [Minimizing Visual Clutter in Temporal Treemaps to Enable Comparison of Evolving Hierarchies](<https://doi.org/10.1109/pacificvis68791.2026.00007>) — provisional native assignment; metadata batch not accepted
+- 2026: [Minimizing Visual Clutter in Temporal Treemaps to Enable Comparison of Evolving Hierarchies](<https://doi.org/10.1109/PacificVis68791.2026.00007>) — broader bibliography / candidate
+- 2026: [Multidimensional Manhattan preferences](<https://doi.org/10.1016/j.dam.2026.05.030>) — provisional native assignment; metadata batch not accepted
+- 2026: [Multidimensional Manhattan preferences](<https://doi.org/10.1016/j.dam.2026.05.030>) — broader bibliography / candidate
+- 2026: [On the Complexity of Extending Storylines](<https://doi.org/10.48550/arxiv.2603.08340>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [On the Parameterized Complexity of Capacitated Stack and Queue Layouts with Colored Edges](<https://doi.org/10.48550/arxiv.2610.18071>) — provisional native assignment; metadata batch not accepted
+- 2026: [Paged Geophylogenies: A Coloring Approach to External Labeling with Tree Constraints](<https://doi.org/10.48550/arxiv.2607.23559>) — provisional native assignment; metadata batch not accepted
+- 2026: [Pathways to tractability for geometric thickness](<https://doi.org/10.1016/j.jcss.2026.103876>) — broader bibliography / candidate
+- 2026: [Realizing Planar Linkages in Polygonal Domains](<https://doi.org/10.1007/978-3-032-27732-9_18>) — provisional native assignment; metadata batch not accepted
+- 2026: [Realizing Planar Linkages in Polygonal Domains](<https://doi.org/10.1007/978-3-032-27732-9_18>) — broader bibliography / candidate
+- 2026: [Realizing Planar Linkages in Polygonal Domains.](<https://doi.org/10.48550/arxiv.2604.05786>) — broader bibliography / candidate
+- 2026: [Representing Hypergraphs by Point-Line Incidences](<https://doi.org/10.46298/dmtcs.15876>) — provisional native assignment; metadata batch not accepted
+- 2026: [Representing Hypergraphs by Point-Line Incidences](<https://doi.org/10.48550/arXiv.2411.13985>) — broader bibliography / candidate
+- 2026: [The (Parameterized) Complexity of Ordering a Graph While Avoiding a Forbidden Pattern](<https://doi.org/10.4230/lipics.ipec.2026.26>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Complexity of Extending Storylines with Minimum Local Crossing Number.](<https://doi.org/10.48550/arxiv.2603.08340>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [The Parameterized Complexity Of Extending Stack Layouts](<https://doi.org/10.7155/jgaa.v29i3.3221>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Peculiarities of Extending Queue Layouts](<https://doi.org/10.1007/978-3-032-11835-6_13>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [The Peculiarities of Extending Queue Layouts](<https://doi.org/10.1007/978-3-032-11835-6_13>) — broader bibliography / candidate
+- 2026: [The Story(line) So Far: A Survey on Storyline Visualization](<https://doi.org/10.1111/cgf.70499>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Story(line) So Far: A Survey on Storyline Visualization](<https://doi.org/10.1111/cgf.70499>) — broader bibliography / candidate
+- 2026: [Two-Layer Drawings with a Tree on Top: Vertex Splits and Fixed-Parameter Algorithms](<https://doi.org/10.48550/arxiv.2607.24220>) — provisional native assignment; metadata batch not accepted
+- 2026: [Two-Layer Drawings with a Tree on Top: Vertex Splits and Fixed-Parameter Algorithms](<https://doi.org/10.17605/osf.io/2vcy9>) — broader bibliography / candidate
+- 2026: [Two-Layer Drawings with a Tree on Top: Vertex Splits and Fixed-Parameter Algorithms](<https://doi.org/10.4230/lipics.gd.2026.16>) — broader bibliography / candidate
+- 2026: [Using β-proximity to Reduce Distortion in Bundled Graph Drawings.](<https://doi.org/10.2312/evs.20261012>) — broader bibliography / candidate
+- 2026: [Visualizing Treewidth](<https://doi.org/10.7155/jgaa.v30i2.3273>) — provisional native assignment; metadata batch not accepted
+- 2025: [An introduction to and survey of biological network visualization](<https://doi.org/10.1016/j.cag.2024.104115>) — broader bibliography / candidate
+- 2025: [An introduction to and survey of biological network visualization.](<https://doi.org/10.1016/j.cag.2024.104115>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Bundling-Aware Graph Drawing Revisited](<https://doi.org/10.1109/tvcg.2025.3616583>) — provisional native assignment; metadata batch not accepted
+- 2025: [Bundling-Aware Graph Drawing Revisited](<https://doi.org/10.1109/TVCG.2025.3616583>) — broader bibliography / candidate
+- 2025: [Constrained boundary labeling](<https://doi.org/10.1016/j.comgeo.2025.102191>) — provisional native assignment; metadata batch not accepted
+- 2025: [Constrained boundary labeling](<https://doi.org/10.1016/j.comgeo.2025.102191>) — broader bibliography / candidate
+- 2025: [Extending orthogonal planar graph drawings is fixed-parameter tractable](<https://doi.org/10.20382/jocg.v15i2a1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [F 2 Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness](<https://doi.org/10.1109/tvcg.2025.3634228>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time](<https://doi.org/10.1007/s00454-025-00793-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time](<https://doi.org/10.1007/s00454-025-00793-8>) — broader bibliography / candidate
+- 2025: [Geometry Matters in Planar Storyplans](<https://doi.org/10.4230/lipics.gd.2025.27>) — provisional native assignment; metadata batch not accepted
+- 2025: [Geometry Matters in Planar Storyplans](<https://doi.org/10.4230/LIPIcs.GD.2025.27>) — broader bibliography / candidate
+- 2025: [Geometry Matters in Planar Storyplans.](<https://doi.org/10.48550/arxiv.2508.12747>) — broader bibliography / candidate
+- 2025: [Introducing fairness in network visualization](<https://doi.org/10.1016/j.ins.2024.121642>) — broader bibliography / candidate
+- 2025: [Introducing fairness in network visualization.](<https://doi.org/10.1016/j.ins.2024.121642>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [On Minimizing Wiggle in Stacked Area Charts](<https://doi.org/10.4230/lipics.wads.2025.22>) — provisional native assignment; metadata batch not accepted
+- 2025: [On Minimizing Wiggle in Stacked Area Charts](<https://doi.org/10.4230/LIPIcs.WADS.2025.22>) — broader bibliography / candidate
+- 2025: [On Minimizing Wiggle in Stacked Area Charts.](<https://doi.org/10.48550/arxiv.2506.21175>) — broader bibliography / candidate
+- 2025: [On Planar Unit-Length Linear Linkages in Polygonal Domains](<https://repositum.tuwien.at/handle/20.500.12708/225309>) — broader bibliography / candidate
+- 2025: [Optimizing Staircase Motifs in Biofabric Network Layouts](<https://doi.org/10.1111/cgf.70139>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimizing Staircase Motifs in Biofabric Network Layouts](<https://doi.org/10.1111/cgf.70139>) — broader bibliography / candidate
+- 2025: [Optimizing Wiggle in Storylines](<https://doi.org/10.4230/lipics.gd.2025.39>) — provisional native assignment; metadata batch not accepted
+- 2025: [Optimizing Wiggle in Storylines](<https://doi.org/10.4230/LIPIcs.GD.2025.39>) — broader bibliography / candidate
+- 2025: [Optimizing Wiggle in Storylines.](<https://doi.org/10.48550/arxiv.2508.19802>) — broader bibliography / candidate
+- 2025: [Partial Level Planarity Parameterized by the Size of the Missing Graph](<https://repositum.tuwien.at/handle/20.500.12708/225288>) — broader bibliography / candidate
+- 2025: [Passenger Decision‐Making in Mass Transit Systems: Insights From Dual‐Process Theories](<https://doi.org/10.1002/acp.70112>) — provisional native assignment; metadata batch not accepted
+- 2025: [Passenger Decision‐Making in Mass Transit Systems: Insights From Dual‐Process Theories](<https://doi.org/10.1002/acp.70112>) — broader bibliography / candidate
+- 2025: [Pathways to Tractability for Geometric Thickness](<https://doi.org/10.1007/978-3-031-82670-2_16>) — provisional native assignment; metadata batch not accepted
+- 2025: [Pathways to Tractability for Geometric Thickness](<https://doi.org/10.1007/978-3-031-82670-2_16>) — broader bibliography / candidate
+- 2025: [Planarizing graphs and their drawings by vertex splitting](<https://doi.org/10.20382/jocg.v16i1a10>) — broader bibliography / candidate
+- 2025: [Planarizing graphs and their drawings by vertex splitting.](<https://doi.org/10.20382/jocg.v16i1a10>) — broader bibliography / candidate
+- 2025: [Quantum Speedups for Polynomial-Time Dynamic Programming Algorithms](<https://doi.org/10.4230/LIPIcs.WADS.2025.14>) — broader bibliography / candidate
+- 2025: [Quantum Speedups for Polynomial-Time Dynamic Programming Algorithms](<https://doi.org/10.4230/lipics.wads.2025.14>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Quantum Speedups for Polynomial-Time Dynamic Programming Algorithms.](<https://doi.org/10.48550/arxiv.2507.00823>) — broader bibliography / candidate
+- 2025: [Representing Hypergraphs by Point-Line Incidences](<https://doi.org/10.1007/978-3-031-82670-2_18>) — broader bibliography / candidate
+- 2025: [Representing Hypergraphs by Point-Line Incidences.](<https://doi.org/10.1007/978-3-031-82670-2_18>) — broader bibliography / candidate
+- 2025: [StorySets: Ordering Curves and Dimensions for Visualizing Uncertain Sets and Multi-Dimensional Discrete Data.](<https://doi.org/10.48550/arxiv.2504.12776>) — broader bibliography / candidate
+- 2025: [The Parameterized Complexity Of Extending Stack Layouts](<https://doi.org/10.7155/jgaa.v29i3.3221>) — broader bibliography / candidate
+- 2025: [The Peculiarities of Extending Queue Layouts.](<https://doi.org/10.48550/arxiv.2506.05156>) — broader bibliography / candidate
+- 2025: [The Peculiarities of Extending Queue Layouts.](<https://doi.org/10.1007/978-3-032-11835-6_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Transitions in dynamic point labeling](<https://doi.org/10.1080/15230406.2025.2555426>) — provisional native assignment; metadata batch not accepted
+- 2025: [Transitions in dynamic point labeling](<https://doi.org/10.1080/15230406.2025.2555426>) — broader bibliography / candidate
+- 2025: [Visualizing Treewidth](<https://doi.org/10.4230/LIPIcs.GD.2025.17>) — broader bibliography / candidate
+- 2025: [Visualizing Treewidth.](<https://doi.org/10.4230/lipics.gd.2025.17>) — broader bibliography / candidate
+- 2025: [Visualizing Treewidth.](<https://doi.org/10.48550/arxiv.2508.19935>) — broader bibliography / candidate
+- 2024: [An introduction to and survey of biological network visualization](<https://doi.org/10.1016/j.cag.2024.104115>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Boundary Labeling in a Circular Orbit](<https://doi.org/10.4230/lipics.gd.2024.22>) — provisional native assignment; metadata batch not accepted
+- 2024: [Boundary Labeling in a Circular Orbit](<https://doi.org/10.4230/LIPIcs.GD.2024.22>) — broader bibliography / candidate
+- 2024: [Bundling-Aware Graph Drawing](<https://doi.org/10.4230/lipics.gd.2024.15>) — provisional native assignment; metadata batch not accepted
+- 2024: [Bundling-Aware Graph Drawing](<https://doi.org/10.4230/LIPIcs.GD.2024.15>) — broader bibliography / candidate
+- 2024: [Computing Hive Plots: A Combinatorial Framework](<https://doi.org/10.7155/jgaa.v28i2.2990>) — broader bibliography / candidate
+- 2024: [Computing Hive Plots: A Combinatorial Framework.](<https://doi.org/10.7155/jgaa.v28i2.2990>) — broader bibliography / candidate
+- 2024: [Constrained Boundary Labeling](<https://doi.org/10.4230/LIPIcs.ISAAC.2024.26>) — broader bibliography / candidate
+- 2024: [Constrained Boundary Labeling.](<https://doi.org/10.4230/lipics.isaac.2024.26>) — broader bibliography / candidate
+- 2024: [Constrained Boundary Labeling.](<https://doi.org/10.48550/arxiv.2402.12245>) — broader bibliography / candidate
+- 2024: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time](<https://doi.org/10.4230/LIPIcs.SoCG.2024.19>) — broader bibliography / candidate
+- 2024: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time.](<https://doi.org/10.4230/lipics.socg.2024.19>) — broader bibliography / candidate
+- 2024: [GdMetriX - A NetworkX Extension For Graph Drawing Metrics](<https://doi.org/10.4230/LIPIcs.GD.2024.45>) — broader bibliography / candidate
+- 2024: [GdMetriX - A NetworkX Extension For Graph Drawing Metrics (Poster Abstract)](<https://doi.org/10.4230/lipics.gd.2024.45>) — provisional native assignment; metadata batch not accepted
+- 2024: [Grandchildren-Weight-Balanced Binary Search Trees](<https://doi.org/10.4230/lipics.wads.2025.14>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Graph drawing applications in combinatorial theory of maturity models.](<https://doi.org/10.48550/arxiv.2403.02026>) — broader bibliography / candidate
+- 2024: [Hoop Diagrams: A Set Visualization Method](<https://doi.org/10.1007/978-3-031-71291-3_31>) — provisional native assignment; metadata batch not accepted
+- 2024: [Hoop Diagrams: A Set Visualization Method](<https://doi.org/10.1007/978-3-031-71291-3_31>) — broader bibliography / candidate
+- 2024: [Hoop Diagrams: A Set Visualization Method.](<https://doi.org/10.48550/arxiv.2406.13260>) — broader bibliography / candidate
+- 2024: [Improving Temporal Treemaps by Minimizing Crossings](<https://doi.org/10.1111/cgf.15087>) — provisional native assignment; metadata batch not accepted
+- 2024: [Improving Temporal Treemaps by Minimizing Crossings](<https://doi.org/10.1111/cgf.15087>) — broader bibliography / candidate
+- 2024: [Introducing Fairness in Graph Visualization](<https://doi.org/10.4230/LIPIcs.GD.2024.49>) — broader bibliography / candidate
+- 2024: [Introducing Fairness in Graph Visualization (Poster Abstract)](<https://doi.org/10.2312/mlvis.20241124>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Introducing Fairness in Graph Visualization (Poster Abstract).](<https://doi.org/10.4230/lipics.gd.2024.49>) — broader bibliography / candidate
+- 2024: [Introducing Fairness in Graph Visualization via Gradient Descent](<https://doi.org/10.2312/mlvis.20241124>) — broader bibliography / candidate
+- 2024: [Introducing Fairness in Graph Visualization via Gradient Descent.](<https://doi.org/10.2312/mlvis.20241124>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Introducing fairness in network visualization](<https://doi.org/10.1016/j.ins.2024.121642>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Minimizing Switches in Cased Graph Drawings](<https://doi.org/10.4230/LIPIcs.GD.2024.43>) — broader bibliography / candidate
+- 2024: [Minimizing Switches in Cased Graph Drawings (Poster Abstract)](<https://doi.org/10.4230/lipics.gd.2024.43>) — provisional native assignment; metadata batch not accepted
+- 2024: [On Orbital Labeling with Circular Contours.](<https://doi.org/10.48550/arxiv.2403.19052>) — broader bibliography / candidate
+- 2024: [On the complexity of the storyplan problem](<https://doi.org/10.1016/j.jcss.2023.103466>) — broader bibliography / candidate
+- 2024: [On the complexity of the storyplan problem.](<https://doi.org/10.1016/j.jcss.2023.103466>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Pathways to Tractability for Geometric Thickness.](<https://doi.org/10.48550/arxiv.2411.15864>) — broader bibliography / candidate
+- 2024: [Representing Hypergraphs by Point-Line Incidences.](<https://doi.org/10.48550/arxiv.2411.13985>) — broader bibliography / candidate
+- 2024: [Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings](<https://doi.org/10.4230/lipics.gd.2024.31>) — provisional native assignment; metadata batch not accepted
+- 2024: [Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings](<https://doi.org/10.4230/LIPIcs.GD.2024.31>) — broader bibliography / candidate
+- 2024: [Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings.](<https://doi.org/10.48550/arxiv.2409.02858>) — broader bibliography / candidate
+- 2024: [Skipping the Crowds: Cognitive Impact of Real-Time On-Board Crowding Information in Mass Transit Smartphone Mobility Apps](<https://doi.org/10.2139/ssrn.4914658>) — provisional native assignment; metadata batch not accepted
+- 2024: [Splitting Plane Graphs to Outerplanarity](<https://doi.org/10.7155/jgaa.v28i3.2970>) — provisional native assignment; metadata batch not accepted
+- 2024: [Splitting Plane Graphs to Outerplanarity](<https://doi.org/10.7155/jgaa.v28i3.2970>) — broader bibliography / candidate
+- 2024: [The Parameterized Complexity Of Extending Stack Layouts](<https://doi.org/10.4230/LIPIcs.GD.2024.12>) — broader bibliography / candidate
+- 2024: [The Parameterized Complexity Of Extending Stack Layouts.](<https://doi.org/10.4230/lipics.gd.2024.12>) — broader bibliography / candidate
+- 2024: [The Parameterized Complexity of Extending Stack Layouts.](<https://doi.org/10.48550/arxiv.2409.02833>) — broader bibliography / candidate
+- 2024: [Uncertainty in humanities network visualization](<https://doi.org/10.3389/fcomm.2023.1305137>) — provisional native assignment; metadata batch not accepted
+- 2024: [Visualizing Extensions of Argumentation Frameworks as Layered Graphs](<https://doi.org/10.48550/arXiv.2409.05457>) — broader bibliography / candidate
+- 2024: [Visualizing Extensions of Argumentation Frameworks as Layered Graphs.](<https://doi.org/10.48550/arxiv.2409.05457>) — broader bibliography / candidate
+- 2023: [Block Crossings in One-Sided Tanglegrams](<https://doi.org/10.1007/978-3-031-38906-1_25>) — broader bibliography / candidate
+- 2023: [Block Crossings in One-Sided Tanglegrams.](<https://doi.org/10.1007/978-3-031-38906-1_25>) — broader bibliography / candidate
+- 2023: [Block Crossings in One-Sided Tanglegrams.](<https://doi.org/10.48550/arxiv.2305.04682>) — broader bibliography / candidate
+- 2023: [Computing Data-driven Multilinear Metro Maps](<https://doi.org/10.1080/00087041.2024.2304476>) — provisional native assignment; metadata batch not accepted
+- 2023: [Computing Data-driven Multilinear Metro Maps](<https://doi.org/10.1080/00087041.2024.2304476>) — broader bibliography / candidate
+- 2023: [Computing Hive Plots: A Combinatorial Framework](<https://doi.org/10.1007/978-3-031-49275-4_11>) — provisional native assignment; metadata batch not accepted
+- 2023: [Computing Hive Plots: A Combinatorial Framework](<https://doi.org/10.1007/978-3-031-49275-4_11>) — broader bibliography / candidate
+- 2023: [Computing Hive Plots: A Combinatorial Framework.](<https://doi.org/10.48550/arxiv.2309.02273>) — broader bibliography / candidate
+- 2023: [Crossing Minimization in Time Interval Storylines](<https://repositum.tuwien.at/handle/20.500.12708/190015>) — broader bibliography / candidate
+- 2023: [Crossing Minimization in Time Interval Storylines.](<https://doi.org/10.48550/arxiv.2302.14213>) — broader bibliography / candidate
+- 2023: [Extending Orthogonal Planar Graph Drawings Is Fixed-Parameter Tractable](<https://doi.org/10.4230/LIPIcs.SoCG.2023.18>) — broader bibliography / candidate
+- 2023: [Extending Orthogonal Planar Graph Drawings Is Fixed-Parameter Tractable.](<https://doi.org/10.4230/lipics.socg.2023.18>) — broader bibliography / candidate
+- 2023: [Extending Orthogonal Planar Graph Drawings is Fixed-Parameter Tractable.](<https://doi.org/10.48550/arxiv.2302.10046>) — broader bibliography / candidate
+- 2023: [Extending orthogonal planar graph drawings is fixed-parameter tractable.](<https://doi.org/10.20382/jocg.v15i2a1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Faster Edge‐Path Bundling through Graph Spanners](<https://doi.org/10.1111/cgf.14789>) — provisional native assignment; metadata batch not accepted
+- 2023: [Faster edge‐path bundling through graph spanners](<https://doi.org/10.1111/cgf.14789>) — broader bibliography / candidate
+- 2023: [Fully Dynamic Maximum Independent Sets of Disks in Polylogarithmic Update Time.](<https://doi.org/10.48550/arxiv.2308.00979>) — broader bibliography / candidate
+- 2023: [LinSets.zip: Compressing Linear Set Diagrams](<https://doi.org/10.1109/tvcg.2023.3261934>) — provisional native assignment; metadata batch not accepted
+- 2023: [LinSets.zip: Compressing Linear Set Diagrams](<https://doi.org/10.1109/TVCG.2023.3261934>) — broader bibliography / candidate
+- 2023: [LinSets.zip: Compressing Linear Set Diagrams.](<https://doi.org/10.48550/arxiv.2302.08401>) — broader bibliography / candidate
+- 2023: [MosaicSets: Embedding Set Systems into Grid Graphs](<https://doi.org/10.1109/TVCG.2022.3209485>) — broader bibliography / candidate
+- 2023: [MosaicSets: Embedding Set Systems into Grid Graphs.](<https://doi.org/10.1109/tvcg.2022.3209485>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [MySemCloud: Semantic-aware Word Cloud Editing](<https://doi.org/10.1109/pacificvis56936.2023.00024>) — provisional native assignment; metadata batch not accepted
+- 2023: [MySemCloud: Semantic-aware Word Cloud Editing](<https://doi.org/10.1109/PacificVis56936.2023.00024>) — broader bibliography / candidate
+- 2023: [MySemCloud: Semantic-aware Word Cloud Editing.](<https://doi.org/10.48550/arxiv.2306.12759>) — broader bibliography / candidate
+- 2023: [On Families of Planar DAGs with Constant Stack Number](<https://doi.org/10.1007/978-3-031-49272-3_10>) — provisional native assignment; metadata batch not accepted
+- 2023: [On Families of Planar DAGs with Constant Stack Number](<https://doi.org/10.1007/978-3-031-49272-3_10>) — broader bibliography / candidate
+- 2023: [On the Complexity of the Storyplan Problem](<https://doi.org/10.1007/978-3-031-22203-0_22>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [On the Complexity of the Storyplan Problem](<https://doi.org/10.1007/978-3-031-22203-0_22>) — broader bibliography / candidate
+- 2023: [On the complexity of the storyplan problem](<https://doi.org/10.1016/j.jcss.2023.103466>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [On the upward book thickness problem: Combinatorial and complexity results](<https://doi.org/10.1016/j.ejc.2022.103662>) — broader bibliography / candidate
+- 2023: [On the upward book thickness problem: Combinatorial and complexity results.](<https://doi.org/10.1016/j.ejc.2022.103662>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Planar L-Drawings of Directed Graphs.](<https://doi.org/10.57717/cgt.v2i1.43>) — broader bibliography / candidate
+- 2023: [Planar L-drawings of directed graphs](<https://doi.org/10.34726/5407>) — broader bibliography / candidate
+- 2023: [Planarizing Graphs and Their Drawings by Vertex Splitting](<https://doi.org/10.1007/978-3-031-22203-0_17>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Planarizing Graphs and Their Drawings by Vertex Splitting](<https://doi.org/10.1007/978-3-031-22203-0_17>) — broader bibliography / candidate
+- 2023: [Splitting Plane Graphs to Outerplanarity](<https://doi.org/10.1007/978-3-031-27051-2_19>) — broader bibliography / candidate
+- 2023: [Splitting Plane Graphs to Outerplanarity.](<https://doi.org/10.1007/978-3-031-27051-2_19>) — broader bibliography / candidate
+- 2023: [Splitting Plane Graphs to Outerplanarity.](<https://doi.org/10.48550/arxiv.2301.09440>) — broader bibliography / candidate
+- 2023: [Splitting Vertices in 2-Layer Graph Drawings](<https://doi.org/10.1109/mcg.2023.3264244>) — provisional native assignment; metadata batch not accepted
+- 2023: [Splitting Vertices in 2-Layer Graph Drawings](<https://doi.org/10.1109/MCG.2023.3264244>) — broader bibliography / candidate
+- 2023: [Splitting Vertices in 2-Layer Graph Drawings.](<https://doi.org/10.48550/arxiv.2301.10872>) — broader bibliography / candidate
+- 2023: [Transitions in Dynamic Point Labeling](<https://doi.org/10.4230/LIPIcs.GIScience.2023.2>) — broader bibliography / candidate
+- 2023: [Transitions in Dynamic Point Labeling.](<https://doi.org/10.4230/lipics.giscience.2023.2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Uncertainty in humanities network visualization](<https://doi.org/10.3389/fcomm.2023.1305137>) — broader bibliography / candidate
+- 2023: [Untangling circular drawings: Algorithms and complexity](<https://doi.org/10.1016/j.comgeo.2022.101975>) — broader bibliography / candidate
+- 2023: [Untangling circular drawings: Algorithms and complexity.](<https://doi.org/10.1016/j.comgeo.2022.101975>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Worbel: Aggregating Point Labels into Word Clouds](<https://doi.org/10.1145/3603376>) — provisional native assignment; metadata batch not accepted
+- 2023: [Worbel: aggregating point labels into word clouds](<https://doi.org/10.1145/3603376>) — broader bibliography / candidate
+- 2022: [A Survey on Computing Schematic Network Maps: The Challenge to Interactivity](<https://doi.org/10.48550/arxiv.2208.07301>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Algorithmic Study of Fully Dynamic Independent Sets for Map Labeling](<https://doi.org/10.1145/3514240>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Algorithmic Study of Fully Dynamic Independent Sets for Map Labeling](<https://doi.org/10.1145/3514240>) — broader bibliography / candidate
+- 2022: [Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach](<https://doi.org/10.1109/tvcg.2021.3114795>) — broader bibliography / candidate
+- 2022: [Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach.](<https://doi.org/10.1109/tvcg.2021.3114795>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Graph Visualization](<https://doi.org/10.1007/978-3-319-63962-8_324-2>) — broader bibliography / candidate
+- 2022: [Minimum Link Fencing](<https://doi.org/10.4230/lipics.isaac.2022.34>) — provisional native assignment; metadata batch not accepted
+- 2022: [Minimum Link Fencing](<https://doi.org/10.4230/LIPIcs.ISAAC.2022.34>) — broader bibliography / candidate
+- 2022: [Minimum Link Fencing.](<https://doi.org/10.48550/arxiv.2209.14804>) — broader bibliography / candidate
+- 2022: [Mixed Labeling: Integrating Internal and External Labels.](<https://doi.org/10.1109/tvcg.2020.3027368>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [MosaicSets: Embedding Set Systems into Grid Graphs](<https://doi.org/10.1109/tvcg.2022.3209485>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [MosaicSets: Embedding Set Systems into Grid Graphs.](<https://doi.org/10.48550/arxiv.2208.07982>) — broader bibliography / candidate
+- 2022: [Multi-Level Area Balancing of Clustered Graphs.](<https://doi.org/10.1109/tvcg.2020.3038154>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Multicriteria Optimization for Dynamic Demers Cartograms](<https://doi.org/10.1109/tvcg.2022.3151227>) — provisional native assignment; metadata batch not accepted
+- 2022: [Multicriteria Optimization for Dynamic Demers Cartograms](<https://doi.org/10.1109/TVCG.2022.3151227>) — broader bibliography / candidate
+- 2022: [Multidimensional Manhattan Preferences.](<https://doi.org/10.1007/978-3-031-20624-5_17>) — broader bibliography / candidate
+- 2022: [Multidimensional Manhattan Preferences.](<https://dblp.org/rec/journals/corr/abs-2201-09691>) — broader bibliography / candidate
+- 2022: [On Computing Optimal Linear Diagrams](<https://doi.org/10.1007/978-3-031-15146-0_2>) — provisional native assignment; metadata batch not accepted
+- 2022: [On Computing Optimal Linear Diagrams](<https://doi.org/10.1007/978-3-031-15146-0_2>) — broader bibliography / candidate
+- 2022: [On Computing Optimal Linear Diagrams.](<https://doi.org/10.48550/arxiv.2206.08631>) — broader bibliography / candidate
+- 2022: [On the Complexity of the Storyplan Problem.](<https://doi.org/10.48550/arxiv.2209.00453>) — broader bibliography / candidate
+- 2022: [On the Complexity of the Storyplan Problem.](<https://doi.org/10.1007/978-3-031-22203-0_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [On the upward book thickness problem: Combinatorial and complexity results](<https://doi.org/10.1016/j.ejc.2022.103662>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Parameterized Algorithms for Queue Layouts](<https://doi.org/10.7155/jgaa.00597>) — broader bibliography / candidate
+- 2022: [Parameterized Algorithms for Queue Layouts.](<https://doi.org/10.7155/jgaa.00597>) — broader bibliography / candidate
+- 2022: [Planarizing Graphs and Their Drawings by Vertex Splitting.](<https://doi.org/10.1007/978-3-031-22203-0_17>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Planarizing Graphs and their Drawings by Vertex Splitting.](<https://dblp.org/rec/journals/corr/abs-2202-12293>) — broader bibliography / candidate
+- 2022: [Recognizing weighted and seeded disk graphs](<https://doi.org/10.20382/jocg.v13i1a13>) — broader bibliography / candidate
+- 2022: [Recognizing weighted and seeded disk graphs.](<https://doi.org/10.20382/jocg.v13i1a13>) — broader bibliography / candidate
+- 2022: [Shape-Guided Mixed Metro Map Layout](<https://doi.org/10.1111/cgf.14695>) — broader bibliography / candidate
+- 2022: [Shape-Guided Mixed Metro Map Layout.](<https://doi.org/10.48550/arxiv.2208.14261>) — broader bibliography / candidate
+- 2022: [Shape‐Guided Mixed Metro Map Layout](<https://doi.org/10.1111/cgf.14695>) — provisional native assignment; metadata batch not accepted
+- 2022: [Transitions in Dynamic Map Labeling.](<https://dblp.org/rec/journals/corr/abs-2202-11562>) — broader bibliography / candidate
+- 2022: [Transitions in Dynamic Point Labeling](<https://doi.org/10.4230/lipics.giscience.2023.2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Untangling circular drawings: Algorithms and complexity](<https://doi.org/10.1016/j.comgeo.2022.101975>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [A Unified Taxonomy](<https://doi.org/10.1007/978-3-031-02609-6_2>) — broader bibliography / candidate
+- 2021: [Balanced Independent and Dominating Sets on Colored Interval Graphs](<https://doi.org/10.1007/978-3-030-67731-2_7>) — provisional native assignment; metadata batch not accepted
+- 2021: [Balanced Independent and Dominating Sets on Colored Interval Graphs](<https://doi.org/10.1007/978-3-030-67731-2_7>) — broader bibliography / candidate
+- 2021: [ClusterSets: Optimizing Planar Clusters in Categorical Point Data](<https://doi.org/10.1111/cgf.14322>) — provisional native assignment; metadata batch not accepted
+- 2021: [ClusterSets: Optimizing Planar Clusters in Categorical Point Data](<https://doi.org/10.1111/cgf.14322>) — broader bibliography / candidate
+- 2021: [Conclusions and Outlook](<https://doi.org/10.1007/978-3-031-02609-6_7>) — broader bibliography / candidate
+- 2021: [Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach](<https://doi.org/10.1109/tvcg.2021.3114795>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach.](<https://dblp.org/rec/journals/corr/abs-2108-05467>) — broader bibliography / candidate
+- 2021: [External Labeling](<https://doi.org/10.1007/978-3-031-02609-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [External Labeling: Fundamental Concepts and Algorithmic Techniques](<https://doi.org/10.2200/s01115ed1v01y202107vis014>) — provisional native assignment; metadata batch not accepted
+- 2021: [External Labeling: Fundamental Concepts and Algorithmic Techniques](<https://doi.org/10.2200/s01115ed1v01y202107vis014>) — broader bibliography / candidate
+- 2021: [External Labeling: Fundamental Concepts and Algorithmic Techniques](<https://doi.org/10.1007/978-3-031-02609-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [External Labelings with Polyline Leaders](<https://doi.org/10.1007/978-3-031-02609-6_6>) — broader bibliography / candidate
+- 2021: [External Labelings with Straight-Line Leaders](<https://doi.org/10.1007/978-3-031-02609-6_5>) — broader bibliography / candidate
+- 2021: [Geometric planar networks on bichromatic collinear points](<https://doi.org/10.1016/j.tcs.2021.09.035>) — provisional native assignment; metadata batch not accepted
+- 2021: [Geometric planar networks on bichromatic collinear points](<https://doi.org/10.1016/j.tcs.2021.09.035>) — broader bibliography / candidate
+- 2021: [Graph Models for Biological Pathway Visualization: State of the Art and Future Challenges](<https://doi.org/10.48550/arxiv.2110.04808>) — provisional native assignment; metadata batch not accepted
+- 2021: [Graph Models for Biological Pathway Visualization: State of the Art and Future Challenges.](<https://dblp.org/rec/journals/corr/abs-2110-04808>) — broader bibliography / candidate
+- 2021: [Introduction](<https://doi.org/10.1007/978-3-031-02609-6_1>) — broader bibliography / candidate
+- 2021: [Labeling Techniques](<https://doi.org/10.1007/978-3-031-02609-6_4>) — broader bibliography / candidate
+- 2021: [Labeling nonograms: Boundary labeling for curve arrangements](<https://doi.org/10.1016/j.comgeo.2021.101791>) — provisional native assignment; metadata batch not accepted
+- 2021: [Labeling nonograms: Boundary labeling for curve arrangements](<https://doi.org/10.1016/j.comgeo.2021.101791>) — broader bibliography / candidate
+- 2021: [Layered Area-Proportional Rectangle Contact Representations](<https://doi.org/10.1007/978-3-030-92931-2_23>) — provisional native assignment; metadata batch not accepted
+- 2021: [Layered Area-Proportional Rectangle Contact Representations.](<https://dblp.org/rec/journals/corr/abs-2108-10711>) — broader bibliography / candidate
+- 2021: [MetroSets: Visualizing Sets as Metro Maps](<https://doi.org/10.1109/tvcg.2020.3030475>) — broader bibliography / candidate
+- 2021: [MetroSets: Visualizing Sets as Metro Maps.](<https://doi.org/10.1109/tvcg.2020.3030475>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Mixed Metro Maps with User-Specied Motifs](<https://repositum.tuwien.at/handle/20.500.12708/55642>) — broader bibliography / candidate
+- 2021: [On Families of Planar DAGs with Constant Stack Number.](<https://dblp.org/rec/journals/corr/abs-2107-13658>) — broader bibliography / candidate
+- 2021: [On Strict (Outer-)Confluent Graphs](<https://doi.org/10.7155/jgaa.00568>) — broader bibliography / candidate
+- 2021: [On Strict (Outer-)Confluent Graphs.](<https://doi.org/10.7155/jgaa.00568>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [On the Readability of Abstract Set Visualizations](<https://doi.org/10.1109/tvcg.2021.3074615>) — provisional native assignment; metadata batch not accepted
+- 2021: [On the Readability of Abstract Set Visualizations.](<https://dblp.org/rec/journals/corr/abs-2101-08155>) — broader bibliography / candidate
+- 2021: [On the Upward Book Thickness Problem: Combinatorial and Complexity Results.](<https://doi.org/10.1007/978-3-030-92931-2_18>) — broader bibliography / candidate
+- 2021: [On the Upward Book Thickness Problem: Combinatorial and Complexity Results.](<https://dblp.org/rec/journals/corr/abs-2108-12327>) — broader bibliography / candidate
+- 2021: [Parameterized Complexity in Graph Drawing](<https://doi.org/10.4230/DagRep.11.6.82>) — broader bibliography / candidate
+- 2021: [Recognition of Unit Disk Graphs for Caterpillars, Embedded Trees, and Outerplanar Graphs.](<https://dblp.org/rec/journals/corr/abs-2103-08416>) — broader bibliography / candidate
+- 2021: [Unit Disk Representations of Embedded Trees, Outerplanar and Multi-legged Graphs](<https://doi.org/10.1007/978-3-030-92931-2_22>) — provisional native assignment; metadata batch not accepted
+- 2021: [Unit Disk Representations of Embedded Trees, Outerplanar and Multi-legged Graphs](<https://doi.org/10.1007/978-3-030-92931-2_22>) — broader bibliography / candidate
+- 2021: [Untangling Circular Drawings: Algorithms and Complexity.](<https://doi.org/10.4230/lipics.isaac.2021.19>) — broader bibliography / candidate
+- 2021: [Untangling Circular Drawings: Algorithms and Complexity.](<https://dblp.org/rec/journals/corr/abs-2111-09766>) — broader bibliography / candidate
+- 2021: [Visual Aspects of External Labeling](<https://doi.org/10.1007/978-3-031-02609-6_3>) — broader bibliography / candidate
+- 2021: [Worbel](<https://doi.org/10.1145/3474717.3483959>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Worbel: Aggregating Point Labels into Word Clouds.](<https://dblp.org/rec/journals/corr/abs-2109-04368>) — broader bibliography / candidate
+- 2021: [Worbel: Aggregating Point Labels into Word Clouds.](<https://doi.org/10.1145/3474717.3483959>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [A Survey on Transit Map Layout - from Design, Machine, and Human Perspectives](<https://doi.org/10.1111/cgf.14030>) — broader bibliography / candidate
+- 2020: [A Survey on Transit Map Layout – from Design, Machine, and Human Perspectives](<https://doi.org/10.1111/cgf.14030>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Unified Model and Algorithms for Temporal Map Labeling](<https://doi.org/10.1007/s00453-020-00694-7>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Unified Model and Algorithms for Temporal Map Labeling](<https://doi.org/10.1007/s00453-020-00694-7>) — broader bibliography / candidate
+- 2020: [An Algorithmic Study of Fully Dynamic Independent Sets for Map Labeling](<https://doi.org/10.4230/LIPIcs.ESA.2020.19>) — broader bibliography / candidate
+- 2020: [An Algorithmic Study of Fully Dynamic Independent Sets for Map Labeling.](<https://doi.org/10.4230/lipics.esa.2020.19>) — broader bibliography / candidate
+- 2020: [Balanced Independent and Dominating Sets on Colored Interval Graphs.](<https://dblp.org/rec/journals/corr/abs-2003-05289>) — broader bibliography / candidate
+- 2020: [Crossing Layout in Non-planar Graph Drawings](<https://doi.org/10.1007/978-981-15-6533-5_11>) — provisional native assignment; metadata batch not accepted
+- 2020: [Crossing Layout in Non-planar Graph Drawings](<https://doi.org/10.1007/978-981-15-6533-5_11>) — broader bibliography / candidate
+- 2020: [Extending Nearly Complete 1-Planar Drawings in Polynomial Time](<https://doi.org/10.4230/lipics.mfcs.2020.31>) — provisional native assignment; metadata batch not accepted
+- 2020: [Extending Nearly Complete 1-Planar Drawings in Polynomial Time.](<https://dblp.org/rec/journals/corr/abs-2007-05346>) — broader bibliography / candidate
+- 2020: [Extending Partial 1-Planar Drawings](<https://doi.org/10.4230/lipics.icalp.2020.43>) — provisional native assignment; metadata batch not accepted
+- 2020: [Extending Partial 1-Planar Drawings.](<https://dblp.org/rec/journals/corr/abs-2004-12222>) — broader bibliography / candidate
+- 2020: [Geometric Planar Networks on Bichromatic Points](<https://doi.org/10.1007/978-3-030-39219-2_7>) — provisional native assignment; metadata batch not accepted
+- 2020: [Geometric Planar Networks on Bichromatic Points](<https://doi.org/10.1007/978-3-030-39219-2_7>) — broader bibliography / candidate
+- 2020: [Independent Sets of Dynamic Rectangles: Algorithms and Experiments.](<https://dblp.org/rec/journals/corr/abs-2002-07611>) — broader bibliography / candidate
+- 2020: [Layered Fan-Planar Graph Drawings](<https://doi.org/10.4230/lipics.mfcs.2020.14>) — provisional native assignment; metadata batch not accepted
+- 2020: [Layered Fan-Planar Graph Drawings](<https://doi.org/10.4230/LIPIcs.MFCS.2020.14>) — broader bibliography / candidate
+- 2020: [MetroSets: Visualizing Sets as Metro Maps](<https://doi.org/10.1109/tvcg.2020.3030475>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [MetroSets: Visualizing Sets as Metro Maps.](<https://dblp.org/rec/journals/corr/abs-2008-09367>) — broader bibliography / candidate
+- 2020: [Mixed Labeling: Integrating Internal and External Labels](<https://doi.org/10.1109/tvcg.2020.3027368>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Mixed Labeling: Integrating Internal and External Labels](<https://doi.org/10.1109/tvcg.2020.3027368>) — broader bibliography / candidate
+- 2020: [Multi-Level Area Balancing of Clustered Graphs](<https://doi.org/10.1109/tvcg.2020.3038154>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Multi-level Area Balancing of Clustered Graphs](<https://doi.org/10.1109/tvcg.2020.3038154>) — broader bibliography / candidate
+- 2020: [On Layered Fan-Planar Graph Drawings.](<https://dblp.org/rec/journals/corr/abs-2002-09597>) — broader bibliography / candidate
+- 2020: [Parameterized Algorithms for Book Embedding Problems](<https://doi.org/10.7155/jgaa.00526>) — broader bibliography / candidate
+- 2020: [Parameterized Algorithms for Book Embedding Problems.](<https://doi.org/10.7155/jgaa.00526>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Parameterized Algorithms for Queue Layouts](<https://doi.org/10.1007/978-3-030-68766-3_4>) — provisional native assignment; metadata batch not accepted
+- 2020: [Parameterized Algorithms for Queue Layouts.](<https://dblp.org/rec/journals/corr/abs-2008-08288>) — broader bibliography / candidate
+- 2020: [Placing Labels in Road Maps: Algorithms and Complexity](<https://doi.org/10.1007/s00453-020-00678-7>) — provisional native assignment; metadata batch not accepted
+- 2020: [Placing Labels in Road Maps: Algorithms and Complexity](<https://doi.org/10.1007/s00453-020-00678-7>) — broader bibliography / candidate
+- 2020: [Recognizing embedded caterpillars with weak unit disk contact representations is NP-hard](<https://doi.org/10.48550/arxiv.2010.01881>) — provisional native assignment; metadata batch not accepted
+- 2020: [Recognizing embedded caterpillars with weak unit disk contact representations is NP-hard.](<https://dblp.org/rec/journals/corr/abs-2010-01881>) — broader bibliography / candidate
+- 2020: [Route schematization with landmarks](<https://doi.org/10.5311/josis.2020.21.589>) — provisional native assignment; metadata batch not accepted
+- 2020: [Route schematization with landmarks](<https://doi.org/10.5311/josis.2020.21.589>) — broader bibliography / candidate
+- 2020: [The Turing Test for Graph Drawing Algorithms](<https://doi.org/10.1007/978-3-030-68766-3_36>) — provisional native assignment; metadata batch not accepted
+- 2020: [The Turing Test for Graph Drawing Algorithms.](<https://dblp.org/rec/journals/corr/abs-2008-04869>) — broader bibliography / candidate
+- 2020: [Towards Data-Driven Multilinear Metro Maps](<https://doi.org/10.1007/978-3-030-54249-8_12>) — provisional native assignment; metadata batch not accepted
+- 2020: [Towards Data-Driven Multilinear Metro Maps](<https://doi.org/10.1007/978-3-030-54249-8_12>) — broader bibliography / candidate
+- 2019: [Computing Stable Demers Cartograms](<https://doi.org/10.1007/978-3-030-35802-0_4>) — provisional native assignment; metadata batch not accepted
+- 2019: [Computing Stable Demers Cartograms.](<https://dblp.org/rec/journals/corr/abs-1908-07291>) — broader bibliography / candidate
+- 2019: [Drawing k-linear Metro Maps.](<https://dblp.org/rec/journals/corr/abs-1904-03039>) — broader bibliography / candidate
+- 2019: [Exploring Semi-Automatic Map Labeling](<https://doi.org/10.1145/3347146.3359359>) — provisional native assignment; metadata batch not accepted
+- 2019: [Exploring Semi-Automatic Map Labeling.](<https://dblp.org/rec/journals/corr/abs-1910-07799>) — broader bibliography / candidate
+- 2019: [External Labeling Techniques: A Taxonomy and Survey](<https://doi.org/10.1111/cgf.13729>) — provisional native assignment; metadata batch not accepted
+- 2019: [External Labeling Techniques: A Taxonomy and Survey.](<https://dblp.org/rec/journals/corr/abs-1902-01454>) — broader bibliography / candidate
+- 2019: [Geometric Planar Networks on Bichromatic Points.](<https://dblp.org/rec/journals/corr/abs-1911-08924>) — broader bibliography / candidate
+- 2019: [Graph Visualization](<https://doi.org/10.1007/978-3-319-77525-8_324>) — broader bibliography / candidate
+- 2019: [Graph Visualization.](<https://doi.org/10.1007/978-3-319-63962-8_324-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Guidelines for Experimental Algorithmics in Network Analysis.](<https://dblp.org/rec/journals/corr/abs-1904-04690>) — broader bibliography / candidate
+- 2019: [Guidelines for Experimental Algorithmics: A Case Study in Network Analysis](<https://doi.org/10.3390/a12070127>) — provisional native assignment; metadata batch not accepted
+- 2019: [Guidelines for Experimental Algorithmics: A Case Study in Network Analysis](<https://doi.org/10.3390/a12070127>) — broader bibliography / candidate
+- 2019: [Hybrid 2D/3D photonic integration for non-planar circuit topologies.](<https://dblp.org/rec/journals/corr/abs-1901-08309>) — broader bibliography / candidate
+- 2019: [Lombardi drawings of knots and links](<https://doi.org/10.20382/jocg.v10i1>) — broader bibliography / candidate
+- 2019: [Lombardi drawings of knots and links.](<https://doi.org/10.20382/jocg.v10i1a15>) — broader bibliography / candidate
+- 2019: [Maximizing Ink in Partial Edge Drawings of k-plane Graphs](<https://doi.org/10.1007/978-3-030-35802-0_25>) — provisional native assignment; metadata batch not accepted
+- 2019: [Maximizing Ink in Partial Edge Drawings of k-plane Graphs.](<https://dblp.org/rec/journals/corr/abs-1908-08905>) — broader bibliography / candidate
+- 2019: [Metabopolis: scalable network layout for biological pathway diagrams in urban map style](<https://doi.org/10.1186/s12859-019-2779-4>) — provisional native assignment; metadata batch not accepted
+- 2019: [Metabopolis: scalable network layout for biological pathway diagrams in urban map style](<https://doi.org/10.1186/s12859-019-2779-4>) — broader bibliography / candidate
+- 2019: [Minimizing Crossings In Constrained Two-Sided Circular Graph Layouts](<https://doi.org/10.20382/jocg.v10i2>) — broader bibliography / candidate
+- 2019: [Minimizing crossings in constrained two-sided circular graph layouts.](<https://doi.org/10.20382/jocg.v10i2a4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Mixed Linear Layouts: Complexity, Heuristics, and Experiments](<https://doi.org/10.1007/978-3-030-35802-0_35>) — provisional native assignment; metadata batch not accepted
+- 2019: [Mixed Linear Layouts: Complexity, Heuristics, and Experiments.](<https://dblp.org/rec/journals/corr/abs-1908-08938>) — broader bibliography / candidate
+- 2019: [On Strict (Outer-)Confluent Graphs](<https://doi.org/10.1007/978-3-030-35802-0_12>) — provisional native assignment; metadata batch not accepted
+- 2019: [On Strict (Outer-)Confluent Graphs](<https://doi.org/10.7155/jgaa.00568>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [On Strict (Outer-)Confluent Graphs.](<https://dblp.org/rec/journals/corr/abs-1908-05345>) — broader bibliography / candidate
+- 2019: [On the readability of leaders in boundary labeling](<https://doi.org/10.1177/1473871618799500>) — broader bibliography / candidate
+- 2019: [On the readability of leaders in boundary labeling.](<https://doi.org/10.1177/1473871618799500>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Parameterized Algorithms for Book Embedding Problems](<https://doi.org/10.1007/978-3-030-35802-0_28>) — provisional native assignment; metadata batch not accepted
+- 2019: [Parameterized Algorithms for Book Embedding Problems](<https://doi.org/10.7155/jgaa.00526>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Parameterized Algorithms for Book Embedding Problems.](<https://dblp.org/rec/journals/corr/abs-1908-08911>) — broader bibliography / candidate
+- 2019: [Photonic-integrated circuits with non-planar topologies realized by 3D-printed waveguide overpasses](<https://doi.org/10.1364/oe.27.017402>) — provisional native assignment; metadata batch not accepted
+- 2019: [Photonic-integrated circuits with non-planar topologies realized by 3D-printed waveguide overpasses](<https://doi.org/10.1364/oe.27.017402>) — broader bibliography / candidate
+- 2019: [Planar drawings of fixed-mobile bigraphs](<https://doi.org/10.1016/j.tcs.2019.07.025>) — provisional native assignment; metadata batch not accepted
+- 2019: [Planar drawings of fixed-mobile bigraphs](<https://doi.org/10.1016/j.tcs.2019.07.025>) — broader bibliography / candidate
+- 2019: [Recognizing embedded caterpillars with weak unit disk contact representations is NP-hard](<https://repositum.tuwien.at/handle/20.500.12708/57989>) — broader bibliography / candidate
+- 2019: [Route Schematization With Polygonal Landmarks](<https://doi.org/10.31223/osf.io/kp9g6>) — provisional native assignment; metadata batch not accepted
+- 2019: [Short Plane Supports for Spatial Hypergraphs](<https://doi.org/10.7155/jgaa.00499>) — provisional native assignment; metadata batch not accepted
+- 2019: [Short Plane Supports for Spatial Hypergraphs](<https://doi.org/10.7155/jgaa.00499>) — broader bibliography / candidate
+- 2018: [A Visual Comparison of Hand-Drawn and Machine-Generated Human Metabolic Pathways](<https://repositum.tuwien.at/handle/20.500.12708/57354>) — broader bibliography / candidate
+- 2018: [A Visual Comparison of Hand-Drawn and Machine-Generated Human Metabolic Pathways.](<https://doi.org/10.2312/eurp.20181129>) — broader bibliography / candidate
+- 2018: [Drawing Large Graphs by Multilevel Maxent-Stress Optimization](<https://doi.org/10.1109/tvcg.2017.2689016>) — broader bibliography / candidate
+- 2018: [Drawing Large Graphs by Multilevel Maxent-Stress Optimization.](<https://doi.org/10.1109/tvcg.2017.2689016>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Experimental Evaluation of Book Drawing Algorithms](<https://doi.org/10.1007/978-3-319-73915-1_19>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Experimental Evaluation of Book Drawing Algorithms](<https://doi.org/10.1007/978-3-319-73915-1_19>) — broader bibliography / candidate
+- 2018: [Graph Visualization](<https://doi.org/10.1007/978-3-319-63962-8_324-1>) — broader bibliography / candidate
+- 2018: [Graph Visualization](<https://doi.org/10.1007/978-3-319-63962-8_324-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Lombardi Drawings of Knots and Links](<https://doi.org/10.1007/978-3-319-73915-1_10>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Lombardi Drawings of Knots and Links](<https://doi.org/10.1007/978-3-319-73915-1_10>) — broader bibliography / candidate
+- 2018: [Minimizing Crossings in Constrained Two-Sided Circular Graph Layouts](<https://doi.org/10.20382/jocg.v10i2a4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Minimizing Crossings in Constrained Two-Sided Circular Graph Layouts.](<https://doi.org/10.4230/lipics.socg.2018.53>) — broader bibliography / candidate
+- 2018: [Minimizing Crossings in Constrained Two-Sided Circular Graph Layouts.](<https://dblp.org/rec/journals/corr/abs-1803-05705>) — broader bibliography / candidate
+- 2018: [Minimizing Wiggles in Storyline Visualizations](<https://repositum.tuwien.at/handle/20.500.12708/57516>) — broader bibliography / candidate
+- 2018: [On the readability of leaders in boundary labeling](<https://doi.org/10.1177/1473871618799500>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Orthogonal and Smooth Orthogonal Layouts of 1-Planar Graphs with Low Edge Complexity](<https://doi.org/10.1007/978-3-030-04414-5_36>) — provisional native assignment; metadata batch not accepted
+- 2018: [Orthogonal and Smooth Orthogonal Layouts of 1-Planar Graphs with Low Edge Complexity.](<https://dblp.org/rec/journals/corr/abs-1808-10536>) — broader bibliography / candidate
+- 2018: [Planar Drawings of Fixed-Mobile Bigraphs](<https://doi.org/10.1007/978-3-319-73915-1_33>) — broader bibliography / candidate
+- 2018: [Planar Drawings of Fixed-Mobile Bigraphs](<https://doi.org/10.1007/978-3-319-73915-1_33>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Planar L-Drawings of Directed Graphs](<https://doi.org/10.1007/978-3-319-73915-1_36>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Planar L-Drawings of Directed Graphs](<https://doi.org/10.1007/978-3-319-73915-1_36>) — broader bibliography / candidate
+- 2018: [Planar and poly-arc Lombardi drawings](<https://doi.org/10.20382/jocg.v9i1a11>) — provisional native assignment; metadata batch not accepted
+- 2018: [Planar and poly-arc Lombardi drawings](<https://doi.org/10.20382/jocg.v9i1a11>) — broader bibliography / candidate
+- 2018: [Scalable Set Visualizations (Dagstuhl Seminar 17332)](<https://doi.org/10.4230/DagRep.7.8.1>) — broader bibliography / candidate
+- 2018: [Short Plane Supports for Spatial Hypergraphs.](<https://doi.org/10.1007/978-3-030-04414-5_4>) — broader bibliography / candidate
+- 2018: [Short Plane Supports for Spatial Hypergraphs.](<https://dblp.org/rec/journals/corr/abs-1808-09729>) — broader bibliography / candidate
+- 2018: [Short plane support trees for hypergraphs](<http://library.tue.nl/csp/dare/LinkToRepository.csp?recordnumber=900593>) — provisional native assignment; metadata batch not accepted
+- 2018: [The Travel of a Metabolite](<https://repositum.tuwien.at/handle/20.500.12708/57386>) — broader bibliography / candidate
+- 2018: [Towards Characterizing Strict Outerconfluent Graphs](<https://repositum.tuwien.at/handle/20.500.12708/57517>) — broader bibliography / candidate
+- 2017: [Crowdsourcing Versus the Laboratory: Towards Human-Centered Experiments Using the Crowd](<https://doi.org/10.1007/978-3-319-66435-4_2>) — provisional native assignment; metadata batch not accepted
+- 2017: [Crowdsourcing Versus the Laboratory: Towards Human-Centered Experiments Using the Crowd](<https://doi.org/10.1007/978-3-319-66435-4_2>) — broader bibliography / candidate
+- 2017: [Drawing Large Graphs by Multilevel Maxent-Stress Optimization](<https://doi.org/10.1109/tvcg.2017.2689016>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Euclidean Greedy Drawings of Trees](<https://doi.org/10.1007/s00454-017-9913-8>) — provisional native assignment; metadata batch not accepted
+- 2017: [Euclidean Greedy Drawings of Trees](<https://doi.org/10.1007/s00454-017-9913-8>) — broader bibliography / candidate
+- 2017: [Experimental Evaluation of Book Drawing Algorithms](<https://doi.org/10.48550/arxiv.1708.09221>) — broader bibliography / candidate
+- 2017: [Experimental Evaluation of Book Drawing Algorithms.](<https://dblp.org/rec/journals/corr/abs-1708-09221>) — broader bibliography / candidate
+- 2017: [Experimental Evaluation of Book Drawing Algorithms.](<https://doi.org/10.1007/978-3-319-73915-1_19>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Guest editors' foreword](<https://doi.org/10.7155/jgaa.00439>) — provisional native assignment; metadata batch not accepted
+- 2017: [Lombardi Drawings of Knots and Links.](<https://dblp.org/rec/journals/corr/abs-1708-09819>) — broader bibliography / candidate
+- 2017: [Lombardi Drawings of Knots and Links.](<https://doi.org/10.1007/978-3-319-73915-1_10>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Partitioning Graph Drawings and Triangulated Simple Polygons into Greedily Routable Regions](<https://doi.org/10.1142/s0218195917600068>) — broader bibliography / candidate
+- 2017: [Partitioning Graph Drawings and Triangulated Simple Polygons into Greedily Routable Regions.](<https://doi.org/10.1142/s0218195917600068>) — broader bibliography / candidate
+- 2017: [Planar Drawings of Fixed-Mobile Bigraphs.](<https://doi.org/10.1007/978-3-319-73915-1_33>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Planar Drawings of Fixed-Mobile Bigraphs.](<https://dblp.org/rec/journals/corr/abs-1708-09238>) — broader bibliography / candidate
+- 2017: [Planar L-Drawings of Directed Graphs.](<https://dblp.org/rec/journals/corr/abs-1708-09107>) — broader bibliography / candidate
+- 2017: [Planar L-Drawings of Directed Graphs.](<https://doi.org/10.1007/978-3-319-73915-1_36>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Progress on Partial Edge Drawings](<https://doi.org/10.7155/jgaa.00438>) — broader bibliography / candidate
+- 2017: [Progress on Partial Edge Drawings.](<https://doi.org/10.7155/jgaa.00438>) — broader bibliography / candidate
+- 2017: [Radial Contour Labeling with Straight Leaders](<https://doi.org/10.48550/arxiv.1702.01799>) — broader bibliography / candidate
+- 2017: [Radial Contour Labeling with Straight Leaders.](<https://dblp.org/rec/journals/corr/NiedermannNR17>) — broader bibliography / candidate
+- 2017: [Radial contour labeling with straight leaders](<https://doi.org/10.1109/pacificvis.2017.8031608>) — provisional native assignment; metadata batch not accepted
+- 2016: [Adjacency-preserving spatial treemaps](<https://doi.org/10.20382/jocg.v7i1a6>) — broader bibliography / candidate
+- 2016: [Adjacency-preserving spatial treemaps.](<https://doi.org/10.20382/jocg.v7i1a6>) — broader bibliography / candidate
+- 2016: [An Algorithmic Framework for Labeling Road Maps](<https://doi.org/10.1007/978-3-319-45738-3_20>) — provisional native assignment; metadata batch not accepted
+- 2016: [An Algorithmic Framework for Labeling Road Maps](<https://doi.org/10.48550/arxiv.1605.04265>) — broader bibliography / candidate
+- 2016: [An Algorithmic Framework for Labeling Road Maps.](<https://dblp.org/rec/journals/corr/NiedermannN16>) — broader bibliography / candidate
+- 2016: [Consistent labeling of rotating maps](<https://doi.org/10.20382/jocg.v7i1a15>) — broader bibliography / candidate
+- 2016: [Consistent labeling of rotating maps.](<https://doi.org/10.20382/jocg.v7i1a15>) — broader bibliography / candidate
+- 2016: [Evaluation of Labeling Strategies for Rotating Maps](<https://doi.org/10.1145/2851493>) — provisional native assignment; metadata batch not accepted
+- 2016: [Evaluation of Labeling Strategies for Rotating Maps](<https://doi.org/10.1145/2851493>) — broader bibliography / candidate
+- 2016: [Extending Convex Partial Drawings of Graphs](<https://doi.org/10.1007/s00453-015-0018-6>) — broader bibliography / candidate
+- 2016: [Extending Convex Partial Drawings of Graphs.](<https://doi.org/10.1007/s00453-015-0018-6>) — broader bibliography / candidate
+- 2016: [Graph Drawing and Network Visualization : 24th International Symposium, GD 2016, Athens, Greece, September 19-21, 2016, Revised Selected Papers](<https://doi.org/10.1007/978-3-319-50106-2>) — broader bibliography / candidate
+- 2016: [Mixed Map Labeling](<https://doi.org/10.5311/josis.2016.13.264>) — provisional native assignment; metadata batch not accepted
+- 2016: [Mixed map labeling](<https://doi.org/10.5311/josis.2016.13.264>) — broader bibliography / candidate
+- 2016: [On Self-Approaching And Increasing-Chord Drawings Of 3-Connected Planar Graphs](<https://repositum.tuwien.at/handle/20.500.12708/148588>) — broader bibliography / candidate
+- 2016: [On Self-Approaching and Increasing-Chord Drawings of 3-Connected Planar Graphs](<https://doi.org/10.20382/jocg.v7i1a3>) — provisional native assignment; metadata batch not accepted
+- 2016: [Software Visualization via Hierarchic Micro/Macro Layouts](<https://doi.org/10.5220/0005785901530160>) — provisional native assignment; metadata batch not accepted
+- 2016: [Software Visualization via Hierarchic Micro/Macro Layouts](<https://repositum.tuwien.at/handle/20.500.12708/56855>) — broader bibliography / candidate
+- 2016: [Strict Confluent Drawing](<https://repositum.tuwien.at/handle/20.500.12708/148586>) — broader bibliography / candidate
+- 2016: [Strict confluent drawing](<https://doi.org/10.20382/jocg.v7i1a2>) — provisional native assignment; metadata batch not accepted
+- 2016: [Temporal Map Labeling: A New Unified Framework with Experiments](<https://doi.org/10.48550/arxiv.1609.06327>) — provisional native assignment; metadata batch not accepted
+- 2016: [Temporal Map Labeling: A New Unified Framework with Experiments.](<https://dblp.org/rec/journals/corr/BarthNNS16>) — broader bibliography / candidate
+- 2016: [Temporal map labeling](<https://doi.org/10.1145/2996913.2996957>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Temporal map labeling: a new unified framework with experiments.](<https://doi.org/10.1145/2996913.2996957>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

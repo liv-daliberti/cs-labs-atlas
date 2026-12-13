@@ -1,0 +1,164 @@
+# Armin Biere
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **157**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [CaDiCaL 3.0 (Tool Paper).](<https://doi.org/10.4230/lipics.sat.2026.40>) — broader bibliography / candidate
+- 2026: [Certifying Constraints in Hardware Model Checking.](<https://doi.org/10.1007/978-3-032-26204-2_9>) — broader bibliography / candidate
+- 2026: [Efficient Minimization of Decision-DNNF Circuits via Semantic Hashing and Provenance Tracking](<https://doi.org/10.24963/ijcai.2026/420>) — broader bibliography / candidate
+- 2026: [Factoring Learned Clauses.](<https://doi.org/10.4230/lipics.sat.2026.28>) — broader bibliography / candidate
+- 2026: [Improving Local Search and Adding DDFW to CaDiCaL](<https://ceur-ws.org/Vol-4289/paper5.pdf>) — broader bibliography / candidate
+- 2026: [Liveness Proofs for Hardware Model Checking.](<https://doi.org/10.1007/978-3-032-32537-2_1>) — broader bibliography / candidate
+- 2026: [MaxSAT Fuzzing and Delta Debugging.](<https://doi.org/10.1613/jair.1.19716>) — broader bibliography / candidate
+- 2026: [Proof-Guided SAT Encoding Selection for Bit-Vector Multiplication](<https://ceur-ws.org/Vol-4289/paper6.pdf>) — broader bibliography / candidate
+- 2026: [Real-time Proof Checking for Distributed Incremental SAT Solving.](<https://doi.org/10.1007/978-3-032-22752-2_18>) — broader bibliography / candidate
+- 2026: [Revising the Implicit Hitting Set Solver MaxHS](<https://ceur-ws.org/Vol-4289/paper2.pdf>) — broader bibliography / candidate
+- 2025: [Disjoint projected enumeration for SAT and SMT without blocking clauses.](<https://doi.org/10.1016/j.artint.2025.104346>) — broader bibliography / candidate
+- 2025: [Hardware Model Checking Competition 2025](<http://hdl.handle.net/20.500.12708/219534>) — broader bibliography / candidate
+- 2025: [Hardware Model Checking Competition 2025.](<https://doi.org/10.34727/2025/isbn.978-3-85448-084-6_6>) — broader bibliography / candidate
+- 2025: [Incremental Inprocessing Rules beyond Resolution.](<https://dblp.org/rec/conf/pos2/FazekasPFB25>) — broader bibliography / candidate
+- 2025: [Introducing Certificates to the Hardware Model Checking Competition.](<https://doi.org/10.1007/978-3-031-98668-0_14>) — broader bibliography / candidate
+- 2025: [Learn to Unlearn.](<https://doi.org/10.4230/lipics.sat.2025.14>) — broader bibliography / candidate
+- 2025: [On enumerating short projected models.](<https://doi.org/10.1016/j.dam.2024.10.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Revisiting Clause Vivification.](<https://dblp.org/rec/conf/pos2/PollittFBSHCF25>) — broader bibliography / candidate
+- 2025: [SAT solving for variants of first-order subsumption.](<https://doi.org/10.1007/s10703-024-00454-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Streamlining Distributed SAT Solver Design.](<https://doi.org/10.4230/lipics.sat.2025.27>) — broader bibliography / candidate
+- 2024: [CaDiCaL 2.0.](<https://doi.org/10.1007/978-3-031-65627-9_7>) — broader bibliography / candidate
+- 2024: [Certified SAT solving with GPU accelerated inprocessing.](<https://doi.org/10.1007/s10703-023-00432-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Certifying Incremental SAT Solving.](<https://doi.org/10.29007/pdcc>) — broader bibliography / candidate
+- 2024: [Certifying Phase Abstraction.](<https://doi.org/10.1007/978-3-031-63498-7_17>) — broader bibliography / candidate
+- 2024: [Certifying Phase Abstraction.](<https://doi.org/10.48550/arxiv.2405.04297>) — broader bibliography / candidate
+- 2024: [Clausal Congruence Closure.](<https://doi.org/10.4230/lipics.sat.2024.6>) — broader bibliography / candidate
+- 2024: [Clausal Equivalence Sweeping.](<https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_29>) — broader bibliography / candidate
+- 2024: [Disjoint Partial Enumeration without Blocking Clauses.](<https://doi.org/10.1609/aaai.v38i8.28652>) — broader bibliography / candidate
+- 2024: [Disjoint Projected Enumeration for SAT and SMT without Blocking Clauses.](<https://doi.org/10.48550/arxiv.2410.18707>) — broader bibliography / candidate
+- 2024: [Dynamic Blocked Clause Elimination for Projected Model Counting.](<https://doi.org/10.4230/lipics.sat.2024.21>) — broader bibliography / candidate
+- 2024: [Dynamic Blocked Clause Elimination for Projected Model Counting.](<https://doi.org/10.48550/arxiv.2408.06199>) — broader bibliography / candidate
+- 2024: [Hardware Model Checking Competition 2024](<http://hdl.handle.net/20.500.12708/200773>) — broader bibliography / candidate
+- 2024: [Hardware Model Checking Competition 2024.](<https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_6>) — broader bibliography / candidate
+- 2024: [Improved Bounds of Integer Solution Counts via Volume and Extending to Mixed-Integer Linear Constraints.](<https://doi.org/10.4230/lipics.cp.2024.13>) — broader bibliography / candidate
+- 2024: [On enumerating short projected models](<https://doi.org/10.1016/j.dam.2024.10.021>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Practical algebraic calculus and Nullstellensatz with the checkers Pacheck and Pastèque and Nuss-Checker.](<https://doi.org/10.1007/s10703-022-00391-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [SAT Solving for Variants of First-Order Subsumption.](<https://doi.org/10.48550/arxiv.2412.16058>) — broader bibliography / candidate
+- 2024: [SAT solving for variants of first-order subsumption](<https://doi.org/10.1007/s10703-024-00454-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Satisfiability Modulo User Propagators.](<https://doi.org/10.1613/jair.1.16163>) — broader bibliography / candidate
+- 2023: [BIG Backbones.](<https://doi.org/10.34727/2023/isbn.978-3-85448-060-0_24>) — broader bibliography / candidate
+- 2023: [CadiBack: Extracting Backbones with CaDiCaL.](<https://doi.org/10.4230/lipics.sat.2023.3>) — broader bibliography / candidate
+- 2023: [Certified SAT solving with GPU accelerated inprocessing](<https://doi.org/10.1007/s10703-023-00432-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Enumerating Disjoint Partial Models without Blocking Clauses.](<https://doi.org/10.48550/arxiv.2306.00461>) — broader bibliography / candidate
+- 2023: [Faster LRAT Checking Than Solving with CaDiCaL.](<https://doi.org/10.4230/lipics.sat.2023.21>) — broader bibliography / candidate
+- 2023: [IPASIR-UP: User Propagators for CDCL.](<https://doi.org/10.4230/lipics.sat.2023.8>) — broader bibliography / candidate
+- 2023: [Improving AMulet2 for verifying multiplier circuits using SAT solving and computer algebra.](<https://doi.org/10.1007/s10009-022-00688-6>) — broader bibliography / candidate
+- 2023: [ParaQooba: A Fast and Flexible Framework for Parallel and Distributed QBF Solving.](<https://doi.org/10.1007/978-3-031-30823-9_22>) — broader bibliography / candidate
+- 2023: [The SAT Museum.](<https://dblp.org/rec/conf/sat/BiereFFH23>) — broader bibliography / candidate
+- 2023: [Towards Compositional Hardware Model Checking Certification.](<https://doi.org/10.34727/2023/isbn.978-3-85448-060-0_12>) — broader bibliography / candidate
+- 2023: [Uncovering and Classifying Bugs in MaxSAT Solvers through Fuzzing and Delta Debugging.](<https://dblp.org/rec/conf/sat/PaxianB23>) — broader bibliography / candidate
+- 2022: [Adding Dual Variables to Algebraic Reasoning for Gate-Level Multiplier Verification.](<https://doi.org/10.23919/date54114.2022.9774587>) — broader bibliography / candidate
+- 2022: [Better Decision Heuristics in CDCL through Local Search and Target Phases.](<https://doi.org/10.1613/jair.1.13666>) — broader bibliography / candidate
+- 2022: [Clausal Proofs for Pseudo-Boolean Reasoning.](<https://doi.org/10.1007/978-3-030-99524-9_25>) — broader bibliography / candidate
+- 2022: [First-Order Subsumption via SAT Solving.](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_22>) — broader bibliography / candidate
+- 2022: [Fuzzing and Delta Debugging And-Inverter Graph Verification Tools.](<https://doi.org/10.1007/978-3-031-09827-7_5>) — broader bibliography / candidate
+- 2022: [Migrating Solver State.](<https://doi.org/10.4230/lipics.sat.2022.27>) — broader bibliography / candidate
+- 2022: [Mining definitions in Kissat with Kittens.](<https://doi.org/10.1007/s10703-023-00421-2>) — broader bibliography / candidate
+- 2022: [Practical algebraic calculus and Nullstellensatz with the checkers Pacheck and Pastèque and Nuss-Checker](<https://doi.org/10.1007/s10703-022-00391-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [QuAPI: Adding Assumptions to Non-Assuming SAT & QBF Solvers.](<https://dblp.org/rec/conf/paar/HeisingerSB22>) — broader bibliography / candidate
+- 2022: [Scalable Proof Producing Multi-Threaded SAT Solving with Gimsatul through Sharing instead of Copying Clauses.](<https://doi.org/10.48550/arxiv.2207.13577>) — broader bibliography / candidate
+- 2022: [Stratified Certification for k-Induction.](<https://doi.org/10.34727/2022/isbn.978-3-85448-053-2_11>) — broader bibliography / candidate
+- 2022: [Stratified Certification for k-Induction.](<https://doi.org/10.48550/arxiv.2208.01443>) — broader bibliography / candidate
+- 2022: [Tools and algorithms for the construction and analysis of systems: a special issue for TACAS 2020.](<https://doi.org/10.1007/s10009-022-00677-9>) — broader bibliography / candidate
+- 2021: [AMulet 2.0 for Verifying Multiplier Circuits.](<https://doi.org/10.1007/978-3-030-72013-1_19>) — broader bibliography / candidate
+- 2021: [Bounded Model Checking.](<https://doi.org/10.3233/faia201002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Chapter 18. Bounded Model Checking](<https://doi.org/10.3233/faia201002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Chapter 9. Preprocessing in SAT Solving](<https://doi.org/10.3233/faia200992>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Decomposition Strategies to Count Integer Solutions over Linear Constraints.](<https://doi.org/10.24963/ijcai.2021/192>) — broader bibliography / candidate
+- 2021: [Efficient All-UIP Learned Clause Minimization.](<https://doi.org/10.1007/978-3-030-80223-3_12>) — broader bibliography / candidate
+- 2021: [Handbook of Satisfiability - Second Edition](<https://doi.org/10.3233/faia336>) — broader bibliography / candidate
+- 2021: [Non-clausal Redundancy Properties.](<https://doi.org/10.1007/978-3-030-79876-5_15>) — broader bibliography / candidate
+- 2021: [On Enumerating Short Projected Models.](<https://dblp.org/rec/journals/corr/abs-2110-12924>) — broader bibliography / candidate
+- 2021: [Preprocessing in SAT Solving](<https://researchportal.helsinki.fi/en/publications/preprocessing-in-sat-solving>) — broader bibliography / candidate
+- 2021: [Preprocessing in SAT Solving.](<https://doi.org/10.3233/faia200992>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Progress in Certifying Hardware Model Checking Results.](<https://doi.org/10.1007/978-3-030-81688-9_17>) — broader bibliography / candidate
+- 2021: [SAT Solving with GPU Accelerated Inprocessing.](<https://doi.org/10.1007/978-3-030-72016-2_8>) — broader bibliography / candidate
+- 2021: [Single Clause Assumption without Activation Literals to Speed-up IC3.](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_15>) — broader bibliography / candidate
+- 2021: [XOR Local Search for Boolean Brent Equations.](<https://doi.org/10.1007/978-3-030-80223-3_29>) — broader bibliography / candidate
+- 2020: [A Framework for Model Checking Against CTLK Using Quantified Boolean Formulas](<https://doi.org/10.1007/978-3-030-46902-3_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Aiding an Introduction to Formal Reasoning Within a First-Year Logic Course for CS Majors Using a Mobile Self-Study App.](<https://doi.org/10.1145/3341525.3387409>) — broader bibliography / candidate
+- 2020: [Computational Logic in the First Semester of Computer Science: An Experience Report.](<https://doi.org/10.5220/0009464403740381>) — broader bibliography / candidate
+- 2020: [Covered Clauses Are Not Propagation Redundant.](<https://doi.org/10.1007/978-3-030-51074-9_3>) — broader bibliography / candidate
+- 2020: [Distributed Cube and Conquer with Paracooba.](<https://doi.org/10.1007/978-3-030-51825-7_9>) — broader bibliography / candidate
+- 2020: [Duplex Encoding of Staircase At-Most-One Constraints for the Antibandwidth Problem.](<https://doi.org/10.1007/978-3-030-58942-4_13>) — broader bibliography / candidate
+- 2020: [Four Flavors of Entailment.](<https://doi.org/10.1007/978-3-030-51825-7_5>) — broader bibliography / candidate
+- 2020: [From DRUP to PAC and Back.](<https://doi.org/10.23919/date48585.2020.9116276>) — broader bibliography / candidate
+- 2020: [Incremental column-wise verification of arithmetic circuits using computer algebra.](<https://doi.org/10.1007/s10703-018-00329-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Nullstellensatz-Proofs for Multiplier Verification.](<https://doi.org/10.1007/978-3-030-60026-6_21>) — broader bibliography / candidate
+- 2020: [SAT, Computer Algebra, Multipliers](<https://doi.org/10.29007/j8cm>) — broader bibliography / candidate
+- 2020: [Simulating Strong Practical Proof Systems with Extended Resolution.](<https://doi.org/10.1007/s10817-020-09554-z>) — broader bibliography / candidate
+- 2020: [Strong Extension-Free Proof Systems.](<https://doi.org/10.1007/s10817-019-09516-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [The Proof Checkers Pacheck and Pastèque for the Practical Algebraic Calculus.](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_34>) — broader bibliography / candidate
+- 2020: [Tutorial on World-Level Model Checking.](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_3>) — broader bibliography / candidate
+- 2019: [A Framework for Model Checking Against CTLK Using Quantified Boolean Formulas.](<https://doi.org/10.1007/978-3-030-46902-3_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A Survey on Applications of Quantified Boolean Formulas.](<https://doi.org/10.1109/ictai.2019.00020>) — broader bibliography / candidate
+- 2019: [Backing Backtracking.](<https://doi.org/10.1007/978-3-030-24258-9_18>) — broader bibliography / candidate
+- 2019: [Certifying Hardware Model Checking Results.](<https://doi.org/10.1007/978-3-030-32409-4_32>) — broader bibliography / candidate
+- 2019: [Clausal Proofs of Mutilated Chessboards.](<https://doi.org/10.1007/978-3-030-20652-9_13>) — broader bibliography / candidate
+- 2019: [Combining Conflict-Driven Clause Learning and Chronological Backtracking for Propositional Model Counting.](<https://doi.org/10.29007/vgg4>) — broader bibliography / candidate
+- 2019: [Encoding Redundancy for Satisfaction-Driven Clause Learning.](<https://doi.org/10.1007/978-3-030-17462-0_3>) — broader bibliography / candidate
+- 2019: [Evaluating CDCL Restart Schemes](<https://doi.org/10.29007/89dw>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Incremental Inprocessing in SAT Solving.](<https://doi.org/10.1007/978-3-030-24258-9_9>) — broader bibliography / candidate
+- 2019: [Incremental column-wise verification of arithmetic circuits using computer algebra](<https://doi.org/10.1007/s10703-018-00329-2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [SAT, Computer Algebra, Multipliers.](<https://dblp.org/rec/conf/vampire/RitircBK19>) — broader bibliography / candidate
+- 2019: [Strong Extension-Free Proof Systems](<https://doi.org/10.1007/s10817-019-09516-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [The Effect of Scrambling CNFs](<https://doi.org/10.29007/9dj5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Truth Assignments as Conditional Autarkies.](<https://doi.org/10.1007/978-3-030-31784-3_3>) — broader bibliography / candidate
+- 2019: [Two flavors of DRAT](<https://doi.org/10.29007/lt8r>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Verifying Large Multipliers by Combining SAT and Computer Algebra.](<https://doi.org/10.23919/fmcad.2019.8894250>) — broader bibliography / candidate
+- 2018: [A Practical Polynomial Calculus for Arithmetic Circuit Verification.](<https://dblp.org/rec/conf/scsquare/RitircBK18>) — broader bibliography / candidate
+- 2018: [Analysis of Portfolio-Style Parallel SAT Solving on Current Multi-Core Architectures](<https://doi.org/10.29007/73n4>) — broader bibliography / candidate
+- 2018: [Blocked Clauses in First-Order Logic](<https://doi.org/10.29007/c3wq>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Btor2 , BtorMC and Boolector 3.0.](<https://doi.org/10.1007/978-3-319-96145-3_32>) — broader bibliography / candidate
+- 2018: [Clausal Proof Compression](<https://doi.org/10.29007/sgpl>) — broader bibliography / candidate
+- 2018: [Covered Clause Elimination](<https://doi.org/10.29007/cl8s>) — broader bibliography / candidate
+- 2018: [Cube-and-Conquer for Satisfiability.](<https://doi.org/10.1007/978-3-319-63516-3_2>) — broader bibliography / candidate
+- 2018: [Dualizing Projected Model Counting.](<https://doi.org/10.1109/ictai.2018.00111>) — broader bibliography / candidate
+- 2018: [Evaluating CDCL Restart Schemes.](<https://doi.org/10.29007/89dw>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Implicit Hitting Set Algorithms for Maximum Satisfiability Modulo Theories.](<https://doi.org/10.1007/978-3-319-94205-6_10>) — broader bibliography / candidate
+- 2018: [Improving and extending the algebraic approach for verifying gate-level multipliers.](<https://doi.org/10.23919/date.2018.8342263>) — broader bibliography / candidate
+- 2018: [Lingeling Essentials, A Tutorial on Design and Implementation Aspects of the the SAT Solver Lingeling](<https://doi.org/10.29007/jhd7>) — broader bibliography / candidate
+- 2018: [Local Redundancy in SAT: Generalizations of Blocked Clauses.](<https://doi.org/10.23638/lmcs-14(4:3)2018>) — broader bibliography / candidate
+- 2018: [On the Complexity of Fixed-Size Bit-Vector Logics with Binary Encoded Bit-Width](<https://doi.org/10.29007/cvnz>) — broader bibliography / candidate
+- 2018: [Practical Aspects of SAT Solving](<https://doi.org/10.29007/hnks>) — broader bibliography / candidate
+- 2018: [Revisiting Decision Diagrams for SAT](<https://doi.org/10.48550/arxiv.1805.03496>) — broader bibliography / candidate
+- 2018: [Revisiting Decision Diagrams for SAT.](<https://dblp.org/rec/journals/corr/abs-1805-03496>) — broader bibliography / candidate
+- 2018: [SAT solving experiments in Vampire](<https://doi.org/10.29007/5l47>) — broader bibliography / candidate
+- 2018: [SAT-Based Model Checking.](<https://doi.org/10.1007/978-3-319-10575-8_10>) — broader bibliography / candidate
+- 2018: [The Effect of Scrambling CNFs.](<https://doi.org/10.29007/9dj5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Two flavors of DRAT.](<https://doi.org/10.29007/lt8r>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [What a Difference a Variable Makes.](<https://doi.org/10.1007/978-3-319-89963-3_5>) — broader bibliography / candidate
+- 2018: [iDQ: Instantiation-Based DQBF Solving](<https://doi.org/10.29007/1s5k>) — broader bibliography / candidate
+- 2018: [qbf2epr: A Tool for Generating EPR Formulas from QBF](<https://doi.org/10.29007/2b5d>) — broader bibliography / candidate
+- 2017: [An Abstract Dual Propositional Model Counter.](<https://dblp.org/rec/conf/ysip/BiereHM17>) — broader bibliography / candidate
+- 2017: [Blocked Clauses in First-Order Logic](<https://doi.org/10.48550/arxiv.1702.00847>) — broader bibliography / candidate
+- 2017: [Blocked Clauses in First-Order Logic.](<https://doi.org/10.29007/c3wq>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Blocked Clauses in First-Order Logic.](<https://dblp.org/rec/journals/corr/KieslSSTB17>) — broader bibliography / candidate
+- 2017: [Blockedness in Propositional Logic: Are You Satisfied With Your Neighborhood?](<https://doi.org/10.24963/ijcai.2017/687>) — broader bibliography / candidate
+- 2017: [Challenges in Verifying Arithmetic Circuits Using Computer Algebra.](<https://doi.org/10.1109/synasc.2017.00010>) — broader bibliography / candidate
+- 2017: [Column-wise verification of multipliers using computer algebra.](<https://doi.org/10.23919/fmcad.2017.8102237>) — broader bibliography / candidate
+- 2017: [Counterexample-Guided Model Synthesis.](<https://doi.org/10.1007/978-3-662-54577-5_15>) — broader bibliography / candidate
+- 2017: [Hardware model checking competition 2017.](<https://doi.org/10.23919/fmcad.2017.8102233>) — broader bibliography / candidate
+- 2017: [Local Redundancy in SAT: Generalizations of Blocked Clauses.](<https://dblp.org/rec/journals/corr/KieslSTB17>) — broader bibliography / candidate
+- 2017: [Model-Based API Testing for SMT Solvers.](<https://dblp.org/rec/conf/smt/NiemetzPB17>) — broader bibliography / candidate
+- 2017: [PRuning Through Satisfaction.](<https://doi.org/10.1007/978-3-319-70389-3_12>) — broader bibliography / candidate
+- 2017: [Propagation based local search for bit-precise reasoning.](<https://doi.org/10.1007/s10703-017-0295-6>) — broader bibliography / candidate
+- 2017: [Short Proofs Without New Variables.](<https://doi.org/10.1007/978-3-319-63046-5_9>) — broader bibliography / candidate
+- 2017: [Skolem Function Continuation for Quantified Boolean Formulas.](<https://doi.org/10.1007/978-3-319-61467-0_8>) — broader bibliography / candidate
+- 2017: [Solution Validation and Extraction for QBF Preprocessing.](<https://doi.org/10.1007/s10817-016-9390-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [A Duality-Aware Calculus for Quantified Boolean Formulas.](<https://doi.org/10.1109/synasc.2016.038>) — broader bibliography / candidate
+- 2016: [Complexity of Fixed-Size Bit-Vector Logics.](<https://doi.org/10.1007/s00224-015-9653-1>) — broader bibliography / candidate
+- 2016: [Greedy combinatorial test case generation using unsatisfiable cores.](<https://doi.org/10.1145/2970276.2970335>) — broader bibliography / candidate
+- 2016: [Hardware Model Checking Competition 2014: An Analysis and Comparison of Model Checkers and Benchmarks](<https://doi.org/10.3233/sat190106>) — broader bibliography / candidate
+- 2016: [Precise and Complete Propagation Based Local Search for Satisfiability Modulo Theories.](<https://doi.org/10.1007/978-3-319-41528-4_11>) — broader bibliography / candidate
+- 2016: [SAT Race 2015.](<https://doi.org/10.1016/j.artint.2016.08.007>) — broader bibliography / candidate
+- 2016: [Solution Validation and Extraction for QBF Preprocessing](<https://doi.org/10.1007/s10817-016-9390-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Super-Blocked Clauses.](<https://doi.org/10.1007/978-3-319-40229-1_5>) — broader bibliography / candidate

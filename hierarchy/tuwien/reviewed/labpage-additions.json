@@ -1,0 +1,947 @@
+{
+ "school": "tuwien",
+ "generated_at": "2026-12-13T05:09:26+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Zhengyang He",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Zhengyang He University assistant Zhengyang He received his Ph.D. in Computer Science in 2025 from the",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sabrina Herbst",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Sabrina Herbst PhD",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Felix Zilk",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Felix Zilk PhD",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Paul Joe Maliakel",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Paul Joe Maliakel PhD",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel May",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Daniel May PhD Student Daniel May is a PhD student at TU Wien. He received his Bachelor",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Daniel Hofstätter",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Daniel Hofstätter Research Assistant",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Jakob Fahringer",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Jakob Fahringer PhD",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Ahmed Šabanović",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Ahmed Šabanović PhD Student Ahmed Šabanović is a PhD student at TU Wien, Austria. He received his bachelor",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Mario Morales Gonzalez",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Mario Morales Gonzalez PhD",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Matthias Gruber",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Matthias Gruber",
+   "note": "lab-page audit 2026-12-13; section: Current Team",
+   "pi": "Ivona Brandic",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "withheld_heading_conflict",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Sabtain Ahmad",
+   "role": "phd",
+   "years": [
+    2021,
+    2024
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Sabtain Ahmad - PhD",
+   "note": "lab-page audit 2026-12-13; section: PhD Students and Postdocs",
+   "pi": "Ivona Brandic",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ivan Lujić",
+   "role": "phd",
+   "years": [
+    2017,
+    2021
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Ivan Lujić - PhD",
+   "note": "lab-page audit 2026-12-13; section: PhD Students and Postdocs",
+   "pi": "Ivona Brandic",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Julia Oberauner",
+   "role": "masters",
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Julia Oberauner - Master Thesis (2024-2025)",
+   "note": "lab-page audit 2026-12-13; section: Master Students",
+   "pi": "Ivona Brandic",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Thomas Ziller",
+   "role": "masters",
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://hpc.ec.tuwien.ac.at/team.html#openPositions",
+   "sha256": "4a587e9382451af38190e65a087f302f8f267e83ac0d880ec3f999fcd246dd6b",
+   "quote": "Thomas Ziller - Master Thesis (2024-2025)",
+   "note": "lab-page audit 2026-12-13; section: Master Students",
+   "pi": "Ivona Brandic",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eva Zangerle",
+   "role": null,
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Eva Zangerle , Universität Innsbruck (Principal Investigator)",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Michael Huber",
+   "role": null,
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Michael Huber , MDW Vienna (Co-Principal Investigator)",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Markus Schedl",
+   "role": null,
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Markus Schedl , JKU Linz (Co-Principal Investigator) Marcel Zentner , Universität Innsbruck (Co-Principal",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Richard Vogl",
+   "role": "phd",
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Richard Vogl, TU Vienna (PhD",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Marta Moscati",
+   "role": "phd",
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Marta Moscati, JKU Linz (PhD",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Andreas Peintner",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Andreas Peintner, Universität Innsbruck (PhD",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shahrzad Shashaani",
+   "role": "phd",
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Shahrzad Shashaani, TU Vienna (PhD",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Peer-Ole Jacobsen",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Peer-Ole Jacobsen, Universität Innsbruck (student assistant)",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Martin Bayer",
+   "role": "phd",
+   "years": null,
+   "url": "https://humrec.github.io/#members",
+   "sha256": "62358632eb596f9b23ddd9785696d898d050cefac0a266c7c396673e1bb9353f",
+   "quote": "Martin Bayer, Universität Innsbruck (student assistant)",
+   "note": "lab-page audit 2026-12-13; section: Members",
+   "pi": "Peter Knees",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2019,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Mathias Möller",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Mathias Möller (Dec 2026 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mahyar Karimi",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Mahyar Karimi (May 2026 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alexander Stromberger",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Alexander Stromberger (Apr 2026 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sebastian Watzinger",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Sebastian Watzinger (Sep 2025 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Markus Fleischmann",
+   "role": "phd",
+   "years": [
+    2024,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Markus Fleischmann (Apr 2024 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Samuel Pilz",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Samuel Pilz (Oct 2023 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Christoph Hochrainer",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Christoph Hochrainer (Sep 2023 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "David Kaindlstorfer",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "David Kaindlstorfer (Apr 2023 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: PhD Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lukas Schatzer",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Lukas Schatzer (Jun 2026 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Master's Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lukas Karafiat",
+   "role": "masters",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Lukas Karafiat (Feb 2026 - ) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Master's Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Maryam Jafarabadiashtiani",
+   "role": "masters",
+   "years": [
+    2026,
+    2027
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Maryam Jafarabadiashtiani (Oct 2026 - Jan 2027) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Project Students",
+   "pi": "Maria Christakis",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sophia Schober",
+   "role": "masters",
+   "years": [
+    2024,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Sophia Schober (Master's",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ralph Tomic",
+   "role": null,
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Ralph Tomic (Bachelor",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mona Eisenkirchner",
+   "role": null,
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Mona Eisenkirchner (Bachelor",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Paul Spörker",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Paul Spörker (Project in Computer Science: Mar - Jul 2026) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jonas Tatzberger",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Jonas Tatzberger (Project in Computer Science: Feb - Jul 2026) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tom Goalard",
+   "role": "other",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Tom Goalard (Internship: Feb - Jun 2026) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Vineet Naik",
+   "role": null,
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Vineet Naik (Project in Computer Science: Mar - Jun 2026) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Robin Knoll",
+   "role": "masters",
+   "years": [
+    2023,
+    2025
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Robin Knoll (Master's",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alexander Woda",
+   "role": null,
+   "years": [
+    2024,
+    2025
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Alexander Woda (Project in Computer Science: Nov 2024 - Mar 2025) TU Wien, Austria",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Florian Tesarek",
+   "role": "masters",
+   "years": [
+    2023,
+    2025
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Florian Tesarek (Master's",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Philipp Leeb",
+   "role": "masters",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Philipp Leeb (Master's",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jana Chadt",
+   "role": "masters",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://mariachris.github.io/group.html",
+   "sha256": "4a40e7e6943d13295b2799e197cac88d1062d9740cc93aed549eaece6859a973",
+   "quote": "Jana Chadt (Master's",
+   "note": "lab-page audit 2026-12-13; section: Former Members",
+   "pi": "Maria Christakis",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Innerberger",
+   "role": "masters",
+   "years": [
+    2017,
+    2022
+   ],
+   "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "capture_url": "https://web.archive.org/web/20221209114115id_/https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76",
+   "quote": "Michael Innerberger (MSc",
+   "note": "lab-page audit 2026-12-13; section: Prof. Dr. Christoph Erath (MSc student 2005)",
+   "pi": "Dirk PRAETORIUS",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Carl-Martin Pfeiler",
+   "role": "phd",
+   "years": [
+    2015,
+    2022
+   ],
+   "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "capture_url": "https://web.archive.org/web/20221209114115id_/https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76",
+   "quote": "Carl-Martin Pfeiler (BSc/MSc",
+   "note": "lab-page audit 2026-12-13; section: Prof. Dr. Michael Karkulik (PhD student 2009-2012)",
+   "pi": "Dirk PRAETORIUS",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michele Ruggeri",
+   "role": "phd",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "capture_url": "https://web.archive.org/web/20221209114115id_/https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76",
+   "quote": "Michele Ruggeri (PhD student 2013-2016, postdoc",
+   "note": "lab-page audit 2026-12-13; section: Prof. Dr. Michael Karkulik (PhD student 2009-2012)",
+   "pi": "Dirk PRAETORIUS",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Daniel Sebastian",
+   "role": "other",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "capture_url": "https://web.archive.org/web/20221209114115id_/https://www.asc.tuwien.ac.at/praetorius/?id=alumni",
+   "sha256": "d372164153a8949e893efd074ef86135b760d0fe9f81e234342f3b16e6f22f76",
+   "quote": "Daniel Sebastian (PhD",
+   "note": "lab-page audit 2026-12-13; section: Former Members of Work Group",
+   "pi": "Dirk PRAETORIUS",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  }
+ ],
+ "papers": []
+}

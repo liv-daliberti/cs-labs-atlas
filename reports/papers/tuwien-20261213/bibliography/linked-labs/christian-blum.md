@@ -1,0 +1,264 @@
+# Christian Blum
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **257**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Combinatorial Optimization for All: Using LLMs to Aid Non-Experts in Improving Optimization Algorithms](<https://doi.org/10.4114/intartif.vol29iss77pp108-132>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Construct, Merge, Solve & Adapt with Reinforcement Learning for the min-max Multiple Traveling Salesman Problem.](<https://doi.org/10.1145/3795101.3805379>) — broader bibliography / candidate
+- 2026: [Construct, Merge, Solve & Adapt with Reinforcement Learning for the min-max Multiple Traveling Salesman Problem.](<https://doi.org/10.48550/arxiv.2602.23579>) — broader bibliography / candidate
+- 2026: [FastKPP: An exact accelerated k -means + + algorithm.](<https://doi.org/10.1016/j.simpa.2026.100830>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [FastKPP: An exact accelerated k-means++ algorithmImage 999](<https://doi.org/10.1016/j.simpa.2026.100830>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [From Hand-crafted to LLM-based Variation Operators in Metaheuristics: A Tutorial](<https://doi.org/10.2139/ssrn.7450238>) — broader bibliography / candidate
+- 2026: [GEAKG: Generative Executable Algorithm Knowledge Graphs](<https://doi.org/10.2139/ssrn.6672684>) — broader bibliography / candidate
+- 2026: [GEAKG: Generative Executable Algorithm Knowledge Graphs.](<https://doi.org/10.48550/arxiv.2603.27922>) — broader bibliography / candidate
+- 2026: [High-Throughput and Direct Microplastic Analysis via Flow Raman Spectroscopy](<https://doi.org/10.1021/acssensors.6c02417>) — broader bibliography / candidate
+- 2026: [Longest filled common subsequence for song identification from degraded audio via construct–merge–solve–adapt optimization](<https://doi.org/10.1016/j.asoc.2026.116627>) — broader bibliography / candidate
+- 2026: [On Solving the Multiple Variable Gapped Longest Common Subsequence Problem.](<https://doi.org/10.48550/arxiv.2604.18645>) — broader bibliography / candidate
+- 2026: [Preserving Optimization Algorithm Expertise by means of Executable Algorithm Knowledge Graphs: A Worked Example on the TSP](<https://doi.org/10.15439/2026f2986>) — broader bibliography / candidate
+- 2026: [Quantum Federated Learning for Noisy and Imbalanced State Discrimination](<https://ceur-ws.org/Vol-4153/paper5.pdf>) — broader bibliography / candidate
+- 2026: [SERBP1 licenses activation of the integrated stress response at collided ribosomes](<https://doi.org/10.64898/2026.11.26.769417>) — broader bibliography / candidate
+- 2026: [Transferable knowledge graphs with executable learned operators for algorithm design](<https://doi.org/10.13140/rg.2.2.14384.52487>) — broader bibliography / candidate
+- 2025: [A Biased Random Key Genetic Algorithm for Solving the Longest Common Square Subsequence Problem.](<https://doi.org/10.1109/tevc.2024.3413150>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [A Biased Random Key Genetic Algorithm for Solving the Longest Run Subsequence Problem.](<https://doi.org/10.48550/arxiv.2508.14020>) — broader bibliography / candidate
+- 2025: [A Hybrid CMSA-Column Generation Approach to Variable-Sized Bin Packing.](<https://doi.org/10.3233/faia251387>) — broader bibliography / candidate
+- 2025: [A Short Bibliometric Review of Metaheuristics](<https://doi.org/10.1007/978-981-96-9471-6_2>) — broader bibliography / candidate
+- 2025: [A dataset for two-echelon electric vehicle routing problems](<https://doi.org/10.1016/j.dib.2025.111470>) — broader bibliography / candidate
+- 2025: [A learning search algorithm for the Restricted Longest Common Subsequence problem.](<https://doi.org/10.1016/j.eswa.2025.127731>) — broader bibliography / candidate
+- 2025: [Accelerating the k-Means++ Algorithm by Using Geometric Information.](<https://doi.org/10.1109/access.2025.3561293>) — broader bibliography / candidate
+- 2025: [Advocating CMSA as a Baseline Algorithm for Algorithm Comparison in Combinatorial Optimziation](<https://doi.org/10.1007/978-981-97-9045-6_2>) — broader bibliography / candidate
+- 2025: [An Adaptive CMSA for Solving the Longest Filled Common Subsequence Problem with an Application in Audio Querying.](<https://doi.org/10.48550/arxiv.2509.12261>) — broader bibliography / candidate
+- 2025: [Application of Adapt-CMSA to the Electric Vehicle Routing Problem with Simultaneous Pickup and Deliveries](<https://doi.org/10.1007/978-3-031-82949-9_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Application of PBIG to the Minimum Global Domination Problem.](<https://doi.org/10.1145/3712256.3726376>) — broader bibliography / candidate
+- 2025: [Combinatorial Optimization for All: Using LLMs to Aid Non-Experts in Improving Optimization Algorithms.](<https://doi.org/10.4114/intartif.vol29iss77pp108-132>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Combinatorial Optimization for All: Using LLMs to Aid Non-Experts in Improving Optimization Algorithms.](<https://doi.org/10.48550/arxiv.2503.10968>) — broader bibliography / candidate
+- 2025: [EVRPGen: A web-based instance generator for the electric vehicle routing problem with road junctions and road types.](<https://doi.org/10.1016/j.simpa.2025.100778>) — broader bibliography / candidate
+- 2025: [Impact of the subsurface scattering on fringe projection profilometry: a simulation study](<https://doi.org/10.1117/12.3066639>) — broader bibliography / candidate
+- 2025: [Improving Existing Optimization Algorithms with LLMs.](<https://doi.org/10.48550/arxiv.2502.08298>) — broader bibliography / candidate
+- 2025: [Improving the CMSA Algorithm with Online Deep Learning.](<https://doi.org/10.3233/faia251352>) — broader bibliography / candidate
+- 2025: [LLM-Based Instance-Driven Heuristic Bias In the Context of a Biased Random Key Genetic Algorithm](<https://doi.org/10.2139/ssrn.5470108>) — broader bibliography / candidate
+- 2025: [LLM-Based Instance-Driven Heuristic Bias In the Context of a Biased Random Key Genetic Algorithm.](<https://doi.org/10.48550/arxiv.2509.09707>) — broader bibliography / candidate
+- 2025: [Learning to Select Promising Initial Solutions for Large Neighborhood Search-Based Multi-Agent Path Finding](<https://doi.org/10.1007/978-3-031-82949-9_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Metaheuristics and Large Language Models Join Forces: Toward an Integrated Optimization Approach.](<https://doi.org/10.1109/access.2024.3524176>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Multi-Agent Systems Powered by Large Language Models: Applications in Swarm Intelligence.](<https://doi.org/10.48550/arxiv.2503.03800>) — broader bibliography / candidate
+- 2025: [Multi-agent systems powered by large language models: applications in swarm intelligence.](<https://doi.org/10.3389/frai.2025.1593017>) — broader bibliography / candidate
+- 2025: [Old Dog, New Tricks: Learning-Based Savings for the Clarke and Wright Algorithm](<https://doi.org/10.2139/ssrn.5497499>) — broader bibliography / candidate
+- 2025: [Optical finger phantom with realistic optical properties](<https://doi.org/10.1364/boe.576585>) — broader bibliography / candidate
+- 2025: [Optimizing the Optimizer: An Example Showing the Power of LLM Code Generation.](<https://doi.org/10.15439/2025f1481>) — broader bibliography / candidate
+- 2025: [Quantum Federated Learning for Noisy and Imbalanced State Discrimination.](<https://dblp.org/rec/conf/aiqxqia/Ballester0CA25>) — broader bibliography / candidate
+- 2025: [SoftBinReduce: data reduction for color quantization through soft binning.](<https://doi.org/10.1007/s00530-025-01755-z>) — broader bibliography / candidate
+- 2025: [The Hybrid Metaheuristic CMSA](<https://doi.org/10.1007/978-3-319-07153-4_79-1>) — broader bibliography / candidate
+- 2025: [The Hybrid Metaheuristic CMSA](<https://doi.org/10.1007/978-3-032-00385-0_79>) — broader bibliography / candidate
+- 2025: [Tight Bounds for an Accelerated k-means++ Algorithm.](<https://doi.org/10.1007/978-3-031-96239-4_8>) — broader bibliography / candidate
+- 2025: [Vertical Quantum Federated Learning](<https://doi.org/10.1145/3803817.3803821>) — broader bibliography / candidate
+- 2025: [VisGraphVar: A benchmark generator for Assessing Variability in Graph Analysis Using Large Vision-Language Models.](<https://doi.org/10.1109/access.2025.3535837>) — broader bibliography / candidate
+- 2025: [irace-evo: Automatic Algorithm Configuration Extended With LLM-Based Code Evolution.](<https://doi.org/10.48550/arxiv.2511.14794>) — broader bibliography / candidate
+- 2024: [A Biased Random Key Genetic Algorithm for Solving the Longest Common Square Subsequence Problem](<https://doi.org/10.1109/tevc.2024.3413150>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [A Learning Search Algorithm for the Restricted Longest Common Subsequence Problem.](<https://doi.org/10.48550/arxiv.2410.12031>) — broader bibliography / candidate
+- 2024: [A Neural Network Based Guidance for a BRKGA: An Application to the Longest Common Square Subsequence Problem.](<https://doi.org/10.1007/978-3-031-57712-3_1>) — broader bibliography / candidate
+- 2024: [Accelerating the k-means++ Algorithm by Using Geometric Information.](<https://doi.org/10.48550/arxiv.2408.13189>) — broader bibliography / candidate
+- 2024: [Adding Learning to CMSA](<https://doi.org/10.1007/978-3-031-60103-3_3>) — broader bibliography / candidate
+- 2024: [Additional Research Lines Concerning CMSA](<https://doi.org/10.1007/978-3-031-60103-3_6>) — broader bibliography / candidate
+- 2024: [An Extension of STNWeb Functionality: On the Use of Hierarchical Agglomerative Clustering as an Advanced Search Space Partitioning Strategy.](<https://doi.org/10.1145/3638529.3654084>) — broader bibliography / candidate
+- 2024: [An efficient merge search matheuristic for maximising net present value in project scheduling](<https://doi.org/10.1504/ijor.2024.141328>) — broader bibliography / candidate
+- 2024: [Ant colony optimization: A bibliometric review](<https://doi.org/10.1016/j.plrev.2024.09.014>) — broader bibliography / candidate
+- 2024: [Application of Adapt-CMSA to the Electric Vehicle Routing Problem with Simultaneous Pickup and Deliveries.](<https://doi.org/10.1007/978-3-031-82949-9_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Application of CMSA in the Presence of Non-binary Variables](<https://doi.org/10.1007/978-3-031-60103-3_5>) — broader bibliography / candidate
+- 2024: [CMSA based on set covering models for packing and routing problems.](<https://doi.org/10.1007/s10479-024-06295-9>) — broader bibliography / candidate
+- 2024: [Construct, Merge, Solve & Adapt - A Hybrid Metaheuristic for Combinatorial Optimization](<https://doi.org/10.1007/978-3-031-60103-3>) — broader bibliography / candidate
+- 2024: [Construct, merge, solve and adapt: Application to the minimum global domination problem](<https://doi.org/10.1007/s11750-024-00689-5>) — broader bibliography / candidate
+- 2024: [Efficient Search Algorithms for the Restricted Longest Common Subsequence Problem.](<https://doi.org/10.1007/978-3-031-63775-9_5>) — broader bibliography / candidate
+- 2024: [Enhancing Search Efficiency: Analyzing Learning Mechanisms in Metaheuristics](<https://doi.org/10.1109/icitcom62788.2024.10762200>) — broader bibliography / candidate
+- 2024: [Extending CMSA with Reinforcement Learning: Application to Minimum Dominating Set.](<https://doi.org/10.1007/978-3-031-62922-8_27>) — broader bibliography / candidate
+- 2024: [Extension of CMSA with a Learning Mechanism: Application to the Far from Most String Problem.](<https://doi.org/10.1007/s44196-024-00488-7>) — broader bibliography / candidate
+- 2024: [Forgetful Swarm Optimization for Astronomical Observation Scheduling.](<https://doi.org/10.1109/access.2024.3492100>) — broader bibliography / candidate
+- 2024: [How to improve “construct, merge, solve and adapt"? Use reinforcement learning!](<https://doi.org/10.1007/s10479-024-06243-7>) — broader bibliography / candidate
+- 2024: [Introduction to CMSA](<https://doi.org/10.1007/978-3-031-60103-3_1>) — broader bibliography / candidate
+- 2024: [Large Language Models for the Automated Analysis of Optimization Algorithms.](<https://doi.org/10.1145/3638529.3654086>) — broader bibliography / candidate
+- 2024: [Large Language Models for the Automated Analysis of Optimization Algorithms.](<https://doi.org/10.48550/arxiv.2402.08472>) — broader bibliography / candidate
+- 2024: [Learning to Select Promising Initial Solutions for Large Neighborhood Search-Based Multi-Agent Path Finding.](<https://doi.org/10.1007/978-3-031-82949-9_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Mathematical Formulations And Results Regarding Two Echelon Electric Vehicle Routing Problems.](<https://doi.org/10.48550/arxiv.2412.06671>) — broader bibliography / candidate
+- 2024: [Metaheuristics and Large Language Models Join Forces: Toward an Integrated Optimization Approach](<https://doi.org/10.1109/access.2024.3524176>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Metaheuristics and Large Language Models Join Forces: Towards an Integrated Optimization Approach.](<https://doi.org/10.48550/arxiv.2405.18272>) — broader bibliography / candidate
+- 2024: [Multi-constructor CMSA for the maximum disjoint dominating sets problem.](<https://doi.org/10.1016/j.cor.2023.106450>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Optimizing the Future of Production: Addressing Challenges in Job Shop Scheduling](<https://doi.org/10.1109/ice3is62977.2024.10775565>) — broader bibliography / candidate
+- 2024: [Replacing Hard Mathematical Models with Set Covering Formulations](<https://doi.org/10.1007/978-3-031-60103-3_4>) — broader bibliography / candidate
+- 2024: [STNWeb for the Analysis of Optimization Algorithms: A Short Introduction.](<https://doi.org/10.1007/978-3-031-62922-8_29>) — broader bibliography / candidate
+- 2024: [Selected String Problems](<https://doi.org/10.1007/978-3-319-07153-4_58-2>) — broader bibliography / candidate
+- 2024: [Self-adaptive CMSA](<https://doi.org/10.1007/978-3-031-60103-3_2>) — broader bibliography / candidate
+- 2024: [The Electric Vehicle Problem with Road Junctions and Road Types: An Ant Colony Optimization Approach.](<https://doi.org/10.1145/3638529.3653997>) — broader bibliography / candidate
+- 2024: [Two Examples for the Usefulness of STNWeb for Analyzing Optimization Algorithm Behavior.](<https://doi.org/10.1007/978-3-031-62922-8_25>) — broader bibliography / candidate
+- 2024: [VisGraphVar: A Benchmark Generator for Assessing Variability in Graph Analysis Using Large Vision-Language Models.](<https://doi.org/10.48550/arxiv.2411.14832>) — broader bibliography / candidate
+- 2023: [Analytical solution for the single scattered radiance of two-layered turbid media in the spatial frequency domain, Part 1: Scalar radiative transfer equation](<https://doi.org/10.1016/j.optcom.2023.130015>) — broader bibliography / candidate
+- 2023: [Analytical solution for the single scattered radiance of two-layered turbid media in the spatial frequency domain. Part 2: Vector radiative transfer equation](<https://doi.org/10.1016/j.optcom.2023.129354>) — broader bibliography / candidate
+- 2023: [Ant colony optimization for packing process optimization in multi-head weigher machines](<https://doi.org/10.1063/5.0150450>) — broader bibliography / candidate
+- 2023: [AntNetAlign - A software package for Network Alignment.](<https://doi.org/10.1016/j.simpa.2023.100476>) — broader bibliography / candidate
+- 2023: [AntNetAlign: Ant Colony Optimization for Network Alignment.](<https://doi.org/10.1016/j.asoc.2022.109832>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Application of Adapt-CMSA to the Two-Echelon Electric Vehicle Routing Problem with Simultaneous Pickup and Deliveries.](<https://doi.org/10.1007/978-3-031-30035-6_2>) — broader bibliography / candidate
+- 2023: [Application of CMSA to the Electric Vehicle Routing Problem with Time Windows, Simultaneous Pickup and Deliveries, and Partial Vehicle Charging](<https://doi.org/10.1007/978-3-031-26504-4_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Application of Negative Learning Ant Colony Optimization to the Far from Most String Problem.](<https://doi.org/10.1007/978-3-031-30035-6_6>) — broader bibliography / candidate
+- 2023: [Cmsa Algorithms for the Electric Vehicle Routing Problem with Simultaneous Pickup and Deliveries, Time Windows and Partial Battery Charging](<https://doi.org/10.2139/ssrn.4459937>) — broader bibliography / candidate
+- 2023: [Comparison of an Improved Metaheuristic and Mathematical Optimization Based Methods to Solve the Static AC TNEP Problem](<https://doi.org/10.1109/tpwrs.2023.3305431>) — broader bibliography / candidate
+- 2023: [Construct, Merge, Solve and Adapt Applied to a Bus Driver Scheduling Problem with Complex Break Constraints](<https://doi.org/10.1007/978-3-031-27181-6_18>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Construct, Merge, Solve and Adapt Applied to the Maximum Disjoint Dominating Sets Problem](<https://doi.org/10.1007/978-3-031-26504-4_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Hybrid AC/DC Static Transmission Expansion Planning Using a New Efficient Iterated Greedy Algorithm](<https://doi.org/10.1109/isgt-la56058.2023.10328220>) — broader bibliography / candidate
+- 2023: [Multi-constructor CMSA for the maximum disjoint dominating sets problem](<https://doi.org/10.1016/j.cor.2023.106450>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Q-Learning Ant Colony Optimization supported by Deep Learning for Target Set Selection.](<https://doi.org/10.1145/3583131.3590396>) — broader bibliography / candidate
+- 2023: [STNWeb: A new visualization tool for analyzing optimization algorithms](<https://doi.org/10.1145/3629719.3629722>) — broader bibliography / candidate
+- 2023: [STNWeb: A new visualization tool for analyzing optimization algorithms.](<https://doi.org/10.1016/j.simpa.2023.100558>) — broader bibliography / candidate
+- 2023: [Saliency-Driven Hierarchical Learned Image Coding for Machines](<https://doi.org/10.1109/icassp49357.2023.10096674>) — broader bibliography / candidate
+- 2023: [Search Trajectory Networks Meet the Web: A Web Application for the Visual Comparison of Optimization Algorithms.](<https://doi.org/10.1145/3587828.3587843>) — broader bibliography / candidate
+- 2023: [Self-adaptive CMSA for solving the multidimensional multi-way number partitioning problem.](<https://doi.org/10.1016/j.eswa.2023.120762>) — broader bibliography / candidate
+- 2023: [Solution of the radiative transport equation for the single scattered radiance of two-layered media](<https://doi.org/10.1117/12.2670916>) — broader bibliography / candidate
+- 2023: [Wessen Wohl ist denn nun das Gemeinwohl? Eine (späte) Antwort auf Claus Offe](<https://doi.org/10.5771/0340-0425-2023-1-3>) — broader bibliography / candidate
+- 2022: [A Population-Based Iterated Greedy Algorithm for Maximizing Sensor Network Lifetime.](<https://doi.org/10.3390/s22051804>) — broader bibliography / candidate
+- 2022: [A Self-Adaptive Variant of CMSA: Application to the Minimum Positive Influence Dominating Set Problem.](<https://doi.org/10.1007/s44196-022-00098-1>) — broader bibliography / candidate
+- 2022: [A biased random key genetic algorithm applied to target set selection in viral marketing.](<https://doi.org/10.1145/3512290.3528785>) — broader bibliography / candidate
+- 2022: [An Efficient Merge Search Matheuristic for Maximising the Net Present Value of Project Schedules.](<https://doi.org/10.48550/arxiv.2210.11260>) — broader bibliography / candidate
+- 2022: [AntNetAlign: Ant Colony Optimization for Network Alignment](<https://doi.org/10.1016/j.asoc.2022.109832>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Application of A* to the Generalized Constrained Longest Common Subsequence Problem with Many Pattern Strings.](<https://doi.org/10.1007/978-3-031-09282-4_5>) — broader bibliography / candidate
+- 2022: [Application of CMSA to the Electric Vehicle Routing Problem with Time Windows, Simultaneous Pickup and Deliveries, and Partial Vehicle Charging.](<https://doi.org/10.1007/978-3-031-26504-4_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Boosting a Genetic Algorithm with Graph Neural Networks for Multi-Hop Influence Maximization in Social Networks.](<https://doi.org/10.15439/2022f78>) — broader bibliography / candidate
+- 2022: [Construct, Merge, Solve and Adapt Applied to a Bus Driver Scheduling Problem with Complex Break Constraints.](<https://doi.org/10.1007/978-3-031-27181-6_18>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Construct, Merge, Solve and Adapt Applied to the Maximum Disjoint Dominating Sets Problem.](<https://doi.org/10.1007/978-3-031-26504-4_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Graph search and variable neighborhood search for finding constrained longest common subsequences in artificial and real gene sequences.](<https://doi.org/10.1016/j.asoc.2022.108844>) — broader bibliography / candidate
+- 2022: [Hybridizations of evolutionary algorithms with Large Neighborhood Search.](<https://doi.org/10.1016/j.cosrev.2022.100512>) — broader bibliography / candidate
+- 2022: [Negative Learning Ant Colony Optimization for MaxSAT.](<https://doi.org/10.1007/s44196-022-00120-6>) — broader bibliography / candidate
+- 2022: [Negative learning Ant colony optimization for network alignment.](<https://doi.org/10.1145/3512290.3528795>) — broader bibliography / candidate
+- 2022: [Optimization Techniques and Formal Verification for the Software Design of Boolean Algebra Based Safety-Critical Systems.](<https://doi.org/10.1109/tii.2021.3074394>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Variable Neighborhood Search for the Two-Echelon Electric Vehicle Routing Problem with Time Windows](<https://doi.org/10.3390/app12031014>) — broader bibliography / candidate
+- 2021: [A Computational Approach to Quantify the Benefits of Ridesharing for Policy Makers and Travellers.](<https://doi.org/10.1109/tits.2019.2954982>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [A Greedy Heuristic for Maximizing the Lifetime of Wireless Sensor Networks Based on Disjoint Weighted Dominating Sets.](<https://doi.org/10.3390/a14060170>) — broader bibliography / candidate
+- 2021: [A comparative analysis of two matheuristics by means of merged local optima networks.](<https://doi.org/10.1016/j.ejor.2020.08.008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [ANTS 2020 Special Issue: Editorial.](<https://doi.org/10.1007/s11721-021-00208-3>) — broader bibliography / candidate
+- 2021: [Adding Negative Learning to Ant Colony Optimization: A Comprehensive Study](<https://doi.org/10.3390/math9040361>) — broader bibliography / candidate
+- 2021: [An A⁎ search algorithm for the constrained longest common subsequence problem.](<https://doi.org/10.1016/j.ipl.2020.106041>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [An Efficient Merge Search Matheuristic for Maximising Net Present Value in Project Scheduling](<https://doi.org/10.1504/ijor.2021.10044652>) — broader bibliography / candidate
+- 2021: [An Improved Greedy Heuristic for the Minimum Positive Influence Dominating Set Problem in Social Networks.](<https://doi.org/10.3390/a14030079>) — broader bibliography / candidate
+- 2021: [Application of CMSA to the Minimum Positive Influence Dominating Set Problem.](<https://doi.org/10.3233/faia210112>) — broader bibliography / candidate
+- 2021: [Negative Learning in Ant Colony Optimization: Application to the Multi Dimensional Knapsack Problem.](<https://doi.org/10.1145/3461598.3461602>) — broader bibliography / candidate
+- 2021: [Negative learning ant colony optimization for the minimum positive influence dominating set problem.](<https://doi.org/10.1145/3449726.3463130>) — broader bibliography / candidate
+- 2021: [On the Use of Learning in Hybrid Algorithms Combining Metaheuristics with Exact Techniques](<http://hdl.handle.net/10261/253043>) — broader bibliography / candidate
+- 2021: [Optimization Techniques and Formal Verification for the Software Design of Boolean Algebra Based Safety-Critical Systems](<https://doi.org/10.1109/tii.2021.3074394>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Recent Topics in Swarm Intelligence and in Hybrid Metaheuristics](<http://hdl.handle.net/10261/253044>) — broader bibliography / candidate
+- 2021: [Robust Deep Neural Object Detection and Segmentation for Automotive Driving Scenario with Compressed Image Data](<https://doi.org/10.1109/iscas51556.2021.9401621>) — broader bibliography / candidate
+- 2021: [Search trajectories illuminated](<https://doi.org/10.1145/3477379.3477381>) — broader bibliography / candidate
+- 2021: [Search trajectory networks: A tool for analysing and visualising the behaviour of metaheuristics.](<https://doi.org/10.1016/j.asoc.2021.107492>) — broader bibliography / candidate
+- 2021: [Solving longest common subsequence problems via a transformation to the maximum clique problem.](<https://doi.org/10.1016/j.cor.2020.105089>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Solving the Longest Common Subsequence Problem Concerning Non-Uniform Distributions of Letters in Input Strings](<https://doi.org/10.3390/math9131515>) — broader bibliography / candidate
+- 2020: [A Heuristic Approach for Solving the Longest Common Square Subsequence Problem](<https://doi.org/10.1007/978-3-030-45093-9_52>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [A New Approach for Making Use of Negative Learning in Ant Colony Optimization.](<https://doi.org/10.1007/978-3-030-60376-2_2>) — broader bibliography / candidate
+- 2020: [A comparative analysis of two matheuristics by means of merged local optima networks](<https://doi.org/10.1016/j.ejor.2020.08.008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [A new optimization model for wastewater treatment planning with a temporal component](<https://doi.org/10.1016/j.psep.2019.12.034>) — broader bibliography / candidate
+- 2020: [An A⁎ search algorithm for the constrained longest common subsequence problem](<https://doi.org/10.1016/j.ipl.2020.106041>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Anytime algorithms for the longest common palindromic subsequence problem.](<https://doi.org/10.1016/j.cor.2019.104827>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Barrakuda: A Hybrid Evolutionary Algorithm for Minimum Capacitated Dominating Set Problem](<https://doi.org/10.3390/math8111858>) — broader bibliography / candidate
+- 2020: [Finding Longest Common Subsequences: New anytime A∗ search results.](<https://doi.org/10.1016/j.asoc.2020.106499>) — broader bibliography / candidate
+- 2020: [Minimum common string partition: on solving large-scale problem instances.](<https://doi.org/10.1111/itor.12603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [NuCDS: An Efficient Local Search Algorithm for Minimum Connected Dominating Set.](<https://doi.org/10.24963/ijcai.2020/209>) — broader bibliography / candidate
+- 2020: [On Solving a Generalized Constrained Longest Common Subsequence Problem.](<https://doi.org/10.1007/978-3-030-62867-3_5>) — broader bibliography / candidate
+- 2020: [On the Use of Decision Diagrams for Finding Repetition-Free Longest Common Subsequences.](<https://doi.org/10.1007/978-3-030-62867-3_11>) — broader bibliography / candidate
+- 2020: [Power and Its Logic: Mastering Politics](<http://www.oapen.org/search?identifier=1005275>) — broader bibliography / candidate
+- 2020: [Search Trajectory Networks of Population-Based Algorithms in Continuous Spaces.](<https://doi.org/10.1007/978-3-030-43722-0_5>) — broader bibliography / candidate
+- 2020: [Solution Merging in Matheuristics for Resource Constrained Job Scheduling.](<https://doi.org/10.3390/a13100256>) — broader bibliography / candidate
+- 2020: [Solving longest common subsequence problems via a transformation to the maximum clique problem](<https://doi.org/10.1016/j.cor.2020.105089>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [0.1 PREFACE](<https://doi.org/10.14361/9783839444979-002>) — broader bibliography / candidate
+- 2019: [1.2 BASIC PRINCIPLES OF POWER](<https://doi.org/10.14361/9783839444979-006>) — broader bibliography / candidate
+- 2019: [1.3. HUMANKIND, POWER AND HISTORY - FOLLOW-UP QUESTIONS](<https://doi.org/10.14361/9783839444979-007>) — broader bibliography / candidate
+- 2019: [2.3 POWER FIELDS](<https://doi.org/10.14361/9783839444979-010>) — broader bibliography / candidate
+- 2019: [2.5 THE VECTORS OF POLITICAL POWER](<https://doi.org/10.14361/9783839444979-012>) — broader bibliography / candidate
+- 2019: [3.1 THE POWER CHESS MODEL](<https://doi.org/10.14361/9783839444979-013>) — broader bibliography / candidate
+- 2019: [3.2 EMPOWER MODEL](<https://doi.org/10.14361/9783839444979-014>) — broader bibliography / candidate
+- 2019: [3.5 GLOBAL GOVERNMENTAL RELATIONS](<https://doi.org/10.14361/9783839444979-017>) — broader bibliography / candidate
+- 2019: [4.1 SPECIALIST LITERATURE](<https://doi.org/10.14361/9783839444979-019>) — broader bibliography / candidate
+- 2019: [4.2 ADDITIONAL SOURCES](<https://doi.org/10.14361/9783839444979-020>) — broader bibliography / candidate
+- 2019: [A Beam Search for the Longest Common Subsequence Problem Guided by a Novel Approximate Expected Length Calculation.](<https://doi.org/10.1007/978-3-030-37599-7_14>) — broader bibliography / candidate
+- 2019: [A Biased Random Key Genetic Algorithm with Rollout Evaluations for the Resource Constraint Job Scheduling Problem.](<https://doi.org/10.1007/978-3-030-35288-2_44>) — broader bibliography / candidate
+- 2019: [A Computational Approach to Quantify the Benefits of Ridesharing for Policy Makers and Travellers](<https://doi.org/10.1109/tits.2019.2954982>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A Heuristic Approach for Solving the Longest Common Square Subsequence Problem.](<https://doi.org/10.1007/978-3-030-45093-9_52>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A biased random key genetic algorithm for the weighted independent domination problem.](<https://doi.org/10.1145/3319619.3326901>) — broader bibliography / candidate
+- 2019: [ANTS 2018 special issue: Editorial.](<https://doi.org/10.1007/s11721-019-00177-8>) — broader bibliography / candidate
+- 2019: [An algorithm based on ant colony optimization for the minimum connected dominating set problem.](<https://doi.org/10.1016/j.asoc.2019.04.028>) — broader bibliography / candidate
+- 2019: [Anytime algorithms for the longest common palindromic subsequence problem](<https://doi.org/10.1016/j.cor.2019.104827>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Application of CMSA to the minimum capacitated dominating set problem.](<https://doi.org/10.1145/3321707.3321807>) — broader bibliography / candidate
+- 2019: [CMSAと並列ACOを用いたプロジェクトスケジュールの正味現在価値の最大化【JST・京大機械翻訳】](<https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201902259274613157>) — broader bibliography / candidate
+- 2019: [Construct, Merge, Solve & Adapt: A Recent Hybrid Approach for Combinatorial Optimization](<https://digital.csic.es/handle/10261/238900>) — broader bibliography / candidate
+- 2019: [Generic CP-Supported CMSA for Binary Integer Linear Programs.](<https://doi.org/10.1007/978-3-030-05983-5_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Job sequencing with one common and multiple secondary resources: An A⁎/Beam Search based anytime algorithm.](<https://doi.org/10.1016/j.artint.2019.103173>) — broader bibliography / candidate
+- 2019: [Large-Scale Online Ride-Sharing](<http://hdl.handle.net/10261/238902>) — broader bibliography / candidate
+- 2019: [Maximising the Net Present Value of Project Schedules Using CMSA and Parallel ACO.](<https://doi.org/10.1007/978-3-030-05983-5_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Power and its Logic: Mastering Politics](<https://doi.org/10.14361/9783839444979>) — broader bibliography / candidate
+- 2019: [Procedimiento, sistema, programa informático, y sistema informático para optimizar el rendimiento de una red de compartición de viajes en línea](<http://hdl.handle.net/10261/254674>) — broader bibliography / candidate
+- 2019: [Route planning for cooperative air-ground robots with fuel constraints: an approach based on CMSA.](<https://doi.org/10.1145/3321707.3321820>) — broader bibliography / candidate
+- 2019: [Synergistic Team Composition: A Computational Approach to Foster Diversity in Teams.](<https://dblp.org/rec/journals/corr/abs-1909-11994>) — broader bibliography / candidate
+- 2019: [Synergistic team composition: A computational approach to foster diversity in teams.](<https://doi.org/10.1016/j.knosys.2019.06.007>) — broader bibliography / candidate
+- 2018: [2 Die Konkretionen der Macht](<https://doi.org/10.5771/9783828870444-73>) — broader bibliography / candidate
+- 2018: [5 Index](<https://doi.org/10.5771/9783828870444-411>) — broader bibliography / candidate
+- 2018: [A Simulation Tool for Large-Scale Online Ridesharing](<https://doi.org/10.65109/dbnj4588>) — broader bibliography / candidate
+- 2018: [A Simulation Tool for Large-Scale Online Ridesharing (Demonstration)](<https://www.iiia.csic.es/es/publications/simulation-tool-large-scale-online-ridesharing-demonstration/>) — broader bibliography / candidate
+- 2018: [A Simulation Tool for Large-Scale Online Ridesharing.](<https://dblp.org/rec/conf/atal/BistaffaRCB18>) — broader bibliography / candidate
+- 2018: [A comprehensive comparison of metaheuristics for the repetition-free longest common subsequence problem.](<https://doi.org/10.1007/s10732-017-9329-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Ant Colony Optimization](<https://doi.org/10.1201/9781315218427-26>) — broader bibliography / candidate
+- 2018: [Approximating the maximum weighted decomposable graph problem with applications to probabilistic graphical models.](<https://dblp.org/rec/conf/pgm/Perez0L18>) — broader bibliography / candidate
+- 2018: [Evolutionary Computation.](<https://doi.org/10.1201/9781351236423-22>) — broader bibliography / candidate
+- 2018: [Exact and Heuristic Approaches for the Longest Common Palindromic Subsequence Problem.](<https://doi.org/10.1007/978-3-030-05348-2_18>) — broader bibliography / candidate
+- 2018: [Generic CP-Supported CMSA for Binary Integer Linear Programs](<https://doi.org/10.1007/978-3-030-05983-5_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Generic CP-Supported CMSA for Binary Integer Linear Programs.](<https://dblp.org/rec/journals/corr/abs-1805-11820>) — broader bibliography / candidate
+- 2018: [Heterogeneous Teams for Homogeneous Performance.](<https://doi.org/10.1007/978-3-030-03098-8_6>) — broader bibliography / candidate
+- 2018: [Hybrid techniques based on solving reduced problem instances for a longest common subsequence problem.](<https://doi.org/10.1016/j.asoc.2017.10.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [ILP-Based Reduced Variable Neighborhood Search for Large-Scale Minimum Common String Partition.](<https://doi.org/10.1016/j.endm.2018.03.003>) — broader bibliography / candidate
+- 2018: [Maximising the Net Present Value of Project Schedules Using CMSA and Parallel ACO](<https://doi.org/10.1007/978-3-030-05983-5_2>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Metaheuristic Hybrids](<https://doi.org/10.1007/978-3-319-91086-4_12>) — broader bibliography / candidate
+- 2018: [Minimum common string partition: on solving large‐scale problem instances](<https://doi.org/10.1111/itor.12603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [On Solving the Maximum Disjoint Paths Problem with Ant Colony Optimization.](<https://dblp.org/rec/books/tf/18/BlesaB18>) — broader bibliography / candidate
+- 2018: [Selected String Problems.](<https://doi.org/10.1007/978-3-319-07124-4_58>) — broader bibliography / candidate
+- 2018: [Simulation-Based Internal Models for Safer Robots](<https://doi.org/10.3389/frobt.2017.00074>) — broader bibliography / candidate
+- 2018: [Solving the Synergistic Team Composition Problem](<https://doi.org/10.65109/agqr7578>) — broader bibliography / candidate
+- 2018: [Solving the Synergistic Team Composition Problem.](<https://dblp.org/rec/conf/atal/AndrejczukBBRS18>) — broader bibliography / candidate
+- 2018: [Swarm Intelligence – 11th International Conference, ANTS 2018, Proceedings, 11172](<http://hdl.handle.net/2013/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/279855>) — broader bibliography / candidate
+- 2018: [The weighted independent domination problem: Integer linear programming models and metaheuristic approaches.](<https://doi.org/10.1016/j.ejor.2017.08.044>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Useful optimization techniques for string problems from computational biology](<http://hdl.handle.net/10261/197775>) — broader bibliography / candidate
+- 2017: [A Hybrid Evolutionary Algorithm Based on Solution Merging for the Longest Arc-Preserving Common Subsequence Problem.](<https://dblp.org/rec/journals/corr/0001B17a>) — broader bibliography / candidate
+- 2017: [A Note on the Depth-from-Defocus Mechanism of Jumping Spiders](<https://doi.org/10.3390/biomimetics2010003>) — broader bibliography / candidate
+- 2017: [A comprehensive comparison of metaheuristics for the repetition-free longest common subsequence problem](<https://doi.org/10.1007/s10732-017-9329-x>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [A hybrid evolutionary algorithm based on solution merging for the longest arc-preserving common subsequence problem.](<https://doi.org/10.1109/cec.2017.7969305>) — broader bibliography / candidate
+- 2017: [CMSA: A recent example of an ILP-based hybrid metaheuristic](<http://hdl.handle.net/10261/164842>) — broader bibliography / candidate
+- 2017: [Construct, Merge, Solve and Adapt Versus Large Neighborhood Search for Solving the Multi-dimensional Knapsack Problem: Which One Works Better When?](<https://doi.org/10.1007/978-3-319-55453-2_5>) — broader bibliography / candidate
+- 2017: [Determinants of completion of advance directives: a cross-sectional comparison of 649 outpatients from private practices versus 2158 outpatients from a university clinic](<https://doi.org/10.1136/bmjopen-2016-015708>) — broader bibliography / candidate
+- 2017: [Evolutionary computation, Winter 2016, vol. 24: special issue on combinatorial optimization problems](<https://doi.org/10.1145/3066856.3066858>) — broader bibliography / candidate
+- 2017: [Hybrid techniques based on solving reduced problem instances for a longest common subsequence problem](<https://doi.org/10.1016/j.asoc.2017.10.005>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Job Sequencing with One Common and Multiple Secondary Resources: A Problem Motivated from Particle Therapy for Cancer Treatment.](<https://doi.org/10.1007/978-3-319-72926-8_42>) — broader bibliography / candidate
+- 2017: [Large neighborhood search for the most strings with few bad columns problem.](<https://doi.org/10.1007/s00500-016-2379-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Mining k-reachable sets in real-world networks using domination in shortcut graphs.](<https://doi.org/10.1016/j.jocs.2017.07.012>) — broader bibliography / candidate
+- 2017: [On solving large-scale instances of the knapsack problem with setup by means of an iterated greedy algorithm.](<https://doi.org/10.1109/icosc.2017.7958697>) — broader bibliography / candidate
+- 2017: [On the comparison of CMSA versus LNS for solving Combinatorial Optimization problems with different solution sizes](<http://hdl.handle.net/10261/241110>) — broader bibliography / candidate
+- 2017: [Simulation Based Selection of Actions for a Humanoid Soccer-Robot](<https://doi.org/10.1007/978-3-319-68792-6_16>) — broader bibliography / candidate
+- 2017: [The Weighted Independent Domination Problem: ILP Model and Algorithmic Approaches.](<https://doi.org/10.1007/978-3-319-55453-2_14>) — broader bibliography / candidate
+- 2017: [The weighted independent domination problem: Integer linear programming models and metaheuristic approaches](<https://doi.org/10.1016/j.ejor.2017.08.044>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [A hybrid algorithmic model for the minimum weight dominating set problem.](<https://doi.org/10.1016/j.simpat.2015.11.001>) — broader bibliography / candidate
+- 2016: [Alignment Problems](<https://doi.org/10.1002/9781119136798.ch6>) — broader bibliography / candidate
+- 2016: [Computational performance evaluation of two integer linear programming models for the minimum common string partition problem.](<https://doi.org/10.1007/s11590-015-0921-4>) — broader bibliography / candidate
+- 2016: [Consensus String Problems](<https://doi.org/10.1002/9781119136798.ch5>) — broader bibliography / candidate
+- 2016: [Construct, Merge, Solve & Adapt A new general algorithm for combinatorial optimization.](<https://doi.org/10.1016/j.cor.2015.10.014>) — broader bibliography / candidate
+- 2016: [Construct, Merge, Solve and Adapt: Application to Unbalanced Minimum Common String Partition.](<https://doi.org/10.1007/978-3-319-39636-1_2>) — broader bibliography / candidate
+- 2016: [Construct, Merge, Solve and Adapt: Application to Unbalanced Minimum Common String Partition.](<https://dblp.uni-trier.de/db/conf/hm/hm2016.html#Blum16>) — broader bibliography / candidate
+- 2016: [Construct, Merge, Solve and Adapt: Application to the Repetition-Free Longest Common Subsequence Problem.](<https://doi.org/10.1007/978-3-319-30698-8_4>) — broader bibliography / candidate
+- 2016: [Demonstration of SDN Enabled Dynamically Reconfigurable High Capacity Optical Access for Converged Services](<https://doi.org/10.1364/ofc.2016.th5b.1>) — broader bibliography / candidate
+- 2016: [Extension of the CMSA Algorithm: An LP-based Way for Reducing Sub-instances.](<https://doi.org/10.1145/2908812.2908830>) — broader bibliography / candidate
+- 2016: [Further Hybrids and Conclusions](<https://doi.org/10.1007/978-3-319-30883-8_7>) — broader bibliography / candidate
+- 2016: [Hybrid Metaheuristics](<https://doi.org/10.1007/978-3-319-30883-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Hybrid Metaheuristics - Powerful Tools for Optimization](<https://doi.org/10.1007/978-3-319-30883-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Hybridization Based on Complete Solution Archives](<https://doi.org/10.1007/978-3-319-30883-8_6>) — broader bibliography / candidate
+- 2016: [Hybridization Based on Large Neighborhood Search](<https://doi.org/10.1007/978-3-319-30883-8_4>) — broader bibliography / candidate
+- 2016: [Hybridization Based on Problem Instance Reduction](<https://doi.org/10.1007/978-3-319-30883-8_3>) — broader bibliography / candidate
+- 2016: [Incomplete Solution Representations and Decoders](<https://doi.org/10.1007/978-3-319-30883-8_2>) — broader bibliography / candidate
+- 2016: [Introduction](<https://doi.org/10.1007/978-3-319-30883-8_1>) — broader bibliography / candidate
+- 2016: [Large neighborhood search for the most strings with few bad columns problem](<https://doi.org/10.1007/s00500-016-2379-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Longest Common Subsequence Problems](<https://doi.org/10.1002/9781119136798.ch3>) — broader bibliography / candidate
+- 2016: [Making Use of a Parallel, Non-independent, Construction of SolutionsWithin Metaheuristics](<https://doi.org/10.1007/978-3-319-30883-8_5>) — broader bibliography / candidate
+- 2016: [Metaheuristics for String Problems in Bio‐Informatics](<https://doi.org/10.1002/9781119136798>) — broader bibliography / candidate
+- 2016: [Minimum Common String Partition Problem](<https://doi.org/10.1002/9781119136798.ch2>) — broader bibliography / candidate
+- 2016: [Selected String Problems](<https://doi.org/10.1007/978-3-319-07153-4_58-1>) — broader bibliography / candidate
+- 2016: [The Most Strings With Few Bad Columns Problem](<https://doi.org/10.1002/9781119136798.ch4>) — broader bibliography / candidate
+- 2016: [The Workshops at PPSN 2016.](<https://doi.org/10.1007/978-3-319-45823-6_94>) — broader bibliography / candidate

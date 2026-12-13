@@ -1,0 +1,132 @@
+# Jens Markus MELENK
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **64**. Broader retained bibliography records: **125**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Exponential Convergence of $hp$-FEM for the Integral Fractional Laplacian on cuboids](<https://doi.org/10.48550/arxiv.2603.09449>) — provisional native assignment; metadata batch not accepted
+- 2026: [FEM-BEM coupling for the high-frequency Helmholtz problem](<https://doi.org/10.1007/s00211-026-01552-4>) — provisional native assignment; metadata batch not accepted
+- 2026: [Factorization of the Green’s function of high-frequency acoustic half-space impedance problems](<https://doi.org/10.1007/s00033-026-02782-0>) — provisional native assignment; metadata batch not accepted
+- 2026: [Length-explicit stability analysis of Helmholtz problems in leaky circular waveguides](<https://doi.org/10.5445/ir/1000195488>) — provisional native assignment; metadata batch not accepted
+- 2026: [Regularity of vector fields with piecewise regular curl and divergence](<https://doi.org/10.1142/s0219530526500260>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Wavenumber-explicit $hp$-FEM analysis of Maxwell's equations with impedance boundary conditions in piecewise smooth media](<https://doi.org/10.48550/arxiv.2603.17467>) — provisional native assignment; metadata batch not accepted
+- 2026: [Wavenumber-explicit analytic regularity of the heterogeneous Maxwell equations with impedance boundary conditions](<https://doi.org/10.1016/j.camwa.2026.09.013>) — provisional native assignment; metadata batch not accepted
+- 2026: [Wavenumber-explicit analytic regularity of the heterogeneous Maxwell equations with impedance boundary conditions.](<https://doi.org/10.48550/arxiv.2603.16334>) — broader bibliography / candidate
+- 2025: [An Explicit Factorization of the Green's Function for an Acoustic Half‐Space Problem with Impedance Boundary Conditions into an Oscillatory Exponential and a Slowly Varying Function](<https://doi.org/10.1002/mma.11064>) — provisional native assignment; metadata batch not accepted
+- 2025: [On interpolation spaces of piecewise polynomials on mixed meshes](<https://doi.org/10.1051/m2an/2024069>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Optimally truncated WKB approximation for the 1D stationary Schrödinger equation in the highly oscillatory regime.](<https://doi.org/10.1016/j.cam.2024.116240>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Optimally truncated WKB approximation for the highly oscillatory stationary 1D Schrödinger equation](<https://doi.org/10.1063/5.0289563>) — provisional native assignment; metadata batch not accepted
+- 2025: [Regularity of vector fields with piecewise regular curl and divergence](<https://doi.org/10.1142/s0219530526500260>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Stability Analysis for Electromagnetic Waveguides. Part 1: Acoustic and Homogeneous Electromagnetic Waveguides](<https://doi.org/10.1137/23m1599239>) — provisional native assignment; metadata batch not accepted
+- 2025: [Weighted analytic regularity for the integral fractional Laplacian in polyhedra](<https://doi.org/10.1142/s0219530524500386>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [A note on the shift theorem for the Laplacian in polygonal domains](<https://doi.org/10.21136/am.2024.0049-24>) — broader bibliography / candidate
+- 2024: [An implementation of hp-FEM for the fractional Laplacian](<https://doi.org/10.1016/j.camwa.2024.10.005>) — provisional native assignment; metadata batch not accepted
+- 2024: [An implementation of hp-FEM for the fractional Laplacian.](<https://doi.org/10.48550/arxiv.2407.11482>) — broader bibliography / candidate
+- 2024: [Exponential Convergence of a Generalized FEM for Heterogeneous Reaction-Diffusion Equations](<https://doi.org/10.1137/22m1522231>) — provisional native assignment; metadata batch not accepted
+- 2024: [FEM-BEM coupling for the high-frequency Helmholtz problem.](<https://doi.org/10.48550/arxiv.2407.04428>) — broader bibliography / candidate
+- 2024: [Fractional Dissipative PDEs](<https://doi.org/10.1007/978-3-031-54978-6_3>) — provisional native assignment; metadata batch not accepted
+- 2024: [On interpolation spaces of piecewise polynomials on mixed meshes](<https://doi.org/10.1051/m2an/2024069>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Optimal convergence rates in L2 for a first order system least squares finite element method - Part II: inhomogeneous Robin boundary conditions.](<https://doi.org/10.48550/arxiv.2407.14424>) — broader bibliography / candidate
+- 2024: [Optimal convergence rates in L2 for a first order system least squares finite element method - part II: Inhomogeneous Robin boundary conditions.](<https://doi.org/10.1016/j.camwa.2024.07.035>) — broader bibliography / candidate
+- 2024: [Optimally truncated WKB approximation for the 1D stationary Schrödinger equation in the highly oscillatory regime](<https://doi.org/10.1016/j.cam.2024.116240>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Optimally truncated WKB approximation for the 1D stationary Schrödinger equation in the highly oscillatory regime.](<https://doi.org/10.48550/arxiv.2401.10141>) — broader bibliography / candidate
+- 2024: [Parsimonious convolution quadrature.](<https://doi.org/10.48550/arxiv.2410.15079>) — broader bibliography / candidate
+- 2024: [Regularity of vector fields with piecewise regular curl and divergence.](<https://doi.org/10.48550/arxiv.2408.16556>) — broader bibliography / candidate
+- 2024: [Stability analysis for electromagnetic waveguides. Part 2: non-homogeneous waveguides](<https://doi.org/10.1007/s10444-024-10130-x>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Green's function for an acoustic half-space problem with impedance boundary conditions Part I: Representation formula.](<https://doi.org/10.48550/arxiv.2408.03108>) — broader bibliography / candidate
+- 2024: [The Green`s function for an acoustic, half-space impedance problem Part II: Analysis of the slowly varying and the plane wave component](<https://doi.org/10.48550/arxiv.2408.03587>) — provisional native assignment; metadata batch not accepted
+- 2024: [Wavenumber-Explicit hp-FEM Analysis for Maxwell's Equations with Impedance Boundary Conditions.](<https://doi.org/10.1007/s10208-023-09626-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Wavenumber-explicit stability and convergence analysis of ℎ𝑝 finite element discretizations of Helmholtz problems in piecewise smooth media](<https://doi.org/10.1090/mcom/3958>) — provisional native assignment; metadata batch not accepted
+- 2024: [Weighted analytic regularity for the integral fractional Laplacian in polyhedra](<https://doi.org/10.1142/s0219530524500386>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [$$\mathcal {H}$$-inverses for RBF interpolation](<https://doi.org/10.1007/s10444-023-10069-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Cost-optimal adaptive iterative linearized FEM for semilinear elliptic PDEs](<https://doi.org/10.1051/m2an/2023036>) — provisional native assignment; metadata batch not accepted
+- 2023: [Exponential Convergence of \(hp\)-FEM for the Integral Fractional Laplacian in Polygons](<https://doi.org/10.1137/22m152493x>) — provisional native assignment; metadata batch not accepted
+- 2023: [Exponential convergence of hp FEM for spectral fractional diffusion in polygons.](<https://doi.org/10.1007/s00211-022-01329-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Exponential meshes and H-matrices.](<https://doi.org/10.1016/j.camwa.2022.11.011>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Fractional Dissipative PDEs.](<https://doi.org/10.48550/arxiv.2312.05606>) — broader bibliography / candidate
+- 2023: [On interpolation spaces of piecewise polynomials on mixed meshes.](<https://doi.org/10.48550/arxiv.2306.16907>) — broader bibliography / candidate
+- 2023: [Optimal convergence rates in](<https://doi.org/10.1051/m2an/2022026/pdf>) — provisional native assignment; metadata batch not accepted
+- 2023: [Optimal convergence rates in L2 for a first order system least squares finite element method: Part I: Homogeneous boundary conditions](<https://doi.org/10.1051/m2an/2022026>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Optimally truncated WKB approximation for the highly oscillatory stationary 1D Schrödinger equation.](<https://doi.org/10.48550/arxiv.2310.00955>) — broader bibliography / candidate
+- 2023: [Spectral and High Order Methods for Partial Differential Equations ICOSAHOM 2020+1](<https://doi.org/10.1007/978-3-031-20432-6>) — provisional native assignment; metadata batch not accepted
+- 2023: [Stability Analysis for Electromagnetic Waveguides. Part 1: Acoustic and Homogeneous Electromagnetic Waveguides.](<https://doi.org/10.48550/arxiv.2307.04521>) — broader bibliography / candidate
+- 2023: [Wavenumber-Explicit hp-FEM Analysis for Maxwell’s Equations with Impedance Boundary Conditions](<https://doi.org/10.1007/s10208-023-09626-7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Weighted analytic regularity for the integral fractional Laplacian in polyhedra.](<https://doi.org/10.48550/arxiv.2307.11679>) — broader bibliography / candidate
+- 2023: [ℋ-inverses for RBF interpolation.](<https://doi.org/10.1007/s10444-023-10069-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [$${\mathcal{H}}$$-matrix approximability of inverses of FEM matrices for the time-harmonic Maxwell equations](<https://doi.org/10.1007/s10444-022-09965-z>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [An exponentially convergent discretization for space-time fractional parabolic equations using hp-FEM.](<https://dblp.org/rec/journals/corr/abs-2202-02067>) — broader bibliography / candidate
+- 2022: [An exponentially convergent discretization for space–time fractional parabolic equations using hp-FEM](<https://doi.org/10.1093/imanum/drac045>) — provisional native assignment; metadata batch not accepted
+- 2022: [Caccioppoli-type estimates and $$\mathcal {H}$$-matrix approximations to inverses for FEM-BEM couplings](<https://doi.org/10.1007/s00211-021-01261-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Caccioppoli-type estimates and H-Matrix approximations to inverses for FEM-BEM couplings.](<https://doi.org/10.1007/s00211-021-01261-0&lt;/div&gt;\n&lt;/div&gt>) — provisional native assignment; metadata batch not accepted
+- 2022: [Caccioppoli-type estimates and ℋ-matrix approximations to inverses for FEM-BEM couplings.](<https://doi.org/10.1007/s00211-021-01261-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Cost-optimal adaptive iterative linearized FEM for semilinear elliptic PDEs.](<https://doi.org/10.48550/arxiv.2211.04123>) — broader bibliography / candidate
+- 2022: [Exponential Convergence of hp FEM for the Integral Fractional Laplacian in Polygons.](<https://doi.org/10.48550/arxiv.2209.11468>) — broader bibliography / candidate
+- 2022: [Exponential Convergence of hp-FEM for the Integral Fractional Laplacian in 1D](<https://doi.org/10.1007/978-3-031-20432-6_18>) — provisional native assignment; metadata batch not accepted
+- 2022: [Exponential convergence of a generalized FEM for heterogeneous reaction-diffusion equations.](<https://doi.org/10.48550/arxiv.2209.01957>) — broader bibliography / candidate
+- 2022: [Exponential convergence of hp FEM for spectral fractional diffusion in polygons](<https://doi.org/10.1007/s00211-022-01329-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Exponential convergence of hp-FEM for the integral fractional Laplacian in 1D.](<https://doi.org/10.48550/arxiv.2204.04113>) — broader bibliography / candidate
+- 2022: [Exponential meshes and H -matrices](<https://doi.org/10.1016/j.camwa.2022.11.011>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Exponential meshes and H-matrices.](<https://doi.org/10.48550/arxiv.2203.09925>) — broader bibliography / candidate
+- 2022: [Local Convergence of the FEM for the Integral Fractional Laplacian.](<https://doi.org/10.1137/20m1343853>) — broader bibliography / candidate
+- 2022: [Mortar Coupling of hp-Discontinuous Galerkin and Boundary Element Methods for the Helmholtz Equation](<https://doi.org/10.1007/s10915-022-01849-0>) — provisional native assignment; metadata batch not accepted
+- 2022: [Optimal convergence rates in L2 for a first order system least squares finite element method](<https://doi.org/10.1051/m2an/2022026>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Rate-optimal goal-oriented adaptive FEM for semilinear elliptic PDEs](<https://doi.org/10.1016/j.camwa.2022.05.008>) — provisional native assignment; metadata batch not accepted
+- 2022: [Time domain boundary integral equations and convolution quadrature for scattering by composite media](<https://doi.org/10.1090/mcom/3730>) — provisional native assignment; metadata batch not accepted
+- 2022: [Wavenumber-explicit hp-FEM analysis for Maxwell's equations with impedance boundary conditions.](<https://dblp.org/rec/journals/corr/abs-2201-02602>) — broader bibliography / candidate
+- 2022: [Wavenumber-explicit stability and convergence analysis of hp finite element discretizations of Helmholtz problems in piecewise smooth media.](<https://doi.org/10.48550/arxiv.2209.03601>) — broader bibliography / candidate
+- 2022: [Weighted Analytic Regularity for the Integral Fractional Laplacian in Polygons](<https://doi.org/10.1137/21m146569x>) — provisional native assignment; metadata batch not accepted
+- 2022: [hp -FEM for reaction–diffusion equations. II: robust exponential convergence for multiple length scales in corner domains](<https://doi.org/10.1093/imanum/drac070>) — provisional native assignment; metadata batch not accepted
+- 2022: [ℋ-matrix approximability of inverses of FEM matrices for the time-harmonic Maxwell equations.](<https://doi.org/10.1007/s10444-022-09965-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [$\mathcal{H}$-matrix approximability of inverses of FEM matrices for the time-harmonic Maxwell equations.](<https://dblp.org/rec/journals/corr/abs-2103-14981>) — broader bibliography / candidate
+- 2021: [Approximating inverse FEM matrices on non-uniform meshes with $${\mathcal{H}}$$-matrices](<https://doi.org/10.1007/s10092-021-00413-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Approximating inverse FEM matrices on non-uniform meshes with H -matrices.](<https://doi.org/10.1007/s10092-021-00413-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Goal-oriented adaptive finite element method for semilinear elliptic PDEs.](<https://dblp.org/rec/journals/corr/abs-2112-06687>) — broader bibliography / candidate
+- 2021: [H-inverses for RBF interpolation.](<https://dblp.org/rec/journals/corr/abs-2109-05763>) — broader bibliography / candidate
+- 2021: [Metastable speeds in the fractional Allen–Cahn equation](<https://doi.org/10.1016/j.amc.2021.126329>) — provisional native assignment; metadata batch not accepted
+- 2021: [Mortar coupling of hp-discontinuous Galerkin and boundary element methods for the Helmholtz equation.](<https://dblp.org/rec/journals/corr/abs-2105-06173>) — broader bibliography / candidate
+- 2021: [On superconvergence of Runge–Kutta convolution quadrature for the wave equation](<https://doi.org/10.1007/s00211-020-01161-9>) — provisional native assignment; metadata batch not accepted
+- 2021: [On the stability of Scott-Zhang type operators and application to multilevel preconditioning in fractional diffusion](<https://doi.org/10.1051/m2an/2020079>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Quasi-optimal convergence rate for an adaptive method for the integral fractional Laplacian.](<https://doi.org/10.1090/mcom/3603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Wavenumber-Explicit hp-FEM Analysis for Maxwell's Equations with Transparent Boundary Conditions.](<https://doi.org/10.1007/s10208-020-09452-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Weighted analytic regularity for the integral fractional Laplacian in polygons.](<https://dblp.org/rec/journals/corr/abs-2112-08151>) — broader bibliography / candidate
+- 2020: [Approximating inverse FEM matrices on non-uniform meshes with $\mathcal{H}$-matrices.](<https://dblp.org/rec/journals/corr/abs-2005-04999>) — broader bibliography / candidate
+- 2020: [Caccioppoli-type estimates and H-Matrix approximations to inverses for FEM-BEM couplings.](<https://dblp.org/rec/journals/corr/abs-2008-11498>) — broader bibliography / candidate
+- 2020: [Exponential Convergence of hp FEM for Spectral Fractional Diffusion in Polygons.](<https://dblp.org/rec/journals/corr/abs-2011-05701>) — broader bibliography / candidate
+- 2020: [FEM-BEM mortar coupling for the Helmholtz problem in three dimensions.](<https://dblp.org/rec/journals/corr/abs-2004-03523>) — broader bibliography / candidate
+- 2020: [FEM–BEM mortar coupling for the Helmholtz problem in three dimensions](<https://doi.org/10.1016/j.camwa.2020.04.014>) — provisional native assignment; metadata batch not accepted
+- 2020: [Local convergence of the FEM for the integral fractional Laplacian.](<https://dblp.org/rec/journals/corr/abs-2005-14109>) — broader bibliography / candidate
+- 2020: [Metastable Speeds in the Fractional Allen-Cahn Equation.](<https://dblp.org/rec/journals/corr/abs-2006-02731>) — broader bibliography / candidate
+- 2020: [On commuting p-version projection-based interpolation on tetrahedra.](<https://doi.org/10.1090/mcom/3454>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [On the stability of Scott-Zhang type operators and application to multilevel preconditioning in fractional diffusion](<https://doi.org/10.1051/m2an/2020079>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Optimal convergence rates in L2 for a first order system least squares finite element method. Part I: homogeneous boundary conditions.](<https://dblp.org/rec/journals/corr/abs-2012-12919>) — broader bibliography / candidate
+- 2020: [Quasi-optimal convergence rate for an adaptive method for the integral fractional Laplacian](<https://doi.org/10.1090/mcom/3603>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Runge-Kutta approximation for C0-semigroups in the graph norm with applications to time domain boundary integral equations.](<https://dblp.org/rec/journals/corr/abs-2003-01996>) — broader bibliography / candidate
+- 2020: [Runge–Kutta approximation for $$C_0$$-semigroups in the graph norm with applications to time domain boundary integral equations](<https://doi.org/10.1007/s42985-020-00051-x>) — provisional native assignment; metadata batch not accepted
+- 2020: [Stable decompositions of](<https://doi.org/10.1051/m2an/2019041/pdf>) — provisional native assignment; metadata batch not accepted
+- 2020: [Stable decompositions of hp-BEM spaces and an optimal Schwarz preconditioner for the hypersingular integral operator in 3D](<https://doi.org/10.1051/m2an/2019041>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Time domain boundary integral equations and convolution quadrature for scattering by composite media.](<https://dblp.org/rec/journals/corr/abs-2010-14162>) — broader bibliography / candidate
+- 2020: [Wavenumber Explicit Analysis for Galerkin Discretizations of Lossy Helmholtz Problems](<https://doi.org/10.1137/19m1253952>) — provisional native assignment; metadata batch not accepted
+- 2020: [Wavenumber-Explicit hp-FEM Analysis for Maxwell’s Equations with Transparent Boundary Conditions](<https://doi.org/10.1007/s10208-020-09452-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [hp-FEM for reaction-diffusion equations II. Robust exponential convergence for multiple length scales in corner domains.](<https://dblp.org/rec/journals/corr/abs-2004-10517>) — broader bibliography / candidate
+- 2020: [hp-FEM for the fractional heat equation](<https://doi.org/10.1093/imanum/drz054>) — provisional native assignment; metadata batch not accepted
+- 2019: [${\mathscr{H}}$-matrix approximability of inverses of discretizations of the fractional Laplacian](<https://doi.org/10.1007/s10444-019-09718-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Analysis of the hp-Version of a First Order System Least Squares Method for the Helmholtz Equation](<https://doi.org/10.1007/978-3-030-14244-5_4>) — provisional native assignment; metadata batch not accepted
+- 2019: [H-matrix approximability of inverses of discretizations of the fractional Laplacian.](<https://doi.org/10.1007/s10444-019-09718-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [On commuting 𝑝-version projection-based interpolation on tetrahedra](<https://doi.org/10.1090/mcom/3454>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [On the stability of Scott-Zhang type operators and application to multilevel preconditioning in fractional diffusion.](<https://dblp.org/rec/journals/corr/abs-1912-09160>) — broader bibliography / candidate
+- 2019: [Stable decompositions of hp-BEM spaces and an optimal Schwarz preconditioner for the hypersingular integral operator in 3D](<https://doi.org/10.1051/m2an/2019041>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Tensor FEM for Spectral Fractional Diffusion.](<https://doi.org/10.1007/s10208-018-9402-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Waves2019 : 14th International Conference on Mathematical and Numerical Aspects of Wave Propagation : Book of Abstracts](<https://doi.org/10.34726/waves2019>) — provisional native assignment; metadata batch not accepted
+- 2018: [Local convergence of the boundary element method on polyhedral domains](<https://doi.org/10.1007/s00211-018-0975-1>) — provisional native assignment; metadata batch not accepted
+- 2018: [Tensor FEM for Spectral Fractional Diffusion](<https://doi.org/10.1007/s10208-018-9402-3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [An analysis of a butterfly algorithm](<https://doi.org/10.1016/j.camwa.2017.05.019>) — provisional native assignment; metadata batch not accepted
+- 2017: [Approximation of the high-frequency Helmholtz kernel by nested directional interpolation: error analysis](<https://doi.org/10.1007/s00211-017-0873-y>) — provisional native assignment; metadata batch not accepted
+- 2017: [Interpolation and Quasi‐Interpolation in h ‐ and hp ‐Version Finite Element Spaces](<https://doi.org/10.1002/9781119176817.ecm2002m>) — broader bibliography / candidate
+- 2017: [Local inverse estimates for non-local boundary integral operators](<https://doi.org/10.1090/mcom/3175>) — provisional native assignment; metadata batch not accepted
+- 2017: [On Thin Plate Spline Interpolation](<https://doi.org/10.1007/978-3-319-65870-4_32>) — provisional native assignment; metadata batch not accepted
+- 2017: [Robust exponential convergence of h p -FEM in balanced norms for singularly perturbed reaction–diffusion problems: Corner domains](<https://doi.org/10.1016/j.camwa.2017.03.015>) — provisional native assignment; metadata batch not accepted
+- 2017: [Runge-Kutta convolution quadrature and FEM-BEM coupling for the time-dependent linear Schrödinger equation](<https://doi.org/10.1216/jie-2017-29-1-189>) — broader bibliography / candidate
+- 2016: [An hp‐adaptive Newton‐Galerkin finite element procedure for semilinear boundary value problems](<https://doi.org/10.1002/mma.4113>) — provisional native assignment; metadata batch not accepted
+- 2016: [Existence of $\mathscr{H}$-matrix approximants to the inverse of BEM matrices: the hyper-singular integral operator](<https://doi.org/10.1093/imanum/drw024>) — provisional native assignment; metadata batch not accepted
+- 2016: [Existence of ℋ-matrix approximants to the inverses of BEM matrices: The simple-layer operator.](<https://doi.org/10.1090/mcom/2990>) — broader bibliography / candidate

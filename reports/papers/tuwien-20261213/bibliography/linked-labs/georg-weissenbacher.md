@@ -1,0 +1,85 @@
+# Georg Weissenbacher
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **25**. Broader retained bibliography records: **78**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A formalization of Heisenbugs and their causes in terms of hyperproperties](<https://doi.org/10.1007/s10270-025-01345-7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Consistency-Based Software Diagnosis: Accuracy, Scalability, and Limitations](<https://doi.org/10.1007/978-3-032-32537-2_10>) — provisional native assignment; metadata batch not accepted
+- 2026: [Consistency-Based Software Diagnosis: Accuracy, Scalability, and Limitations](<https://doi.org/10.1007/978-3-032-32537-2_10>) — broader bibliography / candidate
+- 2026: [Differential Zonotopes for Verifying Global Robustness of DNNs](<https://doi.org/10.48550/arxiv.2606.21282>) — provisional native assignment; metadata batch not accepted
+- 2025: [Finding ∀∃ Hyperbugs using Symbolic Execution.](<https://doi.org/10.48550/arxiv.2501.07918>) — broader bibliography / candidate
+- 2025: [Symbolic execution for refuting ∀∃ hyperproperties](<https://doi.org/10.1007/s00236-025-00504-z>) — provisional native assignment; metadata batch not accepted
+- 2025: [Symbolic execution for refuting ∀∃ hyperproperties](<https://doi.org/10.1007/s00236-025-00504-z>) — broader bibliography / candidate
+- 2024: [Differential Property Monitoring for Backdoor Detection](<https://doi.org/10.1007/978-981-96-0617-7_13>) — provisional native assignment; metadata batch not accepted
+- 2024: [Differential Property Monitoring for Backdoor Detection](<https://doi.org/10.34726/8400>) — broader bibliography / candidate
+- 2024: [Distillation based Robustness Verification with PAC Guarantees](<https://repositum.tuwien.at/handle/20.500.12708/200890>) — broader bibliography / candidate
+- 2024: [Finding ∀∃ Hyperbugs using Symbolic Execution](<https://doi.org/10.1145/3689761>) — provisional native assignment; metadata batch not accepted
+- 2024: [Finding ∀∃ Hyperbugs using Symbolic Execution](<https://doi.org/10.1145/3689761>) — broader bibliography / candidate
+- 2024: [Statistical Profiling of Micro-Architectural Traces and Machine Learning for Spectre Detection: A Systematic Evaluation](<https://doi.org/10.23919/date58400.2024.10546539>) — provisional native assignment; metadata batch not accepted
+- 2024: [Statistical Profiling of Micro-Architectural Traces and Machine Learning for Spectre Detection: A Systematic Evaluation](<https://doi.org/10.34726/8339>) — broader bibliography / candidate
+- 2024: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification](<https://doi.org/10.1007/s10703-023-00439-6>) — broader bibliography / candidate
+- 2024: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification.](<https://doi.org/10.1007/s10703-023-00439-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — provisional native assignment; metadata batch not accepted
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence](<https://doi.org/10.1007/978-3-031-65630-9_17>) — broader bibliography / candidate
+- 2024: [Verifying Global Two-Safety Properties in Neural Networks with Confidence.](<https://doi.org/10.48550/arxiv.2405.14400>) — broader bibliography / candidate
+- 2023: [A Formalization of Heisenbugs and Their Causes](<https://doi.org/10.1007/978-3-031-47115-5_16>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Formalization of Heisenbugs and Their Causes](<https://doi.org/10.34726/5381>) — broader bibliography / candidate
+- 2023: [Thread-modular counter abstraction: automated safety and termination proofs of parameterized software by reduction to sequential program verification](<https://doi.org/10.1007/s10703-023-00439-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Bounded Model Checking of Speculative Non-Interference](<https://doi.org/10.1109/iccad51958.2021.9643462>) — provisional native assignment; metadata batch not accepted
+- 2021: [Bounded Model Checking of Speculative Non-Interference](<https://doi.org/10.1109/iccad51958.2021.9643462>) — broader bibliography / candidate
+- 2021: [Model Checking AUTOSAR Components with CBMC](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_18>) — broader bibliography / candidate
+- 2021: [Model Checking AUTOSAR Components with CBMC.](<https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_18>) — broader bibliography / candidate
+- 2021: [Mutation testing with hyperproperties](<https://doi.org/10.1007/s10270-020-00850-1>) — broader bibliography / candidate
+- 2021: [Mutation testing with hyperproperties.](<https://doi.org/10.1007/s10270-020-00850-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Preface of the special issue on the conference on computer-aided verification 2018](<https://doi.org/10.1007/s10703-021-00365-5>) — broader bibliography / candidate
+- 2021: [Rely-guarantee bound analysis of parameterized concurrent shared-memory programs](<https://doi.org/10.1007/s10703-021-00370-8>) — provisional native assignment; metadata batch not accepted
+- 2021: [Rely-guarantee bound analysis of parameterized concurrent shared-memory programs : With an application to proving that non-blocking algorithms are bounded lock-free](<https://doi.org/10.1007/s10703-021-00370-8>) — broader bibliography / candidate
+- 2020: [Extracting safe thread schedules from incomplete model checking results](<https://doi.org/10.1007/s10009-020-00575-y>) — provisional native assignment; metadata batch not accepted
+- 2020: [Extracting safe thread schedules from incomplete model checking results](<https://doi.org/10.1007/s10009-020-00575-y>) — broader bibliography / candidate
+- 2020: [Language Inclusion for Finite Prime Event Structures](<https://doi.org/10.1007/978-3-030-39322-9_15>) — provisional native assignment; metadata batch not accepted
+- 2020: [Language Inclusion for Finite Prime Event Structures](<https://doi.org/10.1007/978-3-030-39322-9_15>) — broader bibliography / candidate
+- 2020: [Multi-linear Strategy Extraction for QBF Expansion Proofs via Local Soundness](<https://doi.org/10.1007/978-3-030-51825-7_30>) — provisional native assignment; metadata batch not accepted
+- 2020: [Multi-linear Strategy Extraction for QBF Expansion Proofs via Local Soundness](<https://doi.org/10.1007/978-3-030-51825-7_30>) — broader bibliography / candidate
+- 2020: [Preface of the Special Issue on the Conference on Formal Methods in Computer-Aided Design 2017](<https://doi.org/10.1007/s10703-020-00357-x>) — broader bibliography / candidate
+- 2020: [RAT Elimination](<https://doi.org/10.29007/fccb>) — provisional native assignment; metadata batch not accepted
+- 2020: [RAT Elimination](<https://doi.org/10.29007/fccb>) — broader bibliography / candidate
+- 2020: [Thread-modular Counter Abstraction for Parameterized Program Safety](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_13>) — provisional native assignment; metadata batch not accepted
+- 2020: [Thread-modular Counter Abstraction for Parameterized Program Safety](<https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_13>) — broader bibliography / candidate
+- 2019: [Extracting Safe Thread Schedules from Incomplete Model Checking Results](<https://doi.org/10.1007/978-3-030-30923-7_9>) — broader bibliography / candidate
+- 2019: [Extracting Safe Thread Schedules from Incomplete Model Checking Results.](<https://doi.org/10.1007/978-3-030-30923-7_9>) — broader bibliography / candidate
+- 2019: [Language Inclusion for Finite Prime Event Structures.](<https://dblp.org/rec/journals/corr/abs-1911-06355>) — broader bibliography / candidate
+- 2019: [Model-Based Diagnosis with Multiple Observations](<https://doi.org/10.24963/ijcai.2019/155>) — provisional native assignment; metadata batch not accepted
+- 2019: [Model-Based Diagnosis with Multiple Observations](<https://doi.org/10.24963/ijcai.2019/155>) — broader bibliography / candidate
+- 2019: [Model-based, Mutation-driven Test-case Generation Via Heuristic-guided Branching Search](<https://doi.org/10.1145/3289256>) — provisional native assignment; metadata batch not accepted
+- 2019: [Model-based, Mutation-driven Test-case Generation Via Heuristic-guided Branching Search](<https://doi.org/10.1145/3289256>) — broader bibliography / candidate
+- 2019: [Mutation Testing with Hyperproperties](<https://doi.org/10.1007/978-3-030-30446-1_11>) — provisional native assignment; metadata batch not accepted
+- 2019: [Mutation Testing with Hyperproperties](<https://doi.org/10.1007/s10270-020-00850-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Mutation Testing with Hyperproperties.](<https://dblp.org/rec/journals/corr/abs-1907-07368>) — broader bibliography / candidate
+- 2018: [A Separation Logic with Data: Small Models and Automation](<https://doi.org/10.1007/978-3-319-94205-6_30>) — provisional native assignment; metadata batch not accepted
+- 2018: [A Separation Logic with Data: Small Models and Automation](<https://doi.org/10.1007/978-3-319-94205-6_30>) — broader bibliography / candidate
+- 2018: [Computer Aided Verification : 30th International Conference, CAV 2018, Held as Part of the Federated Logic Conference, FloC 2018, Oxford, UK, July 14-17, 2018, Proceedings, Part I](<https://doi.org/10.1007/978-3-319-96145-3>) — broader bibliography / candidate
+- 2018: [Computer Aided Verification : 30th International Conference, CAV 2018, Held as Part of the Federated Logic Conference, FloC 2018, Oxford, UK, July 14-17, 2018, Proceedings, Part II](<https://doi.org/10.1007/978-3-319-96142-2>) — broader bibliography / candidate
+- 2018: [Post-Silicon Fault Localization with Satisfiability Solvers](<https://doi.org/10.1007/978-3-319-98116-1_13>) — provisional native assignment; metadata batch not accepted
+- 2018: [Randomized testing of distributed systems with probabilistic guarantees](<https://doi.org/10.1145/3276530>) — provisional native assignment; metadata batch not accepted
+- 2018: [Randomized testing of distributed systems with probabilistic guarantees](<https://doi.org/10.1145/3276530>) — broader bibliography / candidate
+- 2018: [Rely-Guarantee Reasoning for Automated Bound Analysis of Lock-Free Algorithms](<https://doi.org/10.23919/fmcad.2018.8603020>) — provisional native assignment; metadata batch not accepted
+- 2018: [Rely-Guarantee Reasoning for Automated Bound Analysis of Lock-Free Algorithms](<https://doi.org/10.23919/fmcad.2018.8603020>) — broader bibliography / candidate
+- 2017: [Dynamic Reductions for Model Checking Concurrent Software](<https://doi.org/10.1007/978-3-319-52234-0_14>) — provisional native assignment; metadata batch not accepted
+- 2017: [Dynamic Reductions for Model Checking Concurrent Software](<https://doi.org/10.1007/978-3-319-52234-0_14>) — broader bibliography / candidate
+- 2017: [Model-based, mutation-driven test case generation via heuristic-guided branching search](<https://doi.org/10.1145/3127041.3127049>) — broader bibliography / candidate
+- 2017: [Model-based, mutation-driven test case generation via heuristic-guided branching search.](<https://doi.org/10.1145/3127041.3127049>) — broader bibliography / candidate
+- 2017: [Preface of the Special Issue in Memoriam Helmut Veith](<https://doi.org/10.1007/s10703-017-0307-6>) — broader bibliography / candidate
+- 2017: [Proceedings of Formal Methods in Computer Aided Design, FMCAD 2017](<https://doi.org/10.15781/T2JS9HQ7C>) — broader bibliography / candidate
+- 2016: [Abstraction and mining of traces to explain concurrency bugs](<https://doi.org/10.1007/s10703-015-0240-5>) — broader bibliography / candidate
+- 2016: [Abstraction and mining of traces to explain concurrency bugs.](<https://doi.org/10.1007/s10703-015-0240-5>) — broader bibliography / candidate
+- 2016: [Dynamic Reductions for Model Checking Concurrent Software.](<https://dblp.org/rec/journals/corr/GuntherLSW16>) — broader bibliography / candidate
+- 2016: [Error Invariants for Concurrent Traces](<https://doi.org/10.48550/arxiv.1608.08584>) — broader bibliography / candidate
+- 2016: [Error Invariants for Concurrent Traces.](<https://doi.org/10.1007/978-3-319-48989-6_23>) — broader bibliography / candidate
+- 2016: [Error Invariants for Concurrent Traces.](<https://dblp.org/rec/journals/corr/HolzerSBWW16>) — broader bibliography / candidate
+- 2016: [Labelled Interpolation Systems for Hyper-Resolution, Clausal, and Local Proofs](<https://doi.org/10.1007/s10817-016-9364-6>) — broader bibliography / candidate
+- 2016: [Labelled Interpolation Systems for Hyper-Resolution, Clausal, and Local Proofs.](<https://doi.org/10.1007/s10817-016-9364-6>) — broader bibliography / candidate
+- 2016: [Vienna Verification Tool: IC3 for Parallel Software](<https://doi.org/10.1007/978-3-662-49674-9_69>) — broader bibliography / candidate
+- 2016: [Vienna Verification Tool: IC3 for Parallel Software](<https://doi.org/10.1007/978-3-662-49674-9_69>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Vienna Verification Tool: IC3 for Parallel Software - (Competition Contribution).](<https://doi.org/10.1007/978-3-662-49674-9_69>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

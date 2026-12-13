@@ -1,0 +1,158 @@
+# Peter Knees
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **32**. Broader retained bibliography records: **151**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A systematic comparison of Named Entity Recognition approaches for Cyber Threat Intelligence](<https://doi.org/10.1016/j.mlwa.2026.101064>) — broader bibliography / candidate
+- 2026: [AI and Music at a Crossroads: The Role of the Music Information Retrieval (MIR) Community in Shaping Trustworthy, Open, and Culturally Inclusive Music‑AI](<https://doi.org/10.5334/tismir.372>) — provisional native assignment; metadata batch not accepted
+- 2026: [Accessible AI Literacy for Adult Learners: An Unplugged Collaborative Learning Experience to Teach Clustering](<https://doi.org/10.1145/3803401.3812009>) — provisional native assignment; metadata batch not accepted
+- 2026: [Advancing Responsible AI through Education, Research and Societal Engagement : Perspectives from TU Wien and the Vienna Doctoral College on Digital Humanism](<https://doi.org/10.25924/OPUS-7360>) — broader bibliography / candidate
+- 2026: [Advancing Responsible AI through Education, Research and Societal Engagement Perspectives from TU Wien and the Vienna Doctoral College on Digital Humanism](<https://doi.org/10.25924/opus-7360>) — broader bibliography / candidate
+- 2026: [Revisiting Mechanisms to Support Trust in Research Practices](<https://doi.org/10.3217/978-3-99161-097-7>) — broader bibliography / candidate
+- 2026: [Supporting Trust in Research Practices](<https://doi.org/10.5281/zenodo.20118924>) — provisional native assignment; metadata batch not accepted
+- 2026: [The Need for Novel Trustworthiness Indicators for Artefacts in Research Infrastructures](<https://doi.org/10.3217/978-3-99161-097-7>) — broader bibliography / candidate
+- 2026: [Why Near-Completion Informatics Students Do not Graduate: A Mixed-Methods Study](<https://doi.org/10.1145/3803400.3809347>) — provisional native assignment; metadata batch not accepted
+- 2026: [Why Near-Completion Informatics Students Do not Graduate: A Mixed-Methods Study](<https://doi.org/10.1145/3803400.3809347>) — broader bibliography / candidate
+- 2025: [A Bayesian inversion supervised learning framework for the enzyme activity in graphene field-effect transistors](<https://doi.org/10.1016/j.mlwa.2025.100718>) — provisional native assignment; metadata batch not accepted
+- 2025: [An Analysis of the Evolution of Music Listening Data and the Need for Task Discernment.](<https://dblp.org/rec/conf/murs/ShashaaniSK25>) — broader bibliography / candidate
+- 2025: [Nuanced Music Emotion Recognition via a Semi-Supervised Multi-Relational Graph Neural Network](<https://doi.org/10.5334/tismir.235>) — provisional native assignment; metadata batch not accepted
+- 2025: [Perception of AI-Generated Music - The Role of Composer Identity, Personality Traits, Music Preferences, and Perceived Humanness.](<https://doi.org/10.48550/arxiv.2512.02785>) — broader bibliography / candidate
+- 2025: [Perception of AI-Generated Music: The Role of Composer Identity, Personality Traits, Music Preferences, and Perceived Humanness](<https://doi.org/10.2139/ssrn.5738744>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Need for Tailored Support for Long-Term Students in Informatics Bachelor’s Programmes](<https://doi.org/10.1007/978-3-031-75140-0_17>) — broader bibliography / candidate
+- 2025: [Towards Leveraging Contrastively Pretrained Neural Audio Embeddings for Recommender Tasks.](<https://dblp.org/rec/conf/murs/ShashaaniK25>) — broader bibliography / candidate
+- 2025: [Towards Playlist Continuation Through Large-Scale Context and Audio-Based Music Representations](<https://repositum.tuwien.at/handle/20.500.12708/223057>) — broader bibliography / candidate
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery](<https://doi.org/10.18653/v1/2025.l2m2-1.7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery](<https://doi.org/10.48550/ARXIV.2506.21588>) — broader bibliography / candidate
+- 2025: [Understanding Verbatim Memorization in LLMs Through Circuit Discovery.](<https://doi.org/10.48550/arxiv.2506.21588>) — broader bibliography / candidate
+- 2024: [Content-driven music recommendation: Evolution, state of the art, and challenges](<https://doi.org/10.1016/j.cosrev.2024.100618>) — provisional native assignment; metadata batch not accepted
+- 2024: [Content-driven music recommendation: Evolution, state of the art, and challenges](<https://doi.org/10.1016/j.cosrev.2024.100618>) — broader bibliography / candidate
+- 2024: [Digitalisierung und wir: Lehrbuch zum Digitalen Humanismus mit praktischen Übungen](<https://doi.org/10.34726/8506>) — broader bibliography / candidate
+- 2024: [Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning](<https://doi.org/10.1145/3640457.3688188>) — provisional native assignment; metadata batch not accepted
+- 2024: [Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning](<https://doi.org/10.1145/3640457.3688188>) — broader bibliography / candidate
+- 2024: [Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning.](<https://doi.org/10.48550/arxiv.2409.07367>) — broader bibliography / candidate
+- 2024: [Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning and Information Retrieval Research](<https://doi.org/10.1109/e-science62913.2024.10678657>) — provisional native assignment; metadata batch not accepted
+- 2024: [Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning and Information Retrieval Research](<https://doi.org/10.1109/e-Science62913.2024.10678657>) — broader bibliography / candidate
+- 2024: [Mosaikbox: Improving Fully Automatic DJ Mixing Through Rule-based Stem Modification And Precise Beat-Grid Estimation](<https://doi.org/10.5281/zenodo.14877463>) — broader bibliography / candidate
+- 2024: [MuRS 2024: 2nd Music Recommender Systems Workshop](<https://doi.org/10.1145/3640457.3687097>) — broader bibliography / candidate
+- 2024: [MuRS 2024: 2nd Music Recommender Systems Workshop.](<https://doi.org/10.1145/3640457.3687097>) — broader bibliography / candidate
+- 2024: [The Need for Tailored Support for Long-Term Students in Informatics Bachelor’s Programmes](<https://doi.org/10.1007/978-3-031-75140-0_17>) — provisional native assignment; metadata batch not accepted
+- 2023: [11 Listener awareness in music recommender systems: directions and current trends](<https://doi.org/10.1515/9783110988567-011>) — broader bibliography / candidate
+- 2023: [Causality Prediction with Neural-Symbolic Systems: A Case Study in Smart Grids.](<https://dblp.org/rec/conf/nesy/SchreiberhuberS23>) — broader bibliography / candidate
+- 2023: [Digital Humanism and Norms in Recommender Systems.](<https://dblp.org/rec/conf/normalize/PremNKWW23>) — broader bibliography / candidate
+- 2023: [Digital Humanism: The Time Is Now](<https://doi.org/10.1109/mc.2022.3219528>) — provisional native assignment; metadata batch not accepted
+- 2023: [Digital Humanism: The Time Is Now](<https://doi.org/10.1109/MC.2022.3219528>) — broader bibliography / candidate
+- 2023: [Exploring Effect-Size-Based Meta-Analysis for Multi-Dataset Evaluation.](<https://dblp.org/rec/conf/recsys/SertkanAHKN23>) — broader bibliography / candidate
+- 2023: [Leveraging Negative Signals with Self-Attention for Sequential Music Recommendation](<https://doi.org/10.5281/zenodo.8372448>) — provisional native assignment; metadata batch not accepted
+- 2023: [Leveraging Negative Signals with Self-Attention for Sequential Music Recommendation](<https://doi.org/10.5281/zenodo.8372449>) — broader bibliography / candidate
+- 2023: [Leveraging Negative Signals with Self-Attention for Sequential Music Recommendation.](<https://doi.org/10.48550/arxiv.2309.11623>) — broader bibliography / candidate
+- 2023: [Listener awareness in music recommender systems: directions and current trends](<https://doi.org/10.1515/9783110988567-011>) — broader bibliography / candidate
+- 2023: [MILC 2023: 3rd Workshop on Intelligent Music Interfaces for Listening and Creation](<https://doi.org/10.1145/3581754.3584164>) — broader bibliography / candidate
+- 2023: [MILC 2023: 3rd Workshop on Intelligent Music Interfaces for Listening and Creation.](<https://doi.org/10.1145/3581754.3584164>) — broader bibliography / candidate
+- 2023: [MuRS: Music Recommender Systems Workshop](<https://doi.org/10.1145/3604915.3608750>) — provisional native assignment; metadata batch not accepted
+- 2023: [MuRS: Music Recommender Systems Workshop](<https://doi.org/10.1145/3604915.3608750>) — broader bibliography / candidate
+- 2023: [Recommender Systems: Techniques, Effects, and Measures Toward Pluralism and Fairness](<https://doi.org/10.1007/978-3-031-45304-5_27>) — provisional native assignment; metadata batch not accepted
+- 2023: [Recommender Systems: Techniques, Effects, and Measures Toward Pluralism and Fairness](<https://doi.org/10.1007/978-3-031-45304-5_27>) — broader bibliography / candidate
+- 2022: [A Reproducibility Study on User-centric MIR Research and Why it is Important.](<https://dblp.org/rec/conf/ismir/KneesFRSRTBTBCD22>) — broader bibliography / candidate
+- 2022: [Bias and Feedback Loops in Music Recommendation: Studies on Record Label Impact.](<https://dblp.org/rec/conf/recsys/KneesFH22>) — broader bibliography / candidate
+- 2022: [Music Recommendation Systems: Techniques, Use Cases, and Challenges.](<https://doi.org/10.1007/978-1-0716-2197-4_24>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [On the Impact and Interplay of Input Representations and Network Architectures for Automatic Music Tagging.](<https://dblp.org/rec/conf/ismir/DambockVK22>) — broader bibliography / candidate
+- 2022: [ReStyle-MusicVAE: Enhancing User Control of Deep Generative Music Models with Expert Labeled Anchors](<https://doi.org/10.1145/3511047.3536412>) — provisional native assignment; metadata batch not accepted
+- 2022: [ReStyle-MusicVAE: Enhancing User Control of Deep Generative Music Models with Expert Labeled Anchors](<https://doi.org/10.1145/3511047.3536412>) — broader bibliography / candidate
+- 2022: [Scaling Up Broken Systems? Considerations from the Area of Music Streaming](<https://doi.org/10.1007/978-3-030-86144-5_23>) — broader bibliography / candidate
+- 2022: [Scaling Up Broken Systems? Considerations from the Area of Music Streaming.](<https://doi.org/10.1007/978-3-030-86144-5_23>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [An Overview of Music Retrieval and Recommendation: From Describing Sound to Asking What is Fair.](<https://dblp.org/rec/conf/hci-si/Knees21>) — broader bibliography / candidate
+- 2021: [Content-driven Music Recommendation: Evolution, State of the Art, and Challenges.](<https://dblp.org/rec/journals/corr/abs-2107-11803>) — broader bibliography / candidate
+- 2021: [Datengestützte Empfehlungssysteme – Kuratiertes Musikangebot.](<https://doi.org/10.5771/9783845276939-419>) — broader bibliography / candidate
+- 2021: [Datengestützte Empfehlungssysteme – Kuratiertes Musikangebot.](<https://doi.org/10.5771/9783845276939-419>) — broader bibliography / candidate
+- 2021: [Enabling FAIR use of Ethnomusicology Data - Through Distributed Repositories, Linked Data and Music Information Retrieval](<https://doi.org/10.18061/emr.v16i1.7632>) — broader bibliography / candidate
+- 2021: [Enabling FAIR use of Ethnomusicology Data – Through Distributed Repositories, Linked Data and Music Information Retrieval](<https://doi.org/10.18061/emr.v16i1.7632>) — broader bibliography / candidate
+- 2021: [Machine Learning Applied to Music/Audio Signal Processing](<https://doi.org/10.3390/electronics10243077>) — provisional native assignment; metadata batch not accepted
+- 2021: [Machine Learning Applied to Music/Audio Signal Processing](<https://doi.org/10.3390/electronics10243077>) — broader bibliography / candidate
+- 2021: [Music Recommendation Systems: Techniques, Use Cases, and Challenges](<https://doi.org/10.1007/978-1-0716-2197-4_24>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Scaling Up Broken Systems? Considerations from the Area of Music Streaming](<https://doi.org/10.1007/978-3-030-86144-5_23>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Session-based Hotel Recommendations Dataset: As part of the ACM Recommender System Challenge 2019.](<https://doi.org/10.1145/3412379>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Intelligent User Interfaces for Music Discovery](<https://doi.org/10.5334/tismir.60>) — provisional native assignment; metadata batch not accepted
+- 2020: [Intelligent User Interfaces for Music Discovery](<https://doi.org/10.5334/tismir.60>) — broader bibliography / candidate
+- 2020: [Music Tower Blocks: Multi-Faceted Exploration Interface for Web-Scale Music Access](<https://doi.org/10.1145/3372278.3391928>) — provisional native assignment; metadata batch not accepted
+- 2020: [Music Tower Blocks: Multi-Faceted Exploration Interface for Web-Scale Music Access](<https://doi.org/10.1145/3372278.3391928>) — broader bibliography / candidate
+- 2020: [Predicting MPI Collective Communication Performance Using Machine Learning](<https://doi.org/10.1109/cluster49012.2020.00036>) — provisional native assignment; metadata batch not accepted
+- 2020: [Predicting MPI Collective Communication Performance Using Machine Learning](<https://doi.org/10.1109/cluster49012.2020.00036>) — broader bibliography / candidate
+- 2020: [Preface to the Special Issue on User Modeling for Personalized Interaction with Music](<https://doi.org/10.1007/s11257-020-09264-6>) — broader bibliography / candidate
+- 2020: [Session-based Hotel Recommendations Dataset](<https://doi.org/10.1145/3412379>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [Session-based Hotel Recommendations Dataset: As part of the ACM Recommender System Challenge 2019](<https://doi.org/10.1145/3412379>) — broader bibliography / candidate
+- 2020: [Session-based Hotel Recommendations Dataset: As part of the ACM Recommender System Challenge 2019](<https://doi.org/10.1145/3412379>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Special Issue on User Modeling for Personalized Interaction with Music](<https://repositum.tuwien.at/handle/20.500.12708/24932>) — broader bibliography / candidate
+- 2020: [The ACM Multimedia 2020 Interactive Arts Exhibition: Human and AI Generated Multimedia](<https://repositum.tuwien.at/handle/20.500.12708/24762>) — broader bibliography / candidate
+- 2020: [Unsupervised Cross-Modal Audio Representation Learning from Unstructured Multilingual Text.](<https://dblp.org/rec/journals/corr/abs-2003-12265>) — broader bibliography / candidate
+- 2020: [Unsupervised cross-modal audio representation learning from unstructured multilingual text](<https://doi.org/10.1145/3341105.3374114>) — provisional native assignment; metadata batch not accepted
+- 2019: [9. User awareness in music recommender systems](<https://doi.org/10.1515/9783110552485-009>) — broader bibliography / candidate
+- 2019: [9. User awareness in music recommender systems](<https://doi.org/10.1515/9783110552485-009>) — broader bibliography / candidate
+- 2019: [A Proposal for a Neutral Music Recommender System](<https://repositum.tuwien.at/handle/20.500.12708/58098>) — broader bibliography / candidate
+- 2019: [An automatic drum machine with touch UI based on a generative neural network](<https://doi.org/10.1145/3308557.3308673>) — provisional native assignment; metadata batch not accepted
+- 2019: [An automatic drum machine with touch UI based on a generative neural network](<https://doi.org/10.1145/3308557.3308673>) — broader bibliography / candidate
+- 2019: [Intelligent User Interfaces for Music Discovery: The Past 20 Years and What's to Come](<https://doi.org/10.5281/zenodo.3527736>) — provisional native assignment; metadata batch not accepted
+- 2019: [Intelligent User Interfaces for Music Discovery: The Past 20 Years and What's to Come.](<https://dblp.org/rec/conf/ismir/KneesSG19>) — broader bibliography / candidate
+- 2019: [Intelligent music interfaces for listening and creation](<https://doi.org/10.1145/3308557.3313110>) — provisional native assignment; metadata batch not accepted
+- 2019: [Intelligent music interfaces for listening and creation](<https://doi.org/10.1145/3308557.3313110>) — broader bibliography / candidate
+- 2019: [Multi-Task Learning of Tempo and Beat: Learning One to Improve the Other](<https://doi.org/10.5281/zenodo.3527849>) — provisional native assignment; metadata batch not accepted
+- 2019: [Multi-Task Learning of Tempo and Beat: Learning One to Improve the Other.](<https://dblp.org/rec/conf/ismir/BockDK19>) — broader bibliography / candidate
+- 2019: [Multi-Task Music Representation Learning from Multi-Label Embeddings](<https://doi.org/10.1109/cbmi.2019.8877462>) — provisional native assignment; metadata batch not accepted
+- 2019: [Multi-Task Music Representation Learning from Multi-Label Embeddings.](<https://dblp.org/rec/journals/corr/abs-1909-07730>) — broader bibliography / candidate
+- 2019: [Predicting user demographics from music listening information](<https://doi.org/10.1007/s11042-018-5980-y>) — broader bibliography / candidate
+- 2019: [Predicting user demographics from music listening information.](<https://doi.org/10.1007/s11042-018-5980-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Preface to the 2nd Workshop on Intelligent Music Interfaces for Listening and Creation (MILC)](<https://repositum.tuwien.at/handle/20.500.12708/58093>) — broader bibliography / candidate
+- 2019: [RecSys challenge 2019](<https://doi.org/10.1145/3298689.3346974>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [RecSys challenge 2019: session-based hotel recommendations](<https://doi.org/10.1145/3298689.3346974>) — broader bibliography / candidate
+- 2019: [RecSys challenge 2019: session-based hotel recommendations.](<https://doi.org/10.1145/3298689.3346974>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Session-Based Hotel Recommendations: Challenges and Future Directions](<https://doi.org/10.48550/arxiv.1908.00071>) — provisional native assignment; metadata batch not accepted
+- 2019: [Session-Based Hotel Recommendations: Challenges and Future Directions.](<https://dblp.org/rec/journals/corr/abs-1908-00071>) — broader bibliography / candidate
+- 2019: [Towards Uncovering Dataset Biases: Investigating Record Label Diversity in Music Playlists](<https://repositum.tuwien.at/handle/20.500.12708/58097>) — broader bibliography / candidate
+- 2018: [A GAN based Drum Pattern Generation UI Prototype](<https://repositum.tuwien.at/handle/20.500.12708/57452>) — broader bibliography / candidate
+- 2018: [GANs and Poses: An Interactive Generative Music Installation Controlled by Dance Moves](<https://repositum.tuwien.at/handle/20.500.12708/57453>) — broader bibliography / candidate
+- 2018: [MIREX Submission for Drum Transcription 2018](<https://repositum.tuwien.at/handle/20.500.12708/56721>) — broader bibliography / candidate
+- 2018: [Multimedia recommender systems](<https://doi.org/10.1145/3240323.3241620>) — broader bibliography / candidate
+- 2018: [Multimedia recommender systems.](<https://doi.org/10.1145/3240323.3241620>) — broader bibliography / candidate
+- 2018: [Music Genre Classification Revisited: An In-Depth Examination Guided by Music Experts](<https://doi.org/10.1007/978-3-030-01692-0_4>) — broader bibliography / candidate
+- 2018: [Music Genre Classification Revisited: An In-Depth Examination Guided by Music Experts](<https://doi.org/10.1007/978-3-030-01692-0_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Predicting user demographics from music listening information](<https://doi.org/10.1007/s11042-018-5980-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Towards multi-instrument drum transcription](<https://doi.org/10.48550/arxiv.1806.06676>) — broader bibliography / candidate
+- 2018: [Towards multi-instrument drum transcription.](<https://dblp.org/rec/journals/corr/abs-1806-06676>) — broader bibliography / candidate
+- 2017: [An Intelligent Drum Machine for Electronic Dance Music Production and Performance](<https://repositum.tuwien.at/handle/20.500.12708/57033>) — broader bibliography / candidate
+- 2017: [Building Physical Props for Imagining Future Recommender Systems](<https://doi.org/10.1145/3039677.3039682>) — broader bibliography / candidate
+- 2017: [Building Physical Props for Imagining Future Recommender Systems.](<https://doi.org/10.1145/3039677.3039682>) — broader bibliography / candidate
+- 2017: [Drum Transcription via Joint Beat and Drum Modeling Using Convolutional Recurrent Neural Networks.](<https://dblp.org/rec/conf/ismir/VoglDWK17>) — broader bibliography / candidate
+- 2017: [Drum transcription from polyphonic music with recurrent neural networks](<https://doi.org/10.1109/icassp.2017.7952146>) — broader bibliography / candidate
+- 2017: [Drum transcription from polyphonic music with recurrent neural networks.](<https://doi.org/10.1109/icassp.2017.7952146>) — broader bibliography / candidate
+- 2017: [Indicators of Country Similarity in Terms of Music Taste, Cultural, and Socio-economic Factors](<https://doi.org/10.1109/ism.2017.55>) — broader bibliography / candidate
+- 2017: [Indicators of Country Similarity in Terms of Music Taste, Cultural, and Socio-economic Factors.](<https://doi.org/10.1109/ism.2017.55>) — broader bibliography / candidate
+- 2017: [MIREX Submission for Drum Transcription 2017](<https://repositum.tuwien.at/handle/20.500.12708/57649>) — broader bibliography / candidate
+- 2017: [Music Genre Classification Revisited: An In-Depth Examination Guided by Music Experts](<https://repositum.tuwien.at/handle/20.500.12708/57190>) — broader bibliography / candidate
+- 2017: [Music Genre Classification Revisited: An In-Depth Examination Guided by Music Experts.](<https://doi.org/10.1007/978-3-030-01692-0_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [New Paths in Music Recommender Systems Research](<https://doi.org/10.1145/3109859.3109934>) — broader bibliography / candidate
+- 2017: [New Paths in Music Recommender Systems Research.](<https://doi.org/10.1145/3109859.3109934>) — broader bibliography / candidate
+- 2017: [On Competitiveness of Nearest-Neighbor-Based Music Classification: A Methodological Critique](<https://doi.org/10.1007/978-3-319-68474-1_19>) — broader bibliography / candidate
+- 2017: [On Competitiveness of Nearest-Neighbor-Based Music Classification: A Methodological Critique.](<https://doi.org/10.1007/978-3-319-68474-1_19>) — broader bibliography / candidate
+- 2017: [Prediction of User Demographics from Music Listening Habits](<https://doi.org/10.1145/3095713.3095722>) — broader bibliography / candidate
+- 2017: [Prediction of User Demographics from Music Listening Habits.](<https://doi.org/10.1145/3095713.3095722>) — broader bibliography / candidate
+- 2017: [UMAP 2017 Workshop on Surprise, Opposition, and Obstruction in Adaptive and Personalized Systems: Organizers' Welcome & Organization.](<https://doi.org/10.1145/3099023.3099095>) — broader bibliography / candidate
+- 2016: [A Prototype for Exploration of Computational Strangeness in the Context of Rhythm Variation.](<https://dblp.org/rec/conf/um/KneesA16>) — broader bibliography / candidate
+- 2016: [An Intelligent Musical Rhythm Variation Interface.](<https://doi.org/10.1145/2876456.2879471>) — broader bibliography / candidate
+- 2016: [Applications](<https://doi.org/10.1007/978-3-662-49722-7_9>) — broader bibliography / candidate
+- 2016: [Audio Feature Extraction for Similarity Measurement](<https://doi.org/10.1007/978-3-662-49722-7_3>) — broader bibliography / candidate
+- 2016: [Basic Methods of Audio Signal Processing](<https://doi.org/10.1007/978-3-662-49722-7_2>) — broader bibliography / candidate
+- 2016: [Collaborative Music Similarity and Recommendation](<https://doi.org/10.1007/978-3-662-49722-7_8>) — broader bibliography / candidate
+- 2016: [Contextual Music Meta-data: Comparison and Sources](<https://doi.org/10.1007/978-3-662-49722-7_5>) — broader bibliography / candidate
+- 2016: [Contextual Music Similarity, Indexing, and Retrieval](<https://doi.org/10.1007/978-3-662-49722-7_6>) — broader bibliography / candidate
+- 2016: [Conversations with Expert Users in Music Retrieval and Research Challenges for Creative MIR.](<https://dblp.org/rec/conf/ismir/AndersenK16>) — broader bibliography / candidate
+- 2016: [Grand Challenges and Outlook](<https://doi.org/10.1007/978-3-662-49722-7_10>) — broader bibliography / candidate
+- 2016: [Introduction to Music Similarity and Retrieval](<https://doi.org/10.1007/978-3-662-49722-7_1>) — broader bibliography / candidate
+- 2016: [Listener-Centered Data Sources and Aspects: Traces of Music Interaction](<https://doi.org/10.1007/978-3-662-49722-7_7>) — broader bibliography / candidate
+- 2016: [Music Similarity and Retrieval](<https://doi.org/10.1007/978-3-662-49722-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Music Similarity and Retrieval - An Introduction to Audio- and Web-based Strategies](<https://doi.org/10.1007/978-3-662-49722-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Recurrent Neural Networks for Drum Transcription.](<https://dblp.org/rec/conf/ismir/VoglDK16>) — broader bibliography / candidate
+- 2016: [Searching for Audio by Sketching Mental Images of Sound: A Brave New Idea for Audio Retrieval in Creative Music Production.](<https://doi.org/10.1145/2911996.2912021>) — broader bibliography / candidate
+- 2016: [Semantic Labeling of Music](<https://doi.org/10.1007/978-3-662-49722-7_4>) — broader bibliography / candidate
+- 2016: [The Dial: Exploring Computational Strangeness.](<https://doi.org/10.1145/2851581.2892439>) — broader bibliography / candidate
+- 2016: [The GiantSteps Project: A Second-Year Intermediate Report.](<https://dblp.org/rec/conf/icmc/KneesAJHBGK16>) — broader bibliography / candidate

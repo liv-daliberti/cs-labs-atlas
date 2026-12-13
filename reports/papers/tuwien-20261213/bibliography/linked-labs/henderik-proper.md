@@ -1,0 +1,281 @@
+# Henderik Proper
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **62**. Broader retained bibliography records: **274**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: ["Conceptual Modelling for Enterprise & Information Systems Engineering", presented at the Seminar on Conceptualizing and Representing Systems and Their Capabilities, University of Twente, Enschede, The Netherlands, April 14, 2024](<https://doi.org/10.5281/zenodo.22747586>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Demand-driven, and Architecturally Coordinated, Development of Digital Twins." Keynote held at the 4th Workshop on the Modelling and Implementation of Digital Twins for Complex Systems (MIDas4CS 2026), held at the Conference on Advanced Information Systems Engineering (CAiSE 2026), Verona, Italy, 2026](<https://doi.org/10.5281/zenodo.20633824>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Digital Twins for Building Renovation -- What is the added value?" Presented at the 20th International Conference, RCIS 2026, Toulouse, France](<https://doi.org/10.5281/zenodo.21104344>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Modelling Practices in Digital Enterprises", keynote at the SoEA4EE Workshop held at CBI-EDOC 2026, University of Twente, Enschede, The Netherlands, September 15, 2026](<https://doi.org/10.5281/zenodo.22768821>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Return on Modelling Effort in an EA context." Presented at the Architecture Expert Group meeting of the Netherlands CIO Platform](<https://doi.org/10.5281/zenodo.21129349>) — provisional native assignment; metadata batch not accepted
+- 2026: ["The enduring value of conceptual modelling -- Fundamentally understanding what we are reasoning, explaining, and coding about." Keynote at the 17th International Baltic Conference on Digital Business and Intelligent Systems (DB&IS), Tartu, Estonia.](<https://doi.org/10.5281/zenodo.21066217>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Towards Architectural Coordination for Digital Twins." Keynote held at the 38th Bled eConference, Bled, Slovenia](<https://doi.org/10.5281/zenodo.21112139>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Towards Architectural Coordination for Digital Twins." Presented at the 15th International Workshop on Enterprise Modeling and Information Systems Architectures, EMISA 2025, Heilbronn, Germany, 2025](<https://doi.org/10.5281/zenodo.21112796>) — provisional native assignment; metadata batch not accepted
+- 2026: ["Understanding the potential benefits of Enterprise Architecture Management." Keynote at IT im Wandel: Die Auflösung traditioneller Grenzen zwischen IT und Fachbereichen: Technologie, KI, Cloud, Architektur, Security und Auswirkung, Conect, Informunity, Vienna, Austria](<https://doi.org/10.5281/zenodo.21133240>) — provisional native assignment; metadata batch not accepted
+- 2026: ["What are we reasoning, learning, and talking about?", presented at the FAIC Workshop on Conceptual and Architectural Modelling for AI, Sydney, Australia](<https://doi.org/10.5281/zenodo.22753258>) — provisional native assignment; metadata batch not accepted
+- 2026: [A decision-support model for data product valuation in the energy sector: A multi-criteria perspective](<https://doi.org/10.1080/17509653.2025.2609822>) — provisional native assignment; metadata batch not accepted
+- 2026: [A decision-support model for data product valuation in the energy sector: A multi-criteria perspective](<https://doi.org/10.1080/17509653.2025.2609822>) — broader bibliography / candidate
+- 2026: [Beyond Logs: AI’s Internal Representations as the New Process Evidence](<https://doi.org/10.1007/978-3-032-02936-2_17>) — broader bibliography / candidate
+- 2026: [Beyond the Model Artifact](<https://doi.org/10.1007/978-3-032-40795-5_16>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Beyond the Model Artifact: An Empirical Study of the Socio-Cognitive Value of Domain Modeling Activities](<https://doi.org/10.1007/978-3-032-40795-5_16>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Data valuation business capability reference ontology: a case study in the energy sector](<https://doi.org/10.1080/17517575.2026.2729066>) — provisional native assignment; metadata batch not accepted
+- 2026: [Digital Twins for Building Renovation – What is the Added Value?](<https://doi.org/10.1007/978-3-032-26836-5_36>) — provisional native assignment; metadata batch not accepted
+- 2026: [Digital Twins for Building Renovation – What is the Added Value?](<https://doi.org/10.1007/978-3-032-26836-5_36>) — broader bibliography / candidate
+- 2026: [From Gut Feeling to Data-Driven Decisions](<https://doi.org/10.1007/978-3-032-28110-4_1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [From Gut Feeling to Data-Driven Decisions](<https://doi.org/10.1007/978-3-032-28110-4_1>) — broader bibliography / candidate
+- 2026: [From Gut Feeling to Data-Driven Decisions - Exploring Digital Twin Supported Decision-Making for Real Estate Management.](<https://doi.org/10.1007/978-3-032-28110-4_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [From Human-AI Task Allocation to Accountable Process Design : Modelling Concerns for Responsible Hybrid Intelligence](<https://doi.org/10.1007/978-3-032-38498-0_1>) — broader bibliography / candidate
+- 2026: [From Human-AI Task Allocation to Accountable Process Design:](<https://doi.org/10.1007/978-3-032-38498-0_1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [From Human-AI Task Allocation to Accountable Process Design: Modelling Concerns for Responsible Hybrid Intelligence](<https://doi.org/10.1007/978-3-032-38498-0_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Generating Explainable Domain Models via Attention and Confidence](<https://doi.org/10.1007/978-3-032-40795-5_6>) — provisional native assignment; metadata batch not accepted
+- 2026: [Human-LLM collaborative domain modeling: a human-in-the-loop framework and empirical assessment](<https://doi.org/10.1007/s10270-026-01414-5>) — provisional native assignment; metadata batch not accepted
+- 2026: [Human-LLM collaborative domain modeling: a human-in-the-loop framework and empirical assessment](<https://doi.org/10.1007/s10270-026-01414-5>) — broader bibliography / candidate
+- 2026: [Managing Domain Modeling Pain Points](<https://doi.org/10.2139/ssrn.7193809>) — broader bibliography / candidate
+- 2026: [Mapping the Pain: How Modelers Experience and Respond to Common Domain Modeling Frustrations](<https://doi.org/10.1007/978-3-032-15140-7_11>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Mapping the Pain: How Modelers Experience and Respond to Common Domain Modeling Frustrations](<https://doi.org/10.1007/978-3-032-15140-7_11>) — broader bibliography / candidate
+- 2026: [Modeling Value Canvas: A Tool to Rationalize the Value of Domain Modeling](<https://doi.org/10.1007/978-3-032-28110-4_7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Multimodal Process Analysis](<https://doi.org/10.1007/s12599-026-01027-8>) — provisional native assignment; metadata batch not accepted
+- 2026: [Object-centric process management: A research manifesto](<https://doi.org/10.1016/j.is.2026.102728>) — provisional native assignment; metadata batch not accepted
+- 2026: [On the Claimed Benefits of Enterprise Architecture Management](<https://doi.org/10.1007/978-3-032-38498-0_21>) — provisional native assignment; metadata batch not accepted
+- 2026: [On the Claimed Benefits of Enterprise Architecture Management](<https://doi.org/10.1007/978-3-032-38498-0_21>) — broader bibliography / candidate
+- 2026: [The HESTIA Framework](<https://doi.org/10.1007/978-3-031-98660-4_11>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [The HESTIA Framework : From an Internet of Things to an Internet of Meaning](<https://doi.org/10.1007/978-3-031-98660-4_11>) — broader bibliography / candidate
+- 2026: [The HESTIA Framework: From an Internet of Things to an Internetof Meaning](<https://doi.org/10.1007/978-3-031-98660-4_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [The Modeling Value Canvas](<https://doi.org/10.2139/ssrn.7002722>) — provisional native assignment; metadata batch not accepted
+- 2026: [Towards IT Platform Independence with pimUML : From Semantically Rich DEMO Models to Low Code](<https://doi.org/10.34726/12124>) — broader bibliography / candidate
+- 2026: [Towards IT Platform Independence with pimUML : From Semantically Rich DEMO Models to Low Code](<https://doi.org/10.34726/12124>) — broader bibliography / candidate
+- 2026: [Towards Model-based Digital Twins for Sustainable Production](<https://doi.org/10.1016/j.procir.2026.03.171>) — provisional native assignment; metadata batch not accepted
+- 2025: [Advanced Information Systems Engineering : 37th International Conference, CAiSE 2025, Vienna, Austria, June 16–20, 2025, Proceedings, Part I](<https://doi.org/10.1007/978-3-031-94569-4>) — broader bibliography / candidate
+- 2025: [Advanced Information Systems Engineering : 37th International Conference, CAiSE 2025, Vienna, Austria, June 16–20, 2025, Proceedings, Part II](<https://doi.org/10.1007/978-3-031-94571-7>) — broader bibliography / candidate
+- 2025: [Application of the Tree-of-Thoughts Framework to LLM-Enabled Domain Modeling](<https://doi.org/10.1007/978-3-031-75872-0_6>) — broader bibliography / candidate
+- 2025: [Beyond Logs: AI’s Internal Representations as the New Process Evidence](<https://doi.org/10.1007/978-3-032-02936-2_17>) — provisional native assignment; metadata batch not accepted
+- 2025: [Data valuation as a business capability: from research to practice](<https://doi.org/10.1007/s10257-025-00701-w>) — provisional native assignment; metadata batch not accepted
+- 2025: [Data valuation as a business capability: from research to practice](<https://doi.org/10.1007/s10257-025-00701-w>) — broader bibliography / candidate
+- 2025: [Enterprise Design, Operations, and Computing : 28th International Conference, EDOC 2024, Vienna, Austria, September 10–13, 2024, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-78338-8>) — broader bibliography / candidate
+- 2025: [Enterprise Design, Operations, and Computing. EDOC 2024 Workshops : iRESEARCH, MIDas4CS, Doctoral Consortium, Joint CBI–EDOC Forum and other Joint CBI-EDOC events, Vienna, Austria, September 10–13, 2024, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-79059-1>) — broader bibliography / candidate
+- 2025: [Enterprise Design, Operations, and Computing. EDOC 2024 Workshops: iRESEARCH, MIDas4CS, Doctoral Consortium, Joint CBI–EDOC Forum and Other Joint CBI-EDOC Events, Vienna, Austria, September 10–13, 2024, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-79059-1>) — broader bibliography / candidate
+- 2025: [Exploring modeling methods for information systems analysis and design: a data-driven retrospective](<https://doi.org/10.1007/s10270-025-01302-4>) — provisional native assignment; metadata batch not accepted
+- 2025: [Exploring modeling methods for information systems analysis and design: a data-driven retrospective](<https://doi.org/10.1007/s10270-025-01302-4>) — broader bibliography / candidate
+- 2025: [Friend, Foe, or Target? Domain Models as Risk Deterrents, Risk Sources, and Assets at Risk](<https://doi.org/10.1007/978-3-031-92474-3_7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Friend, Foe, or Target? Domain Models as Risk Deterrents, Risk Sources, and Assets at Risk](<https://doi.org/10.1007/978-3-031-92474-3_7>) — broader bibliography / candidate
+- 2025: [Mapping the Pain: How Modelers Experience and Respond to Common Domain Modeling Frustrations.](<https://doi.org/10.1007/978-3-032-15140-7_11>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Petri Net of Thoughts: A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intelligence](<https://doi.org/10.18420/EMISA2025_15>) — broader bibliography / candidate
+- 2025: [Petri Net of Thoughts: A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intelligence.](<https://doi.org/10.18420/emisa2025_15>) — broader bibliography / candidate
+- 2025: [Surgery AI: Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking and Guidance](<https://repositum.tuwien.at/handle/20.500.12708/225223>) — broader bibliography / candidate
+- 2025: [Surgery AI: Multimodal Process Mining and Mixed Reality for Real‑time Surgical Conformance Checking and Guidance (short paper).](<https://dblp.org/rec/conf/zeus/GavricBP25>) — broader bibliography / candidate
+- 2025: [Teaching Process Patterns in BPMN to Novice Modelers via Token Animations.](<https://dblp.org/rec/conf/pacis/MaslovPMP25>) — broader bibliography / candidate
+- 2025: [Towards Architectural Coordination for Digital Twins](<https://doi.org/10.18420/EMISA2025_10>) — broader bibliography / candidate
+- 2025: [Towards Architectural Coordination for Digital Twins.](<https://doi.org/10.18420/emisa2025_10>) — broader bibliography / candidate
+- 2025: [Towards Architectural Coordination of Digital Twin Development in Urban Planning](<https://doi.org/10.1007/978-3-032-12063-2_18>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Architectural Coordination of Digital Twin Development in Urban Planning](<https://doi.org/10.1007/978-3-032-12063-2_18>) — broader bibliography / candidate
+- 2025: [Towards Human-in-the-Loop LLM-Enabled Domain Modeling](<https://doi.org/10.1007/978-3-032-08623-5_7>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards Human-in-the-Loop LLM-Enabled Domain Modeling](<https://doi.org/10.1007/978-3-032-08623-5_7>) — broader bibliography / candidate
+- 2025: [Towards IT Platform Independence with pimUML: From Semantically Rich DEMO Models to Low Code.](<https://dblp.org/rec/conf/ifip8-1/BzowskiKP25>) — broader bibliography / candidate
+- 2025: [Towards the Enrichment of Conceptual Models with Multimodal Data](<https://doi.org/10.62036/isd.2025.15>) — provisional native assignment; metadata batch not accepted
+- 2025: [Towards the Enrichment of Conceptual Models with Multimodal Data](<https://doi.org/10.62036/ISD.2025.15>) — broader bibliography / candidate
+- 2025: [Turning Process Models into Videos](<https://doi.org/10.1109/cbi68102.2025.00015>) — provisional native assignment; metadata batch not accepted
+- 2025: [Turning Process Models into Videos](<https://doi.org/10.1109/CBI68102.2025.00015>) — broader bibliography / candidate
+- 2025: [Unraveling the pain points of domain modeling](<https://doi.org/10.1016/j.infsof.2025.107736>) — provisional native assignment; metadata batch not accepted
+- 2025: [Unraveling the pain points of domain modeling](<https://doi.org/10.1016/j.infsof.2025.107736>) — broader bibliography / candidate
+- 2024: ["Conceptual Modeling as an Essential Cognitive Skill", presented at the Mini-Dagstuhl Seminar on Foundations of Conceptual Modelling, held at the 26th International Conference on Business Informatics, {CBI} 2024, Vienna, Austria, September 9-13, 2024](<https://doi.org/10.5281/zenodo.21667703>) — provisional native assignment; metadata batch not accepted
+- 2024: ["The role of enterprise models in coordinated continuous digital transformation", FEIT Research Excellence Lecture, University of Technology, Sydney, Australia](<https://doi.org/10.5281/zenodo.22753179>) — provisional native assignment; metadata batch not accepted
+- 2024: [A double means-end relationship for data](<https://doi.org/10.1109/cbi62504.2024.00031>) — provisional native assignment; metadata batch not accepted
+- 2024: [A double means-end relationship for data](<https://doi.org/10.1109/CBI62504.2024.00031>) — broader bibliography / candidate
+- 2024: [Adding Dynamic Simulation to Business Process Modeling via System Dynamics](<https://doi.org/10.1007/978-3-031-50974-2_42>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Adding Dynamic Simulation to Business Process Modeling via System Dynamics](<https://doi.org/10.1007/978-3-031-50974-2_42>) — broader bibliography / candidate
+- 2024: [Advances in Enterprise Engineering XVII: 13th Enterprise Design and Engineering Working Conference, EDEWC 2023, Vienna, Austria, November 28–29, 2023, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-58935-5>) — broader bibliography / candidate
+- 2024: [Advances in Enterprise Engineering XVII: 13th Enterprise Design and Engineering Working Conference, EDEWC 2023, Vienna, Austria, November 28–29, 2023, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-58935-5>) — broader bibliography / candidate
+- 2024: [An Enterprise Coherence Quantification Framework for General Enterprise Architecting](<https://doi.org/10.1007/978-3-031-54712-6_6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Application of the Tree-of-Thoughts Framework to LLM-Enabled Domain Modeling](<https://doi.org/10.1007/978-3-031-75872-0_6>) — provisional native assignment; metadata batch not accepted
+- 2024: [Enriching Business Process Event Logs with Multimodal Evidence](<https://doi.org/10.1007/978-3-031-77908-4_11>) — provisional native assignment; metadata batch not accepted
+- 2024: [Enriching Business Process Event Logs with Multimodal Evidence](<https://doi.org/10.1007/978-3-031-77908-4_11>) — broader bibliography / candidate
+- 2024: [Enterprise Design, Operations, and Computing : 27th International Conference, EDOC 2023, Groningen, The Netherlands, October 30 – November 3, 2023, Proceedings](<https://doi.org/10.1007/978-3-031-46587-1>) — broader bibliography / candidate
+- 2024: [Enterprise Design, Operations, and Computing. EDOC 2023 Workshops](<https://doi.org/10.1007/978-3-031-54712-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Enterprise Design, Operations, and Computing. EDOC 2023 Workshops](<https://doi.org/10.1007/978-3-031-54712-6>) — broader bibliography / candidate
+- 2024: [Enterprise Design, Operations, and Computing. EDOC 2023 Workshops: IDAMS, iRESEARCH, MIDas4CS, SoEA4EE, EDOC Forum, Demonstrations Track and Doctoral Consortium, Groningen, The Netherlands, October 30–November 3, 2023, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-54712-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Foundations of Work-Systems Modeling.](<https://doi.org/10.48550/arxiv.2401.16221>) — broader bibliography / candidate
+- 2024: [From enterprise models to low-code applications: mapping DEMO to Mendix; illustrated in the social housing domain](<https://doi.org/10.1007/s10270-024-01156-2>) — provisional native assignment; metadata batch not accepted
+- 2024: [From enterprise models to low-code applications: mapping DEMO to Mendix; illustrated in the social housing domain](<https://doi.org/10.1007/s10270-024-01156-2>) — broader bibliography / candidate
+- 2024: [Guest editorial for EMMSAD’2023 special section](<https://doi.org/10.1007/s10270-024-01213-w>) — broader bibliography / candidate
+- 2024: [How Does UML Look and Sound? Using AI to Interpret UML Diagrams Through Multimodal Evidence](<https://doi.org/10.1007/978-3-031-75599-6_14>) — provisional native assignment; metadata batch not accepted
+- 2024: [How Does UML Look and Sound? Using AI to Interpret UML Diagrams Through Multimodal Evidence](<https://doi.org/10.1007/978-3-031-75599-6_14>) — broader bibliography / candidate
+- 2024: [Message from the Modellierung'24 Industry-Forum Chairs.](<https://doi.org/10.18420/modellierung2024-ws-023>) — broader bibliography / candidate
+- 2024: [Multimodal Process Mining](<https://doi.org/10.1109/cbi62504.2024.00021>) — provisional native assignment; metadata batch not accepted
+- 2024: [Multimodal Process Mining](<https://doi.org/10.1109/CBI62504.2024.00021>) — broader bibliography / candidate
+- 2024: [On Views, Diagrams, Programs, Animations, and Other Models](<https://research.utwente.nl/en/publications/aa830b20-9409-4fa9-932b-691ba4a5c4f5>) — provisional native assignment; metadata batch not accepted
+- 2024: [Proceedings of the Research Projects Exhibition Papers Presented at the 36th International Conference on Advanced Information Systems Engineering (CAiSE 2024)](<https://repositum.tuwien.at/handle/20.500.12708/208686>) — broader bibliography / candidate
+- 2024: [Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process.](<https://dblp.org/rec/conf/ifip8-1/GavricBP24>) — broader bibliography / candidate
+- 2024: [Supplementing the Build Activity in Design Science Research with Soft Systems Methodology: A Technique of Creating Frameworks for Guiding Interventions Against Unstructured Problems](<https://doi.org/10.7250/csimq.2024-40.01>) — provisional native assignment; metadata batch not accepted
+- 2024: [Supplementing the Build Activity in Design Science Research with Soft Systems Methodology: A Technique of Creating Frameworks for Guiding Interventions Against Unstructured Problems](<https://doi.org/10.7250/csimq.2024-40.01>) — broader bibliography / candidate
+- 2024: [The Role of Modeling in the Analysis and Design of Sustainable Systems: A Panel Report](<https://doi.org/10.17705/1cais.05434>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Role of Modeling in the Analysis and Design of Sustainable Systems: A Panel Report.](<https://dblp.org/rec/journals/cais/BorkDEGPR24>) — broader bibliography / candidate
+- 2024: [Toward an ontology for EA modeling and EA model quality](<https://doi.org/10.1007/s10270-023-01146-w>) — provisional native assignment; metadata batch not accepted
+- 2024: [Toward an ontology for EA modeling and EA model quality](<https://doi.org/10.1007/s10270-023-01146-w>) — broader bibliography / candidate
+- 2024: [Towards a reference ontology for a data valuation business capability](<https://doi.org/10.1080/17517575.2024.2358920>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards a reference ontology for a data valuation business capability](<https://doi.org/10.1080/17517575.2024.2358920>) — broader bibliography / candidate
+- 2024: [Towards a textbook on ontology-guided conceptual modeling.](<https://dblp.org/rec/conf/vmbo/ProperG24>) — broader bibliography / candidate
+- 2024: [Understanding the Variety of Domain Models: Views, Programs, Animations, and Other Models](<https://doi.org/10.1007/s42979-024-03163-y>) — provisional native assignment; metadata batch not accepted
+- 2024: [Understanding the Variety of Domain Models: Views, Programs, Animations, and Other Models](<https://doi.org/10.1007/s42979-024-03163-y>) — broader bibliography / candidate
+- 2024: [Unraveling the Pain Points of Domain Modeling\]{Unraveling the Pain Points of Domain Modeling](<https://doi.org/10.2139/ssrn.5045287>) — provisional native assignment; metadata batch not accepted
+- 2023: [Adding Dynamic Simulation to Business Process Modeling via System Dynamics.](<https://doi.org/10.1007/978-3-031-50974-2_42>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [An Enterprise Coherence Quantification Framework for General Enterprise Architecting.](<https://doi.org/10.1007/978-3-031-54712-6_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [ArchiMate Extension to Value Co-creation: The Smart Airport Case Study](<https://doi.org/10.1007/978-3-031-30214-5_7>) — broader bibliography / candidate
+- 2023: [ArchiMate Extension to Value Co-creation: The Smart Airport Case Study](<https://doi.org/10.1007/978-3-031-30214-5_7>) — broader bibliography / candidate
+- 2023: [Conceptual Modeling in Digital Transformations - Enabling enterprise design dialogues](<https://ceur-ws.org/Vol-3327/paper05.pdf>) — broader bibliography / candidate
+- 2023: [Conclusion](<https://doi.org/10.1007/978-3-031-30214-5_22>) — broader bibliography / candidate
+- 2023: [Conclusion](<https://doi.org/10.1007/978-3-031-30214-5_17>) — broader bibliography / candidate
+- 2023: [Conclusion](<https://doi.org/10.1007/978-3-031-30214-5_12>) — broader bibliography / candidate
+- 2023: [Conclusion](<https://doi.org/10.1007/978-3-031-30214-5_8>) — broader bibliography / candidate
+- 2023: [Coordinated Continuous Digital Transformation](<https://doi.org/10.1007/978-3-031-29053-4_6>) — broader bibliography / candidate
+- 2023: [Coordinated Continuous Digital Transformation](<https://doi.org/10.1007/978-3-031-29053-4_6>) — broader bibliography / candidate
+- 2023: [Digital Enterprises](<https://doi.org/10.1007/978-3-031-30214-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Digital Enterprises : Service-Focused, Digitally-Powered, Data-Fueled](<https://doi.org/10.1007/978-3-031-30214-5>) — broader bibliography / candidate
+- 2023: [Digital Enterprises: Service-Focused, Digitally-Powered, Data-Fueled](<https://doi.org/10.1007/978-3-031-30214-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Encoding Conceptual Models for Machine Learning: A Systematic Review](<https://doi.org/10.1109/models-c59198.2023.00094>) — provisional native assignment; metadata batch not accepted
+- 2023: [Encoding Conceptual Models for Machine Learning: A Systematic Review](<https://doi.org/10.1109/MODELS-C59198.2023.00094>) — broader bibliography / candidate
+- 2023: [Enterprise Design, Operations, and Computing. EDOC 2022 Workshops](<https://doi.org/10.1007/978-3-031-26886-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Enterprise Design, Operations, and Computing. EDOC 2022 Workshops : IDAMS, SoEA4EE, TEAR, EDOC Forum, Demonstrations Track and Doctoral Consortium, Bozen-Bolzano, Italy, October 4–7, 2022, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-26886-1>) — broader bibliography / candidate
+- 2023: [Enterprise Design, Operations, and Computing. EDOC 2022 Workshops: IDAMS, SoEA4EE, TEAR, EDOC Forum, Demonstrations Track and Doctoral Consortium, Bozen-Bolzano, Italy, October 4–7, 2022, Revised Selected Papers](<https://doi.org/10.1007/978-3-031-26886-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Enterprise, Business-Process and Information Systems Modeling](<https://doi.org/10.1007/978-3-031-34241-7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Enterprise, Business-Process and Information Systems Modeling : 24th International Conference, BPMDS 2023, and 28th International Conference, EMMSAD 2023, Zaragoza, Spain, June 12–13, 2023, Proceedings](<https://doi.org/10.1007/978-3-031-34241-7>) — broader bibliography / candidate
+- 2023: [Enterprise, Business-Process and Information Systems Modeling: 24th International Conference, BPMDS 2023, and 28th International Conference, EMMSAD 2023, Zaragoza, Spain, June 12–13, 2023, Proceedings](<https://doi.org/10.1007/978-3-031-34241-7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Final Conclusions and Outlook](<https://doi.org/10.1007/978-3-031-30214-5_23>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-3-031-30214-5_18>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-3-031-30214-5_1>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-3-031-30214-5_2>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-3-031-30214-5_9>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-3-031-30214-5_13>) — broader bibliography / candidate
+- 2023: [Next-Generation Enterprise Modeling](<https://doi.org/10.1007/978-3-031-30214-5_21>) — broader bibliography / candidate
+- 2023: [Next-Generation Enterprise Modeling](<https://doi.org/10.1007/978-3-031-30214-5_21>) — broader bibliography / candidate
+- 2023: [On Views, Diagrams, Programs, Animations, and Other Models.](<https://dblp.org/rec/conf/modelsward/Proper23>) — broader bibliography / candidate
+- 2023: [On enterprise coherence governance with GEA: a 15-year co-evolution of practice and theory.](<https://doi.org/10.1007/s10270-022-01059-0>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Simplified Enterprise Modelling Platform Architecture](<https://ceur-ws.org/Vol-3327/paper03.pdf>) — broader bibliography / candidate
+- 2023: [The AI-Enabled Enterprise](<https://doi.org/10.1007/978-3-031-29053-4>) — provisional native assignment; metadata batch not accepted
+- 2023: [The AI-Enabled Enterprise](<https://doi.org/10.1007/978-3-031-29053-4>) — broader bibliography / candidate
+- 2023: [The AI-Enabled Enterprise](<https://doi.org/10.1007/978-3-031-29053-4_1>) — broader bibliography / candidate
+- 2023: [The Practice of Enterprise Modeling](<https://doi.org/10.1007/978-3-031-48583-1>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [The Practice of Enterprise Modeling : 16th IFIP Working Conference, PoEM 2023, Vienna, Austria, November 28 – December 1, 2023, Proceedings](<https://doi.org/10.1007/978-3-031-48583-1>) — broader bibliography / candidate
+- 2023: [The Practice of Enterprise Modeling: 16th IFIP Working Conference, PoEM 2023, Vienna, Austria, November 28 – December 1, 2023, Proceedings](<https://doi.org/10.1007/978-3-031-48583-1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Towards an E-Government Enterprise Architecture Framework for Developing Economies](<https://doi.org/10.7250/csimq.2023-35.02>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards an E-Government Enterprise Architecture Framework for Developing Economies](<https://doi.org/10.7250/csimq.2023-35.02>) — broader bibliography / candidate
+- 2022: [A Conceptual Model to Assess the Maturity Of Information Security Audit Process.](<https://dblp.org/rec/conf/ifip8-1/AnwarGP22>) — broader bibliography / candidate
+- 2022: [Conceptual Modeling in Digital Transformations - Enabling enterprise design dialogues.](<https://dblp.org/rec/conf/ifip8-1/GilsHP22>) — broader bibliography / candidate
+- 2022: [DT4GITM - A Vision for a Framework for Digital Twin enabled IT Governance](<https://doi.org/10.24251/hicss.2022.803>) — broader bibliography / candidate
+- 2022: [DT4GITM - A Vision for a Framework for Digital Twin enabled IT Governance.](<https://dblp.org/rec/conf/hicss/PoelsPB22>) — broader bibliography / candidate
+- 2022: [Enterprises as Model-Driven Systems.](<https://dblp.org/rec/conf/icsbt/Proper22>) — broader bibliography / candidate
+- 2022: [Generating Low-Code Applications from Enterprise Ontology](<https://doi.org/10.1007/978-3-031-21488-2_2>) — provisional native assignment; metadata batch not accepted
+- 2022: [Generating Low-Code Applications from Enterprise Ontology](<https://doi.org/10.1007/978-3-031-21488-2_2>) — broader bibliography / candidate
+- 2022: [Modeling for Enterprises; Let's go to RoME ViA RiME.](<https://dblp.org/rec/conf/ifip8-1/ProperG22>) — broader bibliography / candidate
+- 2022: [On Enterprise-Grade Tool Support for DEMO.](<https://doi.org/10.1007/s10270-021-00911-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [On enterprise coherence governance with GEA: a 15-year co-evolution of practice and theory](<https://doi.org/10.1007/s10270-022-01059-0>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [On enterprise coherence governance with GEA: a 15-year co-evolution of practice and theory](<https://doi.org/10.1007/s10270-022-01059-0>) — broader bibliography / candidate
+- 2022: [Simplified Enterprise Modelling Platform Architecture.](<https://dblp.org/rec/conf/ifip8-1/MulderPBM22>) — broader bibliography / candidate
+- 2021: [A General Theory for the Evolution of Application Models - Full version.](<https://dblp.org/rec/journals/corr/abs-2105-11308>) — broader bibliography / candidate
+- 2021: [A General Theory for the Evolution of Application Models -- Full version](<https://doi.org/10.48550/arxiv.2105.11308>) — broader bibliography / candidate
+- 2021: [A functionality taxonomy for document search engines](<https://doi.org/10.48550/arxiv.2105.12989>) — broader bibliography / candidate
+- 2021: [A functionality taxonomy for document search engines.](<https://dblp.org/rec/journals/corr/abs-2105-12989>) — broader bibliography / candidate
+- 2021: [Advances in Enterprise Engineering XIV: 10th Enterprise Engineering Working Conference, EEWC 2020, Bozen-Bolzano, Italy, September 28, October 19, and November 9–10, 2020, Revised Selected Papers](<https://doi.org/10.1007/978-3-030-74196-9>) — broader bibliography / candidate
+- 2021: [An Overview of Computer Supported Query Formulation](<https://doi.org/10.48550/arxiv.2105.09009>) — broader bibliography / candidate
+- 2021: [An Overview of Computer Supported Query Formulation.](<https://dblp.org/rec/journals/corr/abs-2105-09009>) — broader bibliography / candidate
+- 2021: [An Overview of Ontologies and Tool Support for COVID-19 Analytics.](<https://doi.org/10.1109/edocw52865.2021.00026>) — broader bibliography / candidate
+- 2021: [An Overview of Ontologies and Tool Support for COVID-19 Analytics.](<https://dblp.org/rec/journals/corr/abs-2110-06397>) — broader bibliography / candidate
+- 2021: [Assessing Readiness for e-Government Enterprise Architecture in a Developing Economy - Towards an Integrated Maturity Model.](<https://doi.org/10.1109/edocw52865.2021.00059>) — broader bibliography / candidate
+- 2021: [Business Suitability Principles for Workflow Modelling](<https://doi.org/10.48550/arxiv.2105.12654>) — broader bibliography / candidate
+- 2021: [Business Suitability Principles for Workflow Modelling.](<https://dblp.org/rec/journals/corr/abs-2105-12654>) — broader bibliography / candidate
+- 2021: [Component Based Solutions Under Architecture](<https://doi.org/10.48550/arxiv.2105.08702>) — broader bibliography / candidate
+- 2021: [Component Based Solutions Under Architecture.](<https://dblp.org/rec/journals/corr/abs-2105-08702>) — broader bibliography / candidate
+- 2021: [ConQuer-92 - The revised report on the conceptual query language LISA-D.](<https://dblp.org/rec/journals/corr/abs-2105-11926>) — broader bibliography / candidate
+- 2021: [ConQuer-92 -- The revised report on the conceptual query language LISA-D](<https://doi.org/10.48550/arxiv.2105.11926>) — broader bibliography / candidate
+- 2021: [Conceptual Schema Optimisation - Database Optimisation before sliding down the Waterfall.](<https://dblp.org/rec/journals/corr/abs-2105-12647>) — broader bibliography / candidate
+- 2021: [Conceptual Schema Optimisation -- Database Optimisation before sliding down the Waterfall](<https://doi.org/10.48550/arxiv.2105.12647>) — broader bibliography / candidate
+- 2021: [Da Vinci - Architecture-Driven Business Solutions.](<https://dblp.org/rec/journals/corr/abs-2105-09255>) — broader bibliography / candidate
+- 2021: [Da Vinci -- Architecture-Driven Business Solutions](<https://doi.org/10.48550/arxiv.2105.09255>) — broader bibliography / candidate
+- 2021: [Developing an Architecture Method Library](<https://doi.org/10.48550/arxiv.2105.07396>) — broader bibliography / candidate
+- 2021: [Developing an Architecture Method Library.](<https://dblp.org/rec/journals/corr/abs-2105-07396>) — broader bibliography / candidate
+- 2021: [Discovering the Information that is lost in our Databases - Why bother storing data if you can't find the information?](<https://dblp.org/rec/journals/corr/abs-2105-08716>) — broader bibliography / candidate
+- 2021: [Discovering the Information that is lost in our Databases -- Why bother storing data if you can't find the information?](<https://doi.org/10.48550/arxiv.2105.08716>) — broader bibliography / candidate
+- 2021: [Enterprise Coherence with GEA - A 15 year Co-evolution of Practice and Theory.](<https://doi.org/10.1007/978-3-030-91279-6_1>) — broader bibliography / candidate
+- 2021: [Evolving the DEMO Specification Language](<https://doi.org/10.1007/978-3-030-74196-9_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Generating Significant Examples for Conceptual Schema Validation](<https://doi.org/10.48550/arxiv.2105.09561>) — broader bibliography / candidate
+- 2021: [Generating Significant Examples for Conceptual Schema Validation.](<https://dblp.org/rec/journals/corr/abs-2105-09561>) — broader bibliography / candidate
+- 2021: [Informatiekunde - Curriculum 2003.](<https://dblp.org/rec/journals/corr/abs-2105-09311>) — broader bibliography / candidate
+- 2021: [Informatiekunde - Visie 2003.](<https://dblp.org/rec/journals/corr/abs-2105-09310>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Point to Point Queries](<https://doi.org/10.48550/arxiv.2102.01411>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Point to Point Queries.](<https://dblp.org/rec/journals/corr/abs-2102-01411>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Query By Navigation](<https://doi.org/10.48550/arxiv.2105.09562>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Query By Navigation.](<https://dblp.org/rec/journals/corr/abs-2105-09562>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Spider Queries](<https://doi.org/10.48550/arxiv.2105.10349>) — broader bibliography / candidate
+- 2021: [Interactive Query Formulation using Spider Queries.](<https://dblp.org/rec/journals/corr/abs-2105-10349>) — broader bibliography / candidate
+- 2021: [On Domain Conceptualization](<https://doi.org/10.1007/978-3-030-74196-9_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [On Enterprise-Grade Tool Support for DEMO](<https://doi.org/10.1007/s10270-021-00911-z>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [On Model-Based Coordination of Change in Organizations.](<https://doi.org/10.1007/978-3-030-84655-8_6>) — broader bibliography / candidate
+- 2021: [On Understanding the Value of Domain Modeling](<https://ceur-ws.org/Vol-2835/paper6.pdf>) — broader bibliography / candidate
+- 2021: [On Understanding the Value of Domain Modeling (regular paper).](<https://dblp.org/rec/conf/vmbo/GuizzardiP21>) — broader bibliography / candidate
+- 2021: [On the Development of Enterprise-Grade Tool Support for the DEMO Method.](<https://doi.org/10.1007/978-3-030-79382-1_30>) — broader bibliography / candidate
+- 2021: [Towards AI Assisted Domain Modeling.](<https://doi.org/10.1007/978-3-030-88358-4_7>) — broader bibliography / candidate
+- 2021: [Towards an Integrated Conceptual Modelling Kernel for Business Transaction Workflows](<https://doi.org/10.48550/arxiv.2105.15139>) — broader bibliography / candidate
+- 2021: [Towards an Integrated Conceptual Modelling Kernel for Business Transaction Workflows.](<https://dblp.org/rec/journals/corr/abs-2105-15139>) — broader bibliography / candidate
+- 2021: [Towards an Ontology-Driven Approach for Digital Twin Enabled Governed IT Management.](<https://dblp.org/rec/conf/i-semantics/ProperBP21>) — broader bibliography / candidate
+- 2021: [Work Systems Modeling Library.](<https://dblp.org/rec/journals/corr/abs-2105-07419>) — broader bibliography / candidate
+- 2020: [Advanced Information Systems Engineering Workshops: CAiSE 2020 International Workshops, Grenoble, France, June 8–12, 2020, Proceedings](<https://doi.org/10.1007/978-3-030-49165-9>) — broader bibliography / candidate
+- 2020: [Data Ecosystems - Fuelling the Digital Age (invited paper).](<https://dblp.org/rec/conf/vmbo/Proper20>) — broader bibliography / candidate
+- 2020: [Digital Enterprise Modelling - Opportunities and Challenges (short paper).](<https://dblp.org/rec/conf/vmbo/Proper20a>) — broader bibliography / candidate
+- 2020: [Enterprise Modelling in the Digital Age](<https://doi.org/10.4018/978-1-7998-0108-5.ch003>) — broader bibliography / candidate
+- 2020: [Enterprise Systems Architecture - Essentials.](<https://dblp.org/rec/conf/icete/Proper20>) — broader bibliography / candidate
+- 2020: [Evolving the DEMO Specification Language.](<https://doi.org/10.1007/978-3-030-74196-9_9>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [On Domain Conceptualization.](<https://doi.org/10.1007/978-3-030-74196-9_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [On Domain Modelling and Requisite Variety - Current State of an Ongoing Journey.](<https://doi.org/10.1007/978-3-030-63479-7_13>) — broader bibliography / candidate
+- 2020: [Towards Enterprise-Grade Tool Support for DEMO.](<https://doi.org/10.1007/978-3-030-63479-7_7>) — broader bibliography / candidate
+- 2019: [Advanced Information Systems Engineering Workshops: CAiSE 2019 International Workshops, Rome, Italy, June 3-7, 2019, Proceedings](<https://doi.org/10.1007/978-3-030-20948-3>) — broader bibliography / candidate
+- 2019: [Enterprise Modelling in the Age of Digital Transformation](<https://doi.org/10.52545/3-1-2-2>) — broader bibliography / candidate
+- 2019: [Enterprise Modelling in the Age of Digital Transformation](<https://doi.org/10.52545/3-2-1>) — broader bibliography / candidate
+- 2019: [Fundamental challenges in systems modelling.](<https://dblp.org/rec/conf/emisa/ProperB19>) — broader bibliography / candidate
+- 2019: [Investigating the Establishment of Architecture Principles for Supporting Large-Scale Agile Transformations.](<https://doi.org/10.1109/edoc.2019.00015>) — broader bibliography / candidate
+- 2019: [Panel Discussion: Artificial Intelligence meets Enterprise Modelling (summary of panel discussion).](<https://dblp.org/rec/conf/ifip8-1/SnoeckSWP19>) — broader bibliography / candidate
+- 2019: [Towards Key Principles of Fact Based Thinking](<https://doi.org/10.1007/978-3-030-11683-5_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Towards an Early Warning Mechanism for Adaptation Needs of Digital Services.](<https://doi.org/10.1109/cbi.2019.00065>) — broader bibliography / candidate
+- 2019: [Value Co-creation in Parkinson Networks.](<https://dblp.org/rec/conf/vmbo/ProperAB19>) — broader bibliography / candidate
+- 2018: [20th IEEE International Conference on Business Informatics : 11–13 July 2018, Vienna, Austria, Volume 2 - Research-in-Progress Papers and Workshop Papers](<https://doi.org/10.1109/cbi.2018.00001>) — broader bibliography / candidate
+- 2018: [A Situational Method for Creating Shared Understanding on Requirements for an Enterprise Architecture.](<https://doi.org/10.1142/s0218843018500107>) — broader bibliography / candidate
+- 2018: [Closing editorial](<https://doi.org/10.1007/s41251-018-0008-9>) — broader bibliography / candidate
+- 2018: [Conceptualization of a Value Cocreation Language for Knowledge-Intensive Business Services](<https://doi.org/10.1007/978-3-319-77721-4_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Dimensions for Scoping e-Government Enterprise Architecture Development Efforts.](<https://doi.org/10.1007/978-3-030-02610-3_37>) — broader bibliography / candidate
+- 2018: [Enabling Value Co-Creation in Customer Journeys with VIVA](<https://orbilu.uni.lu/handle/10993/37344>) — broader bibliography / candidate
+- 2018: [Enterprise Architecture Modelling: Purpose, Requirements and Language.](<https://doi.org/10.1109/edocw.2018.00031>) — broader bibliography / candidate
+- 2018: [Enterprise Modelling in the Age of Digital Transformation.](<https://doi.org/10.1007/978-3-030-02302-7_16>) — broader bibliography / candidate
+- 2018: [Interoperability and Integration in Future Production Systems](<https://doi.org/10.1109/cbi.2018.10067>) — broader bibliography / candidate
+- 2018: [Interoperability and Integration in Future Production Systems.](<https://doi.org/10.1109/cbi.2018.10067>) — broader bibliography / candidate
+- 2018: [On Teaching Enterprise Modelling](<http://hdl.handle.net/20.500.12470/771>) — broader bibliography / candidate
+- 2018: [On the Development of a Modelling Framework for Value Co-creation.](<https://dblp.org/rec/conf/vmbo/ProperBFR18>) — broader bibliography / candidate
+- 2018: [The Context of Collaborative Digital Service Development.](<https://dblp.org/rec/conf/ifip8-1/ProperS18>) — broader bibliography / candidate
+- 2018: [Towards Grounded Enterprise Modelling](<https://doi.org/10.1007/978-3-319-73805-5_15>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Towards Key Principles of Fact Based Thinking.](<https://doi.org/10.1007/978-3-030-11683-5_8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Towards a Language to Support Value Cocreation: An Extension to the ArchiMate Modeling Framework.](<https://doi.org/10.15439/2018f27>) — broader bibliography / candidate
+- 2018: [Towards a Multi-stage Strategy to Teach Enterprise Modelling.](<https://doi.org/10.1007/978-3-030-06097-8_12>) — broader bibliography / candidate
+- 2018: [VIVA: A VIsual Language to Design VAlue Co-Creation.](<https://doi.org/10.1109/cbi.2018.00012>) — broader bibliography / candidate
+- 2018: [Value CoCreation (VCC) Language Design in the Frame of a Smart Airport Network Case Study.](<https://doi.org/10.1109/aina.2018.00127>) — broader bibliography / candidate
+- 2017: [An Assessment Framework to Determine the Strategic Value of IT Architectures in Smart Grids.](<https://dblp.org/rec/conf/acis/Razo-ZapataSP17>) — broader bibliography / candidate
+- 2017: [An approach for interoperability assessment in networked enterprises](<https://hal.science/hal-01562658>) — broader bibliography / candidate
+- 2017: [Coherence Management Dashboard for ACET](<https://doi.org/10.1007/978-3-319-69584-6_18>) — broader bibliography / candidate
+- 2017: [Communication of Enterprise Architectures.](<https://doi.org/10.1007/978-3-662-53933-0_4>) — broader bibliography / candidate
+- 2017: [Conceptualization of a Value Cocreation Language for Knowledge-Intensive Business Services.](<https://doi.org/10.1007/978-3-319-77721-4_1>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Conceptualization of an Abstract Language to Support Value Co-Creation.](<https://doi.org/10.15439/2017f9>) — broader bibliography / candidate
+- 2017: [Conclusion and Reflections](<https://doi.org/10.1007/978-3-319-69584-6_26>) — broader bibliography / candidate
+- 2017: [Enterprise Coherence Governance: Involving the Right Stakeholders](<https://doi.org/10.1007/978-3-319-69584-6_10>) — broader bibliography / candidate
+- 2017: [Foundations.](<https://doi.org/10.1007/978-3-662-53933-0_3>) — broader bibliography / candidate
+- 2017: [Introduction](<https://doi.org/10.1007/978-3-319-69584-6_1>) — broader bibliography / candidate
+- 2017: [Model-enabled design and engineering of organisations and their enterprises](<https://doi.org/10.1007/s41251-016-0005-9>) — broader bibliography / candidate
+- 2017: [On Valuation of Smart Grid Architectures: An Enterprise Engineering Perspective.](<https://doi.org/10.1007/978-3-319-59466-8_22>) — broader bibliography / candidate
+- 2017: [Organisational Design & Enterprise Engineering -Two sides of the same coin?](<https://dblp.org/rec/conf/indiaSE/Proper17>) — broader bibliography / candidate
+- 2017: [Organisational Design & Enterprise Engineering -Two sides of the same coin?](<https://doi.org/10.1145/3021460.3021487>) — broader bibliography / candidate
+- 2017: [Towards Grounded Enterprise Modelling.](<https://doi.org/10.1007/978-3-319-73805-5_15>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Towards a Semi-automated Tool for Interoperability Assessment: An Ontology-Based Approach.](<https://doi.org/10.1007/978-3-319-67383-7_18>) — broader bibliography / candidate
+- 2017: [Towards a security and privacy co-creation method.](<https://doi.org/10.23919/icitst.2017.8356351>) — broader bibliography / candidate
+- 2017: [Using Formal Measures to Improve Maturity Model Assessment for Conceptual Interoperability](<https://doi.org/10.1007/978-3-319-55961-2_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Viewpoints and Visualisation.](<https://doi.org/10.1007/978-3-662-53933-0_8>) — broader bibliography / candidate
+- 2016: [Exploring the Application of Multilayer Networks in Enterprise Architecture: A Case Study in the Smart Grid.](<https://doi.org/10.1109/cbi.2016.41>) — broader bibliography / candidate
+- 2016: [The State of Research on Visualization in Information Systems Engineering](<https://research.vu.nl/en/publications/3387d27b-5e69-472b-be8b-37a060824282>) — broader bibliography / candidate
+- 2016: [Towards a Meta-Model for Networked Enterprise.](<https://doi.org/10.1007/978-3-319-39429-9_26>) — broader bibliography / candidate
+- 2016: [Using Formal Measures to Improve Maturity Model Assessment for Conceptual Interoperability.](<https://doi.org/10.1007/978-3-319-55961-2_5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation

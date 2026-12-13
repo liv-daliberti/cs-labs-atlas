@@ -1,0 +1,146 @@
+# Jürgen Cito
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **46**. Broader retained bibliography records: **139**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning](<https://doi.org/10.1145/3822455.3838777>) — provisional native assignment; metadata batch not accepted
+- 2026: [ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning](<https://doi.org/10.1145/3822455.3838777>) — broader bibliography / candidate
+- 2026: [Adversarial Bug Reports as a Security Risk in Language Model-Based Automated Program Repair](<https://doi.org/10.1145/3793302.3793352>) — provisional native assignment; metadata batch not accepted
+- 2026: [Adversarial Bug Reports as a Security Risk in Language Model-Based Automated Program Repair](<https://doi.org/10.1145/3793302.3793352>) — broader bibliography / candidate
+- 2026: [Can LLMs Hack Enterprise Networks? - Replicated Computational Results (RCR) Report.](<https://doi.org/10.48550/arxiv.2603.01789>) — broader bibliography / candidate
+- 2026: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks.](<https://doi.org/10.1145/3766895>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks—RCR Report](<https://doi.org/10.1145/3800584>) — broader bibliography / candidate
+- 2026: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks—RCR Report](<https://doi.org/10.1145/3800584>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Can LLMs Hack Enterprise Networks? — RCR Report](<https://doi.org/10.1145/3800584>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Cochise: A Reference Harness for Autonomous Penetration Testing](<https://doi.org/10.1145/3832783.3834651>) — provisional native assignment; metadata batch not accepted
+- 2026: [Cochise: A Reference Harness for Autonomous Penetration Testing](<https://doi.org/10.1145/3832783.3834651>) — broader bibliography / candidate
+- 2026: [Cochise: A Reference Harness for Autonomous Penetration Testing.](<https://doi.org/10.48550/arxiv.2605.11671>) — broader bibliography / candidate
+- 2026: [Enhancing Linux Privilege Escalation Attack Capabilities of Local LLM Agents](<https://doi.org/10.48550/arxiv.2604.27143>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks](<https://doi.org/10.1007/s10664-025-10758-3>) — provisional native assignment; metadata batch not accepted
+- 2026: [LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks](<https://doi.org/10.1007/s10664-025-10758-3>) — broader bibliography / candidate
+- 2026: [Lost in Code Generation: Reimagining the Role of Software Models in AI-driven Software Engineering](<https://doi.org/10.1145/3822455.3838778>) — provisional native assignment; metadata batch not accepted
+- 2026: [Online and Interactive Bayesian Inference Debugging](<https://doi.org/10.1145/3744916.3773215>) — provisional native assignment; metadata batch not accepted
+- 2026: [Online and Interactive Bayesian Inference Debugging](<https://doi.org/10.1145/3744916.3773215>) — broader bibliography / candidate
+- 2026: [Post-Training Local LLM Agents for Linux Privilege Escalation with Verifiable Rewards.](<https://doi.org/10.48550/arxiv.2603.17673>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Probabilistic Programming with Programmable Divide-Conquer-Combine Inference on Modern Hardware](<https://doi.org/10.1145/3839533>) — provisional native assignment; metadata batch not accepted
+- 2026: [Probabilistic Programming with Programmable Divide-Conquer-Combine Inference on Modern Hardware](<https://doi.org/10.1145/3839533>) — broader bibliography / candidate
+- 2026: [Reducing Token Usage of State-in-Context Agents using Minification](<https://doi.org/10.1145/3794763.3798174>) — provisional native assignment; metadata batch not accepted
+- 2026: [Reducing Token Usage of State-in-Context Agents using Minification.](<https://doi.org/10.48550/arxiv.2606.01326>) — broader bibliography / candidate
+- 2026: [Static Factorisation of Probabilistic Programs with User-Labelled Sample Statements and While Loops](<https://doi.org/10.1145/3798223>) — provisional native assignment; metadata batch not accepted
+- 2026: [Static Factorisation of Probabilistic Programs with User-Labelled Sample Statements and While Loops](<https://doi.org/10.1145/3798223>) — broader bibliography / candidate
+- 2026: [The Ethics of Autonomous AI Agents for Offensive Security](<https://doi.org/10.48550/arxiv.2607.20255>) — provisional native assignment; metadata batch not accepted
+- 2026: [Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation](<https://doi.org/10.48550/arxiv.2603.17673>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Adversarial Bug Reports as a Security Risk in Language Model-Based Automated Program Repair.](<https://doi.org/10.48550/arxiv.2509.05372>) — broader bibliography / candidate
+- 2025: [Agentic Bug Reproduction for Effective Automated Program Repair at Google](<https://doi.org/10.48550/arxiv.2502.01821>) — provisional native assignment; metadata batch not accepted
+- 2025: [Benchmarking Practices in LLM-driven Offensive Security: Testbeds, Metrics, and Experiment Design](<https://doi.org/10.48550/arxiv.2504.10112>) — provisional native assignment; metadata batch not accepted
+- 2025: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks](<https://doi.org/10.1145/3766895>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks](<https://doi.org/10.1145/3766895>) — broader bibliography / candidate
+- 2025: [Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks.](<https://doi.org/10.48550/arxiv.2502.04227>) — broader bibliography / candidate
+- 2025: [Efficient Understanding of Machine Learning Model Mispredictions](<https://doi.org/10.1109/ase63991.2025.00162>) — provisional native assignment; metadata batch not accepted
+- 2025: [Evaluating Agent-Based Program Repair at Google.](<https://doi.org/10.1109/icse-seip66354.2025.00038>) — broader bibliography / candidate
+- 2025: [Evaluating Agent-based Program Repair at Google.](<https://doi.org/10.48550/arxiv.2501.07531>) — broader bibliography / candidate
+- 2025: [Lost in Code Generation: Reimagining the Role of Software Models in AI-driven Software Engineering.](<https://doi.org/10.48550/arxiv.2511.02475>) — broader bibliography / candidate
+- 2025: [On the Ethics of Using LLMs for Offensive Security.](<https://doi.org/10.48550/arxiv.2506.08693>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [On the Surprising Efficacy of LLMs for Penetration-Testing.](<https://doi.org/10.48550/arxiv.2507.00829>) — broader bibliography / candidate
+- 2025: [Online and Interactive Bayesian Inference Debugging.](<https://doi.org/10.48550/arxiv.2510.26579>) — broader bibliography / candidate
+- 2025: [Profile Coverage: Using Android Compilation Profiles to Evaluate Dynamic Testing](<https://doi.org/10.1109/ase63991.2025.00080>) — provisional native assignment; metadata batch not accepted
+- 2025: [Profile Coverage: Using Android Compilation Profiles to Evaluate Dynamic Testing](<https://doi.org/10.34726/11832>) — broader bibliography / candidate
+- 2025: [Recognition Without Mitigation: Ethical Frameworks in Autonomous Offensive-LLM Agent Research](<https://doi.org/10.48550/arxiv.2506.08693>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Static Factorisation of Probabilistic Programs With User-Labelled Sample Statements and While Loops.](<https://doi.org/10.48550/arxiv.2508.20922>) — broader bibliography / candidate
+- 2025: [Static Inference of Regular Grammars for Ad Hoc Parsers](<https://doi.org/10.1145/3763054>) — provisional native assignment; metadata batch not accepted
+- 2025: [Static inference of regular grammars for ad hoc parsers](<https://doi.org/10.1145/3763054>) — broader bibliography / candidate
+- 2025: [Statically Inferring Usage Bounds for Infrastructure as Code](<https://doi.org/10.1007/978-3-031-86695-1_6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](<https://doi.org/10.1145/3696630.3731623>) — provisional native assignment; metadata batch not accepted
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software](<https://doi.org/10.1145/3696630.3731623>) — broader bibliography / candidate
+- 2025: [The Road to Hybrid Quantum Programs: Characterizing the Evolution from Classical to Hybrid Quantum Software.](<https://doi.org/10.48550/arxiv.2503.11450>) — broader bibliography / candidate
+- 2024: [A Retrospective Study of one Decade of Artifact Evaluations.](<https://doi.org/10.18420/sw2024_28>) — broader bibliography / candidate
+- 2024: [Counterfactual Explanations for Models of Code.](<https://doi.org/10.18420/sw2024_27>) — broader bibliography / candidate
+- 2024: [Generative AI in Software Engineering Must Be Human-Centered: The Copenhagen Manifesto](<https://doi.org/10.1016/j.jss.2024.112115>) — provisional native assignment; metadata batch not accepted
+- 2024: [Got Root? A Linux Priv-Esc Benchmark](<https://doi.org/10.48550/arxiv.2405.02106>) — provisional native assignment; metadata batch not accepted
+- 2024: [Language-Agnostic Static Analysis of Probabilistic Programs](<https://doi.org/10.1145/3691620.3695031>) — provisional native assignment; metadata batch not accepted
+- 2024: [Language-Agnostic Static Analysis of Probabilistic Programs](<https://doi.org/10.1145/3691620.3695031>) — broader bibliography / candidate
+- 2024: [Statically Inferring Usage Bounds for Infrastructure as Code.](<https://doi.org/10.48550/arxiv.2402.15632>) — broader bibliography / candidate
+- 2024: [Statically Inferring Usage Bounds for Infrastructure as Code.](<https://doi.org/10.1007/978-3-031-86695-1_6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [An Exploratory Study of Ad Hoc Parsers in Python](<https://doi.org/10.48550/arxiv.2304.09733>) — provisional native assignment; metadata batch not accepted
+- 2023: [Connecting the .dotfiles: Checked-In Secret Exposure with Extra (Lateral Movement) Steps](<https://doi.org/10.1109/msr59073.2023.00051>) — provisional native assignment; metadata batch not accepted
+- 2023: [Connecting the .dotfiles: Checked-In Secret Exposure with Extra (Lateral Movement) Steps](<https://doi.org/10.1109/MSR59073.2023.00051>) — broader bibliography / candidate
+- 2023: [Evaluating LLMs for Privilege-Escalation Scenarios.](<https://doi.org/10.48550/arxiv.2310.11409>) — broader bibliography / candidate
+- 2023: [Expert Perspectives on Explainability](<https://doi.org/10.1109/ms.2023.3255663>) — provisional native assignment; metadata batch not accepted
+- 2023: [Explainable AI for SE: Challenges and Future Directions](<https://doi.org/10.1109/ms.2023.3246686>) — provisional native assignment; metadata batch not accepted
+- 2023: [Getting pwn'd by AI: Penetration Testing with Large Language Models.](<https://doi.org/10.48550/arxiv.2308.00121>) — broader bibliography / candidate
+- 2023: [Getting pwn’d by AI: Penetration Testing with Large Language Models](<https://doi.org/10.1145/3611643.3613083>) — provisional native assignment; metadata batch not accepted
+- 2023: [Learning to Learn to Predict Performance Regressions in Production at Meta](<https://doi.org/10.1109/ast58925.2023.00010>) — provisional native assignment; metadata batch not accepted
+- 2023: [Performance Prediction From Source Code Is Task and Domain Specific](<https://doi.org/10.1109/icpc58990.2023.00015>) — provisional native assignment; metadata batch not accepted
+- 2023: [Performance Prediction From Source Code Is Task and Domain Specific](<https://doi.org/10.1109/ICPC58990.2023.00015>) — broader bibliography / candidate
+- 2023: [Understanding Hackers' Work: An Empirical Study of Offensive Security Practitioners.](<https://doi.org/10.48550/arxiv.2308.07057>) — broader bibliography / candidate
+- 2023: [Understanding Hackers’ Work: An Empirical Study of Offensive Security Practitioners](<https://doi.org/10.1145/3611643.3613900>) — provisional native assignment; metadata batch not accepted
+- 2023: [Understanding Hackers’ Work: An Empirical Study of Offensive Security Practitioners](<https://doi.org/10.1145/3611643.3613900>) — broader bibliography / candidate
+- 2022: [A retrospective study of one decade of artifact evaluations](<https://doi.org/10.1145/3540250.3549172>) — provisional native assignment; metadata batch not accepted
+- 2022: [An Empirical Investigation of Command-Line Customization](<https://doi.org/10.1007/s10664-021-10036-y>) — broader bibliography / candidate
+- 2022: [An empirical investigation of command-line customization.](<https://doi.org/10.1007/s10664-021-10036-y>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Counterfactual Explanations for Models of Code](<https://doi.org/10.1109/icse-seip55303.2022.9794112>) — provisional native assignment; metadata batch not accepted
+- 2022: [Counterfactual Explanations for Models of Code](<https://doi.org/10.1145/3510457.3513081>) — broader bibliography / candidate
+- 2022: [Grammars for Free: Toward Grammar Inference for Ad Hoc Parsers](<https://doi.org/10.1109/icse-nier55298.2022.9793523>) — provisional native assignment; metadata batch not accepted
+- 2022: [Grammars for Free: Toward Grammar Inference for Ad Hoc Parsers](<https://doi.org/10.1145/3510455.3512787>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Grammars for Free: Toward Grammar Inference for Ad Hoc Parsers.](<https://dblp.org/rec/journals/corr/abs-2202-01021>) — broader bibliography / candidate
+- 2022: [Grammars for free](<https://doi.org/10.1145/3510455.3512787>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Learning CI Configuration Correctness for Early Build Feedback](<https://doi.org/10.1109/saner53432.2022.00118>) — provisional native assignment; metadata batch not accepted
+- 2022: [Learning CI Configuration Correctness for Early Build Feedback](<https://doi.org/10.1109/SANER53432.2022.00118>) — broader bibliography / candidate
+- 2022: [Learning to Learn to Predict Performance Regressions in Production at Meta.](<https://doi.org/10.48550/arxiv.2208.04351>) — broader bibliography / candidate
+- 2021: [An empirical investigation of command-line customization](<https://doi.org/10.1007/s10664-021-10036-y>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Counterfactual Explanations for Models of Code](<https://doi.org/10.48550/arxiv.2111.05711>) — broader bibliography / candidate
+- 2021: [Counterfactual Explanations for Models of Code.](<https://dblp.org/rec/journals/corr/abs-2111-05711>) — broader bibliography / candidate
+- 2021: [Doing More with Less: Characterizing Dataset Downsampling for AutoML](<https://doi.org/10.14778/3476249.3476262>) — broader bibliography / candidate
+- 2021: [Doing More with Less: Characterizing Dataset Downsampling for AutoML.](<https://doi.org/10.14778/3476249.3476262>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Doing more with less](<https://doi.org/10.14778/3476249.3476262>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Enabling Collaborative Data Science Development with the Ballet Framework](<https://doi.org/10.1145/3479575>) — provisional native assignment; metadata batch not accepted
+- 2021: [Enabling Collaborative Data Science Development with the Ballet Framework](<https://doi.org/10.1145/3479575>) — broader bibliography / candidate
+- 2021: [Explaining mispredictions of machine learning models using rule induction](<https://doi.org/10.1145/3468264.3468614>) — provisional native assignment; metadata batch not accepted
+- 2021: [Explaining mispredictions of machine learning models using rule induction](<https://doi.org/10.1145/3468264.3468614>) — broader bibliography / candidate
+- 2021: [Interactive Static Software Performance Analysis in the IDE](<https://doi.org/10.1109/icpc52881.2021.00057>) — provisional native assignment; metadata batch not accepted
+- 2021: [Interactive Static Software Performance Analysis in the IDE.](<https://dblp.org/rec/journals/corr/abs-2105-02023>) — broader bibliography / candidate
+- 2021: [Meeting in the notebook: a notebook-based environment for micro-submissions in data science collaborations](<https://doi.org/10.48550/arxiv.2103.15787>) — broader bibliography / candidate
+- 2021: [Meeting in the notebook: a notebook-based environment for micro-submissions in data science collaborations.](<https://dblp.org/rec/journals/corr/abs-2103-15787>) — broader bibliography / candidate
+- 2020: [AMS: generating AutoML search spaces from weak specifications](<https://doi.org/10.1145/3368089.3409700>) — provisional native assignment; metadata batch not accepted
+- 2020: [AMS: generating AutoML search spaces from weak specifications](<https://doi.org/10.1145/3368089.3409700>) — broader bibliography / candidate
+- 2020: [An Empirical Investigation of Command-Line Customization.](<https://dblp.org/rec/journals/corr/abs-2012-10206>) — broader bibliography / candidate
+- 2020: [An Empirical Study on the Impact of Deimplicitization on Comprehension in Programs Using Application Frameworks](<https://doi.org/10.1145/3379597.3387507>) — provisional native assignment; metadata batch not accepted
+- 2020: [An Empirical Study on the Impact of Deimplicitization on Comprehension in Programs Using Application Frameworks](<https://doi.org/10.1145/3379597.3387507>) — broader bibliography / candidate
+- 2020: [Characterizing Efficiency Optimizations in Solidity Smart Contracts](<https://doi.org/10.1109/blockchain50366.2020.00042>) — provisional native assignment; metadata batch not accepted
+- 2020: [Characterizing Efficiency Optimizations in Solidity Smart Contracts](<https://doi.org/10.1109/blockchain50366.2020.00042>) — broader bibliography / candidate
+- 2020: [Enabling collaborative data science development with the Ballet framework.](<https://dblp.org/rec/journals/corr/abs-2012-07816>) — broader bibliography / candidate
+- 2020: [Software Engineering for Infrastructure and Configuration (SEConfig) - Workshop Report](<https://doi.org/10.1145/3385678.3385686>) — broader bibliography / candidate
+- 2020: [Software Engineering for Infrastructure and Configuration (SEConfig) - Workshop Report.](<https://doi.org/10.1145/3385678.3385686>) — broader bibliography / candidate
+- 2020: [Unified Configuration Setting Access in Configuration Management Systems](<https://doi.org/10.1145/3387904.3389257>) — provisional native assignment; metadata batch not accepted
+- 2020: [Unified Configuration Setting Access in Configuration Management Systems](<https://doi.org/10.1145/3387904.3389257>) — broader bibliography / candidate
+- 2019: [Beware of disengaged user acceptance in testing software-as-a-service.](<https://doi.org/10.1109/icse-companion.2019.00123>) — broader bibliography / candidate
+- 2019: [Characterizing Developer Use of Automatically Generated Patches.](<https://doi.org/10.1109/vlhcc.2019.8818884>) — broader bibliography / candidate
+- 2019: [Characterizing Developer Use of Automatically Generated Patches.](<https://dblp.org/rec/journals/corr/abs-1907-06535>) — broader bibliography / candidate
+- 2019: [Feedback from Operations to Software Development—A DevOps Perspective on Runtime Metrics and Logs](<https://doi.org/10.1007/978-3-030-06019-0_14>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Interactive production performance feedback in the IDE.](<https://doi.org/10.1109/icse.2019.00102>) — broader bibliography / candidate
+- 2019: [Monitoring-aware IDEs.](<https://doi.org/10.1145/3338906.3338926>) — broader bibliography / candidate
+- 2019: [Performance Issues? Hey DevOps, Mind the Uncertainty.](<https://doi.org/10.1109/ms.2018.2875989>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Revealing the Vicious Circle of Disengaged User Acceptance: A SaaS Provider's Perspective.](<https://dblp.org/rec/conf/icis/LossCC19>) — broader bibliography / candidate
+- 2018: [Continuous Experimentation: Challenges, Implementation Techniques, and Current Research.](<https://doi.org/10.1109/ms.2018.111094748>) — broader bibliography / candidate
+- 2018: [Feedback from Operations to Software Development - A DevOps Perspective on Runtime Metrics and Logs.](<https://doi.org/10.1007/978-3-030-06019-0_14>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Performance Issues? Hey DevOps, Mind the Uncertainty](<https://doi.org/10.1109/ms.2018.2875989>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [PerformanceHat: augmenting source code with runtime performance traces in the IDE.](<https://doi.org/10.1145/3183440.3183481>) — broader bibliography / candidate
+- 2018: [Structured information on state and evolution of dockerfiles on github.](<https://doi.org/10.1145/3196398.3196456>) — broader bibliography / candidate
+- 2018: [We're doing it live: A multi-method empirical study on continuous experimentation.](<https://doi.org/10.1016/j.infsof.2018.02.010>) — broader bibliography / candidate
+- 2017: [An empirical analysis of the Docker container ecosystem on GitHub](<https://doi.org/10.7287/peerj.preprints.2905>) — broader bibliography / candidate
+- 2017: [An empirical analysis of the Docker container ecosystem on GitHub.](<https://doi.org/10.7287/peerj.preprints.2905v1>) — broader bibliography / candidate
+- 2017: [An empirical analysis of the docker container ecosystem on GitHub.](<https://doi.org/10.1109/msr.2017.67>) — broader bibliography / candidate
+- 2017: [Context-Based Analytics - Establishing Explicit Links between Runtime Traces and Source Code.](<https://doi.org/10.1109/icse-seip.2017.1>) — broader bibliography / candidate
+- 2017: [Extraction of Microservices from Monolithic Software Architectures.](<https://doi.org/10.1109/icws.2017.61>) — broader bibliography / candidate
+- 2016: [All the Services Large and Micro: Revisiting Industrial Practice in Services Computing](<https://doi.org/10.1007/978-3-662-50539-7_4>) — broader bibliography / candidate
+- 2016: [An empirical study on principles and practices of continuous delivery and deployment.](<https://doi.org/10.7287/peerj.preprints.1889v1>) — broader bibliography / candidate
+- 2016: [Battery-aware transformations in mobile applications.](<https://doi.org/10.1145/2970276.2970324>) — broader bibliography / candidate
+- 2016: [Developer targeted analytics: supporting software development decisions with runtime information.](<https://doi.org/10.1145/2970276.2975939>) — broader bibliography / candidate
+- 2016: [Modelling and managing deployment costs of microservice-based cloud applications.](<https://doi.org/10.1145/2996890.2996901>) — broader bibliography / candidate
+- 2016: [Patterns in the Chaos - A Study of Performance Variation and Predictability in Public IaaS Clouds.](<https://doi.org/10.1145/2885497>) — broader bibliography / candidate
+- 2016: [TemPerf: temporal correlation between performance metrics and source code.](<https://doi.org/10.1145/2945408.2945420>) — broader bibliography / candidate
+- 2016: [Towards quality gates in continuous delivery and deployment.](<https://doi.org/10.1109/icpc.2016.7503737>) — broader bibliography / candidate
+- 2016: [Using Docker Containers to Improve Reproducibility in Software and Web Engineering Research.](<https://doi.org/10.1007/978-3-319-38791-8_58>) — broader bibliography / candidate
+- 2016: [Using docker containers to improve reproducibility in software engineering research.](<https://doi.org/10.1145/2889160.2891057>) — broader bibliography / candidate

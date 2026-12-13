@@ -1,0 +1,406 @@
+# Wolfgang Kastner
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **175**. Broader retained bibliography records: **399**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [From Sensor Signals to Event Logs: Challenges of Process Mining in Cyber Physical Production Systems](<https://doi.org/10.1109/icps70486.2026.11567941>) — provisional native assignment; metadata batch not accepted
+- 2026: [Modeling State Causality in Energy Centred Cyber-Physical-Human Systems With OntoUML](<https://doi.org/10.1109/access.2026.3683445>) — provisional native assignment; metadata batch not accepted
+- 2026: [Modeling State Causality in Energy Centred Cyber-Physical-Human Systems With OntoUML](<https://doi.org/10.1109/ACCESS.2026.3683445>) — broader bibliography / candidate
+- 2026: [Reconsidering digital deconstruction, reuse and recycle processes using BIM and Blockchain (DiCYCLE)](<https://doi.org/10.34726/12193>) — broader bibliography / candidate
+- 2026: [Reconsidering digital deconstruction, reuse and recycle processes using BIM and Blockchain (DiCYCLE)](<https://doi.org/10.34726/12193>) — broader bibliography / candidate
+- 2026: [Towards Generic Smart Grid Automation and Control Application Descriptions: A Requirements-Driven Evaluation](<https://doi.org/10.1145/3861130.3861136>) — broader bibliography / candidate
+- 2026: [Towards Generic Smart Grid Automation and Control Application Descriptions: A Requirements-Driven Evaluation](<https://doi.org/10.1145/3861130.3861136>) — provisional native assignment; metadata batch not accepted
+- 2026: [Web of Things-Driven On-Device Automation for Resource-Constrained Energy Devices](<https://doi.org/10.1007/978-3-032-29372-5_1>) — provisional native assignment; metadata batch not accepted
+- 2026: [Web of Things-Driven On-Device Automation for Resource-Constrained Energy Devices](<https://doi.org/10.1007/978-3-032-29372-5_1>) — broader bibliography / candidate
+- 2025: [A Methodology to Convert Tacit Knowledge into Explicit Knowledge - Smart Building Use Case](<https://doi.org/10.1109/ICCA62237.2024.10927754>) — broader bibliography / candidate
+- 2025: [Enhancing Industrial Cybersecurity: Insights From Analyzing Threat Groups and Strategies in Operational Technology Environments](<https://doi.org/10.1109/ojies.2025.3527585>) — provisional native assignment; metadata batch not accepted
+- 2025: [Enhancing Industrial Cybersecurity: Insights from Analyzing Threat Groups and Strategies in Operational Technology Environments](<https://doi.org/10.1109/OJIES.2025.3527585>) — broader bibliography / candidate
+- 2025: [Leveraging LLMs and Knowledge Graphs to Design Secure Automation Systems](<https://doi.org/10.1109/ojies.2025.3545811>) — provisional native assignment; metadata batch not accepted
+- 2025: [Leveraging LLMs and Knowledge Graphs to Design Secure Automation Systems](<https://doi.org/10.1109/OJIES.2025.3545811>) — broader bibliography / candidate
+- 2025: [Ontology Framework Supporting Security-By-Design of Industrial Control Systems](<https://doi.org/10.1109/tii.2025.3574694>) — provisional native assignment; metadata batch not accepted
+- 2025: [Ontology Framework Supporting Security-By-Design of Industrial Control Systems](<https://doi.org/10.1109/TII.2025.3574694>) — broader bibliography / candidate
+- 2025: [Open Building Automation Modelling - Offene Modellierung der Gebäudeautomation über den gesamten Gebäudelebenszyklus (openBAM)](<https://repositum.tuwien.at/handle/20.500.12708/225904>) — broader bibliography / candidate
+- 2025: [Self-Adaptive Intelligent Deployment of Message Brokers: An Empirical Study on IoT Performance](<https://doi.org/10.1109/icm62621.2025.10934882>) — provisional native assignment; metadata batch not accepted
+- 2025: [Self-Adaptive Intelligent Deployment of Message Brokers: An Empirical Study on IoT Performance](<https://doi.org/10.34726/9080>) — broader bibliography / candidate
+- 2025: [Supply chain optimization using model-based systems engineering and the Internet of Things](<https://doi.org/10.1007/s00502-025-01321-5>) — provisional native assignment; metadata batch not accepted
+- 2025: [Supply chain optimization using model-based systems engineering and the internet of things](<https://doi.org/10.1007/s00502-025-01321-5>) — broader bibliography / candidate
+- 2025: [The Independent Event Log Layer (IELL): Semantic Integration of Industrial IoT Event Logs](<https://doi.org/10.1016/j.procs.2025.01.316>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Trustworthy AI for Security Decision-Making in ICSs: Towards Compliance with the EU AI Act](<https://doi.org/10.1109/etfa65518.2025.11205756>) — provisional native assignment; metadata batch not accepted
+- 2025: [Trustworthy AI for Security Decision-Making in ICSs: Towards Compliance with the EU AI Act](<https://doi.org/10.1109/ETFA65518.2025.11205756>) — broader bibliography / candidate
+- 2025: [UWB-Based Positioning Is Not Invulnerable from Spoofing Attacks: A Case Study of Crazyswarm](<https://doi.org/10.3390/engproc2025088043>) — provisional native assignment; metadata batch not accepted
+- 2025: [Why to Fail Fast and Often: A Strategy for OT Safety and Security Evaluation](<https://doi.org/10.1109/access.2025.3553011>) — provisional native assignment; metadata batch not accepted
+- 2025: [Why to Fail Fast and Often: A Strategy for OT Safety and Security Evaluation](<https://doi.org/10.1109/ACCESS.2025.3553011>) — broader bibliography / candidate
+- 2024: [A Methodology to Convert Tacit Knowledge into Explicit Knowledge - Smart Building Use Case](<https://doi.org/10.1109/icca62237.2024.10927754>) — provisional native assignment; metadata batch not accepted
+- 2024: [A Survey of Ontologies Considering General Safety, Security, and Operation Aspects in OT](<https://doi.org/10.1109/OJIES.2024.3441112>) — broader bibliography / candidate
+- 2024: [A Survey of Ontologies Considering General Safety, Security, and Operation Aspects in OT](<https://doi.org/10.1109/ojies.2024.3441112>) — broader bibliography / candidate
+- 2024: [Annex 56 Digitalization and IoT for Heat Pumps Executive Summary](<https://doi.org/10.23697/m9t4-v063>) — provisional native assignment; metadata batch not accepted
+- 2024: [Annex 56 Digitalization and IoT for Heat Pumps Final Report](<https://doi.org/10.23697/5cj7-v747>) — provisional native assignment; metadata batch not accepted
+- 2024: [AutomationML Meets Bayesian Networks: A Comprehensive Safety-Security Risk Assessment in Industrial Control Systems](<https://doi.org/10.1109/ojies.2024.3439388>) — provisional native assignment; metadata batch not accepted
+- 2024: [AutomationML Meets Bayesian Networks: A Comprehensive Safety-Security Risk Assessment in Industrial Control Systems](<https://doi.org/10.1109/OJIES.2024.3439388>) — broader bibliography / candidate
+- 2024: [Chapter Twelve - Misconfiguration detection of inverter-based units in power distribution grids using machine learning](<https://doi.org/10.1016/B978-0-443-21524-7.00009-8>) — broader bibliography / candidate
+- 2024: [Comparative Analysis of AAS and AML as a Data Source for Integrated Risk Assessment in ICS](<https://doi.org/10.1109/etfa61755.2024.10711039>) — provisional native assignment; metadata batch not accepted
+- 2024: [Comparative Analysis of AAS and AML as a Data Source for Integrated Risk Assessment in ICS](<https://doi.org/10.1109/ETFA61755.2024.10711039>) — broader bibliography / candidate
+- 2024: [Deployment Architectures of MQTT Brokers in Event-Driven Industrial Internet of Things](<https://doi.org/10.1109/iecon55916.2024.10905285>) — provisional native assignment; metadata batch not accepted
+- 2024: [Deployment Architectures of MQTT Brokers in Event-Driven Industrial Internet of Things](<https://doi.org/10.34726/9079>) — broader bibliography / candidate
+- 2024: [Evaluation of an Automated Security Risk Assessment Based on a Manual Reference](<https://doi.org/10.1109/etfa61755.2024.10710992>) — provisional native assignment; metadata batch not accepted
+- 2024: [From Manual to Semi-Automated Safety and Security Requirements Engineering: Ensuring Compliance in Industry 4.0](<https://doi.org/10.1109/iecon55916.2024.10905636>) — provisional native assignment; metadata batch not accepted
+- 2024: [From Manual to Semi-Automated Safety and Security Requirements Engineering: Ensuring Compliance in Industry 4.0](<https://doi.org/10.34726/9081>) — broader bibliography / candidate
+- 2024: [IT Security Solutions for IT/OT Integration: Identifying Gaps and Opportunities](<https://doi.org/10.1109/etfa61755.2024.10710968>) — provisional native assignment; metadata batch not accepted
+- 2024: [IT Security Solutions for IT/OT Integration: Identifying Gaps and Opportunities](<https://doi.org/10.34726/7160>) — broader bibliography / candidate
+- 2024: [Integrated Safety and Security by Design in the IT/OT Convergence of Industrial Systems: A Graph-Based Approach](<https://doi.org/10.1109/sse62657.2024.00029>) — provisional native assignment; metadata batch not accepted
+- 2024: [Integrated Safety and Security by Design in the IT/OT Convergence of Industrial Systems: A Graph-Based Approach](<https://doi.org/10.34726/8522>) — broader bibliography / candidate
+- 2024: [Integrating Security into Industrial Control System Architecture Based on IEC 42010](<https://doi.org/10.1109/etfa61755.2024.10710929>) — provisional native assignment; metadata batch not accepted
+- 2024: [Integrating Security into Industrial Control System Architecture Based on IEC 42010](<https://doi.org/10.1109/ETFA61755.2024.10710929>) — broader bibliography / candidate
+- 2024: [Mapping ICS Vulnerabilities: Prioritization and Risk Propagation Analysis with MITRE ATT&CK Framework and Bayesian Belief Networks](<https://doi.org/10.1109/etfa61755.2024.10710893>) — provisional native assignment; metadata batch not accepted
+- 2024: [Misconfiguration detection of inverter-based units in power distribution grids using machine learning](<https://doi.org/10.1016/b978-0-443-21524-7.00009-8>) — provisional native assignment; metadata batch not accepted
+- 2024: [Model-Based Systems Engineering for the Agile Life-Cycle Management of IIoT Based on DevOps](<https://doi.org/10.1109/etfa61755.2024.10711004>) — provisional native assignment; metadata batch not accepted
+- 2024: [Model-Based Systems Engineering for the Agile Life-Cycle Management of IIoT Based on DevOps](<https://doi.org/10.34726/8399>) — broader bibliography / candidate
+- 2024: [Model-Based Systems Engineering of the Event-Driven Industrial Internet of Things](<https://doi.org/10.1109/iecon55916.2024.10905855>) — provisional native assignment; metadata batch not accepted
+- 2024: [Model-Based Systems Engineering of the Event-Driven Industrial Internet of Things](<https://doi.org/10.34726/9219>) — broader bibliography / candidate
+- 2024: [Modeling Human Error Factors with Security Incidents in Industrial Control Systems: A Bayesian Belief Network Approach](<https://doi.org/10.1145/3664476.3670875>) — provisional native assignment; metadata batch not accepted
+- 2024: [Modeling Human Error Factors with Security Incidents in Industrial Control Systems: A Bayesian Belief Network Approach](<https://doi.org/10.1145/3664476.3670875>) — broader bibliography / candidate
+- 2024: [Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0](<https://doi.org/10.1007/978-3-662-58528-3_94>) — broader bibliography / candidate
+- 2024: [Requirements Analysis for the Evaluation of Automated Security Risk Assessments](<https://doi.org/10.1109/wfcs60972.2024.10540830>) — provisional native assignment; metadata batch not accepted
+- 2024: [The Independent Event Log Layer (IELL): Semantic Integration of Industrial IoT Event Logs.](<https://doi.org/10.1016/j.procs.2025.01.316>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Towards Enhancing Security of ICS: System Architecture Development using the Asset Administration Shell](<https://doi.org/10.1109/etfa61755.2024.10710714>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards Enhancing Security of ICS: System Architecture Development using the Asset Administration Shell](<https://doi.org/10.1109/ETFA61755.2024.10710714>) — broader bibliography / candidate
+- 2024: [Towards Unveiling Vulnerabilities and Securing IoT Devices: An Ontology-Based Approach](<https://doi.org/10.1109/etfa61755.2024.10710882>) — provisional native assignment; metadata batch not accepted
+- 2024: [Towards Unveiling Vulnerabilities and Securing IoT Devices: An Ontology-Based Approach](<https://doi.org/10.34726/7161>) — broader bibliography / candidate
+- 2023: [6LoFD: A Failure Detector for 6LoWPAN](<https://doi.org/10.1109/WF-IoT54382.2022.10152256>) — broader bibliography / candidate
+- 2023: [A Model Based Framework for Testing Safety and Security in Operational Technology Environments.](<https://doi.org/10.48550/arxiv.2306.13115>) — broader bibliography / candidate
+- 2023: [A Review on Immune-Inspired Node Fault Detection in Wireless Sensor Networks with a Focus on the Danger Theory](<https://doi.org/10.3390/s23031166>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Review on Immune-Inspired Node Fault Detection in Wireless Sensor Networks with a Focus on the Danger Theory](<https://doi.org/10.3390/s23031166>) — broader bibliography / candidate
+- 2023: [A Safety and Security Requirements Management Methodology in Reconfigurable Collaborative Human-Robot Application](<https://doi.org/10.1109/wfcs57264.2023.10144233>) — provisional native assignment; metadata batch not accepted
+- 2023: [A Safety and Security Requirements Management Methodology in Reconfigurable Collaborative Human-Robot Application](<https://doi.org/10.1109/WFCS57264.2023.10144233>) — broader bibliography / candidate
+- 2023: [An Operational Data-Driven Malfunction Detection Framework for Enhanced Power Distribution System Monitoring - The DeMaDs Approach.](<https://doi.org/10.48550/arxiv.2310.04580>) — broader bibliography / candidate
+- 2023: [An Operational Data-Driven Malfunction Detection Framework for Enhanced Power Distribution System Monitoring – The DeMaDs Approach](<https://doi.org/10.1049/icp.2023.0244>) — broader bibliography / candidate
+- 2023: [An operational data-driven malfunction detection framework for enhanced power distribution system monitoring - the DeMaDs approach](<https://doi.org/10.1049/icp.2023.0244>) — provisional native assignment; metadata batch not accepted
+- 2023: [Authenticated UWB-Based Positioning of Passive Drones](<https://doi.org/10.1109/wfcs57264.2023.10144229>) — provisional native assignment; metadata batch not accepted
+- 2023: [AutomationML use for Safety and Security Risk Assessment in Industrial Control Systems](<https://doi.org/10.1109/etfa54631.2023.10275476>) — provisional native assignment; metadata batch not accepted
+- 2023: [AutomationML use for Safety and Security Risk Assessment in Industrial Control Systems](<https://doi.org/10.1109/ETFA54631.2023.10275476>) — broader bibliography / candidate
+- 2023: [Better Safe Than Sorry: Risk Management Based on a Safety-Augmented Network Intrusion Detection System](<https://doi.org/10.1109/ojies.2023.3297057>) — provisional native assignment; metadata batch not accepted
+- 2023: [Better Safe Than Sorry: Risk Management based on a Safety-augmented Network Intrusion Detection System](<https://doi.org/10.1109/OJIES.2023.3297057>) — broader bibliography / candidate
+- 2023: [Buffer Management for TSN-Enabled End Stations](<https://doi.org/10.1109/WFCS57264.2023.10144243>) — broader bibliography / candidate
+- 2023: [Buffer Management for TSN-Enabled End Stations.](<https://doi.org/10.1109/wfcs57264.2023.10144243>) — broader bibliography / candidate
+- 2023: [Challenges in OT Security and Their Impacts on Safety-Related Cyber-Physical Production Systems](<https://doi.org/10.1007/978-3-662-65004-2_7>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Challenges in OT Security and Their Impacts on Safety-Related Cyber-Physical Production Systems](<https://doi.org/10.1007/978-3-662-65004-2_7>) — broader bibliography / candidate
+- 2023: [Combining Models for Safety and Security Concerns in Automating Digital Production](<https://doi.org/10.1109/INDIN51400.2023.10218184>) — broader bibliography / candidate
+- 2023: [Combining Models for Safety and Security Concerns in Automating Digital Production.](<https://doi.org/10.1109/indin51400.2023.10218184>) — broader bibliography / candidate
+- 2023: [Data-Driven Misconfiguration Detection in Power Systems With Transformer Profile Disaggregation](<https://doi.org/10.1109/access.2023.3300236>) — provisional native assignment; metadata batch not accepted
+- 2023: [Data-Driven Misconfiguration Detection in Power Systems With Transformer Profile Disaggregation](<https://doi.org/10.1109/ACCESS.2023.3300236>) — broader bibliography / candidate
+- 2023: [Determining the Target Security Level for Automated Security Risk Assessments](<https://doi.org/10.1109/indin51400.2023.10217902>) — provisional native assignment; metadata batch not accepted
+- 2023: [Digitalization and IoT for Heat Pumps Task 1: State of the Art Task Report](<https://doi.org/10.23697/cf03-v605>) — provisional native assignment; metadata batch not accepted
+- 2023: [Digitalization and IoT for Heat Pumps Task 3: Data analysis Task Report](<https://doi.org/10.23697/dymh-5x14>) — provisional native assignment; metadata batch not accepted
+- 2023: [Dynamic Deployment of Fault Detection Models](<https://doi.org/10.1109/etfa54631.2023.10275370>) — provisional native assignment; metadata batch not accepted
+- 2023: [Experiences Modeling a OPC UA / DDS Gateway in AADL in the Context of Fog Computing](<https://doi.org/10.1145/3631483.3631490>) — provisional native assignment; metadata batch not accepted
+- 2023: [Experiences Modeling a OPC UA / DDS Gateway in AADL in the Context of Fog Computing](<https://doi.org/10.1145/3631483.3631490>) — broader bibliography / candidate
+- 2023: [FIWARE-based Architecture for Smart Local Energy Communities](<https://doi.org/10.1109/isie51358.2023.10228053>) — provisional native assignment; metadata batch not accepted
+- 2023: [FIWARE-based Architecture for Smart Local Energy Communities](<https://doi.org/10.1109/ISIE51358.2023.10228053>) — broader bibliography / candidate
+- 2023: [Formal Verification of Safety and Security Properties in Industry 4.0 Applications](<https://doi.org/10.1109/etfa54631.2023.10275690>) — provisional native assignment; metadata batch not accepted
+- 2023: [Improving energy community interoperability by utilizing Web of Things](<https://doi.org/10.1007/s00502-023-01152-2>) — provisional native assignment; metadata batch not accepted
+- 2023: [Improving energy community interoperability by utilizing Web of Things](<https://doi.org/10.1007/s00502-023-01152-2>) — broader bibliography / candidate
+- 2023: [Influence of Individual Personality Traits of the Reader on Visual Assessment of Left Ventricular Ejection Fraction: Another Reason to Abandon Visual Assessment](<https://doi.org/10.1016/j.echo.2023.08.015>) — broader bibliography / candidate
+- 2023: [Integrated Safety-Security Risk Assessment for Industrial Control System: An Ontology-based Approach](<https://doi.org/10.1109/etfa54631.2023.10275530>) — provisional native assignment; metadata batch not accepted
+- 2023: [Integrated Safety-Security Risk Assessment for Industrial Control System: An Ontology-based Approach](<https://doi.org/10.1109/ETFA54631.2023.10275530>) — broader bibliography / candidate
+- 2023: [Integrated Safety-Security Risk Assessment for Production Systems: A Use Case Using Bayesian Belief Networks](<https://doi.org/10.1109/indin51400.2023.10217926>) — provisional native assignment; metadata batch not accepted
+- 2023: [Integrated Safety-Security Risk Assessment for Production Systems: A Use Case Using Bayesian Belief Networks](<https://doi.org/10.1109/INDIN51400.2023.10217926>) — broader bibliography / candidate
+- 2023: [Knowledge Representation of Asset Information and Performance in OT Environments](<https://doi.org/10.1109/etfa54631.2023.10275721>) — provisional native assignment; metadata batch not accepted
+- 2023: [Knowledge Representation of Asset Information and Performance in OT Environments](<https://doi.org/10.1109/ETFA54631.2023.10275721>) — broader bibliography / candidate
+- 2023: [Reference Architectures for Closing the IT/OT Gap](<https://doi.org/10.1007/978-3-662-65004-2_4>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Reference Architectures for Closing the IT/OT Gap](<https://doi.org/10.1007/978-3-662-65004-2_4>) — broader bibliography / candidate
+- 2023: [Reference Model for Building Automation](<https://doi.org/10.1109/etfa54631.2023.10275528>) — provisional native assignment; metadata batch not accepted
+- 2023: [Reference Model for Building Automation](<https://doi.org/10.1109/ETFA54631.2023.10275528>) — broader bibliography / candidate
+- 2023: [Safety and Security Requirements in AAS Integration: Use Case Demonstration](<https://doi.org/10.1109/wfcs57264.2023.10144245>) — provisional native assignment; metadata batch not accepted
+- 2023: [Safety and Security: A Field of Tension in Industrial Practice](<https://doi.org/10.1109/indin51400.2023.10217900>) — provisional native assignment; metadata batch not accepted
+- 2023: [Safety and Security: A Field of Tension in Industrial Practice](<https://doi.org/10.1109/INDIN51400.2023.10217900>) — broader bibliography / candidate
+- 2023: [Sensor Node Fault Detection in Wireless Sensor Networks Utilizing Node-Level Diagnostics](<https://doi.org/10.1109/srds60354.2023.00021>) — provisional native assignment; metadata batch not accepted
+- 2023: [The DeMaDs Open Source Modeling Framework for Power System Malfunction Detection](<https://doi.org/10.1109/osmses58477.2023.10089746>) — provisional native assignment; metadata batch not accepted
+- 2023: [The DeMaDs Open Source Modeling Framework for Power System Malfunction Detection](<https://doi.org/10.1109/OSMSES58477.2023.10089746>) — broader bibliography / candidate
+- 2023: [The DeMaDs Open Source Modeling Framework for Power System Malfunction Detection.](<https://doi.org/10.48550/arxiv.2310.06445>) — broader bibliography / candidate
+- 2023: [Towards a Comprehensive Ontology Considering Safety, Security, and Operation Requirements in OT](<https://doi.org/10.1109/etfa54631.2023.10275521>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards a Comprehensive Ontology Considering Safety, Security, and Operation Requirements in OT](<https://doi.org/10.1109/ETFA54631.2023.10275521>) — broader bibliography / candidate
+- 2023: [Towards a Uniform Exchange Format for Home and Building Automation using VDI 3814](<https://doi.org/10.1109/etfa54631.2023.10275701>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards a Uniform Exchange Format for Home and Building Automation using VDI 3814](<https://doi.org/10.34726/5498>) — broader bibliography / candidate
+- 2023: [Towards an Understanding of Trade-Offs Between Blockchain and Alternative Technologies for Inter-organizational Business Process Enactment](<https://doi.org/10.1007/978-3-031-43433-4_3>) — provisional native assignment; metadata batch not accepted
+- 2023: [Towards an Understanding of Trade-Offs Between Blockchain and Alternative Technologies for Inter-organizational Business Process Enactment](<https://doi.org/10.1007/978-3-031-43433-4_3>) — broader bibliography / candidate
+- 2022: [6LoFD: A Failure Detector for 6LoWPAN](<https://doi.org/10.1109/wf-iot54382.2022.10152256>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Model Based Framework for Testing Safety and Security in Operational Technology Environments](<https://doi.org/10.1109/etfa52439.2022.9921549>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Model Based Framework for Testing Safety and Security in Operational Technology Environments](<https://doi.org/10.1109/ETFA52439.2022.9921549>) — broader bibliography / candidate
+- 2022: [A Safety and Security Reference Architecture for Asset Administration Shell Design](<https://doi.org/10.1109/wfcs53837.2022.9779188>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Safety and Security Reference Architecture for Asset Administration Shell Design](<https://doi.org/10.1109/WFCS53837.2022.9779188>) — broader bibliography / candidate
+- 2022: [AVA: A component-oriented abstraction layer for virtual plug&produce automation systems engineering.](<https://doi.org/10.1016/j.jii.2021.100251>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Applying Deep Learning-based concepts for the detection of device misconfigurations in power systems](<https://doi.org/10.1016/j.segan.2022.100851>) — provisional native assignment; metadata batch not accepted
+- 2022: [Applying Deep Learning-based concepts for the detection of device misconfigurations in power systems](<https://doi.org/10.1016/j.segan.2022.100851>) — broader bibliography / candidate
+- 2022: [Automating Safety and Security Risk Assessment in Industrial Control Systems: Challenges and Constraints](<https://doi.org/10.1109/etfa52439.2022.9921517>) — provisional native assignment; metadata batch not accepted
+- 2022: [Automating Safety and Security Risk Assessment in Industrial Control Systems: Challenges and Constraints](<https://doi.org/10.1109/ETFA52439.2022.9921517>) — broader bibliography / candidate
+- 2022: [Blockchain-supported design tool on building element scale](<https://doi.org/10.22260/ISARC2022/0080>) — broader bibliography / candidate
+- 2022: [Blockchain-supported design tool on building element scale](<https://doi.org/10.22260/isarc2022/0080>) — broader bibliography / candidate
+- 2022: [Challenges in OT Security and Their Impacts on Safety-Related Cyber-Physical Production Systems.](<https://doi.org/10.1007/978-3-662-65004-2_7>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Combined Modeling Techniques for Safety and Security in Industrial Automation: A Case Study](<https://doi.org/10.1109/sin56466.2022.9970541>) — provisional native assignment; metadata batch not accepted
+- 2022: [Combined Modeling Techniques for Safety and Security in Industrial Automation: A Case Study](<https://doi.org/10.1109/SIN56466.2022.9970541>) — broader bibliography / candidate
+- 2022: [Comparing Different Persistent Storage Approaches for Containerized Stateful Applications](<https://doi.org/10.1109/etfa52439.2022.9921620>) — provisional native assignment; metadata batch not accepted
+- 2022: [Comparing Different Persistent Storage Approaches for Containerized Stateful Applications](<https://doi.org/10.34726/3361>) — broader bibliography / candidate
+- 2022: [Concurrent OPC UA information model access, enabling real-time OPC UA PubSub](<https://doi.org/10.1109/etfa52439.2022.9921438>) — provisional native assignment; metadata batch not accepted
+- 2022: [Concurrent OPC UA information model access, enabling real-time OPC UA PubSub](<https://doi.org/10.34726/3506>) — broader bibliography / candidate
+- 2022: [Data Driven Transformer Level Misconfiguration Detection in Power Distribution Grids](<https://doi.org/10.1109/smc53654.2022.9945534>) — provisional native assignment; metadata batch not accepted
+- 2022: [Data Driven Transformer Level Misconfiguration Detection in Power Distribution Grids](<https://doi.org/10.34726/4022>) — broader bibliography / candidate
+- 2022: [DiCYCLE: Rethinking the buildings` end-of-life](<https://doi.org/10.35490/ec3.2022.225>) — provisional native assignment; metadata batch not accepted
+- 2022: [DiCYCLE: Rethinking the buildings` end-of-life](<https://doi.org/10.35490/EC3.2022.225>) — broader bibliography / candidate
+- 2022: [Energy Efficient Protocols for LLNs - Metrics and Measurements](<https://doi.org/10.1109/iecon49645.2022.9968967>) — provisional native assignment; metadata batch not accepted
+- 2022: [Energy Efficient Protocols for LLNs - Metrics and Measurements](<https://doi.org/10.1109/IECON49645.2022.9968967>) — broader bibliography / candidate
+- 2022: [Failure Detectors for 6LoWPAN: Model and Implementation](<https://doi.org/10.1109/icecet55527.2022.9872784>) — provisional native assignment; metadata batch not accepted
+- 2022: [Failure Detectors for 6LoWPAN: Model and Implementation](<https://doi.org/10.1109/icecet55527.2022.9872784>) — broader bibliography / candidate
+- 2022: [Framework for the design and automatic deployment of smart grid applications](<https://doi.org/10.1016/j.epsr.2022.108531>) — provisional native assignment; metadata batch not accepted
+- 2022: [Framework for the design and automatic deployment of smart grid applications](<https://doi.org/10.1016/j.epsr.2022.108531>) — broader bibliography / candidate
+- 2022: [Functional Safety Use Cases in the Context of Reconfigurable Manufacturing Systems](<https://doi.org/10.1109/etfa52439.2022.9921448>) — provisional native assignment; metadata batch not accepted
+- 2022: [Functional Safety Use Cases in the Context of Reconfigurable Manufacturing Systems](<https://doi.org/10.1109/ETFA52439.2022.9921448>) — broader bibliography / candidate
+- 2022: [Functional Smart Grid Application Development](<https://doi.org/10.1109/etfa52439.2022.9921444>) — provisional native assignment; metadata batch not accepted
+- 2022: [Functional Smart Grid Application Development](<https://doi.org/10.1109/ETFA52439.2022.9921444>) — broader bibliography / candidate
+- 2022: [Human Perception and Building Automation Systems](<https://doi.org/10.3390/en15051745>) — provisional native assignment; metadata batch not accepted
+- 2022: [Human Perception and Building Automation Systems](<https://doi.org/10.3390/en15051745>) — broader bibliography / candidate
+- 2022: [Ontology for Rating Dependability Attributes](<https://doi.org/10.1109/iecon49645.2022.9968501>) — provisional native assignment; metadata batch not accepted
+- 2022: [Ontology for Rating Dependability Attributes](<https://doi.org/10.1109/IECON49645.2022.9968501>) — broader bibliography / candidate
+- 2022: [Reference Architectures for Closing the IT/OT Gap.](<https://doi.org/10.1007/978-3-662-65004-2_4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Risk Assessments Considering Safety, Security, and Their Interdependencies in OT Environments](<https://doi.org/10.1145/3538969.3543814>) — provisional native assignment; metadata batch not accepted
+- 2022: [Risk Assessments Considering Safety, Security, and Their Interdependencies in OT Environments](<https://doi.org/10.1145/3538969.3543814>) — broader bibliography / candidate
+- 2022: [Seamlessly Interfacing Automation Systems with Simulation Models](<https://doi.org/10.1109/icps51978.2022.9816912>) — provisional native assignment; metadata batch not accepted
+- 2022: [Seamlessly Interfacing Automation Systems with Simulation Models](<https://doi.org/10.1109/ICPS51978.2022.9816912>) — broader bibliography / candidate
+- 2022: [Timing Analysis of TSN-Enabled OPC UA PubSub](<https://doi.org/10.34726/2661>) — broader bibliography / candidate
+- 2022: [Timing Analysis of TSN-Enabled OPC UA PubSub.](<https://doi.org/10.1109/wfcs53837.2022.9779177>) — broader bibliography / candidate
+- 2022: [Undervolting on wireless sensor nodes: a critical perspective](<https://doi.org/10.1145/3491003.3491018>) — provisional native assignment; metadata batch not accepted
+- 2022: [Undervolting on wireless sensor nodes: a critical perspective](<https://doi.org/10.1145/3491003.3491018>) — broader bibliography / candidate
+- 2022: [Utilising Kronecker Algebra to Detect Unexpected Behaviour in Distributed Systems](<https://doi.org/10.1109/isorc52572.2022.9812832>) — provisional native assignment; metadata batch not accepted
+- 2022: [Utilising Kronecker Algebra to Detect Unexpected Behaviour in Distributed Systems](<https://doi.org/10.34726/2581>) — broader bibliography / candidate
+- 2021: [A Centralised or Distributed Risk Assessment using Asset Administration Shell](<https://doi.org/10.1109/etfa45728.2021.9613152>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Centralised or Distributed Risk Assessment using Asset Administration Shell](<https://doi.org/10.1109/etfa45728.2021.9613152>) — broader bibliography / candidate
+- 2021: [A Computational Model for 6LoWPAN Multicast Routing](<https://doi.org/10.1109/wfcs46889.2021.9483604>) — provisional native assignment; metadata batch not accepted
+- 2021: [A Computational Model for 6LoWPAN Multicast Routing](<https://doi.org/10.1109/wfcs46889.2021.9483604>) — broader bibliography / candidate
+- 2021: [AVA: A component-oriented abstraction layer for virtual plug&produce automation systems engineering](<https://doi.org/10.1016/j.jii.2021.100251>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [An Open-Source Wireless Sensor Node Platform with Active Node-Level Reliability for Monitoring Applications](<https://doi.org/10.3390/s21227613>) — provisional native assignment; metadata batch not accepted
+- 2021: [An Open-Source Wireless Sensor Node Platform with Active Node-Level Reliability for Monitoring Applications](<https://doi.org/10.3390/s21227613>) — broader bibliography / candidate
+- 2021: [Analysis of design phase processes with BIM for blockchain implementation](<https://doi.org/10.1201/9781003191476-17>) — broader bibliography / candidate
+- 2021: [Applying High-Performance Bioinformatics Tools for Outlier Detection in Log Data](<https://doi.org/10.48550/arxiv.2101.07113>) — broader bibliography / candidate
+- 2021: [Applying High-Performance Bioinformatics Tools for Outlier Detection in Log Data.](<https://dblp.org/rec/journals/corr/abs-2101-07113>) — broader bibliography / candidate
+- 2021: [Building Blocks for Flexible Functional Safety in Discrete Manufacturing and Process Industries](<https://doi.org/10.1109/etfa45728.2021.9613608>) — provisional native assignment; metadata batch not accepted
+- 2021: [Building Blocks for Flexible Functional Safety in Discrete Manufacturing and Process Industries](<https://doi.org/10.1109/etfa45728.2021.9613608>) — broader bibliography / candidate
+- 2021: [Cobot attack: a security assessment exemplified by a specific collaborative robot](<https://doi.org/10.1016/j.promfg.2021.07.029>) — provisional native assignment; metadata batch not accepted
+- 2021: [Communication and container reconfiguration for cyber-physical production systems](<https://doi.org/10.1109/etfa45728.2021.9613675>) — provisional native assignment; metadata batch not accepted
+- 2021: [Communication and container reconfiguration for cyber-physical production systems](<https://doi.org/10.1109/etfa45728.2021.9613675>) — broader bibliography / candidate
+- 2021: [Decentralized Management Framework for heterogeneous Devices in FM](<https://repositum.tuwien.at/handle/20.500.12708/138387>) — broader bibliography / candidate
+- 2021: [Detection of Misconfigurations in Power Distribution Grids using Deep Learning](<https://doi.org/10.1109/sest50973.2021.9543350>) — provisional native assignment; metadata batch not accepted
+- 2021: [Detection of Misconfigurations in Power Distribution Grids using Deep Learning](<https://doi.org/10.1109/sest50973.2021.9543350>) — broader bibliography / candidate
+- 2021: [Experiences from Adjusting Industrial Software for Worst-Case Execution Time Analysis](<https://doi.org/10.1109/isorc52013.2021.00019>) — provisional native assignment; metadata batch not accepted
+- 2021: [Experiences from Adjusting Industrial Software for Worst-Case Execution Time Analysis](<https://doi.org/10.1109/isorc52013.2021.00019>) — broader bibliography / candidate
+- 2021: [Human Control of Self-Organizing Safety Systems](<https://doi.org/10.1109/sa51175.2021.9507109>) — provisional native assignment; metadata batch not accepted
+- 2021: [Identification of security threats, safety hazards, and interdependencies in industrial edge computing](<https://repositum.tuwien.at/handle/20.500.12708/58647>) — broader bibliography / candidate
+- 2021: [Identification of security threats, safety hazards, and interdependencies in industrial edge computing.](<https://doi.org/10.1145/3453142.3493508>) — broader bibliography / candidate
+- 2021: [Is Arduino a suitable platform for sensor nodes?](<https://doi.org/10.1109/iecon48115.2021.9589479>) — provisional native assignment; metadata batch not accepted
+- 2021: [Is Arduino a suitable platform for sensor nodes?](<https://doi.org/10.1109/iecon48115.2021.9589479>) — broader bibliography / candidate
+- 2021: [Model-driven Engineering of Gateways for Industrial Automation](<https://repositum.tuwien.at/handle/20.500.12708/55618>) — broader bibliography / candidate
+- 2021: [Modelling protocol gateways for cyber-physical systems using Architecture Analysis & Design Language](<https://doi.org/10.1016/j.procir.2021.11.225>) — provisional native assignment; metadata batch not accepted
+- 2021: [Node-level indicators of soft faults in wireless sensor networks](<https://doi.org/10.1109/srds53918.2021.00011>) — provisional native assignment; metadata batch not accepted
+- 2021: [Node-level indicators of soft faults in wireless sensor networks](<https://doi.org/10.1109/srds53918.2021.00011>) — broader bibliography / candidate
+- 2021: [Safety und Security](<https://doi.org/10.1007/s00502-021-00944-8>) — provisional native assignment; metadata batch not accepted
+- 2021: [Safety und Security](<https://doi.org/10.1007/s00502-021-00944-8>) — broader bibliography / candidate
+- 2021: [Safety und Security – ein Spannungsfeld in der industriellen Praxis](<https://doi.org/10.1007/s00502-021-00930-0>) — provisional native assignment; metadata batch not accepted
+- 2021: [Safety und Security – ein Spannungsfeld in der industriellen Praxis](<https://doi.org/10.1007/s00502-021-00930-0>) — broader bibliography / candidate
+- 2021: [Semantic Microservice Framework for Digital Twins](<https://doi.org/10.3390/app11125633>) — provisional native assignment; metadata batch not accepted
+- 2021: [Semantic Microservice Framework for Digital Twins](<https://doi.org/10.3390/app11125633>) — broader bibliography / candidate
+- 2021: [Static Timing Analysis of OPC UA PubSub](<https://doi.org/10.1109/wfcs46889.2021.9483614>) — provisional native assignment; metadata batch not accepted
+- 2021: [Static Timing Analysis of OPC UA PubSub](<https://doi.org/10.1109/wfcs46889.2021.9483614>) — broader bibliography / candidate
+- 2021: [Sustainability Through Cognition Aware Safety Systems - Next Level Human-Machine-Interaction.](<https://dblp.org/rec/journals/corr/abs-2110-07003>) — broader bibliography / candidate
+- 2021: [Sustainability Through Cognition Aware Safety Systems -- Next Level Human-Machine-Interaction](<https://doi.org/10.48550/arxiv.2110.07003>) — provisional native assignment; metadata batch not accepted
+- 2021: [Towards Adding Safety and Security Properties to the Industry 4.0 Asset Administration Shell](<https://doi.org/10.1109/wfcs46889.2021.9483606>) — provisional native assignment; metadata batch not accepted
+- 2021: [Towards Adding Safety and Security Properties to the Industry 4.0 Asset Administration Shell](<https://repositum.tuwien.at/handle/20.500.12708/55650>) — broader bibliography / candidate
+- 2021: [Towards a Threat Modeling Approach Addressing Security and Safety in OT Environments](<https://doi.org/10.1109/wfcs46889.2021.9483591>) — provisional native assignment; metadata batch not accepted
+- 2021: [Towards a Threat Modeling Approach Addressing Security and Safety in OT Environments](<https://doi.org/10.1109/wfcs46889.2021.9483591>) — broader bibliography / candidate
+- 2021: [Transforming OPC UA Information Models into Domain-Specific Ontologies](<https://doi.org/10.1109/icps49255.2021.9468254>) — provisional native assignment; metadata batch not accepted
+- 2021: [Transforming OPC UA Information Models into Domain-Specific Ontologies](<https://doi.org/10.1109/icps49255.2021.9468254>) — broader bibliography / candidate
+- 2021: [Tunnelling and Mirroring Operational Technology Data with IP-based Middlewares](<https://doi.org/10.1109/icit46573.2021.9453658>) — provisional native assignment; metadata batch not accepted
+- 2021: [Tunnelling and Mirroring Operational Technology Data with IP-based Middlewares](<https://doi.org/10.1109/icit46573.2021.9453658>) — broader bibliography / candidate
+- 2020: [A general variable neighborhood search for simulation-based energy-aware flow shop scheduling](<https://repositum.tuwien.at/handle/20.500.12708/58265>) — broader bibliography / candidate
+- 2020: [Analysis of Design Phase Processes with BIM for Blockchain Implementation](<https://doi.org/10.2139/ssrn.3577529>) — broader bibliography / candidate
+- 2020: [Creating Character-based Templates for Log Data to Enable Security Event Classification](<https://doi.org/10.1145/3320269.3384722>) — provisional native assignment; metadata batch not accepted
+- 2020: [Creating Character-based Templates for Log Data to Enable Security Event Classification](<https://doi.org/10.1145/3320269.3384722>) — broader bibliography / candidate
+- 2020: [Flexible Safety Systems for Smart Manufacturing](<https://doi.org/10.1109/etfa46521.2020.9211905>) — provisional native assignment; metadata batch not accepted
+- 2020: [Flexible Safety Systems for Smart Manufacturing](<https://doi.org/10.1109/etfa46521.2020.9211905>) — broader bibliography / candidate
+- 2020: [Generic Digital Twin Architecture for Industrial Energy Systems](<https://doi.org/10.3390/app10248903>) — provisional native assignment; metadata batch not accepted
+- 2020: [Generic Digital Twin Architecture for Industrial Energy Systems](<https://doi.org/10.3390/app10248903>) — broader bibliography / candidate
+- 2020: [Metaheuristic Simulation-based Production Planning for Energy Efficiency: A Case Study](<https://doi.org/10.11128/sne.30.tn.10523>) — provisional native assignment; metadata batch not accepted
+- 2020: [Metaheuristic Simulation-based Production Planning for Energy Efficiency: A Case Study](<https://doi.org/10.11128/sne.30.tn.10523>) — broader bibliography / candidate
+- 2020: [Model-Based Virtual Components in Event-Based Controls: Linking the FMI and IEC 61499](<https://doi.org/10.3390/app10051611>) — provisional native assignment; metadata batch not accepted
+- 2020: [Model-Based Virtual Components in Event-Based Controls: Linking the FMI and IEC 61499](<https://doi.org/10.3390/app10051611>) — broader bibliography / candidate
+- 2020: [Modelling thermal-hydraulic effects of zinc borate deposits in the PWR core after LOCA - Experimental strategies and test facilities](<https://www.hzdr.de/publications/Publ-31310>) — broader bibliography / candidate
+- 2020: [Ontology-Based Model Identification of Industrial Energy Systems](<https://doi.org/10.1109/isie45063.2020.9152386>) — provisional native assignment; metadata batch not accepted
+- 2020: [Ontology-Based Model Identification of Industrial Energy Systems](<https://doi.org/10.1109/isie45063.2020.9152386>) — broader bibliography / candidate
+- 2020: [Open Monitoring Platform for Mobile Broadband](<https://doi.org/10.1109/vtc2020-spring48590.2020.9128798>) — provisional native assignment; metadata batch not accepted
+- 2020: [Open Monitoring Platform for Mobile Broadband](<https://doi.org/10.1109/vtc2020-spring48590.2020.9128798>) — broader bibliography / candidate
+- 2020: [Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0](<https://doi.org/10.1007/978-3-662-45537-1_94-2>) — broader bibliography / candidate
+- 2020: [Self-Configuring Safety Networks](<https://doi.org/10.1007/978-3-662-59895-5_17>) — provisional native assignment; metadata batch not accepted
+- 2020: [Self-Configuring Safety Networks](<https://doi.org/10.1007/978-3-662-59895-5_17>) — broader bibliography / candidate
+- 2020: [Semantics for Cyber-Physical Systems: A Cross-Domain Perspective](<https://doi.org/10.3233/sw-190381>) — broader bibliography / candidate
+- 2020: [Semantics for Cyber-Physical Systems: A cross-domain perspective.](<https://doi.org/10.3233/sw-190381>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Smart Manufacturing Retrofit for Brownfield Systems](<https://doi.org/10.1016/j.promfg.2020.02.085>) — provisional native assignment; metadata batch not accepted
+- 2020: [SoK](<https://doi.org/10.1145/3407023.3407027>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [SoK: a taxonomy for anomaly detection in wireless sensor networks focused on node-level techniques](<https://doi.org/10.1145/3407023.3407027>) — broader bibliography / candidate
+- 2020: [SoK: a taxonomy for anomaly detection in wireless sensor networks focused on node-level techniques.](<https://doi.org/10.1145/3407023.3407027>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Towards Consolidating Industrial Use Cases on a Common Fog Computing Platform](<https://doi.org/10.1109/etfa46521.2020.9211885>) — provisional native assignment; metadata batch not accepted
+- 2020: [Towards Consolidating Industrial Use Cases on a Common Fog Computing Platform](<https://doi.org/10.1109/etfa46521.2020.9211885>) — broader bibliography / candidate
+- 2020: [Towards Data-Driven Malfunctioning Detection in Public and Industrial Power Grids](<https://doi.org/10.1109/etfa46521.2020.9212178>) — provisional native assignment; metadata batch not accepted
+- 2020: [Towards Data-Driven Malfunctioning Detection in Public and Industrial Power Grids](<https://doi.org/10.1109/etfa46521.2020.9212178>) — broader bibliography / candidate
+- 2019: [A Model-Driven and Ontology-based Engineering Approach for Smart Grid Automation Applications](<https://doi.org/10.1109/iecon.2019.8927139>) — provisional native assignment; metadata batch not accepted
+- 2019: [A Model-Driven and Ontology-based Engineering Approach for Smart Grid Automation Applications](<https://doi.org/10.1109/iecon.2019.8927139>) — broader bibliography / candidate
+- 2019: [A Novel Ontology-Based Smart Service Architecture for Data-Driven Model Development](<https://repositum.tuwien.at/handle/20.500.12708/58005>) — broader bibliography / candidate
+- 2019: [AECID-PG: A Tree-Based Log Parser Generator To Enable Log Analysis](<https://dblp.uni-trier.de/db/conf/im/im2019.html#WurzenbergerLSK19>) — provisional native assignment; metadata batch not accepted
+- 2019: [Assuring Compliance with Protection Profiles with ThreatGet](<https://doi.org/10.1007/978-3-030-26250-1_5>) — provisional native assignment; metadata batch not accepted
+- 2019: [Assuring compliance with protection profiles with ThreatGet](<https://repositum.tuwien.at/handle/20.500.12708/58030>) — broader bibliography / candidate
+- 2019: [Comparison of Data-Driven Thermal Building Models for Model Predictive Control](<https://doi.org/10.13044/j.sdewes.d7.0286>) — broader bibliography / candidate
+- 2019: [Comparison of Data-Driven Thermal Building Models for Model Predictive Control](<https://doi.org/10.13044/j.sdewes.d7.0286>) — broader bibliography / candidate
+- 2019: [Knowledge-based building management combining human perception and building automation systems](<https://doi.org/10.1109/sa47457.2019.8938043>) — provisional native assignment; metadata batch not accepted
+- 2019: [Knowledge-based building management combining human perception and building automation systems](<https://repositum.tuwien.at/handle/20.500.12708/57823>) — broader bibliography / candidate
+- 2019: [Manufacturing process data analysis pipelines: a requirements analysis and survey](<https://doi.org/10.1186/s40537-018-0162-3>) — provisional native assignment; metadata batch not accepted
+- 2019: [Manufacturing process data analysis pipelines: a requirements analysis and survey](<https://doi.org/10.1186/s40537-018-0162-3>) — broader bibliography / candidate
+- 2019: [Ontology-Based OPC UA Data Access via Custom Property Functions](<https://doi.org/10.1109/etfa.2019.8869436>) — provisional native assignment; metadata batch not accepted
+- 2019: [Ontology-Based OPC UA Data Access via Custom Property Functions](<https://doi.org/10.1109/etfa.2019.8869436>) — broader bibliography / candidate
+- 2019: [Platform-independent Modeling for Simulation-based Energy Optimization in Industrial Production](<https://doi.org/10.5013/ijssst.a.20.06.10>) — broader bibliography / candidate
+- 2019: [Query Performance Evaluation of Sensor Data Integration Methods for Knowledge Graphs](<https://doi.org/10.1109/bdkcse48644.2019.9010668>) — provisional native assignment; metadata batch not accepted
+- 2019: [Query Performance Evaluation of Sensor Data Integration Methods for Knowledge Graphs](<https://repositum.tuwien.at/handle/20.500.12708/58032>) — broader bibliography / candidate
+- 2019: [RPDEVS Abstract Simulator](<https://doi.org/10.11128/sne.29.tn.10473>) — provisional native assignment; metadata batch not accepted
+- 2019: [RPDEVS Abstract Simulator](<https://doi.org/10.11128/arep.57>) — broader bibliography / candidate
+- 2019: [Semantics for Cyber-Physical Systems: A cross-domain perspective](<https://doi.org/10.3233/sw-190381>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Simulation of RPDEVS Models of Logic Gates](<https://doi.org/10.11128/sne.29.tn.10474>) — provisional native assignment; metadata batch not accepted
+- 2019: [Simulation of RPDEVS Models of Logic Gates](<https://repositum.tuwien.at/handle/20.500.12708/58017>) — broader bibliography / candidate
+- 2019: [Smart Manufacturing Retrofit for Brownfield Systems](<https://doi.org/10.1016/j.promfg.2020.02.085>) — broader bibliography / candidate
+- 2018: [A control system for tunnel boring machines in jointed rock](<https://doi.org/10.1201/9780203747810-78>) — broader bibliography / candidate
+- 2018: [A methodology for creating reusable ontologies](<https://doi.org/10.1109/icphys.2018.8387639>) — provisional native assignment; metadata batch not accepted
+- 2018: [A methodology for creating reusable ontologies](<https://doi.org/10.1109/icphys.2018.8387639>) — broader bibliography / candidate
+- 2018: [Adaptive learning-based time series prediction framework for building energy management](<https://doi.org/10.1109/ieses.2018.8349919>) — provisional native assignment; metadata batch not accepted
+- 2018: [Adaptive learning-based time series prediction framework for building energy management](<https://doi.org/10.1109/ieses.2018.8349919>) — broader bibliography / candidate
+- 2018: [Context-aware optimization strategies for universal application in smart building energy management](<https://doi.org/10.1109/indin.2018.8472000>) — provisional native assignment; metadata batch not accepted
+- 2018: [Context-aware optimization strategies for universal application in smart building energy management](<https://doi.org/10.1109/indin.2018.8472000>) — broader bibliography / candidate
+- 2018: [Design and Implementation of a Negative Voltage Fault Injection Attack Prototype](<https://doi.org/10.5281/zenodo.2164595>) — provisional native assignment; metadata batch not accepted
+- 2018: [Design and Implementation of a Negative Voltage Fault Injection Attack Prototype](<https://repositum.tuwien.at/handle/20.500.12708/57623>) — broader bibliography / candidate
+- 2018: [Digitalization & Facility Management: Energy Flexibility of Existing Buildings](<https://doi.org/10.34749/jfm.2019.2996>) — provisional native assignment; metadata batch not accepted
+- 2018: [More Deterministic Product Ramp-up in Cloud Manufacturing Scenarios](<https://doi.org/10.1007/978-3-658-11667-5_10>) — provisional native assignment; metadata batch not accepted
+- 2018: [More Deterministic Product Ramp-up in Cloud Manufacturing Scenarios](<https://doi.org/10.1007/978-3-658-11667-5_10>) — broader bibliography / candidate
+- 2018: [Multiscaled Experimental Investigations of Corrosion and Precipitation Processes After Loss-of-Coolant Accidents in Pressurized Water Reactors](<https://doi.org/10.1080/00295450.2018.1499324>) — broader bibliography / candidate
+- 2018: [Ontology-Based Optimization of Building Automation Systems](<https://doi.org/10.1109/iecon.2018.8591703>) — provisional native assignment; metadata batch not accepted
+- 2018: [Ontology-based Optimization of Building Automation Systems](<https://repositum.tuwien.at/handle/20.500.12708/57609>) — broader bibliography / candidate
+- 2018: [RPDEVS: Revising the Parallel Discrete Event System Specification](<https://doi.org/10.1016/j.ifacol.2018.03.042>) — provisional native assignment; metadata batch not accepted
+- 2018: [RPDEVS: Revising the Parallel Discrete Event System Specification](<https://doi.org/10.1016/j.ifacol.2018.03.042>) — broader bibliography / candidate
+- 2018: [Security and Privacy Implementations within the AnyPLACE Energy Management Solution](<https://doi.org/10.1109/etfa.2018.8502507>) — broader bibliography / candidate
+- 2018: [Security and Privacy Implementations within the AnyPLACE Energy Management Solution.](<https://doi.org/10.1109/etfa.2018.8502507>) — broader bibliography / candidate
+- 2018: [Self-Configuring Safety Networks](<https://repositum.tuwien.at/handle/20.500.12708/57524>) — broader bibliography / candidate
+- 2018: [Simplifying functional safety communication in modular, heterogeneous production lines](<https://doi.org/10.1109/wfcs.2018.8402371>) — provisional native assignment; metadata batch not accepted
+- 2018: [Simplifying functional safety communication in modular, heterogeneous production lines](<https://repositum.tuwien.at/handle/20.500.12708/57523>) — broader bibliography / candidate
+- 2018: [Simulation-based Assessment of Energy Efficiency in Industry: Comparison of Hybrid Simulation Approaches](<https://doi.org/10.1016/j.ifacol.2018.03.117>) — provisional native assignment; metadata batch not accepted
+- 2018: [Simulation-based Assessment of Energy Efficiency in Industry: Comparison of Hybrid Simulation Approaches](<https://doi.org/10.1016/j.ifacol.2018.03.117>) — broader bibliography / candidate
+- 2018: [The Industrial Information Technology Handbook](<https://doi.org/10.1201/9781315220758>) — broader bibliography / candidate
+- 2018: [The need for efficient multicast routing in low-power IPv6 mesh networks](<https://doi.org/10.1109/wfcs.2018.8402381>) — provisional native assignment; metadata batch not accepted
+- 2018: [The need for efficient multicast routing in low-power IPv6 mesh networks](<https://doi.org/10.1109/wfcs.2018.8402381>) — broader bibliography / candidate
+- 2018: [Throttled service calls in OPC UA](<https://doi.org/10.1109/icit.2018.8352430>) — provisional native assignment; metadata batch not accepted
+- 2018: [Throttled service calls in OPC UA](<https://doi.org/10.1109/icit.2018.8352430>) — broader bibliography / candidate
+- 2018: [Towards Model-Driven Development of Hybrid Simulation Models in Industrial Engineering](<https://doi.org/10.1109/iecon.2018.8592811>) — broader bibliography / candidate
+- 2018: [Towards Model-Driven Development of Hybrid Simulation Models in Industrial Engineering.](<https://doi.org/10.1109/iecon.2018.8592811>) — broader bibliography / candidate
+- 2018: [Use Cases for Improved Analysis of Energy and Comfort Related Parameters Based on BIM and BEMS Data](<https://doi.org/10.1007/978-3-319-91638-5_22>) — provisional native assignment; metadata batch not accepted
+- 2018: [Use Cases for Improved Analysis of Energy and Comfort Related Parameters Based on BIM and BEMS Data](<https://doi.org/10.1007/978-3-319-91638-5_22>) — broader bibliography / candidate
+- 2017: [A Deterministic Product Ramp-up Process: How to Integrate a Multi-Disciplinary Knowledge Base](<https://doi.org/10.1007/978-3-319-56345-9_15>) — provisional native assignment; metadata batch not accepted
+- 2017: [A Deterministic Product Ramp-up Process: How to Integrate a Multi-Disciplinary Knowledge Base](<https://doi.org/10.1007/978-3-319-56345-9_15>) — broader bibliography / candidate
+- 2017: [A distributed multi-agent system for switching optimization in low-voltage power grids](<https://doi.org/10.1109/etfa.2017.8247680>) — provisional native assignment; metadata batch not accepted
+- 2017: [A distributed multi-agent system for switching optimization in low-voltage power grids](<https://repositum.tuwien.at/handle/20.500.12708/57074>) — broader bibliography / candidate
+- 2017: [Applying High-Performance Bioinformatics Tools for Outlier Detection in Log Data.](<https://doi.org/10.1109/cybconf.2017.7985759>) — broader bibliography / candidate
+- 2017: [Applying high-performance bioinformatics tools for outlier detection in log data](<https://doi.org/10.1109/cybconf.2017.7985760>) — provisional native assignment; metadata batch not accepted
+- 2017: [Applying high-performance bioinformatics tools for outlier detection in log data](<https://doi.org/10.1109/cybconf.2017.7985760>) — broader bibliography / candidate
+- 2017: [Coordinating Redundant OPC UA Servers](<https://repositum.tuwien.at/handle/20.500.12708/57154>) — broader bibliography / candidate
+- 2017: [Coordinating redundant OPC UA servers](<https://doi.org/10.1109/etfa.2017.8247568>) — provisional native assignment; metadata batch not accepted
+- 2017: [Enabling Hardware-in-the-Loop for Building Automation Networks: A Case Study for BACnet and PowerDEVS](<https://repositum.tuwien.at/handle/20.500.12708/57046>) — broader bibliography / candidate
+- 2017: [Enabling hardware-in-the-loop for building automation networks: A case study for BACnet and PowerDEVS](<https://doi.org/10.1109/iecon.2017.8217425>) — provisional native assignment; metadata batch not accepted
+- 2017: [Engineering Smart Grids: Applying Model-Driven Development from Use Case Design to Deployment](<https://doi.org/10.3390/en10030374>) — provisional native assignment; metadata batch not accepted
+- 2017: [Engineering Smart Grids: Applying Model-Driven Development from Use Case Design to Deployment](<https://doi.org/10.3390/en10030374>) — broader bibliography / candidate
+- 2017: [Gebäudemanagement durch Wissensbasierte Systeme](<https://doi.org/10.1007/978-3-662-55232-2_8>) — provisional native assignment; metadata batch not accepted
+- 2017: [Gebäudemanagement durch Wissensbasierte Systeme](<https://doi.org/10.1007/978-3-662-55232-2_8>) — broader bibliography / candidate
+- 2017: [Incremental Clustering for Semi-Supervised Anomaly Detection applied on Log Data](<https://doi.org/10.1145/3098954.3098973>) — provisional native assignment; metadata batch not accepted
+- 2017: [Incremental Clustering for Semi-Supervised Anomaly Detection applied on Log Data](<https://doi.org/10.1145/3098954.3098973>) — broader bibliography / candidate
+- 2017: [KNX IPv6: Design Issues and Proposed Architecture](<https://repositum.tuwien.at/handle/20.500.12708/57043>) — broader bibliography / candidate
+- 2017: [KNX IPv6: Design issues and proposed architecture](<https://doi.org/10.1109/wfcs.2017.7991951>) — provisional native assignment; metadata batch not accepted
+- 2017: [Modeling framework for IoT integration of building automation systems](<https://doi.org/10.1515/auto-2017-0014>) — provisional native assignment; metadata batch not accepted
+- 2017: [Modeling framework for IoT integration of building automation systems](<https://doi.org/10.1515/auto-2017-0014>) — broader bibliography / candidate
+- 2017: [Modular Hybrid Modeling based on DEVS for Interdisciplinary Simulation of Production Systems](<https://repositum.tuwien.at/handle/20.500.12708/57160>) — broader bibliography / candidate
+- 2017: [Ontology-based generation of optimization problems for building energy management](<https://doi.org/10.1109/etfa.2017.8247565>) — provisional native assignment; metadata batch not accepted
+- 2017: [Ontology-based generation of optimization problems for building energy management](<https://doi.org/10.1109/etfa.2017.8247565>) — broader bibliography / candidate
+- 2017: [Open and Secure: Amending the Security of the BSI Smart Metering Infrastructure to Smart Home Applications via the Smart Meter Gateway](<https://doi.org/10.1007/978-3-319-66553-5_10>) — provisional native assignment; metadata batch not accepted
+- 2017: [Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0.](<https://doi.org/10.1007/978-3-662-53248-5_94>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Semantic Building Systems Modeling for Advanced Data Analytics for Energy Efficiency](<https://repositum.tuwien.at/handle/20.500.12708/57054>) — broader bibliography / candidate
+- 2017: [Semantic Building Systems Modeling for Advanced Data Analytics for Energy Efficiency](<https://doi.org/10.26868/25222708.2017.161>) — broader bibliography / candidate
+- 2017: [Semantic interface for machine-to-machine communication in building automation](<https://doi.org/10.1109/wfcs.2017.7991956>) — broader bibliography / candidate
+- 2017: [Semantic interface for machine-to-machine communication in building automation.](<https://doi.org/10.1109/wfcs.2017.7991956>) — broader bibliography / candidate
+- 2017: [Semi-automated engineering in building automation systems and management integration](<https://doi.org/10.1109/isie.2017.8001472>) — provisional native assignment; metadata batch not accepted
+- 2017: [Semi-automated engineering in building automation systems and management integration](<https://doi.org/10.1109/isie.2017.8001472>) — broader bibliography / candidate
+- 2017: [Service-Oriented Architectures for Interoperability in Industrial Enterprises](<https://doi.org/10.1007/978-3-319-56345-9_14>) — provisional native assignment; metadata batch not accepted
+- 2017: [Service-Oriented Architectures for Interoperability in Industrial Enterprises](<https://doi.org/10.1007/978-3-319-56345-9_14>) — broader bibliography / candidate
+- 2017: [Surveying the features of industrial SOAs](<https://doi.org/10.1109/icit.2017.7915533>) — provisional native assignment; metadata batch not accepted
+- 2017: [Surveying the features of industrial SOAs](<https://doi.org/10.1109/icit.2017.7915533>) — broader bibliography / candidate
+- 2016: [A Comprehensive Dependability Approach for Building Automation Networks](<https://doi.org/10.3217/jucs-022-09-1225>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Comprehensive Dependability Approach for Building Automation Networks.](<https://dblp.org/rec/journals/jucs/KrammerKS16>) — broader bibliography / candidate
+- 2016: [A Systematic Approach to OPC UA Information Model Design](<https://doi.org/10.1016/j.procir.2016.11.056>) — provisional native assignment; metadata batch not accepted
+- 2016: [A generic dependability layer for building automation networks](<https://doi.org/10.1109/wfcs.2016.7496536>) — provisional native assignment; metadata batch not accepted
+- 2016: [A generic dependability layer for building automation networks](<https://doi.org/10.1109/wfcs.2016.7496536>) — broader bibliography / candidate
+- 2016: [A middleware architecture for vertical integration](<https://doi.org/10.1109/cpps.2016.7483915>) — provisional native assignment; metadata batch not accepted
+- 2016: [A middleware architecture for vertical integration](<https://doi.org/10.1109/cpps.2016.7483915>) — broader bibliography / candidate
+- 2016: [A systematic approach to OPC UA information model design](<https://repositum.tuwien.at/handle/20.500.12708/67460>) — broader bibliography / candidate
+- 2016: [An advanced data analytics framework for energy efficiency in buildings](<https://doi.org/10.1109/etfa.2016.7733630>) — provisional native assignment; metadata batch not accepted
+- 2016: [An advanced data analytics framework for energy efficiency in buildings](<https://doi.org/10.1109/etfa.2016.7733630>) — broader bibliography / candidate
+- 2016: [Applying the SGAM methodology for rapid prototyping of smart Grid applications](<https://doi.org/10.1109/iecon.2016.7794057>) — provisional native assignment; metadata batch not accepted
+- 2016: [Applying the SGAM methodology for rapid prototyping of smart Grid applications](<https://doi.org/10.1109/iecon.2016.7794057>) — broader bibliography / candidate
+- 2016: [Building automation systems: Concepts and technology review](<https://doi.org/10.1016/j.csi.2015.11.005>) — broader bibliography / candidate
+- 2016: [Building automation systems: Concepts and technology review.](<https://doi.org/10.1016/j.csi.2015.11.005>) — broader bibliography / candidate
+- 2016: [Co-operative peer-to-peer systems for industrial middleware](<https://doi.org/10.1109/wfcs.2016.7496497>) — provisional native assignment; metadata batch not accepted
+- 2016: [Co-operative peer-to-peer systems for industrial middleware](<https://doi.org/10.1109/wfcs.2016.7496497>) — broader bibliography / candidate
+- 2016: [Discovering Insider Threats from Log Data with High-Performance Bioinformatics Tools](<https://doi.org/10.1145/2995959.2995973>) — provisional native assignment; metadata batch not accepted
+- 2016: [Discovering Insider Threats from Log Data with High-Performance Bioinformatics Tools.](<https://dblp.org/rec/conf/ccs/WurzenbergerSFK16>) — broader bibliography / candidate
+- 2016: [Discovery in SOA-governed industrial middleware with mDNS and DNS-SD](<https://doi.org/10.1109/etfa.2016.7733529>) — provisional native assignment; metadata batch not accepted
+- 2016: [Discovery in SOA-governed industrial middleware with mDNS and DNS-SD](<https://doi.org/10.1109/etfa.2016.7733529>) — broader bibliography / candidate
+- 2016: [Efficient High-Speed WPA2 Brute Force Attacks Using Scalable Low-Cost FPGA Clustering](<https://doi.org/10.1007/978-3-662-53140-2_27>) — provisional native assignment; metadata batch not accepted
+- 2016: [Efficient High-Speed WPA2 Brute Force Attacks using Scalable Low-Cost FPGA Clustering \[Extended Version\]](<https://doi.org/10.48550/arxiv.1605.07819>) — provisional native assignment; metadata batch not accepted
+- 2016: [Efficient High-Speed WPA2 Brute Force Attacks using Scalable Low-Cost FPGA Clustering \[Extended Version\].](<https://dblp.org/rec/journals/corr/KammerstetterMB16>) — broader bibliography / candidate
+- 2016: [Efficient High-Speed WPA2 Brute Force Attacks using Scalable Low-Cost FPGA Clustering.](<https://dblp.org/rec/journals/iacr/KammerstetterMB16>) — broader bibliography / candidate
+- 2016: [Embedded Security Testing with Peripheral Device Caching and Runtime Program State Approximation](<https://www.thinkmind.org/download.php?articleid=securware_2016_2_10_30082>) — provisional native assignment; metadata batch not accepted
+- 2016: [Gebäudemanagement durch Wissensbasierte Systeme](<https://repositum.tuwien.at/handle/20.500.12708/56728>) — broader bibliography / candidate
+- 2016: [IMU-based smart fitness devices for weight training](<https://doi.org/10.1109/iecon.2016.7793510>) — provisional native assignment; metadata batch not accepted
+- 2016: [IMU-based smart fitness devices for weight training](<https://doi.org/10.1109/iecon.2016.7793510>) — broader bibliography / candidate
+- 2016: [Increasing security and availability in KNX networks.](<https://dblp.org/rec/conf/sicherheit/GlanzerKK16>) — broader bibliography / candidate
+- 2016: [Integration von KNX Netzwerken in das Internet der Dinge: Die KNX Web Services Spezifikation](<https://repositum.tuwien.at/handle/20.500.12708/56700>) — broader bibliography / candidate
+- 2016: [Intelligent control of streetlights based on sensor fusion](<https://repositum.tuwien.at/handle/20.500.12708/56652>) — broader bibliography / candidate
+- 2016: [Investigations About Released Debris and Corrosion Products and Their Impact to Head Loss Build Up and Decay Heat Removal Under Water-Chemical PWR-LOCA Conditions](<https://doi.org/10.1115/icone24-60261>) — broader bibliography / candidate
+- 2016: [IoT integration based on the KNX Web services specification](<https://repositum.tuwien.at/handle/20.500.12708/56697>) — broader bibliography / candidate
+- 2016: [KNX IPv6](<https://repositum.tuwien.at/handle/20.500.12708/56642>) — broader bibliography / candidate
+- 2016: [Linked data for building management](<https://doi.org/10.1109/iecon.2016.7793781>) — provisional native assignment; metadata batch not accepted
+- 2016: [Linked data for building management](<https://doi.org/10.1109/iecon.2016.7793781>) — broader bibliography / candidate
+- 2016: [Methodical Reference Architecture Development Progress](<https://repositum.tuwien.at/handle/20.500.12708/75506>) — broader bibliography / candidate
+- 2016: [Modeling techniques for integrated simulation of industrial systems based on hybrid PDEVS](<https://doi.org/10.1109/mscpes.2016.7480221>) — provisional native assignment; metadata batch not accepted
+- 2016: [Modeling techniques for integrated simulation of industrial systems based on hybrid PDEVS](<https://doi.org/10.1109/mscpes.2016.7480221>) — broader bibliography / candidate
+- 2016: [Ontology-based abstraction layer for smart grid interaction in building energy management systems](<https://doi.org/10.1109/energycon.2016.7513991>) — provisional native assignment; metadata batch not accepted
+- 2016: [Ontology-based abstraction layer for smart grid interaction in building energy management systems](<https://doi.org/10.1109/energycon.2016.7513991>) — broader bibliography / candidate
+- 2016: [Open traffic data platform for scenario-based control](<https://doi.org/10.1109/iecon.2016.7793132>) — provisional native assignment; metadata batch not accepted
+- 2016: [Open traffic data platform for scenario-based control](<https://doi.org/10.1109/iecon.2016.7793132>) — broader bibliography / candidate
+- 2016: [Product Ramp-up for Semiconductor Manufacturing Automated Recommendation of Control System Setup](<https://doi.org/10.1007/978-3-319-41490-4_9>) — provisional native assignment; metadata batch not accepted
+- 2016: [Product Ramp-up for Semiconductor Manufacturing Automated Recommendation of Control System Setup](<https://repositum.tuwien.at/handle/20.500.12708/29241>) — broader bibliography / candidate
+- 2016: [Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0](<https://doi.org/10.1007/978-3-662-45537-1_94-1>) — broader bibliography / candidate
+- 2016: [Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0](<https://doi.org/10.1007/978-3-662-53248-5_94>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2016: [Reference Architecture as Foundation for Risk and Threat Analysis](<https://repositum.tuwien.at/handle/20.500.12708/75616>) — broader bibliography / candidate
+- 2016: [Reliable IP based communication for fire alarm systems](<https://doi.org/10.1109/isie.2016.7744866>) — provisional native assignment; metadata batch not accepted
+- 2016: [Reliable IP based communication for fire alarm systems](<https://doi.org/10.1109/isie.2016.7744866>) — broader bibliography / candidate
+- 2016: [Reliable control network gateways for building automation networks](<https://doi.org/10.1109/ebccsp.2016.7605254>) — provisional native assignment; metadata batch not accepted
+- 2016: [Reliable control network gateways for building automation networks](<https://doi.org/10.1109/ebccsp.2016.7605254>) — broader bibliography / candidate
+- 2016: [Secure Control Applications in Smart Homes and Buildings.](<https://dblp.org/rec/journals/jucs/PrausKP16>) — broader bibliography / candidate
+- 2016: [Semantic integration in Building Automation - A case study for KNX oBIX and Semantic Web applications](<https://repositum.tuwien.at/handle/20.500.12708/56729>) — broader bibliography / candidate
+- 2016: [Semantics for smart control of building automation](<https://doi.org/10.1109/isie.2016.7745041>) — provisional native assignment; metadata batch not accepted
+- 2016: [Semantics for smart control of building automation](<https://doi.org/10.1109/isie.2016.7745041>) — broader bibliography / candidate
+- 2016: [Software security requirements in building automation.](<https://dblp.org/rec/conf/sicherheit/PrausKP16>) — broader bibliography / candidate
+- 2016: [Thermal-Hydraulic Investigations to the Flow of Model Gases at a PWR Fuel Assembly Dummy and Overflow of Air Above the Top of the Dummy](<https://doi.org/10.1115/icone24-61007>) — broader bibliography / candidate
+- 2016: [Towards Extending the Parallel-DEVS Formalism to Improve Component Modularity](<https://repositum.tuwien.at/handle/20.500.12708/56655>) — broader bibliography / candidate
+- 2016: [Vertical integration in industrial enterprises and distributed middleware](<https://doi.org/10.1504/ijipt.2016.079547>) — provisional native assignment; metadata batch not accepted
+- 2016: [Vertical integration in industrial enterprises and distributed middleware](<https://doi.org/10.1504/ijipt.2016.079547>) — broader bibliography / candidate
+- 2016: [Zinc corrosion after loss-of-coolant accidents in pressurized water reactors – Thermo- and fluid-dynamic effects](<https://doi.org/10.1016/j.nucengdes.2016.06.006>) — broader bibliography / candidate

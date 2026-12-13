@@ -1,0 +1,148 @@
+# Thomas Meyer
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **141**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Compiling Defeasible Inference: A Dynamic Approach To System Z.](<https://doi.org/10.24963/kr.2026/57>) — broader bibliography / candidate
+- 2026: [Defeasible Reasoning.](<https://dblp.org/rec/conf/dlog/Meyer26>) — broader bibliography / candidate
+- 2026: [Deontic Defeasible Description Logic.](<https://dblp.org/rec/conf/dlog/CasiniMPT26>) — broader bibliography / candidate
+- 2026: [First Steps Towards Human-AI Ranking Aggregation.](<https://dblp.org/rec/conf/skilled-llms/KargeFGHMM26>) — broader bibliography / candidate
+- 2026: [Standpoint Logics with Defeasible Beliefs.](<https://doi.org/10.48550/arxiv.2606.08503>) — broader bibliography / candidate
+- 2025: [An Analysis of the Role of Syntax in Inductive Inference.](<https://doi.org/10.24963/kr.2025/39>) — broader bibliography / candidate
+- 2025: [Axiomatics of Restricted Choices by Linear Orders of Sets with Minimum as Fallback.](<https://doi.org/10.1007/978-3-032-04590-4_5>) — broader bibliography / candidate
+- 2025: [Axiomatics of Restricted Choices by Linear Orders of Sets with Minimum as Fallback.](<https://doi.org/10.48550/arxiv.2506.03315>) — broader bibliography / candidate
+- 2025: [Defeasible Conditionals using Answer Set Programming.](<https://doi.org/10.4204/eptcs.439.15>) — broader bibliography / candidate
+- 2025: [Extending Defeasibility for Propositional Standpoint Logics.](<https://doi.org/10.1007/978-3-032-04590-4_4>) — broader bibliography / candidate
+- 2025: [Extending Defeasibility for Propositional Standpoint Logics.](<https://doi.org/10.48550/arxiv.2507.10133>) — broader bibliography / candidate
+- 2025: [Integrating private assets in a total portfolio approach](<https://doi.org/10.69554/tfxb7809>) — broader bibliography / candidate
+- 2025: [Rational Inference in Formal Concept Analysis](<https://doi.org/10.13140/rg.2.2.12284.24968>) — broader bibliography / candidate
+- 2025: [Rational Inference in Formal Concept Analysis.](<https://doi.org/10.1007/978-3-032-03364-2_21>) — broader bibliography / candidate
+- 2025: [Rational Inference in Formal Concept Analysis.](<https://doi.org/10.48550/arxiv.2504.16938>) — broader bibliography / candidate
+- 2025: [Reasoning in Defeasible Description Logics with System W and Lexicographic Inference.](<https://doi.org/10.24963/kr.2025/22>) — broader bibliography / candidate
+- 2025: [Reasoning with system W and infeasible worlds.](<https://doi.org/10.1007/s10472-025-09982-w>) — broader bibliography / candidate
+- 2025: [SPO-Representable Inductive Inference Operators Extending Rational Closure](<https://doi.org/10.1177/30504554251394322>) — broader bibliography / candidate
+- 2025: [Semantic Bridges Between First Order c-Representations and Cost-Based Semantics: An Initial Perspective.](<https://dblp.org/rec/conf/nmr/LeisegangCM25>) — broader bibliography / candidate
+- 2025: [Semantic Bridges Between First Order c-Representations and Cost-Based Semantics: An Initial Perspective.](<https://doi.org/10.48550/arxiv.2510.00817>) — broader bibliography / candidate
+- 2025: [Thematische Einführung](<https://doi.org/10.17875/gup2025-2906>) — broader bibliography / candidate
+- 2025: [Toward Defeasible Reasoning Using Knowledge Compilation Techniques.](<https://dblp.org/rec/conf/nmr/SlaterMH25>) — broader bibliography / candidate
+- 2024: [(Re-)Designed: Die Mobile Jugendarbeit im Europaviertel in Stuttgart aus der Perspektive des Sozialen Designs](<https://doi.org/10.14361/9783839472415-012>) — broader bibliography / candidate
+- 2024: [Defeasible Justification for KML-Style Logic.](<https://dblp.org/rec/conf/dlog/ChamaWMC24>) — broader bibliography / candidate
+- 2024: [Knowledge Compilation for KLM-Style Defeasible Reasoning](<https://doi.org/10.1007/978-3-031-78255-8_29>) — broader bibliography / candidate
+- 2024: [Non-monotonic Extensions to Formal Concept Analysis via Object Preferences](<https://doi.org/10.1007/978-3-031-78255-8_28>) — broader bibliography / candidate
+- 2024: [Non-monotonic Extensions to Formal Concept Analysis via Object Preferences.](<https://doi.org/10.48550/arxiv.2410.04184>) — broader bibliography / candidate
+- 2024: [Ranking-based Defeasible Reasoning for Restricted First-Order Conditionals Applied to Description Logics.](<https://dblp.org/rec/conf/nmr/HahnKM24>) — broader bibliography / candidate
+- 2024: [The EU and China: Avoiding a New Cold War](<https://doi.org/10.4324/9781032677675>) — broader bibliography / candidate
+- 2024: [The Role of Syntax in Inductive Inference: A Property-based Study.](<https://dblp.org/rec/conf/nmr/HeyninckBM24>) — broader bibliography / candidate
+- 2024: [Towards Propositional KLM-Style Defeasible Standpoint Logics](<https://doi.org/10.1007/978-3-031-78255-8_27>) — broader bibliography / candidate
+- 2024: [Towards Propositional KLM-Style Defeasible Standpoint Logics.](<https://doi.org/10.48550/arxiv.2410.04245>) — broader bibliography / candidate
+- 2023: [Conditional Syntax Splitting for Non-monotonic Inference Operators.](<https://doi.org/10.1609/aaai.v37i5.25789>) — broader bibliography / candidate
+- 2023: [Conditionals, Infeasible Worlds, and Reasoning with System W.](<https://doi.org/10.32473/flairs.36.133268>) — broader bibliography / candidate
+- 2023: [Current and Future Challenges in Knowledge Representation and Reasoning.](<https://doi.org/10.48550/arxiv.2308.04161>) — broader bibliography / candidate
+- 2023: [Die Qualität der Praxisphasen im dualen Studium der Sozialen Arbeit](<https://doi.org/10.5771/0490-1606-2023-1-13>) — broader bibliography / candidate
+- 2023: [Do Humans Find Postulates of Belief Change Plausible?](<https://dblp.org/rec/journals/flap/Baker023>) — broader bibliography / candidate
+- 2023: [Extending Defeasible Reasoning Beyond Rational Closure](<https://doi.org/10.1007/978-3-031-49002-6_11>) — broader bibliography / candidate
+- 2023: [Investigating Ontology-Based Data Access with GitHub.](<https://doi.org/10.1007/978-3-031-33455-9_38>) — broader bibliography / candidate
+- 2023: [Rational Closure Extension in SPO-Representable Inductive Inference Operators.](<https://doi.org/10.1007/978-3-031-43619-2_38>) — broader bibliography / candidate
+- 2023: [Revising Typical Beliefs: One Revision to Rule Them All.](<https://doi.org/10.24963/kr.2023/35>) — broader bibliography / candidate
+- 2023: [Situated conditional reasoning.](<https://doi.org/10.1016/j.artint.2023.103917>) — broader bibliography / candidate
+- 2023: [Thematische Einführung](<https://doi.org/10.17875/gup2023-2334>) — broader bibliography / candidate
+- 2022: [Alternativen zum Kapitalismus](<https://doi.org/10.28937/9783866749634_2>) — broader bibliography / candidate
+- 2022: [Asking Human Reasoners to Judge Postulates of Belief Change for Plausibility.](<https://dblp.org/rec/conf/nmr/BakerM22>) — broader bibliography / candidate
+- 2022: [Conditional Syntax Splitting, Lexicographic Entailment and the Drowning Effect.](<https://dblp.org/rec/conf/nmr/HeyninckKM22>) — broader bibliography / candidate
+- 2022: [Defeasible Justification Using the KLM Framework.](<https://doi.org/10.1007/978-3-031-22321-1_13>) — broader bibliography / candidate
+- 2022: [Dolf Sternberger](<https://doi.org/10.1007/978-3-476-05837-9_36>) — broader bibliography / candidate
+- 2022: [Explanation for KLM-Style Defeasible Reasoning](<https://doi.org/10.1007/978-3-030-95070-5_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Hegel’s Metaphilosophy as Ascriptivist Metaphysics](<https://doi.org/10.5040/9781350162624.ch-023>) — broader bibliography / candidate
+- 2022: [KLM-Style Defeasibility for Restricted First-Order Logic.](<https://doi.org/10.1007/978-3-031-21541-4_6>) — broader bibliography / candidate
+- 2022: [Lexicographic Entailment, Syntax Splitting and the Drowning Problem.](<https://doi.org/10.24963/ijcai.2022/369>) — broader bibliography / candidate
+- 2022: [Measuring Exposure for Limited Partnership Funds](<https://doi.org/10.3905/joi.2022.1.236>) — broader bibliography / candidate
+- 2022: [Reconciling Limited Partners’ Cash-Flow Forecasting with the Look-Through for AIFs](<https://doi.org/10.3905/jai.2022.1.162>) — broader bibliography / candidate
+- 2022: [Relevance in the Computation of Non-monotonic Inferences.](<https://doi.org/10.1007/978-3-031-22321-1_14>) — broader bibliography / candidate
+- 2022: [Situated Conditionals - A Brief Introduction.](<https://dblp.org/rec/conf/nmr/CasiniMV22>) — broader bibliography / candidate
+- 2021: [Alternativen zum Kapitalismus – Im Check: Postwachstumsbewegung, Commons und die Frage nach der ›gesellschaftlichen Synthesis‹](<https://doi.org/10.28937/9783987373428_4>) — broader bibliography / candidate
+- 2021: [Comment les origines sociales déterminent le choix professionnel](<https://doi.org/10.64829/1950>) — broader bibliography / candidate
+- 2021: [Contextual Conditional Reasoning.](<https://doi.org/10.1609/aaai.v35i7.16777>) — broader bibliography / candidate
+- 2021: [Der Nachfolger](<https://doi.org/10.17104/1863-8937-2021-3-69>) — broader bibliography / candidate
+- 2021: [Explanation for KLM-Style Defeasible Reasoning.](<https://doi.org/10.1007/978-3-030-95070-5_13>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Introduction](<https://doi.org/10.4324/9781003118671-1>) — broader bibliography / candidate
+- 2021: [Principles of KLM-style Defeasible Description Logics.](<https://doi.org/10.1145/3420258>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Situated Conditional Reasoning.](<https://dblp.org/rec/journals/corr/abs-2109-01552>) — broader bibliography / candidate
+- 2021: [The Probabilistic Description Logic.](<https://doi.org/10.1017/s1471068420000460>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Wie Herkunft die Berufswahl bestimmt](<https://doi.org/10.64829/1535>) — broader bibliography / candidate
+- 2020: [A Boolean Extension of KLM-Style Conditional Reasoning.](<https://doi.org/10.1007/978-3-030-66151-9_15>) — broader bibliography / candidate
+- 2020: [Algorithmic definitions for KLM-style defeasible disjunctive Datalog.](<https://doi.org/10.18489/sacj.v32i2.846>) — broader bibliography / candidate
+- 2020: [Artificial Intelligence and Big Data Analytics in Support of Cyber Defense](<https://doi.org/10.4018/978-1-7998-7705-9.ch076>) — broader bibliography / candidate
+- 2020: [Artificial Intelligence — Where it is heading and what we should do about it](<https://doi.org/10.1007/s42354-020-0269-5>) — broader bibliography / candidate
+- 2020: [Berufsbildung](<https://doi.org/10.33058/seismo.30739.0035>) — broader bibliography / candidate
+- 2020: [Cognitive Defeasible Reasoning: the Extent to Which Forms of Defeasible Reasoning Correspond with Human Reasoning.](<https://doi.org/10.1007/978-3-030-66151-9_13>) — broader bibliography / candidate
+- 2020: [DDLV: A System for rational preferential reasoning for datalog.](<https://doi.org/10.18489/sacj.v32i2.850>) — broader bibliography / candidate
+- 2020: [Defeasibility applied to Forrester's paradox.](<https://doi.org/10.18489/sacj.v32i2.848>) — broader bibliography / candidate
+- 2020: [Die zeitliche Dimension der Gerechtigkeit](<https://doi.org/10.30965/9783957437150>) — broader bibliography / candidate
+- 2020: [Formation professionnelle](<https://doi.org/10.33058/seismo.20729.0035>) — broader bibliography / candidate
+- 2020: [Principles of KLM-style Defeasible Description Logics](<https://doi.org/10.1145/3420258>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Rational Defeasible Belief Change.](<https://doi.org/10.24963/kr.2020/22>) — broader bibliography / candidate
+- 2020: [The Probabilistic Description Logic](<https://doi.org/10.1017/s1471068420000460>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [The Probabilistic Description Logic BALC.](<https://dblp.org/rec/journals/corr/abs-2009-13407>) — broader bibliography / candidate
+- 2020: [Zum ungebrochenen Elend des Positivismus – Ein verspäteter Nachtrag zur ›Sokal-Affäre‹](<https://doi.org/10.28937/9783987373404_5>) — broader bibliography / candidate
+- 2019: [A Bayesian Extension of the Description Logic $$\mathcal {ALC}$$](<https://doi.org/10.1007/978-3-030-19570-0_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A Bayesian Extension of the Description Logic ALC.](<https://doi.org/10.1007/978-3-030-19570-0_22>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [A KLM Perspective on Defeasible Reasoning for Description Logics.](<https://doi.org/10.1007/978-3-030-22102-7_7>) — broader bibliography / candidate
+- 2019: [A polynomial Time Subsumption Algorithm for Nominal Safe ELO⊥ under Rational Closure.](<https://doi.org/10.1016/j.ins.2018.09.037>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Arbitrary Ranking of Defeasible Subsumption.](<https://dblp.org/rec/conf/dlog/CasiniHMS19>) — broader bibliography / candidate
+- 2019: [Artificial Intelligence and Big Data Analytics in Support of Cyber Defense](<https://doi.org/10.4018/978-1-5225-8304-2.ch002>) — broader bibliography / candidate
+- 2019: [Defeasible disjunctive datalog.](<https://dblp.org/rec/conf/fair2/MorrisRM19>) — broader bibliography / candidate
+- 2019: [Forrester's paradox using typicality.](<http://ceur-ws.org/Vol-2540/FAIR2019_paper_54.pdf>) — broader bibliography / candidate
+- 2019: [Geschlecht zwischen performativer ›Spielmarke‹ und Biologisierung](<https://doi.org/10.28937/9783987373381_6>) — broader bibliography / candidate
+- 2019: [Investigating Smartphone-based Pan and Zoom in 3D Data Spaces in Augmented Reality](<https://doi.org/10.1145/3338286.3340113>) — broader bibliography / candidate
+- 2019: [On rational entailment for Propositional Typicality Logic.](<https://doi.org/10.1016/j.artint.2019.103178>) — broader bibliography / candidate
+- 2019: [Rational preferential reasoning for datalog.](<https://dblp.org/rec/conf/fair2/HarrisonM19>) — broader bibliography / candidate
+- 2019: [Simple Conditionals with Constrained Right Weakening.](<https://doi.org/10.24963/ijcai.2019/226>) — broader bibliography / candidate
+- 2019: [Taking Defeasible Entailment Beyond Rational Closure.](<https://doi.org/10.1007/978-3-030-19570-0_12>) — broader bibliography / candidate
+- 2019: [Theoretical Foundations of Defeasible Description Logics](<https://doi.org/10.48550/arxiv.1904.07559>) — broader bibliography / candidate
+- 2019: [Theoretical Foundations of Defeasible Description Logics.](<https://dblp.org/rec/journals/corr/abs-1904-07559>) — broader bibliography / candidate
+- 2019: [Was heißt hier „unabgegolten“?](<https://doi.org/10.3790/jpd.29.1.177>) — broader bibliography / candidate
+- 2019: [Zur anhaltenden Aporie der Geschichte](<https://doi.org/10.28937/9783987373381_7>) — broader bibliography / candidate
+- 2018: [A Polynomial Time Subsumption Algorithm for Nominal Safe ELO⊥ under Rational Closure.](<https://dblp.org/rec/journals/corr/abs-1802-08201>) — broader bibliography / candidate
+- 2018: [A Semantic Perspective on Belief Change in a Preferential Non-Monotonic Framework.](<https://dblp.org/rec/conf/kr/CasiniFMV18>) — broader bibliography / candidate
+- 2018: [A Social Engineering Prevention Training Tool: Methodology and Design for Validating the SEADM.](<https://dblp.org/rec/conf/haisa/MoutonPM18>) — broader bibliography / candidate
+- 2018: [A polynomial Time Subsumption Algorithm for Nominal Safe ELO⊥ under Rational Closure](<https://doi.org/10.1016/j.ins.2018.09.037>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Conclusion](<https://doi.org/10.4324/9781351273886-14>) — broader bibliography / candidate
+- 2018: [Ethical Intuitionism and the Problem of Dogmatism: On the Function of Intuitions for Moral Discourse in Case of Disagreement](<https://doi.org/10.1007/978-3-030-00482-8_6>) — broader bibliography / candidate
+- 2018: [La libertad de ser libres](<https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=764489>) — broader bibliography / candidate
+- 2018: [Maximizing Expected Impact in an Agent Reputation Network - Technical Report.](<https://dblp.org/rec/journals/corr/abs-1805-05230>) — broader bibliography / candidate
+- 2018: [Maximizing Expected Impact in an Agent Reputation Network.](<https://doi.org/10.1007/978-3-030-00111-7_9>) — broader bibliography / candidate
+- 2018: [Migration, Religion und Zivilgesellschaft](<https://doi.org/10.1515/fjsb-2018-0016>) — broader bibliography / candidate
+- 2018: [Multiple modernities and good governance](<https://doi.org/10.4324/9781351273886-2>) — broader bibliography / candidate
+- 2018: [On Rational Entailment for Propositional Typicality Logic.](<https://dblp.org/rec/journals/corr/abs-1809-10946>) — broader bibliography / candidate
+- 2018: [Probabilistic Belief Revision via Similarity of Worlds Modulo Evidence.](<https://doi.org/10.1007/978-3-030-00111-7_29>) — broader bibliography / candidate
+- 2018: [Probabilistic Belief Update via Mixing Endogenous Actions and Exogenous Events.](<https://dblp.org/rec/conf/ki/RensM18>) — broader bibliography / candidate
+- 2018: [Rational Peer Disagreement upon Sufficient Evidence: Leaving the Track to Truth?](<https://doi.org/10.1007/978-3-319-70052-6_2>) — broader bibliography / candidate
+- 2018: [Reichweitenuntersuchungen zur Offenen Kinder- und Jugendarbeit](<https://content-select.com/de/portal/media/view/5ab52bfc-7228-4a73-9d64-5b4cb0dd2d03>) — broader bibliography / candidate
+- 2018: [Semantic Technologies and Big Data Analytics for Cyber Defence](<https://doi.org/10.4018/978-1-5225-5191-1.ch061>) — broader bibliography / candidate
+- 2018: [Semantic Technologies and Big Data Analytics for Cyber Defence](<https://doi.org/10.4018/978-1-5225-7501-6.ch074>) — broader bibliography / candidate
+- 2018: [Stack Redundancy to Thwart Return Oriented Programming in Embedded Systems](<https://doi.org/10.1109/les.2018.2819983>) — broader bibliography / candidate
+- 2018: [The Bayesian Description Logic BALC.](<https://dblp.org/rec/conf/dlog/BothaMP18>) — broader bibliography / candidate
+- 2017: [A Stochastic Belief Management Architecture for Agent Control](<https://pubs.cs.uct.ac.za/id/eprint/1201/>) — broader bibliography / candidate
+- 2017: [A red team blue team approach towards a secure processor design with hardware shadow stack](<https://doi.org/10.1109/ivsw.2017.8031545>) — broader bibliography / candidate
+- 2017: [Belief Change in a Preferential Non-monotonic Framework.](<https://doi.org/10.24963/ijcai.2017/129>) — broader bibliography / candidate
+- 2017: [Benchmarking a mobile implementation of the social engineering prevention training tool.](<https://doi.org/10.1109/issa.2017.8251782>) — broader bibliography / candidate
+- 2017: [Demokrasi Sosial dan Libertarian: Dua Model yang Bersaing dalam Mengisi Kerangka Demokrasi Liberal](<https://nbn-resolving.org/urn:nbn:de:bo133-2-126184>) — broader bibliography / candidate
+- 2017: [Die Prekarisierung der Gesellschaft : Anmerkungen zu einem neuen soziologischen Schlüsselkonzept](<https://dspace.ub.uni-siegen.de/handle/ubsi/1195>) — broader bibliography / candidate
+- 2017: [Extending Typicality for Description Logics](<https://orbilu.uni.lu/handle/10993/32165>) — broader bibliography / candidate
+- 2017: [Imagining Probabilistic Belief Change as Imaging (Technical Report)](<https://doi.org/10.48550/arxiv.1705.01172>) — broader bibliography / candidate
+- 2017: [Imagining Probabilistic Belief Change as Imaging (Technical Report).](<https://dblp.org/rec/journals/corr/RensM17>) — broader bibliography / candidate
+- 2017: [Kompromi: Jalur Ideal Menuju Demokrasi](<https://nbn-resolving.org/urn:nbn:de:bo133-2-126152>) — broader bibliography / candidate
+- 2017: [Mobile on-board vehicle event recorder: MOVER.](<https://doi.org/10.1109/ictas.2017.7920653>) — broader bibliography / candidate
+- 2017: [Ontology-based support for taxonomic functions.](<https://doi.org/10.1016/j.ecoinf.2017.06.003>) — broader bibliography / candidate
+- 2017: [The Effectiveness of Dual Language and Sheltered English Immersion ESOL Programs: A Comparative Study](<https://digitalcommons.liberty.edu/doctoral/1607>) — broader bibliography / candidate
+- 2017: [Vertriebene Vernunft? Aufklärung und Exil nach 1933](<https://doi.org/10.30965/9783846760628>) — broader bibliography / candidate
+- 2017: [Warum wurde überhaupt Zement angerührt? Zur Rolle der Teleologie in Hegels Rechtsphilosophie am Beispiel der Zurechnung](<https://doi.org/10.5771/2364-1355-2017-4-366>) — broader bibliography / candidate
+- 2016: [Demenz bei ‚Menschen mit Lernschwierigkeiten’ – Ergebnisse eines Forschungsprojekts und Herausforderungen für die Versorgungsgestaltung](<https://doi.org/10.1007/978-3-658-14809-6_7>) — broader bibliography / candidate
+- 2016: [On Revision of Partially Specified Convex Probabilistic Belief Bases.](<https://doi.org/10.3233/978-1-61499-672-9-921>) — broader bibliography / candidate
+- 2016: [Probabilistic Expert Systems for Reasoning in Clinical Depressive Disorders.](<https://doi.org/10.1109/icmla.2016.0105>) — broader bibliography / candidate
+- 2016: [Revising Incompletely Specified Convex Probabilistic Belief Bases.](<https://dblp.org/rec/journals/corr/RensMC16>) — broader bibliography / candidate
+- 2016: [Semantic Technologies and Big Data Analytics for Cyber Defence.](<https://doi.org/10.4018/ijcwt.2016070105>) — broader bibliography / candidate
+- 2016: [THEORIE UND METHODEN DER GESCHICHTSWISSENSCHAFT](<https://doi.org/10.3726/npl2016-3_465>) — broader bibliography / candidate
+- 2016: [Using Defeasible Information to Obtain Coherence.](<https://dblp.org/rec/conf/kr/CasiniM16>) — broader bibliography / candidate

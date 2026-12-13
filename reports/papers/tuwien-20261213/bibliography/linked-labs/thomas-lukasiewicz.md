@@ -1,0 +1,463 @@
+# Thomas Lukasiewicz
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **88**. Broader retained bibliography records: **456**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A Survey on Deep Learning Approaches for Tabular Data Generation: Utility, Alignment, Fidelity, Privacy, Diversity, and Beyond](<https://doi.org/10.48550/arxiv.2503.05954>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [A Survey on Deep Learning Approaches for Tabular Data Generation: Utility, Alignment, Fidelity, Privacy, Diversity, and Beyond.](<https://dblp.org/rec/journals/tmlr/StoianGL26>) — broader bibliography / candidate
+- 2026: [A survey on neuro-mimetic deep learning via predictive coding](<https://doi.org/10.1016/j.neunet.2025.108161>) — broader bibliography / candidate
+- 2026: [A survey on neuro-mimetic deep learning via predictive coding.](<https://doi.org/10.1016/j.neunet.2025.108161>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [AMLP: Adjustable Masking Lesion Patches for Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/TMI.2025.3636922>) — broader bibliography / candidate
+- 2026: [AMLP: Adjustable Masking Lesion Patches for Self-Supervised Medical Image Segmentation.](<https://doi.org/10.1109/tmi.2025.3636922>) — broader bibliography / candidate
+- 2026: [Advancing federated semi-supervised medical image segmentation: A duo of interactive denoising pseudo-labels and convolutional contrastive learning](<https://doi.org/10.1016/j.media.2026.104091>) — provisional native assignment; metadata batch not accepted
+- 2026: [Advancing federated semi-supervised medical image segmentation: A duo of interactive denoising pseudo-labels and convolutional contrastive learning](<https://doi.org/10.1016/j.media.2026.104091>) — broader bibliography / candidate
+- 2026: [AttCL-GAN: Attentional contrastive learning-based generative adversarial network for modality completion of medical images](<https://doi.org/10.1016/j.knosys.2025.115017>) — broader bibliography / candidate
+- 2026: [AttCL-GAN: Attentional contrastive learning-based generative adversarial network for modality completion of medical images.](<https://doi.org/10.1016/j.knosys.2025.115017>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [C2M-DoT: Cross-modal consistent multi-view medical report generation with domain transfer network](<https://doi.org/10.1016/j.inffus.2025.103442>) — broader bibliography / candidate
+- 2026: [C2M-DoT: Cross-modal consistent multi-view medical report generation with domain transfer network.](<https://doi.org/10.1016/j.inffus.2025.103442>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [CasualSynth: Generating Structurally Sound Synthetic Data](<https://doi.org/10.48550/arxiv.2605.17528>) — provisional native assignment; metadata batch not accepted
+- 2026: [CircuitSynth: Reliable Synthetic Data Generation](<https://doi.org/10.18653/v1/2026.findings-acl.1770>) — provisional native assignment; metadata batch not accepted
+- 2026: [CircuitSynth: Reliable Synthetic Data Generation](<https://doi.org/10.18653/v1/2026.findings-acl.1770>) — broader bibliography / candidate
+- 2026: [CircuitSynth: Reliable Synthetic Data Generation](<https://doi.org/10.48448/nx5a-kx30>) — broader bibliography / candidate
+- 2026: [CircuitSynth: Reliable Synthetic Data Generation.](<https://doi.org/10.48550/arxiv.2604.10114>) — broader bibliography / candidate
+- 2026: [Faster Predictive Coding Networks via Better Initialization](<https://doi.org/10.48550/arxiv.2601.20895>) — provisional native assignment; metadata batch not accepted
+- 2026: [Federated Learning with Global Model Hint for Medical Image Object Detection](<https://doi.org/10.1109/jbhi.2026.3715197>) — provisional native assignment; metadata batch not accepted
+- 2026: [GraphSynth: Resolving the Diversity-Reliability Trade-off with Probabilistic Factor Graphs](<https://doi.org/10.18653/v1/2026.acl-long.1969>) — provisional native assignment; metadata batch not accepted
+- 2026: [GraphSynth: Resolving the Diversity-Reliability Trade-off with Probabilistic Factor Graphs](<https://doi.org/10.18653/v1/2026.acl-long.1969>) — broader bibliography / candidate
+- 2026: [GraphSynth: Resolving the Diversity-Reliability Trade-off with Probabilistic Factor Graphs](<https://doi.org/10.48448/qz5s-1f25>) — broader bibliography / candidate
+- 2026: [HGR-DiffSeg: Hybrid-guided robust diffusion model for medical image segmentation](<https://doi.org/10.1016/j.bspc.2026.110591>) — provisional native assignment; metadata batch not accepted
+- 2026: [HGR-DiffSeg: Hybrid-guided robust diffusion model for medical image segmentation](<https://doi.org/10.1016/j.bspc.2026.110591>) — broader bibliography / candidate
+- 2026: [HoloCoT: Holographic Chain-of-Thought via Orthogonal Subspace Anchoring for Persistent Long-Horizon Reasoning](<https://doi.org/10.1007/978-3-032-37667-1_7>) — provisional native assignment; metadata batch not accepted
+- 2026: [Imbuing Large Language Models with Bidirectional Logic for Robust Chain Repair](<https://doi.org/10.1007/978-3-032-37670-1_34>) — provisional native assignment; metadata batch not accepted
+- 2026: [Imbuing Large Language Models with Bidirectional Logic for Robust Chain Repair](<https://doi.org/10.1007/978-3-032-37670-1_34>) — broader bibliography / candidate
+- 2026: [Imbuing Large Language Models with Bidirectional Logic for Robust Chain Repair.](<https://doi.org/10.48550/arxiv.2606.05030>) — broader bibliography / candidate
+- 2026: [Memory as the Backbone: A Dual-Store Associative Memory Architecture for Visual Recognition](<https://doi.org/10.48550/arxiv.2611.33475>) — provisional native assignment; metadata batch not accepted
+- 2026: [Predictive dendrites as a foundation for biological learning](<https://doi.org/10.64898/2026.10.21.760638>) — provisional native assignment; metadata batch not accepted
+- 2026: [Prototype Transformer: Towards Language Model Architectures Interpretable by Design](<https://doi.org/10.48550/arxiv.2602.11852>) — provisional native assignment; metadata batch not accepted
+- 2026: [Semi-supervised medical image lesion detection based on multi-head feature fusion](<https://doi.org/10.1016/j.knosys.2026.115618>) — provisional native assignment; metadata batch not accepted
+- 2026: [Semi-supervised medical image lesion detection based on multi-head feature fusion](<https://doi.org/10.1016/j.knosys.2026.115618>) — broader bibliography / candidate
+- 2026: [Towards the Training of Deeper Predictive Coding Neural Networks](<https://doi.org/10.48550/arxiv.2506.23800>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Vision Hopfield Memory Networks for Image Recognition](<https://doi.org/10.48550/arxiv.2603.25157>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2026: [Vision Hopfield Memory Networks.](<https://doi.org/10.48550/arxiv.2603.25157>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2026: [Visual Set Program Synthesizer](<https://doi.org/10.48550/arxiv.2603.15997>) — provisional native assignment; metadata batch not accepted
+- 2026: [You Need Glimpse Before Segmentation: Stochastic Detector-Actor-Critic for Medical Image Segmentation](<https://doi.org/10.1109/JBHI.2025.3623194>) — broader bibliography / candidate
+- 2026: [You Need Glimpse Before Segmentation: Stochastic Detector-Actor-Critic for Medical Image Segmentation.](<https://doi.org/10.1109/jbhi.2025.3623194>) — broader bibliography / candidate
+- 2025: [A Survey on Tabular Data Generation: Utility, Alignment, Fidelity, Privacy, and Beyond.](<https://doi.org/10.48550/arxiv.2503.05954>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [A general survey on medical image super-resolution via deep learning](<https://doi.org/10.1016/j.compbiomed.2025.110345>) — provisional native assignment; metadata batch not accepted
+- 2025: [A general survey on medical image super-resolution via deep learning](<https://doi.org/10.1016/j.compbiomed.2025.110345>) — broader bibliography / candidate
+- 2025: [A survey on neuro-mimetic deep learning via predictive coding](<https://doi.org/10.1016/j.neunet.2025.108161>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Aggregated Mutual Learning between CNN and Transformer for semi-supervised medical image segmentation](<https://doi.org/10.1016/j.knosys.2025.113005>) — provisional native assignment; metadata batch not accepted
+- 2025: [Aggregated Mutual Learning between CNN and Transformer for semi-supervised medical image segmentation](<https://doi.org/10.1016/j.knosys.2025.113005>) — broader bibliography / candidate
+- 2025: [AnnoCaseLaw: A Richly-Annotated Dataset For Benchmarking Explainable Legal Judgment Prediction.](<https://doi.org/10.48550/arxiv.2503.00128>) — broader bibliography / candidate
+- 2025: [AttCL-GAN: Attentional contrastive learning-based generative adversarial network for modality completion of medical images](<https://doi.org/10.1016/j.knosys.2025.115017>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Benchmarking Predictive Coding Networks - Made Simple.](<https://dblp.org/rec/conf/iclr/PinchettiQLEMTF25>) — broader bibliography / candidate
+- 2025: [Benchmarking Predictive Coding Networks -- Made Simple](<https://doi.org/10.48550/arxiv.2407.01163>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [C2M-DoT: Cross-modal consistent multi-view medical report generation with domain transfer network](<https://doi.org/10.1016/j.inffus.2025.103442>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Detection-Fusion for Knowledge Graph Extraction from Videos.](<https://doi.org/10.48550/arxiv.2501.00136>) — broader bibliography / candidate
+- 2025: [Dimension-independent learning rates for high-dimensional classification problems](<https://doi.org/10.1142/s0219530525500496>) — provisional native assignment; metadata batch not accepted
+- 2025: [Effective and Efficient Medical Image Segmentation with Hierarchical Context Interaction.](<https://doi.org/10.1109/wacv61041.2025.00910>) — broader bibliography / candidate
+- 2025: [Explanations for Negative Query Answers under Inconsistency-Tolerant Semantics.](<https://dblp.org/rec/conf/sebd/LukasiewiczMM25>) — broader bibliography / candidate
+- 2025: [Explanations for query answers under existential rules](<https://doi.org/10.1016/j.artint.2025.104294>) — provisional native assignment; metadata batch not accepted
+- 2025: [Explanations for query answers under existential rules](<https://doi.org/10.1016/j.artint.2025.104294>) — broader bibliography / candidate
+- 2025: [Hybrid Reinforced Medical Report Generation With M-Linear Attention and Repetition Penalty](<https://doi.org/10.1109/TNNLS.2023.3343391>) — broader bibliography / candidate
+- 2025: [Hybrid Reinforced Medical Report Generation With M-Linear Attention and Repetition Penalty.](<https://doi.org/10.1109/tnnls.2023.3343391>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Investigating Multi-layer Representations for Dense Passage Retrieval](<https://doi.org/10.18653/v1/2025.findings-emnlp.1333>) — provisional native assignment; metadata batch not accepted
+- 2025: [Investigating Multi-layer Representations for Dense Passage Retrieval](<https://doi.org/10.18653/v1/2025.findings-emnlp.1333>) — broader bibliography / candidate
+- 2025: [Investigating Multi-layer Representations for Dense Passage Retrieval.](<https://doi.org/10.48550/arxiv.2509.23861>) — broader bibliography / candidate
+- 2025: [Machine learning with requirements: A manifesto](<https://doi.org/10.3233/nai-240767>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [PCA: Semi-Supervised Segmentation With Patch Confidence Adversarial Training](<https://doi.org/10.1109/TNSE.2025.3548416>) — broader bibliography / candidate
+- 2025: [PCA: Semi-Supervised Segmentation With Patch Confidence Adversarial Training.](<https://doi.org/10.1109/tnse.2025.3548416>) — broader bibliography / candidate
+- 2025: [Pixel level deep reinforcement learning for accurate and robust medical image segmentation](<https://doi.org/10.1038/s41598-025-92117-2>) — provisional native assignment; metadata batch not accepted
+- 2025: [Self-Supervised Medical Image Segmentation Using Deep Reinforced Adaptive Masking](<https://doi.org/10.1109/TMI.2024.3436608>) — broader bibliography / candidate
+- 2025: [Self-Supervised Medical Image Segmentation Using Deep Reinforced Adaptive Masking.](<https://doi.org/10.1109/tmi.2024.3436608>) — broader bibliography / candidate
+- 2025: [Shh, don't say that! Domain Certification in LLMs](<https://doi.org/10.48550/arxiv.2502.19320>) — provisional native assignment; metadata batch not accepted
+- 2025: [Shh, don't say that! Domain Certification in LLMs.](<https://dblp.org/rec/conf/iclr/EmdePAKRL0B25>) — broader bibliography / candidate
+- 2025: [Towards Certification of Uncertainty Calibration under Adversarial Attacks](<https://doi.org/10.48550/arxiv.2405.13922>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Towards Certification of Uncertainty Calibration under Adversarial Attacks.](<https://dblp.org/rec/conf/iclr/EmdePL0B25>) — broader bibliography / candidate
+- 2025: [Towards the Training of Deeper Predictive Coding Neural Networks.](<https://doi.org/10.48550/arxiv.2506.23800>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [A Stable, Fast, and Fully Automatic Learning Algorithm for Predictive Coding Networks](<https://doi.org/10.48550/arxiv.2212.00720>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [A Stable, Fast, and Fully Automatic Learning Algorithm for Predictive Coding Networks.](<https://dblp.org/rec/conf/iclr/Salvatori0YMSEX24>) — broader bibliography / candidate
+- 2024: [Affinity-Graph-Guided Contractive Learning for Pretext-Free Medical Image Segmentation with Minimal Annotation.](<https://doi.org/10.1109/bibm62325.2024.10822604>) — broader bibliography / candidate
+- 2024: [Affinity-Graph-Guided Contractive Learning for Pretext-Free Medical Image Segmentation with Minimal Annotation.](<https://doi.org/10.48550/arxiv.2410.10366>) — broader bibliography / candidate
+- 2024: [Associative Memories in the Feature Space.](<https://doi.org/10.48550/arxiv.2402.10814>) — broader bibliography / candidate
+- 2024: [Automatic data augmentation for medical image segmentation using Adaptive Sequence-length based Deep Reinforcement Learning](<https://doi.org/10.1016/J.COMPBIOMED.2023.107877>) — broader bibliography / candidate
+- 2024: [Automatic data augmentation for medical image segmentation using Adaptive Sequence-length based Deep Reinforcement Learning.](<https://doi.org/10.1016/j.compbiomed.2023.107877>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Bad Predictive Coding Activation Functions.](<https://dblp.org/rec/conf/iclr/FriederPL24>) — broader bibliography / candidate
+- 2024: [Benchmarking Predictive Coding Networks - Made Simple.](<https://doi.org/10.48550/arxiv.2407.01163>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [CCN+: A neuro-symbolic framework for deep learning with requirements](<https://doi.org/10.1016/j.ijar.2024.109124>) — provisional native assignment; metadata batch not accepted
+- 2024: [Collaborative Attention Guided Multi-Scale Feature Fusion Network for Medical Image Segmentation.](<https://doi.org/10.1109/tnse.2023.3332810>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Correcting Flaws in Common Disentanglement Metrics](<https://doi.org/10.48550/arxiv.2304.02335>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Correcting Flaws in Common Disentanglement Metrics.](<https://dblp.org/rec/journals/tmlr/MahonSL24>) — broader bibliography / candidate
+- 2024: [Cross-domain attention-guided generative data augmentation for medical image analysis with limited data](<https://doi.org/10.1016/J.COMPBIOMED.2023.107744>) — broader bibliography / candidate
+- 2024: [Cross-domain attention-guided generative data augmentation for medical image analysis with limited data.](<https://doi.org/10.1016/j.compbiomed.2023.107744>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Data for Mathematical Copilots: Better Ways of Presenting Proofs for Machine Learning.](<https://doi.org/10.48550/arxiv.2412.15184>) — broader bibliography / candidate
+- 2024: [Dimension-independent learning rates for high-dimensional classification problems.](<https://doi.org/10.48550/arxiv.2409.17991>) — broader bibliography / candidate
+- 2024: [Evaluating Language Models for Mathematics through Interactions](<https://doi.org/10.1073/pnas.2318124121>) — broader bibliography / candidate
+- 2024: [Evaluating language models for mathematics through interactions](<https://doi.org/10.1073/pnas.2318124121>) — provisional native assignment; metadata batch not accepted
+- 2024: [Exploiting T-norms for Deep Learning in Autonomous Driving.](<https://doi.org/10.48550/arxiv.2402.11362>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Fool Me Once? Contrasting Textual and Visual Explanations in a Clinical Decision-Support Setting](<https://doi.org/10.18653/v1/2024.emnlp-main.1051>) — provisional native assignment; metadata batch not accepted
+- 2024: [Fool Me Once? Contrasting Textual and Visual Explanations in a Clinical Decision-Support Setting](<https://doi.org/10.18653/v1/2024.emnlp-main.1051>) — broader bibliography / candidate
+- 2024: [Fool Me Once? Contrasting Textual and Visual Explanations in a Clinical Decision-Support Setting.](<https://doi.org/10.48550/arxiv.2410.12284>) — broader bibliography / candidate
+- 2024: [Hard Regularization to Prevent Deep Online Clustering Collapse without Data Augmentation](<https://doi.org/10.1609/aaai.v38i13.29340>) — provisional native assignment; metadata batch not accepted
+- 2024: [Hard Regularization to Prevent Deep Online Clustering Collapse without Data Augmentation](<https://doi.org/10.1609/aaai.v38i13.29340>) — broader bibliography / candidate
+- 2024: [How Realistic Is Your Synthetic Data? Constraining Deep Generative Models for Tabular Data](<https://doi.org/10.48550/arxiv.2402.04823>) — provisional native assignment; metadata batch not accepted
+- 2024: [How Realistic Is Your Synthetic Data? Constraining Deep Generative Models for Tabular Data.](<https://dblp.org/rec/conf/iclr/StoianDCLG24>) — broader bibliography / candidate
+- 2024: [Inferring neural activity before plasticity as a foundation for learning beyond backpropagation](<https://doi.org/10.1038/s41593-023-01514-1>) — provisional native assignment; metadata batch not accepted
+- 2024: [Inferring neural activity before plasticity as a foundation for learning beyond backpropagation](<https://doi.org/10.1038/s41593-023-01514-1>) — broader bibliography / candidate
+- 2024: [Machine learning with requirements: A manifesto](<https://doi.org/10.3233/nai-240767>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Minimum description length clustering to measure meaningful image complexity](<https://doi.org/10.1016/j.patcog.2023.109889>) — broader bibliography / candidate
+- 2024: [Minimum description length clustering to measure meaningful image complexity.](<https://doi.org/10.1016/j.patcog.2023.109889>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Multi-ConDoS: Multimodal Contrastive Domain Sharing Generative Adversarial Networks for Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/TMI.2023.3290356>) — broader bibliography / candidate
+- 2024: [Multi-ConDoS: Multimodal Contrastive Domain Sharing Generative Adversarial Networks for Self-Supervised Medical Image Segmentation.](<https://doi.org/10.1109/tmi.2023.3290356>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [On the Complexity of Querying Inconsistent Weighted Knowledge Bases](<https://ceur-ws.org/Vol-3915/Paper-1.pdf>) — provisional native assignment; metadata batch not accepted
+- 2024: [On the Complexity of Querying Inconsistent Weighted Knowledge Bases (Short paper).](<https://dblp.org/rec/conf/aiia/LukasiewiczMM24>) — broader bibliography / candidate
+- 2024: [PhaCIA-TCNs: Short-Term Load Forecasting Using Temporal Convolutional Networks With Parallel Hybrid Activated Convolution and Input Attention](<https://doi.org/10.1109/TNSE.2023.3300744>) — broader bibliography / candidate
+- 2024: [PhaCIA-TCNs: Short-Term Load Forecasting Using Temporal Convolutional Networks With Parallel Hybrid Activated Convolution and Input Attention.](<https://doi.org/10.1109/tnse.2023.3300744>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [PiShield: A NeSy Framework for Learning with Requirements](<https://doi.org/10.24963/ijcai.2024/1037>) — broader bibliography / candidate
+- 2024: [PiShield: A NeSy Framework for Learning with Requirements.](<https://doi.org/10.48550/arxiv.2402.18285>) — broader bibliography / candidate
+- 2024: [PiShield: A PyTorch Package for Learning with Requirements](<https://doi.org/10.24963/ijcai.2024/1037>) — provisional native assignment; metadata batch not accepted
+- 2024: [PiShield: A PyTorch Package for Learning with Requirements.](<https://dblp.org/rec/conf/ijcai/StoianTLG24>) — broader bibliography / candidate
+- 2024: [Pre-training and Diagnosing Knowledge Base Completion Models.](<https://doi.org/10.48550/arxiv.2401.15439>) — broader bibliography / candidate
+- 2024: [Pre-training and diagnosing knowledge base completion models](<https://doi.org/10.1016/j.artint.2024.104081>) — provisional native assignment; metadata batch not accepted
+- 2024: [Pre-training and diagnosing knowledge base completion models](<https://doi.org/10.1016/j.artint.2024.104081>) — broader bibliography / candidate
+- 2024: [Predictive Coding beyond Correlations](<https://doi.org/10.48550/arxiv.2306.15479>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Predictive Coding beyond Correlations.](<https://dblp.org/rec/conf/icml/SalvatoriPMML24>) — broader bibliography / candidate
+- 2024: [Text Attribute Control via Closed-Loop Disentanglement](<https://doi.org/10.1162/tacl_a_00640>) — provisional native assignment; metadata batch not accepted
+- 2024: [Text attribute control via closed-loop disentanglement](<https://doi.org/10.1162/tacl_a_00640>) — broader bibliography / candidate
+- 2024: [The Defeat of the Winograd Schema Challenge (Abstract Reprint)](<https://doi.org/10.1609/AAAI.V38I20.30603>) — broader bibliography / candidate
+- 2024: [The Defeat of the Winograd Schema Challenge (Abstract Reprint).](<https://doi.org/10.1609/aaai.v38i20.30603>) — broader bibliography / candidate
+- 2024: [The IMO Small Challenge: Not-Too-Hard Olympiad Math Datasets for LLMs.](<https://dblp.org/rec/conf/iclr/FriederOBL24>) — broader bibliography / candidate
+- 2024: [Towards Certification of Uncertainty Calibration under Adversarial Attacks.](<https://doi.org/10.48550/arxiv.2405.13922>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [A Theoretical Framework for Inference and Learning in Predictive Coding Networks](<https://doi.org/10.48550/arxiv.2207.12316>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [A Theoretical Framework for Inference and Learning in Predictive Coding Networks.](<https://dblp.org/rec/conf/iclr/Millidge0SLB23a>) — broader bibliography / candidate
+- 2023: [AMLP: Adaptive Masking Lesion Patches for Self-supervised Medical Image Segmentation.](<https://doi.org/10.48550/arxiv.2309.04312>) — broader bibliography / candidate
+- 2023: [Adaptive-Masking Policy with Deep Reinforcement Learning for Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/icme55011.2023.00390>) — provisional native assignment; metadata batch not accepted
+- 2023: [Adaptive-Masking Policy with Deep Reinforcement Learning for Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/ICME55011.2023.00390>) — broader bibliography / candidate
+- 2023: [An Empirical Analysis of Parameter-Efficient Methods for Debiasing Pre-Trained Language Models](<https://doi.org/10.18653/v1/2023.acl-long.876>) — provisional native assignment; metadata batch not accepted
+- 2023: [An Empirical Analysis of Parameter-Efficient Methods for Debiasing Pre-Trained Language Models](<https://doi.org/10.18653/v1/2023.acl-long.876>) — broader bibliography / candidate
+- 2023: [An Empirical Analysis of Parameter-Efficient Methods for Debiasing Pre-Trained Language Models.](<https://doi.org/10.48550/arxiv.2306.04067>) — broader bibliography / candidate
+- 2023: [Associative Memories in the Feature Space](<https://doi.org/10.3233/faia230500>) — provisional native assignment; metadata batch not accepted
+- 2023: [Associative Memories in the Feature Space](<https://doi.org/10.3233/FAIA230500>) — broader bibliography / candidate
+- 2023: [Automatic data augmentation for medical image segmentation using Adaptive Sequence-length based Deep Reinforcement Learning](<https://doi.org/10.1016/j.compbiomed.2023.107877>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Backpropagation at the Infinitesimal Inference Limit of Energy-Based Models: Unifying Predictive Coding, Equilibrium Propagation, and Contrastive Hebbian Learning](<https://doi.org/10.48550/arxiv.2206.02629>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Backpropagation at the Infinitesimal Inference Limit of Energy-Based Models: Unifying Predictive Coding, Equilibrium Propagation, and Contrastive Hebbian Learning.](<https://dblp.org/rec/conf/iclr/Millidge0SLB23>) — broader bibliography / candidate
+- 2023: [Brain-inspired Computational Intelligence via Predictive Coding](<https://doi.org/10.48550/arxiv.2308.07870>) — provisional native assignment; metadata batch not accepted
+- 2023: [C^2M-DoT: Cross-modal consistent multi-view medical report generation with domain transfer network.](<https://doi.org/10.48550/arxiv.2310.05355>) — broader bibliography / candidate
+- 2023: [Causal Inference via Predictive Coding.](<https://doi.org/10.48550/arxiv.2306.15479>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Collaborative Attention Guided Multi-Scale Feature Fusion Network for Medical Image Segmentation](<https://doi.org/10.1109/tnse.2023.3332810>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Collaborative Attention Guided Multi-Scale Feature Fusion Network for Medical Image Segmentation](<https://doi.org/10.1109/TNSE.2023.3332810>) — broader bibliography / candidate
+- 2023: [Complexity of Inconsistency-Tolerant Query Answering in Datalog+/- under Preferred Repairs](<https://doi.org/10.24963/kr.2023/46>) — broader bibliography / candidate
+- 2023: [Complexity of Inconsistency-Tolerant Query Answering in Datalog+/– under Preferred Repairs](<https://doi.org/10.24963/kr.2023/46>) — provisional native assignment; metadata batch not accepted
+- 2023: [Consistency Analysis of ChatGPT](<https://doi.org/10.18653/v1/2023.emnlp-main.991>) — provisional native assignment; metadata batch not accepted
+- 2023: [Consistency Analysis of ChatGPT](<https://doi.org/10.18653/v1/2023.emnlp-main.991>) — broader bibliography / candidate
+- 2023: [Consistency Analysis of ChatGPT.](<https://doi.org/10.48550/arxiv.2303.06273>) — broader bibliography / candidate
+- 2023: [Correcting Flaws in Common Disentanglement Metrics.](<https://doi.org/10.48550/arxiv.2304.02335>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Counter-GAP: Counterfactual Bias Evaluation through Gendered Ambiguous Pronouns](<https://doi.org/10.18653/v1/2023.eacl-main.272>) — provisional native assignment; metadata batch not accepted
+- 2023: [Counter-GAP: Counterfactual Bias Evaluation through Gendered Ambiguous Pronouns.](<https://doi.org/10.48550/arxiv.2302.05674>) — broader bibliography / candidate
+- 2023: [Counter−GAP: Counterfactual Bias Evaluation through Gendered Ambiguous Pronouns](<https://doi.org/10.18653/v1/2023.eacl-main.272>) — broader bibliography / candidate
+- 2023: [Cross-domain attention-guided generative data augmentation for medical image analysis with limited data](<https://doi.org/10.1016/j.compbiomed.2023.107744>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Deconvolution of cell-free DNA in cancer liquid biopsy using a deep AutoEncoder.](<https://doi.org/10.1145/3584371.3612976>) — broader bibliography / candidate
+- 2023: [EFPN: Effective medical image detection using feature pyramid fusion enhancement](<https://doi.org/10.1016/j.compbiomed.2023.107149>) — provisional native assignment; metadata batch not accepted
+- 2023: [EFPN: Effective medical image detection using feature pyramid fusion enhancement](<https://doi.org/https://doi.org/10.1016/j.compbiomed.2023.107149>) — broader bibliography / candidate
+- 2023: [Efficient Deep Clustering of Human Activities and How to Improve Evaluation](<https://repositum.tuwien.at/handle/20.500.12708/193628>) — broader bibliography / candidate
+- 2023: [Efficient Deep Clustering of Human Activities and How to Improve Evaluation](<https://doi.org/10.48550/arxiv.2209.08335>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Evaluating Language Models for Mathematics through Interactions.](<https://doi.org/10.48550/arxiv.2306.01694>) — broader bibliography / candidate
+- 2023: [Exploiting T-norms for Deep Learning in Autonomous Driving](<https://doi.org/10.48550/arxiv.2402.11362>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Exploiting T-norms for Deep Learning in Autonomous Driving.](<https://dblp.org/rec/conf/nesy/StoianGL23>) — broader bibliography / candidate
+- 2023: [Faithfulness Tests for Natural Language Explanations](<https://doi.org/10.18653/v1/2023.acl-short.25>) — provisional native assignment; metadata batch not accepted
+- 2023: [Faithfulness Tests for Natural Language Explanations](<https://doi.org/10.18653/v1/2023.acl-short.25>) — broader bibliography / candidate
+- 2023: [Faithfulness Tests for Natural Language Explanations.](<https://doi.org/10.48550/arxiv.2305.18029>) — broader bibliography / candidate
+- 2023: [Hard Regularization to Prevent Collapse in Online Deep Clustering without Data Augmentation.](<https://doi.org/10.48550/arxiv.2303.16521>) — broader bibliography / candidate
+- 2023: [Hi-BEHRT: Hierarchical Transformer-Based Model for Accurate Prediction of Clinical Events Using Multimodal Longitudinal Electronic Health Records](<https://doi.org/10.1109/JBHI.2022.3224727>) — broader bibliography / candidate
+- 2023: [Hi-BEHRT: Hierarchical Transformer-Based Model for Accurate Prediction of Clinical Events Using Multimodal Longitudinal Electronic Health Records.](<https://doi.org/10.1109/jbhi.2022.3224727>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Hybrid Reinforced Medical Report Generation With M-Linear Attention and Repetition Penalty](<https://doi.org/10.1109/tnnls.2023.3343391>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Improving Language Models Meaning Understanding and Consistency by Learning Conceptual Roles from Dictionary.](<https://doi.org/10.48550/arxiv.2310.15541>) — broader bibliography / candidate
+- 2023: [Improving Language Models’ Meaning Understanding and Consistency by Learning Conceptual Roles from Dictionary](<https://doi.org/10.18653/v1/2023.emnlp-main.527>) — provisional native assignment; metadata batch not accepted
+- 2023: [Improving Language Models’ Meaning Understanding and Consistency by Learning Conceptual Roles from Dictionary](<https://doi.org/10.18653/v1/2023.emnlp-main.527>) — broader bibliography / candidate
+- 2023: [KNOW How to Make Up Your Mind! Adversarially Detecting and Alleviating Inconsistencies in Natural Language Explanations](<https://doi.org/10.18653/v1/2023.acl-short.47>) — provisional native assignment; metadata batch not accepted
+- 2023: [KNOW How to Make Up Your Mind! Adversarially Detecting and Alleviating Inconsistencies in Natural Language Explanations.](<https://doi.org/10.48550/arxiv.2306.02980>) — broader bibliography / candidate
+- 2023: [KNOW How to Make Up Your Mind! Adversarially Detecting and Remedying Inconsistencies in Natural Language Explanations](<https://doi.org/10.18653/v1/2023.acl-short.47>) — broader bibliography / candidate
+- 2023: [Large Language Models for Mathematicians](<https://doi.org/10.48550/arxiv.2312.04556>) — provisional native assignment; metadata batch not accepted
+- 2023: [Large Language Models for Mathematicians](<https://repositum.tuwien.at/handle/20.500.12708/192474>) — broader bibliography / candidate
+- 2023: [MPS-AMS: Masked Patches Selection and Adaptive Masking Strategy Based Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/icassp49357.2023.10094657>) — provisional native assignment; metadata batch not accepted
+- 2023: [MPS-AMS: Masked Patches Selection and Adaptive Masking Strategy Based Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/ICASSP49357.2023.10094657>) — broader bibliography / candidate
+- 2023: [MPS-AMS: Masked Patches Selection and Adaptive Masking Strategy Based Self-Supervised Medical Image Segmentation.](<https://doi.org/10.48550/arxiv.2302.13699>) — broader bibliography / candidate
+- 2023: [Machine Learning with Requirements: a Manifesto.](<https://doi.org/10.48550/arxiv.2304.03674>) — broader bibliography / candidate
+- 2023: [Mathematical Capabilities of ChatGPT](<https://doi.org/10.52202/075280-1205>) — broader bibliography / candidate
+- 2023: [Mathematical Capabilities of ChatGPT.](<https://dblp.org/rec/conf/nips/FriederPCGSLPB23>) — broader bibliography / candidate
+- 2023: [Mathematical Capabilities of ChatGPT.](<https://doi.org/10.48550/arxiv.2301.13867>) — broader bibliography / candidate
+- 2023: [Minimum Description Length Clustering to Measure Meaningful Image Complexity.](<https://doi.org/10.48550/arxiv.2306.14937>) — broader bibliography / candidate
+- 2023: [Minimum description length clustering to measure meaningful image complexity](<https://doi.org/10.1016/j.patcog.2023.109889>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Multi-ConDoS: Multimodal Contrastive Domain Sharing Generative Adversarial Networks for Self-Supervised Medical Image Segmentation](<https://doi.org/10.1109/tmi.2023.3290356>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Multi-Head Feature Pyramid Networks for Breast Mass Detection](<https://doi.org/10.1109/icassp49357.2023.10095967>) — provisional native assignment; metadata batch not accepted
+- 2023: [Multi-Head Feature Pyramid Networks for Breast Mass Detection](<https://doi.org/10.1109/ICASSP49357.2023.10095967>) — broader bibliography / candidate
+- 2023: [Multi-Head Feature Pyramid Networks for Breast Mass Detection.](<https://doi.org/10.48550/arxiv.2302.11106>) — broader bibliography / candidate
+- 2023: [Multi-modal contrastive mutual learning and pseudo-label re-learning for semi-supervised medical image segmentation.](<https://doi.org/10.1016/j.media.2022.102656>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [MvCo-DoT: Multi-View Contrastive Domain Transfer Network for Medical Report Generation](<https://doi.org/10.1109/icassp49357.2023.10095254>) — provisional native assignment; metadata batch not accepted
+- 2023: [MvCo-DoT: Multi-View Contrastive Domain Transfer Network for Medical Report Generation](<https://doi.org/10.1109/ICASSP49357.2023.10095254>) — broader bibliography / candidate
+- 2023: [MvCo-DoT: Multi-View Contrastive Domain Transfer Network for Medical Report Generation.](<https://doi.org/10.48550/arxiv.2304.07465>) — broader bibliography / candidate
+- 2023: [NP-Match: Towards a New Probabilistic Model for Semi-Supervised Learning](<https://doi.org/10.48550/arxiv.2301.13569>) — provisional native assignment; metadata batch not accepted
+- 2023: [NP-SemiSeg: When Neural Processes meet Semi-Supervised Semantic Segmentation](<https://doi.org/10.48550/arxiv.2308.02866>) — provisional native assignment; metadata batch not accepted
+- 2023: [NP-SemiSeg: When Neural Processes meet Semi-Supervised Semantic Segmentation.](<https://dblp.org/rec/conf/icml/WangM00L23>) — broader bibliography / candidate
+- 2023: [PAC-Net: Multi-pathway FPN with position attention guided connections and vertex distance IoU for 3D medical image detection](<https://doi.org/10.3389/fbioe.2023.1049555>) — broader bibliography / candidate
+- 2023: [PAC-Net: Multi-pathway FPN with position attention guided connections and vertex distance IoU for 3D medical image detection](<https://doi.org/10.3389/fbioe.2023.1049555>) — broader bibliography / candidate
+- 2023: [Painless and accurate medical image analysis using deep reinforcement learning with task-oriented homogenized automatic pre-processing](<https://doi.org/10.1016/j.compbiomed.2022.106487>) — broader bibliography / candidate
+- 2023: [Painless and accurate medical image analysis using deep reinforcement learning with task-oriented homogenized automatic pre-processing.](<https://doi.org/10.1016/j.compbiomed.2022.106487>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [PhaCIA-TCNs: Short-Term Load Forecasting Using Temporal Convolutional Networks With Parallel Hybrid Activated Convolution and Input Attention](<https://doi.org/10.1109/tnse.2023.3300744>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [RIRGAN: An end-to-end lightweight multi-task learning method for brain MRI super-resolution and denoising](<https://doi.org/10.1016/j.compbiomed.2023.107632>) — provisional native assignment; metadata batch not accepted
+- 2023: [RIRGAN: An end-to-end lightweight multi-task learning method for brain MRI super-resolution and denoising](<https://doi.org/10.1016/j.compbiomed.2023.107632>) — broader bibliography / candidate
+- 2023: [ROAD-R: the autonomous driving dataset with logical requirements](<https://doi.org/10.1007/s10994-023-06322-z>) — provisional native assignment; metadata batch not accepted
+- 2023: [ROAD-R: the autonomous driving dataset with logical requirements](<https://doi.org/10.1007/s10994-023-06322-z>) — broader bibliography / candidate
+- 2023: [Rationalizing Predictions by Adversarial Information Calibration.](<https://doi.org/10.48550/arxiv.2301.06009>) — broader bibliography / candidate
+- 2023: [Rationalizing predictions by adversarial information calibration](<https://doi.org/https://doi.org/10.1016/j.artint.2022.103828>) — broader bibliography / candidate
+- 2023: [Rationalizing predictions by adversarial information calibration.](<https://doi.org/10.1016/j.artint.2022.103828>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Recurrent predictive coding models for associative memory employing covariance learning](<https://doi.org/10.1371/journal.pcbi.1010719>) — provisional native assignment; metadata batch not accepted
+- 2023: [Recurrent predictive coding models for associative memory employing covariance learning](<https://doi.org/10.1371/journal.pcbi.1010719>) — broader bibliography / candidate
+- 2023: [Text Attribute Control via Closed-Loop Disentanglement.](<https://doi.org/10.48550/arxiv.2312.00277>) — broader bibliography / candidate
+- 2023: [The Defeat of the Winograd Schema Challenge](<https://doi.org/10.1016/j.artint.2023.103971>) — broader bibliography / candidate
+- 2023: [The defeat of the Winograd Schema Challenge](<https://doi.org/10.1016/j.artint.2023.103971>) — provisional native assignment; metadata batch not accepted
+- 2023: [Toward Knowledge as a Service (KaaS): Predicting Popularity of Knowledge Services Leveraging Graph Neural Networks.](<https://doi.org/10.1109/tsc.2022.3145019>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [μ -Net: Medical image segmentation using efficient and effective deep supervision](<https://doi.org/10.1016/j.compbiomed.2023.106963>) — provisional native assignment; metadata batch not accepted
+- 2023: [μ-Net: Medical image segmentation using efficient and effective deep supervision](<https://doi.org/10.1016/j.compbiomed.2023.106963>) — broader bibliography / candidate
+- 2022: [(Non-)Convergence Results for Predictive Coding Networks.](<https://dblp.org/rec/conf/icml/FriederL22>) — broader bibliography / candidate
+- 2022: [A Theoretical Framework for Inference and Learning in Predictive Coding Networks.](<https://doi.org/10.48550/arxiv.2207.12316>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [An Explainable Transformer-Based Deep Learning Model for the Prediction of Incident Heart Failure.](<https://doi.org/10.1109/jbhi.2022.3148820>) — broader bibliography / candidate
+- 2022: [BECEL: Benchmark for Consistency Evaluation of Language Models.](<https://dblp.org/rec/conf/coling/JangKL22>) — broader bibliography / candidate
+- 2022: [BEHRTDAY: Dynamic Mortality Risk Prediction using Time-Variant COVID-19 Patient Specific Trajectories.](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9285184/>) — broader bibliography / candidate
+- 2022: [Backpropagation at the Infinitesimal Inference Limit of Energy-Based Models: Unifying Predictive Coding, Equilibrium Propagation, and Contrastive Hebbian Learning.](<https://doi.org/10.48550/arxiv.2206.02629>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Beyond Distributional Hypothesis: Let Language Models Learn Meaning-Text Correspondence](<https://doi.org/10.18653/v1/2022.findings-naacl.156>) — provisional native assignment; metadata batch not accepted
+- 2022: [Beyond Distributional Hypothesis: Let Language Models Learn Meaning-Text Correspondence](<https://doi.org/10.18653/v1/2022.findings-naacl.156>) — broader bibliography / candidate
+- 2022: [Beyond Distributional Hypothesis: Let Language Models Learn Meaning-Text Correspondence.](<https://doi.org/10.48550/arxiv.2205.03815>) — broader bibliography / candidate
+- 2022: [Bird-Eye Transformers for Text Generation Models.](<https://doi.org/10.48550/arxiv.2210.03985>) — broader bibliography / candidate
+- 2022: [Clinical outcome prediction under hypothetical interventions - a representation learning framework for counterfactual reasoning.](<https://doi.org/10.48550/arxiv.2205.07234>) — broader bibliography / candidate
+- 2022: [Clustering Generative Adversarial Networks for Story Visualization](<https://doi.org/10.1145/3503161.3548034>) — provisional native assignment; metadata batch not accepted
+- 2022: [Clustering Generative Adversarial Networks for Story Visualization](<https://doi.org/10.1145/3503161.3548034>) — broader bibliography / candidate
+- 2022: [Complexity of Inconsistency-Tolerant Query Answering in Datalog+/- under Cardinality-Based Repairs.](<https://dblp.org/rec/conf/sebd/LukasiewiczMV22>) — broader bibliography / candidate
+- 2022: [Complexity results for preference aggregation over (m)CP-nets: Max and rank voting.](<https://doi.org/10.1016/j.artint.2021.103636>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Deep Learning with Logical Constraints](<https://doi.org/10.24963/ijcai.2022/767>) — provisional native assignment; metadata batch not accepted
+- 2022: [Deep Learning with Logical Constraints](<https://doi.org/10.24963/ijcai.2022/767>) — broader bibliography / candidate
+- 2022: [Deep Learning with Logical Constraints.](<https://doi.org/10.48550/arxiv.2205.00523>) — broader bibliography / candidate
+- 2022: [Democratizing Financial Knowledge Graph Construction by Mining Massive Brokerage Research Reports.](<https://dblp.org/rec/conf/edbt/ChengWLSG22>) — broader bibliography / candidate
+- 2022: [Efficient Deep Clustering of Human Activities and How to Improve Evaluation.](<https://dblp.org/rec/conf/acml/MahonL22>) — broader bibliography / candidate
+- 2022: [Efficient Deep Clustering of Human Activities and How to Improve Evaluation.](<https://doi.org/10.48550/arxiv.2209.08335>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Explaining Chest X-Ray Pathologies in Natural Language](<https://doi.org/10.1007/978-3-031-16443-9_67>) — provisional native assignment; metadata batch not accepted
+- 2022: [Explaining Chest X-Ray Pathologies in Natural Language](<https://doi.org/10.1007/978-3-031-16443-9_67>) — broader bibliography / candidate
+- 2022: [Explaining Chest X-ray Pathologies in Natural Language.](<https://doi.org/10.48550/arxiv.2207.04343>) — broader bibliography / candidate
+- 2022: [Explanations for Inconsistency-Tolerant Query Answering under Existential Rules.](<https://dblp.org/rec/conf/sebd/LukasiewiczMM22>) — broader bibliography / candidate
+- 2022: [Explanations for Negative Query Answers under Existential Rules.](<https://dblp.org/rec/conf/aiia/CeylanLMMV22>) — broader bibliography / candidate
+- 2022: [Explanations for Negative Query Answers under Inconsistency-Tolerant Semantics](<https://doi.org/10.24963/ijcai.2022/375>) — provisional native assignment; metadata batch not accepted
+- 2022: [Explanations for Negative Query Answers under Inconsistency-Tolerant Semantics](<https://doi.org/10.24963/ijcai.2022/375>) — broader bibliography / candidate
+- 2022: [Few-Shot Out-of-Domain Transfer Learning of Natural Language Explanations in a Label-Abundant Setup](<https://doi.org/10.18653/v1/2022.findings-emnlp.255>) — provisional native assignment; metadata batch not accepted
+- 2022: [Few-Shot Out-of-Domain Transfer Learning of Natural Language Explanations in a Label-Abundant Setup](<https://doi.org/10.18653/v1/2022.findings-emnlp.255>) — broader bibliography / candidate
+- 2022: [Hi-BEHRT: Hierarchical Transformer-Based Model for Accurate Prediction of Clinical Events Using Multimodal Longitudinal Electronic Health Records](<https://doi.org/10.1109/jbhi.2022.3224727>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Hybrid Reinforced Medical Report Generation with M-Linear Attention and Repetition Penalty.](<https://doi.org/10.48550/arxiv.2210.13729>) — broader bibliography / candidate
+- 2022: [Image-to-Image Translation with Text Guidance.](<https://dblp.org/rec/conf/bmvc/0001TL22>) — broader bibliography / candidate
+- 2022: [Inconsistency-tolerant query answering for existential rules.](<https://doi.org/10.1016/j.artint.2022.103685>) — broader bibliography / candidate
+- 2022: [Incremental Predictive Coding: A Parallel and Fully Automatic Learning Algorithm.](<https://doi.org/10.48550/arxiv.2212.00720>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Knowledge-Grounded Self-Rationalization via Extractive and Natural Language Explanations](<https://doi.org/10.48550/arxiv.2106.13876>) — broader bibliography / candidate
+- 2022: [Knowledge-Grounded Self-Rationalization via Extractive and Natural Language Explanations.](<https://dblp.org/rec/conf/icml/MajumderCLM22>) — broader bibliography / candidate
+- 2022: [Learning on Arbitrary Graph Topologies Via Predictive Coding](<https://doi.org/10.52202/068431-2770>) — provisional native assignment; metadata batch not accepted
+- 2022: [Learning on Arbitrary Graph Topologies via Predictive Coding.](<https://dblp.org/rec/conf/nips/SalvatoriPM0BBL22>) — broader bibliography / candidate
+- 2022: [Learning to Model Multimodal Semantic Alignment for Story Visualization](<https://doi.org/10.18653/v1/2022.findings-emnlp.346>) — provisional native assignment; metadata batch not accepted
+- 2022: [Learning to Model Multimodal Semantic Alignment for Story Visualization](<https://doi.org/10.18653/v1/2022.findings-emnlp.346>) — broader bibliography / candidate
+- 2022: [Learning to Model Multimodal Semantic Alignment for Story Visualization.](<https://doi.org/10.48550/arxiv.2211.07289>) — broader bibliography / candidate
+- 2022: [Lightweight Long-Range Generative Adversarial Networks.](<https://doi.org/10.48550/arxiv.2209.03793>) — broader bibliography / candidate
+- 2022: [Memory-Driven Text-to-Image Generation.](<https://dblp.org/rec/conf/bmvc/0001TL22a>) — broader bibliography / candidate
+- 2022: [Memory-Driven Text-to-Image Generation.](<https://doi.org/10.48550/arxiv.2208.07022>) — broader bibliography / candidate
+- 2022: [Multi-modal contrastive mutual learning and pseudo-label re-learning for semi-supervised medical image segmentation](<https://doi.org/10.1016/j.media.2022.102656>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [NP-Match: When Neural Processes meet Semi-Supervised Learning](<https://doi.org/10.48550/arxiv.2207.01066>) — provisional native assignment; metadata batch not accepted
+- 2022: [NP-Match: When Neural Processes meet Semi-Supervised Learning.](<https://dblp.org/rec/conf/icml/WangLMHPN22>) — broader bibliography / candidate
+- 2022: [NoiER: An Approach for Training More Reliable Fine-Tuned Downstream Task Models](<https://doi.org/10.1109/taslp.2022.3193292>) — provisional native assignment; metadata batch not accepted
+- 2022: [NoiER: An Approach for Training more Reliable Fine-Tuned Downstream Task Models](<https://doi.org/10.1109/TASLP.2022.3193292>) — broader bibliography / candidate
+- 2022: [PCA: Semi-supervised Segmentation with Patch Confidence Adversarial Training.](<https://doi.org/10.48550/arxiv.2207.11683>) — broader bibliography / candidate
+- 2022: [Painless and accurate medical image analysis using deep reinforcement learning with task-oriented homogenized automatic pre-processing](<https://doi.org/10.1016/j.compbiomed.2022.106487>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Pareto and Majority Voting in mCP-nets.](<https://dblp.org/rec/conf/aiia/LukasiewiczM22>) — broader bibliography / candidate
+- 2022: [Predictive Coding Beyond Gaussian Distributions](<https://doi.org/10.52202/068431-0094>) — broader bibliography / candidate
+- 2022: [Predictive Coding beyond Gaussian Distributions.](<https://dblp.org/rec/conf/nips/PinchettiSYM0L22>) — broader bibliography / candidate
+- 2022: [Predictive Coding beyond Gaussian Distributions.](<https://doi.org/10.48550/arxiv.2211.03481>) — broader bibliography / candidate
+- 2022: [Predictive Coding: Towards a Future of Deep Learning beyond Backpropagation?](<https://doi.org/10.24963/ijcai.2022/774>) — provisional native assignment; metadata batch not accepted
+- 2022: [Predictive Coding: Towards a Future of Deep Learning beyond Backpropagation?](<https://dblp.org/rec/journals/corr/abs-2202-09467>) — broader bibliography / candidate
+- 2022: [Query Answer Explanations under Existential Rules.](<https://dblp.org/rec/conf/sebd/CeylanLMV22>) — broader bibliography / candidate
+- 2022: [ROAD-R: The Autonomous Driving Dataset with Logical Requirements.](<https://doi.org/10.48550/arxiv.2210.01597>) — broader bibliography / candidate
+- 2022: [Rationalizing predictions by adversarial information calibration](<https://doi.org/10.1016/j.artint.2022.103828>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Rethinking Bayesian Deep Learning Methods for Semi-Supervised Volumetric Medical Image Segmentation.](<https://doi.org/10.1109/cvpr52688.2022.00028>) — broader bibliography / candidate
+- 2022: [Rethinking Bayesian Deep Learning Methods for Semi-Supervised Volumetric Medical Image Segmentation.](<https://doi.org/10.48550/arxiv.2206.09293>) — broader bibliography / candidate
+- 2022: [Reverse Differentiation via Predictive Coding.](<https://doi.org/10.1609/aaai.v36i7.20788>) — broader bibliography / candidate
+- 2022: [Robust Graph Representation Learning via Predictive Coding](<https://doi.org/10.48550/arxiv.2212.04656>) — provisional native assignment; metadata batch not accepted
+- 2022: [Syntactically Rich Discriminative Training: An Effective Method for Open Information Extraction](<https://doi.org/10.18653/v1/2022.emnlp-main.401>) — provisional native assignment; metadata batch not accepted
+- 2022: [Syntactically Rich Discriminative Training: An Effective Method for Open Information Extraction](<https://doi.org/10.18653/v1/2022.emnlp-main.401>) — broader bibliography / candidate
+- 2022: [The Defeat of the Winograd Schema Challenge.](<https://dblp.org/rec/journals/corr/abs-2201-02387>) — broader bibliography / candidate
+- 2022: [Toward Knowledge as a Service (KaaS): Predicting Popularity of Knowledge Services Leveraging Graph Neural Networks](<https://doi.org/10.1109/tsc.2022.3145019>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Universal Hopfield Networks: A General Framework for Single-Shot Associative Memory Models](<https://doi.org/10.48550/arxiv.2202.04557>) — provisional native assignment; metadata batch not accepted
+- 2022: [Universal Hopfield Networks: A General Framework for Single-Shot Associative Memory Models.](<https://dblp.org/rec/conf/icml/MillidgeS0LB22>) — broader bibliography / candidate
+- 2022: [Using Shapes of COVID-19 Positive Patient-Specific Trajectories for Mortality Prediction.](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9285142/>) — broader bibliography / candidate
+- 2022: [Validation of risk prediction models applied to longitudinal electronic health record data for the prediction of major cardiovascular events in the presence of data shifts](<https://doi.org/10.1093/ehjdh/ztac061>) — broader bibliography / candidate
+- 2022: [Word-Level Fine-Grained Story Visualization.](<https://doi.org/10.48550/arxiv.2208.02341>) — broader bibliography / candidate
+- 2022: [ω-net: Dual supervised medical image segmentation with multi-dimensional self-attention and diversely-connected multi-scale convolution.](<https://doi.org/10.1016/j.neucom.2022.05.053>) — broader bibliography / candidate
+- 2021: [Accurate, yet inconsistent? Consistency Analysis on Language Understanding Models](<https://doi.org/10.48550/arxiv.2108.06665>) — broader bibliography / candidate
+- 2021: [Accurate, yet inconsistent? Consistency Analysis on Language Understanding Models.](<https://dblp.org/rec/journals/corr/abs-2108-06665>) — broader bibliography / candidate
+- 2021: [An explainable Transformer-based deep learning model for the prediction of incident heart failure.](<https://dblp.org/rec/journals/corr/abs-2101-11359>) — broader bibliography / candidate
+- 2021: [An ontology-based deep learning approach for triple classification with out-of-knowledge-base entities.](<https://doi.org/10.1016/j.ins.2021.02.018>) — broader bibliography / candidate
+- 2021: [Are Training Resources Insufficient? Predict First Then Explain!](<https://dblp.org/rec/journals/corr/abs-2110-02056>) — broader bibliography / candidate
+- 2021: [Are Training Resources Insufficient? Predict First Then Explain!](<https://doi.org/10.48550/arxiv.2110.02056>) — broader bibliography / candidate
+- 2021: [Associative Memories via Predictive Coding](<https://doi.org/10.48550/arxiv.2109.08063>) — broader bibliography / candidate
+- 2021: [Associative Memories via Predictive Coding.](<https://dblp.org/rec/conf/nips/SalvatoriSHSFXB21>) — broader bibliography / candidate
+- 2021: [Complexity results for preference aggregation over (m)CP-nets: Max and rank voting](<https://doi.org/10.1016/j.artint.2021.103636>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Controlling Text Edition by Changing Answers of Specific Questions.](<https://doi.org/10.18653/v1/2021.findings-acl.110>) — broader bibliography / candidate
+- 2021: [Controlling Text Edition by Changing Answers of Specific Questions.](<https://dblp.org/rec/journals/corr/abs-2105-11018>) — broader bibliography / candidate
+- 2021: [Deep Bayesian Gaussian processes for uncertainty estimation in electronic health records](<https://doi.org/10.1038/s41598-021-00144-6>) — broader bibliography / candidate
+- 2021: [Equality-Friendly Well-Founded Semantics and Applications to Description Logics](<https://doi.org/10.1609/aaai.v26i1.8227>) — broader bibliography / candidate
+- 2021: [Few-Shot Out-of-Domain Transfer Learning of Natural Language Explanations.](<https://dblp.org/rec/journals/corr/abs-2112-06204>) — broader bibliography / candidate
+- 2021: [Hi-BEHRT: Hierarchical Transformer-based model for accurate prediction of clinical events using multimodal longitudinal electronic health records.](<https://dblp.org/rec/journals/corr/abs-2106-11360>) — broader bibliography / candidate
+- 2021: [Knowledge Base Completion Meets Transfer Learning.](<https://doi.org/10.18653/v1/2021.emnlp-main.524>) — broader bibliography / candidate
+- 2021: [Knowledge Base Completion Meets Transfer Learning.](<https://dblp.org/rec/journals/corr/abs-2108-13073>) — broader bibliography / candidate
+- 2021: [Learning from the Best: Rationalizing Predictions by Adversarial Information Calibration.](<https://doi.org/10.1609/aaai.v35i15.17623>) — broader bibliography / candidate
+- 2021: [Lightweight Visual Question Answering using Scene Graphs.](<https://doi.org/10.1145/3459637.3482218>) — broader bibliography / candidate
+- 2021: [Multi-Label Classification Neural Networks with Hard Logical Constraints.](<https://doi.org/10.1613/jair.1.12850>) — broader bibliography / candidate
+- 2021: [Multi-Label Classification Neural Networks with Hard Logical Constraints.](<https://dblp.org/rec/journals/corr/abs-2103-13427>) — broader bibliography / candidate
+- 2021: [Multi-type Disentanglement without Adversarial Training.](<https://doi.org/10.1609/aaai.v35i11.17146>) — broader bibliography / candidate
+- 2021: [NoiER: An Approach for Training more Reliable Fine-TunedDownstream Task Models.](<https://dblp.org/rec/journals/corr/abs-2110-02054>) — broader bibliography / candidate
+- 2021: [Orthogonal Subspace Decomposition: A New Perspective of Learning Discriminative Features for Face Clustering](<https://openreview.net/pdf?id=sr68jSUakP>) — broader bibliography / candidate
+- 2021: [Predictive Coding Can Do Exact Backpropagation on Any Neural Network.](<https://dblp.org/rec/journals/corr/abs-2103-04689>) — broader bibliography / candidate
+- 2021: [Predictive Coding Can Do Exact Backpropagation on Convolutional and Recurrent Neural Networks](<https://doi.org/10.48550/arxiv.2103.03725>) — broader bibliography / candidate
+- 2021: [Predictive Coding Can Do Exact Backpropagation on Convolutional and Recurrent Neural Networks.](<https://dblp.org/rec/journals/corr/abs-2103-03725>) — broader bibliography / candidate
+- 2021: [Preferred Explanations for Ontology-Mediated Queries under Existential Rules.](<https://doi.org/10.1609/aaai.v35i7.16778>) — broader bibliography / candidate
+- 2021: [RSG: A Simple but Effective Module for Learning Imbalanced Datasets](<https://doi.org/10.48550/arxiv.2106.09859>) — broader bibliography / candidate
+- 2021: [RSG: A Simple but Effective Module for Learning Imbalanced Datasets.](<https://doi.org/10.1109/cvpr46437.2021.00378>) — broader bibliography / candidate
+- 2021: [RSG: A Simple but Effective Module for Learning Imbalanced Datasets.](<https://dblp.org/rec/journals/corr/abs-2106-09859>) — broader bibliography / candidate
+- 2021: [Rationale production to support clinical decision-making](<https://doi.org/10.48550/arxiv.2111.07611>) — broader bibliography / candidate
+- 2021: [Rationale production to support clinical decision-making.](<https://dblp.org/rec/journals/corr/abs-2111-07611>) — broader bibliography / candidate
+- 2021: [Rationale-Inspired Natural Language Explanations with Commonsense.](<https://dblp.org/rec/journals/corr/abs-2106-13876>) — broader bibliography / candidate
+- 2021: [Risk factor identification for incident heart failure using neural network distillation and variable selection](<https://doi.org/10.48550/arxiv.2102.12936>) — broader bibliography / candidate
+- 2021: [Risk factor identification for incident heart failure using neural network distillation and variable selection.](<https://dblp.org/rec/journals/corr/abs-2102-12936>) — broader bibliography / candidate
+- 2021: [Selective Pseudo-Label Clustering.](<https://doi.org/10.1007/978-3-030-87626-5_12>) — broader bibliography / candidate
+- 2021: [Selective Pseudo-label Clustering.](<https://dblp.org/rec/journals/corr/abs-2107-10692>) — broader bibliography / candidate
+- 2021: [Stable Model Semantics for Guarded Existential Rules and Description Logics: Decidability and Complexity.](<https://doi.org/10.1145/3447508>) — broader bibliography / candidate
+- 2021: [The Gap on Gap: Tackling the Problem of Differing Data Distributions in Bias-Measuring Datasets.](<https://doi.org/10.1609/aaai.v35i14.17557>) — broader bibliography / candidate
+- 2021: [The Surprising Power of Graph Neural Networks with Random Node Initialization.](<https://doi.org/10.24963/ijcai.2021/291>) — broader bibliography / candidate
+- 2021: [Visual Question Answering using Scene Graphs](<https://www.cs.ox.ac.uk/publications/publication14651-abstract.html>) — broader bibliography / candidate
+- 2021: [e-ViL: A Dataset and Benchmark for Natural Language Explanations in Vision-Language Tasks.](<https://doi.org/10.1109/iccv48922.2021.00128>) — broader bibliography / candidate
+- 2021: [e-ViL: A Dataset and Benchmark for Natural Language Explanations in Vision-Language Tasks.](<https://dblp.org/rec/journals/corr/abs-2105-03761>) — broader bibliography / candidate
+- 2020: [A Review of Winograd Schema Challenge Datasets and Approaches](<https://doi.org/10.48550/arxiv.2004.13831>) — broader bibliography / candidate
+- 2020: [A Review of Winograd Schema Challenge Datasets and Approaches.](<https://dblp.org/rec/journals/corr/abs-2004-13831>) — broader bibliography / candidate
+- 2020: [Arena: A General Evaluation Platform and Building Toolkit for Multi-Agent Intelligence.](<https://doi.org/10.1609/aaai.v34i05.6216>) — broader bibliography / candidate
+- 2020: [BoxE: A Box Embedding Model for Knowledge Base Completion](<https://doi.org/10.48550/arxiv.2007.06267>) — broader bibliography / candidate
+- 2020: [BoxE: A Box Embedding Model for Knowledge Base Completion.](<https://dblp.org/rec/conf/nips/AbboudCLS20>) — broader bibliography / candidate
+- 2020: [Can the Brain Do Backpropagation? - Exact Implementation of Backpropagation in Predictive Coding Networks.](<https://dblp.org/rec/conf/nips/0001LXB20>) — broader bibliography / candidate
+- 2020: [Coherent Hierarchical Multi-Label Classification Networks](<https://doi.org/10.48550/arxiv.2010.10151>) — broader bibliography / candidate
+- 2020: [Coherent Hierarchical Multi-Label Classification Networks.](<https://dblp.org/rec/conf/nips/GiunchigliaL20>) — broader bibliography / candidate
+- 2020: [Combining RDF and SPARQL with CP-theories to reason about preferences in a Linked Data setting.](<https://doi.org/10.3233/sw-180339>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Deep Bayesian Gaussian Processes for Uncertainty Estimation in Electronic Health Records.](<https://dblp.org/rec/journals/corr/abs-2003-10170>) — broader bibliography / candidate
+- 2020: [Deep Learning in Computer-Aided Diagnosis and Treatment of Tumors: A Survey](<https://doi.org/10.48550/arxiv.2011.00940>) — broader bibliography / candidate
+- 2020: [Deep Learning in Computer-Aided Diagnosis and Treatment of Tumors: A Survey.](<https://dblp.org/rec/journals/corr/abs-2011-00940>) — broader bibliography / candidate
+- 2020: [Does the Objective Matter? Comparing Training Objectives for Pronoun Resolution.](<https://doi.org/10.18653/v1/2020.emnlp-main.402>) — broader bibliography / candidate
+- 2020: [Does the Objective Matter? Comparing Training Objectives for Pronoun Resolution.](<https://dblp.org/rec/journals/corr/abs-2010-02570>) — broader bibliography / candidate
+- 2020: [Efficient Medical Image Segmentation with Intermediate Supervision Mechanism](<https://doi.org/10.48550/arxiv.2012.03673>) — broader bibliography / candidate
+- 2020: [Efficient Medical Image Segmentation with Intermediate Supervision Mechanism.](<https://dblp.org/rec/journals/corr/abs-2012-03673>) — broader bibliography / candidate
+- 2020: [Explanations for Inconsistency-Tolerant Query Answering under Existential Rules.](<https://doi.org/10.1609/aaai.v34i03.5682>) — broader bibliography / candidate
+- 2020: [Explanations for Negative Query Answers under Existential Rules.](<https://doi.org/10.24963/kr.2020/23>) — broader bibliography / candidate
+- 2020: [Explanations for Ontology-Mediated Query Answering in Description Logics (Extended Abstract).](<https://dblp.org/rec/conf/dlog/CeylanLMV20>) — broader bibliography / candidate
+- 2020: [Explanations for Ontology-Mediated Query Answering in Description Logics.](<https://doi.org/10.3233/faia200153>) — broader bibliography / candidate
+- 2020: [Extracting Outcomes from Appellate Decisions in US State Courts.](<https://doi.org/10.3233/faia200857>) — broader bibliography / candidate
+- 2020: [Hybrid Deep-Semantic Matrix Factorization for Tag-Aware Personalized Recommendation.](<https://doi.org/10.1109/icassp40776.2020.9053044>) — broader bibliography / candidate
+- 2020: [Image-to-Image Translation with Text Guidance](<https://doi.org/10.48550/arxiv.2002.05235>) — broader bibliography / candidate
+- 2020: [Image-to-Image Translation with Text Guidance.](<https://dblp.org/rec/journals/corr/abs-2002-05235>) — broader bibliography / candidate
+- 2020: [Knowledge Graph Extraction from Videos.](<https://doi.org/10.1109/icmla51294.2020.00014>) — broader bibliography / candidate
+- 2020: [Knowledge Graph Extraction from Videos.](<https://dblp.org/rec/journals/corr/abs-2007-10040>) — broader bibliography / candidate
+- 2020: [Learning from the Best: Rationalizing Prediction by Adversarial Information Calibration.](<https://dblp.org/rec/journals/corr/abs-2012-08884>) — broader bibliography / candidate
+- 2020: [Learning to Reason: Leveraging Neural Networks for Approximate DNF Counting.](<https://doi.org/10.1609/aaai.v34i04.5705>) — broader bibliography / candidate
+- 2020: [Lightweight Generative Adversarial Networks for Text-Guided Image Manipulation](<https://doi.org/10.48550/arxiv.2010.12136>) — broader bibliography / candidate
+- 2020: [Lightweight Generative Adversarial Networks for Text-Guided Image Manipulation.](<https://dblp.org/rec/conf/nips/LiQTL20>) — broader bibliography / candidate
+- 2020: [Make Up Your Mind! Adversarial Generation of Inconsistent Natural Language Explanations.](<https://doi.org/10.18653/v1/2020.acl-main.382>) — broader bibliography / candidate
+- 2020: [ManiGAN: Text-Guided Image Manipulation.](<https://doi.org/10.1109/cvpr42600.2020.00790>) — broader bibliography / candidate
+- 2020: [Mega-Reward: Achieving Human-Level Play without Extrinsic Rewards.](<https://doi.org/10.1609/aaai.v34i04.6040>) — broader bibliography / candidate
+- 2020: [Multi-type Disentanglement without Adversarial Training.](<https://dblp.org/rec/journals/corr/abs-2012-08883>) — broader bibliography / candidate
+- 2020: [Neural Networks for Approximate DNF Counting: An Abridged Report](<https://www.cs.ox.ac.uk/publications/publication13789-abstract.html>) — broader bibliography / candidate
+- 2020: [Ontology Reasoning with Deep Neural Networks (Extended Abstract).](<https://doi.org/10.24963/ijcai.2020/707>) — broader bibliography / candidate
+- 2020: [Ontology Reasoning with Deep Neural Networks.](<https://doi.org/10.1613/jair.1.11661>) — broader bibliography / candidate
+- 2020: [Partially observable game-theoretic agent programming in Golog.](<https://doi.org/10.1016/j.ijar.2019.12.017>) — broader bibliography / candidate
+- 2020: [Reinforced Medical Report Generation with X-Linear Attention and Repetition Penalty](<https://doi.org/10.48550/arxiv.2011.07680>) — broader bibliography / candidate
+- 2020: [Reinforced Medical Report Generation with X-Linear Attention and Repetition Penalty.](<https://dblp.org/rec/journals/corr/abs-2011-07680>) — broader bibliography / candidate
+- 2020: [SAG-GAN: Semi-Supervised Attention-Guided GANs for Data Augmentation on Medical Images](<https://doi.org/10.48550/arxiv.2011.07534>) — broader bibliography / candidate
+- 2020: [SAG-GAN: Semi-Supervised Attention-Guided GANs for Data Augmentation on Medical Images.](<https://dblp.org/rec/journals/corr/abs-2011-07534>) — broader bibliography / candidate
+- 2020: [Systematic Comparison of Neural Architectures and Training Approaches for Open Information Extraction.](<https://doi.org/10.18653/v1/2020.emnlp-main.690>) — broader bibliography / candidate
+- 2020: [The Gap on GAP: Tackling the Problem of Differing Data Distributions in Bias-Measuring Datasets.](<https://dblp.org/rec/journals/corr/abs-2011-01837>) — broader bibliography / candidate
+- 2020: [The Struggles of Feature-Based Explanations: Shapley Values vs. Minimal Sufficient Subsets](<https://doi.org/10.48550/arxiv.2009.11023>) — broader bibliography / candidate
+- 2020: [The Struggles of Feature-Based Explanations: Shapley Values vs. Minimal Sufficient Subsets.](<https://dblp.org/rec/journals/corr/abs-2009-11023>) — broader bibliography / candidate
+- 2020: [The Surprising Power of Graph Neural Networks with Random Node Initialization.](<https://dblp.org/rec/journals/corr/abs-2010-01179>) — broader bibliography / candidate
+- 2020: [e-SNLI-VE-2.0: Corrected Visual-Textual Entailment with Natural Language Explanations.](<https://dblp.org/rec/journals/corr/abs-2004-03744>) — broader bibliography / candidate
+- 2020: [w-Net: Dual Supervised Medical Image Segmentation Model with Multi-Dimensional Attention and Cascade Multi-Scale Convolution](<https://doi.org/10.48550/arxiv.2012.03674>) — broader bibliography / candidate
+- 2020: [w-Net: Dual Supervised Medical Image Segmentation Model with Multi-Dimensional Attention and Cascade Multi-Scale Convolution.](<https://dblp.org/rec/journals/corr/abs-2012-03674>) — broader bibliography / candidate
+- 2019: [A Surprisingly Robust Trick for Winograd Schema Challenge.](<https://dblp.org/rec/journals/corr/abs-1905-06290>) — broader bibliography / candidate
+- 2019: [A Surprisingly Robust Trick for the Winograd Schema Challenge.](<https://doi.org/10.18653/v1/p19-1478>) — broader bibliography / candidate
+- 2019: [An Ontology-Based Deep Learning Approach for Knowledge Graph Completion with Fresh Entities.](<https://doi.org/10.1007/978-3-030-23887-2_15>) — broader bibliography / candidate
+- 2019: [Arena: A General Evaluation Platform and Building Toolkit for Multi-Agent Intelligence.](<https://dblp.org/rec/journals/corr/abs-1905-08085>) — broader bibliography / candidate
+- 2019: [Can I Trust the Explainer? Verifying Post-hoc Explanatory Methods](<https://doi.org/10.48550/arxiv.1910.02065>) — broader bibliography / candidate
+- 2019: [Can I Trust the Explainer? Verifying Post-hoc Explanatory Methods.](<https://dblp.org/rec/journals/corr/abs-1910-02065>) — broader bibliography / candidate
+- 2019: [Complexity of Inconsistency-Tolerant Query Answering in Datalog+/- under Cardinality-Based Repairs.](<https://doi.org/10.1609/aaai.v33i01.33012962>) — broader bibliography / candidate
+- 2019: [Complexity results for preference aggregation over (m)CP-nets: Pareto and majority voting.](<https://doi.org/10.1016/j.artint.2018.12.010>) — broader bibliography / candidate
+- 2019: [Controllable Text-to-Image Generation](<https://doi.org/10.48550/arxiv.1909.07083>) — broader bibliography / candidate
+- 2019: [Controllable Text-to-Image Generation.](<https://dblp.org/rec/conf/nips/LiQLT19>) — broader bibliography / candidate
+- 2019: [Distributed Low Precision Training Without Mixed Precision](<https://doi.org/10.48550/arxiv.1911.07384>) — broader bibliography / candidate
+- 2019: [Distributed Low Precision Training Without Mixed Precision.](<https://dblp.org/rec/journals/corr/abs-1911-07384>) — broader bibliography / candidate
+- 2019: [Diversity-Driven Extensible Hierarchical Reinforcement Learning.](<https://doi.org/10.1609/aaai.v33i01.33014992>) — broader bibliography / candidate
+- 2019: [Explanations for Query Answers under Existential Rules.](<https://doi.org/10.24963/ijcai.2019/227>) — broader bibliography / candidate
+- 2019: [Learning to Reason: Leveraging Neural Networks for Approximate DNF Counting.](<https://dblp.org/rec/journals/corr/abs-1904-02688>) — broader bibliography / candidate
+- 2019: [Long Text Analysis Using Sliced Recurrent Neural Networks with Breaking Point Information Enrichment.](<https://doi.org/10.1109/icassp.2019.8683812>) — broader bibliography / candidate
+- 2019: [Make Up Your Mind! Adversarial Generation of Inconsistent Natural Language Explanations.](<https://dblp.org/rec/journals/corr/abs-1910-03065>) — broader bibliography / candidate
+- 2019: [ManiGAN: Text-Guided Image Manipulation.](<https://dblp.org/rec/journals/corr/abs-1912-06203>) — broader bibliography / candidate
+- 2019: [Mega-Reward: Achieving Human-Level Play without Extrinsic Rewards.](<https://dblp.org/rec/journals/corr/abs-1905-04640>) — broader bibliography / candidate
+- 2019: [Ontology-Mediated Query Answering over Log-Linear Probabilistic Data](<https://doi.org/10.25368/2023.221>) — broader bibliography / candidate
+- 2019: [Ontology-Mediated Query Answering over Log-Linear Probabilistic Data (Abstract).](<https://dblp.org/rec/conf/dlog/BorgwardtCL19>) — broader bibliography / candidate
+- 2019: [Ontology-Mediated Query Answering over Log-Linear Probabilistic Data.](<https://doi.org/10.1609/aaai.v33i01.33012711>) — broader bibliography / candidate
+- 2019: [WikiCREM: A Large Unsupervised Corpus for Coreference Resolution.](<https://doi.org/10.18653/v1/d19-1439>) — broader bibliography / candidate
+- 2019: [WikiCREM: A Large Unsupervised Corpus for Coreference Resolution.](<https://dblp.org/rec/journals/corr/abs-1908-08025>) — broader bibliography / candidate
+- 2018: [A Tutorial on Query Answering and Reasoning over Probabilistic Knowledge Bases.](<https://doi.org/10.1007/978-3-030-00338-8_3>) — broader bibliography / candidate
+- 2018: [Combining RDF and SPARQL with CP-theories to reason about preferences in a Linked Data setting](<https://doi.org/10.3233/sw-180339>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Complexity Results for Preference Aggregation over (m)CP-nets: Pareto and Majority Voting.](<https://dblp.org/rec/journals/corr/abs-1806-10018>) — broader bibliography / candidate
+- 2018: [Complexity of Approximate Query Answering under Inconsistency in Datalog+/-.](<https://dblp.org/rec/conf/sebd/LukasiewiczMM18>) — broader bibliography / candidate
+- 2018: [Complexity of Approximate Query Answering under Inconsistency in Datalog+/-.](<https://doi.org/10.24963/ijcai.2018/265>) — broader bibliography / candidate
+- 2018: [Diversity-Driven Extensible Hierarchical Reinforcement Learning.](<https://dblp.org/rec/journals/corr/abs-1811-04324>) — broader bibliography / candidate
+- 2018: [Learning Structured Video Descriptions: Automated Video Knowledge Extraction for Video Understanding Tasks.](<https://doi.org/10.1007/978-3-030-02671-4_20>) — broader bibliography / candidate
+- 2018: [Lightweight Tag-Aware Personalized Recommendation on the Social Web Using Ontological Similarity.](<https://doi.org/10.1109/access.2018.2850762>) — broader bibliography / candidate
+- 2018: [Ontological query answering under many-valued group preferences in Datalog+/-.](<https://doi.org/10.1016/j.ijar.2017.11.008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Ontology Reasoning with Deep Neural Networks.](<https://dblp.org/rec/journals/corr/abs-1808-07980>) — broader bibliography / candidate
+- 2018: [Recent Advances in Querying Probabilistic Knowledge Bases.](<https://doi.org/10.24963/ijcai.2018/765>) — broader bibliography / candidate
+- 2018: [e-SNLI: Natural Language Inference with Natural Language Explanations](<https://doi.org/10.48550/arxiv.1812.01193>) — broader bibliography / candidate
+- 2018: [e-SNLI: Natural Language Inference with Natural Language Explanations.](<https://dblp.org/rec/conf/nips/CamburuRLB18>) — broader bibliography / candidate
+- 2017: [A novel characterization of the complexity class ΘkP based on counting and comparison](<https://doi.org/10.1016/j.tcs.2017.06.023>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [A novel characterization of the complexity class ϴPk based on counting and comparison.](<https://doi.org/10.1016/j.tcs.2017.06.023>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Deep Learning for Ontology Reasoning](<https://doi.org/10.48550/arxiv.1705.10342>) — broader bibliography / candidate
+- 2017: [Deep Learning for Ontology Reasoning.](<https://dblp.org/rec/journals/corr/HoheneckerL17>) — broader bibliography / candidate
+- 2017: [Hybrid Deep-Semantic Matrix Factorization for Tag-Aware Personalized Recommendation](<https://doi.org/10.48550/arxiv.1708.03797>) — broader bibliography / candidate
+- 2017: [Hybrid Deep-Semantic Matrix Factorization for Tag-Aware Personalized Recommendation.](<https://dblp.org/rec/journals/corr/abs-1708-03797>) — broader bibliography / candidate
+- 2017: [Location-Aware News Recommendation Using Deep Localized Semantic Analysis.](<https://doi.org/10.1007/978-3-319-55753-3_32>) — broader bibliography / candidate
+- 2017: [Location-Aware Personalized News Recommendation With Deep Semantic Analysis.](<https://doi.org/10.1109/access.2017.2655150>) — broader bibliography / candidate
+- 2017: [Many Facets of Reasoning Under Uncertainty, Inconsistency, Vagueness, and Preferences: A Brief Survey.](<https://doi.org/10.1007/s13218-016-0480-6>) — broader bibliography / candidate
+- 2017: [Models for Representing User Preferences](<https://doi.org/10.1007/978-3-319-65229-0_2>) — broader bibliography / candidate
+- 2017: [Most Probable Explanations for Probabilistic Database Queries](<https://doi.org/10.25368/2023.220>) — broader bibliography / candidate
+- 2017: [Most Probable Explanations for Probabilistic Database Queries.](<https://doi.org/10.24963/ijcai.2017/132>) — broader bibliography / candidate
+- 2017: [Ontological query answering under many-valued group preferences in Datalog+/–](<https://doi.org/10.1016/j.ijar.2017.11.008>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Ontology-Based Data Access Leveraging Subjective Reports](<https://doi.org/10.1007/978-3-319-65229-0>) — broader bibliography / candidate
+- 2017: [Ontology-Based Data Access with Datalog+/−](<https://doi.org/10.1007/978-3-319-65229-0_1>) — broader bibliography / candidate
+- 2017: [Ontology-Mediated Queries for Probabilistic Databases](<https://doi.org/10.25368/2023.218>) — broader bibliography / candidate
+- 2017: [Ontology-Mediated Queries for Probabilistic Databases.](<https://doi.org/10.1609/aaai.v31i1.10680>) — broader bibliography / candidate
+- 2017: [Query Answering in Ontologies under Preference Rankings.](<https://doi.org/10.24963/ijcai.2017/131>) — broader bibliography / candidate
+- 2017: [Related Research Lines](<https://doi.org/10.1007/978-3-319-65229-0_4>) — broader bibliography / candidate
+- 2017: [Subjective Data: Model and Query Answering](<https://doi.org/10.1007/978-3-319-65229-0_3>) — broader bibliography / candidate
+- 2017: [Tag-Aware Personalized Recommendation Using a Hybrid Deep Model.](<https://doi.org/10.24963/ijcai.2017/446>) — broader bibliography / candidate
+- 2017: [Uncertainty Reasoning for the Semantic Web.](<https://doi.org/10.1007/978-3-319-61033-7_8>) — broader bibliography / candidate
+- 2016: [Basic Probabilistic Ontological Data Exchange with Existential Rules](<https://ojs.aaai.org/index.php/AAAI/article/view/10103>) — broader bibliography / candidate
+- 2016: [Basic Probabilistic Ontological Data Exchange with Existential Rules.](<https://doi.org/10.1609/aaai.v30i1.10103>) — broader bibliography / candidate
+- 2016: [Complexity Results for Probabilistic Datalog±.](<https://doi.org/10.3233/978-1-61499-672-9-1414>) — broader bibliography / candidate
+- 2016: [Complexity of Threshold Query Answering in Probabilistic Ontological Data Exchange.](<https://doi.org/10.3233/978-1-61499-672-9-1008>) — broader bibliography / candidate
+- 2016: [Generalized Consistent Query Answering under Existential Rules.](<https://dblp.org/rec/conf/kr/EiterLP16>) — broader bibliography / candidate
+- 2016: [On the Complexity of mCP-nets.](<https://doi.org/10.1609/aaai.v30i1.10039>) — broader bibliography / candidate
+- 2016: [Preferential Query Answering in the Semantic Web with Possibilistic Networks](<https://doi.org/10.25368/2023.219>) — broader bibliography / candidate
+- 2016: [Preferential Query Answering in the Semantic Web with Possibilistic Networks](<https://hdl.handle.net/20.500.14243/315536>) — broader bibliography / candidate
+- 2016: [Preferential Query Answering over the Semantic Web with Possibilistic Networks.](<https://dblp.org/rec/conf/ijcai/BorgwardtFLST16>) — broader bibliography / candidate
+- 2016: [Probabilistic Models over Weighted Orderings: Fixed-Parameter Tractable Variable Elimination.](<https://dblp.org/rec/conf/kr/LukasiewiczMPS16>) — broader bibliography / candidate
+- 2016: [Ranking Answers to Datalog+/- Ontologies based on Trust and Reliability of Subjective Reports.](<https://dblp.org/rec/conf/birthday/LukasiewiczMMPS16>) — broader bibliography / candidate
+- 2016: [Tag-Aware Personalized Recommendation Using a Deep-Semantic Similarity Model with Negative Sampling.](<https://doi.org/10.1145/2983323.2983874>) — broader bibliography / candidate

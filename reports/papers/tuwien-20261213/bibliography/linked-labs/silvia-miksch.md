@@ -1,0 +1,244 @@
+# Silvia Miksch
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **72**. Broader retained bibliography records: **237**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [AI-Centered Grand Challenges in Visual Analytics for Healthcare: Synthesizing the VAHC 2025 Community Experience](<https://doi.org/10.48550/arxiv.2607.00542>) — provisional native assignment; metadata batch not accepted
+- 2026: [Filtering Time at a Site of Memory: Temporal Filtering Interfaces for Situated Historic Photo Exploration in Mobile Augmented Reality](<https://doi.org/10.1007/s42803-026-00146-8>) — broader bibliography / candidate
+- 2026: [Filtering Time at a Site of Memory: Temporal Filtering Interfaces for Situated Historic Photo Exploration in Mobile Augmented Reality](<https://doi.org/10.1007/s42803-026-00146-8>) — provisional native assignment; metadata batch not accepted
+- 2026: [From Data to Ficta: A Critical Reflection on Visual Analytics in the Age of Generative Models](<https://doi.org/10.2312/eurova.20261008>) — broader bibliography / candidate
+- 2026: [From Data to Ficta: A Critical Reflection on Visual Analytics in the Age of Generative Models.](<https://doi.org/10.2312/eurova.20261008>) — broader bibliography / candidate
+- 2026: [Guiding through uncertainties in visual analytics: A survey](<https://doi.org/10.1016/j.cag.2026.104739>) — provisional native assignment; metadata batch not accepted
+- 2026: [Guiding through uncertainties in visual analytics: A survey](<https://doi.org/10.1016/j.cag.2026.104739>) — broader bibliography / candidate
+- 2026: [Happy Puzzles: Puzzle Games for Visualization Task Abstraction](<https://doi.org/10.2312/visgames.20261004>) — broader bibliography / candidate
+- 2026: [Happy Puzzles: Puzzle Games for Visualization Task Abstraction](<https://doi.org/10.2312/visgames.20261004>) — broader bibliography / candidate
+- 2026: [Illuminating Change: Context-Aware Visual Analytics Across Space and Time.](<https://dblp.org/rec/conf/grivapp/Miksch26>) — broader bibliography / candidate
+- 2026: [Kandinsky: Visual Analytics of the Avant‐Garde](<https://doi.org/10.1111/cgf.70654>) — provisional native assignment; metadata batch not accepted
+- 2026: [Kandinsky: Visual Analytics of the Avant‐Garde](<https://doi.org/10.1111/cgf.70654>) — broader bibliography / candidate
+- 2026: [Mapping Austrofascism in situ: a design exploration of augmented storytelling for contested historical events and sites](<https://doi.org/10.1007/s42803-026-00133-z>) — provisional native assignment; metadata batch not accepted
+- 2026: [Mapping Austrofascism in situ: a design exploration of augmented storytelling for contested historical events and sites](<https://doi.org/10.1007/s42803-026-00133-z>) — broader bibliography / candidate
+- 2026: [Survey on Visualization of Information Diffusion over Networks](<https://doi.org/10.1111/cgf.70498>) — provisional native assignment; metadata batch not accepted
+- 2026: [Survey on Visualization of Information Diffusion over Networks](<https://doi.org/10.1111/cgf.70498>) — broader bibliography / candidate
+- 2026: [Understanding Temporal Aspects of Digital Trace Data with Visual Analytics](<https://doi.org/10.1007/978-3-032-05497-5_6>) — provisional native assignment; metadata batch not accepted
+- 2026: [Understanding Temporal Aspects of Digital Trace Data with Visual Analytics](<https://doi.org/10.1007/978-3-032-05497-5_6>) — broader bibliography / candidate
+- 2026: [VESPA: Visual Event-Stream Progressive Analytics](<https://doi.org/10.1007/978-3-032-13426-4_40>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2025: [Certainly Uncertain: Reintroducing Uncertainty in Visualizations](<https://doi.org/10.2312/evp.20251123>) — broader bibliography / candidate
+- 2025: [Certainly Uncertain: Reintroducing Uncertainty in Visualizations.](<https://doi.org/10.2312/evp.20251123>) — broader bibliography / candidate
+- 2025: [Coupling Guidance and Progressiveness in Visual Analytics](<https://doi.org/10.1111/cgf.70115>) — provisional native assignment; metadata batch not accepted
+- 2025: [Coupling Guidance and Progressiveness in Visual Analytics](<https://doi.org/10.1111/cgf.70115>) — broader bibliography / candidate
+- 2025: [Don’t Stop Me Now: Visualizing Disruptions in Railroad Networks](<https://doi.org/10.1109/vis60296.2025.00040>) — provisional native assignment; metadata batch not accepted
+- 2025: [Empowering Communities: Tailored Pandemic Data Visualization for Varied Tasks and Users](<https://doi.org/10.1109/mcg.2024.3509293>) — provisional native assignment; metadata batch not accepted
+- 2025: [Empowering Communities: Tailored Pandemic Data Visualization for Varied Tasks and Users](<https://doi.org/10.1109/MCG.2024.3509293>) — broader bibliography / candidate
+- 2025: [Gustav Klimt nach der Secession: Kunstgeschichte und Visual Analytics im Dialog](<https://doi.org/10.5281/zenodo.14943211>) — provisional native assignment; metadata batch not accepted
+- 2025: [Layers of Doubt: Typology of Temporal Uncertainty in Dynamic Diffusion Networks](<https://doi.org/10.34726/12482>) — broader bibliography / candidate
+- 2025: [Layers of Doubt: Typology of Temporal Uncertainty in Dynamic Diffusion Networks](<https://doi.org/10.1109/uncertaintyvisualization68947.2025.00012>) — broader bibliography / candidate
+- 2025: [Line Anchoring of Line in Storyline Visualization](<https://osf.io/6ak9p>) — broader bibliography / candidate
+- 2025: [Nodes, Edges, and Artistic Wedges: A Survey on Network Visualization in Art History](<https://doi.org/10.1111/cgf.70154>) — provisional native assignment; metadata batch not accepted
+- 2025: [Nodes, Edges, and Artistic Wedges: A Survey on Network Visualization in Art History](<https://doi.org/10.1111/cgf.70154>) — broader bibliography / candidate
+- 2025: [Persistent interaction: A conceptualization of user-generated artefacts in Visual Analytics](<https://doi.org/10.1016/j.cag.2025.104232>) — provisional native assignment; metadata batch not accepted
+- 2025: [Persistent interaction: A conceptualization of user-generated artefacts in Visual Analytics](<https://doi.org/10.1016/j.cag.2025.104232>) — broader bibliography / candidate
+- 2025: [Reconnecting Artifacts and Place: A Review of Situated Visualization in Cultural Heritage](<https://doi.org/10.1109/vis4dh69385.2025.00006>) — provisional native assignment; metadata batch not accepted
+- 2025: [Reconnecting Artifacts and Place: A Review of Situated Visualization in Cultural Heritage](<https://doi.org/10.1109/VIS4DH69385.2025.00006>) — broader bibliography / candidate
+- 2025: [The Past Is All Around You: Augmenting Cultural Heritage On-Site.](<https://doi.org/10.2312/evp.20251143>) — broader bibliography / candidate
+- 2025: [The past is all around you: Augmenting cultural heritage on-site](<https://doi.org/10.2312/evp.20251143>) — broader bibliography / candidate
+- 2025: [Time-Dependent Route Planning on Maps: A User Study](<https://doi.org/10.2352/j.percept.imaging.2025.8.000401>) — provisional native assignment; metadata batch not accepted
+- 2025: [Time-Dependent Route Planning on Maps: A User Study](<https://doi.org/10.2352/J.Percept.Imaging.2025.8.000401>) — broader bibliography / candidate
+- 2025: [Towards Integrating Visual Analytics in Multi-Perspective Conformance Checking: A Call to Action](<https://doi.org/10.2312/eurova.20251100>) — broader bibliography / candidate
+- 2025: [Towards Integrating Visual Analytics in Multi-Perspective Conformance Checking: A Call to Action.](<https://doi.org/10.2312/eurova.20251100>) — broader bibliography / candidate
+- 2025: [Towards Visualization-Supported Uncertainty Elicitation](<https://doi.org/10.34726/11663>) — broader bibliography / candidate
+- 2025: [Towards Visualization-Supported Uncertainty Elicitation](<https://doi.org/10.17605/osf.io/wscmg>) — broader bibliography / candidate
+- 2025: [UnDRground Tubes: Exploring Spatial Data With Multidimensional Projections and Set Visualization](<https://doi.org/10.1109/TVCG.2024.3456314>) — broader bibliography / candidate
+- 2025: [UnDRground Tubes: Exploring Spatial Data with Multidimensional Projections and Set Visualization.](<https://doi.org/10.1109/tvcg.2024.3456314>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [VESPA: Visual Event-Stream Progressive Analytics](<https://repositum.tuwien.at/handle/20.500.12708/225329>) — broader bibliography / candidate
+- 2025: [VESPA: Visual Event-Stream Progressive Analytics.](<https://doi.org/10.1007/978-3-032-13426-4_40>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Visual Heritage: Visual Analytics and Computer Vision Meet Cultural Heritage](<https://doi.org/10.34726/12867>) — broader bibliography / candidate
+- 2025: [Visual Heritage: Visual Analytics and Computer Vision Meet Cultural Heritage](<https://doi.org/10.34726/12867>) — broader bibliography / candidate
+- 2024: [A Heuristic Approach for Dual Expert/End-User Evaluation of Guidance in Visual Analytics.](<https://doi.org/10.1109/tvcg.2023.3327152>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Data Type Agnostic Visual Sensitivity Analysis.](<https://doi.org/10.1109/tvcg.2023.3327203>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Enhancing Visual Analytics systems with guidance: A task-driven methodology](<https://doi.org/10.1016/j.cag.2024.104121>) — provisional native assignment; metadata batch not accepted
+- 2024: [Enhancing Visual Analytics systems with guidance: A task-driven methodology](<https://doi.org/10.1016/j.cag.2024.104121>) — broader bibliography / candidate
+- 2024: [Guided Visual Analytics for Image Selection in Time and Space.](<https://doi.org/10.1109/tvcg.2023.3326572>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Guided visual analytics for image selection in time and space](<https://doi.org/10.1109/TVCG.2023.3326572>) — broader bibliography / candidate
+- 2024: [Human in the (Process) Mines](<https://doi.org/10.4230/DagRep.13.7.1>) — broader bibliography / candidate
+- 2024: [Mapping the Avantgarde: Visualizing Modern Artists' Exhibition Activity.](<https://doi.org/10.2312/evs.20241063>) — broader bibliography / candidate
+- 2024: [On Combined Visual Cluster and Set Analysis](<https://doi.org/10.1109/vis55277.2024.00034>) — provisional native assignment; metadata batch not accepted
+- 2024: [On Combined Visual Cluster and Set Analysis](<https://doi.org/10.1109/VIS55277.2024.00034>) — broader bibliography / candidate
+- 2024: [On Network Structural and Temporal Encodings: A Space and Time Odyssey.](<https://doi.org/10.1109/tvcg.2023.3310019>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Persistent Interaction: User-Generated Artefacts in Visual Analytics](<https://doi.org/10.2312/eurova.20241106>) — broader bibliography / candidate
+- 2024: [Persistent Interaction: User-Generated Artefacts in Visual Analytics.](<https://doi.org/10.2312/eurova.20241106>) — broader bibliography / candidate
+- 2024: [UnDRground Tubes: Exploring Spatial Data with Multidimensional Projections and Set Visualization](<https://doi.org/10.1109/tvcg.2024.3456314>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2024: [Visual Analytics Meets Process Mining: Challenges and Opportunities](<https://doi.org/10.1109/mcg.2024.3456916>) — provisional native assignment; metadata batch not accepted
+- 2024: [Visual Analytics Meets Process Mining: Challenges and Opportunities](<https://doi.org/10.1109/MCG.2024.3456916>) — broader bibliography / candidate
+- 2024: [Visual Analytics for Understanding Draco's Knowledge Base.](<https://doi.org/10.1109/tvcg.2023.3326912>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Visual Interactive Parameter Selection for Temporal Blind Source Separation](<https://doi.org/10.52933/jdssv.v4i3.82>) — provisional native assignment; metadata batch not accepted
+- 2024: [Visual Interactive Parameter Selection for Temporal Blind Source Separation](<https://doi.org/10.52933/jdssv.v4i3.82>) — broader bibliography / candidate
+- 2023: [A Heuristic Approach for Dual Expert/End-User Evaluation of Guidance in Visual Analytics](<https://doi.org/10.1109/tvcg.2023.3327152>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [A Heuristic Approach for Dual Expert/End-User Evaluation of Guidance in Visual Analytics.](<https://doi.org/10.48550/arxiv.2308.13052>) — broader bibliography / candidate
+- 2023: [A Methodology for Task-Driven Guidance Design](<https://doi.org/10.2312/eurova.20231094>) — broader bibliography / candidate
+- 2023: [A Methodology for Task-Driven Guidance Design.](<https://doi.org/10.2312/eurova.20231094>) — broader bibliography / candidate
+- 2023: [A heuristic approach for dual expert/end-user evaluation of guidance in visual analytics](<https://doi.org/10.1109/TVCG.2023.3327152>) — broader bibliography / candidate
+- 2023: [Are We There Yet? A Roadmap of Network Visualization from Surveys to Task Taxonomies](<https://doi.org/10.1111/cgf.14794>) — provisional native assignment; metadata batch not accepted
+- 2023: [Are We There Yet? A Roadmap of Network Visualization from Surveys to Task Taxonomies](<https://doi.org/10.1111/cgf.14794>) — broader bibliography / candidate
+- 2023: [Computational Analysis Support](<https://doi.org/10.1007/978-1-4471-7527-8_6>) — broader bibliography / candidate
+- 2023: [Conclusion](<https://doi.org/10.1007/978-1-4471-7527-8_8>) — broader bibliography / candidate
+- 2023: [Crafting Visualizations of Time-Oriented Data](<https://doi.org/10.1007/978-1-4471-7527-8_4>) — broader bibliography / candidate
+- 2023: [Data Type Agnostic Visual Sensitivity Analysis](<https://doi.org/10.1109/tvcg.2023.3327203>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Data Type Agnostic Visual Sensitivity Analysis](<https://doi.org/10.1109/TVCG.2023.3327203>) — broader bibliography / candidate
+- 2023: [Data Type Agnostic Visual Sensitivity Analysis.](<https://doi.org/10.48550/arxiv.2309.03580>) — broader bibliography / candidate
+- 2023: [Grand Challenges in Visual Analytics Applications](<https://doi.org/10.1109/mcg.2023.3284620>) — provisional native assignment; metadata batch not accepted
+- 2023: [Grand Challenges in Visual Analytics Applications](<https://doi.org/10.1109/MCG.2023.3284620>) — broader bibliography / candidate
+- 2023: [Guided Visual Analytics for Image Selection in Time and Space](<https://doi.org/10.1109/tvcg.2023.3326572>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Guiding the Selection of Visualization Techniques](<https://doi.org/10.1007/978-1-4471-7527-8_7>) — broader bibliography / candidate
+- 2023: [Historical Background](<https://doi.org/10.1007/978-1-4471-7527-8_2>) — broader bibliography / candidate
+- 2023: [Introduction](<https://doi.org/10.1007/978-1-4471-7527-8_1>) — broader bibliography / candidate
+- 2023: [Involving the Human via Interaction](<https://doi.org/10.1007/978-1-4471-7527-8_5>) — broader bibliography / candidate
+- 2023: [Multi-Ensemble Visual Analytics via Fuzzy Sets](<https://doi.org/10.2312/eurova.20231092>) — broader bibliography / candidate
+- 2023: [Multi-Ensemble Visual Analytics via Fuzzy Sets.](<https://doi.org/10.2312/eurova.20231092>) — broader bibliography / candidate
+- 2023: [On Network Structural and Temporal Encodings: A Space and Time Odyssey](<https://doi.org/10.1109/tvcg.2023.3310019>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [On Time and Space: An Experimental Study on Graph Structural and Temporal Encodings](<https://doi.org/10.1007/978-3-031-22203-0_20>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [On Time and Space: An Experimental Study on Graph Structural and Temporal Encodings](<https://doi.org/10.1007/978-3-031-22203-0_20>) — broader bibliography / candidate
+- 2023: [On network structural and temporal encodings: a space and time odyssey](<https://doi.org/10.34726/5410>) — broader bibliography / candidate
+- 2023: [Time and Time-Oriented Data](<https://doi.org/10.1007/978-1-4471-7527-8_3>) — broader bibliography / candidate
+- 2023: [Visual Analytics for Understanding Draco's Knowledge Base](<https://doi.org/10.1109/tvcg.2023.3326912>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Visual Analytics for Understanding Draco's Knowledge Base.](<https://doi.org/10.48550/arxiv.2307.12866>) — broader bibliography / candidate
+- 2023: [Visual Exploration of Financial Data with Incremental Domain Knowledge](<https://doi.org/10.1111/cgf.14723>) — broader bibliography / candidate
+- 2023: [Visual Exploration of Financial Data with Incremental Domain Knowledge.](<https://doi.org/10.1111/cgf.14723>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Visual Parameter Space Exploration in Time and Space](<https://doi.org/10.1111/cgf.14785>) — provisional native assignment; metadata batch not accepted
+- 2023: [Visual Parameter Space Exploration in Time and Space](<https://doi.org/10.1111/cgf.14785>) — broader bibliography / candidate
+- 2023: [Visualization of Time-Oriented Data](<https://doi.org/10.1007/978-1-4471-7527-8>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Visualization of Time-Oriented Data](<https://doi.org/10.1007/978-1-4471-7527-8>) — broader bibliography / candidate
+- 2023: [Visualization of Time-Oriented Data, Second Edition](<https://doi.org/10.1007/978-1-4471-7527-8>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Visualizing Uncertainty in Sets](<https://doi.org/10.1109/mcg.2023.3300441>) — provisional native assignment; metadata batch not accepted
+- 2023: [Visualizing Uncertainty in Sets](<https://doi.org/10.1109/MCG.2023.3300441>) — broader bibliography / candidate
+- 2023: [Visualizing Uncertainty in Sets.](<https://doi.org/10.48550/arxiv.2302.11575>) — broader bibliography / candidate
+- 2022: [A Typology of Guidance Tasks in Mixed‐Initiative Visual Analytics Environments](<https://doi.org/10.1111/cgf.14555>) — provisional native assignment; metadata batch not accepted
+- 2022: [A Typology of Guidance Tasks in Mixed‐Initiative Visual Analytics Environments](<https://doi.org/10.1111/cgf.14555>) — broader bibliography / candidate
+- 2022: [Event‐based Dynamic Graph Drawing without the Agonizing Pain](<https://doi.org/10.1111/cgf.14615>) — provisional native assignment; metadata batch not accepted
+- 2022: [Event‐based Dynamic Graph Drawing without the Agonizing Pain](<https://doi.org/10.1111/cgf.14615>) — broader bibliography / candidate
+- 2022: [Exiled but not Forgotten: Investigating Commemoration of Musicians in Vienna After 1945 Through Visual Analytics](<https://ceur-ws.org/Vol-3152/BD2019_paper_8.pdf>) — broader bibliography / candidate
+- 2022: [Influence Maximization With Visual Analytics](<https://doi.org/10.1109/tvcg.2022.3190623>) — provisional native assignment; metadata batch not accepted
+- 2022: [Influence Maximization with Visual Analytics](<https://doi.org/10.1109/TVCG.2022.3190623>) — broader bibliography / candidate
+- 2022: [On Time and Space: An Experimental Study on Graph Structural and Temporal Encodings.](<https://doi.org/10.48550/arxiv.2208.13716>) — broader bibliography / candidate
+- 2022: [On Time and Space: An Experimental Study on Graph Structural and Temporal Encodings.](<https://doi.org/10.1007/978-3-031-22203-0_20>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Perspectives of Visualization Onboarding and Guidance in VA.](<https://dblp.org/rec/journals/corr/abs-2202-02038>) — broader bibliography / candidate
+- 2022: [Perspectives of visualization onboarding and guidance in VA](<https://doi.org/10.1016/j.visinf.2022.02.005>) — provisional native assignment; metadata batch not accepted
+- 2022: [Preface](<https://doi.org/10.1109/TVCG.2021.3114891>) — broader bibliography / candidate
+- 2022: [Show Me Your Face: Towards an Automated Method to Provide Timely Guidance in Visual Analytics.](<https://doi.org/10.1109/tvcg.2021.3094870>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [TBSSvis: Visual analytics for Temporal Blind Source Separation](<https://doi.org/10.1016/j.visinf.2022.10.002>) — provisional native assignment; metadata batch not accepted
+- 2022: [TBSSvis: Visual analytics for temporal blind source separation](<https://doi.org/10.1016/j.visinf.2022.10.002>) — broader bibliography / candidate
+- 2022: [Visual Analytics Meets Temporal Reasoning: Challenges and Opportunities (Invited Talk).](<https://doi.org/10.4230/lipics.time.2022.2>) — broader bibliography / candidate
+- 2022: [Visual Exploration of Financial Data with Incremental Domain Knowledge](<https://doi.org/10.1111/cgf.14723>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2022: [Visual Parameter Selection for Spatial Blind Source Separation](<https://doi.org/10.1111/cgf.14530>) — provisional native assignment; metadata batch not accepted
+- 2022: [Visual Parameter Selection for Spatial Blind Source Separation](<https://doi.org/10.1111/cgf.14530>) — broader bibliography / candidate
+- 2022: [Visualizing Biographical Trajectories by Historical Artifacts: A Case Study Based on the Photography Collection of Charles W. Cushman](<https://ceur-ws.org/Vol-3152/BD2019_paper_7.pdf>) — broader bibliography / candidate
+- 2021: [A Multilevel Approach for Event-Based Dynamic Graph Drawing](<https://doi.org/10.2312/evs.20211063>) — broader bibliography / candidate
+- 2021: [A Multilevel Approach for Event-Based Dynamic Graph Drawing.](<https://doi.org/10.2312/evs.20211063>) — broader bibliography / candidate
+- 2021: [A Theoretical Model for Pattern Discovery in Visual Analytics](<https://doi.org/10.1016/j.visinf.2020.12.002>) — broader bibliography / candidate
+- 2021: [A theoretical model for pattern discovery in visual analytics.](<https://doi.org/10.1016/j.visinf.2020.12.002>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [Exploratory User Study on Graph Temporal Encodings](<https://doi.org/10.1109/pacificvis52677.2021.00025>) — provisional native assignment; metadata batch not accepted
+- 2021: [Exploratory User Study on Graph Temporal Encodings](<https://doi.org/10.1109/pacificvis52677.2021.00025>) — broader bibliography / candidate
+- 2021: [Gone full circle: A radial approach to visualize event-based networks in digital humanities](<https://doi.org/10.1016/j.visinf.2021.01.001>) — provisional native assignment; metadata batch not accepted
+- 2021: [Gone full circle: A radial approach to visualize event-based networks in digital humanities](<https://doi.org/10.1016/j.visinf.2021.01.001>) — broader bibliography / candidate
+- 2021: [Show Me Your Face: Towards an Automated Method to Provide Timely Guidance in Visual Analytics](<https://doi.org/10.1109/tvcg.2021.3094870>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Show Me Your Face: Towards an Automated Method to Provide Timely Guidance in Visual Analytics](<https://doi.org/10.1109/tvcg.2021.3094870>) — broader bibliography / candidate
+- 2021: [Toward Flexible Visual Analytics Augmented through Smooth Display Transitions](<https://doi.org/10.1016/j.visinf.2021.06.004>) — broader bibliography / candidate
+- 2021: [Toward flexible visual analytics augmented through smooth display transitions](<https://doi.org/10.1016/j.visinf.2021.06.004>) — provisional native assignment; metadata batch not accepted
+- 2021: [VisMiFlow: Visual Analytics to Support Citizen Migration Understanding Over Time and Space](<https://doi.org/10.2312/evs.20211056>) — broader bibliography / candidate
+- 2021: [VisMiFlow: Visual Analytics to Support Citizen Migration Understanding Over Time and Space.](<https://doi.org/10.2312/evs.20211056>) — broader bibliography / candidate
+- 2021: [Visual Analytics Meets Process Mining: Challenges and Opportunities.](<https://doi.org/10.1109/icpm53251.2021.9576854>) — broader bibliography / candidate
+- 2021: [Visual Parameter Selection for Spatial Blind Source Separation.](<https://dblp.org/rec/journals/corr/abs-2112-08888>) — broader bibliography / candidate
+- 2020: [A theoretical model for pattern discovery in visual analytics](<https://doi.org/10.1016/j.visinf.2020.12.002>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2020: [COVIs: Supporting Temporal Visual Analysis of Covid-19 Events Usable in Data-Driven Journalism](<https://doi.org/10.1109/vis47514.2020.00018>) — provisional native assignment; metadata batch not accepted
+- 2020: [COVIs: Supporting Temporal Visual Analysis of Covid-19 Events Usable in Data-Driven Journalism](<https://repositum.tuwien.at/handle/20.500.12708/58208>) — broader bibliography / candidate
+- 2020: [Exploring Time Series Segmentations Using Uncertainty and Focus+Context Techniques](<https://doi.org/10.2312/evs.20201040>) — broader bibliography / candidate
+- 2020: [Exploring Time Series Segmentations Using Uncertainty and Focus+Context Techniques.](<https://doi.org/10.2312/evs.20201040>) — broader bibliography / candidate
+- 2020: [Guide Me in Analysis: A Framework for Guidance Designers](<https://doi.org/10.1111/cgf.14017>) — provisional native assignment; metadata batch not accepted
+- 2020: [Guide Me in Analysis: A Framework for Guidance Designers](<https://doi.org/10.1111/cgf.14017>) — broader bibliography / candidate
+- 2020: [Hermes: Guidance-enriched Visual Analytics for Economic Network Exploration](<https://doi.org/10.1016/j.visinf.2020.09.006>) — broader bibliography / candidate
+- 2020: [Hermes: Guidance-enriched Visual Analytics for economic network exploration](<https://doi.org/10.1016/j.visinf.2020.09.006>) — provisional native assignment; metadata batch not accepted
+- 2020: [Knowledge-Assisted Visualization and Guidance](<https://doi.org/10.1007/978-3-030-34444-3_4>) — provisional native assignment; metadata batch not accepted
+- 2020: [Knowledge-Assisted Visualization and Guidance](<https://repositum.tuwien.at/handle/20.500.12708/30193>) — broader bibliography / candidate
+- 2020: [Many Views Are Not Enough: Designing for Synoptic Insights in Cultural Collections](<https://doi.org/10.1109/mcg.2020.2985368>) — provisional native assignment; metadata batch not accepted
+- 2020: [Many Views Are Not Enough: Designing for Synoptic Insights in Cultural Collections](<https://doi.org/10.1109/mcg.2020.2985368>) — broader bibliography / candidate
+- 2020: [NEVA: Visual Analytics to Identify Fraudulent Networks](<https://doi.org/10.1111/cgf.14042>) — provisional native assignment; metadata batch not accepted
+- 2020: [NEVA: Visual Analytics to Identify Fraudulent Networks](<https://doi.org/10.1111/cgf.14042>) — broader bibliography / candidate
+- 2020: [TBSSvis: Visual Analytics for Temporal Blind Source Separation.](<https://dblp.org/rec/journals/corr/abs-2011-09896>) — broader bibliography / candidate
+- 2020: [VAIM: Visual Analytics for Influence Maximization](<https://doi.org/10.1007/978-3-030-68766-3_9>) — provisional native assignment; metadata batch not accepted
+- 2020: [VAIM: Visual Analytics for Influence Maximization.](<https://dblp.org/rec/journals/corr/abs-2008-08821>) — broader bibliography / candidate
+- 2019: [A Review of Guidance Approaches in Visual Data Analysis: A Multifocal Perspective](<https://doi.org/10.1111/cgf.13730>) — provisional native assignment; metadata batch not accepted
+- 2019: [A review of guidance approaches in visual data analysis: A multifocal perspective](<https://doi.org/10.1111/cgf.13730>) — broader bibliography / candidate
+- 2019: [CV3: Visual Exploration, Assessment, and Comparison of CVs](<https://doi.org/10.1111/cgf.13675>) — provisional native assignment; metadata batch not accepted
+- 2019: [CV3: Visual Exploration, Assessment, and Comparison of CVs](<https://doi.org/10.1111/cgf.13675>) — broader bibliography / candidate
+- 2019: [Capturing and Visualizing Provenance From Data Wrangling](<https://doi.org/10.1109/mcg.2019.2941856>) — provisional native assignment; metadata batch not accepted
+- 2019: [Capturing and Visualizing Provenance From Data Wrangling](<https://doi.org/10.1109/mcg.2019.2941856>) — broader bibliography / candidate
+- 2019: [Exiled but not Forgotten: Investigating Commemoration of Musicians in Vienna After 1945 Through Visual Analytics.](<https://dblp.org/rec/conf/bd/FilipovSSZM19>) — broader bibliography / candidate
+- 2019: [Quantifying Uncertainty in Multivariate Time Series Pre-Processing](<https://doi.org/10.2312/eurova.20191121>) — broader bibliography / candidate
+- 2019: [Quantifying Uncertainty in Multivariate Time Series Pre-Processing.](<https://doi.org/10.2312/eurova.20191121>) — broader bibliography / candidate
+- 2019: [Sabrina: Modeling and Visualization of Economy Data with Incremental Domain Knowledge](<https://doi.org/10.48550/arxiv.1908.07479>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sabrina: Modeling and Visualization of Economy Data with Incremental Domain Knowledge.](<https://dblp.org/rec/journals/corr/abs-1908-07479>) — broader bibliography / candidate
+- 2019: [Sabrina: Modeling and Visualization of Financial Data over Time with Incremental Domain Knowledge](<https://doi.org/10.1109/visual.2019.8933598>) — provisional native assignment; metadata batch not accepted
+- 2019: [Sabrina: Modeling and Visualization of Financial Data over Time with Incremental Domain Knowledge](<https://doi.org/10.1109/visual.2019.8933598>) — broader bibliography / candidate
+- 2019: [Shapes of Time: Visualizing Set Changes Over Time in Cultural Heritage Collections](<https://doi.org/10.2312/eurp.20191142>) — broader bibliography / candidate
+- 2019: [Shapes of Time: Visualizing Set Changes Over Time in Cultural Heritage Collections.](<https://doi.org/10.2312/eurp.20191142>) — broader bibliography / candidate
+- 2019: [Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges](<https://doi.org/10.1109/tvcg.2018.2830759>) — broader bibliography / candidate
+- 2019: [Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges.](<https://doi.org/10.1109/tvcg.2018.2830759>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Visualizing Biographical Trajectories by Historical Artifacts: A Case Study Based on the Photography Collection of Charles W. Cushman.](<https://dblp.org/rec/conf/bd/MayrSFSLMW19>) — broader bibliography / candidate
+- 2019: [You get by with a little help: The effects of variable guidance degrees on performance and mental state](<https://doi.org/10.1016/j.visinf.2019.10.005>) — provisional native assignment; metadata batch not accepted
+- 2019: [You get by with a little help: The effects of variable guidance degrees on performance and mental state](<https://doi.org/10.1016/j.visinf.2019.10.005>) — broader bibliography / candidate
+- 2018: [CV3: Visual Exploration, Assessment, and Comparison of CVs](<https://doi.org/10.2312/eurp.20181115>) — broader bibliography / candidate
+- 2018: [CV3: Visual Exploration, Assessment, and Comparison of CVs.](<https://doi.org/10.2312/eurp.20181115>) — broader bibliography / candidate
+- 2018: [Categorizing Uncertainties in the Process of Segmenting and Labeling Time Series Data](<https://doi.org/10.2312/eurp.20181126>) — broader bibliography / candidate
+- 2018: [Categorizing Uncertainties in the Process of Segmenting and Labeling Time Series Data.](<https://doi.org/10.2312/eurp.20181126>) — broader bibliography / candidate
+- 2018: [Combining the Automated Segmentation and Visual Analysis of Multivariate Time Series](<https://doi.org/10.2312/eurova.20181112>) — broader bibliography / candidate
+- 2018: [Combining the Automated Segmentation and Visual Analysis of Multivariate Time Series.](<https://doi.org/10.2312/eurova.20181112>) — broader bibliography / candidate
+- 2018: [EVA: Visual Analytics to Identify Fraudulent Events](<https://doi.org/10.1109/tvcg.2017.2744758>) — broader bibliography / candidate
+- 2018: [EVA: Visual Analytics to Identify Fraudulent Events.](<https://doi.org/10.1109/tvcg.2017.2744758>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Guidance or No Guidance? A Decision Tree Can Help](<https://doi.org/10.2312/eurova.20181107>) — broader bibliography / candidate
+- 2018: [Guidance or No Guidance? A Decision Tree Can Help.](<https://doi.org/10.2312/eurova.20181107>) — broader bibliography / candidate
+- 2018: [Guided Visual Exploration of Cyclical Patterns in Time-series](<https://repositum.tuwien.at/handle/20.500.12708/57468>) — broader bibliography / candidate
+- 2018: [Network Analysis for Financial Fraud Detection](<https://doi.org/10.2312/eurp.20181120>) — broader bibliography / candidate
+- 2018: [Network Analysis for Financial Fraud Detection.](<https://doi.org/10.2312/eurp.20181120>) — broader bibliography / candidate
+- 2018: [Viewing Visual Analytics as Model Building](<https://doi.org/10.1111/cgf.13324>) — provisional native assignment; metadata batch not accepted
+- 2018: [Viewing Visual Analytics as Model Building](<https://doi.org/10.1111/cgf.13324>) — broader bibliography / candidate
+- 2018: [Visual Interactive Creation, Customization, and Analysis of Data Quality Metrics](<https://doi.org/10.1145/3190578>) — provisional native assignment; metadata batch not accepted
+- 2018: [Visual Interactive Creation, Customization, and Analysis of Data Quality Metrics](<https://doi.org/10.1145/3190578>) — broader bibliography / candidate
+- 2018: [Visual analytics for event detection: Focusing on fraud](<https://doi.org/10.1016/j.visinf.2018.11.001>) — provisional native assignment; metadata batch not accepted
+- 2018: [Visual analytics for event detection: Focusing on fraud](<https://doi.org/10.1016/j.visinf.2018.11.001>) — broader bibliography / candidate
+- 2018: [Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges](<https://doi.org/10.1109/tvcg.2018.2830759>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Visually Exploring Data Provenance and Quality of Open Data](<https://doi.org/10.2312/eurp.20181117>) — broader bibliography / candidate
+- 2018: [Visually Exploring Data Provenance and Quality of Open Data.](<https://doi.org/10.2312/eurp.20181117>) — broader bibliography / candidate
+- 2017: [A Survey on Visual Approaches for Analyzing Scientific Literature and Patents.](<https://doi.org/10.1109/tvcg.2016.2610422>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Amending the Characterization of Guidance in Visual Analytics](<https://doi.org/10.48550/arxiv.1710.06615>) — provisional native assignment; metadata batch not accepted
+- 2017: [Amending the Characterization of Guidance in Visual Analytics.](<https://dblp.org/rec/journals/corr/abs-1710-06615>) — broader bibliography / candidate
+- 2017: [Characterizing Guidance in Visual Analytics](<https://doi.org/10.1109/tvcg.2016.2598468>) — broader bibliography / candidate
+- 2017: [Characterizing Guidance in Visual Analytics.](<https://doi.org/10.1109/tvcg.2016.2598468>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Cycle Plot Revisited: Multivariate Outlier Detection Using a Distance-Based Abstraction](<https://repositum.tuwien.at/handle/20.500.12708/146628>) — broader bibliography / candidate
+- 2017: [Cycle Plot Revisited: Multivariate Outlier Detection Using a Distance‐Based Abstraction](<https://doi.org/10.1111/cgf.13182>) — provisional native assignment; metadata batch not accepted
+- 2017: [EVA: Visual Analytics to Identify Fraudulent Events](<https://doi.org/10.1109/tvcg.2017.2744758>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Images of Time: Visual Representation of Time-Oriented Data](<https://repositum.tuwien.at/handle/20.500.12708/29672>) — broader bibliography / candidate
+- 2017: [The Role of Explicit Knowledge: A Conceptual Model of Knowledge-Assisted Visual Analytics](<https://doi.org/10.1109/vast.2017.8585498>) — provisional native assignment; metadata batch not accepted
+- 2017: [The Role of Explicit Knowledge: A Conceptual Model of Knowledge-Assisted Visual Analytics](<https://repositum.tuwien.at/handle/20.500.12708/56998>) — broader bibliography / candidate
+- 2017: [Visual Analytics for Multitemporal Aerial Image Georeferencing](<https://doi.org/10.2312/eurova.20171120>) — broader bibliography / candidate
+- 2017: [Visual Analytics for Multitemporal Aerial Image Georeferencing.](<https://doi.org/10.2312/eurova.20171120>) — broader bibliography / candidate
+- 2017: [Visual support for rastering of unequally spaced time series](<https://doi.org/10.1145/3105971.3105984>) — provisional native assignment; metadata batch not accepted
+- 2017: [Visual support for rastering of unequally spaced time series](<https://doi.org/10.1145/3105971.3105984>) — broader bibliography / candidate
+- 2016: [A Nested Workflow Model for Visual Analytics Design and Validation](<https://doi.org/10.1145/2993901.2993915>) — provisional native assignment; metadata batch not accepted
+- 2016: [A Nested Workflow Model for Visual Analytics Design and Validation](<https://doi.org/10.1145/2993901.2993915>) — broader bibliography / candidate
+- 2016: [A Survey on Visual Approaches for Analyzing Scientific Literature and Patents](<https://doi.org/10.1109/tvcg.2016.2610422>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [A Survey on Visual Approaches for Analyzing Scientific Literature and Patents](<https://doi.org/10.1109/tvcg.2016.2610422>) — broader bibliography / candidate
+- 2016: [Characterizing Guidance in Visual Analytics](<https://doi.org/10.1109/tvcg.2016.2598468>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2016: [Evaluation of Two Interaction Techniques for Visualization of Dynamic Graphs](<https://doi.org/10.1007/978-3-319-50106-2_43>) — provisional native assignment; metadata batch not accepted
+- 2016: [Evaluation of two interaction techniques for visualization of dynamic graphs.](<https://dblp.org/rec/journals/corr/0001M16>) — broader bibliography / candidate
+- 2016: [Guiding the Visualization of Time-oriented Data](<https://repositum.tuwien.at/handle/20.500.12708/56578>) — broader bibliography / candidate
+- 2016: [Reframing Cultural Heritage Collections in a Visualization Framework of Space-Time Cubes.](<https://dblp.org/rec/conf/dihu/WindhagerMSS0M16>) — broader bibliography / candidate
+- 2016: [Task Cube: A three-dimensional conceptual space of user tasks in visualization design and evaluation](<https://doi.org/10.1177/1473871615621602>) — provisional native assignment; metadata batch not accepted
+- 2016: [The State-of-the-Art of Set Visualization](<https://repositum.tuwien.at/handle/20.500.12708/150103>) — broader bibliography / candidate
+- 2016: [The State-of-the-Art of Set Visualization.](<https://doi.org/10.1111/cgf.12722>) — broader bibliography / candidate
+- 2016: [Visual Analytics for Fraud Detection: Focusing on Profile Analysis](<https://doi.org/10.2312/eurp.20161138>) — provisional native assignment; metadata batch not accepted
+- 2016: [Visual Analytics for Fraud Detection: Focusing on Profile Analysis](<https://repositum.tuwien.at/handle/20.500.12708/56485>) — broader bibliography / candidate
+- 2016: [Visual Encodings of Temporal Uncertainty: A Comparative User Study](<https://doi.org/10.1109/tvcg.2015.2467752>) — broader bibliography / candidate
+- 2016: [Visual Encodings of Temporal Uncertainty: A Comparative User Study.](<https://doi.org/10.1109/tvcg.2015.2467752>) — broader bibliography / candidate
+- 2016: [Visualization of Cultural Heritage Data for Casual Users](<https://repositum.tuwien.at/handle/20.500.12708/56535>) — broader bibliography / candidate
+- 2016: [Visually-supported graph traversals for exploratory analysis](<https://repositum.tuwien.at/handle/20.500.12708/56552>) — broader bibliography / candidate

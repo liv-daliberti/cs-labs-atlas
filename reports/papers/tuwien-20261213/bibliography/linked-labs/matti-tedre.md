@@ -1,0 +1,180 @@
+# Matti Tedre
+
+PI eligibility: research hold; original source record retained.
+Native TU Wien lab–paper links: **0**. Broader retained bibliography records: **173**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Adversarial Play as a Bridge Between Computing Education And Children’s Rights Education in K-12](<https://doi.org/10.1109/educon67543.2026.11574053>) — broader bibliography / candidate
+- 2026: [An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education](<https://doi.org/10.3389/fcomp.2026.1789829>) — broader bibliography / candidate
+- 2026: [Breakable Machine: A K-12 Classroom Game for Transformative AI Literacy Through Spoofing and eXplainable AI (XAI).](<https://doi.org/10.1609/aaai.v40i47.41525>) — broader bibliography / candidate
+- 2026: [Breakable Machine: A K–12 Classroom Game for Transformative AI Literacy Through Spoofing and eXplainable AI (XAI)](<https://doi.org/10.48448/zay1-a505>) — broader bibliography / candidate
+- 2026: [Children Argue That Parents, Users, Schools, And Platforms All Share Responsibility for Improving Social Media](<https://doi.org/10.2139/ssrn.6910819>) — broader bibliography / candidate
+- 2026: [Children View Social Media Safety as a Shared Responsibility Between Themselves, Parents, Schools, Platforms, and Policymakers](<https://doi.org/10.2139/ssrn.7363819>) — broader bibliography / candidate
+- 2026: [Epistemic Responsibility and Functional Participation in AI-Mediated Collaborative Learning](<https://doi.org/10.1145/3856208.3856213>) — broader bibliography / candidate
+- 2026: [Epistemological Pluralism and Ways of Knowing in Engineering and Computing Education](<https://doi.org/10.1109/fie68827.2026.11806964>) — broader bibliography / candidate
+- 2026: [Exploring Computational Profiling Through Game Design in K–12 AI Education](<https://doi.org/10.1145/3856208.3856281>) — broader bibliography / candidate
+- 2026: [From Rewards to Consequences Through Designing AI](<https://doi.org/10.1145/3856208.3856284>) — broader bibliography / candidate
+- 2026: [Interaction Patterns and Embodied Design Processes Using an AI Robotics Kit for K–12 Education](<https://doi.org/10.1145/3856302>) — broader bibliography / candidate
+- 2026: [Learning Machine Learning Through Deconstructing (X)AI Systems in K–12 Education](<https://doi.org/10.1109/educon67543.2026.11574161>) — broader bibliography / candidate
+- 2026: [Learning to deconstruct AI/ML systems: Scaffolds to support learners in critically evaluating AI/ML systems](<https://doi.org/10.22318/icls2026.998977>) — broader bibliography / candidate
+- 2026: [Little Language Machine: Bringing K–12 Engineering Education to the Language Model Era](<https://doi.org/10.1109/fie68827.2026.11807119>) — broader bibliography / candidate
+- 2026: [Measuring the Data Agency of Pre-Service Teachers: A Six-Factor Model](<https://doi.org/10.15388/infedu.2506.023>) — broader bibliography / candidate
+- 2026: [Three Lenses for Exploring Training Data and Language Model Outputs in K–12 AI Literacy](<https://doi.org/10.1145/3856208.3856286>) — broader bibliography / candidate
+- 2026: [Turning Language Model Training from Black Box into a Sandbox](<https://doi.org/10.1109/educon67543.2026.11574425>) — broader bibliography / candidate
+- 2026: [Turning Language Model Training from Black Box into a Sandbox.](<https://doi.org/10.48550/arxiv.2601.21631>) — broader bibliography / candidate
+- 2026: [Unboxing the Pretraining Behind Teachable Machine in K–12](<https://doi.org/10.1145/3856208.3856285>) — broader bibliography / candidate
+- 2026: [Understanding AI Mechanisms Supports Disciplinary Reasoning and Ethical Judgment in K–12 AI Literacy Education](<https://doi.org/10.15388/infedu.2601.025>) — broader bibliography / candidate
+- 2026: [Workflow-Focused Approach to K-12 AI Literacy](<https://doi.org/10.1109/fie68827.2026.11806988>) — broader bibliography / candidate
+- 2025: [A Teachable Machine for Transformers.](<https://doi.org/10.1145/3769994.3770061>) — broader bibliography / candidate
+- 2025: [A Typology of Metagamers: Identifying Player Types Based on Beyond the Game Activities.](<https://doi.org/10.1177/15554120231187758>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [A Versatile Low-Cost Kit for Teaching Novice Learners AI Using Robotics Components and a No-Code Development Playground.](<https://doi.org/10.1609/aaai.v39i28.35189>) — broader bibliography / candidate
+- 2025: [A longitudinal study of interplay between student engagement and self-regulation](<https://doi.org/10.1186/s41239-025-00523-3>) — broader bibliography / candidate
+- 2025: [An XAI Social Media Platform for Teaching K-12 Students AI-Driven Profiling, Clustering, and Engagement-Based Recommending.](<https://doi.org/10.1609/aaai.v39i28.35194>) — broader bibliography / candidate
+- 2025: [Balancing Children's Rights and Educational Objectives in K-12 Classroom Technology.](<https://doi.org/10.1109/educon62633.2025.11016359>) — broader bibliography / candidate
+- 2025: [Breakable Machine: A K-12 Classroom Game for Transformative AI Literacy Through Spoofing and eXplainable AI (XAI).](<https://doi.org/10.48550/arxiv.2508.14201>) — broader bibliography / candidate
+- 2025: [Capturing temporal pathways of collaborative roles: A multilayered analytical approach using community of inquiry.](<https://doi.org/10.1007/s11412-024-09431-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Children's AI Design Platform for Making and Deploying ML-Driven Apps: Design, Testing, and Development.](<https://doi.org/10.1109/tlt.2025.3529994>) — broader bibliography / candidate
+- 2025: [Classroom Activities and New Classroom Apps for Enhancing Children's Understanding of Social Media Mechanisms.](<https://doi.org/10.48550/arxiv.2501.16494>) — broader bibliography / candidate
+- 2025: [Design and Development of Educational Technology for K-12 AI Education in the Classroom: A Child Rights Based Approach](<https://doi.org/10.1109/mipro65660.2025.11131841>) — broader bibliography / candidate
+- 2025: [Designing a Mobile Prototype for Supporting Financial Management Skills and Decision Making: A Co-Creation Study with Informal Saving Groups in Dodoma, Tanzania](<https://doi.org/10.1109/etncc66224.2025.11299782>) — broader bibliography / candidate
+- 2025: [Digital financial management skill training for women’s informal saving groups in Dodoma, Tanzania: Mapping user requirements](<https://doi.org/10.1080/20421338.2024.2434284>) — broader bibliography / candidate
+- 2025: [Engaging Young Minds in AI Through Co-Designing and Making Their Own AI-Driven Apps in the Classroom](<https://doi.org/10.1007/978-3-032-03977-4_8>) — broader bibliography / candidate
+- 2025: [Enhancing children's understanding of algorithmic biases in and with text-to-image generative AI.](<https://doi.org/10.1177/14614448241252820>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Failure as a Learning Opportunity in AI Literacy.](<https://doi.org/10.1145/3769994.3770062>) — broader bibliography / candidate
+- 2025: [Generative AI highlights the contrast between students’ dualistic epistemic practices and teacher education learning objectives](<https://doi.org/10.14221/1835-517x.6925>) — broader bibliography / candidate
+- 2025: [Investigating the impact of generative AI integration on the sustenance of higher-order thinking skills and understanding of programming logic.](<https://doi.org/10.1016/j.caeai.2025.100460>) — broader bibliography / candidate
+- 2025: [Literature Review on the Integration of Generative AI in Programming Education.](<https://doi.org/10.1007/s40593-025-00524-3>) — broader bibliography / candidate
+- 2025: [Long-Term Impacts of K-12 AI Education Interventions on Social Media Mechanisms](<https://doi.org/10.1109/fie63693.2025.11328565>) — broader bibliography / candidate
+- 2025: [Mapping Computer Engineering Education Research: A Topic Analysis.](<https://doi.org/10.1109/mc.2024.3349913>) — broader bibliography / candidate
+- 2025: [Operationalizing Child Rights in Educational Technology Design: A Case Example of Two AI Education Tools for K-12 Classrooms](<https://doi.org/10.2139/ssrn.6278616>) — broader bibliography / candidate
+- 2025: [Special Session: Teaching the AI Curriculum in K-12: Technological and Engineering Education imperatives for the 21st century](<https://doi.org/10.1109/fie63693.2025.11328532>) — broader bibliography / candidate
+- 2025: [The CEDE Model: A Learning-Sciences Based Approach for Critical and Transformative K-12 AI Education.](<https://doi.org/10.1145/3769994.3770026>) — broader bibliography / candidate
+- 2025: [The Interplay of Engagement and Learning Regulation in Online Learning](<https://doi.org/10.1007/978-981-96-5658-5_43>) — broader bibliography / candidate
+- 2025: [WIP: Explainable AI is not Self-Explainable: Findings from Design-Based K-12 AI Education](<https://doi.org/10.1109/fie63693.2025.11328390>) — broader bibliography / candidate
+- 2025: [What We Talk About When We Talk About K-12 Computing Education](<https://doi.org/10.1145/3689187.3709612>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2025: [Youth as designers of artificial intelligence and machine learning technologies: What do we know about the opportunities and challenges of K-12 students creating their own applications?](<https://doi.org/10.22318/icls2025.362276>) — broader bibliography / candidate
+- 2024: [A Bird Matching Game: Difficulty, Rewards and Intrinsic Motivation.](<https://doi.org/10.17083/ijsg.v11i3.805>) — broader bibliography / candidate
+- 2024: [A No-Code AI Education Tool for Learning AI in K-12 by Making Machine Learning-Driven Apps.](<https://doi.org/10.1109/icalt61570.2024.00037>) — broader bibliography / candidate
+- 2024: [A literature review on the integration of microlearning and social media](<http://hdl.handle.net/10394/43549>) — broader bibliography / candidate
+- 2024: [A literature review on the integration of microlearning and social media.](<https://doi.org/10.1186/s40561-024-00334-5>) — broader bibliography / candidate
+- 2024: [An Educational Tool for Learning about Social Media Tracking, Profiling, and Recommendation.](<https://doi.org/10.1109/icalt61570.2024.00038>) — broader bibliography / candidate
+- 2024: [An Educational Tool for Learning about Social Media Tracking, Profiling, and Recommendation.](<https://doi.org/10.48550/arxiv.2402.01813>) — broader bibliography / candidate
+- 2024: [An XAI Social Media Platform for Teaching K-12 Students AI-Driven Profiling, Clustering, and Engagement-Based Recommending.](<https://doi.org/10.48550/arxiv.2412.13554>) — broader bibliography / candidate
+- 2024: [Can ChatGPT Match the Experts? A Feedback Comparison for Serious Game Development.](<https://doi.org/10.17083/ijsg.v11i2.744>) — broader bibliography / candidate
+- 2024: [Capturing temporal pathways of collaborative roles: A multilayered analytical approach using community of inquiry](<https://doi.org/10.1007/s11412-024-09431-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Capturing the Sequential Pattern of Students’ Interactions in Computer-Supported Collaborative Learning](<https://doi.org/10.1007/978-981-97-1814-6_78>) — broader bibliography / candidate
+- 2024: [ChatGPT and imaginaries of the future of education: insights of Finnish teacher educators](<https://doi.org/10.1108/ils-10-2023-0146>) — broader bibliography / candidate
+- 2024: [Children's Data Privacy Fears on Social Media](<https://doi.org/10.2139/ssrn.4794092>) — broader bibliography / candidate
+- 2024: [Digital natives in the scientific literature: A topic modeling approach.](<https://doi.org/10.1016/j.chb.2023.108076>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Emerging human-technology relationships in a co-design process with generative AI](<https://doi.org/10.1016/j.tsc.2024.101742>) — broader bibliography / candidate
+- 2024: [Enhancing Understanding of Data Traces and Profiling Among K-9 Students Through an Interactive Classroom Game.](<https://doi.org/10.1145/3677619.3677635>) — broader bibliography / candidate
+- 2024: [Enhancing children’s understanding of algorithmic biases in and with text-to-image generative AI](<https://doi.org/10.1177/14614448241252820>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Exploring the Dynamics of Scaffolding in K-12 ML/AI Education: Insights from a Machine Learning Workshop.](<https://doi.org/10.1109/icalt61570.2024.00067>) — broader bibliography / candidate
+- 2024: [First Year CS Students Exploring And Identifying Biases and Social Injustices in Text-to-Image Generative AI.](<https://doi.org/10.1145/3649217.3653596>) — broader bibliography / candidate
+- 2024: [How Text-to-Image Generative AI Is Transforming Mediated Action.](<https://doi.org/10.1109/mcg.2024.3355808>) — broader bibliography / candidate
+- 2024: [Learning Computational Thinking in Co-Creation Projects with Modern Educational Technology: Experiences from Finland](<https://doi.org/10.7551/mitpress/14041.003.0013>) — broader bibliography / candidate
+- 2024: [Pedagogical framework for cultivating children's data agency and creative abilities in the age of AI.](<https://doi.org/10.15388/infedu.2024.15>) — broader bibliography / candidate
+- 2024: [Pre-service teachers' insights on data agency.](<https://doi.org/10.1177/14614448221079626>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [Sequence analysis and process mining perspectives to goal setting: What distinguishes business students with high and low self-efficacy beliefs?](<https://doi.org/10.1186/s40561-024-00327-4>) — broader bibliography / candidate
+- 2024: [Values and Beliefs Underpinning K-12 Computing Education.](<https://doi.org/10.1145/3649405.3659532>) — broader bibliography / candidate
+- 2024: [What We Talk About When We Talk About K-12 Computing Education.](<https://doi.org/10.1145/3689187.3709612>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [A Dialog About the Special Issues on Theory.](<https://doi.org/10.1145/3554982>) — broader bibliography / candidate
+- 2023: [A Scientometric Perspective on the Evolution of the SIGCSE Technical Symposium: 1970–2021](<https://doi.org/10.1007/978-3-031-25336-2_10>) — broader bibliography / candidate
+- 2023: [A Typology of Metagamers: Identifying Player Types Based on Beyond the Game Activities](<https://doi.org/10.1177/15554120231187758>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Children's AI Design Platform for Making and Deploying ML-Driven Apps](<https://doi.org/10.36227/techrxiv.24320794>) — broader bibliography / candidate
+- 2023: [Co-creating digital art with generative AI in K-9 education: Socio-material insights](<https://doi.org/10.1386/eta_00143_1>) — broader bibliography / candidate
+- 2023: [Digital natives in the scientific literature: A topic modeling approach](<https://doi.org/10.1016/j.chb.2023.108076>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Generation AI: Participatory Machine Learning Co-Design Projects with K-9 Students in Finland.](<https://doi.org/10.1145/3587103.3594171>) — broader bibliography / candidate
+- 2023: [Grand Theories or Design Guidelines? Perspectives on the Role of Theory in Computing Education Research.](<https://doi.org/10.1145/3487049>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [How Text-to-Image Generative AI Is Transforming Mediated Action?](<https://doi.org/10.36227/techrxiv.24449185>) — broader bibliography / candidate
+- 2023: [How social interactions kindle productive online problem-based learning: An exploratory study of the temporal dynamics](<https://ceur-ws.org/Vol-3383/FLAIEC22_paper_2919.pdf>) — broader bibliography / candidate
+- 2023: [K-12 Computing Education for the AI Era: From Data Literacy to Data Agency.](<https://doi.org/10.1145/3587102.3593796>) — broader bibliography / candidate
+- 2023: [Learning Machine Learning in K–12](<https://doi.org/10.5040/9781350296947.ch-006>) — broader bibliography / candidate
+- 2023: [Mapping students’ temporal pathways in a computational thinking escape room](<https://ceur-ws.org/Vol-3383/FLAIEC22_paper_9625.pdf>) — broader bibliography / candidate
+- 2023: [More than fabricated news reports: Children’s perspectives and experiences of fake news](<https://doi.org/10.23860/jmle-2023-15-2-2>) — broader bibliography / candidate
+- 2023: [Reward Types in Popular Recreational and Educational Mobile Games.](<https://doi.org/10.1109/access.2022.3231936>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Supporting self-regulated learning with learning analytics interventions - a systematic literature review.](<https://doi.org/10.1007/s10639-022-11281-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [The Nature of Computing as a Discipline](<https://doi.org/10.5040/9781350296947.ch-002>) — broader bibliography / candidate
+- 2023: [The use of Design Science and Agile Methodologies for improved information systems in the Tanzanian Higher Education context.](<https://doi.org/10.1002/isd2.12241>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Using artificial intelligence in craft education: crafting with text-to-image generative models.](<https://doi.org/10.1080/14626268.2023.2174557>) — broader bibliography / candidate
+- 2022: [A Systematic Literature Review of Empirical Research on Epistemic Network Analysis in Education.](<https://doi.org/10.1109/access.2022.3149812>) — broader bibliography / candidate
+- 2022: [Characterizing the Nature of Programs for educational purposes.](<https://doi.org/10.1145/3502717.3532173>) — broader bibliography / candidate
+- 2022: [Computational Thinking 2.0.](<https://doi.org/10.1145/3556787.3556788>) — broader bibliography / candidate
+- 2022: [Computing Education Research Compiled: Keyword Trends, Building Blocks, Creators, and Dissemination.](<https://doi.org/10.1109/access.2022.3157609>) — broader bibliography / candidate
+- 2022: [From a National Meeting to an International Conference: A Scientometric Case Study of a Finnish Computing Education Conference.](<https://doi.org/10.1109/access.2022.3184718>) — broader bibliography / candidate
+- 2022: [Games and Rewards: A Scientometric Study of Rewards in Educational and Serious Games.](<https://doi.org/10.1109/access.2022.3160230>) — broader bibliography / candidate
+- 2022: [Grand Theories or Design Guidelines? Perspectives on the Role of Theory in Computing Education Research](<https://doi.org/10.1145/3487049>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [How do business students self-regulate their project management learning? A sequence mining study.](<https://dblp.org/rec/conf/flaiec/HeikkinenLMTS22>) — broader bibliography / candidate
+- 2022: [How social interactions kindle productive online problem-based learning: An exploratory study of the temporal dynamics.](<https://dblp.org/rec/conf/flaiec/ElmoazenSTH22>) — broader bibliography / candidate
+- 2022: [How well centrality measures capture student achievement in computer-supported collaborative learning? – A systematic review and meta-analysis](<https://doi.org/10.1016/j.edurev.2022.100437>) — broader bibliography / candidate
+- 2022: [Interacting By Drawing: Introducing Machine Learning Ideas to Children at a K-9 Science Fair.](<https://doi.org/10.1145/3491101.3503574>) — broader bibliography / candidate
+- 2022: [Mapping students' temporal pathways in a computational thinking escape room.](<https://dblp.org/rec/conf/flaiec/VartiainenLSKPT22>) — broader bibliography / candidate
+- 2022: [Oppilaat digitalisoituneen yhteiskunnan toimijoina](<https://doi.org/10.33348/kvt.107970>) — broader bibliography / candidate
+- 2022: [Pre-service teachers’ insights on data agency](<https://doi.org/10.1177/14614448221079626>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Reward Types in Popular Recreational and Educational Mobile Games](<https://doi.org/10.1109/access.2022.3231936>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Supporting self-regulated learning with learning analytics interventions – a systematic literature review](<https://doi.org/10.1007/s10639-022-11281-4>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [The nature and building blocks of educational technology research.](<https://doi.org/10.1016/j.chb.2021.107123>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [The use of Design Science and Agile Methodologies for improved information systems in the T anzanian Higher Education context](<https://doi.org/10.1002/isd2.12241>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: ["If the game does not work, it is lagging, or you die in game, you just get furious" - Children's experiences on gamer rage.](<https://dblp.org/rec/conf/gamifin/KahilaPKVVT21>) — broader bibliography / candidate
+- 2021: [A Scientometric Journey Through the FIE Bookshelf: 1982-2020.](<https://doi.org/10.1109/fie49875.2021.9637209>) — broader bibliography / candidate
+- 2021: [Adolescents’ Digital Game-Related Information-Seeking](<https://doi.org/10.23978/inf.97477>) — broader bibliography / candidate
+- 2021: [CT 2.0.](<https://doi.org/10.1145/3488042.3488053>) — broader bibliography / candidate
+- 2021: [Computational Thinking](<https://doi.org/10.4324/9781003102991-1>) — broader bibliography / candidate
+- 2021: [Computational Thinking: A Disciplinary Perspective.](<https://doi.org/10.15388/infedu.2021.21>) — broader bibliography / candidate
+- 2021: [Computational thinking for professionals.](<https://doi.org/10.1145/3491268>) — broader bibliography / candidate
+- 2021: [Design and development of Machinga mobile trading application: A participatory and design science research](<https://doi.org/10.1080/20421338.2021.1942411>) — broader bibliography / candidate
+- 2021: [Machine learning for middle schoolers: Learning through data-driven design.](<https://doi.org/10.1016/j.ijcci.2021.100281>) — broader bibliography / candidate
+- 2021: [Mathematics, Logic, and Engineering in Computing.](<https://doi.org/10.1109/mahc.2021.3132110>) — broader bibliography / candidate
+- 2021: [Mobile technology for street trading in Tanzania: A design science research approach for determining user requirements.](<https://doi.org/10.1002/isd2.12176>) — broader bibliography / candidate
+- 2021: [People, Ideas, Milestones: A Scientometric Study of Computational Thinking.](<https://doi.org/10.1145/3445984>) — broader bibliography / candidate
+- 2021: [Teaching Machine Learning in K-12 Classroom: Pedagogical and Technological Trajectories for Artificial Intelligence Education.](<https://doi.org/10.1109/access.2021.3097962>) — broader bibliography / candidate
+- 2021: [Teaching Machine Learning in K-12 Computing Education: Potential and Pitfalls.](<https://dblp.org/rec/journals/corr/abs-2106-11034>) — broader bibliography / candidate
+- 2021: [Tekoäly, koneoppiminen ja teknologinen murros: Kohti datatoimijuutta ja tulevaisuuden design-taitoja](<https://doi.org/10.23988/ad.90776>) — broader bibliography / candidate
+- 2021: [The nature and building blocks of educational technology research](<https://doi.org/10.1016/j.chb.2021.107123>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2021: [What Makes Computational Thinking so Troublesome?](<https://doi.org/10.1109/fie49875.2021.9637416>) — broader bibliography / candidate
+- 2020: [Children's Experiences on Learning the 21st-Century Skills With Digital Games.](<https://doi.org/10.1177/1555412019845592>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Children’s gaming involves much more than the gaming itself: A study of the metagame among 12- to 15-year-old children](<https://doi.org/10.1177/1354856520979482>) — broader bibliography / candidate
+- 2020: [Co-Designing Machine Learning Apps in K-12 With Primary School Children.](<https://doi.org/10.1109/icalt49669.2020.00099>) — broader bibliography / candidate
+- 2020: [Escape Room Game for CT Learning Activities in the Primary School.](<https://doi.org/10.1145/3428029.3428063>) — broader bibliography / candidate
+- 2020: [From a Black Art to a School Subject: Computing Education's Search for Status.](<https://doi.org/10.1145/3341525.3394983>) — broader bibliography / candidate
+- 2020: [Learning machine learning with very young children: Who is teaching whom?](<https://doi.org/10.1016/j.ijcci.2020.100182>) — broader bibliography / candidate
+- 2020: [Machine Learning Introduces New Perspectives to Data Agency in K - 12 Computing Education.](<https://doi.org/10.1109/fie44824.2020.9274138>) — broader bibliography / candidate
+- 2020: [Machine learning for middle-schoolers: Children as designers of machine-learning apps.](<https://doi.org/10.1109/fie44824.2020.9273981>) — broader bibliography / candidate
+- 2020: [Robustness and rich clubs in collaborative learning groups: a learning analytics study using network science](<https://doi.org/10.1038/s41598-020-71483-z>) — broader bibliography / candidate
+- 2020: [Teaching Computational Thinking in K-9 : Tensions at the Intersection of Technology and Pedagogical Knowledge.](<https://dblp.org/rec/conf/icls/PargmanTDM20>) — broader bibliography / candidate
+- 2020: [Teaching computational thinking in K-9 :Tensions at the intersection of technology and pedagogical knowledge](<https://doi.org/10.22318/icls2020.2409>) — broader bibliography / candidate
+- 2020: [Tensions and trade-offs of participatory learning in the age of machine learning](<https://doi.org/10.1080/09523987.2020.1848512>) — broader bibliography / candidate
+- 2020: [Towards the Development of Timetabling Software for improving Decision-Making in Tanzanian Higher Education Context](<https://doi.org/10.23919/cisti49556.2020.9140886>) — broader bibliography / candidate
+- 2020: [Usability evaluation of frugal innovation: A case of mobile training for micro businesses in Tanzania](<https://doi.org/10.1080/20421338.2020.1772951>) — broader bibliography / candidate
+- 2020: [User Perceptions on the Use of Academic Information Systems for Decision Making Support in the Context of Tanzanian Higher Education.](<https://files.eric.ed.gov/fulltext/EJ1254826.pdf>) — broader bibliography / candidate
+- 2019: [3 COMPUTING MACHINES](<https://ieeexplore.ieee.org/document/8709312>) — broader bibliography / candidate
+- 2019: [5 SOFTWARE ENGINEERING](<https://ieeexplore.ieee.org/ebooks/8709327/8709390.pdf?bkn=8709327&pdfType=chapter>) — broader bibliography / candidate
+- 2019: [9 FUTURE COMPUTATION](<https://ieeexplore.ieee.org/document/8709311>) — broader bibliography / candidate
+- 2019: [Children’s Experiences on Learning the 21st-Century Skills With Digital Games](<https://doi.org/10.1177/1555412019845592>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Computational Thinking](<https://doi.org/10.7551/mitpress/11740.001.0001>) — broader bibliography / candidate
+- 2019: [Computational Thinking.](<https://dblp.org/rec/books/mit/DT2019>) — broader bibliography / candidate
+- 2019: [Contemporary Challenges in Street Trader-Customer Interaction Through Mobile Devices in Dodoma, Tanzania.](<https://doi.org/10.1007/978-3-030-18400-1_7>) — broader bibliography / candidate
+- 2019: [Design and Implementation of Timetabling Software for an Improved Decision Making at the Tanzanian Higher Education Context: A Design Science approach.](<https://doi.org/10.1109/africon46755.2019.9133831>) — broader bibliography / candidate
+- 2019: [Eritrean Pre-service Teachers' Perceptions of and Proficiency with TPACK and ICT Integration in Education.](<https://doi.org/10.1145/3362789.3362804>) — broader bibliography / candidate
+- 2019: [Media Literacy Education in the Age of Machine Learning](<https://doi.org/10.23860/jmle-2019-11-2-2>) — broader bibliography / candidate
+- 2019: [Mobile Technology Usage for Street Traders' Market Search in Dodoma-Urban Tanzania: An Exploratory Study](<https://digitalcommons.kennesaw.edu/ajis/vol11/iss4/6/>) — broader bibliography / candidate
+- 2018: ["Participating Under the Influence": How Role Models Affect the Computing Discipline, Profession, and Student Population.](<https://doi.org/10.1109/fie.2018.8658944>) — broader bibliography / candidate
+- 2018: [Challenges facing sub-Saharan small-scale farmers in accessing farming information through mobile phones: A systematic literature review.](<https://doi.org/10.1002/isd2.12034>) — broader bibliography / candidate
+- 2018: [Changing aims of computing education: a historical survey.](<https://doi.org/10.1080/08993408.2018.1486624>) — broader bibliography / candidate
+- 2018: [Computing as an evolving discipline.](<https://doi.org/10.1145/3265887>) — broader bibliography / candidate
+- 2018: [Evaluation of the Sida supported research capacity and higher education development programme in Rwanda, 2013-2017](<https://hdl.handle.net/11250/2493492>) — broader bibliography / candidate
+- 2018: [From Teacher-Oriented to Student-Centred Learning : Developing an ICT-Supported Learning Approach at the Eduardo Mondlane University, Mozambique](<http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-167235>) — broader bibliography / candidate
+- 2018: [How social network analysis can be used to monitor online collaborative learning and guide an informed intervention](<https://doi.org/10.1371/journal.pone.0194777>) — broader bibliography / candidate
+- 2018: [How the study of online collaborative learning can guide teachers and predict students’ performance in a medical course](<https://doi.org/10.1186/s12909-018-1126-1>) — broader bibliography / candidate
+- 2018: [The Nature of Computing as a Discipline](<https://doi.org/10.5040/9781350057142.ch-002>) — broader bibliography / candidate
+- 2017: [Can Student Engagement in Online Courses Predict Performance on Online Knowledge Surveys](<https://erepo.uef.fi/handle/123456789/5208>) — broader bibliography / candidate
+- 2017: [Evaluation of Swedish government research cooperation with Eduardo Mondlane University, Mozambique 2011-2016](<https://hdl.handle.net/11250/2475361>) — broader bibliography / candidate
+- 2017: [How learning analytics can early predict under-achieving students in a blended medical education course](<https://doi.org/10.1080/0142159x.2017.1309376>) — broader bibliography / candidate
+- 2017: [Misconceptions about computer science.](<https://doi.org/10.1145/3041047>) — broader bibliography / candidate
+- 2017: [Shifting Identities in Computing: From a Useful Tool to a New Method and Theory of Science](<https://doi.org/10.1007/978-3-319-55735-9_1>) — broader bibliography / candidate
+- 2016: [EXPLORING FEEDBACK PRACTICES IN FORMATIVE ASSESSMENT IN RWANDAN HIGHER EDUCATION: A MULTIFACETED APPROACH IS NEEDED](<https://doi.org/10.20472/te.2016.4.2.001>) — broader bibliography / candidate
+- 2016: [Interaction Gaps in PhD Education and ICT as a Way Forward: Results from a Study in Sweden](<https://doi.org/10.19173/irrodl.v17i3.2220>) — broader bibliography / candidate
+- 2016: [Poor Information Literacy Skills and Practices as Barriers to Academic Performance: A Mixed Methods Study of the University of Dar es Salaam](<https://doi.org/10.5860/rusq.55n4.293>) — broader bibliography / candidate
+- 2016: [The long quest for computational thinking](<https://doi.org/10.1145/2999541.2999542>) — broader bibliography / candidate
+- 2016: [The long quest for computational thinking.](<https://dblp.org/rec/conf/kolicalling/TedreD16>) — broader bibliography / candidate

@@ -1,0 +1,127 @@
+# Joachim SCHÖBERL
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **68**. Broader retained bibliography records: **120**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [A higher-order dual cell method for time-domain Maxwell equations](<https://doi.org/10.48550/arxiv.2604.13921>) — provisional native assignment; metadata batch not accepted
+- 2026: [High order biorthogonal functions for the discrete de Rham complex on simplices*](<https://doi.org/10.48550/arxiv.2609.28345>) — provisional native assignment; metadata batch not accepted
+- 2026: [High‐Order Projection‐Based Upwind Method for Simulation of Transitional Turbulent Flows](<https://doi.org/10.1002/fld.70103>) — provisional native assignment; metadata batch not accepted
+- 2025: [A 2-complex containing Sobolev spaces of matrix fields](<https://doi.org/10.48550/arxiv.2507.11869>) — provisional native assignment; metadata batch not accepted
+- 2025: [A four-field mixed formulation for incompressible finite elasticity](<https://doi.org/10.1016/j.cma.2025.118082>) — provisional native assignment; metadata batch not accepted
+- 2025: [A four-field mixed formulation for incompressible finite elasticity.](<https://doi.org/10.48550/arxiv.2503.00989>) — broader bibliography / candidate
+- 2025: [Two-level additive Schwarz preconditioners for reduced integration methods](<https://doi.org/10.48550/arxiv.2512.01706>) — provisional native assignment; metadata batch not accepted
+- 2024: [A discontinuous Galerkin approach for atmospheric flows with implicit condensation.](<https://doi.org/10.1016/j.jcp.2023.112713>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2024: [High Order Biorthogonal Functions in \({H}\)(curl)](<https://doi.org/10.1137/23m1606794>) — provisional native assignment; metadata batch not accepted
+- 2024: [High-order projection-based upwind method for simulation of transitional turbulent flows.](<https://doi.org/10.48550/arxiv.2408.06698>) — broader bibliography / candidate
+- 2024: [Mass lumping the dual cell method to arbitrary polynomial degree for acoustic and electromagnetic waves](<https://doi.org/10.1016/j.jcp.2024.113196>) — provisional native assignment; metadata batch not accepted
+- 2024: [On the improved convergence of lifted distributional Gauss curvature from Regge elements](<https://doi.org/10.1016/j.rinam.2024.100511>) — provisional native assignment; metadata batch not accepted
+- 2024: [On the improved convergence of lifted distributional Gauss curvature from Regge elements.](<https://doi.org/10.48550/arxiv.2401.12734>) — broader bibliography / candidate
+- 2024: [The Hellan–Herrmann–Johnson and TDNNS methods for linear and nonlinear shells](<https://doi.org/10.1016/j.compstruc.2024.107543>) — provisional native assignment; metadata batch not accepted
+- 2024: [ngsPETSc: A coupling between NETGEN/NGSolve and PETSc](<https://doi.org/10.21105/joss.07359>) — provisional native assignment; metadata batch not accepted
+- 2023: [A conforming auxiliary space preconditioner for the mass conserving stress‐yielding method](<https://doi.org/10.1002/nla.2503>) — provisional native assignment; metadata batch not accepted
+- 2023: [A discontinuous Galerkin approach for atmospheric flows with implicit condensation](<https://doi.org/10.1016/j.jcp.2023.112713>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [A discontinuous Galerkin approach for atmospheric flows with implicit condensation.](<https://doi.org/10.48550/arxiv.2305.13847>) — broader bibliography / candidate
+- 2023: [A unified rational Krylov method for elliptic and parabolic fractional diffusion problems](<https://doi.org/10.1002/nla.2488>) — provisional native assignment; metadata batch not accepted
+- 2023: [Analysis of curvature approximations via covariant curl and incompatibility for Regge metrics](<https://doi.org/10.5802/smai-jcm.98>) — provisional native assignment; metadata batch not accepted
+- 2023: [Analysis of distributional Riemann curvature tensor in any dimension.](<https://doi.org/10.48550/arxiv.2311.01603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Curing spurious magneto‐mechanical coupling in soft non‐magnetic materials](<https://doi.org/10.1002/nme.7210>) — provisional native assignment; metadata batch not accepted
+- 2023: [Divergence-Conforming Velocity and Vorticity Approximations for Incompressible Fluids Obtained with Minimal Facet Coupling](<https://doi.org/10.1007/s10915-023-02203-8>) — provisional native assignment; metadata batch not accepted
+- 2023: [Error Analysis of an HDG Method with Impedance Traces for the Helmholtz Equation](<https://doi.org/10.48550/arxiv.2307.03845>) — provisional native assignment; metadata batch not accepted
+- 2023: [Generalizing Riemann curvature to Regge metrics](<https://doi.org/10.48550/arxiv.2311.01603>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [High order biorthogonal functions in H(Curl).](<https://doi.org/10.48550/arxiv.2310.06986>) — broader bibliography / candidate
+- 2023: [High-order projection-based upwind method for implicit large eddy simulation](<https://doi.org/10.1016/j.jcp.2023.112492>) — provisional native assignment; metadata batch not accepted
+- 2023: [High-order projection-based upwind method for implicit large eddy simulation.](<https://doi.org/10.48550/arxiv.2301.01678>) — broader bibliography / candidate
+- 2023: [Hybridized Discontinuous Galerkin/Hybrid Mixed Methods for a Multiple Network Poroelasticity Model with Application in Biomechanics](<https://doi.org/10.1137/22m149764x>) — provisional native assignment; metadata batch not accepted
+- 2023: [Mass lumping the dual cell method to arbitrary polynomial degree for acoustic and electromagnetic waves.](<https://doi.org/10.48550/arxiv.2312.14716>) — broader bibliography / candidate
+- 2023: [Numerical shape optimization of the Canham-Helfrich-Evans bending energy](<https://doi.org/10.1016/j.jcp.2023.112218>) — provisional native assignment; metadata batch not accepted
+- 2023: [Spectral and High Order Methods for Partial Differential Equations ICOSAHOM 2020+1](<https://doi.org/10.1007/978-3-031-20432-6>) — broader bibliography / candidate
+- 2023: [The Hellan-Herrmann-Johnson and TDNNS method for linear and nonlinear shells.](<https://doi.org/10.48550/arxiv.2304.13806>) — broader bibliography / candidate
+- 2022: [A conforming auxiliary space preconditioner for the mass conserving mixed stress method.](<https://doi.org/10.48550/arxiv.2207.08481>) — broader bibliography / candidate
+- 2022: [A reduced basis method for fractional diffusion operators I](<https://doi.org/10.1007/s00211-022-01287-y>) — provisional native assignment; metadata batch not accepted
+- 2022: [An algebraic multigrid method for elasticity based on an auxiliary topology with edge matrices.](<https://doi.org/10.1002/nla.2408>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Analysis of curvature approximations via covariant curl and incompatibility for Regge metrics.](<https://doi.org/10.48550/arxiv.2206.09343>) — broader bibliography / candidate
+- 2022: [Convergence analysis of some tent-based schemes for linear hyperbolic systems.](<https://doi.org/10.1090/mcom/3686>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Curing spurious magneto-mechanical coupling in soft non-magnetic materials.](<https://doi.org/10.48550/arxiv.2209.15349>) — broader bibliography / candidate
+- 2022: [Domain decomposition and upscaling technique for metascreens](<https://doi.org/10.1108/compel-03-2021-0073>) — provisional native assignment; metadata batch not accepted
+- 2022: [Hybridized Discontinuous Galerkin Methods for a Multiple Network Poroelasticity Model with Medical Applications.](<https://doi.org/10.48550/arxiv.2205.06732>) — broader bibliography / candidate
+- 2022: [Primal and mixed finite element formulations for the relaxed micromorphic model](<https://doi.org/10.1016/j.cma.2022.115298>) — provisional native assignment; metadata batch not accepted
+- 2022: [Primal and mixed finite element formulations for the relaxed micromorphic model.](<https://dblp.org/rec/journals/corr/abs-2202-08715>) — broader bibliography / candidate
+- 2021: [A Polynomial-Degree-Robust A Posteriori Error Estimator for Nédélec Discretizations of Magnetostatic Problems.](<https://doi.org/10.1137/20m1333365>) — broader bibliography / candidate
+- 2021: [A Unified Rational Krylov Method for Elliptic and Parabolic Fractional Diffusion Problems.](<https://dblp.org/rec/journals/corr/abs-2103-13068>) — broader bibliography / candidate
+- 2021: [A hybrid $$ H ^1\times H (\mathrm {curl})$$ finite element formulation for a relaxed micromorphic continuum model of antiplane shear](<https://doi.org/10.1007/s00466-021-02002-8>) — provisional native assignment; metadata batch not accepted
+- 2021: [A reduced basis method for fractional diffusion operators II](<https://doi.org/10.1515/jnma-2020-0042>) — provisional native assignment; metadata batch not accepted
+- 2021: [An Equilibrated Error Estimator for the Multiscale Finite Element Method of a 2-D Eddy Current Problem](<https://doi.org/10.1109/tmag.2021.3065732>) — provisional native assignment; metadata batch not accepted
+- 2021: [An algebraic multigrid method for elasticity based on an auxiliary topology with edge matrices](<https://doi.org/10.1002/nla.2408>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [An arbitrary-order Cell Method with block-diagonal mass-matrices for the time-dependent 2D Maxwell equations](<https://doi.org/10.1016/j.jcp.2021.110184>) — provisional native assignment; metadata batch not accepted
+- 2021: [Convergence analysis of some tent-based schemes for linear hyperbolic systems](<https://doi.org/10.1090/mcom/3686>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Convergence analysis of some tent-based schemes for linear hyperbolic systems.](<https://dblp.org/rec/journals/corr/abs-2101-04798>) — broader bibliography / candidate
+- 2021: [Dispersion analysis of displacement-based and TDNNS mixed finite elements for thin-walled elastodynamics](<https://doi.org/10.1016/j.matcom.2021.04.003>) — provisional native assignment; metadata batch not accepted
+- 2021: [Enhanced Technique for Metascreens Using the Generalized Finite Element Method](<https://doi.org/10.1109/tmag.2021.3065118>) — provisional native assignment; metadata batch not accepted
+- 2021: [Minimal order H(div)-conforming velocity-vorticity approximations for incompressible fluids.](<https://dblp.org/rec/journals/corr/abs-2112-00089>) — broader bibliography / candidate
+- 2021: [Numerical shape optimization of the Canham-Helfrich-Evans bending energy.](<https://dblp.org/rec/journals/corr/abs-2107-13794>) — broader bibliography / candidate
+- 2021: [Three-field mixed finite element methods for nonlinear elasticity](<https://doi.org/10.1016/j.cma.2021.113857>) — provisional native assignment; metadata batch not accepted
+- 2021: [Uniformly well-posed hybridized discontinuous Galerkin/hybrid mixed discretizations for Biot’s consolidation model](<https://doi.org/10.1016/j.cma.2021.113991>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Mass Conserving Mixed Stress Formulation for Stokes Flow with Weakly Imposed Stress Symmetry](<https://doi.org/10.1137/19m1248960>) — provisional native assignment; metadata batch not accepted
+- 2020: [A Reduced Basis Method For Fractional Diffusion Operators II.](<https://dblp.org/rec/journals/corr/abs-2005-03574>) — broader bibliography / candidate
+- 2020: [A finite-strain model for incomplete damage in elastoplastic materials](<https://doi.org/10.1016/j.cma.2020.113571>) — provisional native assignment; metadata batch not accepted
+- 2020: [A finite-strain model for incomplete damage in elastoplastic materials.](<https://dblp.org/rec/journals/corr/abs-2005-04965>) — broader bibliography / candidate
+- 2020: [A hybrid H1xH(curl) finite element formulation for a planar relaxed micromorphic continuum.](<https://dblp.org/rec/journals/corr/abs-2009-13397>) — broader bibliography / candidate
+- 2020: [A matrix-free Discontinuous Galerkin method for the time dependent Maxwell equations in unbounded domains](<https://doi.org/10.48550/arxiv.2002.08733>) — broader bibliography / candidate
+- 2020: [A matrix-free Discontinuous Galerkin method for the time dependent Maxwell equations in unbounded domains.](<https://dblp.org/rec/journals/corr/abs-2002-08733>) — broader bibliography / candidate
+- 2020: [A polynomial-degree-robust a posteriori error estimator for Nédélec discretizations of magnetostatic problems.](<https://dblp.org/rec/journals/corr/abs-2004-08323>) — broader bibliography / candidate
+- 2020: [An Explicit Mapped Tent Pitching Scheme for Maxwell Equations](<https://doi.org/10.1007/978-3-030-39647-3_28>) — provisional native assignment; metadata batch not accepted
+- 2020: [An algebraic multigrid method based on an auxiliary topology with edge matrices.](<https://dblp.org/rec/journals/corr/abs-2011-13325>) — broader bibliography / candidate
+- 2020: [An arbitrary-order Cell Method with block-diagonal mass-matrices for the time-dependent 2D Maxwell equations.](<https://dblp.org/rec/journals/corr/abs-2001-07544>) — broader bibliography / candidate
+- 2020: [Avoiding membrane locking with Regge interpolation](<https://doi.org/10.1016/j.cma.2020.113524>) — provisional native assignment; metadata batch not accepted
+- 2020: [Computational micromagnetics with Commics.](<https://doi.org/10.1016/j.cpc.2019.106965>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2020: [Divergence‐free tangential finite element methods for incompressible flows on surfaces](<https://doi.org/10.1002/nme.6317>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fluid-structure interaction with H(div)-conforming finite elements](<https://doi.org/10.1016/j.compstruc.2020.106402>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fully and semi-automated shape differentiation in NGSolve](<https://doi.org/10.1007/s00158-020-02742-w>) — provisional native assignment; metadata batch not accepted
+- 2020: [MOR for the MSFEM of the Eddy Current Problem in Linear Laminated Media](<https://doi.org/10.11128/sne.30.sn.10508>) — provisional native assignment; metadata batch not accepted
+- 2020: [MSFEM and MOR to Minimize the Computational Costs of Nonlinear Eddy-Current Problems in Laminated Iron Cores](<https://doi.org/10.1109/tmag.2019.2954392>) — provisional native assignment; metadata batch not accepted
+- 2020: [MSFEM for the Linear 2D1D-Problem of Eddy Currents in Thin Iron Sheets](<https://doi.org/10.11128/sne.30.sn.10509>) — provisional native assignment; metadata batch not accepted
+- 2020: [Structure aware Runge-Kutta time stepping for spacetime tents.](<https://dblp.org/rec/journals/corr/abs-2002-12243>) — broader bibliography / candidate
+- 2020: [Structure aware Runge–Kutta time stepping for spacetime tents](<https://doi.org/10.1007/s42985-020-00020-4>) — provisional native assignment; metadata batch not accepted
+- 2020: [Tent pitching and Trefftz-DG method for the acoustic wave equation](<https://doi.org/10.1016/j.camwa.2020.01.006>) — provisional native assignment; metadata batch not accepted
+- 2020: [Three-field mixed finite element methods for nonlinear elasticity.](<https://dblp.org/rec/journals/corr/abs-2009-03928>) — broader bibliography / candidate
+- 2020: [Uniformly well-posed hybridized discontinuous Galerkin/hybrid mixed discretizations for Biot's consolidation model.](<https://dblp.org/rec/journals/corr/abs-2012-08584>) — broader bibliography / candidate
+- 2019: [90th GAMM Annual Meeting of the International Association of Applied Mathematics and Mechanics, February 18-22, 2019, Vienna, Austria : book of abstracts](<https://www.croris.hr/crosbi/publikacija/resolve/croris/893136>) — broader bibliography / candidate
+- 2019: [A Polynomial Spectral Method for the Spatially Homogeneous Boltzmann Equation.](<https://doi.org/10.1137/17m1160240>) — broader bibliography / candidate
+- 2019: [A mass conserving mixed stress formulation for the Stokes equations](<https://doi.org/10.1093/imanum/drz022>) — provisional native assignment; metadata batch not accepted
+- 2019: [A spatial discontinuous Galerkin method with rescaled velocities for the Boltzmann equation](<https://doi.org/10.48550/arxiv.1903.01904>) — broader bibliography / candidate
+- 2019: [A spatial discontinuous Galerkin method with rescaled velocities for the Boltzmann equation.](<https://dblp.org/rec/journals/corr/abs-1903-01904>) — broader bibliography / candidate
+- 2019: [An Explicit Mapped Tent Pitching Scheme for Maxwell Equations.](<https://dblp.org/rec/journals/corr/abs-1906-11029>) — broader bibliography / candidate
+- 2019: [An equilibration-based a posteriori error bound for the biharmonic equation and two finite element methods](<https://doi.org/10.1093/imanum/drz005>) — provisional native assignment; metadata batch not accepted
+- 2019: [Avoiding Membrane Locking with Regge Interpolation.](<https://dblp.org/rec/journals/corr/abs-1907-06232>) — broader bibliography / candidate
+- 2019: [Computational micromagnetics with Commics](<https://doi.org/10.1016/j.cpc.2019.106965>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2019: [Divergence-free tangential finite element methods for incompressible flows on surfaces.](<https://dblp.org/rec/journals/corr/abs-1909-06229>) — broader bibliography / candidate
+- 2019: [Hybrid Discontinuous Galerkin methods with relaxed](<https://doi.org/10.1051/m2an/2018054/pdf>) — provisional native assignment; metadata batch not accepted
+- 2019: [Hybrid Discontinuous Galerkin methods with relaxed H (div)-conformity for incompressible flows. Part II](<https://doi.org/10.1051/m2an/2018054>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Imperfect EM Shielding by Thin Conducting Sheets with PEC and SIBC](<https://doi.org/10.1109/compumag45669.2019.9032816>) — provisional native assignment; metadata batch not accepted
+- 2019: [MSFEM for the Eddy Current Problem in a Laminated Core Including Hysteresis](<https://doi.org/10.1109/tmag.2019.2907894>) — provisional native assignment; metadata batch not accepted
+- 2019: [On reference solutions and the sensitivity of the 2D Kelvin-Helmholtz instability problem.](<https://doi.org/10.1016/j.camwa.2018.10.030>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [Refined a posteriori error estimation for classical and pressure-robust Stokes finite element methods](<https://doi.org/10.1007/s00211-019-01049-3>) — provisional native assignment; metadata batch not accepted
+- 2019: [Tent pitching and Trefftz-DG method for the acoustic wave equation.](<https://dblp.org/rec/journals/corr/abs-1907-02367>) — broader bibliography / candidate
+- 2019: [The Hellan–Herrmann–Johnson method for nonlinear shells](<https://doi.org/10.1016/j.compstruc.2019.106109>) — provisional native assignment; metadata batch not accepted
+- 2019: [The equations of motion for a rigid body using non-redundant unified local velocity coordinates](<https://doi.org/10.1007/s11044-019-09700-5>) — provisional native assignment; metadata batch not accepted
+- 2018: [An Error Estimator for Multiscale FEM for the Eddy-Current Problem in Laminated Materials](<https://doi.org/10.1109/tmag.2017.2762357>) — provisional native assignment; metadata batch not accepted
+- 2018: [An analysis of the TDNNS method using natural norms.](<https://doi.org/10.1007/s00211-017-0933-3>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Hybrid Discontinuous Galerkin Methods with Relaxed H(div)-Conformity for Incompressible Flows. Part I.](<https://doi.org/10.1137/17m1138078>) — broader bibliography / candidate
+- 2018: [Hybrid Discontinuous Galerkin methods with relaxed H (div)-conformity for incompressible flows. Part II](<https://doi.org/10.1051/m2an/2018054>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [MOR for the MSFEM of the Eddy Current Problem in Linear Laminated Media](<https://doi.org/10.11128/arep.55.a55284>) — broader bibliography / candidate
+- 2018: [MSFEM for the Linear 2D1D-Problem of Eddy Currents in Thin Iron Sheets](<https://doi.org/10.11128/arep.55.a55285>) — broader bibliography / candidate
+- 2018: [Multiscale FEM for the Linear 2-D/1-D Problem of Eddy Currents in Thin Iron Sheets](<https://doi.org/10.1109/tmag.2018.2879030>) — provisional native assignment; metadata batch not accepted
+- 2018: [On reference solutions and the sensitivity of the 2D Kelvin–Helmholtz instability problem](<https://doi.org/10.1016/j.camwa.2018.10.030>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [Some 2-D Multiscale Finite-Element Formulations for the Eddy Current Problem in Iron Laminates](<https://doi.org/10.1109/tmag.2017.2777395>) — provisional native assignment; metadata batch not accepted
+- 2017: [An Equilibration Based A Posteriori Error Estimate for the Biharmonic Equation and Two Finite Element Methods](<https://doi.org/10.48550/arxiv.1705.07607>) — provisional native assignment; metadata batch not accepted
+- 2017: [An analysis of the TDNNS method using natural norms](<https://doi.org/10.1007/s00211-017-0933-3>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [An efficient reformulation of a multiscale method for the eddy current problem](<https://doi.org/10.1108/compel-02-2017-0091>) — provisional native assignment; metadata batch not accepted
+- 2017: [Divergence-free Reconstruction Operators for Pressure-Robust Stokes Discretizations with Continuous Pressure Finite Elements](<https://doi.org/10.1137/16m1089964>) — provisional native assignment; metadata batch not accepted
+- 2017: [Mapped Tent Pitching Schemes for Hyperbolic Systems](<https://doi.org/10.1137/16m1101374>) — provisional native assignment; metadata batch not accepted
+- 2017: [Polynomial robust stability analysis for $H$(div)-conforming finite elements for the Stokes equations](<https://doi.org/10.1093/imanum/drx051>) — provisional native assignment; metadata batch not accepted
+- 2017: [The TDNNS method for Reissner–Mindlin plates](<https://doi.org/10.1007/s00211-017-0883-9>) — provisional native assignment; metadata batch not accepted
+- 2016: [Hardy space infinite elements for time harmonic wave equations with phase and group velocities of different signs.](<https://doi.org/10.1007/s00211-015-0739-0>) — broader bibliography / candidate
+- 2016: [High order exactly divergence-free Hybrid Discontinuous Galerkin Methods for unsteady incompressible flows](<https://doi.org/10.1016/j.cma.2016.04.025>) — provisional native assignment; metadata batch not accepted
+- 2016: [Numerical survey of pressure wave propagation around and inside an underground cavity with high order FEM](<http://ui.adsabs.harvard.edu/abs/2016EGUGA..18.8680E/abstract>) — broader bibliography / candidate

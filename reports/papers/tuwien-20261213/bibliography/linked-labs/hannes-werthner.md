@@ -1,0 +1,120 @@
+# Hannes Werthner
+
+PI eligibility: source-qualified.
+Native TU Wien lab–paper links: **38**. Broader retained bibliography records: **113**.
+
+Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.
+
+- 2026: [Digitaler Humanismus als Innovationsstrategie](<https://doi.org/10.1007/978-3-658-49869-6_21>) — provisional native assignment; metadata batch not accepted
+- 2026: [First African Digital Humanism Summer School 2025](<https://doi.org/10.48550/arxiv.2601.08870>) — provisional native assignment; metadata batch not accepted
+- 2026: [Wiener Manifest für Digitalen Humanismus](<https://doi.org/10.21243/mi-02-26-19>) — provisional native assignment; metadata batch not accepted
+- 2025: [Artificial Intelligence](<https://doi.org/10.1007/978-3-031-86905-1_2>) — broader bibliography / candidate
+- 2025: [Conclusion](<https://doi.org/10.1007/978-3-031-86905-1_10>) — broader bibliography / candidate
+- 2025: [Digital Humanism and the Vienna Manifesto](<https://doi.org/10.1007/978-3-031-86905-1_7>) — broader bibliography / candidate
+- 2025: [Digital Humanism: On Digitalization and Artificial Intelligence](<https://doi.org/10.1007/978-3-031-86905-1>) — provisional native assignment; metadata batch not accepted
+- 2025: [Informatics](<https://doi.org/10.1007/978-3-031-86905-1_3>) — broader bibliography / candidate
+- 2025: [Introduction](<https://doi.org/10.1007/978-3-031-86905-1_1>) — broader bibliography / candidate
+- 2025: [It’s Simple, It’s Complicated](<https://doi.org/10.1007/978-3-031-86905-1_9>) — broader bibliography / candidate
+- 2025: [Platforms](<https://doi.org/10.1007/978-3-031-86905-1_5>) — broader bibliography / candidate
+- 2025: [The Digital Humanism Initiative](<https://doi.org/10.1007/978-3-031-86905-1_8>) — broader bibliography / candidate
+- 2025: [The System Is Failing](<https://doi.org/10.1007/978-3-031-86905-1_6>) — broader bibliography / candidate
+- 2025: [The Web](<https://doi.org/10.1007/978-3-031-86905-1_4>) — broader bibliography / candidate
+- 2024: [Digitalisierung und wir: Lehrbuch zum Digitalen Humanismus mit praktischen Übungen](<https://doi.org/10.34726/8506>) — broader bibliography / candidate
+- 2023: [13 Pictures as a tool for matching tourist preferences with destinations](<https://doi.org/10.1515/9783110988567-013>) — broader bibliography / candidate
+- 2023: [Digital Humanism and Norms in Recommender Systems.](<https://dblp.org/rec/conf/normalize/PremNKWW23>) — broader bibliography / candidate
+- 2023: [Digital Humanism: The Time Is Now](<https://doi.org/10.1109/mc.2022.3219528>) — provisional native assignment; metadata batch not accepted
+- 2023: [Digital Humanism: The Time Is Now](<https://doi.org/10.1109/MC.2022.3219528>) — broader bibliography / candidate
+- 2023: [Digital Transformation, Digital Humanism: What Needs to Be Done](<https://doi.org/10.1007/978-3-031-45304-5_8>) — provisional native assignment; metadata batch not accepted
+- 2023: [Introduction to Digital Humanism](<https://doi.org/10.1007/978-3-031-45304-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2023: [Introduction to Digital Humanism: A Textbook](<https://doi.org/10.1007/978-3-031-45304-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2023: [Pictures as a tool for matching tourist preferences with destinations](<https://doi.org/10.1515/9783110988567-013>) — broader bibliography / candidate
+- 2022: [A digital humanism view on e-tourism](<https://doi.org/10.1007/s40558-022-00237-6>) — provisional native assignment; metadata batch not accepted
+- 2022: [From absolute nonsense to the world's operating system.](<https://doi.org/10.1007/s12525-021-00508-w>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Geopolitics, Digital Sovereignty...What's in a Word?](<https://doi.org/10.1007/978-3-030-86144-5_32>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Geopolitics, Digital Sovereignty…What’s in a Word?](<https://doi.org/10.1007/978-3-030-86144-5_32>) — broader bibliography / candidate
+- 2022: [It Is Simple, It Is Complicated.](<https://doi.org/10.1007/978-3-030-86144-5_46>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [It Is Simple, It Is Complicated. Perspectives on Digital Humanism.](<https://repositum.tuwien.at/handle/20.500.12708/30705>) — broader bibliography / candidate
+- 2022: [Perspectives on Digital Humanism](<https://doi.org/10.1007/978-3-030-86144-5>) — broader bibliography / candidate
+- 2022: [Perspectives on Digital Humanism](<https://doi.org/10.1007/978-3-030-86144-5>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2022: [Research, Innovation, and Education Roadmap for Digital Humanism](<https://doi.org/10.34726/3801>) — broader bibliography / candidate
+- 2022: [e-Tourism: An Informatics Perspective](<https://doi.org/10.1007/978-3-030-48652-5_1>) — provisional native assignment; metadata batch not accepted
+- 2021: [From absolute nonsense to the world’s operating system](<https://doi.org/10.1007/s12525-021-00508-w>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Geopolitics, Digital Sovereignty…What’s in a Word?](<https://doi.org/10.1007/978-3-030-86144-5_32>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [It Is Simple, It Is Complicated](<https://doi.org/10.1007/978-3-030-86144-5_46>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [Perspectives on Digital Humanism](<https://doi.org/10.1007/978-3-030-86144-5>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2021: [e-Tourism: An Informatics Perspective](<https://doi.org/10.1007/978-3-030-05324-6_1-1>) — broader bibliography / candidate
+- 2021: [e-Tourism: An Informatics Perspective](<https://doi.org/10.1007/978-3-030-05324-6_1-1>) — broader bibliography / candidate
+- 2020: [A recommender system for investing in early-stage enterprises](<https://doi.org/10.1145/3341105.3375767>) — provisional native assignment; metadata batch not accepted
+- 2020: [A recommender system for investing in early-stage enterprises](<https://doi.org/10.1145/3341105.3375767>) — broader bibliography / candidate
+- 2020: [Das Wiener Manifest für Digitalen Humanismus.](<https://repositum.tuwien.at/handle/20.500.12708/30450>) — broader bibliography / candidate
+- 2020: [Designing a recommender system for board games](<https://doi.org/10.1145/3341105.3375780>) — provisional native assignment; metadata batch not accepted
+- 2020: [Designing a recommender system for board games](<https://doi.org/10.1145/3341105.3375780>) — broader bibliography / candidate
+- 2020: [Eliciting Touristic Profiles: A User Study on Picture Collections](<https://doi.org/10.1145/3340631.3394868>) — provisional native assignment; metadata batch not accepted
+- 2020: [Eliciting Touristic Profiles: A User Study on Picture Collections.](<https://dblp.org/rec/journals/corr/abs-2006-05172>) — broader bibliography / candidate
+- 2020: [Fairness and Diversity in Social-Based Recommender Systems](<https://doi.org/10.1145/3386392.3397603>) — provisional native assignment; metadata batch not accepted
+- 2020: [Fairness and Diversity in Social-Based Recommender Systems](<https://repositum.tuwien.at/handle/20.500.12708/55597>) — broader bibliography / candidate
+- 2020: [From Pictures to Travel Characteristics: Deep Learning-Based Profiling of Tourists and Tourism Destinations](<https://doi.org/10.1007/978-3-030-36737-4_12>) — broader bibliography / candidate
+- 2020: [Knowledge Creation in Information Technology and Tourism: A Critical Reflection and an Outlook for the Future](<https://doi.org/10.1177/0047287520933669>) — provisional native assignment; metadata batch not accepted
+- 2020: [PicTouRe - A Picture-Based Tourism Recommender](<https://doi.org/10.1145/3383313.3411526>) — provisional native assignment; metadata batch not accepted
+- 2020: [PicTouRe - A Picture-Based Tourism Recommender](<https://doi.org/10.1145/3383313.3411526>) — broader bibliography / candidate
+- 2020: [The Vienna Manifesto on Digital Humanism](<https://repositum.tuwien.at/handle/20.500.12708/30434>) — broader bibliography / candidate
+- 2019: [7. Pictures as a tool for matching tourist preferences with destinations](<https://doi.org/10.1515/9783110552485-007>) — broader bibliography / candidate
+- 2019: [Defining and measuring fairness in location recommendations](<https://doi.org/10.1145/3356994.3365497>) — provisional native assignment; metadata batch not accepted
+- 2019: [Defining and measuring fairness in location recommendations](<https://doi.org/10.1145/3356994.3365497>) — broader bibliography / candidate
+- 2019: [Documents, Topics, and Authors: Text Mining of Online News](<https://doi.org/10.1109/cbi.2019.00053>) — provisional native assignment; metadata batch not accepted
+- 2019: [Documents, Topics, and Authors: Text Mining of Online News](<https://doi.org/10.1109/cbi.2019.00053>) — broader bibliography / candidate
+- 2019: [From Pictures to Touristic Profiles: A Deep-Learning Based Approach](<https://repositum.tuwien.at/handle/20.500.12708/58129>) — broader bibliography / candidate
+- 2019: [From Pictures to Travel Characteristics: Deep Learning-Based Profiling of Tourists and Tourism Destinations](<https://doi.org/10.1007/978-3-030-36737-4_12>) — provisional native assignment; metadata batch not accepted
+- 2019: [The Effects of Group Diversity in Group Decision-Making Process in the Travel and Tourism Domain](<https://doi.org/10.1007/978-3-030-36737-4_10>) — provisional native assignment; metadata batch not accepted
+- 2019: [The Impact of Social Connections in Personalization](<https://doi.org/10.1145/3314183.3323675>) — provisional native assignment; metadata batch not accepted
+- 2019: [The Impact of Social Connections in Personalization](<https://doi.org/10.1145/3314183.3323675>) — broader bibliography / candidate
+- 2019: [The Potential of Chatbots: Analysis of Chatbot Conversations](<https://doi.org/10.1109/cbi.2019.00052>) — provisional native assignment; metadata batch not accepted
+- 2019: [The Potential of Chatbots: Analysis of Chatbot Conversations](<https://doi.org/10.1109/cbi.2019.00052>) — broader bibliography / candidate
+- 2019: [The Role of Activity and Similarity in Rating and Social Behavior in Social Recommender Systems](<https://doi.org/10.1142/s0218213019600042>) — provisional native assignment; metadata batch not accepted
+- 2019: [The Role of Activity and Similarity in Rating and Social Behavior in Social Recommender Systems.](<https://doi.org/10.1142/s0218213019600042>) — broader bibliography / candidate
+- 2019: [Von Reisezielmerkmalen zur Reisezielpersönlichkeit](<https://repositum.tuwien.at/handle/20.500.12708/143937>) — broader bibliography / candidate
+- 2019: [What is the "Personality" of a tourism destination?](<https://doi.org/10.1007/s40558-018-0135-6>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2019: [What is the “Personality” of a tourism destination?](<https://doi.org/10.1007/s40558-018-0135-6>) — broader bibliography / candidate
+- 2018: [Automated Assignment of Hotel Descriptions to Travel Behavioural Patterns](<https://doi.org/10.1007/978-3-319-72923-7_31>) — broader bibliography / candidate
+- 2018: [Automated Assignment of Hotel Descriptions to Travel Behavioural Patterns.](<https://doi.org/10.1007/978-3-319-72923-7_31>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Group Decision Making and Group Recommendations](<https://doi.org/10.1109/cbi.2018.00018>) — provisional native assignment; metadata batch not accepted
+- 2018: [Group Decision Making and Group Recommendations in Tourism Domain](<https://repositum.tuwien.at/handle/20.500.12708/57392>) — broader bibliography / candidate
+- 2018: [How to Use Social Relationships in Group Recommenders](<https://doi.org/10.1145/3209219.3209226>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [How to Use Social Relationships in Group Recommenders: Empirical Evidence](<https://doi.org/10.1145/3209219.3209226>) — broader bibliography / candidate
+- 2018: [How to Use Social Relationships in Group Recommenders: Empirical Evidence.](<https://doi.org/10.1145/3209219.3209226>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [IT and tourism: still a hot topic, but do not forget IT](<https://doi.org/10.1007/s40558-018-0115-x>) — provisional native assignment; metadata batch not accepted
+- 2018: [IT and tourism: still a hot topic, but do not forget IT](<https://doi.org/10.1007/s40558-018-0115-x>) — broader bibliography / candidate
+- 2018: [Mapping of Tourism Destinations to Travel Behavioural Patterns](<https://doi.org/10.1007/978-3-319-72923-7_32>) — broader bibliography / candidate
+- 2018: [Mapping of Tourism Destinations to Travel Behavioural Patterns.](<https://doi.org/10.1007/978-3-319-72923-7_32>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2018: [Mining User Behavior in Social Recommender Systems](<https://doi.org/10.1145/3227609.3227651>) — provisional native assignment; metadata batch not accepted
+- 2018: [Mining User Behavior in Social Recommender Systems](<https://doi.org/10.1145/3227609.3227651>) — broader bibliography / candidate
+- 2018: [Pictures as a tool for matching tourist preferences with destinations.](<https://repositum.tuwien.at/handle/20.500.12708/29973>) — broader bibliography / candidate
+- 2018: [What is the “Personality” of a tourism destination?](<https://doi.org/10.1007/s40558-018-0135-6>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2018: [When Computers Decide: European Recommendations on Machine-Learned Automated Decision Making](<https://doi.org/10.1145/3185595>) — broader bibliography / candidate
+- 2017: [Automated Assignment of Hotel Descriptions to Travel Behavioural Patterns](<https://doi.org/10.1007/978-3-319-72923-7_31>) — broader bibliography / candidate; same-DOI title/year variants require reconciliation
+- 2017: [Informatics in the Future](<https://doi.org/10.1007/978-3-319-55735-9>) — broader bibliography / candidate
+- 2017: [Informatics in the Future: Proceedings of the 11th European Computer Science Summit (ECSS 2015), Vienna, October 2015](<https://doi.org/10.1007/978-3-319-55735-9>) — broader bibliography / candidate
+- 2017: [Mapping of Tourism Destinations to Travel Behavioural Patterns](<https://doi.org/10.1007/978-3-319-72923-7_32>) — provisional native assignment; metadata batch not accepted; same-DOI title/year variants require reconciliation
+- 2017: [Network Analysis on the Austrian Media Corpus](<https://repositum.tuwien.at/handle/20.500.12708/57171>) — broader bibliography / candidate
+- 2017: [Ontology-Based Matchmaking to Provide Personalized Recommendations for Tourists.](<https://doi.org/10.1007/978-3-319-51168-9_1>) — broader bibliography / candidate
+- 2017: [Ontology-based Matchmaking to Provide Personalized Recommendations for Tourists](<https://repositum.tuwien.at/handle/20.500.12708/56750>) — broader bibliography / candidate
+- 2017: [Predicting happiness: user interactions and sentiment analysis in an online travel forum](<https://doi.org/10.1007/s40558-017-0079-2>) — provisional native assignment; metadata batch not accepted
+- 2017: [Predicting happiness: user interactions and sentiment analysis in an online travel forum](<https://doi.org/10.1007/s40558-017-0079-2>) — broader bibliography / candidate
+- 2017: [Researching Individual Satisfaction with Group Decisions in Tourism: Experimental Evidence](<https://repositum.tuwien.at/handle/20.500.12708/56749>) — broader bibliography / candidate
+- 2017: [Researching Individual Satisfaction with Group Decisions in Tourism: Experimental Evidence.](<https://doi.org/10.1007/978-3-319-51168-9_6>) — broader bibliography / candidate
+- 2017: [Travellers and Their Joint Characteristics Within the Seven-Factor Model](<https://repositum.tuwien.at/handle/20.500.12708/56751>) — broader bibliography / candidate
+- 2017: [Travellers and Their Joint Characteristics Within the Seven-Factor Model.](<https://doi.org/10.1007/978-3-319-51168-9_36>) — broader bibliography / candidate
+- 2016: [A multiple-perspective analysis of doctoral interdisciplinarity](<https://doi.org/10.1109/ithet.2016.7760722>) — provisional native assignment; metadata batch not accepted
+- 2016: [A multiple-perspective analysis of doctoral interdisciplinarity](<https://doi.org/10.1109/ithet.2016.7760722>) — broader bibliography / candidate
+- 2016: [Analyzing inter-organizational business processes - Process mining and business performance analysis using electronic data interchange messages.](<https://doi.org/10.1007/s10257-015-0295-2>) — broader bibliography / candidate
+- 2016: [Are Sun Lovers nervous?](<https://repositum.tuwien.at/handle/20.500.12708/56264>) — broader bibliography / candidate
+- 2016: [Can We Predict Your Sentiments by Listening to Your Peers?](<https://doi.org/10.1007/978-3-319-28231-2_43>) — provisional native assignment; metadata batch not accepted
+- 2016: [Can We Predict Your Sentiments by Listening to Your Peers?](<https://doi.org/10.1007/978-3-319-28231-2_43>) — broader bibliography / candidate
+- 2016: [Disruptive innovations](<https://doi.org/10.1007/s40558-016-0072-1>) — provisional native assignment; metadata batch not accepted
+- 2016: [E-tourism: History and Challenges](<https://repositum.tuwien.at/handle/20.500.12708/56748>) — broader bibliography / candidate
+- 2016: [Observing Group Decision Making Processes](<https://doi.org/10.1145/2959100.2959168>) — provisional native assignment; metadata batch not accepted
+- 2016: [Observing Group Decision Making Processes](<https://doi.org/10.1145/2959100.2959168>) — broader bibliography / candidate
+- 2016: [On the uncertainty of interdisciplinarity measurements due to incomplete bibliographic data](<https://doi.org/10.1007/s11192-016-1842-4>) — provisional native assignment; metadata batch not accepted
+- 2016: [On the uncertainty of interdisciplinarity measurements due to incomplete bibliographic data](<https://doi.org/10.1007/s11192-016-1842-4>) — broader bibliography / candidate
+- 2016: [Universities and computer science in the European crisis of refugees](<https://doi.org/10.1145/2893180>) — broader bibliography / candidate
+- 2016: [Universities and computer science in the European crisis of refugees.](<https://doi.org/10.1145/2893180>) — broader bibliography / candidate
