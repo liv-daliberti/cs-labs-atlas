@@ -7,6 +7,7 @@ import urllib.parse
 import zlib
 
 from bs4 import BeautifulSoup
+import pymupdf
 import atlas_paths as P
 import periods_school as PS
 import school_config as S
@@ -70,7 +71,11 @@ def main():
                 records.append(dict(name=name, url=url, status=status, gaps=needed[name]))
                 continue
             assert hashlib.sha256(raw).hexdigest() == sha
-            text = W.flat(W.extract.blocks(raw, ct, source_url))
+            if raw.startswith(b'%PDF'):
+                with pymupdf.open(stream=raw, filetype='pdf') as doc:
+                    text = ' '.join(' '.join(page.get_text() for page in doc).split())
+            else:
+                text = W.flat(W.extract.blocks(raw, ct, source_url))
             records.append(dict(name=name, url=source_url, page_url=url, status=200, sha256=sha,
                                 observed=observed, gaps=needed[name], text=text))
             if 'pdf' not in (ct or '').lower() and followed < 4:

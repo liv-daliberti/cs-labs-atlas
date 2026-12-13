@@ -1,5 +1,9 @@
 """Fetch exact reviewed source leads into the private school's capture store."""
+import argparse
 import hashlib
+import zlib
+
+import pymupdf
 import json
 import re
 import urllib.parse
@@ -14,7 +18,11 @@ def main():
     expected = out / 'overlay' / 'school-data' / 'psu'
     assert P.data('school-captures.sqlite', 'psu').is_relative_to(expected), 'Private school tree must be explicit in Slurm environment'
     c = W.con('psu')
-    seeds = json.loads((out / 'source-seeds.json').read_text())
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--round', default='initial')
+    args = ap.parse_args()
+    suffix = '' if args.round == 'initial' else '-' + args.round
+    seeds = json.loads((out / ('source-seeds' + suffix + '.json')).read_text())
     records = []
     for seed in seeds:
         u = seed['url']
@@ -39,11 +47,17 @@ def main():
                 record = dict(seed, status='no_archived_capture_found')
         else:
             record = dict(seed, status='charter_host_unavailable')
+        if record.get('status') == 200:
+            raw_row = c.execute('select raw_zlib from live where sha256=? and status=200', (record['sha256'],)).fetchone() or c.execute('select raw_zlib from captures where sha256=? and http_status=200', (record['sha256'],)).fetchone()
+            raw = zlib.decompress(raw_row[0]) if raw_row else b''
+            if raw.startswith(b'%PDF'):
+                with pymupdf.open(stream=raw, filetype='pdf') as doc:
+                    record['text'] = ' '.join(' '.join(page.get_text() for page in doc).split())
         records.append(record)
-        (out / 'seed-source-pages.json').write_text(json.dumps(records, indent=1, ensure_ascii=False))
+        (out / ('seed-source-pages' + suffix + '.json')).write_text(json.dumps(records, indent=1, ensure_ascii=False))
         print(json.dumps({k:v for k,v in record.items() if k != 'text'}), flush=True)
     # Capture-store hashes remain the originals, and every extracted statement is only a proposal.
-    (out / 'seed-input-sha256.txt').write_text(hashlib.sha256((out / 'source-seeds.json').read_bytes()).hexdigest() + '\n')
+    (out / ('seed-input-sha256' + suffix + '.txt')).write_text(hashlib.sha256((out / ('source-seeds' + suffix + '.json')).read_bytes()).hexdigest() + '\n')
 
 
 if __name__ == '__main__':
