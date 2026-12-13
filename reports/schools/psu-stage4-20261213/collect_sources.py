@@ -17,6 +17,8 @@ import stage_gate as G
 def main():
     key = 'psu'
     out = P.SCRATCH / 'psu-stage4-1213'
+    expected = out / 'overlay' / 'school-data' / key
+    assert P.data('school-captures.sqlite', key).is_relative_to(expected), 'Private school tree must be explicit in Slurm environment'
     c = W.con(key)
     needed = {x['name']: G.span_gaps(x) for x in G.pis_of(key) if G.span_gaps(x)}
     registry = {r['pi']: r for r in json.loads(P.data('lab-websites.json', key).read_text())['labs']}

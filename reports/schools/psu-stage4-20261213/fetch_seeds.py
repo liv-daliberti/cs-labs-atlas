@@ -11,6 +11,8 @@ import school_web as W
 
 def main():
     out = P.SCRATCH / 'psu-stage4-1213'
+    expected = out / 'overlay' / 'school-data' / 'psu'
+    assert P.data('school-captures.sqlite', 'psu').is_relative_to(expected), 'Private school tree must be explicit in Slurm environment'
     c = W.con('psu')
     seeds = json.loads((out / 'source-seeds.json').read_text())
     records = []
