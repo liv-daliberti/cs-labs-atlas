@@ -1,0 +1,7 @@
+ASU passes private native gates 0, 1 and 2 after independent review and repair. The original seeded 50-case audit recorded 49 passes and one failure, Wendy Barnard; the independent reviewer verified that repair and retained the initial failed verdict. All 235 remaining exclusion fingerprints are unchanged.
+
+The original 524 physical faculty IDs and 139 true PI flags are retained. There are 75 independently supported false-to-true core PI corrections, 107 distinct additions, and 321 combined PIs. All original source observations and 474 discovery selectors remain. The qualified research appointments keep their qualifiers and require their own research-group or named research-student basis.
+
+The source integration preflight verifies 29 exact original bodies, of which 22 are additive to canonical storage, with no URL/hash conflict. This includes the exact Feng Wang CV ownership bridge and Angelia Nedic profile; no other new global bibliography identifier is admitted.
+
+The earlier author README, author manifests and validation reports describe their dated freezes; this report and coordinator-ready-manifest.json describe the final independently verified candidate. Independent source verification is in independent-yale-author-positive-verification.json and independent-yale-author-wendy-repair-verification.json. Mechanical native replay job 32868656 made no network requests or canonical writes. Integration remains pending.

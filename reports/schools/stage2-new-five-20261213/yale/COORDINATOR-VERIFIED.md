@@ -1,0 +1,7 @@
+Yale passes private native gates 0, 1 and 2 after independent review and repair. The original seeded 50-case audit recorded 48 passes and two failures, Aleksander Kubica and Michael J. Kane. An independent reviewer verified both repairs and the five additional source-only faculty cases. All 177 remaining exclusion fingerprints and the initial failed verdicts remain.
+
+All 101 original core faculty IDs, 75 true PI flags and source observations are conserved. Including additions, the census increases from 133 people and 107 PIs to 175 people and 149 PIs. All 257 original discovery selectors remain, plus five source-only cards. Final dispositions are 74 accepted, 177 unresolved exclusions, 10 qualified research/other ranks, and one R-HIER-05 scope exclusion. No new global bibliography anchors are admitted; all 17 baseline anchors remain. Source dates are point observations, with qualifiers and retrieval timestamps kept separately.
+
+The source integration preflight verifies 50 exact original bodies, of which 34 are additive to canonical storage, with no URL/hash conflict. The full 262-record native candidate artifact is included in the promotion plan.
+
+The earlier author README and author manifests describe their dated freezes. This report and coordinator-ready-manifest.json describe the final independently verified candidate. Independent verification is in independent-review/independent-repair-and-five-positive-verification.json. Mechanical native replay job 32869033 made no network requests or canonical writes. Integration remains pending.

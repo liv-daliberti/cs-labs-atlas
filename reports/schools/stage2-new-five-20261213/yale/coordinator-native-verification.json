@@ -1,0 +1,104 @@
+{
+  "school": "yale",
+  "at": "2026-12-13T16:31:16.804679+00:00",
+  "job": "32869033",
+  "review_input_hashes": {
+    "excluded-converted-ledger.json": "35c38e63ecebc3d740d463278352268322b3cb7577eb996274d279e7bc51b180",
+    "census-additions.json": "42254219af7842293f7a7bab048611cc24ae29f329543b03d79866d9b719e257",
+    "excluded-unresolved-audit.json": "af7f5b799a8add7d814dc4ea9b64eb9b62469210a6049fd3266a9566de7dab54",
+    "live-listing-sources.json": "04260490e41ccca1e09a8a8f4fe91bcdb06737ee05d62ea09a9b2eacb9e225fb",
+    "cs-related-review.json": "dd99983ce6949a4d8171c47b948fb555c0fff26297b157b25abd857e8da3eda7",
+    "cs-related-hand.json": "8c60041b8218ecd16e4b003d25f5794dfe8a169b51f3e84b04b1f34d8d7f5ad3",
+    "pi-basis-evidence.json": "678729d2985f4780dc42e466aacdefd17221281f935b4ad0b35e973641e10fd6"
+  },
+  "native_hashes": {
+    "census-faculty.json": "a5c6a4fc1115b64d4a0f1bebe9f21dddfd2ec3372caf8bf866bd3780b5865ba0",
+    "census-report.md": "8be4ce0571baf8498e26599f80975fabf0b7bc7ed21d53f5e55a466c13c2cb54",
+    "collection.json.gz": "1c75c3b4f2e9e2dfe496294ad061516acfc9c1f68cbc68ec3589c0187015b8e1",
+    "listings.json": "1b3bb11c27c9b10ea9d0cc4004f974d14695e8bb480b74cfd6f0994f0edd6215",
+    "cs-related-candidates.json": "557422036fe272075c1197e78715bc9a1ab8aa625fad11b5da15c9b23d6ed949",
+    "listed-not-in-census.json": "ab1c4357248ae1476d5a3d760ebb5ef94ae5c09fe53b705fbfff1b90523e8225"
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 9,
+      "snapshot_works": 436472
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 0,
+      "roster_coverage": {
+        "CS": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 262,
+      "accepted": 74,
+      "excluded_unresolved": 177,
+      "research_or_other_rank": 10,
+      "excluded_scope": 1,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 169,
+        "identity_collision": 4,
+        "provider_identity_unverified_physical_faculty_retained": 3,
+        "qualifying_appointment_rank_unverified": 1
+      },
+      "audit_sample": 50,
+      "audit_failed": 2,
+      "audit_seed": "5c8db77a2848",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 177,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 169,
+      "identity_collision": 4,
+      "provider_identity_unverified_physical_faculty_retained": 3,
+      "qualifying_appointment_rank_unverified": 1
+    },
+    "audit_sample": 50,
+    "audit_failed": 2,
+    "audit_seed": "5c8db77a2848"
+  },
+  "hand_verified": 53,
+  "pi_basis_verified": 1,
+  "baseline_faculty": 101,
+  "baseline_PI": 75,
+  "candidate_faculty": 101,
+  "candidate_PI": 75,
+  "missing_native_ids": [],
+  "changed_PI_flags": [],
+  "lost_native_source_observations": [],
+  "positive_promotion_authority": null,
+  "network_requests": 0,
+  "canonical_writes": 0
+}

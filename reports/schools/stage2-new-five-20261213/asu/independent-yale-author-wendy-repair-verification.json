@@ -1,0 +1,66 @@
+{
+ "reviewed_by": "codex-next5-yale-sydney-independent-1213",
+ "initial_audit": {
+  "population": 236,
+  "sample": 50,
+  "seed": "cf03c156de9f",
+  "passes": 49,
+  "failures": 1
+ },
+ "Wendy_Barnard_original_failure_preserved_and_fixed": {
+  "name": "Wendy Barnard",
+  "verdict": "fail",
+  "why": "Official ASU original identifies AssistantResearchProfessor and Director of CREST, a named ASU research/evaluation team; exact OA source has7of21DBLPindexed works(33.3%), meeting the native computing proxy. The generic unresolved no-faculty-evidence exclusion omits positive appointment and independent-group evidence. Requires source-bound admission with preserved research rank or an explicit supported scope adjudication, not a generic source hold.",
+  "source_id": "https://openalex.org/A5068296026",
+  "draw_fingerprint": "aa40ab07bde2f983",
+  "originals_checked": [],
+  "reviewer": "codex-next5-yale-sydney-independent-1213",
+  "reviewed_on": "2026-12-13",
+  "additional_independent_originals": [
+   {
+    "url": "https://search.asu.edu/profile/1749527",
+    "sha256": "6399351f3901569e144ea57045819c1e9476ba688b545e3c3e1fd46a695dfcf1"
+   },
+   {
+    "url": "https://crest.asu.edu/",
+    "sha256": "36dce97ecbccc62abcd1815de77163905d01165e8a4dee5719f9aed74f24c1e9"
+   }
+  ],
+  "fixed": true,
+  "repair_verified": {
+   "date": "2026-12-13",
+   "reviewer": "codex-next5-yale-sydney-independent-1213",
+   "decision": "accepted",
+   "preserved_rank": "research",
+   "PI_basis": "own_group",
+   "exact_source_id": "https://openalex.org/A5068296026",
+   "computing_share": "7/21=.333",
+   "source_URL_hashes": [
+    {
+     "url": "https://search.asu.edu/profile/1749527",
+     "sha256": "6399351f3901569e144ea57045819c1e9476ba688b545e3c3e1fd46a695dfcf1"
+    },
+    {
+     "url": "https://crest.asu.edu/",
+     "sha256": "36dce97ecbccc62abcd1815de77163905d01165e8a4dee5719f9aed74f24c1e9"
+    }
+   ],
+   "initial_failed_verdict_preserved": true
+  }
+ },
+ "remaining235fingerprints_unchanged": true,
+ "rank_preserved": "research",
+ "native_audit_findings": [],
+ "counts": {
+  "excluded_unresolved": 235,
+  "excluded_unresolved_by_reason": {
+   "no_source_covers_window": 234,
+   "identity_collision": 1
+  },
+  "audit_sample": 50,
+  "audit_failed": 1,
+  "audit_seed": "cf03c156de9f"
+ },
+ "combined_physical_pis": 321,
+ "author_edit_scope_verified": "One failed source record repaired; no other excluded row changed; no new global provider anchor"
+}

@@ -1,0 +1,532 @@
+{
+  "school": "asu",
+  "at": "2026-12-13T16:14:17.741043+00:00",
+  "job": "32868656",
+  "review_input_hashes": {
+    "dated-evidence.json": "4cfbdeb3f558941a2a93110956b1b9b0153c18834974807d32bc3c39aa67874d",
+    "excluded-converted-ledger.json": "26487f2aee5acaa595bc9a1cf8844177d676476354453970468c7c01f96614e3",
+    "census-additions.json": "7e5608737ef548f692650de2708753a7b48d707df34660d7642fcc2cc76d8d12",
+    "excluded-unresolved-audit.json": "c82cf23a90c869ee446d6c40a3f48117160b0e67bdb2f77ba5d030becf772b8f",
+    "census-overrides-school.json": "2aa601c01c28f58561621a52474ce7afed358f4092c3ef5bc1f503139d198db0",
+    "live-listing-sources.json": "5e04cbaafe960bcdf2d221181ce5787ff65553177cd1f46f97817ab2fa9a73ba",
+    "cs-related-review.json": "8e659c2d6adecde900a16e5c71709d20bd8b86a34948a44ab13681e0124912a5",
+    "cs-related-hand.json": "fb6c32abd996b706a2ddb5073ea67ce4bd20854d485f569bb4c27cf9471cd140",
+    "pi-basis-evidence.json": "06a5f251426c669333ab0ed45543a704738b4927c4cb289a2118c5ec5179c8fc"
+  },
+  "native_hashes": {
+    "census-faculty.json": "4576fa200c8a6d8815e0844a910a26448d60325445bb11ea2851b35546994adc",
+    "census-report.md": "b0aac2abab761ff1b2e0e576de594d50442c02f3307a20b4af87d7cc07685811",
+    "collection.json.gz": "5835ab6318cfec499d60106dc8468df9b9cf0e067f7ae171199d0a6398d390be",
+    "listings.json": "26bc1a8270b25cd979604dc7b681a1d31b9cf86b52131cc73d8893f447691732",
+    "cs-related-candidates.json": "389dbadfcad16f73f0d1ad15d03a9df89a33f052c1991f73149fccac44f2d758",
+    "listed-not-in-census.json": "d5f721c256af4b2ec7eea497a79831baf42f4b9c63b55f447151d29d39172785"
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 11,
+      "snapshot_works": 197836
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 2,
+      "reviewed_gap_years": 9,
+      "roster_coverage": {
+        "SCAI": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true,
+          "dated_evidence_halves": [
+            "2018 H2: partial catalog_faculty_list (68 names)",
+            "2019 H1: partial catalog_faculty_list (68 names)",
+            "2024 H2: partial catalog_faculty_list (126 names)",
+            "2025 H1: partial catalog_faculty_list (126 names)",
+            "2025 H2: partial catalog_faculty_list (121 names)",
+            "2026 H1: partial catalog_faculty_list (121 names)"
+          ],
+          "profile_evidence_years": [
+            2024,
+            2025
+          ]
+        },
+        "ECEE": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true,
+          "dated_evidence_halves": [
+            "2017 H2: partial catalog_faculty_list (74 names)",
+            "2018 H1: partial catalog_faculty_list (74 names)",
+            "2018 H2: partial catalog_faculty_list (70 names)",
+            "2019 H1: partial catalog_faculty_list (70 names)",
+            "2024 H2: partial catalog_faculty_list (103 names)",
+            "2025 H1: partial catalog_faculty_list (103 names)",
+            "2025 H2: partial catalog_faculty_list (100 names)",
+            "2026 H1: partial catalog_faculty_list (100 names)"
+          ],
+          "profile_evidence_years": [
+            2018,
+            2025
+          ]
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 4,
+      "dated_evidence_halves": [
+        "SCAI 2018 H2: partial catalog_faculty_list (68 names)",
+        "SCAI 2019 H1: partial catalog_faculty_list (68 names)",
+        "SCAI 2024 H2: partial catalog_faculty_list (126 names)",
+        "SCAI 2025 H1: partial catalog_faculty_list (126 names)",
+        "SCAI 2025 H2: partial catalog_faculty_list (121 names)",
+        "SCAI 2026 H1: partial catalog_faculty_list (121 names)",
+        "ECEE 2017 H2: partial catalog_faculty_list (74 names)",
+        "ECEE 2018 H1: partial catalog_faculty_list (74 names)",
+        "ECEE 2018 H2: partial catalog_faculty_list (70 names)",
+        "ECEE 2019 H1: partial catalog_faculty_list (70 names)",
+        "ECEE 2024 H2: partial catalog_faculty_list (103 names)",
+        "ECEE 2025 H1: partial catalog_faculty_list (103 names)",
+        "ECEE 2025 H2: partial catalog_faculty_list (100 names)",
+        "ECEE 2026 H1: partial catalog_faculty_list (100 names)"
+      ]
+    },
+    "2": {
+      "stage": 2,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "candidates": 474,
+      "accepted": 182,
+      "faculty_not_computing": 38,
+      "too_few_school_works": 7,
+      "excluded_unresolved": 235,
+      "census_alias": 1,
+      "research_or_other_rank": 6,
+      "excluded_scope": 5,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 234,
+        "identity_collision": 1
+      },
+      "audit_sample": 50,
+      "audit_failed": 1,
+      "audit_seed": "cf03c156de9f",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "audit_findings": [],
+  "audit_counts": {
+    "excluded_unresolved": 235,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 234,
+      "identity_collision": 1
+    },
+    "audit_sample": 50,
+    "audit_failed": 1,
+    "audit_seed": "cf03c156de9f"
+  },
+  "hand_verified": 529,
+  "pi_basis_verified": 5,
+  "baseline_faculty": 524,
+  "baseline_PI": 139,
+  "candidate_faculty": 524,
+  "candidate_PI": 214,
+  "missing_native_ids": [],
+  "changed_PI_flags": [
+    {
+      "id": "asu_fac_james-aberle",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_bertan-bakkaloglu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_visar-berisha",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jennifer-blain-christen",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_daniel-bliss",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_john-brunhaver",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_yu-cao",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_chaitali-chakrabarti",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_lawrence-clark",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_douglas-cochran",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_stephen-goodnick",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_kory-hedman",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_lina-karam",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_sayfe-kiaei",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jennifer-kitchen",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_oliver-kosut",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_michael-kozicki",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_ying-cheng-lai",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_umit-ogras",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_sule-ozev",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_antonia-papandreou-suppappola",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_armando-rodriguez",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_lalitha-sankar",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_marco-saraniti",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_anna-scaglione",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jae-sun-seo",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jennie-si",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_brian-skromme",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_andreas-spanias",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_cihan-tepedelenlioglu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_pavan-turaga",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_dragica-vasileska",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_lei-ying",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_shimeng-yu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_junshan-zhang",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_yanchao-zhang",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_robert-likamwa",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_angelia-nedich",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_anamitra-pal",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_yang-weng",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_ahmed-alkhateeb",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_christ-d-richmond",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_konstantinos-tsakalis",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_meng-wu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_mojdeh-khorsand",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_gautam-dasarathy",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_ivan-sanchez-esqueda",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_deliang-fan",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_suren-jayasuriya",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_nicolo-michelusi",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_zhaoyang-frank-fan",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_christian-arenz",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_nicholas-rolston",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_arindam-sanyal",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_matthew-marinella",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_houqiang-fu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_seyedmohammadreza-faghih-imani",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_duong-nguyen",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_amarsagar-reddy-ramapuram-matavalam",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_christopher-bailey",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jennifer-blain",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_umberto-celano",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_krishnendu-chakrabarty",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_vidya-chhabria",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jiaqi-gu",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_leslie-hwang",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_taejoon-kim",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_shan-lin",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_chanyeop-park",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_md-mobashir-hasan-shandhi",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_eirini-eleni-tsiropoulou",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_jeff-zhang",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_shaofeng-zou",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_bruno-sinopoli",
+      "before": false,
+      "after": true
+    },
+    {
+      "id": "asu_fac_ying-chen-daphne-chen",
+      "before": false,
+      "after": true
+    }
+  ],
+  "lost_native_source_observations": [],
+  "positive_promotion_authority": {
+    "path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/reports/schools/stage2-new-five-20261213/asu/independent-yale-author-positive-verification.json",
+    "sha256": "c1cf9e8ff0ea00d2cd11225bdd173b8eb53ce48a2e66f9c326c1b6481b8450f7",
+    "reviewer": "codex-next5-yale-sydney-independent-1213",
+    "reviewed_positive_promotions": 75
+  },
+  "network_requests": 0,
+  "canonical_writes": 0
+}

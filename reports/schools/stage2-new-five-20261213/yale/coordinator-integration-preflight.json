@@ -1,0 +1,562 @@
+{
+ "school": "yale",
+ "at": "2026-12-13T16:51:41.301274+00:00",
+ "verification_receipt": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/independent-native-verification.json",
+ "verification_sha256": "d7a3dd259d943feff196964a14fdcaa0833e3e396a93d3f1acccd26e8654a678",
+ "reviewed_inputs": [
+  {
+   "name": "excluded-converted-ledger.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/excluded-converted-ledger.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/excluded-converted-ledger.json",
+   "sha256": "35c38e63ecebc3d740d463278352268322b3cb7577eb996274d279e7bc51b180",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/excluded-converted-ledger.json",
+   "canonical_preimage": null
+  },
+  {
+   "name": "census-additions.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/census-additions.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/census-additions.json",
+   "sha256": "42254219af7842293f7a7bab048611cc24ae29f329543b03d79866d9b719e257",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/census-additions.json",
+   "canonical_preimage": "fbfd19500b53b7be3d15e2bb07b152af553dbeb8f0175e1e6c1cec2895668e04"
+  },
+  {
+   "name": "excluded-unresolved-audit.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/excluded-unresolved-audit.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/excluded-unresolved-audit.json",
+   "sha256": "af7f5b799a8add7d814dc4ea9b64eb9b62469210a6049fd3266a9566de7dab54",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/excluded-unresolved-audit.json",
+   "canonical_preimage": null
+  },
+  {
+   "name": "live-listing-sources.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/live-listing-sources.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/live-listing-sources.json",
+   "sha256": "04260490e41ccca1e09a8a8f4fe91bcdb06737ee05d62ea09a9b2eacb9e225fb",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/live-listing-sources.json",
+   "canonical_preimage": "04260490e41ccca1e09a8a8f4fe91bcdb06737ee05d62ea09a9b2eacb9e225fb"
+  },
+  {
+   "name": "cs-related-review.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/cs-related-review.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/cs-related-review.json",
+   "sha256": "dd99983ce6949a4d8171c47b948fb555c0fff26297b157b25abd857e8da3eda7",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/cs-related-review.json",
+   "canonical_preimage": "142a69ccd4f35800ad554cdfdf71097581b7b8d092e43020c892caa1ac6a577c"
+  },
+  {
+   "name": "cs-related-hand.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/cs-related-hand.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/cs-related-hand.json",
+   "sha256": "8c60041b8218ecd16e4b003d25f5794dfe8a169b51f3e84b04b1f34d8d7f5ad3",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/cs-related-hand.json",
+   "canonical_preimage": null
+  },
+  {
+   "name": "pi-basis-evidence.json",
+   "branch_path": "/n/fs/resemble/homogenizing-science/worktrees/stage2-new-five-1213/hierarchy/yale/reviewed/pi-basis-evidence.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/hierarchy/yale/reviewed/pi-basis-evidence.json",
+   "sha256": "678729d2985f4780dc42e466aacdefd17221281f935b4ad0b35e973641e10fd6",
+   "canonical_path": "/n/fs/resemble/homogenizing-science/code/hierarchy/yale/reviewed/pi-basis-evidence.json",
+   "canonical_preimage": null
+  }
+ ],
+ "required_originals": [
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://bulletin.yale.edu/bulletins/publichealth/2018-2019/school-public-health-administration-and-faculty",
+   "sha256": "720737365bdbcdce3f600c3ff27dfcf1a35077584d56eb02b8b6b14d6c4917fe",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://bulletin.yale.edu/bulletins/som/2024-2025/yale-som-administration-and-faculty",
+   "sha256": "755d4821241dd167b302d83a66653d1c148ea0bd7d06b66b54a0d97059398ab5",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://bulletin.yale.edu/sites/default/files/graduate-2024-2025.pdf",
+   "sha256": "dcecd8532298298be80a1562ad926d85dfd8c1a9f553ef09b1a026148aaac247",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://dec.yale.edu/about-the-director",
+   "sha256": "587e38348fdc535bce29dfc4d88d9cfbdf500ca63e2ea64a4b3ddd15560f0a6f",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/aleksander-kubica",
+   "sha256": "22776247bb88cf15531e65dcb4668282e0e9b677bb17829520a99ce718211cfe",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/logan-wright",
+   "sha256": "0987f7ed1ee2655e30bd80247353f6e92d7b4f2844e7c01cf21fd14a122eb206",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/shruti-puri",
+   "sha256": "bb5d89909a6947deb442f3058f412d08c6a08a889e1c009d693447c69181420a",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://fds.yale.edu/people/",
+   "sha256": "cd6e250393a850b0dac68bf32c4645fe70e99cbb6461f34d07b949b5855d815b",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/biomedical-informatics-data-science/people/",
+   "sha256": "88860d22aacb77be6c5edeb5ecca29723a8f4b6e1c2cbada6c24d7ae822a36e3",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/kalpana-raja/",
+   "sha256": "ce82fab48d2b804893a4f51a282ab699cd4216209056392650c0430817db7b79",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/rui-zhu-rz399/",
+   "sha256": "317a4894f5c7ca7fdce4732ab1a2946fa1b648a2ab1cadbbb28049cd8ed23397",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/samah-fodeh/",
+   "sha256": "36a56fc8e1b491b586b86ea0d5706d6624e9e2db430da48ab3c83ce63ffc270b",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/biomedical-informatics-data-science/profile/vipina-kuttichikeloth/",
+   "sha256": "6aecebcb6a6c07a31cf27b2cbb7f7466bab78390a01808a61654631d7b36c57b",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/chenxi-huang/",
+   "sha256": "436ba6185e1a84c43981d8b66355b9574ad1093ec20f825bf78fe243af5d1169",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/chiang-shan-li/",
+   "sha256": "bbadf17e96cfee10f00b7af78d48810676911ce9c03913aa63e7efde7feb4af2",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/david-glahn/",
+   "sha256": "e73fb374c0ae8ce714b787736ff23232ddbe5b7abfdff9b1b8013f994f8e584a",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/godfrey-pearlson/",
+   "sha256": "50cfffc179160e294ea5dd47fbc81f41bce34104f4f12442380f01a9898ab091",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/jaime-ide/",
+   "sha256": "068bc808887b319f8e3ebf1ae19363622e06f2c107efc56fea76f644116946b9",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/jinsong-ouyang/",
+   "sha256": "2d936b489b47f9bd9e94ab70f151c0533a05f69192824c547e2367e3a50de5a0",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/john-onofrey/",
+   "sha256": "df470728293616d8e0bab4bf1af2e71ff3cc9a8fb81e3b5aae8916cc94b1b4b2",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/john-stendahl/",
+   "sha256": "07fb35a8797b64e7c4140a08bc4f5258ca1a31bdb2f35bed4656046053c21980",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/kimberly-hieftje/",
+   "sha256": "0cca8aafa18cd51b62a743e04924e855a63096bad597176dd2baa55b51666580",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/lawrence-staib/",
+   "sha256": "80dd6ff4333d8e7da4a87cb0645fb56eee4c4605331664fece37208c8d43410c",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/michael-hines/",
+   "sha256": "b00c38a0b0880428117113c42f790b33ef36415405e97f83d650b54ed7db3f2a",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/ming-kai-chen/",
+   "sha256": "aaf8d5d8c45b1b98d12fd9a8f7d8e2d6b0f26e139b692e488f831a26e5b5ace8",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/pamela-ventola/",
+   "sha256": "86ce72d4c82599de98e8892da58628850587063abbdfed746c4296fd593db8b5",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/qing-lyu/",
+   "sha256": "1e058530fe1a9d55608b9071a7e0c91ebb65146ce45a73227e4500e7d68ec25b",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/sheng-zhang/",
+   "sha256": "e2116f3aca22315eef58d889fb85762a408950796e33245d4300e671addc58ff",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/ted-carnevale/",
+   "sha256": "e37167b5eca9b6b51b7d82be98008c90aeef268b9bc2707495cceb3bdff3c595",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://medicine.yale.edu/profile/yanis-chemli/",
+   "sha256": "718748c7eb4cb8dcc8cdd80a282d307e8f4ad3d26400de3a71e7ed25502543fb",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://news.yale.edu/2016/02/25/first-instinct-women-are-more-altruistic-men",
+   "sha256": "b7fabf6fe183ce440b5cc776c25a1621a2192e94b19240be4b3d928eb6ebd00e",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://news.yale.edu/2018/02/15/yale-faculty-members-awarded-2018-sloan-research-fellowships",
+   "sha256": "7ebee8f0bf87fc105ad459c2d0b3d8740f624b8fd8a3a19b280a0d093a548f1a",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://onlineexhibits.library.yale.edu/s/WISE/page/priyadarshini-panda",
+   "sha256": "f7e572920160f8631ce070aedb5724a205cce5f9c173f938852e085e2fdf54d5",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://quantum.yalespace.org/Annual-Reports/2025.pdf",
+   "sha256": "4e8751728e2b40398dc52610531b25ed13e1866a55d50a48538b0fb7385ff571",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://statistics.yale.edu/people/faculty",
+   "sha256": "6290bc9537108824d6f39f795a4125f36e0d45fc15cc6f7ad07ad7a094abedbb",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20160105005558id_/http://applied.math.yale.edu:80/people/faculty",
+   "sha256": "78da6be486dd5d76df023ad6aec017372c5000607352a6e4bc9bd25f1d764f35",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20160105051034id_/http://seas.yale.edu:80/faculty-research/faculty-directory",
+   "sha256": "96d78010c881b51c8f74b2e0fb5c398300ac5724414cd52fca0ea9ce1cf94118",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20160111082833id_/http://statistics.yale.edu:80/people/faculty",
+   "sha256": "da439eb1275a30683d7a6ec7e4d8a9416ab420930b02537cb606e808d3fddbb5",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20160611102924id_/http://catalog.yale.edu:80/ycps/subjects-of-instruction/computer-science/",
+   "sha256": "374daed76642f99f270906b733d353768f0093439e4e6cac6f9470fd056858f9",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20160904235822id_/http://seas.yale.edu:80/faculty-research/faculty-directory?page=1",
+   "sha256": "1e728e5e849c37dec79724e90700e77e6fd34b7704ce1156ba5166497fa1c5f3",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20190821193042id_/https://statistics.yale.edu/people/faculty",
+   "sha256": "54f7d092682b1cd940f17c8bfa75fb611f0b17ad480c2d9f1b9f585cf4343cb8",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20190920065738id_/https://applied.math.yale.edu/people/faculty",
+   "sha256": "12281a631af5d7f75e678a0791d862a1affb5e4159485dd437f2b8ff8269286b",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20191009124332id_/https://seas.yale.edu/faculty-research/faculty-directory",
+   "sha256": "c769723ace28fd0d4c04cf4d8aed8a08aaf154572c20e719f8afc77c34c34dfe",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20220121163643id_/https://seas.yale.edu/faculty-research/faculty-directory",
+   "sha256": "dbdf4a4d2a97285b88320dbcaf732e971ef0c47d3b29887ca32b66ef3a0e3b61",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20220122063235id_/https://applied.math.yale.edu/people/faculty",
+   "sha256": "691dbf8a3078751deba54cfde2de44357b5187da88568c5957130faab269f506",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20220422090411id_/https://statistics.yale.edu/people/faculty",
+   "sha256": "a5cc29b55ba4ad33a36396a3533696e01db780b47b873985c6d50371d5b881e7",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "captures",
+   "url_column": "capture_url",
+   "status_column": "http_status",
+   "url": "https://web.archive.org/web/20220525005654id_/https://seas.yale.edu/faculty-research/faculty-directory?page=1",
+   "sha256": "4e06da2943c9ec2527a5d7e26be846368934d6e2f996f8b2244cc78b70710e44",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://www.eng.yale.edu/controls/",
+   "sha256": "92435063ec22607a1da4b544bfe61df56ea5594339d49850a5204d5239489172",
+   "already_canonical": true,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://ysph.yale.edu/enrich/profile/shuangge-ma/",
+   "sha256": "2508f68f35db796e1aeb2fbf5ec6d5dabe20f06f661f08275c24c3e464e2d291",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  },
+  {
+   "table": "live",
+   "url_column": "url",
+   "status_column": "status",
+   "url": "https://ysph.yale.edu/myysph/profile/michael-kane/",
+   "sha256": "9c9cea722e2342f74a9a798335a79e47892bc1b9df8f42ddccd2a096b3fe77f4",
+   "already_canonical": false,
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite"
+  }
+ ],
+ "new_originals": 34,
+ "source_conflicts": [],
+ "derived_writes": [
+  {
+   "name": "census-faculty.json",
+   "path": "/n/fs/resemble/homogenizing-science/schools/yale/derived/census-faculty.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/census-faculty.json",
+   "preimage": "a66b57e870cd641855e1e187053dc3a632eef3a328f1d31465168081466244da",
+   "postimage": "a5c6a4fc1115b64d4a0f1bebe9f21dddfd2ec3372caf8bf866bd3780b5865ba0"
+  },
+  {
+   "name": "census-report.md",
+   "path": "/n/fs/resemble/homogenizing-science/schools/yale/derived/report.md",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/report.md",
+   "preimage": "a1475d0e324862c87d0a471d1533fe43e19b523815e95bfe17d1a0fbad635a5c",
+   "postimage": "8be4ce0571baf8498e26599f80975fabf0b7bc7ed21d53f5e55a466c13c2cb54"
+  },
+  {
+   "name": "collection.json.gz",
+   "path": "/n/fs/resemble/homogenizing-science/schools/yale/derived/collection.json.gz",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/collection.json.gz",
+   "preimage": "018c295b6e56a7273f7067c4e9c2d16e7a31224847f3c3040c8ae193a690a6cc",
+   "postimage": "1c75c3b4f2e9e2dfe496294ad061516acfc9c1f68cbc68ec3589c0187015b8e1"
+  },
+  {
+   "name": "cs-related-candidates.json",
+   "path": "/n/fs/resemble/homogenizing-science/schools/yale/derived/cs-related-candidates.json",
+   "private_path": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/cs-related-candidates.json",
+   "preimage": "4222de9969fa7d3e1f1ae2cb6dbf1d293ff3bfa929cab3e3b7cca832e15de143",
+   "postimage": "557422036fe272075c1197e78715bc9a1ab8aa625fad11b5da15c9b23d6ed949"
+  }
+ ],
+ "private_paths": {
+  "school-captures.sqlite": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/raw/school-captures.sqlite",
+  "listings-captures.sqlite": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/listings/raw/captures.sqlite",
+  "census-faculty.json": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/census-faculty.json",
+  "census-report.md": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/report.md",
+  "collection.json.gz": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/collection.json.gz",
+  "listings.json": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/listings/derived/listings.json",
+  "cs-related-candidates.json": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/cs-related-candidates.json",
+  "listed-not-in-census.json": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/listed-not-in-census.json",
+  "units-done.json": "/n/fs/resemble/homogenizing-science/scratch/stage2-new-five-20261213/yale/overlay/school-data/yale/derived/units-done.json"
+ },
+ "canonical_source_database": "/n/fs/resemble/homogenizing-science/schools/yale/raw/school-captures.sqlite",
+ "network_requests": 0,
+ "canonical_writes": 0
+}
