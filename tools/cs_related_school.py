@@ -958,12 +958,14 @@ def historical_appointment(key, entry):
     if bounds is None:
         return None
     start, end = (bounds.get(k) for k in ('start', 'end')) if isinstance(bounds, dict) else (None, None)
-    if not all(isinstance(v, str) and re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', v) for v in (start, end)) or len(start) != len(end):
-        raise SystemExit(f"{entry['name']}: historical appointment needs explicit start/end years, months or days of equal precision")
+    if not all(isinstance(v, str) and re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', v) for v in (start, end)):
+        raise SystemExit(f"{entry['name']}: historical appointment needs explicit start/end years, months or days")
     precision = {4: 'year', 7: 'month', 10: 'day'}[len(start)]
+    end_precision = {4: 'year', 7: 'month', 10: 'day'}[len(end)]
     for label, value in (('start', start), ('end', end)):
+        endpoint_precision = {4: 'year', 7: 'month', 10: 'day'}[len(value)]
         try:
-            datetime.date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[precision])
+            datetime.date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[endpoint_precision])
         except ValueError as exc:
             raise SystemExit(f"{entry['name']}: historical appointment has an invalid {label} date") from exc
     if not (start <= end and int(start[:4]) <= 2026 and int(end[:4]) >= 2016):
@@ -973,13 +975,14 @@ def historical_appointment(key, entry):
     observed_year = observed_source[:4]
     if not re.fullmatch(r'\d{4}', observed_year) or int(end[:4]) > int(observed_year):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
-    if precision == 'month' and (len(observed) < 6 or end.replace('-', '') > observed[:6]):
+    if end_precision == 'month' and (len(observed) < 6 or end.replace('-', '') > observed[:6]):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
-    if precision == 'day' and (len(observed) < 8 or end.replace('-', '') > observed[:8]):
+    if end_precision == 'day' and (len(observed) < 8 or end.replace('-', '') > observed[:8]):
         raise SystemExit(f"{entry['name']}: historical appointment cannot end after its source observation")
     if not entry.get('ladder', True) and entry.get('appointment_rank') not in NONLADDER_PI_RANKS:
         raise SystemExit(f"{entry['name']}: historical non-ladder appointment needs its original non-ladder rank")
     for label, value in (('start', start), ('end', end)):
+        endpoint_precision = {4: 'year', 7: 'month', 10: 'day'}[len(value)]
         literal = bounds.get(f'{label}_quote', value)
         # Transcribe explicit numeric or English month/year source dates.
         # Matching only the year would authorize an invented month boundary.
@@ -1004,7 +1007,7 @@ def historical_appointment(key, entry):
         short_range = re.fullmatch(r'(\d{4})\s*[-–—]\s*(\d{2})', literal) if isinstance(literal, str) else None
         # An abbreviated end year needs its entire range, including this
         # appointment's start. Never expand an isolated number or a century.
-        if short_range and label == 'end' and precision == 'year' and short_range[1] == start:
+        if short_range and label == 'end' and endpoint_precision == 'year' and short_range[1] == start:
             expanded = start[:2] + short_range[2]
             if expanded >= start:
                 normalized = expanded
@@ -1024,6 +1027,7 @@ def historical_appointment(key, entry):
             raise SystemExit(f"{entry['name']}: historical appointment bounds are absent from its source quote")
     periods = (CO.section(key).get(entry['name']) or {}).get('periods') or []
     if not any(p.get('start') == start and p.get('end') == end and p.get('datePrecision') == precision
+               and p.get('endPrecision', precision) == end_precision
                and any(all(ev.get(k) == entry[k] for k in ('url', 'sha256', 'quote')) for ev in p.get('evidence') or [])
                for p in periods):
         raise SystemExit(f"{entry['name']}: historical appointment lacks the matching source-bound reviewed census period")

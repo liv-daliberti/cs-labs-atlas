@@ -113,12 +113,18 @@ def research_review(monkeypatch, tmp_path, *, own=True, appointment=True, source
     monkeypatch.setattr(C.W, 'con', lambda key: db)
     periods = [dict(start=(historical or {}).get('start', '2010'), end=(historical or {}).get('end', '2021'),
                     datePrecision={4: 'year', 7: 'month', 10: 'day'}[len((historical or {}).get('start', '2010'))], evidence=[dict(url=url, sha256=sha, quote=role['quote'])])]
+    if historical and len(historical['start']) != len(historical['end']):
+        periods[0]['endPrecision'] = {4: 'year', 7: 'month', 10: 'day'}[len(historical['end'])]
     if period_review == 'missing':
         periods = []
     elif period_review == 'different_bounds':
         periods[0]['end'] = '2022'
     elif period_review == 'other_source':
         periods[0]['evidence'][0]['sha256'] = '0' * 64
+    elif period_review == 'different_end_precision':
+        periods[0]['endPrecision'] = 'year'
+    elif period_review == 'missing_end_precision':
+        periods[0].pop('endPrecision', None)
     monkeypatch.setattr(C.CO, 'section', lambda key: {name: {'periods': periods}})
     monkeypatch.setattr(C, 'oa_stats', lambda key: {'present': True} if share_result else {})
     if share_result:
@@ -1014,3 +1020,49 @@ def test_existing_nonladder_ranks_require_own_group_proof_and_remain_unchanged(m
 def test_an_unclassified_role_cannot_use_the_nonladder_rank_route(monkeypatch, tmp_path):
     with pytest.raises(SystemExit, match='original non-ladder appointment_rank'):
         research_review(monkeypatch, tmp_path, rank='other')
+
+
+def test_mixed_year_month_history_keeps_both_literal_precisions(monkeypatch, tmp_path):
+    bounds = dict(start='2003', end='2023-01', start_quote='2003', end_quote='January 2023')
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='Appointed Professor in 2003; retired in January 2023.')
+    assert decision['decision'] == 'accepted'
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2003', end='2023-01')
+    assert additions[0]['years_listed'] == decision['years_listed'] == []
+    assert additions[0]['sources'][0]['kind'] == 'historical_appointment:CS'
+
+
+def test_mixed_month_day_history_does_not_pad_the_start_day(monkeypatch, tmp_path):
+    bounds = dict(start='2015-03', end='2018-08-31', start_quote='2015.3', end_quote='31 August 2018')
+    decision, _ = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='2015.3 to 31 August 2018: Assistant Professor at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2015-03', end='2018-08-31')
+
+
+@pytest.mark.parametrize('period_review', ['missing_end_precision', 'different_end_precision'])
+def test_mixed_history_requires_matching_reviewed_end_precision(monkeypatch, tmp_path, period_review):
+    bounds = dict(start='2003', end='2023-01', start_quote='2003', end_quote='January 2023')
+    with pytest.raises(SystemExit, match='matching source-bound reviewed census period'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='Appointed Professor in 2003; retired in January 2023.', period_review=period_review)
+
+
+def test_mixed_history_cannot_invent_a_retirement_day(monkeypatch, tmp_path):
+    bounds = dict(start='2003', end='2023-01-31', start_quote='2003', end_quote='January 2023')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='Appointed Professor in 2003; retired in January 2023.')
+
+
+def test_mixed_history_checks_the_actual_end_month_against_observation(monkeypatch, tmp_path):
+    bounds = dict(start='2003', end='2026-12', start_quote='2003', end_quote='December 2026')
+    with pytest.raises(SystemExit, match='cannot end after its source observation'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='Appointed Professor in 2003; retired in December 2026.')
+
+
+def test_mixed_history_keeps_chronology_guard(monkeypatch, tmp_path):
+    bounds = dict(start='2024-12', end='2023', start_quote='December 2024', end_quote='2023')
+    with pytest.raises(SystemExit, match='chronological order'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='December 2024 to 2023: Professor at University of Cambridge.')
