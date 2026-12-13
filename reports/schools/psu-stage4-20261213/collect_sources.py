@@ -52,7 +52,8 @@ def main():
             else:
                 cached = labdb.execute('select status,sha256,content,content_type,fetched_at,capture_url from captures where (url=? or final_url=?) and status=200 order by id desc limit 1', (url, url)).fetchone()
                 if cached:
-                    status, sha, raw, ct, observed, archive_url = cached
+                    status, sha, compressed, ct, observed, archive_url = cached
+                    raw = zlib.decompress(compressed)
                     source_url = archive_url or url
                 elif S.host_use(key, parsed.netloc) == 'live':
                     result = W.live(c, url)
