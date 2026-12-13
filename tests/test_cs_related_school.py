@@ -219,6 +219,24 @@ def test_historical_day_keeps_publication_date_when_update_date_is_adjacent(monk
     assert additions[0]['pi_basis']['historical_appointment'] == dict(start='2018-03-02', end='2018-03-02')
 
 
+def test_historical_day_first_english_date_keeps_exact_precision(monkeypatch, tmp_path):
+    bounds = dict(start='2022-06-30', end='2022-06-30',
+                  start_quote='30 June 2022', end_quote='30 June 2022')
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='As of 30 June 2022: Professor at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2022-06-30', end='2022-06-30')
+    assert additions[0]['pi_basis']['historical_appointment'] == dict(start='2022-06-30', end='2022-06-30')
+
+
+@pytest.mark.parametrize('source_date', ['130 June 2022', '30 June 20220', '30 June 2022ish', '29 June 2022', 'June 2022'])
+def test_historical_day_first_date_cannot_match_other_boundaries_or_invent_a_day(monkeypatch, tmp_path, source_date):
+    bounds = dict(start='2022-06-30', end='2022-06-30',
+                  start_quote='30 June 2022', end_quote='30 June 2022')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text=f'As of {source_date}: Professor at University of Cambridge.')
+
+
 @pytest.mark.parametrize('suffix', ['ish', '0', 'JanuaryData', 'January 7, 20250'])
 def test_historical_day_still_rejects_suffixes_that_are_not_a_second_date(monkeypatch, tmp_path, suffix):
     bounds = dict(start='2018-03-02', end='2018-03-02',

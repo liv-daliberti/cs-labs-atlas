@@ -1009,7 +1009,9 @@ def historical_appointment(key, entry):
             if expanded >= start:
                 normalized = expanded
         boundary = r'\w' if named_month or named_day or short_range else r'\d'
-        right_boundary = r'(?!' + boundary + ')'
+        # Day-first dates may follow a joined DOM country label, but a year
+        # must never match an alphabetic or numeric suffix.
+        right_boundary = r'(?!\w)' if day_first else r'(?!' + boundary + ')'
         if named_day and named_day[1].lower() in ENGLISH_MONTHS:
             # Adjacent HTML <time> elements can flatten as, for example,
             # "March 2, 2018January 7, 2025". Recognize the first complete
