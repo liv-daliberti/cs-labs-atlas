@@ -1910,8 +1910,8 @@
   {
    "pi": "William Higgins",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/ee-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=WEH2: ok; school_profile_link http://www.mipl.ee.psu.edu: listed; 1 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T15:19:50+00:00",
    "checks": [
     {
@@ -1969,6 +1969,18 @@
      "via": "school_profile_link",
      "sha256": "68ea3f84010d5e33b69f68b24f554689518c40f2caf735752e01d0926baa8eb7",
      "final_url": "http://www.mipl.ee.psu.edu/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mipl.ee.psu.edu/users/weh/higgins1.html",
+     "at": "2026-12-13T03:32:02+00:00",
+     "sha256": "543d5efea2caa92cf3a30c53c9cf030275e946148e2195d937de2548c577ddd3",
+     "name_quote": "William E. Higgins",
+     "tie_quote": "Engineering 214 Electrical Engineering West The Pennsylvania State University University Park, PA 16802 Telephone",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his page on the Multidimensional Image Processing Lab site he directs)."
     }
    ],
    "places_checked": [
@@ -1980,11 +1992,38 @@
    "checked_at": "2026-12-12T15:19:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.mipl.ee.psu.edu/users/weh/higgins1.html",
+   "kind": "lab_site",
+   "sha256": "543d5efea2caa92cf3a30c53c9cf030275e946148e2195d937de2548c577ddd3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.mipl.ee.psu.edu/users/weh/higgins1.html",
+     "at": "2026-12-13T03:32:02+00:00",
+     "sha256": "543d5efea2caa92cf3a30c53c9cf030275e946148e2195d937de2548c577ddd3",
+     "name_quote": "William E. Higgins",
+     "tie_quote": "Engineering 214 Electrical Engineering West The Pennsylvania State University University Park, PA 16802 Telephone",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his page on the Multidimensional Image Processing Lab site he directs)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his page on the Multidimensional Image Processing Lab site he directs).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.mipl.ee.psu.edu/users/weh/higgins1.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Vasant Honavar",
@@ -5567,8 +5606,8 @@
   {
    "pi": "Susan Trolier-McKinstry",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/ee-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=set1: ok; school_profile_link http://www.matse.psu.edu/directory/faculty/susan-trolier-mckinstry: listed.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T15:21:40+00:00",
    "checks": [
     {
@@ -5617,6 +5656,18 @@
      "url": null,
      "at": "2026-12-12T15:21:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mri.psu.edu/susan-trolier-mckinstry-group",
+     "at": "2026-12-13T03:32:03+00:00",
+     "sha256": "85b7222d687f62dad19abb40ed4687d5db8572a3f83ceb2b49def03af0bccd5e",
+     "name_quote": "Susan Trolier-McKinstry",
+     "tie_quote": "Facilities Getting Started User Rates Requirements for Penn State Users Requirements for Non-Penn State Users For",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Trolier-McKinstry Research Group site)."
     }
    ],
    "places_checked": [
@@ -5627,11 +5678,38 @@
    "checked_at": "2026-12-12T15:21:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.mri.psu.edu/susan-trolier-mckinstry-group",
+   "kind": "lab_site",
+   "sha256": "85b7222d687f62dad19abb40ed4687d5db8572a3f83ceb2b49def03af0bccd5e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.mri.psu.edu/susan-trolier-mckinstry-group",
+     "at": "2026-12-13T03:32:03+00:00",
+     "sha256": "85b7222d687f62dad19abb40ed4687d5db8572a3f83ceb2b49def03af0bccd5e",
+     "name_quote": "Susan Trolier-McKinstry",
+     "tie_quote": "Facilities Getting Started User Rates Requirements for Penn State Users Requirements for Non-Penn State Users For",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Trolier-McKinstry Research Group site)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Trolier-McKinstry Research Group site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.mri.psu.edu/susan-trolier-mckinstry-group",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Kenji Uchino",
@@ -6897,8 +6975,8 @@
   {
    "pi": "Swaroop Ghosh",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/ee-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=szg212: ok; school_profile_link http://personal.psu.edu/~szg212/: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:46:31+00:00",
    "checks": [
     {
@@ -6954,6 +7032,18 @@
      "at": "2026-12-12T15:46:31+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pqc-psu.github.io/pennstate-qc-lab/",
+     "at": "2026-12-13T03:31:54+00:00",
+     "sha256": "c5b2421fe916cdcf209d2a2f4c91e62ebdc4adae397f4c78b6e46b6b8e4cfa75",
+     "name_quote": "Swaroop Ghosh",
+     "tie_quote": "Toggle navigation Penn State Quantum Computing (PQC) Lab Home Team Research",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State Quantum Computing Lab site)."
     }
    ],
    "places_checked": [
@@ -6965,11 +7055,38 @@
    "checked_at": "2026-12-12T15:46:31+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://pqc-psu.github.io/pennstate-qc-lab/",
+   "kind": "pi_homepage",
+   "sha256": "c5b2421fe916cdcf209d2a2f4c91e62ebdc4adae397f4c78b6e46b6b8e4cfa75",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://pqc-psu.github.io/pennstate-qc-lab/",
+     "at": "2026-12-13T03:31:54+00:00",
+     "sha256": "c5b2421fe916cdcf209d2a2f4c91e62ebdc4adae397f4c78b6e46b6b8e4cfa75",
+     "name_quote": "Swaroop Ghosh",
+     "tie_quote": "Toggle navigation Penn State Quantum Computing (PQC) Lab Home Team Research",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State Quantum Computing Lab site)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Penn State Quantum Computing Lab site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://pqc-psu.github.io/pennstate-qc-lab/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Ting He",
@@ -8465,8 +8582,8 @@
   {
    "pi": "Joan Marie Redwing",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/ee-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=jmr31: ok; school_profile_link http://www.personal.psu.edu/jmr31/: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:13:37+00:00",
    "checks": [
     {
@@ -8522,6 +8639,18 @@
      "at": "2026-12-12T16:13:37+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/redwing/group-members/",
+     "at": "2026-12-13T03:32:01+00:00",
+     "sha256": "57e5f06a36500220e6d1d121b01cd2d1947aa07514885dafa0a3978d48e61795",
+     "name_quote": "Joan Redwing",
+     "tie_quote": "visiting scholar and postdoctoral scholar at Penn State from 2014-2015 and then returned to CAS as a",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Redwing research group site)."
     }
    ],
    "places_checked": [
@@ -8533,11 +8662,38 @@
    "checked_at": "2026-12-12T16:13:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/redwing/group-members/",
+   "kind": "pi_homepage",
+   "sha256": "57e5f06a36500220e6d1d121b01cd2d1947aa07514885dafa0a3978d48e61795",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/redwing/group-members/",
+     "at": "2026-12-13T03:32:01+00:00",
+     "sha256": "57e5f06a36500220e6d1d121b01cd2d1947aa07514885dafa0a3978d48e61795",
+     "name_quote": "Joan Redwing",
+     "tie_quote": "visiting scholar and postdoctoral scholar at Penn State from 2014-2015 and then returned to CAS as a",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Redwing research group site)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Redwing research group site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/redwing/group-members/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Rongming Chu",
@@ -18960,8 +19116,8 @@
   {
    "pi": "Nan Zhang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://faculty.ist.psu.edu/nan/: ok; school_profile https://faculty.ist.psu.edu/nan/: ok; dblp_person_url https://dblp.org/pid/z/NanZhang4: person_not_in_dump_extract.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:50:14+00:00",
    "checks": [
     {
@@ -18995,6 +19151,18 @@
      "url": null,
      "at": "2026-12-12T16:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/nan/",
+     "at": "2026-12-13T03:31:58+00:00",
+     "sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d",
+     "name_quote": "Nan Zhang",
+     "tie_quote": "Professor of Information Sciences & Technology, Penn State University Contact & Basic Info Selected Publications",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST faculty homepage)."
     }
    ],
    "places_checked": [
@@ -19005,11 +19173,38 @@
    "checked_at": "2026-12-12T16:50:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.ist.psu.edu/nan/",
+   "kind": "lab_site",
+   "sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/nan/",
+     "at": "2026-12-13T03:31:58+00:00",
+     "sha256": "78354d92cc31382ec885b05147e4e8d18f45cf7663d587795f86642c5f21015d",
+     "name_quote": "Nan Zhang",
+     "tie_quote": "Professor of Information Sciences & Technology, Penn State University Contact & Basic Info Selected Publications",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST faculty homepage)."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his IST faculty homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.ist.psu.edu/nan/",
+    "rejected_url": null
+   },
+   "verification_quote": "nan zhang penn state website nan zhang professor of information sciences technology "
   },
   {
    "pi": "Necdet Serhat Aybat",
@@ -20761,8 +20956,8 @@
   {
    "pi": "Soundar R. T. Kumara",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/about/directory/faculty: ok; department_listing https://www.ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/u1o: ok; dblp_person_url https://dblp.org/pid/34/1207: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:32:41+00:00",
    "checks": [
     {
@@ -20804,6 +20999,18 @@
      "url": null,
      "at": "2026-12-12T16:32:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lisa-psu.github.io/",
+     "at": "2026-12-13T03:23:53+00:00",
+     "sha256": "a64de893089d51a31d7bb3ddbf15366a4ee54b20dbcaf121a3254c88a6479529",
+     "name_quote": "Soundar Kumara",
+     "tie_quote": "of Industrial and Manufacturing Engineering at Penn State. Has an affiliate appointment with the school",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Laboratory for Intelligent Systems and Analytics, which he leads at Penn State)."
     }
    ],
    "places_checked": [
@@ -20815,11 +21022,38 @@
    "checked_at": "2026-12-12T16:32:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://lisa-psu.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "a64de893089d51a31d7bb3ddbf15366a4ee54b20dbcaf121a3254c88a6479529",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lisa-psu.github.io/",
+     "at": "2026-12-13T03:23:53+00:00",
+     "sha256": "a64de893089d51a31d7bb3ddbf15366a4ee54b20dbcaf121a3254c88a6479529",
+     "name_quote": "Soundar Kumara",
+     "tie_quote": "of Industrial and Manufacturing Engineering at Penn State. Has an affiliate appointment with the school",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Laboratory for Intelligent Systems and Analytics, which he leads at Penn State)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Laboratory for Intelligent Systems and Analytics, which he leads at Penn State).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://lisa-psu.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Syed Rizvi",
@@ -20888,8 +21122,8 @@
   {
    "pi": "Ting Wang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ist.psu.edu/directory: ok_wayback; department_listing https://ist.psu.edu/directory: ok_wayback; dblp_person_url https://dblp.org/pid/12/2633-6: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:52:41+00:00",
    "checks": [
     {
@@ -20925,6 +21159,18 @@
      "url": null,
      "at": "2026-12-12T16:52:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://alps-lab.github.io/",
+     "at": "2026-12-13T03:24:47+00:00",
+     "sha256": "6aa6ee79b5de36ce74a1e0fc48aae4d01a9b9b7ed701632fa6caef6834050ed6",
+     "name_quote": "Ting Wang",
+     "tie_quote": "joining Stony Brook, I was Associate Professor at Penn State. I received my Ph.D. from Georgia Tech and my",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage, which records his Penn State years)."
     }
    ],
    "places_checked": [
@@ -20934,11 +21180,38 @@
    "checked_at": "2026-12-12T16:52:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://alps-lab.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "6aa6ee79b5de36ce74a1e0fc48aae4d01a9b9b7ed701632fa6caef6834050ed6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://alps-lab.github.io/",
+     "at": "2026-12-13T03:24:47+00:00",
+     "sha256": "6aa6ee79b5de36ce74a1e0fc48aae4d01a9b9b7ed701632fa6caef6834050ed6",
+     "name_quote": "Ting Wang",
+     "tie_quote": "joining Stony Brook, I was Associate Professor at Penn State. I received my Ph.D. from Georgia Tech and my",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage, which records his Penn State years)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage, which records his Penn State years).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://alps-lab.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Ting-Hao 'Kenneth' Huang",
@@ -21086,8 +21359,8 @@
   {
    "pi": "Wei-Fan Chen",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ist.psu.edu/directory: ok_wayback; department_listing https://ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/wuc100: ok_wayback; dblp_person_url https://dblp.org/pid/99/6591-2: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:06:38+00:00",
    "checks": [
     {
@@ -21131,6 +21404,18 @@
      "url": null,
      "at": "2026-12-12T17:06:38+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/weifan/",
+     "at": "2026-12-13T03:24:44+00:00",
+     "sha256": "ba28437ff43473dadded9f0df85bd1dc87bd4aa4a25a60c50ba464351287d80f",
+     "name_quote": "Wei-Fan Chen",
+     "tie_quote": "Professor of Information Sciences and Technology The Pennsylvania State University E-mail: weifan@psu.edu EDUCATION 2002",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his Penn State Sites homepage)."
     }
    ],
    "places_checked": [
@@ -21141,17 +21426,44 @@
    "checked_at": "2026-12-12T17:06:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/weifan/",
+   "kind": "pi_homepage",
+   "sha256": "ba28437ff43473dadded9f0df85bd1dc87bd4aa4a25a60c50ba464351287d80f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/weifan/",
+     "at": "2026-12-13T03:24:44+00:00",
+     "sha256": "ba28437ff43473dadded9f0df85bd1dc87bd4aa4a25a60c50ba464351287d80f",
+     "name_quote": "Wei-Fan Chen",
+     "tie_quote": "Professor of Information Sciences and Technology The Pennsylvania State University E-mail: weifan@psu.edu EDUCATION 2002",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his Penn State Sites homepage)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his Penn State Sites homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/weifan/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Wen Shen",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown; dblp_person_url https://dblp.org/pid/55/8186-3: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:47:05+00:00",
    "checks": [
     {
@@ -21185,6 +21497,18 @@
      "url": null,
      "at": "2026-12-12T16:47:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/wxs27/",
+     "at": "2026-12-13T03:24:45+00:00",
+     "sha256": "9e113ba970cf0e748cc028569d011d56ec40cd5155374e394aaea82958f5ddaf",
+     "name_quote": "Wen Shen",
+     "tie_quote": "Feedback Log In Search Skip to content Wen Shen at PSU Search Primary Menu 0-About 1-Education 2-Research",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her Penn State Sites homepage)."
     }
    ],
    "places_checked": [
@@ -21195,11 +21519,38 @@
    "checked_at": "2026-12-12T16:47:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/wxs27/",
+   "kind": "pi_homepage",
+   "sha256": "9e113ba970cf0e748cc028569d011d56ec40cd5155374e394aaea82958f5ddaf",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/wxs27/",
+     "at": "2026-12-13T03:24:45+00:00",
+     "sha256": "9e113ba970cf0e748cc028569d011d56ec40cd5155374e394aaea82958f5ddaf",
+     "name_quote": "Wen Shen",
+     "tie_quote": "Feedback Log In Search Skip to content Wen Shen at PSU Search Primary Menu 0-About 1-Education 2-Research",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her Penn State Sites homepage)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (her Penn State Sites homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/wxs27/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Xiang Zhang",
@@ -21743,8 +22094,8 @@
   {
    "pi": "Yue Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.smeal.psu.edu/scis/people/faculty: ok_wayback; dblp_person_url https://dblp.org/pid/47/722-17: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:06:39+00:00",
    "checks": [
     {
@@ -21772,6 +22123,18 @@
      "url": null,
      "at": "2026-12-12T17:06:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/yuezhangfuqua/home",
+     "at": "2026-12-13T03:24:53+00:00",
+     "sha256": "f96a1b63db4c83f22fd9a757e33f11226c7d466d7eab2b4ef15e365315316f8d",
+     "name_quote": "Yue Zhang",
+     "tie_quote": "management at the Smeal College of Business, Pennsylvania State University. I was fortunate to obtain my Ph.D.",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her academic homepage, Smeal SCIS)."
     }
    ],
    "places_checked": [
@@ -21781,11 +22144,38 @@
    "checked_at": "2026-12-12T17:06:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/yuezhangfuqua/home",
+   "kind": "pi_homepage",
+   "sha256": "f96a1b63db4c83f22fd9a757e33f11226c7d466d7eab2b4ef15e365315316f8d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/yuezhangfuqua/home",
+     "at": "2026-12-13T03:24:53+00:00",
+     "sha256": "f96a1b63db4c83f22fd9a757e33f11226c7d466d7eab2b4ef15e365315316f8d",
+     "name_quote": "Yue Zhang",
+     "tie_quote": "management at the Smeal College of Business, Pennsylvania State University. I was fortunate to obtain my Ph.D.",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her academic homepage, Smeal SCIS)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (her academic homepage, Smeal SCIS).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/yuezhangfuqua/home",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Yuqing Hu",
@@ -22081,8 +22471,8 @@
   {
    "pi": "Suhang Wang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/about/directory/faculty: ok; department_listing https://www.ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/szw494: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:32:47+00:00",
    "checks": [
     {
@@ -22124,6 +22514,18 @@
      "url": null,
      "at": "2026-12-12T16:32:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://suhangwang.ist.psu.edu/",
+     "at": "2026-12-13T03:24:46+00:00",
+     "sha256": "5e00bc45da0985ffa06ff4108fefb7268aa0085df5c72da047473225fbdef426",
+     "name_quote": "Suhang Wang",
+     "tie_quote": "Projects Teaching CV Suhang Wang Associate Professor College of Information Sciences and Technology Penn State University Office: E387 Phone: (814)-865-2453",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST personal site)."
     }
    ],
    "places_checked": [
@@ -22134,11 +22536,38 @@
    "checked_at": "2026-12-12T16:32:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://suhangwang.ist.psu.edu/",
+   "kind": "lab_site",
+   "sha256": "5e00bc45da0985ffa06ff4108fefb7268aa0085df5c72da047473225fbdef426",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://suhangwang.ist.psu.edu/",
+     "at": "2026-12-13T03:24:46+00:00",
+     "sha256": "5e00bc45da0985ffa06ff4108fefb7268aa0085df5c72da047473225fbdef426",
+     "name_quote": "Suhang Wang",
+     "tie_quote": "Projects Teaching CV Suhang Wang Associate Professor College of Information Sciences and Technology Penn State University Office: E387 Phone: (814)-865-2453",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST personal site)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his IST personal site).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://suhangwang.ist.psu.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Fenglong Ma",
@@ -22762,8 +23191,8 @@
   {
    "pi": "Wenrui Hao",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:07:41+00:00",
    "checks": [
     {
@@ -22797,6 +23226,18 @@
      "url": null,
      "at": "2026-12-12T17:07:41+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/whao/",
+     "at": "2026-12-13T03:24:55+00:00",
+     "sha256": "10b11db4da9dbb58ad2f73b411b7451a003302428bd88dd29361b24f446927ea",
+     "name_quote": "Wenrui Hao",
+     "tie_quote": "Teaching CV Contact Department of Mathematics Pennsylvania State University Email: wxh64 at psu dot edu Tel: (814)",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (homepage listed on his Eberly College profile)."
     }
    ],
    "places_checked": [
@@ -22806,11 +23247,38 @@
    "checked_at": "2026-12-12T17:07:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/whao/",
+   "kind": "pi_homepage",
+   "sha256": "10b11db4da9dbb58ad2f73b411b7451a003302428bd88dd29361b24f446927ea",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/whao/",
+     "at": "2026-12-13T03:24:55+00:00",
+     "sha256": "10b11db4da9dbb58ad2f73b411b7451a003302428bd88dd29361b24f446927ea",
+     "name_quote": "Wenrui Hao",
+     "tie_quote": "Teaching CV Contact Department of Mathematics Pennsylvania State University Email: wxh64 at psu dot edu Tel: (814)",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (homepage listed on his Eberly College profile)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (homepage listed on his Eberly College profile).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/whao/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Benjamin V. Hanrahan",
@@ -23313,8 +23781,8 @@
   {
    "pi": "Aiping Xiong",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/about/directory/faculty: ok; department_listing https://www.ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/axx29: ok.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:45:53+00:00",
    "checks": [
     {
@@ -23356,6 +23824,18 @@
      "url": null,
      "at": "2026-12-12T16:45:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/axx29/",
+     "at": "2026-12-13T03:24:56+00:00",
+     "sha256": "1db2a715a87b07b7cbf42d7df22740983347ba3437efc48c55a98f11b0badb7f",
+     "name_quote": "Aiping Xiong",
+     "tie_quote": "Aiping Xiong Associate Professor College of Information Sciences and Technology Penn State University Office: 413J Eric J. Barron",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her IST faculty homepage)."
     }
    ],
    "places_checked": [
@@ -23366,11 +23846,38 @@
    "checked_at": "2026-12-12T16:45:52+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.ist.psu.edu/axx29/",
+   "kind": "lab_site",
+   "sha256": "1db2a715a87b07b7cbf42d7df22740983347ba3437efc48c55a98f11b0badb7f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/axx29/",
+     "at": "2026-12-13T03:24:56+00:00",
+     "sha256": "1db2a715a87b07b7cbf42d7df22740983347ba3437efc48c55a98f11b0badb7f",
+     "name_quote": "Aiping Xiong",
+     "tie_quote": "Aiping Xiong Associate Professor College of Information Sciences and Technology Penn State University Office: 413J Eric J. Barron",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her IST faculty homepage)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (her IST faculty homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.ist.psu.edu/axx29/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Syed Masum Billah",
@@ -24622,8 +25129,8 @@
   {
    "pi": "Ran I. Shorrer",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://econ.la.psu.edu/people/rzs5627/: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:54:27+00:00",
    "checks": [
     {
@@ -24651,6 +25158,18 @@
      "url": null,
      "at": "2026-12-12T16:54:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rshorrer.weebly.com/",
+     "at": "2026-12-13T03:31:56+00:00",
+     "sha256": "96e9cab7ba3478b52c4bff47cb0cd5f62e61491fdae2e0d07f93ec432da8d5db",
+     "name_quote": "Ran I. Shorrer",
+     "tie_quote": "CART Associate Professor Department of Economics Penn State ​Office Address I am visiting Stanford for the",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State economics post)."
     }
    ],
    "places_checked": [
@@ -24659,11 +25178,38 @@
    "checked_at": "2026-12-12T16:54:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://rshorrer.weebly.com/",
+   "kind": "pi_homepage",
+   "sha256": "96e9cab7ba3478b52c4bff47cb0cd5f62e61491fdae2e0d07f93ec432da8d5db",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rshorrer.weebly.com/",
+     "at": "2026-12-13T03:31:56+00:00",
+     "sha256": "96e9cab7ba3478b52c4bff47cb0cd5f62e61491fdae2e0d07f93ec432da8d5db",
+     "name_quote": "Ran I. Shorrer",
+     "tie_quote": "CART Associate Professor Department of Economics Penn State ​Office Address I am visiting Stanford for the",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State economics post)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage listing the Penn State economics post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://rshorrer.weebly.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Amulya Yadav",
@@ -24845,8 +25391,8 @@
   {
    "pi": "Minhao Cheng",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/about/directory/faculty: ok; department_listing https://www.ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/mmc7149: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:53:01+00:00",
    "checks": [
     {
@@ -24888,6 +25434,18 @@
      "url": null,
      "at": "2026-12-12T16:53:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cmhcbb.github.io/",
+     "at": "2026-12-13T03:31:13+00:00",
+     "sha256": "8a5c1f843d24f6f6338b5e08dc79f973bfcbdc074f83fc9cbb59d8a7bc074e56",
+     "name_quote": "Minhao Cheng",
+     "tie_quote": "Cheng Assistant Professor in College of IST at Penn State Follow State College, PA Email Twitter Github",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; Penn State IST since 2024)."
     }
    ],
    "places_checked": [
@@ -24898,11 +25456,38 @@
    "checked_at": "2026-12-12T16:53:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://cmhcbb.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "8a5c1f843d24f6f6338b5e08dc79f973bfcbdc074f83fc9cbb59d8a7bc074e56",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://cmhcbb.github.io/",
+     "at": "2026-12-13T03:31:13+00:00",
+     "sha256": "8a5c1f843d24f6f6338b5e08dc79f973bfcbdc074f83fc9cbb59d8a7bc074e56",
+     "name_quote": "Minhao Cheng",
+     "tie_quote": "Cheng Assistant Professor in College of IST at Penn State Follow State College, PA Email Twitter Github",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; Penn State IST since 2024)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage; Penn State IST since 2024).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://cmhcbb.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Saurabh Bansal",
@@ -25471,8 +26056,8 @@
   {
    "pi": "Xiantao Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:13:59+00:00",
    "checks": [
     {
@@ -25506,6 +26091,18 @@
      "url": null,
      "at": "2026-12-12T17:13:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/xiantaoli/",
+     "at": "2026-12-13T03:31:14+00:00",
+     "sha256": "2973c74779548c5b40b5d5a2a6470f4a967930953bbcab700fa529756c0d4d10",
+     "name_quote": "Xiantao Li",
+     "tie_quote": "mathematics for quantum computing Xiantao Li @ Penn State Search Toggle search interface Menu Toggle extended",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (website listed on the Penn State CCMA directors page)."
     }
    ],
    "places_checked": [
@@ -25515,11 +26112,38 @@
    "checked_at": "2026-12-12T17:13:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/xiantaoli/",
+   "kind": "pi_homepage",
+   "sha256": "2973c74779548c5b40b5d5a2a6470f4a967930953bbcab700fa529756c0d4d10",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/xiantaoli/",
+     "at": "2026-12-13T03:31:14+00:00",
+     "sha256": "2973c74779548c5b40b5d5a2a6470f4a967930953bbcab700fa529756c0d4d10",
+     "name_quote": "Xiantao Li",
+     "tie_quote": "mathematics for quantum computing Xiantao Li @ Penn State Search Toggle search interface Menu Toggle extended",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (website listed on the Penn State CCMA directors page)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (website listed on the Penn State CCMA directors page).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/xiantaoli/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Ashkan Negahban",
@@ -25662,8 +26286,8 @@
   {
    "pi": "Linhai Song",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/directory: ok_wayback; department_listing https://www.ist.psu.edu/directory: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:56:47+00:00",
    "checks": [
     {
@@ -25699,6 +26323,18 @@
      "url": null,
      "at": "2026-12-12T16:56:47+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://songlh.github.io/",
+     "at": "2026-12-13T03:31:15+00:00",
+     "sha256": "e99b6d9b6f2f24815c8a5b327a2bd18e11a7db3ef0b8f588f98fafa80f67caf3",
+     "name_quote": "Linhai Song",
+     "tie_quote": "2025, I was a tenured Associate Professor at Pennsylvania State University. Students I am very lucky to work",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; CV lists the IST office)."
     }
    ],
    "places_checked": [
@@ -25707,11 +26343,38 @@
    "checked_at": "2026-12-12T16:56:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://songlh.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "e99b6d9b6f2f24815c8a5b327a2bd18e11a7db3ef0b8f588f98fafa80f67caf3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://songlh.github.io/",
+     "at": "2026-12-13T03:31:15+00:00",
+     "sha256": "e99b6d9b6f2f24815c8a5b327a2bd18e11a7db3ef0b8f588f98fafa80f67caf3",
+     "name_quote": "Linhai Song",
+     "tie_quote": "2025, I was a tenured Associate Professor at Pennsylvania State University. Students I am very lucky to work",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; CV lists the IST office)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage; CV lists the IST office).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://songlh.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Bharath K. Sriperumbudur",
@@ -25863,8 +26526,8 @@
   {
    "pi": "John Harlim",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:04:59+00:00",
    "checks": [
     {
@@ -25898,6 +26561,18 @@
      "url": null,
      "at": "2026-12-12T17:04:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jharlim.github.io/myhomepage/",
+     "at": "2026-12-13T03:31:17+00:00",
+     "sha256": "febe8f82cb6b4f3b17ae94617e0d6200e9a0d445a97c54cc6551ba8060a03b23",
+     "name_quote": "John Harlim",
+     "tie_quote": "Institute for Computational and Data Sciences The Pennsylvania State University Contact Information 215 McAllister",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State post)."
     }
    ],
    "places_checked": [
@@ -25907,17 +26582,44 @@
    "checked_at": "2026-12-12T17:04:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://jharlim.github.io/myhomepage/",
+   "kind": "pi_homepage",
+   "sha256": "febe8f82cb6b4f3b17ae94617e0d6200e9a0d445a97c54cc6551ba8060a03b23",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jharlim.github.io/myhomepage/",
+     "at": "2026-12-13T03:31:17+00:00",
+     "sha256": "febe8f82cb6b4f3b17ae94617e0d6200e9a0d445a97c54cc6551ba8060a03b23",
+     "name_quote": "John Harlim",
+     "tie_quote": "Institute for Computational and Data Sciences The Pennsylvania State University Contact Information 215 McAllister",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State post)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage listing the Penn State post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jharlim.github.io/myhomepage/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Eunhye Song",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ime.psu.edu/department/faculty-list.aspx: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:56:48+00:00",
    "checks": [
     {
@@ -25945,6 +26647,18 @@
      "url": null,
      "at": "2026-12-12T16:56:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eunhyesongphd/home",
+     "at": "2026-12-13T03:31:17+00:00",
+     "sha256": "03efa90b8915997ad3417045e6648ce1537c460aef123cef9eeb408b7574b434",
+     "name_quote": "Eunhye Song",
+     "tie_quote": "Professor, Industrial and Manufacturing Engineering, Penn State University EDUCATION Ph.D. in Industrial Engineering",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her homepage listing the Penn State IME post 2017-2022)."
     }
    ],
    "places_checked": [
@@ -25953,11 +26667,38 @@
    "checked_at": "2026-12-12T16:56:47+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/view/eunhyesongphd/home",
+   "kind": "pi_homepage",
+   "sha256": "03efa90b8915997ad3417045e6648ce1537c460aef123cef9eeb408b7574b434",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/view/eunhyesongphd/home",
+     "at": "2026-12-13T03:31:17+00:00",
+     "sha256": "03efa90b8915997ad3417045e6648ce1537c460aef123cef9eeb408b7574b434",
+     "name_quote": "Eunhye Song",
+     "tie_quote": "Professor, Industrial and Manufacturing Engineering, Penn State University EDUCATION Ph.D. in Industrial Engineering",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her homepage listing the Penn State IME post 2017-2022)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (her homepage listing the Penn State IME post 2017-2022).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/view/eunhyesongphd/home",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Ilya Kovalenko",
@@ -26203,8 +26944,8 @@
   {
    "pi": "Satish M. Srinivasan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://greatvalley.psu.edu/directory/engineering: ok_wayback; school_profile https://greatvalley.psu.edu/person/satish-mahadevan-srinivasan: ok_wayback; school_profile_link http://doi.ieeecomputersociety.org/10.1109/TC.2012.122: listed; candidate_site http://doi.ieeecomputersociety.org/10.1109/TC.2012.122: does_not_name_pi_kept_strong_source.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:58:41+00:00",
    "checks": [
     {
@@ -26257,6 +26998,18 @@
      "via": "school_profile_link",
      "sha256": "e31230169c5e93c905d81ec33e177f470503edcbddb48424d21488779d490f91",
      "final_url": "https://www.computer.org/csdl/journal/tc/2013/10/06212456/13rRUxlgxNK"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smsrinivasan822.github.io/",
+     "at": "2026-12-13T03:31:57+00:00",
+     "sha256": "46bda54ad8b694b4aeb6f0ed98c23c34a841400f5a625b222fb0b8bf0e0c24eb",
+     "name_quote": "Satish Mahadevan Srinivasan",
+     "tie_quote": "Information Science in the Engineering Division at Penn State Great Valley. My scholarly work spans artificial",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage, Penn State Great Valley)."
     }
    ],
    "places_checked": [
@@ -26268,11 +27021,38 @@
    "checked_at": "2026-12-12T16:58:41+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://smsrinivasan822.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "46bda54ad8b694b4aeb6f0ed98c23c34a841400f5a625b222fb0b8bf0e0c24eb",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://smsrinivasan822.github.io/",
+     "at": "2026-12-13T03:31:57+00:00",
+     "sha256": "46bda54ad8b694b4aeb6f0ed98c23c34a841400f5a625b222fb0b8bf0e0c24eb",
+     "name_quote": "Satish Mahadevan Srinivasan",
+     "tie_quote": "Information Science in the Engineering Division at Penn State Great Valley. My scholarly work spans artificial",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage, Penn State Great Valley)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage, Penn State Great Valley).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://smsrinivasan822.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Bruce A. Desmarais",
@@ -26603,8 +27383,8 @@
   {
    "pi": "Yiqi Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.ime.psu.edu/department/faculty-list.aspx: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:07:10+00:00",
    "checks": [
     {
@@ -26632,6 +27412,18 @@
      "url": null,
      "at": "2026-12-12T17:07:10+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/zhangyiqi2016/home",
+     "at": "2026-12-13T03:31:18+00:00",
+     "sha256": "8fcbf8f4c675f1792e93268a0c4c007de9da2b349ce6d14e5f5a56dbb69f1865",
+     "name_quote": "Yiqi Zhang",
+     "tie_quote": "Department of Industrial and Manufacturing Engineering Pennsylvania State University University Park, PA 16802, USA About",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; IME at Penn State, director of the HTI lab)."
     }
    ],
    "places_checked": [
@@ -26640,11 +27432,38 @@
    "checked_at": "2026-12-12T17:07:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.google.com/site/zhangyiqi2016/home",
+   "kind": "pi_homepage",
+   "sha256": "8fcbf8f4c675f1792e93268a0c4c007de9da2b349ce6d14e5f5a56dbb69f1865",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/site/zhangyiqi2016/home",
+     "at": "2026-12-13T03:31:18+00:00",
+     "sha256": "8fcbf8f4c675f1792e93268a0c4c007de9da2b349ce6d14e5f5a56dbb69f1865",
+     "name_quote": "Yiqi Zhang",
+     "tie_quote": "Department of Industrial and Manufacturing Engineering Pennsylvania State University University Park, PA 16802, USA About",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage; IME at Penn State, director of the HTI lab)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage; IME at Penn State, director of the HTI lab).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/site/zhangyiqi2016/home",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Truong X. Tran",
@@ -27129,8 +27948,8 @@
   {
    "pi": "Ae Ja Yee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:10:13+00:00",
    "checks": [
     {
@@ -27164,6 +27983,18 @@
      "url": null,
      "at": "2026-12-12T17:10:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/aejayee/",
+     "at": "2026-12-13T03:31:19+00:00",
+     "sha256": "0bbc4d09be3d150637b954d535493993560d0517974e21250dd0c3541e436d47",
+     "name_quote": "Ae Ja Yee",
+     "tie_quote": "About I am a professor of Mathematics at the Pennsylvania State University. Office: 304 McAllister Building,",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her Penn State Sites homepage)."
     }
    ],
    "places_checked": [
@@ -27173,11 +28004,38 @@
    "checked_at": "2026-12-12T17:10:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/aejayee/",
+   "kind": "pi_homepage",
+   "sha256": "0bbc4d09be3d150637b954d535493993560d0517974e21250dd0c3541e436d47",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/aejayee/",
+     "at": "2026-12-13T03:31:19+00:00",
+     "sha256": "0bbc4d09be3d150637b954d535493993560d0517974e21250dd0c3541e436d47",
+     "name_quote": "Ae Ja Yee",
+     "tie_quote": "About I am a professor of Mathematics at the Pennsylvania State University. Office: 304 McAllister Building,",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (her Penn State Sites homepage)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (her Penn State Sites homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/aejayee/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Dariush Khezrimotlagh",
@@ -29365,8 +30223,8 @@
   {
    "pi": "Vladimir Itskov",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://math.psu.edu/people/: ok_wayback; department_listing https://www.math.psu.edu/people: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:48:08+00:00",
    "checks": [
     {
@@ -29400,6 +30258,18 @@
      "url": null,
      "at": "2026-12-12T16:48:08+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://vitskov.github.io/homepage/",
+     "at": "2026-12-13T03:31:41+00:00",
+     "sha256": "ab747c4fe0a282d5a87178857663108dcf945bd0f8a37572d8805a84d9784730",
+     "name_quote": "Vladimir Itskov",
+     "tie_quote": "Associate Professor Department of Mathematics The Pennsylvania State University home page publications software CV",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State math post)."
     }
    ],
    "places_checked": [
@@ -29409,11 +30279,38 @@
    "checked_at": "2026-12-12T16:48:07+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://vitskov.github.io/homepage/",
+   "kind": "pi_homepage",
+   "sha256": "ab747c4fe0a282d5a87178857663108dcf945bd0f8a37572d8805a84d9784730",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://vitskov.github.io/homepage/",
+     "at": "2026-12-13T03:31:41+00:00",
+     "sha256": "ab747c4fe0a282d5a87178857663108dcf945bd0f8a37572d8805a84d9784730",
+     "name_quote": "Vladimir Itskov",
+     "tie_quote": "Associate Professor Department of Mathematics The Pennsylvania State University home page publications software CV",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his homepage listing the Penn State math post)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his homepage listing the Penn State math post).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://vitskov.github.io/homepage/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Melissa C. Brindise",
