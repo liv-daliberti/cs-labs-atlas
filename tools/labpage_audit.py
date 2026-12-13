@@ -1562,7 +1562,7 @@ def retained_listing_source(school, listing):
                         continue
                     if hashlib.sha256(body).hexdigest() != sha:
                         continue
-                    return dict(url=url, final_url=row.get('final_url') or url,
+                    return dict(url=unwayback(url), final_url=row.get('final_url') or url,
                                 capture_url=row.get('capture_url'), fetched_at=row.get('fetched_at'),
                                 status=200, sha256=sha, content=body,
                                 content_type=row.get('content_type') or 'text/html',

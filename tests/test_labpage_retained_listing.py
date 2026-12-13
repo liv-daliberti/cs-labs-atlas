@@ -26,6 +26,8 @@ def test_retained_listing_requires_exact_original_body_and_source(tmp_path, monk
     assert row['content'] == body and row['sha256'] == sha
     assert row['fetched_at'] == '2026-12-11'
     assert row['retained_source'].endswith(':' + table)
+    if table == 'captures':
+        assert L.link_base(row, url) == 'http://example.edu/faculty'
     assert L.retained_listing_source('school', dict(url=url + '/other', sha256=sha)) is None
     with sqlite3.connect(db) as con:
         con.execute(f'UPDATE {table} SET {raw}=?', (zlib.compress(b'changed body'),))
